@@ -277,6 +277,7 @@ Gdy [{0}] go użył, przejście zaczęło stygnąć.
 Reszta przeszła bez szwanku.''',
 "2101": '''Kto najlepiej odprawi pokutę?''',
 "2102": '''Nad wielką bramą widnieje napis.
+
 'Jedynie pokutujący mogą przejść.
 Ukłuj ciało cierniami; przez ból odkup grzechy.\'''',
 "2103": '''[{0}] wszedł na urządzenie nabite kolcami.
@@ -307,7 +308,6 @@ Kto najlepiej się nadaje do tego zadania?''',
 Drzwi nie drgnęły ani na włos.
 
 Jakże ciekawe, co skrywają za sobą...
-
 Ale nie było wyjścia: trzeba było opuścić pokój.''',
 "2112": '''[{0}] pchnął drzwi z całej siły.
 
@@ -394,7 +394,6 @@ Nie ma wyjścia. Trzeba przebić się wprost.''',
 "2126": '''{0} przystąpił do wykonania planu.
 
 "W-wait…"
-
 "Hej, sprawdźmy, co tam."
 
 Inkwizytorzy strzegący bramy ruszyli w stronę, gdzie był Grzesznik {0}.
@@ -416,7 +415,6 @@ Gdy Grzesznicy się zbliżyli, Inkwizytor porzucił torturowanego człowieka i r
 Sinclair stanął przeciwko niemu na czele szyku.
 Lecz ten wielki młot zdaje się przerastać broń Sinclaira.''',
 "2129": '''Poprosiłem Grzesznika {0}, lecz…
-
 Wygląda na to, że machnięcie olbrzymiego młota przerastało jego możliwości.
 
 Wokół chwiejnego [{0}] zaczęli się gromadzić Inkwizytorzy.
