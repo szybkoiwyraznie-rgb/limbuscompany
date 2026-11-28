@@ -363,13 +363,11 @@ Lecz nikt nie zdoła w pełni wziąć na siebie cudzej męki.
 Zanim wszyscy ulegniemy jej fałszowi miłosierdzia, ktoś musi pokruszyć rzeźbę.''',
 "2302": '''Grzesznik {0} tasował się ku rzeźbie, kroki ciężkie jak kamień.
 Nikt nie mógł powstrzymać Grzesznika; wszyscy schylali głowy, kłaniając się jej.
-
 Grzesznik {0} mamrotał po drodze jakąś mantrę.
 Gdy się przysłuchać, była to spowiedź. Grzesznik wyliczał wszystkie negatywne przeszłości i myśli ze swojego umysłu.
 Grzesznik {0} czuł, jak serce robi się lżejsze, a wybaczenie bliższe — lecz nic takiego nie nastąpi.
 Fałszywy bodhisattwa po prostu zyskiwał czas na odzyskanie sił, mało dbając o spowiedź.
 A teraz…
-
 Czas minął.''',
 "2303": '''Rzeźba wygląda równie spokojnie jak zawsze. O czym może myśleć?''',
 "2304": '''Grzesznik {0} potrząsnął głową.
