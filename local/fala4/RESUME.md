@@ -1,8 +1,10 @@
 # FALA 4 — RESUME (2026-11-25, sesja live: parts_18-20 DONE)
 
 ## Stan
-- HEAD: P84-REDO (PRIORYTET-1 = `7a8632c`; parts_16 @ `774c480`; P88b `6926ee4`; P88 `d545b8e`).
-- parts_1..20 DONE (96/96 każdy, assert set-equality OK). c18 = seq 1743–1842 (AbDlg Ryōshū/Yi Sang/Sinclair/a1c5p3), c19 = seq 1843–1940 (Canto VI Heathcliff/Cathy, a1c7p3 konfesjonał, a1c8p2, a1c9p1-2, cultivation), c20 = seq 1941–2038 (cultivation, pilgrimage Canto V Iberia, tktRe T Corp., walpu10/4/5). Uwaga: tl_input_19 i 20 mają PO 96 wierszy (nie 95).
+- HEAD: `e89330ed` (parts_23 struct-fix; wcześniej parts_23 `590bad5f`, parts_22 `2073719e`, parts_21 `56df3a0d`, parts_20 `ecb85f79`, P84-REDO `7a8632c`).
+- parts_1..23 DONE (96/96 każdy; set-equality + parity łamów EN↔PL + tokeny %…/%, {n}, <color>). c21 = 2039–2134 (walpu5/6/8 + AbEvents: Ptak Karzący, Królowa Pszczół, Śpiewająca Maszyna, Klifot/Licznik Klifot, Wieczny Odpoczynek, Jednostka Izolacyjna, Pierwsza Brama, dowódca szkolenia). c22 = 2135–2230 (rytuy Inkwizytorów: Zgnilizny/Konfrontacji/Pokuty/Końcowy; Pamiątka Gnijącego Trupa; rozżarzona droga; czara łez; kolce; Poszukiwanie Drona; ampułka; Szturchanie Jaja; gablota; PickingRowAndColumn 1:1; postacie w oknie + gibberish „Icriedwithoutachoice”; korzenie/wątpliwości; jabłko Yuri/Złota Gałąź; gliniana lalka; gwiazdy/kołysanka; wstążki; wilk). c23 = 2231–2328 (Kromer/ostry przyrząd/ciało Kromer; pioruny–król zaułka; Stonoga Wstrząsu; Lis Włóczykij/parasole; drewniany ludzik/talizmany; Fairy Gentleman 1:1/Wróżka/kieliszek; Dongrang/Yi Sang/łodyga i liść; ropucha; kukła/kondensator; rzeźba/fałszywy bodhisattwa; kura/Tango Kurzej Namiętności; ResultLog a1c5p3/a1c6p2: Persona 1:1, PŻ, Poczytalność, sojusznicy, „na czas spotkania”/„na pozostałą część Spotkania”).
+- PAUZA (user przerwał 3. raz): tl_input_24 odczytane 2329–2373 (ResultLog a1c6p2/a1c6p3/a1c7p3/a1c971/a1c9p1/pilgrimage; luka 2374); 2375–2425 NIEPRZECZYTANE; parts_24 NIE zbudowany. Canon c24 cz.: Distorted Hoenheim passive names EN 1:1 (Adaptation/Maladaptation, Defense Mechanism, Confirmation Bias), Rose Hunter=Łowca Róż, „Every Catherine's both hands” (Catherine 1:1, „obie dłonie”).
+- REDIRECT (user): najpierw ODZYWKI IDs = PersonVoice (PersonalityVoiceDlg/Voice_*; scope seq od 7144; pole .desc; labels dedup — 20 pól/identitę). Pierwsza partia = identities wydane do Canto V. Buduję `pv_batch*.py` → `pv_batch*.json` (identity→pole→PL) + `pv_batch*.md` (czytanka). Status w OPEN/pv.
 - PRIORYTET-1: nazwy przeciwników/skilli (1568 liści, 32 ledgery Enemies*/Skills_Enemy*) + piosenka BgmLyrics_Pv (22 seq) — ZAPISANE, testy 76/76. Skrypt: `local/pipeline/fala4_names_apply.py`.
 - P84-REDO: redo decyzji P84 „Nazwy 1:1 (EN)" wg zasady usera — 310 liści w 36 plikach (Refraction/mirror enemies + „It Shall …" + „… Gossypium" + Master-portret + passives „Additionally"), testy 76/76. Skrypt: `local/pipeline/fala4_p84_apply.py` (mapa 197 EN→PL = single source of truth). Lekcja 31 w LESSONS.md = zasada universalna.
 
@@ -11,13 +13,15 @@ KR = fonetyczny zapis nazwy obcej → Latin 1:1 (Kromer, Baba Yaga, Clover, Boss
 KR = konkretny wyraz → PL (불한당=Chuligan, 굴절된=Załamany, 목화=Bawełna, 인어=Syrena).
 Kanon rodzin z `local/krmap.json` + przetłumaczonych plików. Szczegóły: SŁOWNIK bloki PRIORYTET-1 + P84-REDO.
 
-## WZNOWIENIE tłumaczenia sekwencyjnego (fala 4, AKTYWNA — user: bez zatrzymywania się)
-- NASTĘPNY: tl_input_21.txt. Czytać per-seq pythonem, paczki, print-cap [:19500].
+## WZNOWIENIE tłumaczenia sekwencyjnego (fala 4, WSTRZYMANA — user: najpierw odzywki IDs)
+- NASTĘPNY: domknąć odczyt tl_input_24 (2375–2425) → parts_24 (96/96) → standardowy cykl (typo-pass, commit bezzwłoczny).
+- AbEvents gate: policzyć od nowa pythonem (scope fams: AbEvents=3122; liczba done z parts_21–23).
 - Canon c18–20: Cathy 1:1; „Heathcliff, The Heartbroken” PL=Walce; Łowca Róż; konfesjonał; Zegarowa Łepko; Gałąź You/Wu/Mao („Heishou Gałęzi X” w prozie, „Wataha Heishou - Gałąź X” w nazwach); Xichun 1:1; Ostatni Rycerz; Rocinante; Inkwizytor(-ka); Ordeal=Próba; Noon=Południe Violet; Enkefalina; Sea Terror 1:1; Kościół Głębin; Ægir 1:1; Poborca T Corp.; Fixer 1:1; ssanghwa-cha 1:1; Noc w Zaułkach; Ahn 1:1; Zespół Szkoleniowy/Bezpieczeństwa; Hod/Sephirah 1:1.
 - Procedura: czytaj → parts_N.json (96/96) → assert set-equality vs tl_input_N → typo-pass → commit+push bezzwłocznie → fala4_apply --fams <Fam> --dry-run → apply → testy → commit.
 - Fam miedzy chunkami weryfikować nagłówkiem fam#plik.
 
 ## OPEN (do decyzji/zadania usera)
+- ODZYWKI IDs (PersonVoice, user 2026-11-25): pierwsza partia = identities wydane do Canto V. Format: `pv_batchN.py` → RAW {file_stem: {pole: PL}} → `pv_batchN.json` + `pv_batchN.md`; labels (Identity Acquisition…Defeat Wail) są w scope dedup — tłumaczone raz. Cutoff: patrz commit log pv_batch*.
 - ~5900 pozostałych stubów .name (kategorie spoza P84: base-1:1 innych partii — Dulcinea, Candle, Bloodbag, mermaid-base, Fanghunt base itd. + descs Core/Enemy Unit/Enemy Boss) — redo wg zasady przy kolejnych przebiegach.
 - Harmonizacja E.G.O ID ↔ wrogów (Rozkwitłe E.G.O::Spicebush/Kamelia; Nadzorca Farmy).
 - Ujednolicenia z SŁOWNIKU P84-REDO ('Marząca'→'Śniąca Elektryczna Owca'; 'Biuro Fanghunt'→'Biuro Łowców Kłów'; 'Sakiewka'→'Worek Krwi'; base 'Dulcinea'→'Dulcynea').
