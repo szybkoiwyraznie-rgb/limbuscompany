@@ -1,0 +1,24 @@
+get|You here? Want a pie to snack on?
+lobby_morning|NOUN. I’m busy with the M.E.P.
+lobby_noon|These are peak business hours. Hope we don’t run out of ingredients…
+lobby_night|Sorry, pies are sold out for today. …Well, I could make you another if you lend a hand.
+smalltalk1|Stop. Don’t… enter further. I’m in the middle of the most important step.
+smalltalk2|Though I can’t replicate the original flavor thanks to supplies being cut off from all my usual providers… I sure can try.
+smalltalk3|Gregor… He keeps eyeing the spot of head chef… Ha, what a laugh.
+smalltalk4|I strive to stand out from other farcical restaurants. That… is gastronomy. It’s an art.
+smalltalk5|Damn it, stop milling about before me. Don’t wanna make a pie out of my regulars… …Tsk, why do you have to look this fresh?
+neglect|…If you’ve got nothing to say, I’ll be off. No time to waste if I want to be one of the ‘Eight Chefs’.
+formation|I’ll show you scratch cooking.
+battleentry|Looking forward to a treat.
+battle_select|Ordered for pick-up?
+battle_endcommand|How will you taste?
+battle_break|Tch…
+battle_enemy_break|Gotta make sure to drain all the blood.
+battle_kill|Now, you look useful.
+battle_dead|I never thought… I’d be an ingredient…
+choice_success_p|Mhm. That was a good recipe.
+choice_fail_n|Damn, it’s burnt.
+battle_clear|A basketful of ingredients.
+battle_clear_ex|With all these goods… I won’t have to worry about running out early.
+battle_defeat|Tch… It’s fine. Can always find ingredients elsewhere.
+gacksung|Finally, I’m joining the Eight— This isn’t about that? Tsk, not that interested then.

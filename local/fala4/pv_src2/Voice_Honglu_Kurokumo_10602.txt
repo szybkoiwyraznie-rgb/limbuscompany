@@ -1,0 +1,24 @@
+get|I can follow your commands no problem~ Obedience might be a tall order, though~
+lobby_morning|When you’re too tired to get up, it might just be best to stay in and relax~
+lobby_noon|On wonderful days… I sometimes bathe in the sunlight. I like the warmth it wraps me up in.
+lobby_night|When dusk falls, and even the moonlight is shrouded by the clouds… Look, it really does blend with the shadows, doesn’t it?
+smalltalk1|It’s always fun to slash things. Doing it out of obligation, though… rather dampens the mood.
+smalltalk2|It’s a mystery how people are so obsessed with what they own. If only they could nurture a spirit of generosity.
+smalltalk3|I prefer to have autonomy in choosing my opponent. Doing as you’re told all the time… It’d end up being a pointless life.
+smalltalk4|You’re the only one I treat with genuine respect, Lord Dante. I wouldn’t be calling you my lord if I didn’t truly feel that you deserve the title.
+smalltalk5|Lord Dante, what I like about you… is that you don’t demand I bow to you. Receiving orders from your boss with your back courteously bent… That’s only really fun in movies, no?
+neglect|Where’d you go, Lord Dante? Have you hidden among the clouds?
+formation|If that’s your orders~
+battleentry|Can I slit them however I see fit?
+battle_select|Ah, you’re here, Lord Dante~
+battle_endcommand|It won’t be as fun, but I’ll do it~
+battle_break|Mmpf!
+battle_enemy_break|I think I could do a better job next time?
+battle_kill|What a joy it is to slash~
+battle_allydead|I don’t envy your outlook there, Lord Dante~
+choice_success_p|I told you, I’ll follow your commands no problem~
+choice_fail_n|Mmm… It’s fine~ I followed your orders after all, right?
+battle_clear|Wasn’t my swordsmanship snazzy to behold? Huhu…
+battle_clear_ex|I just sent them to where they belonged—by simply cutting down what I saw~
+battle_defeat|The blade must’ve gotten a bit dull~
+gacksung|Thank you. Is there anything else you’d like me to fell?

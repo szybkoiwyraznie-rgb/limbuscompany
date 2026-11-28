@@ -1,0 +1,24 @@
+get|The hammer of justice purgeth evil. Dost thou require mine aid? Fuhuhu…
+lobby_morning|…Ah, mine apologies. I give little heed to other sounds whilst I am focused on the doctrine. Hath the time for breakfast come?
+lobby_noon|When the night falleth, I shall be occupied with delivering justice… I must use this time to read the remaining passages…
+lobby_night|…Heeheek?! Ah, hah… The masque… Will you please unmasque yourself at ordinary times? The dark made me mistake you for a heretic to purge…
+smalltalk1|In 6:18… “Yet I shall forge a vow with thee…” Heehee! A vow decreed by the One Who Grips… Heeheeheek!
+smalltalk2|An overabundance of evil prevaileth in the world… As the One Who Grips beeth simply too busy to purge them all alone, I aid her.
+smalltalk3|Ahh, so of this parchment you are curious. I transcribed the text myself… I cannot be in company with the passages of the One Who Grips at all times if they are confined to their tomes, can I…? Heeheeh.
+smalltalk4|This hammer beeth like a judge’s gavel to me. With it, I aim for the heart of evil… and deliver judgement upon it.
+smalltalk5|To hear that you aid the One Who Grips in her great task relieveth me. With you, mine own enactment of justice shall make great strides.
+neglect|I cannot let precious rest go to waste.
+formation|…Mm, let us advance.
+battleentry|Evil shan’t keep its proper form.
+battle_select|Hahahahah! Ah, you were by the side!
+battle_endcommand|I shall pierce thee!
+battle_break|*Maniacal Laughter*
+battle_enemy_break|*Maniacal Laughter*
+battle_kill|Rightly executed.
+battle_dead|Krh… There are still—deeds undone…
+choice_success_p|‘Twasn’t a difficult task.
+choice_fail_n|…This puzzleth me.
+battle_clear|Hmm… Doth it be time for rest?
+battle_clear_ex|This scenery… Oh, how beautiful the lands become once trodden by the hammer of justice!
+battle_defeat|Eheeheehee… Perchance… I was powerless… to purge evil.
+gacksung|Keehee! Ahahahah! Upstanding…! Purging.

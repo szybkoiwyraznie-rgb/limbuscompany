@@ -1,0 +1,24 @@
+get|Starting work on Contained Abnormality T-01-54.
+lobby_morning|Good morning, Manager. Please share with me today's descending list of Work for the Abnormalities, and I will relay it to the team.
+lobby_noon|It seems to me that the Clerks are having a nice lunch together. Us Control Team Agents don't particularly prefer to dine in groups... But I must wonder if that is what Ms. Malkuth would want us to do.
+lobby_night|Work progress at 95%. We should have no trouble reaching our target PE-Box goal today. Good work.
+smalltalk1|The 'Forsaken Murderer'? Hm. I suppose it stands out in that it does not have a particular preference for any kind of Work. It seemed that avoiding Repression Work is advisable, however.
+smalltalk2|I foresee little trouble ahead, as long as the assigned employee has a decent understanding of this Work. A bad result, however, may lead to Abnormalities breaching containment.
+smalltalk3|The E.G.O suits assigned to us seem adequate. However, I have been hearing reports from employees with weaker mental fortitude that it feels as though the straight-jacket is contracting around them. These suits are weak to WHITE damage, after all...
+smalltalk4|This E.G.O gift isn't as uncomfortable as I expected. Though it was equipped without my knowledge.
+smalltalk5|I am curious: how does it feel when its head slowly turns into metal? Can it feel that? Does its head ring when this hammer crushes our enemies?
+neglect|... More banging noises, again...
+formation|I am ready.
+battleentry|Preparing to suppress.
+battle_select|Do you require more Work to be done?
+battle_endcommand|Containment Breach confirmed.
+battle_break|Uh...
+battle_enemy_break|The entity is weakening.
+battle_kill|Escaped entity neutralized.
+battle_dead|Suppression Work failed...
+choice_success_p|That was an adequate side work.
+choice_fail_n|This Work does not align with my strengths... I will make a note of it in the logs.
+battle_clear|We can end the Suppression Work here. Returning to management.
+battle_clear_ex|Threat Suppressed. I recommend that you familiarize yourself with these alarms. Faust knows that we have many days to go before the 50th day.
+battle_defeat|Control Team's Suppression Work failed. Requesting assistance from the other departments...
+gacksung|Control Team Captain, Agent Faust. Commencing suppression of the Green Dawn Ordeal as per the Manager's orders.

@@ -1,0 +1,24 @@
+get|If it is fire you need, then I will provide it.
+lobby_morning|My eyes opened because it was time to wake up. There is no need to be amazed by how early I rise.
+lobby_noon|In my spare time, I help others with their training. I only did it for one person at first, but as time went on, it became a regular routine.
+lobby_night|I can brighten your surroundings if you dislike the dark. My fire is the brightest in Section 6.
+smalltalk1|If things are not going well… you start by carefully examining the problem.
+smalltalk2|Others often assess my infrequency of speech as stifling. As it is not a negative factor, I do not make an active effort to rectify it.
+smalltalk3|I arrived here and met you because it was time… Similarly, we will find the Golden Bough when the right time comes.
+smalltalk4|Judging from the managerial experience so far, someone of your caliber should be able to create a flame with ease. If you want…
+smalltalk5|Don’t let your loss of memory distract you too much. I am certain the moment of recovery will come naturally.
+neglect|You may leave me if you’re urgently needed.
+formation|If it’s a fire you wish for.
+battleentry|If you need this fire of mine.
+battle_select|Is it not progressing well?
+battle_endcommand|Follow my fire.
+battle_break|Nkh!
+battle_enemy_break|It seems to have gone well.
+battle_kill|A natural outcome.
+battle_allydead|If only the fire were more intense…
+choice_success_p|I lit the path as required.
+choice_fail_n|Fires are susceptible to sudden gusts.
+battle_clear|I was able to see where to strike.
+battle_clear_ex|Yes, I was fond of the fire I managed to ignite now.
+battle_defeat|It’s alright. I’ve grasped the problem.
+gacksung|I will strive to become a keener flame.

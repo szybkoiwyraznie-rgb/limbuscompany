@@ -1,0 +1,24 @@
+get|Welcome aboard, dearest passengers!!! I. Have. Arrived!!!
+lobby_morning|Like the first train breaking the dawn, I shall rush forth with ever-constant vigor!
+lobby_noon|To think that the company provideth midday meals…! I am infatuated! I would remain employed here for eons if I could!
+lobby_night|I have done mine utmost to take notes during today’s meeting! Behold, I have utilized a great variety of colors to illuminate the writing! With stars and flowers and…
+smalltalk1|Have you ridden one of W Corp’s trains, Manager Esquire? Not once?! Hold it, I… Give me a moment.
+smalltalk2|What do you think of going on a train trip together, Manager Esquire? I’ll pack our lunch!
+smalltalk3|Have you seen Mistress Rodya anywhere? I promised her earlier that I would give her an extensive lecture on the history of W Corp, yet she’s nowhere to be found!
+smalltalk4|Manager Esquire, is it just me, or is this metallic odor tingling my nose prevalent in the air?
+smalltalk5|Did you know that human life is more resilient than it seems? One may still be breathing even after suffering profuse bleeding and breaking most of one’s bones.
+neglect|…and that is how the achievements of W Corp. came to be widely kno— Hm? Manager Esquire?
+formation|Here we go!
+battleentry|I shall rush ahead as would a train!
+battle_select|I’m always ready to speed forward!
+battle_endcommand|None shall stop me!
+battle_break|Urk!
+battle_enemy_break|Now seems to be our chance!
+battle_kill|Where to next?!
+battle_allydead|Manager Esquire! I’ll count on you once this is over!
+choice_success_p|Manager Esquire! I did a rather impressive job, did I not?
+choice_fail_n|I am terribly sorry, it was vital that I succeed…
+battle_clear|Now THERE is a valuable asset to the company!
+battle_clear_ex|Have I become a so-called elite?! Promote me, Manager Esquire!
+battle_defeat|I… shan’t ever give up…
+gacksung|Will I finally be given an important task?!

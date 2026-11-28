@@ -1,0 +1,24 @@
+get|I’ve followed the flow to this place, and I’ll cut down all that impedes it.
+lobby_morning|I normally rise early in the morning. Watching the sun on the horizon gives me the feeling that the day has begun.
+lobby_noon|Rodion… She kept on insisting that she take me to a restaurant. Though the concept is foreign to me, it would seem that some people derive joy from eating.
+lobby_night|When you wish to clear your mind, admiring the moonlight can help.
+smalltalk1|You shouldn’t restrain yourself from cutting down whatever obstructs your way, even if it is to wound your heart as well.
+smalltalk2|I dislike long conversation. No words hold more weight than those of clashing blades.
+smalltalk3|Bearing a sword naturally makes your mind calm and your actions swift.
+smalltalk4|To become a leader is to sail a vast sea. It is a wide-spanning ordeal, with no destination in clear sight… yet there is nowhere to fall back to.
+smalltalk5|To what extents are you willing to go for the sake of your goal, Executive Manager? Alongside that… how much of yourself can you withstand to forfeit?
+neglect|These days, advanced technology makes erasing bloodstains a trivial task, as though it were only right that we forget about death that easily.
+formation|I will dispatch them.
+battleentry|It’s time to have blades meet.
+battle_select|I’d appreciate it if you could keep it simple.
+battle_endcommand|I won’t stand back.
+battle_break|Mmpf!
+battle_enemy_break|I should be able to slay them with ease.
+battle_kill|A result earned through calmness.
+battle_allydead|That must be tough to recover, Executive Manager.
+choice_success_p|I see you know your way around a sword.
+choice_fail_n|It was my fault for neglecting to train.
+battle_clear|I only followed the path I saw.
+battle_clear_ex|I slew them all, dancing along with the flow.
+battle_defeat|I hold no regrets.
+gacksung|If you so wish… I shall serve you.

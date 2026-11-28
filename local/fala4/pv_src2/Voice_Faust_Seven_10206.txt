@@ -1,0 +1,24 @@
+get|Welcome. I will take your orders here.
+lobby_morning|This cafeteria is consistently bustling, but now is its busiest hour. Quite understandable, as to go through a day without a cup of tea would be to stumble through it with a mind that is only half awake.
+lobby_noon|Designating time for quick elevenses or an afternoon tea is a wise managerial choice, considering they are known to improve work efficiency. I will take your orders here.
+lobby_night|We take orders into the late hours for our colleagues working night shifts or overtime. If you are off duty tonight, may I brew you some nice tea with a dash of Sherry or Brandy?
+smalltalk1|This cafeteria is an employee—run establishment by members of the Seven Association who love tea more than anything else in the world. Shifts are all voluntary, and we return to our usual duties on our off hours. Ah, and it goes without saying that all profits go to purchasing higher—quality tea leaves and teapots.
+smalltalk2|THE MILK!...should already be in the cup before the tea is poured. That is our...recommended way.
+smalltalk3|You'd like some... ice? Apologies, but this establishment does not serve iced 'tea'. If it is of no trouble to you, may I take a moment of your time to explicate why black tea must be enjoyed at higher temperatures?
+smalltalk4|Ah, I am occupied at the present moment. While I always enjoy our tea discussions, it must wait for now.
+smalltalk5|Precise work ethic and talent for brewing tea of exact, pure flavor. Faust considers these as her two primary objectives.
+neglect|To over—infuse your tea is to allow impure flavors to surface. Please refrain from doing so.
+formation|An urgent order, yes?
+battleentry|I will rendezvous with you out in the field.
+battle_select|Before the tea cools.
+battle_endcommand|Flawless.
+battle_break|Ah…
+battle_enemy_break|Like shattered tea leaves.
+battle_kill|There is no more information to be gained.
+battle_dead|Haah... But... I don't have anyone... to cover my next shift...
+choice_success_p|A result of meticulous observation.
+choice_fail_n|... I should have observed more carefully.
+battle_clear|This mission was a success. Ah, now I must leave for my shift at the cafeteria. So, if you will excuse me...
+battle_clear_ex|Milk tea, please. Poured, not stirred. Indeed, tea tastes better when it is served to you rather than when you serve it yourself.
+battle_defeat|That was... unexpected. We must not have ingested enough tea. Let us take some time off for tea before our next attempt.
+gacksung|Yes, of course. You may call upon me at any time should the need arise. Unless it's tea time, that is.

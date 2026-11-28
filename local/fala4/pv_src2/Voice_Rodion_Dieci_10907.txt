@@ -1,0 +1,24 @@
+get|Shhh...! Hey, eat this. Don't act surprised. Just put it in your mouth and chew—no need to thank me, fuhu.
+lobby_morning|Ughhh... Can we take at least a day or two off from these morning research sessions? I'm still waking up...
+lobby_noon|I think I'll skip lunch today. What? "As I live and breathe..."? That's because, uhh... Well, I snacked a little... too much at the Association library.
+lobby_night|You're going to the late night studies, too? Whew... It's like everyone's nailed their butts to their seats. Wait, did they actually—?!
+smalltalk1|I don't mind sharing, but let's keep this out of the head librarian's eyes, okay? If I get caught snacking again, I don't think it'll end with a weeklong library ban.
+smalltalk2|The key to stealthy snacking...? It's all in the eyes. Make the deadest, most zoned-out eyes ever. Like your brain's been overloaded with so much knowledge... when it's just that your face's been overloaded with pastry.
+smalltalk3|They say that there's nothing as seductive as new knowledge... But aren't these freshly cooked delicacies... about as seductive?
+smalltalk4|How am I so strong? Sigh, how do you not know something so basic? Listen up... 'Knowledge is power'.
+smalltalk5|Our Association has two large divisions: the Keys and the Fists. Which one am I? Fuhu, can'tcha tell? I'll knock some enlightenment into them blockheads with these fists.
+neglect|Nom... Yes? No ma'am. I was just studying.
+formation|Huh? Me?
+battleentry|No knowledge is earned without pain... or whatever, blah blah...
+battle_select|Ooh? Is it snack time?!
+battle_endcommand|Let the truths be self-evident to them.
+battle_break|Ah!
+battle_enemy_break|Ignoramuses...
+battle_kill|Get smacked.
+battle_dead|I should've studied... like my seniors always told me to... 
+choice_success_p|Ohh! I know this one!
+choice_fail_n|Agh... But I'm sure I've read about this before?!
+battle_clear|The only abyss is the abyss of ignorance, and...  And uh... crap. How'd that go again?
+battle_clear_ex|Whew, so I'm not falling behind on my studies, right? Hell yeah.
+battle_defeat|Ugh, maybe I've been eating too much... I feel sluggish, too... I guess I shoulda studied harder...
+gacksung|How'd it go again? With knowledge as my key... I shall continue to devote myself to the opening of the door.

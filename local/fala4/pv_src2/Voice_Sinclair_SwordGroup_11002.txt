@@ -1,0 +1,24 @@
+get|Tell me… What do I need to cut?
+lobby_morning|There’s nothing refreshing like swinging my sword through the morning air.
+lobby_noon|Manager, who do you usually have your lunch with? Um… As for me, I tend to eat alone. I’m more comfortable that way.
+lobby_night|It’s dark out. The sky would be brighter if I could cut out the moon. …I’m kidding, of course.
+smalltalk1|Are you satisfied with what you’re doing, Manager? Is your job fulfilling?
+smalltalk2|Oh, hi, Manager! I was just standing guard. You’ll join me…? Mmm… Sure! Go ahead.
+smalltalk3|I envy Ms. Rodya. She never thinks too deeply and has no problem following her heart. It’s something I could never do.
+smalltalk4|I was taught that you should show no hesitation when you wield a sword. But I can’t help but keep questioning myself… asking if it’s really okay to take others’ lives so easily…
+smalltalk5|However, when I actually cut someone down… I would get such a rush. I guess that’s my nature.
+neglect|Huh? Manager, where did you go? Is this some kind of prank?
+formation|Without hesitation.
+battleentry|This will help me hone my edge, right…?
+battle_select|Please trust my blade…
+battle_endcommand|I won’t hesitate…!
+battle_break|Hng…!
+battle_enemy_break|I’ll be able to cut them down next, right?
+battle_kill|I slew them!
+battle_allydead|Don’t joke with me like this…
+choice_success_p|You have no hesitation!
+choice_fail_n|This was inconceivable…
+battle_clear|I was a little nervous… but it’s nice to see that it ended well.
+battle_clear_ex|To slay others… was more delightful than I thought.
+battle_defeat|I let my reluctance hold me back when it mattered most. It’s my fault.
+gacksung|I’ll become a sharper blade.

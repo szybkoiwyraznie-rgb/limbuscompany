@@ -1,0 +1,24 @@
+get|You’ve decided to use me at last…! Ufu, you certainly won’t regret it.
+lobby_morning|The morning sermons given by the One Who Grips never fail to fascinate me… Would you like to hear some, too?
+lobby_noon|Have you enjoyed your meal? Oh, me? For myself, I am fasting to attain my purest state.
+lobby_night|Let’s see, the area to purify today is… Oh, you’re here. I’m rather busy tonight. Got some purification to do, you see, so let’s talk later. Fuhu.
+smalltalk1|O One Who Grips… For the One Who Grips so desires it…
+smalltalk2|Prosthetics… I dunno why anyone would slap on such things. “What should someone whose arm got lopped off do, then?” Pfh, I mean, can’t you just savor the pain of the moment? Why worry about what comes after?
+smalltalk3|I became a Mittelhammer pretty recently. I earned it for being the most faithful among all the little Klein ones! Fuhu, I am so dang proud of myself…
+smalltalk4|You… Are you a heretic? That clock— Oh, just a mask? Ahaha, got it… This could’ve been a real mess. I was this close to piercing my new acquaintance with a nail.
+smalltalk5|Fuhu, kuhuhu…! With each heretic I p-pierce… I feel myself becoming more and more whole…! …Ahem. How long were you there? That wasn’t exactly appropriate behavior to show you.
+neglect|…In 3:9 it states, “The One Who Grips called their hammers…” Oh, don’t mind me. I’m just studying my doctrines.
+formation|I have been waiting.
+battleentry|The heretics… shall be punished by steel.
+battle_select|Did you call for me?
+battle_endcommand|Purge!
+battle_break|Such weakness!
+battle_enemy_break|The heretic falters.
+battle_kill|You will repent with your death.
+battle_dead|This… can’t be…
+choice_success_p|I answered your trust. Fuhu.
+choice_fail_n|…I will study again from the beginning.
+battle_clear|A victory to faith.
+battle_clear_ex|Ahaha! W-With this, I shall be exalted to an even higher place…!
+battle_defeat|This… humiliation… will not be forgotten…
+gacksung|I swear, I swear to you! I will return this favor… Fuhu!

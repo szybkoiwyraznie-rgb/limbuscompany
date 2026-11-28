@@ -1,0 +1,24 @@
+get|Employee Gregor, reporting for duty! It’s an honor to join your mission, Manager!
+lobby_morning|Good morning, Manager! Morning roll call was all clear!
+lobby_noon|It’s lunch hours, Manager! I’ll perform the remaining tasks with due diligence!
+lobby_night|Nothing to report, Manager Dante!
+smalltalk1|Manager! I’m still adjusting to life here… but thanks to everyone’s assistance, I am without trouble. Ms. Rodya often has unsavory comments, but… Haha, it’s alright.
+smalltalk2|I’ll fight my enemies without hesitation. I’d made up my mind the day I was honored with an opportunity to get the modification procedure.
+smalltalk3|Oh, this arm? I’m proud of it. It’s a tremendous boon to be able to enter the fray of battle… rather than helplessly watch from afar.
+smalltalk4|The augmentation… I don’t regret it. One downside, though… is that I won’t ever be able to return to civilian life.
+smalltalk5|Nowadays… I try not to think much about what I do. It’s getting too taxing to keep up with this otherwise.
+neglect|Manager? I see you’ve taken a temporary leave. I’ll be on standby.
+formation|It’s an honor, Manager!
+battleentry|I will do my utmost!
+battle_select|Manager Corporal Gregor reporting!
+battle_endcommand|Roger that!
+battle_break|Ngh…
+battle_enemy_break|I got a clean hit!
+battle_kill|I took one down!
+battle_allydead|I’ll work harder to make up for it…
+choice_success_p|Splendid strategy, Manager!
+choice_fail_n|You trusted me with it… and yet I failed.
+battle_clear|It’s all thanks to you, Manager. Your tactical prowess shined.
+battle_clear_ex|This victory was all thanks to you, Executive Manager.
+battle_defeat|This… is what a war is. I was wholly unqualified.
+gacksung|Salutations! I’ll continue to aid you to the best of my ability, Manager!

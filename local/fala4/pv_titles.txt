@@ -1,0 +1,197 @@
+10101 Voice_Yisang_LCB_10101 | LCB / Grzesznik
+10102 Voice_Yisang_Seven6_10102 | Południowe Stowarzyszenie Seven / Sekcja 6
+10103 Voice_Yisang_SwordGroup_10103 | Ród Ostrza / Salsu
+10104 Voice_Yisang_LEGO_10104 | Rozkwitłe E.G.O:: / Spicebush
+10105 Voice_Yisang_Molar_10105 | Biuro Trzonowca / Fixer
+10106 Voice_Yisang_Wcorp_10106 | W Corp. L3 / Agent Oczyszczania
+10107 Voice_Yisang_Starb_10107 | Pequod / Pierwszy Oficer
+10108 Voice_Yisang_Dieci_10108 | Południowe Stowarzyszenie Dieci / Sekcja 4
+10109 Voice_Yisang_Rings_10109 | Pointilliści Serdecznego / Student
+10110 Voice_Yisang_Funeral_10110 | Lobotomy E.G.O:: / Uroczysty Lament
+10111 Voice_Yisang_LCE_10111 | LCE E.G.O:: / Latarnia
+10112 Voice_Yisang_LiuAssoc_10112 | Południowe Stowarzyszenie Liu / Sekcja 3
+10113 Voice_Yisang_NEGO_10113 | E.G.O Korp. N:: / Mroczny Pocisk
+10114 Voice_Yisang_Blackwater_10114 | Adept Watahy Heishou - / Gałąź Wu
+10115 Voice_Yisang_KumoIndex_10115 | Dom Pajęczyn: / Ojciec Wskazującego
+10116 Voice_Yisang_LCEJigen_10116 | LCE E.G.O:: / Rozpruwacz Wymiarów
+10117 Voice_Yisang_Contem_10117 | Haute Couture:: / Le Noir B3F Suszarnia
+10201 Voice_Faust_LCB_10201 | LCB / Grzesznik
+10202 Voice_Faust_WCorp6_10202 | W Corp. L2 / Agentka Oczyszczania
+10203 Voice_Faust_Yuri_10203 | Ocalała pracownica Lobotomy Corporation
+10204 Voice_Faust_Ncorp_10204 | Ta, Która Ściska
+10205 Voice_Faust_Zwei_10205 | Południowe Stowarzyszenie Zwei / Sekcja 4
+10206 Voice_Faust_Seven_10206 | Południowe Stowarzyszenie Seven / Sekcja 4
+10207 Voice_Faust_LEGO_10207 | Lobotomy E.G.O:: / Skrucha
+10208 Voice_Faust_SwordGroup_10208 | Ród Ostrza / Salsu
+10209 Voice_Faust_Butler_10209 | Wichrowe Wzgórza / Kamerdyner
+10210 Voice_Faust_Meca_10210 | Biuro MultiCrack / Szefowa
+10211 Voice_Faust_LCE_10211 | LCE E.G.O:: / Gwiazda Żarzącego Kwiatu
+10212 Voice_Faust_Blackwater_10212 | Wataha Heishou - / Gałąź Mao, Adept
+10213 Voice_Faust_ShiAsso2_10213 | Wschodnie Stowarzyszenie Shi / Sekcja 3
+10214 Voice_Faust_Index_10214 | Akolitka Wskazującego: / 【Karteczka】
+10215 Voice_Faust_KumoRings_10215 | Dom Pajęczyn: / Uczeń Serdecznego
+10216 Voice_Faust_Dawn_10216 | Biuro Świtu / Fikser
+10301 Voice_Donquixote_LCB_10301 | LCB / Grzesznik
+10302 Voice_Donquixote_WCorp5_10302 | W Corp. L3 / Agentka Oczyszczania
+10303 Voice_Donquixote_Shi_10303 | Południowe Stowarzyszenie Shi / Dyrektorka Sekcji 5
+10304 Voice_Donquixote_Ncorp_10304 | Korporacja N / Mittelhammer
+10305 Voice_Donquixote_Cinq_10305 | Południowe Stowarzyszenie Cinq / Dyrektorka Sekcji 5
+10306 Voice_Donquixote_MiddleFinger_10306 | Środkowego / Młodsza Siostra
+10307 Voice_Donquixote_LEGO_10307 | Lobotomy E.G.O:: / Latarnia
+10308 Voice_Donquixote_SwordGroup_10308 | Ród Ostrza / Salsu
+10309 Voice_Donquixote_Tcorp_10309 | Korporacja T 3. klasy / Personel Poboru
+10310 Voice_DonQuixote_Bloodfiend_10310 | Zarząd / La Manchaland
+10311 Voice_DonQuixote_CinqEast_10311 | Wschodnie Stowarzyszenie Cinq / Sekcja 3
+10312 Voice_DonQuixote_LEGOMagic_10312 | Lobotomy E.G.O:: / W Imię / Miłości i Nienawiści
+10313 Voice_DonQuixote_Heishou_10313 | Wataha Heishou - Gałąź Wei
+10314 Voice_DonQuixote_Index_10314 | Pełnomocnik Wskazującego - / Rozkwitła E.G.O:: / Pełnomocnictwo
+10315 Voice_DonQuixote_Contem_10315 | Haute Couture:: / Le Noir / Menadżerka Marki
+10316 Voice_DonQuixote_Wedge_10316 | Biuro Klin / Fikser
+10401 Voice_Ryoshu_LCB_10401 | LCB / Grzesznik
+10402 Voice_Ryoshu_Seven6_10402 | Południowe Stowarzyszenie Seven / Sekcja 6
+10403 Voice_Ryoshu_Kurokumo_10403 | Klan Kurokumo / Wakashu
+10404 Voice_Ryoshu_23GuCooker_10404 | R. B. / Szef Kuchni
+10405 Voice_Ryoshu_Wcorp_10405 | W Corp. L3 / Agentka Oczyszczania
+10406 Voice_Ryoshu_LCCB_10406 | LCCB / Zastępca Kierownika
+10407 Voice_Ryoshu_LiuAsso4_10407 | Południowe Stowarzyszenie Liu / Sekcja 4
+10408 Voice_Ryoshu_Butler_10408 | Rodzina Edgar / Główna Kamerdynerka
+10409 Voice_Ryoshu_Yurodivy_10409 | Dystrykt 20 / Jurodiwyj
+10410 Voice_Ryoshu_Spider_10410 | Lobotomy E.G.O:: / Czerwone Oczy i / Pokuta
+10411 Voice_Ryoshu_Blackwater_10411 | Wataha Heishou - Gałąź Mao
+10412 Voice_Ryoshu_LEGO_10412 | E.G.O N Corp.:: / Pogarda, Groza
+10413 Voice_Ryoshu_Hongyuan_10413 | Wędrowne Ostrze Hongyuan
+10414 Voice_Ryoshu_LEGOEcho_10414 | Lobotomy E.G.O:: / Nikła Woń i / Samotność
+10415 Voice_Ryoshu_KumoPinky_10415 | Ostrze Domu Pajęczyn
+10416 Voice_Ryoshu_Contem_10416 | Haute Couture:: / Le Noir / Galeria Obuwia
+10501 Voice_Meursault_LCB_10501 | LCB / Grzesznik
+10502 Voice_Meursault_LiuAsso6_10502 | Południowe Stowarzyszenie Liu / Sekcja 6
+10503 Voice_Meursault_Wcorp_10503 | W Corp. L2 / Agentka Oczyszczania
+10504 Voice_Meursault_Ncorp_10504 | N Corp. / Wielki Młot
+10505 Voice_Meursault_Kcorp_10505 | Warsztat Różanego Klucza / Fikser
+10506 Voice_Meursault_Rcorp_10506 | R Corp. 4 Pack / Oddział Nosorożców
+10507 Voice_Meursault_MiddleFinger_10507 | Środkowego / Młodszy Brat
+10508 Voice_Meursault_SwordGroup_10508 | Ród Ostrza / Mentor
+10509 Voice_Meursault_DeadRabbit_10509 | Martwe Króliki / Szef
+10510 Voice_Meursault_Dieci_10510 | Południowe Stowarzyszenie Dieci / Dyrektor Sekcji 4
+10511 Voice_Meursault_Cinq_10511 | Zachodnie Stowarzyszenie Cinq / Sekcja 3
+10512 Voice_Meursault_Thumb_10512 | Kciuk ze Wschodu / Capo IIII
+10513 Voice_Meursault_Bloodfiend_10513 | Książę / La Manchalandu
+10514 Voice_Meursalut_LEGO_10514 | Lobotomy E.G.O:: / Hornet 【Zmodyfikowany】
+10515 Voice_Meursault_Rings_10515 | Ringu Fauwista / Student
+10601 Voice_Honglu_LCB_10601 | LCB / Grzesznik
+10602 Voice_Honglu_Kurokumo_10602 | Klan Kurokumo / Wakashu
+10603 Voice_Honglu_Kongkong_10603 | Gang Kongkongi / Szef Szefów
+10604 Voice_Honglu_LiuAsso5_10604 | Południowe Stowarzyszenie Liu / Sekcja 5
+10605 Voice_Honglu_Kcorp_10605 | Pracownik Ekstrakcji 3. Klasy / K Corp.
+10606 Voice_Honglu_Wcorp_10606 | W Corp. L2 / Agentka Oczyszczania
+10607 Voice_Honglu_Hook_10607 | Biuro Haka / Fikser
+10608 Voice_Honglu_Dieci_10608 | Południowe Stowarzyszenie Dieci / Sekcja 4
+10609 Voice_Honglu_Yurodivy_10609 | Dystrykt 20 / Jurodiwyj
+10610 Voice_Honglu_Bloodhunter_10610 | Biuro Fanghunt / Fikser
+10611 Voice_Honglu_FullStop_10611 | Biuro Kropka / Rep
+10612 Voice_Honglu_RCorp_10612 | R Corp. 4 Pack / Zespół Reniferów
+10613 Voice_Honglu_Monarch_10613 | Władca / Hongyuan
+10614 Voice_Honglu_KumoRings_10614 | Dom Pajęczyn: / Ringu Abi
+10615 Voice_Honglu_SCorp_10615 | Łowca S Corp. Ch'unokkun
+10616 Voice_Honglu_EastCinq_10616 | Stowarzyszenie Cinq / Sekcja Wschodnia 3
+10617 Voice_Honglu_Contem_10617 | Haute Couture:: / Le Noir / Studio Nadawczy na 3. Piętrze
+10701 Voice_Heathcliff_LCB_10701 | LCB / Grzesznik
+10702 Voice_Heathcliff_ShiAsso4_10702 | Południowe Stowarzyszenie Shi / Sekcja 5
+10703 Voice_Heathcliff_RCorp4_10703 | R Corp. 4 Pack / Oddział Królików
+10704 Voice_Heathcliff_Ncorp_10704 | N Corp. / Mały Młot
+10705 Voice_Heathcliff_LEGO_10705 | Lobotomy E.G.O:: / Lisi Deszcz
+10706 Voice_Heathcliff_Seven_10706 | Południowe Stowarzyszenie Seven / Sekcja 4
+10707 Voice_Heathcliff_Qui_10707 | Pequod / Harpuonier
+10708 Voice_Heathcliff_Oufi_10708 | Południowe Stowarzyszenie Öufi / Sekcja 3
+10709 Voice_Heathcliff_Meca_10709 | Biuro MultiCrack / Fikser
+10710 Voice_Heathcliff_Erlking_10710 | Dziki Gon
+10711 Voice_Heathcliff_Fullstop_10711 | Biuro Kropka / Fikser
+10712 Voice_Heathcliff_Kurokumo_10712 | Klan Kurokumo / Wakashu
+10713 Voice_Heathcliff_WCorp_10713 | W Corp. L4 / Agentka Oczyszczania - CCA
+10714 Voice_Heathcliff_Heishou_10714 | Wataha Heishou - / Gałąź You, Adept
+10715 Voice_Heathcliff_Middle_10715 | Środkowego / Starszy Brat
+10716 Voice_Heathcliff_KumoThumb_10716 | Dom Pajęczyn: / Uczeń Kciuka
+10717 Voice_Heathcliff_Contem_10717 | Haute Couture:: / Le Rouge / Król Obszywek
+10801 Voice_Ishmael_LCB_10801 | LCB / Grzesznik
+10802 Voice_Ishmael_RCorp4_10802 | R Corp. 4 Pack / Zespół Reniferów
+10803 Voice_Ishmael_ShiAsso5_10803 | Południowe Stowarzyszenie Shi / Sekcja 5
+10804 Voice_Ishmael_Sode_10804 | LCCB / Zastępca Kierownika
+10805 Voice_Ishmael_LEGO_10805 | Lobotomy E.G.O:: / Chlupot
+10806 Voice_Ishmael_LiuAsso4_10806 | Południowe Stowarzyszenie Liu / Sekcja 4
+10807 Voice_Ishmael_Ucorp_10807 | Centrum Łodzi Trzonowca / Fikser
+10808 Voice_Ishmael_Ahab_10808 | Pequod / Kapitan
+10809 Voice_Ishmael_Butler_10809 | Rod Edgara / Kamerdyner
+10810 Voice_Ishmael_Zwei_10810 | Zachodnie Stowarzyszenie Zwei / Sekcja 3
+10811 Voice_Ishmael_Kurokumo_10811 | Klan Kurokumo / Kapitan
+10812 Voice_Ishmael_Xichun_10812 | Kandydat na Głowę Rodu
+10813 Voice_Ishmael_Hanafuda_10813 | Biuro Jeonga / Rep
+10814 Voice_Ishmael_KumoMiddle_10814 | Dom Pajęczyn: / Uczeń Środkowego
+10815 Voice_Ishmael_LCD_10815 | LCD / Zespół Śledczy OSIR
+10816 Voice_Ishmael_Contem_10816 | Haute Couture:: / Butik Le Rouge
+10901 Voice_Rodion_LCB_10901 | LCB / Grzesznik
+10902 Voice_Rodion_Kurokumo_10902 | Klan Kurokumo / Wakashu
+10903 Voice_Rodion_Epi_10903 | LCCB / Zastępca Kierownika
+10904 Voice_Rodion_Ncorp_10904 | Korporacja N / Mittelhammer
+10905 Voice_Rodion_Kcorp_10905 | Warsztat Różanego Klucza / Rep
+10906 Voice_Rodion_Zwei_10906 | Południowe Stowarzyszenie Zwei / Sekcja 5
+10907 Voice_Rodion_Dieci_10907 | Południowe Stowarzyszenie Dieci / Sekcja 4
+10908 Voice_Rodion_LiuAsso4_10908 | Południowe Stowarzyszenie Liu / Sekcja 4 Dyrektor
+10909 Voice_Rodion_Tcorp_10909 | T Corp. Klasa 2 / Personel Zbierania
+10910 Voice_Rodion_Devjat_10910 | Północne Stowarzyszenie Devyat' / Sekcja 3
+10911 Voice_Rodion_Bloodfiend_10911 | La Manchaland / Księżniczka
+10912 Voice_Rodion_Blackwater_10912 | Wataha Heishou - Gałąź Si
+10913 Voice_Rodion_LEGO_10913 | Lobotomy E.G.O:: / Miecz Zaostrzony / Łzami
+10914 Voice_Rodion_RCorp_10914 | R Corp. 4 Pack / Zespół Reniferów
+10915 Voice_Rodion_Rings_10915 | Dom Ringu Fowizmu / Docent
+10916 Voice_Rodion_KumoThumb_10916 | Dom Pajęczyn: / Abi Kciuka
+10917 Voice_Rodion_Contem_10917 | Haute Couture:: / Pracownia Przeróbek
+11001 Voice_Sinclair_LCB_11001 | LCB / Grzesznik
+11002 Voice_Sinclair_SwordGroup_11002 | Ród Ostrza / Salsu
+11003 Voice_Sinclair_Zwei_11003 | Południowe Stowarzyszenie Zwei / Sekcja 6
+11004 Voice_Sinclair_Mariachi_11004 | Los Mariachis / Jefe
+11005 Voice_Sinclair_Ncorp_11005 | Ten, Który Zaciska Uścisk
+11006 Voice_Sinclair_LEGO_11006 | Lobotomy E.G.O:: / Czerwony Arkusz
+11007 Voice_Sinclair_Ucorp_11007 | Centrum Łodzi Trzonowca / Fikser
+11008 Voice_Sinclair_Cinq_11008 | Południowe Stowarzyszenie Cinq / Sekcja 4 Dyrektor
+11009 Voice_Sinclair_Philip_11009 | Biuro Świtu / Fikser
+11010 Voice_Sinclair_ZweiWest_11010 | Zachodnie Stowarzyszenie Zwei / Sekcja 3
+11011 Voice_Sinclair_Devjat_11011 | Północne Stowarzyszenie Devyat' / Sekcja 3
+11012 Voice_Sinclair_MiddleFinger_11012 | Środkowego / Młodsza Siostra
+11013 Voice_Sinclair_Thumb_11013 | Kciuk / Wschodni Soldato II
+11014 Voice_Sinclair_Blackwater_11014 | Wataha Heishou - Gałąź You
+11015 Voice_Sinclair_KumoPinky_11015 | Dom Pajęczyn: / Uczeń Małego Palca
+11016 Voice_Sinclair_Contem_11016 | Haute Couture:: / Szkarłatny Bóg Le Rouge
+11017 Voice_Sinclair_Wedge_11017 | Biuro Klin / Fikser
+11101 Voice_Outis_LCB_11101 | LCB / Grzesznik
+11102 Voice_Outis_SwordGroup_11102 | Ród Ostrza / Salsu
+11103 Voice_Outis_GCorpBoss_11103 | Korp. G / Główny Kierownik
+11104 Voice_Outist_SevenAsso6_11104 | Południowe Stowarzyszenie Seven / Sekcja 6 Dyrektor
+11105 Voice_Outis_Molar_11105 | Biuro Trzonowca / Fixer
+11106 Voice_Outis_Cinq_11106 | Południowe Stowarzyszenie Cinq / Sekcja 4
+11107 Voice_Outis_LEGO_11107 | Lobotomy E.G.O:: / Magic Bullet
+11108 Voice_Outis_Butler_11108 | Wuthering Heights / Kwatermistrz Kamerdynerów
+11109 Voice_Outis_Rings_11109 | Pointilliści Serdecznego / Student
+11110 Voice_Outis_Wcorp_11110 | Korp. W / L3 / Kapitan Oczyszczania
+11111 Voice_Outis_Bloodfiend_11111 | Fryzjer / z La Manchaland
+11112 Voice_Outis_Blackwater_11112 | Wataha Heishou - Gałąź Mao
+11113 Voice_Outis_TCorp_11113 | Korp. T / Klasa 3 / Personel VDCU
+11114 Voice_Outis_LCA_11114 | LCA / Udjat Awangarda / Dowódca 3. Zespołu
+11115 Voice_Outis_KumoMiddle_11115 | Dom Pajęczyn: / Środkowa Niania-Ojciec
+11116 Voice_Outis_Wedge_11116 | Biuro Klina / Rep
+11201 Voice_Gregor_LCB_11201 | LCB / Grzesznik
+11202 Voice_Gregor_LiuAsso6_11202 | Południowe Stowarzyszenie Liu / Sekcja 6
+11203 Voice_Gregor_GCorp_11203 | Korp. G / Pierwszy Porucznik
+11204 Voice_Gregor_23GuCooker_11204 | R. B. O. P. / Sous-chef
+11205 Voice_Gregor_Kcorp_11205 | Warsztat Różanego Klucza / Fikser
+11206 Voice_Gregor_Zwei_11206 | Południowe Stowarzyszenie Zwei / Sekcja 4
+11207 Voice_Gregor_Hook_11207 | Piraci Podwójnego Haka / Pierwsza Oficer
+11208 Voice_Gregor_Kurokumo_11208 | Klan Kurokumo / Kapitan
+11209 Voice_Gregor_Linton_11209 | Rodzina Edgar / Następca
+11210 Voice_Gregor_Bloodfiend_11210 | Kapłan / z La Manchaland
+11211 Voice_Gregor_Firepunch_11211 | Biuro Ognistej Pięści / Ocalały
+11212 Voice_Gregor_Blackwater_11212 | Wataha Heishou - Gałąź Si
+11213 Voice_Gregor_Capitano_11213 | Szydła Nocy / Capitano
+11214 Voice_Gregor_LCELamp_11214 | Lobotomy E.G.O:: / Lamp
+11215 Voice_Gregor_LCE_11215 | LCE E.G.O:: / AEDD
+11216 Voice_Gregor_Dawn_11216 | Biuro Świtu / Rep
+11217 Voice_Gregor_Contem_11217 | Haute Couture:: / Le Rouge B2F Kłębowisko Kłębek

@@ -1,0 +1,24 @@
+get|Will you join me… in the great task to purify the abominable filth?
+lobby_morning|You came just in time for the sermons! Huhu, you deserve some praise.
+lobby_noon|Oh… Is it lunchtime outside? Keehee… Pardon, I couldn’t care less about such things.
+lobby_night|It is the time of purification… the hour for us to remove filth from the soil of purity.
+smalltalk1|You must accept the pain! You have to transcend it… Only then may you be reborn.
+smalltalk2|Come, follow Faust… You will be gripped by my hands… Keehee.
+smalltalk3|What constitutes a human is flesh, blood… and bone. All else is filth. …I can give that mask of yours a pass. It’s essentially a piece of clothing.
+smalltalk4|Do you… not wash your hands when they are begrimed? Keekee… See now, to cleanse filth is a natural thing to do.
+smalltalk5|The company… doesn’t always have the right answer. At times… you need to forge your own path, you know?
+neglect|You’ve been keeping Faust here with nothing to say…? Hah, forgiveness comes to you just this once.
+formation|With hammer in hand.
+battleentry|This had better be worthy of Faust’s participation.
+battle_select|Save your confession for later.
+battle_endcommand|Purge!
+battle_break|…Goodness.
+battle_enemy_break|From dirt…
+battle_kill|…to dirt!
+battle_dead|I’ve… yet to be whole…
+choice_success_p|Naturally!
+choice_fail_n|How could…?
+battle_clear|Is the purification over…? Heeheh.
+battle_clear_ex|Toward the purest world!
+battle_defeat|Defeat…? This is unbelievable. Where are my hammers?
+gacksung|Higher… Still higher! Let me advance… toward a purer body… Huhu!

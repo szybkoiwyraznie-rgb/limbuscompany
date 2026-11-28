@@ -1,0 +1,24 @@
+get|Who chose to bring me here? Think you can handle the consequences?
+lobby_morning|Dawn isn’t the time for me. I wonder why people decide to waste their energy by getting up early?
+lobby_noon|Wow~ What a lovely day for mutilation~ Isn’t that right, Dante? …Aha, I was kidding, of course.
+lobby_night|I heard Rodya is a rather skilled gambler, is that right? Perhaps I’ll ask her for a match or two?
+smalltalk1|Dante, how about changing out of that drab outfit into something more unique that better suits a manager? I could lend you some clothing if you want.
+smalltalk2|Now then… You’re not upset with me or anything, right, Dante? I can’t see your expressions, so it’s kinda been nagging me~
+smalltalk3|How do you hold a knife? It’s simple. Just grab it as you like and swing it up, down, and around on your whims.
+smalltalk4|You see, luck… is something you earn. Life doesn’t serve you up a jackpot if you just sit and wait~
+smalltalk5|I’ll introduce you to my buddies later~ They can be rough talkers, but they’re all nice when you get to know them~
+neglect|Gee, it looks like someone doesn’t value their own life, huh?
+formation|Is it my turn?
+battleentry|Let’s get some warm-up~
+battle_select|Do you need my help, Dante?
+battle_endcommand|I hope luck is on my side~
+battle_break|Unk!
+battle_enemy_break|Well, Dante? Did you see?
+battle_kill|Just too easy~
+battle_allydead|Maybe I should’ve lent a bit of my luck?
+choice_success_p|Luck goes hand in hand with skill.
+choice_fail_n|Hmm… Fortune isn’t on my side.
+battle_clear|Well now, this was basically child’s play~
+battle_clear_ex|Oh my, we’re done with them already~ I can go now, can’t I?
+battle_defeat|This… can’t be~?
+gacksung|Oh, you’re flattering me~ I won’t say no to it, though~

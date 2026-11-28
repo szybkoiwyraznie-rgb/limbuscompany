@@ -1,0 +1,24 @@
+get|Hmm... So I need to excise everyone in sight, right?
+lobby_morning|It's hard to tell if it's day or night outside. Other than times when excision is needed... I always stay here.
+lobby_noon|I see... So it's daytime right now? That brings back memories. I used to lazily drink this at this time of the day.
+lobby_night|Ah, I was aware that it's nighttime. The staff working the night shift paid a visit just now.
+smalltalk1|Outside of situations where we're needed... We Class 3 Excision staff members have to make sure our bodies are suitable for the type and concentration of the HP ampule to be administered.
+smalltalk2|Regeneration ampules are such a convenient invention... Like this, they can be used to keep us healthy and fix any wound~ And the concentration can be changed to induce decay in our foes.
+smalltalk3|Ah... I don't like fighting against machines. The blade on my weapon only reacts to organic tissues, so it doesn't work that well on steel~
+smalltalk4|Are you wondering how I ended up in this job? Haah~ It feels like ages ago... I think my grandmother sent me here, telling me to work here from now on. Well, what other reason could there be?
+smalltalk5|Here's a secret... Truth is, one of the higher-ups here is acquainted with my family! Huhu, is that what they call nepotism, I wonder?
+neglect|You won't talk with me any longer? What a shame~
+formation|I'm ready anytime.
+battleentry|Going in.
+battle_select|I'm busy right now~ But I'll make time to hear what you say.
+battle_endcommand|Excising now.
+battle_break|Oh dear.
+battle_enemy_break|That'll be hard to recover from.
+battle_kill|Melted into a puddle, have you?
+battle_dead|Oh my... Have I... overdosed... on the ampule...?
+choice_success_p|Huhu, it took no time at all.
+choice_fail_n|Mm... It's not like this is what excision staff usually does, yes?
+battle_clear|Haah~ It was nice to breathe fresh air for the first time in a while.
+battle_clear_ex|Huhu, that was excellent if I say so myself. Can I have a little free time before we return?
+battle_defeat|Oh dear... I suppose we should've called reinforcements.
+gacksung|Is it a... deployment order? You'll be calling me more often in the future? That's wonderful~ I've been terribly bored.

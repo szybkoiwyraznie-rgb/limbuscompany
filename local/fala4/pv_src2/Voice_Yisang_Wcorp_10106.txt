@@ -1,0 +1,23 @@
+get|I prefer to not be disturbed during my morning commute... What is it?
+lobby_morning|It is no small fortune that I was able to procure myself a seat on the way to work at this time of day. Perhaps... today... I may be permitted a small... nap...
+lobby_noon|This day is now half spent... Yet, after two more halfs of a day I shall return to this exact spot to do selfsame, unchanging work. I see no way of freeing myself from this cyclical yoke.
+lobby_night|When a moonless, tenebrous night of the month-end descends, all is obscured with naught manifest before me. I regard such hours with fondness. Thoughts fade into oblivion... as consciousness is claimed by slumber.
+smalltalk1|I do not think of anything in particular. Perhaps it would be more accurate to say that I try to not think of anything. Perchance I may claim myself a marginally restful night... were I to drift off in this state.
+smalltalk2|There is ironic humor in taking a train to go clean a different train of such... peculiar nature, wouldn't you agree?
+smalltalk3|I have been assigned the task of training our new fellow employees as of late. It is quite enjoyable. Much more so than cleaning up the trains. Perhaps I've a talent for education. Or an interest, at least.
+smalltalk4|When doing work of this nature, I do not think of anything in particular. Perhaps it would be more accurate to say that— Ah, so these words have been uttered before. Please do understand. I simply seek to collect myself afore I am broken.
+smalltalk5|My fellow employee, who was assigned the same task of educating our new recruits, appear averse to doing such work. I would rather have her take over my portion of the... other work. Yet, I have scant faith that the company would allow such reassignment.
+neglect|Haah... When will this cycle be broken?
+formation|Commuting to work.
+battleentry|Commencing cleanup.
+battle_select|Is there aught else?
+battle_break|Ah...
+battle_enemy_break|Now...
+battle_kill|You may rest.
+battle_dead|Am I freed at last... from the yoke?
+choice_success_p|It has been addressed.
+choice_fail_n|... It could not be addressed.
+battle_clear|This cleanup is complete. Allow me to nap until our next assignment.
+battle_clear_ex|It appears that I have resolved my fellow employees' share of responsibilities as well. Will there be a reward for this performance? I would appreciate even a reassignment to a different line of work.
+battle_defeat|... Please, take heed. I no longer believe that I am appropriate for this line of work. Revisit your assessment of my aptitude, if you will...
+gacksung|You insinuate that I am rather capable? ... Very well. ...I would appreciate it if you would take note of my teaching abilities also.

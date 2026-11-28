@@ -1,0 +1,24 @@
+get|Ah... You've done it, you've... found me.
+lobby_morning|Is there anything you wish? Why don't you come over... and try this with me?
+lobby_noon|Judging from the slanted ray of sunlight seeping in... Now must be noon. That's what time it is.
+lobby_night|I should light more candles. If it's too dark... you won't see well in the night.
+smalltalk1|It was such a long time... How many hours have passed while we stayed in here?
+smalltalk2|The talismans... shouldn't be too sparse. But... there shouldn't be too many of them on my body, either.
+smalltalk3|These talismans... can impede movement. The more of them are attached... the more the curse piles up.
+smalltalk4|Ah... You'll use them with me... thank you. ...Ah! Y-You shouldn't attach them to me, even as a prank!
+smalltalk5|The ones on my body... I can't remove on my own. It's... that kind of curse.
+neglect|If you have the time, I'd suggest resting while watching fire. It calms your mind.
+formation|So there's something you want cursed.
+battleentry|I'll follow.
+battle_select|Stay... focused.
+battle_endcommand|Stop there, and stay there.
+battle_break|Hkh...
+battle_enemy_break|They've become sluggish.
+battle_kill|Into the curse they sink.
+battle_dead|Ah... So it stops... in the end...
+choice_success_p|It worked as we wished.
+choice_fail_n|This, too, is a curse...
+battle_clear|We did it. Phew... I hope this brings us closer to the liberation.
+battle_clear_ex|They have all been stopped... Now, we'll be able to liberate technology.
+battle_defeat|It must be... that the cursed can't so much as curse others...
+gacksung|For the liberation... I'll bear this, even if it's a curse.

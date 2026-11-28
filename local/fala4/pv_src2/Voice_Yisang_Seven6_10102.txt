@@ -1,0 +1,24 @@
+get|You need not hide any secrets from me.
+lobby_morning|Ruminate on your yesterday. It shall prove useful for extricating the present from woe.
+lobby_noon|An infinite spectrum comprises the rays of light cast by the sun. Likewise, this world hides countless secrets.
+lobby_night|Furtive words are whispered in the dark. You must always have your ear to the ground.
+smalltalk1|I would like to study your head if I get the chance one day.
+smalltalk2|No man is without weakness. It is why no amount of extravagance and intimidation a move poses can threaten me.
+smalltalk3|A little bit of attention can bring in much information. For instance, you will know that now is not a good time to speak with Heathcliff.
+smalltalk4|If you ever yearn to know your past, merely give me a request. …You’d rather not, I see… Dante, you are such a bizarre and curious specimen.
+smalltalk5|So far, I have yet to run out of curiosities to find here. The joy of discovery sates my hunger, and so do you.
+neglect|Hmm… Silence can speak much, in a way.
+formation|It is time to enrich my knowledge.
+battleentry|What am I to study this time?
+battle_select|How about you examine that one?
+battle_endcommand|I have finished my studies.
+battle_break|Oh…
+battle_enemy_break|That one has become vulnerable.
+battle_kill|Fallen into silence.
+battle_allydead|Not the most flattering situation.
+choice_success_p|It is as predicted.
+choice_fail_n|This was unexpected…
+battle_clear|I’ve successfully analyzed the enemy’s behavior.
+battle_clear_ex|That was an effective exploitation of their weaknesses.
+battle_defeat|We ought to explore other modes…
+gacksung|It was as I expected.
