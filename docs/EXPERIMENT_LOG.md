@@ -1361,3 +1361,40 @@ Drive `15IUx8zxxulTiw859SZkrlPATWLPqsY29`; v22 w koszu.
 RPGSystem: **3839/6742** (missing 2903, od 16591; zrzut
 `rpg_work_ad.txt` do wygenerowania). en2pl **3077** STALE — range
 (81,104), parts_81..103; odświeżyć do (81,110) przed parts_110.
+
+## E-063…E-066 · 2026-11-29 · Fala 4 ciąg dalszy: RPGSystem parts_110…113 (16591–17150) — patch v24
+
+Cztery chunki w jednej turze (548 seq, 138/137/138/135; dup 0/1/0/0):
+- **parts_110** (16591–16730, 138): Olbrzymowie = ci, którzy się boją;
+  papier „Złota Tkanina i Gwóźdź”; misja Jednej Nogi (Dwie Nogi EN 1:1,
+  luksusowa etykieta, dress code); Flesh Lamp 16654 EN 1:1; doniczki
+  (Xichun/Yihongyuan, Nicolina); floor-5-b: kurtyna, **cnota** (Kromer!),
+  Głos Boga #7d7d7d (młot, Sisyphe), restauracja = stół jadalny,
+  Wriggley zjedzony przez Pwie, kokon/poczwarka.
+- **parts_111** (16731–16870, 137): Buffet ogłasza ucztę (#cf0000);
+  Alterationist pokoleń EN 1:1; historia domu towarowego ([Złota
+  Gałąź], [Epoka Oświecenia/Barbarzyństwa/Odcięcia], [Upadek
+  Olbrzyma]…); aforyzmy [Błąkający się/Zakotwiczeni/Przypięci];
+  Wriggley = encja rodzicielska Złotego Kokonu.
+- **parts_112** (16871–17010, 138): Carmen (głos słońca #E1B643)
+  „Meur” EN 1:1; Buffet=Pwie przymierze i pytanie o pustkę;
+  Olbrzym-kucharz: Rouge'owie/Kaki l.mn./Néanty, **Kapelan** (Chaplain),
+  **Strażnik** (Warden), Zegarogłowy, nadgodziny Olbrzymów, „dress code”.
+- **parts_113** (17011–17150, 135): Kromer (Olbrzym-porucznik?) żegna;
+  floor-7-c2: dach Grand Magasin („ma puce” 1:1), pokój Matki
+  Meursaulta (płaszcz z pierwszej wypłaty, Konserwowe Doświadczenia,
+  Nawóz Doświadczeń); floor-b1-b: Mięsna Soda, Szef Kuchni, bilet/kompas
+  („clocking out”), Porterzy Rouge, Skóry z B3; łam końcowy 17051.
+
+**Patch v24:** 7 689 648 B, SHA-256
+`5c1f8d99fc2a3649dbbbbbe40805d4ba3e59b306ba0b55eb5560c29538a5ca7b`;
+2422 JSON (1887 zm.), **112 323/193 309 liści**, 0 diagnostyki;
+Drive `17VVxNwv6UH7VOWqvCRdSDpFl5ylhtrJ0`; v23 w koszu.
+
+RPGSystem: **4527/6742** (missing 2215, od 17151; zrzut
+`rpg_work_ah.txt` do wygenerowania). en2pl **3892** (range (81,110)).
+Nowy kanon: Dwie Nogi (Two-legs), Kapelan (Chaplain), Strażnik
+(Warden), Mięsna Soda (Meat Soda), Szef Kuchni (Head Chef), Porterzy
+(Porters), Nawóz Doświadczeń (Experience Fertilizer), Rouge'owie/
+Noiry/Néanty l.mn., Kaki l.mn. EN 1:1, „ma puce” EN 1:1, Buffet EN 1:1,
+„dress code” 1:1, rib eye EN 1:1.
