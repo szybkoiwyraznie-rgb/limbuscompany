@@ -1,0 +1,418 @@
+17571 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Who's going to keep an eye on the soda now...?
+####
+17572 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+That... that is a very tempting offer, you hear?
+####
+17573 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+I want to cut it off right now, you hear? I'll hand over the Golden Hide right away, too, you hear?
+####
+17574 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+<... She bit our hand off for that deal.>
+####
+17575 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+<Gregor... I hate asking this... so I'll just say "please.">
+####
+17576 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+It's fine. If one lousy bug arm gets us a Golden Hide, then I say we do it.
+####
+17577 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+It grows back anyway... Just cut it off before I change my mind.
+####
+17578 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+So exciting, you hear? With this, I—
+####
+17579 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+I wonder what this is, you hear?
+####
+17580 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Uh... Great. Good for you, huh?
+####
+17581 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Good-bye, you hear? You strangers are all suckers, you hear?
+####
+17582 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+She appears exceptionally pleased. We likely accepted an unfavorable exchange.
+####
+17583 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+<... I mean, if both sides walk away happy...>
+####
+17584 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+A vertebra taken from a Rouge employee.
+####
+17585 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+It's a rare ingredient... But not rare enough to trade for the Golden Hide...
+####
+17586 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+...? *sniff* *sniff*
+####
+17587 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+This golden glow in every joint... And it is bursting with want—marinated to the bone, alllll the way into the marrows, you hear?!
+####
+17588 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+... You offered the trade first, you hear? Strangers wanted this deal first, you hear?
+####
+17589 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+No refunds, no returns, absolutely no backing out, you hear?!
+####
+17590 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Yes, we hear. We have no intention of withdrawing the offer. Please present the Golden Hide for exchange.
+####
+17591 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+The Sous Chef happily hopped into the storage room and came back with the Golden Hide.
+####
+17592 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+With this... the Meat Soda will get its fizz back, you hear? Emotion soaked this deeply could last 10 seasons... no, 20...!
+####
+17593 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Eyeballs are small potatoes, you hear?
+####
+17594 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+The Golden Hide is the real meat of the matter, you hear?
+####
+17595 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Then... the negotiation has failed.
+####
+17596 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+<We're back in the restroom...?>
+####
+17597 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+<M-Meursault, what... What just happened?>
+####
+17598 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Immediately after Gregor's arm was severed, my vision went dark. We were then returned to the restroom.
+####
+17599 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+<... Right. So Gregor's arm is officially a red line. We don't touch it.>
+####
+17600 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Well, can't say that's an unreasonable reaction. Got any plans, Manager Bud?
+####
+17601 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+<We may have to fight if nothing else works... But let's offer a trade first.>
+####
+17602 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+What will you offer, Manager?
+####
+17603 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+You have so much... but would still just kill me for it...? Mean... stingy... strangers... you hear...?
+####
+17604 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+And... I just... got promoted... you... hear...?
+####
+17605 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+And who the heck are you, you hear?
+####
+17606 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Ah, a familiar face, a face to be welcomed, you hear?
+####
+17607 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Boucher is almost done putting the garnish on the Ruminations of the Prey, you hear?
+####
+17608 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+If the smell drew you back, too bad; you hear? Strangers aren't getting a single bite, you hear?
+####
+17609 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+... We need the Golden Hide in your storage.
+####
+17610 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+The strangers' business here is over, so I don't know what this is about, you hear?! The Golden Hide is in storage for next season's soda, you hear?!
+####
+17611 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Sous Chef has to taste the Ruminations of the Prey, you hear?! Boucher said the Meat Soda doesn't even compare, you hear?!
+####
+17612 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+With that, the Sous Chef threateningly raised the kitchen knife as high as her arms would go.
+####
+17613 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Owie! That hurts, you hear?
+####
+17614 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Stop that, you hear?! Mean outsiders, you hear?!
+####
+17615 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+I just got promoted to Sous Chef, you hear? So I gotta be responsible for the Food Court soda, you hear?
+####
+17616 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Jeez... Almost got chopped down like those meat slabs on hooks.
+####
+17617 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+<... Meursault <i>did</i> get turned into a meat slab on a hook.>
+####
+17618 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+<We can look at their appearances to predict what kind of trajectory their throws'll have.>
+####
+17619 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Colliding with that enemy immediately dragged us into the Shadowed.
+####
+17620 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+<Yeah, which is why I decided to give up on fighting them and return straight away to the Fount, but...>
+####
+17621 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+<Mm... Let's head out.>
+####
+17622 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+For all that talk about how dangerous Pwie is...
+####
+17623 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+... she ended up chopping Meursault's arm off.
+####
+17624 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Her butchershop skills live up to her title as the Sous Chef.
+####
+17625 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+<Well... We just need to pressure her until she gets scared, and she'll give up on her own.>
+####
+17626 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+<Let's head back to the Food Court.>
+####
+17627 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+There's a glob of grease dribbling out of the wall. Closer inspection reveals a rotten larva stuck halfway into the wall, dangling limply in place.
+####
+17628 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Perhaps someone lost it here while while trying to walk through the wall.
+####
+17629 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+An empty space drowned in darkness. There's no reason to go in there.
+####
+17630 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Rotten meat.
+####
+17631 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+<color=#515aee>Seasoned... and inquisitive...</color>
+####
+17632 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+Oooof... Aw, man. Been a while since I got to really rest my bones. Guess it's my turn now, huh?
+####
+17633 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+Boy, sounds like you had your hands full.
+####
+17634 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+I finally take in the sight of the basement around us—it felt entirely different from the floors above.
+####
+17635 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+<So... what's this place supposed to be? Let's see what the signboard says...>
+####
+17636 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+"Fresh Meat Section".
+####
+17637 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+<Are they serious...?>
+####
+17638 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+We were surrounded by unidentifiable slabs of flesh, which were unceremoniously packed into displays without any perceivable intent or effort to make any of them look appetizing.
+####
+17639 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+Fresh Meat Section, huh. This place would've killed even Rodya or Ezra's appetite, and that was saying something.
+####
+17640 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+<We're supposed to find this... cocoon... in here?>
+####
+17641 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+Oh, that's what we're here for? Let's see...
+####
+17642 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+Well... That's just great. Might as well be looking for a needle in a haystack.
+####
+17643 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+Well, it couldn't have come at a better moment. I was just about out of cigs, and all this sitting around was making me stiff in the joints. Hard to get a smoke in here, anyway. Everybody's been raising hell about me lighting up in such a cramped place.
+####
+17644 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+... Did they put me on this team because I'm considered a bug myself?
+####
+17645 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+<I-I doubt it.>
+####
+17646 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+The rationale behind the Sinner selection cannot presently be inferred, but that particular explanation is implausible, Herr Gregor.
+####
+17647 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+It was a joke. A joke. Can't a guy make a little quip once in a while?
+####
+17648 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+<At least try to sound like you're joking next time...>
+####
+17649 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+While we were discussing our next move, I heard whispering nearby—two people were talking, both of them customers, most likely.
+####
+17650 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+Besides, the folks who went ahead of us kept coming back with all sorts of stories. Couldn't make heads or tails of half of what they were saying.
+####
+17651 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+<What kinda stories?>
+####
+17652 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+Well... I just had a word with Frau Faust. She said the second floor was a space painted all over with flesh and bone...
+####
+17654 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+Then Don Quixote told me about how you fellas got jumped by a... bunch of walking furnishings, or something like that...
+####
+17655 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+<That one is... also true.>
+####
+17656 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+What else, what else... Oh, right. A pair of big metally claws cracked Meursault's cranium open, I hear. Any truth to that?
+####
+17657 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+If by "big metally claws" you are referring to the entity wielding a pair of oversized scissors, then yes.
+####
+17658 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+<... What the...>
+####
+17659 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+<So... one of these escalators leads down to B2F... Supposedly...?>
+####
+17660 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+With this many escalators, it's gonna take us all day to find it, even if we split up.
+####
+17661 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+We cannot search separately. As I am the subject of this Symbolic realm, the Sinners who are bound to me must not move beyond a certain distance from me.
+####
+17662 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+<Right. We can't split up...>
+####
+17663 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+Even so... with sufficient luck... the search might end sooner than expected.
+####
+17664 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+<All right. Let's all find the way down.>
+####
+17665 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+An ascending escalator with no end in sight. There is no telling where it might lead.
+####
+17666 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+A descending escalator whose depth is impossible to gauge. Perhaps its far end is sealed.
+####
+17667 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+The way is blocked. What purpose could an escalator like this possibly serve?
+####
+17668 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+Another day of abundance today. Better huddle around the fountain before someone steals my spot.
+####
+17669 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+We were informed that it could be obtained on Floor B1. Do you possess any relevant information?
+####
+17670 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+The Golden Cocoon...? I don't know what it is, you hear?
+####
+17671 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+It refers to a golden object or an entity that surrounds the pupa.
+####
+17672 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+I don't know what a "pupa" is, you hear?
+####
+17673 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+Ah... I suppose we gotta start explaining from there.
+####
+17674 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+<Yeah... The language of this place isn't exactly based on the common sense we're familiar with.>
+####
+17675 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+But I've seen that golden twinkle, you hear? I wonder if you're talking about that specialty ingredient in Boucher's storeroom, you hear?
+####
+17676 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+Mm, that's probably the one.
+####
+17677 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+Good. Nice when things move along this quickly.
+####
+17678 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+Every last bit of them have to go into the soda, you hear?
+####
+17679 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+<Us?!>
+####
+17680 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+This one looks much too tough to cook, you hear?
+####
+17681 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+To think I'd be compared to a Mannequin... I'll not be having that sort of cheek, you hear?!
+####
+17682 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+<Should I be relieved...?>
+####
+17683 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+The Sous Chef circled us, sniffed the air, then stopped in front of Gregor.
+####
+17684 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+She began hopping up and down, unable to contain her excitement.
+####
+17685 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+So deep, so full-bodied...! Crazy flavor, you hear? I want it, you hear? It's so buggy-buggy, you hear?!
+####
+17686 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+W-what do you want? And what's that about "buggy-buggy?!"
+####
+17687 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+Boucher'll sign off without a peep for that creepy-crawly arm, you hear? Tit-for-tat, you hear?
+####
+17688 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+Huh...! Is she actually salivating for my arm? I'll be damned, that's a first.
+####
+17689 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+<I think they want to use Gregor's arm... as an ingredient.>
+####
+17690 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+<But... Uh, is that even an option?>
+####
+17691 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+Cutting off Gregor's arm? Is that even possible in here...?
+
+####
+17692 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+<Sous Chef...?>
+####
+17693 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+Thanks to Meursault, the rest of us can now physically interact with objects within Grand Magasin Sisyphe. We can now pick things up and move them around, but...
+####
+17694 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+So far, it still seems that Meursault's the only one susceptible to injury and death here... at least from those inflicted by the customers of this place. I wasn't sure if that law extended to the rest of the Sinners.
+####
+17695 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+More importantly...
+####
+17696 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+This damned arm always grows back anyway, but...
+####
+17697 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+<I... don't think we should do anything to your arm. Got a bad feeling about this—we don't know if it'll grow back without any other risks involved.>
+####
+17698 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+I couldn't exactly say why,
+####
+17699 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+But I had this feeling that the result of cutting off Gregor's arm within the Symbolic wouldn't be as simple as a new bug arm growing back from the stump.
+####
+17700 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+Yeah, this place is supposed to be some kind of mental... uh, a weird space we shouldn't mess around in, right? Guess that kills the deal, then.
+####
+17701 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+If there's another item you would be willing to accept in exchange—
+####
+17702 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+Nothing else'll do now, you hear? Not after that delicious whiff of your buggy-buggy aroma, you hear?!
+####
+17703 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+The second-highest rank in a kitchen, commonly referred to as the deputy or assistant head chef.
+####
+17704 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+<She's not listening to reason at all...>
+####
+17705 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+Fine! I'll just have to make sure you contribute whether you want to or not, you hear?!
+####
+17706 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+Hand over the bug arm, you hear?!
+####
+17707 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+Oh, great... Straight to robbery she goes.
+####
+17708 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+Exactly, you hear? Nobody outranks me except Boucher, you hear?
+####
+17709 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+<Far more a bigshot than I expected... despite appearances.>
+####
+17710 | RPGSystem/rpg-loc-dialogue-floor-b1.json
+<Then maybe she knows where the Golden Cocoon is?>
+####
