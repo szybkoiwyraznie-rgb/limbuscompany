@@ -1,0 +1,412 @@
+13931 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+We hurried out of the Cradle as well at Heathcliff's insistence...
+####
+13932 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Once outside, we peeked surreptitiously between the curtains as the child looked around frantically.
+####
+13933 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+See? That's how you deal with kids.
+####
+13934 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+... There is still some distance between us and the child.
+####
+13935 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Doesn't seem like they're feeling safe sticking with us...
+####
+13936 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+... even though it's pretty obvious that they don't want to be left alone.
+####
+13937 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<... So we're just walking around like this, I guess?>
+####
+13939 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+... then hurriedly toddled toward us, leaving the Cradle behind.
+####
+13940 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+She lies dead still, but is wearing a peaceful smile—the same kind of smile only seen on the faces of those who know they have successfully carried out their duty to the end.
+####
+13941 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+There's a piece of cloth and a Noir's note hidden by the base of the pillar.
+####
+13942 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<Hey, there's something written on this piece of cloth.>
+####
+13943 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+It says "The covetous Rouges have finally gone mad. The precious Golden Hide that preserves the Grand Magasin—they've—"
+####
+13944 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Whoever wrote it didn't get to finish their message. Looks like they had to hide it in a hurry...
+####
+13945 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+I stole a quick glance at the carnage being perpetrated on the other side of the wall before looking back at the piece of paper.
+####
+13946 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<... Let's take this with us, just in case it becomes relevant.>
+####
+13947 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<I don't know what'll happen when we get there, but... Let's try to find a way up to the fifth floor.>
+####
+13948 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Yeah, you do that. ... Oh, yeah. Better teach the kid manners now when you can, Clock! Else you'll never get the chance later, yeah? Remember that!
+####
+13949 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<What are you even talking about...?>
+####
+13950 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+We proceeded to the third floor as Heathcliff continued to lecture us about the importance of early education.
+####
+13951 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<Regardless of what the Rouges want us to do, our goal is to get to the top floor of this building.>
+####
+13952 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+In other words, you haven't yet reached the fifth floor and beyond.
+####
+13953 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<... No, I haven't.>
+####
+13954 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Then your subsequent course of action should be to visit the fourth floor and seek a passage from there, Dante.
+####
+13955 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<Hm, yeah... But I should stop by the third floor before we do.>
+####
+13956 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+The third floor? Haven't you been there already?
+####
+13957 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+... We've already decided to help the Rouges this time around. Might as well go all in and get on their good side.
+####
+13958 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<One of the employees on that floor really wanted to meet this... child. I thought it might be nice to have them meet.>
+####
+13959 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Proceeding to the third floor.
+####
+13960 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Huh... It's that big lass who was guarding the entrance.
+####
+13961 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+A corpse.
+####
+13962 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Please... You must... the... cherished one...
+####
+13963 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Eh? Back on this floor? Oi, bring in many eyeballs?
+####
+13964 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+We have earned enough.
+####
+13965 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Ooh... Not a bad pull, CH!
+####
+13966 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<... She totally rubbed off on you, didn't she?>
+####
+13967 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+The majority of corpses appear to be of the Noirs, Manager. The battle is most likely winding down in the Rouges' favor.
+####
+13968 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Mm. The guardian at the gate seems to have left. It is likely that the "interior design renovation" has ended.
+####
+13969 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<Things seem a little different from last time...>
+####
+13970 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+It was you... whom the Slumbering One... has asked me to hold out for...
+####
+13971 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Oi, I don't know about this... We need to get more eyeballs, find our way to the top floor, keep your clock head safe, and escape this hole—we can't take care of a child like that, mate.
+####
+13972 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Why have you decided to come here, Dante?
+####
+13973 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<... To make a different choice.>
+####
+13974 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+... Is there something I am unaware— ... Are you aware of a piece of knowledge that I am not allowed access?
+####
+13975 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<Yeah... Probably.>
+####
+13976 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Does the answer lie... at the terminus of the road this choice will pave?
+####
+13977 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<I don't... know.>
+####
+13978 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+... It is quite like how Faust operates, your behavior.
+####
+13979 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Despite not knowing whether this is the right path, you...
+####
+13980 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Understood. Faust has no further queries.
+####
+13981 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+As the Brand Director... I was bestowed with the responsibility... to protect the noble Slumbering One. As the Brand Director... I held down this hall...
+####
+13982 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+We need your help, strangers.
+####
+13983 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Soon, their voice shall resonate between the walls of the Grand Magasin... Stay with them... until they can guide us all, with the whole of their body, on how we are to desire...
+####
+13984 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Hang on a bloody second. You're offloadin' that baby on us, ain't ya? And we're just 'sposed to play nannies for a newborn?
+####
+13985 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+The entity behind you must be the source of the Voice.
+####
+13986 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Yes. This is the Cradle... the garden of our ceaseless tending. In this place, the Slumbering One stirs to nascency, to blossom their flowers throughout the Grand Magasin... in return for the offering that is all that we are.
+####
+13987 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Yes... The one who shall tend to the Rouges in the absence of our Voice.
+####
+13988 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<They haven't been awakened yet, it seems.>
+####
+13989 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+I've been humming the most wonderful of lullabies in all of the Grand Magasin. Building the Cradle for the noble one—my magnum opus—weaving it thread by thread, my conviction a weapon against this insatiable hunger...
+####
+13990 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+So, you're like... What, that thing's nanny, I assume. And it's about to wake soon anyway, innit? What'd it call us here for?
+####
+13991 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+My role was to be a warm blanket for the Slumbering One. Now that my duty has ended... I will soon meet my end.
+####
+13992 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+... Eh?
+####
+13993 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+They will be weak upon waking. When the Slumbering One awakens, the gentlest breeze of the Grand Magasin will be as harsh as cutting winds to their skin, while the Noirs, driven by their ignorance and fear, will seek to bury the noble one within the fractures.
+####
+13994 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+... You're a right pain in the arse now you've learned how to talk...
+####
+13995 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Some things just are. Grown-up stuff kids don't get.... Yeah, grown-up stuff.
+####
+13996 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+I'm going to grow soon.
+####
+13997 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Maybe I'll grow even bigger.
+####
+13998 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+So... I want to know more before I grow.
+####
+13999 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+When I'm learning new stuff... the cold goes away. I get to completely forget the empty something...
+####
+14000 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+That's why... I want to know. I want to know why she can smile even after dying...
+####
+14001 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+... Instinct may lie at the root.
+####
+14002 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+The Rouges possess an instinct through which finding a new voice and following it fills an internal deficit.
+####
+14003 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+What's... "instinct"?
+####
+14004 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Was this the one... who sang to me?
+####
+14005 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+It's a capacity or behavior that does not require instruction.
+####
+14006 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+An inclination that directs the subject of its own accord from the moment consciousness begins. One's nature, in some ways.
+####
+14007 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Then what is... my instinct?
+####
+14008 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+That is... unknown to us as well.
+####
+14009 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Many reach the end of life... without attaining a definitive understanding of their own essential nature...
+####
+14010 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Well... That's what she told us.
+####
+14011 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+The face... it's smiling. Why...?
+####
+14012 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Dunno... Maybe she were bloody over the moon, even with one foot in the grave.
+####
+14013 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+... But why?
+####
+14014 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+She... wished for your birth and waited for it with anticipation.
+####
+14015 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Therefore, seeing you likely produced that happy smile, Pwie.
+####
+14016 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+I don't understand. I didn't know her. She didn't... really know me either...
+####
+14017 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+And she was still happy?
+####
+14018 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+A faint, contented smile hangs from her lips.
+####
+14019 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+To die in service of others, of another... What kinds of emotions, experiences, and memories are capable of shaping a person into someone who so readily makes such a decision?
+####
+14020 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<More Noirs are coming this way...>
+####
+14021 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+We must bring the Brand Director's Golden Hide.
+####
+14022 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<Yeah. Let's get inside.>
+####
+14023 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+It's a pillar where a piece of cloth and a Noir's note are hidden by its base.
+####
+14024 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+The corpse of a Rouge. The bladed arms have all been snapped apart, leaving the body sprawled across the floor.
+####
+14025 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+The corpse of a Rouge. The entire body has been crushed beneath a heavy hammer, mangled beyond recognition.
+####
+14026 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+... I ain't seein' what's so "luxury" about this place. Sure, it's a bit shiny, but it ain't <i>that</i> posh.
+####
+14027 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+I get it, I get it! I was just floatin' the idea, nothin' more. Don't need another shite like that hair coupon incident happenin' again.
+####
+14028 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+But I was just about to tell him that was a really good idea...
+####
+14029 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Ah, well. The display cases seem to be made from pretty durable material anyway.
+We decided to move on.
+####
+14030 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+These items seem to have a more obvious golden glow to them than the items on the other floors. Even the ones that aren't glowing are meticulously decorated, obviously crafted with great care.
+####
+14031 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+... The items here appear to cost significantly more eyeballs than those available on other floors.
+####
+14032 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Carrying sufficient eyeballs is not enough. The Prestige Tier of the prospective client is also strictly screened before they are permitted to purchase these items.
+####
+14033 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Oi, Clock.
+####
+14035 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+... Nah. I, hm. I've a bad feelin' about it.
+####
+14036 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<What? Bad feeling about what?>
+####
+14037 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Well... seein' as we're here anyway, I'm thinkin'—why don't we just take these and sell 'em on other floors? It ain't like there's anyone watchin' us...
+####
+14039 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Densely backstitched Golden Hide is visible between layers of fabric.
+####
+14040 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+A display case. Covered in... what appear to be a curtain of flesh.
+####
+14041 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Thin rays of golden light shine from the cracks of the obsidian pillar.
+####
+14042 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+The Noirs have stuffed Le Rouge apparel into the gaps where the Rouges have carved out the Golden Hides.
+####
+14043 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+The pillar is completely swallowed up beneath crimson flesh. Its original shape is difficult to discern.
+####
+14044 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+[Sélection du Noir - Atelier du Premier Arbre: A collection of six articles, hand-nominated by the Brand Manager herself]
+####
+14045 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Oi, oi... you... is your head alright?!
+####
+14046 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+It is all right.
+####
+14047 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<We've got plenty of stuff that might come in helpful, but... still too early to even try to fight it, I guess.>
+####
+14048 | RPGSystem/rpg-loc-dialogue-floor-2-c1.json
+... You have divulged all. Now there is no escaping the sunshine.
+####
+14049 | RPGSystem/rpg-loc-dialogue-floor-2-c1.json
+And that is why... this fate must be regressed further into the past... In a way that is beyond even your notice.
+####
+14050 | RPGSystem/rpg-loc-dialogue-floor-2-c1.json
+I will return it to you... when you truly break free of fate.
+####
+14051 | RPGSystem/rpg-loc-dialogue-floor-2-c1.json
+Choose how you will repeat your experience... before this crumbling edifice...
+####
+14052 | RPGSystem/rpg-loc-dialogue-floor-2-c1.json
+A nail...
+####
+14053 | RPGSystem/rpg-loc-dialogue-floor-2-c1.json
+To be driven into the fractures... and bind the pieces together...
+####
+14054 | RPGSystem/rpg-loc-dialogue-floor-2-c1.json
+To affix... those that falter...
+####
+14055 | RPGSystem/rpg-loc-dialogue-floor-2-c1.json
+So it is... the path of giving support... to what is falling...
+####
+14056 | RPGSystem/rpg-loc-dialogue-floor-2-c1.json
+A hammer...
+####
+14057 | RPGSystem/rpg-loc-dialogue-floor-2-c1.json
+To break with your own hands... what age has brought to ruin...
+####
+14058 | RPGSystem/rpg-loc-dialogue-floor-2-c1.json
+And in its place, something new...
+####
+14059 | RPGSystem/rpg-loc-dialogue-floor-2-c1.json
+Not to resist collapse... but to hasten it...
+####
+14060 | RPGSystem/rpg-loc-dialogue-floor-2-c1.json
+A new voice... upon the ruins...
+####
+14061 | RPGSystem/rpg-loc-dialogue-floor-2-c1.json
+Let me... send you there again...
+####
+14062 | RPGSystem/rpg-loc-dialogue-floor-2-c2.json
+The Noirs have left behind piles of clothes at the base of this pillar.
+####
+14063 | RPGSystem/rpg-loc-dialogue-floor-2-c2.json
+Though they must've been luxury items once, they've lost their value after seasons of neglect.
+####
+14064 | RPGSystem/rpg-loc-dialogue-floor-2-c2.json
+... I don't know if you're curious, or if you just want to kill me, but I don't care. Do what you will. 
+####
+14065 | RPGSystem/rpg-loc-dialogue-floor-2-c2.json
+This "life" here is just a meaningless simulation that'll fall away once the Grand Magasin crumbles, anyway.
+####
+14066 | RPGSystem/rpg-loc-dialogue-floor-2-c2.json
+The strangers have done it. All is as she said.
+####
+14067 | RPGSystem/rpg-loc-dialogue-floor-2.json
+Speaking of which... Hm, it appears your Prestige Tiers are too low to be admitted to the Luxury Hall anyway, dear customers. Please understand that the Luxury Hall is the most exclusive establishment on any floor. Naturally, its clientele has to be rigorously vetted and curated. That is to say, not just any Joe Shmoe should be allowed to waltz onto its grounds.
+####
+14068 | RPGSystem/rpg-loc-dialogue-floor-2.json
+The hell's a Prestige Tier? You ain't gonna let us in?
+####
+14069 | RPGSystem/rpg-loc-dialogue-floor-2.json
+No. I'm afraid the Luxury Hall... isn't the kind of establishment that needs to hawk to its customer base.
+####
+14070 | RPGSystem/rpg-loc-dialogue-floor-2.json
+It won't be long before the renovations are complete, elevating the Luxury Hall beyond even its halcyon days since the grand opening. Please return after raising your tiers if you'd like to bear witness to the magnificent sight to come.
+####
