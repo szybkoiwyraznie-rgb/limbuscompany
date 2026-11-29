@@ -1432,3 +1432,37 @@ RPGSystem: **4805/6742** (missing 1937, od 17571; zrzut
 Frau Faust/Herr Gregor EN 1:1, „słyszycie?” (you hear?), Sous Chef
 EN 1:1, Shore/Targ Rybny, larwa (f), „dotykasz, kupujesz”, Złota
 Skóra Sous Chef, plaża U Corp. EN 1:1.
+
+## E-070…E-072 · 2026-11-29 · Fala 4 ciąg dalszy: RPGSystem parts_117…119 (17571–17990) — patch v26
+
+Trzy chunki w jednej turze (413 seq, 139/138/136; dup 0/1/1):
+- **parts_117** (17571–17710, 139): ramię Gregora za Złotą Skórę
+  (czerwona linia → restart do toalety), Sous Chef atakuje (ramię
+  Meursaulta), Cieniowe; floor-b1: **Sekcja Świeżego Mięsa** (Fresh
+  Meat Section), Rodya/Ezra, Frau Faust opowieści, eskalatory
+  (Grzesznicy nie mogą oddalać się od podmiotu); łam końcowy 17691.
+- **parts_118** (17711–17850, 138): Sous Chef ucieka i wraca (trzy
+  lizania ramienia Gregora), wymiana Rozmyślań Zdobyczy za Złoty
+  Kokon, Jeanne #ebcaa2 („Gratulacje, ma puce”), przejście po schodach
+  na B2, **Zupa Chef** (Soup Chef), Camemblack Scabbardfish EN 1:1,
+  Hala Jedzenia (Food Hall) ≠ Sala Jedzenia (Food Court).
+- **parts_119** (17851–17990, 136): Noir-urzędnik (**Hala Odzieży
+  Codziennej** — Casualwear Hall), domy-mimy (**Fragment Mapy**),
+  klienci-sprzedawcy kierunków (spiralne skorupy = ślimaki), debata o
+  nostalgii (Meursault odmawia sody), **Złoty Kokon płacze**, kawa
+  Matki (Jeanne „pułapka znajomości”), start B2: **Kolorowa Motka**
+  (Colorful Skein), Executive Manager EN 1:1, **Queueing Needlekin**;
+  17930 spacja przed „>” EN.
+
+**Patch v26:** 7 690 798 B, SHA-256
+`cff084b4728bd8cc2e3b396f2a67acf319e43a0458bbc185c7c5d64bb90ae410`;
+2422 JSON (1887 zm.), **113 296/193 309 liści**, 0 diagnostyki;
+Drive `1zX8w7Zifr3FwtFe7qOaOPUGgv2fdQYcm`; v25 w koszu.
+
+RPGSystem: **5079/6742** (missing 1663, od 17991; zrzut
+`rpg_work_an.txt` do wygenerowania). Nowy kanon: Fragment Mapy (Map
+Fragment), Hala Odzieży Codziennej (Casualwear Hall), Hala Jedzenia
+(Food Hall), Kolorowa Motka (Colorful Skein), Sekcja Świeżego Mięsa
+(Fresh Meat Section), Executive Manager EN 1:1, Queueing Needlekin
+EN 1:1, Camemblack Scabbardfish EN 1:1, Zupa Chef (Soup Chef),
+Cieniowe (the Shadowed), „robaczy-robaczy” (buggy-buggy).
