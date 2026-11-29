@@ -1,0 +1,417 @@
+16031 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+That vulgar grinding of metal gnaws at the delicate minds of my unfinished children—the more beautiful the being, the more sensitive it is. And they are nothing if not sensitive.
+####
+16032 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Children, thou sayest...? Where be these children?
+####
+16033 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+They will wake soon. My masterpieces, born only of this department store's golden materials.
+####
+16034 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+This is my 68th attempt. Surely it will succeed. 68 is an excellent number.
+####
+16035 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I don't... care about that.
+####
+16036 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+What I want to know is... how to get to the escalator.
+####
+16037 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+This fabric was sewn stitch by stitch by my own hand. It's tough and resilient.
+####
+16038 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Mmhmm! My skin's tough. It never tears.
+####
+16040 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... Pa... pa?
+####
+16041 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Eeeek! Those uggos are burning my eyes! Shield my eyes, Papa...
+####
+16042 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Are we... the best pieces now...?
+####
+16043 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+The children he meant... were those bags?
+####
+16044 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Who might these "uggos" be?
+####
+16045 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I think they mean us.
+####
+16046 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<Just another variation of the unsolicited fashion advice we've been getting since entering this department store...>
+####
+16047 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Come, I shall grant you the special honor of laying eyes upon my children.
+####
+16048 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+We brought the—
+####
+16049 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Ahh, yes! At last!
+####
+16050 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<... He didn't even let us finish before grabbing them.>
+####
+16051 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Golden Eye, Golden Tooth... and Golden Hair.
+####
+16052 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Now, my masterpieces... You may open your 68th eyes.
+####
+16053 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+And this curve was modeled after the neckline of a sixth-floor model—the model who drew the eyes of so many.
+####
+16054 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I'm worth more than I was yesterday, aren't I, Papa?
+####
+16055 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Of course. Your value rises with every passing day.
+####
+16056 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+It's the reason... I have never once seen anyone wear Golden Fabric.
+####
+16057 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... So the materials composing my children... were not the finest this time either.
+####
+16058 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+All of this is pointless... if you're not the best...
+####
+16059 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Ugly! Anything that isn't made from Golden Thread is ugly!
+####
+16060 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... Did we fail again, Papa?
+####
+16061 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+The best... When?
+####
+16062 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+You're not... "the best."
+####
+16063 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I've seen fabric that shines brighter than this.
+####
+16064 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+No. That's... impossible. Brighter than <i>this</i>?
+####
+16065 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Yeah, a bolt of Golden Fabric woven to rip me apart. It's the same fabric wrapped around that big one's fists.
+####
+16066 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... You possess fabric made of gold?
+####
+16067 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... Yes.
+####
+16068 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+For what felt like minutes, the designer stared blankly at the Golden Fabric wrapped around Meursault's gauntlet, disbelief written across his face.
+####
+16069 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+How could I have failed to notice that? That light inside your bag, it's... Fabric woven from exceptionally pure Golden Thread... Magnificent...
+####
+16070 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+But... I heard that the Golden Thread can be woven only from fabled materials now only passed down as tales and legends... That, even if you were to acquire them somehow, it would take countless seasons of waiting on B2 to truly complete it...
+####
+16071 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+And this child's eye is made from a shard taken from a full-length mirror—the very same one cherished by the customer who wore the most expensive attire in all of the Grand Magasin. It is saturated with that customer's longing.
+####
+16072 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Papa, why don't those things covet us when they look at us?
+####
+16073 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Shh, child. These customers are not worthy of possessing you. Merely being permitted to look is more than they deserve.
+####
+16074 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... Did you hear my child? And that thing you're traveling with is... simply ghastly. Do ensure it never associates with my children again.
+####
+16075 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I... don't want... to die... Pa... pa...
+####
+16076 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+The best... when? The... best...
+####
+16077 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Don Quixote raised her lance and charged at the designer, but...
+####
+16078 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+There is something more important than surviving, children. And it is... to remain beautiful.
+####
+16079 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Ghh...!
+####
+16080 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... her attack amounted to nothing. Only Meursault was capable of causing physical harm in the Symbolic.
+####
+16081 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Wait just a little longer. I'll find something even more precious than the Golden Fabric... And with it, my hands will birth the greatest masterpiece the Grand Magasin has ever known...!
+####
+16082 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+How... could one be so wicked...?
+####
+16083 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... All those precious materials that went into creating them, and they still weren't good enough for you. Just how... do you intend to make anything finer than the Golden Fabric?
+####
+16084 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+The 69th attempt will surely, surely...
+####
+16085 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<... We should go.>
+####
+16086 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... Why did he abandon them?
+####
+16087 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Apparently they didn't shine as brightly as he wanted. I don't think he knows that nothing in the world can shine as brightly as his expectations.
+####
+16088 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... You can't abandon me.
+####
+16089 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Because I can't afford to stop... if I'm to reach what I want.
+####
+16090 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+The Manager... won't abandon you.
+####
+16091 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+What about you?
+####
+16092 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I know naught of thy desires, Young Pwie... But pray, endeavor with all thy heart, and thy dream shall bear fruit!
+####
+16093 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Young Pwie... we too would be loath to part with thee—alas, we cannot linger on the fifth floor for all eternity.
+####
+16094 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Why...? Is it because you miss "Lord Red Gaze"... and... the person you call "Young Charon"?
+####
+16095 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Hmm... that is not entirely wrong, forsooth...
+####
+16096 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... Can't you just stay with me?
+####
+16097 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+We have a lot of things to do outside this department store. So... I don't think we can stay with you forever, Pwie.
+####
+16098 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Then...
+####
+16099 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+If you didn't have those "things to do"... we'd stay together?
+####
+16100 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I doubt such a day shall ever arrive...
+####
+16101 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+But should it arrive, then thou canst accompany us and remain by our side instead!
+####
+16102 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I couldn't say for sure whether Don Quixote's answer was good enough for them, but Pwie asked no more questions and quietly took their place behind Meursault.
+####
+16103 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... I dunno if it's my "dream." I don't even know what "dream" is.
+####
+16104 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+A dream, Young Pwie, is the roaring fire that fuels the spirit of adventure! Verily, though one might dream nightmares of treble dread that tarry one's feet...
+####
+16105 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Yet if thou endurest every trial and chargest ever onward... then thou shalt surely reach what thou desirest!
+####
+16106 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+What are your dreams...?
+####
+16107 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Ahem! 'Tis to become a Fixer most valiant and ...! Uh, though at present, I suppose our dream is to reach the highest floor of this department store. However, that will come to pass only after we take thee to the fifth floor, Young Pwie...
+####
+16108 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I don't get it.
+####
+16109 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+There isn't an "after" once you take me there.
+####
+16110 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+You have to stay with me on the fifth floor.
+####
+16111 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<... Looks like little Pwie doesn't wanna say goodbye.>
+####
+16112 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... Perhaps the answer to that lies in the deepest underground, beneath even the Nest where threads are spun... Yes, where they say the Rouges' most precious hides are tanned and processed.
+####
+16113 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+It has to be true... The Rouge I used as my firstborn's handle gasped that rumor with its dying breath.
+####
+16114 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Besides, after the thread comes the hide. Such is the way of fashion.
+####
+16115 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+No matter how many seasons it takes... I <i>will</i> descend. I'll get my hands on the finest hide out there... and create the best children I have ever had!
+####
+16116 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... I doubt anything we say will reach you now.
+####
+16117 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+But perhaps... your "most perfect" child... was the very first bag you ever made.
+####
+16118 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... Nonsense. Go, go take the escalator... I won't bother seeing you out.
+####
+16119 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Ghk... uggo. Ug... go...
+####
+16120 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+The handbag designer slowly began to strangle the bags he had called his children.
+####
+16121 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+What is this heinous treachery?! To take the lives of those who call thee father...!
+####
+16122 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+No, they're no children of mine...! My children are only the very best, and these are anything but!
+####
+16123 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+What... what madness this be...?
+####
+16124 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+You should have been born with every part made of glittering, golden material...
+####
+16125 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+This one is not my follower.
+####
+16126 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+She serves something else...
+####
+16127 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+So you found the Voice, too.
+####
+16128 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+It's so very warm... isn't it?
+####
+16129 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Aah... I feel I could remain like this forever.
+####
+16130 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I want to wedge my whole body into this crack and stay there, listening to the Voice and basking in the warmth until the day arrives...
+####
+16131 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... It seemeth our words do not at all reach them.
+####
+16132 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+She rubs herself against the wall, oblivious to the dead flesh sloughing off her face and ears from the friction.
+####
+16133 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Did you discover what she—aah!
+####
+16134 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+What do you think you're doing?! Get your face off the wall!
+####
+16135 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Don't interfere... don't pull me away from that peaceful rest...
+####
+16136 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+To think a horrendous Néant was hiding in our establishment...
+####
+16137 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+We... are everywhere. We await only the day the sunlight will flood the Grand Magasin...
+####
+16138 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+And when that day arrives, we'll cast off this suffocating skin of clothes and sit on the debris of the Grand Magasin's ruin, basking in the sunlight that will take us in its warm embrace.
+####
+16139 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... You. When did you defect to their side?
+####
+16140 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+One side... wants to keep protecting the Golden,
+####
+16141 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... That is a difficult question.
+####
+16142 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I do not believe it is required to choose between them.
+####
+16143 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+But suppose one day you're forced to?
+####
+16144 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... I would answer that I do not know.
+####
+16145 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Why don't you know?
+####
+16146 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... I will let you know... if I arrive at an answer.
+####
+16147 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+and the other side... wants to keep peeling off and eating the Golden.
+####
+16148 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+They hate each other, and what they want is completely opposite. Why is that?
+####
+16149 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+That is... a conflict between the desire to remember and the desire to experience.
+####
+16150 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+The desire to remember is the impulse to preserve something of value as it is and retain it for as long as possible.
+####
+16151 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+The desire to experience is the impulse to anticipate that value, then consume it and undergo the experience for oneself.
+####
+16152 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+The department store is an ecosystem in which those two impulses have diverged and been driven to the extremes.
+####
+16153 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Memory, and experience...
+####
+16154 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Which one did you choose?
+####
+16155 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+The Néants... appeared soon after the cracks formed in the department store. They conceal themselves and blend in among us insidiously.
+####
+16156 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+They may seem to behave like us on the surface, but their true objective lies elsewhere.
+####
+16157 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Oh, well. We'll need to hire a new clerk. I suppose I shouldn't assign the next one to wallpapering...
+####
+16158 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+The escalator to the fifth floor is past Le Noir's Handbags Hall where its designer works.
+####
+16159 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I hear that designer lost his mind ages ago and became obsessed with creating the greatest bag in existence.
+####
+16160 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Though I don't have high hopes, him being a mere Noir and all...
+####
+16161 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+This escalator is out of order. Maybe there's something we could do on the fourth floor to get it moving again.
+####
+16162 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+There are remaining tasks here.
+####
+16163 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Lifting the uncovered part of the wall reveals an open vent. It's narrow, but we could probably crawl through it.
+####
+16164 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+But the hole extends into impenetrable darkness.
+####
+16165 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<color=#ebcaa2>Remember this place? We had it built long ago. Can't have a department store without a visitor or two getting lost in its mazes, after all...</color>
+####
+16166 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<color=#ebcaa2>We're afraid of and revolted by both procreation and death because... at the end of the day, birthing something is no different from killing it.</color>
+####
+16167 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<color=#ebcaa2>I say inviting someone into this world—forcing them to be born—is pure violence, an act as grossly irresponsible as murder.</color>
+####
+16168 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<color=#ebcaa2>So, there it is. Dragging someone into the world unawares, and removing them from it—neither has an ounce of respect for their volition.</color>
+####
+16169 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<color=#ebcaa2>They're fundamentally the same thing.</color>
+####
+16170 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<color=#ebcaa2>Humans know this by instinct. But that is precisely what causes the pain of dissonance. Because it clashes with our nature, which is hardwired to do anything for the preservation of our species.</color>
+####
