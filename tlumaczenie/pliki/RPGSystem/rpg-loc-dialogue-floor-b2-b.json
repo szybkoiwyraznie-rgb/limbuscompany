@@ -1,9 +1,21 @@
 {
   "entries": {
+    "dataList[key=D-2107].texts[#0].text": {
+      "pl": "Zabiliśmy Kierownika Piętra B2F i wzięli Kolorową Motkę z ich rąk.",
+      "kr_sha256": "4b50a5deeca546e57963cc9408718c4c1bf82a8df58b356c8f0fda97a9a69f9a",
+      "en_sha256": "721c5df06c64e1a18524350a3fcaefad19a9994b6fece0cf24a599acf9b1e759",
+      "origin": "ai"
+    },
     "dataList[key=D-2181].texts[#0].speaker": {
       "pl": "Outis",
       "kr_sha256": "6a7b35722f0200adb7ccbb1f8997effef21a975f24c21be3e870cf1d5ff5ca78",
       "en_sha256": "1a902be05b7a935924efad11e5354b78977bce10f07d091c8f12bca89dcfd497",
+      "origin": "ai"
+    },
+    "dataList[key=D-2181].texts[#0].text": {
+      "pl": "... Nie Sinclair? Musimy być na B2, wtedy. Co tu robimy, Executive Manager...?",
+      "kr_sha256": "d34f820d3daa5c8c25de64062d006fb2e94447f3bbf60612caf37087deb27896",
+      "en_sha256": "62b544597895c3182d003248bdd63b76cf33c7a1773ad3dbb2d7d44ba409ad2d",
       "origin": "ai"
     },
     "dataList[key=D-2181].texts[#1].speaker": {
@@ -12,10 +24,82 @@
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
       "origin": "ai"
     },
+    "dataList[key=D-2181].texts[#1].text": {
+      "pl": "<Potrzebujemy więcej składników.>",
+      "kr_sha256": "513aac2de89455389f195de22d9fa399f3683940eaf32ddc8cbd9d9a0a9b5d69",
+      "en_sha256": "4ff5f8786fd11e781b8c1c83f4990d167e3773c6145db32beaa6a068c98f2ead",
+      "origin": "ai"
+    },
+    "dataList[key=D-2201].texts[#0].speaker": {
+      "pl": "Queueing Needlekin",
+      "kr_sha256": "f70b4f0f20fe4f0feeb81d85c1c84de789dbdbc8b2f06024af5323a94e269d0f",
+      "en_sha256": "b9176bd49bf6e407ff0034ea394b75184a22e7f608758a90061a029f49594d42",
+      "origin": "ai"
+    },
+    "dataList[key=D-2201].texts[#0].text": {
+      "pl": "Ugh... ta kolej się nie skraca. Nie poruszyła się ani cala.",
+      "kr_sha256": "f54a933ac93bc62cb41de5541b88ec624928b9c6555b3afd98a7f349e50f1225",
+      "en_sha256": "b610c5f997a4f0e829cfd3b32abc6b17066b0acfc97316583fca1d9f8ecf9fbd",
+      "origin": "ai"
+    },
+    "dataList[key=D-2201].texts[#1].speaker": {
+      "pl": "Queueing Needlekin",
+      "kr_sha256": "f70b4f0f20fe4f0feeb81d85c1c84de789dbdbc8b2f06024af5323a94e269d0f",
+      "en_sha256": "b9176bd49bf6e407ff0034ea394b75184a22e7f608758a90061a029f49594d42",
+      "origin": "ai"
+    },
+    "dataList[key=D-2201].texts[#1].text": {
+      "pl": "Needlekin potrzebują nici.",
+      "kr_sha256": "c8f9103c28a955f6d9bc72e67f9162f86ceecdb5318ec6e7bbad4716c4ad984e",
+      "en_sha256": "7750d1305b3b7b6bf5dcf67f332d044993af245e7f89b397144a58935f2a6f6d",
+      "origin": "ai"
+    },
+    "dataList[key=D-2202B].texts[#0].speaker": {
+      "pl": "Queueing Needlekin",
+      "kr_sha256": "f70b4f0f20fe4f0feeb81d85c1c84de789dbdbc8b2f06024af5323a94e269d0f",
+      "en_sha256": "b9176bd49bf6e407ff0034ea394b75184a22e7f608758a90061a029f49594d42",
+      "origin": "ai"
+    },
+    "dataList[key=D-2202B].texts[#0].text": {
+      "pl": "Trzeba być cichutko-cicho. Oni rzekli, „Zamknijcie się i po prostu czekajcie, głupie Needlekin!”",
+      "kr_sha256": "10eb9371e31cfddc2fbbeb7b7df0f23886fde9d243c17b636b4240c5d42df7dd",
+      "en_sha256": "258dff0b4f950c874bb9b70ee0ba8cd8c896b357fca9ee5f3f7d21947878b4a2",
+      "origin": "ai"
+    },
+    "dataList[key=D-2202C].texts[#0].speaker": {
+      "pl": "Queueing Needlekin",
+      "kr_sha256": "f70b4f0f20fe4f0feeb81d85c1c84de789dbdbc8b2f06024af5323a94e269d0f",
+      "en_sha256": "b9176bd49bf6e407ff0034ea394b75184a22e7f608758a90061a029f49594d42",
+      "origin": "ai"
+    },
+    "dataList[key=D-2202C].texts[#0].text": {
+      "pl": "Wącham cygarny dym... Żadnego dymku-dymu tutaj, okej?!",
+      "kr_sha256": "8ff4277fb43bd5b34b9179002d901313a561c01797c2589182c4173062511730",
+      "en_sha256": "f57ea3abbbe7c4d52df03e54e266c508f0116123ed33c1bc28088edebe802e1f",
+      "origin": "ai"
+    },
+    "dataList[key=D-2202].texts[#0].speaker": {
+      "pl": "Queueing Needlekin",
+      "kr_sha256": "f70b4f0f20fe4f0feeb81d85c1c84de789dbdbc8b2f06024af5323a94e269d0f",
+      "en_sha256": "b9176bd49bf6e407ff0034ea394b75184a22e7f608758a90061a029f49594d42",
+      "origin": "ai"
+    },
+    "dataList[key=D-2202].texts[#0].text": {
+      "pl": "Nie zdołamy iść dalej... te czarne ubrania stoją tam i nie przepuszczą nikogo.",
+      "kr_sha256": "146480a9ad5ff8b3bb7e73d64fe931d5ba5641321315fa288c6307180d005311",
+      "en_sha256": "3c089f4f2309c05cc309830a2b3ebb3a762efbe4372724d2e13fd7b3fbc9d0dd",
+      "origin": "ai"
+    },
     "dataList[key=D-2203].texts[#0].speaker": {
       "pl": "Strażnik Le Noir",
       "kr_sha256": "93c0ba6571685c6684dcc510c38a1e31a97ad3168c0c507d6fb39ddba04d5076",
       "en_sha256": "d4e693387197ba652908b1962a6700781d3b3ce5144abd1a90ea833383c9b9aa",
+      "origin": "ai"
+    },
+    "dataList[key=D-2203].texts[#0].text": {
+      "pl": "Ten obszar jest pod tymczasową kontrolą. Zachowajcie ciszę i czekajcie cierpliwie.",
+      "kr_sha256": "6851da3ce1576ed2ebabb03a0bcaa43c3c17ef52c3644c38b60df1648806bc29",
+      "en_sha256": "bc6ee29a4882a67eed0dec767013f8ba90b8b359392390ea5d3b7059f4a2e179",
       "origin": "ai"
     },
     "dataList[key=D-2204].texts[#0].speaker": {
@@ -24,10 +108,22 @@
       "en_sha256": "d4e693387197ba652908b1962a6700781d3b3ce5144abd1a90ea833383c9b9aa",
       "origin": "ai"
     },
+    "dataList[key=D-2204].texts[#0].text": {
+      "pl": "Wszyscy na tym piętrze są obserwowani. Nie próbujcie niczego głupiego.",
+      "kr_sha256": "258c97bdd0fb8a72195748fb33d1862cd4d64e408f9beece2bf1f9a0a9485c02",
+      "en_sha256": "c3f0857543f7e0a36997d12707c00cdebf70134feb0d1dcfe8a3a849984ccd29",
+      "origin": "ai"
+    },
     "dataList[key=D-2205].texts[#0].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
+      "origin": "ai"
+    },
+    "dataList[key=D-2205].texts[#0].text": {
+      "pl": "Powinniśmy najpierw zająć się Noirami blokującymi naszą drogę, Kierowniku.",
+      "kr_sha256": "654d77d75e6f873656270e6255f32ea1e252f7be3679c9bb6f0de8b426bc9255",
+      "en_sha256": "935c93b61328a0d664c4094f6a644531efe299f377ab93f3174f1bec7bfce810",
       "origin": "ai"
     },
     "dataList[key=D-2207].texts[#0].speaker": {
@@ -36,10 +132,22 @@
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
       "origin": "ai"
     },
+    "dataList[key=D-2207].texts[#0].text": {
+      "pl": "Nie zdołamy jeszcze przejść, Kierowniku.",
+      "kr_sha256": "792bac16729ac038a2b470e564f20160faa008caec95ee579f1af547496d05e3",
+      "en_sha256": "cb58cd87d7fa9fed62318912413cfc232f06f306cb422de84b1fa02fca4ec531",
+      "origin": "ai"
+    },
     "dataList[key=D-2209].texts[#0].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
+      "origin": "ai"
+    },
+    "dataList[key=D-2209].texts[#0].text": {
+      "pl": "Rekomenduję, byśmy zajęli się najpierw inną sprawą, Kierowniku. Zdaje się, że coś o większym priorytecie pozostało.",
+      "kr_sha256": "94a3f6c7f1ca62a83e2b43fce6a09127a6e8f098893ac68db1f378b22d085416",
+      "en_sha256": "e9690bdf4a6f35c1d84c51bf64b7dfec6c8c909d46a88924098d8bb7442295bd",
       "origin": "ai"
     },
     "dataList[key=D-2210].texts[#0].speaker": {
@@ -240,6 +348,12 @@
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
       "origin": "ai"
     },
+    "dataList[key=D-2222A11].texts[#0].speaker": {
+      "pl": "Queueing Needlekin",
+      "kr_sha256": "f70b4f0f20fe4f0feeb81d85c1c84de789dbdbc8b2f06024af5323a94e269d0f",
+      "en_sha256": "b9176bd49bf6e407ff0034ea394b75184a22e7f608758a90061a029f49594d42",
+      "origin": "ai"
+    },
     "dataList[key=D-2222A12].texts[#0].speaker": {
       "pl": "Naked",
       "kr_sha256": "2fc9eb57b6a0d1a1b384d1a13291bba7c882a5d247a6fcd7f3f6284c6f839f22",
@@ -412,6 +526,12 @@
       "pl": "Naked",
       "kr_sha256": "2fc9eb57b6a0d1a1b384d1a13291bba7c882a5d247a6fcd7f3f6284c6f839f22",
       "en_sha256": "472fd90235af5ed4042f26acb5df9c335dd3d9d1407303388cbd8d2714605d22",
+      "origin": "ai"
+    },
+    "dataList[key=D-2222A2].texts[#0].speaker": {
+      "pl": "Queueing Needlekin",
+      "kr_sha256": "f70b4f0f20fe4f0feeb81d85c1c84de789dbdbc8b2f06024af5323a94e269d0f",
+      "en_sha256": "b9176bd49bf6e407ff0034ea394b75184a22e7f608758a90061a029f49594d42",
       "origin": "ai"
     },
     "dataList[key=D-2222A3].texts[#0].speaker": {
@@ -600,6 +720,12 @@
       "en_sha256": "472fd90235af5ed4042f26acb5df9c335dd3d9d1407303388cbd8d2714605d22",
       "origin": "ai"
     },
+    "dataList[key=D-2222B3].texts[#0].speaker": {
+      "pl": "Queueing Needlekin",
+      "kr_sha256": "f70b4f0f20fe4f0feeb81d85c1c84de789dbdbc8b2f06024af5323a94e269d0f",
+      "en_sha256": "b9176bd49bf6e407ff0034ea394b75184a22e7f608758a90061a029f49594d42",
+      "origin": "ai"
+    },
     "dataList[key=D-2222B].texts[#0].speaker": {
       "pl": "Ryōshū",
       "kr_sha256": "ed92a97535b3299fe97b2c1723df9b0e9c98e104dd56179b5a84eb1663e1d39a",
@@ -616,6 +742,12 @@
       "pl": "Naked",
       "kr_sha256": "2fc9eb57b6a0d1a1b384d1a13291bba7c882a5d247a6fcd7f3f6284c6f839f22",
       "en_sha256": "472fd90235af5ed4042f26acb5df9c335dd3d9d1407303388cbd8d2714605d22",
+      "origin": "ai"
+    },
+    "dataList[key=D-2222B].texts[#3].speaker": {
+      "pl": "Queueing Needlekin",
+      "kr_sha256": "f70b4f0f20fe4f0feeb81d85c1c84de789dbdbc8b2f06024af5323a94e269d0f",
+      "en_sha256": "b9176bd49bf6e407ff0034ea394b75184a22e7f608758a90061a029f49594d42",
       "origin": "ai"
     },
     "dataList[key=D-2222].texts[#0].speaker": {
@@ -1080,10 +1212,34 @@
       "en_sha256": "76a23e18584ea3c10bdc756cc38364b869f49cabf3749ddc090471f474e24211",
       "origin": "ai"
     },
+    "dataList[key=D-2231].texts[#1].speaker": {
+      "pl": "Queueing Needlekin",
+      "kr_sha256": "f70b4f0f20fe4f0feeb81d85c1c84de789dbdbc8b2f06024af5323a94e269d0f",
+      "en_sha256": "b9176bd49bf6e407ff0034ea394b75184a22e7f608758a90061a029f49594d42",
+      "origin": "ai"
+    },
+    "dataList[key=D-2231].texts[#2].speaker": {
+      "pl": "Queueing Needlekin",
+      "kr_sha256": "f70b4f0f20fe4f0feeb81d85c1c84de789dbdbc8b2f06024af5323a94e269d0f",
+      "en_sha256": "b9176bd49bf6e407ff0034ea394b75184a22e7f608758a90061a029f49594d42",
+      "origin": "ai"
+    },
     "dataList[key=D-2231].texts[#3].speaker": {
       "pl": "Pwie",
       "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
       "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
+    "dataList[key=D-2231].texts[#4].speaker": {
+      "pl": "Queueing Needlekin",
+      "kr_sha256": "f70b4f0f20fe4f0feeb81d85c1c84de789dbdbc8b2f06024af5323a94e269d0f",
+      "en_sha256": "b9176bd49bf6e407ff0034ea394b75184a22e7f608758a90061a029f49594d42",
+      "origin": "ai"
+    },
+    "dataList[key=D-2231].texts[#5].speaker": {
+      "pl": "Queueing Needlekin",
+      "kr_sha256": "f70b4f0f20fe4f0feeb81d85c1c84de789dbdbc8b2f06024af5323a94e269d0f",
+      "en_sha256": "b9176bd49bf6e407ff0034ea394b75184a22e7f608758a90061a029f49594d42",
       "origin": "ai"
     },
     "dataList[key=D-2231].texts[#6].speaker": {
@@ -1168,6 +1324,18 @@
       "pl": "Strażnik Le Noir",
       "kr_sha256": "93c0ba6571685c6684dcc510c38a1e31a97ad3168c0c507d6fb39ddba04d5076",
       "en_sha256": "d4e693387197ba652908b1962a6700781d3b3ce5144abd1a90ea833383c9b9aa",
+      "origin": "ai"
+    },
+    "dataList[key=D-2236].texts[#0].speaker": {
+      "pl": "Queueing Needlekin",
+      "kr_sha256": "f70b4f0f20fe4f0feeb81d85c1c84de789dbdbc8b2f06024af5323a94e269d0f",
+      "en_sha256": "b9176bd49bf6e407ff0034ea394b75184a22e7f608758a90061a029f49594d42",
+      "origin": "ai"
+    },
+    "dataList[key=D-2236].texts[#1].speaker": {
+      "pl": "Queueing Needlekin",
+      "kr_sha256": "f70b4f0f20fe4f0feeb81d85c1c84de789dbdbc8b2f06024af5323a94e269d0f",
+      "en_sha256": "b9176bd49bf6e407ff0034ea394b75184a22e7f608758a90061a029f49594d42",
       "origin": "ai"
     },
     "dataList[key=D-2237].texts[#0].speaker": {
