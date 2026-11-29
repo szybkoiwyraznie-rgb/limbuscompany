@@ -1722,6 +1722,12 @@
       "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
       "origin": "ai"
     },
+    "dataList[key=D-3262].texts[#1].text": {
+      "pl": "*sniff* *sniff*",
+      "kr_sha256": "93308a58523d778ef82658b1687829893824e6226b2e61fc52b2bb16847e817d",
+      "en_sha256": "987a55289228a028b4b9407d12a4bab4edd0ecbf26946127b37a1b76d6745e62",
+      "origin": "ai"
+    },
     "dataList[key=D-3262].texts[#2].speaker": {
       "pl": "Pwie",
       "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
