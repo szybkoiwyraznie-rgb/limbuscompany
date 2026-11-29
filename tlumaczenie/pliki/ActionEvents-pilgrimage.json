@@ -1,0 +1,556 @@
+{
+  "entries": {
+    "dataList[id=128801].desc": {
+      "pl": "<i>Pewnego dnia zasiane przez niego ziarna pszenicy nie wykiełkowały.\\nPewnego dnia przestał czuć między oddechami woń życia.</i>\\n\\n<i>Toteż płynie pod prąd, polując na fale.\\nSzuka fal, karci je i ostatecznie doprowadza do ich zguby.</i>\\n\\nPo tym, jak przez głębie Amiyi przesmyknęły się słabe wspomnienia,\\nrycerz Seaborn wymierza wielką włócznię w wynurzone Sea Terrors.\\n\\nDrga, jakby czuł wstręt, lecz nie przestaje.\\n\\n\"Zagradzacie drogę i przykrywacie lądy.\"\\n\"Nie wolno tak.\"\\n\"To jest... ląd.\"\\n\\nRycerz i Sea Terrors nie zdają się być po tej samej stronie.\\nMoże da się z nim porozmawiać?",
+      "kr_sha256": "c40788b9b4052013ca5dfd096da539646daf9a1e5ea3bd5733b06ea6c9ad77fe",
+      "en_sha256": "b2efe292d35b9ddd46b9cea9fb983410a9a625f9cb4d8a52d5d4dfb250906f71",
+      "origin": "ai"
+    },
+    "dataList[id=128801].options[#0].message": {
+      "pl": "Przebijając się przez szał ryku, zwracamy się do rycerza.",
+      "kr_sha256": "2b5b3baf3c3f7cb66b1ac0abef834068d591fb1e251764a9eee9b4d84cff0074",
+      "en_sha256": "4aec86ac17ce6ed3aea0f3dfa289b43d9054569347f83f77ead18837e2bd357c",
+      "origin": "ai"
+    },
+    "dataList[id=128801].options[#1].message": {
+      "pl": "Rycerz to też tylko wróg.",
+      "kr_sha256": "0542ad5b548531800a9303bb23f542e0181df39c1bedbcdabfd8a6530e9945ad",
+      "en_sha256": "4a58a470e296fc216f3ea939f41f998fd32040ce35cb094004d99fa8fee641a8",
+      "origin": "ai"
+    },
+    "dataList[id=128801].options[#1].result[#0]": {
+      "pl": "<i>Morze odpowiada rycerzowi milczeniem.\\nI naszą odpowiedź przyjmie rycerz w milczeniu.</i>",
+      "kr_sha256": "928bb603c0f4e9b0e71617941dbac67c1962d29a0308969c329ee1f2523fb77e",
+      "en_sha256": "5759db776f42907baa28c8cf09ef4417ea9e76c33ddb9c63d7a6d33b68215840",
+      "origin": "ai"
+    },
+    "dataList[id=128801].title": {
+      "pl": "Wchodzi Ostatni Rycerz",
+      "kr_sha256": "347082b04f858b18da573c98c2de58cffe5cb0c9cccdcbfa6295ae6cb6382bf7",
+      "en_sha256": "2480681d14db19723897373b9eebb9eccd269b3da6a749dc88332276cfa6dc8d",
+      "origin": "ai"
+    },
+    "dataList[id=128802].desc": {
+      "pl": "Natarcie Grzeszników na rycerza słabnie.\\n\\nChoć nie łączy nas z rycerzem nic wspólnego...\\npod bladym światłem z jego rykiem rozlewa się lodowata samotność.\\n\\n<i>Czym jesteśmy w jego oczach — falą czy skałą?\\nMorze moczy nasze połki, nie dając czasu na odpowiedź.</i>",
+      "kr_sha256": "0f51b0860d668ec1e455bd0d144aa13ebabbac1408bd9c4d2111593c2786975e",
+      "en_sha256": "e0437b9205cfe1ac22a78cfddda314990743daceea9116e716642edad2d1c5d4",
+      "origin": "ai"
+    },
+    "dataList[id=128802].options[#0].message": {
+      "pl": "Ktoś musi stanąć przy skamieniałych Grzesznikach.",
+      "kr_sha256": "d26e1298a7417094bc6ec9cc0c05fe2bb8ade0f29b8d6bce92b090c791cea213",
+      "en_sha256": "5b28d7c07215fb0de5a49fa1296f126548e3c1502342caffca0b76d58c30d00a",
+      "origin": "ai"
+    },
+    "dataList[id=128802].options[#1].message": {
+      "pl": "Trzeba szarżować na rycerza.",
+      "kr_sha256": "6f7a326be094783434eebce53786e342cfea6bd4fb5117a4abf8392e84cad5f9",
+      "en_sha256": "510a6892631d5c284468ac8d0df3ca8cf81602590c60bf8c756755ab51289e68",
+      "origin": "ai"
+    },
+    "dataList[id=128802].options[#1].result[#0]": {
+      "pl": "<i>Szarża rycerza przebija wichr jak niepowstrzymana fala.\\nSamotności nie można było podzielić.</i>",
+      "kr_sha256": "5dc4485006ef7076d51b1205c43a433e37cc2e0356e0145eecda881a02510fcf",
+      "en_sha256": "a093aee78fbe7ebc5b8897b5ee3d0de188c5c02ec4eeb344cdda027f39af1756",
+      "origin": "ai"
+    },
+    "dataList[id=128802].title": {
+      "pl": "Wchodzi Ostatni Rycerz",
+      "kr_sha256": "347082b04f858b18da573c98c2de58cffe5cb0c9cccdcbfa6295ae6cb6382bf7",
+      "en_sha256": "2480681d14db19723897373b9eebb9eccd269b3da6a749dc88332276cfa6dc8d",
+      "origin": "ai"
+    },
+    "dataList[id=128803].desc": {
+      "pl": "Rycerz dosiada dziko rżącego konia.\\nWłócznia wzniesiona, rycerz dzieli fale i pędzi przez morze.\\n\\n\"Tak nie będziemy w stanie...\"\\n\"Zatrzymajcie go, proszę... choć na sekundę.\"\\n\\nIrene wymierza działko ręczne w rycerza.\\nI cel, i wola falują w rytm fal.\\n\\n<i>Potrzebujemy tylko chwili.\\nPowalajcie fale.\\nCelujcie w nogi, nie we włócznię.</i>",
+      "kr_sha256": "cb3ffaed9161d459209b0d8996a5292b32ef944cc8cdcb2fc65b4b70ef937434",
+      "en_sha256": "4222acb5f1a55dea8f9d4238c982ddce32fd6a3a86e1ed1aa67d24959b8f274c",
+      "origin": "ai"
+    },
+    "dataList[id=128803].options[#0].message": {
+      "pl": "Trzeba powstrzymać szarżę rycerza.",
+      "kr_sha256": "9fd3b18b2564569ce21cf0b8e764d825e4004f58bdb470d8e5b2ccd1dcf55d63",
+      "en_sha256": "3fe71d945b5190c445cf35c071c076286aa62d0d749fcc53faf490908b3004c4",
+      "origin": "ai"
+    },
+    "dataList[id=128803].options[#1].message": {
+      "pl": "Trzeba się przyjrzeć sytuacji nieco dłużej.",
+      "kr_sha256": "8625a7639e4added32c31f5ac938584f800e3cc64aa0e8af23e5166b6ffb4f7e",
+      "en_sha256": "2369421a8bb00886855fee5e24c7df08dfc19f889b4459331bafa9df3d2f554c",
+      "origin": "ai"
+    },
+    "dataList[id=128803].options[#1].result[#0]": {
+      "pl": "Wysokie, potężne rżenie niesie się echem.\\nKoń rycerza przestrzega przed czymś.",
+      "kr_sha256": "00b8231c95f15fffa4dd122e066a65e4ebb2d993f5c266292f5d89a575933e9b",
+      "en_sha256": "aa3e47f963d9dc066bb30437560e04eb7d762bf9bbbaa21e55db50f29afc34d6",
+      "origin": "ai"
+    },
+    "dataList[id=128803].title": {
+      "pl": "Wchodzi Ostatni Rycerz",
+      "kr_sha256": "347082b04f858b18da573c98c2de58cffe5cb0c9cccdcbfa6295ae6cb6382bf7",
+      "en_sha256": "2480681d14db19723897373b9eebb9eccd269b3da6a749dc88332276cfa6dc8d",
+      "origin": "ai"
+    },
+    "dataList[id=129701].desc": {
+      "pl": "Rozpacz, której doświadczyła Mayors.\\n\\nObrzydzenie wobec złej woli ludzi.\\n\\nI nadzieja na światło odnalezione między nimi.\\n\\nNiezliczone emocje i wspomnienia wynurzają się na powierzchnię głębi Amiyi, po czym znikają pod nią.\\n\\nA te wszystkie myśli, które przywołała Amiya, sączą się też do mnie bez filtrów.\\n\\n\"... Grzechy, które ludzie popełnili, nie znikną.\"\\n\\n\"Zła wola, którą nosi ludzkość, też będzie się rozprzestrzeniać bez końca.\"\\n\\n\"Lecz fale, które pani Mayors chce przywołać, by je zgasić...\"\\n\\n\"... połkną ludzkość, cywilizację... i miasto, z którego pochodzicie.\"\\n\\n\"Uważam... że tak nie może być.\"\\n\\n\"Chyba że Dante i ludzie z Limbus Company tak sobie życzą.\"\\n\\nTo nie to samo, co wtedy, gdy wydobywałem E.G.O.\\n\\nZamiast światła przed nami zapada drobny cień mroku.",
+      "kr_sha256": "284d89a5ec88bee12fedf45e92ac1771dde8fc74496ff55ca57420dfb3651bdc",
+      "en_sha256": "38add6fba2669710622ac288251c8c1cfa36b7dce6c2654ca5981facb70b4dc1",
+      "origin": "ai"
+    },
+    "dataList[id=129701].name": {
+      "pl": "Mayors, the Yearning Flotsam — pierwsze Zdarzenie Wyboru",
+      "kr_sha256": "7b77d98069f05e30f2e382e287fb9966eeef0e9f541410fb341ef812423816f1",
+      "en_sha256": "25bee66ef0d7551531523da858d849c89158b558d98abc3a74c81808e2650626",
+      "origin": "ai"
+    },
+    "dataList[id=129701].options[#0].message": {
+      "pl": "Wyciągamy rękę w mrok.",
+      "kr_sha256": "7e991ffe289940c00dfdfe09d48f13d1039a90ca2d5c5e130bc6467f783e3ec5",
+      "en_sha256": "72bc1a171766352e417dde730b228bf8a00f237cc063f8d038e34c724ade1809",
+      "origin": "ai"
+    },
+    "dataList[id=129701].options[#0].messageDesc": {
+      "pl": "Czuję przepływ dziwnej mocy.",
+      "kr_sha256": "41cb45a5cfad48c55b32fef4f556df6ad0210d98eb87fa2b3fc672bc7c824bf1",
+      "en_sha256": "1404d088e6a777f9680cc5424d3d1da4f31362991b9c20b7b6066b5c9ff32d51",
+      "origin": "ai"
+    },
+    "dataList[id=129701].options[#0].result[#0]": {
+      "pl": "Dziwna moc przepływa przeze mnie, po czym rozlewa się ku Grzesznikom.",
+      "kr_sha256": "f60b863b243d24be56aa671ab8d800cdc4554867d26fe191946c266450baf5b1",
+      "en_sha256": "63488fae03dba7a494961beba353dbe71e4e12f4e26227116f00427cf2f5bae9",
+      "origin": "ai"
+    },
+    "dataList[id=129702].desc": {
+      "pl": "Fale porwały okna na przeszłość Mayors, rychło pożerając je z pola widzenia.\\n\\nWygląda to niemal tak, jakby Mayors i dungeon głębin — nie, ocean sam w sobie — zlewały się w jedno.\\n\\n\"Większość Zniekształconych, które spotkała drużyna autobusu, przybrała formę ogólnie pojętej 'istoty żywej'.\"\\n\\n\"Lecz nie ma nic, co powstrzymałoby formę Zniekształconego przed przełamaniem tej granicy — kształt może być dowolny, według pragnień jednostki.\"\\n\\n\"Jeśli jej Zniekształcenie będzie się dalej pogłębiać... może w końcu skorodować tę samą przestrzeń, w której stoimy.\"\\n\\nGdy łapaliśmy oddech, z drżącej głębi potoczyło się na ziemię kilka małych maszyn.\\n\\nChyba te tajemnicze maszyny z domu Mayors, które widzieliśmy, prześwitując jej wspomnienia.\\n\\nMaszyny wciąż głośno buczały, jakby fale je połamały...\\n\\nNa gniazdach po bokach maszyn widziały się rozmaite przyrządy.\\n\\n\"Choć wyglądają drogo... to w jakiej obfitości.\"\\n\\n\"No wiecie. Może jest jak ci Fixerzy, co to oszaleli na punkcie kupowania każdego nowego sprzętu prosto z Workshop.\"\\n\\n\"He, tu jest napisane... \"Little Handy\".\"\\n\\n\"Struktura dziwnie podobna do \"Hand of the Saint\", którą przyniósł Inkwizytor.\"\\n\\n\"O rety! Czyż ta cudowna, tajemnicza maszyna zdoła wesprzeć nas w bitwach?!\"\\n\\nRhodes Island, tamująca hordy Sea Terrors, na pierwszy rzut oka nie ma ani chwili wytchnienia.\\n\\nLepiej zabrać tylko jedną, a resztę pozostawić im.\\n\\nPo krótkiej naradzie z Grzesznikami postanowiliśmy zabrać zaledwie jedną maszynę.",
+      "kr_sha256": "8680c6fba2d35ba81325375a022849210b4fb37fb56ff34f3c02d94b0d5ed7d7",
+      "en_sha256": "e849b908af65dfca8db7e07ad7dcfe6c8fb8115319310464a7704991e81fff3e",
+      "origin": "ai"
+    },
+    "dataList[id=129702].name": {
+      "pl": "Mayors, the Yearning Flotsam — drugie Zdarzenie Wyboru",
+      "kr_sha256": "29f9b6f028f623ce860e6206f9aeb334c61e357ea2af84055c8eb0037916a4ba",
+      "en_sha256": "a5424b34871ede67c2190eb959c7f1ee3a81eb7ef740fd3558e7a5c0909b0694",
+      "origin": "ai"
+    },
+    "dataList[id=129702].options[#0].message": {
+      "pl": "Bierzemy tę z \"Wilderness Survival Module\"",
+      "kr_sha256": "db3cc9bca0f421867985e7049c036e7cfb7e86db53614cb31269f8fa51f0f09d",
+      "en_sha256": "1444ac96a2c91170bb90940ef5869d4b6c5b8d2034ffa1b1fb6f6dde0a8e30dc",
+      "origin": "ai"
+    },
+    "dataList[id=129702].options[#0].messageDesc": {
+      "pl": "Zdobądź wzrost Maks. PŻ i przyspieszony odzysk PŻ",
+      "kr_sha256": "872ccafd10245129f7bf7b95b6dcb4d53f6f0572fedaa38bac27c8d89be015f8",
+      "en_sha256": "729114abd5e9961a1eec76f7e4b5b29ddb01f488af55defd96da3049b40691fe",
+      "origin": "ai"
+    },
+    "dataList[id=129702].options[#0].result[#0]": {
+      "pl": "\"Wykryto Wilderness Survival Module. Aktywuję rozkaz przetrwania.\"\\n\\nNie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.",
+      "kr_sha256": "f6b2ce19a2bce1fa0b3619ca9e11620d01319681553469a9979b63b2f774145e",
+      "en_sha256": "5508a7aeaf0c3421c5cb153d654f87902e1cf9931b25819b7a462742550ec253",
+      "origin": "ai"
+    },
+    "dataList[id=129702].options[#1].message": {
+      "pl": "Bierzemy tę z \"Housekeeping Assistant Module\"",
+      "kr_sha256": "c67b48102c08099d5f4064b10e3265f743931190294744a8ae93746bf0f7dc5c",
+      "en_sha256": "6e75c926dd7fc0128a0e982fa4dd0c91571b4a999ed9bc988f242b97ccdc42d2",
+      "origin": "ai"
+    },
+    "dataList[id=129702].options[#1].messageDesc": {
+      "pl": "Wzmacnia efekty Hand of the Saint",
+      "kr_sha256": "e5fbcf11f49c7954a5d711a6e27c74b728e3a8d2512a215a83d3f31d9430dcbc",
+      "en_sha256": "ad8015f7dab45f68a7ffcd9e89728ca86a8e2fd8438102d39ef668567819f13a",
+      "origin": "ai"
+    },
+    "dataList[id=129702].options[#1].result[#0]": {
+      "pl": "\"Wykryto Housekeeping Assistant Module. Przełączam Hand of the Saint w tryb patrolowania.\"\\n\\nNie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.",
+      "kr_sha256": "2f2b17a0697b6722365401c811530fef6604539071ca9488ca83130104a4b6e0",
+      "en_sha256": "eedd8d712d4ba968e866bad313e669832b5bfc0eb378218504182d02400856b4",
+      "origin": "ai"
+    },
+    "dataList[id=129702].options[#2].message": {
+      "pl": "Bierzemy tę z \"Incremental Motion Firmware\"",
+      "kr_sha256": "4d270b0a33d1580bdabd4de7b2282a2f9e4bf42659af25bc6016931e09d43bf3",
+      "en_sha256": "d5499715fc08f3af0c8ac76283bbfe61f7e8c3ad2c082910421ad64ed9e06e9e",
+      "origin": "ai"
+    },
+    "dataList[id=129702].options[#2].messageDesc": {
+      "pl": "Zdobądź efekt osłony przed Oszołomieniem",
+      "kr_sha256": "17f7e605884aab1fad835df17cfe50c0873a9aef1e243a45866b5b89e35d5828",
+      "en_sha256": "b4ef1a71d3b6b1e35530e6064b634992a469bf42b0e3b36727314adac403fe37",
+      "origin": "ai"
+    },
+    "dataList[id=129702].options[#2].result[#0]": {
+      "pl": "\"Wykryto Incremental Motion Firmware. Aktywuję rozkaz blokady.\"\\n\\nNie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.",
+      "kr_sha256": "02ef06cee31a06a976fc6030038c17197eaaa88223e29280890a564b5237ecdc",
+      "en_sha256": "03091ca06d2dff7b58e62552ce76b61458d4c56274ad516ce5da292645c9939f",
+      "origin": "ai"
+    },
+    "dataList[id=129702].options[#3].message": {
+      "pl": "Bierzemy tę z \"Mini Decontamination Kit\"",
+      "kr_sha256": "8d8c057a0a508004f00e79f1161c149cbbfc6fb2d991547710f89238c455598a",
+      "en_sha256": "f5c26ca9bc04b679ae28c9a376474005581f49881db997e0536d0fbc6567d8b2",
+      "origin": "ai"
+    },
+    "dataList[id=129702].options[#3].messageDesc": {
+      "pl": "Zdobądź efekt niweczący wpływ Nethersea Brand na Grzeszników",
+      "kr_sha256": "8d59bbe4eda8d244b4a191aec52a11bd66ab9fe675e1d998400df428b0d8e6fe",
+      "en_sha256": "82e8f6d4efe66853183d1ab828437543d85e5ba70714053446519e539399eb86",
+      "origin": "ai"
+    },
+    "dataList[id=129702].options[#3].result[#0]": {
+      "pl": "\"Wykryto Mini Decontamination Kit. Neutralizuję toksyczność Nethersea Brand.\"\\n\\nNie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.",
+      "kr_sha256": "7ba6a480143326459dde97a8d71b648c9467fe5c0d817df76497ccf23628eb86",
+      "en_sha256": "10205ac04611318ab5e8ce7fa9f7063bafec194d4b2140cf6ef6854992091e99",
+      "origin": "ai"
+    },
+    "dataList[id=129702].options[#4].message": {
+      "pl": "Bierzemy tę z \"External Upgrade Module\"",
+      "kr_sha256": "d0e238776870034cf12c423680ba1c458db03765af4fe33540a0658aac36f2cc",
+      "en_sha256": "be7fe81c731802d0621065323d346260597b1d23dbf9b464cb73f21dd2a2bb5f",
+      "origin": "ai"
+    },
+    "dataList[id=129702].options[#4].messageDesc": {
+      "pl": "Zdobądź chwilowy wzrost mocy",
+      "kr_sha256": "80d12edda2ae3f834f3a2d8ea674465a654e8cb179840bf98e116a340ffa7e88",
+      "en_sha256": "befd545f4390691dcd83fea38af551059f9d7bfea3e896c42968f6744dd9af05",
+      "origin": "ai"
+    },
+    "dataList[id=129702].options[#4].result[#0]": {
+      "pl": "\"Wykryto External Upgrade Module. Aktywuję rozkaz ataku.\"\\n\\nNie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.",
+      "kr_sha256": "7b565d5a26643069fe79b24bde372579db8214c43aa4917728a44beb917bdf88",
+      "en_sha256": "d2183fe61411173f0039ac42cbff11aad22deb62b6170351c55492ebc8cdfe0c",
+      "origin": "ai"
+    },
+    "dataList[id=97107401].desc": {
+      "pl": "\"Dziękuję.\"\\n\\n\"... Jak widzicie, pochodzę z Ægir.\"\\n\\n\"Od czasów Profound Silence poświęciłem się badaniom nad Seabornami i nethersea brand, by pomóc mieszkańcom lądu.\"\\n\\n\"Nie wiem, gdzie podziali moi współpracownicy, ale...\"\\n\\n\"Cóż to już dziś za różnica?\"\\n\\n\"Nie chcą mojej pomocy, to po co mi ją dawać?\\n\\nDoświadczenie z Iberii zdaje się go przygnębić.",
+      "kr_sha256": "b6427e386ee54e2222ce7d023c7fb8ec2bba6a8134816e9e5fe6b52599bfa308",
+      "en_sha256": "ede05a0bd807fa9eac1688de5f6ba7245ff6510e8a68a953cb8d077652476e77",
+      "origin": "ai"
+    },
+    "dataList[id=97107401].options[#0].message": {
+      "pl": "Im może na tym nie zależeć, lecz zawsze znajdzie się ktoś, kto potrzebuje pomocy.",
+      "kr_sha256": "78c6475bdc8e0f438989ad5ead4a3b16f08e9a9a9513c1ea4bfd21f9049cf8bf",
+      "en_sha256": "0911d9b92f935abbd18fc597a9c3278fca9fa842931a67a6bd378de71806dd05",
+      "origin": "ai"
+    },
+    "dataList[id=97107401].options[#0].messageDesc": {
+      "pl": "Test z Przewagą Smutku i Zazdrości. Sukces daje podarunek E.G.O bez atrybutu.",
+      "kr_sha256": "a72fd9edc35ed81264edeed342d41e227831781df8923bf9a3a7f2b8b17e3165",
+      "en_sha256": "45dfafea2bc913373795d24be2f9f2be2d2af6ff57f09cb60aa77eae28006001",
+      "origin": "ai"
+    },
+    "dataList[id=97107401].options[#1].message": {
+      "pl": "Chyba lepiej wrócisz do Ægir.",
+      "kr_sha256": "4ba7d240afbc8bb7859919e81a79957173d45b9fa996af8f10795ed3058388c1",
+      "en_sha256": "145ef37bd94af962d9441d565ac04f4f170c59d89ff61218cbebaec21671f000",
+      "origin": "ai"
+    },
+    "dataList[id=97107401].options[#1].messageDesc": {
+      "pl": "Brak specjalnego efektu",
+      "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
+      "origin": "ai"
+    },
+    "dataList[id=97107401].options[#1].result[#0]": {
+      "pl": "\"Sytuacja w naszej ojczyźnie — to znaczy w Ægir — też nie wygląda najlepiej.\"\\n\\n\"Na razie jakoś ich powstrzymujemy, ale... wkrótce będziemy u kresu sił.\"\\n\\n\"Powinniśmy połączyć siły z mieszkańcami lądu... lecz przy tym stanie rzeczy to niczym marzenie.\"\\n\\nSpojrzał smutnym wzrokiem na swoje notatki badawcze.\\n\\n\"Chyba będę musiał... poszukać drogi powrotnej do Ægir.\"\\n\\n\"Choć to kruche, wciąż tęsknię za bezpiecznym domem w ojczyźnie.\"\\n\\nÆgirianin, tuląc notatki do piersi, odszedł gdzieś chwiejnym krokiem.",
+      "kr_sha256": "8f9d7dd99997ce4ce9a90ea47332dc4b66417e4acfb22dad3f4bf08eacb29722",
+      "en_sha256": "17d8c0f5e3450cfe4db95589ec50a68a3dee1444b6b522c3c67525bae0d1a87c",
+      "origin": "ai"
+    },
+    "dataList[id=97107401].title": {
+      "pl": "Iberczycy i Ægirianin — #2",
+      "kr_sha256": "79d54d434c7fa419aee702557cf31b8ac65e13cdace3822cea889a1771269706",
+      "en_sha256": "d4faa75515591b43cf68ed73f3fb079921a8960f5d6f56121c8c8c0341d9bb7c",
+      "origin": "ai"
+    },
+    "dataList[id=971074].desc": {
+      "pl": "Na placu wsi huczy gwar.\\n\\nMieszkańcy, zgromadzeni wokół jednej osoby, wymierzają w nią groźby.\\n\\n\"Zły czarnoksiężnik zniknął, to czemu nieszczęście nie ustaje? Wyjaśnij!\"\\n\\n\"Mów prawdę! Nie mogłeś znieść blasku świetności Iberii, co?! Gdyby nie nieszczęście, które sprowadziliście, my...\"\\n\\n\"Ja... ja tylko... chciałem przekazać notatki badawcze...\"\\n\\n\"Co? Jak walczyć z morskimi potworami? A teraz chcecie nam pomagać? Wiadomość — jest za późno! Te skrawki papieru nic nam nie pomogą.\"\\n\\nMiejscowi są głęboko przekonani, że nieszczęście sprowadzili tu Ægirzy.",
+      "kr_sha256": "7a5ea78edfd3c11bd48d1379d985a6a0604a7b3521dbd7f1e8c982a824dc693c",
+      "en_sha256": "85f2fc84e6bf51edd6238b43824399ffa5c5f7bd56c9634c150ade97cb5f45fa",
+      "origin": "ai"
+    },
+    "dataList[id=971074].options[#0].message": {
+      "pl": "Odwracamy się od sceny.",
+      "kr_sha256": "60dd9126336f89cfc0162792b1990eebc4aa80b27115925497790d5c23d9a5b3",
+      "en_sha256": "e5d9e1998c42927a243d46c0101364b85d5c6b15eaee606ef9d0f3f95e1c289a",
+      "origin": "ai"
+    },
+    "dataList[id=971074].options[#0].messageDesc": {
+      "pl": "Brak specjalnego efektu",
+      "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
+      "origin": "ai"
+    },
+    "dataList[id=971074].options[#0].result[#0]": {
+      "pl": "Istnienie jako Ægir stało się już zbrodnią.\\n\\nJesteśmy obcy — nie nasza sprawa wtrącać się, nie znając tego, co się tu wydarzyło.\\n\\nZanim się zdecydowaliśmy, jednostronna przemoc zaległa na Ægirianinie.\\n\\nPobiegliśmy na pomoc, lecz jego serce, już starte na miazgę... wygląda na to, że — w przeciwieństwie do rozsypanych na ziemi notatek — nie da się go już podnieść.\\n\\nAż do naszego odejścia samotny Ægirianin gapił się pustym wzrokiem w nic.",
+      "kr_sha256": "350063987e079c0c08c3a627029cf42d18b2f781fb3246856ab10cac900f62b3",
+      "en_sha256": "1f8bce139ff5490354ef2ffc4f160516764fcd60f105092764a98a17d8728a06",
+      "origin": "ai"
+    },
+    "dataList[id=971074].options[#1].message": {
+      "pl": "Najpierw trzeba ich powstrzymać.",
+      "kr_sha256": "fc66f98c909d26dcf8afe13de03ab5b1bffb705fbeb4ea9468b381de56c2da2f",
+      "en_sha256": "ece4d4968b2fd4005533bd6661f298fd8eba27cee0875b7314d3f4ee2e4e0c62",
+      "origin": "ai"
+    },
+    "dataList[id=971074].options[#1].messageDesc": {
+      "pl": "Podarunek E.G.O bez atrybutu zależnie od wyniku następnego wyboru",
+      "kr_sha256": "1536513bacc40a7be8bacf3ef995078dfd96f1c0e5c834ca5f287b2417e4f87f",
+      "en_sha256": "7c5f641db8a12c3edbdd5455d687f22770aa96ef6b3727e7b63b3f9907911f96",
+      "origin": "ai"
+    },
+    "dataList[id=971074].options[#1].result[#0]": {
+      "pl": "Czuję, że tłum zwraca się ku nam.\\n\\n\"Zły czarnoksiężnik wywołał Profound Silence.\"\\n\"Udawał, że pracuje dla nas, ale w istocie pałał zazdrością o wspaniałą świetność Iberii.\"\\n\"Nie próbujcie nas powstrzymywać, obcy.\"\\n\"Oni też przybyli stamtąd, z tego samego morza co ów czarnoksiężnik.\"\\n\\nW oczach protestujących Grzeszników widziały się wygłodzone, wytarte twarze mieszkańców.\\n\\nMieszkaniec, czule tulący puste zawiniątko z tkaniny.\\nMałe dziecko, w dłoniach trzymające laskę i kapelusz o rozmiarach zbyt wielkich na jego głowę.\\n\\n\"... Ci ludzie stracili coś drogocennego.\"\\n\\n\"A ci, którzy stracili coś drogocennego, nie widzą przed sobą nic.\"\\n\\n\"Nie podołaliby, gdyby nie musieli wylewać emocji.\"\\n\\nW ten sposób oczyszczali swój smutek.\\n\\nW tej wielkiej katastrofie, która pochłonęła Iberię... nie dało się odczytać żadnych emocji ani zamiaru.\\n\\nWięc ostrzą swoją zatratę w bezwładny gniew ku tym, którzy przyszli z tego samego morza.\\n\\n\"Dlatego... ktoś musi wyprostować kierunek, w który celują ich ostrza.\"\\n\\n<Irene?>\\n\\n\"Odstąpcie, obywatele.\"\\n\\n\"Nawet gdybyśmy uznali, że ów Ægir ma na sumieniu zbrodnie, wykonanie kary należy do jurysdykcji Inkwizycji.\"\\n\\n\"A jeśli Ægir jest niewinny... to zwroćcie uwagę, że wasze postępowanie jest nie do zaakceptowania.\"\\n\\nZdawało się, że Irene zdołała zasiać w tłumie zadumę — powoli oddalali się od Ægirianina...\\n\\nAż w końcu rozpłynęli się jak mgła.",
+      "kr_sha256": "9339bd5d6a9a04585e55cff69e031a17264ba47080b18be6e80a3c919cae9b0e",
+      "en_sha256": "4d557720d52f309ebd205536a40f94f60e96b4da20df42a83546294d003d6759",
+      "origin": "ai"
+    },
+    "dataList[id=971074].title": {
+      "pl": "Iberczycy i Ægirianin",
+      "kr_sha256": "0fe766b0a3a139cd59fdea96544c6a519133c7e6700fef78e241af2b464fa312",
+      "en_sha256": "746ac4dd255d980caca0910760aad83360484128e51addf74bc32ca007283246",
+      "origin": "ai"
+    },
+    "dataList[id=971075].desc": {
+      "pl": "Napotykamy jaskinię, w której spoczywają wraki statków i złote skarby naniesione przez fale.\\n\\nRozmaite obce posągi i lśniące złote monety...\\n\\nPełno tu nagromadzonych kosztowności.\\n\\n\"Hej, zapiski mówią, że to statek żeglujący po całej Terra.\"\\n\\n\"Chyba okręt podboju zbudowany w złotym wieku Iberii.\"\\n\\n\"O, tu jest napisane, że to złoty puchar wykonany w Sargon.\"\\n\\n\"Flota ze strzelistymi żaglami, niezrównana technika... i chciwość króla — oto rezultat.\"\\n\\n\"Dziś to... chwała, którą ledwo zdołamy odzyskać.\"\\n\\nNa zewnątrz byłyby bezcenne, lecz nic z tego nie wygląda na użyteczne w obecnej sytuacji.\\n\\nCzy przyjrzeć się jeszcze raz, na wszelki wypadek?",
+      "kr_sha256": "baf237b03816415f95b0ea8914f2ccfa9ba5d11ebe40c3141ee1d307a91a32e1",
+      "en_sha256": "033a30b47c43d8f73a216c08dd27aabe6264fac61afaf1e9c8670d57dbbb7fe7",
+      "origin": "ai"
+    },
+    "dataList[id=971075].options[#0].message": {
+      "pl": "To wystarczy. Ruszamy dalej.",
+      "kr_sha256": "583086be9c0d4cd2539f3eb9053d6bc9fcf85c9e85e2189e4fe6b434ce5f8e25",
+      "en_sha256": "2602f26b64282bcdb72ff85699a7bccd8e9047d6d645c590b0b3802cfbf6b15c",
+      "origin": "ai"
+    },
+    "dataList[id=971075].options[#0].messageDesc": {
+      "pl": "Brak specjalnego efektu",
+      "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
+      "origin": "ai"
+    },
+    "dataList[id=971075].options[#0].result[#0]": {
+      "pl": "Wygląda na to, że przyglądaliśmy się już wystarczająco.",
+      "kr_sha256": "9908f39040f015a27202a1c12efea91325d7b778e33ff314e1394d09e1176a19",
+      "en_sha256": "ab39a89dd650c7281c20ba8c56300592eff6502097b50c71c5a24f1e48422f2c",
+      "origin": "ai"
+    },
+    "dataList[id=971075].options[#1].message": {
+      "pl": "Przyglądamy się dłużej.",
+      "kr_sha256": "b2d20d8688c52f7f5c88f412219fe32264a17d0146f9330a2d29dc796d4c2d56",
+      "en_sha256": "bc74b5db1f46e9cb6c3fc337035c3303122c49e01da870e500cf20dcfbd95923",
+      "origin": "ai"
+    },
+    "dataList[id=971075].options[#1].messageDesc": {
+      "pl": "Test z Przewagą Ochłoty i Smutku. Sukces daje podarunek E.G.O bez atrybutu.",
+      "kr_sha256": "b720e1c85c8a0cbc6fe01601fa74147d5c0397de6b0eff8e858adee4981f9eda",
+      "en_sha256": "feb7c3a0b2fcd5d58e8d954bad51ba571fae72a5efd5c8533155ff26c72f72e0",
+      "origin": "ai"
+    },
+    "dataList[id=971075].title": {
+      "pl": "Wspaniała Przeszłość Iberii",
+      "kr_sha256": "1f6bed1c4bdf3faa9ef1f3002fc51e9f9c727a4c4987a25506443bb87943a5cc",
+      "en_sha256": "2a6fcc9f2a8e71f1891524c990851299907ee90264e0981af3134f3a78a0ec95",
+      "origin": "ai"
+    },
+    "dataList[id=97107601].desc": {
+      "pl": "W stronę, którą wskazuje starzec, nie widać żadnej latarni.\\n\\nJedynie wysokie fale co chwilę uderzają o klif.\\n\\n\"Bardzo tęsknię za tamtymi dniami, gdy jaśnieje oświetlałem ogromny ocean.\"\\n\\n\"Gdy Profound Silence przyszedł i minął, Iberia stała się zbyt... cicha, zbyt ciemna.\"\\n\\nStarzec maca klucz w dłoni, patrząc na morze pełne tęsknoty.",
+      "kr_sha256": "d8d142445d518e378908bafaf9e8736b97d16d92e54bcb89b9ebc9b5440c1284",
+      "en_sha256": "fc86b7a8861741e723af1bb98e90bfbe270993f7254dfc63be7b7337df68337f",
+      "origin": "ai"
+    },
+    "dataList[id=97107601].options[#0].message": {
+      "pl": "Rzec starcowi, by odszedł od klifu; to niebezpieczne.",
+      "kr_sha256": "2a7752b6dcb269c0dec3159de1b66f072b664922bbcc1c8f7b72b40778a5675b",
+      "en_sha256": "0a0680688ad2a4799ca30911230bf02c9d68505e8d4b6f8b1d584fbcfe078c0e",
+      "origin": "ai"
+    },
+    "dataList[id=97107601].options[#0].messageDesc": {
+      "pl": "Brak specjalnego efektu",
+      "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
+      "origin": "ai"
+    },
+    "dataList[id=97107601].options[#0].result[#0]": {
+      "pl": "\"He he he...\"\\n\\n\"Nie martw się tak. Latarnia wznosiła się jeszcze wyżej niż ten klif.\"\\n\\n\"Dla latarnika taka wysokość to nic.\"\\n\\n\"No ale... tak, tak. Dzień się robi ciemny; chyba czas wracać.\"\\n\\n\"Cudownej podróży, przyjaciele.\"\\n\\nGdy po pożegnaniu ze starcem schodziliśmy z klifu, zza pleców dobiegł nas szum fal.\\n\\nNa klifie nie było już śladu starca.",
+      "kr_sha256": "9905a94bcb87f03c7f65df33cac594a9704b9cfc2c4546ff4f3dea780d970b9f",
+      "en_sha256": "794f0b8c50c761cd80e459e2f6ef0b90d8abe394e9bf54471e94c522e63248da",
+      "origin": "ai"
+    },
+    "dataList[id=97107601].options[#1].message": {
+      "pl": "Pytamy, czy ów klucz należał do latarni.",
+      "kr_sha256": "05b3dc1d3e9553037017a74416481f0b9ca1ff142fcd71c5d1bc86ca89ac9a9e",
+      "en_sha256": "83f48aa2c98629d55fb6b7bda55c30c8ade7adc3319c0ca4a162d4e569128d32",
+      "origin": "ai"
+    },
+    "dataList[id=97107601].options[#1].messageDesc": {
+      "pl": "Test z Przewagą Lenistwa i Smutku. Sukces daje podarunek E.G.O bez atrybutu.",
+      "kr_sha256": "f74796920af0219c4fe50c1131d0c235a79c909bdec65463f2271b04da43517e",
+      "en_sha256": "84d96fccc6e01d4572fbc16284de2351910db5e12785c1f8c632b3cb04b94746",
+      "origin": "ai"
+    },
+    "dataList[id=97107601].title": {
+      "pl": "Opowieść o latarnikach i The Profound Silence — #2",
+      "kr_sha256": "d764a8dae7a73c8a5fe29d62d984ad641182310abf456cf139e18c45fbe9f22e",
+      "en_sha256": "301c9b0b83e2723d3152adba5784c95a7cd5728dc324c35eb0f426eb1cfa1bd9",
+      "origin": "ai"
+    },
+    "dataList[id=971076].desc": {
+      "pl": "Na stromym, nadmorskim klifie...\\n\\nStarzec wpatruje się w daleki ocean przez porywisty wiatr.",
+      "kr_sha256": "476a6dbf4d70482fccec12d3110e0b856f4498d65431aafee684f76883c2d6ef",
+      "en_sha256": "499fdb710a26814f4304479e07670423faab5300ce62b6169a4e23f67cbb3251",
+      "origin": "ai"
+    },
+    "dataList[id=971076].options[#0].message": {
+      "pl": "Podchodzimy bliżej.",
+      "kr_sha256": "2819aaf687a8fd8c4a302c3205548574b628c9ddb4b178eafb40a161bb66034c",
+      "en_sha256": "3e3a341a814af7442c8a28abc43eeacedad22c39e219354242c283bad85bd15d",
+      "origin": "ai"
+    },
+    "dataList[id=971076].options[#0].messageDesc": {
+      "pl": "Podarunek E.G.O bez atrybutu zależnie od wyniku następnego wyboru",
+      "kr_sha256": "1536513bacc40a7be8bacf3ef995078dfd96f1c0e5c834ca5f287b2417e4f87f",
+      "en_sha256": "7c5f641db8a12c3edbdd5455d687f22770aa96ef6b3727e7b63b3f9907911f96",
+      "origin": "ai"
+    },
+    "dataList[id=971076].options[#0].result[#0]": {
+      "pl": "Zapytaliśmy starca, co tu robi; obrócił się i otworzył usta z radosnym śmiechem.\\n\\n\"Kiedyś byłem latarnikiem. Niosłem światło Oka Iberii na ciemne morze.\"\\n\\n\"Więc teraz przypatruję się morzu i latarni poza hukiem fal.\"",
+      "kr_sha256": "92d8cd306a5f8fbcdbf33a03ad395527b82be749eda7631569103e4f88d9b754",
+      "en_sha256": "661cd1bab235d20e9427dbb159543a3546a2c331f06403489fa27874b1131541",
+      "origin": "ai"
+    },
+    "dataList[id=971076].options[#1].message": {
+      "pl": "Oddalamy się.",
+      "kr_sha256": "a8fd2245e904aab948180f07f9230ff20b1b22537bc7adb15607ebf671a095b9",
+      "en_sha256": "d62d5a38472fbd70949a25fbec720f106c83099c1f302f6c6179f69c57cf0795",
+      "origin": "ai"
+    },
+    "dataList[id=971076].options[#1].messageDesc": {
+      "pl": "Brak specjalnego efektu",
+      "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
+      "origin": "ai"
+    },
+    "dataList[id=971076].options[#1].result[#0]": {
+      "pl": "Odeszliśmy, zostawiając starca.\\n\\nGdy się obejrzałem, na klifie nie było już śladu starca.",
+      "kr_sha256": "39db413755c830844c9a1df419e7c6e14ad1dc46ee70b27e3a91a0f2e15fbf63",
+      "en_sha256": "e719d62730bdd9c613a830aec074b71b9ca417c8cd6e8a7ad28ec7e7b4ed833c",
+      "origin": "ai"
+    },
+    "dataList[id=971076].title": {
+      "pl": "Opowieść o latarnikach i The Profound Silence",
+      "kr_sha256": "222006f6c01b20f15742b5f1c57da32cbef92271ad829ba7eb715c578822539e",
+      "en_sha256": "a5cd880c7463df9182482af52f2d8dd3b5c6f536ce49e7e3874f55648811dbe5",
+      "origin": "ai"
+    },
+    "dataList[id=971077].desc": {
+      "pl": "Przed naprężonym budynkiem ustawia się długa kolej ludzi.\\n\\nW środku ludzie w kapturach wręczają przybywającym coś z sobie znanych rzeczy.\\n\\n\"To wszystko dzięki łasce oceanu.\"\\n\\n\"Nie, nie. Chcemy tylko pomóc zapełnić wasze puste brzuchy... hm?\"\\n\\n\"Nie widzieliśmy was tu wcześniej. Wyglądacie na przybyłych z daleka — proszę, wejdźcie.\"\\n\\n\"Jako nowym, prosimy wszystkich o wyrozumiałość.\"\\n\\nLudzie w kapturach wlekli nas do środka.\\n\\n\"Niewiele mamy, lecz... to powinno choć trochę zapełnić głód.\"\\n\\nSuszona ryba... Z ust Amiyi i Ireny — chyba to, co nazywają \"finbeasts\".",
+      "kr_sha256": "f5a0ebfe4980aa9e1a44e3e1935dc811ffaf087a934955deaf02b605cbde0ca9",
+      "en_sha256": "0c802c779f0c851565fe29f2386c473a47a00eea28d0dc06b6a2ce95a00fd72a",
+      "origin": "ai"
+    },
+    "dataList[id=971077].options[#0].message": {
+      "pl": "Ustępujemy miejsca innym.",
+      "kr_sha256": "929f15deb4bc9178742404b34cd0bf59c840ee35b6b5a7cf09112b23ad83ffa7",
+      "en_sha256": "d3ccc9de69d18e1f42d0cd80ac540755d88e275a1ab6a3c0829b95992ab016e7",
+      "origin": "ai"
+    },
+    "dataList[id=971077].options[#0].messageDesc": {
+      "pl": "Brak specjalnego efektu",
+      "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
+      "origin": "ai"
+    },
+    "dataList[id=971077].options[#0].result[#0]": {
+      "pl": "Z boków czuć głodne spojrzenia, więc cicho oddajemy jedzenie sąsiadującemu człowiekowi.\\n\\nNim chwilę minęła, zaczął rzucać w siebie suszone kawałki, jakby kilka dni nie jadł.\\n\\nBez zwolnienia tempa dostanie choroby żołądka...\\n\\nNie mamy powodu, by tu zostawać; wyszliśmy na zewnątrz.\\n\\nW tej chwili poczułem na karku spojrzenie — jakby ludzie w kapturach wpatrywali się w nas, gdy odchodziliśmy...\\n\\nale udało nam się przyspieszyć kroku i zniknąć.",
+      "kr_sha256": "5adfb5bc85620abb787b7fb227c982539c3f92bc9746b9be1a136bfb297f75f5",
+      "en_sha256": "c260377ca5d94f2f95ed1ff50a2485f5ae26aec28e8d09a4d596e6eafd674358",
+      "origin": "ai"
+    },
+    "dataList[id=971077].options[#1].message": {
+      "pl": "Wsuwamy je do torby i udajemy, że zjedliśmy.",
+      "kr_sha256": "5efcc03a923bde0a258a5499a2313460492947540668167897ab6d86f4256ea7",
+      "en_sha256": "8f29bae7cacd12d6df244c9325f016451bef9186e5e69fb5a27664984087bff4",
+      "origin": "ai"
+    },
+    "dataList[id=971077].options[#1].messageDesc": {
+      "pl": "Test z Przewagą Smutku i Dumy — podarunek E.G.O bez atrybutu.",
+      "kr_sha256": "e8b0a41530bb9c361428120a375d1aa70f8245387b6b5874e7fe000e6a443d69",
+      "en_sha256": "08f3086e9634e032f00030de3b4961b760145b3fc885a84ef2534e228219baff",
+      "origin": "ai"
+    },
+    "dataList[id=971077].title": {
+      "pl": "Kościół Głębin rozdaje tu jedzenie z Sea Terrorów pod przykrywką pomocy, by zamienić Iberczyków w Sea Terrory",
+      "kr_sha256": "3b3a708f23c71484becab3aaeba8d45f8a15485b32d87309baf0508e4971d1c0",
+      "en_sha256": "5abfef39ebdaa01e8c1bb28baaafae23cf10871d94fff6d07a24852fab29fb42",
+      "origin": "ai"
+    },
+    "dataList[id=971078].desc": {
+      "pl": "Wiatr morski wieje między śnieżnobiałymi budynkami.\\n\\nKtoś trzyma rozświetloną lampę i rozgląda się wokół, rozświetlając góry ciał morskich potworów.\\n\\nSądząc po niemal identycznym ubiorze co Irene... on też pewnie jest Inkwizytorem.\\n\\n\"Czemu cywile zostali na pierwszej linii?\"",
+      "kr_sha256": "cc400c92f53591941911caf0f3cfc78a8a83333ba2fc1216a16a4b68aba262d4",
+      "en_sha256": "9f9f3e4f04634cf6ae7dae45cfa85bb6888575725824b8dc1a0bf5ac063c319a",
+      "origin": "ai"
+    },
+    "dataList[id=971078].options[#0].message": {
+      "pl": "Inkwizytor prowadzi naszą ewakuację.",
+      "kr_sha256": "4ef0bb37dfd13f8705d03b4024ca3d791e55dacddb0466eaa84253dfaeffa15b",
+      "en_sha256": "720261243f202842881558cd490c73be05212b1a2d06c5511c3ffe2b1a0a77b2",
+      "origin": "ai"
+    },
+    "dataList[id=971078].options[#0].messageDesc": {
+      "pl": "Test z Przewagą Gniewu i Smutku. Sukces daje podarunek E.G.O bez atrybutu.",
+      "kr_sha256": "74ccaee77086e4deab454d04b237b48911949c97cc9ea5c3c58c33aeef14e4d6",
+      "en_sha256": "fc0b97d6d38455adadc1aa6cf1b968eff28d64ce662c85f7c7292f79f9cfb6ef",
+      "origin": "ai"
+    },
+    "dataList[id=971078].options[#1].message": {
+      "pl": "Przybyliśmy, by pomóc Inkwizytorom.",
+      "kr_sha256": "49d9fcbb5b756a59983ddcb0c00ab55ef06dfbfc45948d65ac0394490ec6b712",
+      "en_sha256": "372f5a9cc4f42e9f9631606ce60d83e8a50d065bec958bf02cbbceb4e1561acf",
+      "origin": "ai"
+    },
+    "dataList[id=971078].options[#1].messageDesc": {
+      "pl": "Brak specjalnego efektu",
+      "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
+      "origin": "ai"
+    },
+    "dataList[id=971078].options[#1].result[#0]": {
+      "pl": "\"Doceniam intencję.\"\\n\\n\"Rolą cywila jest powrót w dobrym zdrowiu i przyczynienie się do odrodzenia Iberii.\"\\n\\n\"Nie musicie poświęcać się na pierwszej linii, by powstrzymać samo morze... bo to rola nas, Inkwizytorów.\\n\\nPowiedziawszy to, Inkwizytor błyskawicznie ewakuował nas stąd.",
+      "kr_sha256": "3fd64017cb751ff37315bdcb5e2c00b95f20fe52fef2e17ab3f79b334ee3dfba",
+      "en_sha256": "713e6f351068a5945987bf67c453d0b8cef56a90e3565c3b9a4ac7e5ad7e9718",
+      "origin": "ai"
+    },
+    "dataList[id=971078].title": {
+      "pl": "Inkwizytor Zaciskający Walkę z Sea Terrors",
+      "kr_sha256": "5f74da9e60376448565e37405a8cd0bd8a89c05bfc1af7ecd9c3d41c9e258823",
+      "en_sha256": "2ed5e958a1153ccd4f8e2c9d95ebb78219a6fede4b32a74e2aa9f0ca660a3311",
+      "origin": "ai"
+    },
+    "dataList[id=971079].desc": {
+      "pl": "W centrum arki, która zdaje się uosabiać Miasto,\\n\\nw tym miejscu, gdzie wiruje olśniewające światło... pewnie znajduje się Mayors.\\n\\n\"Zróbmy tu krótką przerwę.\"\\n\\n\"Wszystko w porządku, Doktorze?\"\\n\\n\"Wystarczy, że odpocznę chwilę... i będzie dobrze...\"\\n\\n\"Fufu... Jeśli nie zadbasz o kondycję, pani Amiya będzie musiała nosić Pana na plecach.\"\\n\\n\"Tak dobrze... kiedy wrócimy, będę ćwiczył, jak radziła Kal'tsit.\"\\n\\n\"Hmph. Wykonawczy Zarządco, gdyby do tego doszło, może Pan polegać na moich plecach.\"\\n\\n<Nie trzeba.>\\n\\nMoże bliskość wizji utopii Mayors i centrum światła coś zmieniła...\\n\\nSeaborni wokół nas jedynie rzucali nam spojrzenie, nie atakując, i przepływali obok.\\n\\nW ich spojrzeniu... coś jakby troska; Grzesznicy w większości odwracali wzrok z dziwnym poczuciem.\\n\\n\"Czuję... smutek, żal... może to zaprzeczenia całego czasu, jaki spędziła na rozdrapywaniu tego.\"\\n\\n\"Czy w ogóle zdołamy sprowadzić panią Mayors z powrotem?\"\\n\\n<Sprawimy, że wróci. Przecież po to tu weszliśmy.>\\n\\n<Odpocznijmy chwilę i ruszajmy.>",
+      "kr_sha256": "4be7b96f320af40f4e8a5116235aa29f88c90cf5d85d816e2a472287a647672d",
+      "en_sha256": "6c43b954ebc00d43075dbf8eb0237a1fabbba3a879edbdf89d752612dd2f7ed7",
+      "origin": "ai"
+    },
+    "dataList[id=971079].options[#0].message": {
+      "pl": "Chwila na zebranie się w garść, potem ruszamy.",
+      "kr_sha256": "882c3af6cab1250b497fc8df398bc20f5afc8cbb329849df74da6cf37778106d",
+      "en_sha256": "22067339f1785f83730fd2676c643df00fa598c807f80a02bf250db4a6739371",
+      "origin": "ai"
+    },
+    "dataList[id=971079].options[#0].result[#0]": {
+      "pl": "Po wystarczającym odpoczynku kontynuujemy marsz ku refraktowemu światłu.",
+      "kr_sha256": "ae5a7e2d617732e72d2d710b1df7b520e02d54729417f80582bf84c4b3541b75",
+      "en_sha256": "a35b3e63773c73b8a3db05ecc4bb8cbc668f3270bb9319418a48cfe8dd59985b",
+      "origin": "ai"
+    },
+    "dataList[id=971079].title": {
+      "pl": "Ostatni węzeł przed walką z bossem: Distorted Mayors. Leczy i ożywia sojuszników.",
+      "kr_sha256": "4e4b5bd2eb62238da321fa6a9ad5ab4985efcef72cdc8b2c7d6e38308251c542",
+      "en_sha256": "00efae26165e400b5c9edca5bbceb8c99a1dcb2479d2cdda64e0b838605a9057",
+      "origin": "ai"
+    }
+  }
+}

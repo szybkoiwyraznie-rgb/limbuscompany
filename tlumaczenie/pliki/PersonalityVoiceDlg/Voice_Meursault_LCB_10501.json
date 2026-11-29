@@ -1,0 +1,16 @@
+{
+  "entries": {
+    "dataList[id=choice_fail_n_10501_1].dlg": {
+      "pl": "Nie udało mi się.",
+      "kr_sha256": "b03b6a09cc71bffa83eb2601c424665387bd8f53172df936d38d26b20de8b14e",
+      "en_sha256": "fbaa4c04b66273c619a016d2dbe6fb9720cb2acfd4425b55f04895ad6454b3ac",
+      "origin": "ai"
+    },
+    "dataList[id=choice_success_p_10501_2].dlg": {
+      "pl": "Udało mi się.",
+      "kr_sha256": "f53cc0d194b367128dd483be181125ad506566113b67013a189a0aef29120a07",
+      "en_sha256": "8f7026d1700ab55be1a2253125bb2a6b2e40ebc2bef349ab93785726930e38f2",
+      "origin": "ai"
+    }
+  }
+}

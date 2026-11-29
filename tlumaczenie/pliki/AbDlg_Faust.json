@@ -1,0 +1,172 @@
+{
+  "entries": {
+    "dataList[id=1].dialog": {
+      "pl": "Racjonalnym wyborem byłoby pozwolić mi zająć się tym.",
+      "kr_sha256": "8a650ecc78eb785e61391a4cad16abebc599cb8379103261321db1aff029e6ce",
+      "en_sha256": "86f89ae591b6f3d03bcc3c4202fb655f4cbdb9f0b8f0cf4aa90bb9e7de76d348",
+      "origin": "ai"
+    },
+    "dataList[id=1].teller": {
+      "pl": "W. Faust",
+      "kr_sha256": "e407de5765ba81da3067c64076311d96eac0db95564a40589a15023c9cfb8b06",
+      "en_sha256": "4a15bce03c313afcbfed9ae608d4963a29e3cb384fd3db8c3f2142871c8c6ba1",
+      "origin": "ai"
+    },
+    "dataList[id=2].dialog": {
+      "pl": "Moja analiza faktycznie mówi mi, że to zadanie będzie relatywnie łatwe.",
+      "kr_sha256": "18dc4801c113e956501e9f8f6d3bdeaf1916cc0a8d1653703581b056d9bdd00c",
+      "en_sha256": "299482ef33b1bc163767c147d62798b363c570af925a69fbdc53c2d3fca170ff",
+      "origin": "ai"
+    },
+    "dataList[id=2].teller": {
+      "pl": "W. Faust",
+      "kr_sha256": "e407de5765ba81da3067c64076311d96eac0db95564a40589a15023c9cfb8b06",
+      "en_sha256": "4a15bce03c313afcbfed9ae608d4963a29e3cb384fd3db8c3f2142871c8c6ba1",
+      "origin": "ai"
+    },
+    "dataList[id=36].dialog": {
+      "pl": "Racjonalnym wyborem byłoby pozwolić mi zająć się tym.",
+      "kr_sha256": "8a650ecc78eb785e61391a4cad16abebc599cb8379103261321db1aff029e6ce",
+      "en_sha256": "86f89ae591b6f3d03bcc3c4202fb655f4cbdb9f0b8f0cf4aa90bb9e7de76d348",
+      "origin": "ai"
+    },
+    "dataList[id=36].teller": {
+      "pl": "Faust",
+      "kr_sha256": "44a1082366bff13a24a7ae7e53a10b0c8a3ba977f808826e9bd9899dd6911979",
+      "en_sha256": "b84cf1bf2ccd36dfb13947043dcbf706443e9c25846ed0793d3ed2fc989a17f8",
+      "origin": "ai"
+    },
+    "dataList[id=37].dialog": {
+      "pl": "Moja analiza faktycznie mówi mi, że to zadanie będzie relatywnie łatwe.",
+      "kr_sha256": "18dc4801c113e956501e9f8f6d3bdeaf1916cc0a8d1653703581b056d9bdd00c",
+      "en_sha256": "299482ef33b1bc163767c147d62798b363c570af925a69fbdc53c2d3fca170ff",
+      "origin": "ai"
+    },
+    "dataList[id=37].teller": {
+      "pl": "Faust",
+      "kr_sha256": "44a1082366bff13a24a7ae7e53a10b0c8a3ba977f808826e9bd9899dd6911979",
+      "en_sha256": "b84cf1bf2ccd36dfb13947043dcbf706443e9c25846ed0793d3ed2fc989a17f8",
+      "origin": "ai"
+    },
+    "dataList[id=38].dialog": {
+      "pl": "Nie mogę zagwarantować skutków. Będzie to zależało od chaosu wszechświata.",
+      "kr_sha256": "9e761adc74da6e746c4f47411f31c0f746d9fdaa955bd47daf606b8aa2d19689",
+      "en_sha256": "4378022c7058a8553d66ce2d361cd7a2645057514dd76f11ebad3c156fefe8c2",
+      "origin": "ai"
+    },
+    "dataList[id=38].teller": {
+      "pl": "Faust",
+      "kr_sha256": "44a1082366bff13a24a7ae7e53a10b0c8a3ba977f808826e9bd9899dd6911979",
+      "en_sha256": "b84cf1bf2ccd36dfb13947043dcbf706443e9c25846ed0793d3ed2fc989a17f8",
+      "origin": "ai"
+    },
+    "dataList[id=39].dialog": {
+      "pl": "Na twoim miejscu przydzieliłabym do tego zadania kogoś innego.",
+      "kr_sha256": "a2e0dfbd41ffbc6fd8b8a0f37b3f7ea6a2d460eb2261f1a6e30577890640629f",
+      "en_sha256": "5e3e027cf001225945bc918e67be6840dfe8714f2927857d42d68e380222a6ba",
+      "origin": "ai"
+    },
+    "dataList[id=39].teller": {
+      "pl": "Faust",
+      "kr_sha256": "44a1082366bff13a24a7ae7e53a10b0c8a3ba977f808826e9bd9899dd6911979",
+      "en_sha256": "b84cf1bf2ccd36dfb13947043dcbf706443e9c25846ed0793d3ed2fc989a17f8",
+      "origin": "ai"
+    },
+    "dataList[id=3].dialog": {
+      "pl": "Nie mogę zagwarantować skutków. Będzie to zależało od chaosu wszechświata.",
+      "kr_sha256": "9e761adc74da6e746c4f47411f31c0f746d9fdaa955bd47daf606b8aa2d19689",
+      "en_sha256": "4378022c7058a8553d66ce2d361cd7a2645057514dd76f11ebad3c156fefe8c2",
+      "origin": "ai"
+    },
+    "dataList[id=3].teller": {
+      "pl": "W. Faust",
+      "kr_sha256": "e407de5765ba81da3067c64076311d96eac0db95564a40589a15023c9cfb8b06",
+      "en_sha256": "4a15bce03c313afcbfed9ae608d4963a29e3cb384fd3db8c3f2142871c8c6ba1",
+      "origin": "ai"
+    },
+    "dataList[id=40].dialog": {
+      "pl": "Ten wybór uczyniłby decyzję o ustanowieniu cię naszym Zarządcą decyzją żałowaną.",
+      "kr_sha256": "7d158082d928861be2cf1b5625dabc1a4d4bcc87cc7a2d681dbb31dc3e5de2db",
+      "en_sha256": "65f2fc5a8d4c9f961c3202fd7c1f5a4bece2c1e206a815e33b9dd09d6a77baee",
+      "origin": "ai"
+    },
+    "dataList[id=40].teller": {
+      "pl": "Faust",
+      "kr_sha256": "44a1082366bff13a24a7ae7e53a10b0c8a3ba977f808826e9bd9899dd6911979",
+      "en_sha256": "b84cf1bf2ccd36dfb13947043dcbf706443e9c25846ed0793d3ed2fc989a17f8",
+      "origin": "ai"
+    },
+    "dataList[id=41].dialog": {
+      "pl": "Staraj się nie przywiązywać się do tego sukcesu.",
+      "kr_sha256": "61adb6982bf0fc3d1544e59e2cf08d2fbbed608c0c81ed6c854ec6fb93e16f6a",
+      "en_sha256": "99746b019e6cabea06c830e02802ad5c9a84c51bd4e437c6af865f55385e8047",
+      "origin": "ai"
+    },
+    "dataList[id=41].teller": {
+      "pl": "Faust",
+      "kr_sha256": "44a1082366bff13a24a7ae7e53a10b0c8a3ba977f808826e9bd9899dd6911979",
+      "en_sha256": "b84cf1bf2ccd36dfb13947043dcbf706443e9c25846ed0793d3ed2fc989a17f8",
+      "origin": "ai"
+    },
+    "dataList[id=42].dialog": {
+      "pl": "Staraj się nie rozwodzić się nad tą porażką.",
+      "kr_sha256": "aaee63cc05531e490d516b5132f91bf4503b0d48dcafd105353b400f23d77314",
+      "en_sha256": "5a5d64a293044cb791a86ccf61487a41c3e5969db599894975e2c14a1103d242",
+      "origin": "ai"
+    },
+    "dataList[id=42].teller": {
+      "pl": "Faust",
+      "kr_sha256": "44a1082366bff13a24a7ae7e53a10b0c8a3ba977f808826e9bd9899dd6911979",
+      "en_sha256": "b84cf1bf2ccd36dfb13947043dcbf706443e9c25846ed0793d3ed2fc989a17f8",
+      "origin": "ai"
+    },
+    "dataList[id=4].dialog": {
+      "pl": "Na twoim miejscu przydzieliłabym do tego zadania kogoś innego.",
+      "kr_sha256": "a2e0dfbd41ffbc6fd8b8a0f37b3f7ea6a2d460eb2261f1a6e30577890640629f",
+      "en_sha256": "5e3e027cf001225945bc918e67be6840dfe8714f2927857d42d68e380222a6ba",
+      "origin": "ai"
+    },
+    "dataList[id=4].teller": {
+      "pl": "W. Faust",
+      "kr_sha256": "e407de5765ba81da3067c64076311d96eac0db95564a40589a15023c9cfb8b06",
+      "en_sha256": "4a15bce03c313afcbfed9ae608d4963a29e3cb384fd3db8c3f2142871c8c6ba1",
+      "origin": "ai"
+    },
+    "dataList[id=5].dialog": {
+      "pl": "Ten wybór uczyniłby decyzję o ustanowieniu cię naszym Zarządcą decyzją żałowaną.",
+      "kr_sha256": "7d158082d928861be2cf1b5625dabc1a4d4bcc87cc7a2d681dbb31dc3e5de2db",
+      "en_sha256": "65f2fc5a8d4c9f961c3202fd7c1f5a4bece2c1e206a815e33b9dd09d6a77baee",
+      "origin": "ai"
+    },
+    "dataList[id=5].teller": {
+      "pl": "W. Faust",
+      "kr_sha256": "e407de5765ba81da3067c64076311d96eac0db95564a40589a15023c9cfb8b06",
+      "en_sha256": "4a15bce03c313afcbfed9ae608d4963a29e3cb384fd3db8c3f2142871c8c6ba1",
+      "origin": "ai"
+    },
+    "dataList[id=6].dialog": {
+      "pl": "Staraj się nie przywiązywać się do tego sukcesu.",
+      "kr_sha256": "61adb6982bf0fc3d1544e59e2cf08d2fbbed608c0c81ed6c854ec6fb93e16f6a",
+      "en_sha256": "99746b019e6cabea06c830e02802ad5c9a84c51bd4e437c6af865f55385e8047",
+      "origin": "ai"
+    },
+    "dataList[id=6].teller": {
+      "pl": "W. Faust",
+      "kr_sha256": "e407de5765ba81da3067c64076311d96eac0db95564a40589a15023c9cfb8b06",
+      "en_sha256": "4a15bce03c313afcbfed9ae608d4963a29e3cb384fd3db8c3f2142871c8c6ba1",
+      "origin": "ai"
+    },
+    "dataList[id=7].dialog": {
+      "pl": "Staraj się nie rozwodzić się nad tą porażką.",
+      "kr_sha256": "aaee63cc05531e490d516b5132f91bf4503b0d48dcafd105353b400f23d77314",
+      "en_sha256": "5a5d64a293044cb791a86ccf61487a41c3e5969db599894975e2c14a1103d242",
+      "origin": "ai"
+    },
+    "dataList[id=7].teller": {
+      "pl": "W. Faust",
+      "kr_sha256": "e407de5765ba81da3067c64076311d96eac0db95564a40589a15023c9cfb8b06",
+      "en_sha256": "4a15bce03c313afcbfed9ae608d4963a29e3cb384fd3db8c3f2142871c8c6ba1",
+      "origin": "ai"
+    }
+  }
+}

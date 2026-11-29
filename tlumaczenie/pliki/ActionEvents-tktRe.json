@@ -1,0 +1,178 @@
+{
+  "entries": {
+    "dataList[id=10814].desc": {
+      "pl": "\"Ach, tam...!\"\\n\\nOdwracam wzrok i widzę kogoś chwiejnie kiwającego się przy poręczy... po czym spadającego w dół.\\n\\nSpadającego... jak piórko opadające z wysokości ani zbyt wielkiej, ani zbyt małej; jak ktoś powoli tonący w wodzie.\\n\\n\"UWAGA!!!\"\\n\\nJeden z Grzeszników donośnie krzyczy, uprzedzając nas o niebezpieczeństwie.\\n\\nWszyscy pognaliśmy w stronę miejsca, gdzie spadała ta osoba, lecz gdy dotarliśmy, wciąż powoli opadała z góry; nawet zdążyliśmy wyrównać oddech.\\n\\nCoś w tej masywności jej upadku każe mi zastanowić się, czy złapać ją będzie tak łatwo i lekko, jak pochwycić powoli opadający arkusz papieru.\\n\\n\"... Masa jako czynnik nie do przecenienia w tym wypadku. Mimo ciężkiego tempa upadku, gdybyśmy zatrzymali ją nagle...\"\\n\\n\"Możemy przypatrywać się każdej milisekundzie jej kręgosłupa powoli zamieniającego się w pył, i późniejszej, zdecydowanie ostatecznej agonii, rozciągniętej na minuty.\"\\n\\n\"Fy...\"\\n\\nMamy jeszcze trochę czasu, nim uderzy o ziemię. Trzeba znaleźć coś, co złagodzi upadek...",
+      "kr_sha256": "0b7f622b84afb3027749d61ee7c9b3b231003799e01405b844918238d2cddc69",
+      "en_sha256": "cfbad8edd12b3249430dc9a649a774f7ab38106e9a449c6fe5776d277557cd0a",
+      "origin": "ai"
+    },
+    "dataList[id=10814].name": {
+      "pl": "Życie Codzienne",
+      "kr_sha256": "8a37c045ea9bfba44745a2494057161ff2b5407a202d5751c56ca85140203f49",
+      "en_sha256": "edd2b137635d2903cb3708558f1d52d8d1b627e45d554da778a0d1c16a841b1f",
+      "origin": "ai"
+    },
+    "dataList[id=10814].options[#0].message": {
+      "pl": "Znajdujemy coś, co złagodzi upadek.",
+      "kr_sha256": "ca42b8de098fe808c4fcc864bd80dd6f9c48ec6392c6af66ce17e2a9dd6a64aa",
+      "en_sha256": "a9fd53c1acdbbf05d17a8ed088132e8ed25d504666adf7d514a9e3e2cef8fff5",
+      "origin": "ai"
+    },
+    "dataList[id=10814].options[#0].messageDesc": {
+      "pl": "Test z Przewagą Żądzy i Lenistwa — podarunek E.G.O Drgania.",
+      "kr_sha256": "c7b3ebe4c4dac048750fb7ac274ba645f1b0f941f15a2257802081aa38b292f5",
+      "en_sha256": "5380968348e42d4eca2e851642a6e93ffafb6a043948442f7dc922145a9f9fd9",
+      "origin": "ai"
+    },
+    "dataList[id=10814].options[#1].message": {
+      "pl": "Wyciągamy ramiona, by pochwycić spadającego mieszkańca.",
+      "kr_sha256": "d261670eaad2e80e70eda4d5ab84e6e7c0ec81f9fe037243e83b45e31ca3b9e7",
+      "en_sha256": "2f8bacc26b616340fd79ac0552093c81b3eb1722485ac4e159001b5a8b316944",
+      "origin": "ai"
+    },
+    "dataList[id=10814].options[#1].result[#0]": {
+      "pl": "\"Po co aż tyle. Ludzie, patrzcie, jak się to robi.\"\\n\\nGrzesznicy, jakby to było zbędne, zbierają się w krąg i z powodzeniem łapią spadającego.\\n\\n\"D-dziękuję bardzo...\"\\n\\nPodziękowawszy, przekazuje nam część tego, co niósł.\\n\\n...Bardzo powoli. Grzesznicy zdążyli się przyzwyczaić, więc wszyscy cierpliwie poczekali, po czym odprowadzili go.",
+      "kr_sha256": "a78d17c3dae475ad3191a5b4c95dd8ef6c057bdb6223f863c4a6bf341b719137",
+      "en_sha256": "f27bcfc32e73c9f32263c007f6a43f08b4c939695e3ac568adecd047a2114aa2",
+      "origin": "ai"
+    },
+    "dataList[id=10814].options[#1].result[#1]": {
+      "pl": "\"Po co aż tyle. Ludzie, patrzcie, jak się to robi.\"\\n\\nGrzesznicy, jakby to było zbędne, zbierają się w krąg i z powodzeniem łapią spadającego.\\n\\n\"D-dziękuję bardzo...\"\\n\\nPodziękowawszy, przekazuje nam część tego, co niósł.\\n\\nLecz jestem niemal pewien, że widziałem, jak jednemu Grzesznikowi skręciła się kostka...",
+      "kr_sha256": "b7d5c14467a39802c4b8ed7e8aec6eb1f19b79fbc198aa847c0c9a347df5a501",
+      "en_sha256": "09652e0b8a55e948941305279ae69e52c89f1f878ac15c571f8138cdcbd2d322",
+      "origin": "ai"
+    },
+    "dataList[id=10815].desc": {
+      "pl": "\"Zatrzymać! Ten rejon jest niedostępny dla obcych!\"\\n\\nCzłowiek w wysokim cylindrze — chyba pracownik T Corp. — zatrzymuje nas.\\n\\n\"Tylko ci, którzy mają kontrakt z T Corp. albo specjalne przepustki, mogą tędy przechodzić.\"\\n\\nWidząc, że stoimy zdezorientowani, nie wiedząc, co począć, wskazuje w bok i kontynuuje.\\n\\n\"Hmm, wygląda na to, że macie prawo tędy przechodzić. Chyba zgubiliście przepustkę.\"\\n\\n\"Możecie złożyć wniosek o ponowne wydanie tam, obok. Spróbujcie tam swojego szczęścia.\"",
+      "kr_sha256": "8ef3f83c5a18b0f869843f08f5851ac0edbe2e2d6462ef4564d2c325b5e6c4f1",
+      "en_sha256": "6c54f3b3a74b9f1042cb61826486efaf764d92a0af10cb5313111419535e51df",
+      "origin": "ai"
+    },
+    "dataList[id=10815].options[#0].message": {
+      "pl": "Otrzymujemy przepustkę.",
+      "kr_sha256": "d08a1d4eb4a871d92c969bfcbe1fbe3519e10467d5653dc20c95a6fb84de46ae",
+      "en_sha256": "01dbb587be9a3f6201444ef517c780f66494c035ed4b3d94128a6247de10a7c8",
+      "origin": "ai"
+    },
+    "dataList[id=10815].options[#0].messageDesc": {
+      "pl": "Test z Przewagą Żądzy i Lenistwa. Sukces daje podarunek E.G.O bez atrybutu.",
+      "kr_sha256": "f008592839bd495589e4e78e473941692ca572613ad0174dc65a5e04a6bc3e2a",
+      "en_sha256": "60b79ee3c6bdd22a2e99134670b3e7914c48b6136369ddf5bff1600023fbd788",
+      "origin": "ai"
+    },
+    "dataList[id=10815].options[#1].message": {
+      "pl": "Przyjmujemy kontrakt.",
+      "kr_sha256": "9ce472ed61856e4abf6be2bac6b9ec62e9a580f27bf329c02bfe65e1a0631475",
+      "en_sha256": "6d55a11dacd577c439a87e5661a3e5c02c53e29210133141e42fb54cd160670f",
+      "origin": "ai"
+    },
+    "dataList[id=10815].options[#1].messageDesc": {
+      "pl": "Rozpoczyna Spotkanie bojowe. Zwycięstwo daje podarunek E.G.O bez atrybutu.",
+      "kr_sha256": "d99fb24f5ed92e5e00f7f47b79c9dd40b42010fa1625ced1eb0f9f775205eaf9",
+      "en_sha256": "7614a728034bf047864380bc65347f42f4d9ca95acaeb3cc36da2aadd3c9dd43",
+      "origin": "ai"
+    },
+    "dataList[id=10815].options[#1].result[#0]": {
+      "pl": "\"Cóż, ostatnio w T Corp. nie brakuje kłopotliwych spraw. Chętnie przyjmiemy pomoc z zewnątrz.\"\\n\\n\"Między innymi od Yurodiviye — ogłosili manifest czy coś tam, że zamierzają tutaj urządzić zamieszanie. Wyeliminujcie ich, a wręczymy wam odznakę bez przechodzenia procedury osobnej przepustki.\" Jak na zawołanie, otoczyła nas grupa ludzi w jaskrawych szalach.",
+      "kr_sha256": "4109540403d4b4858e883cb97cbeb3cfa652a63bc418ef6a8425e83ae7ef4a0e",
+      "en_sha256": "0759c7915b16731815f250eccb18295b45f7174a8ff307292f9123d549c7feed",
+      "origin": "ai"
+    },
+    "dataList[id=10815].options[#2].message": {
+      "pl": "Okazujemy Ostrzeżenie.",
+      "kr_sha256": "efc187ec6cc4d2a0f1da4695909d8ab378126a829095c6619b12f67ffa0b37c0",
+      "en_sha256": "6e00175a6e48e02923858be7a1ff6844c70fa8ab7b2b0835585b232d1d851528",
+      "origin": "ai"
+    },
+    "dataList[id=10815].options[#2].messageDesc": {
+      "pl": "Rozpoczyna Spotkanie bojowe. Zwycięstwo daje podarunek E.G.O bez atrybutu.",
+      "kr_sha256": "d99fb24f5ed92e5e00f7f47b79c9dd40b42010fa1625ced1eb0f9f775205eaf9",
+      "en_sha256": "7614a728034bf047864380bc65347f42f4d9ca95acaeb3cc36da2aadd3c9dd43",
+      "origin": "ai"
+    },
+    "dataList[id=10815].options[#2].result[#0]": {
+      "pl": "\"... Rozumiem? Ale... po co?\"\\n\\n\"Jaki pożytek moglibyście mieć z prezentowania tego Ostrzeżenia?\"\\n\\n\"Zresztą i tak miałem wyszukać wasze nazwiska w systemie, co pokazałoby, że jesteście ostrzeżeni; to znaczy, prędzej czy później i tak— zaraz, może chcialiście mi oszczędzić czasu?\"\\n\\n\"Doceniam taką troskę, drodzy państwo. Nie marnujmy więc więcej czasu i załatwmy to elegancko.\"\\n\\nWtem, jak na zawołanie, przed punktem przyjęć opada żaluzja, a syrena zaczyna wyć.\\n\\n...Nie minęło długo, a już zostaliśmy otoczeni przez pracowników T Corp.",
+      "kr_sha256": "444c81cca28ee15764c5f997b2a57737c355a184f25eb548e1420591368befff",
+      "en_sha256": "572d542895bf9fa4d44b588db075910b4fd861d491779ca1841b8df2d71bd494",
+      "origin": "ai"
+    },
+    "dataList[id=10816].desc": {
+      "pl": "Zawracamy za róg i natykamy się na dość topornie namalowany plakat.\\n\\nNa plakacie krótka treść obok małej notki z drogowskazem.\\n\\n'Czas ci siada na karku, a w środku tylko frustracja? Przyłącz się do Yurodiviye.\\n\\nZgadzasz się żyć, pozwoliwszy bezprawiu deptać cię po twarzy?\\n\\nCzy wolisz żyć, by je zburzyć?\\n\\nPragnij, pragnij mocno!\\n\\nZabierz ten plakat; niech będzie twym biletem kolejowym.\\n\\nPod ■■■ zaułkiem, twarzą do ■■ drogi, idź w tempie 120 km na dzień. Sam.'",
+      "kr_sha256": "6304ecd474ab6752a0a92493c57b6f142b7eb87ec0efcaf3a083547e357a809e",
+      "en_sha256": "b441416ed796539c451ec7af82a6e8a7fba5bd8412115d33a3b1d73e94d4a2db",
+      "origin": "ai"
+    },
+    "dataList[id=10816].options[#0].message": {
+      "pl": "Zrywamy plakat i kierujemy się we wskazane miejsce.",
+      "kr_sha256": "8c6053ce581792e1e9f89998c073eb2eae458aaae67f3d056be736d772ddbbe8",
+      "en_sha256": "c1ed31c01215095ac746414a2dd0a4b9b0c6ebf6f8211306f159773fc276e2fe",
+      "origin": "ai"
+    },
+    "dataList[id=10816].options[#0].messageDesc": {
+      "pl": "Test z Przewagą Żądzy, Lenistwa i Ochłoty — podarunek E.G.O Drgania.",
+      "kr_sha256": "0602f28b9f09c47f4f60c457c22a031f2d4151e6bf008a86d1f03685395f4ef1",
+      "en_sha256": "3ec23a3cc894a9e4e14c6d3670db37722f954521b7b8b4672b35481ece21480d",
+      "origin": "ai"
+    },
+    "dataList[id=10816].options[#1].message": {
+      "pl": "Ignorujemy plakat.",
+      "kr_sha256": "b1d44e1783b3d3756f32a64fe65ad8e950c0b096911d4251e60c194ad60fe346",
+      "en_sha256": "d31deb7ecc0c510dffc4f886f139410e706db010c43ef1b3d9a07f37c37f3759",
+      "origin": "ai"
+    },
+    "dataList[id=10816].options[#1].result[#0]": {
+      "pl": "Ciekawi mnie, do czego Yurodiviye rekrutują, lecz trwonić tu czas wydaje się stratą.\\n\\nOdrywam wzrok od plakatu i spieszymy dalej z Grzesznikami.",
+      "kr_sha256": "ef37c9bd27e3bd11b27a4152f841e40f3fa29f2cd57a6e583ba5970b48b22d95",
+      "en_sha256": "c8476f2f40f370fe851de1e8ce4622fc12109c278fe67758d0fb101d094579c3",
+      "origin": "ai"
+    },
+    "dataList[id=10816].options[#2].message": {
+      "pl": "Wymachujemy Chalice of Trickle-down",
+      "kr_sha256": "29e363bd952513a1c51947d527029f1bc46c98833c0491d1301de39e5d5afc1f",
+      "en_sha256": "ac9f689bcc665345854ed25eba617a494e8c74782d49852c9e9521c035d9c0ca",
+      "origin": "ai"
+    },
+    "dataList[id=10816].options[#2].messageDesc": {
+      "pl": "Wybierz, by zdobyć podarunek E.G.O Drgania",
+      "kr_sha256": "4effa1eb79c81a5ca004a21af136d7c906727a508cae8a1a12af373088371f9a",
+      "en_sha256": "0645d8596b18d8f13a09837141505e399c0850184547dd0c5ba8b1efbbd4f0ac",
+      "origin": "ai"
+    },
+    "dataList[id=10816].options[#2].result[#0]": {
+      "pl": "Z daleka ktoś się zbliża.\\n\\n\"Zaraz, ten kielich...\"\\n\\n\"No certo, słyszałem opowieści. Ktoś, kto pracuje ku redystrybucji bogactwa, choć nie nosi naszej barwy...\"\\n\\n\"Trudna droga, towarzyszu... ta maszyna się przyda, weź.\"\\n\\nWidocznie pomylił nas z kimś. Klepnął mnie w ramię i zostawił coś w moich dłoniach.",
+      "kr_sha256": "3f467f2738fd25d184b7114f3568cbe5d0099daf0cbf841a8f753ceca6b65d32",
+      "en_sha256": "4dcc723ca0f97bc5b7a37d1b37879aa0545f4c4d9d078610d7541a91ef695159",
+      "origin": "ai"
+    },
+    "dataList[id=10817].desc": {
+      "pl": "Z daleka dobiega rozpaczliwy głos.\\n\\n\"Przyłącz się do nas. Wspólnie rozbijemy to bezprawie.\"\\n\\nOdzywa się inny głos.\\n\\n\"Ratujemy czas przed ich żałosną, nędzną śmiercią. To święty uczynek.\"\\n\\nInny głos mówi podekscytowany.\\n\\n\"Zostań fantomowym złodziejem. Fantomowym, rozumiesz? Sprawiedliwym złodziejem. Nie, raczej rozbójnikiem sprawiedliwości?\"\\n\\n...Może wykorzystamy tę sposobność, by ich przechytrzyć.",
+      "kr_sha256": "1e032c7d6752305953924417868cf8740962842c32ef0d6a8b16bed00898965f",
+      "en_sha256": "98a1e259aee37d7ccf2578ee3169a5328e5b3233e2e61b9ad0717aa822701d52",
+      "origin": "ai"
+    },
+    "dataList[id=10817].options[#0].message": {
+      "pl": "Udajemy, że się przyłączamy.",
+      "kr_sha256": "0410b83223181f470573165e833a6a5c4b5ff7e56155237de210baea92d936b0",
+      "en_sha256": "4ab2803e9f3d23f778e8731486bd895d4022eb3e69b57b577436657a2563a780",
+      "origin": "ai"
+    },
+    "dataList[id=10817].options[#0].messageDesc": {
+      "pl": "Test z Przewagą Żądzy i Lenistwa. Sukces leczy PŻ wszystkich sojuszników.",
+      "kr_sha256": "057df3e512a8d35656518c13c0efaae81215d1a94eebf6aa80c4945e6c9a3c8a",
+      "en_sha256": "2691176cb2caa2b7de7523f4d447e6115ebc5491cc4141592c878d3ccaf88ca7",
+      "origin": "ai"
+    },
+    "dataList[id=10817].options[#1].message": {
+      "pl": "Odmawiamy.",
+      "kr_sha256": "1869bec3ad339157ddffe4d2b565492ff7cc4ac2ee6853653d6966aba68e8e4a",
+      "en_sha256": "f78d9bb769de02f1c309398d6ed3b061d7859760f168244c7a9b9e0d19d82e0b",
+      "origin": "ai"
+    },
+    "dataList[id=10817].options[#1].result[#0]": {
+      "pl": "\"Odmowa...? Odrzuciliście naszą propozycję...?\"\\n\\n\"Nie, wręcz lepiej. Jeszcze nie nadszedł czas, by nasza istota wyszła na jaw.\"\\n\\n\"Z początku i tak im nie wierzyłem!\"\\n\\n\"Trzeba było być ostrożniejszym! Już usłyszeli nasz cel!\"\\n\\nGłosy zdają się chwilę kłócić między sobą, po czym postać w końcu podchodzi.\\n\\n\"Zapomnijcie o tej rozmowie. Widocznie złożyliśmy propozycję w pośpiechu, bez porozumienia nawet wśród nas.\"",
+      "kr_sha256": "2ef4b991433d64bd0a5ee6eda0b895d55b8ff0e972614833d70ba445a6afeb26",
+      "en_sha256": "82304d66bad16f8ab1a1a91edcad1119735f89a691c2fb866e8faaedd5ca5d60",
+      "origin": "ai"
+    }
+  }
+}

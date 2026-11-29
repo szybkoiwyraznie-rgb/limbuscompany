@@ -1,0 +1,364 @@
+{
+  "entries": {
+    "dataList[id=97100301].behaveDesc": {
+      "pl": "Czyje dłonie nadają się do tego zadania?",
+      "kr_sha256": "4561d00738af3d69bb5cf8d0220aa3a925d5b1b4a631325ec830837c60d250ec",
+      "en_sha256": "eda4fda736dc210093b7a6e6ef030ccfb8555c783852a2b048a6d2de11ea14ec",
+      "origin": "ai"
+    },
+    "dataList[id=97100301].eventDesc": {
+      "pl": "Kura z akcesoriami do szycia błaga wypukłymi oczami.\\nKtoś musi to zrobić. Tych oczu nie da się zignorować.",
+      "kr_sha256": "bb527a6864e832adf86f810b83836dd9f170963de28dbc8d0c98a0b95cdf89b3",
+      "en_sha256": "723b9b994dba654c202db1a2b4d39c48a18415436da085f438f5750447e6ad13",
+      "origin": "ai"
+    },
+    "dataList[id=97100301].failureDesc[#0]": {
+      "pl": "Grzesznik {0} ruszył z dumą.\\n\"No to proszę…\"\\nWziąwszy nitkę i igłę, Grzesznik usiadł za kurą.\\nLecz mimo początkowej pewności szwy robiły się coraz krzywe.\\n\"Kieerh!\"\\nZanim Grzesznik {0} zdążył skończyć, kura odepchnęła Grzesznika.\\n\"…Czemu od razu sama tego nie zrobiłaś?\"\\nWydarła przybory i sama się zaszyła, po czym zniknęła gdzieś w kącie.\\nGrzesznik {0} został w konsternacji.",
+      "kr_sha256": "705ab2f87a1dd5049101c5923cfe4a194decc449e78ed6810a6d6bc2141ec763",
+      "en_sha256": "20cd0c33a24083ae737012e39fc464afca0ef23f7a79b24a01e35dd32db6d5d3",
+      "origin": "ai"
+    },
+    "dataList[id=97100301].successDesc[#0]": {
+      "pl": "Grzesznik {0} niepewnie ruszył naprzód.\\n\"Mmh…\"\\nWziąwszy nitkę i igłę, Grzesznik usiadł za kurą.\\nNieporadnymi, lecz ostrożnymi rękami zaczął zaszywać szew klasyczną metodą.\\n\"Kieph.\"\\nNa szczęście chyba nie czuła bólu igły.\\nGdy szycie dobiegło końca, wskoczyła Grzesznikowi {0} na kolana, jakby dziękowała.\\n\"Kieeh!\"\\nGrzesznik {0} był konsternowany, lecz zadowolony.",
+      "kr_sha256": "a3c18b310bf222053a5f5db3dddd7e02bae9e4b06ac39ff47dab930b3a20b11b",
+      "en_sha256": "b9a225d15fd880985059f22963f4f01c5a50d28310f12b71791490ef5add5b59",
+      "origin": "ai"
+    },
+    "dataList[id=97100301].title": {
+      "pl": "Tango Kurzej Namiętności",
+      "kr_sha256": "e0dbda643c5f3a5b74b4eb39d4425abef7d79233f2364f83ff4135fa49070072",
+      "en_sha256": "9eac86dbb7b764ce4cdb0a5a925f6c594f695dcb9b6aece52cce88da868ae026",
+      "origin": "ai"
+    },
+    "dataList[id=97101201].behaveDesc": {
+      "pl": "Kto wyjdzie na przód?",
+      "kr_sha256": "dce66c067ae9647c140df5365d51812dbaedb276bd646a5a7e7d075aa886b76f",
+      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2",
+      "origin": "ai"
+    },
+    "dataList[id=97101201].failureDesc[#0]": {
+      "pl": "\"Cholera...\"\\n\\n\"Co się, u licha, stało?! Myślałem, że przegoniliśmy ich wszystkich!\"\\n\\nPo morderczej walce {0} i Aeng-du zdołali powalić lub przegonić ludzi Kurokumo Clan. Lecz...\\n\\n\"... Ach.\"\\n\\nByć może Aeng-du nie wyzdrowiała jeszcze do końca. W wyniku starcia poniosła pewne obrażenia.\\n\\n{0} również zdaje się dostał kilka ciosów, osłaniając ranną Aeng-du.\\n\\n\"Przepraszam...\"\\n\\nAeng-du wymamrotała przez zaciśnięte zęby. W jej głosie brzmiała szczypta wstydu.",
+      "kr_sha256": "8d98337a5bb2ce9c6a8d5002e3e6d769fbb4babe533dc09b8deba68b3eddf80f",
+      "en_sha256": "b2fae333b55434377468b1470a1f0cd41f3a591a4c54abd31cebd7330931ff73",
+      "origin": "ai"
+    },
+    "dataList[id=97101201].successDesc[#0]": {
+      "pl": "\"Cholera...\"\\n\\n\"Co się, u licha, stało?! Myślałem, że przegoniliśmy ich wszystkich!\"\\n\\nPo morderczej walce {0} i Aeng-du zdołali powalić lub przegonić ludzi Kurokumo Clan.\\n\\n\"... Dziękuję. Cieszę się, że mogliśmy im trochę pomóc.\"",
+      "kr_sha256": "7b5d69efcbf0183e9d5b38ca4d2d97f349939f22ee977fa49072061906c8496f",
+      "en_sha256": "346125679eebfb3e5815309a90a903a2364be3d0a929330642ac5a4ba258f335",
+      "origin": "ai"
+    },
+    "dataList[id=97101201].title": {
+      "pl": "Czarna Księga Wybór - Uratuj mieszkańców.",
+      "kr_sha256": "f6aa86a33b89f28791896297c9b9543ad1da1111f31dd1f14fab57b1e1a80841",
+      "en_sha256": "f3ddde5e1d4391fd4490d614ecaa05122f64d14c44346ee24859638f7660fdf1",
+      "origin": "ai"
+    },
+    "dataList[id=97101203].behaveDesc": {
+      "pl": "Kto wyjdzie naprzód i przemówi?",
+      "kr_sha256": "54e2e1af3a8a44ff83eab0aed9389b97da12a5d950c1f5bc836da2df8f00f6ca",
+      "en_sha256": "d60a97d92f83178bf67feb5aee8e08b645a801928058df9e118ae9a4d964b275",
+      "origin": "ai"
+    },
+    "dataList[id=97101203].failureDesc[#0]": {
+      "pl": "\"... Ale psota z was, drodzy~\"\\n\\nMoże {0} zabrzmiał niezgrabnie, gdy wykręcił się, że pochodzi z Blade Lineage. Łuk brewy cywila drgnął przez ułamek sekundy, po czym wybuchnął śmiechem.\\n\\n\"Czemu mieliby kręcić się tu, na tej ulicy?\"\\n\\n\"Dokładnie, dokładnie. Poza tym po co mieliby pomagać nam, którzy przymykaliśmy na nich oko, gdy—\"\\n\\n\"No już! Ciii, pilnuj języka!\"\\n\\n\"Ach!\"\\n\\nPo tej wymianie, której kontekstu nikt z nas nie pojął, nagle otrząsnęli się, jakby spostrzegli, że wciąż stoimy tuż obok.\\n\\n\"N-no... Mimo wszystko dziękujemy za pomoc!\"\\n\\n\"Ale nawet w żartach takich rzeczy nie mówcie! Nigdy nie wiadomo, co może się stać...\"\\n\\nPo tych słowach mieszkańcy pośpiesznie oddalili się.\\n\\nNic z tego nie wyszło, poza gorszym nastrojem, co nie...",
+      "kr_sha256": "66a08f82c7df3958c520586fa594f8331d3113361e4b12fa01613a148a54a893",
+      "en_sha256": "ef78b65ded487d0d5fd51377fdc0e14b79bb5c5c484f1abff06f27a7c118c122",
+      "origin": "ai"
+    },
+    "dataList[id=97101203].successDesc[#0]": {
+      "pl": "\"Z-zasta— to znaczy—\"\\n\\nMieszkańcy w oka mgnieniu uklękli przed nami i kładli czoła ze stosowną czcią. Głosy drżą im, gdy błagają.\\n\\n\"Przepraszamy, bardzo przepraszamy!\"\\n\\n\"Zlitujcie się... Nie zabijajcie nas...!\"\\n\\n{0} w zamieszaniu próbuje przekonać ich, że nie mamy powodu ani zamiaru ich skrzywdzić; lecz nie chcą słuchać.\\n\\n\"Z-zabierzcie to, przynajmniej...\"\\n\\nPodnieśli dłonie z najgłębszą uszanowaniem. W dłoniach trzymali coś, co wyglądało jak księga.\\n\\nPrzyjrziawszy się jej bliżej, pojęliśmy, że wręczyli nam zapełnioną księgę rachunkową w czarnych okładkach.\\n\\n\"Przebaczcie nam! To wszystko, co mamy przy sobie...\"\\n\\nChoć próbowaliśmy postawić ich na nogi, strach zapuścił już korzenie w ziemi. Nie śmią nawet podnieść głów.\\n\\n...Nie pozostawało nam nic innego, niż zostawić ich, jak byli.",
+      "kr_sha256": "a8c7544861319a82aca985570da8eba77f7694290876e5725573b3df3de9086b",
+      "en_sha256": "aeadae46ee36842bf3b0d0c0f5d1e7fd30b2af0c3b396ead5e1ab0596a3da1d8",
+      "origin": "ai"
+    },
+    "dataList[id=97101203].title": {
+      "pl": "Czarna Księga Wybór - Powiedz, że jesteście z Blade Lineage.",
+      "kr_sha256": "6d16c83c691398b3baed52bd96c31b79ee82df16122ee19f4aafa5e7da8a9578",
+      "en_sha256": "eb378f254a2725aeaab7e3d4852593d2c56a42621f99d88d861fad4c00a3e16c",
+      "origin": "ai"
+    },
+    "dataList[id=97101301].behaveDesc": {
+      "pl": "Kto podzieli się swoim zdaniem?",
+      "kr_sha256": "3389e7eb0ab11a4e84b230ad7385bf8f161e2927ff80e24f5201f65c55f87d66",
+      "en_sha256": "83b9fdcdce2b08bb6666518f2ade6e8fb6c71edc22fd668695b5f333ef817ac5",
+      "origin": "ai"
+    },
+    "dataList[id=97101301].failureDesc[#0]": {
+      "pl": "\"Słusznie, słusznie!\"\\n\\nTen najgłośniejszy rechocze, unosząc kielich pełen alkoholu.\\n\\n\"Ale...\"\\n\\nNagle przestaje się śmiać. Potem, z przerażającą miną, mierzy wzrokiem {0}.\\n\\n\"Jakże to, samemu będąc wyznawcą sztuki wojennej, możesz oszukiwać samego siebie i odmawiać wyznania swoich prawdziwych przekonań? Czy cię nie hańbi?\"\\n\\n\"Daj spokój, stary! Znów chcesz przestraszyć przechodniów?\"\\n\\nDwaj kompanowie do picia wleką {0} do swojej stolika z rozbawioną miną.\\n\\n\"Pewnie urok potężnego, pojedynczego ciosu Kłucia był zbyt kuszący, by go odrzucić! Rozumiem, rozumiem!\"\\n\\n\"To czucie, gdy tępy przedmiot rozbija czaszkę... nie sposób się nim nasycić, co?\"\\n\\nDwaj dopingują {0} i nalewają mu pełne kielichy.",
+      "kr_sha256": "eed1c77fc9dc52011c9f3a544071c5775c3c38dc9ec6f9e466c15abb18e19baf",
+      "en_sha256": "70f27f3d27d8aea29d5af2d90d7e98227e3f487bd349506e0d3ad4e16ce2d5f9",
+      "origin": "ai"
+    },
+    "dataList[id=97101301].successDesc[#0]": {
+      "pl": "\"Słusznie, słusznie!\"\\n\\nTen najgłośniejszy rechocze, unosząc kielich pełen alkoholu.\\n\\n\"Nie twierdzę, że inne metody są gorsze! Twierdzę jedynie, że miecz, broń z ostrzem, stworzony jest po to, by ciąć!\"\\n\\nPozostali dwaj skinęli głowami w niechętnej zgodzie.\\n\\n\"N-no, jeśli mówimy wyłącznie o ostrzu i samym ostrzu, to raczej...\"\\n\\n\"Chyba że odcięcie głowy niewiele różni się od rozbicia czaszki.\"\\n\\n\"Ha! Uratowałeś mi dzień, przyjacielu. Trzymaj, to dla ciebie!\"\\n\\nTen, kto głosił wyższość Cięcia, poklepuje cię po plecach i wsuwa ci coś w dłonie.",
+      "kr_sha256": "9de09748392d8e058622b1932f447db0d5958d945926ceb27299a6422a399cbb",
+      "en_sha256": "595962e5c3f3f75f45107b99f651bdeaf6a10bcbda6514829f877b05ef8171f4",
+      "origin": "ai"
+    },
+    "dataList[id=97101301].title": {
+      "pl": "Zardzewiały Jelec - Posługiwać się mieczem to Ciąć nim",
+      "kr_sha256": "1aff9f21a56923b9ec3844a0edab89d97ae7729749f65e51eed4f4cfb78981a6",
+      "en_sha256": "be314f55ba4ff8d1607eaa8a59a08914b7023175229cd1a1d355e72032d9fe7d",
+      "origin": "ai"
+    },
+    "dataList[id=97101401].behaveDesc": {
+      "pl": "Kto dobywa miecza?",
+      "kr_sha256": "57cca9fbf3dbcfcfc2208f7d1a02b344d3637c582418754913d6c66d16dc83e7",
+      "en_sha256": "0789b8a5f5086cdf523fbc2360b9613c4e62f9f8467568d7593f6a4adda1bb8a",
+      "origin": "ai"
+    },
+    "dataList[id=97101401].failureDesc[#0]": {
+      "pl": "{0} dobył miecza.\\n\\n\"...!\"\\n\\nPo chwili łapania oddechu {0} wycią—\\n\\n—Nieważne. Nie zdołał dobyć ostrza, a zamiast tego upuścił je na podłogę.\\n\\n...Chyba trzymali miecz odwrotnie, rozcinając przy tym własną dłoń.\\n\\nRzecz zniknęła, podczas gdy zajęci byliśmy tamowaniem krwi z dłoni {0}.",
+      "kr_sha256": "368a40ea5ec55d4b4172a44132f687a4e10553ef172e3603ce9c1aeb3d97fb38",
+      "en_sha256": "84220e1b7fbba162de6c75898d4cd629ae83a407df16bb09d3ff3aeeeb1fa359",
+      "origin": "ai"
+    },
+    "dataList[id=97101401].successDesc[#0]": {
+      "pl": "{0} dobył miecza.\\n\\n\"...!\"\\n\\nPo chwili łapania oddechu {0} wyciągnął ostrze i w oka mgnieniu pociął rzecz przed nami.\\n\\nTa rzecz chichotała, znikając, jakby ta sytuacja jakoś ją rozbawiała...\\n\\nA po niej zostały jedynie odłamki ostrza.",
+      "kr_sha256": "3bd45926660a499e9d44af29ed78b3ec4fe37a520a6e474c4cb4a2495a43b810",
+      "en_sha256": "00a78845b4b28338f65bdc277a1059dff3dad0457d3aae08c6f64b589ff228dd",
+      "origin": "ai"
+    },
+    "dataList[id=97101401].title": {
+      "pl": "Połamane Ostrze Wybór - Wyciągnięcie miecza",
+      "kr_sha256": "9bb03c1fbe2b708d2bc4e882cbf6caa701ff5a57406e8d2fe2ec77b373f36e1e",
+      "en_sha256": "ad3598a57929709c5ee1e506ce9c2b8ab32e7d531859fa4feea8a1b6a4f29b24",
+      "origin": "ai"
+    },
+    "dataList[id=97101402].behaveDesc": {
+      "pl": "Kto dobywa miecza?",
+      "kr_sha256": "57cca9fbf3dbcfcfc2208f7d1a02b344d3637c582418754913d6c66d16dc83e7",
+      "en_sha256": "0789b8a5f5086cdf523fbc2360b9613c4e62f9f8467568d7593f6a4adda1bb8a",
+      "origin": "ai"
+    },
+    "dataList[id=97101402].failureDesc[#0]": {
+      "pl": "{0} dobył miecza.\\n\\n\".......\"\\n\\n{0} ostrożnie i z gracją wycią—\\n\\n—Nieważne. Nie zdołał dobyć ostrza, a zamiast tego upuścił je na podłogę.\\n\\n...Chyba trzymali miecz odwrotnie, rozcinając przy tym własną dłoń.\\n\\nRzecz zniknęła, podczas gdy zajęci byliśmy tamowaniem krwi z dłoni {0}.",
+      "kr_sha256": "cc3510360f126a92e0851c40968e48674e09baa5636515fed127e3df9272ec6b",
+      "en_sha256": "c8461e5044d6e3a6bc6f21b5e94a1e409e872371a3f3cd89a0e6ed175c64e331",
+      "origin": "ai"
+    },
+    "dataList[id=97101402].successDesc[#0]": {
+      "pl": "{0} dobył miecza.\\n\\n\".......\"\\n\\n{0} z gracją dobył miecza, cisnął pochwą gdzie indziej, po czym delikatnie opuścił ostrze w dół, czubkiem ku ziemi.\\n\\nTa rzecz chichotała, znikając, jakby ta sytuacja jakoś ją rozbawiała...\\n\\nA po niej zostało jedynie złamane ostrze.",
+      "kr_sha256": "6d99504c6525bc48658fad56880f0623d359547f4cbb8e4d52f2106ccf79b874",
+      "en_sha256": "fa7ff05703d429fdf32003a55b5c35fc5ffd8cbc3821e2bd6e37ed9a042dd4a7",
+      "origin": "ai"
+    },
+    "dataList[id=97101402].title": {
+      "pl": "Złamane Ostrze Wybór - Opuszczenie miecza w dół",
+      "kr_sha256": "909e69dd6143ac39249dae30a8634619bc83291ce6094e796006c703d6ce4273",
+      "en_sha256": "7652cc0471e9f5f22ee0b9e93566168027e9f40fb2426eb8c159c909af4cb9c3",
+      "origin": "ai"
+    },
+    "dataList[id=97101601].behaveDesc": {
+      "pl": "Kto im odpowie?",
+      "kr_sha256": "80acb28be010cc30b1cdb950cfa609f2f057a6cc832a8e126a80d02ffe4b64d7",
+      "en_sha256": "8962a7a0c993234d00b2374195fe72819f0ef5d812b5997e6ffe49330f6c1d16",
+      "origin": "ai"
+    },
+    "dataList[id=97101601].failureDesc[#0]": {
+      "pl": "\"Prawdziwe słowa.\"\\n\\nObaj kiwają głowami.\\n\\n\"Lecz nie przypuszczam, byś był mądry i zdatny na tyle, by wypowiadać taką mądrość z serca.\"\\n\\nObaj z niezręcznym uśmiechem odwrócili się i odeszli w swą stronę.\\n\\nPozostawiony sam, {0} opuścił lekko głowę ze zgaszoną miną.",
+      "kr_sha256": "b68337532ad835ae13688219d4f5d950cb09d0aae7a9953c8862e935ab5685eb",
+      "en_sha256": "d38de9c8e22355883a87435defb279e98733c75cbf36cd063e9f5b4e9b5e24d4",
+      "origin": "ai"
+    },
+    "dataList[id=97101601].successDesc[#0]": {
+      "pl": "\"Ha!\"\\n\\nMężczyzna z mieczem przy boku chichocze.\\n\\n\"Odpowiadasz mądrością na głupie pytanie. Takie rozważania mają niewielkie znaczenie w Mieście, to prawda.\"\\n\\nŚmieje się nieco głośniej, tym razem z zapałem, po czym odrywa z broni czerwoną kitę i wręcza ją.\\n\\n\"Podobała mi się twoja odpowiedź. Gdybyś miał się nieprzyjemnie zderzyć z ludźmi Blade Lineage, pokaż im tę kitę.\"\\n\\n\"Przyda ci się, ręczę.\"\\n\\nPo tych słowach pomachali dłońmi i oddalili się w inną stronę.",
+      "kr_sha256": "94ae917924e658929fa92489514c22b4929218de30aef4039cb9df0b7fafa35c",
+      "en_sha256": "af974e36564095f17bd6335ae813842716499fcbdba677c696e0391b67ecc31d",
+      "origin": "ai"
+    },
+    "dataList[id=97101601].title": {
+      "pl": "Czerwona Kita Wybór - Drobna zdobycz",
+      "kr_sha256": "3de676dd3debce1b14682acd54cd9ea0fec1d8ca450b7397982d45900c4297e4",
+      "en_sha256": "914f24df7af612c44a82c84d10b7f0d1e09877f531d9029478f4f053612f3d36",
+      "origin": "ai"
+    },
+    "dataList[id=97101701].behaveDesc": {
+      "pl": "Kto przemówi?",
+      "kr_sha256": "75aa4866488077fd7ee4c8c691ffdedbee46c18b6f4db54dc940a879edb8e05b",
+      "en_sha256": "20dbf2b478624a8c40903c21ad27c89b8842ec107778c8b2293d82f71a01d280",
+      "origin": "ai"
+    },
+    "dataList[id=97101701].failureDesc[#0]": {
+      "pl": "Niebieskie litery powoli znikają, a na ich miejscu pojawia się nowe słowo.\\n\\n'Gniew.'\\n\\nSłowo wisi chwilę, po czym bucha ogniem i gaśnie.\\n\\n...Może nie spodobała się nasza odpowiedź?",
+      "kr_sha256": "bf278c3ae4213782a281372a1c0ca909133422376ee82f39704c9d5e0c481d5a",
+      "en_sha256": "5d65d2a115c5b4984c72afba1c3207a762ec30e61da39ea33278ff86819b8e33",
+      "origin": "ai"
+    },
+    "dataList[id=97101701].successDesc[#0]": {
+      "pl": "Niebieskie litery powoli znikają, a na ich miejscu pojawia się nowe słowo.\\n\\n'Radość.'\\n\\nSłowo wisi chwilę, po czym przybiera jakąś postać i spada na podłogę.\\n\\nZamieniło się w stary i wyświechtany bambusowy kapelusz.",
+      "kr_sha256": "54ffd8b981ebe88fe83113e5b2c57f2006d8c94e2310833f88ec0e94cd07fc8a",
+      "en_sha256": "8769144a731e024ce2060d58e95a16fc62a52a66c0e9230c02845a1f27d9c6d0",
+      "origin": "ai"
+    },
+    "dataList[id=97101701].title": {
+      "pl": "Wytarty Kapelusz Wybór - Ważne jest coś innego",
+      "kr_sha256": "3badcbd7affc78d9bb15b26e1c051aec9533737ab1a94f463bbc88a4f66598b6",
+      "en_sha256": "c079900af6d004f5e66f4b5bdc2ecff063f4038f3a170406253c6f609b1b1169",
+      "origin": "ai"
+    },
+    "dataList[id=97101702].behaveDesc": {
+      "pl": "Kto przemówi?",
+      "kr_sha256": "75aa4866488077fd7ee4c8c691ffdedbee46c18b6f4db54dc940a879edb8e05b",
+      "en_sha256": "20dbf2b478624a8c40903c21ad27c89b8842ec107778c8b2293d82f71a01d280",
+      "origin": "ai"
+    },
+    "dataList[id=97101702].failureDesc[#0]": {
+      "pl": "Niebieskie litery powoli znikają, a na ich miejscu pojawia się nowe słowo.\\n\\n'Smutek.'\\n\\nSłowo wisi chwilę, po czym bucha ogniem i gaśnie.\\n\\n...Może nie spodobała się nasza odpowiedź?",
+      "kr_sha256": "e15327d190eb6afd0e710137806768de6fb8086da32848cb7e22176c4fedff1d",
+      "en_sha256": "385cae926cc7c857de663f29beb4e3afe51e746dab6b54d588cd0d9926b4bd94",
+      "origin": "ai"
+    },
+    "dataList[id=97101702].successDesc[#0]": {
+      "pl": "Niebieskie litery powoli znikają, a na ich miejscu pojawia się nowe słowo.\\n\\n'Rozkosz.'\\n\\nSłowo wisi chwilę, po czym przybiera jakąś postać i spada na podłogę.\\n\\nZamieniło się w starą, wyświechtaną szatę dopo.",
+      "kr_sha256": "b8a4b61282554d5dc369c477b07c5fe2b0fc43fb5c65ab854c89b410a0e1da49",
+      "en_sha256": "55b5fe512f0560b23d1b63e60c71c2be38c8315634cad6728bfc26f6733dabcd",
+      "origin": "ai"
+    },
+    "dataList[id=97101702].title": {
+      "pl": "Stara Szata Dopo - Słuszne jest słuszne",
+      "kr_sha256": "3e98c98945b2f54db3663a175f33736567f06ea19a06ea9187643be6ba36f6a8",
+      "en_sha256": "407bffe28c8e52e078e27ba35ebaf8ae0d7d2d61bdd2945837c64daab8017462",
+      "origin": "ai"
+    },
+    "dataList[id=97102101].behaveDesc": {
+      "pl": "Kto pomoże?",
+      "kr_sha256": "34d2c40a30718edab22a00b016dc346223434803c088afdc80e4e8670baa7a7f",
+      "en_sha256": "702307f3de6e8eb39daa5fa05e0398789c96c63701212d4a4a95cdc4906e51c3",
+      "origin": "ai"
+    },
+    "dataList[id=97102101].failureDesc[#0]": {
+      "pl": "{0} ze zdziwieniem zauważył, że nikt, łącznie z samym pracownikiem, nie spostrzegł, iż ten przespał dwie pełne godziny.\\n\\n\"Ck, ck. To rzuca cień na wizerunek naszej fabryki.\"\\n\\n\"Zwalniam cię. Wynoś się.\"\\n\\nCoś było nie tak, lecz było już za późno.\\n\\nPracownik bardzo powoli osunął się na kolana, łzy napierały mu do oczu, lecz właściciel fabryki nawet nie mrugnął, zanim odwrócił się i opuścił pomieszczenie.\\n\\nPozostaliśmy sami z powolnym, rozdzierającym zawodzeniem pracownika.",
+      "kr_sha256": "46aa059ad62ba00c4c97187312130e4b9d4f736932a42c57efc91f09eb1616da",
+      "en_sha256": "b86e43261cc759f01f5608d772406b1836b29d91445e4dd261253e5255a2cd81",
+      "origin": "ai"
+    },
+    "dataList[id=97102101].successDesc[#0]": {
+      "pl": "Rozejrzawszy się i pomyślawszy chwilę, {0} spostrzegł, że maszyna w fabryce pracuje na wysokich obrotach.\\n\\n{0} mówi, że dwie godziny snu mogły rzucać nadmierny ciężar na pozostałych pracowników...\\n\\ni nawet negatywnie odbić się na liniach produkcyjnych fabryki.\\n\\n\"Masz wprawne oko do problemów.\"\\n\\n\"Słyszeliście? Koniec z wymówkami — wracajcie do pracy.\"\\n\\nWłaściciel fabryki mierzy wzrokiem pracownika, który powoli schodzi ze schodów, po czym wręcza nam coś.\\n\\n\"Chciałem dać to mojemu pracownikowi w nagrodę za dobre wyniki, ale chyba nie dam. Proszę, weźcie.\"",
+      "kr_sha256": "2cc4473126f462d8fa776882900cd11735076522e812796e71794dbe6615a063",
+      "en_sha256": "cc1c06a8cf949bee56a09a1c7b819155965b1f4db417e63cdb92067dbe8b418d",
+      "origin": "ai"
+    },
+    "dataList[id=97102101].title": {
+      "pl": "Rozejrzyj się ogólnie po całej fabryce.",
+      "kr_sha256": "3f557ad6246d2f5abd7edda28077072ea6a82edc102dd62e54d6d325161c22c8",
+      "en_sha256": "c68d173ae975206a47f5b73bdb95a23d50ebf7a43b1eed1e5973377238c46945",
+      "origin": "ai"
+    },
+    "dataList[id=97102102].behaveDesc": {
+      "pl": "Kto pomoże?",
+      "kr_sha256": "34d2c40a30718edab22a00b016dc346223434803c088afdc80e4e8670baa7a7f",
+      "en_sha256": "702307f3de6e8eb39daa5fa05e0398789c96c63701212d4a4a95cdc4906e51c3",
+      "origin": "ai"
+    },
+    "dataList[id=97102102].failureDesc[#0]": {
+      "pl": "{0} podkreślił, że pracownik żyje krótszymi dniami niż właściciel.\\n\\n\"I czemu miałbym to brać na siebie?\"\\n\\n\"Dziewięć minut, dwie godziny — nie ma różnicy. Nadal postanowiłeś spać w środku dnia pracy. Zwalniam cię.\"\\n\\nCoś było nie tak — lecz było już za późno.\\n\\nPracownik bardzo powoli osunął się na kolana, łzy napierały mu do oczu, lecz właściciel fabryki nawet nie mrugnął, zanim odwrócił się i opuścił pomieszczenie.\\n\\nPozostaliśmy sami z powolnym, rozdzierającym zawodzeniem pracownika.",
+      "kr_sha256": "938cde1b05e3d4f601b1294057614a01920a4f3fa88f59b5b0d3dca2bfc5ff31",
+      "en_sha256": "34929866f2bde139cd977aecbf5e5f6adfda6268f1f14a66f2541ce8cc7a4af9",
+      "origin": "ai"
+    },
+    "dataList[id=97102102].successDesc[#0]": {
+      "pl": "{0} przechadzał chwilę między nimi dwojgiem, po czym pojął, że długość ich dni jest zupełnie różna.\\n\\nW oczach właściciela fabryki, który żyje ośmdziesięciogodzinnymi dniami, mogło wyglądać tak, jakby pracownik przespał dwie pełne godziny.\\n\\nLecz dla pracownika, który żyje tylko sześciogodzinnymi dniami, musiała to być zaledwie dziewięciominutowa drzemka. {0} przekazuje tę informację.\\n\\n\"Hm. Ile godzin dziennie pracujesz?\"\\n\\n\"P...i...ę...ć... g...o...d...z...i...n...\"\\n\\n\"Hm, tak. Brzmi wiarygodnie. Tym razem przejdzie mi to płazem, lecz uważaj, by nie popełnić tego błędu ponownie.\"\\n\\nPo tych słowach właściciel mija pracownika.\\n\\nPracownik bardzo powoli skłonił się przed nami z wdzięczności, po czym zostawił coś w naszych dłoniach.",
+      "kr_sha256": "9152acf9f12db5e41990f8e3172ef27f476f907c39c9b61b89e3bb0f2f71a0b0",
+      "en_sha256": "46c385b572a1259f52e041a0479fe130aeecca4f400955dac7a601ec76b31a98",
+      "origin": "ai"
+    },
+    "dataList[id=97102102].title": {
+      "pl": "Przyjrzyj się bliżej właścicielowi fabryki i pracownikowi.",
+      "kr_sha256": "5a8f952b2996ab7e0910c07118139d8a042405498dc043279de5c248fb3aa2b1",
+      "en_sha256": "f8360ceac0dc4fa34de9d99d76453a23cb8f746814757585091af0bb99cb5db9",
+      "origin": "ai"
+    },
+    "dataList[id=97102201].behaveDesc": {
+      "pl": "Kto przemówi?",
+      "kr_sha256": "ed7cdd1c4a90c920a42732f77b2b2ba041f35bd108af95ef8c444446867a02bb",
+      "en_sha256": "20dbf2b478624a8c40903c21ad27c89b8842ec107778c8b2293d82f71a01d280",
+      "origin": "ai"
+    },
+    "dataList[id=97102201].failureDesc[#0]": {
+      "pl": "{0} twierdzi, że w ich rachubie jest coś nie tak.\\n\\nPozostali Grzesznicy dodają, że powinniśmy chyba zweryfikować tę kwotę. Ktoś zauważa, że akurat w pobliżu znajduje się biuro poboru.\\n\\nSzeptana gromada rośnie wokół zamieszania.\\n\\n\"Wygląda na to, że nie nosisz przy sobie zegarka.\"\\n\\n\"Co więcej, zakładasz spokój naszych poczciwych obywateli. Będę musiał pobrać od ciebie podatek.\"",
+      "kr_sha256": "0cc85641474e4da2e046573ca75c542ace007f21d2371a662e81961124ce1e40",
+      "en_sha256": "82f22f0224478306ec422104efe9006557aa293d265ae5b37b1c77feedc9eed4",
+      "origin": "ai"
+    },
+    "dataList[id=97102201].successDesc[#0]": {
+      "pl": "{0} twierdzi, że w ich rachubie jest coś nie tak.\\n\\nPozostali Grzesznicy dodają, że powinniśmy chyba zweryfikować tę kwotę. Ktoś zauważa, że akurat w pobliżu znajduje się biuro poboru.\\n\\nSzeptana gromada rośnie wokół zamieszania, a Pobieracz czasu w końcu ustępuje.\\n\\n\"Wygląda na to, że nie nosisz przy sobie zegarka.\"\\n\\n\"Na twoim miejscu nie szukałbym kłopotów.\"\\n\\nWyraźnie zirytowany przeszkodą Pobieracz czasu pomrukuje coś pod nosem i odchodzi; lecz najpierw przykleja coś do ubrania Grzesznika.",
+      "kr_sha256": "39e1ee4ac599b91c74a5d5554a1e97e27f22f80b8142f07f351995e6f8e85299",
+      "en_sha256": "c04275c84bdca9354cd5e1d4b84cefdcbaf836c700f53757c77f3c09b2de65c9",
+      "origin": "ai"
+    },
+    "dataList[id=97102301].behaveDesc": {
+      "pl": "Kto wyruszy?",
+      "kr_sha256": "57cca9fbf3dbcfcfc2208f7d1a02b344d3637c582418754913d6c66d16dc83e7",
+      "en_sha256": "4966d112ee77f3a892d589d3672f4afa7ae8a8672e62e68c4d2e8e593d982ade",
+      "origin": "ai"
+    },
+    "dataList[id=97102301].failureDesc[#0]": {
+      "pl": "Nie zdołałeś dogonić młodzieńca.\\n\\nNo cóż.",
+      "kr_sha256": "ddff0ee42b8e35d7dddccd768e0fc9721e3756296e31f330bda47950039389ad",
+      "en_sha256": "015da14c2353236d27d84ef161e46b3677fe5f7a8160db819dce314e73227f69",
+      "origin": "ai"
+    },
+    "dataList[id=97102301].successDesc[#0]": {
+      "pl": "Ledwo dogoniwszy młodzieńca, {0} pyta, co go tak spieszy.\\n\\nMłodzieniec wciąż zerka na zegarek, wyraźnie niecierpliwiąc się nawet dokończeniem pytania {0}. Co rusz przechadza się z miejsca na miejsce.\\n\\n\"Musisz pracować szybko, żeby zdobyć więcej czasu!\"\\n\\n\"Ten właściciel fabryki? Pewno ma o dziesięć godzin życia więcej niż ja!\"\\n\\n{0} nachyla się i pyta młodzieńca: \"na co zamierzasz zużyć cały ten czas?\"\\n\\n\"Im więcej czasu, tym więcej godzin mogę pracować! A, spóźniam się! Biegnę, pa!\"\\n\\nMłodzieniec pośpiesznie wpada do budynku.\\n\\nNigdy się nie dowiedzieliśmy, na co naprawdę chciał wydać cały ten czas.\\n\\nWygląda na to, że w pośpiechu coś upuścił...\\n\\nLecz jest już za daleko, by mu to oddać.",
+      "kr_sha256": "a84c2b5105e6bc761060c654ad3acb43d695f0f273ba8c8f1350c6dc92049089",
+      "en_sha256": "702a2bd89251f61139b8dbc1e8a28b5806ca2ca97a8231def8f82b769eeabf73",
+      "origin": "ai"
+    },
+    "dataList[id=97102302].behaveDesc": {
+      "pl": "Kto wyruszy?",
+      "kr_sha256": "57cca9fbf3dbcfcfc2208f7d1a02b344d3637c582418754913d6c66d16dc83e7",
+      "en_sha256": "4966d112ee77f3a892d589d3672f4afa7ae8a8672e62e68c4d2e8e593d982ade",
+      "origin": "ai"
+    },
+    "dataList[id=97102302].failureDesc[#0]": {
+      "pl": "Pytasz starca: \"Jak możesz się tak uśmiechać, skoro jasne jest, że masz tak mało czasu?\"\\n\\nStarzec łagodnie się uśmiecha, po czym zaczyna coś pisać na kartce.\\n\\nNie mamy czasu na te bzdury.\\n\\nSpieszysz swoją drogą, zostawiając starca za sobą.",
+      "kr_sha256": "42e8f78d50a4f1f4cc6719df073e0c4efe818ae3a97f503e1f553ff551938b7a",
+      "en_sha256": "d06c422a3f7c247fbda10dec264e29da26040c022cc6fc45887f1db9e1ad9384",
+      "origin": "ai"
+    },
+    "dataList[id=97102302].successDesc[#0]": {
+      "pl": "Pytasz starca: \"Jak możesz się tak uśmiechać, skoro jasne jest, że masz tak mało czasu?\"\\n\\nStarzec łagodnie się uśmiecha, po czym zaczyna coś pisać na kartce.\\n\\n'Życie to nie kwestia tego, ile mamy czasu.'\\n\\n'Prawdziwie istotne jest to, jak zużywamy dany nam czas.'\\n\\n'Jakże mogłbym przybrać inną minę niż uśmiech, skoro w tej chwili przydana mi jest chwila wytchnienia w tak spieszącym się świecie?'\\n\\nStarzec powoli zawraca i odchodzi.\\n\\nWygląda na to, że coś zostawił.\\n\\nPodnosisz wzrok, by mu to oddać... lecz starca już nie ma.",
+      "kr_sha256": "1046b91295c085395f960efa73d668d661ab195f464eca880811ec220a88f6e3",
+      "en_sha256": "b967c64ecc2b96d3b733924fdbb8dcac61ee847391261fc0cfcdae2f4c601507",
+      "origin": "ai"
+    },
+    "dataList[id=97102401].behaveDesc": {
+      "pl": "Kto to zaniesie?",
+      "kr_sha256": "80acb28be010cc30b1cdb950cfa609f2f057a6cc832a8e126a80d02ffe4b64d7",
+      "en_sha256": "0ce61e2adfbde37eb90cb959645d156b034f12fbd467c7b1b257b76e1c6c4793",
+      "origin": "ai"
+    },
+    "dataList[id=97102401].failureDesc[#0]": {
+      "pl": "To było bardzo niezręczne hasło. Wszyscy nagle mierzą cię podejrzliwym wzrokiem.\\n\\nZbędnymi wymówkami o pilnych zajęciach błyskawicznie wymykasz się z kryjówki.",
+      "kr_sha256": "dbf27f4573493f976c3da13bc813ef2d992d1f66051f9dc8c4897e663b96ad9c",
+      "en_sha256": "5555d7c8e48b02af90833b58bdcecf6433ea570c7a924fc292da5f508d1b0d0e",
+      "origin": "ai"
+    },
+    "dataList[id=97102401].successDesc[#0]": {
+      "pl": "Jednoczcie się!\\n\\nYurodivy wyciąga kilka butelek alkoholu ukradzionych bogaczom i napełnia nimi stos ułożonych kielichów, wciąż wykrzykując hasło.",
+      "kr_sha256": "8d555a6fd4fb6bd6408617139948dd5fbc28abce4023c3254ac2325c06b6577c",
+      "en_sha256": "264b01c93a9ffacc879d147f8e38b814afe9f5443f019bcb37494bafafa04341",
+      "origin": "ai"
+    },
+    "dataList[id=97102501].behaveDesc": {
+      "pl": "Kto przemówi?",
+      "kr_sha256": "75aa4866488077fd7ee4c8c691ffdedbee46c18b6f4db54dc940a879edb8e05b",
+      "en_sha256": "20dbf2b478624a8c40903c21ad27c89b8842ec107778c8b2293d82f71a01d280",
+      "origin": "ai"
+    },
+    "dataList[id=97102501].failureDesc[#0]": {
+      "pl": "Zrobiliście wszystko, co mogliście, lecz nic z tego nie dało znaczącego skutku.\\n\\nNie mogą się ruszać, a nie da się ich fizycznie dotknąć.",
+      "kr_sha256": "c2bb8d901e23558a11045167b1ae5e87dca05a6ca702a490eb9a136c7c791a94",
+      "en_sha256": "85edbb2c91cec4acab4b59dabddaeec11806cc2eafc3ea2a29ba7fb3f550bc98",
+      "origin": "ai"
+    },
+    "dataList[id=97102501].successDesc[#0]": {
+      "pl": "Zrobiliście wszystko, co mogliście, lecz nic z tego nie dało znaczącego skutku.\\n\\nNie mogą się ruszać, a nie da się ich fizycznie dotknąć.\\n\\nNatomiast spod stopy ofiary wyjmujesz podejrzanie wyglądający paragon.\\n\\nTo może być poszlaka.",
+      "kr_sha256": "8e063717dd4a687ee627a4b42c2dba7c4e3d7fade24593baca84f8b27b2ec318",
+      "en_sha256": "ca972b3a1708337984377d74bd93288a854f7f7543471f74b68778ca67b3c342",
+      "origin": "ai"
+    }
+  }
+}

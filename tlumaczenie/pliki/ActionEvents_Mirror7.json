@@ -1,0 +1,556 @@
+{
+  "entries": {
+    "dataList[id=971085].desc": {
+      "pl": "Długie okapy dachówki z pływającą dachówką rzucają nieprzeniknąły mrok. Pod nim stoi figura, zanurzona w cieniu, oparta o ścianę.\\n\\nPrzez chwilę milcząco nas przypatruje, po czym nisko, przytłumionym głosem, zadaje pytanie.\\n\\n„Czy jesteście... gotowi oddać swe ciało, jeśli to znaczy rozciąć kości przeciwnika.”\\n„Jeśli wasza determinacja stoi, weźcie tę klingę.”\\n\\nChoć na pierwszy rzut oka, klinga w wyciągniętej dłoni figury bije czymś niepokojącym.",
+      "kr_sha256": "e4f6ff63c74ec25322920d5af97da8d19f93b7883a63000af15552d14f5e8371",
+      "en_sha256": "191909bedcd637091f3a13161fdb635932ed7496bc580b3e6e6944a33840a330",
+      "origin": "ai"
+    },
+    "dataList[id=971085].name": {
+      "pl": "Yield My Flesh",
+      "kr_sha256": "d944fcaef320d3d7fe1dff98413f36a7bc465c43fdebcb234ed1718cbbdb2034",
+      "en_sha256": "880b673d55bd2fb9e2ee3b4ad59e152f564c0d214c001f360a94871c7cf654b0",
+      "origin": "ai"
+    },
+    "dataList[id=971085].options[#0].message": {
+      "pl": "Bierzemy klingę.",
+      "kr_sha256": "b5dd8b1733cb73ea335774da16d905c64683558216c92db404b6792a08d7c71a",
+      "en_sha256": "4c87880cb14668f3bb8f1e969a13b27a178db303d911af662fc74a9c187e9551",
+      "origin": "ai"
+    },
+    "dataList[id=971085].options[#0].messageDesc": {
+      "pl": "Wybierz, by zdobyć podarunek E.G.O Przeklęte",
+      "kr_sha256": "b5120f773b5ed76129438497af2ced337a7be55b6e14e6161f4fb595a1464640",
+      "en_sha256": "21bdbd15641babfd277dfa2a5651c3256de9d765d29ba3a2ecb16e4ed9a6bfea",
+      "origin": "ai"
+    },
+    "dataList[id=971085].options[#0].result[#0]": {
+      "pl": "„Oddaj ciało, by sięgnąć ich kości. Bądź gotów poświęcić śliwę, by ocalić brzoskwinię.” (肉斬骨斷, 李代桃僵)\\n„Gotowość na cięcie pozwala ciąć jeszcze głębiej.”\\n\\nW chwili przyjęcia klingi poczuliśmy, czym jest ta „gotowość na cięcie”.",
+      "kr_sha256": "7d3dedf0e233d11c899eb5448e94ec50060af58a35f63a1f54b340776423a4f4",
+      "en_sha256": "7953be1d4cc6d476267c337a408ecab78c74bce28d16d704a7ebcdaa64b75bd8",
+      "origin": "ai"
+    },
+    "dataList[id=971085].options[#1].message": {
+      "pl": "Nie bierzemy klingi.",
+      "kr_sha256": "e031a869334ae160daf921397507d40878b1055711ad8b94e6c746551d7b45af",
+      "en_sha256": "7ce19575b64d94fb493dff6c11070b208bf5cd5e79351de736e77f71011e9266",
+      "origin": "ai"
+    },
+    "dataList[id=971085].options[#1].result[#0]": {
+      "pl": "„Kto nie zamierza ciąć, nie ma po co bladej ani determinacji.”\\n\\nNa to figura wraca klingę do pasa i cicho odchodzi.",
+      "kr_sha256": "1143f64df597bc613ac56b9d285fd2479357e8360a563055a44ff28f42bbb950",
+      "en_sha256": "ddb588bb400bd8b14c5e219c3613b942e69d2c4303430bf4096ba2a1533e6214",
+      "origin": "ai"
+    },
+    "dataList[id=971086].desc": {
+      "pl": "Za starym billboardem, który miał lepsze dni, stoi automat z napół wyblakłym logo T Corp.\\n\\nMaszyna jest wysoka, dziesiątki cienkich wskazówek zegarowych tikają i obracają się w dół jej walcowatego korpusu; pod nimi wypisane hasło reklamowe.\\n\\n„Przestań pożyczać czas!”\\n„Przedpłać zbędny czas, a kup czas bez zwłoki, gdy będzie pilnie potrzebny!”\\n\\nObok maszyny jest mała szczelina, do której użytkownicy wkładają dłonie.\\nPod szczeliną—ostrzeżenia wypisane pismem ledwo czytelnym.\\n\\n<Co tu w ogóle jest napisane?>\\n„Po użyciu tego urządzenia, pod warunkiem że użytkownik uiści opłatę w postaci pewnej sumy zasobu czasowego, na użytkownika zostanie nałożone tymczasowe niedostatki czasu <i>otwierający nawias</i> dla celów tej umowy wspomniany „tymczasowy niedostatek czasu” będzie oparty na Zmiennej Skali Czasu T Corp.; jednakże suma równa dniowi lub większa będzie mierzona według Standardowej Skali Czasu A Corp. <i>zamykający nawias</i>; otrzymana przedpłata czasu zostanie automatycznie zdeponowana i nagromadzona w pomocniczym urządzeniu akumulacyjnym wewnątrz maszyny i będzie przygotowana do wypłaty użytkownikowi w okolicznościach, w których złoży wniosek o wypłatę, dokonując szeregu procedur, lub gdy spełnione zostaną warunki zwrotu opisane w dołączonej instrukcji, przez zsumowanie całkowitej dziennej liczby godzin użytkownika i ekstrapolowanych dopłat stawki przyspieszenia obliczonych według odrębnej formuły; dokładny okres, kolejność i ograniczenia w odzwierciedlaniu tych zmian w saldzie konta użytkownika określają warunki świadczenia usług urządzenia, jak opisano—”\\n\\n„D-dobrze, dobrze. Całości tego wielomównego pisma nie trzeba recytować w całości.”\\n\\n„Stójcie, czy to nie ta rzecz, którą poborcy noszą na ramionach?”",
+      "kr_sha256": "d46bd0044795a3150c6543bc8723cccba7dbae3275e5023269d42cbd64dcb1f2",
+      "en_sha256": "1ad41741a22beb8b9a63cdbffe2fad1e86b97287b7e5036e4d0c1e253943cfa0",
+      "origin": "ai"
+    },
+    "dataList[id=971086].name": {
+      "pl": "Urządzenie Przedpłaty Czasu T Corp.",
+      "kr_sha256": "ba3165dd49f701c1d74cb1e6dc87a283effd841dec54d704bdc37d16a5d82628",
+      "en_sha256": "89411ed54a2b86394f514d7f643ed60ebbccfd1c9fd3dc9520eced191f185d08",
+      "origin": "ai"
+    },
+    "dataList[id=971086].options[#0].message": {
+      "pl": "Używamy urządzenia.",
+      "kr_sha256": "111d2fa846c30fd3d281c2fdb0c4c1e0b6142b8331a5ba91071fb6bd71d17668",
+      "en_sha256": "15e3ec2758bc287d1d175c40d5d85bc33fbf82742eeec81bde0597cf1cc12048",
+      "origin": "ai"
+    },
+    "dataList[id=971086].options[#0].messageDesc": {
+      "pl": "Wybierz, by zdobyć podarunek E.G.O Przeklęte",
+      "kr_sha256": "b5120f773b5ed76129438497af2ced337a7be55b6e14e6161f4fb595a1464640",
+      "en_sha256": "21bdbd15641babfd277dfa2a5651c3256de9d765d29ba3a2ecb16e4ed9a6bfea",
+      "origin": "ai"
+    },
+    "dataList[id=971086].options[#0].result[#0]": {
+      "pl": "Cóż, skorzystajmy, póki mamy czas do przepalenia.\\n\\n„Wygląda na to, że to urządzenie działa na mechanizmie podobnym do tych w rękawicach Poborców T Corp., Zarządco Wykonawczy.”\\n\\n„Czy jesteś pewien, że zapłata przeszła? Czuję się tak samo.”\\n\\n<…….>\\n\\nProwadząc spowolnionych w mowie Grzeszników, ponaglam krok.",
+      "kr_sha256": "f0a98da254d46fadcfd93730232c83ae1cfd43659bdbbb8ab02422953ef050e4",
+      "en_sha256": "4aa54235ca1060d89e140e77e409f0945b8b3a96217f66b745170b5686ab611d",
+      "origin": "ai"
+    },
+    "dataList[id=971086].options[#1].message": {
+      "pl": "Nie używamy urządzenia.",
+      "kr_sha256": "71a7d452e645f1377ea123561af74bb9437bb439932131b22d72183e639cddc7",
+      "en_sha256": "d6081fc8d655a25414575af1e380f8fcffede73862380f211a3995d53e61fc60",
+      "origin": "ai"
+    },
+    "dataList[id=971086].options[#1].result[#0]": {
+      "pl": "Nie mamy akurat czasu do przepalenia.\\n\\nPostanawiamy opuścić urządzenie bez użycia.",
+      "kr_sha256": "9e0dedf19588920820088ea54f92ea441a974f07cc83a9ca5b06fdd0c6f167c6",
+      "en_sha256": "f7cfd890eb2569e17e7294df6953d1ce8ad4a17c4e72a0c126ae7e60a76bf2e9",
+      "origin": "ai"
+    },
+    "dataList[id=971087].desc": {
+      "pl": "Stary magnetofon z wyblakłą etykietą.\\n\\n<i><Lobotomy Corporation Oddział ■■ Zapisy Rozmów z Ocalonymi></i>\\n\\nPrzycisk „Odtwórz” jest wygładzony i starty od używania—jakby ktoś przycisnął go setki razy.",
+      "kr_sha256": "62f904806aecbbb801f5589eaea06f856f40c118ac7ccc7dfed72bc2f2bc5371",
+      "en_sha256": "578a78c8ca519066509fceba8f25e75cd624cca02963b9ab933c7896db2b1982",
+      "origin": "ai"
+    },
+    "dataList[id=971087].name": {
+      "pl": "Nagrania Audio Tego Dnia",
+      "kr_sha256": "3691ef94b4e6eaf7bb9774511f6269d231da5361db51f8a8516ea6f9f1dbac88",
+      "en_sha256": "1886d2fc6a5440565704556f182c6ac2ecdc56d3dbd4d6871eeeeac080ec0b40",
+      "origin": "ai"
+    },
+    "dataList[id=971087].options[#0].message": {
+      "pl": "Odtwarzamy nagranie.",
+      "kr_sha256": "3524c685f7bf8b6ba91a941da1947a1b94d775c0cb588c1b7a4a54edc53a55ab",
+      "en_sha256": "4e4cf518f0fc63fc9900e610fdd0ce2f1b91e324748e653a8ce669c88c7a9c6b",
+      "origin": "ai"
+    },
+    "dataList[id=971087].options[#0].messageDesc": {
+      "pl": "Wybierz, by zdobyć podarunek E.G.O Przeklęte",
+      "kr_sha256": "b5120f773b5ed76129438497af2ced337a7be55b6e14e6161f4fb595a1464640",
+      "en_sha256": "21bdbd15641babfd277dfa2a5651c3256de9d765d29ba3a2ecb16e4ed9a6bfea",
+      "origin": "ai"
+    },
+    "dataList[id=971087].options[#0].result[#0]": {
+      "pl": "„Badaczu ■■■■■■■■■. Możemy zacząć rozmowę?”\\n\\n„Bezsensowne pytanie, skoro obaj wiemy, że to wy wybieracie moment rozpoczęcia.”\\n\\n„Haha... No cóż. Przejdźmy do rzeczy.”\\n\\n„Co do ■■■■■ ■■■■■■, incydentu ■■■■ ■■■■ w ■■■... jak wyglądała sytuacja?”\\n\\n„Cały obiekt zaczął się trząść i sypać. Potem nadały się komunikaty: Rozpoczęcie pogrzebania obiektu za 100 sekund.”\\n\\n„100 sekund... tak, brzmi dość krótko, ale mając na uwadze technologię wdrożoną w ■ Corp. i dostępność jednostek transportowych, powinno to wystarczyć na ewakuację.”\\n\\n„Jak zapewne wiesz, Oddział ■■■ był jednym z większych obiektów, goszczącym liczne Zniekształcenia wyższych Poziomów Ryzyka. Weźmy choćby ■■■ ■■■ czy ■■.”\\n\\n„I naturalnie, niektóre z tych istot potrafiły przejąć kontrolę nad obiektem.”\\n\\n„Większość wyjść padła, łącznie z windami. Mieliśmy tylko jedną kapsułę uciekową, która zdążała.”\\n\\n„Uznano mnie za osobę o najwyższej wartości zasobów ludzkich wśród obecnych—jedynego pracownika, dla którego powinny być zarezerwowane jakiekolwiek dostępne środki ucieczki.”\\n\\n„Inni, całkiem racjonalnie, zgodzili się, że to ja powinienem ewakuować się jako pierwszy.”\\n\\n„To wszystko.”\\n\\n„... Brzmi pan zdumiewająco spokojnie. Jakby opowiadał pan o czymś, co w ogóle pana nie spotkało.”\\n\\n„Zbędne dodatki nie zmienią sedna omawianego tematu, czyż nie?”\\n\\n„Nic nie byłoby bardziej nieefektywne niż dodawanie do słów daremnych uczuć.”\\n\\n„Czy nie żal mu ich? Choćby ślad skruchy?”\\n\\n„Żadnego.”\\n\\n„Warunkiem wstępnym uczucia skruchy jest istnienie tych, którzy mogliby ją przyjąć.”\\n\\n„Ten warunek nie dotyczy mnie. Ergo, nie mam potrzeby ulegać takim sentymentom.”\\n\\nW nagraniu badacz dalej odpowiadał na pytania z płaskim dystansem.\\n\\nNagranie urwało się w ostrym, szarpiącym szumie, zostawiając po sobie pustą ciszę.",
+      "kr_sha256": "1c57a69b2c40814b37479e234a8d36f5573a4d9943d407075cc06c18aab464bf",
+      "en_sha256": "8a160f042c312fb43cc66a8236966eb5c664b731a8f41c1102d9b23594fdfbe9",
+      "origin": "ai"
+    },
+    "dataList[id=971087].options[#1].message": {
+      "pl": "Odpuszczamy.",
+      "kr_sha256": "0e067c4551d4e3a8737a09ff7aa2e968cb2f71aa7622dd80227d9c58fb034eb6",
+      "en_sha256": "d62d5a38472fbd70949a25fbec720f106c83099c1f302f6c6179f69c57cf0795",
+      "origin": "ai"
+    },
+    "dataList[id=971087].options[#1].result[#0]": {
+      "pl": "Czasem najlepszą opcją jest się wycofać.\\n\\nPostanawiamy ruszać dalej bez odtwarzania nagrania.",
+      "kr_sha256": "60c33a98c5ac35f6874daf52d1ab4b2afd42841735c4d8ffed1422c46829757e",
+      "en_sha256": "405d89557c4e71a655431e5a3d65fcbff18ad6c21cb14169058e15b1ad6f0b1f",
+      "origin": "ai"
+    },
+    "dataList[id=97108801].desc": {
+      "pl": "„Jeszcze jeden obrót? Podwójna nagroda tym razem.”\\n„Wyjdź. Jeśli. Nie. Chcesz.”",
+      "kr_sha256": "447cced489b7a1287403cac20129a836afeb7a504c396fe51ed3b174a65e64f8",
+      "en_sha256": "558123d9708673375259ace2717ba2e0f650a06e5fe529af57c30cf9fa99eefb",
+      "origin": "ai"
+    },
+    "dataList[id=97108801].name": {
+      "pl": "Powracająca Wiara i Przyrzeczenie 2",
+      "kr_sha256": "f0f545487ef6b5069de366d61b3b638eb99d0a7117d6939bf1389b63ca2685b3",
+      "en_sha256": "2aaab6a0cd5791037b475393480818f669e0cf0d4cba42f147455650044d1fe3",
+      "origin": "ai"
+    },
+    "dataList[id=97108801].options[#0].message": {
+      "pl": "Kręcimy ruletką dalej.",
+      "kr_sha256": "4dfc42fcd54801063aebdab1ab319b574ead2738ce6064c7b45179e88c5b023c",
+      "en_sha256": "253e5e2b0f5ebe59a2e32848e69c1d6dbc7ff13f8237a8059b64020fb198ab9d",
+      "origin": "ai"
+    },
+    "dataList[id=97108801].options[#0].messageDesc": {
+      "pl": "Wybierz, by zdobyć lub stracić Cost",
+      "kr_sha256": "e5e79d02fcbee97fadc90e4913a3264fa96c26635ca26386392416a57f2db165",
+      "en_sha256": "e25bfdf897478b175db0fbdd786649c15d659a5dc76613dd8dd5c52bb6709bec",
+      "origin": "ai"
+    },
+    "dataList[id=97108801].options[#0].result[#0]": {
+      "pl": "Nie możemy oderwać wzroku od kręcącej się ruletki.\\n\\nRuletka zatrzymuje się tuż przed przeskoczeniem żółtego pola.\\n\\n„Och, wygrana!”\\n„Ty. Szczęściarz.”",
+      "kr_sha256": "56029a8d18bbf63c67d42f38bc773f564fe1973b42f0552da710eb982f112486",
+      "en_sha256": "dada755aa3a72526c5d66199116ba58284cae9c8994994c3422a6db7624db58c",
+      "origin": "ai"
+    },
+    "dataList[id=97108801].options[#0].result[#1]": {
+      "pl": "Nie możemy oderwać wzroku od kręcącej się ruletki.\\n\\nRuletka zatrzymuje się tuż przed przeskoczeniem błękitnego pola.\\n\\n„Ty. Pudło. Wynoś się.”\\n„Szkoda, to pudło. Co oznacza brak nagrody.”\\n\\nWyrzucono nas z komnaty z pustymi rękami.",
+      "kr_sha256": "bf3e3eca6de273437f5c4f3d81302a41adeb96ba6754ecdf32bc1338d4f7a0c7",
+      "en_sha256": "5ddf344736fc532310a2e5c155045040a9bcb2016aad3b68870ce90d2edcff75",
+      "origin": "ai"
+    },
+    "dataList[id=97108801].options[#1].message": {
+      "pl": "Przerywamy.",
+      "kr_sha256": "34129af3a6ebccdcdcd87cbd929d19a56ddd12c1f38789eeb79aea8c2bb5758a",
+      "en_sha256": "8dfd80ba047e575b1a31bffa865145de0b7e909ecc2e6c61955e4c98f7b254bf",
+      "origin": "ai"
+    },
+    "dataList[id=97108801].options[#1].messageDesc": {
+      "pl": "Wybierz, by zdobyć Cost",
+      "kr_sha256": "3199c6e544fc49fbc65eb157eed90aa393ce34a5e68796fa0cc46a004dd26e17",
+      "en_sha256": "8266e5ec134eb2818bf1328ba99308419fc39c8374a02c7a3e4bbd77d00f02b4",
+      "origin": "ai"
+    },
+    "dataList[id=97108801].options[#1].result[#0]": {
+      "pl": "„Mądry wie, kiedy skończyć.”\\n„Mądry. W ogóle. Nie. Gra.”\\n\\nRuletka przestaje przyciągać mój wzrok magnetycznym urokiem.\\n\\nWychodzimy z pokoju z workiem gotówki w dłoni.",
+      "kr_sha256": "7596abb688fbdb993fbdb3527d5f88e729c398546c80fef5c789664fff4cc396",
+      "en_sha256": "cb7e764f23c8d6bae83baa7a65a564ed1c0f25559115463a0eb2225086ee92b4",
+      "origin": "ai"
+    },
+    "dataList[id=97108801].options[#2].message": {
+      "pl": "Mówimy „Chcemy tę ruletkę”.",
+      "kr_sha256": "33cc26ee90db2b10268aaca1ab6b563d0eba1036b12b039c8375bc1db16d0c93",
+      "en_sha256": "e1f50ebd46d407901c8710589a23dc73b03ccbe93ddee27980622ef41c49c0b7",
+      "origin": "ai"
+    },
+    "dataList[id=97108801].options[#2].messageDesc": {
+      "pl": "Wybierz, by zdobyć podarunek E.G.O",
+      "kr_sha256": "44d4bca2b15d6f57114a7b305a0acadbd5798c13e45b3fe70bbf71f6de66376e",
+      "en_sha256": "5b121a4223be7733cc6fd776c6027de36eb0a1c2ed6169314da5a8995cb17d17",
+      "origin": "ai"
+    },
+    "dataList[id=97108801].options[#2].result[#0]": {
+      "pl": "„Nie. Ma. Takich. Reguł.”\\n„To byłby dość interesujący wybór.”\\n\\nDziwaczne stwory przez chwilę brzęczały swymi puzzlami, po czym zniknęły wewnątrz ruletki.\\n\\nPodnosimy ruletkę i ruszamy w dalszą drogę.",
+      "kr_sha256": "696fc609dd584a51a5b8a0103f073bc117be7a193805c341d03efe5b796939bd",
+      "en_sha256": "0cde2dd2806c9c0b93c9adf6d12d81e197c0fa8568c3a1c0ffc0c768f706d4ae",
+      "origin": "ai"
+    },
+    "dataList[id=97108802].desc": {
+      "pl": "„Może jeszcze jedna ostatnia partia?”\\n„Pamiętaj. Zawsze. Z umiarem.”",
+      "kr_sha256": "9728374876ad6cdced96dffaa28a27b8d7fcc2d57e58bb9a359ab846ae628901",
+      "en_sha256": "7db2864021511352de753da4291aa9f7153a6a2ae45ca4fdbabfc051b5c07b3f",
+      "origin": "ai"
+    },
+    "dataList[id=97108802].name": {
+      "pl": "Powracająca Wiara i Przyrzeczenie 3",
+      "kr_sha256": "a4cdc5949b47d8f765f0dd62ca2df6707eadc52a8729751d1b6de0560e6fa068",
+      "en_sha256": "3228aa21f2f5280e6b780a6a743200bf8efb888da67d8ec2f292b08ea39f5494",
+      "origin": "ai"
+    },
+    "dataList[id=97108802].options[#0].message": {
+      "pl": "Kręcimy ruletką dalej.",
+      "kr_sha256": "4dfc42fcd54801063aebdab1ab319b574ead2738ce6064c7b45179e88c5b023c",
+      "en_sha256": "253e5e2b0f5ebe59a2e32848e69c1d6dbc7ff13f8237a8059b64020fb198ab9d",
+      "origin": "ai"
+    },
+    "dataList[id=97108802].options[#0].messageDesc": {
+      "pl": "Wybierz, by zdobyć lub stracić Cost",
+      "kr_sha256": "e5e79d02fcbee97fadc90e4913a3264fa96c26635ca26386392416a57f2db165",
+      "en_sha256": "e25bfdf897478b175db0fbdd786649c15d659a5dc76613dd8dd5c52bb6709bec",
+      "origin": "ai"
+    },
+    "dataList[id=97108802].options[#0].result[#0]": {
+      "pl": "Nie możemy oderwać wzroku od kręcącej się ruletki.\\n\\nRuletka zatrzymuje się tuż przed przeskoczeniem żółtego pola.\\n\\n„Czyste zwycięstwo!”\\n„Ostatni. Okruch. Szczęścia. Nie. Wracaj. Tu.”\\n\\nW chwili, gdy bierzemy ciężki worek gotówki, ruletka i dziwaczne stwory znikają.",
+      "kr_sha256": "1ba05d7e679d5b342bdb04549dc3caa47afd0cdf848883e5982feddc831f8d3d",
+      "en_sha256": "a6a3d5d4e024dac42ecec88781e95905dd423ff78b6e944f602e6a49a87cbffd",
+      "origin": "ai"
+    },
+    "dataList[id=97108802].options[#0].result[#1]": {
+      "pl": "Nie możemy oderwać wzroku od kręcącej się ruletki.\\n\\nRuletka zatrzymuje się tuż przed przeskoczeniem błękitnego pola.\\n\\n„Szkoda, to pudło. Co oznacza brak nagrody.”\\n„Miałem. Przeczuwanie. Nie. Wracaj. Tu.”\\n\\nWyproszono nas stamtąd z pustymi rękami.",
+      "kr_sha256": "64341a416f839e1431af33b02921dcfcfb862256fcbfd0f2fe7073dda0a7f38d",
+      "en_sha256": "d63d6190bf1cdd85ec694b8e6155b89bf1c64ebc676420208839748f2f838617",
+      "origin": "ai"
+    },
+    "dataList[id=97108802].options[#1].message": {
+      "pl": "Przerywamy.",
+      "kr_sha256": "34129af3a6ebccdcdcd87cbd929d19a56ddd12c1f38789eeb79aea8c2bb5758a",
+      "en_sha256": "8dfd80ba047e575b1a31bffa865145de0b7e909ecc2e6c61955e4c98f7b254bf",
+      "origin": "ai"
+    },
+    "dataList[id=97108802].options[#1].messageDesc": {
+      "pl": "Wybierz, by zdobyć Cost",
+      "kr_sha256": "3199c6e544fc49fbc65eb157eed90aa393ce34a5e68796fa0cc46a004dd26e17",
+      "en_sha256": "8266e5ec134eb2818bf1328ba99308419fc39c8374a02c7a3e4bbd77d00f02b4",
+      "origin": "ai"
+    },
+    "dataList[id=97108802].options[#1].result[#0]": {
+      "pl": "„Mądry wie, kiedy skończyć.”\\n„Mądry. W ogóle. Nie. Gra.”\\n\\nRuletka przestaje przyciągać mój wzrok magnetycznym urokiem.\\n\\nWychodzimy z pokoju z workiem gotówki w dłoni.",
+      "kr_sha256": "7596abb688fbdb993fbdb3527d5f88e729c398546c80fef5c789664fff4cc396",
+      "en_sha256": "cb7e764f23c8d6bae83baa7a65a564ed1c0f25559115463a0eb2225086ee92b4",
+      "origin": "ai"
+    },
+    "dataList[id=971088].desc": {
+      "pl": "Natrafiamy na dwie dziwaczne istoty, stojące po dwóch stronach stołu ze starą ruletką.\\n\\n„Zachęcamy zagrać? Ci, którym sprzyja fortuna, mogą liczyć na nagrodę.”\\n„Przegrana. Bez nagrody. Wyjdź. Niechcesz.”\\n\\nStara ruletka, na którą wskazują, wygrawerowana jest dziwnymi symbolami.\\n\\nNie potrafimy pojąć symboli, ale coś w nich przyciąga wzrok.\\n\\nCo zrobimy?",
+      "kr_sha256": "2f710ab2ffdadc79ad10cdb27a8f371af26c248051d84d8c7ab457e8f0b9b3c2",
+      "en_sha256": "426f33e876b3e4431b62800a33e6a4b53f398baaf64f41f88ced6d6d035014b3",
+      "origin": "ai"
+    },
+    "dataList[id=971088].name": {
+      "pl": "Powracająca Wiara i Przyrzeczenie",
+      "kr_sha256": "4d4fd796f5a1636d44fdc6e583ee9f507d6c1876f613292c4c3c7b1a0cfce141",
+      "en_sha256": "764f22852bb7b213e6f948ac541043869eadd3e9f8c242d1c3d9418fae37293b",
+      "origin": "ai"
+    },
+    "dataList[id=971088].options[#0].message": {
+      "pl": "Kręcimy ruletką.",
+      "kr_sha256": "31d05ce31beef64fa1685239dd980c48589cc6b568ec1216389ec924c78c280e",
+      "en_sha256": "e80a13d3aed14101316a6b342af3ba75bfd03b6509e54430c87d25edfa836e15",
+      "origin": "ai"
+    },
+    "dataList[id=971088].options[#0].messageDesc": {
+      "pl": "Wybierz, by zdobyć lub stracić Cost",
+      "kr_sha256": "e5e79d02fcbee97fadc90e4913a3264fa96c26635ca26386392416a57f2db165",
+      "en_sha256": "e25bfdf897478b175db0fbdd786649c15d659a5dc76613dd8dd5c52bb6709bec",
+      "origin": "ai"
+    },
+    "dataList[id=971088].options[#0].result[#0]": {
+      "pl": "Nie możemy oderwać wzroku od kręcącej się ruletki.\\n\\nRuletka zatrzymuje się tuż przed przeskoczeniem żółtego pola.\\n\\n„Och, wygrana!”\\n„Ty. Szczęściarz.”",
+      "kr_sha256": "56029a8d18bbf63c67d42f38bc773f564fe1973b42f0552da710eb982f112486",
+      "en_sha256": "dada755aa3a72526c5d66199116ba58284cae9c8994994c3422a6db7624db58c",
+      "origin": "ai"
+    },
+    "dataList[id=971088].options[#0].result[#1]": {
+      "pl": "Nie możemy oderwać wzroku od kręcącej się ruletki.\\n\\nRuletka zatrzymuje się tuż przed przeskoczeniem błękitnego pola.\\n\\n„Ty. Pudło. Wynoś się.”\\n„Szkoda, to pudło. Co oznacza brak nagrody.”\\n\\nWyrzucono nas z komnaty z pustymi rękami.",
+      "kr_sha256": "bf3e3eca6de273437f5c4f3d81302a41adeb96ba6754ecdf32bc1338d4f7a0c7",
+      "en_sha256": "5ddf344736fc532310a2e5c155045040a9bcb2016aad3b68870ce90d2edcff75",
+      "origin": "ai"
+    },
+    "dataList[id=971088].options[#1].message": {
+      "pl": "Przerywamy.",
+      "kr_sha256": "34129af3a6ebccdcdcd87cbd929d19a56ddd12c1f38789eeb79aea8c2bb5758a",
+      "en_sha256": "8dfd80ba047e575b1a31bffa865145de0b7e909ecc2e6c61955e4c98f7b254bf",
+      "origin": "ai"
+    },
+    "dataList[id=971088].options[#1].result[#0]": {
+      "pl": "„Mądre. Wybór.”\\n„A więc okazujesz się tchórzem.”\\n\\nUciekamy z komnaty.",
+      "kr_sha256": "a0d9850a12a8a0f90aebc69200fb35e019ec9d34e52a6c5b7588ebdf8983b3c8",
+      "en_sha256": "0d58432b55f953a678c8d51d70209a4400746719c6b0a7a138cabe1e9e731d6f",
+      "origin": "ai"
+    },
+    "dataList[id=971089].desc": {
+      "pl": "„Eunbong's Bar & Fryers!”\\n„Wybierz 555-0102-0386-2664! To 555-0102-Zero-EUN-BONG!”\\n\\nRuszyliśmy za dziwaczną, wciągającą melodią reklamową i znaleźliśmy się przed jakby znajomą maszyną.\\n\\n„Hej, to maszyna z chwytakiem. A w środku... Hę, to są...”\\n<... Czemu tu są maskotki Bongy?>\\n„Czy ten człowiek nie mówił, że ta, którą nam dał, jest bezcennym, jedynym w swoim rodzaju skarbem? Że nie ma nic podobnego?”\\n„... Takie przyrzeczenia mają bardzo małą wagę w Dungeonie Zwierciadlanym.”\\n„Mm. Może to jeszcze niezidentyfikowana osobliwość tego doświadczenia.”\\n„Stójcie, patrzcie na tamtą maskotkę—przez szwy przeświciło mi się złoto! W tych rzeczach na pewno są pieniądze!\\n\\nW maszynie z chwytakiem widać maskotki Bongy o różnych wzorach.\\nKtórą celować?",
+      "kr_sha256": "e5a51b4b9fd4f6754c90f553258dace80383e51086263bd6224c422c306de9f9",
+      "en_sha256": "154d7c1f28551102d84addf0112e666e641dd2a4902efecec57936ee16326b64",
+      "origin": "ai"
+    },
+    "dataList[id=971089].name": {
+      "pl": "Wspomnienie Dróbem",
+      "kr_sha256": "25d5647e22b119002b5e4dde52765757c4952fae9a04086185b31ed388d992e3",
+      "en_sha256": "6ad91c0a4452f8d488d217fdc008d99d657a773f987970eff271b178fb288dc6",
+      "origin": "ai"
+    },
+    "dataList[id=971089].options[#0].message": {
+      "pl": "Pobieramy małą maskotkę Bongy.",
+      "kr_sha256": "f46095ec9ecc1b80b178bc8da9a674473d325d3caaba1c0bebacd44a626576c1",
+      "en_sha256": "10d1c76776fecb3667ffc6ff3e1b8c1463b2d5dd52c182c008c222a376823999",
+      "origin": "ai"
+    },
+    "dataList[id=971089].options[#0].messageDesc": {
+      "pl": "Wybierz, by zdobyć Cost",
+      "kr_sha256": "95c55846a0f9e6b2b4028fa895dc4a4b27c8b36a7b0584ebc114854797b64775",
+      "en_sha256": "8266e5ec134eb2818bf1328ba99308419fc39c8374a02c7a3e4bbd77d00f02b4",
+      "origin": "ai"
+    },
+    "dataList[id=971089].options[#0].result[#0]": {
+      "pl": "Mała maskotka Bongy powinna być łatwym łupem.\\n\\nOstrożnie prowadzę chwytak nad maskotkami i chwytam małą maskotkę z najwyższą pieczołowitością... i jakoś zdołała dotrzeć do zsypu, nie spadając po drodze. Głęboki, metaliczny <i>bęc</i> rozbrzmiewa z wyjścia.\\n\\n„Brzmi ciężko. Ciekawe, czy coś drogocennego jest w środku?”\\n„No jasne! Nie widziałeś złotego odblasku? Daj to, Dante!”\\n„Co ty wyprawiasz—”\\n„Wetnę jej brzuch!”\\n„Mały Pan Bongy!!!!!!”\\n\\nJeden z Grzeszników rozcina brzuch maskotki Bongy, i monety zaczynają się wysypywać.\\nDopóki liczyliśmy monety, melodia powoli cichła, i wkrótce zniknęła razem z maszyną.",
+      "kr_sha256": "254c9ce8aba23a85904365f441cd634b65978233207ea613afb6c68b8897cd96",
+      "en_sha256": "bab539bf9e0319eb69e1c11fae3977f58f9e79b485448d808cd839a2f308f180",
+      "origin": "ai"
+    },
+    "dataList[id=971089].options[#1].message": {
+      "pl": "Pobieramy średniej wielkości maskotkę Bongy.",
+      "kr_sha256": "6193fb918022571f15276c2df0ce63007aaea5286970cb093d3ca17049a0de06",
+      "en_sha256": "15c053d0bdfb4f3525edcffa38035ad5b7288c21729de4525f2508dc7ee25e1f",
+      "origin": "ai"
+    },
+    "dataList[id=971089].options[#1].messageDesc": {
+      "pl": "Wybierz, by zdobyć Cost (szansa na dodatkowy Cost)",
+      "kr_sha256": "fcc2dad7d741ecefbe2a3ec6ae078b1fbd5362b4f43e452a8bff39d44f3bbcf6",
+      "en_sha256": "332e5234a2570c49d57c2f58d9967c59a1fe959c8be63626cb91c9d3aeb5d13d",
+      "origin": "ai"
+    },
+    "dataList[id=971089].options[#1].result[#0]": {
+      "pl": "Dostrzegamy średniej wielkości maskotkę Bongy w dobrym miejscu do wybrania i postanawiamy spróbować szczęścia.\\n\\nOstrożnie prowadzę chwytak nad maskotkami i chwytam średnią maskotkę z najwyższą pieczołowitością... i jakoś zdołała dotrzeć do zsypu, nie spadając po drodze. Głęboki, metaliczny <i>bęc</i> rozbrzmiewa z wyjścia. <i>Podwójnie.</i>\\n\\n„Oho... Obok wybranej Bongy tkwi Bongy mniejszych gabarytów; rzeczywiście, przysłowie „dwie pieczenie na jednym ogniu” byłoby tu najstosowniejsze. Nie dość, że oba ptaki dały nam strawę, jeszcze i bogactwo.”\\n<Coś tam brzęczy. Może monety?>\\n„Myślisz? Daj to, Dante!”\\n„Co ty wyprawiasz—”\\n„Wetnę ich brzuchy!”\\n„Mały Pan Bongy! I Najmniejszy Pan Bongy!!!!!”\\n\\nJeden z Grzeszników rozcina brzuchy obu maskotek Bongy, i monety zaczynają się wysypywać.\\nDopóki liczyliśmy monety, melodia powoli cichła, i wkrótce zniknęła razem z maszyną.",
+      "kr_sha256": "85777b6b0a0003f54ad976b4370edac6fff102faed87d218e5568111f17aa199",
+      "en_sha256": "e30e639d951514bda0ef60ae1d42126bcb13a33ab6d183d4d25caae225af84b9",
+      "origin": "ai"
+    },
+    "dataList[id=971089].options[#1].result[#1]": {
+      "pl": "Ostrożnie prowadzę chwytak nad maskotkami i chwytam średnią maskotkę z najwyższą pieczołowitością... lecz jakoś zaklinowała się w zsypie.\\nNa szczęście mała maskotka tuż obok wypadła ze zsypu z głuchym stuknięciem.\\n\\n„Naderwana... Chyba zaklinowała się, zanim wypadła ze zsypu.”\\n„Hm? Ej, daj to, Dante!\\n„Co ty wyprawiasz—”\\n„Maskotka jest nabita monetami. Szczęście!”\\n\\nJeden z Grzeszników rozcina brzuch maskotki Bongy, i monety zaczynają się wysypywać.\\nDopóki liczyliśmy monety, melodia powoli cichła, i wkrótce zniknęła razem z maszyną.",
+      "kr_sha256": "36890c2396c7cf32e36b162cfb5ce35e9341674cae7063ed880e52585200c13b",
+      "en_sha256": "9a7d6f4e43d0d89869c66b2d1128fd61353034e2d598c5b8cdedcbf08def0b95",
+      "origin": "ai"
+    },
+    "dataList[id=971089].options[#2].message": {
+      "pl": "Pobieramy ogromną maskotkę Bongy.",
+      "kr_sha256": "e86f011914ccd530c209e9dcaf16221a7d8e09ab2ee4223484a8ca3a2f14f183",
+      "en_sha256": "6f2484bbfe42515bfaffe6b2fa04358016cb7f190a610e77f2909b6dbc945245",
+      "origin": "ai"
+    },
+    "dataList[id=971089].options[#2].messageDesc": {
+      "pl": "Wybierz, by zdobyć Cost (szansa na dodatkowy Cost)",
+      "kr_sha256": "fcc2dad7d741ecefbe2a3ec6ae078b1fbd5362b4f43e452a8bff39d44f3bbcf6",
+      "en_sha256": "332e5234a2570c49d57c2f58d9967c59a1fe959c8be63626cb91c9d3aeb5d13d",
+      "origin": "ai"
+    },
+    "dataList[id=971089].options[#2].result[#0]": {
+      "pl": "Czy ten chuderlawy chwytak zdoła w ogóle unieść tę potężną maskotkę Bongy?\\n\\nNie miałem pewności, lecz ostrożnie prowadziłem chwytak i mimo wszystko spróbowałem pociągnąć.\\n\\nGłęboki metaliczny łomot rozbrzmiewa z zsypu nagród, gdy lalka wpadła do środka.\\n\\n„F-fie! Szwy Małego Pana Bongy całkowicie pękły!\\n„Nie zdołał znieść wstrząsu upadku.”\\n„Stójcie, popatrzcie! Coś wylewa się ze szwów~ Hej, to pieniądze!”\\n\\nZgarnęliśmy monety natłoczone wewnątrz lalki.\\nDopóki zajmowaliśmy się monetami, melodia powoli cichła, i wkrótce zniknęła razem z maszyną.",
+      "kr_sha256": "2d523133d38be3babc06e4a2b1a555aaa7cbbcb65c4d38fb9b6332c80e5d2e4d",
+      "en_sha256": "280f92fec6073ac8b6254ee61dba1f96d778d73eb37a8d6e82d7611be19c7df4",
+      "origin": "ai"
+    },
+    "dataList[id=971089].options[#2].result[#1]": {
+      "pl": "Czy ten chuderlawy chwytak zdoła w ogóle unieść tę potężną maskotkę Bongy?\\n\\nNie miałem pewności, lecz ostrożnie prowadziłem chwytak i mimo wszystko spróbowałem pociągnąć.\\n\\nZe zsypu nagród dobiega brzęczący dźwięk, gdy lalka wpadła do środka.\\n\\n„Nie schodzi... Chyba jest zaklinowana.”\\n„Szwy musiały pójść na stronę—monety się sypią.”\\n<Podnieśmy je chociaż.>\\n\\nDopóki liczyliśmy monety, melodia powoli cichła, i wkrótce zniknęła razem z maszyną.",
+      "kr_sha256": "a81b2fec97394872b9b685e287656f26be0ebd06f9da819af4744694774f59a5",
+      "en_sha256": "51a95fc984713d9c2ca30687792c837185a5d23a81ce2e7a579df519d85a2592",
+      "origin": "ai"
+    },
+    "dataList[id=971110].desc": {
+      "pl": "„Uhm, wybaczcie...”\\n\\nGdy leniwie rozglądaliśmy się po ulicach S Corp., młody człowiek, po chwili krępującej się i wahania, podszedł do nas i poprosił o pomoc.\\n\\nMłodzieniec wyjaśnił, że pragnąc podnieść własny stan, zdawał Egzamin Królewski—odpowiednik państwowej polityki zatrudnienia w S Corp.—i zdobył sobie wysoką ocenę.\\n\\nI tam zaczęły się jego kłopoty; o ile wiedział, ludzie, którzy zdali egzamin z rozmachem jak on, mieli pokryte koszty podróży do domu i mieli mieć przydzielonego przewodnika. Lecz chyba coś poszło nie tak, bo gdy opuszczał teren egzaminu, nikt nie był tam, by go odprowadzić.\\n\\nZdezorientowany nieoczekiwanym obrotem spraw, błądził od terenu egzaminu w poszukiwaniu przewodnika, stracił orientację i znalazł się w tych zaułkach.\\n\\nPyta, czy moglibyśmy pomóc mu z drogą... Co zrobimy?",
+      "kr_sha256": "908375d8b9c778c3b1d512d1f33e13d4cfe1c8fa130dfa96e8fc9898a221e07e",
+      "en_sha256": "ef06fdd9fb743f681de1f8c24b2f01e3b443ec50dca422576ee3362a646351fa",
+      "origin": "ai"
+    },
+    "dataList[id=971110].name": {
+      "pl": "Przeszłość Kima w bambusowym kapeluszu 1",
+      "kr_sha256": "35761338348875f33c1c7c897ffe622ea13ab56758f7ba6fabb86fc52e511179",
+      "en_sha256": "362ff5651f0449824e93ae8d34590dc2eb9a9fe31b5d9e00221f1ca7b4346f0b",
+      "origin": "ai"
+    },
+    "dataList[id=971110].options[#0].message": {
+      "pl": "„Przykro mi, my też tu po raz pierwszy.”",
+      "kr_sha256": "4ca3a36fca9ddd6f42cfdc083de25fbfcc63895a26c1591787d93ae7ed6f2f23",
+      "en_sha256": "0bc9ffda5b416ab4e1a9971c4b926dfab595829c504bcb87b753960f07eb05bf",
+      "origin": "ai"
+    },
+    "dataList[id=971110].options[#0].messageDesc": {
+      "pl": "Brak specjalnego efektu",
+      "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
+      "origin": "ai"
+    },
+    "dataList[id=971110].options[#0].result[#0]": {
+      "pl": "„Ach, wy również nie znacie tych ulic?”\\n\\nMłodzieniec odszedł, cmokając językiem z rozczarowania.\\n\\n„... Hmm.”\\n\\nLedwie młodzieniec zniknął nam z oczu, Bamboo-hatted Kim, który przemykał z tyłu grupy, nagle westchnął głęboko.\\n\\n„Maście coś do powiedzenia, Mentorze?”\\n„Uh, to... ja. To ja jestem tamtym młodzieńcem.”\\n\\n... To nagłe wyznanie na chwilę zbiło Grzeszników z tropu.\\n\\n„Byłem wtedy zarozumiałym głupcem, który z dumą wąchał własne gazy, nie wiedząc, jak absurdalnie wygląda.”\\n„Egzamin polegał na napisaniu rozprawy o pewnym człowieku, który dopuścił się zdrady wobec S Corp. Pełen jak zwykle głupiej pewności siebie, napisałem im długi paszkwil poniżający zdrajcę, by taka hańba już nigdy nie splamiła naszej historii...”\\n„... i dopiero po powrocie do domu pojąłem, kim on był. Któżby się spodziewał, że «zdrajca», którego okrutnie obnażyłem w egzaminie, to był mój własny przodek?”\\n\\n„T-to dlatego nie staraliście się o urząd, nawet po zdaniu egzaminu, bo...”\\n\\n„Jak miałem się odważyć, Aeng-du? Czemu myślisz, że żaden przewodnik nie ochoczył się prowadzić mojego głupiego dawnego ja?”\\n„Bo wszyscy w S Corp. poza mną już wiedzieli, co zrobiłem, kim jestem—łopatą, która sprzedała imię własnego przodka, by zdać egzamin.”\\n\\nKim szemrał spokojnie, jakby dzielił się lekko śmiesznym żartem, po czym szedł przed nami...\\n\\n„Lecz nie musieli mnie sromić do złamania pędzla, bo sam zrobiłem to wcześniej.”\\n\\n... szybko ukrywając drżącą dłoń pod drugą.",
+      "kr_sha256": "2a21801b15673f90311109709837bb2bd6ff5d0d20c6abc01a6ad8aa453ad159",
+      "en_sha256": "549e0a6caa320289212b12ca4ae7466e7cd2e9e034287fb3d2c6c921848960df",
+      "origin": "ai"
+    },
+    "dataList[id=971110].options[#1].message": {
+      "pl": "„Zapytam grupę, czy może nam pomóc.”",
+      "kr_sha256": "91084848d77ba1c196e6308ac94baaf6452ea37099534a6c09c5eb6525f0b364",
+      "en_sha256": "388dfe15dd73afb9d28ef39d4b0f1cf739efbb0ce2e3071d537de2146d428d25",
+      "origin": "ai"
+    },
+    "dataList[id=971110].options[#1].messageDesc": {
+      "pl": "Test z Przewagą Ochłoty i Dumy — podarunek E.G.O bez atrybutu.",
+      "kr_sha256": "8193bcb8258f770a925a2b18f35852476ed050e4ac0151f21c923a48efc52a58",
+      "en_sha256": "6dff7f5968bc4b21b335e6c8ff28cedfef8d2d87d32e247ad47621b8bd4b2540",
+      "origin": "ai"
+    },
+    "dataList[id=971111].desc": {
+      "pl": "Zmierzając ulicami S Corp., natrafiamy na młodego człowieka tulącego klingę, z pustym wzrokiem błądzącym po niebie.\\n\\n„... Ach.”\\n\\nNajwyraźniej nas wychwycił—odwrócił głowę w naszą stronę, przymierzył nas wzrokiem, po czym opadł z powrotem tam, gdzie siedział.\\n\\n„Przechodźcie obok. Nie zamierzam wam krzywdzić.”\\n\\nJego głos brzmi znajomo... lecz nie mogę przywołać, skąd go znam.\\n\\n„Nie szukaj objawienia w przepływających chmurach, bo nie mają odpowiedzi.”\\n\\nKim wystrzelił nieoczekiwanie, gdy mieliśmy mijać mężczyznę tulącego klingę.\\nA, więc tamten człowiek musi być...\\n\\n„... Czy mnie pan zna?”\\n„Czy trzeba cię znać, by dzielić się nieproszonymi radami? Ten nadgorliwy we mnie po prostu nie umie przejść obojętnie obok przegrywającej partii baduk.”\\n\\nMężczyzna rozszerzył oczy w krótkim zdziwieniu, po czym zaczął kontemplacyjnym głosem.\\n\\n„Jest pan graczem wyższego <i>danu</i> niż ja—to widać; więc jeśli pozwolicie, prosiłbym o radę.”\\n„Wstyd mi moich dawnych posunięć, bo były niehonorowe i zasługuje je wyśmianie; toteż zacząłem się zastanawiać, czy nie byłbym bardziej użyteczny jako klinga do wynajęcia...”\\n„Aż pewnego dnia człowiek o nieskalanej uczciwości, sprawiedliwa dusza, odnalazł mnie i poprosił, bym służył za jego klingę. Lecz obawiam się, że my brud może splamić i jego dłonie.”\\n„Co pan powie? Czy pan doradzi, bym skusił się na tę okazję i zagrał tę figurę? Albo...”",
+      "kr_sha256": "20ee5f51120a2c8654edf9ead80ee8dca2aaa332006eb9e01e95779281c7ddc6",
+      "en_sha256": "2edd6aaa8be98e7c3b42ec8d8a2f1ce36a70eda13b9abe60ff9f0c1ba0bcbb87",
+      "origin": "ai"
+    },
+    "dataList[id=971111].name": {
+      "pl": "Przeszłość Kima w bambusowym kapeluszu 2",
+      "kr_sha256": "01ceba7c1cb6dffecff6b52d690da54883de3cd79e7a81aff430c230b650a1c1",
+      "en_sha256": "4a339fdc438f8f3b4749b09c1cb642b2bc416f46c2f6024a115f3e43d9f247c8",
+      "origin": "ai"
+    },
+    "dataList[id=971111].options[#0].message": {
+      "pl": "Oddajemy odpowiedź Bamboo-hatted Kim.",
+      "kr_sha256": "8a0e50c33fd84e9d3fa6a72311b485febb04adea0f2557f2a2ba7b52f7e90659",
+      "en_sha256": "cad57432d9c21ff5e2d146965fd69ce33d9445661414bafab8800b734c40d2c1",
+      "origin": "ai"
+    },
+    "dataList[id=971111].options[#0].messageDesc": {
+      "pl": "Wybierz, by zdobyć podarunek E.G.O Cięcia",
+      "kr_sha256": "96b8814530b3a52bb8b63a3ea43bd7c2f247e84f0dd32b35bc819cf40008f4bb",
+      "en_sha256": "b7fbdb0e4fe7c6d08575cd6a080a4f15c4d9c0a524cf8e22d80dfdd12169f920",
+      "origin": "ai"
+    },
+    "dataList[id=971111].options[#0].result[#0]": {
+      "pl": "„Wstyd ci może być dawnych posunięć, no i co z tego?”\\n\\n„Jaki masz wybór, jeśli nie dalej układać kamienie, skoro partia nie ma litości cofnąć posunięcia?”\\n\\n„A jeśli prowadzenie tej partii sprawi, że stracę wszystkie moje terytoria?”\\n\\n„To wycofaj się z gry.”\\n„Dałeś z siebie wszystko do końca, a jeśli i tak gorzko kończy, cóż poradzisz? Najmniej, co możesz, to grać, aż partia zostanie przerwana.”\\n„I tak grasz, płynąc z nurtem, prawda?”\\n\\n„…….”\\n„Choć dopiero się poznaliśmy, zdaje się, że twój wzrok wnika aż w moje kości, nieznajomy.”\\n„Przyjmij to na znak podziękowania za twoje «mieszać».”\\n\\nŻarówka jakby zaświeciła mu w głowie; światło błysnęło w oczach mężczyzny, czyli Bamboo-hatted Kim z przeszłości, i zerwał się na nogi i pędem ruszył, lecz nie wcześniej, nie wręczywszy nam czegoś.\\n\\n„... Nie tak, byś i tak mógł cokolwiek zmienić w biegu tej przegranej partii.”\\nChyba słyszałem, jak szemrał Kim.",
+      "kr_sha256": "d89f112fdb8bca5b265d4525e012232de8e3c7f3c7f9ae5da14e4bc2a3a372aa",
+      "en_sha256": "3a914411e34c09687b1389258ab23e1f6cd337d61fa010ba09a09c1e43e0ba79",
+      "origin": "ai"
+    },
+    "dataList[id=971111].options[#1].message": {
+      "pl": "Oddajemy odpowiedź Grzesznikowi.",
+      "kr_sha256": "abe1600c3dee52015d5bf00e7e70da015d62a14408bd59cc5c8ec7f41abfcb81",
+      "en_sha256": "49653a6902f78a042267cf8ecda1a6547695a69bcce3aa442c5856107ea47e72",
+      "origin": "ai"
+    },
+    "dataList[id=971111].options[#1].messageDesc": {
+      "pl": "Test z Przewagą Lenistwa i Dumy — uzdrawia wybraną Tożsamość.",
+      "kr_sha256": "4abb08d42b28b0d8e50a8dbba83881650b0c9ea8bcb7c4d1756f9b3c85a5bed3",
+      "en_sha256": "216cf9650a820429f2210f8a7fdca004f416567f14b75aa59ac18cff42c342b6",
+      "origin": "ai"
+    },
+    "dataList[id=97111201].desc": {
+      "pl": "„Czyż nie przybyliście i wy odwiedzić go? Czyż nie jesteście tymi, którzy łączą się z nim w celu?”",
+      "kr_sha256": "7b59f7e3daadd5fa15ee89ba941de206a2c10e2620b9b569f6da6e69ddf4f3ef",
+      "en_sha256": "0fb329f87f75a078f7dca22898e30a64f7cc962929153c3851952f6ef08de1f0",
+      "origin": "ai"
+    },
+    "dataList[id=97111201].name": {
+      "pl": "Przeszłość Kima w bambusowym kapeluszu 3",
+      "kr_sha256": "561da61a3cbfb1b9efd40b5247754749a918101d757a9faf8495dd96d42f2684",
+      "en_sha256": "30d02916aa63929a2f3f44103a395afa82de8a74a22b11802caf1963c186bd19",
+      "origin": "ai"
+    },
+    "dataList[id=97111201].options[#0].message": {
+      "pl": "Mówimy, że nie.",
+      "kr_sha256": "4dc8e51b9c6176ef53023b6aa177ac0585c9df8ad6a3c67c2ff14c19b705fe43",
+      "en_sha256": "df6afaf72d561aedbe07733c0e25f142fb70ddf4ae48620d724db145ca6e37c5",
+      "origin": "ai"
+    },
+    "dataList[id=97111201].options[#0].messageDesc": {
+      "pl": "Brak specjalnego efektu",
+      "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
+      "origin": "ai"
+    },
+    "dataList[id=97111201].options[#0].result[#0]": {
+      "pl": "„... Nie jesteście?”\\n„W takim razie mogę... uznać was za nic innego jak szpiegów, którzy przeciekli do więzienia Królewskiego Dworu?”\\n\\nPędem zbywamy ucieczką, gdy kobieta, nie dawszy nam nawet sekundy na wyjaśnienie, rzuca się na nas z dobytą bronią.",
+      "kr_sha256": "1b417ee9dbccef96b3898a356e1c5257c6c0300254118ef467f70d2a8696f60c",
+      "en_sha256": "36e7c778c260356a4df71f67e4cc4c6db42ae85740e59c32d1ae928d1e1c8997",
+      "origin": "ai"
+    },
+    "dataList[id=97111201].options[#1].message": {
+      "pl": "Mówimy, że tak, i wyjaśniamy sytuację.",
+      "kr_sha256": "4d53eddce3932f2f1e6d3a3cb8630ec68a0863f734dddf75cfd604b2e595391b",
+      "en_sha256": "e6dad57345ef25df817c30e6c989ef706392e8ad6c9cc632175907e791b04716",
+      "origin": "ai"
+    },
+    "dataList[id=97111201].options[#1].messageDesc": {
+      "pl": "Test z Przewagą Żądzy i Dumy — podarunek E.G.O Cięcia.",
+      "kr_sha256": "766c9f2e4a4e210818e3bb915eb454fdd8b02784ffcbeb9c680c399dd5713f00",
+      "en_sha256": "32866a0ea430c65282871c60a2c8690b7fdc18b0112bf061ceb4f78754ed2d4c",
+      "origin": "ai"
+    },
+    "dataList[id=971112].desc": {
+      "pl": "Zauważam zarys figury, wpatrującej się bezmyślnie w ciemność nieoświetlonego więzienia.\\n\\n„Hah...”\\n\\nBamboo-hatted Kim wypuszcza westchnienie, lecz nim zdąży je w pełni wydychać...\\n\\n„Kto tam?!”\\n\\nOstry krzyk przecina stęchłe powietrze. Ktoś tu chyba nas wychwycił.\\n\\nCo zrobimy?",
+      "kr_sha256": "548968ceaa8787fabbce0dd1559fbb9a5e5fc5642a958034b1c77c4836176438",
+      "en_sha256": "ad70cf4dde86b46c2084ba83dc088ca1bb537234134c87ebb15589826fd39b89",
+      "origin": "ai"
+    },
+    "dataList[id=971112].name": {
+      "pl": "Przeszłość Kima w bambusowym kapeluszu 3",
+      "kr_sha256": "561da61a3cbfb1b9efd40b5247754749a918101d757a9faf8495dd96d42f2684",
+      "en_sha256": "30d02916aa63929a2f3f44103a395afa82de8a74a22b11802caf1963c186bd19",
+      "origin": "ai"
+    },
+    "dataList[id=971112].options[#0].message": {
+      "pl": "Twierdzimy, że jesteśmy współwięziennymi strażnikami śledzącymi więźnia.",
+      "kr_sha256": "5f7dfaeee9203e7ff45ff239743242eadc98683680673d2a5ca9b05a5514d903",
+      "en_sha256": "9e721059188b5a0ab4604cee0ce03c02d491d48fee54b1127a00fafc37c7df43",
+      "origin": "ai"
+    },
+    "dataList[id=971112].options[#0].messageDesc": {
+      "pl": "Brak specjalnego efektu",
+      "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
+      "origin": "ai"
+    },
+    "dataList[id=971112].options[#0].result[#0]": {
+      "pl": "„Chociaż trochę włożyć pracy w wasze kłamstwa, co?!”\\n\\nWidać, że udawanie więziennych strażników tak jak my było kłamstwem zbyt łatwym do obalenia...\\n\\nPędem zbywamy ucieczką, gdy kobieta czerwona z gniewu goni nas z dobraną klingą.",
+      "kr_sha256": "67f5e1bcb04ef4da66696ae4e62c468e1f1bdbe7094ea50223239f09b0ab1d52",
+      "en_sha256": "468d4d2d1b2298ef2555fde05f62eab7a581cea20c5a6282525b4f0b303494c0",
+      "origin": "ai"
+    },
+    "dataList[id=971112].options[#1].message": {
+      "pl": "Dobieramy broń i stajemy w gotowości do walki.",
+      "kr_sha256": "8292a016b329446b1ca41f036e079015a5e753c970b159978aca83a5a48698bc",
+      "en_sha256": "e4df98ccacb37f56f95a42c2ebe39c43b17ad74476e94efe9ff11e8732b4e684",
+      "origin": "ai"
+    },
+    "dataList[id=971112].options[#1].messageDesc": {
+      "pl": "Zdobądź podarunek E.G.O Cięcia zależnie od następnego wyboru",
+      "kr_sha256": "cb09160b6373f49b326fd250a442d9d1fd787bcd663c3ab0ca64da6f4cb2be3b",
+      "en_sha256": "f77397e31a859ad61d9c84a55aa17f027a6f50c67ef1eb1dd4e51162424b8477",
+      "origin": "ai"
+    },
+    "dataList[id=971112].options[#1].result[#0]": {
+      "pl": "„... Nie jesteście więziennymi strażnikami.”\\n\\nKobieta, która nas zawołała, stała chwilę, niedbalo próbując nas wymierzyć, choć staliśmy z dobytą bronią. Potem szła ku nam krokiem, którego nie można nazwać agresywnym.\\n\\nLecz zamiast z nami gadać, zawołała figurę siedzącą w więzieniu.\\n\\n„Radzisz wyjaśnić? Kim oni są? I... co się wydarzyło?”\\n\\nJednostronna rozmowa trwała chwilę, gdy próbowała różnych kolejów pytań, by zagadać figurę w celi, lecz nie przyniosło to nic.\\n\\n„... Hah. Jakby gadać ze zwłoką dawno umarłą.”\\n\\nWypuściła zirytowane westchnienie, po czym odwróciła się do nas.",
+      "kr_sha256": "4f0d2ffa376ae9a551f426928c0a7f50042822aad26abc4af931cb38433c39f2",
+      "en_sha256": "57e2bbcb4cabe0c7785b795233caef7b068280b21fe3ae0ec1451b54ae3fce39",
+      "origin": "ai"
+    }
+  }
+}

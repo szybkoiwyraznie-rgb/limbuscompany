@@ -1,0 +1,172 @@
+{
+  "entries": {
+    "dataList[id=10].dialog": {
+      "pl": "Jasne, czemu nie. Ufasz mi, co?",
+      "kr_sha256": "58714ad82fa99bba3e7d4083ec367ba4d2e93b6fc33e1695dc22c064bd525b0c",
+      "en_sha256": "93bcdd4e06fae731c0a4f44c0325279567c582bd298184bbee4624c5ec17d776",
+      "origin": "ai"
+    },
+    "dataList[id=10].teller": {
+      "pl": "Rodion",
+      "kr_sha256": "16d8c1c1b63831d5fec78cf40edb5f5faccd0b57ef22652ab7e97c63209ad18b",
+      "en_sha256": "cdc363d53e27f293f3fe1d54db1fd9edf502feb4145e376ae79827225bc65143",
+      "origin": "ai"
+    },
+    "dataList[id=11].dialog": {
+      "pl": "Wygląda na to, że potrzeba tu odrobiiiiinki szczęścia.",
+      "kr_sha256": "608f257e67998b488ec3f6c7d84dd4d68ecff78f4522520a9f18a8933f103a83",
+      "en_sha256": "92e025d64b4773f4dd8050b569c20b56673f53f5d32e68cebdde2e0cb0374253",
+      "origin": "ai"
+    },
+    "dataList[id=11].teller": {
+      "pl": "Rodion",
+      "kr_sha256": "16d8c1c1b63831d5fec78cf40edb5f5faccd0b57ef22652ab7e97c63209ad18b",
+      "en_sha256": "cdc363d53e27f293f3fe1d54db1fd9edf502feb4145e376ae79827225bc65143",
+      "origin": "ai"
+    },
+    "dataList[id=12].dialog": {
+      "pl": "Mnie odpuszczajcie, okej?",
+      "kr_sha256": "dfc03207935ef91ab74694b4f6f537a9bc4015b1aca6b5953224e9e99ff4ddd9",
+      "en_sha256": "e952caa394b4ae2ba5ab61981cea2e7b129f11c40a93018a21ef9111683a5a6a",
+      "origin": "ai"
+    },
+    "dataList[id=12].teller": {
+      "pl": "Rodion",
+      "kr_sha256": "16d8c1c1b63831d5fec78cf40edb5f5faccd0b57ef22652ab7e97c63209ad18b",
+      "en_sha256": "cdc363d53e27f293f3fe1d54db1fd9edf502feb4145e376ae79827225bc65143",
+      "origin": "ai"
+    },
+    "dataList[id=13].dialog": {
+      "pl": "Ktoś inny by nie dał rady, mówię ci.",
+      "kr_sha256": "b2615078cb71a55e13188b4a35033463a8b5afb1e489e652715cc731bb1dae8f",
+      "en_sha256": "785274bbae055c7213c9db6606556396fbf44808aa4d8f8f0664d6508285bb26",
+      "origin": "ai"
+    },
+    "dataList[id=13].teller": {
+      "pl": "Rodion",
+      "kr_sha256": "16d8c1c1b63831d5fec78cf40edb5f5faccd0b57ef22652ab7e97c63209ad18b",
+      "en_sha256": "cdc363d53e27f293f3fe1d54db1fd9edf502feb4145e376ae79827225bc65143",
+      "origin": "ai"
+    },
+    "dataList[id=14].dialog": {
+      "pl": "No przecież ostrzegałam.",
+      "kr_sha256": "5f2432d82c0b48858acc0c37932065c30e2b2b0beb713b8011e3a7b763d91ea7",
+      "en_sha256": "27487e3af2e051f02d889d2fd499d5c77f1d28f2efc0c5273136355b6e534208",
+      "origin": "ai"
+    },
+    "dataList[id=14].teller": {
+      "pl": "Rodion",
+      "kr_sha256": "16d8c1c1b63831d5fec78cf40edb5f5faccd0b57ef22652ab7e97c63209ad18b",
+      "en_sha256": "cdc363d53e27f293f3fe1d54db1fd9edf502feb4145e376ae79827225bc65143",
+      "origin": "ai"
+    },
+    "dataList[id=1].dialog": {
+      "pl": "Patrz, utnę sobie rękę, jeśli jakoś sobie nie poradzę. Umowa?",
+      "kr_sha256": "93b007c2f931e4529f5f5d9de9bfd17649296936f1dd738d7f121023c4b023a0",
+      "en_sha256": "7e1b332de18ba9fda3eba64bd2c0acdb7782d987f6d00487d79f7c4280bb9b89",
+      "origin": "ai"
+    },
+    "dataList[id=1].teller": {
+      "pl": "Kurokumo Rodion",
+      "kr_sha256": "2975696f0dc57c44f63037af4dbe2b00f12fee1b9e9a5490154aceb08081b675",
+      "en_sha256": "cc0a438ce170857a9f52c0c3a0856e5515a0b79f6c959fb348ef8b27e1b69cdc",
+      "origin": "ai"
+    },
+    "dataList[id=2].dialog": {
+      "pl": "Szanse są ładne. Zostaw to mnie.",
+      "kr_sha256": "5edad00aa45b0374306668d6f256a83a87388a69ced7f89ab511d059fe0fe12b",
+      "en_sha256": "5102ea5b39a1759ffb6a4e1348fe0fc244755ba080735e671849589bd4f6ca2c",
+      "origin": "ai"
+    },
+    "dataList[id=2].teller": {
+      "pl": "Kurokumo Rodion",
+      "kr_sha256": "2975696f0dc57c44f63037af4dbe2b00f12fee1b9e9a5490154aceb08081b675",
+      "en_sha256": "cc0a438ce170857a9f52c0c3a0856e5515a0b79f6c959fb348ef8b27e1b69cdc",
+      "origin": "ai"
+    },
+    "dataList[id=3].dialog": {
+      "pl": "Jasne, czemu nie. Ufasz mi, co?",
+      "kr_sha256": "58714ad82fa99bba3e7d4083ec367ba4d2e93b6fc33e1695dc22c064bd525b0c",
+      "en_sha256": "93bcdd4e06fae731c0a4f44c0325279567c582bd298184bbee4624c5ec17d776",
+      "origin": "ai"
+    },
+    "dataList[id=3].teller": {
+      "pl": "Kurokumo Rodion",
+      "kr_sha256": "2975696f0dc57c44f63037af4dbe2b00f12fee1b9e9a5490154aceb08081b675",
+      "en_sha256": "cc0a438ce170857a9f52c0c3a0856e5515a0b79f6c959fb348ef8b27e1b69cdc",
+      "origin": "ai"
+    },
+    "dataList[id=4].dialog": {
+      "pl": "Wygląda na to, że potrzeba tu odrobiiiiinki szczęścia.",
+      "kr_sha256": "608f257e67998b488ec3f6c7d84dd4d68ecff78f4522520a9f18a8933f103a83",
+      "en_sha256": "92e025d64b4773f4dd8050b569c20b56673f53f5d32e68cebdde2e0cb0374253",
+      "origin": "ai"
+    },
+    "dataList[id=4].teller": {
+      "pl": "Kurokumo Rodion",
+      "kr_sha256": "2975696f0dc57c44f63037af4dbe2b00f12fee1b9e9a5490154aceb08081b675",
+      "en_sha256": "cc0a438ce170857a9f52c0c3a0856e5515a0b79f6c959fb348ef8b27e1b69cdc",
+      "origin": "ai"
+    },
+    "dataList[id=5].dialog": {
+      "pl": "Mnie odpuszczajcie, okej?",
+      "kr_sha256": "dfc03207935ef91ab74694b4f6f537a9bc4015b1aca6b5953224e9e99ff4ddd9",
+      "en_sha256": "e952caa394b4ae2ba5ab61981cea2e7b129f11c40a93018a21ef9111683a5a6a",
+      "origin": "ai"
+    },
+    "dataList[id=5].teller": {
+      "pl": "Kurokumo Rodion",
+      "kr_sha256": "2975696f0dc57c44f63037af4dbe2b00f12fee1b9e9a5490154aceb08081b675",
+      "en_sha256": "cc0a438ce170857a9f52c0c3a0856e5515a0b79f6c959fb348ef8b27e1b69cdc",
+      "origin": "ai"
+    },
+    "dataList[id=6].dialog": {
+      "pl": "Ktoś inny by nie dał rady, mówię ci.",
+      "kr_sha256": "b2615078cb71a55e13188b4a35033463a8b5afb1e489e652715cc731bb1dae8f",
+      "en_sha256": "785274bbae055c7213c9db6606556396fbf44808aa4d8f8f0664d6508285bb26",
+      "origin": "ai"
+    },
+    "dataList[id=6].teller": {
+      "pl": "Kurokumo Rodion",
+      "kr_sha256": "2975696f0dc57c44f63037af4dbe2b00f12fee1b9e9a5490154aceb08081b675",
+      "en_sha256": "cc0a438ce170857a9f52c0c3a0856e5515a0b79f6c959fb348ef8b27e1b69cdc",
+      "origin": "ai"
+    },
+    "dataList[id=7].dialog": {
+      "pl": "No przecież ostrzegałam.",
+      "kr_sha256": "5f2432d82c0b48858acc0c37932065c30e2b2b0beb713b8011e3a7b763d91ea7",
+      "en_sha256": "27487e3af2e051f02d889d2fd499d5c77f1d28f2efc0c5273136355b6e534208",
+      "origin": "ai"
+    },
+    "dataList[id=7].teller": {
+      "pl": "Kurokumo Rodion",
+      "kr_sha256": "2975696f0dc57c44f63037af4dbe2b00f12fee1b9e9a5490154aceb08081b675",
+      "en_sha256": "cc0a438ce170857a9f52c0c3a0856e5515a0b79f6c959fb348ef8b27e1b69cdc",
+      "origin": "ai"
+    },
+    "dataList[id=8].dialog": {
+      "pl": "Patrz, utnę sobie rękę, jeśli jakoś sobie nie poradzę. Umowa?",
+      "kr_sha256": "93b007c2f931e4529f5f5d9de9bfd17649296936f1dd738d7f121023c4b023a0",
+      "en_sha256": "7e1b332de18ba9fda3eba64bd2c0acdb7782d987f6d00487d79f7c4280bb9b89",
+      "origin": "ai"
+    },
+    "dataList[id=8].teller": {
+      "pl": "Rodion",
+      "kr_sha256": "16d8c1c1b63831d5fec78cf40edb5f5faccd0b57ef22652ab7e97c63209ad18b",
+      "en_sha256": "cdc363d53e27f293f3fe1d54db1fd9edf502feb4145e376ae79827225bc65143",
+      "origin": "ai"
+    },
+    "dataList[id=9].dialog": {
+      "pl": "Szanse są ładne. Zostaw to mnie.",
+      "kr_sha256": "5edad00aa45b0374306668d6f256a83a87388a69ced7f89ab511d059fe0fe12b",
+      "en_sha256": "5102ea5b39a1759ffb6a4e1348fe0fc244755ba080735e671849589bd4f6ca2c",
+      "origin": "ai"
+    },
+    "dataList[id=9].teller": {
+      "pl": "Rodion",
+      "kr_sha256": "16d8c1c1b63831d5fec78cf40edb5f5faccd0b57ef22652ab7e97c63209ad18b",
+      "en_sha256": "cdc363d53e27f293f3fe1d54db1fd9edf502feb4145e376ae79827225bc65143",
+      "origin": "ai"
+    }
+  }
+}

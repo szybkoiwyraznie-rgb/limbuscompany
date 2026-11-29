@@ -1,0 +1,148 @@
+{
+  "entries": {
+    "dataList[id=816601_failure_1].content": {
+      "pl": "<color=#ebcaa2>[{0}]</color> zyskuje %{2} [{1}]/% w następnej turze",
+      "kr_sha256": "a45674b295917141a0005f7fab4edbbb41a043da80c87f52715152ff447a8e9a",
+      "en_sha256": "1b7e1786f90041ff0626851ed0f30a9b132d40b0db2d6da6b86cee1b2affb611",
+      "origin": "ai"
+    },
+    "dataList[id=816601_failure_2].content": {
+      "pl": "<color=#ebcaa2>[{0}]</color> otrzymuje {1} obrażeń Poczytalności",
+      "kr_sha256": "a01c3ec3213bc833d676d54546382ecc289298b4696c6d8cb021c3a5f6db3337",
+      "en_sha256": "835307aff419d15a5da66963ea0f1910c0eb38b15dbcaf7b5fffd340fdacd6d2",
+      "origin": "ai"
+    },
+    "dataList[id=816601_success_1].content": {
+      "pl": "<color=#ebcaa2>[{0}]</color> zyskuje %{2} [{1}]/%",
+      "kr_sha256": "bf1c394a3fd34b44469cfc2b7a55708e7f219b4bea165fdd2ba458b451105f2d",
+      "en_sha256": "12ae64ed971d632c1e2ec0fd18fc871ea4f7914a1710a67c71a36292d23cbb93",
+      "origin": "ai"
+    },
+    "dataList[id=816601_success_2].content": {
+      "pl": "<color=#ebcaa2>[{0}]</color> zyskuje %{2} [{1}]/% w następnej turze",
+      "kr_sha256": "af5dd1b180542f68c20dc59ebf3a2a46a633bdc497194abc6be57344a01377e7",
+      "en_sha256": "1b7e1786f90041ff0626851ed0f30a9b132d40b0db2d6da6b86cee1b2affb611",
+      "origin": "ai"
+    },
+    "dataList[id=816602_failure_1].content": {
+      "pl": "<color=#ebcaa2>[{0}]</color> przywraca Rdzeniowi i Części {1} PŻ",
+      "kr_sha256": "343b6e95ff539a87d08460d9166886d8792d82c583d7b5b613fb9d75e264b9fc",
+      "en_sha256": "e20efdaaaa4306f86f0cd563b13312774cfb9bb9536b6e9f03a68b86fcf0be3b",
+      "origin": "ai"
+    },
+    "dataList[id=816602_failure_2].content": {
+      "pl": "<color=#ebcaa2>[{0}]</color> otrzymuje {1} obrażeń Poczytalności",
+      "kr_sha256": "a01c3ec3213bc833d676d54546382ecc289298b4696c6d8cb021c3a5f6db3337",
+      "en_sha256": "835307aff419d15a5da66963ea0f1910c0eb38b15dbcaf7b5fffd340fdacd6d2",
+      "origin": "ai"
+    },
+    "dataList[id=816602_success_1].content": {
+      "pl": "<color=#ebcaa2>[{0}]</color> zyskuje %{2} [{1}]/%",
+      "kr_sha256": "bf1c394a3fd34b44469cfc2b7a55708e7f219b4bea165fdd2ba458b451105f2d",
+      "en_sha256": "12ae64ed971d632c1e2ec0fd18fc871ea4f7914a1710a67c71a36292d23cbb93",
+      "origin": "ai"
+    },
+    "dataList[id=816602_success_2].content": {
+      "pl": "<color=#ebcaa2>[{0}]</color> odzyskuje {1} PŻ i {2} Poczytalności",
+      "kr_sha256": "21620fe0074d942a6193fff6e4a80dc1582d5527598dd0bcb7f46f72d0585704",
+      "en_sha256": "38f70d81e13f5a2ea3705dcdb3494f377d6f3589f7a48ef8b7142b2ff959a964",
+      "origin": "ai"
+    },
+    "dataList[id=817101_log_1_1].content": {
+      "pl": "<color=#ebcaa2>[{0}]</color> zyskuje %{2} [{1}]/%",
+      "kr_sha256": "2dffe3a741816bd7f897edb3f2d125931e645c42f404abd7dc3bb802519713e0",
+      "en_sha256": "12ae64ed971d632c1e2ec0fd18fc871ea4f7914a1710a67c71a36292d23cbb93",
+      "origin": "ai"
+    },
+    "dataList[id=817101_log_1_2].content": {
+      "pl": "<color=#ebcaa2>[{0}]</color> zyskuje %{2} [{1}]/% w następnej turze",
+      "kr_sha256": "a45674b295917141a0005f7fab4edbbb41a043da80c87f52715152ff447a8e9a",
+      "en_sha256": "1b7e1786f90041ff0626851ed0f30a9b132d40b0db2d6da6b86cee1b2affb611",
+      "origin": "ai"
+    },
+    "dataList[id=817302_failure_1].content": {
+      "pl": "<color=#ebcaa2>[{0}]</color> zyskuje %{2} {1}/% na pozostałą część Spotkania",
+      "kr_sha256": "0a2c3f4394cb9118f8caf796074630b43ed7223abacbeb6606c97d37f9a1d117",
+      "en_sha256": "cc70ddd68f266630192b5761d431180a43b3e86ca167ac4b8b9b0250f025b183",
+      "origin": "ai"
+    },
+    "dataList[id=817302_failure_2].content": {
+      "pl": "<color=#ebcaa2>Wszyscy Grzesznicy zyskują</color> {1} {0} na pozostałą część Spotkania",
+      "kr_sha256": "0a6209e1688a0e88cfbc6a6e9ea78032a539452b9505445f4d5f76194ea7c2b3",
+      "en_sha256": "b613d868ebc92c6312e7158066165ef257d189d6b12e69fd87a5118662d99971",
+      "origin": "ai"
+    },
+    "dataList[id=817302_success_1].content": {
+      "pl": "<color=#ebcaa2>Wszyscy Grzesznicy</color> odzyskują {0} Poczytalności",
+      "kr_sha256": "f4bb8206ca8c86af6b7ac6f52196c8505fcd6aaab156caced73410957dd659f2",
+      "en_sha256": "28d5f32968d729a5137adff84129ee5250ba00b5f3c9351f7c5f2785eeaa5141",
+      "origin": "ai"
+    },
+    "dataList[id=817302_success_2].content": {
+      "pl": "<color=#ebcaa2>[{0}]</color> zyskuje %{2} {1}/% na pozostałą część Spotkania",
+      "kr_sha256": "0a2c3f4394cb9118f8caf796074630b43ed7223abacbeb6606c97d37f9a1d117",
+      "en_sha256": "cc70ddd68f266630192b5761d431180a43b3e86ca167ac4b8b9b0250f025b183",
+      "origin": "ai"
+    },
+    "dataList[id=817302_success_3].content": {
+      "pl": "<color=#ebcaa2>Wszyscy Grzesznicy zyskują</color> %{1} {0}/% na pozostałą część Spotkania",
+      "kr_sha256": "60921f25d565943941ef31139cb4515426c23003230250e8e507a7b53236df3f",
+      "en_sha256": "3ec910f26efa0aa17c1e5db6873a2dbfa7c6a6561816216cc7bf5f8b9682d00f",
+      "origin": "ai"
+    },
+    "dataList[id=817304_failure_1].content": {
+      "pl": "[{0}] zyskuje %{3} {2}/% na {1} tur(y)",
+      "kr_sha256": "41becfaa66b2d4c7ced0d9631e85224bf9be5d088b61d8e113986e222eb204b0",
+      "en_sha256": "92a2e2ef4b8f59c2ca50d55fd02c04908b1c2e2e479a136f9c1db7ed701b3f37",
+      "origin": "ai"
+    },
+    "dataList[id=817304_failure_2].content": {
+      "pl": "Obie dłonie każdej Catherine zyskują %{2} {1}/% na {0} tur(y)",
+      "kr_sha256": "b70887fcecbbafaddc772fb58ec89c678a31de35cc2aa350dcc1f4e7e16bdb6d",
+      "en_sha256": "06f668b3ea84059a51094f952a229aeaf40ea9877b800224aeb952d824d9d6d8",
+      "origin": "ai"
+    },
+    "dataList[id=817304_success_1].content": {
+      "pl": "<color=#ebcaa2>[{0}]</color> odzyskuje {1} Poczytalności",
+      "kr_sha256": "c09c6d02ea03e443aff1030a39f4311d58670bf1915479fe249ff62fa34d84f5",
+      "en_sha256": "b379c1439ef68f993cc945aab8fffef33c8ba46f1a7c9540304f7c37629e15a7",
+      "origin": "ai"
+    },
+    "dataList[id=817304_success_2].content": {
+      "pl": "[{0}] zyskuje %{3} {2}/% na {1} tur(y)",
+      "kr_sha256": "41becfaa66b2d4c7ced0d9631e85224bf9be5d088b61d8e113986e222eb204b0",
+      "en_sha256": "92a2e2ef4b8f59c2ca50d55fd02c04908b1c2e2e479a136f9c1db7ed701b3f37",
+      "origin": "ai"
+    },
+    "dataList[id=817304_success_3].content": {
+      "pl": "Obie dłonie każdej Catherine zyskują %{2} {1}/% na {0} tur(y)",
+      "kr_sha256": "b70887fcecbbafaddc772fb58ec89c678a31de35cc2aa350dcc1f4e7e16bdb6d",
+      "en_sha256": "06f668b3ea84059a51094f952a229aeaf40ea9877b800224aeb952d824d9d6d8",
+      "origin": "ai"
+    },
+    "dataList[id=817304_success_4].content": {
+      "pl": "Obie dłonie każdej Catherine zyskują %{2} {1}/% na {0} tur(y)",
+      "kr_sha256": "b70887fcecbbafaddc772fb58ec89c678a31de35cc2aa350dcc1f4e7e16bdb6d",
+      "en_sha256": "06f668b3ea84059a51094f952a229aeaf40ea9877b800224aeb952d824d9d6d8",
+      "origin": "ai"
+    },
+    "dataList[id=817305_1].content": {
+      "pl": "[{0}] <color=#80c9ff>odzyskuje pełną Poczytalność</color>",
+      "kr_sha256": "9156e41395e42acbd23b8dc87f5a21c9046783410b9cf4199c33b320465cc0f3",
+      "en_sha256": "511e5292e64e75518a14eb931318a259a2d20912eeae2a7aa425a8da684d564e",
+      "origin": "ai"
+    },
+    "dataList[id=817305_2].content": {
+      "pl": "<color=#ebcaa2>Wszyscy Grzesznicy</color> <color=#80c9ff>odzyskują {0} Poczytalności.</color>",
+      "kr_sha256": "4196de8c7bce1e284f5cfb4f0959496a81dc87afdef28c70b63b3b787bdef2bc",
+      "en_sha256": "37ea856f289ebfb04c41096825fec0b4367717efbc199a87dc3de62fbcc6a121",
+      "origin": "ai"
+    },
+    "dataList[id=817305_3].content": {
+      "pl": "[{0}]: {1} zmienia się w {2}",
+      "kr_sha256": "af2956e4c12d07db923cb369ebb95900d1567fcbf751af37fca9c4931f788c1c",
+      "en_sha256": "1c748f8b81c17760b005fed151f54b24dd283ca44460a2908cba40e032ad4d76",
+      "origin": "ai"
+    }
+  }
+}

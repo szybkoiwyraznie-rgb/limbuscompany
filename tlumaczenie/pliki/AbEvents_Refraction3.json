@@ -1,9 +1,69 @@
 {
   "entries": {
+    "dataList[id=857701].behaveDesc": {
+      "pl": "Który Grzesznik sięgnie po tamten cień?",
+      "kr_sha256": "01742a7d60933140e5d8869480b828a46c01566c8d947b06d23f147aeba42b1f",
+      "en_sha256": "9612f61ac8859a589d22ce99a867fb88e916f03f90919993a0efa50b1f77f0e3",
+      "origin": "ai"
+    },
+    "dataList[id=857701].eventDesc": {
+      "pl": "W środku płonącego motyla zalega ciemny cień.\\n\\nJego kształt był niewyraźny i zmienny, a jednak... jakoś wiadomo, że ów cień jest samym rdzeniem motyla.\\n\\nGdyby dało się go oddzielić od płomieni, może żar by na chwilę osłabł.",
+      "kr_sha256": "fd87424303d915c2782bcf00bc5dd1f349bb580c2a7dd47223b37b262ef251e8",
+      "en_sha256": "f588f8b38350645bb5f01c12838f1b0608d8b2c9e7a176586ec4315564120ea7",
+      "origin": "ai"
+    },
+    "dataList[id=857701].failureDesc[#0]": {
+      "pl": "[{0}] sięga ku płomieniom, znosząc piekący żar.\\n\\nLecz ból skóry, która od żaru pęcherzy i parzy, przerasta jego wytrzymałość. [{0}] cofnął rękę, zanim dosięgnął cienia.\\n\\nCena za zmarnowaną sposobność okazała się dotkliwa.\\n\\nMotyl zaczął wibrować skrzydłami coraz szybciej i z niespodziewaną mocą; płomienie w odpowiedzi biły coraz wyżej.\\n\\nNie trzeba mówić, że wnet świat ognia spadł na Grzeszników.",
+      "kr_sha256": "f59fe0e043262a04659cb38feb89888b1b0fea192e987cfa009ac176b761490c",
+      "en_sha256": "cbb3a465a28f7653ea699a046295ef6769725b31817e2e1f32d533570a7a11c3",
+      "origin": "ai"
+    },
+    "dataList[id=857701].prevDesc": {
+      "pl": "W połyskujących językach szkarłatnego płomienia zalega ciemny cień.",
+      "kr_sha256": "c3999d54e344f4d3c1b3eb62f73787a87476756da9e8a5363cb43698acce6867",
+      "en_sha256": "93a0963815f164b32a89f85a215658fa59a42c4d505b5b81ee93abd9214c3890",
+      "origin": "ai"
+    },
+    "dataList[id=857701].successDesc[#0]": {
+      "pl": "[{0}] sięga ku płomieniom, znosząc piekący żar.\\n\\nKoniuszki palców zaczynają się pęcherzyć, lecz może żar pasji [{0}] płonął goręcej od samych płomieni.\\n\\nZanim motyl zdążył cokolwiek zrobić, [{0}] wyrwał ciemną rzecz z ognia i cisnął ją od płomieni.\\n\\nOgień i żar na motylu i Grzesznikach natychmiast przygasły.\\n\\nJakby płomienie nigdy nie płonęły.",
+      "kr_sha256": "5aab85bcdbafef057cc8ae3fa100858a7f0a1d58e065588b0b64e6f85e3333c3",
+      "en_sha256": "7394277c1c846c50e879034cf8865a63549ea458a8ae506b9e515c30e65e4dae",
+      "origin": "ai"
+    },
     "dataList[id=857701].title": {
       "pl": "Ardor Blossom Moth",
       "kr_sha256": "e62537de8100f88a4a00a3df455754b4cc28d307f814c5f56a08fb201f26204e",
       "en_sha256": "90d6003c546111f17f336276bf94abb5ee1edc2c92b00cfa9e70eec1e0e94a8f",
+      "origin": "ai"
+    },
+    "dataList[id=857801].behaveDesc": {
+      "pl": "Kto wystąpi?",
+      "kr_sha256": "4552ebb7c7cbb7d95df860c3cc8bf2e1d8d8469782df2085f2c1410d580d1ac0",
+      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2",
+      "origin": "ai"
+    },
+    "dataList[id=857801].eventDesc": {
+      "pl": "Im dłużej ciągnęła się walka, tym więcej pnączy Gossypium przebijano w Grzeszników.\\n\\nPnącza wciąż wysysają z nich krew, a czerwona plama na białej części bawełny Gossypium rośnie.\\n\\nJak zdołać odłączyć te pnącza od Grzeszników?",
+      "kr_sha256": "52bfcfd9ceb417919aa4e5fd6971bc551729d203f23dbba0108a4560b00b1a3b",
+      "en_sha256": "18868e759c2ebe031542b5ac45e839419797aa7b378b6fa2ef707872bba3ab60",
+      "origin": "ai"
+    },
+    "dataList[id=857801].failureDesc[#0]": {
+      "pl": "Tych pnączy nie da się podarć ani odciąć.\\n\\nCo można spróbować, choć będzie to bolesne... to, by ktoś inny wysunął się naprzód i wyrwał pnącza za innych.\\n\\nGdy Gossypium zajmuje się innymi Grzesznikami, [{0}] pędzi naprzód, by wyrwać pnącza.\\n\\n...jakby Gossypium dokładnie wiedziało, co zamierzają uczynić. Pnącza czepiają się ramienia [{0}] i natychmiast wgryzają się pod skórę.\\n\\nLepiej było może nie robić niczego wcale.",
+      "kr_sha256": "c399f3d745df218851e33864c84f89752a662a093e811fb71908eac8185f7229",
+      "en_sha256": "de256f369171136d4b32c5c814055b4e35d7139717fb17baed0efec6784293ca",
+      "origin": "ai"
+    },
+    "dataList[id=857801].prevDesc": {
+      "pl": "Krwiożercze pnącza przebijają Grzeszników. Co poczniesz?",
+      "kr_sha256": "64e1aa162cb3a038b34c914929698ad8060d924152e389500ba874924d270d9f",
+      "en_sha256": "34d827f4f7a42b1bcef4fc1bc8eae9a7b4104bceca5278789dda38302cc186c0",
+      "origin": "ai"
+    },
+    "dataList[id=857801].successDesc[#0]": {
+      "pl": "Tych pnączy nie da się podarć ani odciąć.\\n\\nCo można spróbować, choć będzie to bolesne... to, by ktoś inny wysunął się naprzód i wyrwał pnącza za innych.\\n\\nGdy Gossypium zajmuje się innymi Grzesznikami, [{0}] pędzi naprzód i zręcznie wyrywa pnącza.\\n\\nOczywiście, skóra i mięśnie zostały podarte i krwawiły...\\n\\n...ale przynajmniej ta krew nie trafi już do Gossypium.",
+      "kr_sha256": "df6f012add378b5e9a798255d17b27348a3974f439f95b7bebb7c3c6ce83c143",
+      "en_sha256": "cb216f039b9dabc1305248f4045bcec625f2de3a2df2ad87a8c9f8a07778458f",
       "origin": "ai"
     },
     "dataList[id=857801].title": {
@@ -12,10 +72,58 @@
       "en_sha256": "18a0a4cf63a63d4dcad7970583b449127e65a6780d613b66cc18719181429656",
       "origin": "ai"
     },
+    "dataList[id=85850101].behaveDesc": {
+      "pl": "Kto przekaże to spojrzenie Spirale Pogardy?",
+      "kr_sha256": "86e9159e5c4c7ed546138e31374b53756f675e86735fb169a3e2f3ef22c2d4a9",
+      "en_sha256": "13118b55f288b0be2974de5bc59f449fcac0471d8bd492d6029d3920f0bf7b41",
+      "origin": "ai"
+    },
+    "dataList[id=85850101].eventDesc": {
+      "pl": "Spojrzenie, które tnie wszystko, zdoła ciąć nawet Spiralę Pogardy.",
+      "kr_sha256": "317c6ea9bfd76336e0bc46e85607b76d9aaded95dd62b0f17b0c79e4f8170d3f",
+      "en_sha256": "39ce560dbc7fdf667a306ba80269e5b10c8fcc0422cdac109e5cfa1780e2ee9e",
+      "origin": "ai"
+    },
+    "dataList[id=85850101].failureDesc[#0]": {
+      "pl": "[{0}] usiłował przekazać Spirali Pogardy spojrzenie, którego kiedyś doświadczył, lecz ona i to przyjęła z pogardą.",
+      "kr_sha256": "ec910440cafad04da5a6ff320c7be20a687efdf06cbbab49c6d5c6ef5634124d",
+      "en_sha256": "e3d63f23b4c5d1124c74b6e5bb3be6b8dfec74c5eac0b15a1408a1d2a902d623",
+      "origin": "ai"
+    },
+    "dataList[id=85850101].successDesc[#0]": {
+      "pl": "[{0}] przekazał Spirali Pogardy spojrzenie, którego kiedyś doświadczył całym ciałem.",
+      "kr_sha256": "c44408c02ab51113fd6e5c22d948b9553c2c9893f4fc2f638cbc5641e93cb488",
+      "en_sha256": "e0ab957c98da8d68941ed5a877ef1cd31a0242ec5940e08d4d2d894790de5317",
+      "origin": "ai"
+    },
     "dataList[id=85850101].title": {
       "pl": "Spiral of Contempt",
       "kr_sha256": "cc8248e1f72b13d4010cf64625a6273c8f42f7b2be9bafd3f9a9aefbd73d0528",
       "en_sha256": "00041d22b57160da3f1820cc74a1aeca61e68259b46e7830883fa0e94e0abce5",
+      "origin": "ai"
+    },
+    "dataList[id=85850102].behaveDesc": {
+      "pl": "Kto przekaże to spojrzenie Spirale Pogardy?",
+      "kr_sha256": "86e9159e5c4c7ed546138e31374b53756f675e86735fb169a3e2f3ef22c2d4a9",
+      "en_sha256": "13118b55f288b0be2974de5bc59f449fcac0471d8bd492d6029d3920f0bf7b41",
+      "origin": "ai"
+    },
+    "dataList[id=85850102].eventDesc": {
+      "pl": "Spojrzenie, które przebija wszystko, zdoła przebić nawet Spiralę Pogardy.",
+      "kr_sha256": "827a618c98e5468c2cfa2bc445ae5b4853bf8b942a17179f4e5b77935644edb8",
+      "en_sha256": "8b135ea9d4a1635ef08af5de037ec95397a736d2c1ccea5bab34e31caa7b0e82",
+      "origin": "ai"
+    },
+    "dataList[id=85850102].failureDesc[#0]": {
+      "pl": "[{0}] usiłował przekazać Spirali Pogardy spojrzenie, którego kiedyś doświadczył, lecz ona i to przyjęła z pogardą.",
+      "kr_sha256": "ec910440cafad04da5a6ff320c7be20a687efdf06cbbab49c6d5c6ef5634124d",
+      "en_sha256": "e3d63f23b4c5d1124c74b6e5bb3be6b8dfec74c5eac0b15a1408a1d2a902d623",
+      "origin": "ai"
+    },
+    "dataList[id=85850102].successDesc[#0]": {
+      "pl": "[{0}] przekazał Spirali Pogardy spojrzenie, którego kiedyś doświadczył całym ciałem.",
+      "kr_sha256": "c44408c02ab51113fd6e5c22d948b9553c2c9893f4fc2f638cbc5641e93cb488",
+      "en_sha256": "e0ab957c98da8d68941ed5a877ef1cd31a0242ec5940e08d4d2d894790de5317",
       "origin": "ai"
     },
     "dataList[id=85850102].title": {
@@ -24,10 +132,64 @@
       "en_sha256": "00041d22b57160da3f1820cc74a1aeca61e68259b46e7830883fa0e94e0abce5",
       "origin": "ai"
     },
+    "dataList[id=85850103].behaveDesc": {
+      "pl": "Kto przekaże to spojrzenie Spirale Pogardy?",
+      "kr_sha256": "86e9159e5c4c7ed546138e31374b53756f675e86735fb169a3e2f3ef22c2d4a9",
+      "en_sha256": "13118b55f288b0be2974de5bc59f449fcac0471d8bd492d6029d3920f0bf7b41",
+      "origin": "ai"
+    },
+    "dataList[id=85850103].eventDesc": {
+      "pl": "Spojrzenie, które miażdży wszystko, zdoła zmiażdżyć nawet Spiralę Pogardy.",
+      "kr_sha256": "0fb8b5bdd223b86779a5cde11799227cc63910d771091b06b36567c6b5942c65",
+      "en_sha256": "39f9eea64d62a133543485a0543ae67ab189fc5a689ba26a132ae5f58aa2d129",
+      "origin": "ai"
+    },
+    "dataList[id=85850103].failureDesc[#0]": {
+      "pl": "[{0}] usiłował przekazać Spirali Pogardy spojrzenie, którego kiedyś doświadczył, lecz ona i to przyjęła z pogardą.",
+      "kr_sha256": "ec910440cafad04da5a6ff320c7be20a687efdf06cbbab49c6d5c6ef5634124d",
+      "en_sha256": "e3d63f23b4c5d1124c74b6e5bb3be6b8dfec74c5eac0b15a1408a1d2a902d623",
+      "origin": "ai"
+    },
+    "dataList[id=85850103].successDesc[#0]": {
+      "pl": "[{0}] przekazał Spirali Pogardy spojrzenie, którego kiedyś doświadczył całym ciałem.",
+      "kr_sha256": "c44408c02ab51113fd6e5c22d948b9553c2c9893f4fc2f638cbc5641e93cb488",
+      "en_sha256": "e0ab957c98da8d68941ed5a877ef1cd31a0242ec5940e08d4d2d894790de5317",
+      "origin": "ai"
+    },
     "dataList[id=85850103].title": {
       "pl": "Spiral of Contempt",
       "kr_sha256": "cc8248e1f72b13d4010cf64625a6273c8f42f7b2be9bafd3f9a9aefbd73d0528",
       "en_sha256": "00041d22b57160da3f1820cc74a1aeca61e68259b46e7830883fa0e94e0abce5",
+      "origin": "ai"
+    },
+    "dataList[id=858501].prevDesc": {
+      "pl": "Przenikliwe spojrzenie mierzy nas. Wrażenie, jakby to spojrzenie widziało nas na wylot.",
+      "kr_sha256": "fe1960c3d9ae4701097001f948eccfb36a6a64bef5b1264dda9c22233de59851",
+      "en_sha256": "8031a3a34e5dec02b75383865be99be8c73d2008c3f88a649e7e79f9cfea5fb3",
+      "origin": "ai"
+    },
+    "dataList[id=85850201].behaveDesc": {
+      "pl": "Kto przekaże to spojrzenie Spirale Pogardy?",
+      "kr_sha256": "86e9159e5c4c7ed546138e31374b53756f675e86735fb169a3e2f3ef22c2d4a9",
+      "en_sha256": "13118b55f288b0be2974de5bc59f449fcac0471d8bd492d6029d3920f0bf7b41",
+      "origin": "ai"
+    },
+    "dataList[id=85850201].eventDesc": {
+      "pl": "Spojrzenie, które spala wszystko, zdoła spalić nawet Spiralę Pogardy.",
+      "kr_sha256": "a074fef6959635d79ba3e4f5afe6972c36faa750c45c876fa42089e46caa6e35",
+      "en_sha256": "f7eb19dad3d6ca73cbf119c004bd58a708dae22196ea7e284613fc2f8a2a0965",
+      "origin": "ai"
+    },
+    "dataList[id=85850201].failureDesc[#0]": {
+      "pl": "[{0}] usiłował przekazać Spirali Pogardy spojrzenie, którego kiedyś doświadczył, lecz ona i to przyjęła z pogardą.",
+      "kr_sha256": "ec910440cafad04da5a6ff320c7be20a687efdf06cbbab49c6d5c6ef5634124d",
+      "en_sha256": "e3d63f23b4c5d1124c74b6e5bb3be6b8dfec74c5eac0b15a1408a1d2a902d623",
+      "origin": "ai"
+    },
+    "dataList[id=85850201].successDesc[#0]": {
+      "pl": "[{0}] przekazał Spirali Pogardy spojrzenie, którego kiedyś doświadczył całym ciałem.",
+      "kr_sha256": "c44408c02ab51113fd6e5c22d948b9553c2c9893f4fc2f638cbc5641e93cb488",
+      "en_sha256": "e0ab957c98da8d68941ed5a877ef1cd31a0242ec5940e08d4d2d894790de5317",
       "origin": "ai"
     },
     "dataList[id=85850201].title": {
@@ -36,10 +198,58 @@
       "en_sha256": "00041d22b57160da3f1820cc74a1aeca61e68259b46e7830883fa0e94e0abce5",
       "origin": "ai"
     },
+    "dataList[id=85850202].behaveDesc": {
+      "pl": "Kto przekaże to spojrzenie Spirale Pogardy?",
+      "kr_sha256": "86e9159e5c4c7ed546138e31374b53756f675e86735fb169a3e2f3ef22c2d4a9",
+      "en_sha256": "13118b55f288b0be2974de5bc59f449fcac0471d8bd492d6029d3920f0bf7b41",
+      "origin": "ai"
+    },
+    "dataList[id=85850202].eventDesc": {
+      "pl": "Spojrzenie, które rani wszystko, zdoła zranić nawet Spiralę Pogardy.",
+      "kr_sha256": "50a624d000195966e3834548121cac199caa99cf693417d48dd16bbf1c50fe99",
+      "en_sha256": "c3986731bab758402ce658eaf67e42756c3cd39b3a4f5c6325d239fb40bfddb9",
+      "origin": "ai"
+    },
+    "dataList[id=85850202].failureDesc[#0]": {
+      "pl": "[{0}] usiłował przekazać Spirali Pogardy spojrzenie, którego kiedyś doświadczył, lecz ona i to przyjęła z pogardą.",
+      "kr_sha256": "ec910440cafad04da5a6ff320c7be20a687efdf06cbbab49c6d5c6ef5634124d",
+      "en_sha256": "e3d63f23b4c5d1124c74b6e5bb3be6b8dfec74c5eac0b15a1408a1d2a902d623",
+      "origin": "ai"
+    },
+    "dataList[id=85850202].successDesc[#0]": {
+      "pl": "[{0}] przekazał Spirali Pogardy spojrzenie, którego kiedyś doświadczył całym ciałem.",
+      "kr_sha256": "c44408c02ab51113fd6e5c22d948b9553c2c9893f4fc2f638cbc5641e93cb488",
+      "en_sha256": "e0ab957c98da8d68941ed5a877ef1cd31a0242ec5940e08d4d2d894790de5317",
+      "origin": "ai"
+    },
     "dataList[id=85850202].title": {
       "pl": "Spiral of Contempt",
       "kr_sha256": "cc8248e1f72b13d4010cf64625a6273c8f42f7b2be9bafd3f9a9aefbd73d0528",
       "en_sha256": "00041d22b57160da3f1820cc74a1aeca61e68259b46e7830883fa0e94e0abce5",
+      "origin": "ai"
+    },
+    "dataList[id=85850203].behaveDesc": {
+      "pl": "Kto przekaże to spojrzenie Spirale Pogardy?",
+      "kr_sha256": "86e9159e5c4c7ed546138e31374b53756f675e86735fb169a3e2f3ef22c2d4a9",
+      "en_sha256": "13118b55f288b0be2974de5bc59f449fcac0471d8bd492d6029d3920f0bf7b41",
+      "origin": "ai"
+    },
+    "dataList[id=85850203].eventDesc": {
+      "pl": "Spojrzenie, które spogląda na wszystko, zdoła zmusić nawet Spiralę Pogardy, by spojrzała.",
+      "kr_sha256": "39e689b1268b379a968329e53247d08258f2a41aad8082afeb455ae9409b4b1e",
+      "en_sha256": "8774afb2d3eb765c949ced99bccf985e0acc72c7532ce9735b15d5f4094c6003",
+      "origin": "ai"
+    },
+    "dataList[id=85850203].failureDesc[#0]": {
+      "pl": "[{0}] usiłował przekazać Spirali Pogardy spojrzenie, którego kiedyś doświadczył, lecz ona i to przyjęła z pogardą.",
+      "kr_sha256": "ec910440cafad04da5a6ff320c7be20a687efdf06cbbab49c6d5c6ef5634124d",
+      "en_sha256": "e3d63f23b4c5d1124c74b6e5bb3be6b8dfec74c5eac0b15a1408a1d2a902d623",
+      "origin": "ai"
+    },
+    "dataList[id=85850203].successDesc[#0]": {
+      "pl": "[{0}] przekazał Spirali Pogardy spojrzenie, którego kiedyś doświadczył całym ciałem.",
+      "kr_sha256": "c44408c02ab51113fd6e5c22d948b9553c2c9893f4fc2f638cbc5641e93cb488",
+      "en_sha256": "e0ab957c98da8d68941ed5a877ef1cd31a0242ec5940e08d4d2d894790de5317",
       "origin": "ai"
     },
     "dataList[id=85850203].title": {
@@ -48,10 +258,58 @@
       "en_sha256": "00041d22b57160da3f1820cc74a1aeca61e68259b46e7830883fa0e94e0abce5",
       "origin": "ai"
     },
+    "dataList[id=85850204].behaveDesc": {
+      "pl": "Kto przekaże to spojrzenie Spirale Pogardy?",
+      "kr_sha256": "86e9159e5c4c7ed546138e31374b53756f675e86735fb169a3e2f3ef22c2d4a9",
+      "en_sha256": "13118b55f288b0be2974de5bc59f449fcac0471d8bd492d6029d3920f0bf7b41",
+      "origin": "ai"
+    },
+    "dataList[id=85850204].eventDesc": {
+      "pl": "Spojrzenie, które pożera wszystko, zdoła pożreć nawet Spiralę Pogardy.",
+      "kr_sha256": "038658337c20c88cae4ae75501a14134f82b58a5517f6484220466f4bc09abc3",
+      "en_sha256": "1a10b1d1b72959149976a019e82e4e8973af5b97885711f0135db85b38564e5b",
+      "origin": "ai"
+    },
+    "dataList[id=85850204].failureDesc[#0]": {
+      "pl": "[{0}] usiłował przekazać Spirali Pogardy spojrzenie, którego kiedyś doświadczył, lecz ona i to przyjęła z pogardą.",
+      "kr_sha256": "ec910440cafad04da5a6ff320c7be20a687efdf06cbbab49c6d5c6ef5634124d",
+      "en_sha256": "e3d63f23b4c5d1124c74b6e5bb3be6b8dfec74c5eac0b15a1408a1d2a902d623",
+      "origin": "ai"
+    },
+    "dataList[id=85850204].successDesc[#0]": {
+      "pl": "[{0}] przekazał Spirali Pogardy spojrzenie, którego kiedyś doświadczył całym ciałem.",
+      "kr_sha256": "c44408c02ab51113fd6e5c22d948b9553c2c9893f4fc2f638cbc5641e93cb488",
+      "en_sha256": "e0ab957c98da8d68941ed5a877ef1cd31a0242ec5940e08d4d2d894790de5317",
+      "origin": "ai"
+    },
     "dataList[id=85850204].title": {
       "pl": "Spiral of Contempt",
       "kr_sha256": "cc8248e1f72b13d4010cf64625a6273c8f42f7b2be9bafd3f9a9aefbd73d0528",
       "en_sha256": "00041d22b57160da3f1820cc74a1aeca61e68259b46e7830883fa0e94e0abce5",
+      "origin": "ai"
+    },
+    "dataList[id=85850205].behaveDesc": {
+      "pl": "Kto przekaże to spojrzenie Spirale Pogardy?",
+      "kr_sha256": "86e9159e5c4c7ed546138e31374b53756f675e86735fb169a3e2f3ef22c2d4a9",
+      "en_sha256": "13118b55f288b0be2974de5bc59f449fcac0471d8bd492d6029d3920f0bf7b41",
+      "origin": "ai"
+    },
+    "dataList[id=85850205].eventDesc": {
+      "pl": "Spojrzenie, które chmurzy wszystko smutkiem, zdoła chmurzyć smutkiem nawet Spiralę Pogardy.",
+      "kr_sha256": "67347f97ae19da588736e12de6d17e1ef55596809c867de59b501e65b8243087",
+      "en_sha256": "09d023384bcbd5087cd89414b25a7c663f22b70155b4eb04eb2ae2b7c44c78f7",
+      "origin": "ai"
+    },
+    "dataList[id=85850205].failureDesc[#0]": {
+      "pl": "[{0}] usiłował przekazać Spirali Pogardy spojrzenie, którego kiedyś doświadczył, lecz ona i to przyjęła z pogardą.",
+      "kr_sha256": "ec910440cafad04da5a6ff320c7be20a687efdf06cbbab49c6d5c6ef5634124d",
+      "en_sha256": "e3d63f23b4c5d1124c74b6e5bb3be6b8dfec74c5eac0b15a1408a1d2a902d623",
+      "origin": "ai"
+    },
+    "dataList[id=85850205].successDesc[#0]": {
+      "pl": "[{0}] przekazał Spirali Pogardy spojrzenie, którego kiedyś doświadczył całym ciałem.",
+      "kr_sha256": "c44408c02ab51113fd6e5c22d948b9553c2c9893f4fc2f638cbc5641e93cb488",
+      "en_sha256": "e0ab957c98da8d68941ed5a877ef1cd31a0242ec5940e08d4d2d894790de5317",
       "origin": "ai"
     },
     "dataList[id=85850205].title": {
@@ -60,10 +318,58 @@
       "en_sha256": "00041d22b57160da3f1820cc74a1aeca61e68259b46e7830883fa0e94e0abce5",
       "origin": "ai"
     },
+    "dataList[id=85850206].behaveDesc": {
+      "pl": "Kto przekaże to spojrzenie Spirale Pogardy?",
+      "kr_sha256": "86e9159e5c4c7ed546138e31374b53756f675e86735fb169a3e2f3ef22c2d4a9",
+      "en_sha256": "13118b55f288b0be2974de5bc59f449fcac0471d8bd492d6029d3920f0bf7b41",
+      "origin": "ai"
+    },
+    "dataList[id=85850206].eventDesc": {
+      "pl": "Spojrzenie przepełnione pogardą dla wszystkiego zdoła ogarnąć pogardą nawet Spiralę Pogardy.",
+      "kr_sha256": "d83a767273e9d4e8d398b0cde64bf34cffcd890aa07919013b08ec06ab9c980b",
+      "en_sha256": "ce64c85c95e7a793caac0d69fe87bfe13d463c7398f74b2b87612512bd7a0203",
+      "origin": "ai"
+    },
+    "dataList[id=85850206].failureDesc[#0]": {
+      "pl": "[{0}] usiłował przekazać Spirali Pogardy spojrzenie, którego kiedyś doświadczył, lecz ona i to przyjęła z pogardą.",
+      "kr_sha256": "ec910440cafad04da5a6ff320c7be20a687efdf06cbbab49c6d5c6ef5634124d",
+      "en_sha256": "e3d63f23b4c5d1124c74b6e5bb3be6b8dfec74c5eac0b15a1408a1d2a902d623",
+      "origin": "ai"
+    },
+    "dataList[id=85850206].successDesc[#0]": {
+      "pl": "[{0}] przekazał Spirali Pogardy spojrzenie, którego kiedyś doświadczył całym ciałem.",
+      "kr_sha256": "c44408c02ab51113fd6e5c22d948b9553c2c9893f4fc2f638cbc5641e93cb488",
+      "en_sha256": "e0ab957c98da8d68941ed5a877ef1cd31a0242ec5940e08d4d2d894790de5317",
+      "origin": "ai"
+    },
     "dataList[id=85850206].title": {
       "pl": "Spiral of Contempt",
       "kr_sha256": "cc8248e1f72b13d4010cf64625a6273c8f42f7b2be9bafd3f9a9aefbd73d0528",
       "en_sha256": "00041d22b57160da3f1820cc74a1aeca61e68259b46e7830883fa0e94e0abce5",
+      "origin": "ai"
+    },
+    "dataList[id=85850207].behaveDesc": {
+      "pl": "Kto przekaże to spojrzenie Spirale Pogardy?",
+      "kr_sha256": "86e9159e5c4c7ed546138e31374b53756f675e86735fb169a3e2f3ef22c2d4a9",
+      "en_sha256": "13118b55f288b0be2974de5bc59f449fcac0471d8bd492d6029d3920f0bf7b41",
+      "origin": "ai"
+    },
+    "dataList[id=85850207].eventDesc": {
+      "pl": "Spojrzenie przepełnione zazdrością dla wszystkiego zdoła zazdrościć nawet Spirali Pogardy.",
+      "kr_sha256": "b23b178a34308dbd59c241ef215865273da208da609552d7511311bf147857a7",
+      "en_sha256": "5198881490a87ea552c0d963acc929ad9ef73b138c63fd3837735bc8acf156e9",
+      "origin": "ai"
+    },
+    "dataList[id=85850207].failureDesc[#0]": {
+      "pl": "[{0}] usiłował przekazać Spirali Pogardy spojrzenie, którego kiedyś doświadczył, lecz ona i to przyjęła z pogardą.",
+      "kr_sha256": "ec910440cafad04da5a6ff320c7be20a687efdf06cbbab49c6d5c6ef5634124d",
+      "en_sha256": "e3d63f23b4c5d1124c74b6e5bb3be6b8dfec74c5eac0b15a1408a1d2a902d623",
+      "origin": "ai"
+    },
+    "dataList[id=85850207].successDesc[#0]": {
+      "pl": "[{0}] przekazał Spirali Pogardy spojrzenie, którego kiedyś doświadczył całym ciałem.",
+      "kr_sha256": "c44408c02ab51113fd6e5c22d948b9553c2c9893f4fc2f638cbc5641e93cb488",
+      "en_sha256": "e0ab957c98da8d68941ed5a877ef1cd31a0242ec5940e08d4d2d894790de5317",
       "origin": "ai"
     },
     "dataList[id=85850207].title": {

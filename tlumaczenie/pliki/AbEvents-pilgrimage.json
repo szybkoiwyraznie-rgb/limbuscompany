@@ -1,0 +1,220 @@
+{
+  "entries": {
+    "dataList[id=12880101].behaveDesc": {
+      "pl": "Kto przemówi do rycerza, przekrzykując jego okrzyk?",
+      "kr_sha256": "d9b67310c827899cfebdd9f74873106b2c5d547d2c8721612242c60208472c49",
+      "en_sha256": "5ae2f7bb812f951404f3edbe99d435d044ca68b3fb1b2755d621f2535a5be388",
+      "origin": "ai"
+    },
+    "dataList[id=12880101].failureDesc[#0]": {
+      "pl": "Grzesznik {0}, przebity włócznią, chyłkiem się cofa.\\n\\n<i>Mgła zaślepiła mu oczy, a słowa nie docierają do jego uszu.\\nJakby świeżo nakręcony zegar, Rycerz znów unosi włócznię.\\nOna przebija wszystko, co stanie mu na drodze.</i>",
+      "kr_sha256": "f7fd416c0ced521af6e5fae2d808ce8ae31a66c26d583da7c11499f8ccbfb834",
+      "en_sha256": "5ceb194d45ab9daa32dceb75775d7396dc0989378d9522f2965bc996309eaf2a",
+      "origin": "ai"
+    },
+    "dataList[id=12880101].successDesc[#0]": {
+      "pl": "\"…….\"\\n\\n<i>Nie jesteśmy morzem.\\nNie jesteśmy jego falami.</i>\\n\\n<i>Wielka włócznia rycerza faluje zwątpieniem.\\nDla niego znaczenie mają tylko fale.</i>",
+      "kr_sha256": "401b842f81fcdc399c01a55d0ea6083bd5e2befca979544232b71af05685819f",
+      "en_sha256": "bd93ca7c7ce91121861c072dfe3e99b87dce51f0930a9fd64ebcc5b551c68f0d",
+      "origin": "ai"
+    },
+    "dataList[id=12880101].title": {
+      "pl": "Wchodzi Ostatni Rycerz",
+      "kr_sha256": "347082b04f858b18da573c98c2de58cffe5cb0c9cccdcbfa6295ae6cb6382bf7",
+      "en_sha256": "2480681d14db19723897373b9eebb9eccd269b3da6a749dc88332276cfa6dc8d",
+      "origin": "ai"
+    },
+    "dataList[id=12880201].behaveDesc": {
+      "pl": "Kto utrzyma pozycję obok Zamarzniętych Grzeszników?",
+      "kr_sha256": "956d11960910488da451b1081df0b82c67883c5239a8c5a6410757586366eb1e",
+      "en_sha256": "1e570306994e57874db3e0c1f587a17fc83fbc7ae97adb12692e4a3697e08be0",
+      "origin": "ai"
+    },
+    "dataList[id=12880201].failureDesc[#0]": {
+      "pl": "<i>Szarża rycerza przebija wichr jak niepowstrzymana fala.\\nSamotności nie można było podzielić.</i>",
+      "kr_sha256": "5dc4485006ef7076d51b1205c43a433e37cc2e0356e0145eecda881a02510fcf",
+      "en_sha256": "a093aee78fbe7ebc5b8897b5ee3d0de188c5c02ec4eeb344cdda027f39af1756",
+      "origin": "ai"
+    },
+    "dataList[id=12880201].successDesc[#0]": {
+      "pl": "Ciepło Grzesznika {0} rozpala na nowo ogień determinacji pozostałych Grzeszników.\\n\\nW tej chwili Irene unosi swoją latarnię, zalewając rycerza światłem.\\nPłomień Iberii wskazuje nam drogę.\\n\\n<i>Nie jesteśmy sami — w przeciwieństwie do niego.\\nWięc nie musieliśmy znosić lodowatej samotności w pojedynkę.</i>",
+      "kr_sha256": "c3dffae3571e82ea63c23246b3d49bb8ccd3b13c73d2e0aa7813aabc97992c41",
+      "en_sha256": "0883f567d0a2d54a9b86c53f1b5737fc0baf88297f51189a9871a5d830452bf6",
+      "origin": "ai"
+    },
+    "dataList[id=12880201].title": {
+      "pl": "Zamarznięci Grzesznicy",
+      "kr_sha256": "23232b66fcdb5b44d36e30c551d6e4e117aaf68fcfe2b57f394953e54724886e",
+      "en_sha256": "aaf379ee5fef7560fc7c6a4613d2b70e6c2cbc7f35f0c96634fac60bb5f07346",
+      "origin": "ai"
+    },
+    "dataList[id=12880301].behaveDesc": {
+      "pl": "Kto zdoła powstrzymać szarżę rycerza?",
+      "kr_sha256": "a954834495527bf6d842cd92b6187d91d38f50746fb1c4c59919503f6c254cc8",
+      "en_sha256": "0f229354c8333bd11eccc1f87e5023babadfacc05fdeec6e329f1f2a3a546a89",
+      "origin": "ai"
+    },
+    "dataList[id=12880301].failureDesc[#0]": {
+      "pl": "Grzesznik {0} rzuca się prosto pod nogi Rycerza i gorzko za to płaci.\\n\\n<i>Dokądkolwiek się skręcisz, horyzont zamyka morze.\\nA tam, gdzie morze — Rycerz pędzi.\\nA pędząc, nie potrafi się zatrzymać.</i>",
+      "kr_sha256": "fae7686fe14b6bb2ee772c4b45ad8a9580c8e997c7fa41c45907d8b41c53f7e2",
+      "en_sha256": "fc5468ddc84799e4ca322166d6ff96e76e798e676de7702169e36789bc5b86be",
+      "origin": "ai"
+    },
+    "dataList[id=12880301].successDesc[#0]": {
+      "pl": "Szaleńcza szarża rycerza na moment zwalnia, gdy Grzesznik {0} rzuca się mu pod nogi.\\n\\nInkwizytorka natychmiast korzysta z tej krótkiej luki—\\nOślepiający błysk wystrzeliwuje z jej ręcznego działka i rycerz spada z konia.",
+      "kr_sha256": "eefa3abb0b64e9797192d9b6b3e3ae90dd5f6fdff24ae4b1d7abf4a4598dc93f",
+      "en_sha256": "3ac16b806d8da1c44714f85fdd52eb6de4b7c4c90d401aa5e7fc6c899ad20103",
+      "origin": "ai"
+    },
+    "dataList[id=12880301].title": {
+      "pl": "Ostatni Rycerz i Rocinante",
+      "kr_sha256": "8db9a48e6bcdf2ba5dfa668576c5802124ea43e8c1e8a1f884c84c9e52ee37f3",
+      "en_sha256": "ead002c4733f318150ec336d53c36d87c30051cc311795918b81e2b342b91538",
+      "origin": "ai"
+    },
+    "dataList[id=12880302].behaveDesc": {
+      "pl": "Wysokie, potężne rżenie niesie się echem.\\nKoń rycerza przestrzega przed czymś.",
+      "kr_sha256": "00b8231c95f15fffa4dd122e066a65e4ebb2d993f5c266292f5d89a575933e9b",
+      "en_sha256": "aa3e47f963d9dc066bb30437560e04eb7d762bf9bbbaa21e55db50f29afc34d6",
+      "origin": "ai"
+    },
+    "dataList[id=12880302].eventDesc": {
+      "pl": "Gęsty cień zbiera się pod samotnym Rycerzem.\\nSporu spod wody dobiega szelest ciała ocierającego się o ciało.\\n\\n\"... Czy po to się zebrały, by pokonać rycerza?\"\\n\"Zebrały się zapewne, wierząc, że jest jednym z nich, aż przyszło uświadomienie...\"\\n\"... że rycerz jest zdrajcą wielkiej woli.\"\\n\\nRycerz odbija się od powierzchni, lecz morze gwałtownie wzbiera, by wciągnąć go z powrotem.\\nFale sterczą wysoko, obgryzając rycerza, wlewając go z powrotem na taflę.\\n\\nLecz on znów skacze, wznoszące fale jako stopnie.\\nNie należy do morza.\\n\\n<i>Wysoki w obliczu wielkiej woli, z podniesioną głową w wiecznym oporze.\\nNieustępliwy Rycerz przekracza wodne góry i szarżuje na nas.</i>",
+      "kr_sha256": "816cfc1700260e53500d7a7901287914ebd00b9c9d4e08d21542d0073dcb26d7",
+      "en_sha256": "7480a368ffb6236be31f621af4dbecd19cf762dab570f4afeb63916ebd8e328c",
+      "origin": "ai"
+    },
+    "dataList[id=12880302].failureDesc[#0]": {
+      "pl": "Grzesznik {0} rzuca się pod nogi rycerza i gorzko za to płaci.\\n\\n<i>Rycerz jedzie pod prąd fal i dotyka lądu.\\nLąd-dom. Kłosy, co nie wykiełkowały. Jego droga lśni—nie, jest niedościgle wysoka.</i>\\n\\n<i>Na tej drodze została już tylko legenda minionych dni.\\nNie zostanie związany, ilekroć fale na niego runą.</i>",
+      "kr_sha256": "1850259927efdcfcec961e4741376e2a116b6399ccc291686d6b5e7fe34afd87",
+      "en_sha256": "8a9ec797726a46b4d1a2ea832c979de14928065207f329f531b63ddca39b11cc",
+      "origin": "ai"
+    },
+    "dataList[id=12880302].successDesc[#0]": {
+      "pl": "Grzesznik {0} zatrzymuje szarżę rycerza.\\nA potem... fale zaczynają hukać.\\n\\nRaz, dwa, trzy...\\nLecz inaczej niż Noc w Zaułkach, fale nie przestają przybywać.\\n\\n<i>Zawsze występował przeciw falom i tak wyznaczono mu na wieki.\\nFale zawsze będą miotać morzem, aż do dnia zatonięcia rycerza.</i>",
+      "kr_sha256": "7d7837804bd66d498c49cb127c7b2664a7f606a3de357018bb6253f142fc030e",
+      "en_sha256": "167646ae649c653d1551247e83dc745272354e9c4013fca167334433953e54c9",
+      "origin": "ai"
+    },
+    "dataList[id=12880302].title": {
+      "pl": "Ostatni Rycerz i Rocinante",
+      "kr_sha256": "8db9a48e6bcdf2ba5dfa668576c5802124ea43e8c1e8a1f884c84c9e52ee37f3",
+      "en_sha256": "ead002c4733f318150ec336d53c36d87c30051cc311795918b81e2b342b91538",
+      "origin": "ai"
+    },
+    "dataList[id=97107402].behaveDesc": {
+      "pl": "Kto zabierze głos?",
+      "kr_sha256": "dce66c067ae9647c140df5365d51812dbaedb276bd646a5a7e7d075aa886b76f",
+      "en_sha256": "20dbf2b478624a8c40903c21ad27c89b8842ec107778c8b2293d82f71a01d280",
+      "origin": "ai"
+    },
+    "dataList[id=97107402].eventDesc": {
+      "pl": "Im może na tym nie zależeć, lecz zawsze znajdzie się ktoś, kto potrzebuje pomocy.",
+      "kr_sha256": "78c6475bdc8e0f438989ad5ead4a3b16f08e9a9a9513c1ea4bfd21f9049cf8bf",
+      "en_sha256": "0911d9b92f935abbd18fc597a9c3278fca9fa842931a67a6bd378de71806dd05",
+      "origin": "ai"
+    },
+    "dataList[id=97107402].failureDesc[#0]": {
+      "pl": "\"Być może.\"\\n\\n\"Ale... groźba morza nie zniknie, bo odwrócicie od niej wzrok.\"\\n\\n\"Nie wolno jej lekceważyć, choćby na razie jej tu nie było.\"\\n\\n\"Ægir ściśle przytula do piersi notatki badawcze i odchodzi, postanowiony.\"",
+      "kr_sha256": "1019718656d1cc71b89621604a424f71bd4aeb7d654726fecc460a5d242c2157",
+      "en_sha256": "77ed210bfce6158230913aa81afcb8391194a64c255f8d894c48599a40e4a997",
+      "origin": "ai"
+    },
+    "dataList[id=97107402].successDesc[#0]": {
+      "pl": "\"... Możliwe. Może po prostu różnili się pragnienia.\"\\n\\n\"Muszę podchodzić ostrożniej. I... kierunek badań... chyba nieco inaczej. '\\n\\n\"Może szukać sposobu, by odbudować ziemię, którą wyniszczyła sól.\"\\n\\n\"Ach, jeśli wybieracie się w morze, przyjmiecie to?\"\\n\\n\"To notatki badawcze zbierane latami o Sea Terrorach. Weźcie je; wam, może, znajdą większe zastosowanie niż mnie czy mieszkańcom lądu.\"\\n\\nPo wręczeniu notatek Ægir odchodzi, z ulgą na twarzy.",
+      "kr_sha256": "194de0074137a737946e434d0bd7170de901f871c76e3b866e7572eb48899203",
+      "en_sha256": "668f8e8668a70daa82d337408aa2ab269094087a96219702611c6329b275ae99",
+      "origin": "ai"
+    },
+    "dataList[id=97107402].title": {
+      "pl": "Iberczycy i Ægirowie - #3",
+      "kr_sha256": "6dd128a2ebe2800f9ae86a64d786b7070245afbe6fe1e99e672603f847ce549c",
+      "en_sha256": "8e4335a18e049e0ed1b3d973794b30992158cfef8e4d3ab3d8d66856c7000386",
+      "origin": "ai"
+    },
+    "dataList[id=97107501].behaveDesc": {
+      "pl": "Kto wyjdzie naprzód?",
+      "kr_sha256": "f1c94de64f03862b59c5213a34ea38ace7a0f265bde4187a323ac90ef1e51444",
+      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2",
+      "origin": "ai"
+    },
+    "dataList[id=97107501].failureDesc[#0]": {
+      "pl": "Grzesznik {0} przetrząsał okolicę przez chwilę, ale nic to nie dało.\\n\\n\"Coś... chyba nic tu więcej nie znajdziemy.\"\\n\\n\"Najlepiej wyruszać, póki słonko nie zajdzie.\"\\n\\nPostanowiliśmy ruszać dalej.",
+      "kr_sha256": "807d8f3aea29425be1134992a9e8c0479f5f4408d1e63b9288632789ce07cad2",
+      "en_sha256": "2f5535e04418b9553d4f38ea4a9414d7e325d8557594df9d8942c452cd5a9969",
+      "origin": "ai"
+    },
+    "dataList[id=97107501].successDesc[#0]": {
+      "pl": "Grzesznik {0} wygrzebał ze znoszonej torby złoty kompas.\\n\\nNapis na kompasie wskazuje, że to artefakt z czasów wielkich ekspedycji, w który tkwi dziwna moc.\\n\\n\"Jak ten artefakt mógł przetrwać tak nietknięty...?\"\\n\\n\"To miejsce jest jedynie mostem, złożonym z rzeczy wyrwanych z nieświadomości zbiorowej, najbardziej pasujących do głębin.\"\\n\\n\"Może istnieć gdzieś naprawdę, ale jednocześnie może nie być rzeczywiste.\"\\n\\nIrene wpatruje się w kompas, kusząc się...\\n\\n... po czym odwraca głowę, jakby pogodziła się z tym, że artefakt nie jest prawdziwy.",
+      "kr_sha256": "17441b0c5c04b9e1589e2bb524a89be86b2a8213b7f26067713d7b7b8ed4d5e9",
+      "en_sha256": "0d7f34d2004f4eb139f42a846b5c0dabc7ed08d9f8e9b9bfdc9eda45d0b6ae16",
+      "origin": "ai"
+    },
+    "dataList[id=97107501].title": {
+      "pl": "Wspaniała Przeszłość Iberii",
+      "kr_sha256": "1f6bed1c4bdf3faa9ef1f3002fc51e9f9c727a4c4987a25506443bb87943a5cc",
+      "en_sha256": "2a6fcc9f2a8e71f1891524c990851299907ee90264e0981af3134f3a78a0ec95",
+      "origin": "ai"
+    },
+    "dataList[id=97107602].failureDesc[#0]": {
+      "pl": "\"... To ostatni dowód w tym świecie, że to światło naprawdę istniało tam, na morzu.\"\\n\\n\"Hehe... nie musicie aż tak zasłuchiwać się w gadanie starego człowieka.\"\\n\\n\"Po twarzach widzę, że ani wam to nie ciekawe, ani zbędne.\"\\n\\n\"Zmierzcha. Raczcie wracać, dokąd trzeba.\"\\n\\nGdy schodziliśmy ze skalnego urwiska po pożegnaniu ze starcem, od tyłu dobiegł huk rozbijających się fal.\\n\\nNa urwisku starca już nie było.",
+      "kr_sha256": "f93d2d652e42ddd48ccafa40cbdc64fbe9a91ca164c718241b982ee7d4074c83",
+      "en_sha256": "8f4085ccd0500184df3c830c8c29ecd6b4035793565aa9adc112ce4f785db5ed",
+      "origin": "ai"
+    },
+    "dataList[id=97107602].successDesc[#0]": {
+      "pl": "\"... To ostatni dowód w tym świecie, że to światło naprawdę istniało tam, na morzu.\"\\n\\n\"Stróż latarni zawsze nosił przy sobie trzy klucze — jednym otwierał drzwi, drugim wysyłał rozkazy, a trzecim rozświetlał morze.\"\\n\\n\"Teraz żadnego z tych zadań już nie spełnią.\"\\n\\n\"... Weźcie.\"\\n\\n\"Nie wiem, dokąd zmierzacie, ale może jeden z tych kluczy się przyda.\"\\n\\nChcieliśmy odmówić, lecz starzec uparcie wciskał mi klucz w dłoń.\\n\\n\"Pamiętajcie.\"\\n\\n\"Pamiętajcie, że tu kiedyś stała latarnia. Że morze nie zawsze było ciemne.\"\\n\\nGdy schodziliśmy ze skalnego urwiska po pożegnaniu ze starcem, od tyłu dobiegł huk rozbijających się fal.\\n\\nNa urwisku starca już nie było.",
+      "kr_sha256": "dc88c3fb39c46d12cefa644b276412d76814e0df15b40da11786753db56147b8",
+      "en_sha256": "251ea67bfe34a79d50f24279118e351e44da2180ffb71dab66cfbdacc1e3ecde",
+      "origin": "ai"
+    },
+    "dataList[id=97107602].title": {
+      "pl": "Opowieść o Stróżach Latarni i Głębokiej Ciszy - #3",
+      "kr_sha256": "524edbb0e36666ef1a53bd9f6194fafaabc7856b50b1dda05b32dd0acbc8fabd",
+      "en_sha256": "a3707fe2ec95e5feed2b6680ad839c32878ae056a0134b69898b37994c4b0ad2",
+      "origin": "ai"
+    },
+    "dataList[id=97107701].behaveDesc": {
+      "pl": "Kto wyjdzie naprzód?",
+      "kr_sha256": "f1c94de64f03862b59c5213a34ea38ace7a0f265bde4187a323ac90ef1e51444",
+      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2",
+      "origin": "ai"
+    },
+    "dataList[id=97107701].failureDesc[#0]": {
+      "pl": "\"Cieszę się, że posmakowaliście.\"\\n\\n\"Ale... ciekawi mnie, czy naprawdę dobrze wam smakowało.\"\\n\\nGrzesznik {0} natychmiast odparł: smak był wprawdzie osobliwy, ale bardzo nam smakowało.\\n\\nWtedy gospodarz zdaje się zrzucać podejrzenia i odwraca głowę...\\n\\n\"... Widzę, że jednak nie posmakowaliście.\"\\n\\n\"Ukryliście jedzenie, zamiast je zjeść.\"\\n\\nWszystkie spojrzenia — także tych w kapturach — obracają się ku nam.\\n\\nZamarliśmy na moment w tej upiornej atmosferze...\\n\\n... lecz gdy ludzie w kapturach ruszyli pędem w naszą stronę, prędko wycofaliśmy się z miejsca.",
+      "kr_sha256": "c7dd91f6c0c9a7c00440601cb24283a77e0493db3d6fd539d2c42eaeb54d6da4",
+      "en_sha256": "9fe176ea853c1092880124f81b10ea26289565538229973d1b9ff27017fb705d",
+      "origin": "ai"
+    },
+    "dataList[id=97107701].successDesc[#0]": {
+      "pl": "\"Cieszę się, że posmakowaliście.\"\\n\\n\"Ale... ciekawi mnie, czy naprawdę dobrze wam smakowało.\"\\n\\nGrzesznik {0} spokojnie odparł: smak był wprawdzie osobliwy, ale bardzo nam smakowało.\\n\\nWtedy gospodarz zdaje się zrzucać podejrzenia i odwraca głowę.\\n\\n\"Bardzo mnie cieszy, że smakowało.\"\\n\\n\"Zapraszamy znowu, wtedy poczęstujemy was więcej.\"\\n\\nNie było powodu, by dłużej tu trwać, więc wyszliśmy na zewnątrz.\\n\\nW tej chwili poczułem na potylicy ukłucie, jakby ludzie w kapturach wpatrywali się w nas na odchodnym...\\n\\n... lecz przyspieszyliśmy kroku i zniknęliśmy.",
+      "kr_sha256": "f0bf7a1b1ffe8693be11a91d30fd6df2b3382f7db66723d688e1ba906d9c41f9",
+      "en_sha256": "98121d501c22b7287afd211491fa46c175a9596a554509c7856dff6646793b68",
+      "origin": "ai"
+    },
+    "dataList[id=97107701].title": {
+      "pl": "Kościół Głębin rozdaje tu jedzenie z Sea Terrorów pod przykrywką pomocy, by zamienić Iberczyków w Sea Terrory",
+      "kr_sha256": "3b3a708f23c71484becab3aaeba8d45f8a15485b32d87309baf0508e4971d1c0",
+      "en_sha256": "5abfef39ebdaa01e8c1bb28baaafae23cf10871d94fff6d07a24852fab29fb42",
+      "origin": "ai"
+    },
+    "dataList[id=97107801].behaveDesc": {
+      "pl": "Kto wyjdzie naprzód?",
+      "kr_sha256": "f1c94de64f03862b59c5213a34ea38ace7a0f265bde4187a323ac90ef1e51444",
+      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2",
+      "origin": "ai"
+    },
+    "dataList[id=97107801].failureDesc[#0]": {
+      "pl": "\"Nie kojarzę tej twarzy.\"\\n\\n\"Nie wiem, skąd wzięliście się w stroju Inkwizytora, ale... prędko stąd uciekajcie.\"\\n\\n\"Rolą cywila jest wrócić cało i przyczynić się do odbudowy Iberii.\"\\n\\n\"Na najświeższym froncie, gdzie blokuje się inwazję morza, w zupełności wystarczą my Inkwizytorzy, którzy oddalismy wszystko dla kraju.\"\\n\\nInkwizytor po tych słowach prędko przeprowadził nas w bezpieczne miejsce.",
+      "kr_sha256": "a0a9c7351dc5655b09debf73e54ebe6e5e1b2f68cc64b9436b5a26a08ca8f403",
+      "en_sha256": "11dd3e30f7ebb447b967f76c300fbe9bc5a39f68b7039cfb8bbe995e7cf4701c",
+      "origin": "ai"
+    },
+    "dataList[id=97107801].successDesc[#0]": {
+      "pl": "\"Ach... to Inkwizytor prowadzi was na ewakuację.\"\\n\\n\"Wyglądacie na nowo przybyłych, Inkwizytorze. Nie zwalniajcie tempa.\"\\n\\n\"... A, prośba jedna.\"\\n\\n\"Zaniesiecie tę latarnię do Inkwizycji?\"\\n\\n\"Przekażcie, że był Inkwizytor, który przeszedł przez mgły, przez trudności, i... ostatecznie oddał swój los za kraj.\"\\n\\nJasna i ciepła latarnia.\\n\\nTo zapewne ten płomień, o który Inkwizytorzy Iberii walczą z oceanem.\\n\\nBierzemy małą, lecz ciężką latarnię i ruszamy dalej.",
+      "kr_sha256": "4abd670bbf3df60439668d6acdb73cb9af3c05b977555a7b37f8b674713126d5",
+      "en_sha256": "27190137aa64f6138b1270626e2e9a9ee89c7a821d9867631c8b3d81f4f06d89",
+      "origin": "ai"
+    }
+  }
+}

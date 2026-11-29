@@ -1,0 +1,76 @@
+{
+  "entries": {
+    "dataList[id=97106801].behaveDesc": {
+      "pl": "Czyją radę przekazać?",
+      "kr_sha256": "21842d71d3b4f79ab75be33e0bc95cb55303d3779041c41fe9cb46d3abd86d09",
+      "en_sha256": "b9d1f4aae10b1cda3711425504c8d3945ec2fff907a61c9ee698e93816a30ed1",
+      "origin": "ai"
+    },
+    "dataList[id=97106801].failureDesc[#0]": {
+      "pl": "\"... Co? Bzdura.\"\\n\\nXichun, najwyraźniej niezadowolona z rady {0}, skazuje Heishou na... areszt.\\n\\n\"Twoja wola jest moim rozkazem. Przyrzekam, że to się więcej nie powtórzy.\"\\n\\nHeishou Gałęzi You z zadowoleniem sam wiąże sobie ręce.\\n\\n... Xichun zdaje się niezadowolona z tego rozstrzygnięcia.",
+      "kr_sha256": "eb760bebc8ec91a5cb4e1daf086b23f665188404034bf9f84a56b4a04baf5006",
+      "en_sha256": "fdf92d6fa86a823d5342d5f6363da87776a8880c6ce6e88027ddcf66db8ed745",
+      "origin": "ai"
+    },
+    "dataList[id=97106801].successDesc[#0]": {
+      "pl": "\"Czyli mam odebrać Heishou jego pazury, bo sam nie umiał z nimi gospodarować, co?\"\\n\\nZgodnie z radą {0} Xichun zabiera Heishou sztylet.\\n\\n\"Twoja wola jest moim rozkazem, panie...\"\\n\\nHeishou Gałęzi You oddaje sztylet, jakby rozstawał się z ważną częścią samego siebie.\\n\\n\"Oddam ci go, gdy porządnie zastanowisz się nad tym, co złego uczyniłeś.\"\\n\\nXichun wygląda na zadowoloną.",
+      "kr_sha256": "ad88d45ea55bca9a6dc745b30830716a75d92c595b0595055385fa329772fde7",
+      "en_sha256": "7129ee5d15b32aea7a69d250f6b26108cf6e0b899e972565b7d32071d2fa6a0b",
+      "origin": "ai"
+    },
+    "dataList[id=97106801].title": {
+      "pl": "Ukarz Heishou Gałęzi You.",
+      "kr_sha256": "6fe1eb9b4a9a5253e7a7949156fc69233be12396fd42bdd5d8e00e8fca2ba258",
+      "en_sha256": "39515440217a650c785bb5af1a9ad3b220ae0c58c76a972246a9089a932ea041",
+      "origin": "ai"
+    },
+    "dataList[id=97106901].behaveDesc": {
+      "pl": "Kto zabierze głos?",
+      "kr_sha256": "a33be4f0670bfdf81d10e6b026cc3a4e9683d359e91971888f247fe4b2fe8267",
+      "en_sha256": "20dbf2b478624a8c40903c21ad27c89b8842ec107778c8b2293d82f71a01d280",
+      "origin": "ai"
+    },
+    "dataList[id=97106901].failureDesc[#0]": {
+      "pl": "\"Coż takiego...? Tę brudną chustę...? No, w sumie mogę dać, skoro chcesz, ale...\"\\n\\nXichun bez oporów oddaje {0} owe płótno.\\n\\n\"A...?\"\\n\\nLecz dziwnym trafem płótno rozpuszcza się w nicość w chwili, gdy {0} je chwyta.\\n\\nO co chodziło?",
+      "kr_sha256": "07a9acca77ca981b9a2d320f9ddfaa3cf31f3e762aa3870358b6cbb171609515",
+      "en_sha256": "98beb380ae4061ba605a30da9d190b2b11ef5c8818539638f3cf8edb3f893477",
+      "origin": "ai"
+    },
+    "dataList[id=97106901].successDesc[#0]": {
+      "pl": "\"Coż takiego...? Tę brudną chustę...? No, w sumie mogę dać, skoro chcesz, ale...\"\\n\\nXichun bez oporów oddaje {0} owe płótno.\\n\\n\"No, jeśli potrzeba ci czegoś innego niż ta posępna czerwona chusta, to śmiało mów.\"\\n\\n... Niektórzy Grzesznicy natychmiast ożywili się, jakby zamierzali zasypać ją lawiną próśb, więc musiałem ich ostudzić. ... Ledwo mi się to udało.\\n\\nCzerwone płótno było już związane wokół nadgarstka {0}.",
+      "kr_sha256": "533fde78c74e96f7bd22f5606dc3979b17afe65c09e4ac72dc4a8675c003663b",
+      "en_sha256": "1cec89957ad12e3d94f1f6e65401a2948a69bdf44e0d9304dfeff199266cee04",
+      "origin": "ai"
+    },
+    "dataList[id=97106901].title": {
+      "pl": "Podejrzana Czerwona Chusta",
+      "kr_sha256": "39a53b84a36d19f4069db70ede68bfbc537a475fcce7e648005b3b70810504da",
+      "en_sha256": "739a1f6da365c3de27d6b85b470d5707fb4afa93e576b8d7421bff65ab4c2676",
+      "origin": "ai"
+    },
+    "dataList[id=97107301].behaveDesc": {
+      "pl": "Kto wyjdzie naprzód?",
+      "kr_sha256": "44833eeee1ea1afa3a65c317a5c65b626a42195c962683e4e455697d547dc602",
+      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2",
+      "origin": "ai"
+    },
+    "dataList[id=97107301].failureDesc[#0]": {
+      "pl": "\"Ty hultaje! Żeś miał uwierzyć w takie kłamstwo!\"\\n\\n\"A, n-nie, naprawdę...\"\\n\\nKupiec rozwścieczył się niczym ogień, prześwituwszy kłamstwa Grzesznika {0}.\\n\\nWycofaliśmy się, zanim sprawa potoczyłaby się gorzej.",
+      "kr_sha256": "b32332cb8c924aca284ed168817c469304eab4531bc51c1bb6194632c98c6bde",
+      "en_sha256": "3560ca596ee547f16044b509fe5d6f0177fa74e7d3add8b8d2205b5271f6a401",
+      "origin": "ai"
+    },
+    "dataList[id=97107301].successDesc[#0]": {
+      "pl": "\"B-byłem pewien, że nie mają właściciela... nie, nic, panie.\"\\n\\nKupiec, którego Grzesznik {0} zgoła złapał za język, oddał sprzęt Heishou za darmo.\\n\\n\"Te... wedle zweryfikowanych informacji podobne są do sprzętu Gałęzi Wu.\"\\n\\nWygląda na to, że przywłaszczyliśmy sobie zagubione wyposażenie Watahy Heishou - Gałęzi Wu.",
+      "kr_sha256": "133a960ffcbc2f741960a9873b95a56e4b75f44f28bf27d24237570b7d51da41",
+      "en_sha256": "cb4a3dfcbefb3f1f2ca035a7c03ca53df16a09746b8711fecfa12f2a92f3b616",
+      "origin": "ai"
+    },
+    "dataList[id=97107301].title": {
+      "pl": "Wyposażenie Watahy Heishou - Gałęzi Wu z liczku",
+      "kr_sha256": "1a0f7d62fdc9cca123b736fe24b5241b02cbc40f61415d138b4fbdaf0994f419",
+      "en_sha256": "2af7e6b9f28575a17c0b9a1e742fb84fbd8016eab2b371ecb9427daa71d0dc23",
+      "origin": "ai"
+    }
+  }
+}

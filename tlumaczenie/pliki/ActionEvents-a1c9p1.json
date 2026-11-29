@@ -1,9 +1,27 @@
 {
   "entries": {
+    "dataList[id=130802].desc": {
+      "pl": "\"C-czaruj. Co się dzieje z tą rzeczą? Nie czuję, by to była ta sama istota, którą spotkaliśmy w Mirror Dungeon!\"\\n\"... Gdy się głębiej przyjrzeć, zdaje się lustrzanym odbiciem tej z Refraction Railway.\"\\n\\n\"... Prawdą jest, że Hohenheim żywi pewne zainteresowanie tą dziedziną...\"\\n\\n\"Nie jest tak wielkim geniuszem, by tę ciekawość przełożyć na rzeczywistość.\"\\n\"To jak to w takim razie możliwe...?\"\\n\\n\"Zaraz— ktoś to tu zostawił.\"\\n\"Hm. Wygląda na wyrwaną stronę zapisków. Pokryto ją fluorescentową farbą, by łatwiej było ją spostrzec.\"\\n\\nKtokolwiek ją zostawił, nie mógł wiedzieć, że nadejdziemy. To chyba zapiska dla ewentualnych ocalałych.\\nNie ma powodu, by jej nie czytać.\\n\\n- Zapis Obserwacji: Nieprawidłowości\\nAutor: Moses, lider Zespołu Śledczego LCD w terenie\\n\\nTa istota nagle wymknęła się z jednostki izolacji w trakcie napastu.\\nCzytelników tej zapiski należy ostrzec: istota wykazuje nieprawidłowości wcześniej nieobserwowane.",
+      "kr_sha256": "c654ee97146255bdc8ec4bd7f46f7feace5af9cc837bfab786631dcfc74150f8",
+      "en_sha256": "1764bda682759d865e2ed11a7ae639b0fb7d71a0eeb3fedf9d155e2f7c4b334c",
+      "origin": "ai"
+    },
     "dataList[id=130802].name": {
       "pl": "Faelantern",
       "kr_sha256": "06be27870d47d95c115f66485cc10961834acb2e93bc75c4adc69bca0faeb1e3",
       "en_sha256": "81a7f1cbc4c3618bfc4bc0b0955b6365bf1509103602564677f99064602fdc09",
+      "origin": "ai"
+    },
+    "dataList[id=130802].options[#0].message": {
+      "pl": "Czytamy zapis dalej",
+      "kr_sha256": "379868527ec28dc5c06ebd9bf8443facb88a947498a5fbd8066ce8380ad7e190",
+      "en_sha256": "a3ae8bc4efe9dcbd1d82a7114693168d99b59ab7b86939942d2ed0ac83693ab2",
+      "origin": "ai"
+    },
+    "dataList[id=130802].options[#0].result[#0]": {
+      "pl": "Gdy w Obiekcie Badawczym zginęła znaczna liczba pracowników, Faelantern naruszył izolację.\\n\\nWedług protokołów kontroli Anomalii LCE takie ucieczki zdarzają się — jak wiadomo — tylko wtedy, gdy pracownik o z natury niskim uzdolnieniu wykazuje Dostrojenie przekraczające 75% z LCE E.G.O::Faelantern, albo gdy wynik pracy zarządczej oceniono powyżej \"Bardzo Dobry\".\\n\\nFaelantern, którego ucieczkę wywołały śmierci wokół niego, odbiegł od spodziewanego wzorca polowania na zaczarowane ofiary pojedynczo — zaczął pożerać wiele celów naraz.\\nPrzypuszczalnie istota pojęła, że jej zapasy pożywienia gwałtownie się wyczerpują.\\n\\nPo tym, jak Ezra zniszczył wab... sprostowanie: po tym, jak Ezra dwukrotnie zniszczył jednostkę wabiącą (oznaczoną w Dzienniku Obserwacji LCB jako \"Blue Fairy\"), agresywność Faelantern znacząco wzrosła. W tamtym momencie Ezra nie podlegał już jej czarowi.\\n\\nNa podstawie tych obserwacji zdołałem ustanowić hipotezę: każdy, kto przygląda się \"Blue Fairy\" przez co najmniej 7 sekund, a następnie natychmiast niszczy jej głowę, staje się odporny na jej wpływ. Ponieważ efekt dotyczy wyłącznie niszczącego, informacja ta może niewielu badaczom się przydać; niemniej zapisuję ją, by móc sięgnąć, gdy zajdzie potrzeba.\\n\\nAneks: Gdy Faelantern wykrył tylko jedną osobę, nie próbował jej czarować — wydawał się na tyle czujny, by jedynie się jej przyglądać. Ze względu na małą próbę konieczne będą dalsze potwierdzenia.\\n\\n\"To całkiem pokaźny zbiór przydatnych wskazówek.\"\\n\"Cóż... Chyba mam już przybliżone pojęcie, jak się z nim rozprawić.\"\\n\\n<...Dobrze. Opierając się na tym zapisie, spróbujmy stłumić go ponownie.>",
+      "kr_sha256": "0485b649b7c65bd1afa10d5bf2a04d9af11558ca9658e8d251a24cc04b5c47dc",
+      "en_sha256": "0de3fdc785c02796401adf5f3b168451d74382e6aa1d4f6248f2f2547ea530ca",
       "origin": "ai"
     }
   }

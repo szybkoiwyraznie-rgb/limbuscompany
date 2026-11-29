@@ -1,0 +1,160 @@
+{
+  "entries": {
+    "dataList[id=1080101].behaveDesc": {
+      "pl": "Który Grzesznik pokręci tarczą?",
+      "kr_sha256": "9bdbfdf5d6d5e7e9d3657974f0b55091be9c9f19739284fa3d133924ec3b2c7b",
+      "en_sha256": "ad0c2a0df09aaaf161af19adeeaf2b11a337958e4c2ded9efa178d4fd291f0b5",
+      "origin": "ai"
+    },
+    "dataList[id=1080101].failureDesc[#0]": {
+      "pl": "Grzesznik {0} przez dłuższą chwilę pokręca tarczą, lecz nic się nie dzieje.\\n\\nDecydujemy się zawrócić; zdaje się, że to dla nas ślepa uliczka.",
+      "kr_sha256": "6addf041f8557aaef8d7ee1fa687f5a1f85749aa91d9f448a38c6aaad3998809",
+      "en_sha256": "74d008d52a4a53b485aa542c819b5d40563834ac030e910a70525ac3d4fd6450",
+      "origin": "ai"
+    },
+    "dataList[id=1080101].successDesc[#0]": {
+      "pl": "Grzesznik {0} chwilę pokręca tarczą, po czym, w huku kamienia o kamień, urządzenie się uruchamia.\\n\\n'Autoryzacja zakończona. Drukowanie karty wstępu...'\\n\\nKarta wstępu wysuwa się z urządzenia.\\nSkoro ją mamy... da się stąd trafić gdzieś indziej. Chyba.",
+      "kr_sha256": "e5604499f3815680fbacc9e6d189b3c59d0752da5f32ec982801b14648597cd2",
+      "en_sha256": "0e18d7f76270077e0a46fb99019717a6bb05bc228ec194d7635c0be8969c9eae",
+      "origin": "ai"
+    },
+    "dataList[id=1080601].behaveDesc": {
+      "pl": "Kto zdoła zejść i wrócić cało?",
+      "kr_sha256": "733211c0fd2b34018df6c4ccbea1e87eb18743985badb9394dd490ace5527054",
+      "en_sha256": "0adc87754062d2580c6704b68d6cc6b4720cba96459f37b63418437dee97659c",
+      "origin": "ai"
+    },
+    "dataList[id=1080601].eventDesc": {
+      "pl": "Żeby być drugim, nie wolno nam zmarnować ani jednej monety.\\nWygląda to niebezpiecznie, ale... trzeba zaryzykować.",
+      "kr_sha256": "ada134e3f087f16ba84d8fc1d30ea729a7c663ca8f8fa3fd451f426abd75e91b",
+      "en_sha256": "cb13aa886022a94a25c46070e8e2e5cefc1c45e9cba891f5fb9a33dcfb2228e3",
+      "origin": "ai"
+    },
+    "dataList[id=1080601].failureDesc[#0]": {
+      "pl": "Grzesznik {0} wyprzedza inne rody i zaczyna szybko schodzić w dół.\\n\\n'O, zmagacze wystartowali!'\\n'Sprawdźmy, któremu z nich uda się zdobyć monety!'\\n\\nZ ciemności dobiegają gwarne odgłosy.\\nPotem coś dużego się wali; słychać już tylko krzyki zawodników.\\n\\nCzy... coś tam poszło nie tak?\\nZaledwie poczynam się martwić, z dziury wychodzi samotny kandydat.\\n{0} nie wrócił...\\nMusimy znaleźć jego szczątki i przekręcić zegar...\\n... Pospiesznie schodzimy więc w dół, by odnaleźć ciało {0}.",
+      "kr_sha256": "ccf96eaf1b89feef8be05670d3179cb1ac28bc8abd73ebeafb48963cbea8018b",
+      "en_sha256": "4601feae0cbb9767443f65eb239586ef6d9ade1b763a397f07694e3863614d55",
+      "origin": "ai"
+    },
+    "dataList[id=1080601].successDesc[#0]": {
+      "pl": "Grzesznik {0} wyprzedza inne rody i zaczyna szybko schodzić w dół.\\n\\n'O, zmagacze wystartowali!'\\n'Sprawdźmy, któremu z nich uda się zdobyć monety!'\\n\\nZ ciemności dobiegają gwarne odgłosy.\\nPotem coś dużego się wali; słychać już tylko krzyki zawodników.\\n\\nCzy... coś tam poszło nie tak?\\nZaledwie poczynam się martwić, {0} wychodzi z dziury samotnie.\\nPozostali kandydaci nie dali rady.\\nBierzemy monety, które {0} zdołał podnieść w dziurze, i ruszamy dalej.",
+      "kr_sha256": "1b96e32a5bfba0b0580dd0a591d3867d898253255c11a98f051b0c88f6cda47b",
+      "en_sha256": "c4d12231bc6da2e6da17e24ab1e6ce6ae134be9b0fdfdfe2b2987a59ba425e8d",
+      "origin": "ai"
+    },
+    "dataList[id=1080701].behaveDesc": {
+      "pl": "Któremu Grzesznikowi powierzyć wymierzenie kary?",
+      "kr_sha256": "e3e4239dae85dd8a3063ff028755a7f2606a4d39a1ba79994795804c64de6a05",
+      "en_sha256": "055341a6cd564d994c913ded46e00be4380a9303a871ec630b32cef1c64e5c43",
+      "origin": "ai"
+    },
+    "dataList[id=1080701].eventDesc": {
+      "pl": "Musimy zgromadzić tyle monet, ile się da, bez względu na cenę.\\nPrzykro mi z powodu więźnia, ale...\\n... proszę Grzeszników, by i tak go ukarali.",
+      "kr_sha256": "cdcbb34c07b2f6207881cc19d0766de84cd0e6a2c04aa42479fceb3f92645122",
+      "en_sha256": "b759803c0e1e659b4b7f5393db54a1d0a19fc6e02055fe61e51b9d0272a1e98e",
+      "origin": "ai"
+    },
+    "dataList[id=1080701].failureDesc[#0]": {
+      "pl": "Grzesznik {0} macha bronią, lecz wprost nie potrafi włożyć w nią siły.\\n{0} odkłada broń, nie chcąc dalej karać skazańca. W nagrodę dostajemy drobny garść monet.\\n\\nPrzyjęliśmy ją, ale...\\n{0} wcale nie wygląda na zadowolonego.\\n\\n'Nawet gdy ów człowiek zawinił, to... tym nie jest sprawiedliwość.'\\n'... Też tak. Czuję się paskudnie.",
+      "kr_sha256": "54492496a7311527182b8b1f34b66cf2a22f8c4480475bd5351736e2eddf4a0a",
+      "en_sha256": "31ae99da76d22807e1bd99ea0f681b97e61371a53cacc081696615c2195eff02",
+      "origin": "ai"
+    },
+    "dataList[id=1080701].successDesc[#0]": {
+      "pl": "Grzesznik {0} zamachuje się bronią z całej siły.\\nNiektórzy Grzesznicy zatykają uszy, by nie słyszeć jęków więźnia.\\n\\n'Cudownie!'\\n'To dopiero nazywam karą! Proszę o dodatkową monetę!'\\n\\nPodnosimy monetę, ale...\\n{0} wcale nie wygląda na zadowolonego.\\n\\n'Nawet gdy ów człowiek zawinił, to... tym nie jest sprawiedliwość.'\\n'... Też tak. Czuję się paskudnie.",
+      "kr_sha256": "8e0d35d9412a7ad5750c8369158af8a3a18347bb45c5646d8d7d2b8856b23c82",
+      "en_sha256": "9ea3a2396b8ecdc3e98ec6641fe766b7ba6691c6a07e5895099777f9ac75da06",
+      "origin": "ai"
+    },
+    "dataList[id=1080702].behaveDesc": {
+      "pl": "Któremu Grzesznikowi powierzyć wymierzenie kary?",
+      "kr_sha256": "e3e4239dae85dd8a3063ff028755a7f2606a4d39a1ba79994795804c64de6a05",
+      "en_sha256": "055341a6cd564d994c913ded46e00be4380a9303a871ec630b32cef1c64e5c43",
+      "origin": "ai"
+    },
+    "dataList[id=1080702].eventDesc": {
+      "pl": "'Oho, ale tu się nie kończy!'\\n'Ten więzień popełnił baaardzo poważne zbrodnie! Zasłużył na więcej kary, na dużo więcej!'\\n'Gotowi?'",
+      "kr_sha256": "7c48f3f14d5666536959f942a2c4e4d9e604c41f3961b970f1b92f3089e816ec",
+      "en_sha256": "6bb5c25c5ab6229831f6cf2a525a33114dec54cb02efe63a9d1c5d2f7e2dfe2a",
+      "origin": "ai"
+    },
+    "dataList[id=1080702].failureDesc[#0]": {
+      "pl": "Grzesznik {0} macha bronią, lecz wprost nie potrafi włożyć w nią siły.\\n{0} odkłada broń, nie chcąc dalej karać skazańca. W nagrodę dostajemy drobny garść monet.\\n\\nPodnosimy monetę, ale...\\n{0} wcale nie wygląda na zadowolonego.\\n\\n'Przestań... przestań, błagam. Nie chcę dłużej przebywać w tym pokoju ani chwili.'\\n'Ta żołdra, co patrzą na nas z góry... jakbym się z nimi zetknął na drodze, zmłócę ich na śmierć.'\\n\\nWięzień osuwa się na ziemię. Już się nie rusza.\\n... Ruszajmy w inną izbę.",
+      "kr_sha256": "bdb80d98fbc8b38b52b6df49ddfef635a4a3969d5ccd94ac646b9f5008f34c32",
+      "en_sha256": "e79cfdbb9db6e86c8bdb8100ee647c06e1672977999130bb05545ea7dac7fbee",
+      "origin": "ai"
+    },
+    "dataList[id=1080702].successDesc[#0]": {
+      "pl": "Grzesznik {0} zamachuje się bronią z całej siły.\\nNiektórzy Grzesznicy zatykają uszy, by nie słyszeć jęków więźnia.\\n\\n'Cudownie!'\\n'To dopiero nazywam karą! Proszę o dodatkową monetę!'\\n\\nPodnosimy monetę, ale...\\n{0} wcale nie wygląda na zadowolonego.\\n\\n'Przestań... przestań, błagam. Nie chcę dłużej przebywać w tym pokoju ani chwili.'\\n'Ta żołdra, co patrzą na nas z góry... jakbym się z nimi zetknął na drodze, zmłócę ich na śmierć.'\\n\\nSkazaniec osuwa się na ziemię. Już się nie rusza.\\n... Ruszajmy w inną izbę.",
+      "kr_sha256": "561f856e003c8ac7756c4a0995c332a46d0e462472b384f99f23a3e3e6f5c827",
+      "en_sha256": "8613a9f406b9a5d7a07adfae98bb4e0a8f89d1faa8d35c42ddcd935ad3aeaf9f",
+      "origin": "ai"
+    },
+    "dataList[id=1080801].behaveDesc": {
+      "pl": "Kto zajrzy do naczynia?",
+      "kr_sha256": "facf46f24176123f7582c4e95a224a328de5c47c9b14d12fe3e4b81c73e82123",
+      "en_sha256": "386330c2dd0fe64f04004e775a9283ab72e467310998579b0285ca7b041452c6",
+      "origin": "ai"
+    },
+    "dataList[id=1080801].eventDesc": {
+      "pl": "Ostrożnie podchodzimy, by przyjrzeć się wnętrzu naczynia...\\nPrzez otwór sączy się silna, złowroga energia.\\nIm bliżej podchodzimy, tym głośniejszy staje się dziwaczny trzask wpełzający z głębi naczynia.",
+      "kr_sha256": "ceedde63150de240b83c25ab1f87f4ad677298ad64bfa4cfddac57488d7fa69b",
+      "en_sha256": "cc582126b3a8ecebebcea529bca5a2bbb8ae46af54b43184044b37888bd7b191",
+      "origin": "ai"
+    },
+    "dataList[id=1080801].failureDesc[#0]": {
+      "pl": "{0} zagląda do naczynia.\\n\\n'!?#*$!'\\n'…*!&@^?!'\\n'@%#&…'\\n\\n{0} zaczyna paprocić niezrozumiałe dźwięki.\\nChyba dobrze, że w naczyniu nie ma nikogo uwięzionego, ale...\\n... cokolwiek to jest, patrzenie na to zbyt długo jest wyraźnie niebezpieczne.\\n\\nZ niemałym trudem zdołamy powstrzymać {0} przed wpełzaniem do naczynia.\\nW dłoni {0} jakimś cudem znalazł się stary, podarty zwój.\\nMoże przyda się w nadchodzących bitwach, więc postanawiam go zabrać.",
+      "kr_sha256": "da4f3ee5efc76a10c3370985383e2ab02de4b1f1f7ebb131212b0be9333528ba",
+      "en_sha256": "74a6bc6d1de0867f9c88a936bb975171d5c378b18e15f35a737d03cb660476bf",
+      "origin": "ai"
+    },
+    "dataList[id=1080801].successDesc[#0]": {
+      "pl": "{0} zagląda do naczynia.\\n\\n'…!'\\n'…….'\\n'…?'\\n\\n{0} zaczyna paprocić niezrozumiałe dźwięki.\\nChyba dobrze, że w naczyniu nie ma nikogo uwięzionego, ale...\\n... cokolwiek to jest, patrzenie na to zbyt długo jest wyraźnie niebezpieczne.\\n\\nZ pewnym wysiłkiem zdołamy oderwać {0} od naczynia.\\nW dłoni {0} jakimś cudem znalazł się stary, podarty zwój.\\nMoże przyda się w nadchodzących bitwach, więc postanawiam go zabrać.",
+      "kr_sha256": "6a5c060be171d49746acc80c3098b04887409bf729af4ec89b8638408e04f567",
+      "en_sha256": "32b17d944ddff56d91ae55965a5630fceb37e361e422fa73505588014f8130ff",
+      "origin": "ai"
+    },
+    "dataList[id=1081001].behaveDesc": {
+      "pl": "Kto najlepiej znosi trwogę?",
+      "kr_sha256": "06445c408c4ee39eda55ef4ef3c2ce6d59c18d7a97a5b38908f66a78c0110be8",
+      "en_sha256": "6c479a1f318e0115fe8b3a6a80ed4d56bacf8778841e92e9335b00c1753c4075",
+      "origin": "ai"
+    },
+    "dataList[id=1081001].failureDesc[#0]": {
+      "pl": "{0} i członkowie rodów innych kandydatów wpełzają do naczyń.\\nUrządzenie się uruchamia, a z niego do naczyń sypią się wszelakie pełzające robactwo.\\n{0} wywala się z naczynia, nie znosząc wrażenia pełzających owadów.\\n\\n'Cieszę się, że nasza droga widownia dobrze się bawiła.'\\n'No cóż... szkoda, lecz monety trafią tylko do odważnych, którzy wytrwali w naczyniu!'\\n\\nMonety spadają przy głośniku, lecz podnosi je inny kandydat.",
+      "kr_sha256": "839638c29dd54398115fff9392f4d5fab3461ec0fd0eb237a1c5646cf7d66dd6",
+      "en_sha256": "6c6fb6033a4ad616959a1ee6f57141e4f4249e2819437c534403fe2480a06dcb",
+      "origin": "ai"
+    },
+    "dataList[id=1081001].successDesc[#0]": {
+      "pl": "{0} i członkowie rodów innych kandydatów wpełzają do naczyń.\\nUrządzenie się uruchamia, a z niego do naczyń sypią się wszelakie pełzające robactwo.\\n{0} mimo grozy zdołał wytrwać w środku...\\n... lecz pozostali wyskakują z naczyń z krzykiem.\\n\\n'Cieszę się, że nasza droga widownia dobrze się bawiła.'\\n'No cóż... szkoda, lecz monety trafią tylko do odważnych, którzy wytrwali w naczyniu!'\\n\\nMonety spadają przy głośniku.\\nNiebawem i {0} wydostaje się z naczynia z miną, której nie sposób opisać w kategoriach pozytywnych.",
+      "kr_sha256": "68bdee1d5a335f5758f2af7ea2c03df23ddc1b1f182f2bab5d6cb77746ee3f8f",
+      "en_sha256": "19538b859f16b2b4346a6f415cb616d74ba15edb65068db1271868894a5029ec",
+      "origin": "ai"
+    },
+    "dataList[id=1081301].behaveDesc": {
+      "pl": "Który z nas jest najlepszym dyskutantem?",
+      "kr_sha256": "003484aa6f8b8f4c0d16e50dda03987a075d74e9d19de43f27a21e3f63174232",
+      "en_sha256": "fb1cc79d3a8cce59e05e3097c7701f50628135acbf09636dabc7e5e763f6dbcc",
+      "origin": "ai"
+    },
+    "dataList[id=1081301].eventDesc": {
+      "pl": "'Ach, obaj kandydaci życzą sobie 'zakładu'? No to <i>zakład</i>!'\\n\\n'Bardzo dobrze! Połóżcie pięć monet przed sobą, a potem...'\\n\\n'... wystawcie jednego z rodu, by wyłożył, czemu to jego 'kandydat' najbardziej zasługuje na godność Hierarchy Rodu!'\\n\\n'Obalajcie argumenty przeciwnika, a umacniajcie własne — a nasza droga widownia rozstrzygnie, kto wygra.'\\n\\n'No to działać! Wystawcie najbardziej elokwentnych i przekonujących przedstawicieli!'",
+      "kr_sha256": "1b784884bfcf54fdd68f88f10f4f810c976f02fbf96a6640792689cbca276b28",
+      "en_sha256": "8883c510f791324642633b58a31bfb7b44df480c0d511ab799cd0c50942c8ff8",
+      "origin": "ai"
+    },
+    "dataList[id=1081301].failureDesc[#0]": {
+      "pl": "Przedstawiciel przeciwnego rodu miażdży argumenty {0} z łatwością...\\n\\nTryumfując, podchodzi zabrać monety, które rozłożyliśmy na ziemi, podczas gdy {0} wciąż stoi, przygnębiony.\\n\\n... Co robimy?",
+      "kr_sha256": "52bc114f763bd53141bdde03254b9792aff60f8dc84eeea9e5f66196debb5627",
+      "en_sha256": "dac2266d6800ca06ac78c1cb0a6bbf46be88b4630a4063ab11de88327f006295",
+      "origin": "ai"
+    },
+    "dataList[id=1081301].successDesc[#0]": {
+      "pl": "{0} miażdży argumenty przeciwnika z łatwością.\\n\\nPrzedstawiciel przeciwnego kandydata osuwa się na kolana, wyraźnie skruszony porażką.\\n\\n'Gratulacje dla zwycięzcy!'\\n\\n{0} zbiera wszystkie monety z ziemi.",
+      "kr_sha256": "dc376442372d2bb442a66fcd3111fd7fba1e6a43cade816f814aa1143260b4df",
+      "en_sha256": "31aa5052475dbb3f9a769b0557c0797ca7687974e6979ea86470dbfdf2bcc41a",
+      "origin": "ai"
+    }
+  }
+}

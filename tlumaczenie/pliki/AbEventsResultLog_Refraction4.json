@@ -1,0 +1,142 @@
+{
+  "entries": {
+    "dataList[id=860501_failure_1].content": {
+      "pl": "<color=#ebcaa2>{0}</color> <color=#fe4b48>traci {1} Poczytalności</color>",
+      "kr_sha256": "77ad122e79ae9ec33134094056b719688b4e4226ebb9932a9cad57deaa106130",
+      "en_sha256": "3af9582084f6d541883b0a19c35bf2e68170f217cca21fc70bd77f30aa82b83e",
+      "origin": "ai"
+    },
+    "dataList[id=860501_success_1].content": {
+      "pl": "<color=#ebcaa2>{0}</color> <color=#ebcaa2>zyskuje</color> %{2} {1}/%",
+      "kr_sha256": "6ab662da399250a75c887635059d1e1d24a146edab78e40a2fa685017bacad4a",
+      "en_sha256": "b9f641c935a6cb7d4279006ecdb14ffe25e4e2b72bc9fc453eab161421087d1a",
+      "origin": "ai"
+    },
+    "dataList[id=860501_success_2].content": {
+      "pl": "<color=#ebcaa2>{0}</color> <color=#fe4b48>traci {1} Poczytalności</color>",
+      "kr_sha256": "77ad122e79ae9ec33134094056b719688b4e4226ebb9932a9cad57deaa106130",
+      "en_sha256": "3af9582084f6d541883b0a19c35bf2e68170f217cca21fc70bd77f30aa82b83e",
+      "origin": "ai"
+    },
+    "dataList[id=860801_log_1_1].content": {
+      "pl": "<color=#ebcaa2>{0}</color> <color=#ebcaa2>zyskuje</color> %{2} {1}/%",
+      "kr_sha256": "6ab662da399250a75c887635059d1e1d24a146edab78e40a2fa685017bacad4a",
+      "en_sha256": "b9f641c935a6cb7d4279006ecdb14ffe25e4e2b72bc9fc453eab161421087d1a",
+      "origin": "ai"
+    },
+    "dataList[id=860801_log_1_2].content": {
+      "pl": "<color=#ebcaa2>{0}</color> <color=#e30000>otrzymuje {2}</color> obrażeń {1}",
+      "kr_sha256": "165e6d2262c61a72f333db52c72422d553310e0df3fa8b069eeaa2245bb3640b",
+      "en_sha256": "b85d4dfaaa566eab7ef4e76d4db59ab1926bd6b9bf438b35db5c0afed92f851b",
+      "origin": "ai"
+    },
+    "dataList[id=862901_1_1].content": {
+      "pl": "<color=#ebcaa2>Wszyscy sojusznicy</color> <color=#80c9ff>odzyskują {0} Poczytalności.</color>",
+      "kr_sha256": "9321657ff7b207d1df4d3e0c069e8841d44811c086c2d709995f8770941a6343",
+      "en_sha256": "c0be83c425e4a244b2ce09da575430608e8ffb07049475cbf2a63836783da02d",
+      "origin": "ai"
+    },
+    "dataList[id=862901_1_2].content": {
+      "pl": "Persony z Minus Coin <color=#fe4b48>tracą {0} Poczytalności</color> zamiast tego",
+      "kr_sha256": "a4cb48027a8313a58bf2081437ddcc2052a09a776291cdc20ac0e991c75d7a0d",
+      "en_sha256": "987d7de371aaaafa070c8151761ed545b4b90b27a55c071540ef07779f7d720a",
+      "origin": "ai"
+    },
+    "dataList[id=862901_1_3].content": {
+      "pl": "Od następnej tury wszyscy sojusznicy zyskują +{0} Maks. Szybkości na czas tego Spotkania",
+      "kr_sha256": "d6a2dd40ceb238a4986646403a8344c8e43db42a2d4f5c0fe01ab40cb9bd061b",
+      "en_sha256": "5a5d38278650f0f34a8818a9eed3ffff7661ec1a534ad72702c7bab2aa08c929",
+      "origin": "ai"
+    },
+    "dataList[id=862901_1_4].content": {
+      "pl": "Wszyscy sojusznicy zyskują {0} na pozostałą część Spotkania.",
+      "kr_sha256": "8a01eda16d82d709520a926d09fa9032ec21c023e60add765fa51517a61f0f45",
+      "en_sha256": "a5d3f332c500ecdcf399a2feae5117c22217cc148c33381e949e1c69d420f4b3",
+      "origin": "ai"
+    },
+    "dataList[id=862901_2_1].content": {
+      "pl": "Wszyscy sojusznicy <color=#80c9ff>odzyskują {0} Poczytalności</color>",
+      "kr_sha256": "3ad7191f484e83298b0a571ea18705f632829886f7f115b27f06446dc82d855e",
+      "en_sha256": "73155cd6e1518d1c2e2ce0662e3a3d50243a8218f5607220e24ebc7946203b2d",
+      "origin": "ai"
+    },
+    "dataList[id=862901_2_2].content": {
+      "pl": "Persony z Minus Coin <color=#fe4b48>tracą {0} Poczytalności</color> zamiast tego",
+      "kr_sha256": "a4cb48027a8313a58bf2081437ddcc2052a09a776291cdc20ac0e991c75d7a0d",
+      "en_sha256": "987d7de371aaaafa070c8151761ed545b4b90b27a55c071540ef07779f7d720a",
+      "origin": "ai"
+    },
+    "dataList[id=862901_2_3].content": {
+      "pl": "Wszyscy sojusznicy zyskują %{1} {0}/% na czas tego Spotkania",
+      "kr_sha256": "731080e7cfe9c17fd72fdb7dd98d517b9ec323022684b5cee8e82e4c94fef2c7",
+      "en_sha256": "1b036cfb7fab1ee66c26c070721fd3733863edbcd2384b361e23db3223088594",
+      "origin": "ai"
+    },
+    "dataList[id=862901_2_4].content": {
+      "pl": "Wszyscy sojusznicy zyskują {0} na pozostałą część Spotkania",
+      "kr_sha256": "b127b12ead7f68d340e705d040641044c77757d330a70ca1f1af99c7cc27339d",
+      "en_sha256": "fbc5add5ba5e60ebab0e12503d17f8d7b031ce89b6c69a44dca999138b68ffd7",
+      "origin": "ai"
+    },
+    "dataList[id=862901_3_1].content": {
+      "pl": "Wszyscy sojusznicy <color=#80c9ff>odzyskują {0} Poczytalności</color>",
+      "kr_sha256": "3ad7191f484e83298b0a571ea18705f632829886f7f115b27f06446dc82d855e",
+      "en_sha256": "73155cd6e1518d1c2e2ce0662e3a3d50243a8218f5607220e24ebc7946203b2d",
+      "origin": "ai"
+    },
+    "dataList[id=862901_3_2].content": {
+      "pl": "Persony z Minus Coin <color=#fe4b48>tracą {0} Poczytalności</color> zamiast tego",
+      "kr_sha256": "a4cb48027a8313a58bf2081437ddcc2052a09a776291cdc20ac0e991c75d7a0d",
+      "en_sha256": "987d7de371aaaafa070c8151761ed545b4b90b27a55c071540ef07779f7d720a",
+      "origin": "ai"
+    },
+    "dataList[id=862901_3_3].content": {
+      "pl": "Wszyscy sojusznicy zyskują %{1} {0}/% na czas tego Spotkania",
+      "kr_sha256": "731080e7cfe9c17fd72fdb7dd98d517b9ec323022684b5cee8e82e4c94fef2c7",
+      "en_sha256": "1b036cfb7fab1ee66c26c070721fd3733863edbcd2384b361e23db3223088594",
+      "origin": "ai"
+    },
+    "dataList[id=862901_3_4].content": {
+      "pl": "Wszyscy sojusznicy zyskują {0} na pozostałą część Spotkania",
+      "kr_sha256": "b127b12ead7f68d340e705d040641044c77757d330a70ca1f1af99c7cc27339d",
+      "en_sha256": "fbc5add5ba5e60ebab0e12503d17f8d7b031ce89b6c69a44dca999138b68ffd7",
+      "origin": "ai"
+    },
+    "dataList[id=862902_1_1].content": {
+      "pl": "<color=#ebcaa2>Wszyscy sojusznicy</color> <color=#80c9ff>odzyskują {0} Poczytalności.</color>",
+      "kr_sha256": "9321657ff7b207d1df4d3e0c069e8841d44811c086c2d709995f8770941a6343",
+      "en_sha256": "c0be83c425e4a244b2ce09da575430608e8ffb07049475cbf2a63836783da02d",
+      "origin": "ai"
+    },
+    "dataList[id=862902_1_2].content": {
+      "pl": "Persony z Minus Coin <color=#80c9ff>odzyskują {0} Poczytalności</color> zamiast tego",
+      "kr_sha256": "443797d96e078126a809d009a598d7d262b8da684c9b645b14cb4bce851d8941",
+      "en_sha256": "fd96c126bdc82319b8584e189b92560b854c00d112237548e7be8ba3180d7d4f",
+      "origin": "ai"
+    },
+    "dataList[id=862902_2_1].content": {
+      "pl": "Zyskaj {0} zasobów E.G.O dla wszystkich atrybutów",
+      "kr_sha256": "6c096b1440cbb827c356232862091795e4a3e9ce1d27bdd89f943207a4502992",
+      "en_sha256": "35c38a0b1528b211a81d67482ce4d78a6acc69073199add1aa7594feb22c8566",
+      "origin": "ai"
+    },
+    "dataList[id=862902_3_1].content": {
+      "pl": "Wszyscy sojusznicy zyskują %{1} {0}/% na czas tego Spotkania",
+      "kr_sha256": "731080e7cfe9c17fd72fdb7dd98d517b9ec323022684b5cee8e82e4c94fef2c7",
+      "en_sha256": "1b036cfb7fab1ee66c26c070721fd3733863edbcd2384b361e23db3223088594",
+      "origin": "ai"
+    },
+    "dataList[id=862903_failure_1].content": {
+      "pl": "Nic się nie stało.",
+      "kr_sha256": "8aee51b6449a5736eb108a2e329b0efaa01b6de4ad746c025338295c2435e77f",
+      "en_sha256": "12d359c2c0f9b59f7b526fedb858e23dadf1dd120fdee2454eca6d9c1f8bb51f",
+      "origin": "ai"
+    },
+    "dataList[id=862903_success_1].content": {
+      "pl": "Dzieli na pół Moc i Licznik {0} u wszystkich sojuszników",
+      "kr_sha256": "4ef393882dc96699521d9dc03f82408b12e69a5f4462e3700ac4c47e34201f51",
+      "en_sha256": "665acd5250e17042db5c7abb15ee1d975a82a8d7c9d3b25f2ce6cb94accb0be5",
+      "origin": "ai"
+    }
+  }
+}

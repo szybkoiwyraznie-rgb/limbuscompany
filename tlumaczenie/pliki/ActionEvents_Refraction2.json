@@ -1,9 +1,39 @@
 {
   "entries": {
+    "dataList[id=855601].desc": {
+      "pl": "„Czego pragniesz?”\\n\\nZnak pyta Grzeszników.\\n\\n„Róża rozkwitnie tylko, gdy jasno czegoś zapragniesz.”\\n\\n„Im cięższe grzechy, tym głębsza barwa płatków.\\n\\n„Widzisz? Pragnij, pragnij tego. Wiedząc, że to grzech. Dopiero wtedy rozkwitniesz tak barwiste róże.”\\n\\n„Musisz rozkwitnąć róże. Chcesz przecież ujść z tego ogrodu, nieprawdaż?”\\n\\n„My... pozwól, że ci pomogę.”\\n\\n„Jedyne, czego pragniemy, to by nasz ogród rozkwitł pełen kwiatów.”\\n\\n„No cóż, co zrobisz?”",
+      "kr_sha256": "67532d09aa2b43ea09609ff526c9ccb11f011729528c301c44bed0dbe77b051f",
+      "en_sha256": "03b3c26c81d0eeafcef084096bea4ac87d22f18afbff251c4f3935d131b512cb",
+      "origin": "ai"
+    },
     "dataList[id=855601].name": {
       "pl": "Sign of Roses",
       "kr_sha256": "802c452f55c07f80d5b0859ea3ea3c4530f80de7fcecbefdfe05e29ab40b3fb9",
       "en_sha256": "c53c5c3e2bb7705e71df5d4f54d36bd48b51a8f2ed8b02f0287cc8985ef80138",
+      "origin": "ai"
+    },
+    "dataList[id=855601].options[#0].message": {
+      "pl": "Odmawiamy.",
+      "kr_sha256": "056ec6e01614f07890ffb8404afa83bccef5ba46001de49ea0fbd6fd58783555",
+      "en_sha256": "f78d9bb769de02f1c309398d6ed3b061d7859760f168244c7a9b9e0d19d82e0b",
+      "origin": "ai"
+    },
+    "dataList[id=855601].options[#0].result[#0]": {
+      "pl": "„Głupota.”\\n\\n„Każdy ma pragnienia. Negować je to negować siebie.”\\n\\n„Widzę, jak… żywe są twe nasiona. Nie dać im rozkwitnąć nie jest uczciwe.”\\n\\n„Cóż... Szkoda.”\\n\\n„Jeśli nie masz pragnień, to zostaniesz tu na wieki.”\\n\\n„Aż pojmiesz, że bez akceptacji nie ruszysz dalej.”\\n\\n„Bądź z nami. Ze mną.”",
+      "kr_sha256": "ff5c20c9902f1f40c2c0d73b15ba0ef5c1a9012b522f8b548590a4c21a438d42",
+      "en_sha256": "ff7b885604d476ffecf81b56fbb01eb19a24ddbc2761babeab4bb65b554bfbfe",
+      "origin": "ai"
+    },
+    "dataList[id=855601].options[#1].message": {
+      "pl": "Przyjmujemy propozycję.",
+      "kr_sha256": "acd52e7a6481b880018de6cc9cb03eb7fa4da0ba22c7e1e862c020ecde5a1dbe",
+      "en_sha256": "f02ae116e4c5a651e903479246e04215856a31a4e7f43d7f657140fc15cc49a3",
+      "origin": "ai"
+    },
+    "dataList[id=855601].subDesc": {
+      "pl": "NIEUŻYWANY TEKST",
+      "kr_sha256": "0c81cb467d0d13c45007c8295b42d61a7b97158fe1752284d53b1a329596aa47",
+      "en_sha256": "7f6b54f18004fcc897be0aad426f4324537ce2b9df296500988fb1d71b5ace24",
       "origin": "ai"
     }
   }

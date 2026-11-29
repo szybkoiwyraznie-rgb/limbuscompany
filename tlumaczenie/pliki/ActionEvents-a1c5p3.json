@@ -1,0 +1,142 @@
+{
+  "entries": {
+    "dataList[id=10501].desc": {
+      "pl": "Nie minęło wiele, odkąd statek ruszył...\\n\\n\"Uwaga!\"\\n\\n...Zaczęliśmy słyszeć, jak coś trzęsie pod kadłubem.\\n\\n\"Co to takiego...?\"\\n\\n\"Zaprawdę, pod naszą burtą może drapać się jakiś wróg!\\n\\n\"... No, wróży to nic dobrego. Lepiej sprawdzić.\"\\n\\nCo robimy?",
+      "kr_sha256": "2912e3c533fad76f95578c6a1f744cd9c6a526f193b9d5954b4eb7a2c3638612",
+      "en_sha256": "395e40c8778a49515b88e0f4e94c077441d89130dcdf97b8b861904211cd1579",
+      "origin": "ai"
+    },
+    "dataList[id=10501].name": {
+      "pl": "Sprawdzenie łodzi",
+      "kr_sha256": "d5076f22f07d6154a3c802e09e9225015dcc73c13e608d3a4d7a3c5352c35f33",
+      "en_sha256": "2fbcdce49f55b8626fe1d8d9ec444a7345cebc953cbe918cceaa7c21987f4f10",
+      "origin": "ai"
+    },
+    "dataList[id=10501].options[#0].message": {
+      "pl": "Sprawdzamy dno statku.",
+      "kr_sha256": "ed307f5eb175729aa284e8a95fdfd103191c88ec2eab497032875a85f78383a7",
+      "en_sha256": "309ba966e750f6ab0e574fa2e38c9e9931531bc259ee7da106248303fa5e3749",
+      "origin": "ai"
+    },
+    "dataList[id=10501].options[#0].messageDesc": {
+      "pl": "Poczytalność Ishmaela +10. Pojawia się następny punkt wyboru.",
+      "kr_sha256": "6480eac23e04761c27540377515b327ab46b8b893fe72c26f62cdf5090a24d58",
+      "en_sha256": "cf736e2557680881432f6aeec87735a18b679580955964967a567dcb6b59eae7",
+      "origin": "ai"
+    },
+    "dataList[id=10501].options[#1].message": {
+      "pl": "Nie wiemy, co się stanie, jeśli zaczniemy. Zostajemy na miejscach.",
+      "kr_sha256": "99a16a513fa3dada8ef4aef04d742bd033c9fa424bb70bc4266482c6febea319",
+      "en_sha256": "1d7173cc97995c44d937e39f9c2e7043b19cc70f090fcc62db18b6e1a4923be7",
+      "origin": "ai"
+    },
+    "dataList[id=10501].options[#1].messageDesc": {
+      "pl": "Poczytalność Ishmaela -10. 50% szansy na Spotkanie bojowe. Po zwycięstwie zdobądź podarunek E.G.O",
+      "kr_sha256": "248e7afe65d9a8db70f078539631555b8cd3fc5de0127cce7a1a84f52175babe",
+      "en_sha256": "0457e3f3a04af42a5f911d7d75431b946f433ba600d679a0e42c64f445ef5775",
+      "origin": "ai"
+    },
+    "dataList[id=10501].options[#1].result[#0]": {
+      "pl": "\"Mamy to zignorować? Co to w ogóle jest...\"\\n\\nZirytowany Grzesznik zaczynał coś wykrzyczeć... lecz w połowie słowa się zatrzymał. Chyba uznał to za stracony wysiłek.\\n\\n\"...Drapanie coraz się nasila.\"\\n\\nUczciwie mówiąc, to nie jest zwykły statek... więc może on po prostu od czasu do czasu wydaje takie dźwięki.\\n\\n\"...Wygląda na to, że zamilkło.\"\\n\\n\"Czasem bezczynność rzeczywiście bywa rozwiązaniem.\"\\n\\nPo chwili dźwięki drapania ucichły, jakby nigdy nie istniały.\\n\\n...Chyba to nie statek był ich źródłem. Mieliśmy szczęście.",
+      "kr_sha256": "6032a6c4f280701c066857289bc65b934b50b6209268fb4c6733d6968657d67e",
+      "en_sha256": "e88aa57442a0afbfb791a826b8101579efaeef90d9f273bea3f4c8cfa200e2b0",
+      "origin": "ai"
+    },
+    "dataList[id=10501].options[#1].result[#1]": {
+      "pl": "\"Mamy to zignorować? Co to w ogóle jest...\"\\n\\nZirytowany Grzesznik zaczynał coś wykrzyczeć... lecz w połowie słowa się zatrzymał. Chyba uznał to za stracony wysiłek.\\n\\n\"...Drapanie coraz się nasila.\"\\n\\nUczciwie mówiąc, to nie jest zwykły statek... więc może on po prostu od czasu do czasu wydaje takie dźwięki.\\n\\nA jeśli... nie...\\n\\n\"Zaraz, to mi przypomina. Te statki pirackie...\"\\n\\n\"Chyba po to były te gwoździe wbite w dno.\"\\n\\nDrapanie wciąż się nasila, aż przesuwa się w stronę burty. Wkrótce jego źródło wychodzi na jaw.\\n\\n...Syreny.\\n\\n\"Zaraza, jednak trzeba było sprawdzić.\"\\n\\nNie miałem na to żadnej odpowiedzi.\\n\\nTrzeba było walczyć.",
+      "kr_sha256": "197d6ea33c6043b60e339ff4e9df967048f85a9bfe1104fff8ae05017095561f",
+      "en_sha256": "72e4b289ac6b107b011c7369d01282b7125ea908efc32945e853221d168b27f5",
+      "origin": "ai"
+    },
+    "dataList[id=10504].desc": {
+      "pl": "To na pewno tętnica, o której mówiła Ahab. Gdy to przecniemy... droga do centrum serca stanie otworem.",
+      "kr_sha256": "6e76c982da0aeea46cf15e21497119446c827cc7eaccc8e42ecf46884e3d3a42",
+      "en_sha256": "707afc5ad3375aeecaca03d0e4044bd13b12575eee5a82b369688cd3d57cbae0",
+      "origin": "ai"
+    },
+    "dataList[id=10504].name": {
+      "pl": "Tętnica",
+      "kr_sha256": "951ac0a7fe9d6bff0bd2d06ff7938bb5bf84613aaf4122f089aab0ffdeba96b1",
+      "en_sha256": "62005638b719ce38b76061d1f97a60d15af480160cdb108424a8664f8e3123c6",
+      "origin": "ai"
+    },
+    "dataList[id=10504].options[#0].message": {
+      "pl": "Przecinamy tętnicę.",
+      "kr_sha256": "f6f18ec0ec5b615a0a029514536bf83466f49f4fc2e9fe4065784ba80bab8679",
+      "en_sha256": "8c8ba279522b6f4aad4003fb4da271b1eda2f4f38a0b1b71ea15b2036c5c8f6a",
+      "origin": "ai"
+    },
+    "dataList[id=10504].options[#0].messageDesc": {
+      "pl": "Pojawia się następny punkt wyboru",
+      "kr_sha256": "1914efc9a973e14fb3fa7d7d79560ff6598b143ef85c26e9027914a1d272e8b5",
+      "en_sha256": "bbbf003c0585deaf0c7506c44b86a7491ab5f0c4608481858f6af501240d677a",
+      "origin": "ai"
+    },
+    "dataList[id=10505].desc": {
+      "pl": "\"To... drewniana skrzynia?\"\\n\\nGrzesznicy wypatrzyli chaotycznie porzuconą stertę skrzyń.\\n\\n\"Po wyglądzie można wywnioskować, że służyć miały za skrzynie zaopatrzeniowe.\"\\n\\nNa niektórych widnieje logo Twinhook Pirates, na innych logo Before Team.\\n\\nWieloryb musiał połknąć i te skrzynie.\\n\\n\"Rozsądnie będzie zabrać kilka jako nasze zapasy!\"\\n\\nWłaśnie. Nie wiemy, co się wydarzy, gdy dotrzemy do serca.\\n\\nZabrać kilka, na wszelki wypadek?",
+      "kr_sha256": "f1e52dcf7baf2dcc69ac5267be2ecbee8788437d332f667b2dbb457e9b83d86b",
+      "en_sha256": "3e439ab0f11404da466ad5540ce995eba08cf82f584dd7055d2999636cc9cbbf",
+      "origin": "ai"
+    },
+    "dataList[id=10505].name": {
+      "pl": "Skrzynie z zaopatrzeniem",
+      "kr_sha256": "3401297ff8052ce27661036d3fe6a5f9014359377d4fbf9a8aad52160ca37b1e",
+      "en_sha256": "01e3ff70252ce78bba9c278f794fdc153d3431b260f82d508c78742e6af653eb",
+      "origin": "ai"
+    },
+    "dataList[id=10505].options[#0].message": {
+      "pl": "Przeszukujemy skrzynie z zaopatrzeniem.",
+      "kr_sha256": "48b7190f4ff8dc27b3e845c4a736a08f0087125437e4efe164d3bf0b5273a623",
+      "en_sha256": "8920a21d46621e8fe7c2c417c6fb97ced1a3f10dbcddeaefd874b6b09bc86349",
+      "origin": "ai"
+    },
+    "dataList[id=10505].options[#0].messageDesc": {
+      "pl": "Pojawia się następny punkt wyboru.",
+      "kr_sha256": "1914efc9a973e14fb3fa7d7d79560ff6598b143ef85c26e9027914a1d272e8b5",
+      "en_sha256": "116d4983591c3a080ce155937d9eea0039b4ca2b1dd542115837d7a4a7b72627",
+      "origin": "ai"
+    },
+    "dataList[id=10505].options[#1].message": {
+      "pl": "Odpuszczamy.",
+      "kr_sha256": "0e067c4551d4e3a8737a09ff7aa2e968cb2f71aa7622dd80227d9c58fb034eb6",
+      "en_sha256": "d62d5a38472fbd70949a25fbec720f106c83099c1f302f6c6179f69c57cf0795",
+      "origin": "ai"
+    },
+    "dataList[id=10505].options[#1].messageDesc": {
+      "pl": "Nic więcej się nie wydarzyło.",
+      "kr_sha256": "5e8cfb8a9ee8998cbecdfd36bc06cfb962d2d4017f89b18e9258dd54fc596264",
+      "en_sha256": "12d359c2c0f9b59f7b526fedb858e23dadf1dd120fdee2454eca6d9c1f8bb51f",
+      "origin": "ai"
+    },
+    "dataList[id=10505].options[#1].result[#0]": {
+      "pl": "Mieszanie w podejrzanych rzeczach typu ten nigdy nie kończyło się dobrze.\\n\\nOpuściliśmy pokój, zostawiając wszystko jak było.",
+      "kr_sha256": "0421123567a242fb799b98231131ac24da1d18315c41edd6d0b9bd935a09b70c",
+      "en_sha256": "c6d58c31acc780e2dca6e3c45b6a975fdd240d3f95e82897a310d95758652082",
+      "origin": "ai"
+    },
+    "dataList[id=810601].desc": {
+      "pl": "\"Poniosłam porażkę.\"\\n\\n\"<...!>\"\\n\\nCzy to złudzenie? Czy... to znowu Ishmael?\\n\\nZa plecami Kapitan pojawia się sylwetka Ishmaela, jakby owinięta w tę bladą błonę.\\n\\n\"Nie zdołałam niczego rozwiązać. Poniosłam porażkę we wszystkim.\"\\n\\n\"Jedyne, co potrafiłam, to przetrwać. Żałośnie, jak nędznica. Zwisając na trumnie mojej drogiej przyjaciółki.\"\\n\\nKapitan wybuchuje szaloną wesołością. \"No właśnie, Ishmael! Nie uratowałaś nikogo! Ani załogi! Ani przyjaciółki! Nikogo!\"\\n\\n\"I znów się poddasz. Bo się boisz! Przemyślisz, że się nie da, zanim jeszcze spróbujesz!\"\\n\\nGrzesznicy zaczynają się niepokoić.\\n\\n\"Ten przeklęty dran...!\"\\n\\n\"Nie słuchaj jej, Ishmael! O-ona nie wie, co mówi!\"\\n\\n\"<......>\"\\n\\nZarządca trwa w milczeniu.\\nPo czym cicho wypowiada jedno zdanie.\\n",
+      "kr_sha256": "ebc2f401543b6555007b6599203b2a3db8e09b20a51e8f75167b7d4c683bb50b",
+      "en_sha256": "a69679495eec9b041732fed6149e6a609b8cc3c9881abbd39f21c253ab5bfe5e",
+      "origin": "ai"
+    },
+    "dataList[id=810601].name": {
+      "pl": "Ahab",
+      "kr_sha256": "ac4894adc74717a5896bf26c40bb7b6c2956697328cebdccb62be3be0fb8fca8",
+      "en_sha256": "d155203be2cd4151372961ace4e05da65d923b1498f9d7549c2e2ca51ec6a597",
+      "origin": "ai"
+    },
+    "dataList[id=810601].options[#0].message": {
+      "pl": "To nie Ishmael.",
+      "kr_sha256": "42b21cce1f12b57cc8a2ecfe7b8364ba5c7a97f9626d49139c77c392a6bb3684",
+      "en_sha256": "64f8c16590703676ab43a2bb50f43bfa055837307ab3cf7a8aa424c54606ca93",
+      "origin": "ai"
+    },
+    "dataList[id=810601].options[#0].messageDesc": {
+      "pl": "Pojawia się następny punkt wyboru.",
+      "kr_sha256": "1914efc9a973e14fb3fa7d7d79560ff6598b143ef85c26e9027914a1d272e8b5",
+      "en_sha256": "116d4983591c3a080ce155937d9eea0039b4ca2b1dd542115837d7a4a7b72627",
+      "origin": "ai"
+    }
+  }
+}

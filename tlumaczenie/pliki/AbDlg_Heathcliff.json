@@ -1,0 +1,172 @@
+{
+  "entries": {
+    "dataList[id=1].dialog": {
+      "pl": "Zmiażdżę ich porządnie, okej?",
+      "kr_sha256": "8c0447909d75cef97f5e2eb943cd3e646d460f5bf9fa36c4ea8996aee33ebd4a",
+      "en_sha256": "bd56fb5f528d807bf145fdd281d1863364965db96fe8d0843a70fc771b9cd57f",
+      "origin": "ai"
+    },
+    "dataList[id=1].teller": {
+      "pl": "Shi Heathcliff",
+      "kr_sha256": "395bbd7dbe439e70e306136f74be9a5960df8af94579a42deba7330479f6b282",
+      "en_sha256": "e44fe7f6fd4b362b668bb9a2c314e5aa8f39aaba057af224f98f0309b89df467",
+      "origin": "ai"
+    },
+    "dataList[id=2].dialog": {
+      "pl": "No i dobrze, tak czy siak.",
+      "kr_sha256": "e569d4627f43052fa4e5557edb6da113d7308e5d352f3bf14e9294670b987ad7",
+      "en_sha256": "5408779a639b4bff2f5d7a7c2744e03a983bca0866a4d33fd23d191f7e823547",
+      "origin": "ai"
+    },
+    "dataList[id=2].teller": {
+      "pl": "Shi Heathcliff",
+      "kr_sha256": "395bbd7dbe439e70e306136f74be9a5960df8af94579a42deba7330479f6b282",
+      "en_sha256": "e44fe7f6fd4b362b668bb9a2c314e5aa8f39aaba057af224f98f0309b89df467",
+      "origin": "ai"
+    },
+    "dataList[id=36].dialog": {
+      "pl": "Zmiażdżę ich porządnie, okej?",
+      "kr_sha256": "8c0447909d75cef97f5e2eb943cd3e646d460f5bf9fa36c4ea8996aee33ebd4a",
+      "en_sha256": "bd56fb5f528d807bf145fdd281d1863364965db96fe8d0843a70fc771b9cd57f",
+      "origin": "ai"
+    },
+    "dataList[id=36].teller": {
+      "pl": "Heathcliff",
+      "kr_sha256": "bd7df81561966c0094b4e699fc9be526cbe1f5d1b0683ad4839658d69bf572ae",
+      "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec",
+      "origin": "ai"
+    },
+    "dataList[id=37].dialog": {
+      "pl": "No i dobrze, tak czy siak.",
+      "kr_sha256": "e569d4627f43052fa4e5557edb6da113d7308e5d352f3bf14e9294670b987ad7",
+      "en_sha256": "5408779a639b4bff2f5d7a7c2744e03a983bca0866a4d33fd23d191f7e823547",
+      "origin": "ai"
+    },
+    "dataList[id=37].teller": {
+      "pl": "Heathcliff",
+      "kr_sha256": "bd7df81561966c0094b4e699fc9be526cbe1f5d1b0683ad4839658d69bf572ae",
+      "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec",
+      "origin": "ai"
+    },
+    "dataList[id=38].dialog": {
+      "pl": "Skoro naprawdę nie masz nic lepszego do zaproponowania.",
+      "kr_sha256": "890f1b726a6f933d1e064eaad1e3e3843aa67371ab01d549c4c5abae4627ee2e",
+      "en_sha256": "acc14fe65ff7eeef3d8a480d80be4892a83a438eb5a3259e16e75e77501c1779",
+      "origin": "ai"
+    },
+    "dataList[id=38].teller": {
+      "pl": "Heathcliff",
+      "kr_sha256": "bd7df81561966c0094b4e699fc9be526cbe1f5d1b0683ad4839658d69bf572ae",
+      "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec",
+      "origin": "ai"
+    },
+    "dataList[id=39].dialog": {
+      "pl": "Znajdź kogoś innego.",
+      "kr_sha256": "d9147931980ca9d2f103f12edf0651f410053c57a2232c93bf65303afeb4a8f3",
+      "en_sha256": "4f6ba7fdd32ce5285c72509a92b3608a90261931fae39b9b04b976334afd1a52",
+      "origin": "ai"
+    },
+    "dataList[id=39].teller": {
+      "pl": "Heathcliff",
+      "kr_sha256": "bd7df81561966c0094b4e699fc9be526cbe1f5d1b0683ad4839658d69bf572ae",
+      "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec",
+      "origin": "ai"
+    },
+    "dataList[id=3].dialog": {
+      "pl": "Skoro naprawdę nie masz nic lepszego do zaproponowania.",
+      "kr_sha256": "890f1b726a6f933d1e064eaad1e3e3843aa67371ab01d549c4c5abae4627ee2e",
+      "en_sha256": "acc14fe65ff7eeef3d8a480d80be4892a83a438eb5a3259e16e75e77501c1779",
+      "origin": "ai"
+    },
+    "dataList[id=3].teller": {
+      "pl": "Shi Heathcliff",
+      "kr_sha256": "395bbd7dbe439e70e306136f74be9a5960df8af94579a42deba7330479f6b282",
+      "en_sha256": "e44fe7f6fd4b362b668bb9a2c314e5aa8f39aaba057af224f98f0309b89df467",
+      "origin": "ai"
+    },
+    "dataList[id=40].dialog": {
+      "pl": "…Naginasz mnie? Chcesz, żeby to JA to zrobił?",
+      "kr_sha256": "d3b83d90102f2cf8225b2195b65d3bdc5dae52630da2a17f0491127b6f7587b0",
+      "en_sha256": "021092dc95e5dce4e24e6d7216799aa089df3055f2f48ca69b7e23b4b2783d65",
+      "origin": "ai"
+    },
+    "dataList[id=40].teller": {
+      "pl": "Heathcliff",
+      "kr_sha256": "bd7df81561966c0094b4e699fc9be526cbe1f5d1b0683ad4839658d69bf572ae",
+      "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec",
+      "origin": "ai"
+    },
+    "dataList[id=41].dialog": {
+      "pl": "Co to za dumna mina? To ja się tym zająłem.",
+      "kr_sha256": "d9e8e2efb76c999f073394fb194227ea159b3d901fa5e148e833894ed4bf4123",
+      "en_sha256": "9527101e1a777bd1747e4acbbcdbaf59fd0a7c10c02e0ea40052eb861cab4d3d",
+      "origin": "ai"
+    },
+    "dataList[id=41].teller": {
+      "pl": "Heathcliff",
+      "kr_sha256": "bd7df81561966c0094b4e699fc9be526cbe1f5d1b0683ad4839658d69bf572ae",
+      "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec",
+      "origin": "ai"
+    },
+    "dataList[id=42].dialog": {
+      "pl": "To mnie naprawdę wkurwia. Nie mówiłem, żebyś znalazł kogoś innego?",
+      "kr_sha256": "048f317073ffef055607094de937de78b5047c74b2def3ac144f3fdf966cbe24",
+      "en_sha256": "385abf8436750bc8cc13a418406099ae7363b57c849c79bec40e8431c8287977",
+      "origin": "ai"
+    },
+    "dataList[id=42].teller": {
+      "pl": "Heathcliff",
+      "kr_sha256": "bd7df81561966c0094b4e699fc9be526cbe1f5d1b0683ad4839658d69bf572ae",
+      "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec",
+      "origin": "ai"
+    },
+    "dataList[id=4].dialog": {
+      "pl": "Znajdź kogoś innego.",
+      "kr_sha256": "d9147931980ca9d2f103f12edf0651f410053c57a2232c93bf65303afeb4a8f3",
+      "en_sha256": "4f6ba7fdd32ce5285c72509a92b3608a90261931fae39b9b04b976334afd1a52",
+      "origin": "ai"
+    },
+    "dataList[id=4].teller": {
+      "pl": "Shi Heathcliff",
+      "kr_sha256": "395bbd7dbe439e70e306136f74be9a5960df8af94579a42deba7330479f6b282",
+      "en_sha256": "e44fe7f6fd4b362b668bb9a2c314e5aa8f39aaba057af224f98f0309b89df467",
+      "origin": "ai"
+    },
+    "dataList[id=5].dialog": {
+      "pl": "…Naginasz mnie? Chcesz, żeby to JA to zrobił?",
+      "kr_sha256": "d3b83d90102f2cf8225b2195b65d3bdc5dae52630da2a17f0491127b6f7587b0",
+      "en_sha256": "021092dc95e5dce4e24e6d7216799aa089df3055f2f48ca69b7e23b4b2783d65",
+      "origin": "ai"
+    },
+    "dataList[id=5].teller": {
+      "pl": "Shi Heathcliff",
+      "kr_sha256": "395bbd7dbe439e70e306136f74be9a5960df8af94579a42deba7330479f6b282",
+      "en_sha256": "e44fe7f6fd4b362b668bb9a2c314e5aa8f39aaba057af224f98f0309b89df467",
+      "origin": "ai"
+    },
+    "dataList[id=6].dialog": {
+      "pl": "Co to za dumna mina? To ja się tym zająłem.",
+      "kr_sha256": "d9e8e2efb76c999f073394fb194227ea159b3d901fa5e148e833894ed4bf4123",
+      "en_sha256": "9527101e1a777bd1747e4acbbcdbaf59fd0a7c10c02e0ea40052eb861cab4d3d",
+      "origin": "ai"
+    },
+    "dataList[id=6].teller": {
+      "pl": "Shi Heathcliff",
+      "kr_sha256": "395bbd7dbe439e70e306136f74be9a5960df8af94579a42deba7330479f6b282",
+      "en_sha256": "e44fe7f6fd4b362b668bb9a2c314e5aa8f39aaba057af224f98f0309b89df467",
+      "origin": "ai"
+    },
+    "dataList[id=7].dialog": {
+      "pl": "To mnie naprawdę wkurwia. Nie mówiłem, żebyś znalazł kogoś innego?",
+      "kr_sha256": "048f317073ffef055607094de937de78b5047c74b2def3ac144f3fdf966cbe24",
+      "en_sha256": "385abf8436750bc8cc13a418406099ae7363b57c849c79bec40e8431c8287977",
+      "origin": "ai"
+    },
+    "dataList[id=7].teller": {
+      "pl": "Shi Heathcliff",
+      "kr_sha256": "395bbd7dbe439e70e306136f74be9a5960df8af94579a42deba7330479f6b282",
+      "en_sha256": "e44fe7f6fd4b362b668bb9a2c314e5aa8f39aaba057af224f98f0309b89df467",
+      "origin": "ai"
+    }
+  }
+}

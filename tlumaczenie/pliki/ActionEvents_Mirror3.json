@@ -1,0 +1,604 @@
+{
+  "entries": {
+    "dataList[id=901054].desc": {
+      "pl": "Brzęk-klik. Brzęk-klik.\\n\\nRozbrzmiewa dźwięk lepkiego, natłuszczonego mechanizmu zegarowego.\\n\\nTo dźwięk zębatek zazębiających się zębatka po zębatce. To dźwięk płynących strug wody łączących się w jedną.\\n\\nZmęczona, przygnębiona kaczka stoi przed tobą.\\n\\nMechanizm brzęczy dzielnie, lecz królik wygląda na wyczerpanego.\\n\\n... Nie, być może to kaczka.\\n\\nKrólik pyta.\\n\\n„Czym jestem w twoich oczach?”",
+      "kr_sha256": "ab5a31ff80db3014734440cee679673c09514313c0844f9deb7fdf9c5a2f58d7",
+      "en_sha256": "4232ff0f0e2f10d4a8e3277052a8ff68d4841e3bcb1c66258da6ddeecc9c9e86",
+      "origin": "ai"
+    },
+    "dataList[id=901054].options[#0].message": {
+      "pl": "Kaczką.",
+      "kr_sha256": "ef1032ec584a95ec524e51ab0af0280404ac26cd08439bdc33f0ee973ccda625",
+      "en_sha256": "cf2a078f3a860c63659fd9ac1a58753df724cc575762ea17572acb58090c4fa7",
+      "origin": "ai"
+    },
+    "dataList[id=901054].options[#1].message": {
+      "pl": "Królikiem.",
+      "kr_sha256": "2f8c3e8fbb69c0d7e4e55a237a06086b3a4d57bd0f48153758e4dd0309a5afee",
+      "en_sha256": "30505117a6f46e51872cf4b80a02f67380d2c42f7f268d2d52910d32b0a8d907",
+      "origin": "ai"
+    },
+    "dataList[id=901054].options[#1].messageDesc": {
+      "pl": "Test z Przewagą Lenistwa i Zazdrości. Sukces daje podarunek E.G.O Tonienia.",
+      "kr_sha256": "dcb780a8a2227b2ff174fec7da21aead10e0100374f90054351b6575d0185f94",
+      "en_sha256": "a1ce2ffbc3ecad6b9daac43ae8d3255d089883a8faf99ed8924b2d76fb2b4b35",
+      "origin": "ai"
+    },
+    "dataList[id=901058].desc": {
+      "pl": "„A ty co sądzisz?”\\n\\nOdłamek, zawieszony w powietrzu, zagaduje.\\n\\n„Te rzeczy, które krążą po torach.”\\n\\n„Skrępowane są niewidzialną siłą, prawda?”\\n\\nOdłamek otoczony jest dwoma rodzajami torów. Jedne obracają się dziko, inne łagodnie.\\n\\n„Ale nie skuwam ich tu dlatego, że chcę.”\\n\\n„To one przywarły do mnie, widzisz.”\\n\\n„A ty co sądzisz?”",
+      "kr_sha256": "393127ef602129a198d8bb22b5bb995d4befc2237fa21a7215a92d1e567e79e3",
+      "en_sha256": "63a12833cea397508130937a931aa49c205a6f2a58cc948ddd276e7ed193a529",
+      "origin": "ai"
+    },
+    "dataList[id=901058].options[#0].message": {
+      "pl": "Skrępowane budzą naszą litość.",
+      "kr_sha256": "023553b24fa4720b227829a3418f761baa724f8adda40703e40af18a45517180",
+      "en_sha256": "434933796790088647ac6fd35e65c4b0f35c966bf1328d3bc39a854906afd04b",
+      "origin": "ai"
+    },
+    "dataList[id=901058].options[#0].messageDesc": {
+      "pl": "Test z Przewagą Ochłoty i Gniewu. Sukces podnosi poziomy Tożsamości na Przydziale",
+      "kr_sha256": "d5cf576726c0930159ad45cb355bafd44f7f4607468dc79054c9adeafcde870c",
+      "en_sha256": "f37944ff7799c42067fb1540ee5745a1f9f62df3681ba902a7a8a095fd6246ce",
+      "origin": "ai"
+    },
+    "dataList[id=901058].options[#1].message": {
+      "pl": "Skuwający budzi naszą litość.",
+      "kr_sha256": "4d3df3a6042cd0a0b70498e7c53b4830750514b065d13df2a9edb112b67229d3",
+      "en_sha256": "08c409c5376696db4c4232369e88c4451d641afd582083d53a684a2eab3b3fcc",
+      "origin": "ai"
+    },
+    "dataList[id=901058].options[#1].messageDesc": {
+      "pl": "Test z Przewagą Ochłoty i Zazdrości. Sukces daje podarunek E.G.O bez atrybutu.",
+      "kr_sha256": "0b33845cb5a142b8043deac430e6dee016bac170e2f44fed5bfabdaef12d56c9",
+      "en_sha256": "8e919983436fff3a47ff62622c2aa25dcb9ef25f5b2da3ce6267545e4e0314bd",
+      "origin": "ai"
+    },
+    "dataList[id=901061].desc": {
+      "pl": "To miejsce wygląda jak gigantyczne złomowisko.\\n\\nWszelkiego rodzaju śmieci trafiają tu, by zostać spalone.\\n\\nRóżnica jest taka, że to złomowisko gromadzi wyłącznie kości.\\n\\nKości ludzi, kości zwierząt i kości czegoś, co nie jest ani człowiekiem, ani zwierzęciem\\n\\nWszelkie kości trafiają tu.\\n\\nZ kup słychać słaby głos, lecz jest on zbyt mdły, by go rozróżnić",
+      "kr_sha256": "7a0572090478a81d3c69d667b3e1e4786dc7d9e25195d23c9f22cba843c6aa41",
+      "en_sha256": "ed7bbd0f5a173b1650cd5eb39a8a8ca6eb33a0fdc026a1686a3ea7ab3fb7c442",
+      "origin": "ai"
+    },
+    "dataList[id=901061].options[#0].message": {
+      "pl": "Szukamy źródła głosu.",
+      "kr_sha256": "8ac41ef82afed2652b6d42edf61ce248cf04278d84c733eaade3992d90436b6d",
+      "en_sha256": "c2e7060c4d24c16e91de170623847c629a7ad17844bae62fe3375ff596df6018",
+      "origin": "ai"
+    },
+    "dataList[id=901061].options[#0].messageDesc": {
+      "pl": "Test z Przewagą Smutku i Ochłoty. Sukces daje podarunek E.G.O Tonienia.",
+      "kr_sha256": "9f2a3e9ccdb2b177d39a128aace7b7d7cb538d1ab97b4d6a4eab9a2e4d375668",
+      "en_sha256": "f2ae52cb9f348ecac5b70a28029d13555486a2238714e925bb926310a5ba3d8c",
+      "origin": "ai"
+    },
+    "dataList[id=901061].options[#1].message": {
+      "pl": "Zignoruj głos. Idź dalej.",
+      "kr_sha256": "87837c42450ab03d2d74285de50bc514770c3495341b920b4246752a6a6e20df",
+      "en_sha256": "dfbb13f654a6489ddb9d8fa859483002f377743a7865dc3ba429d13ad6e27872",
+      "origin": "ai"
+    },
+    "dataList[id=901066].desc": {
+      "pl": "Szuuu-chk.\\n\\nSzuuu-chk.\\n\\nLeży szkielet, wydający złowieszcze, natrudzone dźwięki.\\n\\nW jego kręgosłupie widnieje cień kogoś.\\n\\nCzy ten cień oddycha, warto się zastanowić.",
+      "kr_sha256": "0bf2b44740b8d9c3e227e9757e49e8d3abb3c88bc26b54c25b84e878f95bdc5b",
+      "en_sha256": "366634e728f1c1f6879c07a13d9c3d7dad478ed7b2324bc41bc8009d3ee9240f",
+      "origin": "ai"
+    },
+    "dataList[id=901066].options[#0].message": {
+      "pl": "Podnosimy respirator i przykładamy go do jego ust.",
+      "kr_sha256": "6aa0e3020faa2532561b06e10704e472ccd1debcddc24786100ff5bbc8e8ff54",
+      "en_sha256": "4eaffb682b151a20c9c2d2e7cada2de97d7a217ded5ca827799361b93af513c2",
+      "origin": "ai"
+    },
+    "dataList[id=901066].options[#0].messageDesc": {
+      "pl": "Test z Przewagą Dumy i Smutku. Sukces daje podarunek E.G.O Poise.",
+      "kr_sha256": "9c911f7b22b9a5c45f8e1f0eae3d235b509ea9a868610ae4f5bb89ae84fe95a5",
+      "en_sha256": "672c5a078a26563caa7dd552a80f30ac3e8005493d675cb7a14a11554ca061e8",
+      "origin": "ai"
+    },
+    "dataList[id=901066].options[#1].message": {
+      "pl": "Obserwujemy.",
+      "kr_sha256": "22f5247da0b51b734c28c409eb552b79f36f74e6f7b94509877be441c88538e7",
+      "en_sha256": "e27f9386e87dbf315c0c013ffc9bea8d8de87ce841ba5e2135d453c6fa00df06",
+      "origin": "ai"
+    },
+    "dataList[id=901066].options[#1].result[#0]": {
+      "pl": "Cień w czaszce był tylko uczuciem, które nie chciało odejść.\\n\\nUraza. Pokuta. Wszystko to na nic. Więc cichnie i znika.\\n\\nPozostaje tylko pusta czaszka.",
+      "kr_sha256": "54efc9e1a1834d8cd992d463154837b42014a5db0d0b8bca55126e455f7a1f45",
+      "en_sha256": "61586ee54a6c64cb1cd07e13e3b7848579a6d8bb362b9d649fdbb9812b830830",
+      "origin": "ai"
+    },
+    "dataList[id=901068].desc": {
+      "pl": "Jest istota przywiązana do przepięknie zdobionego krzesła.\\n\\nWygląda, jakby strzelała w tę stronę surowym spojrzeniem.\\n\\nPróbuje coś powiedzieć... lecz jej usta są skrępowane.\\n\\nKról na tronie wije się i szarpie, próbując się zbliżyć... lecz skuwające go rzeczy wciągają go z powrotem.\\n\\nPiękne lecz okrutne karmazynowe pasy tkaniny. Ciągną bezlitośnie. To...",
+      "kr_sha256": "54f18ae322191fccc407641135614aee2fbb7e670d9329d118467f2fb9bfb90b",
+      "en_sha256": "8bc49e593d97d406d0ad9f6867ce31df171147a1e4666b85d83cde576241856d",
+      "origin": "ai"
+    },
+    "dataList[id=901068].options[#0].message": {
+      "pl": "... Bandaże.",
+      "kr_sha256": "c335945f86b2360b1e50d0e5a6ee23b7e2200353a5bc35975be056efe3d6a285",
+      "en_sha256": "9a26dd20e209eced65d1c8866cb008ed1cbfe85f81c8c46eef792e5b897279dc",
+      "origin": "ai"
+    },
+    "dataList[id=901068].options[#0].messageDesc": {
+      "pl": "Test z Przewagą Dumy i Gniewu. Sukces daje podarunek E.G.O bez atrybutu.",
+      "kr_sha256": "b6897e64b190d2bfed295a6c367d95dc938a2f45130918a0d8160e2ca54c75d9",
+      "en_sha256": "639b705369035ad3102c2c9d2961fa0dc041906112d96242560607713ae56a56",
+      "origin": "ai"
+    },
+    "dataList[id=901068].options[#1].message": {
+      "pl": "... Łańcuchy.",
+      "kr_sha256": "3e8a0e0e6a4aef6ad01a3253b37588629a82bb28bbd3bff5b14f13e4d347a51a",
+      "en_sha256": "724d4ae41d2eeed844882aa526a39421bbf45a503382d58fa31c9c3431e83bdb",
+      "origin": "ai"
+    },
+    "dataList[id=901068].options[#1].messageDesc": {
+      "pl": "Test z Przewagą Dumy i Zazdrości. Sukces podnosi poziomy Tożsamości na Przydziale.",
+      "kr_sha256": "707ffa2af52d6fa215578248cf212284df386208a43dbcda50878b20d5a08838",
+      "en_sha256": "448c72505d1512dced44bc2160173d6701d110b42557100a7b9344a5bf854788",
+      "origin": "ai"
+    },
+    "dataList[id=901069].desc": {
+      "pl": "Słychać szorowanie ciężkich kamieni o siebie.\\n\\nCo wyglądało jak dłonie, zbudowane jest z czarnych kamieni.\\n\\nNa czubkach palców przymocowanych do dłoni są mniejsze dłonie i mniejsze palce.\\n\\nWyciąga ku nam dłoń dłoni.",
+      "kr_sha256": "a5b37c6a88e89792c28c38f169693fb4fad9da422b24ba31ea1cd376f8ac6a30",
+      "en_sha256": "87072f27017ce901fb311b23fa886fb081fc69b49e82c196e1ded32384eba68c",
+      "origin": "ai"
+    },
+    "dataList[id=901069].options[#0].message": {
+      "pl": "Uściskujemy dłoń.",
+      "kr_sha256": "9c91ba74e788edb4d54aa056c4e9780247cb83394d3c1bcf1c069623d31cd782",
+      "en_sha256": "8f724ee8da317e87efbdc1468931031af99a171fece89b812432fd8618fae7fb",
+      "origin": "ai"
+    },
+    "dataList[id=901069].options[#1].message": {
+      "pl": "Odsuwamy rękę.",
+      "kr_sha256": "99e487e1ad419958f98841c30c14ddaf348fe57edab0c72f6d77172a6149bffe",
+      "en_sha256": "46f2e12384e8f6a665fd3b3577b0736f638021db3a4b9eeb4e354249f5ae5bb3",
+      "origin": "ai"
+    },
+    "dataList[id=901069].options[#1].messageDesc": {
+      "pl": "Test z Przewagą Dumy i Zazdrości. Sukces daje podarunek E.G.O Charge.",
+      "kr_sha256": "27353776950f1790d4a270f8295c0c49d4aeed999f46fcd19d3d0284c48013e3",
+      "en_sha256": "bf7fc02d0d1aeaeab8788caacc51219ee6f505654f8518ea08f63b4d37ecd355",
+      "origin": "ai"
+    },
+    "dataList[id=901073].desc": {
+      "pl": "Głos przemawia.\\n\\n„Tak. Głębiny morza to ciemne miejsce.”\\n\\n„Lecz na końcu tej ciemnej ścieżki jest światło.”\\n\\n„Bo są tam rzeczy, które świecą w ciemności.”\\n\\n„Idźmy tam.”\\n\\n„I będziemy świecić jaśniej niż cokolwiek w tym ciemnym miejscu.”\\n\\n„Wszyscy zostaliśmy porzuceni, tak. Ale wszyscy mieliśmy marzenia. Pamiętasz?”\\n\\n„No cóż, spełnijmy nasze marzenia. Zatonijmy razem w głębiny.”\\n\\nPrzybite do pleców istoty matowe świetlówki migoczą.",
+      "kr_sha256": "50bd3e8e32c7f3a1e3b686444e5da397432fa2d930e16ca32350f9d4170a4dee",
+      "en_sha256": "f8afa42ce1a805f80bd2b3af7f031e10cd6e706800b989955be397c391c69a0d",
+      "origin": "ai"
+    },
+    "dataList[id=901073].options[#0].message": {
+      "pl": "Mówimy, że zatoniemy razem.",
+      "kr_sha256": "8ebdaa4c1c53af0925c29e9079708e1109205f0792bf0b8dd3537381469089b9",
+      "en_sha256": "fffe828928696b048dd88dce442d04bdbeca2d9c11eed8ebf5f05e5606870412",
+      "origin": "ai"
+    },
+    "dataList[id=901073].options[#0].messageDesc": {
+      "pl": "Test z Przewagą Lenistwa i Smutku. Sukces daje podarunek E.G.O Rupture.",
+      "kr_sha256": "6cefd4fdf9f73acc13e23f3b209833939ac6f4d982715154dc4109847ddf3b8e",
+      "en_sha256": "4a6bcfdf2781b9e695d443194f8620facef6ace8f6f379dafab43115eec35f77",
+      "origin": "ai"
+    },
+    "dataList[id=901073].options[#1].message": {
+      "pl": "Naprawiamy migoczące świetlówki istoty.",
+      "kr_sha256": "281b359016071147e2df54d40a5d9009021a08f1805b0565b3f6ed9c2b595bbb",
+      "en_sha256": "9bea11d1109115a2b32749df90207d7f3fb0f27c7691b82a3d96d8c8cfea472e",
+      "origin": "ai"
+    },
+    "dataList[id=901073].options[#1].messageDesc": {
+      "pl": "Test z Przewagą Lenistwa i Zazdrości. Sukces daje podarunek E.G.O Poise.",
+      "kr_sha256": "e4d360fa40748b04fb410d24c199d5490ec7e7d4e1c84f8b60d12de2af9e1f4d",
+      "en_sha256": "aa78bf743b21400b8e62277afb01a43474c0d840e73013b807869ef3903b140e",
+      "origin": "ai"
+    },
+    "dataList[id=901073].options[#2].message": {
+      "pl": "Wyrywamy świetlówki.",
+      "kr_sha256": "d8dea72096b1b12ebc4351494679ed5f070eec095e9fc91620387f7863412167",
+      "en_sha256": "46224c869fdba10f34fb195c87dc156deb956875f3981342efdb3e175d826fe9",
+      "origin": "ai"
+    },
+    "dataList[id=901073].options[#2].messageDesc": {
+      "pl": "Wygraj walkę, by zdobyć podarunek E.G.O Rupture i podarunek E.G.O Poise",
+      "kr_sha256": "253db461d11d54089951a822b90548ed68c22e8f6b129cb03e021858a18521cc",
+      "en_sha256": "106c7e18f4007ccb6c491ea79201701f2b6392b06a486d7a427798388dacd24d",
+      "origin": "ai"
+    },
+    "dataList[id=901073].options[#2].result[#0]": {
+      "pl": "„Nie. Jeszcze nie dotarliśmy do celu.”\\n„Wciąż mogą migotać dalej.”\\n„Musi świecić i świecić aż do ostatniego drgnienia.”\\n„Oddaj to.”",
+      "kr_sha256": "ee7ff191764df6a98dc7819b37c75fe266ed11cbbf1f0dda0c7c5c3ac85371a3",
+      "en_sha256": "306cddeca50501defa5692bb2c643be51ed0161dfae907cc7ac8413c1fa63e2e",
+      "origin": "ai"
+    },
+    "dataList[id=901074].desc": {
+      "pl": "To korytarz wielkiego, drewnianego dworku. Jego deski są starożytne.\\n\\nZ daleka dobiega skrzypienie desek. Ktoś idzie w tę stronę.\\n\\n„Mój pan miał bardzo nieszczęśliwe życie.”\\n\\n„Jestem lokajem tego domu.”\\n\\n„Działy się tu smutne, smutne rzeczy. Wiele smutnych rzeczy.”\\n\\n„Nadal noszę przy sobie portret mojego pana, bo nikt już go nie pamięta.”\\n\\n„No i jak? Dobrze widać?”",
+      "kr_sha256": "e50f8a92f7a64a361bfd3db1bdb326f3ca2b0d554e77e12930edbff993e6c07d",
+      "en_sha256": "a22b0d081a0733d5490d7c7b1c6d65d53dbdfa3694f3eadbc8481c61ec452baa",
+      "origin": "ai"
+    },
+    "dataList[id=901074].options[#0].message": {
+      "pl": "Odpowiadamy, że słabo widać.",
+      "kr_sha256": "1af9b989df924fbd1933dfe5b40d97013eb4284bfd9e5a63705cc1ef0e9ac0ca",
+      "en_sha256": "2c0471907d675c4c7003e8683d7a3d628b75e55473ef49879b44047d8e13f0ce",
+      "origin": "ai"
+    },
+    "dataList[id=901074].options[#0].messageDesc": {
+      "pl": "Test z Przewagą Zazdrości i Dumy. Sukces daje podarunek E.G.O Tonienia.",
+      "kr_sha256": "a1c85467929d7ccc2091e6ae16231ef00b58425b4ecc0174d171c8c2438c20fd",
+      "en_sha256": "78f9a5a72d429506a24c9b7233b3be85422112e6d5a79262091310e138626960",
+      "origin": "ai"
+    },
+    "dataList[id=901074].options[#1].message": {
+      "pl": "Odpowiadamy, że dobrze widać.",
+      "kr_sha256": "e29984aa5ac8eef1c06b161912776d16e8a8a4a5f472a595b19699fcddb61721",
+      "en_sha256": "4add12487981ebd7494d8c526eb85b287406f881e6210780a38d497ba35818dd",
+      "origin": "ai"
+    },
+    "dataList[id=901074].options[#1].messageDesc": {
+      "pl": "Test z Przewagą Zazdrości i Lenistwa. Sukces podnosi poziomy Tożsamości na Przydziale.",
+      "kr_sha256": "0c830d3a1bdbc2b6bbbaabe7d00ddd7f2693f215225be613e94adca5b054a680",
+      "en_sha256": "631a30af601c675d9211959870239bcfec0fd35b37bca3fa29a74dffb23c16c4",
+      "origin": "ai"
+    },
+    "dataList[id=901074].options[#2].message": {
+      "pl": "Odpowiadamy, że jest za bardzo zakurzone, by rozpoznać.",
+      "kr_sha256": "72418174920d5efb113d20a4d8c658cea6e51550d78d957f92b952bd6e4f38d6",
+      "en_sha256": "ba417e399974aea00cf3b44934141e3ed1b64576804756f6c78c102cab62ca60",
+      "origin": "ai"
+    },
+    "dataList[id=901074].options[#2].messageDesc": {
+      "pl": "Test z Przewagą Smutku i Lenistwa. Sukces daje podarunek E.G.O Poise.",
+      "kr_sha256": "4053e6093b63fd76b37c232a783e6181383ba9fad6f6f29878b77a935cb1723e",
+      "en_sha256": "e0e031ad6266768d5ce82c3b068bf2dac6d0bbf7f42d2a7f3c1e1831e920b29f",
+      "origin": "ai"
+    },
+    "dataList[id=901084].desc": {
+      "pl": "Tam stoi ogromny, skrzydlaty posąg z marmuru.\\n\\nJego ramiona i głowa jednak nie są z kamienia.\\n\\nZamiast tego migota tam przezroczyste, twarde światło.\\n\\nMigocząca, mirażowa głowa dmie w trąbę. Jedno z ramion trzyma klingę.\\n\\nKu czemu powstał ten posąg?",
+      "kr_sha256": "c3a655c58bee959ad1eb1a328fdc5e9cd314dfee81970977a066d551fbf25547",
+      "en_sha256": "ea731b03cd50ba3a82f1fa4be76866bd7e5c07971d4f3ebc1f07034fcc6db7b5",
+      "origin": "ai"
+    },
+    "dataList[id=901084].options[#0].message": {
+      "pl": "Modlimy się przed posągiem.",
+      "kr_sha256": "1b8958ba2054b0a4cf7171365e9a406c89f3e330382d22a252f6dd5ae2c47e66",
+      "en_sha256": "f0bc691ef8a7fdf863c18f84a8fd087a1d3ff4f42229f24909bbd2d17cc0406c",
+      "origin": "ai"
+    },
+    "dataList[id=901084].options[#0].messageDesc": {
+      "pl": "Test z Przewagą Ochłoty i Żądzy. Sukces daje podarunek E.G.O Cięcia.",
+      "kr_sha256": "13148abcd2eb7a97e5110eeda23ff104de1fe4f9dc63725b73966fa9567cfa52",
+      "en_sha256": "9e02237015383f32a39a1c5b043c2e1d0241d8ef601211219ab43562df498966",
+      "origin": "ai"
+    },
+    "dataList[id=901084].options[#1].message": {
+      "pl": "Oddalamy się.",
+      "kr_sha256": "1abe43fa07bfb1ca68d29e8a2775937ab73ef4eb0404a5844618aeee3d50edd9",
+      "en_sha256": "d62d5a38472fbd70949a25fbec720f106c83099c1f302f6c6179f69c57cf0795",
+      "origin": "ai"
+    },
+    "dataList[id=901084].options[#1].messageDesc": {
+      "pl": "Test z Przewagą Ochłoty i Gniewu. Sukces daje podarunek E.G.O bez atrybutu.",
+      "kr_sha256": "03992978a845fa1b87b08246ff6f8e94b85e937a9d9ecaf0d114c8d2dc9e3db3",
+      "en_sha256": "18ed8d21c9cf5bdfe101975e4e6365986bc4c5f7c26d07fcd2286f8a880ddf22",
+      "origin": "ai"
+    },
+    "dataList[id=901085].desc": {
+      "pl": "Ktoś ciężko i gniewnie dyszy.\\n\\nWielka, górująca figura drży i trzęsie się. Jego oddech jest natrudzony.\\n\\nTrudno powiedzieć, czy z gniewu, czy ze smutku.\\n\\n„Ty! Kto tam?!”\\n\\nFigura odzywa się do ciebie.\\n\\n„Popatrz na to. Co do diabła tu jest napisane?”\\n\\nFigura, wciskając ci kawałek papieru, wygląda na ślepą. \\n\\nPapier mówi, że sekret dotyczący... czegoś... musi być strzeżony.\\n\\nTo zapis dotyczący pewnego pacjenta.\\n\\n„Powiedz. Co jest napisane na papierze?”",
+      "kr_sha256": "7dbfa029cbc35d6e53d8dad97d48e398eeff2cda4349c28230ef7869e41a9393",
+      "en_sha256": "cf0f7bcf72628188fab7447e84f24b41a1583b11f01b722a0658fa2698762dbb",
+      "origin": "ai"
+    },
+    "dataList[id=901085].options[#0].message": {
+      "pl": "Mówimy prawdę.",
+      "kr_sha256": "e2767e18635c3a3d5cd431421c836acdcd07d8911548a64c863f8d323abd21ae",
+      "en_sha256": "a184cc3fc8189a988186ca3934059e2499857df4d382e92bc3eaa61d08a90b78",
+      "origin": "ai"
+    },
+    "dataList[id=901085].options[#0].messageDesc": {
+      "pl": "Test z Przewagą Smutku i Żądzy. Sukces daje podarunek E.G.O bez atrybutu.",
+      "kr_sha256": "0f5659aa43028855d7089dc9680313f60697220829d5d6d008a394464e9569d6",
+      "en_sha256": "69b810ac7aff9fc1ef3fb4939adcedf0c49416c9a8b4b413ee06400ba797ba6c",
+      "origin": "ai"
+    },
+    "dataList[id=901085].options[#1].message": {
+      "pl": "Mówimy figurze, że to nic.",
+      "kr_sha256": "e21afd316d442e1efc52751b80286a208738c768d43f877fb74fccef7bee65c4",
+      "en_sha256": "62bb154d71c7cdb7a1317a6e9243e389f24c5730f80e2f2735958900b9514f90",
+      "origin": "ai"
+    },
+    "dataList[id=901085].options[#1].messageDesc": {
+      "pl": "Test z Przewagą Smutku i Lenistwa. Sukces daje podarunek E.G.O Obuchowych.",
+      "kr_sha256": "3bed5aba42f4ad7b77377b8f726d9979bdb069087ccacf02d46f9aa583e79246",
+      "en_sha256": "8e4370c4e08dd47c234ebca2e589a486b2f4b52c6b292e22126c3b5ad8b37d96",
+      "origin": "ai"
+    },
+    "dataList[id=901091].desc": {
+      "pl": "Dzwon bije.\\n\\nKilka razy skrzypi...\\n\\nI bije znów.\\n\\nDzwon bije, by oznajmić czas. Odchyla się aż do końca, jakby zaraz miał się przewrócić... po czym odzyskuje równowagę.\\n\\nZa każdym razem, gdy odzyskuje równowagę, rozbrzmiewa dźwięk zepsutego dzwonu.\\n\\nDzwon niestabilnie odchyla się znowu.",
+      "kr_sha256": "3a2b8ab08d11164c18aa4593f487ca1adb4b7f38bc00a459cc220a8f45cb54ef",
+      "en_sha256": "cddf8ca24ec501f3e88256ca19165c298dd46d70039fcd9d6a707b8ff4f7101c",
+      "origin": "ai"
+    },
+    "dataList[id=901091].options[#0].message": {
+      "pl": "Pomagamy dzwonowi odzyskać równowagę.",
+      "kr_sha256": "8076987f3c3c811236b36b930f4ddb70ab9aa35c68b28d98111cc92557efa6b7",
+      "en_sha256": "f9c5eb9e93d5c3199c0d42e38e33a26683d69e2d65df9681a46db88a90f3e337",
+      "origin": "ai"
+    },
+    "dataList[id=901091].options[#0].messageDesc": {
+      "pl": "Test z Przewagą Zazdrości i Ochłoty. Sukces podnosi poziomy Tożsamości na Przydziale.",
+      "kr_sha256": "45fff724ca013ef56e78ba675af31a6e4de34235e3b470e6409e2963f49d3763",
+      "en_sha256": "cf922e3a21b037c0b57f4b47f470bb6ce2a57014f8e4160ec1e4e577846ecdce",
+      "origin": "ai"
+    },
+    "dataList[id=901091].options[#1].message": {
+      "pl": "Odchylamy go jeszcze dalej.",
+      "kr_sha256": "7b01e46448076716bbb0c6a9c9839e53c25b2c22b32940bd309aaeb6973fce39",
+      "en_sha256": "8526031324228941459eca58864cbaaa52b09ecf0a46d880df6e56882811ea9e",
+      "origin": "ai"
+    },
+    "dataList[id=901091].options[#1].messageDesc": {
+      "pl": "Test z Przewagą Zazdrości i Lenistwa. Sukces daje podarunek E.G.O Drgania.",
+      "kr_sha256": "c8d8a6664b7cae1c37ec9f4392c0ea8e06052e68293d9acfc3d4f46665bc98a2",
+      "en_sha256": "f47a31504505f4279eeffc2e41e57f80b5016b725670d3ed52298cd61657a422",
+      "origin": "ai"
+    },
+    "dataList[id=90109505].desc": {
+      "pl": "Co tu się wydarzyło?",
+      "kr_sha256": "6d07f7287b25db814785b19667cecc707ad6862015643680cd7352e556088c6d",
+      "en_sha256": "4161bec1ff4100ae4cb58db686aeecba55f4842d77a0470ecea117fbd907886b",
+      "origin": "ai"
+    },
+    "dataList[id=90109505].options[#0].message": {
+      "pl": "Sprawdzamy.",
+      "kr_sha256": "34fd66eb20fe9adb36a937cc0e171a332a3e062cf5c3bc3ad6087dbdc94b896e",
+      "en_sha256": "0debd86ece53a0f22439af19c5f92390087a6728291b0d14765368511910051d",
+      "origin": "ai"
+    },
+    "dataList[id=90109505].options[#0].result[#0]": {
+      "pl": "W chacie znajdujesz wrzący garnek.\\n\\nWielu musiało zginąć w zimnie, nie trafiwszy na tę chatę.",
+      "kr_sha256": "092d0a9dfd839cc2b8589812c396c00c7741eb1da60a44db86921867cdd8c0bb",
+      "en_sha256": "93a59c0d477ae9baeda6109f06d5c657fc390379f2a0bf9f7840142b5c83e8fd",
+      "origin": "ai"
+    },
+    "dataList[id=90109505].options[#1].message": {
+      "pl": "Omijamy ją.",
+      "kr_sha256": "2a37ff8b65f5006b1deb3be506677177a1c113fc68ae975065061af7539aaed7",
+      "en_sha256": "bd62d718cc465ec1cf29de3b1e8581da07a84c071638a4b63945f8ddf17cebae",
+      "origin": "ai"
+    },
+    "dataList[id=90109505].options[#1].result[#0]": {
+      "pl": "Chata została całkowicie pogrzebana przez lawinę.\\n\\nChata, która była jedyną rozpoznawalną budowlą w tej wiosce, całkowicie znika z pola widzenia.",
+      "kr_sha256": "956d9f0d29859e31e7c4ee48eab5729e9d715e4fdaac1bd04a835e1f47d5c978",
+      "en_sha256": "6ac682f01a34911a0f5c0d070abfec771edef25584b6b607b725180f8c9b9499",
+      "origin": "ai"
+    },
+    "dataList[id=90109506].desc": {
+      "pl": "Co tu się wydarzyło?",
+      "kr_sha256": "6d07f7287b25db814785b19667cecc707ad6862015643680cd7352e556088c6d",
+      "en_sha256": "4161bec1ff4100ae4cb58db686aeecba55f4842d77a0470ecea117fbd907886b",
+      "origin": "ai"
+    },
+    "dataList[id=90109506].options[#0].message": {
+      "pl": "Sprawdzamy.",
+      "kr_sha256": "34fd66eb20fe9adb36a937cc0e171a332a3e062cf5c3bc3ad6087dbdc94b896e",
+      "en_sha256": "0debd86ece53a0f22439af19c5f92390087a6728291b0d14765368511910051d",
+      "origin": "ai"
+    },
+    "dataList[id=90109506].options[#0].messageDesc": {
+      "pl": "Wybierz, by zdobyć podarunek E.G.O Tonienia",
+      "kr_sha256": "929c78290550e7359530ad0e84a86c462c755a4d5c8de835e97053faf68a9df2",
+      "en_sha256": "7edbabfe06f0bd20c9d63cfdde433da55550bcf65861a1e5d0f77f250270e9d2",
+      "origin": "ai"
+    },
+    "dataList[id=90109506].options[#0].result[#0]": {
+      "pl": "Leży tam kompas, który wciąż się kręci, niezdolny znaleźć kierunku.\\n\\nKrzyki cichną, gdy tylko podnosisz kompas.",
+      "kr_sha256": "2e58c02ee7140b22ca3ea393277531a26dca62da4049226220e76a0eb3f7a5d9",
+      "en_sha256": "4da84ff12c8d3c14bf95cd0e219c7aa957545530158cd9dc40418066026ea085",
+      "origin": "ai"
+    },
+    "dataList[id=90109506].options[#1].message": {
+      "pl": "Omijamy ją.",
+      "kr_sha256": "2a37ff8b65f5006b1deb3be506677177a1c113fc68ae975065061af7539aaed7",
+      "en_sha256": "bd62d718cc465ec1cf29de3b1e8581da07a84c071638a4b63945f8ddf17cebae",
+      "origin": "ai"
+    },
+    "dataList[id=90109506].options[#1].result[#0]": {
+      "pl": "Krzyki zagubionych dalej niesie echo.\\n\\nMożna by sądzić, że znają drogę... ale w tym bezkresnym polu śniegu kierunku nie ustalisz.",
+      "kr_sha256": "f596f34a4de76d2603b8be0f9586ad674064bf6090b8624fedc587f4b6b13316",
+      "en_sha256": "1c08b301e0b68828d2ba8702d7b1171f0d4ed66fa36b329634f0be6e540e13d9",
+      "origin": "ai"
+    },
+    "dataList[id=90109507].desc": {
+      "pl": "Może chwilę odpoczniemy?",
+      "kr_sha256": "cfbe47f6e528a4153bf65567142554aa2fbbaa9fefa5bf8ca1b6973ae3d8429f",
+      "en_sha256": "1dc367a00722981b8c58d9314ce1c18a10522f3ac328d37394c13e7c47c0e587",
+      "origin": "ai"
+    },
+    "dataList[id=90109507].options[#0].message": {
+      "pl": "Odpoczywamy chwilę.",
+      "kr_sha256": "78861fbe3849e42e7185b15fda6858f387985e95a6183e830b99765619952199",
+      "en_sha256": "3d9c5a781844270cd1a3d461f1a6c32bb78f5862d9df7516527a1b3de3b75cbc",
+      "origin": "ai"
+    },
+    "dataList[id=90109507].options[#0].result[#0]": {
+      "pl": "Po krótkim odpoczynku zauważasz, że mróz trochę zelżał.\\n\\nDroga naprzód niepewna... ale i tak ruszamy dalej.",
+      "kr_sha256": "1e64653bd5342bc7d037cdb688516c3ed545468584d4a299fe9180abb9389e07",
+      "en_sha256": "1e77dc7fee2a89437f1de7fb96249aa7ccdc5887c4d01eaea6dd4c50468902c9",
+      "origin": "ai"
+    },
+    "dataList[id=90109507].options[#1].message": {
+      "pl": "Omijamy ją",
+      "kr_sha256": "fa0b87fee35a15fd37dd3573bb43933b8c35ad1c8970d24fad28a1cff8eb0dec",
+      "en_sha256": "bd62d718cc465ec1cf29de3b1e8581da07a84c071638a4b63945f8ddf17cebae",
+      "origin": "ai"
+    },
+    "dataList[id=90109507].options[#1].result[#0]": {
+      "pl": "Droga przed nami to bezkresna zawieja.\\n\\nOdpoczynku takiego jak przed chwilą długo nie będzie łatwo znaleźć.",
+      "kr_sha256": "dfd6ef56514a59a918dd8a12af6d5e7047fb613cd2b6d3e6b7e625f82012bb03",
+      "en_sha256": "8ec7a80dcd9af36940aa1f3c7038fcf79006857d4818a84aa4da486658c602dc",
+      "origin": "ai"
+    },
+    "dataList[id=901095].desc": {
+      "pl": "Na zaśnieżonej górze stoi samotny drogowskaz.\\n\\nZ bliska widać, że to wcale nie drogowskaz.\\n\\nA jednak pełni funkcję drogowskazu.\\n\\nSztywne trupy wskazują różne strony swymi zmarzniętymi ramionami.\\n\\nCo czeka na końcu ścieżek, które wskazują te palce?",
+      "kr_sha256": "1cac6b629613803505df484271ddb4ea3798416eb55e5989ece982d6495201fb",
+      "en_sha256": "a282eda6b4c89044bd3d46c5caa6392083fa07d3853afdca8e394e74e9d90aac",
+      "origin": "ai"
+    },
+    "dataList[id=901095].options[#0].message": {
+      "pl": "Na północ, gdzie wskazuje rozerwane ramię.",
+      "kr_sha256": "3720e00624629a504a04e7c06d5210feda9e670a7a47008cceb4f80bcf9edbaa",
+      "en_sha256": "bdd494098c9e8f6b30a579dd3cc4e8cc83946afadb1bddff838922ca736b3a0d",
+      "origin": "ai"
+    },
+    "dataList[id=901095].options[#0].result[#0]": {
+      "pl": "Na końcu ścieżki jest popielna wioska, spalona doszczętnie.\\n\\nWiększość budynków to ruiny, jakby ta wioska była niegdyś epicentrum wielkiej eksplozji.\\n\\nZamieśnia niosą ze sobą zapach spalenizny.\\n\\nNa tym popielnym gruzie, pogrzebanym pod popiołem i śniegiem, wyróżnia się chata.",
+      "kr_sha256": "85910a1a52c7b761c51b0938c5bdcb6ae47f9849e037a211a49a5f4a495688fe",
+      "en_sha256": "8f201026153c7fa5fc0b6bd17cfd120e4c30d6326b2e1f10e4331c44059209bb",
+      "origin": "ai"
+    },
+    "dataList[id=901095].options[#1].message": {
+      "pl": "Na wschód, gdzie wskazuje ostrzegająca dłoń.",
+      "kr_sha256": "5d1ef68872e195cc96e98f139970f10c47d33aff3892f4df3dcb446b72e861d7",
+      "en_sha256": "35bbfc2bf408154bf190e97afce6d07f264d773fe3097c32e7522348489acbe2",
+      "origin": "ai"
+    },
+    "dataList[id=901095].options[#1].messageDesc": {
+      "pl": "Zdobądź podarunek E.G.O Tonienia zależnie od wyniku następnego wyboru",
+      "kr_sha256": "cbe7a7d9fa6c21776f3da12f0b03aad0c13786161dfafc55e9eb0ef2dc227776",
+      "en_sha256": "4b0f48c27ded89de1d3842d5646352c751e657c8354d0ca441dbd6b398360a30",
+      "origin": "ai"
+    },
+    "dataList[id=901095].options[#1].result[#0]": {
+      "pl": "Widnieje ciemna jaskinia.\\n\\nZ jaskini rozchodzą się przerażające wrzaski. Kakofonia strasznych krzyków.",
+      "kr_sha256": "51a913bb5e5d3a6070c79da738b61766faa8ceba9cb5703425afcac2b907eb8c",
+      "en_sha256": "e50ac725ed8be2cf0aabe2613f4c73ab9fd6adc26f76fdec8e35aa3301949361",
+      "origin": "ai"
+    },
+    "dataList[id=901095].options[#2].message": {
+      "pl": "Na zachód, gdzie wskazuje połamana dłoń.",
+      "kr_sha256": "f890b1cf8ed866ca5e19388a018ea65ac3afea4d79dfd7b22974e5bff17e2f0e",
+      "en_sha256": "112a8b4b53f1fb983d3384131de310a53a6fbff965e4102e5ad59cf7ba467ea3",
+      "origin": "ai"
+    },
+    "dataList[id=901095].options[#2].result[#0]": {
+      "pl": "Za zamieśnią pojawia się grządka kwiatów. Wygląda raczej nie na miejscu.\\n\\nMoże to będzie miejsce odpoczynku.",
+      "kr_sha256": "a9ef8ffc5238183c211ecca91239ee2fd5e2bd65f008afff34889c200ea5a760",
+      "en_sha256": "6334e029bd5b25693692590da3d29983e26ada8f10c4f2270de596d90de7f00d",
+      "origin": "ai"
+    },
+    "dataList[id=901095].options[#3].message": {
+      "pl": "Zawracamy.",
+      "kr_sha256": "2022612b09c5583149e76c6ff0b3fb269b84f1819e039484017551f5942022d2",
+      "en_sha256": "a52756dd6fc79a08c613b4c437fab2d21dcd9fa437de7a39c48928f36f2161b7",
+      "origin": "ai"
+    },
+    "dataList[id=901095].options[#3].result[#0]": {
+      "pl": "Postanowiliśmy zignorować drogowskaz z dłoni i przejść obok.",
+      "kr_sha256": "f6c11e04a764ed75baee29ad15f9528d54a431f093da28fb11406cef37833680",
+      "en_sha256": "47a2b08426ec4ad9eb528605505406e9345fe6da7a03d42aa24e5324e55816fa",
+      "origin": "ai"
+    },
+    "dataList[id=90109903].desc": {
+      "pl": "Co zrobimy?",
+      "kr_sha256": "dff2f06a51ab7a52ad5706302a8d0a7dfb6db82c607d95a6ae65e1aaca3b74e1",
+      "en_sha256": "e570aa3a6406876d00f5e115f0d2f377df79cf4f13e4cb538fb582137fc80548",
+      "origin": "ai"
+    },
+    "dataList[id=90109903].options[#0].message": {
+      "pl": "Omijamy miasto.",
+      "kr_sha256": "4ac51353bac933650fde022a53ca933d4db3e8d82861ab9304d0b50fc56888b2",
+      "en_sha256": "681e02935474581652df3569da00fca8244698c119679077214408fb00bb2930",
+      "origin": "ai"
+    },
+    "dataList[id=90109903].options[#0].result[#0]": {
+      "pl": "„Róbcie, co chcecie.”\\n\\n„Czas nie leczy wszystkich ran. Zamienia je jedynie w blizny.”\\n\\n„Pewnego dnia zatęsknisz za nami. Zatęsknisz za naszym światem, gdzie nikt nie może ranić ani być rannym przez nikogo.”",
+      "kr_sha256": "c80b22be0643d9098edb34ae979488ec58e84d595701ce5b005aa778a3ae170a",
+      "en_sha256": "72751d5cdf4c1a4046e2fc062973f5ce983093d06acc85e5f648a4da0b464835",
+      "origin": "ai"
+    },
+    "dataList[id=90109903].options[#1].message": {
+      "pl": "Spacerujemy po mieście, gdzie nie ma nikogo i nie ma kogo spotkać.",
+      "kr_sha256": "a362b938ebdf123b67e4ce5e0706a8a77ed0bac87ca22036a011d5320162f2cc",
+      "en_sha256": "7c5bf0e8d31f32609f131cc8a4b24c2f16768b3c71634b6987d7bf259177e36d",
+      "origin": "ai"
+    },
+    "dataList[id=90109903].options[#1].result[#0]": {
+      "pl": "Miasto było nieskończenie rozległe, a nikt nawet nie ośmiela się oddychać, gdy idziemy.\\n\\nA jego obywatele są na zawsze w pokoju.",
+      "kr_sha256": "9510c8dfa0fc0d16b5b9986ed640416165511d636054671c571dfaa7b48e7a85",
+      "en_sha256": "70711b19c73bba700678d2f2389e7d1b1a91a5aa6d7348ba8560e4e35926b752",
+      "origin": "ai"
+    },
+    "dataList[id=90109904].desc": {
+      "pl": "Co zrobimy?",
+      "kr_sha256": "dff2f06a51ab7a52ad5706302a8d0a7dfb6db82c607d95a6ae65e1aaca3b74e1",
+      "en_sha256": "e570aa3a6406876d00f5e115f0d2f377df79cf4f13e4cb538fb582137fc80548",
+      "origin": "ai"
+    },
+    "dataList[id=90109904].options[#0].message": {
+      "pl": "Pomimo wszystko próbujemy uścisnąć dłoń.",
+      "kr_sha256": "b791c316cd0d948dea4b3773f6318355e502f0e9c1a4a4551a70e2f87de71595",
+      "en_sha256": "54b6362a30df504b5f4004aebf3e6ae90ef4e921e1c9db3754b35a2a1409dd05",
+      "origin": "ai"
+    },
+    "dataList[id=90109904].options[#0].messageDesc": {
+      "pl": "Wybierz, by zdobyć podarunek E.G.O Charge",
+      "kr_sha256": "8b474a998ab9b0cad442f2437d9bf10e9f84c3b00295b27741357f36f6056099",
+      "en_sha256": "79df51c7b108500eccca1247f833600e179c845fe2c2ceed2a8d0853719b5f72",
+      "origin": "ai"
+    },
+    "dataList[id=90109904].options[#0].result[#0]": {
+      "pl": "„NIE NIE NIE NIE NIE NIE!”\\n\\n„NIE MA TEGO, CO MOGŁOBY MNIE ZRANIĆ. NIE PATRZ NA MNIE. NIE PODAWAJ MI RĘKI. NIE RANI MNIE.”\\n\\nIstota krzyczy, znikając. Zostawia po sobie coś.",
+      "kr_sha256": "3e31a186f1875e3a69f62ab688d21b46c2418c3b799c7a1cad44f0a086991c66",
+      "en_sha256": "493d5bcdda46b852122b5e2c4f17063ba9704d906d23c76b93a89aefe9d61259",
+      "origin": "ai"
+    },
+    "dataList[id=90109904].options[#1].message": {
+      "pl": "Cofamy się i chowamy rękę.",
+      "kr_sha256": "138f85bee2ab8bc9b20befc95e74c5d5ed0e719858dfc05aee77ae5a1d687621",
+      "en_sha256": "e1f90988bff40ff42cdca7c44e598a08cb68f7911023a735472ea500a05414a0",
+      "origin": "ai"
+    },
+    "dataList[id=90109904].options[#1].result[#0]": {
+      "pl": "W ogóle nie miało dłoni, by uścisnąć naszą.\\n\\nOpuszczasz swoją zagubioną, zbłąkaną rękę.",
+      "kr_sha256": "ba4e0ae4c50fad1ffbf26064fc839b29d34ec35899a3f65e66f19015257094d7",
+      "en_sha256": "80f382df7a3e7db5d4580921258bf57bff1b3a1521b2ba3575a3ed44a004d48e",
+      "origin": "ai"
+    },
+    "dataList[id=901099].desc": {
+      "pl": "Witamy. To miasto pokoju, Metropolaris.\\n\\nW Metropolaris nikt nie może zostać rannym.\\n\\nIstota nazwała to miastem... lecz nie ma tu nic.\\n\\nJedyną rozpoznawalną istotą jest ta, która wita cię, nawet w twoją stronę nie patrząc.",
+      "kr_sha256": "00cf36a077b06b4950b88c13d4cbf54e186b0e5ace6b714413fdb8099864b892",
+      "en_sha256": "62627474d94b7929b8b64720d3438a7592656cfc088b150e432ae87856640412",
+      "origin": "ai"
+    },
+    "dataList[id=901099].options[#0].message": {
+      "pl": "Pytamy, czy są inni obywatele.",
+      "kr_sha256": "c8830ab91f42997b20f74f6d7a47f0ff449e530c9210fc9527eb2c4609674f5c",
+      "en_sha256": "2a42a061afb2a214290d3e6229dac85a85705073ab8330e3be95f75d5e4fef0b",
+      "origin": "ai"
+    },
+    "dataList[id=901099].options[#0].result[#0]": {
+      "pl": "„Są. Gdzieś.”\\n\\n„Ale nie da się ich spotkać.”\\n\\n„Obywatele tego miasta nigdy nie widzą się i nie dotykają. To nasza rewolucyjna polityka.”\\n\\n„Jeśli nikt nie może dotknąć innego...”\\n\\nDodaje istota, z nutą dumy w głosie.\\n\\n„... to nikt nie może nikogo zranić.”",
+      "kr_sha256": "affa6bda18512aa3945e07d11be08c94748326e798f780d8b37475062277db25",
+      "en_sha256": "7a764f5bb6f14cc3aa3d16aa544aec0536f2bc64395f6629a86ca704197e710e",
+      "origin": "ai"
+    },
+    "dataList[id=901099].options[#1].message": {
+      "pl": "Prosimy o uścisk dłoni.",
+      "kr_sha256": "3fdd7bbf9ef0f9f9553a45038dec187ae3fb501a4893cf9d957fe1b62814895f",
+      "en_sha256": "bda3c9b6b8ca0f2a53f11d7bca31cde00f5b57fc2bb32f8d867ecee5068dbf3c",
+      "origin": "ai"
+    },
+    "dataList[id=901099].options[#1].messageDesc": {
+      "pl": "Zdobądź podarunek E.G.O Charge zależnie od następnego wyboru",
+      "kr_sha256": "0a7f23458c923fd94a5bcbc96ef5789576ed3301c00ad5b88edeac6a55ff67ea",
+      "en_sha256": "7098112f1053b4f312825d59062667abcf6ad5d89f02e2a045b065ec7d1bf855",
+      "origin": "ai"
+    },
+    "dataList[id=901099].options[#1].result[#0]": {
+      "pl": "„Co pan robi?”\\n\\n„Wyciąganie rąk... dotyk to tabu.”\\n\\n„Jeśli nasze dłonie się dotkną, ja będę ranna. Ty też zostaniesz ranny.”\\n\\n„A pewnego dnia... wszyscy będą ranni.”",
+      "kr_sha256": "1eac2257823297165bdc001a359c456627b5c29cacfad30de45febf8aa87db35",
+      "en_sha256": "35d47fb387c21c2147a8b437db65b00834ff5121705bc1d3d26844bf2e98e5a6",
+      "origin": "ai"
+    }
+  }
+}

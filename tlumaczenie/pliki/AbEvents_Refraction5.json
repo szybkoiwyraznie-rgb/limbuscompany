@@ -1,5 +1,41 @@
 {
   "entries": {
+    "dataList[id=863001].behaveDesc": {
+      "pl": "Kto poruszy temat wisiorka?",
+      "kr_sha256": "0574f6b2b8da785945fdf4af5104fe0f0ca113c97bf8321e4b5b3a6a05ea3c94",
+      "en_sha256": "d171ea146c9bbf1270e1e72138cd72951bb17d44f070469ba6743d11217c9aeb",
+      "origin": "ai"
+    },
+    "dataList[id=863001].eventDesc": {
+      "pl": "'Stop.'\\n\\n'Ja już nawet nie pamiętam. Nie potrafię nawet sobie przypomnieć, czy w ogóle istnieli.'\\n\\n'Lecz wy... wy wciąż pamiętacie swoich bliskich.'\\n\\n'Rozsadzę wam czaszki. Każdego z was, bez wyjątku.'\\n\\nNa szyi strzelca wisi stary wisiorek.\\n\\nByć może to on stanie się kluczem do rozwiązania tej bitwy.",
+      "kr_sha256": "34b15f66b8c057fa1c21a26cfa291cf2259e27635458654cab0fc66ea8c58031",
+      "en_sha256": "8a4b30f77bc307402f856331315a1147be4e78204bfa4932f12eabdf7883f9d3",
+      "origin": "ai"
+    },
+    "dataList[id=863001].failureDesc[#0]": {
+      "pl": "{0} mówi strzelcowi, by otworzył wisiorek wiszący na jego szyi.\\n\\nZamiast posłuchać, strzelec chwyta wisiorek i chowa go w pięści, uśmiechając się i celując w nas lufą karabinu.\\n\\n'…….'\\n\\nOdrzut trząsie wisiorkiem.\\n\\nLecz strzelec wciąż naciska spust. Nic się nie zmieniło.",
+      "kr_sha256": "3abaa931cc34abb7a477a90e7a98785b5f373afc4aa3f28c810d6ce6ca07da80",
+      "en_sha256": "b9db4c1094928a7d01b1eb463e99bc0a6c6c1d8d5347bedc9af0488ac119aece",
+      "origin": "ai"
+    },
+    "dataList[id=863001].successDesc[#0]": {
+      "pl": "{0} mówi strzelcowi, by otworzył wisiorek wiszący na jego szyi.\\n\\nStrzelec chwyta wisiorek i otwiera go, jakby pociągnęła go jakaś niewidzialna siła... po czym ryka, zaciskając mocno na broni.\\n\\n'Nie...! Nie chcę ich pamiętać! Ja... nie chcę pamiętać tych, których kochałem!'\\n\\n'Oh... proszę... przestań się uśmiechać. Mówiłem, przestań się uśmiechać!'\\n\\n'Odejdź mi od uszu! Zamilcz!'\\n\\nStrzelec naciska spust, jego głos nasycony udręką...\\n\\nLecz siła skryta w pociskach w międzyczasie mocno osłabła.",
+      "kr_sha256": "c080be2bb22b77fb8f9f44869eb6a41b2ae62bc32cfb9bba8a4cfa0d169783c3",
+      "en_sha256": "f7b39eec303b28fb49217422ed849454dfdde887132643f83675d5ec6f1a982c",
+      "origin": "ai"
+    },
+    "dataList[id=863001].title": {
+      "pl": "Mroczny Pocisk",
+      "kr_sha256": "e9d43a5a1796343dd6355379bd406d0a6bdbdec45dc2d5e6b5bd506760ca5d49",
+      "en_sha256": "edf02308fdfe774b6b7ac84410f1aaba014cf7ec92cd8db49d685b13ee535bb8",
+      "origin": "ai"
+    },
+    "dataList[id=863301].prevDesc": {
+      "pl": "Róża pragnie więcej krwi.",
+      "kr_sha256": "1b3dd1235289a6d68a8fd21adb75a17abbcad9ebcd7a227086f51811901c826b",
+      "en_sha256": "18324f0f25006561bce0d90de9334c3c550d4da739af1168a2d0f40631d65653",
+      "origin": "ai"
+    },
     "dataList[id=863301].title": {
       "pl": "Four-hundred Roses",
       "kr_sha256": "1e44ceb270f4f8bcde8bb61c18aeddfefbe315ae8eae32752830c8895c35567e",
