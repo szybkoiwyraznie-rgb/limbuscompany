@@ -4890,16 +4890,34 @@
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
       "origin": "ai"
     },
+    "dataList[key=DDS702].texts[#6].text": {
+      "pl": "<Nie sądzę, by doszła nawet do części „z drogi” jeszcze... ale dzięki.>",
+      "kr_sha256": "47fc752a6a7d0b3ba3e16de09b25f71db6f676e97a40818cd3d547c26cf9a632",
+      "en_sha256": "f74eb6984cf5a60b22fd1ca9792e345c2604b9546b248678873a4ee02a16e973",
+      "origin": "ai"
+    },
     "dataList[key=DDS702].texts[#7].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
       "origin": "ai"
     },
+    "dataList[key=DDS702].texts[#7].text": {
+      "pl": "Jeśli to rzeczywiście możliwe... może służyć jako jedna żywotna metoda.",
+      "kr_sha256": "b4390fbbf3de8abdcf6c4775194a7d09f7e54368c968b2e2ca7ea409e39e2e95",
+      "en_sha256": "2510b89af0669cc2ebf0f86ef00a4f926be557e57712c8547bc2450fed9a65ce",
+      "origin": "ai"
+    },
     "dataList[key=DDS702].texts[#8].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
+      "origin": "ai"
+    },
+    "dataList[key=DDS702].texts[#8].text": {
+      "pl": "Będę to miał na uwadze.",
+      "kr_sha256": "89cf55303035c6a4299b1b7963514a2fc097d8cfc4f1c4549b3512a3bdab9523",
+      "en_sha256": "ee77c40e61af81150091a8a79a555518acd81fb11ec7d30d3b315ed5299c86e5",
       "origin": "ai"
     }
   }
