@@ -1,0 +1,417 @@
+16451 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<Well, he <i>is</i> a lamp...>
+####
+16452 | RPGSystem/rpg-loc-dialogue-floor-4.json
+I am yours for a very reasonable price of 4,000 eyeballs. Outrageously underpriced for the unmatched coziness my lighting provides, if I do say so myself.
+####
+16453 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<Outrageously overpriced, you mean!>
+####
+16454 | RPGSystem/rpg-loc-dialogue-floor-4.json
+A-ah, 'tis clear now that there hath been a misunderstanding of sorts 'twixt us! We were not of mind to purchase thee—or any light, for that matter—our eyes have not yet dimmed so woefully as to require one.
+####
+16455 | RPGSystem/rpg-loc-dialogue-floor-4.json
+... So, you were just window shopping after all.
+####
+16456 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Perhaps another time~
+####
+16457 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Curses... Foiled once again...
+####
+16458 | RPGSystem/rpg-loc-dialogue-floor-4.json
+It was entirely unnecessary of you to remind me of my appearance... Though by a stroke of errant fortune I was willed to move again, spurred on by the warmth of this brilliant sunlight peering through the cracks of the Grand Magasin, my long slumber has left my leather worn and saggy...
+####
+16459 | RPGSystem/rpg-loc-dialogue-floor-4.json
+... Ah, I've got it. If I were to procure an incredibly dashing outfit to complement my appearance... Hmm... Yes, I'll make the sale in no time.
+####
+16460 | RPGSystem/rpg-loc-dialogue-floor-4.json
+That's it. Dear customers, I now make you an offer of a lifetime. Bring me the most fashionable and suitable outfit for me from the Furniture Hall owner, and in return...
+####
+16461 | RPGSystem/rpg-loc-dialogue-floor-4.json
+... I will give you a most generous 2.5% discount and make myself available at an even more reasonable price of 3,900 eyeballs. I'm willing to bet you haven't been graced with a deal this good in your entire lives—not only am I dressed in a stylish outfit, but I'm yours for a price that is practically a steal!
+####
+16462 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<That did precisely <i>nothing</i> to convince me to buy this guy. And 3,900 eyeballs is still an outrageous asking price... just not in the way he thinks.>
+####
+16463 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Oh, but this gives us an excuse to pay a visit to the owner of this Hall.
+####
+16464 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<Aha!>
+####
+16465 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Established patterns suggest that initiating a conversation with someone in the managerial position of each hall will most likely lead to discovering the means to access the next floor, Manager.
+####
+16466 | RPGSystem/rpg-loc-dialogue-floor-4.json
+... Content!
+####
+16467 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Very well, we shall be there and back again anon!
+####
+16468 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Ah, insooth...! Then perchance I can prod this gentlelamp for the ins-and-outs of this hall most puzzling!
+####
+16469 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Excuse me~ We're here because Mister Lamp over there told me that you'd show us some outfits for him?
+####
+16470 | RPGSystem/rpg-loc-dialogue-floor-4.json
+(There is no reply. For lack of a better word, the figure "unfurls" its body, displaying an assortment of miscellany... including what appear to be parts of the human anatomy.)
+####
+16471 | RPGSystem/rpg-loc-dialogue-floor-4.json
+(Still, there is no reply. The figure stands in silence, quietly dangling the collection of various unrecognizable—and some, regrettably recognizable—miscellany from its body.)
+####
+16472 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Could you confirm if that's what you're trying to communicate, owner of the Furniture Hall?
+####
+16473 | RPGSystem/rpg-loc-dialogue-floor-4.json
+(The owner does not so much as twitch.)
+####
+16474 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<... Okay, then. We'll pick something that'll look good on the Lamp and leave?>
+####
+16475 | RPGSystem/rpg-loc-dialogue-floor-4.json
+(We take an item from their body, but they still don't stir. Only when we've walked a fair distance away from them do they fold themselves shut.)
+####
+16476 | RPGSystem/rpg-loc-dialogue-floor-4.json
+AH! And in my infinite wisdom, which can be inferred from the most graceful shape of my lampshade and its complex deco, I have already deduced the nature of your question before it has even left your lips.
+####
+16477 | RPGSystem/rpg-loc-dialogue-floor-4.json
+We call the owner... the "Happy Closet."
+####
+16478 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Yes. They are truly a giving soul—so willing to part with pretty much anything inside their body! And why "Happy", you ask? Well... They have never once complained about it, and therefore I must imagine they are quite happy. Presumably.
+####
+16479 | RPGSystem/rpg-loc-dialogue-floor-4.json
+And why... do you think they're like that?
+####
+16480 | RPGSystem/rpg-loc-dialogue-floor-4.json
+How should I know? We've been sitting here gathering dust for ages... It is simply what it means to be a piece of Furnishing.
+####
+16481 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Then... wherefore hast thou chosen to become as Furnishings?
+####
+16482 | RPGSystem/rpg-loc-dialogue-floor-4.json
+... Because we've all chosen to linger...
+####
+16483 | RPGSystem/rpg-loc-dialogue-floor-4.json
+We have long come to terms with the fact that we will never be able to reach the top floor... Or gain entry to the Luxury Hall to shop there...
+####
+16484 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Then is it not wiser to wait in stillness upon this floor and sleep the days away until some wealthy soul chooses to purchase us...?
+####
+16485 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Behold! 'Tis the artifact of our choice—
+####
+16486 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<Then why did he wake up, all of a sudden?>
+####
+16487 | RPGSystem/rpg-loc-dialogue-floor-4.json
+What was it that caused you to awaken from your sleep all of a sudden?
+####
+16488 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Well, that's... I don't know when it began, but a warm ray of the sun shone its light on me.
+####
+16489 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Stirred awake by that light, I pushed myself off the ground, and... the Happy Closet opened themselves up to us.
+####
+16490 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Do you know what excruciating torture it is to be awake? It is agony without respite.
+####
+16491 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Oh, how I wish someone would purchase me... I just want to sleep... in affluence...
+####
+16492 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Which leads me to my next point: has my offer become any more attractive? See, even with a layer of the outfit you've brought me, I am still available for a low, low price of 4,000 eyeballs! This is an outrageous price for what I bring to the table, dear customers!
+####
+16493 | RPGSystem/rpg-loc-dialogue-floor-4.json
+NO! Buy me, buy <i>me</i>!
+####
+16494 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Gah!
+####
+16495 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<I don't like where this is going...>
+####
+16496 | RPGSystem/rpg-loc-dialogue-floor-4.json
+I-is it just me, or hath this hall become much more... frigid...?
+####
+16497 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<And the owner of this hall can't even explain any of this to us, let alone speak at all...>
+####
+16498 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<We're going to have to do as those Furnishings ask if we want even a snowball's chance in hell of figuring things out.>
+####
+16499 | RPGSystem/rpg-loc-dialogue-floor-4.json
+But you can forget about my most generous discount offer. Frankly, your choice of outfit has been nothing but disappointment to me...
+####
+16500 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Oh, in that case, in exchange for rescinding your discount offer...
+####
+16501 | RPGSystem/rpg-loc-dialogue-floor-4.json
+... would you mind answering a few simple questions for us?
+####
+16502 | RPGSystem/rpg-loc-dialogue-floor-4.json
+... Why, of course. The magnanimity of my heart is every bit as warm as my ivory-white bulb. Do speak.
+####
+16503 | RPGSystem/rpg-loc-dialogue-floor-4.json
+So, about the owner—
+####
+16504 | RPGSystem/rpg-loc-dialogue-floor-4.json
+(The Happy Closet, as the others called them, opens up to us once again.)
+####
+16505 | RPGSystem/rpg-loc-dialogue-floor-4.json
+(The Happy Closet still does not stir.)
+####
+16506 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<I... guess they don't mind...?>
+####
+16507 | RPGSystem/rpg-loc-dialogue-floor-4.json
+So slow!
+So slow!
+####
+16508 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<Okay, then... I guess we're taking everything from this side?>
+####
+16509 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<... Is this bed serious?>
+####
+16510 | RPGSystem/rpg-loc-dialogue-floor-4.json
+It makes me a totes reasonable 3,600 eyeballs. Far out, huh? Oops, or am I lowballing myself?
+####
+16512 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<... Whoa. That's a switch-up for sure.>
+####
+16513 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<Wow, a polite Distor—I mean, Furnishing for once.>
+####
+16514 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<Mm...?>
+####
+16515 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<Glad that was easy, at least.>
+####
+16516 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<Wh— Why did it kill Meursault?>
+####
+16517 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Right? Maybe they <i>really</i> didn't like the outfit we chose for them?
+####
+16518 | RPGSystem/rpg-loc-dialogue-floor-4.json
+... It did not seem to attack out of conscious decision to be hostile; rather, it was lashing out instinctively.
+####
+16519 | RPGSystem/rpg-loc-dialogue-floor-4.json
+"Lashing out instinctively," thou sayest?!
+####
+16520 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Hmm hmm~ How about we try talking to them while we're illuminated by sunlight?
+####
+16521 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<"Sunlight"?>
+####
+16522 | RPGSystem/rpg-loc-dialogue-floor-4.json
+When I heard it was sunlight that woke them up, I thought "hmm, maybe they're able to talk only with people who are also illuminated?"
+####
+16523 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<Oh, maybe... We <i>did</i> try talking to them from the shadows when they attacked us.>
+####
+16524 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<Sounds like a plan. Let's try that next time.>
+####
+16525 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Fie... To be defeated by such craven foes who attack from the cover of shadows...
+####
+16526 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<Yeah, it's kinda rough being ambushed by enemies disguised as furnishings.>
+####
+16527 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<... I take that back. We <i>were</i> ambushed by furnishings.>
+####
+16528 | RPGSystem/rpg-loc-dialogue-floor-4.json
+I thank thy generosity, kind Closet! Thou hast been indispensable in dressing the other Furnishings with outfits most fashionable.
+####
+16529 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Bet that closet's hiding even <i>kewl~</i>er goodies inside.
+####
+16530 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<... They could've all just moved on their own.>
+####
+16531 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<As if the Happy Closet was his to begin with, huh...>
+####
+16532 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Drat it... Just as I feared. They nabbed everything but the skin of the face... This simply won't do. It's a wretchedly difficult article to coordinate into an outfit set...
+####
+16533 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Wait, there's <i>one thing</i> left...!
+####
+16534 | RPGSystem/rpg-loc-dialogue-floor-4.json
+The heart...! The heart remains...!
+####
+16535 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Yes, that's the most priceless article out of them all. Were I to wear the heart...!
+####
+16536 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Oh, I'll be worth 10,000 eyeballs... or even more!
+####
+16537 | RPGSystem/rpg-loc-dialogue-floor-4.json
+I'll finally have an owner...!
+####
+16538 | RPGSystem/rpg-loc-dialogue-floor-4.json
+W-well, so who gets to claim the heart?
+####
+16539 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Look, there's mold growing on my body... I gotta sell before it spreads all over me...
+####
+16540 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Those scoundrels were much like a pack of bandits descending upon a hapless victim... 'Tis not right, though the Happy Closet be a giving soul.
+####
+16541 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Then... let us divide it equally amongst us.
+####
+16542 | RPGSystem/rpg-loc-dialogue-floor-4.json
+O Happy Closet, I have but one humble request for you... Could you, by any chance... part with your heart for our sake...?
+####
+16543 | RPGSystem/rpg-loc-dialogue-floor-4.json
+That heart of yours shall surely elevate us to the coveted state of ownership...
+####
+16544 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Capital! That's a yes. Well then, don't mind me if I do.
+####
+16545 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Precision, please! Okay?
+####
+16546 | RPGSystem/rpg-loc-dialogue-floor-4.json
+You better slice it into three equal, identical parts...
+####
+16547 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Ooh, heart!
+Ooh, heart!
+####
+16548 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Mine!
+Mine!
+####
+16549 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Whether it is right or wrong is of no significance.
+####
+16550 | RPGSystem/rpg-loc-dialogue-floor-4.json
+What—!
+####
+16551 | RPGSystem/rpg-loc-dialogue-floor-4.json
+The concepts of right and wrong are contingent on the perspective of the observer, and are therefore shallow and muddled.
+####
+16552 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Excuse me.
+####
+16553 | RPGSystem/rpg-loc-dialogue-floor-4.json
+(The Happy Closet opens up without a word.)
+####
+16554 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<Why are they opening up again?>
+####
+16555 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Maybe it's their way of saying that... it's okay for us to take more?
+####
+16556 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Perchance... Yet, I must ask thee: wherefore wouldst thou so charitably make thy possessions available to us gratis?
+####
+16557 | RPGSystem/rpg-loc-dialogue-floor-4.json
+We know not whether these be their hoarded treasure, akin to a precious colección of limited-time releases...
+####
+16558 | RPGSystem/rpg-loc-dialogue-floor-4.json
+At first glance, the room resembles an ordinary cinema. It is a dark and quiet place, insulated from even the smallest noise beyond its walls.
+####
+16559 | RPGSystem/rpg-loc-dialogue-floor-4.json
+We're eating from the same Canned Experience—the view of the sunset. But... can we really say that the sun going down over your horizon is the same one as mine?
+####
+16560 | RPGSystem/rpg-loc-dialogue-floor-4.json
+I am afraid. I'm afraid of... <i>all</i> of it.
+####
+16561 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Afraid of the sky at this time of day. Afraid of the air, of this sensation on my skin... Afraid of my own liminal existence inside it all.
+####
+16562 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Why am I so frightened?
+####
+16563 | RPGSystem/rpg-loc-dialogue-floor-4.json
+These sensations, these thoughts... they're beyond my control. They germinate, blossom, and burst out of me like a streetcar out of control...
+####
+16564 | RPGSystem/rpg-loc-dialogue-floor-4.json
+... Why did I have to be born as this creature—a human?
+####
+16565 | RPGSystem/rpg-loc-dialogue-floor-4.json
+You'll never answer that, I know. The City won't either. You'll both hold onto your silences until the end of days.
+####
+16566 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Like any other cinema, there are seats. On each of them are people, sitting in rows upon rows of idleness, their eyes uniformly fixed on the large screen at the end of the theater room.
+####
+16567 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Only the sounds of consumption sliding down the gullets break through the silence.
+####
+16568 | RPGSystem/rpg-loc-dialogue-floor-4.json
+The following words are projected onto the screen: "Canned Film - Title: A Lone Fixer Departs into the Sunset".
+####
+16569 | RPGSystem/rpg-loc-dialogue-floor-4.json
+The image is static.
+####
+16570 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Its stasis is in contrast to the audience, who consume—some with straws, some with spoons—from the cans that can be eaten only within this cinema.
+####
+16571 | RPGSystem/rpg-loc-dialogue-floor-4.json
+And yet, each member of the audience sees something different shifting in the shadows. Different moments. Different lives. Different experiences.
+####
+16572 | RPGSystem/rpg-loc-dialogue-floor-4.json
+I focus on two people in the audience. They are leaning into each other as any loving couple would, so closely that their shoulders touch.
+####
+16573 | RPGSystem/rpg-loc-dialogue-floor-4.json
+... I wonder if we're both feeling the same thing.
+####
+16574 | RPGSystem/rpg-loc-dialogue-floor-4.json
+I'm afraid. Even now, when we're pressed so close together.
+####
+16575 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<... Are you... afraid too, Meursault?>
+####
+16576 | RPGSystem/rpg-loc-dialogue-floor-4.json
+I am, Manager.
+####
+16577 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<Was there a specific reason, or...>
+####
+16578 | RPGSystem/rpg-loc-dialogue-floor-4.json
+It began when we were nearing a year since my mother...
+####
+16579 | RPGSystem/rpg-loc-dialogue-floor-4.json
+... had first begun her tearful wailing.
+####
+16580 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Meursault tinkers with the chain link binding his belt together. <i>Clink.</i>
+####
+16581 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Then, silence fell around us.
+####
+16582 | RPGSystem/rpg-loc-dialogue-floor-4.json
+As I watched the carnage and plunder in horror, the world before me lurched and changed—as though an unseen hand had spliced the scene away.
+####
+16583 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Are these Meursault's memories...? But I don't see him anywhere in them.
+####
+16584 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<Wait, these aren't... These aren't Meursault's memories...>
+####
+16586 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<So that's... Jeanne...>
+####
+16587 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Afraid? What are they afraid of?
+####
+16588 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<i>All</i> of it.
+####
+16589 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Is it the role of these "Giants" to... observe the Grand Magasin from outside?
+####
+16590 | RPGSystem/rpg-loc-dialogue-floor-4.json
+The Furnishings, and everyone whom we had encountered thus far, were they not all once—
+####
