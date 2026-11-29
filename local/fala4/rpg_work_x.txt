@@ -1,0 +1,420 @@
+15751 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Thought they'd do anything to get one more piece of the clothing 'cuz they're all so selfish.
+####
+15752 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<Let's take the red heart... and return to Dorothea.>
+####
+15753 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+The Happy Closet remained unfurled as Meursault carved the heart out of their chest.
+####
+15754 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... They've...
+####
+15755 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Was the Happy Closet really happy?
+####
+15756 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... Oh hello, dear customers...
+####
+15757 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+You're not looking so good.
+####
+15758 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Barely... escaped with my life.
+####
+15759 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+But thanks to that... everything they had... is now mine.
+####
+15760 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I see that you've... taken the heart, the most precious part... So you were all just... pretending to be uncultured, huh...?
+####
+15761 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Still... since you were of <i>some</i> help to me... I'll make an exception and.. sell them to you without the markup...
+####
+15762 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Don't expect any discounts, of course... How dare you take the heart for yourself...?
+####
+15763 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Have you mind to purchase me? I'm available for a very affordable price.
+####
+15764 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I'll be waiting.
+####
+15765 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Why don't you get a move on and find the Happy Closet?
+####
+15766 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Will Four-legs be reborn in the form it admired? Will Four-legs... once reborn... still revere One-leg?
+####
+15767 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+No matter whom we were to ask, no one will answer this question.
+####
+15768 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Of the two lamps, the lit one whispers something. Its lampshade silently swings like a pendulum.
+####
+15769 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Blink.
+####
+15770 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Bliiiiink.
+####
+15771 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+The lamp seems to blink gratefully.
+####
+15772 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+BlinkBlinkBlinkBlinkBlinkBlinkBlinkBlinkBlinkBlinkBlinkBlinkBlinkBlinkBlinkBlinkBlinkBlinkBlinkBlinkBlinkBlinkBlinkBlinkBlinkBlinkBlinkBlinkBlinkBlinkBlinkBlink
+####
+15773 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... Not grateful, got it.
+####
+15774 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+It's like I'm looking up at the dangling legs of a hanged prisoner.
+####
+15775 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Pwie doesn't seem to like these.
+####
+15776 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Pwie rested their hand on a couch.
+####
+15777 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<...! Meursault! Grab Pwie!>
+####
+15778 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Wh-what...?
+####
+15779 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Did I do something... wrong?
+####
+15780 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+You did not. But... laying your hands on random objects in here could cause... problems.
+####
+15781 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Verily! For doing so may anger its owner!
+####
+15782 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+It has an owner...? I didn't know. Nobody bought it, so... I thought it didn't have one.
+####
+15783 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+‘Tis… true. Yet…
+####
+15784 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Pwie barraged us with questions.
+####
+15785 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Ah, young Pwie! Dost thy preference lean toward shoes on this side?
+####
+15786 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I like 'em more than the ones on the other side.
+####
+15787 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+But I don't <i>like</i> like these...
+####
+15788 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+'Tis fair to harbor such doubt, young Pwie! The journey for the perfect pair of shoes is most arduous indeed!
+####
+15789 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Aha! Dost thou enjoy this pair of shoes, perchance? Behold the sharp angle of the toe cap, and the pullable band hither to prevent most unfortunate accidents when its strings are undone!
+####
+15790 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... I dunno.
+####
+15791 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Very well! Then allow me to introduce these—
+####
+15792 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Don Quixote continued to showcase various shoes for Pwie, but none of those seemed to interest them much.
+####
+15793 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Mere seconds after I laid my hands on the black couch, the distinct shuffling of Furnishings begin creeping up toward us from the shadows.
+####
+15794 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Furnishings of all kinds creak to life from all around us... and begin to creep in our direction.
+####
+15795 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+There are a dozen or so legs hanging from the ceiling, all wearing footwear of sorts. A chilling, alien sensation cuts through me.
+####
+15796 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+A display of various shoes.
+####
+15797 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+This display is empty. The label underneath it says [SOLD OUT].
+####
+15798 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Empty spots in the display stand out to me.
+####
+15799 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Black shoes with golden highlights.
+####
+15800 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+A display of various, colorful shoes.
+####
+15801 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Shoes hang from the ceiling.
+####
+15802 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+It's like looking up at the ceiling from the floor.
+####
+15803 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Elaborate shoes.
+####
+15804 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+If this pair of shoes contains the Golden Hide, it's not obvious. The price is on the lower side.
+####
+15805 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+He seems to be absorbed in deep thought. I call out to him, but fail to get a response.
+####
+15806 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+[Le Noir Artisan Collection - An airtight noir collection that does permit even fragrance to escape - Currently taking reservations]
+####
+15807 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+[Le Rouge Malletier's Collection - Leather trunk collection for those preparing for the runway. - Out of stock / no plans for restocking]
+####
+15808 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+One corner of the glass display is broken. Someone reached in through there and swiped one of the handbags on display.
+####
+15809 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Reddish chunks of flesh and pale, white layer of fat incorporated into ash-gray mixture plastered into the walls.
+####
+15810 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Met the eye of one of the Noirs who have been incorporated into the wall.
+####
+15811 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Just as they were about to say something...
+####
+15812 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... the mixture dripped over their face, burying them.
+####
+15813 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Reddish chunks of flesh and pale, white layer of fat incorporated into ash-gray mixture plastered into the walls.
+####
+15814 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Busy at work trying to make the layers of meat as thin as possible.
+####
+15815 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+How long do you expect me to wait? Quit lollygagging and bring them to me, now!
+####
+15816 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Not open yet. Quit rushing me and wait.
+####
+15817 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... Don Quixote won't be able to wear these shoes, but it'd make for a nice gift for her.
+####
+15818 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+What's this?
+####
+15819 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... Bit bitter.
+####
+15820 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Hm... Then allow me but the lightest dab of the tongue...
+####
+15821 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... Oho! 'Tis quite fragrant!
+####
+15822 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+*gag*
+####
+15823 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... Don Quixote continued to gag and retch for a while.
+####
+15824 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Ah~ This is a pot! A home for plants.
+####
+15825 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Can I eat it?
+####
+15826 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+If you're talking about the pot, then... no, they're generally inedible.
+####
+15827 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+If thou speakest of the plant, then indeed! They are generally edible!
+####
+15828 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Do they taste good?
+####
+15829 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Hmm... That would depend on the plant.
+####
+15830 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Hearing that, Pwie plucked a leaf off the plant...
+####
+15831 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... and swallowed it.
+####
+15832 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+H-how does it taste, young Pwie?
+####
+15833 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+There's something basking in the sun.
+####
+15834 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Meursault picked up the Luminous Shoes.
+####
+15835 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+There's a patch of sunlight falling on the wall. Beneath it are a few items from the Happy Closet's inventory.
+####
+15836 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+It really is dark under the candlestick, huh?
+####
+15837 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Shall we take these with us, Manager Esquire?
+####
+15838 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<Sure, let's do that.>
+####
+15839 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<i>Tap tap tap. Swish swish swish.</i> Rhythmic tapping followed by brooms sweeping the floor.
+####
+15840 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+The sound has gotten quieter now, as though it's coming from afar.
+####
+15841 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+A rather healthy-looking pot of plant.
+####
+15842 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+The leaves are swaying softly in the wind. Where's the wind blowing from, anyway?
+####
+15843 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Is there a handbag shop somewhere on this floor?
+####
+15844 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+This bench looks like it'd hurt the back to sit on for too long.
+####
+15845 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+The ominous creaking came to a stop.
+####
+15846 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+The strident creaking came to a stop.
+####
+15847 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... Sank right into itself.
+####
+15848 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+The corpse of a Rouge. Blood has pooled in the shoe that fell off.
+####
+15849 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+The corpse of a Rouge. All those shoes did nothing to help them escape.
+####
+15850 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Was the Arc Floor Lamp ready for such an end?
+####
+15851 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+It'll never illuminate or hang anything again.
+####
+15852 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+A red puddle slowly spreads from its bloodsoaked, broken body. Even the sunlight isn't bright enough to dry all that blood.
+####
+15853 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Thought death would do them part, but it's only tangled them closer together.
+####
+15854 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Doubt anyone's going to buy this pile of bloody mess, now.
+####
+15855 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+The frame is completely shattered. It doesn't make for a very good bed anymore.
+####
+15856 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I wonder if this one's like the contorted Mannequins on the first floor...? To demonstrate to customers how this bag can be worn at every angle...?
+####
+15857 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+The pillars here are intact, unlike the ones on the other side.
+####
+15858 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Same design as the handbag displayed in the corridor.
+####
+15859 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... It moved.
+####
+15860 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+[Chevalier : A objet containing the total history of Le Noir Handbags Hall, which has spearheaded the art of handbag design since the Grand Magasin Sisyphe's inception.]
+####
+15861 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<... Hey, this one looks artsy.>
+####
+15862 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Ooooh! Though it paleth before dearest Rocinante, 'tis an excellent steed indeed!
+####
+15863 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<... I think the horse just glared at you?>
+####
+15864 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+P-prithee, accept mine apologies, young steed of... wood. Forgive my... comment most foolish.
+####
+15865 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+It does not reply.
+####
+15866 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Pwie seems completely disinterested in these.
+####
+15867 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+A clean and nicely organized handbags display.
+####
+15868 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Contains various tools for handbag maintenance. Seems unnecessary to take these.
+####
+15869 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Something's fallen behind the pillar.
+####
+15870 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+[... Designer... not joining... it seems.]
+####
+15871 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+[No obstructive elements found. Will... with... other...]
+####
+15872 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Erased in a few places.
+####
+15873 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+[Contained Shedding: By shedding, one finally contains.]
+####
+15874 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Something has fallen beneath the display stand. A few loose strands of thread lie on the floor.
+####
+15875 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Silver-threaded strands and pitch-black ones... and between them, a single Golden Fiber drifts in the air.
+####
+15876 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+There's a light powdering of dust over the handbag on display.
+####
+15877 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+A fallen pillar. Looks like it's been that way for a while.
+####
+15878 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+This bench looks like it'd hurt the back to lie down on for too long.
+####
+15879 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+We used the scissors to cut the Golden Hide from the wall.
+####
+15880 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Pained weeping can be heard intermittently.
+####
+15881 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+The wall is still drying.
+####
+15882 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+In the end, he has no children to mourn his demise, nor masterpieces for the world to remember him by.
+####
+15883 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Dough of... flesh in a bucket.
+####
+15884 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+This'll look good on Pwie.
+####
+15885 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Tiny bags. These won't hold much.
+####
+15886 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Hanging curtains of flesh have invaded the display cases.
+####
+15887 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+In a world where it is so hard to stand on even with two legs, to stand up straight on one leg is a difficult task, regardless of one's nobility.
+####
+15888 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Barely managed to catch it from scampering all over the place after tailing it for a while.
+####
+15889 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Barely managed to catch this thing blindly running amok.
+####
+15890 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Barely managed to catch this thing by its whiskers. It always left a long streak as it ran...
+####

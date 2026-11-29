@@ -6,7 +6,7 @@ FALA = Path(__file__).resolve().parent
 scope = json.loads((FALA/'scope.json').read_text(encoding='utf-8'))
 en_by = {str(r['seq']): r['en'] for r in scope if r['fam']=='RPGSystem'}
 reuse = {}
-for n in list(range(81,99)):
+for n in list(range(81,104)):
     p = FALA/f'parts_{n}.json'
     if p.exists():
         for s, pl in json.loads(p.read_text(encoding='utf-8')).items():

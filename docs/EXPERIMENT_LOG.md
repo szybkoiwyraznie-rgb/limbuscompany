@@ -1268,3 +1268,48 @@ Martwy Ptak (Dead Bird), narada (meeting), Punkt obrad (Agenda),
 Kierownik Piętra (Floor Manager), Narrator Nieskończoności, Enthralled
 Noir EN 1:1, „wycofanie” (recall), Mobilność nie — Mobiles EN 1:1,
 Mannequin=mannequin rozróżnienie wielkie/małe.
+
+## E-052…E-056 · 2026-11-29 · Fala 4 ciąg dalszy: RPGSystem parts_99…103 (15051–15750) — patch v21
+
+Pięć chunków w jednej turze (681 seq, 130–140 każdy; 4/3/0/0/0 dup):
+- **parts_99** (15051–15190, 138 = 134+4): Noiry po recall (Certyfikat
+  Autentyczności, VIP), Jeanne o Olbrzymach (filary, strach przed
+  czymś), taśma 10/200/500 lat, Rouge „desiderują” (1:1), kokon
+  dziecka (#E1B643 „To słońce” — Meursault: matka), legendarne ostrze,
+  sentrala CCC (Centrum Dowodzenia i Kontroli), skarpety dla Outis,
+  Origami „CollectioN° 92, 4 of 5”, Prêt-à-porter powtórki.
+- **parts_100** (15191–15330, 137 = 134+3): ekspozycje floor-3 warianty,
+  **D.R.A.B. Ryōshū** („Daremne. Rutynowe. Amatorskie. Beznadziejne.”
+  — akronim PL z tymi samymi inicjałami), narada końcowa („Mam dwie
+  nogi”? nie — jeden/dwa, uchwała odrzucona), quest **Gwóźdź/Złota
+  Tkanina/Motka/Kokon** (B1/B2, Flannel EN 1:1), rdzeń kręgowy=gwóźdź
+  („Jest <i>zdefiniowane</i> jako gwóźdź”), floor-4-b: Don Quixote
+  archaiczna („W-kimże?”, Fikser, Dostojny Kierownik Esquire).
+- **parts_101** (15331–15470, 135): nadanie imienia Pwie (bułgotanie
+  Buu/Pwuh/Pwuhie/Pwie EN 1:1), Hong Lu archaiczny o nudzie (10 rund
+  wpatrywania), Jeanne o Złotej Gałęzi i byłej miłości (<i>domknięcie</i>),
+  **Hala Obuwnicza**: Jedna Noga/Cztery Nogi (canon c45), tirada,
+  cios Pwie („Mam dwie nogi. Ale stoję na jednej nodze”), but dla Pwie.
+- **parts_102** (15471–15610, 135): **Hala Mebli**: lampa EN 1:1 (4 000
+  gałek, jęzory), **Happy Closet EN 1:1**, Meble (Furnishings) EN 1:1,
+  „kewl~” EN 1:1, colección DQ (hiszp.), wefiksacja (infixation),
+  U-u-spokójcie się, tysiąccalowe spojrzenie (typo-fix po apply).
+- **parts_103** (15611–15750, 136): Meble chytają wszystko („Yoink!”),
+  kanapa roszczeniowa, sprawiedliwy podział (Kotara), **Red Mist** odznaka
+  (b EN 1:1), śmierć Happy Closet (odznaka Fiksera + czerwona
+  chusteczka Pwie na pozostałościach), Meursault: „Ich chciwość była
+  ich zgubą”.
+
+**Patch v21:** 7 685 770 B, SHA-256
+`9f2c222b0d6a85632c068c7d6dd21e6af86535c3525c221fab8b6925ad346ac3`;
+2422 JSON (1887 zm.), **110 760/193 309 liści**, 0 diagnostyki;
+Drive `1cN1jxzT1cjvZTB7X7g2WQaW_NUJ2bOUE`; v20 w koszu.
+
+RPGSystem: **3150/6742** (missing 3592, od 15751; zrzut
+`rpg_work_x.txt` gotowy). `rpg_reuse.py` range rozszerzony do
+(81,104) → en2pl **3077** (parts_81..103). Nowy kanon: Złota Motka
+(Golden Skein), Złoty Kokon (Golden Cocoon), Flannel/Rocking Chair/
+Red Mist/Fikser odznaka EN 1:1, kewl~/Yoink/Far out/W-kimże EN 1:1,
+Hala Obuwnicza/Hala Mebli, Panie Lampie, tysiąccalowe spojrzenie.
+Pułapka: łańcuch z `cd local/fala4` w środku znowu zjadł apply —
+wykonany osobno z ROOTA (lekcja utrwalona).
