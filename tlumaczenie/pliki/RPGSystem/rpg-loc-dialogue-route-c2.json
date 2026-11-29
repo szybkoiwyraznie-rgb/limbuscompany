@@ -624,16 +624,40 @@
       "en_sha256": "0485c4f20196bb0befd705f6d337cf5104a6a37b9c65ebf238e3394ae0abbf79",
       "origin": "ai"
     },
+    "dataList[key=D9510].texts[#2].text": {
+      "pl": "Przesadzona chwała Outis nie sprawia, że czuję się tak niekomfortowo, jak kiedyś, na początku naszej podróży.",
+      "kr_sha256": "2a053872b2ac13d45229b85e598d7f42421e70c79c73d05acae2b6d8e2770663",
+      "en_sha256": "971ca1d6e8b7610c1bc58a328166454616b7f3cd8512c1d019f65a4ab462884e",
+      "origin": "ai"
+    },
     "dataList[key=D9511].texts[#0].speaker": {
       "pl": "Gregor",
       "kr_sha256": "4ebcc8275825abfd08fe88d8abcbfb1643d12082ab7223d1605df8850e42189e",
       "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e",
       "origin": "ai"
     },
+    "dataList[key=D9511].texts[#0].text": {
+      "pl": "Ech, jestem cały obolały... Nie mam już ani grama sił.",
+      "kr_sha256": "75d00fda995684299c7eb87ec76c6ecb150bf649e1e586bd7cf69ad5655d8b7a",
+      "en_sha256": "7e81bf2c949543aff01e3fc968e86c478dc89b8a2efb6a190f08cad69cb5f052",
+      "origin": "ai"
+    },
     "dataList[key=D9511].texts[#1].speaker": {
       "pl": "Gregor",
       "kr_sha256": "4ebcc8275825abfd08fe88d8abcbfb1643d12082ab7223d1605df8850e42189e",
       "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e",
+      "origin": "ai"
+    },
+    "dataList[key=D9511].texts[#1].text": {
+      "pl": "Odpoczniemy sobie, jak stąd wyjdziemy. Sam przeszedłeś przez piekło i z powrotem, co nie? Zasłużyłeś na ten odpoczynek, Szefie kolego.",
+      "kr_sha256": "90f24a095c5d3aabd08a0c0fbf4ff5ee3c1f5b318d34c382d4ad4090c7a87943",
+      "en_sha256": "7a431b2322dc7a34a5342f58dc5bc467acbaa24be571af41a15e76d4a867fa59",
+      "origin": "ai"
+    },
+    "dataList[key=D9511].texts[#2].text": {
+      "pl": "Pożaliłem się z Gregorem na korporację.",
+      "kr_sha256": "9e62c2aabb769f702c1e4c45cf86c63a629527c4f9b60f1f1a3e4833385de609",
+      "en_sha256": "f96135409c23d8f80395eed598043495850e8459b44109c2b3ac96e09dd5b06c",
       "origin": "ai"
     },
     "dataList[key=D9512].texts[#0].speaker": {
@@ -646,6 +670,48 @@
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
+      "origin": "ai"
+    },
+    "dataList[key=D9512].texts[#1].text": {
+      "pl": "Teraz możemy wstępować.",
+      "kr_sha256": "6429099125a0ed01a2f1eae31b360113d3ff4731cfb24097055cf6f7e271c5dc",
+      "en_sha256": "e20cd41b6c9aee1977139d6440a1e5f813db1539d45f7895180de0a260da1eb4",
+      "origin": "ai"
+    },
+    "dataList[key=D9512].texts[#2].text": {
+      "pl": "Meursault jest równie niewzruszony jak zawsze.",
+      "kr_sha256": "b5abb3b67c82f58b39ae0fab97dc151972052fb8bd5a18e556cb5e0c8023ff92",
+      "en_sha256": "f3c48faeddf2f40f74c397199fe880d8d8c66e45d8f4f4ae88ead297c706f28b",
+      "origin": "ai"
+    },
+    "dataList[key=D9513].texts[#0].text": {
+      "pl": "... Nie sądzę, byśmy kiedykolwiek mieli się dowiedzieć, co jest za tymi drzwiami Źródła.",
+      "kr_sha256": "4c3d688ba3436f5fbd6d4653c58734bf97ff00ed1134a430ffb6fdffd4c6d266",
+      "en_sha256": "c03e31966a8ec8a3d927bddb19846011a4beee927435b4336af5290a577bec0d",
+      "origin": "ai"
+    },
+    "dataList[key=D9514].texts[#0].text": {
+      "pl": "Czerwony płaszcz. Zegarowa głowa w ogniu.",
+      "kr_sha256": "19ee480ae959a4d2eb43383a983882ca1c487b1d22c3f8ac448363c13703f663",
+      "en_sha256": "a6d35db1fa32f0e3198e0ac3c8f69293302298e7e1f91c4ee549fbd67c159762",
+      "origin": "ai"
+    },
+    "dataList[key=D9514].texts[#1].text": {
+      "pl": "To „ja” w lustrze.",
+      "kr_sha256": "a1d1584e3cef83f2fdc7bd4b96c1135749a837fd4f9bdf8e11dcf6e2d64e2973",
+      "en_sha256": "e6f7aa64320884a09b11440f499a0dd2c8305db933e38b99f0ed7f0aedb45b55",
+      "origin": "ai"
+    },
+    "dataList[key=D9515].texts[#0].text": {
+      "pl": "Ich styl nie przypomina stylu Le Rouge, ani stylu Le Noir.",
+      "kr_sha256": "6d8ff24ab511ec632e9eb34a6ff0a754484988c543652a3c8b8b8bf3da0b975b",
+      "en_sha256": "c33289812f32b989118f29e0c773ea45f7cc4e142af6d980ad9af5962055f503",
+      "origin": "ai"
+    },
+    "dataList[key=D9515].texts[#1].text": {
+      "pl": "... Czemu ten Mannequin nas gonił?",
+      "kr_sha256": "fc27ff2e6abd9cfc19a9ac71661e735a7387836facfd02132f3e857ce9eb2b1f",
+      "en_sha256": "a7e99668d405251ae6973d96b86ebd17169d516761a90f6073ac24c81d32012d",
       "origin": "ai"
     },
     "dataList[key=D9516].texts[#0].speaker": {
@@ -666,10 +732,22 @@
       "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
       "origin": "ai"
     },
+    "dataList[key=DINT01_C2].texts[#0].text": {
+      "pl": "Dzieci w parku jadły Konserwowe Doświadczenia puszczania kaczuszek. Oglądaliśmy je w milczeniu.",
+      "kr_sha256": "0791371a8c54a17bf86ee4b2191c50cde6b8e418c251d1bdfe17d97bd87c2060",
+      "en_sha256": "c614540f39c59f6115562cc373497924760866d6e57d2c8ddb0287a802214ebc",
+      "origin": "ai"
+    },
     "dataList[key=DINT01_C2].texts[#10].speaker": {
       "pl": "Jeanne",
       "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
       "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
+      "origin": "ai"
+    },
+    "dataList[key=DINT01_C2].texts[#10].text": {
+      "pl": "Z tobą... Nie musiałem się starać wyjaśniać. Nie musiałem torturować siebie, próbując wymyślić usprawiedliwienia dla całej tej...",
+      "kr_sha256": "d66789fb77b303c0f6500217d1560cff1cb2c3c57442a126d937d85865d9e7ca",
+      "en_sha256": "af25cb3e156c468fd166139ca1a1586c230a9ebe4ae3be5bc1b7d68b69eba92d",
       "origin": "ai"
     },
     "dataList[key=DINT01_C2].texts[#11].speaker": {
@@ -678,10 +756,22 @@
       "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
       "origin": "ai"
     },
+    "dataList[key=DINT01_C2].texts[#11].text": {
+      "pl": "obrzydliwości i bezduszności.",
+      "kr_sha256": "9dc3adf3f344812f12821eb2f167e02ee3c36dd4cdec35b3de21e0008848c86c",
+      "en_sha256": "cf5a0eb08c15e118c325f4c168a78c132bac809cc3a503847fe5323294a8082e",
+      "origin": "ai"
+    },
     "dataList[key=DINT01_C2].texts[#12].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
+      "origin": "ai"
+    },
+    "dataList[key=DINT01_C2].texts[#12].text": {
+      "pl": "... Ta więź to jest to, co naturalnie doprowadziło do uformowania naszej relacji.",
+      "kr_sha256": "09eff2ac5ffc7ef2ab28ce48ba2ad06e3d85156d70b5eb6958c8c44dd789d2b2",
+      "en_sha256": "47f2dbb86c8c83752922e476e5170ed7144b5428d7b148ebaa49da0ce46da1a2",
       "origin": "ai"
     },
     "dataList[key=DINT01_C2].texts[#13].speaker": {
@@ -690,10 +780,22 @@
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
       "origin": "ai"
     },
+    "dataList[key=DINT01_C2].texts[#13].text": {
+      "pl": "Regularne randki. Akceptowanie, pragnienie siebie nawzajem.",
+      "kr_sha256": "6b118b0a647054814cff12f6ffa4359b35a9e510d4cd9bd6cbc0c4c9929f5cc7",
+      "en_sha256": "88d49c3f4bae9e36c03853ccf60b23c3680b2ee95a87c70c704d857eedee6107",
+      "origin": "ai"
+    },
     "dataList[key=DINT01_C2].texts[#14].speaker": {
       "pl": "Jeanne",
       "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
       "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
+      "origin": "ai"
+    },
+    "dataList[key=DINT01_C2].texts[#14].text": {
+      "pl": "Popatrz na naszą publiczność i zapytaj siebie: wśród tych, którzy słyszą tę rozmowę...",
+      "kr_sha256": "7328ee9cd82b3b9c98fb67d6d44f15c7775075eb80adcafcef25febad712e8d4",
+      "en_sha256": "47b4bf7ca21c6e91b21e51c8877927d9b06b0eae3f8c94eba0dba1d53abb2cd8",
       "origin": "ai"
     },
     "dataList[key=DINT01_C2].texts[#15].speaker": {
@@ -702,10 +804,22 @@
       "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
       "origin": "ai"
     },
+    "dataList[key=DINT01_C2].texts[#15].text": {
+      "pl": "... ilu naprawdę rozumie nas?",
+      "kr_sha256": "c45c60f97acb4d4e97fbc77315a4f6c5fc95f4d4517bd1e28e75e866bf8b7e13",
+      "en_sha256": "21bad789faf8368802d11f80177c07ccf2f9835111633532813d0dec9fbffb7e",
+      "origin": "ai"
+    },
     "dataList[key=DINT01_C2].texts[#16].speaker": {
       "pl": "Jeanne",
       "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
       "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
+      "origin": "ai"
+    },
+    "dataList[key=DINT01_C2].texts[#16].text": {
+      "pl": "Nikt. Ani jeden.",
+      "kr_sha256": "64f6d6b5ceee4dca20fba2070e347628a0dce502fab7aa9f13ceefbe6381d89f",
+      "en_sha256": "5a963ca5c0bcdd01dcc8f95b763f1fc637c60016fcaeb8d701d7a45d260fbfdf",
       "origin": "ai"
     },
     "dataList[key=DINT01_C2].texts[#17].speaker": {
@@ -714,16 +828,34 @@
       "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
       "origin": "ai"
     },
+    "dataList[key=DINT01_C2].texts[#17].text": {
+      "pl": "To ludzie, którzy zostali wrzuceni w świat, zanim deszcz gwoździ przypiął ich do tego, czym się stali. Nigdy nie zrozumieją naszego świata.",
+      "kr_sha256": "19538fd06415a2a8c698459918d32854c3bdcc49fe5c5f6b06d0931ca3be3d29",
+      "en_sha256": "8c5432c3db666286558a423cb39836fabcb69a0551e854a8befa0385d2c4f36e",
+      "origin": "ai"
+    },
     "dataList[key=DINT01_C2].texts[#1].speaker": {
       "pl": "Jeanne",
       "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
       "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
       "origin": "ai"
     },
+    "dataList[key=DINT01_C2].texts[#1].text": {
+      "pl": "Dla innych malowaliśmy obraz romantycznej pary na uroczej, lecz typowej randce.",
+      "kr_sha256": "f0816a8038b95e7fe7e7a420cb61e88a5efef4970909070c03ed7470e83d3b44",
+      "en_sha256": "82e1e8a934a4a59ddde537d965e3673735cbb98bf265dc789d9d81d239923651",
+      "origin": "ai"
+    },
     "dataList[key=DINT01_C2].texts[#2].speaker": {
       "pl": "Jeanne",
       "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
       "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
+      "origin": "ai"
+    },
+    "dataList[key=DINT01_C2].texts[#2].text": {
+      "pl": "Lecz mimo pozorów wszystko, co czułem, to obcość. Bałem się nieznajomości, która mnie otaczała; byłem chory od strachu i mdłości.",
+      "kr_sha256": "d0acc24a37a67dc457442cff4ab5896e4731c9a6c6c85b56c9bf4be80af6e226",
+      "en_sha256": "03667939f7b2c287a2db2223ee3c4cc5c50ff686f7e2a056c3b20b0a6624f87f",
       "origin": "ai"
     },
     "dataList[key=DINT01_C2].texts[#3].speaker": {
@@ -738,10 +870,22 @@
       "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
       "origin": "ai"
     },
+    "dataList[key=DINT01_C2].texts[#4].text": {
+      "pl": "W tamtej chwili... Czułem ten sam strach kwitnący w twoich oczach. A ty musiałaś czuć to samo w moich.",
+      "kr_sha256": "f41145bbcf769b023974fdb7501bc51176ea181e17ba9259078f86917b640eab",
+      "en_sha256": "c9f9867b54d384f05f51d561beff8b73ced8db3bc783d7e8c73398b7996b4dc0",
+      "origin": "ai"
+    },
     "dataList[key=DINT01_C2].texts[#5].speaker": {
       "pl": "Jeanne",
       "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
       "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
+      "origin": "ai"
+    },
+    "dataList[key=DINT01_C2].texts[#5].text": {
+      "pl": "Wymieniałem słowa z wieloma, wieloma ludźmi w moim życiu. Lecz nie sądzę, bym przed tamtym momentem naprawdę z kimś rozmawiał.",
+      "kr_sha256": "ab7aeaa0c058ae6e18c9fefa02a8775ea5c131ec0b7ca6c1d46097b286c77df3",
+      "en_sha256": "fa4d29126fb37a6cae4f951fe33d291887fae793b58aa5b26b0770aca0d65287",
       "origin": "ai"
     },
     "dataList[key=DINT01_C2].texts[#6].speaker": {
@@ -750,10 +894,22 @@
       "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
       "origin": "ai"
     },
+    "dataList[key=DINT01_C2].texts[#6].text": {
+      "pl": "Nie zdołam nie spoglądać ukośnie na to, co widzą ludzie, a oni z kolei nie zdołają widzieć, na co patrzę. Nie ma znaczenia, komu wyjaśnię tę mdłość—żaden z nich nie rozumie.",
+      "kr_sha256": "722060c7469979f201190a837de580d13d121498639334e450efbff3b31d494b",
+      "en_sha256": "e8c86e5310c5fdf25e70974f6dbedd4b6c7abbfe22f876aa3eb6a1673cc6b930",
+      "origin": "ai"
+    },
     "dataList[key=DINT01_C2].texts[#7].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
+      "origin": "ai"
+    },
+    "dataList[key=DINT01_C2].texts[#7].text": {
+      "pl": "... Ja również nie znalazłam jeszcze stosownego słowa, by zdefiniować tę „nicość”, którą opisujesz. Wciąż go nie znalazłam.",
+      "kr_sha256": "7fbd198d36799729efc6191214844952eee2085f335be9325e23f27929598b51",
+      "en_sha256": "1e6681a5ef8856c53186a8ff0751a76f26114de2997beac7c796a193e0c0b80f",
       "origin": "ai"
     },
     "dataList[key=DINT01_C2].texts[#8].speaker": {
@@ -762,16 +918,64 @@
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
       "origin": "ai"
     },
+    "dataList[key=DINT01_C2].texts[#8].text": {
+      "pl": "Dlatego nasze rozmowy były krótkie. Nie było potrzeby rozwodzić się.",
+      "kr_sha256": "93cf4152582f20f94499fec8429aafefa6608ad67b4d4cba5db5308aa061fc4f",
+      "en_sha256": "910a18aca1e18a69f61cbb56077f9deeb945c248e01badf50bb61536623793eb",
+      "origin": "ai"
+    },
     "dataList[key=DINT01_C2].texts[#9].speaker": {
       "pl": "Jeanne",
       "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
       "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
       "origin": "ai"
     },
+    "dataList[key=DINT01_C2].texts[#9].text": {
+      "pl": "I podobało mi się to.",
+      "kr_sha256": "a1a512ad17025ffd182032a3ad032bbeb045d65b0e28a20de335e286ab8bb0b1",
+      "en_sha256": "c37bd1ece2ad7294b1cfff2c38198f7c37e306c5d9505388a7c97adc0e3f40b6",
+      "origin": "ai"
+    },
+    "dataList[key=DINT02B_C2].texts[#0].text": {
+      "pl": "Konserwowe Doświadczenie dobiega końca, blaknąc z nieruchomego ekranu.",
+      "kr_sha256": "6b9836ad0f387fe018068ed6a425c871cb00c90eb08fc4d1af4a722ea8d2773c",
+      "en_sha256": "4ced8580495d8ea5e6be797707fa76bae0c785df550d228221974b0f9c46fcf4",
+      "origin": "ai"
+    },
+    "dataList[key=DINT02B_C2].texts[#1].text": {
+      "pl": "Ludzie, którzy skonsumowali to samo Konserwowe Doświadczenie, wstają z miejsc.",
+      "kr_sha256": "a86e40c1bae0521cc8002fa51e5c1ed1f715801df5a1a0234b328eae09bb0538",
+      "en_sha256": "9b7412a539a6f58261e21082204db99c68e09cf0c81dd8cb72a7f0689f4b069e",
+      "origin": "ai"
+    },
+    "dataList[key=DINT02B_C2].texts[#2].text": {
+      "pl": "Niektórzy ożywieni rozmawiają o tym, co widzieli, inni zostają na miejscach, osłupieni i poruszeni. Są i tacy, którzy marudzą i zrzędzą na film, ewidentnie niegodny ich standardów.",
+      "kr_sha256": "a2b063c5d2b86702236fbb7bc56bb55d092399290bd9f556ed675c9e62b5e046",
+      "en_sha256": "6c3bc0ff76d005fafbe37ba58ea89f42e71c1da81aea1ea659fdab6778efd621",
+      "origin": "ai"
+    },
+    "dataList[key=DINT02B_C2].texts[#3].text": {
+      "pl": "Czy naprawdę dzieliliśmy to samo Konserwowe Doświadczenie? Czy przeszli oni przez to samo doświadczenie, co my?",
+      "kr_sha256": "18e8c5b9f429e37be26711303b1106ffa5c9f0362521a2286c1d7af9e4f74172",
+      "en_sha256": "c3d24992a296f4ec992ab0c8cdde61e9ef28df4091257d109921c8ca5b790516",
+      "origin": "ai"
+    },
+    "dataList[key=DINT02B_C2].texts[#4].text": {
+      "pl": "Ogniwa za ogniwem za ogniwem pytań w końcu dobiegają końca. Wiem, nie rozglądając się, że tylko Jeanne i ja pozostaliśmy w teatrze.",
+      "kr_sha256": "e777d4b2ba49227690f925554199ee4b11161ef6d5de4f8275f2a54733f549f8",
+      "en_sha256": "9b86f94e905c81e0ee7c06fab92aec4e3aa9b07fa515a3eebbecdae43d07697b",
+      "origin": "ai"
+    },
     "dataList[key=DINT02C_C2].texts[#0].speaker": {
       "pl": "Jeanne",
       "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
       "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
+      "origin": "ai"
+    },
+    "dataList[key=DINT02C_C2].texts[#0].text": {
+      "pl": "Nigdy nie odpowiesz na to, wiem. Miasto też nie. Wy oboje będziecie trzymać swoje milczenia aż do końca dni.",
+      "kr_sha256": "9d192323ca88f605f4237b4023439f1646c6b19363aff07bfb79002727807357",
+      "en_sha256": "6dd0c6503871718e5af3defaf553c1e5719fcd5427fc87301d20e48e805c1c50",
       "origin": "ai"
     },
     "dataList[key=DINT02C_C2].texts[#1].speaker": {
@@ -786,10 +990,22 @@
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
       "origin": "ai"
     },
+    "dataList[key=DINT02C_C2].texts[#2].text": {
+      "pl": "To był piękny zachód słońca. Jaskrawoczerwony żar wypełnił mój wzrok swoim olśniewającym światłem.",
+      "kr_sha256": "aed7c107bd2dc70671dc2f159a186ca65ef55db54b0d9ab4e7533eedc96ee910",
+      "en_sha256": "7c806125ed463a650b279778013aadf6c97142bba9cb21a7a07fcaa72aa8fabc",
+      "origin": "ai"
+    },
     "dataList[key=DINT02C_C2].texts[#3].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
+      "origin": "ai"
+    },
+    "dataList[key=DINT02C_C2].texts[#3].text": {
+      "pl": "Czułem morską bryzę i słone powietrze łaskoczące moją twarz. Ciepłe ziarna piasku przesuwające się pod moimi stopami.",
+      "kr_sha256": "96855f429756a6ee5f51f430f299515eb43d95579ef6f410de5681ea9d9e8e16",
+      "en_sha256": "a4a54f25f19e0e2764270b5828059e28bd28a78d61e1cb8c06be38d0ecd630ea",
       "origin": "ai"
     },
     "dataList[key=DINT02C_C2].texts[#4].speaker": {
@@ -798,10 +1014,22 @@
       "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
       "origin": "ai"
     },
+    "dataList[key=DINT02C_C2].texts[#4].text": {
+      "pl": "Lecz... to wszystko było fałszywe. Po prostu siedzieliśmy bezsłownie w tej ciemnej sali.",
+      "kr_sha256": "179ab1622995c91b73d569fca50e721333ad7ccff84ac36de810765dadc41a0f",
+      "en_sha256": "3384a29571d6eedc3330d56e58977c8607861688673e93b0ec75b221543ce11c",
+      "origin": "ai"
+    },
     "dataList[key=DINT02C_C2].texts[#5].speaker": {
       "pl": "Jeanne",
       "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
       "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
+      "origin": "ai"
+    },
+    "dataList[key=DINT02C_C2].texts[#5].text": {
+      "pl": "A jednak, ludzie zdają się i tak lubić całą tę fałszywkę.",
+      "kr_sha256": "3b9f918e4b2fb5c058e0c96b37e0ad510931a7c2d1e7988430c23c8f4f5528d4",
+      "en_sha256": "a392e147ee0db98b048c7584dfe0a3054b9ca255b28d861f17ea4d9b7b8d06d1",
       "origin": "ai"
     },
     "dataList[key=DINT02C_C2].texts[#6].speaker": {
@@ -810,10 +1038,22 @@
       "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
       "origin": "ai"
     },
+    "dataList[key=DINT02C_C2].texts[#6].text": {
+      "pl": "Pewnie nazywając to, co nie jest wiatrem, „wiatrem”, i tamten fałszywy zachód słońca „zachodem słońca”—bez cienia wahania.",
+      "kr_sha256": "bdd35c1fe43df8afc8905ba3a932ea582578c58392126164124cbd6b7759a206",
+      "en_sha256": "3c40715064b1aab2a606b60cddc9cb1a620e9f506a66d78aa6c52062ffce3067",
+      "origin": "ai"
+    },
     "dataList[key=DINT02C_C2].texts[#7].speaker": {
       "pl": "Jeanne",
       "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
       "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
+      "origin": "ai"
+    },
+    "dataList[key=DINT02C_C2].texts[#7].text": {
+      "pl": "... Pomyśleć, że jesteśmy jedynymi dwiema osobami w całym kinie, które boją się tego wszystkiego...",
+      "kr_sha256": "befcfd35dc7f58dbceb9c64bbbe71c8b22dddab6e63dfcb717137b806a185e4c",
+      "en_sha256": "96073c8ec18ac7dadd7985f4f8b8677341baac370f9548593d98621cbc521f38",
       "origin": "ai"
     },
     "dataList[key=DINT02C_C2].texts[#8].speaker": {
@@ -822,10 +1062,22 @@
       "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
       "origin": "ai"
     },
+    "dataList[key=DINT02C_C2].texts[#8].text": {
+      "pl": "Absurdalne, nieprawdaż?",
+      "kr_sha256": "34e1e95b1c52be59805b963c0c8adac463f65646acd7bfed258d8f745efa58a4",
+      "en_sha256": "97f7d3040b5888dd86d50e8961d38809dc6e27dc5e75c4853311c913871e6bb0",
+      "origin": "ai"
+    },
     "dataList[key=DINT02C_C2].texts[#9].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
+      "origin": "ai"
+    },
+    "dataList[key=DINT02C_C2].texts[#9].text": {
+      "pl": "... Może.",
+      "kr_sha256": "c3d29225deb8fc5f44a0a8425a5efbda292dd41643f289f08ca08b1e2ab9421f",
+      "en_sha256": "c0ef6394d1be2f4af6a0c4425aa83c0f1e476da7eebb1866b24220df6f6d4f70",
       "origin": "ai"
     },
     "dataList[key=DINT02_C2].texts[#0].speaker": {
@@ -834,10 +1086,22 @@
       "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
       "origin": "ai"
     },
+    "dataList[key=DINT02_C2].texts[#0].text": {
+      "pl": "Kino.",
+      "kr_sha256": "05f7dfdc984508a7c68ccbefc3e75217eed3af51755cb418e0c2786dacd0ff09",
+      "en_sha256": "78d84ff58b7bf16504ba1ba593942d06a9b89dcbba9c3951d5e2a36b7a9aaffa",
+      "origin": "ai"
+    },
     "dataList[key=DINT02_C2].texts[#1].speaker": {
       "pl": "Jeanne",
       "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
       "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
+      "origin": "ai"
+    },
+    "dataList[key=DINT02_C2].texts[#1].text": {
+      "pl": "„Cinéma Sisyphe”. Miłe miejsce. Ciemne, przytulne, a jednak wyrafinowane—tak jak ty.",
+      "kr_sha256": "fa6f3053a6fa4bd63b791c0b37c4c35819dac6ed4088db32db40f989855d4cdc",
+      "en_sha256": "5060cadce6508e1d5c23b068f86658077a8e07c6338f8f1e54d9a632d3bfd2fe",
       "origin": "ai"
     },
     "dataList[key=DINT02_C2].texts[#2].speaker": {
@@ -846,10 +1110,22 @@
       "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
       "origin": "ai"
     },
+    "dataList[key=DINT02_C2].texts[#2].text": {
+      "pl": "No to, chcesz podzielić się swoimi myślami?",
+      "kr_sha256": "a16af5573ad3b3271baf3fb2a3d321b3f26511c34d0bc8331d5ffcfee9f14829",
+      "en_sha256": "53302bf0630a77a7d79ae64d3327d7b0eb5a08de396a3ba80f5f1623622c83b7",
+      "origin": "ai"
+    },
     "dataList[key=DINT02_C2].texts[#3].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
+      "origin": "ai"
+    },
+    "dataList[key=DINT02_C2].texts[#3].text": {
+      "pl": "Gdy film się rozpoczyna, niezliczone tłumy wypełniające kino natychmiast stają się wobec mnie obojętne.",
+      "kr_sha256": "9ad27c4380e6894b9713782f2f699e6d19840d8adc8960669484aaae502e723a",
+      "en_sha256": "e398b7b44d2647b65161e2ede936b4e099ba7087d8565501093ce291d6c0d68b",
       "origin": "ai"
     },
     "dataList[key=DINT02_C2].texts[#4].speaker": {
@@ -858,10 +1134,70 @@
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
       "origin": "ai"
     },
+    "dataList[key=DINT02_C2].texts[#4].text": {
+      "pl": "Urzekające momenty na ekranie chwytają ich spojrzenia, jak... łańcuchy.",
+      "kr_sha256": "c6c86d644bb39e748b313a9b02be08f316cde13a705d40ad4383c606e20d2716",
+      "en_sha256": "aa158203c9fc090e7f94d2cab74f9e35643439f6cc13bcd091109e56b9c80ac8",
+      "origin": "ai"
+    },
     "dataList[key=DINT02_C2].texts[#5].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
+      "origin": "ai"
+    },
+    "dataList[key=DINT02_C2].texts[#5].text": {
+      "pl": "... Jest cicho. A zatem odprężająco.",
+      "kr_sha256": "8d8e628037570caeca8909e4ab4b6eb91ad17919c238953849aec7183e9da916",
+      "en_sha256": "d9eebdb3b6cc822f02517bb7a2a81fa68fff1b5a0f15d71fc58e4f45315b9204",
+      "origin": "ai"
+    },
+    "dataList[key=DINT04_C2].texts[#0].text": {
+      "pl": "Kino było tego dnia zamknięte.",
+      "kr_sha256": "9d068d51a570a3335111d8e9831a156dae146d8d68389bd59ffcbcade554700d",
+      "en_sha256": "4f9ea91ad2dba30bba83b3bdd8af704056beefcce5d8a932ab76683c63ac03a5",
+      "origin": "ai"
+    },
+    "dataList[key=DINT04_C2].texts[#10].text": {
+      "pl": "Nic nie mogło zaprzeczyć naszemu istnieniu.",
+      "kr_sha256": "a1fc74c5aeb7c9ff52dc344dc414eb8807954ea89ff9e622d86233a4d66e781f",
+      "en_sha256": "b3e4ae454e413d93f717cfa539b43468fcc282abc040de6e5107fc0a18fc0cbe",
+      "origin": "ai"
+    },
+    "dataList[key=DINT04_C2].texts[#1].text": {
+      "pl": "Z planami wykolejonymi przez tę nieoczekiwaną zmienną, trafiliśmy na małe, sztuczne źródełko nieco z boku od śródmieścia.",
+      "kr_sha256": "62d3c46abf7faddb0341706b7ee25acf812a2995270e9c5b0270a58d5863b26d",
+      "en_sha256": "5d2ed019912c47656d9203497ca1a161d8bbd634e4be229dcb31b4ff2629ab2d",
+      "origin": "ai"
+    },
+    "dataList[key=DINT04_C2].texts[#2].text": {
+      "pl": "Przytłoczeni żarem popołudniowego słońca, usiedliśmy na ławce twarzą do stawu...",
+      "kr_sha256": "d1a55563693b673cc9ec99ce911eebcd1f6daa96c206d8d6c91c5a6b677b8cbe",
+      "en_sha256": "9c65feb88fb5f7373912e061fcf547058ba2ac409ffcba39bdc5867dc58751fd",
+      "origin": "ai"
+    },
+    "dataList[key=DINT04_C2].texts[#3].text": {
+      "pl": "... i, po jakimś czasie...",
+      "kr_sha256": "f071dbe62e21f4817a9d893945e50ca2b8ff12ff6f14aa2106da359fa4499287",
+      "en_sha256": "621f0b0cd0499f5748d80b64812c63eae72311fa965790789153645a47a9335b",
+      "origin": "ai"
+    },
+    "dataList[key=DINT04_C2].texts[#4].text": {
+      "pl": "... bezsłownie oglądaliśmy wieczorne słońce tonące w horyzoncie.",
+      "kr_sha256": "5c38461b332e5bffbbed21a68957c21eac50b632a12ab06c3750938ea4b2f56d",
+      "en_sha256": "d10d0053834929ee2f49b2f317d295a9354375f4de1d585c48141a44074bd6f3",
+      "origin": "ai"
+    },
+    "dataList[key=DINT04_C2].texts[#5].text": {
+      "pl": "Jego blednący żar był teraz czerwonym tleniem, łagodnym dla naszych oczu...",
+      "kr_sha256": "b30da6070ed948aace52e291fbe4f37bb144024d09a99cd50742812b84a4411b",
+      "en_sha256": "4d1a355f93d9da4e776625f165cb18b37f7b76c97dcb0dba5917221f2ade612e",
+      "origin": "ai"
+    },
+    "dataList[key=DINT04_C2].texts[#6].text": {
+      "pl": "Gdy odpoczywaliśmy, nasz pot wysychał, a oddech się wyrównywał.",
+      "kr_sha256": "d03da033642178b05ecdeed2a2bc999f87bed6234873dd67c437e2efe51223e6",
+      "en_sha256": "0e4ad2b7304a02368af04eb66069de942586596f36491c2423ed615a9255d639",
       "origin": "ai"
     },
     "dataList[key=DINT04_C2].texts[#7].speaker": {
@@ -888,10 +1224,22 @@
       "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069",
       "origin": "ai"
     },
+    "dataList[key=DINT04_C2].texts[#9].text": {
+      "pl": "A w ciszy zrodzonej z tamtej chwili...",
+      "kr_sha256": "9beeb0baf0de6c3e7592da980957fa95a349676c417ad58bd2d9f3679a811dcd",
+      "en_sha256": "9e0b124cee78ec31dc18a57c2045c577b7feb78f26060ad993c5f6ec4acb7051",
+      "origin": "ai"
+    },
     "dataList[key=DINT05_C2].texts[#0].speaker": {
       "pl": "Jeanne",
       "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
       "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
+      "origin": "ai"
+    },
+    "dataList[key=DINT05_C2].texts[#0].text": {
+      "pl": "Ten <i>prawdziwy</i> zachód słońca, na który się natknęliśmy... nie ten, który skonsumowaliśmy z puszki...",
+      "kr_sha256": "4a358c6de075ec8772768159089403f69ff5cd0c4cbb2a096e861b0f45e07bb4",
+      "en_sha256": "cee6bb58c7182ceb328de2081ebe19b147477c16fd75202d2079ee18953a5a39",
       "origin": "ai"
     },
     "dataList[key=DINT05_C2].texts[#1].speaker": {
@@ -900,10 +1248,22 @@
       "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
       "origin": "ai"
     },
+    "dataList[key=DINT05_C2].texts[#1].text": {
+      "pl": "... sposób, w jaki te umierające płomienie tleniały, gdy czule tonęły poza horyzontem, był tak...",
+      "kr_sha256": "afb098ac432d0be01192e942c75534efb6e91833424c1f6b96cbb14da506e5d2",
+      "en_sha256": "b59facb2b631b80a3f9add071ce965dd982f2d5a58662c8038deedecf7243c40",
+      "origin": "ai"
+    },
     "dataList[key=DINT05_C2].texts[#2].speaker": {
       "pl": "Jeanne",
       "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
       "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
+      "origin": "ai"
+    },
+    "dataList[key=DINT05_C2].texts[#2].text": {
+      "pl": "... piękny, tak zapierający dech ponad słowami, że...",
+      "kr_sha256": "c8949591d867c9c316ce06baf94f49be3f1720f33ab5a62856e3b1b5b10fcaf1",
+      "en_sha256": "e47ca232579e3914028503bc12c06acbc432f6f6c6ec3c4669e1c2a4bc6993f9",
       "origin": "ai"
     },
     "dataList[key=DINT05_C2].texts[#3].speaker": {
@@ -912,16 +1272,34 @@
       "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
       "origin": "ai"
     },
+    "dataList[key=DINT05_C2].texts[#3].text": {
+      "pl": "... pragnąłem uchwycić jego płomień i płonąć równie jasno.",
+      "kr_sha256": "f96bd36b5979893e1b97e3f510a37ba12342a0d6f72bae17d8368558e1b199b3",
+      "en_sha256": "3eebed4bf432aa7e5b3a58d00e5e2bc3f414b386660f3a630061f10a225fc981",
+      "origin": "ai"
+    },
     "dataList[key=DINT05_C2].texts[#4].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
       "origin": "ai"
     },
+    "dataList[key=DINT05_C2].texts[#4].text": {
+      "pl": "Tam. Wtedy...",
+      "kr_sha256": "6c1091882090e0726124e445c37e3d1760a2611d3d492800a168a0d6fa946c4f",
+      "en_sha256": "5531043fed931f75d06eb975aaeee130b80e2089ced90e22b8c3e99081815a46",
+      "origin": "ai"
+    },
     "dataList[key=DINT05_C2].texts[#5].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
+      "origin": "ai"
+    },
+    "dataList[key=DINT05_C2].texts[#5].text": {
+      "pl": "... wystarczy jedynie iść naprzód tą drogą.",
+      "kr_sha256": "bc5c63c247cde4111323010916ee2ce58fa6f83387e62e7558555f3378fda27b",
+      "en_sha256": "e17c59cb2e328300a8b9532111f6dc9ca90bec07359c9e3f89f04f4ceb7c1883",
       "origin": "ai"
     },
     "dataList[key=DRSC01_C2].texts[#0].text": {
@@ -960,6 +1338,12 @@
       "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
       "origin": "ai"
     },
+    "dataList[key=DRSC02_C2].texts[#0].text": {
+      "pl": "Założcie to... i udźcie w słoneczne miejsce...",
+      "kr_sha256": "16c1364be06c6440a03b7d4fb51239d90b03e9b040284d03600e72f29617eb3a",
+      "en_sha256": "7bab7b32587cfa5d3147df2da478d131b6991f5d1a1b35a2ab6f87a4eb56f007",
+      "origin": "ai"
+    },
     "dataList[key=DRSC02_C2].texts[#1].text": {
       "pl": "Kobieta w błękicie owinęła szal wokół Meursaulta.",
       "kr_sha256": "1c896ad83bde19bb79ee34cbf0b4a30cefe63d3fad2b2fcc67eae833d58c0ae1",
@@ -984,16 +1368,34 @@
       "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
       "origin": "ai"
     },
+    "dataList[key=DRSC10_C2].texts[#0].text": {
+      "pl": "Niespokojne serce... jest okej...",
+      "kr_sha256": "190025830af2e73a6c2e17d429dd13d7254575b830fcb9b3426dab7297e44ee6",
+      "en_sha256": "274ae08044444a55838e836e439100c626aab84ea0006cfef05c925502064541",
+      "origin": "ai"
+    },
     "dataList[key=DRSC11_C2].texts[#0].speaker": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
       "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
       "origin": "ai"
     },
+    "dataList[key=DRSC11_C2].texts[#0].text": {
+      "pl": "Jeśli zatonicie dalej... Nie zdołacie wyjść na górę...",
+      "kr_sha256": "0e3823c0018c07db8078fb7f5c1871f9f581c8d19e9d00793e143df3769342c1",
+      "en_sha256": "421deae28189c675a1450173034d125d2aa3eaaf0e92ad50d4d565be819b7377",
+      "origin": "ai"
+    },
     "dataList[key=DRSC12_C2].texts[#0].speaker": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
       "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
+      "origin": "ai"
+    },
+    "dataList[key=DRSC12_C2].texts[#0].text": {
+      "pl": "Założcie to... i udźcie w słoneczne miejsce...",
+      "kr_sha256": "16c1364be06c6440a03b7d4fb51239d90b03e9b040284d03600e72f29617eb3a",
+      "en_sha256": "7bab7b32587cfa5d3147df2da478d131b6991f5d1a1b35a2ab6f87a4eb56f007",
       "origin": "ai"
     },
     "dataList[key=DRSC12_C2].texts[#1].text": {

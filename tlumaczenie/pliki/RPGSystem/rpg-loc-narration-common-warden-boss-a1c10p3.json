@@ -1,0 +1,16 @@
+{
+  "entries": {
+    "dataList[key=NAR_WARDEN_CANDLE_MARK].texts[#0].text": {
+      "pl": "Haha...! Nie macie pojęcia, jak długo czekałem na tę chwilę, obcy!",
+      "kr_sha256": "406f7b2f5573d1294dc318b623a3d2a376ee5b1c6aff9d2088ec796ffa637679",
+      "en_sha256": "d9e275457f8fa3cd55e5467267ea2714a88e1f68a30dc45c41cd25b1c0b40b66",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_WARDEN_CANDLE_YELLOW].texts[#0].text": {
+      "pl": "Przyciągnijcie atak do świecy, a... No, powiem tak: pokochacie to, co nastąpi potem!",
+      "kr_sha256": "e142753e81d376e4521f52b7930a59a5f18500a2c2851ff6df608a16f5631357",
+      "en_sha256": "699f9f5d3fa84b31e9679ce21283ec6afcccd695e7a1bc894d4c83c81315b262",
+      "origin": "ai"
+    }
+  }
+}
