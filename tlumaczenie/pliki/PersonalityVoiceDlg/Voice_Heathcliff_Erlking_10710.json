@@ -32,7 +32,7 @@
       "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
     },
     "dataList[id=battle_enemy_break_10710_1].desc": {
-      "pl": "Pochwianie wroga",
+      "pl": "Oszołomienie wroga",
       "kr_sha256": "4781a6f9e1398e1d25ece64efa5171bef0e889a049249ea6a12df6a69afb2bc6",
       "en_sha256": "45ed44e30ce2d25072b09db86cf3fd9b39631e593519bc8998e684d69fa522b8",
       "origin": "ai"

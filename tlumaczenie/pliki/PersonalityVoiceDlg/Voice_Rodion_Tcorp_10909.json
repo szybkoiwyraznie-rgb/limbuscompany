@@ -5,6 +5,12 @@
       "kr_sha256": "57c03eb3b22827fc94b4ea151406cf6f2d4105dd24a17c92899c99c274d79691",
       "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6"
     },
+    "dataList[id=battle_break_10909_1].dlg": {
+      "pl": "Ugh…",
+      "kr_sha256": "2b72cf03f43852c71dbbeee106a23c7df1786039c4c682ccb6769046a90ee697",
+      "en_sha256": "06291b224a144910230c82e405033b9c44430e653d65e3e83990a7a1576c2cdd",
+      "origin": "ai"
+    },
     "dataList[id=battle_clear_10909_1].desc": {
       "pl": "Zwycięstwo",
       "kr_sha256": "20c307a80057a5550d4707dd81fc5d3468fd507534ae688f005a956eb34a933e",

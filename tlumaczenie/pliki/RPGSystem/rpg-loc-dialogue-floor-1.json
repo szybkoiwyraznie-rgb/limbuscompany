@@ -78,6 +78,12 @@
       "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
       "origin": "ai"
     },
+    "dataList[key=D10011].texts[#15].text": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "origin": "ai"
+    },
     "dataList[key=D10011].texts[#16].text": {
       "pl": "Lekko przytakiwała na domysł Outis, po czym dodała kolejną uwagę.",
       "kr_sha256": "c9dc586abd3ba57cfe70dc5640f3be232eea224eb5dfe5123273484ba218aa64",
@@ -196,6 +202,12 @@
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
       "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
+      "origin": "ai"
+    },
+    "dataList[key=D10011].texts[#6].text": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "origin": "ai"
     },
     "dataList[key=D10011].texts[#7].speaker": {

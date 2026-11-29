@@ -180,6 +180,12 @@
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
       "origin": "ai"
     },
+    "dataList[key=D1502].texts[#9].text": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "origin": "ai"
+    },
     "dataList[key=D1503].texts[#0].text": {
       "pl": "Słup ogłoszeniowy domu towarowego przeszkrobany wiadomościami Pwie. Ileż sezonów minęło od ostatniej z nich...?",
       "kr_sha256": "d83986ba7db58acefa8a17c4181b8f348e6022328735d6d763579682ec9be525",
@@ -304,6 +310,12 @@
       "pl": "To czy w ogóle jest to „krzesło” z mojego punktu widzenia?",
       "kr_sha256": "558797b13b5488fc8d2d9f72ca74472ec0cb700dd3c8a7002fd27d219149a203",
       "en_sha256": "2f3fd188d05eea7326d663dcacdd0480d665441b9c143f6c64e42632cb61f282",
+      "origin": "ai"
+    },
+    "dataList[key=D1905].texts[#2].text": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "origin": "ai"
     },
     "dataList[key=D1905].texts[#3].text": {

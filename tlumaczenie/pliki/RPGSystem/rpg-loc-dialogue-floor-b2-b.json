@@ -516,6 +516,12 @@
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
       "origin": "ai"
     },
+    "dataList[key=D-2222A10].texts[#4].text": {
+      "pl": "Hm…",
+      "kr_sha256": "b0f652be87c259202a54fc8e998f9d04bcd28990c7733a7b901cbebb8fabb9d7",
+      "en_sha256": "6a1e7218b4a5b9ffb9abaecd9a7d2712259566bc033c2cb425b43da96b9f72d3",
+      "origin": "ai"
+    },
     "dataList[key=D-2222A10].texts[#5].speaker": {
       "pl": "Naked",
       "kr_sha256": "2fc9eb57b6a0d1a1b384d1a13291bba7c882a5d247a6fcd7f3f6284c6f839f22",
@@ -2838,6 +2844,12 @@
       "en_sha256": "9b5fdd443bbeeaa19405d20abfd7866b4a65cd4e82b82f50e68f6a4a53c40a76",
       "origin": "ai"
     },
+    "dataList[key=D-2244].texts[#1].text": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "origin": "ai"
+    },
     "dataList[key=D-2244].texts[#2].speaker": {
       "pl": "Paleta",
       "kr_sha256": "8fd7bf321f4cb1420582365f54f6daa1ac232e29d435d31c240bdd76171dda13",
@@ -2988,6 +3000,12 @@
       "en_sha256": "9b5fdd443bbeeaa19405d20abfd7866b4a65cd4e82b82f50e68f6a4a53c40a76",
       "origin": "ai"
     },
+    "dataList[key=D-2248].texts[#1].text": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "origin": "ai"
+    },
     "dataList[key=D-2248].texts[#2].speaker": {
       "pl": "Paleta",
       "kr_sha256": "8fd7bf321f4cb1420582365f54f6daa1ac232e29d435d31c240bdd76171dda13",
@@ -3016,6 +3034,12 @@
       "pl": "Putty",
       "kr_sha256": "4ff97d99c8605be8f3de3ca9fbee9eeae2f35397dd1436167f7aa7fcd01e55d6",
       "en_sha256": "9b5fdd443bbeeaa19405d20abfd7866b4a65cd4e82b82f50e68f6a4a53c40a76",
+      "origin": "ai"
+    },
+    "dataList[key=D-2249].texts[#1].text": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "origin": "ai"
     },
     "dataList[key=D-2249].texts[#2].speaker": {
@@ -3114,6 +3138,12 @@
       "en_sha256": "9b5fdd443bbeeaa19405d20abfd7866b4a65cd4e82b82f50e68f6a4a53c40a76",
       "origin": "ai"
     },
+    "dataList[key=D-2252].texts[#1].text": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "origin": "ai"
+    },
     "dataList[key=D-2252].texts[#2].speaker": {
       "pl": "Paleta",
       "kr_sha256": "8fd7bf321f4cb1420582365f54f6daa1ac232e29d435d31c240bdd76171dda13",
@@ -3156,6 +3186,12 @@
       "en_sha256": "9b5fdd443bbeeaa19405d20abfd7866b4a65cd4e82b82f50e68f6a4a53c40a76",
       "origin": "ai"
     },
+    "dataList[key=D-2253].texts[#2].text": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "origin": "ai"
+    },
     "dataList[key=D-2253].texts[#3].speaker": {
       "pl": "Paleta",
       "kr_sha256": "8fd7bf321f4cb1420582365f54f6daa1ac232e29d435d31c240bdd76171dda13",
@@ -3184,6 +3220,12 @@
       "pl": "Paleta",
       "kr_sha256": "8fd7bf321f4cb1420582365f54f6daa1ac232e29d435d31c240bdd76171dda13",
       "en_sha256": "85794effd6e85e5612a80a6fcbf2e613e534500eb2ca2f312bd16c76f44082bf",
+      "origin": "ai"
+    },
+    "dataList[key=D-2254].texts[#10].text": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "origin": "ai"
     },
     "dataList[key=D-2254].texts[#11].speaker": {
@@ -3258,6 +3300,12 @@
       "en_sha256": "9b5fdd443bbeeaa19405d20abfd7866b4a65cd4e82b82f50e68f6a4a53c40a76",
       "origin": "ai"
     },
+    "dataList[key=D-2254].texts[#4].text": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "origin": "ai"
+    },
     "dataList[key=D-2254].texts[#5].speaker": {
       "pl": "Paleta",
       "kr_sha256": "8fd7bf321f4cb1420582365f54f6daa1ac232e29d435d31c240bdd76171dda13",
@@ -3322,6 +3370,12 @@
       "pl": "Putty",
       "kr_sha256": "4ff97d99c8605be8f3de3ca9fbee9eeae2f35397dd1436167f7aa7fcd01e55d6",
       "en_sha256": "9b5fdd443bbeeaa19405d20abfd7866b4a65cd4e82b82f50e68f6a4a53c40a76",
+      "origin": "ai"
+    },
+    "dataList[key=D-2256].texts[#0].text": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "origin": "ai"
     },
     "dataList[key=D-2260].texts[#0].speaker": {
@@ -3610,6 +3664,12 @@
       "pl": "Putty",
       "kr_sha256": "4ff97d99c8605be8f3de3ca9fbee9eeae2f35397dd1436167f7aa7fcd01e55d6",
       "en_sha256": "9b5fdd443bbeeaa19405d20abfd7866b4a65cd4e82b82f50e68f6a4a53c40a76",
+      "origin": "ai"
+    },
+    "dataList[key=D-PB-PALETTE].texts[#0].text": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "origin": "ai"
     },
     "dataList[key=D-PB-PALETTE].texts[#1].text": {
@@ -4684,6 +4744,12 @@
       "pl": "Putty",
       "kr_sha256": "4ff97d99c8605be8f3de3ca9fbee9eeae2f35397dd1436167f7aa7fcd01e55d6",
       "en_sha256": "9b5fdd443bbeeaa19405d20abfd7866b4a65cd4e82b82f50e68f6a4a53c40a76",
+      "origin": "ai"
+    },
+    "dataList[key=D20221901].texts[#4].text": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "origin": "ai"
     },
     "dataList[key=D20221901].texts[#5].text": {

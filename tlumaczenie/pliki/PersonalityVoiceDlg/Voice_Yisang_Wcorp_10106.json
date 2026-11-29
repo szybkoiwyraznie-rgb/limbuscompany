@@ -6,7 +6,7 @@
       "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6"
     },
     "dataList[id=battle_break_10106_1].dlg": {
-      "pl": "Ah…",
+      "pl": "Ach…",
       "kr_sha256": "a146d5d856831953da0688760cfdfe5c57d9d1deda605e8b5a7f2b81ef5aaf81",
       "en_sha256": "085283be600618d2027f86568948c0664f7063b79f1d7cffbcaedfdedca6a9b5",
       "origin": "ai"
@@ -34,7 +34,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_dead_10106_1].desc": {
-      "pl": "Śmierć",
+      "pl": "MARTWY",
       "kr_sha256": "8956bc48af89db62a2820444a9401bbb4be32d28b1d247608c97dcb6c11a8d5a",
       "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3",
       "origin": "ai"

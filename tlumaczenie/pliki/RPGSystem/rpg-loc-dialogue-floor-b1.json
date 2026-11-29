@@ -2154,6 +2154,12 @@
       "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e",
       "origin": "ai"
     },
+    "dataList[key=D-1028].texts[#15].text": {
+      "pl": "Ugh…",
+      "kr_sha256": "2b72cf03f43852c71dbbeee106a23c7df1786039c4c682ccb6769046a90ee697",
+      "en_sha256": "06291b224a144910230c82e405033b9c44430e653d65e3e83990a7a1576c2cdd",
+      "origin": "ai"
+    },
     "dataList[key=D-1028].texts[#16].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",

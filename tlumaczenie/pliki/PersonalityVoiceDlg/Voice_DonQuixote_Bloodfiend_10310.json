@@ -30,6 +30,12 @@
       "kr_sha256": "eb0ffe059790105b7a001a82e5606a91e94fbff97cb64c8b0ca6493fa8428abc",
       "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
     },
+    "dataList[id=battle_endcommand_10310_1].dlg": {
+      "pl": "For the Family...",
+      "kr_sha256": "6c7654548896abf02ceff795f66a8fa452f77cb8905bcfcb16de0387c0abdd06",
+      "en_sha256": "449f6e058aba5d3f6c139cdbf1d45c3803c9dd026585926c2960ddc4f14b96eb",
+      "origin": "ai"
+    },
     "dataList[id=battle_enemy_break_10310_1].desc": {
       "pl": "Przełamanie wroga",
       "kr_sha256": "4781a6f9e1398e1d25ece64efa5171bef0e889a049249ea6a12df6a69afb2bc6",

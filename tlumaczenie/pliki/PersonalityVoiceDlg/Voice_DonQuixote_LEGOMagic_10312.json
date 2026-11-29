@@ -87,10 +87,22 @@
       "en_sha256": "f4764ddff3a7762681488ffd6650754484ee8c11d61e08e693321e892ea24150",
       "origin": "ai"
     },
+    "dataList[id=battle_select_hysteric_10312_1].dlg": {
+      "pl": "Wyjdź mi z głowy...",
+      "kr_sha256": "e7b1b74436158639f2f75c6032277989ecbd41719e8e7fa2eae4664408e22ca6",
+      "en_sha256": "5d331aa61d033119231ba29ddc5a28dbf6abd870b737c3a2eed3bfbc33bfc72c",
+      "origin": "ai"
+    },
     "dataList[id=battleentry_10312_1].desc": {
       "pl": "Wejście na etap",
       "kr_sha256": "313416dc1509fceb95fd454e99c5c056b66e5a5902991d20776d35dd44e700b6",
       "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
+    },
+    "dataList[id=battleentry_10312_1].dlg": {
+      "pl": "In the name of Love and Justice~ Here comes Magical Girl!",
+      "kr_sha256": "b20991a9464f9aaa88639017eee340cab3aacea3692e6689ef475870b127a603",
+      "en_sha256": "a571232d8db77f6dea93f74911e8f156c0aff568b830b1aab32ecebba03dc882",
+      "origin": "ai"
     },
     "dataList[id=choice_fail_n_10312_1].desc": {
       "pl": "Nieudana próba",

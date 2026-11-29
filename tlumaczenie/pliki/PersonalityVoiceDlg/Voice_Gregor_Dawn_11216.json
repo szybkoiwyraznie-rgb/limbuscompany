@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_clear_11216_1].desc": {
-      "pl": "Okrzyk zwycięstwa",
+      "pl": "Zwycięstwo w walce",
       "kr_sha256": "20c307a80057a5550d4707dd81fc5d3468fd507534ae688f005a956eb34a933e",
       "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895",
       "origin": "ai"
@@ -19,13 +19,13 @@
       "origin": "ai"
     },
     "dataList[id=battle_dead_11216_1].desc": {
-      "pl": "Śmierć",
+      "pl": "MARTWY",
       "kr_sha256": "c4b7f5fc57477123230170a9edf8d874547315d114e53166753366ecdbcc963a",
       "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3",
       "origin": "ai"
     },
     "dataList[id=battle_defeat_11216_1].desc": {
-      "pl": "Jęk przegranej",
+      "pl": "Porażka w walce",
       "kr_sha256": "448c75d266c787bab94bce60c9c5028fc5b71b8d644e8dc4dcc89ee47bc1713c",
       "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528",
       "origin": "ai"
@@ -55,37 +55,37 @@
       "origin": "ai"
     },
     "dataList[id=battleentry_11216_1].desc": {
-      "pl": "Wejście na etap",
+      "pl": "Wejście",
       "kr_sha256": "313416dc1509fceb95fd454e99c5c056b66e5a5902991d20776d35dd44e700b6",
       "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206",
       "origin": "ai"
     },
     "dataList[id=choice_fail_n_11216_1].desc": {
-      "pl": "Test niezdany",
+      "pl": "Test Nieudany",
       "kr_sha256": "f62b2c06efd76fc326a8f9c186a6c15ed390ffa7fc362aa69e14aff192b78726",
       "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443",
       "origin": "ai"
     },
     "dataList[id=choice_success_p_11216_2].desc": {
-      "pl": "Test zdany",
+      "pl": "Test Zdany",
       "kr_sha256": "0ade29d5b5c40ee1c13221fe8bbec6295a3e8025739b53515f6c1268acb5fb6c",
       "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302",
       "origin": "ai"
     },
     "dataList[id=formation_11216_1].desc": {
-      "pl": "Wysłanie",
+      "pl": "Wtrącenie",
       "kr_sha256": "5a395c8fe5a087078de6dc0d515363f6894fac8808305c43e1845dd9f0d0a5d4",
       "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186",
       "origin": "ai"
     },
     "dataList[id=gacksung_11216_1].desc": {
-      "pl": "Uptie",
+      "pl": "Synchronizacja",
       "kr_sha256": "3f2f3c5aa1f4ddc364e3a26066717df29775612ebcdb3974c40d03d0d16e5359",
       "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34",
       "origin": "ai"
     },
     "dataList[id=get_11216_1].desc": {
-      "pl": "Pozyskanie Persony",
+      "pl": "Zdobyto Tożsamość",
       "kr_sha256": "a664801656f02f3046a898b93d1fa5f25b2a564d3d9dcb540a0364ce700e12f8",
       "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b",
       "origin": "ai"
@@ -133,13 +133,13 @@
       "origin": "ai"
     },
     "dataList[id=smalltalk_11216_4].desc": {
-      "pl": "Rozmowa po Uptie #1",
+      "pl": "Rozmowa po Synchronizacji #1",
       "kr_sha256": "e5d82a8beeb0245da4845fe51a4668374a236c0f0c6717796be8507a51eef742",
       "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252",
       "origin": "ai"
     },
     "dataList[id=smalltalk_11216_5].desc": {
-      "pl": "Rozmowa po Uptie #2",
+      "pl": "Rozmowa po Synchronizacji #2",
       "kr_sha256": "84c0b9a53a4fdb0a084aed3120e5e16671c4081479d7377a7cec25cab42eade5",
       "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6",
       "origin": "ai"
