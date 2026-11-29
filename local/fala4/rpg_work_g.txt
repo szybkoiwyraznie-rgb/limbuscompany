@@ -1,0 +1,414 @@
+13371 | RPGSystem/rpg-loc-dialogue-floor-1-c1.json
+<A corpse pile will be falling here. Any second now...>
+####
+13372 | RPGSystem/rpg-loc-dialogue-floor-1-c1.json
+Wha? What are ya—
+####
+13373 | RPGSystem/rpg-loc-dialogue-floor-1-c1.json
+A big one dropped. Might be plenty worth salvaging this time. Hope the customers were heavy eyeball-spenders.
+####
+13374 | RPGSystem/rpg-loc-dialogue-floor-1-c1.json
+I'm not going back in there.
+####
+13375 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+After our battle against the Chaplain, we... returned to the Fount,
+####
+13376 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+having experienced time so vast that the very concept itself felt alien to me...
+####
+13377 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+<Wait... Don't tell me we were sent back <i>again!</i>>
+####
+13378 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+No, Manager.
+####
+13379 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+It appears that... a considerable amount of time has passed.
+####
+13380 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+<And... what is that thing...?>
+####
+13381 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+Hang on... doesn't it look like it's gettin' closer...?
+####
+13382 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+The people I assume to be the "customers" mentioned in the announcement are desperately scrambling among the corpses, snatching up whatever they could find.
+####
+13383 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+If I sit on this object, it will become a chair.
+####
+13384 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+Without understanding why, I realize that I don't want to do that.
+####
+13385 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+An empty stall. Only empty bottles and dust motes roll around in it.
+####
+13386 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+There is something scribbled on the signpost.
+####
+13387 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+[Dante... Meursault... when you see this message, find me at Le Rouge Contemporary Hall. It's right up over here.]
+####
+13388 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+[You didn't come this season either. Where... Where did... everyone go...?]
+####
+13389 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+The scribbles continue all the way to the bottom of the signpost.
+####
+13390 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+... Pwie seems to have left us messages.
+####
+13391 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+<These notes look... ancient... The ones Pwie wrote at the top are so weathered that I can hardly read the words.>
+####
+13392 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+<Everything was Liquidated. And Pwie kept searching for us after the end... until...>
+####
+13393 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+There is something written in the corner.
+####
+13394 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+[I cannot stay downstairs any longer. I must rise. I must devour. I must consume.]
+####
+13395 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+A department store signpost that's been scribbled over with Pwie's messages. Just how many seasons have passed since the last message...?
+####
+13396 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+Fallen debris stands in our way. Who will remove these for us, now that even the Kakis have disappeared?
+####
+13397 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+Pieces of black fabric can be seen here and there. Must be made from members of Le Noir.
+####
+13398 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+A half-torn piece of leather is patched haphazardly over it.
+####
+13399 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+[To think that the Voice would grace my humble Contemporary Hall in person...]
+####
+13400 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+[Though we've been unable to find the group of strangers the Voice seeks...]
+####
+13401 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+[... my label will finally be accepted into the Luxury Hall...]
+####
+13402 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+Pwie must've gathered the Rouges here before heading to the Luxury Hall.
+####
+13403 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+... Though I don't know how many seasons have passed since then. Could've been dozens, or even more.
+####
+13404 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+According to this journal left behind by a Rouge, Pwie must've gathered the Rouges here before heading to the Luxury Hall.
+####
+13405 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+A layer of dust has settled over the figure. There are no clothes draped over it.
+####
+13407 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+The basement... has fallen to bedlam. The great cycle yet persists, but it has now turned into a living hell where each devours the other.
+####
+13408 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+Strangers. You must continue climbing if you seek to fulfill the Voice's will. The lower floors hold no purpose for you.
+####
+13409 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+An empty display stand.
+####
+13410 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+This heat lamp doesn't work.
+####
+13411 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+Ishmael called it a salon heat lamp. I doubt it would do anything beyond warming my head.
+####
+13412 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+... I've never sat on this chair before.
+####
+13413 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+Then, is this even a "chair" from my point of view?
+####
+13414 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+Questions like this have been cropping up ever since I entered this department store.
+####
+13415 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+No time to sit around. We need to find a way out of here as soon as possible.
+####
+13416 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+... There's an eyeball here. Did someone drop it?
+####
+13417 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+<... Is that something people normally drop like loose change?>
+####
+13418 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+That woman who claimed to be Kromer's sister said these eyeballs function as currency in this place.
+####
+13419 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+So it <i>is</i> loose change, huh...?
+####
+13420 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+Before anyone could object, Rodya slipped the eyeball into her pocket.
+####
+13421 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+We picked up an eyeball dropped by a customer.
+####
+13422 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+Clothes hang here, unwanted and untouched. Perhaps that's because they barely contain any Golden Hide.
+####
+13423 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+<color=#E1B643>Despite having faith in the idea that you can always choose, you've been unable to truly make a choice. So... escape. Escape from this fate, this system.</color>
+####
+13424 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+... Understood.
+####
+13425 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+Obtained 10 eyeballs.
+####
+13426 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+Someone has gathered them here.
+####
+13427 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+They're tucked away in such an out-of-the-way corner. It almost seems like someone was trying to hide them away...
+####
+13428 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+Ya know how fashion is—it's one big cycle. Maybe somebody stashed 'em here until they can come back in style?
+####
+13429 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+<Could these be items for sale?>
+####
+13430 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+There is very little evidence to support that possibility. They lack proper price tags and have not been maintained, Manager.
+####
+13431 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+Hup...! Aww. No dice. Figures...
+####
+13432 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+W-what are you doing?
+####
+13433 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+I'm tryin' to take one, obviously. Sorry, Meur, but can ya grab whichever one's in the best shape? There's a bunch of other stuff there mixed in with the clothes, too.
+####
+13434 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+An unfamiliar fragrance hangs in the air. This must be the perfume section.
+####
+13435 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+Doesn't smell like anything. The fragrance must have all but evaporated with the passage of time.
+####
+13436 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+Unpopular clothes, perhaps? They've been tossed carelessly into a corner.
+####
+13437 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+A shelf with something on display.
+####
+13438 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+The sign reads, "BLOWOUT SALE".
+####
+13439 | RPGSystem/rpg-loc-dialogue-floor-1-c2.json
+It says [Origami CollectioN ° 92, 1 of 5].
+####
+13440 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<Guys, what happened?>
+####
+13441 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Counting Meursault, who is currently not present in the restroom, the number adds up to four.
+####
+13442 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Oh, you're right. Hmm... Is there a way to change who is allowed out then, I wonder?
+####
+13443 | RPGSystem/rpg-loc-dialogue-floor-1.json
+I am afraid not, young Hong Lu. I harbored much the selfsame suspicion as thee, and had sought to depart moments after young Ishmael and Rodya's return... Alas, the door permitted not my passing.
+####
+13444 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Four Sinners on each floor. That's what she said.
+####
+13445 | RPGSystem/rpg-loc-dialogue-floor-1.json
+And, if I were to hazard a guess... the roster cannot be altered once it has been finalized. Am I correct?
+####
+13446 | RPGSystem/rpg-loc-dialogue-floor-1.json
+She nodded lightly at Outis's conjecture before adding another comment.
+####
+13447 | RPGSystem/rpg-loc-dialogue-floor-1.json
+... can... change... when floors... change...
+####
+13448 | RPGSystem/rpg-loc-dialogue-floor-1.json
+... Can't be helped, I suppose. Let's the three of us head out for now.
+####
+13449 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Mm. Remain vigilant, dear fellows.
+####
+13450 | RPGSystem/rpg-loc-dialogue-floor-1.json
+We can't leave the restroom. Heathcliff and Don Quixote both tried pretty much everything, but... nothing worked.
+####
+13451 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<Time to go find Meursault.>
+####
+13452 | RPGSystem/rpg-loc-dialogue-floor-1.json
+That's... a serious problem. It might mean we're the only ones allowed to go out.
+####
+13453 | RPGSystem/rpg-loc-dialogue-floor-1.json
+There has to be a way to circumvent this.
+####
+13454 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Four Sinners... on each floor...
+####
+13455 | RPGSystem/rpg-loc-dialogue-floor-1.json
+... time... beyond that... cannot protect...
+####
+13456 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Argh! Can't you finish a bloody sentence?! What's that even mean?!
+####
+13457 | RPGSystem/rpg-loc-dialogue-floor-1.json
+The meaning she seeks to convey appears to be that only four may exit the restroom simultaneously. Perhaps any number greater than that poses a certain risk.
+####
+13458 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<Okay... Isn't it still three, though? Counting me?>
+####
+13459 | RPGSystem/rpg-loc-dialogue-floor-1.json
+... Yes.
+####
+13460 | RPGSystem/rpg-loc-dialogue-floor-1.json
+*puff* Killing a W.C. or two won't be a problem even if we've become C.W.
+####
+13461 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Killing a wandering customer or two won't be a problem even if we've become confused wimps, she says...
+####
+13462 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<You know what, let's just go find Meursault like Rodya said.>
+####
+13463 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<Why, do you see anything up ahead?>
+####
+13464 | RPGSystem/rpg-loc-dialogue-floor-1.json
+That remains a subject to be discussed...
+####
+13465 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Yi Sang continued, clenching and unclenching his hand as he regarded us.
+####
+13466 | RPGSystem/rpg-loc-dialogue-floor-1.json
+I have been set upon by this odd sensation... that which could not be a lone ideation of mine. This is the subject I wished to discuss with you.
+####
+13467 | RPGSystem/rpg-loc-dialogue-floor-1.json
+I mean... Yeah, it's kinda hard to ignore. We've all grown weaker, like what happened to us when we first entered into that contract with Dante.
+####
+13469 | RPGSystem/rpg-loc-dialogue-floor-1.json
+... This is likely not a permanent phenomenon. It is probable that the deterioration of your physical prowess is owed to the unique characteristic of the Grand Magasin Sisyphe.
+####
+13470 | RPGSystem/rpg-loc-dialogue-floor-1.json
+An issue with the very space of this place?
+####
+13471 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Correct. Entering Sisyphe through indirect means, such as the Suicide Vending Machine, does not change the fact that we have entered another state of existence as "customers" of the department store. Ergo, our bodies as we perceive them in the phenomenal sense must have been reconstructed according to the rules of this place, which involves the Shadowed and the Symbolic—
+####
+13472 | RPGSystem/rpg-loc-dialogue-floor-1.json
+You people are awfully lucky, aren't you?
+####
+13473 | RPGSystem/rpg-loc-dialogue-floor-1.json
+In any case, aren't those... <i>human bodies</i> that just fell from above...? And what're those people even scavenging...?
+####
+13474 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<Let's quickly find Meursault and figure out how to get out of this place...>
+####
+13475 | RPGSystem/rpg-loc-dialogue-floor-1.json
+I... assent to Young Rodya's counsel. Let us set forth with all haste, forsooth...
+####
+13476 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<Yi Sang almost got hurt just now. And I think Sinclair needs a moment to collect himself.>
+####
+13477 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<Let's do as Outis said. Regroup in the restroom, take a breather, then head out.>
+####
+13478 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Thank you, Manager...
+####
+13479 | RPGSystem/rpg-loc-dialogue-floor-1.json
+I... don't think we have any empty bottles or... spare palms... Sorry... ha... ha...
+####
+13480 | RPGSystem/rpg-loc-dialogue-floor-1.json
+*sigh* I just can't with these bums who can't even afford these treatments. Shoo. Scram. Mind your own business.
+####
+13481 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Ish... Ish isn't going to disappear too, is she?
+####
+13482 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<N-now you're starting to scare me. Let's not jinx ourselves like that...>
+####
+13483 | RPGSystem/rpg-loc-dialogue-floor-1.json
+C-come on~ Joke's over, everybody, come on out... Th-this isn't funny!
+####
+13484 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<Uh, wait a minute...>
+####
+13485 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<... All right, I'm not sure what the issue is on their side, but I don't think it's anything to panic about.>
+####
+13486 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<Meursault! So this is the place I saw... What are you doing here?>
+####
+13487 | RPGSystem/rpg-loc-dialogue-floor-1.json
+I am... currently in storage.
+####
+13488 | RPGSystem/rpg-loc-dialogue-floor-1.json
+What does that even—
+####
+13489 | RPGSystem/rpg-loc-dialogue-floor-1.json
+*sigh* Just as averse to explaining yourself as you were outside, even in this place.
+####
+13490 | RPGSystem/rpg-loc-dialogue-floor-1.json
+... I entered the Grand Magasin, proceeded onward, and arrived at this shop.
+####
+13491 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Material...? Oh, okay. I suppose you wanna, uh... borrow Meursault's uniform, then...?
+####
+13492 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Do any of you strangers have more common sense than this one? This one doesn't get a single word I'm saying!
+####
+13493 | RPGSystem/rpg-loc-dialogue-floor-1.json
+You're the one who—
+####
+13494 | RPGSystem/rpg-loc-dialogue-floor-1.json
+I think, Ishy... these people aren't about to hand Meur over just like that. We'll need to make a deal with them.
+####
+13495 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Sure, but a deal needs two-way communication, you know...
+####
+13496 | RPGSystem/rpg-loc-dialogue-floor-1.json
+I get whatcha mean, Ishy. Ishy?
+####
+13497 | RPGSystem/rpg-loc-dialogue-floor-1.json
+I'm just sayin', I don't think asking more questions is our best shot at moving on.
+####
+13498 | RPGSystem/rpg-loc-dialogue-floor-1.json
+All right. Why don'tcha go ahead and tell me what you want in return for this, uh, "material"?
+####
+13499 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<i>Now</i> we're getting somewhere. All right, what do you want?
+####
+13500 | RPGSystem/rpg-loc-dialogue-floor-1.json
+It's a shame to lose such promising material... What to do, what to do...
+####
+13501 | RPGSystem/rpg-loc-dialogue-floor-1.json
+... All right, then. You can work off the material's value, and I'm willing to call it even. Consider it a part-time job. We're really swamped as it is, changing up the displays and order sheets to keep pace with the latest trends.
+####
+13502 | RPGSystem/rpg-loc-dialogue-floor-1.json
+S-sure... What kind of errand?
+####
+13503 | RPGSystem/rpg-loc-dialogue-floor-1.json
+There's an area nearby full of Mannequins.
+####
+13504 | RPGSystem/rpg-loc-dialogue-floor-1.json
+... Mannequins?
+####
+13505 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Unable to restrain herself, Ishmael cut in once more, but quickly gave up when Rodion hurriedly sent a desperate look her way.
+####
+13506 | RPGSystem/rpg-loc-dialogue-floor-1.json
+The problem is that those Mannequins are dressed in clothes that have fallen way, way behind the current fashion trend.
+####
+13507 | RPGSystem/rpg-loc-dialogue-floor-1.json
+What if customers coming here to shop see those hopelessly dated Mannequins and refuse to enter our store?
+####
+13508 | RPGSystem/rpg-loc-dialogue-floor-1.json
+R-right... That would be a real problem for the shop, wouldn't it...? Yeah... totally...
+####
+13509 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Rodya nodded vigorously, perhaps trying a little too hard to look sympathetic to the employee's plight.
+####
+13510 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Yes. Which means I want you to help the Mannequins to the exit.
+####
