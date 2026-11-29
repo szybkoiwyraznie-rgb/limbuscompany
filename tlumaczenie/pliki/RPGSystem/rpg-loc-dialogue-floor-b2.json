@@ -1368,6 +1368,18 @@
       "en_sha256": "6a9e6d305e2f87c7110241ce21227a7356af2bb3020f4e22136c77bdd2db7a9c",
       "origin": "ai"
     },
+    "dataList[key=D-209002].texts[#0].text": {
+      "pl": "Zmiażdżone mięso prześwituje spod malutkiego strzępka tkaniny.",
+      "kr_sha256": "cc5f4cf1001b4c56503b8b54b7bfd021b834eea7d0c48b08f7f7f2c24d1e1efa",
+      "en_sha256": "c44a47ac7a4b1c06adfa5086e6cbdfbcb0c025955af8b89897b489ea0ff12ad0",
+      "origin": "ai"
+    },
+    "dataList[key=D-209007].texts[#0].text": {
+      "pl": "Wybuchło w bałagan barwy błękitu i mięsa. Trudno wyobrazić sobie, jak to mogło wyglądać przedtem.",
+      "kr_sha256": "9963de52822b3eda485579d3e9d178423c1b7ddb239f43c8993a0cc875b4a898",
+      "en_sha256": "b2ce07090a3c7043e6ffbe9826cf462f73dd0679d1ee8294465c79ecbd44bb93",
+      "origin": "ai"
+    },
     "dataList[key=D-209008].texts[#0].text": {
       "pl": "<To tylko zwłoki.>",
       "kr_sha256": "b426b87b99ab9b8201b279ac3941d8581799b04de7221ad7f7eab7071bc76273",
