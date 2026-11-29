@@ -1,17 +1,24 @@
 # Status
 
-Stan na **2026-11-27**.
+Stan na **2026-11-29**.
 
 ## Gdzie jesteśmy
 
-**Druga produkcyjna polska paczka językowa `LCB_PL_Polski_26917622_v2.zip`
-(`7 566 960` B, build Steam `26917622`) jest zbudowana z repozytorium i wgrana na
-Dysk Google (E-016): zawiera pełny przekład Tłumacza z `LC_PL1.zip` + `LC_PL2.zip`
+**Druga produkcyjna polska paczka językowa `LCB_PL_Polski_26917622.zip`
+(`7 687 086` B, build Steam `26917622`, patch **v23**) jest zbudowana z
+repozytorium i wgrana na Dysk Google (E-016, E-035, E-036, fala 4):
+zawiera pełny przekład Tłumacza z `LC_PL1.zip` + `LC_PL2.zip`
 (`7 147` adresów: Prolog, Canto I–III, Intervallo I „Hell's Chicken”, opowiadanie
 Notatek Dantego, 36 historii Tożsamości Sezonu 1, widoki rozdziałów/etapów i
 interfejsu głównego, `197` mówców/tytułów/miejsc) oraz tymczasowy przekład AI
-(`42 662` adresów; wpisy Tłumacza nadpisują AI). Razem `57 071 / 193 309` =
-`29,52%` liści w całej grze z bezpiecznym fallbackiem EN dla reszty.**
+(`42 662` adresów; wpisy Tłumacza nadpisują AI). Razem **`111 697 / 193 309` =
+`57,78%`** liści w całej grze z bezpiecznym fallbackiem EN dla reszty.**
+
+- **Fala 4 (tur ciągły, 2026-11-29):** Announcer 1979/1979, BgmLyrics 506/506,
+  StoryTheater-lore 134/134, AbEvents 3122/3122, EGOvoice 375/375 DONE;
+  **RPGSystem 3839/6742** (seq 12526–16590, E-034…E-062, parts_81..109);
+  pozostało 2903 seq od 16591 do 19405. Patch v23 na Dysku
+  (`15IUx8zxxulTiw859SZkrlPATWLPqsY29`), starsze wersje w koszu.
 
 - Repozytorium urządzone według wzorców WWM/SRW: zasady (`AGENTS.md`),
   środowisko, lekcje, decyzje, polityka danych, workflow, CI (Ubuntu + Windows,
@@ -91,7 +98,7 @@ interfejsu głównego, `197` mówców/tytułów/miejsc) oraz tymczasowy przekła
    - dać sygnał do rozpoczęcia tłumaczenia `AI-tymczasowe` (np. od **Fali 1**:
      `P01`–`P14` — rdzeń UI, ustawienia, tryby, samouczki i słownik bazowy walki,
      lub równolegle na kilku sesjach Arena według `docs/PLAN_TLUMACZENIA_AI.md`),
-   - przetestować w grze paczkę `LCB_PL_Polski_26917622.zip` v18 z Dysku
+   - przetestować w grze paczkę `LCB_PL_Polski_26917622.zip` v23 z Dysku
      Google (E-035 LC_PL4 + E-036 fala 4 + E-038b dymki bez cudzysłowów; poprawki
      Czytanek: v17 z nową serią Historie Grzeszników) i
      przekazywać kolejne zwrotki Tłumacza.

@@ -1313,3 +1313,51 @@ Red Mist/Fikser odznaka EN 1:1, kewl~/Yoink/Far out/W-kimże EN 1:1,
 Hala Obuwnicza/Hala Mebli, Panie Lampie, tysiąccalowe spojrzenie.
 Pułapka: łańcuch z `cd local/fala4` w środku znowu zjadł apply —
 wykonany osobno z ROOTA (lekcja utrwalona).
+
+## E-057…E-062 · 2026-11-29 · Fala 4 ciąg dalszy: RPGSystem parts_104…109 (15751–16590) — patchy v22/v23
+
+Sześć chunków w jednej turze (840 seq, 140/134/139/138/140/138; dup
+0/0/1/1/4/3):
+- **parts_104** (15751–15890, 140): floor-4-c2 — Dorothea EN 1:1,
+  Mrug (Blink, ×32 łącznie), [WYPRZEDANE], Kolekcja Le Rouge
+  Malletier/Chevalier EN 1:1, Rocinante EN 1:1, Golden Fiber→**Złote
+  Włókno**.
+- **parts_105** (15891–16030, 134): Golden Thread→**Złota Nitka** (≠
+  Tkanina/Przędza/Motka/Kokon), Golden Eye/Tooth/Hair→Złote
+  Oko/Ząb/Włosy, **Świecące Buty** (Luminous Shoes), **Kapcie Odłamka
+  Serca**, **Centrum Zagubionych Dzieci**, **Kara Sisyphe**; 2
+  niepowodzenia buildera (BRAK 16030 — tail poza podglądem; LEN 16018
+  151>160 — skrócenie).
+- **parts_106** (16031–16170, 139): Renée/**Le Néant** EN 1:1, Briand
+  EN 1:1 (modelka 6F), dusza dająca (giving soul), **Pan Czerwone
+  Spojrzenie** (Lord Red Gaze), młoda **Charon** EN 1:1; 9 błędów
+  językowych poprawionych wsadowo PRZED runem buildera.
+- **parts_107** (16171–16310, 138): „bus!" EN 1:1 kursywą,
+  **Karmazynowy Bóg** (Crimson God), **Dziewczyna Trawiasta** (Grass
+  Maiden), Jedna Noga/Cztery Nogi/Dwie Nogi, Courthouse/Plaza Sisyphe
+  EN 1:1, [OSOBA ZAGINIONA]/Hala ■■■, **Złota Żywica** (Golden Resin),
+  N Corp. EN 1:1, słońce=Carmen (żeńskie), Kaki l.mn. EN 1:1, kręg L2
+  EN 1:1, „Ma puce" (Jeanne); łam EN 16257/16258.
+
+**Patch v22:** 7 687 162 B, SHA-256 `1f83fbbf…`; 2422 JSON (1887
+zm.), **111 216/193 309 liści**, 0 diagnostyki; Drive
+`1gp8ewWFFQM2GrCt4zepWApL2ECqIWOXn`; v21 w koszu.
+
+- **parts_108** (16311–16450, 140): Carmen=słońce (żeńska; głos
+  #E1B643 nad kokonem dziecka), Jeanne i Złota Gałąź (wymiana matki
+  Meursaulta), legenda broni Jedna Noga; 4 reuse.
+- **parts_109** (16451–16590, 138): lampa 4 000→3 900 gałek (2,5%
+  zniżki), Happy Closet=„dusza dająca", serce cięte na trzy równe
+  części, **Kino Konserwowe** (Canned Film EN 1:1; „Samotny Fikser
+  Odpływa w Zachód Słońca"), prolog strachu Jeanne („przed
+  <i>wszystkim</i>"), Olbrzymowie obserwujący Grand Magasin z
+  zewnątrz; 3 reuse.
+
+**Patch v23:** 7 687 086 B, SHA-256
+`204a9d4c09574e4243af6ff34ec9404bd4910797595f5c4d02e38a0cfe90d246`;
+2422 JSON (1887 zm.), **111 697/193 309 liści**, 0 diagnostyki;
+Drive `15IUx8zxxulTiw859SZkrlPATWLPqsY29`; v22 w koszu.
+
+RPGSystem: **3839/6742** (missing 2903, od 16591; zrzut
+`rpg_work_ad.txt` do wygenerowania). en2pl **3077** STALE — range
+(81,104), parts_81..103; odświeżyć do (81,110) przed parts_110.
