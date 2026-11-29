@@ -1,0 +1,408 @@
+13791 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<color=#515aee>Beset by... the gaze of the multitude...</color>
+####
+13792 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<color=#515aee>Lest your fate... be lost...</color>
+####
+13793 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<…!?>
+####
+13794 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+... Has something occurred?
+####
+13795 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+I must be the only one who can hear this voice.
+####
+13796 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<color=#515aee>Disclosing too much... risks... exposure...</color>
+####
+13797 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<color=#515aee>Then... cannot be... free from the... sunshine...</color>
+####
+13798 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<... Well, I just had this gut feeling that they probably won't let us in.>
+####
+13799 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Yeah? Fair enough, mate. I 'spose they didn't look like the friendliest sort even from a distance.
+####
+13800 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+... What's goin' on here?
+####
+13801 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+We are feasting on the Noir. Though this will hardly sate our hunger...
+####
+13802 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Please return once the construction work is complete. You will soon see this place reborn into a far grander state of beauty!
+####
+13803 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+(She hums a nice tune, seemingly pleased with herself.)
+####
+13804 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+... It would be prudent to revisit the Luxury Hall once their "construction <i>project</i>" is completed.
+####
+13805 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+... Huh. How'd you know they won't let us in, Clock?
+####
+13806 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<Oh, that’s…>
+####
+13808 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Interior design renovation is underway at the Luxury Hall, as you can see.
+####
+13809 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Please watch your step.
+####
+13810 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Ah, apologies for the noise. This renovation is a rather large-scale construction project.
+####
+13811 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+... "Renovation," eh?
+####
+13812 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+My old bossman used to say "grab yer tools, lads! We're headin' out to <i>renovate</i> a whole lotta mugs!" whenever we went after other Syndicates.
+####
+13813 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+That what you mean, lass?
+####
+13814 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Not exactly, no; this is just a very special refitting, quite unlike any before it—more than just switching out a few out-of-fashion displays. This time, the project is to build a cradle... in anticipation of the advent of a very important someone.
+####
+13815 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+I see now. This is when the Rouges attacked the Noirs, taking control of the Luxury Hall.
+####
+13816 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+So... what're they eatin' back there? Some kinda cannibal feast?
+####
+13817 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Raise your Prestige Rank first and come knocking again. Then, perhaps, we will reconsider your qualifications.
+####
+13818 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Hah! That's child's play, lass! Lookee, it ain't no trouble reaching my elbo—
+####
+13819 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+—oooaagh! Blimey, where am I!?
+####
+13820 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+It appears that you have discovered the means of moving between the floors, Dante.
+####
+13821 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+*cough* So, what're we doin'?
+####
+13822 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<Well... I don't know. Since we can't enter the second floor proper...>
+####
+13823 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<... back to the restroom, you two... I guess?>
+####
+13824 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Oi, how do ya know that without givin' it a try? Don't go throwin' in the towel already.
+####
+13825 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Heathcliff, what Dante said is less out of despair and more—
+####
+13826 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Yeah, whatever. Let's at least see what's goin' on here.
+####
+13827 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+A wall made of flesh and bone blocks the way. There are bodies of dead Noirs splayed around the floor past the wall.
+####
+13828 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+We cannot go in this direction yet, Manager.
+####
+13829 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Aaah... At long last...
+####
+13830 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Please... I leave the rest... in your hands...
+####
+13831 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Dying Noir
+####
+13832 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+... We should've... been better prepared for our assault...
+####
+13833 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+If only... if only we could've... spread the news faster... Didn't have time... to assemble...
+####
+13834 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Dammit... Damn it all...! We can't let the Rouges take the hall... They'll—they'll...
+####
+13835 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<... Let's enter the Cradle.>
+####
+13836 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+That piece of flesh... It's got a similar feel to this cocoon-egg-thing, don't it?
+####
+13837 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Look, that's a mouth, innit? I think we're gonna have to feed this thing to that egg.
+####
+13838 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Your hypothesis carries merit. Faust concurs with that course of action.
+####
+13839 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Manager, the piece of flesh has been emitting a rhythm akin to heartbeat ever since we first entered this floor.
+####
+13840 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<Has it been getting stronger the closer we've gotten to the Cradle?>
+####
+13841 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Yes. It appears to be a gradually intensifying resonance phenomenon of sorts.
+####
+13842 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Hurry up, what're you bein' so careful for?
+####
+13843 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<color=#ebcaa2>That's the one. It was so low-budget that they couldn't afford even a single professional thespian on stage, and the amateurs they hired predictably put out some of the most awkward performances I'd ever seen. It was a terrible Canned Stageplay, by all accounts.</color>
+####
+13844 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<color=#ebcaa2>But... strangely enough, I found myself comforted as I experienced that play.</color>
+####
+13845 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<color=#ebcaa2>No one could understand why I would do such a thing... except you, ma puce.</color>
+####
+13846 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<color=#ebcaa2>You <i>get</i> me.</color>
+####
+13847 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Made a clean cut using the Alterationist's pair of scissors.
+####
+13848 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<color=#ebcaa2>You really want to see where this goes, huh? I guess that's one way to kill time. Doesn't matter; whichever option you end up going with, we'll get a steady supply of Experience Batter.</color>
+####
+13849 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<... Sounds like she's not so happy we're making a different choice.>
+####
+13850 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+... "Sounds like she's not so happy we're making a different choice," said the Manager.
+####
+13851 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<color=#ebcaa2>Well... I do wonder that myself.</color>
+####
+13852 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<color=#ebcaa2>I don't know if you recall—who am I kidding? Of course you do—but I often repeat-taste the Canned Stageplay over and over again. I once watched the same Canned Stageplay over 78 times.</color>
+####
+13853 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<color=#ebcaa2>Same actions, identical line reads, predictable expressions coming in at moments I'd grown intimately acquainted with... and the same ending I'd watched over a dozen times, followed by a curtain call so familiar it felt like home. All of that soothed my heart. So much so that, when an actor inevitably forgets his line for the nth time, I feel like I have to rush up to the stage and read the line for him.</color>
+####
+13854 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+... I know what stageplay you are referring to. Riddled with blatant inconsistencies in all of its aspects, its central theme and authorial intent were just as incomprehensible as its nonsensical plot.
+####
+13855 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+From where the Voice had disappeared,
+####
+13856 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+from the Cradle sectioned open... something crawled out... in the form of a child.
+####
+13857 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Oi, kid—
+####
+13859 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Oh, bollocks. Oi, got anything sharp?! We gotta help, kid's startin' to go weak!
+####
+13861 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Perhaps we could use the pair of scissors obtained at the Alteration Shop.
+####
+13862 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<Oh, you're right. Let's try cutting it open.>
+####
+13863 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+It almost looked like it was... breathing.
+####
+13864 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Meursault fed the piece of flesh into the cocoon. It suddenly jerked alive, jostling as though it had been waiting to receive it.
+####
+13865 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+It appears that the membrane has... grown thinner.
+####
+13866 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<Something's flailing wildly in there... Is it trying to hatch?>
+####
+13867 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Mm... though it has successfully punctured a small part of the membrane, emergence seems highly unlikely at this point.
+####
+13868 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Hang on, don't help it—let nature do its thing. I heard babies got to save themselves—
+####
+13869 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Just as Heathcliff suggested that we leave it to fend for itself, the movement within the cocoon slowly began to subside.
+####
+13870 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<Let's... uh... do that?>
+####
+13871 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Understood, Manager.
+####
+13872 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Ugh, I hope this doesn't awaken somethin' horrid in there...
+####
+13873 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+The Cradle quivers. Translucent blood vessels, radiating like the tendril roots of a plant, tremble in an irregular sway. 
+####
+13874 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Ee?
+####
+13875 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+That's the last random piece of flesh you're pickin' up from the ground! Give it!
+####
+13876 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Ueh... Uu...
+####
+13877 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<Um, I think they're trying to... eat it?>
+####
+13878 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+O-oi, stop that! Drop it, kid! It's yucky, you got that? Yucky!
+####
+13879 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Kid... I can't understand a word of what you're sayin'.
+####
+13880 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Euh... Uu...
+####
+13881 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Though the child wasn't really speaking per se, their gestures and the unspoken request gave me a vague sense of what they wanted.
+####
+13882 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Uu-ah.
+####
+13883 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+The child picked up the piece of the Cradle we had cut off earlier, lifted it to eye level...
+####
+13884 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Wha... wha' are they doin'? Tryin' to make a weapon out of it?
+####
+13885 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Perhaps they are merely drawn to observe it, by a spark of curiosity.
+####
+13887 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+... and opened their mouth. It was uncomfortably wide.
+####
+13888 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+The child glanced at us in what appeared to be a wary scan. They then carefully lifted themselves, waddled up to the Brand Director, and placed their hand on her body.
+####
+13889 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Ah... the Slumbering One has awakened.
+####
+13890 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+…!?
+####
+13891 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+We Rouges have given our all... in anticipation of your arrival. And we offer you... what is... and what will be...
+####
+13892 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Bring them to the Restaurant on the fifth floor, strangers.
+####
+13893 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+To speak the true Voice... to mature... the newborn must reach... that floor...
+####
+13894 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Please... for... all of us...
+####
+13895 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+She has drawn her final breath, it seems.
+####
+13896 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+The Brand Director spoke, her eyes opening from a deathlike slumber. The child jumped away from her, just as they had from us earlier.
+####
+13897 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+It seemed we weren't the only ones the child was afraid of; they shrank away from everyone and everything.
+####
+13898 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Many have awaited... your advent...
+####
+13899 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Uuu...?
+####
+13900 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Appease the kid? Here's somethin' you lot don't seem to understand: if you want stubborn kids like 'em to follow you, appeasement ain't gonna cut it.
+####
+13901 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Might you be... speaking from your own experiences as a youth?
+####
+13902 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<I'm gonna go out on a limb and assume that the "stubborn kid" was yourself.>
+####
+13903 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Shut it, you two. Point is, you've got to teach 'em a lesson that you can't just whinge your way through the world and expect everything to go your way forever. I say we pretend to leave the kid behind, and they'll know to come with.
+####
+13904 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Without Ryōshū, none of those present were particularly experienced in child-rearing. So...
+####
+13905 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+... the only option we had was to hold our doubts and potential arguments behind our teeth and let Heathcliff try his hand at convincing this child to come with us.
+####
+13906 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Heathcliff's eyes went wide with bewilderment. He huffed angrily, glaring back and forth between us and the child.
+####
+13907 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Alright, fine. Whatever. What're we doin', then? Find some sweets to lure the kid into comin' with us?
+####
+13908 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<We did promise to look after the child, so... I don't know about luring them with sweets, but we're going to have to do <i>something</i> to appease them so that they'll follow us willingly.>
+####
+13909 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Nuhhh!!! Nnhhh!!!
+####
+13910 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Right-o, kid. We're about to head out. Stay here or come with—you do whatever you want, I don't care. We're really leavin' now!
+####
+13911 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Aah.. eh...?
+####
+13912 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Heathcliff roughly snatched the cut piece of membrane out of the child's hand.
+####
+13913 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Wha— *sigh*
+####
+13914 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Uunnnhh!!!
+####
+13915 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<I think you made the kid angry. And scared them at the same time, somehow.>
+####
+13916 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<Doubt they'll follow us like that...>
+####
+13917 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Perhaps the cause of alarm can be traced directly back to Heathcliff's theft of the child's "snack."
+####
+13918 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+What was I supposed to do, just watch the kid take a big bite out of that chunk of raw flesh? Oi, am I right or what?
+####
+13919 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Nnnnnuh...!
+####
+13920 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Wooow. Really, mate? It ain't like I <i>want</i> to bring you along.
+####
+13921 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<... Heathcliff, why are you arguing with a kid who can't even speak...?>
+####
+13922 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Such behavior is a sign of immaturity manifest in adulthood.
+####
+13923 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Heathcliff wheeled around and stomped out of the Cradle, much to the child's apparent surprise. The child turned to us—though I couldn't see their eyes, it was unmistakably a look of confused astonishment.
+####
+13924 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+It was dark outside the Cradle save for a few rays of sunlight that peeked through. From where we stood, it really looked as though Heathcliff had left us for good.
+####
+13925 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+What're you lot faffin' around for? On the double!
+####
+13926 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Uu...
+####
+13927 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Unnnhhh...!
+####
+13928 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Oi! We're leavin', kid! I ain't playin' around! Cry and throw a tantrum all ya want, I ain't comin' back!
+####
+13929 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+The child babbled fearfully for a moment, as though they were afraid of the creeping darkness...
+####
+13930 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Uu... Nnuhhh...!
+####
