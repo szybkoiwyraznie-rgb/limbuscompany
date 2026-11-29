@@ -6,10 +6,22 @@
       "en_sha256": "20ca82105a33e01a508a42c5fe4af89a6e16c5a1f3c99e15af3becf39282e08e",
       "origin": "ai"
     },
+    "dataList[key=D4000_C2].texts[#0].text": {
+      "pl": "... Ach, popatrzcie! Czyż blask nie wygasł wnetrze od tego, który nas goni? Może to mgnienie, w którym zdołamy powalić wroga!",
+      "kr_sha256": "6fe288939d33c38b2bcd6d9b718b10337bdb2eaecb7fc291bba2fa904c3d2376",
+      "en_sha256": "80299ff51316d3b6593be03dcb43fe0dad0fc1d0e378312509b1ffb95555190c",
+      "origin": "ai"
+    },
     "dataList[key=D4000_C2].texts[#1].speaker": {
       "pl": "Hong Lu",
       "kr_sha256": "2b369f13319577b09b369b2b7ac7848ec9782c844f41d033b3b0ad4ad1fd2233",
       "en_sha256": "ca223f8d41f5eb9fe1ea7acc081a865b03039d61ed9c0cd64158f880f9eab9a2",
+      "origin": "ai"
+    },
+    "dataList[key=D4000_C2].texts[#1].text": {
+      "pl": "Słusznie... Choć zwykłe ruszenie dalej jest też opcją.",
+      "kr_sha256": "f43b92c6a8bcaa56fef8c0700303398e60f3e2f272ee7f718183292b39d34ec2",
+      "en_sha256": "7e2f4815bbcd1860157d48866cb9f73ed473efaea2e089c0c9627de936845039",
       "origin": "ai"
     },
     "dataList[key=D4000_C2].texts[#2].speaker": {
@@ -66,10 +78,268 @@
       "en_sha256": "f85d30e7d95a052f65167f1f1095186d1190c91502b4ab7aedab460a6eab8870",
       "origin": "ai"
     },
+    "dataList[key=D91001_C2].texts[#0].text": {
+      "pl": "&+? !+@ *! &&@ !@$?%+ ?@@#",
+      "kr_sha256": "2e42db51e230a3b0b2c3ab50ca48098f2f9fc346cf67913e86762e6589086135",
+      "en_sha256": "2e42db51e230a3b0b2c3ab50ca48098f2f9fc346cf67913e86762e6589086135",
+      "origin": "ai"
+    },
+    "dataList[key=D91001_C2].texts[#1].text": {
+      "pl": "^^# $*+ % @?# +&?& $*^@",
+      "kr_sha256": "4b6369846d79e10974aadb4620ddfb8bda6bd5a5be8cce54eff77b82517cf7bf",
+      "en_sha256": "4b6369846d79e10974aadb4620ddfb8bda6bd5a5be8cce54eff77b82517cf7bf",
+      "origin": "ai"
+    },
+    "dataList[key=D91001_C2].texts[#2].text": {
+      "pl": "%! ##+% !!* %%!# &!$+$",
+      "kr_sha256": "fef09aafb0cfd2c9dc0e0b973dbdc4dffc7ec3aedb01456fb794f11984529646",
+      "en_sha256": "fef09aafb0cfd2c9dc0e0b973dbdc4dffc7ec3aedb01456fb794f11984529646",
+      "origin": "ai"
+    },
+    "dataList[key=D91001_C2].texts[#3].text": {
+      "pl": "$$%! @++ !#* +? %$$ ^^+&",
+      "kr_sha256": "37f2d27339a90534c0f8920aa8b3d3e04d3696dced9a69133b72c271549ca269",
+      "en_sha256": "37f2d27339a90534c0f8920aa8b3d3e04d3696dced9a69133b72c271549ca269",
+      "origin": "ai"
+    },
+    "dataList[key=D91001_C2].texts[#4].text": {
+      "pl": "?#@& #!! # *! %@ *$* @^@ @%^$# @%$ !##@ @!#?& #*?#",
+      "kr_sha256": "2fcffabecb91b08c37cb8f48ddf18d9107f462aab5e1e8a81c716edb9d7e56b9",
+      "en_sha256": "2fcffabecb91b08c37cb8f48ddf18d9107f462aab5e1e8a81c716edb9d7e56b9",
+      "origin": "ai"
+    },
+    "dataList[key=D91001_C2].texts[#5].text": {
+      "pl": "!+% %@@ *#&%? @% !%% ^+! @!& &#* %#+ +#* #^*& ?#+&@?",
+      "kr_sha256": "243dc1cda814cde57ae1d85bcb47267dfa9e59b2f782961a6fc06bc698eed328",
+      "en_sha256": "243dc1cda814cde57ae1d85bcb47267dfa9e59b2f782961a6fc06bc698eed328",
+      "origin": "ai"
+    },
+    "dataList[key=D91001_C2].texts[#6].text": {
+      "pl": "*@ ?&# #&+& $ *&*% ?& ?%# ?!@!",
+      "kr_sha256": "5afd35c232b67226899b7c4fede12f93cea795d7479099612c40377134e5f08f",
+      "en_sha256": "5afd35c232b67226899b7c4fede12f93cea795d7479099612c40377134e5f08f",
+      "origin": "ai"
+    },
+    "dataList[key=D91002_C2].texts[#0].text": {
+      "pl": "? &#& !?^ #$ @!^ ***$",
+      "kr_sha256": "82bcdc6b5ebae1d69f2205ba00f82ae11dd4308988feafea0f971bdba7df3d67",
+      "en_sha256": "82bcdc6b5ebae1d69f2205ba00f82ae11dd4308988feafea0f971bdba7df3d67",
+      "origin": "ai"
+    },
+    "dataList[key=D91002_C2].texts[#1].text": {
+      "pl": "$+? *%+%@ %? $+^!",
+      "kr_sha256": "734b646c873e5f821ef147bb78c0f0e726bd0e1dc4bf550d1d8cfd82597dceb9",
+      "en_sha256": "734b646c873e5f821ef147bb78c0f0e726bd0e1dc4bf550d1d8cfd82597dceb9",
+      "origin": "ai"
+    },
+    "dataList[key=D91002_C2].texts[#2].text": {
+      "pl": "#!$! $?* %*^% @#+ *#@!",
+      "kr_sha256": "84e4a32ddf4b5101aa8c90bbc1b3fb370fed4e3aaa87b471a686357e4ce9c762",
+      "en_sha256": "84e4a32ddf4b5101aa8c90bbc1b3fb370fed4e3aaa87b471a686357e4ce9c762",
+      "origin": "ai"
+    },
+    "dataList[key=D91002_C2].texts[#3].text": {
+      "pl": "@^&% ? +? $#% *%@?",
+      "kr_sha256": "5418762c27c0b421bdace13c0c264e52eb1e6240739256276f7ef780589bcba1",
+      "en_sha256": "5418762c27c0b421bdace13c0c264e52eb1e6240739256276f7ef780589bcba1",
+      "origin": "ai"
+    },
+    "dataList[key=D91002_C2].texts[#4].text": {
+      "pl": "!*# % !@ ???& $?$$",
+      "kr_sha256": "76b3471b35a5a39dae215d9df68e691640703b0cbc0f1027cc294103e236df8c",
+      "en_sha256": "76b3471b35a5a39dae215d9df68e691640703b0cbc0f1027cc294103e236df8c",
+      "origin": "ai"
+    },
+    "dataList[key=D91002_C2].texts[#5].text": {
+      "pl": "@&? ?! ?$+^ ^@^$ #!& ^@&",
+      "kr_sha256": "bd7abd32f1f7ed5896a27496af9e8727233c2330bcea926e36b67a679cdd3a01",
+      "en_sha256": "bd7abd32f1f7ed5896a27496af9e8727233c2330bcea926e36b67a679cdd3a01",
+      "origin": "ai"
+    },
+    "dataList[key=D91003_C2].texts[#0].text": {
+      "pl": "@$! ^?? ^&* ?*& $!%",
+      "kr_sha256": "b65a2f024a197b6f2a79b62db83fa06063f60a1c9f8a0ea26042ccb62eb5de26",
+      "en_sha256": "b65a2f024a197b6f2a79b62db83fa06063f60a1c9f8a0ea26042ccb62eb5de26",
+      "origin": "ai"
+    },
+    "dataList[key=D91003_C2].texts[#1].text": {
+      "pl": "@*$ #+$ $&%? &*% # *%$? +? && ^%!*$",
+      "kr_sha256": "34f8dff6d8469f13b8da69903a5110d9cbeb360dcf41d565a2a6492af38fecd6",
+      "en_sha256": "34f8dff6d8469f13b8da69903a5110d9cbeb360dcf41d565a2a6492af38fecd6",
+      "origin": "ai"
+    },
+    "dataList[key=D91003_C2].texts[#2].text": {
+      "pl": "*!& *?+ +?*?",
+      "kr_sha256": "31e2517f13cc15ae749b18b31d50cc90074091f3927aef2d219b45faf2b7089d",
+      "en_sha256": "31e2517f13cc15ae749b18b31d50cc90074091f3927aef2d219b45faf2b7089d",
+      "origin": "ai"
+    },
+    "dataList[key=D91003_C2].texts[#3].text": {
+      "pl": "?+ &$ ?%@& @#& ^!% +@ *! *%+ ^&& ?$%@+",
+      "kr_sha256": "4f6a94f58d4b0193d61de1f19cb6b61bbfd026e7b91af9b4928f99822a422eb9",
+      "en_sha256": "4f6a94f58d4b0193d61de1f19cb6b61bbfd026e7b91af9b4928f99822a422eb9",
+      "origin": "ai"
+    },
+    "dataList[key=D91003_C2].texts[#4].text": {
+      "pl": "?% ^## +! +??% ^ *^^ #+% ?@#+!",
+      "kr_sha256": "569392335ada172de2b546c7ba0b8136d8c363bc765efd68d0459bea60b3ea34",
+      "en_sha256": "569392335ada172de2b546c7ba0b8136d8c363bc765efd68d0459bea60b3ea34",
+      "origin": "ai"
+    },
+    "dataList[key=D91004_C2].texts[#0].text": {
+      "pl": "?#%& ?$ ^^$ %*& $^ &% $*#&? +! ^*+$ *+ !**^",
+      "kr_sha256": "5efa5f8128076288c2eb47e46a492c355ffffd00eb69883ccc7bbc1809a0a9c0",
+      "en_sha256": "5efa5f8128076288c2eb47e46a492c355ffffd00eb69883ccc7bbc1809a0a9c0",
+      "origin": "ai"
+    },
+    "dataList[key=D91004_C2].texts[#1].text": {
+      "pl": "#@+ %@!? &^ #%@ @# %! *$ +$ ^$ *$+?!",
+      "kr_sha256": "ea9bee76f9fead80829983d9efad90b993e0e32028837f4b3749cc3c025d115a",
+      "en_sha256": "ea9bee76f9fead80829983d9efad90b993e0e32028837f4b3749cc3c025d115a",
+      "origin": "ai"
+    },
+    "dataList[key=D91004_C2].texts[#2].text": {
+      "pl": "%%!% ### &&? *@& @! *%? #@! ?*! *#!",
+      "kr_sha256": "7e6534180ab1588a4cfc02dcfbcac87de585324cd092c6fcdf0ec969e2f63eb8",
+      "en_sha256": "7e6534180ab1588a4cfc02dcfbcac87de585324cd092c6fcdf0ec969e2f63eb8",
+      "origin": "ai"
+    },
+    "dataList[key=D91004_C2].texts[#3].text": {
+      "pl": "!!@ ^?$ #%& ^+@^ ?%&& !@@ &+$+ &!@ #!%& ?*$!+$",
+      "kr_sha256": "49bc30cb46e5e2c8b664e052a957220ae5bba474fddbc4e20dd1169a7f695fa1",
+      "en_sha256": "49bc30cb46e5e2c8b664e052a957220ae5bba474fddbc4e20dd1169a7f695fa1",
+      "origin": "ai"
+    },
+    "dataList[key=D91004_C2].texts[#4].text": {
+      "pl": "^+& $!@ ##^ $$# %?$*? &#!$ +$?",
+      "kr_sha256": "3dcf1d8a43db9dad55987a145faffb914b853894520a553f0e830337831544ee",
+      "en_sha256": "3dcf1d8a43db9dad55987a145faffb914b853894520a553f0e830337831544ee",
+      "origin": "ai"
+    },
+    "dataList[key=D91004_C2].texts[#5].text": {
+      "pl": "?$?! ?@?%",
+      "kr_sha256": "f188478c5f29c9bbe5bbaaeba28ec724636f097209801c1ebbe19e9b25679c61",
+      "en_sha256": "f188478c5f29c9bbe5bbaaeba28ec724636f097209801c1ebbe19e9b25679c61",
+      "origin": "ai"
+    },
+    "dataList[key=D91004_C2].texts[#6].text": {
+      "pl": "!&$ ?&@? #! +! ^& @&@* +^*! #@+%",
+      "kr_sha256": "b2128c322f4837223ce39a9b1f382491eb21631dc3a503d5940e0bf186694c27",
+      "en_sha256": "b2128c322f4837223ce39a9b1f382491eb21631dc3a503d5940e0bf186694c27",
+      "origin": "ai"
+    },
+    "dataList[key=D91004_C2].texts[#7].text": {
+      "pl": "?+!* ?%# $@ +% ^+ ?$!$@ *!",
+      "kr_sha256": "c939c9fe1738d4a94d0b7b134682b85493869ac056ed31da0c2e1783f0942b17",
+      "en_sha256": "c939c9fe1738d4a94d0b7b134682b85493869ac056ed31da0c2e1783f0942b17",
+      "origin": "ai"
+    },
+    "dataList[key=D91004_C2].texts[#8].text": {
+      "pl": "$?^$$ ?? ?@* + ^+ $%$@ +#",
+      "kr_sha256": "79b415272790148d3a55007e3e2a6f874469427623754b3be96d8e73b5298f4b",
+      "en_sha256": "79b415272790148d3a55007e3e2a6f874469427623754b3be96d8e73b5298f4b",
+      "origin": "ai"
+    },
+    "dataList[key=D91005_C2].texts[#0].text": {
+      "pl": "%% ?^ @^^?%% ?# ^$ ^^!",
+      "kr_sha256": "25f1585fdad064a4f91786110491cf4a76fda1e2786740cc945d0c46d7fec554",
+      "en_sha256": "25f1585fdad064a4f91786110491cf4a76fda1e2786740cc945d0c46d7fec554",
+      "origin": "ai"
+    },
+    "dataList[key=D91005_C2].texts[#10].text": {
+      "pl": "+*^* $ ^## $$# &% *!#@ !^%* $#+ %&+$",
+      "kr_sha256": "a4e2ef591bb011fbb4d6886d01744fa93339a8f4a9a1d4d1335c3ce6ddaecc80",
+      "en_sha256": "a4e2ef591bb011fbb4d6886d01744fa93339a8f4a9a1d4d1335c3ce6ddaecc80",
+      "origin": "ai"
+    },
+    "dataList[key=D91005_C2].texts[#11].text": {
+      "pl": "@+* %?% ? %! %@#",
+      "kr_sha256": "7dcb74d16daa8dabfc4563f16660cf83db1ae57f0144ada027880c2752508795",
+      "en_sha256": "7dcb74d16daa8dabfc4563f16660cf83db1ae57f0144ada027880c2752508795",
+      "origin": "ai"
+    },
+    "dataList[key=D91005_C2].texts[#12].text": {
+      "pl": "@%*^ &!?$+",
+      "kr_sha256": "3d1ec6771fd314300ac6d007227641cdf2775525adfb1233ff4036044648a7fd",
+      "en_sha256": "3d1ec6771fd314300ac6d007227641cdf2775525adfb1233ff4036044648a7fd",
+      "origin": "ai"
+    },
+    "dataList[key=D91005_C2].texts[#13].text": {
+      "pl": "^^%$ #%*?& ??%?",
+      "kr_sha256": "07f47ac3c9fd76ba86226a031e8aec94ca83741f96719c3795faf3e5844e6abd",
+      "en_sha256": "07f47ac3c9fd76ba86226a031e8aec94ca83741f96719c3795faf3e5844e6abd",
+      "origin": "ai"
+    },
+    "dataList[key=D91005_C2].texts[#1].text": {
+      "pl": "%@ &+?# @^$# ^% +#? +@&^ ??",
+      "kr_sha256": "c534b2b45f48391669f79293331506476264389dfbceb41d696677791e79e66b",
+      "en_sha256": "c534b2b45f48391669f79293331506476264389dfbceb41d696677791e79e66b",
+      "origin": "ai"
+    },
+    "dataList[key=D91005_C2].texts[#2].text": {
+      "pl": "*#@ + @+ ??$ @ +&# !^%^",
+      "kr_sha256": "dc981a26445a46212f3785956762e7c43629543f8213845164503b56ce10d97d",
+      "en_sha256": "dc981a26445a46212f3785956762e7c43629543f8213845164503b56ce10d97d",
+      "origin": "ai"
+    },
+    "dataList[key=D91005_C2].texts[#3].text": {
+      "pl": "#&^ ?*! #$% *@^ &# ?+@ *^+$%",
+      "kr_sha256": "722c469e263368a4cdf5b6920602eda1b2f25cdba80c7b1c809c511b16c3ea80",
+      "en_sha256": "722c469e263368a4cdf5b6920602eda1b2f25cdba80c7b1c809c511b16c3ea80",
+      "origin": "ai"
+    },
+    "dataList[key=D91005_C2].texts[#4].text": {
+      "pl": "+^ &$% @? ?* !% !#^ !!#& +&!*",
+      "kr_sha256": "1f3cc8f5881b707132e2d1f971483ded94772790d02ff3a341738c1d120e2f03",
+      "en_sha256": "1f3cc8f5881b707132e2d1f971483ded94772790d02ff3a341738c1d120e2f03",
+      "origin": "ai"
+    },
+    "dataList[key=D91005_C2].texts[#5].text": {
+      "pl": "$*#& !* @$#$ *? +$ %#^ ^% *#@&^%#",
+      "kr_sha256": "4f0a3fd19bfcb9556211e9559345eecdbd04f38d1b2abf910fdb0fd713f53def",
+      "en_sha256": "4f0a3fd19bfcb9556211e9559345eecdbd04f38d1b2abf910fdb0fd713f53def",
+      "origin": "ai"
+    },
+    "dataList[key=D91005_C2].texts[#6].text": {
+      "pl": "** &#@ &?&% *? *^*^* ?&+% *+ !#*% ?%@ @ %%$@",
+      "kr_sha256": "b5039852ef63eeb2f5caa303f1fa9f1517068366e6d1a0890532d42a1c7d028a",
+      "en_sha256": "b5039852ef63eeb2f5caa303f1fa9f1517068366e6d1a0890532d42a1c7d028a",
+      "origin": "ai"
+    },
+    "dataList[key=D91005_C2].texts[#7].text": {
+      "pl": "*??@ %* #&+ &&^ ?!& ^%$ %@@&",
+      "kr_sha256": "d4f7705c10c7c1ec9bb677977457f072091b3c0fafb172ead16711294e5e8ed3",
+      "en_sha256": "d4f7705c10c7c1ec9bb677977457f072091b3c0fafb172ead16711294e5e8ed3",
+      "origin": "ai"
+    },
+    "dataList[key=D91005_C2].texts[#8].text": {
+      "pl": "^ #?# $??& ?+* %*& *@+ %^ ^*&! #$ !@! ?$^",
+      "kr_sha256": "0533579d289f081adb77168b2de2f7da8520f6c6db543c790f483c3788b76dc5",
+      "en_sha256": "0533579d289f081adb77168b2de2f7da8520f6c6db543c790f483c3788b76dc5",
+      "origin": "ai"
+    },
+    "dataList[key=D91005_C2].texts[#9].text": {
+      "pl": "##&## ?@&^",
+      "kr_sha256": "a224ae60c27757e6ab16a1b069d04962179e18aa4c76b426ac9b523ebe0632d4",
+      "en_sha256": "a224ae60c27757e6ab16a1b069d04962179e18aa4c76b426ac9b523ebe0632d4",
+      "origin": "ai"
+    },
+    "dataList[key=D9500].texts[#0].text": {
+      "pl": "Grzesznicy wszyscy patrzą na mnie dla wyroku.",
+      "kr_sha256": "907e89f21e97d94e78a1b421bb92569b168f57ec6b224ad26a0f189237afba5b",
+      "en_sha256": "5bb5cd4c52b0ae5fbd2ebea75deb64c8329b1cf36d9edcf45a59ece8376c1369",
+      "origin": "ai"
+    },
     "dataList[key=D9501].texts[#0].speaker": {
       "pl": "Yi Sang",
       "kr_sha256": "e6e77b83100b28e797f155f37162ee0a171cb2b4193e24205fbc9debf6cca32e",
       "en_sha256": "ede46a6556f58fcd83c48b4ae8b59fd1146a044b6b4efe8e310e42e25ef9b48f",
+      "origin": "ai"
+    },
+    "dataList[key=D9501].texts[#0].text": {
+      "pl": "Z oboma zakończeniami zwróconymi do mojej pamięci, rozmyślam nad tym, co może trzymać trzecie, i znajduję siebie bardziej ciekawym... niż przestraszonym.",
+      "kr_sha256": "9ece4825af53680c8c593b8fe34b3665c39eb93055bf5dc19d40e5c5d14709cb",
+      "en_sha256": "4fd673e5bb83f74ab3396f7f556a1a2ea05c3c915c7cc16941388903263d4cd5",
       "origin": "ai"
     },
     "dataList[key=D9501].texts[#1].speaker": {
@@ -78,10 +348,28 @@
       "en_sha256": "ede46a6556f58fcd83c48b4ae8b59fd1146a044b6b4efe8e310e42e25ef9b48f",
       "origin": "ai"
     },
+    "dataList[key=D9501].texts[#1].text": {
+      "pl": "Musiała być to wyczerpująca walka—znieść to wszystko bez nas. Teraz, stańmy razem przeciw kolejnej próbie.",
+      "kr_sha256": "635dacc43ed9d51a20a8c1d6af9125b56c9c59765623a3c8e50f25f27a2fa24e",
+      "en_sha256": "ba5fda18548a11681504b39b4a485de42de4f8dcb56a0fc3b28c9f5af364334c",
+      "origin": "ai"
+    },
+    "dataList[key=D9501].texts[#2].text": {
+      "pl": "Wziąłem moment, by krótko wyżalić się Yi Sangowi z rzeczy, które przeszliśmy.",
+      "kr_sha256": "e5e7981bfeadab527aa67ac51b832f1f61dadbbcf51d417a0851d1fda9dbbf49",
+      "en_sha256": "6235ba641470839338eb9ffd7eacbcd8fda8dca114539ee8c9bae72cafd8a178",
+      "origin": "ai"
+    },
     "dataList[key=D9502].texts[#0].speaker": {
       "pl": "Faust",
       "kr_sha256": "44a1082366bff13a24a7ae7e53a10b0c8a3ba977f808826e9bd9899dd6911979",
       "en_sha256": "b84cf1bf2ccd36dfb13947043dcbf706443e9c25846ed0793d3ed2fc989a17f8",
+      "origin": "ai"
+    },
+    "dataList[key=D9502].texts[#0].text": {
+      "pl": "Wyrok Faust był, ostatecznie... słuszny.",
+      "kr_sha256": "e59d183e349feb9b0b9bb36680dce7d9af1f644be5479e1c62ce978d66a3c364",
+      "en_sha256": "dd111c0d761d9dffd8dbdcf49d34767c32f1db4e9e98fdf2efb475f29ac3c2a3",
       "origin": "ai"
     },
     "dataList[key=D9502].texts[#1].speaker": {
@@ -90,16 +378,46 @@
       "en_sha256": "b84cf1bf2ccd36dfb13947043dcbf706443e9c25846ed0793d3ed2fc989a17f8",
       "origin": "ai"
     },
+    "dataList[key=D9502].texts[#1].text": {
+      "pl": "W przeciwieństwie do... mojego...",
+      "kr_sha256": "561e872ce001214c0439c209d56c25b10dad832b78070a3d0249a115d34502c0",
+      "en_sha256": "5f91bb57a9663d1652a114789b5eb6407b5573dd527157745fcaa28d0ab386a0",
+      "origin": "ai"
+    },
+    "dataList[key=D9502].texts[#2].text": {
+      "pl": "... Powinienem chyba zostawić ją sam na teraz.",
+      "kr_sha256": "4b1779e1d5b09810dae6ca8fe24f506ce7fb576bd6407c73f42f91c3d5a1ef44",
+      "en_sha256": "ef30e0181c1ffc3b3c549560209d73b4fe4a98b35d23d7845114eb454c7347df",
+      "origin": "ai"
+    },
     "dataList[key=D9503].texts[#0].speaker": {
       "pl": "Don Quixote",
       "kr_sha256": "8fd85ab396aeecdb6f5c344277292bd6d0b0ffdc3568cf41e2df889e76f41bfc",
       "en_sha256": "20ca82105a33e01a508a42c5fe4af89a6e16c5a1f3c99e15af3becf39282e08e",
       "origin": "ai"
     },
+    "dataList[key=D9503].texts[#0].text": {
+      "pl": "Fie! Pomyśleć, że taka opowieść przygód niemal została zapomniana w całości...! Zaprawdę, nie mogłoby być większej grozy...",
+      "kr_sha256": "ce14baadf30922077cea724241bba7948667efdacd9f061bc24e1963498aa8e9",
+      "en_sha256": "20029926bea28a37a14ff53803719645a5ae6327f9d742a5bd4fdb9398efa42d",
+      "origin": "ai"
+    },
     "dataList[key=D9503].texts[#1].speaker": {
       "pl": "Don Quixote",
       "kr_sha256": "8fd85ab396aeecdb6f5c344277292bd6d0b0ffdc3568cf41e2df889e76f41bfc",
       "en_sha256": "20ca82105a33e01a508a42c5fe4af89a6e16c5a1f3c99e15af3becf39282e08e",
+      "origin": "ai"
+    },
+    "dataList[key=D9503].texts[#1].text": {
+      "pl": "Jedynie rzec słowo, a wyruszymy znowu w stronę szczytu. Mam wiarę w was, Manager Esquire!",
+      "kr_sha256": "76dee8c52bbb68b23d26d09c273b274d3688a98807fdc40688c2f503b63db715",
+      "en_sha256": "6937de1af0dd8f1e8a259a7f707c9fb8b08e1c47990044f75ca2f603e03a85dd",
+      "origin": "ai"
+    },
+    "dataList[key=D9503].texts[#2].text": {
+      "pl": "Don Quixote proklamuje pewnie z podwojoną determinacją.",
+      "kr_sha256": "8df821ba337c7cfbde21a5bef1818461ceaafcc0325a61b4beead3f8cc3340b3",
+      "en_sha256": "483026021eaae2d4886c9a70e9aa5d716a829733b771583b038b8dc6da394efa",
       "origin": "ai"
     },
     "dataList[key=D9504].texts[#0].speaker": {
@@ -120,10 +438,28 @@
       "en_sha256": "2d2638ed1d0c187bd6efc8438a3b857e72af96a38209daac16da437786211a2e",
       "origin": "ai"
     },
+    "dataList[key=D9504].texts[#1].text": {
+      "pl": "... Co zostało odcięte, zostało znowu zszyte. Cóż, myślę, że doceniłem to bardziej, niż myślałbym.",
+      "kr_sha256": "0a72b85684d69db92424a7ad8a59365e938728d8dd0899266225e1251ad436be",
+      "en_sha256": "b869dacfb18d6c5aab536aee208affbc22b609a7d7a10be47f1dd377ddc69305",
+      "origin": "ai"
+    },
+    "dataList[key=D9504].texts[#2].text": {
+      "pl": "Araya grzechocze potwierdzająco.",
+      "kr_sha256": "0dc911e59f09ee506df95170f93fadbe32e55359fb24066c4555af39006fd418",
+      "en_sha256": "af1c8d0f66fb347379472756bffd6f3c9afc10346415d30eeaea23fa5f46c5ac",
+      "origin": "ai"
+    },
     "dataList[key=D9505].texts[#0].speaker": {
       "pl": "Hong Lu",
       "kr_sha256": "2b369f13319577b09b369b2b7ac7848ec9782c844f41d033b3b0ad4ad1fd2233",
       "en_sha256": "ca223f8d41f5eb9fe1ea7acc081a865b03039d61ed9c0cd64158f880f9eab9a2",
+      "origin": "ai"
+    },
+    "dataList[key=D9505].texts[#0].text": {
+      "pl": "Widzę odrobinę mojego starego ja w Meursaulcie—zakopującego jego prawdziwe uczucia, ukrywającego je przed innymi... Lecz są różnice, myślę.",
+      "kr_sha256": "41537d9b4bad08f8c4a96b982facf4850bc173738677c4ea59bd1047f96478f8",
+      "en_sha256": "5a57bde9523de1db6cd991108213b9d4da2ecbb12cc471680a9ce8b0c71de190",
       "origin": "ai"
     },
     "dataList[key=D9505].texts[#1].speaker": {
@@ -132,10 +468,28 @@
       "en_sha256": "ca223f8d41f5eb9fe1ea7acc081a865b03039d61ed9c0cd64158f880f9eab9a2",
       "origin": "ai"
     },
+    "dataList[key=D9505].texts[#1].text": {
+      "pl": "W jakim stanie musi być jego serce, by kontynuować ruch mimo marności tego wszystkiego?",
+      "kr_sha256": "3bb8998c1ac1da613de733a95cabadd065b8c2649839835a597f7fb2cef862da",
+      "en_sha256": "1c81451d1b5381f44bfee54bf13c538ee3270563c21ee15cbbb4a60f081c8ee2",
+      "origin": "ai"
+    },
+    "dataList[key=D9505].texts[#2].text": {
+      "pl": "Prowadziłem dyskusję o Meursaulcie z Hong Lu.",
+      "kr_sha256": "9b70b68c48ab0dd31abec97c6452232f3b6df2cbc50989cda2440676dd63f5f1",
+      "en_sha256": "c5585a9066b0cf051e3b92ffb379350313b68e1190ff8ac1c5fd8c5bde6824be",
+      "origin": "ai"
+    },
     "dataList[key=D9506].texts[#0].speaker": {
       "pl": "Heathcliff",
       "kr_sha256": "bd7df81561966c0094b4e699fc9be526cbe1f5d1b0683ad4839658d69bf572ae",
       "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec",
+      "origin": "ai"
+    },
+    "dataList[key=D9506].texts[#0].text": {
+      "pl": "Wszystko gra, kolego? Nie sądzę, byś kiedykolwiek musiał się tak cofać, nawet wewnątrz tamtego piekielnego mięsnego pociągu.",
+      "kr_sha256": "607c79910ee34c15fa99580c4d09fe70c57337d8e3ca547ab28bf37234621b15",
+      "en_sha256": "282391486c32113453e04de2970f904071d779eceb71ea105f102144c450ad2a",
       "origin": "ai"
     },
     "dataList[key=D9506].texts[#1].speaker": {
@@ -144,10 +498,28 @@
       "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec",
       "origin": "ai"
     },
+    "dataList[key=D9506].texts[#1].text": {
+      "pl": "Wciąż pamiętam, jak się wierciłeś i miotałeś po ziemi, wrzeszcząc jak bardzo boli, a teraz nawet nie drgasz. Zawsze wszystko albo nic, co?",
+      "kr_sha256": "0417909136fba080ff9d639bb69684b8a5f98346f66c927fe139c360a39c916a",
+      "en_sha256": "67ad931e0c25aa3d98a840c05d43f8a37ce3d7c1b07d849438a91c3c00be9af7",
+      "origin": "ai"
+    },
+    "dataList[key=D9506].texts[#2].text": {
+      "pl": "Heathcliff stukał w moją zegarową głowę przez chwilę.",
+      "kr_sha256": "e176bbeeefd0ea7b76e83227585083a4fda3d5a60d8e6c4615d8c307fef2879f",
+      "en_sha256": "154944615c6edc74b5dc965ad6311890b9c4b68fbbeb469073797f1e557ff5c8",
+      "origin": "ai"
+    },
     "dataList[key=D9507].texts[#0].speaker": {
       "pl": "Ishmael",
       "kr_sha256": "c2074a2e5b6aa154dadc947a270215c99355a6f56e08a219d2acdb10a9e1f4e7",
       "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
+      "origin": "ai"
+    },
+    "dataList[key=D9507].texts[#0].text": {
+      "pl": "... Rozumiem, czemu nie mogłeś rzec nam o pętlach, ale hm...",
+      "kr_sha256": "42beb9aa419bd2a4b9b212e03a942827b97ecf01aa380832a35bbd7fb1b3f975",
+      "en_sha256": "16e45f2621b23eba142f73c6f9972a6afa1a877613fdf19f49e770e1a7413aad",
       "origin": "ai"
     },
     "dataList[key=D9507].texts[#1].speaker": {
@@ -156,10 +528,28 @@
       "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
       "origin": "ai"
     },
+    "dataList[key=D9507].texts[#1].text": {
+      "pl": "... Okej, ale czy <i>musiałeś</i> odprawić mnie tak za każdym pojedynczym razem? Wiem, że zadaję dużo pytań, ale to było, jakbyś po prostu nie chciał się zajmować—",
+      "kr_sha256": "78f915468e584e97c14aedf6ae20123fc6d6d833ee3bdee063abab7280dacfab",
+      "en_sha256": "08cde00e98b7917917a5125d5a3012ba655c4555b74eeb33c3de5cd84c41407a",
+      "origin": "ai"
+    },
+    "dataList[key=D9507].texts[#2].text": {
+      "pl": "Zgromiła mnie Ishmael.",
+      "kr_sha256": "949799d24667f80f23607a95a689da8c44f07d9fae21ed605182b23757e3d7d0",
+      "en_sha256": "24df604e378ded0b2b5b310370993ec2d1207543f02890d150cd3c9b8c8840e0",
+      "origin": "ai"
+    },
     "dataList[key=D9508].texts[#0].speaker": {
       "pl": "Rodion",
       "kr_sha256": "16d8c1c1b63831d5fec78cf40edb5f5faccd0b57ef22652ab7e97c63209ad18b",
       "en_sha256": "cdc363d53e27f293f3fe1d54db1fd9edf502feb4145e376ae79827225bc65143",
+      "origin": "ai"
+    },
+    "dataList[key=D9508].texts[#0].text": {
+      "pl": "Odstawiając poczucie, że coś straciłem przez psoty pamięci... Hej, nie byłem taki zły tutaj, co?",
+      "kr_sha256": "d2c6cf65ea01627506d8c314d37d44fa996424df62455f8dcf6dbb7d1cea68c0",
+      "en_sha256": "39c65c32e05727c06fa28cf56ec541eb0fb0ad55aa46e1451c1c835c60b5440c",
       "origin": "ai"
     },
     "dataList[key=D9508].texts[#1].speaker": {
@@ -168,10 +558,28 @@
       "en_sha256": "cdc363d53e27f293f3fe1d54db1fd9edf502feb4145e376ae79827225bc65143",
       "origin": "ai"
     },
+    "dataList[key=D9508].texts[#1].text": {
+      "pl": "Trochę bym chciała, żebym zrobiła tu więcej niż tylko jedno piętro, ale... hej, i tak byłam dość zwinna~ co?",
+      "kr_sha256": "59366a2d72b25ba22413eb170045ace4414da440d89b6c995b6ebd12838f469f",
+      "en_sha256": "a6e5f298ce36d217044d26be0c44647d888daa077074f244f030f715554b1274",
+      "origin": "ai"
+    },
+    "dataList[key=D9508].texts[#2].text": {
+      "pl": "Pochwaliłem Rodyę, która zdawała się dość zadowolona z siebie.",
+      "kr_sha256": "a4a20ad58813c2f4b1f71653fcd9fe86dbfbe1927f68f3d3af66fcb3f30c61e7",
+      "en_sha256": "fc85bd6372abecbedaf13b737b491cfab7a9d84943d719da91e42d2312594dae",
+      "origin": "ai"
+    },
     "dataList[key=D9509].texts[#0].speaker": {
       "pl": "Sinclair",
       "kr_sha256": "938bebd5a73c5f421d45abc111557826fcb011f6aa67416c4b1cc9ac689311a4",
       "en_sha256": "91249fea1f9a592b2a3f9d3effee7ed11e2155bf4fd6957d621d4b9827fad871",
+      "origin": "ai"
+    },
+    "dataList[key=D9509].texts[#0].text": {
+      "pl": "No... Ciekawe, jaka była jej sprawa? Ona faktycznie pomogła nam na końcu dnia, ale...",
+      "kr_sha256": "613750702c928d57f2f4ae0d8aafdd685d785e16dd523725e4480e34e3710682",
+      "en_sha256": "0d8914de131b33a8f6ff60bb37208065a29fcf11f1aff8291a602de95fcdc3f4",
       "origin": "ai"
     },
     "dataList[key=D9509].texts[#1].speaker": {
@@ -180,16 +588,40 @@
       "en_sha256": "91249fea1f9a592b2a3f9d3effee7ed11e2155bf4fd6957d621d4b9827fad871",
       "origin": "ai"
     },
+    "dataList[key=D9509].texts[#1].text": {
+      "pl": "... Czuję się jeszcze bardziej zadziwiony niż wtedy, gdy spotkałem Demiana.",
+      "kr_sha256": "11c75156e0c1d4d767d328d2740f5178d581eee99c00b0d82c3cfec174748b6d",
+      "en_sha256": "66db141197394e53fb17556461b7474698b88e4efaac8f975392ae008464677a",
+      "origin": "ai"
+    },
+    "dataList[key=D9509].texts[#2].text": {
+      "pl": "Sinclair wciąż zdaje się ciekawy damy ze Źródła.",
+      "kr_sha256": "87487a610f20b116fc08263bbd8f23fc563b68660b5bda052159f37d77126b8e",
+      "en_sha256": "f53e625c2f54e6c3a579da3a11a4b2be340aa06d47bd9ed19f23bc9bc8ebbcba",
+      "origin": "ai"
+    },
     "dataList[key=D9510].texts[#0].speaker": {
       "pl": "Outis",
       "kr_sha256": "6a7b35722f0200adb7ccbb1f8997effef21a975f24c21be3e870cf1d5ff5ca78",
       "en_sha256": "1a902be05b7a935924efad11e5354b78977bce10f07d091c8f12bca89dcfd497",
       "origin": "ai"
     },
+    "dataList[key=D9510].texts[#0].text": {
+      "pl": "Wyrabialiście znakomitą robotę do tej pory, mimo wymagających okoliczności.",
+      "kr_sha256": "51ff6c4d6b87ac8b5ebb27bf4c9e55c0f6f267e8f6996a07e1f3d07d6e289944",
+      "en_sha256": "512f3792589a67815df0038a6a21721121676253ac294fa02e4c9d221c8d5b2d",
+      "origin": "ai"
+    },
     "dataList[key=D9510].texts[#1].speaker": {
       "pl": "Outis",
       "kr_sha256": "6a7b35722f0200adb7ccbb1f8997effef21a975f24c21be3e870cf1d5ff5ca78",
       "en_sha256": "1a902be05b7a935924efad11e5354b78977bce10f07d091c8f12bca89dcfd497",
+      "origin": "ai"
+    },
+    "dataList[key=D9510].texts[#1].text": {
+      "pl": "Nie oczekiwałbym mniej od naszego Executive Managera.",
+      "kr_sha256": "9b17d53e09e031aae2410da9397f2aaeea521ef258bdc1f67bb1a48a11233002",
+      "en_sha256": "0485c4f20196bb0befd705f6d337cf5104a6a37b9c65ebf238e3394ae0abbf79",
       "origin": "ai"
     },
     "dataList[key=D9511].texts[#0].speaker": {
@@ -492,10 +924,22 @@
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
       "origin": "ai"
     },
+    "dataList[key=DRSC01_C2].texts[#0].text": {
+      "pl": "Właśnie, gdy mieliśmy wyjść z powrotem na zewnątrz po umarciu po raz n-ty, głos nas zatrzymał.",
+      "kr_sha256": "59519fc4c0552d6808dc56fbf6d5d85ab45852de88060a25b24f19e2673d16d1",
+      "en_sha256": "fb13d64a9f5a5b06b3788b6ef21f0ad3ceba28f2a902fa7ea753564e32cf7fab",
+      "origin": "ai"
+    },
     "dataList[key=DRSC01_C2].texts[#1].speaker": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
       "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
+      "origin": "ai"
+    },
+    "dataList[key=DRSC01_C2].texts[#1].text": {
+      "pl": "... Jest... łatwiejsza droga. Czy chcecie... ją wziąć?",
+      "kr_sha256": "d62f8d564690580c86cb7394450cab58e0a951bb71521caa23dc617cb1d68ebc",
+      "en_sha256": "a9945e01b09ae2e82596c90093d39a01d728d87b032dfb41df6f7c2ef541a6d1",
       "origin": "ai"
     },
     "dataList[key=DRSC01_C2].texts[#2].speaker": {
@@ -504,16 +948,34 @@
       "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
       "origin": "ai"
     },
+    "dataList[key=DRSC01_C2].texts[#2].text": {
+      "pl": "Będzie bezpiecznie... jeśli zatonicie...",
+      "kr_sha256": "68cea5472e44d10f3aee71ba5707392d52e4238dae8d9a2efe3440330692c660",
+      "en_sha256": "1fc7e2cc813f59dff3cc668dfc0aef1b708c60a6e99cfcf42a0878377fabfa7a",
+      "origin": "ai"
+    },
     "dataList[key=DRSC02_C2].texts[#0].speaker": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
       "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
       "origin": "ai"
     },
+    "dataList[key=DRSC02_C2].texts[#1].text": {
+      "pl": "Kobieta w błękicie owinęła szal wokół Meursaulta.",
+      "kr_sha256": "1c896ad83bde19bb79ee34cbf0b4a30cefe63d3fad2b2fcc67eae833d58c0ae1",
+      "en_sha256": "46a6ef655f130633b03766f8f5a3b9a42b85cd0c8f1819dfdf058f9ab621f34c",
+      "origin": "ai"
+    },
     "dataList[key=DRSC03_C2].texts[#0].speaker": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
       "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
+      "origin": "ai"
+    },
+    "dataList[key=DRSC03_C2].texts[#0].text": {
+      "pl": "Ból... nie zmieni się... i będzie cichy...",
+      "kr_sha256": "8dec978265b35ceb3d87b5af55b40c16d3767e8019b06a219d100a8123487ed6",
+      "en_sha256": "d430755567925240654ab29b6cfbd8466cf929fb496f5e1afc28f45f23fb8b43",
       "origin": "ai"
     },
     "dataList[key=DRSC10_C2].texts[#0].speaker": {
@@ -534,10 +996,22 @@
       "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
       "origin": "ai"
     },
+    "dataList[key=DRSC12_C2].texts[#1].text": {
+      "pl": "Kobieta w błękicie owinęła szal wokół Meursaulta.",
+      "kr_sha256": "1c896ad83bde19bb79ee34cbf0b4a30cefe63d3fad2b2fcc67eae833d58c0ae1",
+      "en_sha256": "46a6ef655f130633b03766f8f5a3b9a42b85cd0c8f1819dfdf058f9ab621f34c",
+      "origin": "ai"
+    },
     "dataList[key=DRSC13_C2].texts[#0].speaker": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
       "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
+      "origin": "ai"
+    },
+    "dataList[key=DRSC13_C2].texts[#0].text": {
+      "pl": "Ból... nie zmieni się... i będzie cichy...",
+      "kr_sha256": "8dec978265b35ceb3d87b5af55b40c16d3767e8019b06a219d100a8123487ed6",
+      "en_sha256": "d430755567925240654ab29b6cfbd8466cf929fb496f5e1afc28f45f23fb8b43",
       "origin": "ai"
     }
   }

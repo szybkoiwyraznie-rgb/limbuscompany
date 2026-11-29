@@ -4074,6 +4074,12 @@
       "en_sha256": "ac49a41e6e7cce01ef40d2f0589fc427d9ab14a1c0e55298216f48034d359da6",
       "origin": "ai"
     },
+    "dataList[key=D-3505].texts[#0].text": {
+      "pl": "Skóra nasiąknięta olejem wysycha.",
+      "kr_sha256": "b1bcfcd2368d14d31f999b59e6b738e9730f4693003cd64802dc4fd2c80d3bcf",
+      "en_sha256": "4024ecc27b6a09a66c4cf8f788745c9821bfaaecbab00e94a347757846692916",
+      "origin": "ai"
+    },
     "dataList[key=D-PB-CONTROLLER].texts[#0].speaker": {
       "pl": "Nadzorca",
       "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
@@ -4182,16 +4188,94 @@
       "en_sha256": "ac49a41e6e7cce01ef40d2f0589fc427d9ab14a1c0e55298216f48034d359da6",
       "origin": "ai"
     },
+    "dataList[key=SO-3123_B].texts[#0].text": {
+      "pl": "Skóra nasiąknięta olejem wysycha.",
+      "kr_sha256": "b1bcfcd2368d14d31f999b59e6b738e9730f4693003cd64802dc4fd2c80d3bcf",
+      "en_sha256": "4024ecc27b6a09a66c4cf8f788745c9821bfaaecbab00e94a347757846692916",
+      "origin": "ai"
+    },
+    "dataList[key=SO-3300].texts[#0].text": {
+      "pl": "Głosy zdołają być słyszane wśród przechodzących cieni.",
+      "kr_sha256": "03c83f5d1318a016c3c38d0a54894a7df2055b33c0d7d52bdec65f0f6aa4ad29",
+      "en_sha256": "6a93abaad6006307dd9e4d207c7c6b21fd4ee9957d905456bd11f3c34c06dc29",
+      "origin": "ai"
+    },
     "dataList[key=SO-3300].texts[#1].speaker": {
       "pl": "Niecierpliwy Klient",
       "kr_sha256": "4e0eeecde16ba3bcdf2f34f43b00f611710687029d7f0e84a4d636b2eda82d91",
       "en_sha256": "4499ec5f85f33b07122d0771648cd3296c0746bd5cfd782e9c7dccdbf8975f19",
       "origin": "ai"
     },
+    "dataList[key=SO-3300].texts[#1].text": {
+      "pl": "Jak daleko zajdziecie przez jedną biedną skórę?",
+      "kr_sha256": "bbcce9842a13a34ff1d43fad2c997c94ffb6d36c8fa2c6353d77a368898354cc",
+      "en_sha256": "d1dbbea17416a7114d80b571eeb1e57f48e642edc92546492533a71ee46ec44f",
+      "origin": "ai"
+    },
     "dataList[key=SO-3300].texts[#2].speaker": {
       "pl": "Niecierpliwy Klient",
       "kr_sha256": "4e0eeecde16ba3bcdf2f34f43b00f611710687029d7f0e84a4d636b2eda82d91",
       "en_sha256": "4499ec5f85f33b07122d0771648cd3296c0746bd5cfd782e9c7dccdbf8975f19",
+      "origin": "ai"
+    },
+    "dataList[key=SO-3300].texts[#2].text": {
+      "pl": "Pora zaraz się zmieni i i tak mamy się przenieść na górę... czy nie możemy przynieść jakiejkolwiek starej skóry?",
+      "kr_sha256": "b3616288e8c903ac65ced6399ac6a25e0841274df158f635d00457d53deb595e",
+      "en_sha256": "d8fa9269829dbeb535b04512bd09fc1adec7b89ee404ea6cd59c775db310b9ac",
+      "origin": "ai"
+    },
+    "dataList[key=SO-3300].texts[#3].speaker": {
+      "pl": "Nieugięty Klient",
+      "kr_sha256": "3d8d2944c688afcf1007c2098e4086cc4e7874c9b6f88d88613684901b460f32",
+      "en_sha256": "152226f269be6bfa1505fedab5e29959c4de7bbc3e8b12d08cf0e0bb3506472f",
+      "origin": "ai"
+    },
+    "dataList[key=SO-3300].texts[#3].text": {
+      "pl": "Nie. Zdecydowanie nie.",
+      "kr_sha256": "5250ade598cf6e60be59e9c1e44b1fc987e187b27a883e79be5298c1deb502f5",
+      "en_sha256": "2d63af974c20eb9d34efad39965a000de30c24e6643ac3c4d583f40405e62ed9",
+      "origin": "ai"
+    },
+    "dataList[key=SO-3300].texts[#4].speaker": {
+      "pl": "Nieugięty Klient",
+      "kr_sha256": "3d8d2944c688afcf1007c2098e4086cc4e7874c9b6f88d88613684901b460f32",
+      "en_sha256": "152226f269be6bfa1505fedab5e29959c4de7bbc3e8b12d08cf0e0bb3506472f",
+      "origin": "ai"
+    },
+    "dataList[key=SO-3300].texts[#4].text": {
+      "pl": "Im bardziej rozbijasz skórę... tym bardziej ona formuje się do ciebie.",
+      "kr_sha256": "c994d664bd52883c896475ea8cfd769b3ac765c50ea48f34355326e54a92445f",
+      "en_sha256": "339265a5fd70323fcdc54bf1fadb5130df41490c6e285c55850f78e104c110f3",
+      "origin": "ai"
+    },
+    "dataList[key=SO-3300].texts[#5].speaker": {
+      "pl": "Nieugięty Klient",
+      "kr_sha256": "3d8d2944c688afcf1007c2098e4086cc4e7874c9b6f88d88613684901b460f32",
+      "en_sha256": "152226f269be6bfa1505fedab5e29959c4de7bbc3e8b12d08cf0e0bb3506472f",
+      "origin": "ai"
+    },
+    "dataList[key=SO-3300].texts[#5].text": {
+      "pl": "Kolor, zagięcia, nawet sposób, w jaki się porusza... wszystko zaczyna iść po mnie!",
+      "kr_sha256": "23d2605d8fd86b0aa8f1b0bc815080f88b6cbf5af24e21f03be37f126fb538ae",
+      "en_sha256": "9e35a7097ae15740f1cbfcf1d34479f36ccab89ca30f8e7a2aaa9216cde19038",
+      "origin": "ai"
+    },
+    "dataList[key=SO-3300].texts[#6].speaker": {
+      "pl": "Nieugięty Klient",
+      "kr_sha256": "3d8d2944c688afcf1007c2098e4086cc4e7874c9b6f88d88613684901b460f32",
+      "en_sha256": "152226f269be6bfa1505fedab5e29959c4de7bbc3e8b12d08cf0e0bb3506472f",
+      "origin": "ai"
+    },
+    "dataList[key=SO-3300].texts[#6].text": {
+      "pl": "Tamte skóry... nie zostały rozbite do mnie.",
+      "kr_sha256": "b2f91646c753975366324c9ad42de0b3823f0ebec2e1bc233c0cd359db86f372",
+      "en_sha256": "9b767d56aeed2fd9635fedabdd6288ad8b842dcd335576c769f124923837084c",
+      "origin": "ai"
+    },
+    "dataList[key=SO-3301].texts[#0].text": {
+      "pl": "Mglista sylwetka klienta wciąż raczy w tym samym miejscu.",
+      "kr_sha256": "d76c53a9e41530f49764373e226858423028b62d526f4ac987ef103421cf75fa",
+      "en_sha256": "806dd84287f15e0aaf737ba210185542f2c625c216d57b280667c0810ed5bb6b",
       "origin": "ai"
     }
   }
