@@ -354,10 +354,22 @@
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
       "origin": "ai"
     },
+    "dataList[key=D4512].texts[#6].text": {
+      "pl": "Kierownik chciałby wiedzieć, czy jesteś jedynym ocalałym.",
+      "kr_sha256": "85e9b32fc3b44e77a9b6ab10941409547aa644ccae356ea80dded1cafc55e8ed",
+      "en_sha256": "b05cf5a9f45046e92e3139be837fc89cd8043e13f29619c289d0674b1dc1d7dc",
+      "origin": "ai"
+    },
     "dataList[key=D4512].texts[#7].speaker": {
       "pl": "Kanapa?",
       "kr_sha256": "5b84f9be98bc0882d284c11c9b88f56e4a50416e3e48d3d6a3e2725c944cbb01",
       "en_sha256": "89ba3a1000a1fcd42440d23c01f6659fc7c680cdb4a9f638879eb1bc4f8b559e",
+      "origin": "ai"
+    },
+    "dataList[key=D4512].texts[#7].text": {
+      "pl": "Oh tak, bo wybrałem swego kupca. I miałem wiele do omówienia ze słońcem, także.",
+      "kr_sha256": "f8b469fdfd94ec8b5c961fdf4c5532419e1619baecf1329b02fe337d02c5299e",
+      "en_sha256": "8f2be73d8747a4e29f582d3e65a5f6a6733f22c00537efce6797da56c7beaf6f",
       "origin": "ai"
     },
     "dataList[key=D4512].texts[#8].speaker": {
@@ -366,10 +378,34 @@
       "en_sha256": "89ba3a1000a1fcd42440d23c01f6659fc7c680cdb4a9f638879eb1bc4f8b559e",
       "origin": "ai"
     },
+    "dataList[key=D4512].texts[#8].text": {
+      "pl": "Ona ma bardzo wysokie nadzieje w was, drodzy obcy.",
+      "kr_sha256": "92d909524ec7676e460fc3a701c2f9848df8b12a8d542c2c7e98b5c489246da6",
+      "en_sha256": "865885902bf79d76b4c7761f10efcd2473114c667b24223311a42aa33bd975f1",
+      "origin": "ai"
+    },
     "dataList[key=D4512].texts[#9].speaker": {
       "pl": "Hong Lu",
       "kr_sha256": "2b369f13319577b09b369b2b7ac7848ec9782c844f41d033b3b0ad4ad1fd2233",
       "en_sha256": "ca223f8d41f5eb9fe1ea7acc081a865b03039d61ed9c0cd64158f880f9eab9a2",
+      "origin": "ai"
+    },
+    "dataList[key=D4512].texts[#9].text": {
+      "pl": "„Ona”... jak w słońcu? Mówisz o pani Carmen?",
+      "kr_sha256": "43f55fcd1861e9c154ed98d5fc230aeeff6b3db31950d4ce46855ae268bc8ebb",
+      "en_sha256": "2e8ce65ef8803ff6258912035b9407291fda7392aba5646a8ef299d8bec86c23",
+      "origin": "ai"
+    },
+    "dataList[key=D4513].texts[#0].text": {
+      "pl": "Droga torebka, lecz jest pusta wewnątrz.",
+      "kr_sha256": "3c2a243c80398e20d8a2ac8dea4375a4673fb529d80f7089cd60a0fdd39aec17",
+      "en_sha256": "73228613463d53edc5b80edd4ce1a89d2aae912875f5e8bcbaebb689fa9939b5",
+      "origin": "ai"
+    },
+    "dataList[key=D4513].texts[#1].text": {
+      "pl": "Wartość torby nie zdeterminuje wartości tego, co leży wewnątrz, zdaje się.",
+      "kr_sha256": "80b7c74c0ce2ea4fee23733cb9f95e8f4bfee35b83c80b2af03efb9ab057cfd2",
+      "en_sha256": "040bf7250817f2e5291f3171fb7b5f8a84636898e7574eafe2ff5b8d1b21533e",
       "origin": "ai"
     },
     "dataList[key=D4514].texts[#0].speaker": {
@@ -378,16 +414,34 @@
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
       "origin": "ai"
     },
+    "dataList[key=D4514].texts[#0].text": {
+      "pl": "<Renée...>",
+      "kr_sha256": "ae1d0c3f2923016d12f304fc12538fd3993c3d5b5d10f4a9083d148b0a8955c8",
+      "en_sha256": "ca6deb43d07c84a72d05dd523dc08ba2a8b664633cdaf809ff1a1f37226791e2",
+      "origin": "ai"
+    },
     "dataList[key=D4514].texts[#10].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
       "origin": "ai"
     },
+    "dataList[key=D4514].texts[#10].text": {
+      "pl": "... To, co szeptało słońce, było zupełnie zbieżne z tym, czego chciałem, Kierowniku.",
+      "kr_sha256": "fa08fd034dc0f2922e27be9df52cd86c23d9883f4b4d7678ef3802ed8bb0e55f",
+      "en_sha256": "98fa204ead34d6ea16f2b0a224b5ba73e18071ac43014208b41b17120ead0d33",
+      "origin": "ai"
+    },
     "dataList[key=D4514].texts[#11].speaker": {
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
+    "dataList[key=D4514].texts[#11].text": {
+      "pl": "<Wtedy... co czyni to tak irytującym?>",
+      "kr_sha256": "7daed1bf17e954d9d85efc213feedc8eb890a638872163faaa172811d7ee91ab",
+      "en_sha256": "e529b02b55b7dfeaf3860e2e1fe9f986fd5597026dfc74a90681d3f0ece122fc",
       "origin": "ai"
     },
     "dataList[key=D4514].texts[#12].speaker": {
@@ -402,10 +456,28 @@
       "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069",
       "origin": "ai"
     },
+    "dataList[key=D4514].texts[#13].text": {
+      "pl": "Meursault zamilkł, pogrążając się głębiej w myślach, jakby nie mógł już zmusić się do kontynuowania.",
+      "kr_sha256": "e75e63458288295ec682df6804e5107e4ca43d2750dc45fd31d5644c63f636cc",
+      "en_sha256": "b2189da13d1d448b76bb95d93cbd9336af776525507b7a2a9e06a6491b8bc35d",
+      "origin": "ai"
+    },
+    "dataList[key=D4514].texts[#14].text": {
+      "pl": "Prawie jakby coś go przerażło.",
+      "kr_sha256": "9ad5f5768b9d9c1c406e50194c4e6a316ef560afcb24b7db33bc3603650866c0",
+      "en_sha256": "72dfea710c7aa92e7f56d4e98303d51849de7132b3d03849186b10604b377976",
+      "origin": "ai"
+    },
     "dataList[key=D4514].texts[#15].speaker": {
       "pl": "Renée",
       "kr_sha256": "28ef9f3c1a3f612d8e062ee74fa460a5c3587ed4fd2f3a9e3e29e2a642a22751",
       "en_sha256": "6e39a5fbc296fb6c9e665cd4a7779947f218d98e72dbb3c4bb9d9183df2eb353",
+      "origin": "ai"
+    },
+    "dataList[key=D4514].texts[#15].text": {
+      "pl": "Udacie na 5F?",
+      "kr_sha256": "e5a8f114f806a0f3b60ab4449e29467495a98a7bf3760d4f0faa107f6395d707",
+      "en_sha256": "10f8152961c477571b62f40f34bf9f89f36a4781dcb89f6c1ee03a3d863542ce",
       "origin": "ai"
     },
     "dataList[key=D4514].texts[#16].speaker": {
@@ -414,10 +486,22 @@
       "en_sha256": "ca223f8d41f5eb9fe1ea7acc081a865b03039d61ed9c0cd64158f880f9eab9a2",
       "origin": "ai"
     },
+    "dataList[key=D4514].texts[#16].text": {
+      "pl": "Tak. Musimy wspiąć się wyżej.",
+      "kr_sha256": "7c6248240b3e8e4c458d4861859d7b864dcf791f5b6b34ee9e21f6af48337ec0",
+      "en_sha256": "9ea0944509132e5cf060e12cc9793e008ecde4db1618b2f0bbfa486edc3aa7a1",
+      "origin": "ai"
+    },
     "dataList[key=D4514].texts[#17].speaker": {
       "pl": "Renée",
       "kr_sha256": "28ef9f3c1a3f612d8e062ee74fa460a5c3587ed4fd2f3a9e3e29e2a642a22751",
       "en_sha256": "6e39a5fbc296fb6c9e665cd4a7779947f218d98e72dbb3c4bb9d9183df2eb353",
+      "origin": "ai"
+    },
+    "dataList[key=D4514].texts[#17].text": {
+      "pl": "5F... to tam Rouge urządziły sobie dom. To tam pożerają dom towarowy... kawałek po kawałku.",
+      "kr_sha256": "e8a594ff87d3a4f612bb3f79ce5f4700103c979f5921a88623466d9b22668962",
+      "en_sha256": "bc9c293173717ab0379f122f8b91eb8f33e83dc4ef838fdd9930a02ee6a9a11c",
       "origin": "ai"
     },
     "dataList[key=D4514].texts[#18].speaker": {
@@ -426,10 +510,22 @@
       "en_sha256": "6e39a5fbc296fb6c9e665cd4a7779947f218d98e72dbb3c4bb9d9183df2eb353",
       "origin": "ai"
     },
+    "dataList[key=D4514].texts[#18].text": {
+      "pl": "Mam nadzieję, że zdołacie przejść przez nie... i znaleźć drogę na wyższe piętra.",
+      "kr_sha256": "b154dbe0b80a4cac3164d4e268a40c0ced921110d8aa3eb550d82bba00fa1ce6",
+      "en_sha256": "8edb13821b0b082c849180f822476189f7e1b57d85198f99d22a43aa61b8f9d0",
+      "origin": "ai"
+    },
     "dataList[key=D4514].texts[#1].speaker": {
       "pl": "Renée",
       "kr_sha256": "28ef9f3c1a3f612d8e062ee74fa460a5c3587ed4fd2f3a9e3e29e2a642a22751",
       "en_sha256": "6e39a5fbc296fb6c9e665cd4a7779947f218d98e72dbb3c4bb9d9183df2eb353",
+      "origin": "ai"
+    },
+    "dataList[key=D4514].texts[#1].text": {
+      "pl": "Ah... dotarliście już aż tak daleko.",
+      "kr_sha256": "fa0763a2e14954fc3cf5bdacdd0b8aae771dc2c9ba52cad8fd01a5642cd667ff",
+      "en_sha256": "063c8628da2b34554f106a1a970bf8ef69f6378b5f7bbe6d3d04ff554831b093",
       "origin": "ai"
     },
     "dataList[key=D4514].texts[#2].speaker": {
@@ -438,10 +534,22 @@
       "en_sha256": "6e39a5fbc296fb6c9e665cd4a7779947f218d98e72dbb3c4bb9d9183df2eb353",
       "origin": "ai"
     },
+    "dataList[key=D4514].texts[#2].text": {
+      "pl": "Zdaje się, że nie długo zanim zdołamy się trochę opalać.",
+      "kr_sha256": "dcd3b0e6963dc4786018c28f67bf7636399251fe16bd8111a5cb807630d37986",
+      "en_sha256": "65eb82b516467448f30b2d744ef0d6b266d67b5d1bd60b7151d9b5e06a4172d8",
+      "origin": "ai"
+    },
     "dataList[key=D4514].texts[#3].speaker": {
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
+    "dataList[key=D4514].texts[#3].text": {
+      "pl": "<Carmen—znaczy, słońce... czego dokładnie ono chce?>",
+      "kr_sha256": "6c41e22f732515cf91ed47401d629a811e2ae2888f9114a9e6e5d6e220b4e880",
+      "en_sha256": "1b7bbe9d7b73856ecdcb60d854a7b011a19797521d85b57ec6d6809b5c02fdfe",
       "origin": "ai"
     },
     "dataList[key=D4514].texts[#4].speaker": {
@@ -450,10 +558,22 @@
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
       "origin": "ai"
     },
+    "dataList[key=D4514].texts[#4].text": {
+      "pl": "Pragniemy wiedzieć... czego chce słońce.",
+      "kr_sha256": "689f20a2016ed17d4406d7bf7b06abd3a06184d8ec0f182024c152ede109e36a",
+      "en_sha256": "9a2a484c36b85b70104d65bb6e42724f76a66003c355b468c1095ae201994298",
+      "origin": "ai"
+    },
     "dataList[key=D4514].texts[#5].speaker": {
       "pl": "Renée",
       "kr_sha256": "28ef9f3c1a3f612d8e062ee74fa460a5c3587ed4fd2f3a9e3e29e2a642a22751",
       "en_sha256": "6e39a5fbc296fb6c9e665cd4a7779947f218d98e72dbb3c4bb9d9183df2eb353",
+      "origin": "ai"
+    },
+    "dataList[key=D4514].texts[#5].text": {
+      "pl": "Co za dziwna rzecz do zapytania. Słońce... chce jedynie tego, czego <i>my</i> chcemy.",
+      "kr_sha256": "c7e6d731e9d53162c7ced73f18171f8aa1158dd87c1fc507e616635828c3a3bf",
+      "en_sha256": "a2b150b7369865cbfb71b2317f1a0febf408b3e2c4c7d636934bd3954349a1ec",
       "origin": "ai"
     },
     "dataList[key=D4514].texts[#6].speaker": {
@@ -462,10 +582,34 @@
       "en_sha256": "6e39a5fbc296fb6c9e665cd4a7779947f218d98e72dbb3c4bb9d9183df2eb353",
       "origin": "ai"
     },
+    "dataList[key=D4514].texts[#6].text": {
+      "pl": "Nawet gdy światło z nami się nie zgadza, tak długo, jak nasze życzenie i emocja są szczere... przychodzi do tego, by chcieć tego, czego my chcemy.",
+      "kr_sha256": "ce749e086d6016daa128a48cdc81b225459b91db106b0a5a0eef1e8866bc948e",
+      "en_sha256": "8353b8dcc44d4e7eceb78d19bb44eeea53be0a9ce36b9de9ee173c020846b4e8",
+      "origin": "ai"
+    },
     "dataList[key=D4514].texts[#7].speaker": {
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
+    "dataList[key=D4514].texts[#7].text": {
+      "pl": "<Jeśli tak jest, Meursault...>",
+      "kr_sha256": "b62fce88dfb68b5c6aa27bae16e8d874d095f5bbec28c70d448b533eb3c88773",
+      "en_sha256": "392b46a11c8195adb144ffb1ad831b39a1bd203dc5869fd8235bb1d54c5e77a5",
+      "origin": "ai"
+    },
+    "dataList[key=D4514].texts[#8].text": {
+      "pl": "Meursault mówił, że słońce było gadatliwe. Irytująco tak.",
+      "kr_sha256": "7b2d3705f98f397328e7b0861f0788c3ece9695521701520ac5a612e134c892c",
+      "en_sha256": "f2471490b0fa13c8e4e615526187d3df3c3e6f41994f4813dbb1fbb7f7762016",
+      "origin": "ai"
+    },
+    "dataList[key=D4514].texts[#9].text": {
+      "pl": "Zwykle, takie są sorty słów, których ludzie używają, gdy coś nie pasuje temu, co myślą...",
+      "kr_sha256": "01e9dfc4d6138a20be0d642c85eed18c5821b1fc3d567085a91d882ab9dffa93",
+      "en_sha256": "79550681882bab9f5d3d8c91c9bd3d5e8f75932b180766e4969071b778d710c1",
       "origin": "ai"
     },
     "dataList[key=D4515].texts[#0].speaker": {
@@ -474,10 +618,22 @@
       "en_sha256": "1ce9931b86f46efa9c961becdefa9cb95420b0ef21e8032c2f123e25ad1cde65",
       "origin": "ai"
     },
+    "dataList[key=D4515].texts[#0].text": {
+      "pl": "Wkrótce wszyscy powrócimy do naszych domów—z wyjątkiem Karmazynowego Boga.",
+      "kr_sha256": "8569b21ebe8a9a7b830fe9c2a51655083b470a13419712b10f83d21a016969a3",
+      "en_sha256": "024f90fbf4994e104389447121f2bf037c30425f345f88978f05a7aa2dc8d472",
+      "origin": "ai"
+    },
     "dataList[key=D4515].texts[#1].speaker": {
       "pl": "Le Néant",
       "kr_sha256": "cfb611d656410c2ac6122c360bcc4c441eda41edaf337ac19ab26fc064d6cc5c",
       "en_sha256": "1ce9931b86f46efa9c961becdefa9cb95420b0ef21e8032c2f123e25ad1cde65",
+      "origin": "ai"
+    },
+    "dataList[key=D4515].texts[#1].text": {
+      "pl": "Wdzięczni jesteśmy wam ze wszystkiego, obcy.",
+      "kr_sha256": "8191a49628bd7aef0b6006b640ebf5455857d7cd6278acf56c8ac01443aa778e",
+      "en_sha256": "67952e92dc573610820eebeb9f908da612b1ed11f98619d668f207ced32cdcb3",
       "origin": "ai"
     }
   }
