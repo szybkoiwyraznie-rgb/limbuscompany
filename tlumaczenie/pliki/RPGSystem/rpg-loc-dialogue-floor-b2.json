@@ -3288,6 +3288,36 @@
       "en_sha256": "6a9e6d305e2f87c7110241ce21227a7356af2bb3020f4e22136c77bdd2db7a9c",
       "origin": "ai"
     },
+    "dataList[key=D20200250].texts[#0].text": {
+      "pl": "... Nie zdołam zrobić dla was niczego, jeśli nie macie biletu z numerem.",
+      "kr_sha256": "24e7a4c3fe32e53f7aa6e4a9a69cc1e8bc14e3938bf222748514a45e6003569c",
+      "en_sha256": "82b7cf7b455d9638a3055386d949215980ddd260024567764d1f10adb1fe9446",
+      "origin": "ai"
+    },
+    "dataList[key=D20200450].texts[#0].speaker": {
+      "pl": "Kolejkujący Klient",
+      "kr_sha256": "1cce1169ee1b766b4487dbfa7dfc06459d92c1dc5b4f5d80a3ef104ca5acab2f",
+      "en_sha256": "2c3b785e311321dc799bf8deb4cdd3037d8ea3dd96634f9a626d76525b70fc2e",
+      "origin": "ai"
+    },
+    "dataList[key=D20200450].texts[#0].text": {
+      "pl": "Nawet nie myślcie o wchodzeniu w kolejkę...",
+      "kr_sha256": "cb1a859698b5af5be4a0f4e86e2ff9b3bf4ed1673ed35db568eea692595dd595",
+      "en_sha256": "b2f581a94ee26936d72e89e0e016b66260bb746f7a7118d4d9d4d05b7de0b4f8",
+      "origin": "ai"
+    },
+    "dataList[key=D20200550].texts[#0].speaker": {
+      "pl": "Kolejkujący Klient",
+      "kr_sha256": "1cce1169ee1b766b4487dbfa7dfc06459d92c1dc5b4f5d80a3ef104ca5acab2f",
+      "en_sha256": "2c3b785e311321dc799bf8deb4cdd3037d8ea3dd96634f9a626d76525b70fc2e",
+      "origin": "ai"
+    },
+    "dataList[key=D20200550].texts[#0].text": {
+      "pl": "Jak długo tu jestem...? Zgubiłem rachubę...",
+      "kr_sha256": "5a5c1aaf11a51c7c3a0e446e8607ddcfb772056436b5c3b89b3962ff9cb38125",
+      "en_sha256": "968ae64ed5e24196747cfeab67c49d2a0d670902015fadded2bde124a8be8dcb",
+      "origin": "ai"
+    },
     "dataList[key=D20200650].texts[#0].speaker": {
       "pl": "Naked",
       "kr_sha256": "2fc9eb57b6a0d1a1b384d1a13291bba7c882a5d247a6fcd7f3f6284c6f839f22",
@@ -3300,16 +3330,40 @@
       "en_sha256": "85794effd6e85e5612a80a6fcbf2e613e534500eb2ca2f312bd16c76f44082bf",
       "origin": "ai"
     },
+    "dataList[key=D20201550].texts[#0].text": {
+      "pl": "Jestem teraz zajęty. Muszę skończyć to, zanim kolor zacznie się zmieniać.",
+      "kr_sha256": "dbd7e390f32822620667621ddf3b5917c11d9796cf59591d3278a561b4ec9215",
+      "en_sha256": "bdbc1985fae418d5c8569b51008db9d9ecb7278f2715c45ca3d7bccb2c38d89a",
+      "origin": "ai"
+    },
     "dataList[key=D20201560].texts[#0].speaker": {
       "pl": "Paleta",
       "kr_sha256": "8fd7bf321f4cb1420582365f54f6daa1ac232e29d435d31c240bdd76171dda13",
       "en_sha256": "85794effd6e85e5612a80a6fcbf2e613e534500eb2ca2f312bd16c76f44082bf",
       "origin": "ai"
     },
+    "dataList[key=D20201560].texts[#0].text": {
+      "pl": "Au...!",
+      "kr_sha256": "9d3ad6487828d3c7ee453cb1cc643f2fe776539296d3ce7bbc7805e60453e4df",
+      "en_sha256": "31aa4ad0ebe23e02b5b8494fe38f158c2c633de3cf80c9db6cf6001204565f8a",
+      "origin": "ai"
+    },
     "dataList[key=D20201560].texts[#1].speaker": {
       "pl": "Putty",
       "kr_sha256": "4ff97d99c8605be8f3de3ca9fbee9eeae2f35397dd1436167f7aa7fcd01e55d6",
       "en_sha256": "9b5fdd443bbeeaa19405d20abfd7866b4a65cd4e82b82f50e68f6a4a53c40a76",
+      "origin": "ai"
+    },
+    "dataList[key=D20202150].texts[#0].text": {
+      "pl": "Tkaniny, które zwisają tutaj, są jaskrawe—odznaczają się pośród nudnej palety pozostałych ubrań w tym obszarze.",
+      "kr_sha256": "32d50f02c69ef0defd732a243e78fb010a4abcde5d97c9d766fc651a3ae55be7",
+      "en_sha256": "590f2eeaca94c7ce330dc37342d2b2e2a342357f44a36a962ec2b55618702e8d",
+      "origin": "ai"
+    },
+    "dataList[key=D20202150].texts[#1].text": {
+      "pl": "Ktoś włożył całkiem dużo pieczołowitości w zebranie tych tutaj.",
+      "kr_sha256": "45af468b86999770082c6814e0a383d1e3a542754f690073a2201e22ed1cf6e2",
+      "en_sha256": "9c4529f55f9779b223327bde81525453b9eefd661144093bca47feaaa141f668",
       "origin": "ai"
     },
     "dataList[key=D20202250].texts[#0].speaker": {
@@ -3324,10 +3378,40 @@
       "en_sha256": "9b5fdd443bbeeaa19405d20abfd7866b4a65cd4e82b82f50e68f6a4a53c40a76",
       "origin": "ai"
     },
+    "dataList[key=D20202850].texts[#0].text": {
+      "pl": "Stoją w kolejce, czekając swojej kolejności.",
+      "kr_sha256": "d1871ded36317d99e96dff8eeed7e06cd9d0ddeb4f7fce533c170ceb5366eee4",
+      "en_sha256": "6d05fb3f30cb4e4354f8bcbbf5b1033b9fdccc3eb91c5c71e2c4acc2e2dc8ec2",
+      "origin": "ai"
+    },
+    "dataList[key=D20220301].texts[#0].text": {
+      "pl": "Linia malutkich klientów czeka przed nami. Prawdopodobnie ukłują nas tymi igłami, jeśli spróbujemy się przycisnąć obok.",
+      "kr_sha256": "f1e9a33829bc2e24aa8b21d40f2856b31b2d48846174fa1ddbfb6ed32ec48e5a",
+      "en_sha256": "ec48fb29b5fa00ff87185fe67211adb777e3b535cdeaf9481ac5fefd8d9dd55b",
+      "origin": "ai"
+    },
+    "dataList[key=D20220401].texts[#0].text": {
+      "pl": "<Przejście prowadzące do składu farb. Na razie szczelnie zamknięte.>",
+      "kr_sha256": "30fffe2559ac03c0ab7823891d62722a85917536acdcb12f7b6da87e9be3fd26",
+      "en_sha256": "8698a5830e51cfc6eb0725385691152101990dd2bb77f1f5a4a79eff0fb0b07b",
+      "origin": "ai"
+    },
     "dataList[key=D20221001].texts[#0].text": {
       "pl": "Szpule czystej białej nici są nawinięte tutaj.",
       "kr_sha256": "41e2fa92c121acaeef5e47ab1b79d48d8bd2646a661958c7b114c932fa306491",
       "en_sha256": "073769e6385cb6686a5b4ee1c7a19a7a66818c8397559351d81c1e29edfeb8d8",
+      "origin": "ai"
+    },
+    "dataList[key=D20221101].texts[#0].text": {
+      "pl": "Zdaje się być jakąś przędzalnią. Ustrojstwo wypluwia pasma nici w stałym, równym tempie.",
+      "kr_sha256": "43e8c9cc157121c4c81501f42a18f2ea5f1fc9b5c96107e483821fd3d541e3a9",
+      "en_sha256": "5e663188d0d5bf6d7cb15aae8a95848040f40d0083df82648c2ffd4484489a68",
+      "origin": "ai"
+    },
+    "dataList[key=D20221201].texts[#0].text": {
+      "pl": "Pasma nici rozlewają się naprzód, nawijając się wokół szpuli. Skąd mogłyby pochodzić?",
+      "kr_sha256": "288775db4dc7bf17baeb19ec8a63e3adabc1c6b56093f2c71e98e19b11808a94",
+      "en_sha256": "aa4a2f37a9f3dfbe0a5272bd6afc561bd50eb5e158da4cb2c1bfd7055109ca4a",
       "origin": "ai"
     },
     "dataList[key=D20221301].texts[#0].text": {
@@ -3438,6 +3522,12 @@
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
       "origin": "ai"
     },
+    "dataList[key=D20221401].texts[#5].text": {
+      "pl": "<Oh, wow...>",
+      "kr_sha256": "b17304360b9b69477d85ee32757efc3a82bce869909b0476fb969d77297eada6",
+      "en_sha256": "162600214d7aaeea405eafaa5c1492b4ae643079f0b9950ff111e39cdfb116b1",
+      "origin": "ai"
+    },
     "dataList[key=D20221401].texts[#6].speaker": {
       "pl": "Outis",
       "kr_sha256": "6a7b35722f0200adb7ccbb1f8997effef21a975f24c21be3e870cf1d5ff5ca78",
@@ -3448,6 +3538,12 @@
       "pl": "Interfejs przedstawia trzy funkcje: ekstrakcję, przędzenie i barwienie. Twoje rozkazy, Executive Manager?",
       "kr_sha256": "a6eec5206d7165a695fe807d2d3522e415b6b7adb8d4588f73cc2d4f7471ff1b",
       "en_sha256": "1fc93b5beacb62c3465e146a9cf083e586d60877c7f5e92897c38d90e906b091",
+      "origin": "ai"
+    },
+    "dataList[key=D20221401].texts[#7].text": {
+      "pl": "Trzy przyciski pojawiają się na wyświetlaczu, który Outis wskazuje.",
+      "kr_sha256": "4c8c7b0aca0da84d29686503db73e8cdc4d734ba7a11b8a9e2e57dc14e26af6a",
+      "en_sha256": "1cec4e65d9fe8957a1a1701d1daa58cec2613b1ed5ed15d9262806bd3fd715da",
       "origin": "ai"
     },
     "dataList[key=D20221402].texts[#0].text": {
@@ -3466,6 +3562,12 @@
       "pl": "Ryōshū",
       "kr_sha256": "ed92a97535b3299fe97b2c1723df9b0e9c98e104dd56179b5a84eb1663e1d39a",
       "en_sha256": "2d2638ed1d0c187bd6efc8438a3b857e72af96a38209daac16da437786211a2e",
+      "origin": "ai"
+    },
+    "dataList[key=D20221411].texts[#1].text": {
+      "pl": "Hm. Te nici są O. of a K.",
+      "kr_sha256": "1bd561a6f03f4524ca61d16f607c3380ba8389b72116c161d966c10869f74787",
+      "en_sha256": "83c0889263800c24d5adb3f39a0465e761c1efdcb7e84d0d7ac49b9d3d48cf20",
       "origin": "ai"
     },
     "dataList[key=D20221412].texts[#0].text": {
@@ -3606,6 +3708,12 @@
       "en_sha256": "c1b9e3d46557cdd0b8fcf5decd5ead458b99d8b64155c1865deda5743430eace",
       "origin": "ai"
     },
+    "dataList[key=D20221417].texts[#3].text": {
+      "pl": "Nie uważacie, że idziecie trochę za szybko? Zwolnijcie z niciami tam!",
+      "kr_sha256": "45410efe14a8ded46206179ac8317a1a64ba040a30af694ad4b7c4507f114789",
+      "en_sha256": "bb6328841500110b69e923bebd8f55c2e9818095b1bddbd1249f022a1468efc2",
+      "origin": "ai"
+    },
     "dataList[key=D20221417].texts[#4].text": {
       "pl": "... Klienci pracujący nieopodal gwoździują nas spojrzeniami.",
       "kr_sha256": "e7e97ef35f57c4ad86ddda3788e8c5c6e8b72198ffafba7a225c1faef7b3810c",
@@ -3678,6 +3786,12 @@
       "en_sha256": "7336ba6a3de8d77813243894c8308ad96fc3d1c35d90ad2734563e0a44e70d1c",
       "origin": "ai"
     },
+    "dataList[key=D20221501].texts[#0].text": {
+      "pl": "Starannie złożone stosy farbowanej tkaniny są ułożone tutaj.",
+      "kr_sha256": "69a93ba0064da5989c53a9770cb260fdad4a761b3920b08819175198b78d2aba",
+      "en_sha256": "ab98ed997894fc6d987ae6c526bf7c5ebd861443cebcd55e8ae126dedf440fe1",
+      "origin": "ai"
+    },
     "dataList[key=D20221511].texts[#0].text": {
       "pl": "Farbowane tkaniny zwisają tutaj.",
       "kr_sha256": "2902fa69f03120bee3f537aa77cc757c5011293e492b4f74745f6a533b4a40ee",
@@ -3708,10 +3822,28 @@
       "en_sha256": "95df14c75c58ca1cb51668a3c141aca9bf7fdaa8c98e3e92a3e73d334df9077a",
       "origin": "ai"
     },
+    "dataList[key=D20221521].texts[#0].text": {
+      "pl": "Dźwięk przypominający tętent pociągu dobiega zza drzwi.",
+      "kr_sha256": "693e0cb0cb0470020f025cb1e1b2591a91e55adf7299ce0aba23d30b7583bf02",
+      "en_sha256": "0a56001ba6130cef809979e396e1e9a8736074012c6ff51be36c1472898cc549",
+      "origin": "ai"
+    },
+    "dataList[key=D20221521].texts[#1].text": {
+      "pl": "Gdy przybliżam się, by zbadać, światło sączące się przez szczelinę robi się stale jaśniejsze.",
+      "kr_sha256": "42f40010ae2e09f43b0db0e924560542e2c4c0b7736d6fa18873b98525ed4e5c",
+      "en_sha256": "33edeab5e0f1a989e07f42efab75453d8c83d3fdd8d23a219fc44fbc2d0decbe",
+      "origin": "ai"
+    },
     "dataList[key=D20221521].texts[#2].speaker": {
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
+    "dataList[key=D20221521].texts[#2].text": {
+      "pl": "<Aaargh!!>",
+      "kr_sha256": "d26c44b2e8b696d4d1024c37f9db395833a37fc7727694e52b36e9cea5ccb48e",
+      "en_sha256": "6b5b1c7eda30552fedcae4cb6607a7c4b9dd686dbca59953a388aca392ee87d7",
       "origin": "ai"
     },
     "dataList[key=D20221521].texts[#3].speaker": {
@@ -3720,10 +3852,22 @@
       "en_sha256": "1a902be05b7a935924efad11e5354b78977bce10f07d091c8f12bca89dcfd497",
       "origin": "ai"
     },
+    "dataList[key=D20221521].texts[#3].text": {
+      "pl": "...! Executive Manager!",
+      "kr_sha256": "e88cf71969b418d021358091a34ccad8965b62bf591e501e6c813ab4292cd9a5",
+      "en_sha256": "6f456793ee35bdcec5408a812b4144688f8f03759d0e9d9b7d5c074570618b18",
+      "origin": "ai"
+    },
     "dataList[key=D20221521].texts[#4].speaker": {
       "pl": "Outis",
       "kr_sha256": "6a7b35722f0200adb7ccbb1f8997effef21a975f24c21be3e870cf1d5ff5ca78",
       "en_sha256": "1a902be05b7a935924efad11e5354b78977bce10f07d091c8f12bca89dcfd497",
+      "origin": "ai"
+    },
+    "dataList[key=D20221521].texts[#4].text": {
+      "pl": "Czy jesteście nietknięci?! Co widzieliście?",
+      "kr_sha256": "20ebca33e8908f7e9cbb7a41929de7f6fe5f4e5ae05a99d803bade128658fc27",
+      "en_sha256": "93ea5efa12fc9bcd45262d54ccb296a5119e84a93c1d7b804733119bf2da3487",
       "origin": "ai"
     },
     "dataList[key=D20221521].texts[#5].speaker": {
@@ -3732,10 +3876,28 @@
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
       "origin": "ai"
     },
+    "dataList[key=D20221521].texts[#5].text": {
+      "pl": "<Słyszałem coś jakby pociąg... i wtedy ten ogromny błysk światła przeszedł przez...>",
+      "kr_sha256": "332a6c41b67a7c29a3885decbe4cf985945b719ef8a3dc783648c2d3c09c16dd",
+      "en_sha256": "3b323856eb3641d2c64bbb7780527421aea529d1cdf9ce09168af5c2dd6d256e",
+      "origin": "ai"
+    },
+    "dataList[key=D20221521].texts[#6].text": {
+      "pl": "Outis przegląda każdy cal szczeliny, wtedy wskazuje, jakby znalazła coś.",
+      "kr_sha256": "80193cb04d9ecff6b412a091f70118924475a2bd96eebe47ec2a7ab32d1b7ce5",
+      "en_sha256": "5a968fe11a32dbc25c0a4404a655d92b88a9ec3a3f747f2570c9759d8bd160fc",
+      "origin": "ai"
+    },
     "dataList[key=D20221521].texts[#7].speaker": {
       "pl": "Outis",
       "kr_sha256": "6a7b35722f0200adb7ccbb1f8997effef21a975f24c21be3e870cf1d5ff5ca78",
       "en_sha256": "1a902be05b7a935924efad11e5354b78977bce10f07d091c8f12bca89dcfd497",
+      "origin": "ai"
+    },
+    "dataList[key=D20221521].texts[#7].text": {
+      "pl": "Coś jest wmontowana w środku. Meursault, czy zdołasz to wyjąć?",
+      "kr_sha256": "d47e0ed92587216aa554ce4d551834adab474d40e7428b9d3bed57af9f51bd32",
+      "en_sha256": "a493f2e5b6fe9280bd85cc65a51aa2453ae78d21ab129aa0c9b820bed0c8cc78",
       "origin": "ai"
     },
     "dataList[key=D20221521].texts[#8].speaker": {
@@ -3744,10 +3906,34 @@
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
       "origin": "ai"
     },
+    "dataList[key=D20221521].texts[#8].text": {
+      "pl": "Zdołam.",
+      "kr_sha256": "cf0422300023fb8a45dd9f2e70b5032577fb8cc6874b0d8a44e7963e4901c925",
+      "en_sha256": "39b1817c9eeb9753730534821eba926abc75e3863fa89c779f02dbade89fe105",
+      "origin": "ai"
+    },
+    "dataList[key=D20221521].texts[#9].text": {
+      "pl": "Meursault wyjmuje gałkę oczną ze szczeliny.",
+      "kr_sha256": "17549cf0258c932ca79f06aa4c425a5a98eff611b3dfbea75e93a8be35cbf2fc",
+      "en_sha256": "4c48c47b2ebc4f80b4d896692c7ed74e1c0f1037ef10e873ba4e08b7a6bd37da",
+      "origin": "ai"
+    },
+    "dataList[key=D20221522].texts[#0].text": {
+      "pl": "Przerywane dźwięki klaksonów pociągu i mruknięć ludzi dobiegają przez szczelinę.",
+      "kr_sha256": "0bf08382b58c88a0fa564255f4a75276b05ae5d515e2706cafcef645365f4a7b",
+      "en_sha256": "5c8c3f71a921086aad0e7e03b0987f96cf462a39aca7105943607160f8e2cf4f",
+      "origin": "ai"
+    },
     "dataList[key=D20221601].texts[#0].text": {
       "pl": "To farba błękitu nieba o wyjątkowo czystym odcieniu.",
       "kr_sha256": "d6df5ed2ca0ddb04f954a9fa6f4141c0613449359125c59646561fd1a86a2493",
       "en_sha256": "b32321bb228ad870090c49a0e5bc08eb90022066cfd2330dab8368e3afbc449e",
+      "origin": "ai"
+    },
+    "dataList[key=D20221601].texts[#1].text": {
+      "pl": "Kartka obok mówi, „Farba w testowaniu. Jeśli zamierzacie jej użyć, weźcie tylko trochę...”",
+      "kr_sha256": "a5ffac7398e4f344d6b258916600ff41850b206d7334cd954c29945299f95423",
+      "en_sha256": "65ba8adbdcb3c2e7e5b03c18b5aeda537f6cd53748f260f9c55eddc75ea17e97",
       "origin": "ai"
     },
     "dataList[key=D20221601].texts[#2].speaker": {
@@ -3810,6 +3996,12 @@
       "en_sha256": "dc004f86ae5644d11fee7e50955f8d3840479b87211ba08171453f39ea90939a",
       "origin": "ai"
     },
+    "dataList[key=D20221801].texts[#1].text": {
+      "pl": "Patrzenie na nią przynosi poczucie spokoju.",
+      "kr_sha256": "261c6c70c88c53e123be5a820ee464d99771f595644d401ac7674b31b13ee2b8",
+      "en_sha256": "3c645bdd2061a56c59f6eef349055b3ec3b9972662d1589a3cc895e7900ba9a9",
+      "origin": "ai"
+    },
     "dataList[key=D20221802].texts[#0].text": {
       "pl": "Farba o żółtym odcieniu. Na pierwszy rzut oka, niemal zdaje się złota.",
       "kr_sha256": "7377e1ac66756c97870ce93bd6d968374fa1122b9183cbc8b94289944f1f5d3b",
@@ -3850,6 +4042,12 @@
       "pl": "Jest napełniona farbą błękitu nieba o wyjątkowo czystym odcieniu.",
       "kr_sha256": "ab7f8e9b649f0f82fa4123f4fd8d5ac7ae013ca47b0d2bc18fbe6dfdf6015194",
       "en_sha256": "101433af68fabeec7a2db1bce2e4d42e584be6e4996b386409b3fad2fc380d30",
+      "origin": "ai"
+    },
+    "dataList[key=D20221806].texts[#0].text": {
+      "pl": "Wiadro pełne niebieskiej farby.",
+      "kr_sha256": "197f9ba28416fe673c24e80680c19e22cd3dbeae8a0ed6a02a10f87ed364bce3",
+      "en_sha256": "b161a1e802c27b096926a1a76925bafd0ef617c1d1d937d4584fe4e5964a7801",
       "origin": "ai"
     },
     "dataList[key=D20221807].texts[#0].text": {
@@ -3906,16 +4104,34 @@
       "en_sha256": "b6bd20ab250129a380a442058c0978485fe6fd6473d1f793e53f88670c804221",
       "origin": "ai"
     },
+    "dataList[key=D20221816].texts[#0].text": {
+      "pl": "Próbowano otworzyć, lecz pieczęć nie chciała ustąpić.",
+      "kr_sha256": "87d42be2dc957018fcde0b3c913c33c50f6965b2a06e8cd03818a4f7793d6483",
+      "en_sha256": "d256b1d492d9a03dbf6e6e885d12d79b9d3f0515d03e6c1d2172b274525992c1",
+      "origin": "ai"
+    },
     "dataList[key=D20221901].texts[#0].text": {
       "pl": "Kanapa pomalowana w szał kolorów.",
       "kr_sha256": "76381fc87824cc041e8772f8258d07a3b98184206add14962d499341ad68cbe3",
       "en_sha256": "7846b940d68f743005e43dcbbbde7153de227a488b2c191b72ced574e57323ff",
       "origin": "ai"
     },
+    "dataList[key=D20221901].texts[#1].text": {
+      "pl": "Kiedykolwiek próbuję usiąść, osoba obok Palette przygwołtuje mnie złośliwym spojrzeniem.",
+      "kr_sha256": "7ec1c5282314dbecc08513fac473964d7fb3de7023036d1e707ed7e863d218b3",
+      "en_sha256": "a0ce982ddc97d9b3727342f3bf534758b67ea287c85bbb9f9106c0365cb75679",
+      "origin": "ai"
+    },
     "dataList[key=D20221901].texts[#2].speaker": {
       "pl": "Ryōshū",
       "kr_sha256": "ed92a97535b3299fe97b2c1723df9b0e9c98e104dd56179b5a84eb1663e1d39a",
       "en_sha256": "2d2638ed1d0c187bd6efc8438a3b857e72af96a38209daac16da437786211a2e",
+      "origin": "ai"
+    },
+    "dataList[key=D20221901].texts[#3].text": {
+      "pl": "Ryōshū celuje w nią własnym odwetowym spojrzeniem. Jej pochwa kołysze się za nią. Jakoś, ten ruch zdaje się być machnięciem ręki kogoś próbującego zatrzymać bójkę.",
+      "kr_sha256": "2c1c1feb2b893ffa3f7abb6b5a27b3341e354183e996f69fb463461c24a8a39f",
+      "en_sha256": "84256c031c074e4deccba5cb7fe21e144dab2e802abd72843dd0fcefb3ef52b6",
       "origin": "ai"
     },
     "dataList[key=D20222001].texts[#0].text": {
