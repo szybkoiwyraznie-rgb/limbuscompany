@@ -1,0 +1,1230 @@
+[6769] EGOVoiceDig/Voice_EGO_Common_998.json
+KR: 이제 정신 좀 차리라고… 아저씨!
+EN: C'mon, Stubbles... Snap out of it!
+[6770] EGOVoiceDig/Voice_EGO_Common_998.json
+KR: 그렉, 잠깐만 얼어있어!
+EN: Stay frozen for a while, Greg!
+[6771] EGOVoiceDig/Voice_EGO_Common_998.json
+KR: 파우스트가… 틈을 만들겠습니다.
+EN: Faust will... make an opening.
+[6772] EGOVoiceDig/Voice_EGO_Common_998.json
+KR: 싱클레어 씨… 뒤는, 맡길게요…!
+EN: Sinclair... I'll leave the rest to you...!
+[6773] EGOVoiceDig/Voice_EGO_Common_998.json
+KR: 기회의 찰나를 유예하겠소…!
+EN: Defer I shall, this glimpse of an opportunity...!
+[6774] EGOVoiceDig/Voice_EGO_Common_998.json *NL*
+KR: 특색 나리를 보좌할 절호의 기회! 가자아! 로시난테!!!
+EN: 'Tis our chance to serve as a squire to the Color Fixer!
+Let us sally forth, Rocinante!!!
+[6775] EGOVoiceDig/Voice_EGO_Common_998.json *NL*
+KR: 속박했습니다. 짧지만 전투의 효율을 낮출 것입니다, 관리자 님.
+EN: I have bound the enemy, Manager. This maneuver will,
+albeit briefly, reduce their combat effectiveness.
+[6776] EGOVoiceDig/Voice_EGO_Common_998.json
+KR: 지옥의 불구덩이도, 씻어낸다면 결국 사그러지기 마련이죠.
+EN: A coursing river will wash away even the fires of hell.
+[6777] EGOVoiceDig/Voice_EGO_Common_998.json *NL*
+KR: 이것으로 마무리 짓겠습니다, 관리자 님. 영거리 격발!
+EN: I'll put an end to this here, Executive Manager.
+Point-blank fire!
+[6778] EGOVoiceDig/Voice_EGO_DonQuixote_3.json
+KR: E.G.O 발동
+EN: E.G.O Activation
+[6779] EGOVoiceDig/Voice_EGO_DonQuixote_3.json
+KR: 달려라 로시난테! 정의는 승리한다!
+EN: Gallop on, Rocinante! Justice shall prevail!
+[6780] EGOVoiceDig/Voice_EGO_DonQuixote_3.json
+KR: 달리자 로시난테! 꿈에 닿을 때까지 몇 번이고!
+EN: Onward, Rocinante! Again and again, until the dream is within our grasp!
+[6781] EGOVoiceDig/Voice_EGO_DonQuixote_3.json
+KR: 이것도 받아보시게나!
+EN: Have at thee to boot!
+[6782] EGOVoiceDig/Voice_EGO_DonQuixote_3.json
+KR: 하! 전부 지져버리겠네!!!
+EN: Ho! I shall electrocute them all!!!
+[6783] EGOVoiceDig/Voice_EGO_DonQuixote_3.json
+KR: 이보게!!!!!! 수프 한 입 하고 가시게!!!!
+EN: Salutations!!!!!! I implore thee to try this soup!!!!
+[6784] EGOVoiceDig/Voice_EGO_DonQuixote_3.json *NL*
+KR: 자아, 빌어보세! 이 돌이 기꺼이 그대에게 가서 맞기를!
+EN: Now, let us make our wishes!
+I wish for this rock to smite thee true and willing!
+[6785] EGOVoiceDig/Voice_EGO_DonQuixote_3.json
+KR: 그대에게 보이는 이 전기 불꽃은… 무슨 색을 띄고 있는가!
+EN: What color do thine eyes behold in this electric spark?!
+[6786] EGOVoiceDig/Voice_EGO_DonQuixote_3.json *NL*
+KR: 그저 하염없이 모든 피를 머금고… 그래…! 그렇게 황홀히 피어나고, 피어나고, 피어나라!
+EN: Steeped in the blood of all... yes...!
+Blossom in euphoria, blossom! Oh, blossom!
+[6787] EGOVoiceDig/Voice_EGO_DonQuixote_3.json
+KR: 후훗! 이 수많은 소원들 중… 그대가 이루고 싶은 소원은 무엇인가!
+EN: Heheh! Thou art quite full of wishes... Which of them dost thou desire to see come true?!
+[6788] EGOVoiceDig/Voice_EGO_DonQuixote_3.json
+KR: 정의보다도 푸른 자여, 사랑보다 붉은 자여
+EN: Heed me, thou that art more azure than justice and more crimson than love…
+[6789] EGOVoiceDig/Voice_EGO_DonQuixote_3.json
+KR: 운명 속에 파묻힌 그대의 이름을 걸고
+EN: In the name of those buried in destiny…
+[6790] EGOVoiceDig/Voice_EGO_DonQuixote_3.json
+KR: 나 여기서 빛에 맹세한다
+EN: I shall make this oath to the light.
+[6791] EGOVoiceDig/Voice_EGO_DonQuixote_3.json
+KR: 우리 앞을 막는 증오스런 존재들에게
+EN: Mark the hateful beings who stand before us…
+[6792] EGOVoiceDig/Voice_EGO_DonQuixote_3.json *NL*
+KR: 나와 그대의 힘을 합쳐 위대한 사랑의 힘을 보여줄 것을…
+EN: Let your strength merge with mine,
+so that we may deliver the power of love to all…
+[6793] EGOVoiceDig/Voice_EGO_DonQuixote_3.json
+KR: 그대의 패배! 규칙은 규칙이니… 자, 그 팔 이리 내시게!
+EN: Thou hast lost! Now, rules are rules... Thus forfeit thine arm anon!
+[6794] EGOVoiceDig/Voice_EGO_DonQuixote_3.json
+KR: E.G.O 침식 발동
+EN: E.G.O Corrosion
+[6795] EGOVoiceDig/Voice_EGO_DonQuixote_3.json
+KR: …으스러뜨려.
+EN: …Crush them.
+[6796] EGOVoiceDig/Voice_EGO_DonQuixote_3.json
+KR: 에웨엑… 머, 먹고가…
+EN: Ewerrgh… H—Have a soupçon…
+[6797] EGOVoiceDig/Voice_EGO_DonQuixote_3.json
+KR: 간절하게… 빌게나… 그렇지 않으면… 화를 입을테니…
+EN: Thou must wish... with all thy heart... Lest misfortune... befall thee...
+[6798] EGOVoiceDig/Voice_EGO_DonQuixote_3.json
+KR: 내게서 더 이상… 빼앗아가지 말아줘…
+EN: Please stop... stop taking things away from me...
+[6799] EGOVoiceDig/Voice_EGO_DonQuixote_3.json *NL*
+KR: 우리의 목마름을 너희는 몰라! 너희의 피라도 한껏 머금고… 더… 더 붉게 피어날 거야!
+EN: You do not know of our thirst! I'll take your blood if I must...
+and... and blossom... its crimson ever more profound!
+[6800] EGOVoiceDig/Voice_EGO_DonQuixote_3.json
+KR: 후우… 소망, 욕망, 그 모든 번뇌를 부수고…! 그대를 해방하겠네!
+EN: Hooh... hopes, desires, all of these afflictions shall be broken...! And I shall liberate thee from their yoke!
+[6801] EGOVoiceDig/Voice_EGO_DonQuixote_3.json
+KR: 내 앞을 막는 증오스러운 존재여…
+EN: To those hateful beings that stand before my path…
+[6802] EGOVoiceDig/Voice_EGO_DonQuixote_3.json *NL*
+KR: 큭… 선도, 악도 아닌 사라져야 마땅할 것이여…
+EN: Nngh... beings that are neither good nor evil,
+beings that deserve to be purged...
+[6803] EGOVoiceDig/Voice_EGO_DonQuixote_3.json
+KR: 위대한 사랑의 힘을…
+EN: I shall show them the great power of love…
+[6804] EGOVoiceDig/Voice_EGO_DonQuixote_3.json
+KR: 하. 이런 게 무슨 소용이야.
+EN: Hah. None of this matters.
+[6805] EGOVoiceDig/Voice_EGO_DonQuixote_3.json
+KR: 누군가는 악당이 되어야 하는 거야. 그게 너고.
+EN: Someone has to fill the role of a villain. And that's you.
+[6806] EGOVoiceDig/Voice_EGO_DonQuixote_3.json
+KR: 난 선택받았어… 너희랑은 달라, 다르다고!!!
+EN: I am the chosen one… I’m not like you… I’m different!!!
+[6807] EGOVoiceDig/Voice_EGO_DonQuixote_3.json *NL*
+KR: 친구다! 친구가 왔어! 자, 여기… 가, 가위를 꺼낼테니까…! 뭘 낼래?!
+EN: A friend! A friend is here!
+Look, I'm... I'm gonna play scissors, what will you play?
+[6808] EGOVoiceDig/Voice_EGO_Enemy_999.json
+KR: 가시질 않는 의문들이 있다. 하지만… 누군가에게 질문을 던져선 안 돼.
+EN: 
+[6809] EGOVoiceDig/Voice_EGO_Enemy_999.json
+KR: 이제 그만 달리는 걸 멈추렴.
+EN: You can stop galloping onward, now.
+[6810] EGOVoiceDig/Voice_EGO_Enemy_999.json
+KR: 이 연약한 자들과 무슨 모험을 떠나겠다는 거니.
+EN: What adventure could you possibly embark on, with such frail souls?
+[6811] EGOVoiceDig/Voice_EGO_Enemy_999.json
+KR: 꿈에 닿을 수 없더라도…
+EN: No matter how impossible it may be...
+[6812] EGOVoiceDig/Voice_EGO_Enemy_999.json
+KR: 닿을 때까지…
+EN: Until I reach that dream...
+[6813] EGOVoiceDig/Voice_EGO_Enemy_999.json
+KR: 저는 달려 나가겠습니…
+EN: I'll keep pushing to the—
+[6814] EGOVoiceDig/Voice_EGO_Enemy_999.json
+KR: 아니… 이 몸은 끝까지 달려나가겠소!!
+EN: Nay... I shall gallop ever-onward, unbroken, unrelenting to the end!!
+[6815] EGOVoiceDig/Voice_EGO_Enemy_999.json
+KR: 근디 요시히데야…
+EN: But... Yoshihide...
+[6816] EGOVoiceDig/Voice_EGO_Enemy_999.json
+KR: 이길라믄 그 칼을 싸게싸게 뽑았어야제!
+EN: ...Ya darn sure oughta've unsheathed that sword if ya really wanted to win!
+[6817] EGOVoiceDig/Voice_EGO_Enemy_999.json
+KR: 나를 여기까지 몬 것도 징한 일이다.
+EN: I'll be frank, y'all. Real impressed that you even pushed me this far.
+[6818] EGOVoiceDig/Voice_EGO_Enemy_999.json *NL*
+KR: 영광으로 여기거라. 이 환의 힘을 목도하는 것은 너희가 처음이니.
+EN: Be honored in my presence, for you... 
+... are the first to witness the power of this Bolus.
+[6819] EGOVoiceDig/Voice_EGO_Enemy_999.json
+KR: 애타게 기다렸고
+EN: Anxiously I have awaited
+[6820] EGOVoiceDig/Voice_EGO_Enemy_999.json
+KR: 절실히 기대했으며
+EN: Desperately I have hoped
+[6821] EGOVoiceDig/Voice_EGO_Enemy_999.json
+KR: 헤아릴 수 없이 원망했으니
+EN: Beyond all reckoning, I have blamed
+[6822] EGOVoiceDig/Voice_EGO_Enemy_999.json *NL*
+KR: 이 순간조차, 베어내리라.
+EN: And so, this moment, too...
+shall be severed.
+[6823] EGOVoiceDig/Voice_EGO_Enemy_999.json
+KR: 분노
+EN: Wrath
+[6824] EGOVoiceDig/Voice_EGO_Enemy_999.json
+KR: 기쁨
+EN: Happiness
+[6825] EGOVoiceDig/Voice_EGO_Enemy_999.json
+KR: 즐거움
+EN: Joy
+[6826] EGOVoiceDig/Voice_EGO_Enemy_999.json
+KR: 슬픔
+EN: Sorrow
+[6827] EGOVoiceDig/Voice_EGO_Enemy_999.json
+KR: 내 이름은… 키호테!
+EN: My name... is Quixote!
+[6828] EGOVoiceDig/Voice_EGO_Enemy_999.json *NL*
+KR: 돈키호테! 이 창으로, 그 허황되고 유치한 꿈을… 끝내겠다!
+EN: I, Don Quixote, declare upon my honor:
+this lance shall end that hollow, juvenile dream!
+[6829] EGOVoiceDig/Voice_EGO_Enemy_999.json *NL*
+KR: 이 창으로 곪아 썩은 나태한 꿈을 끝내겠습니다!
+EN: And I, Sancho, declare upon my honor:
+this lance shall end that festering, slothful dream!
+[6830] EGOVoiceDig/Voice_EGO_Enemy_999.json
+KR: 내 이름은 산초!
+EN: My name is Sancho!
+[6831] EGOVoiceDig/Voice_EGO_Enemy_999.json
+KR: 전원, 
+EN: Complete and total...
+[6832] EGOVoiceDig/Voice_EGO_Enemy_999.json
+KR: 처형이다!
+EN: Extermination!
+[6833] EGOVoiceDig/Voice_EGO_Enemy_999.json
+KR: 스킬 발동
+EN: Skill Activation
+[6834] EGOVoiceDig/Voice_EGO_Enemy_999.json
+KR: 아니, 너는 더 고통스러워야 해!
+EN: No, you must suffer more!
+[6835] EGOVoiceDig/Voice_EGO_Enemy_999.json
+KR: 우리는 숨을 쉴 자격조차 없지.
+EN: We do not even deserve to breathe this air.
+[6836] EGOVoiceDig/Voice_EGO_Enemy_999.json
+KR: 눈을 감아라, 비참하게.
+EN: Embrace this wretched death.
+[6837] EGOVoiceDig/Voice_EGO_Enemy_999.json
+KR: 어디에 있지...? 내게로 와, 캐서린!
+EN: Where are you...? Come to my embrace, Catherine!
+[6838] EGOVoiceDig/Voice_EGO_Enemy_999.json
+KR: 히스클리프!
+EN: Heathcliff!
+[6839] EGOVoiceDig/Voice_EGO_Enemy_999.json
+KR: 어딘가에... 네 목소리가 들려. 아아 제발...
+EN: Where... where are... I can hear your voice. Oh, please...
+[6840] EGOVoiceDig/Voice_EGO_Enemy_999.json
+KR: 부디 고통 속에서 깨어나길, 나의 캐서린.
+EN: May you wake in torment, my dear Catherine.
+[6841] EGOVoiceDig/Voice_EGO_Enemy_999.json *NL*
+KR: 부탁이야, 캐서린. 차라리 내 앞에 나타나서... 나를 찢어놓아줘.
+나는 네 눈을 보면서 죽어갈테니.
+EN: Please, Catherine. Appear before me and tear me asunder.
+Let me see your eyes as I expire.
+[6842] EGOVoiceDig/Voice_EGO_Enemy_999.json
+KR: 역겹군.
+EN: How revolting.
+[6843] EGOVoiceDig/Voice_EGO_Enemy_999.json
+KR: 우리에게 안식은 없다.
+EN: No repose shall await us.
+[6844] EGOVoiceDig/Voice_EGO_Enemy_999.json
+KR: 파멸의 순간이지.
+EN: The moment of ruin is nigh.
+[6845] EGOVoiceDig/Voice_EGO_Enemy_999.json
+KR: 모두가 고통의 밑바닥 속에서 몸부림치기를!
+EN: Let all writhe in the deepest chasm of suffering!
+[6846] EGOVoiceDig/Voice_EGO_Enemy_999.json *NL*
+KR: 나는 호수를 몬다… 이 도시를 몬다…
+나는 이것의 심장을 움켜쥐어 악의 뿌리를 끊어낼 것이니…!
+EN: I am the Captain of this Lake... of the City...
+I shall seize this beast's heart and sever the evil from its roots!
+[6847] EGOVoiceDig/Voice_EGO_Enemy_999.json *NL*
+KR: 길이 보이지 않을 때, 어디로 어떻게 나아가야 할지 모를 때…
+EN: When you lose sight of your path,
+when you no longer know which road to take...
+[6848] EGOVoiceDig/Voice_EGO_Enemy_999.json
+KR: 그래서 길잡이가 있는 겁니다,
+EN: The guide shall show you the way,
+[6849] EGOVoiceDig/Voice_EGO_Enemy_999.json
+KR: 단테.
+EN: Dante.
+[6850] EGOVoiceDig/Voice_EGO_Enemy_999.json
+KR: 원호공격
+EN: Assist Attack
+[6851] EGOVoiceDig/Voice_EGO_Enemy_999.json
+KR: 엄호해라!
+EN: Cover me!
+[6852] EGOVoiceDig/Voice_EGO_Enemy_999.json
+KR: 원호방어
+EN: Assist Defense
+[6853] EGOVoiceDig/Voice_EGO_Enemy_999.json
+KR: 자, 막아내라!
+EN: Defend me now!
+[6854] EGOVoiceDig/Voice_EGO_Enemy_999.json
+KR: 페이즈 시작
+EN: Phase Start
+[6855] EGOVoiceDig/Voice_EGO_Enemy_999.json
+KR: 자, 너를 깎아 내라!
+EN: Now, carve yourself in my stead!
+[6856] EGOVoiceDig/Voice_EGO_Enemy_999.json
+KR: 때가 왔다, 선원들이여!
+EN: The time is finally upon us, my dear crew!
+[6857] EGOVoiceDig/Voice_EGO_Enemy_999.json
+KR: 그래, 내 심장을 부수고… 내 머리에 구멍을 뚫어라, 이스마엘…!
+EN: Yes... Break my heart open and impale my skull, Ishmael!
+[6858] EGOVoiceDig/Voice_EGO_Enemy_999.json
+KR: 에이해브는 영원히, 에이해브다…!
+EN: Once an Ahab... shall be Ahab evermore...!
+[6859] EGOVoiceDig/Voice_EGO_Faust_2.json
+KR: 모든 결과들은 파우스트가 알아요.
+EN: Faust knows all outcomes.
+[6860] EGOVoiceDig/Voice_EGO_Faust_2.json
+KR: 이 전투는 승리할거예요.
+EN: This battle will conclude with victory.
+[6861] EGOVoiceDig/Voice_EGO_Faust_2.json
+KR: 가슴 가장 깊은 곳까지… 박히도록…
+EN: Pierce… to the profundities of the heart…
+[6862] EGOVoiceDig/Voice_EGO_Faust_2.json
+KR: 낙뢰 충전, 최대치예요.
+EN: Lightning: Fully charged.
+[6863] EGOVoiceDig/Voice_EGO_Faust_2.json
+KR: 기록은 끝났습니다. 남은 건… 그대를 자유케 하는 것.
+EN: It is now written. All that remains... is to set you free.
+[6864] EGOVoiceDig/Voice_EGO_Faust_2.json *NL*
+KR: 당신에겐 제가 어떻게 보일까요. 시간의 태엽 안에, 그 답이 있을까요?
+EN: How does it appear, my form in your eyes?
+Perhaps within the clockwork of time the answer lies?
+[6865] EGOVoiceDig/Voice_EGO_Faust_2.json *NL*
+KR: 이미 정해진 이야기를 따라. 이치에 맞게 사로잡히시길.
+EN: Follow the predetermined path of the tale.
+Be ensnared, for that is only right.
+[6866] EGOVoiceDig/Voice_EGO_Faust_2.json *NL*
+KR: 처음으로 숨통이 트였던 순간을 기억하나요. 저는… 지금이군요.
+EN: Do you recall the moment when you could breathe free for the first time?
+For me... that moment is now.
+[6867] EGOVoiceDig/Voice_EGO_Faust_2.json *NL*
+KR: 아득한 여정. 멈추지 않는 시대에서 희망과 미래를 찾아. 스스로 답을 구하시길.
+EN: In this long journey, in times of restlessness,
+search for hope and a future. Find your own answer.
+[6868] EGOVoiceDig/Voice_EGO_Faust_2.json *NL*
+KR: 불꽃으로 수놓은 이 별무리 속에 데려다 드릴 수는 없어도… 끌어안아 별빛으로 만들어드릴 수는 있답니다.
+EN: I may not be able to guide you into this flame-broidered starcloud...
+But in my embrace, you may yet be made into a glint of starlight.
+[6869] EGOVoiceDig/Voice_EGO_Faust_2.json
+KR: 불꽃으로 수놓은 이 별무리 속에 데려다 드릴 수는 없어도…
+EN: I may not be able to guide you into this flame-broidered starcloud...
+[6870] EGOVoiceDig/Voice_EGO_Faust_2.json
+KR: 끌어안아 별빛으로 만들어드릴 수는 있답니다.
+EN: But in my embrace, you may yet be made into a glint of starlight.
+[6871] EGOVoiceDig/Voice_EGO_Faust_2.json *NL*
+KR: 겨눠진 불운은 기어코 쫓아오기 마련이기에. 사람은 사라져, 오직 잿빛만 남으리.
+EN: Misfortune, once it takes aim,
+is destined to return with a bite.
+Thus man has become null, leaving only the ashen behind.
+[6872] EGOVoiceDig/Voice_EGO_Faust_2.json *NL*
+KR: 겨눠진 불운은 기어코 쫓아오기 마련이기에. 사람은 사라져,
+EN: Misfortune, once it takes aim,
+is destined to return with a bite.
+Thus man has become null,
+[6873] EGOVoiceDig/Voice_EGO_Faust_2.json
+KR: 오직 잿빛만 남으리.
+EN: leaving only the ashen behind.
+[6874] EGOVoiceDig/Voice_EGO_Faust_2.json
+KR: E.G.O 침식
+EN: E.G.O Corrosion
+[6875] EGOVoiceDig/Voice_EGO_Faust_2.json
+KR: 모든 것을 토해내더라도…
+EN: Even if I must disgorge everything…
+[6876] EGOVoiceDig/Voice_EGO_Faust_2.json
+KR: 이리와… 꽉 안아줄게…
+EN: Come here… I’ll hug you tight…
+[6877] EGOVoiceDig/Voice_EGO_Faust_2.json
+KR: 진리, 진리가 눈 앞에 있어… 히힛, 히히힉, 히힛!!!
+EN: Truth, the truth is right before me... Heheh, Eheheheh, heheh!!!
+[6878] EGOVoiceDig/Voice_EGO_Faust_2.json
+KR: 그대로. 정지하는 겁니다. 멈춰진 시간 속에. 영원히.
+EN: Thus. You cease to move. Trapped in the stopped time. For eternity.
+[6879] EGOVoiceDig/Voice_EGO_Faust_2.json
+KR: 저리 꺼져…! 사과는… 사과는 어디에 숨겼지?
+EN: Get lost...! The apple, the apple...! Where did you hide it?!
+[6880] EGOVoiceDig/Voice_EGO_Faust_2.json
+KR: 깊게, 들이쉬는 겁니다… 그것이 마지막 호흡이 될테니까.
+EN: Take a deep breath... For it will be your last.
+[6881] EGOVoiceDig/Voice_EGO_Faust_2.json *NL*
+KR: 멜트다운 명령 실행. 먼지 위를 걸어, 고독을 쥐고, 아스라이 먼 미래로 나아가라.
+EN: Execute Command: Meltdown. Walk across the dust,
+grasp the solitude, and forge on toward the faint and far future.
+[6882] EGOVoiceDig/Voice_EGO_Faust_2.json *NL*
+KR: 일렁임에 닿을 때까지, 몇 번이고…! 함께, 타오르는 거야.
+EN: Once more and yet again, until we touch the blazing haze...!
+Together, we shall burn.
+[6883] EGOVoiceDig/Voice_EGO_Faust_2.json
+KR: 일렁임에 닿을 때까지,
+EN: Once more and yet again,
+[6884] EGOVoiceDig/Voice_EGO_Faust_2.json
+KR: 몇 번이고…!
+EN: until we touch the blazing haze...!
+[6885] EGOVoiceDig/Voice_EGO_Faust_2.json
+KR: 함께, 타오르는 거야.
+EN: Together, we shall burn.
+[6886] EGOVoiceDig/Voice_EGO_Faust_2.json *NL*
+KR: 무수한 시선과 무수한 총탄. 격철은 홀로 스물네 번 움직여…
+EN: Gazes beyond reckoning, bullets beyond counting.
+The lone hammer strikes twenty-four times...
+[6887] EGOVoiceDig/Voice_EGO_Faust_2.json
+KR: 그늘 아래 쉼 없이,
+EN: and the barrage, restless under the shade,
+[6888] EGOVoiceDig/Voice_EGO_Faust_2.json
+KR: 빗발쳐라.
+EN: shall fall like torrential rain.
+[6889] EGOVoiceDig/Voice_EGO_Gregor_12.json
+KR: 내 팔은… 변해있었어.
+EN: My arm… had changed.
+[6890] EGOVoiceDig/Voice_EGO_Gregor_12.json
+KR: 이봐. 버틸 자신 있어?
+EN: Listen, you sure you can stand after this?
+[6891] EGOVoiceDig/Voice_EGO_Gregor_12.json
+KR: 동화 하나 읽어줄까?
+EN: How’s about I read you a tale?
+[6892] EGOVoiceDig/Voice_EGO_Gregor_12.json
+KR: 자, 버텨보라고… 딱 죽을만큼 튀겨질테니까.
+EN: Alright, try enduring this... It'll fry you just enough to kill.
+[6893] EGOVoiceDig/Voice_EGO_Gregor_12.json
+KR: 선물이라고 할 건 없고… 자! 이걸로 대신하지!
+EN: Can't say I've brought you a gift... Aha! Take this instead!
+[6894] EGOVoiceDig/Voice_EGO_Gregor_12.json
+KR: 저택을… 안내해주지…
+EN: Allow me... to introduce you to this manor...
+[6895] EGOVoiceDig/Voice_EGO_Gregor_12.json *NL*
+KR: 가엾고 슬픈 아이들이군… 그저, 애도를 표할 수 밖에.
+EN: What unfortunate, tragic children... 
+I can do nothing but mourn for them.
+[6896] EGOVoiceDig/Voice_EGO_Gregor_12.json
+KR: 괴물을 봤다고…? 혹시, 이런 모습이던가?!
+EN: You saw a monster, huh...? Did it look anything like <i>this</i>, by any chance?!
+[6897] EGOVoiceDig/Voice_EGO_Gregor_12.json
+KR: 눈부시지 않다고 두려워하진 말아.
+EN: Don’t fear the absence of brilliance.
+[6898] EGOVoiceDig/Voice_EGO_Gregor_12.json
+KR: 이 검은!
+EN: Rest assured... this sword!
+[6899] EGOVoiceDig/Voice_EGO_Gregor_12.json
+KR: 이 명예는!
+EN: This honor!
+[6900] EGOVoiceDig/Voice_EGO_Gregor_12.json
+KR: 이 영광은!
+EN: And this glory!
+[6901] EGOVoiceDig/Voice_EGO_Gregor_12.json
+KR: …빛바래지 않을 테니.
+EN: ... Won't be tarnished.
+[6902] EGOVoiceDig/Voice_EGO_Gregor_12.json *NL*
+KR: …하! 좋아, 제대로 뽑혔군! 협조하지 않는 견학생은…! 규칙 A62GBFE1을 집행한다!
+EN: ... Hah! Clawed out a real catch! Now, any tourists who refuse to cooperate...
+will be processed under Rule A62GBFE1!
+[6903] EGOVoiceDig/Voice_EGO_Gregor_12.json
+KR:  같이… 썩어가는 거야.
+EN: Together… we are in rot.
+[6904] EGOVoiceDig/Voice_EGO_Gregor_12.json
+KR:  이미 모두가… 홀려버렸어. 
+EN: Too late… They’ve all been captivated.
+[6905] EGOVoiceDig/Voice_EGO_Gregor_12.json
+KR: 으흐흐흐흐… 네가 새로운 실험체냐?
+EN: Muheheheheh... Are you the new test subject?
+[6906] EGOVoiceDig/Voice_EGO_Gregor_12.json
+KR: 손 대지마! …이 덩굴을 풀어내려 하지마. 그게… 도우는 거야.
+EN: Hands off! ... Don't try to untangle these brambles. It's... better this way.
+[6907] EGOVoiceDig/Voice_EGO_Gregor_12.json
+KR: 버틀러들… 집사들은 어디 있는거지? 네놈이 알고 있잖아… 당장 안내해!
+EN: Butlers... Where are the stewards of this house? You must know... Lead me to them, now!
+[6908] EGOVoiceDig/Voice_EGO_Gregor_12.json *NL*
+KR: 그 믿음은 헛된 바람일 뿐이지 않나… 내려놓고, 그저 편히 잠들자.
+EN: That faith is just a hollow wish, isn't it...?
+Let it go, and sink gentle into the deep, restful night.
+[6909] EGOVoiceDig/Voice_EGO_Gregor_12.json
+KR: 두려움, 공포, 불안. 어두운 침대 밑에는… 괴물이 살고 있지!!
+EN: Fear, horror, and anxiety. In the shadow beneath your bed lies... a monster!!
+[6910] EGOVoiceDig/Voice_EGO_Gregor_12.json
+KR: 그리워할 가치 없는 이 시대에,
+EN: In this age, this dream,
+[6911] EGOVoiceDig/Voice_EGO_Gregor_12.json
+KR: 꿈에,
+EN: and this false glory,
+[6912] EGOVoiceDig/Voice_EGO_Gregor_12.json
+KR: 허명에.
+EN: devoid of anything to get nostalgic over…
+[6913] EGOVoiceDig/Voice_EGO_Gregor_12.json
+KR: 빛이 난들 눈이 부시진 않겠지…
+EN: even brilliant lights won't hurt their eyes...
+[6914] EGOVoiceDig/Voice_EGO_Gregor_12.json *NL*
+KR: 관리자 호출… 실패, 실패. 재부팅… 거절됨, 거절됨! 포획 절차를 계속, 계속! 계속 수행해!!!
+EN: Calling Administrator... FAILED, FAILED. Rebooting... DENIED, DENIED!
+Capture Protocol... CONTINUE, CONTINUE! CONTINUE PROTOCOL EXECUTION!!
+[6915] EGOVoiceDig/Voice_EGO_Heathcliff_7.json
+KR: 너도… 이 안에 담아주지!
+EN: You’ll… get shoved in this bag too!
+[6916] EGOVoiceDig/Voice_EGO_Heathcliff_7.json
+KR: 캐서린을… 만나야 해. 그걸 막는 것들은 전부…
+EN: I... have to meet Catherine. And everything that stands in my way will...
+[6917] EGOVoiceDig/Voice_EGO_Heathcliff_7.json
+KR: 모두가 너를 잊어도… 반드시 되찾을 거다.
+EN: Even if you are forgotten to the world... I'll get you back.
+[6918] EGOVoiceDig/Voice_EGO_Heathcliff_7.json
+KR: 좋아, 내장까지 지져주마!
+EN: Alright, I’ll sear you down to your guts!
+[6919] EGOVoiceDig/Voice_EGO_Heathcliff_7.json
+KR: 크하하핫! 심장 째로… 튀겨주마!
+EN: Kahahaha! I'll fry you... all the way to the heart!
+[6920] EGOVoiceDig/Voice_EGO_Heathcliff_7.json
+KR: 하나, 둘. 지면이 울릴 때마다 네 업을 떠올려라.
+EN: One. Two. The weight of your Karma returns with each rumbling of the earth.
+[6921] EGOVoiceDig/Voice_EGO_Heathcliff_7.json
+KR: 하, 좋은 선물이 되겠군!
+EN: Hah, you'll make a fine gift!
+[6922] EGOVoiceDig/Voice_EGO_Heathcliff_7.json
+KR: 나는 이 왕좌에 묶여 홀로 통치하는 자일지니…
+EN: I am bound to reign alone atop this solitary throne...
+[6923] EGOVoiceDig/Voice_EGO_Heathcliff_7.json *NL*
+KR: 도망쳐봤자 헛수고다. 퍼져나간 탄환이 어디에서든 네 머리통을 화려하게 터뜨릴테니.
+EN: Leg it, if you want. My scattering bullets...
+...will turn your brain into fireworks no matter where you run.
+[6924] EGOVoiceDig/Voice_EGO_Heathcliff_7.json
+KR: 균형을 잃은 게 아냐. 더 세게 후려치려고 기우뚱거린 거지!
+EN: I ain't off balance—I was just swayin' this side to smack 'em even harder on the comeback!
+[6925] EGOVoiceDig/Voice_EGO_Heathcliff_7.json *NL*
+KR: 잠깐, 정지. 너… 기념품을 두고 갔잖아? 거기 그대로 있어… 견학 기념품을 집어넣어줄테니까!!!
+EN: Easy—halt. You've... gone and left the tour souvenir behind, haven't you?
+Stay right where you are... I'll slot it in you now!
+[6926] EGOVoiceDig/Voice_EGO_Heathcliff_7.json
+KR: 이번엔 내가 괴롭혀주마… 전기가 필요한 건, 이 몸이냐?!
+EN: It's my turn to torment you now... Need some shock in your system?!
+[6927] EGOVoiceDig/Voice_EGO_Heathcliff_7.json
+KR: 순환의 고리가 일순한다. 너는 즉시 사라지리라. 그것이 세상이니라. 그것이 곧… 나, 이리라.
+EN: The wheel of samsara turns once. And you are forthwith no more. For that is existence. For that is I.
+[6928] EGOVoiceDig/Voice_EGO_Heathcliff_7.json
+KR: 행복한 아이는! 선물을 받을! 자격이! 있으니까!
+EN: JOLLY! KIDS! DESERVE! PRESENTS!
+[6929] EGOVoiceDig/Voice_EGO_Heathcliff_7.json
+KR: 이 끈은 붕대이자 족쇄… 대체 언제 나를 놓아줄 셈인 거냐!!
+EN: These strands bandage and shackle me... When shall I be released?!!
+[6930] EGOVoiceDig/Voice_EGO_Heathcliff_7.json *NL*
+KR: 한 발로는 부족해… 총성과 연기에… 모든 기억이 파묻힐 때까지…!
+EN: A single bullet ain't enough...
+Until echoes of gunshots and plumes of smoke bury all that I've ever remembered...!
+[6931] EGOVoiceDig/Voice_EGO_Heathcliff_7.json
+KR: 도울 수 있었잖아… 내가 이렇게 무너지기 전에…!
+EN: You could've helped me... Before I fell apart...!
+[6932] EGOVoiceDig/Voice_EGO_Heathcliff_7.json *NL*
+KR: 마을 견학은 즐거웠습니, 즐거웠냐?! 안녕히, 잘 가. 잘 가. 잘 가 잘 가 잘 가 잘 가… 꺼져!!!
+EN: Enjoyed your Town Tour, did you, dear gues—tosser?!
+Goodbye, farewell. Farewell,
+FarewellFarewellFarewellFarewell... Sod off!!
+[6933] EGOVoiceDig/Voice_EGO_Heathcliff_7.json
+KR: E.G.O 폭주 발동
+EN: Frenzied E.G.O Activation
+[6934] EGOVoiceDig/Voice_EGO_Heathcliff_7.json *NL*
+KR: 너를… 나를 짓밟아 기어코 캐시와 떼어놓은 그 모든 것들을…
+EN: You... and everything that crushed me under their feet,
+built this wall between me and Cathy...
+[6935] EGOVoiceDig/Voice_EGO_Heathcliff_7.json
+KR: 이 자루 안에 담아서… 어디든, 지옥 끝까지 끌고 다니며…
+EN: I'll shove all of it in this bag... drag it to the end of inferno...
+[6936] EGOVoiceDig/Voice_EGO_Heathcliff_7.json
+KR: 있는 힘껏 내려칠 거다.
+EN: ... and pummel it as hard as my strength would allow...!
+[6937] EGOVoiceDig/Voice_EGO_HongLu_6.json
+KR: 환상의 세계로 들어가 보죠.
+EN: Let’s visit the world of wonders.
+[6938] EGOVoiceDig/Voice_EGO_HongLu_6.json *NL*
+KR: 모든 무상무정 씻어내봐야 부질없다해도. 기꺼이, 저 풍진 세상으로.
+EN: The cleansing of all impermanence and detachment may be meaningless.
+Still, I cast myself into that troubled world all the same.
+[6939] EGOVoiceDig/Voice_EGO_HongLu_6.json
+KR: 이 정도까지만 옥죄어줄게요.
+EN: I’ll tie you up just enough.
+[6940] EGOVoiceDig/Voice_EGO_HongLu_6.json
+KR: 다음 세상으로 넘어가려면… 엇차! 여기구나!
+EN: To bound over to the next world… Huzzah! Off we go!
+[6941] EGOVoiceDig/Voice_EGO_HongLu_6.json
+KR: 자아~ 변신 완료! 훗, 만선 이예요!
+EN: Tadaa~ Transformation complete! Hah, we've a boatload!
+[6942] EGOVoiceDig/Voice_EGO_HongLu_6.json
+KR: 많이 따가울걸요~ 일단 베이면, 상처에서 안 떨어질테니까.
+EN: It'll sting~ It won't come off once you're cut.
+[6943] EGOVoiceDig/Voice_EGO_HongLu_6.json
+KR: 슬픔에 흔들린 마음은 이렇게… 터져버리죠.
+EN: A heart shaken by sorrow bursts... like this.
+[6944] EGOVoiceDig/Voice_EGO_HongLu_6.json
+KR: 흐름을 따라 달려가면~ 역시 여기 숨어있었네요?
+EN: Run along the flow and voilà~ There you are!
+[6945] EGOVoiceDig/Voice_EGO_HongLu_6.json
+KR: 이 몸을 온당히 벌하심에, 기꺼이 죄를 받아들이나이다.
+EN: With solemn grace, I accept this deserved punishment.
+[6946] EGOVoiceDig/Voice_EGO_HongLu_6.json *NL*
+KR: 상념으로 맑은 하늘 가리고. 이 한몸 바쳐 땅으로 모든 피 쏟아 내리리.
+EN: With contemplation, I shall darken the clear skies above;
+with my sacrifice, I shall exsanguinate my carnal blood upon this earth.
+[6947] EGOVoiceDig/Voice_EGO_HongLu_6.json *NL*
+KR: 흐릿한 등화, 곱게 접은 종이에 번졌으니, 시구의 한 획, 용이 되어 빈 벼루에 남았구나.
+EN: Faint lamplight spreads over the neatly folded paper;
+a poem's brushstroke becomes a loong atop a dry inkstone.
+[6948] EGOVoiceDig/Voice_EGO_HongLu_6.json *NL*
+KR: 당신도 언젠가 그리워질 거예요. 우리의 세상이. 아─ 아아─!
+EN: Someday, you'll find yourself longing for it too...
+the world that was ours. Ah—Aah—!
+[6949] EGOVoiceDig/Voice_EGO_HongLu_6.json *NL*
+KR: 당신도 언젠가 그리워질 거예요. 우리의 세상이.
+EN: Someday, you'll find yourself longing for it too...
+the world that was ours.
+[6950] EGOVoiceDig/Voice_EGO_HongLu_6.json
+KR: 아─
+EN: Aa—
+[6951] EGOVoiceDig/Voice_EGO_HongLu_6.json
+KR: 아아─!
+EN: Aah—!
+[6952] EGOVoiceDig/Voice_EGO_HongLu_6.json *NL*
+KR: 지키지 못한 맹세로 벼려낸 이 검은… 그 무엇보다 비통하겠죠… 슬픔을 나눌 누구도 남지 않았으니…
+EN: This sword, sharpened with unkept vows...
+... must know a grief deeper than any other...
+... with no one left to share the sorrow.
+[6953] EGOVoiceDig/Voice_EGO_HongLu_6.json
+KR: 지키지 못한 맹세로 벼려낸 이 검은…
+EN: This sword, sharpened with unkept vows...
+[6954] EGOVoiceDig/Voice_EGO_HongLu_6.json
+KR: 그 무엇보다 비통하겠죠…
+EN: Must know a grief deeper than any other...
+[6955] EGOVoiceDig/Voice_EGO_HongLu_6.json
+KR: 슬픔을 나눌 누구도 남지 않았으니…
+EN: With no one left to share the sorrow.
+[6956] EGOVoiceDig/Voice_EGO_HongLu_6.json
+KR: 당신의 슬픔을 나눠받아…
+EN: I'll share the burden of your sorrow...
+[6957] EGOVoiceDig/Voice_EGO_HongLu_6.json
+KR: 닳고 닳은 맹세로 묶어…
+EN: And bind it with these weathered vows...
+[6958] EGOVoiceDig/Voice_EGO_HongLu_6.json
+KR: 가슴 가장 깊은 곳에 가라앉길…
+EN: May it sink to the profundities of the heart...
+[6959] EGOVoiceDig/Voice_EGO_HongLu_6.json
+KR: 함께 또각… 또각…
+EN: Ankle-to-ankle, clip… clop…
+[6960] EGOVoiceDig/Voice_EGO_HongLu_6.json
+KR: 굳이… 제가 그 곳에 있을 필요는 없지요… 헤헷.
+EN: Nothing says… that I must be located there… Heheh.
+[6961] EGOVoiceDig/Voice_EGO_HongLu_6.json
+KR: 갈매기… 갈매기 울음 소리가 자꾸 들리잖아…!
+EN: The seagulls... They keep crying and screaming away...!
+[6962] EGOVoiceDig/Voice_EGO_HongLu_6.json
+KR: 더러운 것을 머금어… 쓸모 있게 만드는 거지.
+EN: Filth nests inside me... so that they may be reborn as something useful.
+[6963] EGOVoiceDig/Voice_EGO_HongLu_6.json
+KR: 함께 울어요… 몸이 터질 때까지.
+EN: Cry with me... Let's cry until our bodies burst.
+[6964] EGOVoiceDig/Voice_EGO_HongLu_6.json *NL*
+KR: 하핫! 잡았다~! 주제도 모르고 도망치면… 이렇게 되는 거죠.
+EN: Hahah! Gotcha~! This is what happens when
+you don't know your place and run away, fugitive.
+[6965] EGOVoiceDig/Voice_EGO_HongLu_6.json *NL*
+KR: 더럽혀진 몸은 오를 하늘 조차 없다시니… 악하다는 모든 것들아! 나와 영원토록 머물자꾸나!
+EN: The heavens have spoken: this tarnished, filthy body has no skies to rise to… 
+Oh, all the fell things in this world, remain here with me for eternity!
+[6966] EGOVoiceDig/Voice_EGO_HongLu_6.json
+KR: 숨결 하나에 푸르른 창공 허물어지니.
+EN: A singular breath brings down the blue sky;
+[6967] EGOVoiceDig/Voice_EGO_HongLu_6.json
+KR: 하나 된 잔향이 만종을 울릴지어다!
+EN: The fused reverberation shall resonate the bells of gloaming!
+[6968] EGOVoiceDig/Voice_EGO_HongLu_6.json *NL*
+KR: 안 돼! 안 돼! 안 돼! 다가오지마, 내게 손을 내밀지 마!!
+EN: No! No, no! Stay away from me!
+Don't reach your hand out to me!!
+[6969] EGOVoiceDig/Voice_EGO_HongLu_6.json *NL*
+KR: 지켜지지 않은 맹세도… 닳아버린 긍지도… 멍울져, 사라져라.
+EN: The vows that could not be upheld... and the weathered pride...
+Let them all curdle and fade away.
+[6970] EGOVoiceDig/Voice_EGO_Ishmael_8.json
+KR: 그 자식은… 아직 살아있을 거야.
+EN: That bastard… has to be alive still.
+[6971] EGOVoiceDig/Voice_EGO_Ishmael_8.json
+KR: 내가 찾은 나만의 항해 방식…
+EN: This is how I will chart my own path…
+[6972] EGOVoiceDig/Voice_EGO_Ishmael_8.json
+KR: 환락에 삼켜지기 전에…
+EN: Before pleasure swallows me whole…
+[6973] EGOVoiceDig/Voice_EGO_Ishmael_8.json
+KR: 당신을 인도해주진 못해도… 따뜻하게 안아줄 수는 있어요. 
+EN: Though I can’t guide you… I can offer a warm embrace.
+[6974] EGOVoiceDig/Voice_EGO_Ishmael_8.json
+KR: 자… 이쪽입니다!
+EN: Come on… This way!
+[6975] EGOVoiceDig/Voice_EGO_Ishmael_8.json *NL*
+KR: 총원, 조명이 점멸하는 저 곳으로.
+파도가… 모든 것을 쳐 부술 거다.
+EN: All hands, full speed toward where the lights flicker.
+The waves... will lay waste to everything in our way.
+[6976] EGOVoiceDig/Voice_EGO_Ishmael_8.json
+KR: 그래요. 그렇게 가만히 있어요. 상처난 고기는… 맛없으니까.
+EN: Very good. Sit still and be gentle. Scarred meat isn't... tasty.
+[6977] EGOVoiceDig/Voice_EGO_Ishmael_8.json
+KR: 주인께서 명하셨습니다. 당신을… 청소하라고.
+EN: By the command of my master, I... will cleanse you from this place.
+[6978] EGOVoiceDig/Voice_EGO_Ishmael_8.json *NL*
+KR: 괴물이요? 무슨… 잘못 본 거겠죠. 하아. 아무도… 못 봤지?
+EN: A monster? What are you... You've got to be hallucinating or something.
+Haah. ... No one saw that, right?
+[6979] EGOVoiceDig/Voice_EGO_Ishmael_8.json *NL*
+KR: 무량무변. 믿음을. 되새겼다면. 어리석은 의문은 품지 말았어야지!
+EN: Unfathomable Infinity. If your faith. Was emboldened.
+You should have cast those foolish doubts from your heart!
+[6980] EGOVoiceDig/Voice_EGO_Ishmael_8.json
+KR: 한눈팔지 마세요. 메마른 당신에게… 파도는 반드시 밀려올 테니!
+EN: Don’t look away, for the waves… will carry you out of your element!
+[6981] EGOVoiceDig/Voice_EGO_Ishmael_8.json
+KR: 흐히! 저것을 싸매어… 취한다.
+EN: Wheehee! I’ll enwrap it… enrapture it.
+[6982] EGOVoiceDig/Voice_EGO_Ishmael_8.json
+KR: 보이나요? 세상과 함께 타들어 가고 싶었던 내 몸부림이…
+EN: Do you see? My writhing struggle, hoping the world is cocooned in flames with me…
+[6983] EGOVoiceDig/Voice_EGO_Ishmael_8.json
+KR: 이쪽이군… 아, 거기였나?
+EN: Must be here… Oh, was it that way?
+[6984] EGOVoiceDig/Voice_EGO_Ishmael_8.json
+KR: 바다, 바다로. 배를 버리고 모두 아래로 내려간다. 반짝이던 깊은 그 곳으로!
+EN: To the sea, to the sea. All hands, abandon ship and descend. Into the flickering depths we sink.
+[6985] EGOVoiceDig/Voice_EGO_Ishmael_8.json *NL*
+KR: 나를, 나를 의심했지…? 그런 나쁜 마음을 품은 놈은…!
+EN: Y-you suspected me, didn't you...?
+Bastards harboring such evil thoughts must be...!
+[6986] EGOVoiceDig/Voice_EGO_Ishmael_8.json
+KR: 청소가 끝나질 않잖아… 네가! 계속 저택을 더럽히고 있어!
+EN: There's no end to this cleaning... You! Stop leaving your mess all over the manor!
+[6987] EGOVoiceDig/Voice_EGO_Ishmael_8.json
+KR: 호기심은 나쁜 거야… 넘치면, 어둠에게 잡아먹히거든!
+EN: Curiosity is a dangerous thing, you know... too much of it, and the darkness will eat you whole!
+[6988] EGOVoiceDig/Voice_EGO_Ishmael_8.json
+KR: 의심 끊고. 믿음 새겨. 그저 맹목적으로… 기도해.
+EN: No doubts. Engrave faith. Pray in the dark... Pray with obsession.
+[6989] EGOVoiceDig/Voice_EGO_Ishmael_8.json
+KR: 길고 긴 어둠에서 올라와, 뒤엉킨 악몽과 함께 너의 바다로!
+EN: Rise from the long dark, journey with the torturous nightmare to your sea!
+[6990] EGOVoiceDig/Voice_EGO_Ishmael_8.json
+KR: 내가 모는 배가 좀 흔들릴 테니 다들 꽉 잡아!
+EN: This is going to be one bumpy voyage. Everyone, hold on to something!
+[6991] EGOVoiceDig/Voice_EGO_Ishmael_8.json
+KR: 바라고 있어, 내가 가고 싶은 방향.
+EN: Chart your own way. Your path. That is my wish.
+[6992] EGOVoiceDig/Voice_EGO_Meursault_5.json
+KR: 수많은 것들이 옥죄어 온다…
+EN: The multitude tightens its hold…
+[6993] EGOVoiceDig/Voice_EGO_Meursault_5.json *NL*
+KR: 수많은 시선들이 끊임없이 옥죄어 올지라도… 나는 기꺼이…!
+EN: Though the gaze of the multitude may always tighten its hold...
+I will gladly—!
+[6994] EGOVoiceDig/Voice_EGO_Meursault_5.json
+KR: 순서에 따라 대상을 제거합니다.
+EN: Eliminating target under procedure.
+[6995] EGOVoiceDig/Voice_EGO_Meursault_5.json
+KR: 내가 너를 위해 기도할 것이니, 너는 반드시 부서진다. 
+EN: I will pray for you, so that you shall surely break.
+[6996] EGOVoiceDig/Voice_EGO_Meursault_5.json
+KR: …정지. 벗어날 수 없다.
+EN: …Halt. You may not escape.
+[6997] EGOVoiceDig/Voice_EGO_Meursault_5.json
+KR: 이 구속구가 나의 폭력을 저지하기엔, 턱없이 모자르지.
+EN: This straight-jacket... isn't nearly enough to hold my violence back.
+[6998] EGOVoiceDig/Voice_EGO_Meursault_5.json
+KR: 이제 가진 것은 이 전기밖에 없는데… 큭, 이것까지…!
+EN: This electricity is all I have left... I can't...!
+[6999] EGOVoiceDig/Voice_EGO_Meursault_5.json *NL*
+KR: 피로부터 피어올라라. 아름다운 꽃이여. 나는 기꺼이 그대를 취하리라!
+EN: Blossom from the blood, O beautiful flower.
+I shall gladly claim you as mine!
+[7000] EGOVoiceDig/Voice_EGO_Meursault_5.json *NL*
+KR: 증기 압축 피스톤 압력 제한 해제, 관측 완료된 시간 벡터 계산 완료…
+축적된 과거 변형, 모먼트값 유지… 발사.
+EN: Steam compression piston pressure cap removed.
+Observed temporal vector calculation complete...
+Transform Accumulated Past; maintain moment value... Launch.
+[7001] EGOVoiceDig/Voice_EGO_Meursault_5.json
+KR: 망월참항! 숨을 거두리라!
+EN: Awash in the yearning moonlight, I hew your throat and claim the breath that remains!
+[7002] EGOVoiceDig/Voice_EGO_Meursault_5.json
+KR: 망월참항!
+EN: Awash in the yearning moonlight, I hew your throat!
+[7003] EGOVoiceDig/Voice_EGO_Meursault_5.json
+KR: 숨을 거두리라!
+EN: I claim the breath that remains!
+[7004] EGOVoiceDig/Voice_EGO_Meursault_5.json *NL*
+KR: 한발의 총성. 명멸하는 시야 속 어두운 밤을 향하여… 탄환은, 타자의 시선과 마주칠 지어다.
+EN: A single gunshot. 
+Fired into the dark night's reflection on the glimmering sight,
+the bullet... will meet the gaze of another.
+[7005] EGOVoiceDig/Voice_EGO_Meursault_5.json *NL*
+KR: 한발의 총성. 명멸하는 시야 속 어두운 밤을 향하여… 탄환은,
+EN: A single gunshot. 
+Fired into the dark night's reflection on the glimmering sight,
+the bullet...
+[7006] EGOVoiceDig/Voice_EGO_Meursault_5.json
+KR: 타자의 시선과 마주칠 지어다.
+EN: ... will meet the gaze of another.
+[7007] EGOVoiceDig/Voice_EGO_Meursault_5.json
+KR: 장애물을 찍어 누른다.
+EN: Obstacles will be quelled.
+[7008] EGOVoiceDig/Voice_EGO_Meursault_5.json
+KR: 너만큼은… 나를 용서하지 말라. 
+EN: Before anyone else, you… shan’t pardon me.
+[7009] EGOVoiceDig/Voice_EGO_Meursault_5.json
+KR: 직접 들이 받아 주지.
+EN: I will gore you myself.
+[7010] EGOVoiceDig/Voice_EGO_Meursault_5.json
+KR: 머리가… 금속으로… 뇌가 매끈… 해져서… 끝나, 시작해. 끝나, 시작해!
+EN: Head... turning into... metal... brain... flattened... Ends, Begins. ENDS, BEGINS!
+[7011] EGOVoiceDig/Voice_EGO_Meursault_5.json *NL*
+KR: 턱없이 부족해! 이걸로는 타는 목마름을… 둑을… 터트려! 뿌리를 꽂아넣어!!!
+EN: More, more! This can't quench this scorching thirst...
+Burst the dams...! Penetrate them with the roots!!!
+[7012] EGOVoiceDig/Voice_EGO_Meursault_5.json *NL*
+KR: 압축, 압축. 증기 역류 무시… 무시 불가. 과거 침식, 기억 침식.
+사용자에게 시간 역류, 크윽… 이해… 불가…
+EN: Compress. Compress. Ignore steam reflux... cannot ignore.
+Past corroded. Memory corroded.
+User affected by temporal reflux, nngh... 
+Comprehension... failure...
+[7013] EGOVoiceDig/Voice_EGO_Meursault_5.json
+KR: 참살!
+EN: Death!
+[7014] EGOVoiceDig/Voice_EGO_Meursault_5.json
+KR: 앙 주(En joue), 총구는 사람의 머리로.
+EN: En joue, train the muzzle upon the human head.
+[7015] EGOVoiceDig/Voice_EGO_Meursault_5.json
+KR: 탄환은 흑점에 겨눠,
+EN: Sight the bullet on the sunspot...
+[7016] EGOVoiceDig/Voice_EGO_Meursault_5.json
+KR: 눈부심 속에 꿰뚫어라.
+EN: .... and take a clean shot through the blinding glare.
+[7017] EGOVoiceDig/Voice_EGO_Outis_11.json
+KR: 여행엔 목적이 있었지…
+EN: The odyssey had a purpose…
+[7018] EGOVoiceDig/Voice_EGO_Outis_11.json
+KR: 승리를 위해서라면…
+EN: If this is to seize victory…
+[7019] EGOVoiceDig/Voice_EGO_Outis_11.json
+KR: 모든 업은 다시 돌아와, 네 머리 위에 내려질 것이다.
+EN: Karma shall find its way back to you, and rest atop your head.
+[7020] EGOVoiceDig/Voice_EGO_Outis_11.json
+KR: 쓸데 없는 관심은… 필요 없다!
+EN: I don't need... any pointless attention!
+[7021] EGOVoiceDig/Voice_EGO_Outis_11.json
+KR: 네 놈의 덧없는 분노를 담아… 이 선물을 퍼부어주도록 하지.
+EN: I'll stuff your futile wrath in this gift sack... and hurl it right back at your face.
+[7022] EGOVoiceDig/Voice_EGO_Outis_11.json
+KR: 지겹군… 이 몸이 직접 손봐야겠느냐?
+EN: How insipid... Must I deal with it myself?
+[7023] EGOVoiceDig/Voice_EGO_Outis_11.json
+KR: 눈을 떼지 마라. 한순간이라도 놓친다면, 영원히 방황할테니.
+EN: Do not avert your eyes even for a moment, lest you be ensnared in an eternal wandering.
+[7024] EGOVoiceDig/Voice_EGO_Outis_11.json
+KR: 역시 네놈 말대로 어떤 사람이라도 맞출 수 있는 마법의 탄환이로군.
+EN: It really is as you say; this is a magic bullet that will never miss.
+[7025] EGOVoiceDig/Voice_EGO_Outis_11.json *NL*
+KR: 내 탄환이 향하는 곳은 언제나 같다. 필연적으로. 조금의 우연도 없이.
+EN: My bullet inevitably flies in the same direction, its trajectory preordained.
+There are no coincidences.
+[7026] EGOVoiceDig/Voice_EGO_Outis_11.json *NL*
+KR: 여기까지 쏜 이상, 돌아갈 수 없는 거다. 방아쇠를 당겨 도착할 곳이 지옥 뿐이라 해도.
+EN: There's no going back when I've already come this far by firing the bullet.
+Even if this road I walk is an inevitable path to inferno.
+[7027] EGOVoiceDig/Voice_EGO_Outis_11.json *NL*
+KR: 내게 자비를 구하지 마라. 내 앞에는 무엇도 남지 않을 테니.
+EN: Do not seek my mercy, for only desolation awaits
+those who stand in my path.
+[7028] EGOVoiceDig/Voice_EGO_Outis_11.json *NL*
+KR: 흔들리는 일 따위 없이. 가로 막는 모든 것을 침묵시키고, 지평선을 따라 나아가라.
+EN: Remain unshaken. Grant silence to all that stands before you.
+Follow the land horizon.
+[7029] EGOVoiceDig/Voice_EGO_Outis_11.json *NL*
+KR:  낙망한 마음은 검게 타올라 사라지지도 않는군. 그저 시리도록 범람할 뿐.
+EN: The despairing heart is burnt black, never to fade away.
+Only the shearing cold floods within.
+[7030] EGOVoiceDig/Voice_EGO_Outis_11.json *NL*
+KR: 바란 것이 절망이었다 해도, 탄환이 향할 곳은… 정해져 있지!
+EN: Though it was despair that I sought, the bullet's trajectory...
+... is predetermined!
+[7031] EGOVoiceDig/Voice_EGO_Outis_11.json
+KR: …믿지 않았군. 나는 분명 가위를 내겠다고 했을 텐데!
+EN: ... So you didn't trust me. I told you I'd play scissors!
+[7032] EGOVoiceDig/Voice_EGO_Outis_11.json
+KR: 조금만 더…
+EN: Just a little more…
+[7033] EGOVoiceDig/Voice_EGO_Outis_11.json
+KR: 고요해져라… 처음부터 어떤 번민도 없던 것처럼…
+EN: Fall silent… As if there were no suffering in the first place…
+[7034] EGOVoiceDig/Voice_EGO_Outis_11.json
+KR: 이번에는, 떠나지 마라…
+EN: Don't—leave me this time...
+[7035] EGOVoiceDig/Voice_EGO_Outis_11.json
+KR: 우는 아이도… 선물을… 줬으면서…!
+EN: Even crying, pouting kids... got the presents...!
+[7036] EGOVoiceDig/Voice_EGO_Outis_11.json
+KR: 감히… 권위에 도전하는가?!
+EN: You dare... challenge my authority?!
+[7037] EGOVoiceDig/Voice_EGO_Outis_11.json
+KR: 어떤 문을 열어도… 보이질 않는군… 길은… 내 길은…!
+EN: It's not there... not behind any of these doors... My path remains in shadows... my path is...!
+[7038] EGOVoiceDig/Voice_EGO_Outis_11.json
+KR: 쏘아진 것은 어떤 사람이라도 맞출 수 있는 마법의 탄환이었지.
+EN: A bullet was fired, a magic bullet that will never miss.
+[7039] EGOVoiceDig/Voice_EGO_Outis_11.json
+KR: 운명을 받아들여라. 이 탄환이 빗나가는 일은 없을테니.
+EN: Welcome this fate, for this bullet's flight will always strike true.
+[7040] EGOVoiceDig/Voice_EGO_Outis_11.json *NL*
+KR: 이 탄환이 있다면, 무엇이든 할 수 있을 것만 같았지.
+EN: As long as this bullet has been in my possession,
+I have been overcome with an extreme sense of omnipotence.
+[7041] EGOVoiceDig/Voice_EGO_Outis_11.json
+KR: 정의도, 악의도 없이, 그저 내키는 대로 쏘아댈 뿐.
+EN: No justice, no malice. Only a finger that pulls the trigger.
+[7042] EGOVoiceDig/Voice_EGO_Outis_11.json *NL*
+KR: 변하는 일 따위 없이. 수평선을 따라 모두 꿰뚫어라.
+EN: Remain immutable. Follow the sea horizon;
+weave the bullet through them all.
+[7043] EGOVoiceDig/Voice_EGO_Outis_11.json
+KR: 마침내, 나는 이 지옥에 홀로 남겠군.
+EN: I'll be left alone in this inferno at the end of the road.
+[7044] EGOVoiceDig/Voice_EGO_Outis_11.json *NL*
+KR: 내게 나아갈 의지가 없다 해도, 탄환은… 앞으로 나아간다. 영원히.
+EN: Though I may lack the will to move forward...
+... the bullet's forward-momentum cannot be stopped.
+[7045] EGOVoiceDig/Voice_EGO_Outis_11.json
+KR: 가위는 주먹을 이겨. 히히. 그러니까, 너. 졌어!
+EN: Scissors beats rock. Teehee! That means you lose!
+[7046] EGOVoiceDig/Voice_EGO_Rodion_9.json
+KR: 모든 걸 거둬들일 순 없었어…
+EN: I couldn’t undo a thing…
+[7047] EGOVoiceDig/Voice_EGO_Rodion_9.json
+KR: 뜨거운 불꽃이 마음을 녹일 수 있다면…
+EN: If fervent flames can thaw the heart…
+[7048] EGOVoiceDig/Voice_EGO_Rodion_9.json
+KR: 그래도, 언제나 추워할 수는 없으니까.
+EN: Well, I can’t shiver in the cold forever.
+[7049] EGOVoiceDig/Voice_EGO_Rodion_9.json
+KR: 꽤 끈적거리거든… 절대 피할 수 없을걸!
+EN: It's pretty sticky... You won't dodge this!
+[7050] EGOVoiceDig/Voice_EGO_Rodion_9.json
+KR: 기록에 따라… 당신을 반드시 집행하겠습니다.
+EN: You will be executed... as it is written.
+[7051] EGOVoiceDig/Voice_EGO_Rodion_9.json *NL*
+KR: 아름다운 춤을 추는 건 나뿐이어야 해… 그러니 네 발목을 잘라버리면…!
+EN: I must be the only one to dance this beautiful dance...
+So once I chop off your ankles...!
+[7052] EGOVoiceDig/Voice_EGO_Rodion_9.json
+KR: 자, 테디~ 나를 따라 해보는 거야! 짜잔!
+EN: Now, little teddy~ Dance after me! Ta-da!
+[7053] EGOVoiceDig/Voice_EGO_Rodion_9.json
+KR: 매달고, 불태우거라. 끝끝내 뼛조각 하나 남지 않도록.
+EN: Hang them, burn them. Reduce their bones to cinders.
+[7054] EGOVoiceDig/Voice_EGO_Rodion_9.json *NL*
+KR: 알아, 오느라 힘들었지? 여기서 잠깐 쉬어. 쳐다만 봐도 따스해질테니까.
+EN: I know... Wasn't it tiring coming all the way here?
+Why don't you stop for a moment and take a breather?
+The sight alone will warm your heart.
+[7055] EGOVoiceDig/Voice_EGO_Rodion_9.json *NL*
+KR: 너에게서 떠나 길 잃은 모든 마음을 그러모아, 품에 안고… 나의 텅 빈 허상 속으로.
+EN: All the minds that left you to wander... I'll gather them into my arms, hold them tight...
+and carry them into this hollow phantasm of mine.
+[7056] EGOVoiceDig/Voice_EGO_Rodion_9.json
+KR: 까맣게… 까맣게…
+EN: To ashes… To dust…
+[7057] EGOVoiceDig/Voice_EGO_Rodion_9.json
+KR: 얼어버리면… 아플 필요도 없어서.
+EN: Stay frozen… and there will be no pain.
+[7058] EGOVoiceDig/Voice_EGO_Rodion_9.json
+KR: 흐음… 켁, 맛없어. 진주로 만들 가치도 없네!
+EN: Hmm... Ach, yuck. Not even worth turning into a pearl!
+[7059] EGOVoiceDig/Voice_EGO_Rodion_9.json
+KR: 그분이 적으신 대로, 모든 것을 집행할테니.
+EN: All shall be executed as it is written.
+[7060] EGOVoiceDig/Voice_EGO_Rodion_9.json *NL*
+KR: 아하하! 날카롭게 갈아서… 더 황홀한 핏빛을…!
+EN: Ahahaha! I'll carve it 'till it's sharp...
+All for a more sanguine, luscious hue of red...!
+[7061] EGOVoiceDig/Voice_EGO_Rodion_9.json
+KR: 자, 로쟈. 직접 고통을 안겨주는 거야. 후훗, 짠!
+EN: Now, little Rodya. Hurt them with your own hands. Fuhu, ta-da!
+[7062] EGOVoiceDig/Voice_EGO_Rodion_9.json
+KR: 너일까? 아니면… 너? 누가 더 기품있게 타오를지… 궁금하네?
+EN: Who will it be? Is it you, or... you? Which of you shall burn with more grace... I wonder?
+[7063] EGOVoiceDig/Voice_EGO_Rodion_9.json *NL*
+KR: 바빠보이네… 좀 쉬고 가라니까…? 이것 봐, 이 아이들이 너를 따라가고 싶어서… 이렇게 야단이잖아.
+EN: You look awfully busy... But really, you should take a breather.
+Look! These little ones are itching to tag along with you.
+[7064] EGOVoiceDig/Voice_EGO_Rodion_9.json *NL*
+KR: 잡아야 해… 내 손에, 움켜쥐어야 해… 이대로 비어버리기 전에, 무엇이라도!
+EN: I need to hold something... clutch it in my own hands... anything.
+I don't want to be hollowed out like this!
+[7065] EGOVoiceDig/Voice_EGO_Ryoshu_4.json *NL*
+KR: 모.불.아.위.
+(모든 것을 불살라서라도, 아름다움을 위해.)
+EN: O.S.H.A.R.E.
+(Obligate style hearkens aflame this robust earth.)
+[7066] EGOVoiceDig/Voice_EGO_Ryoshu_4.json *NL*
+KR: 모.불.아.위.
+(모든 것을 불살라서라도, 아라야를 위해.)
+EN: O.S.H.A.R.E.
+(Overcome the Searing Hellfire for Araya, to Reality's Extinction.)
+[7067] EGOVoiceDig/Voice_EGO_Ryoshu_4.json
+KR: 이 불 또한, 예술의 황홀경이지.
+EN: This flame, too, is artful ecstasy.
+[7068] EGOVoiceDig/Voice_EGO_Ryoshu_4.json
+KR: 자, 맛 볼 시간이다.
+EN: Now, let's have a taste.
+[7069] EGOVoiceDig/Voice_EGO_Ryoshu_4.json
+KR: 항상… 지켜보고 있었지.
+EN: I've... always had my eye on you.
+[7070] EGOVoiceDig/Voice_EGO_Ryoshu_4.json
+KR: 자, 다들 아가리 벌려. 안심하고 쳐마셔보라고, 후후.
+EN: Go on, open wide. Relax and cram this drink down your throats, heheh.
+[7071] EGOVoiceDig/Voice_EGO_Ryoshu_4.json
+KR: 자, 다들 아가리 벌려.
+EN: Right, then. Open wide, all of you.
+[7072] EGOVoiceDig/Voice_EGO_Ryoshu_4.json
+KR: 이 파도 속에서 움직일 수 있는 건, 오직 나다. …깨어져라.
+EN: I am the only one who moves in these waves. ... Shatter.
+[7073] EGOVoiceDig/Voice_EGO_Ryoshu_4.json
+KR: 흩뿌려져라. 추악함에 모든 시선이 이끌릴지어다.
+EN: Scatter. Every gaze shall be drawn to this squalidity.
+[7074] EGOVoiceDig/Voice_EGO_Ryoshu_4.json *NL*
+KR: 원망도 뉘우침도 소용이 없었으니, 그저 무언가를 잡으려 애썼을 뿐.
+EN: Resentment, penance... all of it, to no avail.
+I was only reaching out to grasp onto something, anything.
+[7075] EGOVoiceDig/Voice_EGO_Ryoshu_4.json
+KR: 세 번 베어낸다. 과거를 천 번 단조하여 베어내고, 미래에서 천 번 거슬러 찢어 내고, 찰나의 일순. 다시 천 번을 끊어. 삼천대세계(三千大世界).
+EN: The three severings: Reforge the past a thousandfold to cut it apart, retrace the future a thousandfold to rip it apart, rive the kṣaṇa of circumvolution another thousandfold. Sanzendaisekai (三千大世界).
+[7076] EGOVoiceDig/Voice_EGO_Ryoshu_4.json
+KR: 세 번 베어낸다.
+EN: The three severings:
+[7077] EGOVoiceDig/Voice_EGO_Ryoshu_4.json
+KR: 과거를 천 번 단조하여 베어내고,
+EN: Reforge the past a thousandfold to cut it apart,
+[7078] EGOVoiceDig/Voice_EGO_Ryoshu_4.json
+KR: 미래에서 천 번 거슬러 찢어 내고,
+EN: retrace the future a thousandfold to rip it apart,
+[7079] EGOVoiceDig/Voice_EGO_Ryoshu_4.json *NL*
+KR: 찰나의 일순. 다시 천 번을 끊어. 삼천대세계(三千大世界).
+EN: rive the kṣaṇa of circumvolution another thousandfold.
+Sanzendaisekai (三千大世界).
+[7080] EGOVoiceDig/Voice_EGO_Ryoshu_4.json
+KR: 모든 것을 태우는 것은…
+EN: The all-consuming fire…
+[7081] EGOVoiceDig/Voice_EGO_Ryoshu_4.json
+KR: 영양분이 될 시간이야… 훗.
+EN: Time to serve as nutrition... Heh.
+[7082] EGOVoiceDig/Voice_EGO_Ryoshu_4.json
+KR: 너를 구하러 오겠다는 사람은 없더라고… 깔깔깔
+EN: Turns out no one's come to save you... Kehehe.
+[7083] EGOVoiceDig/Voice_EGO_Ryoshu_4.json
+KR: 점점 졸려질 거야… 그렇지?
+EN: Starting to feel drowsy... aren't you?
+[7084] EGOVoiceDig/Voice_EGO_Ryoshu_4.json
+KR: 거기 그대로 있어… 이 번쩍이는 조명을 네게 꿰어줄테니!
+EN: Sit tight... I'll skewer you with the fluorescent light!
+[7085] EGOVoiceDig/Voice_EGO_Ryoshu_4.json
+KR: 경멸하라…! 꿰뚫을 정도의 뜨거운 혐오감을 쏟아낼지니!
+EN: Contempt...! Pulse, burst with this burning, piercing scorn!
+[7086] EGOVoiceDig/Voice_EGO_Ryoshu_4.json
+KR: 들이쉬고… 내쉬어도… 이 고통은 사라지지 않나…
+EN: I breathe in... and out... but it won't stop hurting...
+[7087] EGOVoiceDig/Voice_EGO_Ryoshu_4.json
+KR: 성수의 미래를 파하고,
+EN: Destroy the starborn future.
+[7088] EGOVoiceDig/Voice_EGO_Ryoshu_4.json
+KR: 장엄한 과거에 머물렀으니.
+EN: Dwell in the glorious past.
+[7089] EGOVoiceDig/Voice_EGO_Ryoshu_4.json
+KR: 현겁의 일섬, 산산히 조각내어.
+EN: Dissever all with Bhadrakalpa's singular strike.
+[7090] EGOVoiceDig/Voice_EGO_Ryoshu_4.json
+KR: 삼천대세계(三千大世界).
+EN: Sanzendaisekai (三千大世界).
+[7091] EGOVoiceDig/Voice_EGO_Sinclair_10.json
+KR: 나의 손으로 잘라낼 수 있다면…
+EN: If I can sever it by my own hands…
+[7092] EGOVoiceDig/Voice_EGO_Sinclair_10.json
+KR: 짓이겨 버리겠어…
+EN: I’ll crush you…
+[7093] EGOVoiceDig/Voice_EGO_Sinclair_10.json
+KR: 이것이 구, 궁극의…! 웃, 우아악…
+EN: This is the u-ultimate…! Whoa, uaaahh…
+[7094] EGOVoiceDig/Voice_EGO_Sinclair_10.json
+KR: 나무와 함께… 베어 넘겨 드리죠.
+EN: I'll chop you down... along with the trees.
+[7095] EGOVoiceDig/Voice_EGO_Sinclair_10.json
+KR: 여기에는 네 약한 부분도 쓰여있지… 자, 여기!
+EN: Your weakness is written... Right here!
+[7096] EGOVoiceDig/Voice_EGO_Sinclair_10.json
+KR: 모든 슬픔과 눈물을 그러모아, 대신 울어드릴 수 있다면…
+EN: If only I could gather all the sorrow, all the tears together, and cry in their stead...
+[7097] EGOVoiceDig/Voice_EGO_Sinclair_10.json *NL*
+KR: 당신도 꽂혀보세요. 누군가에게 저주받는 기분이 어떤 것인지…
+EN: Why don't you try impaling yourself with it, then.
+Feel what it's like to have someone curse you...
+[7098] EGOVoiceDig/Voice_EGO_Sinclair_10.json
+KR: 더는 하늘에 오르지 못한다해도… 당신을 품으려, 끝없이 아래로.
+EN: Earthbound I have become, but... to embrace you, I endure this endless descent.
+[7099] EGOVoiceDig/Voice_EGO_Sinclair_10.json *NL*
+KR: 잠시, 아파도, 참아주세요…! 장담할게요, 사람만큼 훌륭한 음악을 만들어주는 건… 없어요!
+EN: I know it hurts, but please, stop struggling...!
+I promise, nothing could make as fascinating music as a human can...
+Nothing!
+[7100] EGOVoiceDig/Voice_EGO_Sinclair_10.json
+KR: 잠시, 아파도, 참아주세요…!
+EN: I know it hurts, but please, stop struggling...!
+[7101] EGOVoiceDig/Voice_EGO_Sinclair_10.json *NL*
+KR: 장담할게요, 사람만큼 훌륭한 음악을 만들어주는 건… 없어요!
+EN: I promise, nothing could make as fascinating music as a human can...
+Nothing!
+[7102] EGOVoiceDig/Voice_EGO_Sinclair_10.json
+KR: 또한, 산 제물이 되어라.
+EN: You, too, will be a live offering.
+[7103] EGOVoiceDig/Voice_EGO_Sinclair_10.json
+KR: 후우… 소화… 끝…
+EN: Phew… All… churned up…
+[7104] EGOVoiceDig/Voice_EGO_Sinclair_10.json
+KR: 숲에 발을 들일 때는… 조심했어야죠!
+EN: Should've watched your steps in the woods...!
+[7105] EGOVoiceDig/Voice_EGO_Sinclair_10.json
+KR: 파멸, 멸망, 파멸…! @#()*!%&#@&(!*)
+EN: Ruin, devastation, ruin...! @#()*!%&#@&(!*)
+[7106] EGOVoiceDig/Voice_EGO_Sinclair_10.json
+KR: 찢었으니! 이제 꿰메야지! 히히… 이리와!
+EN: Now that you're torn, I'll sew you up! Heheh... Get over here!
+[7107] EGOVoiceDig/Voice_EGO_Sinclair_10.json *NL*
+KR: 당신의 죄는… 이 땅에서 벌할 수 없으니. 눈을 감고, 하늘께서 명하신 형벌을.
+EN: The earth has no punishment for your sins.
+Shut your eyes, now. Accept the retribution of the heavens.
+[7108] EGOVoiceDig/Voice_EGO_Sinclair_10.json *NL*
+KR: 이리, 좀 더 가까이… 하핫, 그래! 그 비명이 만들어주는 9화음! 최상의… 하모니야.
+EN: This way, just a little closer... Hahah! Perfect!
+That scream, weaving into a ninth chord! Such wondrous... harmony.
+[7109] EGOVoiceDig/Voice_EGO_Sinclair_10.json
+KR: 이리, 좀 더 가까이…
+EN: This way, just a little closer...
+[7110] EGOVoiceDig/Voice_EGO_Sinclair_10.json *NL*
+KR: 하핫, 그래! 그 비명이 만들어주는 9화음!
+EN: Hahah! Perfect!
+That scream, weaving into a ninth chord!
+[7111] EGOVoiceDig/Voice_EGO_Sinclair_10.json
+KR: 최상의… 하모니야.
+EN: Such wondrous... harmony.
+[7112] EGOVoiceDig/Voice_EGO_YiSang_1.json
+KR: 이상이 무엇이라 생각하시오.
+EN: Utter to me what you think the ideal is.
+[7113] EGOVoiceDig/Voice_EGO_YiSang_1.json
+KR: 태우고 싶은 것을 태울뿐이오.
+EN: I burn what I wish to burn.
+[7114] EGOVoiceDig/Voice_EGO_YiSang_1.json
+KR: 복을 구하고 싶다면 정성을 들여 빌어보시오.
+EN: If it is fortune you seek—pray with all sincerity.
+[7115] EGOVoiceDig/Voice_EGO_YiSang_1.json
+KR: 색색이 황홀하고… 아예 기억 못하게 하려는 길이구료.
+EN: Such enchanting colors… The path is intent on thwarting all attempts to memorize it.
+[7116] EGOVoiceDig/Voice_EGO_YiSang_1.json
+KR: 이 스며들 듯 하는 비에, 우산이 새지나 않나 모르겠소.
+EN: I worry that this seeping rain may leak through the umbrella.
+[7117] EGOVoiceDig/Voice_EGO_YiSang_1.json
+KR: 이것은 그 분의 초상이오. 가까이서… 자세히 보겠는가?
+EN: This is a portrait of theirs. Will you observe... a little closer?
+[7118] EGOVoiceDig/Voice_EGO_YiSang_1.json *NL*
+KR: 위장에 묵직히 얹히는 총신을 느끼리라. 흉악한 총탄이 저들을 관통하리라…!
+EN: I shall feel the ponderous mass of the gun barrel rest upon my viscera.
+Let this accursed bullet pierce through them...!
+[7119] EGOVoiceDig/Voice_EGO_YiSang_1.json
+KR: 지금을 쪼개어 일천(一千). 편린들에 비추어진 미래를 쪼개어 다시 이천(二千). 마침내 망그러진 과거는 깨어지겠소. 기어코 일순, 모든걸 그러모아… 삼천대천(三千大天)!
+EN: Fracture the present a thousandfold. Fracture the futures cast upon the shards yet another thousandfold. At long last, the ruined past shall finally lie shattered, the constitution of the universe in the wake of a singular, inevitable circumvolution—Trisāhasramahāsāhasra.
+[7120] EGOVoiceDig/Voice_EGO_YiSang_1.json
+KR: 지금을 쪼개어 일천(一千).
+EN: Fracture the present a thousandfold (一千).
+[7121] EGOVoiceDig/Voice_EGO_YiSang_1.json
+KR: 편린들에 비추어진 미래를 쪼개어 다시 이천(二千).
+EN: Fracture the futures cast upon the shards yet another thousandfold (二千).
+[7122] EGOVoiceDig/Voice_EGO_YiSang_1.json
+KR: 마침내 망그러진 과거는 깨어지겠소.
+EN: At long last, the ruined past shall finally lie shattered,
+[7123] EGOVoiceDig/Voice_EGO_YiSang_1.json *NL*
+KR: 기어코 일순, 모든걸 그러모아… 삼천대천(三千大天)!
+EN: the constitution of the universe in the wake of a singular,
+inevitable circumvolution—Trisāhasramahāsāhasra (三千大天)!
+[7124] EGOVoiceDig/Voice_EGO_YiSang_1.json
+KR: 초종. 부고를 전하겠소. 이 처참한 포화, 호접이 그대를 화장할지니! …그 후로 아무것도 남지 않으리.
+EN: The First Death Knell. I come bearing an obituary, for your funeral pyre shall come alight in the grievous fusillade of butterflies! ... And in its wake, naught shall remain.
+[7125] EGOVoiceDig/Voice_EGO_YiSang_1.json
+KR: 초종.
+EN: For the dead, the first bell tolls.
+[7126] EGOVoiceDig/Voice_EGO_YiSang_1.json
+KR: 부고를 전하겠소.
+EN: I come bearing an obituary,
+[7127] EGOVoiceDig/Voice_EGO_YiSang_1.json
+KR: 이 처참한 포화, 호접이 그대를 화장할지니!
+EN: For your funeral pyre shall come alight in the grievous fusillade of butterflies!
+[7128] EGOVoiceDig/Voice_EGO_YiSang_1.json
+KR: …그 후로 아무것도 남지 않으리.
+EN: ... And in its wake, naught shall remain.
+[7129] EGOVoiceDig/Voice_EGO_YiSang_1.json
+KR: 잿더미가… 되어버릴 것이오.
+EN: It will… turn all to ash.
+[7130] EGOVoiceDig/Voice_EGO_YiSang_1.json
+KR: 소원을 말하시오… 아주 간절하게…
+EN: Speak unto me your wish… Vocalize your eagerness…
+[7131] EGOVoiceDig/Voice_EGO_YiSang_1.json
+KR: 기실, 뚫린 골목이요.
+EN: As a matter of fact, the alley is an open one.
+[7132] EGOVoiceDig/Voice_EGO_YiSang_1.json
+KR: 너무 춥고… 빗방울은 차차, 굵어만 가구료.
+EN: The air is too cold... and raindrops only grow thicker.
+[7133] EGOVoiceDig/Voice_EGO_YiSang_1.json
+KR: 불청객은 당장 나가시오, 불청객은…!
+EN: Leave at once, interloper! Leave this place...!
+[7134] EGOVoiceDig/Voice_EGO_YiSang_1.json
+KR: 조각조각난 기억도, 저들을 들여다 볼 필요도 없지… 그저 쏘아라, 계속 쏘아라!
+EN: There is neither; no fragments of memories, no need to look into them... fire, only fire!
+[7135] EGOVoiceDig/Voice_EGO_YiSang_1.json *NL*
+KR: 오백천만억 나유타 아승기의 세계가 다시금 물드리라.
+EN: May the manifold worlds of five hundred thousand
+nayuta asaṃkhyeya be dyed anew.
+[7136] EGOVoiceDig/Voice_EGO_YiSang_1.json *NL*
+KR: 그안의 억겁 미래가 부수어져 티끌이 된 나를 방문하리라.
+EN: Within them shall I come to visit me,
+who has been broken into kalapas,
+whose immeasurable kalpas of the future have been shattered.
+[7137] EGOVoiceDig/Voice_EGO_YiSang_1.json
+KR: 가루된 나의 역사는 기어이! 흩어져 소멸… 하리라.
+EN: The histories of myself, ground into dust, shall, at last, scatter... and meet annihilation.
+[7138] EGOVoiceDig/Voice_EGO_YiSang_1.json *NL*
+KR: 원내의 일점과 원외의 일점이 호와 접하여,
+EN: The proximal and distal points cross the arc,
+a lepidopteran proboscis transfixing the umstroke of nectaries.
+[7139] EGOVoiceDig/Voice_EGO_YiSang_1.json
+KR: 마침내!
+EN: And at the committal,
+[7140] EGOVoiceDig/Voice_EGO_YiSang_1.json
+KR: 직선은 원을 안식케 하리라.
+EN: My linear self shall bear the circle to rest.
+[7141] EGOVoiceDig/Voice_EGO_YiSang_1.json
+KR: E.G.O 해방
+EN: E.G.O Liberation
+[7142] EGOVoiceDig/Voice_EGO_YiSang_1.json
+KR: 새장을 깨고,
+EN: Break the birdcage,
+[7143] EGOVoiceDig/Voice_EGO_YiSang_1.json
+KR: 자유롭게.
+EN: And be free.
