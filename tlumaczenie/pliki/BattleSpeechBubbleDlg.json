@@ -7,13 +7,13 @@
       "origin": "ai"
     },
     "dataList[id=6SV-001_2].dlg": {
-      "pl": "\"Nie umiałeś tego uchylić, baranie?!\"",
+      "pl": "„Nie umiałeś tego uchylić, baranie?!”",
       "kr_sha256": "b0d062577d00a95e8ef23f6674ba84a915138d3125f6c1bc06de423ea0936dbc",
       "en_sha256": "05dd4480598410d0b4ef16a64d6abccbd4ec6391583b8751f9f94245a5eaf187",
       "origin": "ai"
     },
     "dataList[id=6SV-001_3-03].dlg": {
-      "pl": "Oh!\\n\"Ziomek, co ty...\"",
+      "pl": "Oh!\\n„Ziomek, co ty...”",
       "kr_sha256": "76937ac04aa88a685bd2ace0962a767279f377447cbd6f9188cf7f83e8b2b977",
       "en_sha256": "39913c0afb20dc49d27ca18d95e4638df8f95ec7e4bb1b99028b6b67f6e26d2b",
       "origin": "ai"
@@ -31,25 +31,25 @@
       "origin": "ai"
     },
     "dataList[id=6SV-003_1].dlg": {
-      "pl": "Nie da się ich uciąć...?\\n\"Ty krwawy głupcze!\"\\n\"Zostaliśmy oszukani!\"",
+      "pl": "Nie da się ich uciąć...?\\n„Ty krwawy głupcze!”\\n„Zostaliśmy oszukani!”",
       "kr_sha256": "771ab60e54467d2ae8b0a1acce01eb781a01d899c0225ff1fa677843670f5f04",
       "en_sha256": "d0ab87e0bcac229b44108d3c38d0434edbaabf0dcc0521528837b6a72d66285b",
       "origin": "ai"
     },
     "dataList[id=6SV-004_1].dlg": {
-      "pl": "Żniwujemy umierające godziny.\\n\"Masz ich pod dostatkiem! Oddaj!\"\\n\"Utnijmy 500... nie, 2000 godzin.\"\\n\"Ogarnij się, baranie!\"",
+      "pl": "Żniwujemy umierające godziny.\\n„Masz ich pod dostatkiem! Oddaj!”\\n„Utnijmy 500... nie, 2000 godzin.”\\n„Ogarnij się, baranie!”",
       "kr_sha256": "0705b1ad56d9839561d2fb645b6927857802c1e339fb846577c7ad0c075cd39f",
       "en_sha256": "71153bf119cc7bdc9750d31ccdbaa59b01b8871c5d4dc01d99c06e09c7c398b7",
       "origin": "ai"
     },
     "dataList[id=6SV-005_1].dlg": {
-      "pl": "\"Cholera... skończmy to szybko.\"\\n\"Zabierasz nam za dużo czasu...!\"\\nZyski przeważy nad kosztami. Spokojnie.",
+      "pl": "„Cholera... skończmy to szybko.”\\n„Zabierasz nam za dużo czasu...!”\\nZyski przeważy nad kosztami. Spokojnie.",
       "kr_sha256": "01b04363f80116bc1021bf0176f778ca5c42d45799322b18268c5f14953a06d5",
       "en_sha256": "19799ba4e5481dc4b1355b9f461e7926d7efb9884a9ad504f52c3db300c42c8c",
       "origin": "ai"
     },
     "dataList[id=6SV-006_1].dlg": {
-      "pl": "Nie ma innego wyjścia.\\n\"Rozliczcie się dokładnie. Równe godziny od każdego!\"",
+      "pl": "Nie ma innego wyjścia.\\n„Rozliczcie się dokładnie. Równe godziny od każdego!”",
       "kr_sha256": "9b35366220da020bdf3d30f7fb513c5864e3becd1e4ab7ae3633dd7513f75709",
       "en_sha256": "de61d9f13df0c42e0983430f67808f0d76946db9aa4dff4aee54e1363af2b7e0",
       "origin": "ai"
@@ -2083,19 +2083,19 @@
       "origin": "ai"
     },
     "dataList[id=battle_s3_10617_1_1].dlg": {
-      "pl": "\"Ci, którzy mają uszy, by słyszeć...\"",
+      "pl": "„Ci, którzy mają uszy, by słyszeć...”",
       "kr_sha256": "b06121a3ddaa138164b54c01b4a7b7ae6114cda4f4decc627ff6c8b50122c9e5",
       "en_sha256": "dd0feb183e69ba68c582824850d8005454c3dfa4a65e4d6c058cd56fac2336c8",
       "origin": "ai"
     },
     "dataList[id=battle_s3_10617_1_2].dlg": {
-      "pl": "\"... a nie chcą słuchać.\"",
+      "pl": "„... a nie chcą słuchać.”",
       "kr_sha256": "155a50a77b7e9e330fad259e8a8496d448b0b54a649769348b6a1f060b9b7671",
       "en_sha256": "9559c2e4a436be37e5f84ef495dd7c4952e06b93b456c20a043073e102cddd9c",
       "origin": "ai"
     },
     "dataList[id=battle_s3_10617_2_1].dlg": {
-      "pl": "\"Będę twą kołdrą i oczyszczającą wodą.\"",
+      "pl": "„Będę twą kołdrą i oczyszczającą wodą.”",
       "kr_sha256": "426731a4cc0ad96326bad74b53babe36eaf27693c1af53b0d4b5b5a703724d7b",
       "en_sha256": "8dddc79e2f7ce182d4569f8c4da1b8b267bbbda27b2c3be4f5db398348b408a6",
       "origin": "ai"
@@ -4309,7 +4309,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_special_10717_2].dlg": {
-      "pl": "\"Pojedyncza igła, co?!\" \"Trzy igły użyłeś, no przyznaj?!\" \"Szycie na wskroś za zimne, co?!\" UAAAAAA...!",
+      "pl": "„Pojedyncza igła, co?!” „Trzy igły użyłeś, no przyznaj?!” „Szycie na wskroś za zimne, co?!” UAAAAAA...!",
       "kr_sha256": "d118a328cc2a1ec17ee3e10d092c956a98c009eafc894cd52b9d3e87974a81cb",
       "en_sha256": "9ef470f0457e4fd5a6a41f1f54dab091dc4f57ee3812bb7168a59704cb632925",
       "origin": "ai"
@@ -4357,7 +4357,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_special_10813_3].dlg": {
-      "pl": "Cóż. A „deszcz\" leje się strumieniem.",
+      "pl": "Cóż. A „deszcz” leje się strumieniem.",
       "kr_sha256": "91b32f61644a4a427732acb0207e8c4c33eabeb3f5c63155bac7199186b0b8b5",
       "en_sha256": "df83d51443709da91a152a2767cba8d332f0e33169b705d7fd4702c252fe355e",
       "origin": "ai"

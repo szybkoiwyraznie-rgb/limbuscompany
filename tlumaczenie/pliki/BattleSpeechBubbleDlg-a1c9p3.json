@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=7SV-BV-008].dlg": {
-      "pl": "Cóż, ucieczki i tak nie ma. Te otchłanie, w których się znajdujemy — zbudowane są w całości ze „mnie\".",
+      "pl": "Cóż, ucieczki i tak nie ma. Te otchłanie, w których się znajdujemy — zbudowane są w całości ze „mnie”.",
       "kr_sha256": "d71581a62570dcd0f500c8ea146ee9ba9162e53ebabc3ebc861d44a4e7349b6b",
       "en_sha256": "24f30b034d3ca83c567e9d5384e79e2ce9c101125135d5904e036816e5daa90a",
       "origin": "ai"
@@ -841,19 +841,19 @@
       "origin": "ai"
     },
     "dataList[id=9SV-BAT17-19].dlg": {
-      "pl": "„Przebij serce włócznią i zawieś do góry nogami.\"",
+      "pl": "„Przebij serce włócznią i zawieś do góry nogami.”",
       "kr_sha256": "2a2ea755b689245cb3aa49825897d5f2cee9a6b22b58a6f7f900773847de9a22",
       "en_sha256": "19e9926d14dff5e6c433b52f1c69e54bf26d2dd3b191bce1afc2edd010e2956b",
       "origin": "ai"
     },
     "dataList[id=9SV-BAT17-20].dlg": {
-      "pl": "„Młotem miażdż pod ciężarem.\"",
+      "pl": "„Młotem miażdż pod ciężarem.”",
       "kr_sha256": "0161d1d4f3017a46d50061caf0909420efed69fb25b9fb0d1408a87248a2a51a",
       "en_sha256": "f367de066e78c3d86e80d8994ff0c1b27afb65c0d0f416cc6c85f861f16d12e2",
       "origin": "ai"
     },
     "dataList[id=9SV-BAT17-21].dlg": {
-      "pl": "„Dziobaj mieczem i gryź.\"",
+      "pl": "„Dziobaj mieczem i gryź.”",
       "kr_sha256": "7f138e83a004d2f01f2e17710b9b2306f042e852ed66102678938a9c5a6acf77",
       "en_sha256": "2d6927380588096cc01b485a233551ac73bf34a050f3c7c3bfbbb1fffc1b82aa",
       "origin": "ai"
@@ -919,19 +919,19 @@
       "origin": "ai"
     },
     "dataList[id=9SV-BAT17-28].dlg": {
-      "pl": "„Opleć długimi pasami zamarzniętej krwi.\"",
+      "pl": "„Opleć długimi pasami zamarzniętej krwi.”",
       "kr_sha256": "c47aced00c2a8a71eb8aeb9c0043ee34a8940f14e86a8d9f51a948aafe377770",
       "en_sha256": "38aa49bc8d75c4a74b87f04ba7ac45651ea13bb5e6237294201a8f6eb1273420",
       "origin": "ai"
     },
     "dataList[id=9SV-BAT17-29].dlg": {
-      "pl": "„Klaszcz bezdźwięcznie, tnij bez głosu.\"",
+      "pl": "„Klaszcz bezdźwięcznie, tnij bez głosu.”",
       "kr_sha256": "023ab1f0681269d477e535b57e348a4c5e32cf0e401341e5a6931427d40ef195",
       "en_sha256": "df56e17e938ec9821c07af16f76066dc7fbc67444f3b2efb94b9073e402025d6",
       "origin": "ai"
     },
     "dataList[id=9SV-BAT17-30].dlg": {
-      "pl": "„Ostrym ostrzem zawołaj niczym zapach liści i ryk wodospadu.\"",
+      "pl": "„Ostrym ostrzem zawołaj niczym zapach liści i ryk wodospadu.”",
       "kr_sha256": "da70876afed9ed91dcbc86a2cca2fa240cf22c973b65014bcacb7adaa11ea83d",
       "en_sha256": "c0ab2ff00af929bf0b3f5a1ec3bbbe3245671e3a04c2178f4648255d6d2c9cdf",
       "origin": "ai"
@@ -1015,7 +1015,7 @@
       "origin": "ai"
     },
     "dataList[id=9SV-BAT18-17].dlg": {
-      "pl": "„Zegar\", „droga powrotna\", „czystobiały\". P-proszę nie przeszkadzać. M-moja starsza siostra musi zostać ukończona. Dla z-zlecenia... i dla mnie.",
+      "pl": "„Zegar”, „droga powrotna”, „czystobiały”. P-proszę nie przeszkadzać. M-moja starsza siostra musi zostać ukończona. Dla z-zlecenia... i dla mnie.",
       "kr_sha256": "90309498adabce1cf2d51f197bbce85a7880205f4cbfda128326bc36945c7d96",
       "en_sha256": "12cf9920e20c397790cf4db260016214fd6b8558c89bebef9bdb0d59561cf4f5",
       "origin": "ai"

@@ -1101,3 +1101,32 @@ Drive `10K-Xp3kVbjT0974kknkRpW2BtLxWlSDs`; v16 w koszu.
 diagnostycznych — zawiera E-035 (LC_PL4: karty tożsamości + notatki
 Dantego) i E-036 (Announcer + BgmLyrics + RPGSystem 12526–13230);
 Drive `1QjWjeRAb3ImSqmZkTqHP8Q3sjC816J_f`; v14 w koszu. Testy `76/76`.
+
+## E-038 · 2026-11-29 · Dymki bitewne: ASCII cudzysłowy → polskie „…” (zgłoszenie z gry) — patch v16
+
+Zgłoszenie właściciela: część dymków z luźnymi komentarzami Grzeszników
+podczas walk poprzedzona znakiem `"` (ASCII). Diagnoza: rodzina
+`BattleSpeechBubbleDlg` (dymki bitewne) — 23 wpisy PL z ASCII `"`
+zamiast polskich znaków cudzysłowu; 6 z nich zaczynało się od `"`
+(sygnał z gry), 13 miało mieszankę „…” + ASCII domknięcie, pozostałe
+4 kompletne pary ASCII. EN/KR też mają cudzysłowy w tych wpisach, więc
+parność z oryginałem zachowana — poprawiona tylko typografia.
+
+**Fix:** transformacja store `tlumaczenie/pliki/BattleSpeechBubbleDlg*.json`
+(4 pliki, 23 wpisy): poza tagami markup `<...>` każdy ASCII `"`
+po polskim otwierającym `„` → `”`; w tekstach bez `„` — naprzemiennie
+`„`/`”`. Weryfikacja po transformacji: 0 ASCII poza tagami, „=” zawsze
+w parach (46/46). Kwestie `.dlg` PV/EGOVoiceDig i etykiety — czyste (0).
+
+**Patch v16:** `dist/LCB_PL_Polski_26917622.zip` = 7 679 199 B, SHA-256
+`a20a153d4e9de909f1dc9a96c37758952688f0fa6247db486c1685a01b743ebe`;
+2422 JSON (1884 zm.), 107 777/193 309 liści, 0 znaczników
+diagnostycznych; Drive `1z7V2Y9Ee9AldV46_9HjgKj5KFyLvIzhg`; v15
+`1QjWjeRAb3ImSqmZkTqHP8Q3sjC816J_f` w koszu. Czytanki bez zmian (v17).
+Testy `76/76`.
+
+Nota techniczna: store PL trzyma łamanie wiersza jako literal `\n`
+(konwencja całego przekładu; gra rozwija sekwencję przy renderze
+dymków/tekstów — potwierdzone wieloma wersjami patchy w grze). Przy
+odtworzeniu sandboxa (`local/` czyszczone) repo odtworzono przez
+`git fetch origin <branch> && git reset --hard origin/<branch>`.
