@@ -1,0 +1,287 @@
+12735 | rpg-loc-dialogue-common-a1c10p2.json text
+A burning clock head comes into view. There's nothing different from the usual, but... why does it feel oddly unfamiliar?
+####
+12736 | rpg-loc-dialogue-common-a1c10p2.json text
+All right, you wanted it, Clock.
+####
+12737 | rpg-loc-dialogue-common-a1c10p2.json text
+Heathcliff swung his bat with all his might, only to be thrown backward as if something had shoved him away.
+####
+12738 | rpg-loc-dialogue-common-a1c10p2.json text
+Hmm. It seems it can't be broken by physical means, Executive Manager.
+####
+12740 | rpg-loc-dialogue-common-a1c10p2.json text
+<Heathcliff... I think she's talking to you.>
+####
+12741 | rpg-loc-dialogue-common-a1c10p2.json text
+<... It's fine. No harm in trying. Smash it.>
+####
+12742 | rpg-loc-dialogue-common-a1c10p2.json text
+The restroom door is shut. If it can't even be broken down, there's no reason to bother with it.
+####
+12743 | rpg-loc-dialogue-common-a1c10p2.json text
+Can't pass through here.
+####
+12744 | rpg-loc-dialogue-common-a1c10p2.json text
+They are standing by the entrance and refusing to budge, away from everyone else. Probably just anxious because of how crowded the restroom is.
+####
+12746 | rpg-loc-dialogue-common-a1c10p2.json text
+Do we... head out now?
+####
+12747 | rpg-loc-dialogue-common-a1c10p2.json text
+Stacks of fabric lie toppled every which way. Where were they supposed to be taken?
+####
+12748 | rpg-loc-dialogue-common-a1c10p2.json text
+There is no response.
+####
+12749 | rpg-loc-dialogue-common-a1c10p2.json text
+A rotten larva. This can't possibly be used as food ingredient.
+####
+12750 | rpg-loc-dialogue-common-a1c10p2.json text
+Perhaps a tree is merely one way of representing it. The mind may be too unstable to possess a fixed structure at all.
+####
+12751 | rpg-loc-dialogue-common-a1c10p2.json text
+Yet, the human forms I saw the Wings shape throughout the City converge again and again upon the structure of a tree.
+####
+12752 | rpg-loc-dialogue-common-a1c10p2.json text
+The blueprint for N Corp.'s Sisyphe System alone suggests as much, does it not?
+####
+12753 | rpg-loc-dialogue-common-a1c10p2.json text
+Once, a child descended from a star and rained down as water.
+####
+12754 | rpg-loc-dialogue-common-a1c10p2.json text
+Water that gives the mind material form. Cogito.
+####
+12755 | rpg-loc-dialogue-common-a1c10p2.json text
+The experiments conducted using Cogito gave me the certainty:
+####
+12756 | rpg-loc-dialogue-common-a1c10p2.json text
+And the order in which the tree is ascended carries significance.
+####
+12757 | rpg-loc-dialogue-common-a1c10p2.json text
+this method is worth attempting if the mind can be fixed into an arboreal model and interpreted through it.
+####
+12758 | rpg-loc-dialogue-common-a1c10p2.json text
+We take mere sonic vibrations, devoid of meaning, and confine them within the form of language—and through it, we communicate.
+
+####
+12759 | rpg-loc-dialogue-common-a1c10p2.json text
+Cogito draws like from like, taking the form that provokes the least aversion.
+####
+12760 | rpg-loc-dialogue-common-a1c10p2.json text
+The material human body and its structure are built according to a design inscribed in our very genes.
+####
+12761 | rpg-loc-dialogue-common-a1c10p2.json text
+Perhaps Cogito should have taken the form of light, not water.
+####
+12762 | rpg-loc-dialogue-common-a1c10p2.json text
+If you were born again, who or what would you want to become?
+####
+12763 | rpg-loc-dialogue-common-a1c10p2.json text
+I leave it here—"Project Seed of Light Draft". The only way.
+####
+12764 | rpg-loc-dialogue-common-a1c10p2.json text
+You should be capable of enduring it.
+####
+12765 | rpg-loc-dialogue-common-a1c10p2.json text
+Which is why... I entrust this to you.
+####
+12766 | rpg-loc-dialogue-common-a1c10p2.json text
+To my beloved junior,
+- Carmen.
+####
+12767 | rpg-loc-dialogue-common-a1c10p2.json text
+I think... I'd still want to be someone with a beautiful voice.
+####
+12768 | rpg-loc-dialogue-common-a1c10p2.json text
+So that everyone would pay more attention to what I say.
+####
+12769 | rpg-loc-dialogue-common-a1c10p2.json text
+Humanity originated from water, and water circulates within the human body. Perhaps this is why...
+####
+12770 | rpg-loc-dialogue-common-a1c10p2.json text
+The star I wished for has already been irreversibly fixed into the form of water.
+####
+12771 | rpg-loc-dialogue-common-a1c10p2.json text
+So long as I continue to think, Cogito will materialize what I desire.
+####
+12772 | rpg-loc-dialogue-common-a1c10p2.json text
+That means if I can stay alive... if the Cogito I create can be made to function as the stars do...
+####
+12773 | rpg-loc-dialogue-common-a1c10p2.json text
+Then there is still a way. A way to heal everyone.
+####
+12774 | rpg-loc-dialogue-common-a1c10p2.json text
+This work is worth it. Perhaps that is why you never asked me to explain myself.
+####
+12775 | rpg-loc-dialogue-common-a1c10p2.json text
+Isn't that right, Ayin...?
+####
+12776 | rpg-loc-dialogue-common-a1c10p2.json text
+Measured against this schema, psychotherapy is no more than a primitive stopgap.
+####
+12777 | rpg-loc-dialogue-common-a1c10p2.json text
+If so, it may be possible to heal not only N Corp., where I was born, but also the terrible suffering that has enveloped the City itself.
+####
+12778 | rpg-loc-dialogue-common-a1c10p2.json text
+It may be possible to heal the people of the City who are afflicted by an illness that makes them unable to know who they are in their journey toward death.
+####
+12779 | rpg-loc-dialogue-common-a1c10p2.json text
+The shape of this tree is but an outcome of compiling my eclectic discoveries; I did not prescribe this form.
+####
+12780 | rpg-loc-dialogue-common-a1c10p2.json text
+Just as the human body has an anatomical diagram, this tree is a diagram of the human mind.
+####
+12781 | rpg-loc-dialogue-common-a1c10p2.json text
+No matter the manner of its inception, the moment something acquires material existence, it is without exception assigned a structure.
+####
+12782 | rpg-loc-dialogue-common-a1c10p2.json text
+I concluded that this could be regarded as human fate.
+####
+12783 | rpg-loc-dialogue-common-a1c10p2.json text
+This is not fate in the narrative sense. There is nothing metaphysical or grand about it—nothing more complicated than a genetic sequence.
+####
+12784 | rpg-loc-dialogue-common-a1c10p2.json text
+The cells of a fish may differentiate into all kinds of forms, but ultimately, the fish cannot leave the water. Once a fish has abandoned its aquatic existence, it is no longer categorized as "fish."
+####
+12785 | rpg-loc-dialogue-common-a1c10p2.json text
+Such a structure is also observed in human beings. An equivalent fate.
+####
+12786 | rpg-loc-dialogue-common-a1c10p2.json text
+And by some stroke of coincidence, that structure took the shape of a tree.
+####
+12787 | rpg-loc-dialogue-common-a1c10p2.json text
+The tree's name is Sephirot.
+####
+12788 | rpg-loc-dialogue-common-a1c10p3.json text
+Ye dare... deny the punishment decreed for ye, ye who have sinned?
+####
+12789 | rpg-loc-dialogue-floor-1-b.json text
+Might we rest our steps awhile?
+####
+12790 | rpg-loc-dialogue-floor-1-b.json text
+Best we find Meur and get out of this place, chop-chop.
+####
+12791 | rpg-loc-dialogue-floor-1-b.json text
+Happy to have a consensus for once. Our highest priority at the moment is locating Meursault; we best table any intelligence pertaining to this phenomenon until that primary objective is accomplished.
+####
+12792 | rpg-loc-dialogue-floor-1-b.json text
+And if we run into fights? Any plans for that?
+####
+12793 | rpg-loc-dialogue-floor-1-b.json text
+<Not to worry. I don't think they can perceive us very well without Meursault, anyway.>
+####
+12794 | rpg-loc-dialogue-floor-1-b.json text
+<You want to talk about how everyone's grown as weak as they were immediately after they entered into a contract with me, right?>
+####
+12795 | rpg-loc-dialogue-floor-1-b.json text
+I see that it hasn't escaped your notice as well, Manager.
+####
+12796 | rpg-loc-dialogue-floor-1-b.json text
+<I'm sure it's nothing to worry about. This is likely not a permanent phenomenon, anyway. Right, Faust?>
+####
+12797 | rpg-loc-dialogue-floor-1-b.json text
+... Correct.
+####
+12798 | rpg-loc-dialogue-floor-1-b.json text
+Indeed, Entering Sisyphe through indirect means, such as the Suicide Vending Machine, does not change the fact that we have entered another state of existence as "customers" of the department store. Ergo, our bodies as we perceive them in the phenomenal sense must have been reconstructed according to the rules of this place, which involves the Shadowed and the Symbolic—
+####
+12799 | rpg-loc-dialogue-floor-1-b.json text
+H-hold on!
+####
+12800 | rpg-loc-dialogue-floor-1-b.json text
+So you're basically sayin' that this place is to blame for making us weaker, and we're gonna get back to normal once we're out, am I right?
+####
+12801 | rpg-loc-dialogue-floor-1-b.json text
+Hmm~ Then rather than waiting for more explanation or brainstorming for ways to get stronger...
+####
+12802 | rpg-loc-dialogue-floor-1-b.json text
+... Who are you?
+####
+12803 | rpg-loc-dialogue-floor-1-b.json text
+<Well... that answers the question. I'm not imagining things.>
+####
+12804 | rpg-loc-dialogue-floor-1-b.json text
+I—and all of us, by extension—have experienced this already.
+####
+12805 | rpg-loc-dialogue-floor-1-b.json text
+You people are always so awfully lucky, aren't you?
+####
+12806 | rpg-loc-dialogue-floor-1-b.json text
+Look at that gory mess! Must've fallen from the sixth floor, give or take. This pile'll make this spot famous as a prime drop zone for a while.
+####
+12807 | rpg-loc-dialogue-floor-1-b.json text
+... Might you be talking to us?
+####
+12808 | rpg-loc-dialogue-floor-1-b.json text
+What took you so long? I've been anxiously waiting for you 'round the clock!
+####
+12809 | rpg-loc-dialogue-floor-1-b.json text
+For us? Why the hell would you...?
+####
+12810 | rpg-loc-dialogue-floor-1-b.json text
+In any case, aren't those... <i>human bodies</i> that just fell from above...? And what're those people even scavenging...?
+####
+12811 | rpg-loc-dialogue-floor-1-b.json text
+Human, she says! Oh, you're positively whimsical, aren't you? Those were <i>customers.</i>
+####
+12812 | rpg-loc-dialogue-floor-1-b.json text
+As for the scavengers, they heard a <i>thud</i>, so they've gathered up to try to get anything they can. Life's pretty rough in here, you know.
+####
+12813 | rpg-loc-dialogue-floor-1-b.json text
+Surprise, surprise...
+####
+12814 | rpg-loc-dialogue-floor-1-b.json text
+She's gone.
+####
+12815 | rpg-loc-dialogue-floor-1-b.json text
+Should we... keep movin' for now? Straight ahead?
+####
+12816 | rpg-loc-dialogue-floor-1-b.json text
+Executive Manager. I recommend returning to the restroom to regroup and reorganize.
+####
+12817 | rpg-loc-dialogue-floor-1-b.json text
+I... assent to Young Rodya's counsel. Let us set forth with all haste, forsooth...
+####
+12818 | rpg-loc-dialogue-floor-1-b.json text
+<No one's injured, right? I think we'll have time to reorganize later.>
+####
+12819 | rpg-loc-dialogue-floor-1-b.json text
+<Let's keep going, like Rodya suggested.>
+####
+12820 | rpg-loc-dialogue-floor-1-b.json text
+Ryōshū came up to me as we were preparing to proceed.
+####
+12821 | rpg-loc-dialogue-floor-1-b.json text
+That woman knows, too.
+####
+12823 | rpg-loc-dialogue-floor-1-b.json text
+<Thanks, that's enough assurance for me.>
+####
+12825 | rpg-loc-dialogue-floor-1-b.json text
+<So you remember too, huh? Everything that happened here—they weren't just a dream or an illusion. We were—>
+####
+12826 | rpg-loc-dialogue-floor-1-b.json text
+—rewound? Yes. But whatever happened didn't distort or twist the flow of time. It felt closer to... <i>discarding</i> time.
+####
+12827 | rpg-loc-dialogue-floor-1-b.json text
+Tsk. Feels like shit.
+####
+12828 | rpg-loc-dialogue-floor-1-b.json text
+<Well, glad to hear that I'm not the only Sinner who remembers all that, at least.>
+####
+12829 | rpg-loc-dialogue-floor-1-b.json text
+*puff* Then here's something that'll disappoint you, C.H.: I don't remember anything.
+####
+12830 | rpg-loc-dialogue-floor-1-b.json text
+<You don't...?>
+####
+12831 | rpg-loc-dialogue-floor-1-b.json text
+I've only noticed the cross-sections of the memories that were severed away. *puff* It's different from <i>having</i> the memories like you.
+####
+12832 | rpg-loc-dialogue-floor-1-b.json text
+I can tell you this, though—your confusion isn't all in your head. <i>Something</i> happened, and we all experienced it. That's for certain.
+####
+12833 | rpg-loc-dialogue-floor-1-b.json text
+What? Finally decided to show me to the restroom?
+####

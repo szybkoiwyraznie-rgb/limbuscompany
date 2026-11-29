@@ -1,0 +1,336 @@
+12835 | rpg-loc-dialogue-floor-1-b.json
+Got any empty bottles left? A spare palm would do, too.
+####
+12836 | rpg-loc-dialogue-floor-1-b.json
+I... don't think we have any empty bottles or... spare palms... Sorry... ha... ha...
+####
+12837 | rpg-loc-dialogue-floor-1-b.json
+Damn. I don't have enough eyeballs for this season's new collection...
+####
+12838 | rpg-loc-dialogue-floor-1-b.json
+The customer gnaws anxiously at their fingernails.
+####
+12840 | rpg-loc-dialogue-floor-1-b.json
+Thank goodness I booked my dermal perm before the trend died! Once they layer the curl into every ridge of my skin, nobody will be able to tear their eyes away from me!
+####
+12841 | rpg-loc-dialogue-floor-1-b.json
+Strangers—stop checking me out. I'm halfway through my makeover treatment. You couldn't tell who I was even if you tried.
+####
+12842 | rpg-loc-dialogue-floor-1-b.json
+*sigh* This is why I hate coming down here. I suppose it can't be helped—the first floor is the only place that provides the service...
+####
+12843 | rpg-loc-dialogue-floor-1-b.json
+Stop staring at me!
+####
+12844 | rpg-loc-dialogue-floor-1-b.json
+This trend had better die soon. I don't have a single patch of bare skin left for another polka dot.
+####
+12845 | rpg-loc-dialogue-floor-1-b.json
+A pile of unrecognizably mangled bodies that fell from one of the upper floors.
+####
+12846 | rpg-loc-dialogue-floor-1-b.json
+A scattered group of Le Kaki are busily scouring through the gore, pocketing what Golden Hide dregs and eyeballs they can get their hands on.
+####
+12847 | rpg-loc-dialogue-floor-1-b.json
+…Hm?
+####
+12848 | rpg-loc-dialogue-floor-1-b.json
+Hang on. Where'd everyone go?
+####
+12849 | rpg-loc-dialogue-floor-1-b.json
+Maybe they fell behind? I mean, the path here got pretty twisty, so...
+####
+12850 | rpg-loc-dialogue-floor-1-b.json
+... That might be the case. Let me go check.
+####
+12851 | rpg-loc-dialogue-floor-1-b.json
+<Don't trouble yourself, Ishmael.>
+####
+12852 | rpg-loc-dialogue-floor-1-b.json
+<Everyone's back in the restroom—I checked. They wouldn't have doubled back just to loaf around in a situation like this, so I assume there's some rule or phenomenon peculiar to this place that dragged them all back in there.>
+####
+12853 | rpg-loc-dialogue-floor-1-b.json
+Aha... Well, if that's the case, I'm sure we can catch up with them once we're back in the restroom.
+####
+12854 | rpg-loc-dialogue-floor-1-b.json
+<Yeah. Our first priority is reuniting with Meursault.>
+####
+12855 | rpg-loc-dialogue-floor-1-b.json
+<S-so... Were you able to find them?>
+####
+12856 | rpg-loc-dialogue-floor-1-b.json
+They're gone... And I don't mean that like we lost one or two people—everyone except us vanished into thin air.
+####
+12857 | rpg-loc-dialogue-floor-1-b.json
+C-come on~ Joke's over, everybody, come on out... Th-this isn't funny!
+####
+12858 | rpg-loc-dialogue-floor-1-b.json
+<... I'm not sure what the issue is on their side, but I don't think it's anything to panic about.>
+####
+12859 | rpg-loc-dialogue-floor-1-b.json
+Oh! Right! Dante can see where everyone is. All right, where are the others?
+####
+12860 | rpg-loc-dialogue-floor-1-b.json
+<... They're in the restroom. Looks like they're trying all sorts of things to leave, but... not with much success.>
+####
+12861 | rpg-loc-dialogue-floor-1-b.json
+They wouldn't have doubled back just to loaf around in a situation like this. Maybe there's some rule or phenomenon peculiar to this place that dragged them all back to the restroom?
+####
+12862 | rpg-loc-dialogue-floor-1-b.json
+<Let's go find Meursault first. The restroom issue can... probably wait a little longer.>
+####
+12863 | rpg-loc-dialogue-floor-1-b.json
+<There you are, Meursault! I knew you'd be here.>
+####
+12864 | rpg-loc-dialogue-floor-1-b.json
+<Right... A "reset"...>
+####
+12865 | rpg-loc-dialogue-floor-1-b.json
+<Okay, so now that we have a second chance... Do you think, if we were to make different choices this time around, we could secure the Golden Bough and escape the Grand Magasin?>
+####
+12866 | rpg-loc-dialogue-floor-1-b.json
+There is no way to know that at the present.
+####
+12867 | rpg-loc-dialogue-floor-1-b.json
+However, some things have carried over through the Liquidation.
+####
+12868 | rpg-loc-dialogue-floor-1-b.json
+<Like what?>
+####
+12869 | rpg-loc-dialogue-floor-1-b.json
+Every item we have purchased from the shops on each floor.
+####
+12870 | rpg-loc-dialogue-floor-1-b.json
+<The eyeballs, too? Good. At least we have that.>
+####
+12871 | rpg-loc-dialogue-floor-1-b.json
+And... this as well, Manager.
+####
+12872 | rpg-loc-dialogue-floor-1-b.json
+With his usual, stoic cadence, Meursault produced a piece of torn flesh. It was wreathed in a golden glow.
+####
+12873 | rpg-loc-dialogue-floor-1-b.json
+<Kinda looks like...>
+####
+12875 | rpg-loc-dialogue-floor-1-b.json
+<... a piece of that <i>thing</i> the Rouges created in the Luxury Hall. That must be where it's from.>
+####
+12876 | rpg-loc-dialogue-floor-1-b.json
+It is likely a vestige of what emerged when we tore through what they called "the Cradle."
+####
+12877 | rpg-loc-dialogue-floor-1-b.json
+<... Um, it's faint, but I think it's beating. Like a heart...>
+####
+12878 | rpg-loc-dialogue-floor-1-b.json
+Hey, hey! Whatcha two gossiping about over there?
+####
+12879 | rpg-loc-dialogue-floor-1-b.json
+<N-no, we weren't gossiping. We were just... having a very normal reunion, y'know?>
+####
+12880 | rpg-loc-dialogue-floor-1-b.json
+<Right, Meursault? Aw, you have no idea how glad I am to see you again!>
+####
+12881 | rpg-loc-dialogue-floor-1-b.json
+... Correct.
+####
+12882 | rpg-loc-dialogue-floor-1-b.json
+We'd better keep this on the down low from the Sinners for now, at least until I can put this troubling hunch to rest. Thankfully, Meursault seems to have picked up on my reluctance to share.
+####
+12884 | rpg-loc-dialogue-floor-1-b.json
+Who are you people?
+####
+12885 | rpg-loc-dialogue-floor-1-b.json
+What the heck, Meur! Ya could at least pretend to be surprised to see us. We came to save ya!
+####
+12886 | rpg-loc-dialogue-floor-1-b.json
+Back off. I found this material first. Finders keepers. It belongs to our store now.
+####
+12887 | rpg-loc-dialogue-floor-1-b.json
+"Material"...? Um... Look, this dude is our... uh, "colleague." Can we have him back, please?
+####
+12888 | rpg-loc-dialogue-floor-1-b.json
+"Colleague"... Hm. I've heard that word before. Is it a brand name?
+####
+12890 | rpg-loc-dialogue-floor-1-b.json
+From what we've seen of this place so far... I don't know if common sense is all that reliable in here.
+####
+12891 | rpg-loc-dialogue-floor-1-b.json
+When you said he belongs to your store... does that mean you're gonna put him to work?
+####
+12892 | rpg-loc-dialogue-floor-1-b.json
+No. We have more than enough staff for this shop. It's the material that's in shortage.
+####
+12893 | rpg-loc-dialogue-floor-1-b.json
+Material...? Oh, okay. I suppose you wanna, uh... borrow Meursault's uniform, then...?
+####
+12894 | rpg-loc-dialogue-floor-1-b.json
+You strangers are impossible to communicate with. I'm at my wits' end here...
+####
+12895 | rpg-loc-dialogue-floor-1-b.json
+The employee gave us an exasperated look.
+####
+12896 | rpg-loc-dialogue-floor-1-b.json
+I said we're in a shortage of material. <i>Material</i>. What's so hard to understand about that?
+####
+12897 | rpg-loc-dialogue-floor-1-b.json
+Didn't you hear the announcement just now? The trend has changed again. A few seasons from now, there will be another thing that becomes the new trend. That's why we—and this shop—will always be in need of more material!
+####
+12898 | rpg-loc-dialogue-floor-1-b.json
+I get that, <i>I get that</i>, but what the hell does that have to do with—
+####
+12899 | rpg-loc-dialogue-floor-1-b.json
+I quietly communicated in a way that only Meursault could hear.
+####
+12900 | rpg-loc-dialogue-floor-1-b.json
+<Meursault, do you...>
+####
+12901 | rpg-loc-dialogue-floor-1-b.json
+<... remember everything?>
+####
+12902 | rpg-loc-dialogue-floor-1-b.json
+Yes. I remember every event following my entry to the Grand Magasin Sisyphe, including the events on the second floor.
+####
+12903 | rpg-loc-dialogue-floor-1-b.json
+<I don't think the other Sinners do, though.>
+####
+12904 | rpg-loc-dialogue-floor-1-b.json
+I have heard that the Grand Magasin periodically conducts a <i>reset</i> of its stock, internally designated "Liquidation."
+####
+12905 | rpg-loc-dialogue-floor-1-b.json
+<For now... let's head to where the Mannequins are.>
+####
+12906 | rpg-loc-dialogue-floor-1-b.json
+Okay, then... we'll help them to the exit.
+####
+12907 | rpg-loc-dialogue-floor-1-b.json
+Good choice. You only need to help three Mannequins to the exit.
+####
+12908 | rpg-loc-dialogue-floor-1-b.json
+Can't wait around all day. Hurry up and make up your mind.
+####
+12909 | rpg-loc-dialogue-floor-1-b.json
+Well? Have you given it some thought?
+####
+12910 | rpg-loc-dialogue-floor-1-b.json
+Giving the clerk what they need is probably best if you require my service, Manager.
+####
+12911 | rpg-loc-dialogue-floor-1-b.json
+Since you're already on the job... hurry up, will you? This season could end any minute...
+####
+12912 | rpg-loc-dialogue-floor-1-b.json
+<Meursault, let's get this over with.>
+####
+12913 | rpg-loc-dialogue-floor-1-b.json
+... Dante, did I miss a pamphlet or something?
+####
+12914 | rpg-loc-dialogue-floor-1-b.json
+<... Maybe?>
+####
+12915 | rpg-loc-dialogue-floor-1-b.json
+I will take the lead.
+####
+12916 | rpg-loc-dialogue-floor-1-b.json
+Guys, we have Meursault now. Why don't we just split and never come back?
+####
+12917 | rpg-loc-dialogue-floor-1-b.json
+<I don't think we can solve this problem by just running away, Rodya.>
+####
+12918 | rpg-loc-dialogue-floor-1-b.json
+Uh... why not? I'm a good runner.
+####
+12919 | rpg-loc-dialogue-floor-1-b.json
+Fleeing would not prevent me from being placed in storage.
+####
+12920 | rpg-loc-dialogue-floor-1-b.json
+Hm...? But you're out of "storage" now, aren'tcha?
+####
+12921 | rpg-loc-dialogue-floor-1-b.json
+Maybe this place has its own Laws—just like the Great Lake.
+####
+12922 | rpg-loc-dialogue-floor-1-b.json
+*sigh* Let's do as Meursault says. I don't know why or how, but he seems to be well-acquainted with the department store.
+####
+12923 | rpg-loc-dialogue-floor-1-b.json
+<No point in doing this whole song and dance all over again.>
+####
+12924 | rpg-loc-dialogue-floor-1-b.json
+We will conduct services of equivalent value to the fabric I would offer. In return for the services rendered, you will release me.
+####
+12925 | rpg-loc-dialogue-floor-1-b.json
+Services, huh?
+####
+12926 | rpg-loc-dialogue-floor-1-b.json
+The task of helping the out-of-fashion Mannequins to the exit should provide sufficient value.
+####
+12927 | rpg-loc-dialogue-floor-1-b.json
+In addition, I request a temporary release from your custody to accompany these individuals. These gauntlets in my possession will be effective in helping the Mannequins to the exit.
+####
+12928 | rpg-loc-dialogue-floor-1-b.json
+That's... that's fair. We really need to get that over with, anyway.
+####
+12929 | rpg-loc-dialogue-floor-1-b.json
+Fine, I'll take that deal. Three should be enough.
+####
+12930 | rpg-loc-dialogue-floor-1-b.json
+... The hell's a Mannequin? And what does "helping them to the exit" even mean...?
+####
+12931 | rpg-loc-dialogue-floor-1-b.json
+<Mannequins are what they call Distortions in here, and "helping them to the exit" means "defeating them." ... I think.>
+####
+12932 | rpg-loc-dialogue-floor-1-b.json
+So... you're not hurt anywhere, are you, Meur?
+####
+12933 | rpg-loc-dialogue-floor-1-b.json
+There have been no violent altercations since I entered Sisyphe. I have sustained no injuries.
+####
+12934 | rpg-loc-dialogue-floor-1-b.json
+Why did they seize you in the first place?
+####
+12935 | rpg-loc-dialogue-floor-1-b.json
+The customers of the department store can be classified into four principal groups.
+####
+12936 | rpg-loc-dialogue-floor-1-b.json
+The first group is called Le Rouge, and they prefer leather as a material and a striking red color. Then there is Le Noir, whose members prefer to use refined black color and fabrics in their work. The third group is less a grouping and more a denomination—Le Kaki. They are those who belong to no particular affiliation and instead chase the changing trends.
+####
+12937 | rpg-loc-dialogue-floor-1-b.json
+That employee believed that I was a Kaki, which explains why she took me into her custody to be used as material. There are those among Le Kaki who do not share the same purpose the vast majority of customers share—which is to purchase and don themselves in garments and attire. I belonged to that category.
+####
+12938 | rpg-loc-dialogue-floor-1-b.json
+Wait, what's the fourth?
+####
+12939 | rpg-loc-dialogue-floor-1-b.json
+They are those who never reveal themselves, nor are they called upon by anyone.
+####
+12940 | rpg-loc-dialogue-floor-1-b.json
+I still don't get the full picture... So you need to have a fashion purpose here? Like... buying clothes, trying 'em on and stuff?
+####
+12941 | rpg-loc-dialogue-floor-1-b.json
+The people here... seemed interested in nothing but clothes.
+####
+12942 | rpg-loc-dialogue-floor-1-b.json
+It is less a purpose than a raison d'être.
+####
+12943 | rpg-loc-dialogue-floor-1-b.json
+<Alright... I think that's enough of that for now.>
+####
+12944 | rpg-loc-dialogue-floor-1-b.json
+<Why don't you explain more about the Grand Magasin Sisyphe itself? Rodya and Ishmael would appreciate a quick rundown on that, I think.>
+####
+12945 | rpg-loc-dialogue-floor-1-b.json
+After a veritable storm of articulate verbal sludge passed over the two, I decided to repeat and highlight some of the more relevant information from Meursault's lecture.
+####
+12946 | rpg-loc-dialogue-floor-1-b.json
+<Summary time. Grand Magasin Sisyphe is not a physical place. It is a virtual reality, and we're here only in our minds. Meursault's body has been put in a vat at the Sisyphe Tower, while our physical bodies are sleeping inside the Suicide Vending Machine we used.>
+####
+12947 | rpg-loc-dialogue-floor-1-b.json
+Sounds like our plan's looking pretty simple: rescue Meur—we did that—find him in one piece—he is—yoink the Golden Bough on the rooftop, and get ourselves outta here. Is that right?
+####
+12948 | rpg-loc-dialogue-floor-1-b.json
+... It is.
+####
+12949 | rpg-loc-dialogue-floor-1-b.json
+Ya sound like... you've been here before, Meur. Have you?
+####
+12950 | rpg-loc-dialogue-floor-1-b.json
+I have not been here before, no. However, I heard some stories from an acquaintance when I worked for N Corp, which explains my in-depth knowledge regarding the Grand Magasin Sisyphe.
+####
