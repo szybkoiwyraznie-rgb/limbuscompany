@@ -1,0 +1,417 @@
+18131 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+What exactly is going on outside? The customers have suddenly stopped visiting as well...
+####
+18132 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+You need to burst those tears in time. Holding them in for too long can make things go bad.
+####
+18133 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+We are looking for a way to B3. Can you give us any information on how to get there?
+####
+18134 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Want has tugged your thread here.
+####
+18135 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Now... lay your own desires bare.
+####
+18136 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Our objectives collide, regrettably. We want... the skein in your possession.
+####
+18137 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Ahh. Our wants have crossed threads. There is only one way to make two wants lie as one.
+####
+18138 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+One desire must be swallowed so the other may have room.
+####
+18139 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+The Voice of Fate always whispers. "Be honest with yourself. Indulge in your desires."
+####
+18140 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+And so, we will lay our desire bare first. Then you shall let us hear of yours.
+####
+18141 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+... At least you cut to the chase. Good. What are your demands?
+####
+18142 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+More golden thread... rounder skeins... ripe gold, fat with promise.
+####
+18143 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Everything that would ooze and spill from that cocoon... once our fingers closed and wrung it dry...
+####
+18144 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+We know. Oh, we know what beauty would bleed from it... How splendidly it would feed the birth of a magnificent fabric.
+####
+18145 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+The Voice of Fate cut our old duty loose. No longer shall we spin for other backs. Now the thread will warm our own.
+####
+18146 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+<They were greedy last time too... but something has turned the dial all the way up. Is it because we didn't get the Noirs' Authenticity Certificate?>
+####
+18147 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+... The increased intensity of the sunlight may be causing their altered behavior, Manager.
+####
+18148 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+You brought the skein.
+####
+18149 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+You really did it... You refused to accept "common sense" just because everyone calls it common sense...
+####
+18150 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Honestly, I half-doubted you. Most people here on the basement floor... can't unlearn what they were taught to call obvious.
+####
+18151 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+If I make clothing from this thread... maybe my sister will find her voice and speak to me again.
+####
+18152 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Now, time to uphold your end of the bargain...
+####
+18153 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Take it easy. I said I'd do it, and I will.
+####
+18154 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+The way down isn't far. It was right under your noses all along.
+####
+18155 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Now, go on... Down you go.
+####
+18156 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+I hope you get to make the clothes the kid wants.
+####
+18158 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+... Juuust... a bite...
+####
+18159 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Juuust a bite, chew between the teeth... and again, I can...
+####
+18160 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+The Needlekin are chattering seriously.
+####
+18161 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Needlekin to the front wants pass word! Keep waiting.
+####
+18162 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Needlekin to the front's front wants pass word! Keep waiting.
+####
+18163 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+What are you waiting for?
+####
+18164 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Stranger to the front asks! What are we waiting for?
+####
+18165 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Stranger to the front's front asks! What are we waiting for?
+####
+18166 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+<…>
+####
+18167 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+A.Y.B.D.?
+####
+18168 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Why beady...?
+####
+18169 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+It means "are you blind, dumbass?"
+####
+18170 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+<Um, Ryōshū... I don't think you need to teach Pwie the, uh, art.>
+####
+18171 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+The scabbard gave a faint, approving sway. For a moment, it felt as though Araya and I were exchanging a look.
+####
+18172 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Can't even tell guardians from hostages? Lemme pluck out those useless eyes—I think you'll be fine without them.
+####
+18173 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+That being will bring ruin not only to us, but to the entire department store.
+####
+18174 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+I cannot fathom why those who are not even of the Rouge would march behind the voice of a false god.
+####
+18175 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Had you joined hands with us, we might have watched the Grand Magasin prosper together... A road not taken. Truly, a pity.
+####
+18176 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+There they are! The shameless wretches escorting the False Voice spawn...!
+####
+18177 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+... That conniving little rat...!
+####
+18178 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Le Noir Staff Manager
+####
+18179 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+So these are the offenders. Your service is noted.
+####
+18180 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+I knew it the moment I saw them. I'd have grabbed them by the collar and dragged them over at once, but that False Voice, true to its Rouge savagery, tried to tear me apart without mercy!
+####
+18181 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+And after a grueling and heroic struggle, I courageously kept them pinned there until...
+####
+18182 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Good work. We'll take it from here.
+####
+18183 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+You strangers are profoundly ignorant. Nevertheless, mercy is among our virtues, so we shall offer you one last chance.
+####
+18184 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Hand over the Rouge's False Voice, and we will call your conduct a wrong turn and permit you to walk away unscathed.
+####
+18185 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+... Unless the False Voice of the Rouges has taken you hostage? An impurity wrought by Le Rouge... would be more than capable of doing so.
+####
+18186 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Back off. This floor is currently restricted.
+####
+18187 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Needlekin need thread! Needlekin need thread!
+####
+18188 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Need waity-wait if want thread! Have to quiety-quiet!
+####
+18189 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+<Uh, who are these people...?>
+####
+18190 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Identity checkpoint. We have information that there are strangers who are sheltering an unholy abomination. State your name and affiliation.
+####
+18191 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+I'm Pwie! And my affili... What's affiliation?
+####
+18192 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+...! Get them!
+####
+18193 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+... Stick close, Pwie.
+####
+18194 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Ok.
+####
+18195 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Busy-busy! Need to keep winding the thread.
+####
+18196 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Needlekin can't rest! Can't rest while queueing...
+####
+18197 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Collected the Golden Hide from Palette's body.
+####
+18198 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+B2F Floor Manager's corpse.
+####
+18199 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Let us take the Golden Hide from this one.
+####
+18200 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Collected the Golden Hide from B2F's Floor Manager.
+####
+18201 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+So... What brings you back? Need another color?
+####
+18202 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+We need... the Golden Resin in your possession.
+####
+18203 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+No can do.
+####
+18204 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+We need it... regardless.
+####
+18205 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+... You're going to take it by force, aren't you.
+####
+18206 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+But... I trusted you. I even opened the downstairs path for you.
+####
+18207 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+... I regret the breach of trust. But your Golden Resin is essential to our mission.
+####
+18208 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Strangers who can't be trusted. I should never have opened you the path.
+####
+18209 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Battle is inevitable at this rate, Executive Manager. But if that is what you choose, I will not hesitate...
+####
+18210 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+<... Do we actually have anything we can trade for it?>
+####
+18211 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+What transaction do you propose, Manager?
+####
+18212 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Back again in one piece. Did you come to say goodbye before leaving?
+####
+18213 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Oh, Big Sis. I told you—they're not thieves. They didn't come to drain my dye material.
+####
+18214 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Big Sis...
+####
+18215 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+I'm sorry... I wanted so badly to make you those favorite clothes...
+####
+18216 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+I hear... weeping...
+####
+18217 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Take it from them... I have to... eat it...
+####
+18218 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+It will be... so, so tasty...
+####
+18219 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Fussy Needlekin
+####
+18220 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Quiety-quiet! Our king is wakey-wake!
+####
+18221 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Loudmouthed Needlekin
+####
+18222 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Our king'll start stabby-stabbing!
+####
+18223 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Greedy Needlekin
+####
+18224 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Stabby-stabby is tasty-tasty! And we lap it up quiety-quiet!
+####
+18225 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Goody-good! Then let's give the king what he wants!
+####
+18226 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Putty stumbles, then straightens her knees.
+####
+18227 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Big Sis...!
+####
+18228 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Stop that. Why are you hurting her?
+####
+18229 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+If there's something you want, you speak to me.
+####
+18230 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Why are you hurting us?
+####
+18231 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Putty approaches us threateningly.
+####
+18232 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+I thought strangers from the Fount... would be different.
+####
+18233 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+.......
+####
+18234 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+You're right, Big Sis. If these cruel people want to hurt us, then we can only...
+####
+18235 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+I thought you... would be different.
+####
+18236 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Don't need it.
+####
+18237 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+<If Palette wanted clothing made from Golden Fabric, she would have asked for Meursault's gauntlet or Wriggley earlier.>
+####
+18238 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Ever since sunbathing occupied her mind, she's never left the Golden Resin's side, but... Big Sis's favorite color, it was... sky blue.
+####
+18239 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+... You're right. I've no need of the Golden Resin anymore. But those scissors... They are the missing stroke.
+####
+18240 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+We placed the dulled scissors into Palette's hands and received the Golden Resin in exchange.
+####
+18241 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+<But all she had asked from us was the skein...>
+####
+18242 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+<The scissors. Let's offer what she actually needs to make the clothes.>
+####
+18243 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+If you give us the Golden Resin, we will give you scissors you can use to make the clothing you want.
+####
+18244 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Wait, Big Sis! Scissors? What kind of scissors?
+####
+18245 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+The scissors of Annette the Alterationist... the tailor who made many attire for Le Noir.
+####
+18246 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Annette the Alterationist... I've heard the Noir customers mention her. They say her scissors can turn any thread into the prettiest fabric...
+####
+18247 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Ugh... I'm still gonna have to refuse... I can't make the Golden Dye without the Golden Resin.
+####
+18248 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+You're not making any clothing for your sister without the scissors.
+####
+18249 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+... (She fixes us with a threatening glare.)
+####
+18250 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Why are you hurting her?
+####
+18251 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+With a long creak, the arms begin to sag.
+####
+18252 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Every one of those hands is reaching toward where Palette had been.
+####
+18253 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Mangled flesh peeks from beneath the tiny scrap of cloth.
+####
+18254 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Pulverized flesh peeks from beneath the tiny scrap of cloth.
+####
+18255 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+It's exploded into a mess of blue dye and flesh. It's difficult to imagine what it could've looked like before.
+####
+18256 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+What difference is there between tears shed in pain and tears shed in sorrow?
+####
+18257 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+What separates sorrow from pain?
+####
+18258 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Lifting the cloth slightly reveals flesh mashed to a pulp, clinging wetly to its underside.
+####
+18259 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Skeins of thread lie scattered about.
+####
+18260 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Red-tinged dye trickles through hair stained in a multitude of colors.
+####
+18261 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+It gushes out in heavy streams, just like the tears we burst before.
+####
+18262 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Only silence remains in the once-crowded Nest.
+####
+18263 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Loose threads fray free from the worn skein, fluttering through the air.
+####
+18264 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Their body, creaking in agony, crumbled apart and collapsed.
+####
+18265 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+There's nothing else to collect from this one.
+####
+18266 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Already scooped a bit of this dye.
+####
+18267 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+Already scraped a bit of this sawdust.
+####
+18268 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+A vat filled with transparent liquid. I think it's L'Incolore, but... looks like it's been a while since this batch was made.
+####
+18269 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+An old barrel. There's something written on the other side...
+####
+18270 | RPGSystem/rpg-loc-dialogue-floor-b2-b.json
+[The higher the sun, the shorter the shadow.]
+####
