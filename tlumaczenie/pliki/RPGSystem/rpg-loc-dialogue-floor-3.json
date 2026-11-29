@@ -12,10 +12,22 @@
       "en_sha256": "91249fea1f9a592b2a3f9d3effee7ed11e2155bf4fd6957d621d4b9827fad871",
       "origin": "ai"
     },
+    "dataList[key=D3001].texts[#0].text": {
+      "pl": "Ah... Wygląda na to, że na tym piętrze to ty i ja, Outis.",
+      "kr_sha256": "4e7d1695eedbb9def08232fbc956eac01327678218d4f6f42d8f936c4fca1bb9",
+      "en_sha256": "e45688de5c922d809b2c0b99fcc6a47e0ed88bd5a6e2e16cd4585b88c0a1fad3",
+      "origin": "ai"
+    },
     "dataList[key=D3001].texts[#1].speaker": {
       "pl": "Sinclair",
       "kr_sha256": "938bebd5a73c5f421d45abc111557826fcb011f6aa67416c4b1cc9ac689311a4",
       "en_sha256": "91249fea1f9a592b2a3f9d3effee7ed11e2155bf4fd6957d621d4b9827fad871",
+      "origin": "ai"
+    },
+    "dataList[key=D3001].texts[#1].text": {
+      "pl": "Trochę dziwne, co nie? Chodzić w innej grupie na każdym piętrze.",
+      "kr_sha256": "3ef0c4d61e2aadd5d270995bb7987ad8ad4b6fbe4982cfd1e53b4f9acdf8205a",
+      "en_sha256": "02f4fe1c64b8536a37e4c5e31b93ba733d68827f324f979056a79a734de7ba23",
       "origin": "ai"
     },
     "dataList[key=D3002].texts[#0].speaker": {
@@ -120,10 +132,22 @@
       "en_sha256": "91249fea1f9a592b2a3f9d3effee7ed11e2155bf4fd6957d621d4b9827fad871",
       "origin": "ai"
     },
+    "dataList[key=D3003].texts[#2].text": {
+      "pl": "Może być warto to sprawdzić.",
+      "kr_sha256": "3e3df47f7389a2425b7d2266fc3703d3540d5d19105bea5c97d714378911d2f6",
+      "en_sha256": "91cf1db20255b30d3ea0a5b427fcb81844df6005d8348a8f3f222411fb497b16",
+      "origin": "ai"
+    },
     "dataList[key=D3004].texts[#0].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
+      "origin": "ai"
+    },
+    "dataList[key=D3005].texts[#0].text": {
+      "pl": "<color=#cf0000>Pożądanie. Wtedy zostanie ono przywdziane.</color>",
+      "kr_sha256": "088f85777de87c95913f04019310c8c3738cce3baa4b17a3b4381d1a7990c223",
+      "en_sha256": "c06f5b3ae44d3633c0ed93c2add43accc709be42ec29b5bf8e47b8173d312792",
       "origin": "ai"
     },
     "dataList[key=D3005].texts[#1].speaker": {
@@ -138,16 +162,34 @@
       "en_sha256": "91249fea1f9a592b2a3f9d3effee7ed11e2155bf4fd6957d621d4b9827fad871",
       "origin": "ai"
     },
+    "dataList[key=D3005].texts[#2].text": {
+      "pl": "Według pani Jeanne zdaje się, że każda frakcja ma... przewodni „Głos”, który w istocie jest „Olbrzymem”. Ten głos najpewniej też należy do jednego z nich.",
+      "kr_sha256": "ea4d0a378cc08d5966d441ce95f58c2f12e668a5247c70bc93e8ff993abb979c",
+      "en_sha256": "04e764dacbcdaf27df3eb1234164f04a7a5e462f9ad80dd8e1b34a15cadda9b5",
+      "origin": "ai"
+    },
     "dataList[key=D3005].texts[#3].speaker": {
       "pl": "Outis",
       "kr_sha256": "6a7b35722f0200adb7ccbb1f8997effef21a975f24c21be3e870cf1d5ff5ca78",
       "en_sha256": "1a902be05b7a935924efad11e5354b78977bce10f07d091c8f12bca89dcfd497",
       "origin": "ai"
     },
+    "dataList[key=D3005].texts[#3].text": {
+      "pl": "Klasyczna taktyka manipulacji. Wzmacnia solidarność wewnątrz frakcji, wpisując jej populacji zakorzenioną mentalność swoi-obcy.",
+      "kr_sha256": "60e7f089d27706716f787929039ee8951d08bd5e9d7ffdc5694f7071bb8e852a",
+      "en_sha256": "64e6b0d14a243a2b89feefa5035520f64e3be63be8c041bcea82da524ee62c54",
+      "origin": "ai"
+    },
     "dataList[key=D3006].texts[#0].speaker": {
       "pl": "L'Inamovible",
       "kr_sha256": "586c2622db03b8d40407ab2c21cb4db82fea0e4d6c6a7b43d42cad32efb9e965",
       "en_sha256": "e5e595fcb953a6761a2b4ca6d2f53b69114540352e21cbbffe8b1e37e0c09a49",
+      "origin": "ai"
+    },
+    "dataList[key=D3006].texts[#0].text": {
+      "pl": "Ah... Widzę twoją wolę i wypełniam ją całym sercem. Dziś, po raz kolejny, będę ze sobą szczera... i ulegnę moim pożądaniom.",
+      "kr_sha256": "2641a5a8c66d9fcab059980a82c899d366f8dde4448e71f453b833a8c0f51460",
+      "en_sha256": "3a4367508e97fb1c96c6241ed80bdf9d46a2ded3074e66449974c4483fc67617",
       "origin": "ai"
     },
     "dataList[key=D3006].texts[#10].speaker": {
@@ -198,6 +240,12 @@
       "en_sha256": "e5e595fcb953a6761a2b4ca6d2f53b69114540352e21cbbffe8b1e37e0c09a49",
       "origin": "ai"
     },
+    "dataList[key=D3006].texts[#1].text": {
+      "pl": "Będę stawać przeciw wszystkiemu, co usiłuje nas powstrzymać, by jednego dnia twój Głos mógł dojść też do mnie...",
+      "kr_sha256": "c3a98b64fa29b6da5c80869adc305874a7e8467cad8955a87fc7d2f80edd31f4",
+      "en_sha256": "4aca094b665b51fbf66e8e204398a10518dd15af4c7f3a1058d3ce6655ecf71e",
+      "origin": "ai"
+    },
     "dataList[key=D3006].texts[#21].speaker": {
       "pl": "L'Inamovible",
       "kr_sha256": "586c2622db03b8d40407ab2c21cb4db82fea0e4d6c6a7b43d42cad32efb9e965",
@@ -234,16 +282,40 @@
       "en_sha256": "e5e595fcb953a6761a2b4ca6d2f53b69114540352e21cbbffe8b1e37e0c09a49",
       "origin": "ai"
     },
+    "dataList[key=D3006].texts[#2].text": {
+      "pl": "... Czy słyszę nowych klientów? Pierwsze, co lubię powiadać nowym na naszym piętrze, jest takie: ubrania wystawione tutaj mają o wiele hojniejszą proporcję Złotej Skóry niż sklepy pod nami, które dodają jej śladowe ilości tylko po to, by technicznie móc twierdzić, że sprzedają tkaninę z domieszką Złotej Skóry. Prosimy, nie krępujcie się dotknąć kreacji—jestem pewna, że wasze znawcze ręce zauważą różnicę w jakości.",
+      "kr_sha256": "19bace8ef3992895b3a812f650c5061f76090577d0d16a1a66ff08ed1c30291a",
+      "en_sha256": "4ae4d7188ff9569ce9131a93278913c4ccfc667903885c832a7151c073de7d64",
+      "origin": "ai"
+    },
     "dataList[key=D3006].texts[#3].speaker": {
       "pl": "Sinclair",
       "kr_sha256": "938bebd5a73c5f421d45abc111557826fcb011f6aa67416c4b1cc9ac689311a4",
       "en_sha256": "91249fea1f9a592b2a3f9d3effee7ed11e2155bf4fd6957d621d4b9827fad871",
       "origin": "ai"
     },
+    "dataList[key=D3006].texts[#3].text": {
+      "pl": "Patrzcie, jej oczy...!",
+      "kr_sha256": "77a456dd82c0ea101a9485c1c94d36b4e03478743e2ecd7b4be5948062f21b32",
+      "en_sha256": "399b2b145841742488bcd3fcdc85c6953f58b3042ae92c94236d49ddf31d2134",
+      "origin": "ai"
+    },
+    "dataList[key=D3006].texts[#4].text": {
+      "pl": "Choć kramarka stała twarzą do nas, widziałem jedynie puste oczodoły tam, gdzie powinny być jej oczy.",
+      "kr_sha256": "61b490ddfdd118d440332f07150fea2752ec7cd47a20d30bf49b774737898ab1",
+      "en_sha256": "007770f975b02cbf973e5625b76f9999ef297f01d54c91ba9652c38439b633f8",
+      "origin": "ai"
+    },
     "dataList[key=D3006].texts[#5].speaker": {
       "pl": "Outis",
       "kr_sha256": "6a7b35722f0200adb7ccbb1f8997effef21a975f24c21be3e870cf1d5ff5ca78",
       "en_sha256": "1a902be05b7a935924efad11e5354b78977bce10f07d091c8f12bca89dcfd497",
+      "origin": "ai"
+    },
+    "dataList[key=D3006].texts[#5].text": {
+      "pl": "Ona też została... przybita do ziemi.",
+      "kr_sha256": "66341b3f9b61f223a2d3090e94841c2da165054eff597afa4d4e74e293cea7be",
+      "en_sha256": "a3538bd90486323f373af4b860a94ab4dad647341e0296cf95a532d31d545ba3",
       "origin": "ai"
     },
     "dataList[key=D3006].texts[#7].speaker": {
@@ -1710,16 +1782,34 @@
       "en_sha256": "91249fea1f9a592b2a3f9d3effee7ed11e2155bf4fd6957d621d4b9827fad871",
       "origin": "ai"
     },
+    "dataList[key=D3110].texts[#0].text": {
+      "pl": "Mimo wszystko cieszę się, że na tym piętrze przypadło mi z tobą być. Ostatnio łatwiej nam się współpracuje, więc...",
+      "kr_sha256": "b304ca026bf03c2e1b7710a72bf42f1cb42b669da5fa072afd140063c1fa783a",
+      "en_sha256": "ee18a3a44034b81f23930daea8705ebbc86f9f8f7bb2957c06b63a5c4e59cd67",
+      "origin": "ai"
+    },
     "dataList[key=D3111].texts[#0].speaker": {
       "pl": "Outis",
       "kr_sha256": "6a7b35722f0200adb7ccbb1f8997effef21a975f24c21be3e870cf1d5ff5ca78",
       "en_sha256": "1a902be05b7a935924efad11e5354b78977bce10f07d091c8f12bca89dcfd497",
       "origin": "ai"
     },
+    "dataList[key=D3111].texts[#0].text": {
+      "pl": "Co? Nie, nie jestem „łatwa” z nikim, a tym bardziej z wami Grzesznikami. Absurd.",
+      "kr_sha256": "4565aa32a9bbfca36d12a3577b90902b8407a21e286936fd4745c9666b73b11f",
+      "en_sha256": "3e9f94fce63588567a6bd2805d05c01bf6a56f435c391d16d24b23ffa1fbbb07",
+      "origin": "ai"
+    },
     "dataList[key=D3111].texts[#1].speaker": {
       "pl": "Sinclair",
       "kr_sha256": "938bebd5a73c5f421d45abc111557826fcb011f6aa67416c4b1cc9ac689311a4",
       "en_sha256": "91249fea1f9a592b2a3f9d3effee7ed11e2155bf4fd6957d621d4b9827fad871",
+      "origin": "ai"
+    },
+    "dataList[key=D3111].texts[#1].text": {
+      "pl": "Nooo jasne...",
+      "kr_sha256": "84c424e895724531f60c0d0824291de9bbb2519d31afffea984e0256f3b32afd",
+      "en_sha256": "ab3f60b5accde3af84b3c9dff87afba78bcc31c7f0ca0ae2f9c2127e66c7ddd5",
       "origin": "ai"
     },
     "dataList[key=D3112].texts[#0].speaker": {
@@ -1740,10 +1830,22 @@
       "en_sha256": "1a902be05b7a935924efad11e5354b78977bce10f07d091c8f12bca89dcfd497",
       "origin": "ai"
     },
+    "dataList[key=D3113].texts[#0].text": {
+      "pl": "Kto to powiedział?",
+      "kr_sha256": "35d344a5d8f576d96d007eb3a503560084b1551b0be141ef1affc6d2085c6427",
+      "en_sha256": "3932e81b0dbf5ceb4e1ea46fbc1f095de7cc92b24a495d811b6a8ffa9da0f24e",
+      "origin": "ai"
+    },
     "dataList[key=D3115].texts[#0].speaker": {
       "pl": "Outis",
       "kr_sha256": "6a7b35722f0200adb7ccbb1f8997effef21a975f24c21be3e870cf1d5ff5ca78",
       "en_sha256": "1a902be05b7a935924efad11e5354b78977bce10f07d091c8f12bca89dcfd497",
+      "origin": "ai"
+    },
+    "dataList[key=D3115].texts[#0].text": {
+      "pl": "Hej. Muszę ci o coś zapytać.",
+      "kr_sha256": "4b213d30bacef876db6eeee02d09f76bec08e2eec56d6cb2ed0928edb2c7273d",
+      "en_sha256": "f0ea0086787099452bc8e4cd90ae7ae7bbe4c5d61d41cf4e844a220943af798a",
       "origin": "ai"
     },
     "dataList[key=D3115].texts[#10].speaker": {
@@ -1764,10 +1866,22 @@
       "en_sha256": "1a902be05b7a935924efad11e5354b78977bce10f07d091c8f12bca89dcfd497",
       "origin": "ai"
     },
+    "dataList[key=D3115].texts[#11].text": {
+      "pl": "Jaka była natura twojej relacji z tamtą osobą?",
+      "kr_sha256": "064f2bd4e450bdb4212dc151becc7423a50cc755de10c83298c617fcfde8ffa5",
+      "en_sha256": "2c298c7ae8a73fc3c26a8dd0380fe7dba837c28146e15a11d501bae49f9031db",
+      "origin": "ai"
+    },
     "dataList[key=D3115].texts[#12].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
+      "origin": "ai"
+    },
+    "dataList[key=D3115].texts[#13].text": {
+      "pl": "<color=#ebcaa2>Taki, który bywa... dość parny.</color>",
+      "kr_sha256": "cb881f3f5b9ec84e83114129b9477569dc4f09b1f03cc39ec40fcff38527e9e9",
+      "en_sha256": "2cf92643ccd8d6295f9a78d473b679fb7f2f748aefeb9f5e8d933e63f1faaa60",
       "origin": "ai"
     },
     "dataList[key=D3115].texts[#2].speaker": {
