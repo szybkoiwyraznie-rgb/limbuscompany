@@ -1,0 +1,414 @@
+14351 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<There was a... cocoon the Rouges were caring for.>
+####
+14352 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+We ripped it open with a nail and killed the thing that crawled out of it.
+####
+14353 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<Yeah. Then... the Noirs took over the Grand Magasin... triggering the Liquidation process. Which means...>
+####
+14354 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+The end of the Grand Magasin we witnessed was ultimate "stagnation."
+####
+14355 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+All lives within the department store were consolidated into a single purpose: to become pillars to perpetuate its existence...
+####
+14356 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Eternity passed within the Grand Magasin, devoid of any change—even shopping.
+####
+14357 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+And as eternity came and went, everything became integrated, seamlessly assimilated with the walls of the Grand Magasin.
+####
+14358 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+In the end, not even the smallest stir survived. All was melded into everything and everyone... including us.
+####
+14359 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+If only I hadn't ripped open and torn that thing out of the cocoon...
+####
+14360 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+The Voice summons you... They are summoning the strangers there to the Luxury Hall. The promised hour of awakening is nigh...
+####
+14361 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<Let's descend, Meursault.>
+####
+14362 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+You intend to ally with the Rouges as a means of climbing the Grand Magasin.
+####
+14363 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<Yeah. It's kinda hard to explain why, but... I have a feeling that that's what I must do this time.>
+####
+14364 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+That inexplicable sort of intuition is an indispensable quality in a commander. Those without it... did not survive the War for long, no matter how excellent their other abilities were.
+####
+14365 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Looks like this is where we get off. Good work, everyone.
+####
+14366 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+... In my experience, recognizing the hand of fate doesn't necessarily mean that one can break free from its grip, Executive Manager.
+####
+14367 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<Outis...>
+####
+14368 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Ah. Apologies, I overstepped. I'd witnessed and heard far too many tales of a similar nature that... the present circumstance must've put me in a contemplative mood.
+####
+14369 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Tsk. I would much rather serve you by your side at all times, Executive Manager... It is regrettable that I won't be able to.
+####
+14370 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+We can't even hear that "Voice" of yours. Did they say anything about what they want with us?
+####
+14371 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Yeah, that's kinda weird. Shouldn't they be summoning the rest of the Rouges, not us?
+####
+14372 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+We are bound by the rules of the Grand Magasin. Only on special occasions are we permitted to freely traverse between its floors. Only true strangers, whose presence the Fount welcomes, are free to rise and descend.
+####
+14373 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+You carry the shard of our cherished one within you. Once you assemble the final piece, they will awaken.
+####
+14374 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Ahh... This is what I sacrificed my eyes for... and let myself be nailed to the ground... All in service of this day...
+####
+14375 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Blessed with an eternity of nailed existence to convey the Voice's will to the promised strangers... Ah, what a joyous day... What a joyous day...
+####
+14376 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Suppose we are to do as this "Voice" asks. Where would we find this "Luxury Hall"?
+####
+14377 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<I know where it is. We stopped by the entrance on the second floor earlier.>
+####
+14378 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+That irritating snip-snip has finally stopped... I understand that you have done as I asked?
+####
+14379 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Yes, we have. And I'm hoping you'll hold up your end of the bargain.
+####
+14380 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Of course, of course. Here... take the eyeballs I have gathered.
+####
+14381 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Hand over that artifact... and we will greet you as customers, not enemies.
+####
+14382 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<They're... a lot more hostile than they were the first time.>
+####
+14383 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+... It is likely that the Giant who guides Le Noir has done something behind the scenes.
+####
+14384 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<Oh, yeah. Jeanne remembers the events prior to the loop... then the Noir's Giant must be just as immune to the Liquidation as she is.>
+####
+14385 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Wh-what do we do? I don't know exactly what they're looking for, but... I think they want something from you, Meursault...
+####
+14386 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Handing over Meursault's artifact will definitely get us into the Noirs' good graces.
+####
+14387 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Then they'll give us the Authenticity Certificate, and we'll bring that to the One-leg on the—wait, no. That'll just lock us into the same route as before.
+####
+14388 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<Tell them that we refuse.>
+####
+14389 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+We... will not hand anything over to you.
+####
+14390 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Then you are our enemy.
+####
+14391 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+It really is as the Brand Manager has said.
+####
+14392 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Strangers, you don't seem to understand the Rouges' true nature, so let me fill you in on just what kind of horror you'd be unleashing.
+####
+14393 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+The only thing keeping the Grand Magasin from collapse are the patches of the Golden Resin that have grown over its cracks.
+####
+14394 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+And those red ones... they've been scraping that holy resin from the walls just to wear it as clothes and sate their vain hunger.
+####
+14395 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Their destruction's been long overdue! Do you have any idea how long we've waited for their own greed to come back and bite them?
+####
+14396 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+If you still won't hand it over, then... you're no different from them. Which means we'll have to take it from you by force.
+####
+14397 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Driven by madness, those abandoned by the Voice have begun to scheme a plan most wicked...
+####
+14398 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+... and they shall join hands with the strangers who have just arrived at the Grand Magasin.
+####
+14399 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+There wasn't any joining of hands. Let me clarify now that we are not affiliated with either Le Rouge or Le Noir—we'd much rather keep to ourselves than get involved in a war we have no stake in.
+####
+14400 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+The Voice has prophesied your coming, strangers. That you would come here, after receiving a request to eliminate the Alterationist.
+####
+14401 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Should you bring her harm, we will henceforth declare you enemies of Le Noir. We cannot dispense with the fabric she weaves in times of crisis like the present.
+####
+14402 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+The Alterationist's importance cannot be overstated. Even the Brand Manager has had to use her fabric to overcome countless trials.
+####
+14403 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+The Brand Manager has also told us much about your plans. You possess an artifact that is integral to the Rouges' insidious plot, don't you?
+####
+14404 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+We'll give you a chance to prove your true allegiance right now, right here.
+####
+14405 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<I can't make the same choices again and expect things to be different...>
+####
+14406 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<... First things first, we need to learn everything we can about the "Liquidation.">
+####
+14407 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<Meursault, can you call Jeanne and see if she's watching us?>
+####
+14408 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+... Jeanne. I would like to know more about the conditions to triggering the Liquidation event.
+####
+14409 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<color=#ebcaa2>Oh, and don't you two worry—I made sure that only you and your... Manager with that extraordinary hairdo can hear my voice, since you two are trying to keep this between us. Aren't I so thoughtful?</color>
+####
+14410 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<... I appreciate that.>
+####
+14411 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+The Manager expresses their appreciation.
+####
+14412 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<color=#ebcaa2>Fuhu. I do have a piece of advice for a polite clock like you...</color>
+####
+14413 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<color=#ebcaa2>I see that you're trying to make different choices from your last attempt, but let me save you the time and effort: it won't matter.</color>
+####
+14414 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<color=#ebcaa2>What do you think the end of the Grand Magasin will look like, ma puce?</color>
+####
+14415 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+... I do not know. I am only following the Manager's judgment.
+####
+14416 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<color=#ebcaa2>But it's <i>your</i> judgment that I'm curious about.</color>
+####
+14417 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<color=#ebcaa2>Fine. Then let me free that judgment trapped behind your teeth, since you're being annoyingly tight-lipped about it.</color>
+####
+14418 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<color=#ebcaa2>"This Grand Magasin has a predetermined end."</color>
+####
+14419 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<color=#ebcaa2>Fuhu, ma puce... This is the first time you've decided to call me in here.</color>
+####
+14420 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<color=#ebcaa2>"We can keep searching, keep trying, keep struggling—but it won't change how it ends. Which makes everything we're doing... everything we're racking our brains to solve... simply pointless."</color>
+####
+14421 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<color=#ebcaa2>Hey, why don't you... go on a shopping spree instead? Make yourself stand out to the world. Come on, you're in a department store for heaven's sake!</color>
+####
+14422 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<color=#ebcaa2>The answer is pretty simple, actually. When the Grand Magasin stops producing Canned Experiences that meet its quality standards, when its output is reduced to useless dregs no one would buy... that's when Liquidation occurs.</color>
+####
+14423 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+... Does the Liquidation process entail rewinding time?
+####
+14424 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<color=#ebcaa2>Nope. Time loops are more trouble than they're worth—gotta make arrangements with T Corp., somehow secure a consistent and massive supply of energy... It's especially impractical now that we can't rely on Lobotomy Corporation for that last part, what with its downfall and all.</color>
+####
+14425 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<color=#ebcaa2>Instead, Grand Magasin Sisyphe has chosen to simply... wipe the memories of every customer imprisoned within. It's a relatively simple process, not to mention much, much cheaper. It's a total system reboot, if you will.</color>
+####
+14426 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<It's just a memory wipe...? So that's why we didn't lose our purchases or the Prestige Tier.>
+####
+14427 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<color=#ebcaa2>Unfortunately, we can't do a complete reset, which would bring the Grand Magasin back to its very beginning...</color>
+####
+14428 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<color=#ebcaa2>The seats of all four Giants need to be filled for that process.</color>
+####
+14429 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<color=#ebcaa2>With the present vacancy among the Giants... we've only been able to reset up to a certain point in time, which means that the Canned Experience production rate hasn't been able to match our potential output for a while.</color>
+####
+14430 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<... Thank her for the advice. But we'll continue to explore all of our options.>
+####
+14431 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+The Manager's judgment remains the same, Jeanne.
+####
+14432 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<color=#ebcaa2>I've seen so many customers come into this place, determined and ready to fight against its currents... only for them to rapidly settle into the Grand Magasin's system like compliant little lambs.</color>
+####
+14433 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<color=#ebcaa2>Well, while you keep yourselves busy with that silly business, I'll sit nicely in this corner and be a quiet witness to your adventures. I've been one for a long, long time anyway.</color>
+####
+14434 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<color=#ebcaa2>... I should go brew myself a steaming hot cup of coffee. I'll take my time until it cools down nicely, and by the time I take the final sip...</color>
+####
+14435 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<color=#ebcaa2>You know what I'm talking about, don't you, ma puce?</color>
+####
+14436 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Is everything alright, Executive Manager? You've been muttering to yourself for a while.
+####
+14437 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<Ah. I've just been lost in thought, that's all.>
+####
+14438 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<Alright, let's, uh... let's do as that Rouge asked. Next stop's the Alteration Shop.>
+####
+14439 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Heh. Excellent choice, Executive Manager.
+####
+14440 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+I watch Outis and Sinclair arguing about random trivialities as they prepare to head to the Alteration Shop.
+####
+14441 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Neither of them knows...
+####
+14442 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+... that we'd already reached the "end" once and had woken up on the first floor like nothing had happened.
+####
+14443 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<Do you think we'll be able to... reach a different outcome this time?>
+####
+14444 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<... Or maybe I'm just choosing not to believe Jeanne. She said the end won't change no matter what we do, but... we haven't tried it yet, have we?>
+####
+14445 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Yeah. More often than not, our journey so far has been full of unreasonable absurdities like these.
+####
+14446 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+I decided that, therefore, it was unreasonable of me to expect that the solution would be delivered to us on a silver platter.
+####
+14447 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Then... What <i>can</i> we do?
+####
+14448 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Just keep on keeping on, I guess.
+####
+14449 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<Let's try doing things differently this time.>
+####
+14450 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<I know we might just end up proving Jeanne right, and maybe nothing will change from our last attempt. But we can cross that bridge when we get to it.>
+####
+14451 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<... A-am I being too irresponsible?>
+####
+14452 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+... If that is how you have judged this situation, Manager, then I will do as ordered.
+####
+14453 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Yes, we will be able to reach a different outcome. However, as Jeanne has said...
+####
+14454 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+... it will be irrelevant to preventing the Liquidation process.
+####
+14455 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<... I'll be honest, I'm feeling a bit lost. I don't have any clues... let alone any hope of finding one.>
+####
+14456 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+... But...
+####
+14457 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+I see that you haven't let that slow your pace, Manager.
+####
+14458 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Meursault regards me as if he's scrutinizing me.
+####
+14459 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Was that supposed to be a question? Or just his way of expressing doubt?
+####
+14460 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<Well, this isn't the first time we've landed ourselves in a hopeless situation.>
+####
+14461 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<I'm sure it won't be our last, either.>
+####
+14462 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+S-so, are we really going to kill Miss Alterationist?
+####
+14463 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+The two Sinners can't seem to come to an agreement. But what's really important this time around is...
+####
+14464 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+She wasn't hostile toward us at all, not like these two... Besides, we don't have any reason to do as the Rouge lady asked.
+####
+14465 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+And we don't have any reason <i>not</i> to do as she asked. Remember: she promised us quite a significant sum of eyeballs in return for slaying the Alterationist.
+####
+14466 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Yeah, but... do we <i>really</i> need that many eyeballs?
+####
+14467 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Sinclair doesn't seem as desperate for eyeballs—probably because our Prestige Tier carried over from our last attempt.
+####
+14468 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+He wasn't wrong, either. The only reason we weren't beelining to the fourth floor was that we were still trying to figure out how to get to the fifth floor.
+####
+14469 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+You can never have too much money in your war chest, especially when venturing through unfamiliar territory like this. Unfamiliarity equals unpredictability, and money is one way of mitigating the unknown variables.
+####
+14470 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+And don't forget, this place isn't real. She won't die just because we killed her in this virtual space where only our minds exist.
+####
+14471 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+But... But Miss Outis, we don't know what happens to the prisoner's body when their... <i>mind</i> gets killed in here.
+####
+14472 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+The Executive Manager has already set their mind on what to do.
+####
+14474 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+... And... some of them have been holed up inside the whole time...
+####
+14476 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+... Right, I suppose it's only a matter of time before the Grand Magasin falls, now.
+####
+14477 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+They were never sane to begin with, but now they're growing more and more deranged by the day.
+####
+14478 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Do you think it's true, though? What if they...
+####
+14479 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Welcome back, strangers with drooping shoulder seams.
+####
+14480 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+I can see the desire to go <i>snip-snip!</i> in your eyes.
+####
+14481 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+I like that look.
+####
+14482 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+... But you're not here to have something mended, are you?
+####
+14483 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+It's, uh—
+####
+14484 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+The hand that comes to caress the string and the hand that comes to sever it make different sounds on contact with my doorknob.
+####
+14485 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+This time, your visit is to... see me severed.
+####
+14486 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+... You're quick to notice... Yes, it is... We won't deny it.
+####
+14487 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+... So, the strangers have chosen to stand with the Rouges. It seems they have found themselves more than one salvation.
+####
+14488 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Not to worry, strangers. There is little difference between what you are doing and alteration work. When you have chosen the part of the fabric to mend the attire with, the remaining half joins the scrap pile.
+####
+14489 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+But let's be fair. If you would like to cut me away... you'd better have come prepared to be snipped away yourselves.
+####
+14490 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+We are prepared.
+####
