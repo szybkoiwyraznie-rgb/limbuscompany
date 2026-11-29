@@ -1128,10 +1128,22 @@
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
     },
+    "dataList[key=D3087].texts[#0].text": {
+      "pl": "... A... część z nich schowała się w środku przez cały czas...",
+      "kr_sha256": "a55c6ffcaa57233aa694a2b5f29f03f5e4bce4d864cf72a505d776726eb21336",
+      "en_sha256": "142cd2b60928652fe2d31556cc7f108b768718a6c9c77e98171462f3a587d72e",
+      "origin": "ai"
+    },
     "dataList[key=D3087].texts[#1].speaker": {
       "pl": "Felt",
       "kr_sha256": "69b431d3efe68cfd19c8431ebe2c2ca0993c66fb9d7ba31d11ce95969474dd62",
       "en_sha256": "61a44eaf1609cec4f50a29b7d0396472615b910f5e92270a487181f2c611ea17",
+      "origin": "ai"
+    },
+    "dataList[key=D3087].texts[#1].text": {
+      "pl": "... Prawda, sądzę, że to tylko kwestia czasu, zanim Grand Magasin upadnie, teraz.",
+      "kr_sha256": "7e06604c4c80a38e9371b0b549462af4dcfd942e652eeff00065898d3f40dc26",
+      "en_sha256": "e7ba81d9791f5e4534ede810ea6a8661d9294017ed0b00763712e67f8470c539",
       "origin": "ai"
     },
     "dataList[key=D3087].texts[#2].speaker": {
@@ -1140,10 +1152,22 @@
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
     },
+    "dataList[key=D3087].texts[#2].text": {
+      "pl": "Oni i tak nie byli poczytalni od początku, ale teraz z dnia na dzień stają się coraz bardziej obłąkani.",
+      "kr_sha256": "8c3afbd1c3deb1072999c58a614f06fc49c3a94cf394dbda45237275c394febb",
+      "en_sha256": "59df75c4123e118c04cf22b5d6b63052711a9514c091d48f0ad7588c3da865c0",
+      "origin": "ai"
+    },
     "dataList[key=D3087].texts[#3].speaker": {
       "pl": "Felt",
       "kr_sha256": "69b431d3efe68cfd19c8431ebe2c2ca0993c66fb9d7ba31d11ce95969474dd62",
       "en_sha256": "61a44eaf1609cec4f50a29b7d0396472615b910f5e92270a487181f2c611ea17",
+      "origin": "ai"
+    },
+    "dataList[key=D3087].texts[#3].text": {
+      "pl": "Myślisz, że to prawda, mimo wszystko? Co jeśli oni...",
+      "kr_sha256": "a7c287f155292558d23924c342f5b3ae9ad86b61249aa0f90f54eedcd10a2d77",
+      "en_sha256": "1a18871e87ccb5e8c97aef6f43715f9c1e95023d9c2e038335e518b35df710ef",
       "origin": "ai"
     },
     "dataList[key=D3088].texts[#0].speaker": {
