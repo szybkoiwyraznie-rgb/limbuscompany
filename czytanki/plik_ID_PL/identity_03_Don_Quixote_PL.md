@@ -123,13 +123,13 @@ Po wygranym Starciu zadaje +10% obrażeń tą Umiejętnością
 #### Kwestie
 
 - **Pozyskanie Persony:** Czyż nastała moja godzina? Jestem Don Quixote!
-- **Poranne pozdrowienie:** Haaam… Wygląda na to, Dostojny Zarządco, że jesteś pilnym pracownikiem. Jakżeż tobie w ogóle udaje się wstawać o tej porze…?
-- **Południowe pozdrowienie:** Co tobie wypada na lunche, Dostojny Zarządco? Ja zaś z zapartym tchem wypatruję wyboru Señority Rodyi — rzekomo wytwornej jadłodajni.
-- **Wieczorne pozdrowienie:** Gwiazdy dziś lśnią jasno. Widzisz je także ty, Dostojny Zarządco?
-- **Rozmowa #1:** Dostojny Zarządco, czy zechciałbyś rzucić na to okiem? To mój skarbiec skarbów, hehe… Niektóre to edycje limitowane, o które walczyłem dzielnie, by je zdobyć!
+- **Poranne pozdrowienie:** Haaam… Wygląda na to, Dostojny Kierowniku, że jesteś pilnym pracownikiem. Jakżeż tobie w ogóle udaje się wstawać o tej porze…?
+- **Południowe pozdrowienie:** Co tobie wypada na lunche, Dostojny Kierowniku? Ja zaś z zapartym tchem wypatruję wyboru Señority Rodyi — rzekomo wytwornej jadłodajni.
+- **Wieczorne pozdrowienie:** Gwiazdy dziś lśnią jasno. Widzisz je także ty, Dostojny Kierowniku?
+- **Rozmowa #1:** Dostojny Kierowniku, czy zechciałbyś rzucić na to okiem? To mój skarbiec skarbów, hehe… Niektóre to edycje limitowane, o które walczyłem dzielnie, by je zdobyć!
 - **Rozmowa #2:** O, spójrzcież na owych Fixerów, pędzących, by nieść sprawiedliwość! Czyż nie olśniewają?
-- **Rozmowa #3:** Powiedz mi, który Fixer jest twoim ulubieńcem, Dostojny Zarządco? Daruję ci odznakę z jego uczty — przydaniem by ją nosić przy szacie, prawda?
-- **Bezczynność:** Dostojny Zarządco!!!!! Dokądżeś to zniknął!!!!!!!!!!!
+- **Rozmowa #3:** Powiedz mi, który Fixer jest twoim ulubieńcem, Dostojny Kierowniku? Daruję ci odznakę z jego uczty — przydaniem by ją nosić przy szacie, prawda?
+- **Bezczynność:** Dostojny Kierowniku!!!!! Dokądżeś to zniknął!!!!!!!!!!!
 - **Wysłanie:** Naprzód, Rocinante!
 - **Wejście na etap:** Nadeszła moja chwila chwały!
 - **Podgląd w bitwie:** Twoje oczy na mnie spoczywały!
@@ -137,7 +137,7 @@ Po wygranym Starciu zadaje +10% obrażeń tą Umiejętnością
 - **Pochwianie wroga:** Tak właśnie przewidziałem!
 - **Pochwianie:** Ai!
 - **Zabójstwo wroga:** Tryumf!
-- **Śmierć sojusznika:** Dostojny Zarządco, liczę na ciebie, by odbić stracony grunt!
+- **Śmierć sojusznika:** Dostojny Kierowniku, liczę na ciebie, by odbić stracony grunt!
 - **Test zdany:** Nie będę się kąpać w chwale! Historia i tak zapisze ten czyn!
 - **Test niezdany:** Prawdziwy bohater musi potrzebnie umieć pokonać trud. Wysmiemy znów przy następnej sposobności!
 - **Okrzyk zwycięstwa:** Zaiste! Sprawiedliwość zawsze zwycięża!
@@ -231,12 +231,12 @@ Na początku walki zwiększa w tej turze Licznik Ładowania o (Rezonans Posępno
 - **Poranne pozdrowienie:** Niczym pierwszy pociąg przebijający świt, ruszę przed siebie z niegasnącym zapałem!
 - **Południowe pozdrowienie:** Aż trudno uwierzyć, że spółka usługuje posiłki w południe…! Jestem zachwycona! Zostałabym tu w służbie przez eony, gdyby się dało!
 - **Wieczorne pozdrowienie:** Działałam dziś na spotkaniu ze wszech miar pilnie, robiąc notatki! Popatrzcie, użyłam wielkiej rozmaitości barw, by ożywić pismo! Z gwiazdami i kwiatami i…
-- **Rozmowa #1:** Jechał już Dostojny Zarządco którymś z pociągów W Corp.? Ani razu?! Zaczekaj, ja… Daj mi chwilkę.
-- **Rozmowa #2:** Co powiesz na wspólną podróż pociągiem, Dostojny Zarządco? Zbiorę nam prowiant!
+- **Rozmowa #1:** Jechał już Dostojny Kierowniku którymś z pociągów W Corp.? Ani razu?! Zaczekaj, ja… Daj mi chwilkę.
+- **Rozmowa #2:** Co powiesz na wspólną podróż pociągiem, Dostojny Kierowniku? Zbiorę nam prowiant!
 - **Rozmowa #3:** Widział gdziekolwiek Panią Rodyę? Obiecałam jej wcześniej, że wyłożę jej rozległy wykład o historii W Corp., a jej ani śladu!
-- **Rozmowa po Uptie #1:** Dostojny Zarządco, czy to tylko moje wrażenie, czy ten metaliczny odór, który mrowi mój nos, wznosi się w powietrzu?
+- **Rozmowa po Uptie #1:** Dostojny Kierowniku, czy to tylko moje wrażenie, czy ten metaliczny odór, który mrowi mój nos, wznosi się w powietrzu?
 - **Rozmowa po Uptie #2:** Czy wiesz, że życie ludzkie jest bardziej wytrzymałe, niż się zdaje? Człowiek może wciąż oddychać nawet po obfitym krwotoku i połamaniu większości kości.
-- **Bezczynność:** …i tak to osiągnięcia W Corp. zyskały powszechną zna— Hm? Dostojny Zarządco?
+- **Bezczynność:** …i tak to osiągnięcia W Corp. zyskały powszechną zna— Hm? Dostojny Kierowniku?
 - **Uptie:** Czyż w końcu dostanę ważne zadanie?!
 - **Wysłanie:** No to ruszamy!
 - **Wejście na etap:** Popędzę naprzód niczym pociąg!
@@ -245,11 +245,11 @@ Na początku walki zwiększa w tej turze Licznik Ładowania o (Rezonans Posępno
 - **Pochwianie wroga:** Teraz zdaje się być nasza sposobność!
 - **Pochwianie:** Urk!
 - **Zabójstwo wroga:** Dokąd dalej?!
-- **Śmierć sojusznika:** Dostojny Zarządco! Policzę na ciebie, gdy to się skończy!
-- **Test zdany:** Dostojny Zarządco! Wykonałam dość imponującą robotę, prawda?
+- **Śmierć sojusznika:** Dostojny Kierowniku! Policzę na ciebie, gdy to się skończy!
+- **Test zdany:** Dostojny Kierowniku! Wykonałam dość imponującą robotę, prawda?
 - **Test niezdany:** Strasznie mi przykro, musiałam koniecznie odnieść sukces…
 - **Okrzyk zwycięstwa:** Otóż TO jest wartościowy nabytek dla spółki!
-- **Spełnienie dodatkowych warunków:** Czyż stałam się tak zwaną elitą?! Awansuj mnie, Dostojny Zarządco!
+- **Spełnienie dodatkowych warunków:** Czyż stałam się tak zwaną elitą?! Awansuj mnie, Dostojny Kierowniku!
 - **Jęk przegranej:** Ja… nie poddam się nigdy…
 
 ### 00 Południowe Stowarzyszenie Shi Dyrektorka Sekcji 5 — Don Quixote
@@ -335,16 +335,16 @@ Zyskuje w następnej turze [Pośpiech] w liczbie (Rezonans Gniewu / 3)
 #### Kwestie
 
 - **Pozyskanie Persony:** Hurra, sprawiedliwość nadeszła! Wpędzę wszystkich łotrów w równą zagładę!
-- **Poranne pozdrowienie:** Cii, cicho, Dostojny Zarządco. Ćwiczyłam moje zasadzkowe manewry. Czy słyszałeś moje kroki?
-- **Południowe pozdrowienie:** Wiesz, Dostojny Zarządco, dążę do tego, by wytrwać przez burze rzucane przez świat. Warto znosić ten zgiełk, bo gwiazd na niebie jest więcej, niż zgołe oko dostrzeże.
+- **Poranne pozdrowienie:** Cii, cicho, Dostojny Kierowniku. Ćwiczyłam moje zasadzkowe manewry. Czy słyszałeś moje kroki?
+- **Południowe pozdrowienie:** Wiesz, Dostojny Kierowniku, dążę do tego, by wytrwać przez burze rzucane przez świat. Warto znosić ten zgiełk, bo gwiazd na niebie jest więcej, niż zgołe oko dostrzeże.
 - **Wieczorne pozdrowienie:** Czuję, jak namiętność mej młodości odradza się, kiedy wpatruję się w jasny księżyc.
 - **Rozmowa #1:** Może łotrzy są bliżej nas, niż ktokolwiek przypuszczał. Ach, 'to jedynie bezsensowne dywagacje. Zapomnij, że mówiłam.
 - **Rozmowa #2:** Ogromnych trudu kosztowało mnie nauczenie się, by bić wroga nie wydawszy ani dźwięku.
 - **Rozmowa #3:** Hm? Wydaję się ocierająca mrok? Pewnie ci się wydaje. Zatopiona byłam jedynie w kontemplacji.
-- **Rozmowa po Uptie #1:** Dostojny Zarządco, myślałam, że wszyscy ludzie staczają sprawiedliwe bitwy w imię sprawiedliwości, jak ja. Cały ten spętany zawiłościami politycznymi i wywodzonymi frakcjami układ… Przerasta moje pojęcie…
-- **Rozmowa po Uptie #2:** Zadanie średniego zarządzania… jest prawdziwie mozolne, zwłaszcza dla umysłu… Czy ty także znosisz taką zmagę, Dostojny Zarządco?
+- **Rozmowa po Uptie #1:** Dostojny Kierowniku, myślałam, że wszyscy ludzie staczają sprawiedliwe bitwy w imię sprawiedliwości, jak ja. Cały ten spętany zawiłościami politycznymi i wywodzonymi frakcjami układ… Przerasta moje pojęcie…
+- **Rozmowa po Uptie #2:** Zadanie średniego zarządzania… jest prawdziwie mozolne, zwłaszcza dla umysłu… Czy ty także znosisz taką zmagę, Dostojny Kierowniku?
 - **Bezczynność:** Czy ukryłeś się między cieniami?
-- **Uptie:** Ja… włożę jeszcze większe starania! Popatrz, Dostojny Zarządco!
+- **Uptie:** Ja… włożę jeszcze większe starania! Popatrz, Dostojny Kierowniku!
 - **Wysłanie:** Będę ścigać owych złoczyńców!
 - **Wejście na etap:** Jakie nikczemne czyny popełnili tamci łotrzy?
 - **Podgląd w bitwie:** Przygotowywałam atak z zaskoczenia — zdołałeś mnie wykryć?
@@ -1733,7 +1733,7 @@ Zadaje +(Moc [Podpalenie] celu)% obrażeń przy trafieniu krytycznym (maks. 15%)
 | Słowa kluczowe            | Ładowanie, Rozdarcie, Zatonięcie                            |
 | Data aktualizacji         | 20250717                                                    |
 
-#### Umiejętność 1 (×3): Rozkazem Zarządcy Wsassp, stawiam się!
+#### Umiejętność 1 (×3): Rozkazem Kierownika Wsassp, stawiam się!
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |

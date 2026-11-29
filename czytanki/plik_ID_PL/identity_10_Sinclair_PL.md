@@ -120,15 +120,15 @@ Jeżeli w tej turze ginie sojusznik, zyskuje 1 Wzrost Mocy Ataku w następnej tu
 #### Kwestie
 
 - **Pozyskanie Persony:** Jestem Sinclair… Emil Sinclair. A, mój numer to, hm… jedenastka.
-- **Poranne pozdrowienie:** Dzień dobry! Czy wypoczął… A, Zarządca też może spać… prawda?
-- **Południowe pozdrowienie:** O tej porze dnia czuję się najswobodniej. Niech popołudnie będzie przyjemne i dla Zarządcy.
+- **Poranne pozdrowienie:** Dzień dobry! Czy wypoczął… A, Kierownik też może spać… prawda?
+- **Południowe pozdrowienie:** O tej porze dnia czuję się najswobodniej. Niech popołudnie będzie przyjemne i dla Kierownika.
 - **Wieczorne pozdrowienie:** Jak minął dzień? U mnie… chyba nie zdołałem skupić się na obowiązkach.
 - **Rozmowa #1:** Chyba nigdy nie wyobrażałbym sobie, że będę to robił… Nie, nie chodzi o to, że nie lubię mojej roboty, po prostu… coś mi się tak nasunęło.
-- **Rozmowa #2:** Zarządco, Pan naprawdę niezwykły… Ja wciąż się zgrzytam i nie mogę się przystosować, a Pan prowadzi nas jak zawodowiec, mimo utraty pamięci.
+- **Rozmowa #2:** Kierowniku, Pan naprawdę niezwykły… Ja wciąż się zgrzytam i nie mogę się przystosować, a Pan prowadzi nas jak zawodowiec, mimo utraty pamięci.
 - **Rozmowa #3:** Patrzcie, Rodya dała mi przekąski. Zostawię sobie część na później. Hehe.
 - **Rozmowa #4:** Słuchaj, Dante… Czy z tą głową… naprawdę nie czujesz niczego? Czy świat… nadal wygląda dla ciebie normalnie?
 - **Rozmowa #5:** Więc skoro nie pamiętasz przeszłości, to chyba nie masz też żalów, co, Dante? Może to niestosowne, ale… zazdroszczę. Możesz w całości skupić się na tym, co jest teraz.
-- **Bezczynność:** Um, Zarządco…? Gdzie się podział Zarządca? Zajęty?
+- **Bezczynność:** Um, Kierowniku…? Gdzie się podział Kierownik? Zajęty?
 - **Wysłanie:** Em… Chodzi o mnie? Mmh… Dołożę wszelkich starań…
 - **Wejście na etap:** Chyba tak będzie najlepiej, co…?
 - **Podgląd w bitwie:** Czy zrobiłem coś źle…?
@@ -140,7 +140,7 @@ Jeżeli w tej turze ginie sojusznik, zyskuje 1 Wzrost Mocy Ataku w następnej tu
 - **Test zdany:** Na szczęście… udało mi się…
 - **Test niezdany:** To wszystko moja wina…
 - **Okrzyk zwycięstwa:** Um… Udało nam się? Ogromna ulga.
-- **Spełnienie dodatkowych warunków:** Nie sądzę, by to była moja zasługa. Niemniej dziękuję za komplement, Zarządco. Na moment przypomniała mi się matka.
+- **Spełnienie dodatkowych warunków:** Nie sądzę, by to była moja zasługa. Niemniej dziękuję za komplement, Kierowniku. Na moment przypomniała mi się matka.
 - **Jęk przegranej:** Przepraszam. Powinienem był zrobić to lepiej… Widać, wciąż mam dużo do nadrobienia.
 
 ### 000 Ród Ostrza Salsu — Sinclair
@@ -247,14 +247,14 @@ za każdym razem, gdy sojusznik inny niż ta jednostka zyskuje Licznik Poise, ta
 
 - **Pozyskanie Persony:** Powiedz mi… Co mam ciąć?
 - **Poranne pozdrowienie:** Nie ma nic odświeżającego jak wymachiwanie moim mieczem przez poranne powietrze.
-- **Południowe pozdrowienie:** Zarządco, z kim zwykle jesz lunch? Um… Co do mnie, skłaniam się do jedzenia samotnie. Czuję się tak swobodniej.
+- **Południowe pozdrowienie:** Kierowniku, z kim zwykle jesz lunch? Um… Co do mnie, skłaniam się do jedzenia samotnie. Czuję się tak swobodniej.
 - **Wieczorne pozdrowienie:** Na zewnątrz jest ciemno. Niebo byłoby jaśniejsze, gdybym mógł wyciąć księżyc. …Żartuję, rzecz jasna.
-- **Rozmowa #1:** Czy jesteś zadowolony z tego, co robisz, Zarządco? Czy twoja robota daje ci spełnienie?
-- **Rozmowa #2:** Oh, hej, Zarządco! Właśnie stawiałem wartę. Dołączysz do mnie…? Mmm… Pewnie! Proszę bardzo.
+- **Rozmowa #1:** Czy jesteś zadowolony z tego, co robisz, Kierowniku? Czy twoja robota daje ci spełnienie?
+- **Rozmowa #2:** Oh, hej, Kierowniku! Właśnie stawiałem wartę. Dołączysz do mnie…? Mmm… Pewnie! Proszę bardzo.
 - **Rozmowa #3:** Zazdroszczę pani Rodyi. Ona nigdy nie rozmyśla aż tak głęboko i nie ma problemu z podążaniem za sercem. To coś, czego ja nigdy bym nie zdołał.
 - **Rozmowa po Uptie #1:** Uczono mnie, że nie należy ukazywać żadnych wahań, gdy trzyma się miecz. Ale nie mogę nie wciąż pytać siebie… czy naprawdę jest okej odbierać cudze życie tak łatwo…
 - **Rozmowa po Uptie #2:** Jednak kiedy faktycznie zetnę kogoś… Doznaję takiego pędu. Chyba taka jest moja natura.
-- **Bezczynność:** Hę? Zarządco, gdzie poszedłeś? Czy to jakiś rodzaj figla?
+- **Bezczynność:** Hę? Kierowniku, gdzie poszedłeś? Czy to jakiś rodzaj figla?
 - **Uptie:** Stanę się ostrzejszym ostrzem.
 - **Wysłanie:** Bez wahania.
 - **Wejście na etap:** To pomoże mi doszlifować mą ostrość, prawda…?
@@ -360,7 +360,7 @@ Na początku walki nakłada 2 Wzrost Mocy Obrony i 1 Ochrony na postacie przyleg
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Będę cię chronić ze wszystkich sił, Zarządco! Oh, um… Nie odchodź zbyt daleko naprzód…
+- **Pozyskanie Persony:** Będę cię chronić ze wszystkich sił, Kierowniku! Oh, um… Nie odchodź zbyt daleko naprzód…
 - **Poranne pozdrowienie:** Czy spałeś porządnie noc? Przepraszam? Oh, zastanawiasz się, czemu jestem tak wcześnie na nogach? Tacy po prostu są agenci Zwei.
 - **Południowe pozdrowienie:** Jest pora lunche. Zwykle mam jedzenie łatwe do noszenia przy sobie. Zdaje się, że wyrabiałem sobie nawyk z czasów treningów.
 - **Wieczorne pozdrowienie:** Powinienem nocą pozostawać szeroko rozbudzony. Nigdy nie wiadomo, kiedy może się wydarzyć zasadzka.
@@ -369,7 +369,7 @@ Na początku walki nakłada 2 Wzrost Mocy Obrony i 1 Ochrony na postacie przyleg
 - **Rozmowa #3:** Kiedy zacząłem po raz pierwszy wspólny trening z Don Quixote, było to dość kłopotliwe… Ale teraz, dość przywykłem do jej wygibasów.
 - **Rozmowa po Uptie #1:** W przeszłości… Straciłem wiele drogich osób, bo nie wiedziałem, co robić. To doświadczenie nauczyło mnie desperacji. To napędza mnie teraz, by czynić co w mojej mocy.
 - **Rozmowa po Uptie #2:** Wolałbym być złamaną tarczą niż zbiegiem. …Nie chcę cierpieć utraty nikogo więcej.
-- **Bezczynność:** Zarządco…? Proszę, daj mi znać z wyprzedzeniem, jeśli planujesz gdzieś iść… Jestem chory z martwienia.
+- **Bezczynność:** Kierowniku…? Proszę, daj mi znać z wyprzedzeniem, jeśli planujesz gdzieś iść… Jestem chory z martwienia.
 - **Uptie:** Będę pracował jeszcze goręcej! Na pewno cię nie zawiodę.
 - **Wysłanie:** Być nieugiętą tarczą.
 - **Wejście na etap:** Będę cię chronić ze wszystkich moich sił!
@@ -483,7 +483,7 @@ Po skutecznym uniku, z szansą (Rezonans Posępności x 5)%, Obniża Próg Oszo�
 - **Wieczorne pozdrowienie:** Ulubione godziny umarłych… Kiedy idziesz spać, Dante?
 - **Rozmowa #1:** Oh… Chcesz posłuchać mojej muzyki? Hmm… Wytrzepię coś, jeśli nalegasz.
 - **Rozmowa #2:** Powinieneś trzymać głowę pustą w walce. Wszystko to rytm. Pozostań żywy, ale bez gubienia taktu.
-- **Rozmowa #3:** Co robisz, kiedy twój umysł jest zburzony, Zarządco? Co powiesz na naukę grania muzyki ze mną? To coś, co pomogło mi niemało.
+- **Rozmowa #3:** Co robisz, kiedy twój umysł jest zburzony, Kierowniku? Co powiesz na naukę grania muzyki ze mną? To coś, co pomogło mi niemało.
 - **Rozmowa po Uptie #1:** Nie zawsze byłem taki. Pewnego dnia natknąłem się na muzykę i taniec… Otworzyły one okno do mojej własnej psychiki.
 - **Rozmowa po Uptie #2:** Znam sposób, by strząsnąć agonię, strach, zmartwienie i wszystko inne, co cię obciąża. Po prostu poddaj się rytmowi, a on cię poprowadzi.
 - **Bezczynność:** …Czy nie spodobał się mój występ?

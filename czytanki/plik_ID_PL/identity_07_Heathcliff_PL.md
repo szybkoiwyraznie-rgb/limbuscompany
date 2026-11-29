@@ -122,7 +122,7 @@ Jeżeli cel ma wyższe Maks. HP niż ta jednostka, zadaje +10% obrażeń
 - **Poranne pozdrowienie:** Odsuń ten zegar mi od twarzy… Drażni.
 - **Południowe pozdrowienie:** Co? Liczyłeś, że wypytam, co jadłeś na obiad, albo rzucę jakieś grzecznościowe bzdury?
 - **Wieczorne pozdrowienie:** No dobra, zamknij dziób. Jeśli znów myślisz o dodatkowym treningu czy misjach, to się dwa razy zastanów.
-- **Rozmowa #1:** Skoro jesteś Zarządcą, to jeszcze nie znaczy, że możesz mnie strofować albo wpakowywać w chłamowate plany. Ja cudzych rozkazów nie wykonuję.
+- **Rozmowa #1:** Skoro jesteś Kierownikiem, to jeszcze nie znaczy, że możesz mnie strofować albo wpakowywać w chłamowate plany. Ja cudzych rozkazów nie wykonuję.
 - **Rozmowa #2:** Nigdy cię nie kusiło, stary, zajrzeć, co jest po drugiej stronie tego zegara na twoich ramionach? Hahah, żartowałem. No, czemuś się tak zatrząsł jak osika?
 - **Rozmowa #3:** Długie gawędy między nami są zbędne. Choć wymiany ciosów nie odmówię.
 - **Bezczynność:** No to masz ochotę dostać w ryj, co? Stój, gdzie stoisz.

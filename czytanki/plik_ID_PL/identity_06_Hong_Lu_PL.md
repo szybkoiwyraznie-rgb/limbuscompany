@@ -353,7 +353,7 @@ Odzyskuje na początku następnej tury Poczytalność równą (Rezonans Obżarst
 - **Poranne pozdrowienie:** Świt to nie moja pora. Ciekawi mnie, czemu ludzie postanawiają marnować energię wstając wcześnie?
 - **Południowe pozdrowienie:** Wow~ Cóż za wspaniały dzień na okaleczenia~ Prawdaż, Dante? …Aha, żartowałem, rzecz jasna.
 - **Wieczorne pozdrowienie:** Słyszałem, że Rodya jest dość zręczną hazardzistką, tak jest? Może zaproszę ją na partyjkę czy dwie?
-- **Rozmowa #1:** Dante, co powiesz na zmianę tej szarugowej odzieży w coś bardziej unikatowego, co lepiej przystoi zarządcy? Mogę ci pożyczyć trochę ubrań, jeśli chcesz.
+- **Rozmowa #1:** Dante, co powiesz na zmianę tej szarugowej odzieży w coś bardziej unikatowego, co lepiej przystoi Kierownikowi? Mogę ci pożyczyć trochę ubrań, jeśli chcesz.
 - **Rozmowa #2:** No więc… Nie gniewasz się na mnie ani nic podobnego, prawda, Dante? Nie widzę twej miny, więc trochę mnie to gryzie~
 - **Rozmowa #3:** Jak trzyma się nóż? To proste. Chwycić jak lubisz i wymachiwać w górę, w dół i naokoło, jak podpowiadają zachcianki.
 - **Rozmowa po Uptie #1:** Wiesz, szczęście… to coś, co się zarabia. Życie nie podaje ci głównej wygranej, jeśli po prostu siadasz i czekasz~

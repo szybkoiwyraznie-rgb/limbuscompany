@@ -126,7 +126,7 @@ Zadaje +10% obrażeń celom z negatywnymi efektami
 - **Bezczynność:** Krótkie uchybienia mieszczą się w dozwolonym zakresie.
 - **Wysłanie:** Pójdę z tobą.
 - **Wejście na etap:** Jestem gotowa tobie towarzyszyć.
-- **Podgląd w bitwie:** Co to za sprawa, Zarządco?
+- **Podgląd w bitwie:** Co to za sprawa, Kierowniku?
 - **Rozpoczęcie ataku:** Rozpoczynam działanie.
 - **Pochwianie wroga:** Oto nadeszła okazja.
 - **Pochwianie:** Uch!
@@ -342,7 +342,7 @@ Na początku następnej tury przy 4+ Liczniku Oddechu zyskuje 2 Pośpiechu
 - **Wieczorne pozdrowienie:** Przywykłam do ciemności. Raz spędziłam samotnie w ciasnym pokoju bez prądu 59 dni.
 - **Rozmowa #1:** Moje dawne miejsce pracy leżało pod ziemią. Zimne sztuczne światło było wszystkim, co mieliśmy.
 - **Rozmowa #2:** Choć staram się pojąć większość praw i mieszkańców tego świata… Niektóre rzeczy po prostu nie są przeznaczone do zrozumienia.
-- **Rozmowa #3:** …Moje dawne zajęcie też miało zarządcę. Choć nigdy nie przyszła mi sposobność rozmowy z nim bezpośrednio, jak teraz. To nowe dla mnie… ale nie złe.
+- **Rozmowa #3:** …Moje dawne zajęcie też miało kierownika. Choć nigdy nie przyszła mi sposobność rozmowy z nim bezpośrednio, jak teraz. To nowe dla mnie… ale nie złe.
 - **Rozmowa po Uptie #1:** Często musiałam sprzątać ciała wspólników, z którymi dzień wcześniej jadłam obiad. Tu… takich rzeczy nie doświadczam, przynajmniej. Tak, powiedziałabym, że nie jest tu źle.
 - **Rozmowa po Uptie #2:** Nieznośny ból, niezgłębione potwory, umierający koledzy… Tego się nie boję. Raczej…
 - **Bezczynność:** Nagłe zniknięcie. Często widziane.
@@ -730,7 +730,7 @@ Jeżeli sojusznik, który otrzymał ten efekt, jest Fikserem Stowarzyszenia Seve
 
 - **Pozyskanie Persony:** Witamy. Przyjmę tu zamówienie.
 - **Poranne pozdrowienie:** Ta bufetowa nieustannie tętni ruchem, lecz teraz trwa jej największe oblężenie. Całkiem zrozumiałe — przeżyć dzień bez filiżanki herbaty to potykać się przez niego z umysłem na wpół rozbudzonym.
-- **Południowe pozdrowienie:** Wyznaczenie pory na szybkie drugie śniadanie albo pięciogodzinną herbatę to mądry wybór zarządcy, skoro wiadomo, że poprawia sprawność pracy. Przyjmę tu zamówienie.
+- **Południowe pozdrowienie:** Wyznaczenie pory na szybkie drugie śniadanie albo pięciogodzinną herbatę to mądry wybór Kierownika, skoro wiadomo, że poprawia sprawność pracy. Przyjmę tu zamówienie.
 - **Wieczorne pozdrowienie:** Przyjmujemy zamówienia do późnych godzin — dla kolegów na nocnych zmianach czy nadgodzinach. Jeśli masz dziś wolne, czy mogę zaparzyć ci porządną herbatę z nutą sherry lub brandy?
 - **Rozmowa #1:** Ta bufetowa to prowadzony przez pracowników lokal, założony przez członków Stowarzyszenia Seven, którzy kochają herbatę ponad wszystko na świecie. Zmiany są całkowicie ochotnicze, a w wolnych chwilach wracamy do naszych zwykłych obowiązków. A, i oczywiście cały zysk idzie na zakupy lepszych gatunkowo liści herbaty i imbryków.
 - **Rozmowa #2:** MLEKO!...powinno już być w filiżance, zanim naleje się herbatę. Tak brzmi nasz… polecany sposób.
@@ -881,7 +881,7 @@ Gdy 1 Sojusznik z najniższą Szybkością prowadzi Starcie, jeżeli jego cel ma
 #### Kwestie
 
 - **Pozyskanie Persony:** Rozpoczynam pracę nad Wyodrębnioną Anomalią T-01-54.
-- **Poranne pozdrowienie:** Dzień dobry, Zarządco. Proszę o dzisiejszy zstępujący spis Prac nad Anomaliami — przekażę go zespołowi.
+- **Poranne pozdrowienie:** Dzień dobry, Kierowniku. Proszę o dzisiejszy zstępujący spis Prac nad Anomaliami — przekażę go zespołowi.
 - **Południowe pozdrowienie:** Zdaje mi się, że Urzędnicy smacznie jedzą razem lunche. Nam, agentom Zespołu Kontroli, nie szczególnie podoba się jedzenie w grupach… Ale zastanawiam się, czy tego chciałaby pani Malkuth.
 - **Wieczorne pozdrowienie:** Postęp pracy: 95%. Nie powinno być dziś kłopotu z osiągnięciem naszego celu PE-Boxów. Dobra robota.
 - **Rozmowa #1:** 'Porzucony Morderca'? Hm. Wyróżnia się chyba tym, że nie ma szczególnych preferencji co do jakiejkolwiek Pracy. Zdaje się jednak, że unikanie Pracy Tłumienia jest wskazane.
@@ -890,7 +890,7 @@ Gdy 1 Sojusznik z najniższą Szybkością prowadzi Starcie, jeżeli jego cel ma
 - **Rozmowa po Uptie #1:** Ten podarunek E.G.O nie jest tak nieprzyjemny, jak oczekiwałam. Choć wyposażono mnie w niego bez mej wiedzy.
 - **Rozmowa po Uptie #2:** Ciekawi mnie: jak to jest, gdy jego głowa powoli zamienia się w metal? Czy to czuje? Czy głowa mu dzwoni, gdy ten młot miażdży naszych wrogów?
 - **Bezczynność:** …Znowu te stukotliwe hałasy…
-- **Uptie:** Kapitan Zespołu Kontroli, agentka Faust. Rozpoczynam stłumienie Próby Zielonego Świtu, zgodnie z rozkazem Zarządcy.
+- **Uptie:** Kapitan Zespołu Kontroli, agentka Faust. Rozpoczynam stłumienie Próby Zielonego Świtu, zgodnie z rozkazem Kierownika.
 - **Wysłanie:** Jestem gotowa.
 - **Wejście na etap:** Przygotowania do stłumienia.
 - **Podgląd w bitwie:** Czy wymagasz wykonania większej ilości Pracy?

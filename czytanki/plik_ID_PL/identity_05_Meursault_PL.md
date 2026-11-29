@@ -118,17 +118,17 @@ Na początku walki przy HP poniżej 50% zyskuje 1 Ochrony
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Meursault. Proszę tak właśnie mnie nazywać, Zarządco.
-- **Poranne pozdrowienie:** Regulamin firmy stanowi, że pracownicy wstają o wyznaczonych godzinach. Wygląda na to, że większość Grzeszników nie zdaje sobie z tego sprawy — tak jak i Zarządca.
-- **Południowe pozdrowienie:** Jeśli Zarządca pyta, jak zamierzam spędzić popołudnie… Żadne przepisy tego nie określają.
+- **Pozyskanie Persony:** Meursault. Proszę tak właśnie mnie nazywać, Kierowniku.
+- **Poranne pozdrowienie:** Regulamin firmy stanowi, że pracownicy wstają o wyznaczonych godzinach. Wygląda na to, że większość Grzeszników nie zdaje sobie z tego sprawy — tak jak i Kierownik.
+- **Południowe pozdrowienie:** Jeśli Kierownik pyta, jak zamierzam spędzić popołudnie… Żadne przepisy tego nie określają.
 - **Wieczorne pozdrowienie:** Gdybym jednak miał porównać pory dnia, przedkładam dzień nad noc. Ciemność zasłania widok, a to, co trudno zobaczyć, trudno też zrozumieć.
-- **Rozmowa #1:** Czy ma Zarządca do mnie jakąś sprawę? Jeśli istnieje konkretny powód, proszę go jasno przedstawić.
-- **Rozmowa #2:** Ludzie radzą mi częściej się uśmiechać. Czy Zarządca również tego sobie życzy?
-- **Rozmowa #3:** …Zarządca nieustannie ze mną rozmawia. Czy przepisy nakazują tak postępować?
-- **Bezczynność:** Będę czekać tutaj do powrotu Zarządcy.
-- **Wysłanie:** Tak, jeśli tego chce Zarządca.
+- **Rozmowa #1:** Czy ma Kierownik do mnie jakąś sprawę? Jeśli istnieje konkretny powód, proszę go jasno przedstawić.
+- **Rozmowa #2:** Ludzie radzą mi częściej się uśmiechać. Czy Kierownik również tego sobie życzy?
+- **Rozmowa #3:** …Kierownik nieustannie ze mną rozmawia. Czy przepisy nakazują tak postępować?
+- **Bezczynność:** Będę czekać tutaj do powrotu Kierownika.
+- **Wysłanie:** Tak, jeśli tego chce Kierownik.
 - **Wejście na etap:** Jeśli tak mówią przepisy.
-- **Podgląd w bitwie:** Czy jest jakiś problem, Zarządco?
+- **Podgląd w bitwie:** Czy jest jakiś problem, Kierowniku?
 - **Rozpoczęcie ataku:** Wykonuję rozkaz zgodnie z przepisami.
 - **Pochwianie wroga:** Wyczekuję kolejnego rozkazu.
 - **Pochwianie:** Uch!
@@ -236,7 +236,7 @@ Przy trafieniu nakłada 1 Podpalenia na losowego wroga. (maks. 4 razy)
 - **Rozmowa #1:** Jeśli sprawy nie idą dobrze… zaczyna się od uważnego zbadania problemu.
 - **Rozmowa #2:** Inni często oceniają moją rzadkość słowa jako duszącą. Ponieważ nie jest to czynnik negatywny, nie przykładam aktywnych starań, by to zmienić.
 - **Rozmowa #3:** Przybyłem tu i spotkałem cię, bo nadszedł czas… Podobnie Złotą Gałąź znajdziemy, gdy nadejdzie właściwa pora.
-- **Rozmowa po Uptie #1:** Sądząc po dotychczasowym doświadczeniu zarządczym, ktoś o twoim formacie powinien z łatwością stworzyć płomień. Jeśli chcesz…
+- **Rozmowa po Uptie #1:** Sądząc po dotychczasowym doświadczeniu kierowniczym, ktoś o twoim formacie powinien z łatwością stworzyć płomień. Jeśli chcesz…
 - **Rozmowa po Uptie #2:** Nie pozwól, by utrata pamięci zbyt cię rozpraszała. Jestem pewien, że moment odzyskania nadejdzie naturalnie.
 - **Bezczynność:** Możesz mnie zostawić, jeśli jesteś gdzieś pilnie potrzebny.
 - **Uptie:** Będę dążyć, by stać się ostrzejszym płomieniem.
@@ -361,10 +361,10 @@ po przegranej w Starciu, zyskuje +1 Licznik Ładowania. (do 6 razy, liczone niez
 - **Pozyskanie Persony:** Powiedz mi swój cel, a odprowadzę cię tam.
 - **Poranne pozdrowienie:** Wiele rzeczy przerasta moje pojmowanie, a jedną z nich są spóźnienia do pracy. Uważam, że punktualne przybycie jest podstawowym wymogiem dla pracownika.
 - **Południowe pozdrowienie:** Często wystawiam się na światło słoneczne o tej porze. Może to wynikać z tego, że natura mojego zajęcia uniemożliwiała mi częste jego oglądanie.
-- **Wieczorne pozdrowienie:** Niewielu ludzi lubi ze mną rozmawiać. To czyniłoby z ciebie osobnika osobliwego, Zarządco.
+- **Wieczorne pozdrowienie:** Niewielu ludzi lubi ze mną rozmawiać. To czyniłoby z ciebie osobnika osobliwego, Kierowniku.
 - **Rozmowa #1:** Znam się na trupach. Znajomość nie gwarantuje jednak przyjemności.
 - **Rozmowa #2:** Don Quixote mówi, że jest dumna z dołączenia do W Corp. Znalazłem to dość ciekawym.
-- **Rozmowa #3:** Jeśli kiedykolwiek pojedziesz pociągiem WARP, możesz mi dać znać, Zarządco. Osobiście zbiorę twe części.
+- **Rozmowa #3:** Jeśli kiedykolwiek pojedziesz pociągiem WARP, możesz mi dać znać, Kierowniku. Osobiście zbiorę twe części.
 - **Rozmowa po Uptie #1:** Jeśli współczucie innym jest rzeczywiście aż tak ważne… powinny były zawrzeć to w wytycznych spółki.
 - **Rozmowa po Uptie #2:** W Corp. widziało wyjątkowo dużo odejść. Odchodzący pracownicy mieli zawsze obfite ilości łez i śliny na twarzach. Nie przykładam aktywnych starań, by pojąć ich zachowanie.
 - **Bezczynność:** Pilnuj, by wrócić na czas.

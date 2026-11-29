@@ -124,10 +124,10 @@ Sojusznik z najniższym HP poniżej 50% Maks. HP zyskuje Moc Starcia +1 w starci
 - **Wieczorne pozdrowienie:** Czas zamknąć dzień. Dograjmy pozostałe obowiązki i odpocznijmy.
 - **Rozmowa #1:** Uważam, że to szczęście, że mamy cię po swojej stronie. Lepiej mieć dwoje ludzi, którzy myślą trzeźwo, niż jednego.
 - **Rozmowa #2:** Większość rozkazów potrafię wykonać bez większych trudności — o ile opierają się na racjonalnym i efektywnym osądzie.
-- **Rozmowa #3:** Odpowiednie użycie tej kompanii Grzeszników różnej maści to chyba część twojej roli, Zarządco.
+- **Rozmowa #3:** Odpowiednie użycie tej kompanii Grzeszników różnej maści to chyba część twojej roli, Kierowniku.
 - **Rozmowa #4:** Dla jasności: moje uwagi mają pomóc ci zapewnić powodzenie misji. Nie kieruje nimi żadna zła krew wobec ciebie.
 - **Rozmowa #5:** Na moim poprzednim stanowisku drobny błąd mógł postawić pod znakiem zapytania nasze bezpieczeństwo. Moja skłonność do wrażliwości pochodzi z tamtych doświadczeń. Och… Nie, nie proszę o zrozumienie.
-- **Bezczynność:** Zarządca? Uch… No cóż, to się wycofuję.
+- **Bezczynność:** Kierownik? Uch… No cóż, to się wycofuję.
 - **Wysłanie:** Jasne, nie ma problemu.
 - **Wejście na etap:** Będę postępować za rozkazami, o ile są efektywne.
 - **Podgląd w bitwie:** Jestem w tej chwili zajęta, proszę więc mówić krótko.
@@ -135,7 +135,7 @@ Sojusznik z najniższym HP poniżej 50% Maks. HP zyskuje Moc Starcia +1 w starci
 - **Pochwianie wroga:** Wróg osiadł na mieliźnie.
 - **Pochwianie:** Nghk…!
 - **Zabójstwo wroga:** Idą na dno.
-- **Śmierć sojusznika:** Wygląda na to, że Zarządca ma tu robotę do odrobienia.
+- **Śmierć sojusznika:** Wygląda na to, że Kierownik ma tu robotę do odrobienia.
 - **Test zdany:** Mimo wszystko… jakoś mi się udało.
 - **Test niezdany:** Trzeba było powierzyć to komuś innemu. Nie obwiniaj mnie o to.
 - **Okrzyk zwycięstwa:** Zwykle nie robię z takich rzeczy histerii.
@@ -265,7 +265,7 @@ jeżeli jednostka nie zada obrażeń w tej turze, traci 15 Poczytalności na kon
 - **Rozmowa #1:** Knh… Daj mi chwilę. Moja—moja głowa, rozrywa się… Ahh… Już lepiej. Dzieje się to ostatnio bardzo często.
 - **Rozmowa #2:** Muszę pozostać skupiona w każdym czasie. Innymi słowy, nie stać mnie na angażowanie się w nieistotne paplaniny z tobą.
 - **Rozmowa #3:** Unh… Jeśli zobaczysz moje poroże dygotające, jakby zaraz miało pęknąć, każ wszystkim ewakuować się…
-- **Rozmowa po Uptie #1:** Zarządco, hipotetycznie mówiąc… przy najdrobniejszej szansie, że stracę umysł… Jeśli to się faktycznie stanie… czy twój zegar może to odwrócić także?
+- **Rozmowa po Uptie #1:** Kierowniku, hipotetycznie mówiąc… przy najdrobniejszej szansie, że stracę umysł… Jeśli to się faktycznie stanie… czy twój zegar może to odwrócić także?
 - **Rozmowa po Uptie #2:** Trzymanie ciasnych lejców na mojej poczytalności… pociąga utrzymywanie świadomej kontroli nawet we śnie. Nie pamiętam już, jak czuje się głęboki sen.
 - **Bezczynność:** Robisz jedną z moich najmniej ulubionych rzeczy: przywołujesz mnie tu, by potem mnie zostawić.
 - **Uptie:** Hngh… Haah, czuję, że moja moc stała się silniejsza… ale moje bóle głowy też się pogorszyły…
@@ -376,12 +376,12 @@ Przy HP poniżej 50% zyskuje o 1 więcej Oddechu z efektów Umiejętności
 - **Poranne pozdrowienie:** Poranek zawsze jest cichy. To także zaskakująco zdatna pora na zamach z racji braku przechodniów.
 - **Południowe pozdrowienie:** Czy jest coś, co chcesz powiedzieć? Stać mnie na chwilę, by to usłyszeć.
 - **Wieczorne pozdrowienie:** Księżycowy blask się rozprasza… To sprzyjający dzień, by zatopić się w cieniu.
-- **Rozmowa #1:** Zawsze obserwuję, Zarządco. Po prostu przywołaj, gdy czegoś potrzebujesz.
+- **Rozmowa #1:** Zawsze obserwuję, Kierowniku. Po prostu przywołaj, gdy czegoś potrzebujesz.
 - **Rozmowa #2:** Podaj mi mój następny cel. Załatwię go prędko.
 - **Rozmowa #3:** Heathcliff ostatnio mnie irytuje… Choć nie mogę zaprzeczyć, że przynosi znośne rezultaty. Ta notatka? …Nic, o co warto się martwić.
 - **Rozmowa po Uptie #1:** Tam, gdzie kiedyś byłam… czy sprawy potoczyłyby się inaczej, gdybyś tam był z nami? Czy tamto piekło mogłoby być… nieco znośniejsze?
 - **Rozmowa po Uptie #2:** Upodobałam sobie barwę czerwoną. Głębszy odcień wyznacza nieustający krwotok i prędko przybywającą zagładę. …Poza tym to też barwa twej głowy.
-- **Bezczynność:** Wykonawczy Zarządco…? Naprawdę myślisz, że możesz przede mną się ukryć?
+- **Bezczynność:** Wykonawczy Kierowniku…? Naprawdę myślisz, że możesz przede mną się ukryć?
 - **Uptie:** Odpłacę przysługę swoim występem, teraz, gdy jest on bardziej niezawodny i skuteczny.
 - **Wysłanie:** Wyrównany los dla wszystkich.
 - **Wejście na etap:** To mój cel? Powinno być łatwo.
@@ -499,12 +499,12 @@ Po wygranej w starciu każde trafienie nakłada 1 Wstrząsu
 - **Pozyskanie Persony:** Tu Ishmael. Czy jest coś, w czym mogę pomóc?
 - **Poranne pozdrowienie:** Ah, byłam… przy porannej rutynie. Muszę rozgrzać ciało przed tym, co nadejdzie.
 - **Południowe pozdrowienie:** Pilnuję, by mieć zrównoważoną dietę w każdym czasie. Prawdziwi profesjonaliści nie są wybrednymi jedzaczami.
-- **Wieczorne pozdrowienie:** Czy miałeś nieskłócony dzień, Zarządco? Wygląda na to, że mogę w końcu odpocząć.
+- **Wieczorne pozdrowienie:** Czy miałeś nieskłócony dzień, Kierowniku? Wygląda na to, że mogę w końcu odpocząć.
 - **Rozmowa #1:** Znam się na wydajnym planowaniu misji i rekonesansie lepiej niż ktokolwiek.
-- **Rozmowa #2:** Jedną z kluczowych jakości, jakie zarządca musi posiadać, jest zdolność wykorzystania asowych członków swej drużyny.
+- **Rozmowa #2:** Jedną z kluczowych jakości, jakie kierownik musi posiadać, jest zdolność wykorzystania asowych członków swej drużyny.
 - **Rozmowa #3:** Podczas wykonywania misji nie ma nic gorszego niż szarżowanie bez myśli— jak pewien ktoś. Trzeba przewidzieć każdą zmienną.
 - **Rozmowa po Uptie #1:** Wiem—wiem, że potrafię być obsesyjna co do planowania z wyprzedzeniem. W mojej obronie jednak powiem: powinieneś dobrze wiedzieć, że nawet mały błąd może doprowadzić do dysharmonii i w konsekwencji totalnej klęski.
-- **Rozmowa po Uptie #2:** Od czasu do czasu… twoje zdolności uspokajają mnie, Zarządco. Ale w tym samym czasie zostawiają mnie z tym pustym uczuciem. Myśląc o moich starych towarzyszach— nie mogli nawet zostać godnie pogrzebani…
+- **Rozmowa po Uptie #2:** Od czasu do czasu… twoje zdolności uspokajają mnie, Kierowniku. Ale w tym samym czasie zostawiają mnie z tym pustym uczuciem. Myśląc o moich starych towarzyszach— nie mogli nawet zostać godnie pogrzebani…
 - **Uptie:** Awans? Tak, byłam tego świadoma. …Przypuszczam, że należą ci się podziękowania.
 - **Bezczynność:** Wzdycham… Udałeś się znowu sprzątać po innych?
 - **Wysłanie:** Misja potwierdzona, teraz w pogotowiu.
@@ -624,7 +624,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością wywołuje [Wybuch Wstrząsu], nakład
 - **Rozmowa #1:** Dziwnie rzecz biorąc... podczas gdy ciągnie mój nastrój na dno beczki, nie jest właściwie tak ciężki, jak wygląda.
 - **Rozmowa #2:** Ahah! ...D-Daj mi spokój, proszę... Haah, śmieję się jak pijacy, odkąd to założyłam. To beznadziejne.
 - **Rozmowa #3:** ...Ile razy masz pytać? Nie umiem latać. No, spójrz, jak małe są te skrzydła, i... Haah, odpuść.
-- **Rozmowa po Uptie #1:** Mmm... Kieliszek wina baśniowego... Co sprawia, że wciąż powiem takie rzeczy? Zarządco! Znasz odpowiedź, prawda?!
+- **Rozmowa po Uptie #1:** Mmm... Kieliszek wina baśniowego... Co sprawia, że wciąż powiem takie rzeczy? Kierowniku! Znasz odpowiedź, prawda?!
 - **Rozmowa po Uptie #2:** Wciąż nie wiem, czemu muszę używać tej rzeczy... ale, staje się coraz znajomsza, im dalej jej używam. Nie! Nie mówię o tej galaretowatej rzeczy, mam na myśli konkretnie broń!
 - **Uptie:** Oh, radość... Dostaję uznanie za tę bzdurę... Nie jestem pewna, jak mam się z tym czuć.
 - **Bezczynność:** Haah... Nawet nie mam ochoty siadać, ta rzecz przykleja się do krzeseł, jeśli spróbuję...

@@ -122,17 +122,17 @@ Gdy Poczytalność celu jest poniżej 0, zadaje +10% obrażeń
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Nazywam się Outis. Proszę ją sobie dobrze zapamiętać, Panie Zarządco.
-- **Poranne pozdrowienie:** Piękny ranek, Panie Zarządco! Czy spożył Pan śniadanie? Wygląda Pan niepokojąco blado — wolno mi przypomnieć, że zrównoważona dieta to sprawa najwyższej wagi!
+- **Pozyskanie Persony:** Nazywam się Outis. Proszę ją sobie dobrze zapamiętać, Panie Kierowniku.
+- **Poranne pozdrowienie:** Piękny ranek, Panie Kierowniku! Czy spożył Pan śniadanie? Wygląda Pan niepokojąco blado — wolno mi przypomnieć, że zrównoważona dieta to sprawa najwyższej wagi!
 - **Południowe pozdrowienie:** Wodzowi takiego kalibru nie wypada znosić żałosnego upokorzenia jedzenia w samotności! Zasiądę przy stole razem z Panem!
 - **Wieczorne pozdrowienie:** Radzę pójść spać wcześniej, by jutrzejsze obowiązki podejmować w dobrej formie.
-- **Rozmowa #1:** Choć jestem zajęta, skoro Zarządca przywoła, natychmiast przerwę wszystkie moje sprawy i przybędę.
-- **Rozmowa #2:** Ile jest Zarządca gotów poświęcić dla zwycięstwa? Jak wiele z samego siebie jest Pan gotów porzucić, byle zwyciężyć…?
-- **Rozmowa #3:** Absurd polega na tym, że trzeba wykonywać misje z młodzikami, którzy realnego pola bitwy nawet nie tknęli… A, rzecz jasna, nie mówię tu o Zarządcy.
-- **Bezczynność:** Panie Zarządco! Niebezpiecznie wychodzić samemu, zwłaszcza komuś tak pozbawionemu zdolności bojowych!
+- **Rozmowa #1:** Choć jestem zajęta, skoro Kierownik przywoła, natychmiast przerwę wszystkie moje sprawy i przybędę.
+- **Rozmowa #2:** Ile jest Kierownik gotów poświęcić dla zwycięstwa? Jak wiele z samego siebie jest Pan gotów porzucić, byle zwyciężyć…?
+- **Rozmowa #3:** Absurd polega na tym, że trzeba wykonywać misje z młodzikami, którzy realnego pola bitwy nawet nie tknęli… A, rzecz jasna, nie mówię tu o Kierownika.
+- **Bezczynność:** Panie Kierowniku! Niebezpiecznie wychodzić samemu, zwłaszcza komuś tak pozbawionemu zdolności bojowych!
 - **Wysłanie:** Natychmiast wyruszam na wypad.
 - **Wejście na etap:** Outis, wstępuje do bitwy.
-- **Podgląd w bitwie:** Czy ma Pan do mnie jakąś sprawę, Panie Zarządco?
+- **Podgląd w bitwie:** Czy ma Pan do mnie jakąś sprawę, Panie Kierowniku?
 - **Rozpoczęcie ataku:** Zgodnie z rozkazem.
 - **Pochwianie wroga:** Plan toczy się gładko.
 - **Pochwianie:** Uch!
@@ -140,9 +140,9 @@ Gdy Poczytalność celu jest poniżej 0, zadaje +10% obrażeń
 - **Śmierć sojusznika:** Młodziki.
 - **Test zdany:** To zwycięstwo można przypisać wyłącznie waszemu doskonałemu planowaniu.
 - **Test niezdany:** Wina leży po mojej stronie…
-- **Okrzyk zwycięstwa:** Olśniewająco jak zawsze, Panie Zarządco!
+- **Okrzyk zwycięstwa:** Olśniewająco jak zawsze, Panie Kierowniku!
 - **Spełnienie dodatkowych warunków:** To w 99% owoc Pana olśniewającego dowodzenia i w 1% moich zdolności!
-- **Jęk przegranej:** Jak by nie patrzeć, wina ani Pana, ani moja, Panie Zarządco.
+- **Jęk przegranej:** Jak by nie patrzeć, wina ani Pana, ani moja, Panie Kierowniku.
 
 ### 00 Ród Ostrza Salsu — Outis
 
@@ -234,7 +234,7 @@ Zadaje +20% obrażeń celom z HP poniżej 25%
 - **Rozmowa #2:** Nie lubię długich rozmów. Żadne słowa nie trzymają większego ciężaru niż te zderzających się ostrzy.
 - **Rozmowa #3:** Noszenie miecza naturalnie czyni twój umysł spokojnym a twe czyny prędkie.
 - **Rozmowa po Uptie #1:** Zostać dowódcą to żeglować bezkresnym morzem. To szeroko rozpięta próba, bez celu w jasnym polu widzenia… a jednak nie ma dokąd się cofnąć.
-- **Rozmowa po Uptie #2:** Do jakich granic jesteś gotów iść dla dobra twego celu, Wykonawczy Zarządco? Wraz z tym… ile z siebie możesz znieść się do utraty?
+- **Rozmowa po Uptie #2:** Do jakich granic jesteś gotów iść dla dobra twego celu, Wykonawczy Kierowniku? Wraz z tym… ile z siebie możesz znieść się do utraty?
 - **Bezczynność:** Obecnie, zaawansowana technologia czyni zacieranie plam krwi trywialnym zadaniem, jakby tylko słusznie było zapominać o śmierci tak łatwo.
 - **Uptie:** Jeśli tak pragniesz… Będę ci służyć.
 - **Wysłanie:** Rozprawię się z nimi.
@@ -244,7 +244,7 @@ Zadaje +20% obrażeń celom z HP poniżej 25%
 - **Pochwianie wroga:** Powinnam zdołać zgładzić ich z łatwością.
 - **Pochwianie:** Mmpf!
 - **Zabójstwo wroga:** Rezultat zasłużony przez spokój.
-- **Śmierć sojusznika:** To musi być trudne do wydobrania, Wykonawczy Zarządco.
+- **Śmierć sojusznika:** To musi być trudne do wydobrania, Wykonawczy Kierowniku.
 - **Test zdany:** Widzę, że znasz się na mieczu.
 - **Test niezdany:** To była moja wina, że zaniedbałam trening.
 - **Okrzyk zwycięstwa:** Jedynie podążyłam za ścieżką, którą widziałam.

@@ -126,12 +126,12 @@ Na początku fazy walki 1 Sojusznik z najniższym HP odzyskuje 5 HP
 - **Poranne pozdrowienie:** Niezły zresztą ranek, co?
 - **Południowe pozdrowienie:** Dobra, wiem, że zaraz, ale obiad i tak trzeba zjeść.
 - **Wieczorne pozdrowienie:** Kolejny ciężki dzień. Dobra robota.
-- **Rozmowa #1:** No to co, Zarządco kolego, czym zwykłeś się zajmować w wolnej chwili? Chętnie podarowałbym ci papierosa… ale widzę, że niewiele by ci dała.
+- **Rozmowa #1:** No to co, Kierowniku kolego, czym zwykłeś się zajmować w wolnej chwili? Chętnie podarowałbym ci papierosa… ale widzę, że niewiele by ci dała.
 - **Rozmowa #2:** Czego najmniej lubię? Te stwory w ciemnych pancerzach z parą długich czułków. Szczególnie nienawidzę ich uporu — żyją nawet zatopione w wodzie.
-- **Rozmowa #3:** Hej, Zarządco kolego, nie masz czasem płynu do szkieł…? Już nic, zapomnij. Ciesz, że nie musisz nosić okularów.
+- **Rozmowa #3:** Hej, Kierowniku kolego, nie masz czasem płynu do szkieł…? Już nic, zapomnij. Ciesz, że nie musisz nosić okularów.
 - **Rozmowa #4:** Wiem, że nie zbyt ładnie mówić to komuś, kto cierpi na amnezję… Ale czasami myślę, że niektóre wspomnienia można by wyrzucić w całości. Rozumiesz, co mam na myśli? Jak czekać na koniec wojny, która nigdy nie nadejdzie.
 - **Rozmowa #5:** Ta rzecz odrastała za każdym razem, gdy próbowałem ją obciąć. Mówię o tym ramieniu. A może nazwać je nogą… W sumie to stało się jak rodzina. To znaczy: musiałem pogodzić się z tym, że ze mną zostaje — albo mi się podoba, albo nie.
-- **Bezczynność:** Hm? Zarządco kolego? Dokądś tak odpadł?
+- **Bezczynność:** Hm? Kierowniku kolego? Dokądś tak odpadł?
 - **Wysłanie:** No dobra, dam radę, co się da.
 - **Wejście na etap:** Iść? Chodzi o mnie…? Uch… No, dam z siebie wszystko.
 - **Podgląd w bitwie:** Co tam? Masz coś do powiedzenia?
@@ -139,10 +139,10 @@ Na początku fazy walki 1 Sojusznik z najniższym HP odzyskuje 5 HP
 - **Pochwianie wroga:** Łii, weszło całkiem czysto.
 - **Pochwianie:** A, psia kos…
 - **Zabójstwo wroga:** To była formalność.
-- **Śmierć sojusznika:** No i masz robotę, co, Zarządco kolego?
-- **Test zdany:** No i patrzcie, Zarządco kolego! Całkiem zgrabna robota, co?
+- **Śmierć sojusznika:** No i masz robotę, co, Kierowniku kolego?
+- **Test zdany:** No i patrzcie, Kierowniku kolego! Całkiem zgrabna robota, co?
 - **Test niezdany:** Chyba mówiłem już… To było najlepsze, co mogłem.
-- **Okrzyk zwycięstwa:** Uff~ Jakimś cudem ich przepierzchliśmy. Dobra robota, Zarządco kolego.
+- **Okrzyk zwycięstwa:** Uff~ Jakimś cudem ich przepierzchliśmy. Dobra robota, Kierowniku kolego.
 - **Spełnienie dodatkowych warunków:** Medale mi niepotrzebne. Papierosy natomiast przyjmuję z obiema rękami.
 - **Jęk przegranej:** Przepraszam za to. Coś mi dziś głowa nie leżała do gry. Widać taki dzień.
 
@@ -242,20 +242,20 @@ Monety od 3. włącznie nakładają 1 Podpalenia przy trafieniu
 
 #### Kwestie
 
-- **Pozyskanie Persony:** No powiedz, Zarządco kolego, lubisz fajerwerki?
+- **Pozyskanie Persony:** No powiedz, Kierowniku kolego, lubisz fajerwerki?
 - **Poranne pozdrowienie:** Słońce dziś jasne. Powinno być więcej niż dostatek światła.
 - **Południowe pozdrowienie:** Nic dziwnego, że wszyscy byli w pośpiechu, jest pora lunche.
 - **Wieczorne pozdrowienie:** Matko boska, czemu muszą trzymać wszystkich tak późno? Czyż nie zasługuję choćby na odrobinę przestoju, by popalić?
 - **Rozmowa #1:** Co tam? Jeśli się nudzisz, śmiało posiedzisz ze mną chwilę.
-- **Rozmowa #2:** Popatrz na to, Zarządco kolego. Dzięki temu tutaj, nie muszę nosić przy sobie zapalniczki. Próbowałem dać Ryōshū ogień przed niemało dniami, ale podskoczyła, nazywając to 'nieartystycznym' albo coś.
+- **Rozmowa #2:** Popatrz na to, Kierowniku kolego. Dzięki temu tutaj, nie muszę nosić przy sobie zapalniczki. Próbowałem dać Ryōshū ogień przed niemało dniami, ale podskoczyła, nazywając to 'nieartystycznym' albo coś.
 - **Rozmowa #3:** O Meursaucie? On jest, ech… czymś jak ceglany mur, ale inni mówią, że tworzymy dobrą drużynę.
 - **Rozmowa po Uptie #1:** „Czy to protezowane ramię nie jest niewygodne?” Nie, wcale. Nie masz pojęcia, jak bardzo brak czucia pomaga mi w walkach. Dopóki nie zna bólu, moje ramię jest niezwyciężone. To wszystko, o co dbam.
 - **Rozmowa po Uptie #2:** Nienawidzę przodu frontu. Jeśli mogę, chcę zostać z tyłu i odpoczywać, ciskając co jakiś czas trochę płomieni.
-- **Bezczynność:** Gdzieś się podział, Zarządco kolego? No cóż, chyba wezmę przerwę na dymka…
+- **Bezczynność:** Gdzieś się podział, Kierowniku kolego? No cóż, chyba wezmę przerwę na dymka…
 - **Uptie:** No dawaj, nie potrzebuję tego wszystkiego. Napierasz na mnie, bym pracował ambitniej.
 - **Wysłanie:** Jasne, spalmy trochę gratów.
 - **Wejście na etap:** Nie jestem pewien, czy moje ciało ze mną będzie współpracować… ale rozkazy to rozkazy.
-- **Podgląd w bitwie:** Cóż, Zarządco kolego?
+- **Podgląd w bitwie:** Cóż, Kierowniku kolego?
 - **Rozpoczęcie ataku:** Zabierzmy się od razu do tego.
 - **Pochwianie:** Ugh!
 - **Pochwianie wroga:** Całkiem palny, co?
@@ -356,18 +356,18 @@ Przy HP poniżej 25% odzyskuje 5% Maks. HP przy wygranej w starciu
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Pracownik Gregor, melduje się do służby! To zaszczyt przyłączyć się do twej misji, Zarządco!
-- **Poranne pozdrowienie:** Dzień dobry, Zarządco! Poranny apel przebiegł bez zastrzeżeń!
-- **Południowe pozdrowienie:** Są godziny lunche, Zarządco! Wykonam pozostałe zadania ze stosowną pilnością!
-- **Wieczorne pozdrowienie:** Nic do zameldowania, Zarządco Dante!
-- **Rozmowa #1:** Zarządco! Wciąż przystosowuję się do życia tu… ale dzięki pomocy wszystkich jestem bez kłopotu. Pani Rodya często ma niestosowne komentarze, ale… Haha, wszystko okej.
+- **Pozyskanie Persony:** Pracownik Gregor, melduje się do służby! To zaszczyt przyłączyć się do twej misji, Kierowniku!
+- **Poranne pozdrowienie:** Dzień dobry, Kierowniku! Poranny apel przebiegł bez zastrzeżeń!
+- **Południowe pozdrowienie:** Są godziny lunche, Kierowniku! Wykonam pozostałe zadania ze stosowną pilnością!
+- **Wieczorne pozdrowienie:** Nic do zameldowania, Kierowniku Dante!
+- **Rozmowa #1:** Kierowniku! Wciąż przystosowuję się do życia tu… ale dzięki pomocy wszystkich jestem bez kłopotu. Pani Rodya często ma niestosowne komentarze, ale… Haha, wszystko okej.
 - **Rozmowa #2:** Będę walczyć z moimi wrogami bez wahania. Postanowiłem w dniu, w którym zaszczycono mnie sposobnością uzyskania procedury modyfikacji.
 - **Rozmowa #3:** Oh, to ramię? Jestem z niego dumny. To ogromny podarek, móc wstąpić w gąszcz bitwy… zamiast bezradnie patrzeć z daleka.
 - **Rozmowa po Uptie #1:** Udoskonalenie… Nie żałuję go. Jedna wada jednak… jest taka, że nie zdołam nigdy wrócić do życia cywilnego.
 - **Rozmowa po Uptie #2:** Obecnie… Staram się nie rozmyślać wiele o tym, co robię. To staje się zbyt uciążliwe, by nadążać z tym inaczej.
-- **Bezczynność:** Zarządco? Widzę, że wziąłeś chwilowy urlop. Będę w pogotowiu.
-- **Uptie:** Pozdrowienia! Będę nadal wspierać cię według najlepszych moich zdolności, Zarządco!
-- **Wysłanie:** To zaszczyt, Zarządco!
+- **Bezczynność:** Kierowniku? Widzę, że wziąłeś chwilowy urlop. Będę w pogotowiu.
+- **Uptie:** Pozdrowienia! Będę nadal wspierać cię według najlepszych moich zdolności, Kierowniku!
+- **Wysłanie:** To zaszczyt, Kierowniku!
 - **Wejście na etap:** Będę robił, co w mojej mocy!
 - **Podgląd w bitwie:** Pierwszy Porucznik Gregor melduje!
 - **Rozpoczęcie ataku:** Przyjąłem!
@@ -375,10 +375,10 @@ Przy HP poniżej 25% odzyskuje 5% Maks. HP przy wygranej w starciu
 - **Pochwianie:** Ngh…
 - **Zabójstwo wroga:** Zdjąłem jednego!
 - **Śmierć sojusznika:** Będę pracował ambitniej, by to nadrobić…
-- **Test zdany:** Wspaniała strategia, Zarządco!
+- **Test zdany:** Wspaniała strategia, Kierowniku!
 - **Test niezdany:** Powierzyłeś mi to… a jednak zawiodłem.
-- **Okrzyk zwycięstwa:** To wszystko dzięki tobie, Zarządco. Twe taktyczne kunszty zabłysły.
-- **Spełnienie dodatkowych warunków:** To zwycięstwo było w całości dzięki tobie, Wykonawczy Zarządco.
+- **Okrzyk zwycięstwa:** To wszystko dzięki tobie, Kierowniku. Twe taktyczne kunszty zabłysły.
+- **Spełnienie dodatkowych warunków:** To zwycięstwo było w całości dzięki tobie, Wykonawczy Kierowniku.
 - **Jęk przegranej:** To… jest to, czym jest wojna. Byłem całkowicie niekwalifikowany.
 
 ### 00 R. B. O. P. Sous-chef — Gregor
