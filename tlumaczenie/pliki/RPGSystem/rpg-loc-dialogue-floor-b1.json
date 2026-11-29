@@ -1260,6 +1260,12 @@
       "en_sha256": "895361ffbf88d5a8c40d47f8dd3d03df2042ca9360d08738bcbb4faa39495404",
       "origin": "ai"
     },
+    "dataList[key=D-1030].texts[#0].text": {
+      "pl": "Wyglądają na zajętych. Lepiej nie podchodzić zbyt blisko.",
+      "kr_sha256": "5c2733ef6aff2a884fdbf9885ed83831f8b9bc9ab9b6be09e219e41fcd273a01",
+      "en_sha256": "117259d3ee48c44f728e8967560749a710aa4d64840d655c26b3b864868571a1",
+      "origin": "ai"
+    },
     "dataList[key=D-1031].texts[#0].speaker": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
