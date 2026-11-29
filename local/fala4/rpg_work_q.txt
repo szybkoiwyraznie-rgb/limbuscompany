@@ -1,0 +1,418 @@
+14771 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<Ah, here it is. "Series 2.">
+####
+14772 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+A close observation the floor beneath the installation has revealed nothing, Manager.
+####
+14773 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Nngh... I assume all these "Mannequins" are just people, too.
+####
+14774 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Sinclair scrutinized the "artwork" with discomfort clear in his face... then, as if he'd recognized something, raised a finger toward it.
+####
+14775 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Huh? Do you see that over there? It looks like a ring.
+####
+14776 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+A single-coiled ring... It must've belonged to a Student of the Ring.
+####
+14777 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<Ah... it's too high for us to reach, though.>
+####
+14778 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<Let's keep looking.>
+####
+14779 | RPGSystem/rpg-loc-dialogue-floor-3-c2.json
+The Alterationist's scissors. Though its edges have dulled, it seems just about ready to snip into anything.
+####
+14780 | RPGSystem/rpg-loc-dialogue-floor-3-c2.json
+A decor stripped of its leather.
+####
+14781 | RPGSystem/rpg-loc-dialogue-floor-3-c2.json
+The couch is silent.
+####
+14782 | RPGSystem/rpg-loc-dialogue-floor-3-c2.json
+Dead birds and tapes lay about on the ground.
+####
+14783 | RPGSystem/rpg-loc-dialogue-floor-3-c2.json
+A fallen pillar, though it does not appear to be time's doing. Someone purposefully pushed it to the ground.
+####
+14784 | RPGSystem/rpg-loc-dialogue-floor-3-c2.json
+Most of the leather has been torn away. Some have what appear to be teeth marks on them.
+####
+14785 | RPGSystem/rpg-loc-dialogue-floor-3-c2.json
+The clothes inside the display stand are still well-preserved.
+####
+14786 | RPGSystem/rpg-loc-dialogue-floor-3-c2.json
+It's full of eyeb—<i>things</i> that were once eyeballs. It smells rancid—we can't use these.
+####
+14787 | RPGSystem/rpg-loc-dialogue-floor-3-c2.json
+A fallen pillar. It's only waist-high... Should be pretty easy to jump over.
+####
+14788 | RPGSystem/rpg-loc-dialogue-floor-3-c2.json
+<Meursault, can't we just leap over this thing?>
+####
+14789 | RPGSystem/rpg-loc-dialogue-floor-3-c2.json
+... I will make an attempt.
+####
+14790 | RPGSystem/rpg-loc-dialogue-floor-3-c2.json
+Meursault backed off a few feet from the pillar, stretched his arms and legs, then attempted a running jump...
+####
+14791 | RPGSystem/rpg-loc-dialogue-floor-3-c2.json
+... but immediately fell flat to the ground, as though something had tripped him mid-flight.
+####
+14792 | RPGSystem/rpg-loc-dialogue-floor-3-c2.json
+<... Sorry.>
+####
+14793 | RPGSystem/rpg-loc-dialogue-floor-3-c2.json
+Meursault dusted himself and got back to his feet, apparently unhurt.
+####
+14794 | RPGSystem/rpg-loc-dialogue-floor-3-c2.json
+A fallen waist-high pillar. Not even Meursault could jump over it.
+####
+14795 | RPGSystem/rpg-loc-dialogue-floor-3-c2.json
+Beneath the fallen podium is an Authenticity Certificate of Le Noir.
+####
+14796 | RPGSystem/rpg-loc-dialogue-floor-3-c2.json
+[Dear 3F Floor Manager.]
+####
+14797 | RPGSystem/rpg-loc-dialogue-floor-3-c2.json
+[In troubling times as these, where our Voice has fallen silent for reasons we are not at liberty to divulge, we of Le Noir desperately require your broadcast.]
+####
+14798 | RPGSystem/rpg-loc-dialogue-floor-3-c2.json
+[We implore you to visit Le Noir before even the very idea of trends becomes obsolete.]
+####
+14799 | RPGSystem/rpg-loc-dialogue-floor-3-c2.json
+... Well, the podium is vacant. Maybe Le Noir has successfully recruited it?
+####
+14800 | RPGSystem/rpg-loc-dialogue-floor-3-c2.json
+Or the Rouges have. There's no evidence suggesting it's sided with either. Don't overlook the possibility that it was punished for refusing to choose a side.
+####
+14801 | RPGSystem/rpg-loc-dialogue-floor-3-c2.json
+But I believe it would have had to decide where its allegiance lay. There's no such thing as true neutrality to the end.
+####
+14802 | RPGSystem/rpg-loc-dialogue-floor-3-c2.json
+An Authenticity Certificate of Le Noir. There's another next to it, then another. They must've sent several.
+####
+14803 | RPGSystem/rpg-loc-dialogue-floor-3-c2.json
+Someone destroyed this ventilation fan in an act of deliberate vandalism. The thick layer of dust inside it has been cleared away.
+####
+14804 | RPGSystem/rpg-loc-dialogue-floor-3-c2.json
+The ventilation fan is turning. The air around us feels slightly less stagnant.
+####
+14805 | RPGSystem/rpg-loc-dialogue-floor-3-c2.json
+The pipes that once relayed sounds lay tangled like threads.
+####
+14806 | RPGSystem/rpg-loc-dialogue-floor-3-c2.json
+An old die. No one seems to have played with it for many, many seasons.
+####
+14807 | RPGSystem/rpg-loc-dialogue-floor-3-c2.json
+A pile of vestiges and remnants from all sorts of things. Mostly clothes of Le Kaki, who simply floated by like buoys to the trends of fashion.
+####
+14808 | RPGSystem/rpg-loc-dialogue-floor-3-c2.json
+There is a pile of tapes in front of the broken pipe. After searching through it for a while, the same Voice that once spoke in Le Noir stores plays for a bit, stretching and dragging... until it falls silent.
+####
+14809 | RPGSystem/rpg-loc-dialogue-floor-3-c2.json
+There is an almost imperceptible vibration coming from the pipe. Upon leaning close to the opening, the vibration clears and turns into a voice.
+####
+14810 | RPGSystem/rpg-loc-dialogue-floor-3-c2.json
+[Dooo... As order... commandsssss...]
+####
+14811 | RPGSystem/rpg-loc-dialogue-floor-3-c2.json
+[Rememberrrrrr.... the paaaaaaaain...]
+####
+14812 | RPGSystem/rpg-loc-dialogue-floor-3-c2.json
+An ancient voice remains stuck in a cycle, pinned to the spot, and unable to leave.
+####
+14813 | RPGSystem/rpg-loc-dialogue-floor-3-c2.json
+It looks whole at first glance, but a closer inspection reveals that any parts that have been patched over with the Golden Resin have been pulled apart.
+####
+14814 | RPGSystem/rpg-loc-dialogue-floor-3-c2.json
+Shards of bone and globs of flesh can be seen between the cracks.
+####
+14815 | RPGSystem/rpg-loc-dialogue-floor-3-c2.json
+Clothing blanketed in a thick layer of dust, not a single thread of gold to be seen.
+####
+14816 | RPGSystem/rpg-loc-dialogue-floor-3-c2.json
+Mannequins that belong to Le Noir. Is it a Mannequin of the Grand Magasin, or is it a mannequin of the outside world?
+It doesn't matter anymore.
+####
+14817 | RPGSystem/rpg-loc-dialogue-floor-3-c2.json
+When both the golden hue and the rouge crimson have tarnished, what remains is a low-quality patch of leather.
+####
+14818 | RPGSystem/rpg-loc-dialogue-floor-3-c2.json
+The spools of thread are still well-cared for.
+####
+14819 | RPGSystem/rpg-loc-dialogue-floor-3-c2.json
+A dulled pair of scissors. The desire to snip-snip has all but disappeared.
+####
+14820 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Heeeeaaaar.... it warbling...!
+####
+14821 | RPGSystem/rpg-loc-dialogue-floor-3.json
+The Floor Manager rises from their pedestal. Time to end this.
+####
+14822 | RPGSystem/rpg-loc-dialogue-floor-3.json
+!SHADOWED BATTLE!
+####
+14823 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<color=#515aee>Boldness... tempered by prudence...</color>
+####
+14824 | RPGSystem/rpg-loc-dialogue-floor-3.json
+I'm sorry. It's just that... It's hard to picture you being romantically involved with... anyone.
+####
+14825 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Our relationship entailed elements that are no different from what is conventionally expected from "romantic partners."
+####
+14826 | RPGSystem/rpg-loc-dialogue-floor-3.json
+We went on dates and spent time together.
+####
+14827 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<color=#ebcaa2>Time to bid each other adieu.</color>
+####
+14828 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<color=#ebcaa2>I know you're dying to see me, ma puce, but try to exercise some restraint for now.</color>
+####
+14829 | RPGSystem/rpg-loc-dialogue-floor-3.json
+... Is she gone?
+####
+14830 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<color=#ebcaa2>... Am I?</color>
+####
+14831 | RPGSystem/rpg-loc-dialogue-floor-3.json
+... Tsk. A familiar mischief.
+####
+14832 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<color=#ebcaa2>Sorry, couldn't help myself. It's not often that I get to fool around like this at work. Leaving for real now—tchao!</color>
+####
+14833 | RPGSystem/rpg-loc-dialogue-floor-3.json
+What the hell, Meursault?!
+####
+14834 | RPGSystem/rpg-loc-dialogue-floor-3.json
+The anger you display is disproportionate to the significance of the matter at hand. The explanation is simple: our romantic intimacy began during my tenure at Sisyphe System. My permanent exile from N Corp. led to the natural dissolution of our relationship.
+####
+14835 | RPGSystem/rpg-loc-dialogue-floor-3.json
+... Wait, do you hear that? Sounds like a pair of scissors.
+####
+14836 | RPGSystem/rpg-loc-dialogue-floor-3.json
+This isn't where the noise is coming from, Manager.
+####
+14837 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<There's a Voice here, too... Though it's different from the one we heard earlier.>
+####
+14838 | RPGSystem/rpg-loc-dialogue-floor-3.json
+You still don't seem to understand that the religions of the City are... veiled.
+####
+14839 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<Veiled?>
+####
+14840 | RPGSystem/rpg-loc-dialogue-floor-3.json
+... Outis's eyes seemed to be lingering on something that I couldn't see. She ignored my question, deep in thought.
+####
+14841 | RPGSystem/rpg-loc-dialogue-floor-3.json
+She still does not whisper her Voice into my ears—I do not have the faith to hear it. Is it because I am nailed to the ground? Because I can no longer fulfill my duty of gathering the Golden Hide?
+####
+14842 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<color=#cf0000>Yearn and desire. Desire shall be your transformation and ascension.</color>
+####
+14843 | RPGSystem/rpg-loc-dialogue-floor-3.json
+I don't understand how exactly this "Voice" works, but she's so desperate to hear it that it makes me wish it would speak to her again.
+####
+14844 | RPGSystem/rpg-loc-dialogue-floor-3.json
+The Voice she desires to hear will never speak to her again.
+####
+14845 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Meursault, who usually makes it a point never to deliver a judgment of his own, spoke with unexpected conclusiveness.
+####
+14846 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Well, how are you so sure about that?
+####
+14847 | RPGSystem/rpg-loc-dialogue-floor-3.json
+I know to whom that voice belongs.
+####
+14848 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<color=#cf0000>The vestments of Sisyphe gorge upon desire... gorge upon desire...</color>
+####
+14849 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Upon desire, and... Ahh, she's stopped again... Please don't stop... Speak to me again, please...
+####
+14850 | RPGSystem/rpg-loc-dialogue-floor-3.json
+You do? Yet another one?
+####
+14852 | RPGSystem/rpg-loc-dialogue-floor-3.json
+That is my mother's voice.
+####
+14853 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<color=#cf0000>Fan your desires... The more you are donned... the higher shall your self ascend...</color>
+####
+14854 | RPGSystem/rpg-loc-dialogue-floor-3.json
+I understand... These meager patches of the Golden Hide cannot sate your desires... In my stead, countless Rouges have ventured out to scour the Grand Magasin as I speak...
+####
+14855 | RPGSystem/rpg-loc-dialogue-floor-3.json
+People are really rallying around religion in here... I thought it was a pretty niche concept in the City.
+####
+14856 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<color=#cf0000>Sisyphe... Siiiisssyyyypphheeeeee...</color>
+####
+14857 | RPGSystem/rpg-loc-dialogue-floor-3.json
+I must know why the Voice no longer tells me any new tales... Why she only repeats and repeats the same stories without end...
+####
+14858 | RPGSystem/rpg-loc-dialogue-floor-3.json
+This can't be right, can it? This <i>isn't</i> right, something's terribly wrong here... I've flayed the Golden Hide, torn apart and devoured the Noirs much more diligently than anyone else ever did... until they nailed me down...
+####
+14859 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Dear strangers, I've a request... I'll give you every last eyeball I have left, and in return...
+####
+14860 | RPGSystem/rpg-loc-dialogue-floor-3.json
+... would you go to the Public Address room for me? It's on this floor. No other place here carried her Voice with such volume and clarity... Maybe there, you'll find a clue to what happened to the Voice.
+####
+14861 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<Right... the people inside Sisyphe have no way of knowing that Meursault's mother... has already passed away.>
+####
+14862 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<Can you tell them that the "Voice" they worship has already—>
+####
+14863 | RPGSystem/rpg-loc-dialogue-floor-3.json
+I doubt the plain truth will be able to breach the walls of reality her adamant faith has built, Executive Manager.
+####
+14864 | RPGSystem/rpg-loc-dialogue-floor-3.json
+So... May I suggest that we comply with her request for now? I presume we have much intelligence and eyeballs to gain from undertaking this task.
+####
+14865 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<Sure, let's head to the PA room.>
+####
+14866 | RPGSystem/rpg-loc-dialogue-floor-3.json
+The Voice, it's... it's forsaken me again.
+####
+14867 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Why... Why...?!
+####
+14868 | RPGSystem/rpg-loc-dialogue-floor-3.json
+The vendor jerks from side to side, but the nails firmly bind her to the ground.
+####
+14869 | RPGSystem/rpg-loc-dialogue-floor-3.json
+So... Who did this to you?
+####
+14870 | RPGSystem/rpg-loc-dialogue-floor-3.json
+This is my punishment, for I was foolish enough to let my heart harbor doubt.
+####
+14871 | RPGSystem/rpg-loc-dialogue-floor-3.json
+When I was deafened to her Voice, I questioned her—and paid the price dearly, rightly so.
+####
+14872 | RPGSystem/rpg-loc-dialogue-floor-3.json
+My eyes would seek too widely, and my legs would travel too far in search of the whereabouts of the Voice... In their bottomless kindness, the Rouges of the higher floors affixed me to this store for the rest of eternity.
+####
+14873 | RPGSystem/rpg-loc-dialogue-floor-3.json
+But I... I...
+####
+14874 | RPGSystem/rpg-loc-dialogue-floor-3.json
+I saw a short-lived glint of light reflect off something from behind the darkness of her empty eye sockets.
+####
+14875 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Do you need anything patched up?
+####
+14876 | RPGSystem/rpg-loc-dialogue-floor-3.json
+... The Alteration Shop sure is expensive.
+####
+14877 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Price gouging outsiders seems to be the norm everywhere these days.
+####
+14878 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<We're going to have to raise our Prestige Tier again if we want to rise to the next floor...>
+####
+14879 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Those monsters down the corridor look pretty dangerous... Should we go the other way?
+####
+14880 | RPGSystem/rpg-loc-dialogue-floor-3.json
+They are not monsters. They are Two-piece.
+####
+14881 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Two-piece?
+####
+14882 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<Maybe it's their name? Or their jobs in here...?>
+####
+14883 | RPGSystem/rpg-loc-dialogue-floor-3.json
+In that case, perhaps we could earn some eyeballs from them. Or get some directions to where the shops are on this floor, at the very least.
+####
+14884 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Doooonnnn... The more you are doooonnneed...
+####
+14885 | RPGSystem/rpg-loc-dialogue-floor-3.json
+It is vaguely reminiscent of the words from the broadcasted Voice.
+####
+14886 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<I noticed that, too.>
+####
+14887 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<Let's think back to what the Voice said back in the nailed Rouge's shop...>
+####
+14888 | RPGSystem/rpg-loc-dialogue-floor-3.json
+The being drones in a slow, dragging voice.
+####
+14889 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<Whoa... This one's <i>huge</i>...>
+####
+14890 | RPGSystem/rpg-loc-dialogue-floor-3.json
+There is a panel before this entity, Manager.
+####
+14891 | RPGSystem/rpg-loc-dialogue-floor-3.json
+3F Floor Manager: Narrator of the Endless.
+####
+14892 | RPGSystem/rpg-loc-dialogue-floor-3.json
+There's... something inside that birdcage in their hand. I think it's an... audiotape?
+####
+14893 | RPGSystem/rpg-loc-dialogue-floor-3.json
+That audiotape might be able to answer the nailed Rouge's questions.
+####
+14894 | RPGSystem/rpg-loc-dialogue-floor-3.json
+The more you are doooonnneed...
+####
+14895 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<Sounds like it wants something from us.>
+####
+14896 | RPGSystem/rpg-loc-dialogue-floor-3.json
+... It is mimicking.
+####
+14897 | RPGSystem/rpg-loc-dialogue-floor-3.json
+... the more shall your self become... your self become...
+####
+14898 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Desire... Desiiiiirrrrreeeeeee... Then...
+####
+14899 | RPGSystem/rpg-loc-dialogue-floor-3.json
+It shall be donned... be donned...
+####
+14900 | RPGSystem/rpg-loc-dialogue-floor-3.json
+The vestments of Sisyphe... The vestmeeennnntsssss of... Sisypheeee...
+####
+14901 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Gorge upon desire... upon desirrreeee...
+####
+14902 | RPGSystem/rpg-loc-dialogue-floor-3.json
+The birdcage dangling from its hand opens with a <i>click</i>.
+####
+14903 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Obtained "PA System Audiotape."
+####
+14904 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<I don't think that was the answer...>
+####
+14905 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Hear... the warbling... The warbling...
+####
+14906 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Strangers...! Strangerssssss...!!!
+####
+14907 | RPGSystem/rpg-loc-dialogue-floor-3.json
+The audacity... The audacityyyy...!
+####
+14908 | RPGSystem/rpg-loc-dialogue-floor-3.json
+The heap of fabric collapsed limply to the ground.
+####
+14909 | RPGSystem/rpg-loc-dialogue-floor-3.json
+An opened birdcage rolls out from beneath the pile.
+####
+14910 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Obtained "PA System Audiotape".
+####
