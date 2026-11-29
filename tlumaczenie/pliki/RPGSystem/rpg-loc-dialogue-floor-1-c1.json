@@ -60,10 +60,22 @@
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
       "origin": "ai"
     },
+    "dataList[key=D1090].texts[#1].text": {
+      "pl": "<Stos zwłok zaraz tu spadnie. Co sekunda się liczy...>",
+      "kr_sha256": "b8cd27c489c0acb7000b73a0b3b2a1df356edaa5ddcb65bd576502b5130d3050",
+      "en_sha256": "229bc7c6403d4d41729e18f438ddc01971a3d9939b94eb88554523fecc1d7039",
+      "origin": "ai"
+    },
     "dataList[key=D1090].texts[#2].speaker": {
       "pl": "Rodion",
       "kr_sha256": "16d8c1c1b63831d5fec78cf40edb5f5faccd0b57ef22652ab7e97c63209ad18b",
       "en_sha256": "cdc363d53e27f293f3fe1d54db1fd9edf502feb4145e376ae79827225bc65143",
+      "origin": "ai"
+    },
+    "dataList[key=D1090].texts[#2].text": {
+      "pl": "Co? Co wy—",
+      "kr_sha256": "3cbc17afcb8d2c6b8da3bc55105559976f43ed8f107b32a7f00703b9bebdbfe6",
+      "en_sha256": "bea1fbc3d117399690f76d735e726718344b166418cca49e4cb23c5172812c66",
       "origin": "ai"
     },
     "dataList[key=D1091].texts[#0].speaker": {
@@ -126,6 +138,12 @@
       "en_sha256": "1f35bfa57cb6a9b5b58065b0e64a9d8950405556de914cd6dc54c282552848cc",
       "origin": "ai"
     },
+    "dataList[key=D1092].texts[#0].text": {
+      "pl": "Spadła duża. Tym razem może być sporo do wybrania. Oby klienci hojnie wydawali gałki oczne.",
+      "kr_sha256": "003cb05dcb4e454727a187cb1aaef6a0ab43d771c5f694fb09d5949e0c1f8597",
+      "en_sha256": "ad627b0127aabb774aac7275826bf5f6bdda61ba48edbec515a6e0e3488277b7",
+      "origin": "ai"
+    },
     "dataList[key=D1093].texts[#0].speaker": {
       "pl": "Skrajnie Biedny Klient",
       "kr_sha256": "4ccf4c98de3e5ea3f041228bdedeb59801a32ffbf25d83af090cd5584e64b819",
@@ -148,6 +166,12 @@
       "pl": "Odpierdol się! Nowy spadek tego sezonu jest cały... cały mój. Nikogo innego!",
       "kr_sha256": "0c26b58c74924274e11a095b3568fe7a68bfd9fc30f175c508efa156766f0e75",
       "en_sha256": "730b2af82678a3235cc33c01f85b2b53777d765a1d9dd012fe2728f61374c105",
+      "origin": "ai"
+    },
+    "dataList[key=D1101_C1].texts[#0].text": {
+      "pl": "Ja tam nie wracam.",
+      "kr_sha256": "7627ff9ef8b1a738897c530ddc6882dc62059a32f19a0984b342a6faf24fb71d",
+      "en_sha256": "76a6a94f25c162e38bdca3680b6510fa254d898f1c148fd70ff5b1633026cb7f",
       "origin": "ai"
     }
   }

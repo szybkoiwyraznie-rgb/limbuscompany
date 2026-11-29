@@ -1,9 +1,27 @@
 {
   "entries": {
+    "dataList[key=D1000_C2].texts[#0].text": {
+      "pl": "Po naszej walce z Kapelanem wróciliśmy... do Źródła,",
+      "kr_sha256": "f630ffc828de0ce22951f08b55818b55f931e9e5e66a5dda8b3a12f0ca88302e",
+      "en_sha256": "add7db87c7ec255ea1b06b533bac102a8687363bf8a724a3ed6ae04d08b031d7",
+      "origin": "ai"
+    },
+    "dataList[key=D1000_C2].texts[#1].text": {
+      "pl": "przeżywszy czas tak rozległy, że samo jego pojęcie stało się dla mnie obce...",
+      "kr_sha256": "8d10588b93b3d310b2ff54d7ab832ba68e64cddb837d6d8c9ed92907d9585ef3",
+      "en_sha256": "bec3c2faa418b4355dd33fb10abb68ddf54211dbcb6e28fde61e846eb5a89fcf",
+      "origin": "ai"
+    },
     "dataList[key=D1001_C2].texts[#0].speaker": {
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
+    "dataList[key=D1001_C2].texts[#0].text": {
+      "pl": "<Czekaj... Nie mów, że wysłano nas <i>znowu!</i>>",
+      "kr_sha256": "429efdeac627ccb53b4eadbdca9f19bd335df0e8cbd5f2c9c91805ad64ea32ee",
+      "en_sha256": "bf8a2f627a200eee469bcf9119d324cf9ff71813db41876a9ed9b457050f4edd",
       "origin": "ai"
     },
     "dataList[key=D1001_C2].texts[#1].speaker": {
@@ -12,10 +30,22 @@
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
       "origin": "ai"
     },
+    "dataList[key=D1001_C2].texts[#1].text": {
+      "pl": "Nie, Kierowniku.",
+      "kr_sha256": "108dc4c1fdf82fa28b28189e6f434072048dd02c85dced0380fda455ef3b21f9",
+      "en_sha256": "f75751b53252aad4c6cb0a7d14821c678478204101cf29006508f6007cc914ff",
+      "origin": "ai"
+    },
     "dataList[key=D1001_C2].texts[#2].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
+      "origin": "ai"
+    },
+    "dataList[key=D1001_C2].texts[#2].text": {
+      "pl": "Wygląda na to, że... upłynęła niemała ilość czasu.",
+      "kr_sha256": "775f2d910eb902d57e7c1c0f0fde358a9b74e83f997e95ccf9d54c19464f1b02",
+      "en_sha256": "04dab48b49abfd0f96dae15d96bb2b7429c50fa39f628a4d0f5e70e9399ae6e1",
       "origin": "ai"
     },
     "dataList[key=D1001_C2].texts[#3].speaker": {
@@ -24,10 +54,22 @@
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
       "origin": "ai"
     },
+    "dataList[key=D1001_C2].texts[#3].text": {
+      "pl": "<A... co to jest to coś...?>",
+      "kr_sha256": "2ac469870aef4fd8e762302ddbe4982aa1b29be6f2c275f5529d7222a3624380",
+      "en_sha256": "305649669a9d41c2a802c6bf6bef98c06bc1a4c81839cb01d53d566ec7c55037",
+      "origin": "ai"
+    },
     "dataList[key=D1002_C2].texts[#0].speaker": {
       "pl": "Rodion",
       "kr_sha256": "16d8c1c1b63831d5fec78cf40edb5f5faccd0b57ef22652ab7e97c63209ad18b",
       "en_sha256": "cdc363d53e27f293f3fe1d54db1fd9edf502feb4145e376ae79827225bc65143",
+      "origin": "ai"
+    },
+    "dataList[key=D1002_C2].texts[#0].text": {
+      "pl": "Moment... czy ono przypadkiem nie zbliża się...?",
+      "kr_sha256": "9a4db50cb5b46a5d9ee8414ab0166edc5703511e7ebd765f82ca9bdd61ce54e6",
+      "en_sha256": "5df436611f3437567cb33e10c8e1f6c2dfa55cf06b7d6b301f17bffc4dc39d60",
       "origin": "ai"
     },
     "dataList[key=D1019].texts[#0].text": {
@@ -36,10 +78,64 @@
       "en_sha256": "641c90e6a6adbeb4006ae454799343ee2d585df72dfef17a1fdfab5c3e5f1ef5",
       "origin": "ai"
     },
+    "dataList[key=D1019].texts[#1].text": {
+      "pl": "Ludzie, których biorę za wspomnianych w ogłoszeniu „klientów”, rozpaczliwie grzebią wśród zwłok, chwytając cokolwiek uda im się znaleźć.",
+      "kr_sha256": "a2f80b809ff59e9d4cf5aef6c375285e44d24057cb5c360cfabdf4e999eba188",
+      "en_sha256": "069cc6f2e63dde9e8f36f0abe4a6583df931f05e47c8f5ffc54f6f0c2375a57d",
+      "origin": "ai"
+    },
+    "dataList[key=D1500].texts[#0].text": {
+      "pl": "Jeśli usiądę na tym przedmiocie, stanie się krzesłem.",
+      "kr_sha256": "cff6dd80d70e38b1f71279abd156b2141cd48e4495d0ff58e491ab50da4d1788",
+      "en_sha256": "8df1c69d2429d9ae7f6c54ed610c5d26f9165ef83904a1ef5c2b39ceeddbf5c0",
+      "origin": "ai"
+    },
+    "dataList[key=D1500].texts[#1].text": {
+      "pl": "Nie wiedząc dlaczego, pojmuję, że nie chcę tego robić.",
+      "kr_sha256": "b267060ea2ee8e2689dece03d3ec1badea0bd53f836b2721e7b3abba1ee06412",
+      "en_sha256": "29e9cf71b8a082c55747e91bb3d5db5a8b85bc2ad0d3e32852def3b4aa6b7e35",
+      "origin": "ai"
+    },
+    "dataList[key=D1501].texts[#0].text": {
+      "pl": "Pusty stragan. Toczą się w nim jedynie puste butelki i roje kurzu.",
+      "kr_sha256": "e60b5b4a24d08159ae12ed7831e7c43d3d4b4d22aef64a25cd75ecfc2d305829",
+      "en_sha256": "4f0898354c55556e5fbc800a9b5d7863315d9f9807b48adc6509e283cbdc720b",
+      "origin": "ai"
+    },
+    "dataList[key=D1502].texts[#0].text": {
+      "pl": "Na słupie ogłoszeniowym coś naszkrobano.",
+      "kr_sha256": "8a8069e0abab4f6385cdd857ff59756b3e6ae50f93be3437c6c9a47dc3831409",
+      "en_sha256": "9b126a727e51b90315eaa5f29a42c753fd521b9187aa2515736cfe80f8592b42",
+      "origin": "ai"
+    },
+    "dataList[key=D1502].texts[#1].text": {
+      "pl": "[Dante... Meursault... gdy ujrzycie tę wiadomość, czekam w Le Rouge Contemporary Hall. Jest tuż tu, wyżej.]",
+      "kr_sha256": "a31e47d2e70bd605565492addab140cc90a1681a2237a06ebb7eb0f9cd4d2d75",
+      "en_sha256": "67d4f8175296e7998247f4ba14c2e9b019cdea8e01e44c4cccc706fb20548068",
+      "origin": "ai"
+    },
+    "dataList[key=D1502].texts[#2].text": {
+      "pl": "[Tego sezonu też nie przyszliście. Gdzie... Gdzie podziali... wszyscy...?]",
+      "kr_sha256": "f7f7ae1d9b3cd4815edb38b2e3dfd756f78ec76a765530b9c062f2787f4bb5e2",
+      "en_sha256": "1a464d2d30e126da2518a5fc8eb1c78f3dea0f868160f1ce0e54d5e05bb3b648",
+      "origin": "ai"
+    },
+    "dataList[key=D1502].texts[#3].text": {
+      "pl": "Naskroby ciągną się po sam dół słupa.",
+      "kr_sha256": "d4a4bec9f59a825ae66e660070c181269db6fad86625c5b8d1c8ef3f576ccbb0",
+      "en_sha256": "47820a70a1276b717e4bf025a53d9d60a2c9ff04761de41e1e66f9d13dc47030",
+      "origin": "ai"
+    },
     "dataList[key=D1502].texts[#4].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
+      "origin": "ai"
+    },
+    "dataList[key=D1502].texts[#4].text": {
+      "pl": "... Pwie najwyraźniej zostawił nam wiadomości.",
+      "kr_sha256": "666919cf38bbe1458c3daa43d622cc06ffd250f92ab52af43c139138131b6108",
+      "en_sha256": "876b1d99beaa2ac5e5fe65ccbf541143e9c72fa5a497fa97f81e56d00bec56db",
       "origin": "ai"
     },
     "dataList[key=D1502].texts[#5].speaker": {
@@ -48,10 +144,34 @@
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
       "origin": "ai"
     },
+    "dataList[key=D1502].texts[#5].text": {
+      "pl": "<Te zapiski wyglądają... tak staro... Te u samej góry, od Pwie, są tak przetarte, że ledwo odczytuję słowa.>",
+      "kr_sha256": "07f607b4b976b2128d3952050483b82642ec78be2c5e523204929716629ac041",
+      "en_sha256": "4b1abfd4fa1459c2e64edbb1518e2839f5c02f364836553539dae1e6b18276a1",
+      "origin": "ai"
+    },
     "dataList[key=D1502].texts[#6].speaker": {
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
+    "dataList[key=D1502].texts[#6].text": {
+      "pl": "<Wszystko zostało Zlikwidowane. A Pwie szukał nas dalej i po końcu... aż do...>",
+      "kr_sha256": "d086ef3a01e17d715b5f1f9e62d5474abb750ae537b3eee831d1e1f205f4bd04",
+      "en_sha256": "855b2405555366aefb420b46c2aaf88985b12da7c41a4b64b0780324d4f90961",
+      "origin": "ai"
+    },
+    "dataList[key=D1502].texts[#7].text": {
+      "pl": "W kącie coś jest zapisane.",
+      "kr_sha256": "80bb32ed185d4a3cd73a0bbcdff835e812e62fb796b2b6dc8acd5f6aeb681a27",
+      "en_sha256": "6cd82856051b817ab6b14c2fee0c25e4678994acb9435b2a639156079fa18e73",
+      "origin": "ai"
+    },
+    "dataList[key=D1502].texts[#8].text": {
+      "pl": "[Nie mogę dłużej zostawać na dole. Muszę wznosić się. Muszę żreć. Muszę konsumować.]",
+      "kr_sha256": "3802107402e7d2e4e5ab68335808a052ffedcd586d091f05619942aa71a3a3a3",
+      "en_sha256": "d66dc2202673e5fe7692beb5adfaf806b9a2007fc1df90549f83b20823f70259",
       "origin": "ai"
     },
     "dataList[key=D1502].texts[#9].speaker": {
@@ -60,10 +180,88 @@
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
       "origin": "ai"
     },
+    "dataList[key=D1503].texts[#0].text": {
+      "pl": "Słup ogłoszeniowy domu towarowego przeszkrobany wiadomościami Pwie. Ileż sezonów minęło od ostatniej z nich...?",
+      "kr_sha256": "d83986ba7db58acefa8a17c4181b8f348e6022328735d6d763579682ec9be525",
+      "en_sha256": "a132c7504edff700103de04259062d8b790089de2a9bb49b33abeb663b1e4205",
+      "origin": "ai"
+    },
+    "dataList[key=D1504].texts[#0].text": {
+      "pl": "Na drodze stoją zwalone gruzowiska. Kto teraz usunie je za nas, skoro zniknęli nawet Kaki?",
+      "kr_sha256": "6db91ec26ed909e440c610bf498847479ba394833f677d1a76329595f81a0034",
+      "en_sha256": "47337880b4acf00019f54ce723656879d644456a159a5934d161b462d0922a48",
+      "origin": "ai"
+    },
+    "dataList[key=D1505].texts[#0].text": {
+      "pl": "Tu i ówdzie widać kawałki czarnego płótna. Muszą być zrobione z członków Le Noir.",
+      "kr_sha256": "f18a289438ba7b523df700aae9317eb218b0c1e80bf5727fb68096c92dba4278",
+      "en_sha256": "655a17ffd5cb160d3724a48ae978a0c1506221538aedcc42e4f2129a50765ac4",
+      "origin": "ai"
+    },
+    "dataList[key=D1506].texts[#0].text": {
+      "pl": "Przybito o nie bezładnie pół-naderwaną łatę ze skóry.",
+      "kr_sha256": "4a0dd0d5fb51f2ebd83c352339a961334c7ab6b207e76116be68ec4e7da24c8b",
+      "en_sha256": "2987a9e280d86938ab84a3b1d1ce53bb0e3f9eefed55b8bb464ea0d7dbe4a265",
+      "origin": "ai"
+    },
+    "dataList[key=D1506].texts[#1].text": {
+      "pl": "[Pomyśleć, że Głos zaszczycił osobiście moją skromną Contemporary Hall...]",
+      "kr_sha256": "33e839555a752365fcb763d456c1957f1f73e9dcab2fb6aafa327959e6420607",
+      "en_sha256": "6acdb2e95be48ccae8b91bbb61450bbe8fb8820c2062e65c209a9cab7e64723f",
+      "origin": "ai"
+    },
+    "dataList[key=D1506].texts[#2].text": {
+      "pl": "[Choć nie zdołaliśmy znaleźć grupy obcych, których szuka Głos...]",
+      "kr_sha256": "cf08c62566985d25f14bfdc4ab394733b6a9158908d784cfa84102c0c8716061",
+      "en_sha256": "ac773449b2d33fa64312cf18afa2f67850dbe1d1533c6a071b9b7c8a6e0421b1",
+      "origin": "ai"
+    },
+    "dataList[key=D1506].texts[#3].text": {
+      "pl": "[... moja labelka w końcu zostanie przyjęta do Luxury Hall...]",
+      "kr_sha256": "015d025acc0e6a8dae76a71c4366fa1c112775b4cfcbedd3c2d0a277e121e6ec",
+      "en_sha256": "30e2edd9cd89ab6caed5826b68f3b5e20deaab571c5b775c3ebf3808a26b3e9d",
+      "origin": "ai"
+    },
+    "dataList[key=D1506].texts[#4].text": {
+      "pl": "Pwie musiał zgromadzić tu Rouge, zanim ruszył do Luxury Hall.",
+      "kr_sha256": "d1e9932d18096b37f732ec4538ded29fc8d377c24626c7863f96dc4c00d42885",
+      "en_sha256": "63d784512c0abbecf84902f8e4994308ed3f4f53e9d51d3077fd2d4103283bdd",
+      "origin": "ai"
+    },
+    "dataList[key=D1506].texts[#5].text": {
+      "pl": "... Choć nie wiem, ile sezonów od tego minęło. Mogło być kilkadziesiąt, albo i więcej.",
+      "kr_sha256": "19c6690ee32c7168f3aabe5a935fc7b42b21fca2ca44dac33a19eb1218b1f89f",
+      "en_sha256": "1cf23610979564c49c312eeb8270dad4ac9e1db7046380112f4974072ca81471",
+      "origin": "ai"
+    },
+    "dataList[key=D1507].texts[#0].text": {
+      "pl": "Według tego dziennika pozostawionego przez Rouge, Pwie musiał zgromadzić tu Rouge, zanim ruszył do Luxury Hall.",
+      "kr_sha256": "efa350b48666a7d5466ba51b57507b2d65613b7056c6872f4fa43f47ce2d2fb8",
+      "en_sha256": "6d928725c47f4061f4d8dd037518c6f4159719c14f67ab7b0b73e405ee6bfcbe",
+      "origin": "ai"
+    },
+    "dataList[key=D1507].texts[#1].text": {
+      "pl": "... Choć nie wiem, ile sezonów od tego minęło. Mogło być kilkadziesiąt, albo i więcej.",
+      "kr_sha256": "19c6690ee32c7168f3aabe5a935fc7b42b21fca2ca44dac33a19eb1218b1f89f",
+      "en_sha256": "1cf23610979564c49c312eeb8270dad4ac9e1db7046380112f4974072ca81471",
+      "origin": "ai"
+    },
+    "dataList[key=D1508].texts[#0].text": {
+      "pl": "Warstwa kurzu osiadła na figurze. Nie ma na niej żadnych ubrań.",
+      "kr_sha256": "ca47cf6f19c9430b561f23944558eeeb226f73ae9e977a4c199b14caa215adcd",
+      "en_sha256": "7de0f820fed30a19843998383887144776d36d2bd638ff1fe71b62a2c4bc7f0a",
+      "origin": "ai"
+    },
     "dataList[key=D1509].texts[#0].speaker": {
       "pl": "Le Néant",
       "kr_sha256": "cfb611d656410c2ac6122c360bcc4c441eda41edaf337ac19ab26fc064d6cc5c",
       "en_sha256": "1ce9931b86f46efa9c961becdefa9cb95420b0ef21e8032c2f123e25ad1cde65",
+      "origin": "ai"
+    },
+    "dataList[key=D1509].texts[#0].text": {
+      "pl": "Piwnica... pogrążyła się w bezładzie. Wielki cykl trwa nadal, lecz przerodził się teraz w żywe piekło, w którym każdy trawi drugiego.",
+      "kr_sha256": "8bd94b1e54b5ebd03c51d8ffb162b38c7678a1a8100447163d89fd9768d0aedb",
+      "en_sha256": "5a9a7887552f6f8d6dc8cdc03f33a1182de7295bac3f22bbb4e68f42d74a6587",
       "origin": "ai"
     },
     "dataList[key=D1509].texts[#1].speaker": {
@@ -72,10 +270,64 @@
       "en_sha256": "1ce9931b86f46efa9c961becdefa9cb95420b0ef21e8032c2f123e25ad1cde65",
       "origin": "ai"
     },
+    "dataList[key=D1509].texts[#1].text": {
+      "pl": "Obcy. Musicie wspinać się dalej, jeśli chcecie spełnić wolę Głosu. Niższe piętra nic dla was nie znaczą.",
+      "kr_sha256": "f365442f5077c99101bad65c304005377b81a707b0c704af35acecb1b0d86e30",
+      "en_sha256": "c59633d0bb1daff174846ce2253fe26431eab7cea1ba5fc7780b67ca0e6a89f9",
+      "origin": "ai"
+    },
+    "dataList[key=D1515].texts[#0].text": {
+      "pl": "Pusty stojak ekspozycyjny.",
+      "kr_sha256": "bd1164eab0574cc8ea945af7737f819195b560e52eda3982f251975a767e7407",
+      "en_sha256": "efcb7fe8a7257a2f3953351a2b8829962c93ca8f597698d42c44ef636523dd46",
+      "origin": "ai"
+    },
+    "dataList[key=D1903].texts[#0].text": {
+      "pl": "Ta lampa cieplna nie działa.",
+      "kr_sha256": "0775c86e80642dca0e5c2a833d27201144ad2532b65bbb654b385c57e3e6b440",
+      "en_sha256": "8f20f890147eea2fdad834aac39487d4141134e729a0089139a4d10f5b37fcc1",
+      "origin": "ai"
+    },
+    "dataList[key=D1904].texts[#0].text": {
+      "pl": "Ishmael nazwała ją lampą salonową. Wątpię, by zrobiła cokolwiek ponad nagrzanie mi głowy.",
+      "kr_sha256": "80d6a6d9fd34450f7aa748d5366aadf92336993ee4606efe1647a3aa1e03dd95",
+      "en_sha256": "929e376cd25554ccd1c4b1e7dc22a71fbd9bdd387c0c708fb0199738dde027d0",
+      "origin": "ai"
+    },
+    "dataList[key=D1905].texts[#0].text": {
+      "pl": "... Nigdy wcześniej nie siadałem na tym krześle.",
+      "kr_sha256": "97c30dcf23bf11a0928b9a2430cd6b8b782908afe4c4afd1d3087f8e51490039",
+      "en_sha256": "c1b7fc8503a616de5cab1bd14fb7e9576965b8c160d62ab1a43e24e0005e2854",
+      "origin": "ai"
+    },
+    "dataList[key=D1905].texts[#1].text": {
+      "pl": "To czy w ogóle jest to „krzesło” z mojego punktu widzenia?",
+      "kr_sha256": "558797b13b5488fc8d2d9f72ca74472ec0cb700dd3c8a7002fd27d219149a203",
+      "en_sha256": "2f3fd188d05eea7326d663dcacdd0480d665441b9c143f6c64e42632cb61f282",
+      "origin": "ai"
+    },
+    "dataList[key=D1905].texts[#3].text": {
+      "pl": "Takie pytania pojawiają się, odkąd wkroczyliśmy do tego domu towarowego.",
+      "kr_sha256": "61c9808907a858cd0c0fb4db754540a7d2fd135332404cef9848964ee367ddd2",
+      "en_sha256": "52e6ea72de2e602046c5cf9dd4f171fedc78de1d831097fe395d0d591a20649c",
+      "origin": "ai"
+    },
+    "dataList[key=D1906].texts[#0].text": {
+      "pl": "Nie czas siadać. Musimy jak najszybciej znaleźć drogę stąd.",
+      "kr_sha256": "4fbcebd4a21ed9f28e3400da3fdc116094a3babca81c61b290da8675d588fd29",
+      "en_sha256": "464c9f4d4257e4a6bacd56ee1c3e572918462f1718e0d43b53adfd165b51bdc8",
+      "origin": "ai"
+    },
     "dataList[key=D1907].texts[#0].speaker": {
       "pl": "Ishmael",
       "kr_sha256": "c2074a2e5b6aa154dadc947a270215c99355a6f56e08a219d2acdb10a9e1f4e7",
       "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
+      "origin": "ai"
+    },
+    "dataList[key=D1907].texts[#0].text": {
+      "pl": "... Tu jest gałka oczna. Ktoś ją zgubił?",
+      "kr_sha256": "5d907a857e5c82b20883d42c29a1ef789ae0049a63c19500d77dc6fc0e11a82c",
+      "en_sha256": "a528a37c4c542f2964b2fdee9e553b2c5633b526d95906408544cf4fb0632d1c",
       "origin": "ai"
     },
     "dataList[key=D1907].texts[#1].speaker": {
@@ -84,10 +336,22 @@
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
       "origin": "ai"
     },
+    "dataList[key=D1907].texts[#1].text": {
+      "pl": "<... Czy ludzie normalnie gubią takie rzeczy jak drobne?>",
+      "kr_sha256": "6fafeda923d5fa83d2751331bb4159d29f564aeebf53034843c333ac13d67b8b",
+      "en_sha256": "fea1b12d88e5df95933317dcd9e64a80e6cb9b472f9460e2f8d4dc5b3d78fbff",
+      "origin": "ai"
+    },
     "dataList[key=D1907].texts[#2].speaker": {
       "pl": "Ishmael",
       "kr_sha256": "c2074a2e5b6aa154dadc947a270215c99355a6f56e08a219d2acdb10a9e1f4e7",
       "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
+      "origin": "ai"
+    },
+    "dataList[key=D1907].texts[#2].text": {
+      "pl": "Tamta kobieta, co podawała się za siostrę Kromer, powiedziała, że te gałki oczne pełnią tu funkcję waluty.",
+      "kr_sha256": "3ae8bf45258992a0f62eba91838faecee2a351f8d4ac8b526c05404c20366a68",
+      "en_sha256": "eb0d89dba5e267a18971d84db35ead555bd449ce258227a5e56fe265feff7cc2",
       "origin": "ai"
     },
     "dataList[key=D1907].texts[#3].speaker": {
@@ -96,10 +360,28 @@
       "en_sha256": "cdc363d53e27f293f3fe1d54db1fd9edf502feb4145e376ae79827225bc65143",
       "origin": "ai"
     },
+    "dataList[key=D1907].texts[#3].text": {
+      "pl": "Czyli to <i>jest</i> drobne, co...?",
+      "kr_sha256": "c6246f72c69ff106cf33983c4d9eb352c455c37c9324aa6d9cb178547c3a2d6f",
+      "en_sha256": "1fe62c83053d9a1668a15b7dfb11ffd9e9faa45c4361105aab73a910b71db278",
+      "origin": "ai"
+    },
+    "dataList[key=D1907].texts[#4].text": {
+      "pl": "Zanim ktokolwiek zdążył zaprotestować, Rodya wsunęła gałkę do kieszeni.",
+      "kr_sha256": "71a4010e5654b4b121dd89f10bf83d043405fe534fe60db6e996b72785814bc3",
+      "en_sha256": "d5a62725f0e9c8c045f7b1afce15bc5db55a64803495c55555198a149c6448c3",
+      "origin": "ai"
+    },
     "dataList[key=D1908].texts[#0].speaker": {
       "pl": "Ishmael",
       "kr_sha256": "c2074a2e5b6aa154dadc947a270215c99355a6f56e08a219d2acdb10a9e1f4e7",
       "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
+      "origin": "ai"
+    },
+    "dataList[key=D1908].texts[#0].text": {
+      "pl": "... Tu jest gałka oczna. Ktoś ją zgubił?",
+      "kr_sha256": "5d907a857e5c82b20883d42c29a1ef789ae0049a63c19500d77dc6fc0e11a82c",
+      "en_sha256": "a528a37c4c542f2964b2fdee9e553b2c5633b526d95906408544cf4fb0632d1c",
       "origin": "ai"
     },
     "dataList[key=D1908].texts[#1].speaker": {
@@ -108,16 +390,64 @@
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
       "origin": "ai"
     },
+    "dataList[key=D1908].texts[#1].text": {
+      "pl": "<... Czy ludzie normalnie gubią takie rzeczy jak drobne?>",
+      "kr_sha256": "6fafeda923d5fa83d2751331bb4159d29f564aeebf53034843c333ac13d67b8b",
+      "en_sha256": "fea1b12d88e5df95933317dcd9e64a80e6cb9b472f9460e2f8d4dc5b3d78fbff",
+      "origin": "ai"
+    },
     "dataList[key=D1908].texts[#2].speaker": {
       "pl": "Ishmael",
       "kr_sha256": "c2074a2e5b6aa154dadc947a270215c99355a6f56e08a219d2acdb10a9e1f4e7",
       "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
       "origin": "ai"
     },
+    "dataList[key=D1908].texts[#2].text": {
+      "pl": "Tamta kobieta, co podawała się za siostrę Kromer, powiedziała, że te gałki oczne pełnią tu funkcję waluty.",
+      "kr_sha256": "3ae8bf45258992a0f62eba91838faecee2a351f8d4ac8b526c05404c20366a68",
+      "en_sha256": "eb0d89dba5e267a18971d84db35ead555bd449ce258227a5e56fe265feff7cc2",
+      "origin": "ai"
+    },
     "dataList[key=D1908].texts[#3].speaker": {
       "pl": "Rodion",
       "kr_sha256": "16d8c1c1b63831d5fec78cf40edb5f5faccd0b57ef22652ab7e97c63209ad18b",
       "en_sha256": "cdc363d53e27f293f3fe1d54db1fd9edf502feb4145e376ae79827225bc65143",
+      "origin": "ai"
+    },
+    "dataList[key=D1908].texts[#3].text": {
+      "pl": "Czyli to <i>jest</i> drobne, co...?",
+      "kr_sha256": "c6246f72c69ff106cf33983c4d9eb352c455c37c9324aa6d9cb178547c3a2d6f",
+      "en_sha256": "1fe62c83053d9a1668a15b7dfb11ffd9e9faa45c4361105aab73a910b71db278",
+      "origin": "ai"
+    },
+    "dataList[key=D1908].texts[#4].text": {
+      "pl": "Zanim ktokolwiek zdążył zaprotestować, Rodya wsunęła gałkę do kieszeni.",
+      "kr_sha256": "71a4010e5654b4b121dd89f10bf83d043405fe534fe60db6e996b72785814bc3",
+      "en_sha256": "d5a62725f0e9c8c045f7b1afce15bc5db55a64803495c55555198a149c6448c3",
+      "origin": "ai"
+    },
+    "dataList[key=D1909].texts[#0].text": {
+      "pl": "Zebraliśmy gałkę oczną upuszczoną przez klienta.",
+      "kr_sha256": "f728d9a3b285368d5f3a8c34ca6270a81493e7470a17e860d3bcf46db9866cdd",
+      "en_sha256": "696a4bc4ef1c789cc4f2fb8fefcf157b71bf358538dce9ca5bd0090001f75568",
+      "origin": "ai"
+    },
+    "dataList[key=D1910].texts[#0].text": {
+      "pl": "Zebraliśmy gałkę oczną upuszczoną przez klienta.",
+      "kr_sha256": "f728d9a3b285368d5f3a8c34ca6270a81493e7470a17e860d3bcf46db9866cdd",
+      "en_sha256": "696a4bc4ef1c789cc4f2fb8fefcf157b71bf358538dce9ca5bd0090001f75568",
+      "origin": "ai"
+    },
+    "dataList[key=D1913].texts[#0].text": {
+      "pl": "Ubrania wiszą tu, niechciane i nietknięte. Być może dlatego, że mało w nich Złotej Skóry.",
+      "kr_sha256": "a7395c9f592b69cf901fbb566168efd08d8eec346d51a10a3683aec35b95a389",
+      "en_sha256": "7edb13350df7885a3d34da68ef555983f04ba77509d58671f2f735474b8f5809",
+      "origin": "ai"
+    },
+    "dataList[key=D1950].texts[#0].text": {
+      "pl": "Pusty stojak ekspozycyjny.",
+      "kr_sha256": "bd1164eab0574cc8ea945af7737f819195b560e52eda3982f251975a767e7407",
+      "en_sha256": "efcb7fe8a7257a2f3953351a2b8829962c93ca8f597698d42c44ef636523dd46",
       "origin": "ai"
     },
     "dataList[key=D1960].texts[#0].text": {
@@ -130,6 +460,12 @@
       "pl": "Obecność słaba, ale coś w niej jakby Złota Gałąź.",
       "kr_sha256": "74c19bcbf8287b0689fc9c8bc6cb91e604e3a40cf1c08baa47bc3961fa163cb8",
       "en_sha256": "3a14a147764a128235c0de87882a3da7f100939d29e30f98b5e24ec2510c77bc",
+      "origin": "ai"
+    },
+    "dataList[key=D1961].texts[#0].text": {
+      "pl": "<color=#E1B643>Mimo wiary, że zawsze można wybierać, nie zdołałeś dokonać prawdziwego wyboru. Więc... uciekaj. Uciekaj od tego losu, od tego systemu.</color>",
+      "kr_sha256": "341c6d1d8dc8139388d5f965b871a7bf72a3caeb0678d7ef6f40c34cd1593dd8",
+      "en_sha256": "8498c3c79347782334f97cb179cc56ca55ad69fd3593dcd5f4b0aecbc0ba0c01",
       "origin": "ai"
     },
     "dataList[key=D1961].texts[#1].text": {
@@ -162,6 +498,18 @@
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
       "origin": "ai"
     },
+    "dataList[key=D1963].texts[#10].text": {
+      "pl": "... Zrozumiałem.",
+      "kr_sha256": "f471195b9aa0dabe3e715fb8a8f6b576870829ba66960d4e5f20ebdd7ff1162d",
+      "en_sha256": "ae89820d60a361e930c2ca7416bcbab5cb9dc2ec4d0c35ef5f65b5777d5e56e0",
+      "origin": "ai"
+    },
+    "dataList[key=D1963].texts[#11].text": {
+      "pl": "Otrzymano 10 gałek ocznych.",
+      "kr_sha256": "76f7ff68c427fb344065c83df9316e2cc852cde2a1eadaba65aa0da22b990c2d",
+      "en_sha256": "1478901ff93316f1f0e3fc10b8e5412b3ef5575b5a5bf5b5f9344c99911267fb",
+      "origin": "ai"
+    },
     "dataList[key=D1963].texts[#1].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
@@ -180,10 +528,22 @@
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
       "origin": "ai"
     },
+    "dataList[key=D1963].texts[#2].text": {
+      "pl": "Ktoś zgromadził je tutaj.",
+      "kr_sha256": "3c0c4c54fa4d5c5683ad31c8ff5dd6030a6049e931098493734a90bce2ed425f",
+      "en_sha256": "762cce7674e756afe5836cdc2c9fd935ea221dacb67a47b86cc51c2931e76f2e",
+      "origin": "ai"
+    },
     "dataList[key=D1963].texts[#3].speaker": {
       "pl": "Ishmael",
       "kr_sha256": "c2074a2e5b6aa154dadc947a270215c99355a6f56e08a219d2acdb10a9e1f4e7",
       "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
+      "origin": "ai"
+    },
+    "dataList[key=D1963].texts[#3].text": {
+      "pl": "Upchano je w tak zapadłej niszy. Prawie jakby ktoś chciał je ukryć...",
+      "kr_sha256": "6e33809205664dbea50be766d7b84337719dd211e39194925f66043d72b127bb",
+      "en_sha256": "8b31b094341098b3805ff86b648344acd86074865e9f51fc278d2d7c4da3ab67",
       "origin": "ai"
     },
     "dataList[key=D1963].texts[#4].speaker": {
@@ -192,10 +552,22 @@
       "en_sha256": "cdc363d53e27f293f3fe1d54db1fd9edf502feb4145e376ae79827225bc65143",
       "origin": "ai"
     },
+    "dataList[key=D1963].texts[#4].text": {
+      "pl": "Wiesz, moda to jeden wielki cykl. Może ktoś schował je tu, aż wrócą do łask?",
+      "kr_sha256": "e2773bac874e6332c11ec74a8eeb2fc49b9ff0eb9a2bb26569a604a9b3c7a8e8",
+      "en_sha256": "86f24c8cc4850e788b9fa5cf5db2e292e5110f4c3c60c79848e3244c56b76e3e",
+      "origin": "ai"
+    },
     "dataList[key=D1963].texts[#5].speaker": {
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
+    "dataList[key=D1963].texts[#5].text": {
+      "pl": "<Czy to może rzeczy na sprzedaż?>",
+      "kr_sha256": "30cf20e96c6bd752f45c1eca299f9e12d7446cd4136b549d0f32dc964b0798b5",
+      "en_sha256": "93a708b720411a818e2657664e8c3ade821e8cdb1ede320eeaf5cf194b9b4bf4",
       "origin": "ai"
     },
     "dataList[key=D1963].texts[#6].speaker": {
@@ -204,10 +576,22 @@
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
       "origin": "ai"
     },
+    "dataList[key=D1963].texts[#6].text": {
+      "pl": "Bardzo mało przesłanek wspiera tę możliwość. Nie mają prawidłowych metek i nie były konserwowane, Kierowniku.",
+      "kr_sha256": "53ff765f17c4f1bf98578dce337e7f4b79805e46f12c7c0a9ab00cf6852296cb",
+      "en_sha256": "fa0afc7ed4d817b8feb292acda2e7bd74f87889df1968e634e6e49531d53d5e8",
+      "origin": "ai"
+    },
     "dataList[key=D1963].texts[#7].speaker": {
       "pl": "Rodion",
       "kr_sha256": "16d8c1c1b63831d5fec78cf40edb5f5faccd0b57ef22652ab7e97c63209ad18b",
       "en_sha256": "cdc363d53e27f293f3fe1d54db1fd9edf502feb4145e376ae79827225bc65143",
+      "origin": "ai"
+    },
+    "dataList[key=D1963].texts[#7].text": {
+      "pl": "Hup...! Ała. Nic z tego. Jak zwykle...",
+      "kr_sha256": "9f1e47c51f9282bce2ceb77b7d05ff3d9322329575e87a422ad05d15378eafe3",
+      "en_sha256": "2fef391523d13115ae3a0c6ddacc63762e064836c6f167a655270c75bd39e9d5",
       "origin": "ai"
     },
     "dataList[key=D1963].texts[#8].speaker": {
@@ -216,10 +600,22 @@
       "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
       "origin": "ai"
     },
+    "dataList[key=D1963].texts[#8].text": {
+      "pl": "C-co ty robisz?",
+      "kr_sha256": "e9bfc35aa65e85735fce6954b2f027f20d38b026837c0cfe9f975cfd6253887d",
+      "en_sha256": "3ae516d32b436ba10898cce4efdf13da3ee82bd3f1b11ef2d0b3dafb4297b3b9",
+      "origin": "ai"
+    },
     "dataList[key=D1963].texts[#9].speaker": {
       "pl": "Rodion",
       "kr_sha256": "16d8c1c1b63831d5fec78cf40edb5f5faccd0b57ef22652ab7e97c63209ad18b",
       "en_sha256": "cdc363d53e27f293f3fe1d54db1fd9edf502feb4145e376ae79827225bc65143",
+      "origin": "ai"
+    },
+    "dataList[key=D1963].texts[#9].text": {
+      "pl": "Próbuję wziąć jedną, jasne. Wybacz, Meur, ale możesz podać tę w najlepszym stanie? Jest tam też masa innych rzeczy zmieszanych z ubraniami.",
+      "kr_sha256": "c1fe8dccb82e6c3886c53ce03f03cdb032f6c8d042939d0fc9ae1486c0e6a0f9",
+      "en_sha256": "4ce7798b015b90261eb3786226d4ebc9ac41cd8f3cf6c00715fbc35c867dba08",
       "origin": "ai"
     },
     "dataList[key=D1964].texts[#0].text": {
@@ -240,10 +636,22 @@
       "en_sha256": "d64ae368950ea0599c82e2c9e1da5a0d208879c726c5df4eeb9a91dabf9495d4",
       "origin": "ai"
     },
+    "dataList[key=D1966].texts[#0].text": {
+      "pl": "W powietrzu stoi obca won. To musi być dział perfum.",
+      "kr_sha256": "f8219d34745d4bfab59e5d8b946d7ab6681b52b63458ac6a20859fb619960314",
+      "en_sha256": "a4fb20aee8df7983fd673d0818823a1033c6e24d3c77f011fe8f8120d6e8b8d9",
+      "origin": "ai"
+    },
     "dataList[key=D1967].texts[#0].text": {
       "pl": "W tej woni jest coś dziwnego i osobliwego. ... Coraz bardziej zapisuje się jak smród.",
       "kr_sha256": "3f54dd31e5e72cb5b9c2fdb934116e3ac419b57fea87daea93e6bc5a89e27ee6",
       "en_sha256": "7d88705878c367e5d64fa1c53d53da9bc42f9b3c17ac297dbe8cd6b8ab72cc5b",
+      "origin": "ai"
+    },
+    "dataList[key=D1968].texts[#0].text": {
+      "pl": "Nie pachnie niczym. Won musiała niemal całkiem wyparować z upływem czasu.",
+      "kr_sha256": "27ffa6a4861da4a036630db6daae5e991781e9e1261f16ba986f16b452b9bd76",
+      "en_sha256": "b214b1fc4b114a89148b1fd6ce00b30cc164101b63ae9f4289265a7de5f8b2c1",
       "origin": "ai"
     },
     "dataList[key=D1969].texts[#0].text": {
@@ -252,10 +660,34 @@
       "en_sha256": "6b108b8d32c3c21c8c2b7b228423dff1b9af1609b4c3d344b89f44cb59888bcc",
       "origin": "ai"
     },
+    "dataList[key=D1970].texts[#0].text": {
+      "pl": "Niemodne ubrania, może? Wrzucono je byle jak w kąt.",
+      "kr_sha256": "813c3bd8ef6ae34bca7c729dda18cc4c4e8c92eb1dc251ab365fe205e1b2998e",
+      "en_sha256": "e44d0c5866b7b39a7eb839128ef0dd84c96a169957a56678ee329b0d86888887",
+      "origin": "ai"
+    },
     "dataList[key=D1971].texts[#0].text": {
       "pl": "Ubrania nagromadzono bezładnie w kącie.",
       "kr_sha256": "1c7e965e183879c2f30ae0a980c79c70754f2a93e0753b221dee6d6520daca6d",
       "en_sha256": "ab1be629f15c72c95367a872715a1f6a5128054e7ae059e5f6fdc16a15c7a58e",
+      "origin": "ai"
+    },
+    "dataList[key=D1972].texts[#0].text": {
+      "pl": "Półka z czymś na ekspozycji.",
+      "kr_sha256": "e205ac235a73c0daa5b67cc633488738c5bc47c1e22d458efba0cfdd937ceade",
+      "en_sha256": "3a5ad69196e06a9e80c9c48115fd49b3b13dabf852df6e16c78b4a31f3082652",
+      "origin": "ai"
+    },
+    "dataList[key=D1973].texts[#0].text": {
+      "pl": "Szyld głosi „OSZAŁAMIAJĄCA WYPRZEDAŻ”.",
+      "kr_sha256": "bce8b43c10741586c1e26c7faff40200ab9b7b04fff2ecd4c085179f5c0d110c",
+      "en_sha256": "32903692f3a0612b125077fb5cec67ea74c28bb659d6deeebd260d8148c4e541",
+      "origin": "ai"
+    },
+    "dataList[key=D1974].texts[#0].text": {
+      "pl": "Jest napisane [Origami CollectioN ° 92, 1 of 5].",
+      "kr_sha256": "760779af1e32bb4f667f738be0cd0480bd57c63c64a5d263ca1f7015f8e30708",
+      "en_sha256": "99081868f95325840e919181bf5fae3b77482aa729a7bad0deb80cac5340ead7",
       "origin": "ai"
     },
     "dataList[key=D1975].texts[#0].text": {
