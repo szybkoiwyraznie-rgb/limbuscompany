@@ -1140,3 +1140,32 @@ spacja po `</i>`). **Patch v17:** 7 679 066 B, SHA-256
 `169438814192cff64d107d6dc7b776b528779fbeb06ffd0e5cb0745ef5a37410`;
 107 777/193 309 liści, 0 diagnostyki; Drive
 `1IIcvLUFOATdCAKIqWCZxw4mbWSNQ7F8r`; v16 w koszu. Testy `76/76`.
+
+## E-039 · 2026-11-29 · Wznowienie fali 4: RPGSystem parts_86 (13231–13370) — patch v18
+
+**parts_86:** `local/fala4/build_parts_86.py` — 137 seq (13231–13370;
+floor-1-b ciąg dalszy + floor-1-c1 Kromer). 1. run ✓ (137/137;
+set-equality + token + break + LEN parity). Typo-pass właściciela:
+17 poprawek (literówka „ucieśo”, orfany „na about”, styl: „nadano→
+przybrał”, „głosicie→mianujecie (zdemodowaną”, fem projektantki),
+„Jakże ma się→Jak się przed tym w ogóle”, „W powietrzu nad działem
+perfum”, „Moje rozkazy przyszły za późno”). Kanon: „Symboliczny” i
+„Cień” (the Symbolic/the Shadow — Le Rouge filozofia światów Grand
+Magasin Sisyphe), Mannequin EN 1:1, Złota Gałąź/Skóra/Żywica, chłonka
+(Lymph), Niemodne Ubranie Rouge, Kaki (Le Kaki), labelka, wybieg,
+Kromer 1:1, „Cue Kromer”→„Wchodzi Kromer”, Dante męski, buława,
+300 milionów ludzi, „*wzdycha*”.
+
+**Apply:** `fala4_apply --fams RPGSystem --partial` — 4326 liści /
+959 par; 1 TOKEN MISS (13346: KR „오리가미 컬렉션 N°92, 5 중에 1” — PL
+trzyma EN 1:1 „[Origami CollectioN ° 92, 1 of 5]”, nawiasy to literał
+wyświetlany — triage, nie blokuje). MANIFEST: **100 729/193 309**
+(human 11 934, ai 88 795). Testy `76/76`. Commity: builder+parts
+`ecceafc3`, apply `8d91aeb3`.
+
+**Patch v18:** 7 678 908 B, SHA-256
+`4308c31b7da86d8714a7399ebdf6f97c98ca85571561131f20fe4a40618f94a3`;
+2422 JSON (1884 zm.), 107 989/193 309 liści, 0 diagnostyki; Drive
+`1rwaUlVo2jWOB1MurGh8ha2hmdqSrO_Is`; v17 w koszu. RPGSystem stan:
+**684+137=821/6742**; missing 5921 od seq 13371 (rpg_work_g.txt do
+wygenerowania).

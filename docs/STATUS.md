@@ -91,7 +91,7 @@ interfejsu głównego, `197` mówców/tytułów/miejsc) oraz tymczasowy przekła
    - dać sygnał do rozpoczęcia tłumaczenia `AI-tymczasowe` (np. od **Fali 1**:
      `P01`–`P14` — rdzeń UI, ustawienia, tryby, samouczki i słownik bazowy walki,
      lub równolegle na kilku sesjach Arena według `docs/PLAN_TLUMACZENIA_AI.md`),
-   - przetestować w grze paczkę `LCB_PL_Polski_26917622.zip` v17 z Dysku
+   - przetestować w grze paczkę `LCB_PL_Polski_26917622.zip` v18 z Dysku
      Google (E-035 LC_PL4 + E-036 fala 4 + E-038b dymki bez cudzysłowów; poprawki
      Czytanek: v17 z nową serią Historie Grzeszników) i
      przekazywać kolejne zwrotki Tłumacza.
