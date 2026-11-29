@@ -27,7 +27,7 @@ Jest maska radości. Maska smutku. Maska gniewu.
 
 Jaką twarz przyoblec na tę audiencję u króla?''',
 "4470": "Zakładamy maskę radości.",
-"4471": "Wybierz, by zyskać zwiększoną Maks. Szybkość, odzyskiwanie Poczytalności dla wszystkich sojuszników oraz Uroczystą Gościnę na to Spotkanie.",
+"4471": "Wybierz, by zyskać zwiększoną Maks. Szybkość, uzdrowienie Poczytalności dla wszystkich oraz Uroczystą Gościnę na to Spotkanie.",
 "4472": '''Przykładasz maskę radości do twarzy.
 
 Pewność siebie, że zdołasz dokonać wszystkiego, owija cię od stóp do głów.
@@ -40,7 +40,7 @@ Niech ta walka przyniesie ulotną chwilę radości samotnemu królowi, który pa
 
 Tak Grzesznicy, w wyrazach nieskończonej radości, otwierają wstęp do tego wspaniałego bankietu.''',
 "4473": "Zakładamy maskę smutku.",
-"4474": "Wybierz, by zyskać Moc Starcia, odzyskiwanie Poczytalności dla wszystkich sojuszników oraz Uroczystą Gościnę na to Spotkanie.",
+"4474": "Wybierz, by zyskać Moc Starcia, uzdrowienie Poczytalności dla wszystkich oraz Uroczystą Gościnę na to Spotkanie.",
 "4475": '''Przykładasz maskę smutku do twarzy.
 
 Presja, opasująca wszystko dokoła, stopniowo cichnie.
@@ -53,7 +53,7 @@ Niech ta walka przyniesie ulotną chwilę pociechy samotnemu królowi, który pa
 
 Tak Grzesznicy, w wyrazach uroczystego smutku, otwierają wstęp do tego wspaniałego bankietu.''',
 "4476": "Zakładamy maskę gniewu.",
-"4477": "Wybierz, by zadać większe obrażenia, zyskać odzyskiwanie Poczytalności dla wszystkich sojuszników oraz Uroczystą Gościnę na to Spotkanie.",
+"4477": "Wybierz, by zadać większe obrażenia, uzdrowić Poczytalność wszystkich oraz Uroczystą Gościnę na to Spotkanie.",
 "4478": '''Przykładasz maskę gniewu do twarzy.
 
 Ciało lżejsze niż zwykle, a pięści zaciskają się z większą niż zwykle mocą.

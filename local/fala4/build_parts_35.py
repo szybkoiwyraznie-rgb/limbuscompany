@@ -249,7 +249,7 @@ Bez podjęcia jakiejkolwiek czynności oddalasz się od automatu.''',
 Zbliżają się, wykrzykując dziwnie zrytmizowane słowa.
 Wygląda na to, że chcą, byśmy zagrali w ruletkę. Co robimy?''',
 "3492": "Podejmujemy wyzwanie.",
-"3493": "Rodion odzyskuje Poczytalność. Testy z Przewagą Gniewu, Lenistwa i Smutku. Sukces leczy Poczytalność wszystkich sojuszników i daje podarunek E.G.O.",
+"3493": "Rodion odzyskuje Poczytalność. Test z Przewagą Gniewu, Lenistwa i Smutku. Sukces leczy Poczytalność wszystkich i daje podarunek E.G.O.",
 "3494": '''"Wiesz, to ja się tu błyszczę!"
 
 Rodya dźwięcznie ogłosiła, wysuwając się naprzód.

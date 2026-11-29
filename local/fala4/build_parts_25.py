@@ -111,7 +111,7 @@ RAW = {
 "2519": '''W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje trzeci efekt Pasywnego "Future":
 "Butterfly of Entangled Lives przywraca PŻ za każdym razem, gdy Krwawienie zostaje aktywowane na niej lub Grzesznikach"''',
 "2520": "[Wszyscy sojusznicy zyskują następujące pozytywne efekty na tę Sekcję]",
-"2521": "- Koniec tury: 4 sojuszników z najniższą Poczytalnością odzyskuje 4 Poczytalności (raz na turę; z pominięciem jednostek pod efektami uniemożliwiającymi odzyskiwanie Poczytalności)",
+"2521": "- Koniec tury: 4 sojuszników z najniższą Poczytalnością odzyskuje 4 Poczytalności (raz na turę; bez jednostek pod efektami blokującymi odzyskiwanie Poczytalności)",
 "2522": "- Początek tury: Zyskuje 1 Wzrost Poziomu Ataku za każdego pokonanego w tym Spotkaniu sojusznika (maks. 6)",
 "2523": "- Początek bitwy: Przy Pełnym Rezonansie Umiejętności wchodzące w skład łańcucha Pełnego Rezonansu zadają obrażenia +20%",
 }

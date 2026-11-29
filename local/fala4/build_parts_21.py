@@ -171,8 +171,8 @@ Błyskawicznie uciekliśmy z Jednostki Izolacyjnej.''',
 "2072": '''Gdy Grzesznik {0} wsunął ramię do maszyny, ta odpowiedziała piękną pieśnią.
 
 Po długim, zadumowym słuchaniu Nieznajomy z zadowoleniem skinął głową i wręczył {0} pozostały instrument.''',
-"2073": '''Opcja Prezentu Śpiewającej Maszyny 2 - w przypadku zdobycia Harmony Guitar''',
-"2074": '''Opcja Prezentu Śpiewającej Maszyny 2 - w przypadku zdobycia Self-playing Bass''',
+"2073": '''Opcja Prezentu Śpiewającej Maszyny 2 - Harmony Guitar''',
+"2074": '''Opcja Prezentu Śpiewającej Maszyny 2 - Self-playing Bass''',
 "2075": '''Kto pomoże temu żołnierzowi zaznać spokoju?''',
 "2076": '''Żołnierz przygnieciony przez gruz jęcza w agonii.
 

@@ -164,7 +164,7 @@ Puste oczodoły czaszki gapią się prosto w nas.
 'Oczywiście, nie jest to ta sama istota, która niegdyś rezydowała w L Corp.'
 
 'Bezdenna głębia kryje się w oczodołach jego oczu; przeszywa nas.\x27''',
-"3333": "Rozdanie podarków E.G.O przywracających Poczytalność od Jeden Grzech i Setki Dobrych Uczynków",
+"3333": "Podarki E.G.O od Jeden Grzech i Setki Dobrych Uczynków",
 "3334": 'Modlimy się przed "Jeden Grzech i Setki Dobrych Uczynków".',
 "3335": "Test z Przewagą Lenistwa i Smutku. Sukces daje podarunek E.G.O bez atrybutu.",
 "3336": 'Zagadujemy do "Jeden Grzech i Setki Dobrych Uczynków".',
@@ -181,7 +181,7 @@ Wydaje się zbyt wielka dla jednej osoby, lecz znowu nieprawdopodobnie mała dla
 'Eee, trumna...? Mam złe przeczucie. Chyba nie powinnyśmy jej dotykać, co?'
 
 'Byłoby bezpieczniej jej nie dotykać... ale może w środku jest coś, co mogłoby nam pomóc?''',
-"3338": "Odzysk PŻ, Poczytalności albo podarunek Cost",
+"3338": "PŻ, Poczytalność albo podarunek Cost",
 "3339": "Mówimy, by nie ruszać trumny i iść dalej.",
 "3340": '''Uroczyście złożyliśmy hołd trumnie za drzwiami, po czym odeszliśmy.
 

@@ -526,7 +526,7 @@ Sprzedawca mierzy nas wzrokiem od góry do dołu.
 "Bierzcie. Sądząc po tym, co nosicie, owinielibyście się w brudny papier pakowy, byle móc nazwać to ubraniem."
 
 Zebrałem ubrania, które sprzedawca Le Rouge rzucił bezceremonialnie.''',
-"2792": "Le Rouge Sala Odzieży Codziennej, 1. piętro",
+"2792": "Le Rouge Sala Odzieży Codziennej, 1F",
 "2793": '''"Ehehe~ No jasne! Pij, słyszysz?"
 
 {0}, z mocno zaciśniętymi oczami, wziął łyk sody...
