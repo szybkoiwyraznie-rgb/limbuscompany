@@ -1,0 +1,405 @@
+15331 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Hoh?! Hast thou traveled so long with this child and thought not to ask their name!? Pray, just <i>what</i> have you been calling this child thus far?!
+####
+15332 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+That's a bit insensitive, Dante. They're someone who'll be coming along with us on this journey—the least we could do is try to learn their name, even if it's only for a short while.
+####
+15333 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<The Brand Director... didn't tell us the kid's name...>
+####
+15334 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<U-uhm, what should I call this kid? Should we name them?>
+####
+15335 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Hmm... Why don't we ask them? Even children who are still learning how to speak sometimes know how to pronounce their own names.
+####
+15336 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... That is a reasonable conjecture.
+####
+15337 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Fuhu, hello there~
+####
+15338 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+We would like you to tell us your name.
+####
+15339 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Buu...
+####
+15340 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Pwuh...
+####
+15341 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Pwuh-Pwuhie...
+####
+15342 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Pwie...
+####
+15343 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Aha! What an adorable name you have~
+####
+15344 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I think their name is Pwie, Dante.
+####
+15345 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Oooh, what a whimsical name thou hast, young Pwie!
+####
+15346 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<Uhm... Are you sure that's their full name?>
+####
+15347 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Such narrow-mindedness! Expand the horizons of thy mind, Manager Esquire, for all names are noble and worthy of their breaths!
+####
+15348 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<Yeah, yeah... Thanks for the lecture.>
+####
+15349 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Ahem! I welcome thee with open arms into our adventuring party, young Pwie!
+####
+15350 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I must warn thee afore we are to proceed: the journey ahead shall be fraught with danger! Yet worry thee not—for no matter the hardship, I, Don Q—
+####
+15351 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... Wherefore is it that thou standest at such a distance, young Pwie?
+####
+15353 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<I think they're afraid...>
+####
+15354 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Afraid? Wherefore?
+####
+15355 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<... I think they're just wary of us in general.>
+####
+15356 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+But... from what I've been able to see from our brief journey from the second to the fourth floor, I think the people Pwie was most afraid of... are Meursault and me.
+####
+15357 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+*sigh* ... What pity! Verily, the madness of boredom spareth not even young Hong Lu in its merciless rampage, for he hath begun to converse with the very world outside the restroom...
+####
+15358 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I too, in search of excitement, had attempted to engage in a contest of staring with the wordless lady... Yet of all 10 bouts, I failed to seize even a single victory... Tedium is indeed a formidable adversary, for it confuseth the mind to make fellows out of the very air... Hmm hmm...
+####
+15359 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Ah, I wasn't saying hello to the air, Don Quixote! We have a new friend with us, see?
+####
+15360 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Would you kindly introduce us, Dante?
+####
+15361 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+A-ah, quite true. It appeareth that the little bairn is on our heels... Whoever might they be?
+####
+15362 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+They are someone we picked up on the second floor. Our current objective is to bring them to the fifth floor.
+####
+15363 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Ooooh... 'Tis as though we have walked through a portal into another world.
+####
+15364 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Hast thou any thoughts to share, young Pwie? Hie thee here, here! Ooooh... Hoooh...! What other wondrous curiosities await in this department store, I wonder?
+####
+15365 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Lean any closer, and you might end up eating the shoe, Don Quixote.
+####
+15366 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Ahem, 'tis but a close inspection, nothing more...
+####
+15367 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Were you telling him the truth?
+####
+15368 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Voice...
+####
+15369 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<color=#ebcaa2>Oh yes, I am a Voice. Perfect and complete, unlike you.</color>
+####
+15370 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<color=#ebcaa2>The Rouges seem to have high hopes for you, but... I don't know.</color>
+####
+15371 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<color=#ebcaa2>I'm afraid you're way too tiny to hold up this crumbling department store. Even the Golden Bough's barely keeping it standing.</color>
+####
+15372 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<color=#ebcaa2>Raise it well, ma puce.</color>
+####
+15373 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<color=#ebcaa2>Though I doubt that little thing could change how this ends.</color>
+####
+15374 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... So, according to Miss Jeanne... the Golden Bough is the last thing holding the Grand Magasin together.
+####
+15375 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Then... what would happen to this place if we removed it?
+####
+15376 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Hm... Verily, the "resin" sealing the fissures would disappear... whereupon the collapse of the department store would surely follow...
+####
+15377 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Hoh... Would not the liberation of incarcerated N Corp. residents be within reach, then?! 'Twould be a most fortuitous outcome!
+####
+15378 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... I dunno. But... I want it to be true.
+####
+15379 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<color=#ebcaa2>Surprisingly enough, that little thing is telling the truth.</color>
+####
+15380 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<color=#ebcaa2>Ever since it was born, the great cycle that had once disappeared from the Grand Magasin... has returned.</color>
+####
+15381 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<color=#ebcaa2>I suppose B1 will be filled with shells again. Shells housing soft, supple beings.</color>
+####
+15382 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Ooh... this be the voice of young Meursault's lover, Lady Jeanne?
+####
+15383 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<color=#ebcaa2>Fuhu, that's me. Ex-lover, to clarify. Hey, ma puce... I don't always have to be your ex-something, if you ever change your mind.</color>
+####
+15384 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<color=#ebcaa2>After all, we haven't had real <i>closure</i> yet, hm?</color>
+####
+15385 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Ah... It's all... fading away...
+####
+15386 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+When I wake... I'll see the... blue skies... again...
+####
+15388 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+What a disgrace you are, Four-legs. You were entrusted with but one duty—one—the shop's cleanliness. Yet I see that you've failed spectacularly at that simple task.
+####
+15390 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I have indeed failed you, honorable One-leg. I couldn't carry out that simple duty on account of my stupidity and idleness.
+####
+15391 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+There is a reason you are made to drag those unsightly legs with you, Four-legs. Remind yourself of that with every step you take.
+####
+15392 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... I understand, One-leg. My deepest apologies.
+####
+15393 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Forgive that shameful display, dear customer. Lowly though I am, I will now attend to you instead. ... Should you tolerate my vulgar presence, of course.
+####
+15394 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+From the— You're from downstairs...? Then might you be the customers everyone is whispering about...? The customers who are unbound to the floors...?
+####
+15395 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Mm. We can travel between floors without restriction.
+####
+15396 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I... see. The rumors were true. Only rumors are allowed to travel between each floor of this department store, so we never know whether they're true or false.
+####
+15397 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Then... could you confirm the veracity of another rumor for me?
+####
+15398 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Hm, what rumor would that be?
+####
+15399 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+It used to be that the customers of the Grand Magasin who collapsed could rise again on the lower floors. However many times they collapsed, they could begin anew from the very start.
+####
+15400 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Yet ever since the day the cracks formed on the walls... I hear that collapsed customers no longer rise—not just here, but on the lower floors, too.
+####
+15401 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Is there any... grain of truth to that?
+####
+15402 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+It is true. Revival is no longer possible here.
+####
+15403 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... Not true.
+####
+15404 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Is... is all well? That one-legged woman seemed to be bullying thee quite harshly.
+####
+15405 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+In the sartorial arts, a shoe is an article of clothing wrought to meet the ground and spare the body from the impurities of dirt. The fewer the feet that touch the ground, the nobler the being—and the more exalted the purpose of the lone shoe.
+####
+15406 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+As our names suggest, lowly Four-legs like myself walk the earth with too many appendages...
+####
+15407 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+The universal aspiration of the Footwear Hall employees is to ascend into a higher state of being—"One-leg," whose sheer existence is balanced proudly upon a single leg.
+####
+15408 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+W-well... If thou sayest so... Then what must one do to become a... "One-leg"?
+####
+15409 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Craft shoes with tireless devotion. Sell them in faithfulness. Discipline the body so that fewer and fewer feet may tread upon the ground. Perseverance and persistence shall be our salvation—
+####
+15410 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+You must all be quite new to this floor, if you're still asking questions like that.
+####
+15411 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Yes, we are. We came up from the floors below.
+####
+15412 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<Pwie...?>
+####
+15413 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+You <i>can</i> get up again. No one wantsta... just lie on a cold floor in the end.
+####
+15414 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+You can wake up again... after you collapse.
+####
+15415 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+It almost came off as a stubborn child's insistence, but...
+####
+15416 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... there was a nameless confidence in Pwie's voice, as though they were certain that it would come true.
+####
+15417 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Ah... Then... will I awaken again on B1, as we always have...?
+####
+15419 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I've always had so much admiration for the One-legs... and their magnificent stance as they pushed themselves against the earth with but the strength of a single leg, the whole of their existence concentrated upon a singular point. But it was always out of my reach, no matter how hard I labored.
+####
+15420 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Then... I want to start from the beginning again.
+####
+15421 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Your voice feels... terrifying and uncanny, unlike the Voice that speaks to me. But... you must be someone strong and prestigious...
+####
+15422 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... So collapse me, won't you? So I can start anew, from the beginning...
+####
+15423 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Why do they revere you just 'cuz you have fewer legs?
+####
+15424 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+That wasn't a very nice thing to say.
+####
+15425 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+You might want to apologize to Pwie.
+####
+15426 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Hong Lu's mouth straightened into a thin line, the cheerful smile that so often graced his lips gone without a trace. The One-leg's tirade seemed to have genuinely offended him.
+####
+15427 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I'm... foul and... revolting...?
+####
+15428 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... Yes, you are. I barely stopped myself from retching the moment I saw you, you disgusting little vermin.
+####
+15429 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I dunno.
+####
+15430 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+The lady downstairs, she... was happy to see me. Praised me.
+####
+15431 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+And you... think I'm disgusting. Hating me from the moment we met.
+####
+15432 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+But... I'm still me. Same me as I was downstairs. Why am I different to you?
+####
+15433 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Because only a One-leg such as myself can achieve the magnificent stance where I push myself against the earth with but the strength of a single leg.
+####
+15434 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+You really are an infuriating little thing, aren't you? Question after question about things that are <i>so</i> obvious...
+####
+15435 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+But fine, I'll grace you with the truth. The only reason anyone would ever be glad to see you is that they're the Rouges—a rotten and avaricious sort.
+####
+15436 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+You know what? Why am I even subjecting myself to this useless drivel? I'll shut that impudent mouth for good.
+####
+15437 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+We gave you a chance to say nice things, but... I don't think you're going to take it at this point.
+####
+15438 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Pwie lifted a leg off the ground and stared at One-leg.
+####
+15439 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I have two legs. But I'm standing on one leg.
+####
+15440 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+That's... that's not magnificent. Imperfect.
+####
+15441 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Standing on one leg's... uncomfy.
+####
+15442 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+She doesn't know what to say—you must've hit a nerve, Pwie.
+####
+15443 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+The number of our legs is a symbol of divine providence in the Footwear Hall, and a natural law by which we have abided since time immemorial.
+####
+15444 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Don't you dare meddle with our tradition, you foul, revolting Rouge-spawn. Same goes for you as well, strangers.
+####
+15445 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... A foolish, ignorant death... Perfectly befitting a Four-legs.
+####
+15446 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+It never understood the natural order that governs the Footwear Hall. The cycle in which the sole purpose of the Four-legs' base existence is to elevate us One-legs to be revered.
+####
+15447 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Hm? Did you see any shoes that you find to your liking?
+####
+15448 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Shoe...
+####
+15449 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Hoh...!
+####
+15450 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Fie... Only now did I notice! Young Pwie, how is it that thou wearest not a shoe?!
+####
+15451 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+To walk this earth bare of feet cannot be a pleasant experience, young Pwie... Is it not rough on thy skin...? And cold...?
+####
+15452 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<Should we get them one...?>
+####
+15453 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+We can purchase you a pair of shoes, if there is something you like.
+####
+15454 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... I don't like any of these. And I'm hungry.
+####
+15455 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+But... Shoes are nice. I want one...
+####
+15456 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<Hmm, maybe we should try taking them to a non-Noir shop...>
+####
+15457 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<Let's head down. I think the Rouges had a shop down there as well.
+####
+15458 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Pwie considered Hong Lu's suggestion for a bit, cocking their head to the side... then raised a hand.
+####
+15459 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+It wasn't long before they raised both of their hands...
+####
+15460 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... and having thought of a third—and possibly, a fourth, and a fifth too—question, began impatiently flapping their hands in the air.
+####
+15461 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Mm, not very handy. Need more hands, maybe.
+####
+15462 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+You only need to lift one hand, once. Any follow-up questions can be posed by subsequently raising your arm after the first query has been answered.
+####
+15464 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Good idea. I think.
+####
+15465 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Another thing: If you have a question for me, it is unnecessary to raise your hand. When your question happens to be a troublesome sort, I will inform you directly.
+####
+15466 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Pwie nodded... then, their attention arrested by yet another curiosity, tottered toward the display cabinet Don Quixote was observing.
+####
+15467 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Young Pwie, though our foe was in the wrong, for she hath spewed such venomous and unjust tirade against thee...
+####
+15468 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+When people say that things are awkward, they mean that they're uncomfortable. Though we naturally want things to be relaxed and comfortable, some people want to achieve that peace without talking things through.
+####
+15469 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Those people tend to try to get there by forcing misunderstandings or by fighting the source of awkwardness to physically remove them.
+####
+15470 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Oh... I don't like that.
+####
