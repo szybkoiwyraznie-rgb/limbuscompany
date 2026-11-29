@@ -1398,3 +1398,37 @@ Nowy kanon: Dwie Nogi (Two-legs), Kapelan (Chaplain), Strażnik
 (Porters), Nawóz Doświadczeń (Experience Fertilizer), Rouge'owie/
 Noiry/Néanty l.mn., Kaki l.mn. EN 1:1, „ma puce” EN 1:1, Buffet EN 1:1,
 „dress code” 1:1, rib eye EN 1:1.
+
+## E-067…E-069 · 2026-11-29 · Fala 4 ciąg dalszy: RPGSystem parts_114…116 (17151–17570) — patch v25
+
+Trzy chunki w jednej turze (416 seq, 138/138/140; dup 1/0/1):
+- **parts_114** (17151–17290, 138): B1 domy/mięso (zsyp — dust chute,
+  „Herr Gregor”, vendinginformator), definicja Mięsnej Sody,
+  Rouge'owie vs Noiry (portfel), **Rozmyślania Zdobyczy** (Ruminations
+  of the Prey), Liquidacja ukrywana przed Grzesznikami („Frau Faust”/
+  „Herr Gregor” 1:1), **Hala Skór** (Leather Hall), Sous Chef i jej tic
+  „słyszycie?” (you hear?), Złoty Kokon w magazynie mięsa Boucher;
+  17288 trailing space EN (bez łamu).
+- **parts_115** (17291–17430, 138): Sous Chef negocjuje, filozofia
+  Boucher („kokony oszukują język”), **Shore EN 1:1** (Targ Rybny,
+  larwy wracające do morza), ocalała larwa, Meursault „Nie kłamię”,
+  **geneza Wriggleya** („Wrigglewriggle…” → „Wriggly” → „Wriggley”);
+  17325 spacja wiodąca EN, 17387 trailing space EN.
+- **parts_116** (17431–17570, 140): imię Wriggley; Jeanne #ebcaa2
+  („przybijać dalej”, matka Meursaulta); Faust↔Dante („odrobiła wagę
+  Faust”); B2 eskalatory (Pwie wybiera „jak Wriggleya”); zbiornik
+  wodny (mielenie stworzeń, „Śmierć to koniec?”), zakopany statek
+  (plaża U Corp.), Sous Chef skatowana → **Złota Skóra Sous Chef**;
+  17530 łam EN, 17519 brakujący zamykający „>” w RAW (edit pre-run).
+
+**Patch v25:** 7 690 868 B, SHA-256
+`a423226351fbd7e9428e95e264c29c353a653d336860b81ad7bee70102605867`;
+2422 JSON (1887 zm.), **112 857/193 309 liści**, 0 diagnostyki;
+Drive `1JkO58T3_7sx8lHZlP7ATt6hjuUzgIZzH`; v24 w koszu.
+
+RPGSystem: **4805/6742** (missing 1937, od 17571; zrzut
+`rpg_work_ak.txt` do wygenerowania). Nowy kanon: Rozmyślania Zdobyczy
+(Ruminations of the Prey), Hala Skór (Leather Hall), zsyp (dust chute),
+Frau Faust/Herr Gregor EN 1:1, „słyszycie?” (you hear?), Sous Chef
+EN 1:1, Shore/Targ Rybny, larwa (f), „dotykasz, kupujesz”, Złota
+Skóra Sous Chef, plaża U Corp. EN 1:1.
