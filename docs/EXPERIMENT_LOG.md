@@ -1061,3 +1061,43 @@ Drive `1MwKTmqAXlVt5wkMsok6BlZ92OP7pdcvE`; v7 w koszu. **Czytanki
 v12:** 99 plików MD, 2 571 864 B, SHA-256
 `59622a0f541fa212dbecd71140b2edbeab3b2224147aed88d997ef9df0547324`;
 Drive `1_hR7QKViW0vzBv4OychJgLUsClpBkHX5`; v11 w koszu. Testy `76/76`.
+
+## E-037 · 2026-11-29 · Nowa seria Czytanek: Historie Grzeszników (ID Stories) + rebuild 5 serii PL (patch v15, LC_PL4) — Czytanki v17
+
+**Nowa seria** — Historie Tożsamości jako dialog w układzie fabuły
+(zgłoszenie właściciela: „plik .md do czytania Historii Grzeszników,
+format dialogów jak w istniejących Canto”):
+- `tools/build_idstories.py` — builder serii `historie_ID`; dane
+  `StoryData/{pl,en,kr}/P*.json` (186 plików = 155 historii + numery
+  wariantów), przypisanie Grzesznika przez sekcję `identity` z
+  `wiedza/indeks_fabuly.json`; tytuł nagłówka z
+  `StoryTheaterPersonality` („tytuł historii” — nazwa Identity);
+  `render_scene` z `build_reading.py` (format Canto: **Mówiący**
+  (*tytuł*): wypowiedź, narrator kursywą, `PL | EN` przy fallbacku);
+- `czytanki/historie_ID_PL/` — **13 plików**: `00_spis` + 12 Grzeszników
+  (kwestie/historie/EN-fallback: YiSang 16/873/11, Faust 15/821/11,
+  DQ 15/1111/12, Ryōshū 15/987/11, Meursault 14/749/11,
+  HongLu 16/1115/13, Heathcliff 17/1107/13, Ishmael 15/854/12,
+  Rodion 16/1332/12, Sinclair 16/913/12, Outis 15/983/12,
+  Gregor 16/1150/13). Commitowane: tylko `historie_ID_PL` + EN snapshot
+  pozostaje poza gitem zgodnie z konwencją snapshotów.
+
+**Rebuild 5 serii PL** z odświeżonego `local/cz_snapshot` (po E-035
+LC_PL4 + E-036 apply fala4 — wszystkie buildery zawsze z argumentami,
+default-args tworzy EN): `build_reading|build_profiles|build_ego|
+build_meta --lang pl` + `build_idstories --lang pl`. Delta: 12×
+`plik_ID_PL` (karty tożsamości + głosy z LC_PL4), `plik_META_PL/02_
+notatki_dantego` + `05_piosenki` (E-036); `fabula_PL`, `plik_EGO_PL`,
+`deployment_PL` bez zmian.
+
+**Czytanki v17:** `dist/LCB_Czytanki_PL_2026-11-29_v17.zip` = **112
+plików MD** (99 + 13 historii_ID), 3 029 517 B, SHA-256
+`f3a3fa6aed37f12d00f4cb3e6c2e115bcdf3c0bb24e3cddf8c262c2fc4213891`;
+Drive `10K-Xp3kVbjT0974kknkRpW2BtLxWlSDs`; v16 w koszu.
+
+**Patch v15:** `dist/LCB_PL_Polski_26917622.zip` = 7 679 188 B, SHA-256
+`f82c7d13100d06db60be4d33af6f02637fe1102367e7de48a225dd6aeef85146`;
+2424 JSON (1884 zmodyfikowanych), **107 777/193 309 liści**, 0 znaczników
+diagnostycznych — zawiera E-035 (LC_PL4: karty tożsamości + notatki
+Dantego) i E-036 (Announcer + BgmLyrics + RPGSystem 12526–13230);
+Drive `1QjWjeRAb3ImSqmZkTqHP8Q3sjC816J_f`; v14 w koszu. Testy `76/76`.

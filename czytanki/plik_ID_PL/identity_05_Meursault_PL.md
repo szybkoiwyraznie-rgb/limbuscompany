@@ -118,27 +118,27 @@ Na początku walki przy HP poniżej 50% zyskuje 1 Ochrony
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Meursault. Proszę tak właśnie mnie nazywać, Kierowniku.
-- **Poranne pozdrowienie:** Regulamin firmy stanowi, że pracownicy wstają o wyznaczonych godzinach. Wygląda na to, że większość Grzeszników nie zdaje sobie z tego sprawy — tak jak i Kierownik.
-- **Południowe pozdrowienie:** Jeśli Kierownik pyta, jak zamierzam spędzić popołudnie… Żadne przepisy tego nie określają.
-- **Wieczorne pozdrowienie:** Gdybym jednak miał porównać pory dnia, przedkładam dzień nad noc. Ciemność zasłania widok, a to, co trudno zobaczyć, trudno też zrozumieć.
-- **Rozmowa #1:** Czy ma Kierownik do mnie jakąś sprawę? Jeśli istnieje konkretny powód, proszę go jasno przedstawić.
-- **Rozmowa #2:** Ludzie radzą mi częściej się uśmiechać. Czy Kierownik również tego sobie życzy?
-- **Rozmowa #3:** …Kierownik nieustannie ze mną rozmawia. Czy przepisy nakazują tak postępować?
-- **Bezczynność:** Będę czekać tutaj do powrotu Kierownika.
-- **Wysłanie:** Tak, jeśli tego chce Kierownik.
-- **Wejście na etap:** Jeśli tak mówią przepisy.
-- **Podgląd w bitwie:** Czy jest jakiś problem, Kierowniku?
-- **Rozpoczęcie ataku:** Wykonuję rozkaz zgodnie z przepisami.
-- **Pochwianie wroga:** Wyczekuję kolejnego rozkazu.
-- **Pochwianie:** Uch!
-- **Zabójstwo wroga:** Zgodnie z przepisami.
-- **Śmierć sojusznika:** Proszę uporać się z tym zgodnie z przepisami.
-- **Test zdany:** Udało mi się.
-- **Test niezdany:** Nie udało mi się.
-- **Okrzyk zwycięstwa:** Wykonałem po prostu rozkazy.
-- **Spełnienie dodatkowych warunków:** To, co należało uczynić; pochwały są zbyteczne.
-- **Jęk przegranej:** Proszę przemyśleć strategię na nowo.
+- **Pozyskanie Tożsamości:** Meursault. Proszę tak się do mnie zwracać, Kierowniku.
+- **Poranne powitanie:** Wstawanie o wyznaczonej godzinie zapisano w regulaminie firmy. Większość Grzeszników, w tym Kierownik, najwyraźniej o tym nie wie.
+- **Popołudniowe powitanie:** Jeśli pyta pan, co robię w porze obiadowej… Regulamin nie określa, co należy wtedy robić.
+- **Wieczorne powitanie:** Gdybym miał koniecznie oceniać, wolę dzień od nocy. Im mniej widać, tym trudniej cokolwiek zrozumieć.
+- **Rozmowa 1:** Ma pan do mnie jakąś sprawę, Kierowniku? Jeśli zachodzi powód do przypisania mi winy, proszę go jasno wskazać.
+- **Rozmowa 2:** Wszyscy mówią mi, żebym na co dzień się uśmiechał. Kierownik również tego oczekuje?
+- **Rozmowa 3:** …Ciągle pan do mnie zagaduje. Czy tak stanowią pańskie przepisy?
+- **Bezczynność:** Zaczekam, aż pan wróci.
+- **Wybór do składu:** Tak, jeśli pan sobie życzy.
+- **Wejście na etap:** Jeśli tak stanowią przepisy. Wykonam.
+- **Wybór w walce:** Coś nie tak, Kierowniku?
+- **Rozpoczęcie ataku:** Zgodnie z przepisami. Wykonuję.
+- **Przełamanie wroga:** Proszę o kolejną decyzję.
+- **Przełamanie:** Ugh!
+- **Pokonanie wroga:** Zgodnie z przepisami.
+- **Śmierć sojusznika:** Proszę postąpić zgodnie z przepisami.
+- **Udana próba:** Udało się.
+- **Nieudana próba:** Nie udało się.
+- **Zwycięstwo:** Wykonałem jedynie rozkaz.
+- **Zwycięstwo EX CLEAR:** Pochwała za wykonanie należytej pracy jest zbędna.
+- **Porażka:** Proszę ponownie przemyśleć strategię.
 
 ### 00 Południowe Stowarzyszenie Liu Sekcja 6 — Meursault
 
@@ -229,30 +229,30 @@ Przy trafieniu nakłada 1 Podpalenia na losowego wroga. (maks. 4 razy)
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Jeśli potrzebujesz ognia, dostarczę go.
-- **Poranne pozdrowienie:** Otworzyłem oczy, bo nadszedł czas wstania. Nie ma potrzeby zdumiewać się, jak wcześnie wstaję.
-- **Południowe pozdrowienie:** W wolnym czasie pomagam innym w ich treningu. Początkowo robiłem to tylko dla jednej osoby, ale z czasem stało się to rutyną.
-- **Wieczorne pozdrowienie:** Mogę rozjaśnić twoje otoczenie, jeśli nie lubisz ciemności. Mój ogień jest najjaśniejszy w Sekcji 6.
-- **Rozmowa #1:** Jeśli sprawy nie idą dobrze… zaczyna się od uważnego zbadania problemu.
-- **Rozmowa #2:** Inni często oceniają moją rzadkość słowa jako duszącą. Ponieważ nie jest to czynnik negatywny, nie przykładam aktywnych starań, by to zmienić.
-- **Rozmowa #3:** Przybyłem tu i spotkałem cię, bo nadszedł czas… Podobnie Złotą Gałąź znajdziemy, gdy nadejdzie właściwa pora.
-- **Rozmowa po Uptie #1:** Sądząc po dotychczasowym doświadczeniu kierowniczym, ktoś o twoim formacie powinien z łatwością stworzyć płomień. Jeśli chcesz…
-- **Rozmowa po Uptie #2:** Nie pozwól, by utrata pamięci zbyt cię rozpraszała. Jestem pewien, że moment odzyskania nadejdzie naturalnie.
-- **Bezczynność:** Możesz mnie zostawić, jeśli jesteś gdzieś pilnie potrzebny.
-- **Uptie:** Będę dążyć, by stać się ostrzejszym płomieniem.
-- **Wysłanie:** Jeśli ognia pragniesz.
-- **Wejście na etap:** Jeśli potrzebujesz tego mojego ognia.
-- **Podgląd w bitwie:** Nie posuwa się dobrze?
-- **Rozpoczęcie ataku:** Podążaj za moim ogniem.
-- **Pochwianie wroga:** Zdaje się, poszło dobrze.
-- **Pochwianie:** Nkh!
-- **Zabójstwo wroga:** Naturalny rezultat.
-- **Śmierć sojusznika:** Gdyby tylko ogień był intensywniejszy…
-- **Test zdany:** Rozświetliłem ścieżkę, jak wymagano.
-- **Test niezdany:** Ognie są podatne na nagłe porywy.
-- **Okrzyk zwycięstwa:** Udało mi się zobaczyć, gdzie uderzyć.
-- **Spełnienie dodatkowych warunków:** Tak, spodobał mi się ogień, który udało mi się teraz wzniecić.
-- **Jęk przegranej:** W porządku. Pojąłem problem.
+- **Pozyskanie Tożsamości:** Jeśli potrzebny jest ogień, rozpalę go.
+- **Poranne powitanie:** Oczy otworzyły mi się po prostu, bo przyszła pora. Nie ma powodu podziwiać godziny, o której wstaję.
+- **Popołudniowe powitanie:** W wolnym czasie pomagam innym w treningu. Na początku jednej osobie, a niepostrzeżenie stało się to codziennym obowiązkiem.
+- **Wieczorne powitanie:** Jeśli nie lubi pan ciemności, mogę rozjaśnić otoczenie. Mój płomień jest najjaśniejszy w Sekcji 6.
+- **Rozmowa 1:** Jeśli coś idzie nie tak… wystarczy spokojnie przyjrzeć się splątanemu miejscu.
+- **Rozmowa 2:** Często słyszę, że moje milczenie przytłacza. Nie jest to czynnik negatywny, więc nie podejmuję starań, by to zmienić.
+- **Rozmowa 3:** Przyszła pora, więc tu trafiłem i spotkałem Kierownika… Gdy przyjdzie pora, znajdziemy też Złotą Gałąź.
+- **Rozmowa po synchronizacji 1:** Sądząc po dotychczasowym doświadczeniu w kierowaniu, ktoś pańskiego pokroju bez trudu rozpali płomień. Jeśli pan sobie życzy…
+- **Rozmowa po synchronizacji 2:** Proszę nie rozpamiętywać utraty pamięci. Kierownik odnajdzie ją w naturalnym momencie.
+- **Bezczynność:** Jeśli wypadło coś pilnego, może pan odejść.
+- **Synchronizacja:** Dołożę starań, by mój płomień był jeszcze silniejszy.
+- **Wybór do składu:** Jeśli potrzebny ogień.
+- **Wejście na etap:** Jeśli ten płomień jest panu potrzebny.
+- **Wybór w walce:** Coś idzie nie tak?
+- **Rozpoczęcie ataku:** Proszę iść za moim ogniem.
+- **Przełamanie wroga:** Wygląda na to, że poszło dobrze.
+- **Przełamanie:** Nkh!
+- **Pokonanie wroga:** Rzecz naturalna.
+- **Śmierć sojusznika:** Gdyby płomień był silniejszy…
+- **Udana próba:** Oświetlam jedynie drogę.
+- **Nieudana próba:** I płomień czasem się chwieje.
+- **Zwycięstwo:** Punkty uderzenia były wyraźnie widoczne.
+- **Zwycięstwo EX CLEAR:** Tak, ten płomień również mnie zadowolił.
+- **Porażka:** Nic się nie stało. Problem został zidentyfikowany.
 
 ### 000 W Corp. L2 Agentka Oczyszczania — Meursault
 
@@ -358,30 +358,30 @@ po przegranej w Starciu, zyskuje +1 Licznik Ładowania. (do 6 razy, liczone niez
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Powiedz mi swój cel, a odprowadzę cię tam.
-- **Poranne pozdrowienie:** Wiele rzeczy przerasta moje pojmowanie, a jedną z nich są spóźnienia do pracy. Uważam, że punktualne przybycie jest podstawowym wymogiem dla pracownika.
-- **Południowe pozdrowienie:** Często wystawiam się na światło słoneczne o tej porze. Może to wynikać z tego, że natura mojego zajęcia uniemożliwiała mi częste jego oglądanie.
-- **Wieczorne pozdrowienie:** Niewielu ludzi lubi ze mną rozmawiać. To czyniłoby z ciebie osobnika osobliwego, Kierowniku.
-- **Rozmowa #1:** Znam się na trupach. Znajomość nie gwarantuje jednak przyjemności.
-- **Rozmowa #2:** Don Quixote mówi, że jest dumna z dołączenia do W Corp. Znalazłem to dość ciekawym.
-- **Rozmowa #3:** Jeśli kiedykolwiek pojedziesz pociągiem WARP, możesz mi dać znać, Kierowniku. Osobiście zbiorę twe części.
-- **Rozmowa po Uptie #1:** Jeśli współczucie innym jest rzeczywiście aż tak ważne… powinny były zawrzeć to w wytycznych spółki.
-- **Rozmowa po Uptie #2:** W Corp. widziało wyjątkowo dużo odejść. Odchodzący pracownicy mieli zawsze obfite ilości łez i śliny na twarzach. Nie przykładam aktywnych starań, by pojąć ich zachowanie.
-- **Bezczynność:** Pilnuj, by wrócić na czas.
-- **Uptie:** Awansowanie… Do tego przywykłem.
-- **Wysłanie:** Zrozumiano. Zaprowadzę cię do celu.
-- **Wejście na etap:** Ku naszemu celowi.
-- **Podgląd w bitwie:** Jesteś z pewnością osobliwym osobnikiem.
+- **Pozyskanie Tożsamości:** Jeśli poda pan cel podróży, zaprowadzę pana.
+- **Poranne powitanie:** Wielu rzeczy nie rozumiem, a jedną z nich są ludzie, którzy się spóźniają. Uważam punktualność za podstawowy wymóg firmy.
+- **Popołudniowe powitanie:** O tej porze zwykle wystawiam się na słońce. Możliwe, że to dlatego, iż widywanie słońca o dowolnej porze jest dla mnie czymś obcym.
+- **Wieczorne powitanie:** Niewielu lubi ze mną rozmawiać. Skoro Kierownik do nich nie należy, musi być osobliwym człowiekiem.
+- **Rozmowa 1:** Jestem przyzwyczajony do widoku zwłok. Nie znaczy to, że jest on przyjemny.
+- **Rozmowa 2:** Don Quixote mówi, że jest dumna z zatrudnienia w W Corp. Uznałem to za nieco zaskakujące.
+- **Rozmowa 3:** Jeśli zamierza pan jechać pociągiem Warp, proszę uprzedzić. Zbiorę pańskie szczątki.
+- **Rozmowa po synchronizacji 1:** Gdyby współodczuwanie z innymi było tak istotne… zapisano by je w regulaminie firmy.
+- **Rozmowa po synchronizacji 2:** Z W Corp. odchodziło wyjątkowo wielu pracowników. Na koniec zawsze byli umazani łzami i śliną. Nie próbowałem tego zrozumieć.
+- **Bezczynność:** Proszę tylko wrócić na czas.
+- **Synchronizacja:** Awans… Do tego jestem przyzwyczajony.
+- **Wybór do składu:** Tak. Kierunek: cel podróży.
+- **Wejście na etap:** Aby dotrzeć do celu.
+- **Wybór w walce:** Wciąż jest pan osobliwym człowiekiem.
 - **Rozpoczęcie ataku:** Usuwam przeszkody.
-- **Pochwianie wroga:** Nie jestem specjalnie rozbawiony.
-- **Pochwianie:** Hmpfh!
-- **Zabójstwo wroga:** Nie będę musiał zbierać tych szczątków.
-- **Śmierć sojusznika:** Zbiorę ich szczątki później.
-- **Test zdany:** Jedynie trzymałem się procedur.
-- **Test niezdany:** Tego nie było w procedurach.
-- **Okrzyk zwycięstwa:** Trupy tutaj są trwalsze niż te, z którymi pracuję.
-- **Spełnienie dodatkowych warunków:** Wszystkie zostały pocięte na odpowiednie kawałki.
-- **Jęk przegranej:** To konieczny krok ku zaznajomieniu.
+- **Przełamanie wroga:** Niezbyt przyjemne.
+- **Przełamanie:** Hmpf!
+- **Pokonanie wroga:** Tych nie trzeba będzie zbierać.
+- **Śmierć sojusznika:** Szczątki zbiorę później.
+- **Udana próba:** Postąpiłem jedynie zgodnie z procedurą.
+- **Nieudana próba:** Tego nie było w procedurach.
+- **Zwycięstwo:** Tutejsze zwłoki są twardsze.
+- **Zwycięstwo EX CLEAR:** Wszyscy zostali pocięci na odpowiednie kawałki.
+- **Porażka:** To jedynie etap przyzwyczajania się.
 
 ### 000 N Corp. Wielki Młot — Meursault
 
@@ -475,30 +475,30 @@ Na początku walki przy HP poniżej 50% usuwa 1 negatywny efekt i zyskuje 1 Fana
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Oto młot Tej, Której Ściska.
-- **Poranne pozdrowienie:** Porę dojrzałą uważam, by kazać ciału. Sugeruję, byś także wziął udział w zebraniu, by wspomóc oczyszczenie swego umysłu.
-- **Południowe pozdrowienie:** Nie przewidziałem spotkania z tobą o tej porze. Jeśli masz jakieś troski dotyczące twej pracy, nie wahaj się mnie poinformować.
-- **Wieczorne pozdrowienie:** Sugeruję wcześniejsze udanie się na spoczynek, byś mógł zachować swoje siły. Co do mnie… jest sprawa, która wymaga, bym był ściskany.
-- **Rozmowa #1:** Najwyższym honorem jest wspierać Tę, Którą Ściska. Wciąż nie zapomniałem momentu, w którym zostałem na to mianowany.
-- **Rozmowa #2:** Więc ciekawi cię ten gwóźdź. Ten służy do wyrobu puszkowanych doznań Korp. N. Co do jego użycia… Najlepiej będzie, jeśli zobaczysz, gdzie jest używany, sam.
-- **Rozmowa #3:** Tę maskę wkazała mi Ta, Która Ściska. Ta, którą nosiłem w przeszłości, nie mogła już ukryć rur niosących płyn życia.
-- **Rozmowa po Uptie #1:** …Zdaje się, że jest ktoś, kto od niedawna trzyma uwagę Tej, Której Ściska. Chodzi o coś związanego z potencjałem, by służyć jako Gwóźdź. Chciałbym wiedzieć, jak wyznaczasz, kogo mianować. Proszę, podziel się swoją mądrością.
-- **Rozmowa po Uptie #2:** Jestem jedynie Młotem, służącym pojedynczemu Gwoździowi. Choć Ta, Która Ściska nalega, bym uczył tamtego ucznia, ziarna o obliczu Gwoździa… Nie. Skoro Ta, Która Ściska rozkazuje, to ja mam iść za tym.
-- **Bezczynność:** Młot zawsze czeka na miejscu, gotów być ściskanym.
-- **Uptie:** Choć uważam się za zawsze zbyt nędznego, by zasługiwać na takie uznanie, przyjmę, jeśli nalegasz.
-- **Wysłanie:** Jestem tu.
-- **Wejście na etap:** Oni nie spoczną pod ziemią.
-- **Podgląd w bitwie:** Słucham twoich słów.
-- **Rozpoczęcie ataku:** Będziesz żałować.
-- **Pochwianie wroga:** Bezwartościowy opór.
-- **Pochwianie:** Taka słaba wiara.
-- **Zabójstwo wroga:** Heretyk został oczyszczony.
-- **Śmierć:** Młot… będzie cię ścigał do końca…
-- **Test zdany:** Bo Ta, Która Ściska rozkazała mi odnieść sukces.
-- **Test niezdany:** To była wina mojej niezdolności.
-- **Okrzyk zwycięstwa:** Jeśli Ta, Która Ściska jest zadowolona, to dla mnie dość.
-- **Spełnienie dodatkowych warunków:** To znakomite zwycięstwo poświęcam Tej, Której Ściska.
-- **Jęk przegranej:** To wszystko… wina mojej słabości…
+- **Pozyskanie Tożsamości:** Oto młot Dzierżącej.
+- **Poranne powitanie:** To odpowiednia pora, by ćwiczyć ciało w prawości. Może i pan weźmie udział w zgromadzeniu, aby oczyścić umysł?
+- **Popołudniowe powitanie:** Nie spodziewałem się spotkać pana o tej porze. Jeśli ma pan trudności w służbie, proszę zwrócić się do mnie w każdej chwili.
+- **Wieczorne powitanie:** Niech pan uda się wcześnie na spoczynek i zachowa siły ciała. Ja zaś od tej chwili… muszę zostać dzierżony.
+- **Rozmowa 1:** Służyć Dzierżącej to najwyższy zaszczyt. Wciąż nie zapomniałem chwili, w której zostałem wyznaczony.
+- **Rozmowa 2:** Ciekawi pana ten gwóźdź. Służy do produkcji konserw z doświadczeniem N Corp. Szczegóły użycia… najlepiej poznać na miejscu.
+- **Rozmowa 3:** Tę maskę nadała mi Dzierżąca. Poprzednia przestała wystarczać, by zakryć rurki z płynem życia.
+- **Rozmowa po synchronizacji 1:** …Zdaje się, że Dzierżąca ma ostatnio kogoś na oku. Podobno ma zadatki na Gwóźdź. Chciałbym wiedzieć, jak pan ocenia ludzi, dobierając ich do służby. Proszę podzielić się swą mądrością.
+- **Rozmowa po synchronizacji 2:** Jestem jedynie młotem dla jednego Gwoździa. Dzierżąca każe mi uczyć tego, w kim tkwi ziarno Gwoździa… Nie. Jeśli taka jest wola Dzierżącej, po prostu jestem posłuszny.
+- **Bezczynność:** Młot zawsze czeka na swoim miejscu, aż zostanie dzierżony.
+- **Synchronizacja:** Za mało we mnie siły, by zasłużyć na uznanie, lecz jeśli taka pańska wola.
+- **Wybór do składu:** Oto jestem.
+- **Wejście na etap:** Nie wrócą nawet w proch.
+- **Wybór w walce:** Słucham pańskiego słowa.
+- **Rozpoczęcie ataku:** Okażesz skruchę.
+- **Przełamanie wroga:** Opór bez wartości.
+- **Przełamanie:** Wiara słaba.
+- **Pokonanie wroga:** Heretyk oczyszczony.
+- **Własna śmierć:** Młot… będzie was ścigał… bez końca…
+- **Udana próba:** Bo Dzierżąca nakazała sukces.
+- **Nieudana próba:** Przez moją słabość.
+- **Zwycięstwo:** Jeśli Dzierżąca jest zadowolona, to mi wystarczy.
+- **Zwycięstwo EX CLEAR:** Złożę Dzierżącej w ofierze doskonałe zwycięstwo.
+- **Porażka:** Wszystko… to wina mojej słabości…
 
 ### 00 Warsztat Różanego Klucza Fikser — Meursault
 
@@ -600,30 +600,30 @@ Gdy wydobywa się z Ogłuszenia, odzyskuje 5% Maks. HP.
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Hm… Nowe zlecenia można składać po lewej— Ah, ty mnie przywołałeś.
-- **Poranne pozdrowienie:** …Czy… poranek? C'est étrange. Nie pamiętam, bym wybijał kartę.
-- **Południowe pozdrowienie:** Pozwól mi… na chwilę drzemki. Ty możesz… zjeść lunch pierwszy…
-- **Wieczorne pozdrowienie:** Moje wieczory zajmują głównie zlecenia plenerowe. Ah, odprężałem się wcześniej dziś, więc nic się nie stało.
-- **Rozmowa #1:** Zająłem się zadaniem, o którym mówiłeś. Aktualnie mam zlecenia od czterech osób, więc jeśli masz kolejną prośbę… Będzie musiała poczekać, aż skończę z tymi.
-- **Rozmowa #2:** Minęło… niemało czasu, odkąd ostatnio wybiłem kartę. Nie mogę jednak wyjść, póki powierzona mi praca nie jest skończona.
-- **Rozmowa #3:** Ciekawi… cię ten napój, widzę. Nie, to nie jest mój gust. To po prostu jedyna metoda, jaką mam, by szybko odgonić wyczerpanie.
-- **Rozmowa po Uptie #1:** Zrobisz… część mojej pracy za mnie? Nie pojmuję. Te zlecenia są moją odpowiedzialnością. Nie ma potrzeby dzielić mój ciężar.
-- **Rozmowa po Uptie #2:** Obciążenie pracą nie zawsze było takie ciężkie. Gdy inni porzucali swoją pracę na mnie, po prostu okazywałem zdolność jej udźwignięcia.
+- **Pozyskanie Tożsamości:** Hm… Nowe zlecenia można składać po lewej— Ah, ty mnie przywołałeś.
+- **Poranne powitanie:** …Czy… poranek? C'est étrange. Nie pamiętam, bym wybijał kartę.
+- **Popołudniowe powitanie:** Pozwól mi… na chwilę drzemki. Ty możesz… zjeść lunch pierwszy…
+- **Wieczorne powitanie:** Moje wieczory zajmują głównie zlecenia plenerowe. Ah, odprężałem się wcześniej dziś, więc nic się nie stało.
+- **Rozmowa 1:** Zająłem się zadaniem, o którym mówiłeś. Aktualnie mam zlecenia od czterech osób, więc jeśli masz kolejną prośbę… Będzie musiała poczekać, aż skończę z tymi.
+- **Rozmowa 2:** Minęło… niemało czasu, odkąd ostatnio wybiłem kartę. Nie mogę jednak wyjść, póki powierzona mi praca nie jest skończona.
+- **Rozmowa 3:** Ciekawi… cię ten napój, widzę. Nie, to nie jest mój gust. To po prostu jedyna metoda, jaką mam, by szybko odgonić wyczerpanie.
+- **Rozmowa po synchronizacji 1:** Zrobisz… część mojej pracy za mnie? Nie pojmuję. Te zlecenia są moją odpowiedzialnością. Nie ma potrzeby dzielić mój ciężar.
+- **Rozmowa po synchronizacji 2:** Obciążenie pracą nie zawsze było takie ciężkie. Gdy inni porzucali swoją pracę na mnie, po prostu okazywałem zdolność jej udźwignięcia.
 - **Bezczynność:** …… (Chrapie cicho)
-- **Uptie:** Hm. Podwyższasz mi pensję. Entendu. W takim razie wybacz mi, bo mam sprawy do załatwienia…
-- **Wysłanie:** Widzę, że mnie potrzebujesz.
+- **Synchronizacja:** Hm. Podwyższasz mi pensję. Entendu. W takim razie wybacz mi, bo mam sprawy do załatwienia…
+- **Wybór do składu:** Widzę, że mnie potrzebujesz.
 - **Wejście na etap:** Podejmuję zlecenie zewnętrzne.
-- **Podgląd w bitwie:** Przypuszczam, że masz prośbę.
+- **Wybór w walce:** Przypuszczam, że masz prośbę.
 - **Rozpoczęcie ataku:** Entendu, zrobię.
-- **Pochwianie wroga:** Zlecenie stopniowo zbliża się do ukończenia.
-- **Pochwianie:** Gasp.
-- **Zabójstwo wroga:** Jeden został załatwiony.
-- **Śmierć:** Ah… Pozwól mi… chwilę odpocząć…
-- **Test zdany:** Wygląda na to, że… zdołam wyjść z pracy na czas.
-- **Test niezdany:** To potwierdziło, że… czekają mnie nadgodziny.
-- **Okrzyk zwycięstwa:** Zlecenie ukończone. Wracam do biura.
-- **Spełnienie dodatkowych warunków:** Zlecenie ukończone. …Mówisz, że dziś mogę wrócić do domu. Entendu. Ouf…
-- **Jęk przegranej:** Sprawy… się skomplikowały.
+- **Przełamanie wroga:** Zlecenie stopniowo zbliża się do ukończenia.
+- **Przełamanie:** Gasp.
+- **Pokonanie wroga:** Jeden został załatwiony.
+- **Własna śmierć:** Ah… Pozwól mi… chwilę odpocząć…
+- **Udana próba:** Wygląda na to, że… zdołam wyjść z pracy na czas.
+- **Nieudana próba:** To potwierdziło, że… czekają mnie nadgodziny.
+- **Zwycięstwo:** Zlecenie ukończone. Wracam do biura.
+- **Zwycięstwo EX CLEAR:** Zlecenie ukończone. …Mówisz, że dziś mogę wrócić do domu. Entendu. Ouf…
+- **Porażka:** Sprawy… się skomplikowały.
 
 ### 000 R Corp. 4 Pack Oddział Nosorożców — Meursault
 
@@ -739,30 +739,30 @@ Na koniec tury 1 Sojusznik z najwyższym Licznikiem Ładowania zyskuje Maks. Szy
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Jestem gotowy. Pozwól, że zajmę szpice.
-- **Poranne pozdrowienie:** Każdego poranka czuję, jakbym świeżo się wykluty.
-- **Południowe pozdrowienie:** Południe — pora treningu manewrów. Co do lunche, jadłem coś prostego.
-- **Wieczorne pozdrowienie:** Noc przynosi z powrotem wspomnienia mojej selekcji.
-- **Rozmowa #1:** Ten skafander...? Przykro mi, ale tylko Drużyna Nosorożców może używać tego skafandra. Nie podniesiesz palca bez specjalnej procedury pozwalającej skafandrowi wykryć twe bioelektryctwo, a co dopiero znosić jego ciężar.
-- **Rozmowa #2:** Jesteśmy szpicami pola bitwy. Bronimy tych, którzy pracują z nami, i rozbijamy linie wroga.
-- **Rozmowa #3:** Trening może zdawać się nadmiernie częsty... lecz wszystko jest konieczne. Nieprzewidziane wysłanie może nadejść w każdej chwili. ...Mało kto z nich jednak wygląda na entuzjastycznie nastawionego.
-- **Rozmowa po Uptie #1:** Szczerze mówiąc, niewielu brakuje doświadczenia bojowego. Wstąpienie do R Corp. znaczy, że wkrótce będzie go pod dostatkiem, dlatego… Nie pragnę jednak wracać do nich pamięcią.
-- **Rozmowa po Uptie #2:** Łamanie i rozrywanie samego siebie to okropnie nieprzyjemne doświadczenie. Rozumiem jednak jego konieczność… Mam nadzieję, że nigdy sam tego nie doświadczysz.
+- **Pozyskanie Tożsamości:** Jestem gotowy. Pozwól, że zajmę szpice.
+- **Poranne powitanie:** Każdego poranka czuję, jakbym świeżo się wykluty.
+- **Popołudniowe powitanie:** Południe — pora treningu manewrów. Co do lunche, jadłem coś prostego.
+- **Wieczorne powitanie:** Noc przynosi z powrotem wspomnienia mojej selekcji.
+- **Rozmowa 1:** Ten skafander...? Przykro mi, ale tylko Drużyna Nosorożców może używać tego skafandra. Nie podniesiesz palca bez specjalnej procedury pozwalającej skafandrowi wykryć twe bioelektryctwo, a co dopiero znosić jego ciężar.
+- **Rozmowa 2:** Jesteśmy szpicami pola bitwy. Bronimy tych, którzy pracują z nami, i rozbijamy linie wroga.
+- **Rozmowa 3:** Trening może zdawać się nadmiernie częsty... lecz wszystko jest konieczne. Nieprzewidziane wysłanie może nadejść w każdej chwili. ...Mało kto z nich jednak wygląda na entuzjastycznie nastawionego.
+- **Rozmowa po synchronizacji 1:** Szczerze mówiąc, niewielu brakuje doświadczenia bojowego. Wstąpienie do R Corp. znaczy, że wkrótce będzie go pod dostatkiem, dlatego… Nie pragnę jednak wracać do nich pamięcią.
+- **Rozmowa po synchronizacji 2:** Łamanie i rozrywanie samego siebie to okropnie nieprzyjemne doświadczenie. Rozumiem jednak jego konieczność… Mam nadzieję, że nigdy sam tego nie doświadczysz.
 - **Bezczynność:** To zdaje się być dobry czas na beztlenowy wysiłek.
-- **Uptie:** Zrozumiano. Przyniosę ci rezultaty tak dobre, jak twe wsparcie.
-- **Wysłanie:** Ruszamy.
+- **Synchronizacja:** Zrozumiano. Przyniosę ci rezultaty tak dobre, jak twe wsparcie.
+- **Wybór do składu:** Ruszamy.
 - **Wejście na etap:** Rozpoczynam... sprężanie skafandra.
-- **Podgląd w bitwie:** Nie jest tu bezpiecznie.
+- **Wybór w walce:** Nie jest tu bezpiecznie.
 - **Rozpoczęcie ataku:** Haah!
-- **Pochwianie wroga:** Ich linie są przerwane.
-- **Pochwianie:** Hnnh...
-- **Zabójstwo wroga:** Potwierdzam ustanie aktywności biologicznej.
-- **Śmierć:** Ah... czy muszę powtórzyć proces selekcji...?
-- **Test zdany:** Wybranie mnie przynosi sukces.
-- **Test niezdany:** Nie przewidziałem... tego rezultatu.
-- **Okrzyk zwycięstwa:** Wystarczający rezultat. Naprawię dzisiejsze błędy dodatkowym treningiem.
-- **Spełnienie dodatkowych warunków:** Skazitelny rezultat. Wynik możliwy dzięki surowemu procesowi selekcji Wylęgarni.
-- **Jęk przegranej:** Brakowało mi... doświadczenia bojowego... Będę odesłany do Wylęgarni, tedy...
+- **Przełamanie wroga:** Ich linie są przerwane.
+- **Przełamanie:** Hnnh...
+- **Pokonanie wroga:** Potwierdzam ustanie aktywności biologicznej.
+- **Własna śmierć:** Ah... czy muszę powtórzyć proces selekcji...?
+- **Udana próba:** Wybranie mnie przynosi sukces.
+- **Nieudana próba:** Nie przewidziałem... tego rezultatu.
+- **Zwycięstwo:** Wystarczający rezultat. Naprawię dzisiejsze błędy dodatkowym treningiem.
+- **Zwycięstwo EX CLEAR:** Skazitelny rezultat. Wynik możliwy dzięki surowemu procesowi selekcji Wylęgarni.
+- **Porażka:** Brakowało mi... doświadczenia bojowego... Będę odesłany do Wylęgarni, tedy...
 
 ### 00 Środkowego Młodszy Brat — Meursault
 
@@ -872,30 +872,30 @@ Moneta 2: [Przy Trafieniu] Nakłada 1 Krwawienia
 
 #### Kwestie
 
-- **Pozyskanie Persony:** I am Meursault. I aid the Big Brother in his endeavors. That is all.
-- **Poranne pozdrowienie:** Good morning. Let us head to the living room together. My fellow junior Brothers, senior Brothers, and Sisters want to have a chat with you.
-- **Południowe pozdrowienie:** If you have no particular outdoor activities scheduled, then join the other remaining family for a meal. It is important that the Middle always dine and chat together.
-- **Wieczorne pozdrowienie:** I... have been summoned by a senior Brother and must visit our site of business. I can not 'flake' on a drinking night with my senior Brothers. That is the rule.
-- **Rozmowa #1:** Us junior Brothers do not concern ourselves with seniority amongst ourselves. It is a detail of very little significance. All we wish to do is to support each other and our senior Brothers, and no more.
-- **Rozmowa #2:** Little mistakes may occur within a family. It is my little joy to sweep such little mistakes under the rug. I have been taught that that is true loyalty.
-- **Rozmowa #3:** These chains represent solidarity and connection. Together, we who are bound by the same chain bear the responsibilities hand in hand. We will face our destinies and share the weight together. We have no need to remove these chains. We have no means to remove these chains. And we have no need for those who intend to remove these chains.
-- **Rozmowa po Uptie #1:** Many things are written in The Book of Vengeance. From instructions for avenging a Brother's death to instructions for avenging getting our foot stepped on in the streets. This time, I will refer to Title 3, Section 1...
-- **Rozmowa po Uptie #2:** The Middle always pays their debts. There are no 'little mistakes', unless the mistake is from one of us.
+- **Pozyskanie Tożsamości:** I am Meursault. I aid the Big Brother in his endeavors. That is all.
+- **Poranne powitanie:** Good morning. Let us head to the living room together. My fellow junior Brothers, senior Brothers, and Sisters want to have a chat with you.
+- **Popołudniowe powitanie:** If you have no particular outdoor activities scheduled, then join the other remaining family for a meal. It is important that the Middle always dine and chat together.
+- **Wieczorne powitanie:** I... have been summoned by a senior Brother and must visit our site of business. I can not 'flake' on a drinking night with my senior Brothers. That is the rule.
+- **Rozmowa 1:** Us junior Brothers do not concern ourselves with seniority amongst ourselves. It is a detail of very little significance. All we wish to do is to support each other and our senior Brothers, and no more.
+- **Rozmowa 2:** Little mistakes may occur within a family. It is my little joy to sweep such little mistakes under the rug. I have been taught that that is true loyalty.
+- **Rozmowa 3:** These chains represent solidarity and connection. Together, we who are bound by the same chain bear the responsibilities hand in hand. We will face our destinies and share the weight together. We have no need to remove these chains. We have no means to remove these chains. And we have no need for those who intend to remove these chains.
+- **Rozmowa po synchronizacji 1:** Many things are written in The Book of Vengeance. From instructions for avenging a Brother's death to instructions for avenging getting our foot stepped on in the streets. This time, I will refer to Title 3, Section 1...
+- **Rozmowa po synchronizacji 2:** The Middle always pays their debts. There are no 'little mistakes', unless the mistake is from one of us.
 - **Bezczynność:** I am not used to... being on my lonesome.
-- **Uptie:** Has something happened to you? Please, come here and tell me what transpired, in full detail. I will add it to the Book of Vengeance so that this offense may be avenged.
-- **Wysłanie:** For my senior Brothers and Sisters.
+- **Synchronizacja:** Has something happened to you? Please, come here and tell me what transpired, in full detail. I will add it to the Book of Vengeance so that this offense may be avenged.
+- **Wybór do składu:** For my senior Brothers and Sisters.
 - **Wejście na etap:** I will conduct a warm-up exercise.
-- **Podgląd w bitwie:** I am reading the Book.
+- **Wybór w walce:** I am reading the Book.
 - **Rozpoczęcie ataku:** Vengeance comes for you.
-- **Pochwianie wroga:** You should have prepared for retribution when you slighted a member of our family.
-- **Pochwianie:** Kgh.
-- **Zabójstwo wroga:** Vengeance has been executed.
-- **Śmierć:** I won't... Be the last... of us... The Middle... Remembers...
-- **Test zdany:** Hm. I have done it.
-- **Test niezdany:** ... A family member better suited for this job will take over.
-- **Okrzyk zwycięstwa:** This has been taken care of. We can cross that out from the Book of Vengeance.
-- **Spełnienie dodatkowych warunków:** Conditions as written on the Book of Vengeance have been fulfilled. This is what happens when one lays their hands upon a member of our family. Do not forget that.
-- **Jęk przegranej:** It is all right. Their crimes are now written in the Book of Vengeance... The Middle remembers. The family will now come to claim their vengeance.
+- **Przełamanie wroga:** You should have prepared for retribution when you slighted a member of our family.
+- **Przełamanie:** Kgh.
+- **Pokonanie wroga:** Vengeance has been executed.
+- **Własna śmierć:** I won't... Be the last... of us... The Middle... Remembers...
+- **Udana próba:** Hm. I have done it.
+- **Nieudana próba:** ... A family member better suited for this job will take over.
+- **Zwycięstwo:** This has been taken care of. We can cross that out from the Book of Vengeance.
+- **Zwycięstwo EX CLEAR:** Conditions as written on the Book of Vengeance have been fulfilled. This is what happens when one lays their hands upon a member of our family. Do not forget that.
+- **Porażka:** It is all right. Their crimes are now written in the Book of Vengeance... The Middle remembers. The family will now come to claim their vengeance.
 
 ### 000 Ród Ostrza Mentor — Meursault
 
@@ -1107,30 +1107,30 @@ Na początku walki 1 Sojusznik z największą liczbą [Oddech] zadaje +15% obra�
 
 #### Kwestie
 
-- **Pozyskanie Persony:** We are not placing our stone here, then? Mm, then the tides drive us to resign.
-- **Poranne pozdrowienie:** A morning must start early. There is much to process and much to do.
-- **Południowe pozdrowienie:** Would you join me for a round of baduk if there is a vacancy in your schedule? I require some time to systemize my thoughts. I must contemplate where I may find our new home.
-- **Wieczorne pozdrowienie:** Always remain watchful under a bright moonlight. One must keep their wounds and scars out of sight.
-- **Rozmowa #1:** Do not hesitate when wielding a blade, for hesitation is a sign of an underdeveloped familiarity with the blade. Train yourself to reach greater heights.
-- **Rozmowa #2:** One can learn the opponent's strategies by playing a game of baduk with them. The further the game progresses, the more moves the opponent makes, the easier it becomes to read them.
-- **Rozmowa #3:** I expect that turmoil shall visit us soon. I have been tasked with the role of a protector, so I shall do my duty to the bitter end.  ...Yet I foresee that my fellows, the one I must protect, and I may lose my place at S Corp.
-- **Rozmowa po Uptie #1:** When someone had once told me that I would live the life of a vagrant, I had scoffed at the notion. ... I suppose I shall truly live a life of a wanderer, now.
-- **Rozmowa po Uptie #2:** Tear the flesh and hew the bones. In other words, one must maintain utmost focus until the blade cleaves clean through the bones. I will demonstrate, and you will learn.
+- **Pozyskanie Tożsamości:** We are not placing our stone here, then? Mm, then the tides drive us to resign.
+- **Poranne powitanie:** A morning must start early. There is much to process and much to do.
+- **Popołudniowe powitanie:** Would you join me for a round of baduk if there is a vacancy in your schedule? I require some time to systemize my thoughts. I must contemplate where I may find our new home.
+- **Wieczorne powitanie:** Always remain watchful under a bright moonlight. One must keep their wounds and scars out of sight.
+- **Rozmowa 1:** Do not hesitate when wielding a blade, for hesitation is a sign of an underdeveloped familiarity with the blade. Train yourself to reach greater heights.
+- **Rozmowa 2:** One can learn the opponent's strategies by playing a game of baduk with them. The further the game progresses, the more moves the opponent makes, the easier it becomes to read them.
+- **Rozmowa 3:** I expect that turmoil shall visit us soon. I have been tasked with the role of a protector, so I shall do my duty to the bitter end.  ...Yet I foresee that my fellows, the one I must protect, and I may lose my place at S Corp.
+- **Rozmowa po synchronizacji 1:** When someone had once told me that I would live the life of a vagrant, I had scoffed at the notion. ... I suppose I shall truly live a life of a wanderer, now.
+- **Rozmowa po synchronizacji 2:** Tear the flesh and hew the bones. In other words, one must maintain utmost focus until the blade cleaves clean through the bones. I will demonstrate, and you will learn.
 - **Bezczynność:** ... Mm. I will start the countdown.
-- **Uptie:** No matter how many assassins they send, they are nothing before me but the placement of a single stone in a game of baduk. My play has yet to flourish... will you respond nevertheless?
-- **Wysłanie:** I place my stone at a flower point.
+- **Synchronizacja:** No matter how many assassins they send, they are nothing before me but the placement of a single stone in a game of baduk. My play has yet to flourish... will you respond nevertheless?
+- **Wybór do składu:** I place my stone at a flower point.
 - **Wejście na etap:** My play.
-- **Podgląd w bitwie:** I will not accept any unsolicited advice.
+- **Wybór w walce:** I will not accept any unsolicited advice.
 - **Rozpoczęcie ataku:** If you will cut... then wager your life on it.
-- **Pochwianie wroga:** Yield the flesh.
-- **Pochwianie:** A defeat of my own making...
-- **Zabójstwo wroga:** To claim the bones.
-- **Śmierć:** Ah... how will I stand tall before my... fellows...?
-- **Test zdany:** A wise move.
-- **Test niezdany:** A witless move.
-- **Okrzyk zwycięstwa:** The endgame of this match was close yet conclusive. We may now freely seek the path to our survival.
-- **Spełnienie dodatkowych warunków:** My stratagem worked, and the tide of this battle was in our favor. Let this tide continue until we find us a new home.
-- **Jęk przegranej:** I must have made a losing move. Thus I yield my flesh to another scar.
+- **Przełamanie wroga:** Yield the flesh.
+- **Przełamanie:** A defeat of my own making...
+- **Pokonanie wroga:** To claim the bones.
+- **Własna śmierć:** Ah... how will I stand tall before my... fellows...?
+- **Udana próba:** A wise move.
+- **Nieudana próba:** A witless move.
+- **Zwycięstwo:** The endgame of this match was close yet conclusive. We may now freely seek the path to our survival.
+- **Zwycięstwo EX CLEAR:** My stratagem worked, and the tide of this battle was in our favor. Let this tide continue until we find us a new home.
+- **Porażka:** I must have made a losing move. Thus I yield my flesh to another scar.
 
 ### 00 Martwe Króliki Szef — Meursault
 
@@ -1239,30 +1239,30 @@ Gdy 1 Sojusznik z najwyższą Szybkością trafi wroga z 3+ [Rozdarcie], nakład
 
 #### Kwestie
 
-- **Pozyskanie Persony:** ... I was not expecting any guests on such a drizzling day.  What are you, a hound drenched in alcohol?
-- **Poranne pozdrowienie:** The sun has risen. Work your respective streets. Manage what needs managing, take what's there to take.
-- **Południowe pozdrowienie:** For lunch... yes. We will head to the pub that owes us protection fee. It will be for the benefit of us all if we give them a discount on the protection fee equal to the amount of food we consume there.
-- **Wieczorne pozdrowienie:** Streets during the night are ripe for conflict. Prepare for battle; we will clear the streets of those who leech on our territory.
-- **Rozmowa #1:** Word on the street is that... us Dead Rabbits are 'kind' for a gang. I fail to understand this perspective. They say that not many gangs actually protect those they extort protection money from. Odd. I merely see this as a wise business decision to protect our future assets without unnecessary bloodshed.
-- **Rozmowa #2:** A new recruit joined our ranks. He did not smell like the gutters, so I do not understand what someone who hasn't spent much time in the streets is doing out here. But his eyes... I saw venom in his eyes. I intend to let him stay with us as long as he is useful.
-- **Rozmowa #3:** It is an old tradition of the Dead Rabbits to throw our scarves before a fight. This scarf, tied like a rabbit's ears, symbolizes our zeal as we hop our way into battle.
-- **Rozmowa po Uptie #1:** A lot of... time has passed. A conflict with a different gang will be a benefit to our organization. It is more efficient to take the time of those who have been extorting times of others for a long while than it is to collect protection fees.
-- **Rozmowa po Uptie #2:** Heathcliff... was it? Not bad. I did notice that he may be overcompensating for something, however. It was as though he wanted to prove that his existence was worth it. ... I suppose I will be seeing him for longer than I expected.
+- **Pozyskanie Tożsamości:** ... I was not expecting any guests on such a drizzling day.  What are you, a hound drenched in alcohol?
+- **Poranne powitanie:** The sun has risen. Work your respective streets. Manage what needs managing, take what's there to take.
+- **Popołudniowe powitanie:** For lunch... yes. We will head to the pub that owes us protection fee. It will be for the benefit of us all if we give them a discount on the protection fee equal to the amount of food we consume there.
+- **Wieczorne powitanie:** Streets during the night are ripe for conflict. Prepare for battle; we will clear the streets of those who leech on our territory.
+- **Rozmowa 1:** Word on the street is that... us Dead Rabbits are 'kind' for a gang. I fail to understand this perspective. They say that not many gangs actually protect those they extort protection money from. Odd. I merely see this as a wise business decision to protect our future assets without unnecessary bloodshed.
+- **Rozmowa 2:** A new recruit joined our ranks. He did not smell like the gutters, so I do not understand what someone who hasn't spent much time in the streets is doing out here. But his eyes... I saw venom in his eyes. I intend to let him stay with us as long as he is useful.
+- **Rozmowa 3:** It is an old tradition of the Dead Rabbits to throw our scarves before a fight. This scarf, tied like a rabbit's ears, symbolizes our zeal as we hop our way into battle.
+- **Rozmowa po synchronizacji 1:** A lot of... time has passed. A conflict with a different gang will be a benefit to our organization. It is more efficient to take the time of those who have been extorting times of others for a long while than it is to collect protection fees.
+- **Rozmowa po synchronizacji 2:** Heathcliff... was it? Not bad. I did notice that he may be overcompensating for something, however. It was as though he wanted to prove that his existence was worth it. ... I suppose I will be seeing him for longer than I expected.
 - **Bezczynność:** Always take things slow. Time... can always be made again.
-- **Uptie:** We will soon have to make time. Quite opportune that there are other gangs roaming our streets. I see this as a perfect opportunity to make some extra time.
-- **Wysłanie:** Time to make some... time.
+- **Synchronizacja:** We will soon have to make time. Quite opportune that there are other gangs roaming our streets. I see this as a perfect opportunity to make some extra time.
+- **Wybór do składu:** Time to make some... time.
 - **Wejście na etap:** It's the Dead Rabbits' time.
-- **Podgląd w bitwie:** I do not have much time at this moment.
+- **Wybór w walce:** I do not have much time at this moment.
 - **Rozpoczęcie ataku:** I will thrash them.
-- **Pochwianie wroga:** Are you hallucinating rabbits? You must be concussed.
-- **Pochwianie:** Hm...
-- **Zabójstwo wroga:** I will take what surplus time you have.
-- **Śmierć:** I knew... that this day would come... I will take it slow... to my last breath...
-- **Test zdany:** It was but a matter of time.
-- **Test niezdany:** I will take responsibility for this.
-- **Okrzyk zwycięstwa:** Though we haven't bought much time from this conflict, we have successfully absorbed their forces into our fold. Our sphere of influence grows.
-- **Spełnienie dodatkowych warunków:** Hm... well fought. I quite like our new recruit as well. I suppose we can start accepting more applicants that come our way.
-- **Jęk przegranej:** Sometimes we end up losing time. ... This is fine. As long as there is some time remaining in our watch... we will be all right.
+- **Przełamanie wroga:** Are you hallucinating rabbits? You must be concussed.
+- **Przełamanie:** Hm...
+- **Pokonanie wroga:** I will take what surplus time you have.
+- **Własna śmierć:** I knew... that this day would come... I will take it slow... to my last breath...
+- **Udana próba:** It was but a matter of time.
+- **Nieudana próba:** I will take responsibility for this.
+- **Zwycięstwo:** Though we haven't bought much time from this conflict, we have successfully absorbed their forces into our fold. Our sphere of influence grows.
+- **Zwycięstwo EX CLEAR:** Hm... well fought. I quite like our new recruit as well. I suppose we can start accepting more applicants that come our way.
+- **Porażka:** Sometimes we end up losing time. ... This is fine. As long as there is some time remaining in our watch... we will be all right.
 
 ### 000 Południowe Stowarzyszenie Dieci Dyrektor Sekcji 4 — Meursault
 
@@ -1375,30 +1375,30 @@ Jeżeli ma [Zgłębiona Wiedza], wartość Tarczy mnoży się x 1.5
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Mm, good. No one is absent from tonight's late-night studies session. Remember not only to refill what you have burned but also to add new knowledge into your repositories.
-- **Poranne pozdrowienie:** It is morning. Do not linger in bed; open your eyes, move your body, and stir awake. Once you are awake in both body and mind, go outside and take in the light. It is best that you begin your studies after the aforementioned routine.
-- **Południowe pozdrowienie:** Already lunchtime, is it? Remember: overfeeding oneself is likely to invite sleep at too early an hour. A certain level of hunger enhances focus. Keep that in mind if you have any endeavors scheduled later today.
-- **Wieczorne pozdrowienie:** The children must sleep soon. It is recommended that we maintain a degree of silence, for 'sleep' is an important part of the educational regimen in which the brain processes and reviews the knowledge that was gathered during the waking hours.
-- **Rozmowa #1:** Hold your gaze closer. We are not like the Keys; we are those who claim our knowledge through contact with our fists.
-- **Rozmowa #2:** Dieci Association's Knowledge Exams are additional, constant motivators separate from the exams conducted by the Hana Association. Grow your knowledge. Use exams to motivate and push yourselves further. Only then shall you one day be permitted an audience with the Saints.
-- **Rozmowa #3:** Records say that the Holy Relic, which we must protect with our lives, was discovered in the abyssal depths of the Ruins. It is likely that the Holy Relics in the North, the East, or our headquarters in the West are also from the Ruins.
-- **Rozmowa po Uptie #1:** I see. You are inquiring me about the phenomenon through which the burning of knowledge directly translates to powerful physical force. Mm, I am well-aware that I am unaware of its exact mechanisms. Perhaps my past self held knowledge that may be an answer to your query, but I am also unaware of the veracity of that statement.
-- **Rozmowa po Uptie #2:** To gather knowledge is equivalent to scrounging nutrients for survival. Do not idle before erudition, for to scrounge is the nature and the rule of the adopted. I have told as such to the children who have refused to study.
+- **Pozyskanie Tożsamości:** Mm, good. No one is absent from tonight's late-night studies session. Remember not only to refill what you have burned but also to add new knowledge into your repositories.
+- **Poranne powitanie:** It is morning. Do not linger in bed; open your eyes, move your body, and stir awake. Once you are awake in both body and mind, go outside and take in the light. It is best that you begin your studies after the aforementioned routine.
+- **Popołudniowe powitanie:** Already lunchtime, is it? Remember: overfeeding oneself is likely to invite sleep at too early an hour. A certain level of hunger enhances focus. Keep that in mind if you have any endeavors scheduled later today.
+- **Wieczorne powitanie:** The children must sleep soon. It is recommended that we maintain a degree of silence, for 'sleep' is an important part of the educational regimen in which the brain processes and reviews the knowledge that was gathered during the waking hours.
+- **Rozmowa 1:** Hold your gaze closer. We are not like the Keys; we are those who claim our knowledge through contact with our fists.
+- **Rozmowa 2:** Dieci Association's Knowledge Exams are additional, constant motivators separate from the exams conducted by the Hana Association. Grow your knowledge. Use exams to motivate and push yourselves further. Only then shall you one day be permitted an audience with the Saints.
+- **Rozmowa 3:** Records say that the Holy Relic, which we must protect with our lives, was discovered in the abyssal depths of the Ruins. It is likely that the Holy Relics in the North, the East, or our headquarters in the West are also from the Ruins.
+- **Rozmowa po synchronizacji 1:** I see. You are inquiring me about the phenomenon through which the burning of knowledge directly translates to powerful physical force. Mm, I am well-aware that I am unaware of its exact mechanisms. Perhaps my past self held knowledge that may be an answer to your query, but I am also unaware of the veracity of that statement.
+- **Rozmowa po synchronizacji 2:** To gather knowledge is equivalent to scrounging nutrients for survival. Do not idle before erudition, for to scrounge is the nature and the rule of the adopted. I have told as such to the children who have refused to study.
 - **Bezczynność:** Have you forgotten why you have come here? Then learn it again.
-- **Uptie:** Thus from this brilliant fabric radiates the weight of layers upon layers of knowledge; now, my fists wreathed in its full weight, shall smite you down.
-- **Wysłanie:** Let my fist be the conduit through which I attain knowledge.
+- **Synchronizacja:** Thus from this brilliant fabric radiates the weight of layers upon layers of knowledge; now, my fists wreathed in its full weight, shall smite you down.
+- **Wybór do składu:** Let my fist be the conduit through which I attain knowledge.
 - **Wejście na etap:** I merely do as the doctrine of the Dieci dictates.
-- **Podgląd w bitwie:** Questions must wait until this task is completed.
+- **Wybór w walce:** Questions must wait until this task is completed.
 - **Rozpoczęcie ataku:** Let this become knowledge as well.
-- **Pochwianie wroga:** To know is not eternal.
-- **Pochwianie:** Mm...
-- **Zabójstwo wroga:** ... Thus, turn not from ignorance.
-- **Śmierć:** The moment of inevitability claims me... as well...
-- **Test zdany:** This was a correct choice. However, this has no bearing on the accuracy of my subsequent choices.
-- **Test niezdany:** Perhaps the knowledge was already lost. This outcome was inevitable.
-- **Okrzyk zwycięstwa:** I must review what knowledge I have lost in this battle. Celebration can wait.
-- **Spełnienie dodatkowych warunków:** I merely review all that I have learned and forgotten from this battle. Once ready, I will continue to complete the Dieci Association's tasks.
-- **Jęk przegranej:** We will gain new knowledge as a consequence of this defeat. Hone it to forge our next victory.
+- **Przełamanie wroga:** To know is not eternal.
+- **Przełamanie:** Mm...
+- **Pokonanie wroga:** ... Thus, turn not from ignorance.
+- **Własna śmierć:** The moment of inevitability claims me... as well...
+- **Udana próba:** This was a correct choice. However, this has no bearing on the accuracy of my subsequent choices.
+- **Nieudana próba:** Perhaps the knowledge was already lost. This outcome was inevitable.
+- **Zwycięstwo:** I must review what knowledge I have lost in this battle. Celebration can wait.
+- **Zwycięstwo EX CLEAR:** I merely review all that I have learned and forgotten from this battle. Once ready, I will continue to complete the Dieci Association's tasks.
+- **Porażka:** We will gain new knowledge as a consequence of this defeat. Hone it to forge our next victory.
 
 ### 000 Zachodnie Stowarzyszenie Cinq Sekcja 3 — Meursault
 
@@ -1547,30 +1547,30 @@ Najszybszy sojusznik przy wygranej Starciu zyskuje w następnej turze 1 [Pośpie
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Today's interview ends here. Please refer any further questions to the Cinq Association West's Public Relations Department.
-- **Poranne pozdrowienie:** Good morning. This time of day is normally reserved for the Association’s morning workout sessions. As an interview may require a significant amount of time and undivided attention, I would like to request we table it until after the exercise has been completed.
-- **Południowe pozdrowienie:** Will you not join them for lunch? At the three-hour-and-fourteen-minute mark of our discussion regarding our curriculum, everyone else has left the interview for lunch, so...
-- **Wieczorne pozdrowienie:** I do not broadcast at nighttime. Though a non-significant portion of my current viewership has requested such scheduling, it is difficult to yet determine what benefits could be gained from broadcasting one's private life.
-- **Rozmowa #1:** You must be referring to live broadcasts of my duels. Their purpose has less to do with self-promotion, and more to do with allowing an anonymous group of evaluators to analyze my techniques and form. The cold, uncaring gaze of the anonymous masses is beneficial to gaining an objective perspective of oneself.
-- **Rozmowa #2:** Every Cinq, regardless of its branch, is the same in its core. Defeat your foe via a duel and either bring them to their knees or execute them. Such is its simplicity.
-- **Rozmowa #3:** The undeniable truth is that a significant portion of contracts are issued due to publicity garnered via live broadcasts, and that they offer a degree of convenience. It has also been said that the southern branch often patrols the Backstreets to uncover new prospective clients. ... Mm. Such a method appears to be quite inefficient.
-- **Rozmowa po Uptie #1:** It is no surprise that my movements cannot easily be tracked by the naked eye. That was the precise purpose of the training, after all. Revisiting previous broadcasts is recommended for those who wish to pause the feed in order to closely analyze the form.
-- **Rozmowa po Uptie #2:** The Öufi Association has notarized this activity, and the opponent's agreement is in place. Will this duel be to the death, or merely determine the better swordsman? It will commence once the reply is given. You may have as much time as you wish to think this over.
+- **Pozyskanie Tożsamości:** Today's interview ends here. Please refer any further questions to the Cinq Association West's Public Relations Department.
+- **Poranne powitanie:** Good morning. This time of day is normally reserved for the Association’s morning workout sessions. As an interview may require a significant amount of time and undivided attention, I would like to request we table it until after the exercise has been completed.
+- **Popołudniowe powitanie:** Will you not join them for lunch? At the three-hour-and-fourteen-minute mark of our discussion regarding our curriculum, everyone else has left the interview for lunch, so...
+- **Wieczorne powitanie:** I do not broadcast at nighttime. Though a non-significant portion of my current viewership has requested such scheduling, it is difficult to yet determine what benefits could be gained from broadcasting one's private life.
+- **Rozmowa 1:** You must be referring to live broadcasts of my duels. Their purpose has less to do with self-promotion, and more to do with allowing an anonymous group of evaluators to analyze my techniques and form. The cold, uncaring gaze of the anonymous masses is beneficial to gaining an objective perspective of oneself.
+- **Rozmowa 2:** Every Cinq, regardless of its branch, is the same in its core. Defeat your foe via a duel and either bring them to their knees or execute them. Such is its simplicity.
+- **Rozmowa 3:** The undeniable truth is that a significant portion of contracts are issued due to publicity garnered via live broadcasts, and that they offer a degree of convenience. It has also been said that the southern branch often patrols the Backstreets to uncover new prospective clients. ... Mm. Such a method appears to be quite inefficient.
+- **Rozmowa po synchronizacji 1:** It is no surprise that my movements cannot easily be tracked by the naked eye. That was the precise purpose of the training, after all. Revisiting previous broadcasts is recommended for those who wish to pause the feed in order to closely analyze the form.
+- **Rozmowa po synchronizacji 2:** The Öufi Association has notarized this activity, and the opponent's agreement is in place. Will this duel be to the death, or merely determine the better swordsman? It will commence once the reply is given. You may have as much time as you wish to think this over.
 - **Bezczynność:** ... Ah, this may be a good time to continue the interview. Shall we continue from page one-hundred-ten of the Cinq dueling manual?
-- **Uptie:** A moment, please. You will now observe a demonstration of a duel; the interview may resume afterward.
-- **Wysłanie:** A contract, then.
+- **Synchronizacja:** A moment, please. You will now observe a demonstration of a duel; the interview may resume afterward.
+- **Wybór do składu:** A contract, then.
 - **Wejście na etap:** This will be broadcast as always.
-- **Podgląd w bitwie:** Currently focused.
+- **Wybór w walce:** Currently focused.
 - **Rozpoczęcie ataku:** Attaque.
-- **Pochwianie wroga:** Again. This duel is not over.
-- **Pochwianie:** Hm. Rompre.
-- **Zabójstwo wroga:** A good match.
-- **Śmierć:** So that... wasn't enough... Perhaps this defeat could be... reviewed... in a video...
-- **Test zdany:** This is how to handle one such situation, viewers.
-- **Test niezdany:** Is there anyone among my viewers who knows the answer...?
-- **Okrzyk zwycięstwa:** There was nothing out of the ordinary in terms of today's schedule. A momentary crisis followed by a conclusive victory. It is unfortunate that the anonymous masses will not have much material to chew on.
-- **Spełnienie dodatkowych warunków:** An overwhelming victory. I believe that my skills with the blade have grown much since my previous attempt. This will surely result in increased viewership.
-- **Jęk przegranej:** Such defeat was not an expected outcome. However, as the reason for this defeat may be reviewed and analyzed, it can be said that this skirmish has yielded a net positive result.
+- **Przełamanie wroga:** Again. This duel is not over.
+- **Przełamanie:** Hm. Rompre.
+- **Pokonanie wroga:** A good match.
+- **Własna śmierć:** So that... wasn't enough... Perhaps this defeat could be... reviewed... in a video...
+- **Udana próba:** This is how to handle one such situation, viewers.
+- **Nieudana próba:** Is there anyone among my viewers who knows the answer...?
+- **Zwycięstwo:** There was nothing out of the ordinary in terms of today's schedule. A momentary crisis followed by a conclusive victory. It is unfortunate that the anonymous masses will not have much material to chew on.
+- **Zwycięstwo EX CLEAR:** An overwhelming victory. I believe that my skills with the blade have grown much since my previous attempt. This will surely result in increased viewership.
+- **Porażka:** Such defeat was not an expected outcome. However, as the reason for this defeat may be reviewed and analyzed, it can be said that this skirmish has yielded a net positive result.
 
 ### 000 Kciuk ze Wschodu Capo IIII — Meursault
 
@@ -1826,30 +1826,30 @@ Gdy 1 Sojusznik z najwyższą Szybkością użyje Umiejętności zużywającej [
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Think it over three times, hard, before talking to me. I have ripped out enough tongues today.
-- **Poranne pozdrowienie:** Commence morning reports, starting from whoever is ready. And as I have said many times in the past, the state of being 'ready' entails various steps and procedures: purpose, method, process, outcome... and, most importantly, the all-encompassing adherence to manners. Those who are not 'ready' based on this criterion will be deemed unworthy of life.
-- **Południowe pozdrowienie:** It's noon, and the trash is still here... I remember insisting that these must be cleaned up, as I expect to welcome an important client here. ... Hm, no one left for the clean-up either, I see. I suppose intimidation factors can also be significant elements in these consultations.
-- **Wieczorne pozdrowienie:** Do you not think that it is quite unmannerly to visit me so late into the night? Even if your station grants you the right to look me right in the eyes... ... I see. Then the manners would dictate that you deserve to be welcomed here at this hour. I apologize for my discourtesy.
-- **Rozmowa #1:** A contract from the Shi family was expected, but a visitation from someone of such distinguished rank... was not. I could deduce by the fact that this individual requested a private meeting that it would be one with an esteemed position, but... hm. I certainly did not expect you.
-- **Rozmowa #2:** Red wine with two freshly pulled teeth makes for a good pairing, a *mariage* with this particular circumstance. Almost like a work of art. ... Hm. It seems that my recent visit to the House of Spiders has affected my speech. To use words like 'art'... is not befitting the Capo of the Thumb.
-- **Rozmowa #3:** The value of a single Tigermark Round is equivalent to the value of three of these premium cigars. Slashing at my foe by consuming every ammunition in its chambers is like losing an entire humidor's worth of cigars, yet... ... sometimes, a good fight is worth more than a bundle of cigars. I would be remiss to let this chance pass in favor of frugality.
-- **Rozmowa po Uptie #1:** ... I see that you are worth the cost of my ammunition. Prepare to face my unmitigated might. This 'excitement'... what a rare sensation.
-- **Rozmowa po Uptie #2:** One mustn't embark on a tiger hunt without preparing to be mauled by its teeth. I presume that you feel ready, then? I am Meursault. Capo of the Thumb, one of the Ten Blades of the East. I will now meet you in battle with all my might.
+- **Pozyskanie Tożsamości:** Think it over three times, hard, before talking to me. I have ripped out enough tongues today.
+- **Poranne powitanie:** Commence morning reports, starting from whoever is ready. And as I have said many times in the past, the state of being 'ready' entails various steps and procedures: purpose, method, process, outcome... and, most importantly, the all-encompassing adherence to manners. Those who are not 'ready' based on this criterion will be deemed unworthy of life.
+- **Popołudniowe powitanie:** It's noon, and the trash is still here... I remember insisting that these must be cleaned up, as I expect to welcome an important client here. ... Hm, no one left for the clean-up either, I see. I suppose intimidation factors can also be significant elements in these consultations.
+- **Wieczorne powitanie:** Do you not think that it is quite unmannerly to visit me so late into the night? Even if your station grants you the right to look me right in the eyes... ... I see. Then the manners would dictate that you deserve to be welcomed here at this hour. I apologize for my discourtesy.
+- **Rozmowa 1:** A contract from the Shi family was expected, but a visitation from someone of such distinguished rank... was not. I could deduce by the fact that this individual requested a private meeting that it would be one with an esteemed position, but... hm. I certainly did not expect you.
+- **Rozmowa 2:** Red wine with two freshly pulled teeth makes for a good pairing, a *mariage* with this particular circumstance. Almost like a work of art. ... Hm. It seems that my recent visit to the House of Spiders has affected my speech. To use words like 'art'... is not befitting the Capo of the Thumb.
+- **Rozmowa 3:** The value of a single Tigermark Round is equivalent to the value of three of these premium cigars. Slashing at my foe by consuming every ammunition in its chambers is like losing an entire humidor's worth of cigars, yet... ... sometimes, a good fight is worth more than a bundle of cigars. I would be remiss to let this chance pass in favor of frugality.
+- **Rozmowa po synchronizacji 1:** ... I see that you are worth the cost of my ammunition. Prepare to face my unmitigated might. This 'excitement'... what a rare sensation.
+- **Rozmowa po synchronizacji 2:** One mustn't embark on a tiger hunt without preparing to be mauled by its teeth. I presume that you feel ready, then? I am Meursault. Capo of the Thumb, one of the Ten Blades of the East. I will now meet you in battle with all my might.
 - **Bezczynność:** It was an astute decision on your end to not address me directly. Find a superior of yours who is inferior to my station to relay your message.
-- **Uptie:** The fact that the name of Tiantui Star's blade must remain hidden is a shame, indeed... but here, that want is fulfilled by another—that I may roar like a winged tiger. This sates me.
-- **Wysłanie:** You best hope that this task is worthy of my presence.
+- **Synchronizacja:** The fact that the name of Tiantui Star's blade must remain hidden is a shame, indeed... but here, that want is fulfilled by another—that I may roar like a winged tiger. This sates me.
+- **Wybór do składu:** You best hope that this task is worthy of my presence.
 - **Wejście na etap:** Off to hunt, then? Oh, good... I'm burning up.
-- **Podgląd w bitwie:** ... The concept of manners must be alien to you.
+- **Wybór w walce:** ... The concept of manners must be alien to you.
 - **Rozpoczęcie ataku:** Are you ready?
-- **Pochwianie wroga:** Is this really your best?
-- **Pochwianie:** Keh... Why, that's quite good.
-- **Zabójstwo wroga:** Standing around as you did is what cost you your head.
-- **Śmierć:** Puff... motherfucker...
-- **Test zdany:** This better have been a contract. I may have to remove both of your arms if it was an insolent request.
-- **Test niezdany:** ... I will not be taking your life. As a compensation for failing this mission.
-- **Okrzyk zwycięstwa:** Disappointing. Is this really your best? Give me the name and the location of your superior. I must claim their head to make this worth the effort.
-- **Spełnienie dodatkowych warunków:** There are not many things in this world that excite me. However... this is one of those rare cases. I enjoyed this dance. Keep any bullet casings I missed—consider them a tip.
-- **Jęk przegranej:** Let me be straightforward. Is there any means by which I may survive this encounter? Or, if a monetary compensation would suffice, then provide a number. ... If not, then... hah. It seems that I must lose my head.
+- **Przełamanie wroga:** Is this really your best?
+- **Przełamanie:** Keh... Why, that's quite good.
+- **Pokonanie wroga:** Standing around as you did is what cost you your head.
+- **Własna śmierć:** Puff... motherfucker...
+- **Udana próba:** This better have been a contract. I may have to remove both of your arms if it was an insolent request.
+- **Nieudana próba:** ... I will not be taking your life. As a compensation for failing this mission.
+- **Zwycięstwo:** Disappointing. Is this really your best? Give me the name and the location of your superior. I must claim their head to make this worth the effort.
+- **Zwycięstwo EX CLEAR:** There are not many things in this world that excite me. However... this is one of those rare cases. I enjoyed this dance. Keep any bullet casings I missed—consider them a tip.
+- **Porażka:** Let me be straightforward. Is there any means by which I may survive this encounter? Or, if a monetary compensation would suffice, then provide a number. ... If not, then... hah. It seems that I must lose my head.
 
 ### 000 Książę La Manchalandu — Meursault
 

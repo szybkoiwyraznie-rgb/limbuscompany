@@ -120,27 +120,27 @@ Zadaje i otrzymuje +25% obrażeń.
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Ryōshū. Shūre miło cię poznać. …Pft.
-- **Poranne pozdrowienie:** Czemu tak od rana się błąkasz? Szukasz baterii?
-- **Południowe pozdrowienie:** Tak, niewiele równa się z dymkiem po obiedzie, by przegonić marazm.
-- **Wieczorne pozdrowienie:** Publiczność tu jest nudna. Prawdziwe dzieło sztuki otworzyłoby jej oczy.
-- **Rozmowa #1:** Minęło sporo czasu, odkąd widziałam sztukę wartą oceny. Obecnie wszędzie widać tylko tanie imitacje. Hmph.
-- **Rozmowa #2:** Jeśli chcesz ze mną hulać, to przynajmniej noś przy sobie zapalniczkę, zegarze.
-- **Rozmowa #3:** Nie zawracaj mi głowy, skoro nie zamierzasz powiedzieć mi, która godzina.
-- **Bezczynność:** Najpierw zagadasz, a potem znikasz… Gdzie się takiego zwyczaju nauczyłeś?
-- **Wysłanie:** Pokażę im, czym jest sztuka.
-- **Wejście na etap:** Chciałoby się zobaczyć jakąś prawdziwą sztukę.
-- **Podgląd w bitwie:** Masz przy sobie ogień?
-- **Rozpoczęcie ataku:** Pokażę ci, czym jest prawdziwa sztuka.
-- **Pochwianie wroga:** Zaczekaj. To jeszcze niedokończone.
-- **Pochwianie:** Cz!
-- **Zabójstwo wroga:** Mogło być piękniejsze.
-- **Śmierć sojusznika:** Widok, który nie cieszy.
-- **Test zdany:** Powstało z tego piękne dzieło.
-- **Test niezdany:** Zrobiłam, co kazano.
-- **Okrzyk zwycięstwa:** Nawet mnie to nie spociło. Potrzeba więcej, by mnie rozbujać.
-- **Spełnienie dodatkowych warunków:** Jeśli to cię wystarcza do uniesień, nie jesteś prawdziwym artystą.
-- **Jęk przegranej:** PO.FAKCIE. Artystyczna porażka rozbrzmiewa doniośniej niż uniesienia, a wszystkie drogi wlecą się dalej.
+- **Pozyskanie Tożsamości:** Ryōshū. Ryoszczerze miło… Pfft.
+- **Poranne powitanie:** Czego się szwendasz od rana? Szukasz baterii?
+- **Popołudniowe powitanie:** No. Na senność nie ma jak papieros po jedzeniu.
+- **Wieczorne powitanie:** Tutejsi ludzie są nudni. Gdyby zobaczyli prawdziwe dzieła, otworzyłyby im się oczy.
+- **Rozmowa 1:** Dawno nie widziałam porządnej sztuki. Dziś tylko klepią w kółko to, co już było. Phi.
+- **Rozmowa 2:** Chcesz się ze mną trzymać, noś przy sobie zapalniczkę. Zegarze.
+- **Rozmowa 3:** Jak nie masz mi powiedzieć, która godzina, to nie zawracaj głowy.
+- **Bezczynność:** Zagadać pierwszy i zniknąć… Z jakiego zaułka ten zwyczaj?
+- **Wybór do składu:** Pokażę im sztukę.
+- **Wejście na etap:** Lepiej, żeby to była porządna sztuka.
+- **Wybór w walce:** Masz zapalniczkę?
+- **Rozpoczęcie ataku:** Pokażę, czym jest sztuka.
+- **Przełamanie wroga:** Czekaj. Jeszcze nie skończyłam.
+- **Przełamanie:** Tch!
+- **Pokonanie wroga:** Mało pięknie.
+- **Śmierć sojusznika:** Paskudny widok.
+- **Udana próba:** Wyszło piękne dzieło.
+- **Nieudana próba:** Zrobiłam, co kazali.
+- **Zwycięstwo:** Nudy. Nawet mnie to nie ruszyło.
+- **Zwycięstwo EX CLEAR:** Kto się podnieca czymś takim, nie jest artystą.
+- **Porażka:** S.N.Ż.D. Sztuka nie wyszła, ale życie jest długie.
 
 ### 00 Południowe Stowarzyszenie Seven Sekcja 6 — Ryōshū
 
@@ -218,30 +218,30 @@ Zadaje +10% obrażeń Cięcia w tej turze.
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Ty… Widziałeś już szczyt sztuki? Jestem tu, by go znaleźć.
-- **Poranne pozdrowienie:** Poranna gimnastyka? Czemuż to mam to robić? Macham mieczem, kiedy mi się podoba.
-- **Południowe pozdrowienie:** WILT. To znaczy, że dziś nie przyjmuję lunche, odpuściłam.
-- **Wieczorne pozdrowienie:** Gdy zapada zmierzch, ukryte informacje wypełzają z zakamarków. Wtedy trzeba je trafić w tył głowy.
-- **Rozmowa #1:** Machanie mieczem tak samo za każdym razem to zwykła nuda.
-- **Rozmowa #2:** Moje źródła mówią… że wszyscy oprócz mnie to idioci.
-- **Rozmowa #3:** Chcę kiedyś wymyślić własną technikę miecza. Hej, czemu nie potrenujesz ze mną?
-- **Rozmowa po Uptie #1:** By podawać informacje szybciej niż ktokolwiek… nie wypada rozpisywać wszystkiego. GRASPED. (Zrozumiano, co? Sztuka stoi w czystej wzorcowości, Dante.)
-- **Rozmowa po Uptie #2:** Twoja głowa jest tak… niepodobna do żadnej technologii, jaką widziałam. Jeśli kiedykolwiek potrzebujesz ściąć sobie głowę, powierz to mnie, nie innym debilom.
-- **Bezczynność:** Hmph, tak czy inaczej miejsc, w których możesz być, jest niewiele.
-- **Uptie:** Hmph, wiedziałam, że tak będzie.
-- **Wysłanie:** GRASPED już dawno.
-- **Wejście na etap:** Pokażę wam sztukę.
-- **Podgląd w bitwie:** Znalazłeś potrzebne info?
-- **Rozpoczęcie ataku:** Czas się ruszać. Idioci.
-- **Pochwianie wroga:** Odnotowałam ich słabe punkty.
-- **Pochwianie:** Ugh!
-- **Zabójstwo wroga:** PACTS.
-- **Śmierć sojusznika:** GENNED.
-- **Test zdany:** Dokładnie jak dane. Artystycznie.
-- **Test niezdany:** Masz teraz wszystko? Nowe oczekiwania, Dante.
-- **Okrzyk zwycięstwa:** Wciąż długa droga przede mną, zanim dosięgnę szczytu.
-- **Spełnienie dodatkowych warunków:** Istotnie, to było… PACTS.
-- **Jęk przegranej:** Zdaje się, ta robota… była porażką.
+- **Pozyskanie Tożsamości:** Ty… widziałeś kiedyś szczyt sztuki? Przyszłam go szukać.
+- **Poranne powitanie:** Poranny trening? Niby czemu? Będę machać mieczem, jak mi się podoba.
+- **Popołudniowe powitanie:** D.L.O.P. Dziś się lenię, obiad pas.
+- **Wieczorne powitanie:** Kiedy zapada zmrok, ukryte informacje wychylają łby. Wtedy wystarczy ściąć im karki.
+- **Rozmowa 1:** Machanie mieczem ciągle tak samo to nuda.
+- **Rozmowa 2:** Według moich informacji… wszyscy oprócz mnie to matoły.
+- **Rozmowa 3:** Kiedyś stworzę własną szermierkę. Ej, nie zostałbyś przy okazji moim sparingpartnerem?
+- **Rozmowa po synchronizacji 1:** Żeby przekazać informację szybciej niż ktokolwiek… nie ma co mówić wszystkiego po kolei. Strata czasu. K.D.T.S. (Kapujesz, Dante? To sztuka.)
+- **Rozmowa po synchronizacji 2:** Twoja głowa to naprawdę… technika, o jakiej nie słyszałam. Jakby kiedyś trzeba ją było ściąć, oddaj ją mnie, nie innym matołom.
+- **Bezczynność:** Phi, i tak wiadomo, dokąd polazłeś.
+- **Synchronizacja:** Phi, przewidziałam to.
+- **Wybór do składu:** K.D.T.S.
+- **Wejście na etap:** Pokażę, co to sztuka.
+- **Wybór w walce:** Znalazłeś, czego trzeba?
+- **Rozpoczęcie ataku:** Czas to załatwić. Matoły.
+- **Przełamanie wroga:** Słaby punkt namierzony.
+- **Przełamanie:** Ugh!
+- **Pokonanie wroga:** S.S.S.
+- **Śmierć sojusznika:** W.D.L.N.C.
+- **Udana próba:** Zgodnie z informacjami. Artystycznie.
+- **Nieudana próba:** Wiesz, Dante? Liczę na ciebie.
+- **Zwycięstwo:** Do szczytu sztuki jeszcze daleka droga.
+- **Zwycięstwo EX CLEAR:** No, oto właśnie… S.S.S. Szermierka, szczyt sztuki.
+- **Porażka:** To dzieło… chyba było nieudane.
 
 ### 000 Klan Kurokumo Wakashu — Ryōshū
 
@@ -330,30 +330,30 @@ Zadaje +10% obrażeń celom z [Krwawienie]
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Jeśli stanie mi na drodze… nawet cienie nie będą bezpieczne przed moim ostrzem.
-- **Poranne pozdrowienie:** Ostrzę swój miecz. Nie ma czegoś bardziej znaczącego, by rozpocząć dzień.
-- **Południowe pozdrowienie:** Czyścę swój miecz. Nic stosowniejszego na przepędzenie południa.
-- **Wieczorne pozdrowienie:** Poleruję swój miecz. Niczego godniejszego na zakończenie dnia.
-- **Rozmowa #1:** Wolę działać samodzielnie. Inni tylko mi przeszkadzają. Ach, jest jeden wyjątek.
-- **Rozmowa #2:** Najlepiej nie przemawiać zbędnymi słowami. Niektórzy mogą wziąć to za zaproszenie do walki.
-- **Rozmowa #3:** Rodya jest jedyną, z którą potrafię się dogadać. To ktoś, z kim mogę krzyżować ostrza, kumasz?
-- **Rozmowa po Uptie #1:** Za dużo ludzi jest w tym autobusie. Ćwiartka tego, co mamy teraz, wystarczyłaby. Co myślisz?
-- **Rozmowa po Uptie #2:** Jeśli to dla pogoni za wyższym kalibrem artystycznym… Jestem skora przyjąć tę przysługę.
-- **Bezczynność:** Hej, ty naprawdę zniknąłeś bez słowa? Ale z ciebie zuchwały zegar.
-- **Uptie:** Pokażę ci szermierkę ostateczną.
-- **Wysłanie:** Mój miecz jest gotowy.
-- **Wejście na etap:** Chcesz zobaczyć, co potrafię wyrazić ostrym ostrzem?
-- **Podgląd w bitwie:** Nie szukasz awantury, co?
-- **Rozpoczęcie ataku:** Po prostu nie wchodź mi w drogę.
-- **Pochwianie wroga:** Ostrze było tępe?
-- **Pochwianie:** Cz!
-- **Zabójstwo wroga:** Dość nieźle naostrzone.
-- **Śmierć sojusznika:** O jedno źródło hałasu mniej na jakiś czas.
-- **Test zdany:** Doszło do porozumienia.
-- **Test niezdany:** To było za kłopotliwe.
-- **Okrzyk zwycięstwa:** Popatrzcie, idioci. Tak się używa miecza.
-- **Spełnienie dodatkowych warunków:** Uważam, że widziałam zadowalającą ilość krwi.
-- **Jęk przegranej:** Załatwiłabym to w kilka sekund, gdybym zrobiła to sama.
+- **Pozyskanie Tożsamości:** Jak coś mi przeszkadza… tnę nawet cień.
+- **Poranne powitanie:** Ostrzę miecz. Nie ma sensowniejszego sposobu, by zacząć dzień.
+- **Popołudniowe powitanie:** Czyszczę miecz. Nie ma lepszego sposobu, by domknąć pół dnia.
+- **Wieczorne powitanie:** Szlifuję miecz. Nie ma nic cenniejszego na kropkę na koniec dnia.
+- **Rozmowa 1:** Wolę chodzić sama. Wszyscy się plączą pod nogami. A, z jednym wyjątkiem.
+- **Rozmowa 2:** Lepiej nie gadać po próżnicy. Ktoś mógłby to wziąć za wyzwanie.
+- **Rozmowa 3:** Jedynie z Rodią jakoś się dogaduję. Ktoś, w kogo bez wahania można wymierzyć miecz, co?
+- **Rozmowa po synchronizacji 1:** Za dużo tu ludzi. Zostawić ćwierć i byłoby dużo wygodniej. Co myślisz?
+- **Rozmowa po synchronizacji 2:** Jeśli to dla doskonalszej sztuki… przyjmę taką zapłatę.
+- **Bezczynność:** Ej, zniknąłeś bez słowa? Ale z ciebie zabawny zegar.
+- **Synchronizacja:** Pokażę ci najwyższą sztukę miecza.
+- **Wybór do składu:** Miecz naostrzony.
+- **Wejście na etap:** Chcesz zobaczyć sztukę ostrego miecza?
+- **Wybór w walce:** Chyba nie szukasz zwady?
+- **Rozpoczęcie ataku:** Tylko nie plącz się pod nogami.
+- **Przełamanie wroga:** Za mało naostrzyłam miecz?
+- **Przełamanie:** Tsk!
+- **Pokonanie wroga:** Nieźle naostrzony.
+- **Śmierć sojusznika:** Przez jakiś czas będzie spokój.
+- **Udana próba:** Zgrało się.
+- **Nieudana próba:** Bo się plątali pod nogami.
+- **Zwycięstwo:** Patrzcie, tępaki. Tak się włada mieczem.
+- **Zwycięstwo EX CLEAR:** Krwi chyba widziałam do syta.
+- **Porażka:** Sama skończyłabym to już dawno.
 
 ### 000 R. B. Szef Kuchni — Ryōshū
 
@@ -444,30 +444,30 @@ Gdy wróg ginie, 1 Sojusznik z najmniejszym HP odzyskuje 15 HP. (1 raz na turę.
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Ty tu? Chcesz pasztecik na przekąskę?
-- **Poranne pozdrowienie:** NOUN. Jestem zajęta M.E.P.
-- **Południowe pozdrowienie:** To są szczytowe godziny interesów. Oby nie zabrakło nam składników…
-- **Wieczorne pozdrowienie:** Wybacz, paszteciki są na dziś wyprzedane. …Cóż, mogłabym ci zrobić kolejny, gdybyś pomógł.
-- **Rozmowa #1:** Stop. Nie… wchodź dalej. Jestem w środku najważniejszego kroku.
-- **Rozmowa #2:** Choć nie mogę odtworzyć pierwotnego smaku, bo dostawy zostały odcięte od wszystkich moich zwykłych dostawców… Z pewnością mogę spróbować.
-- **Rozmowa #3:** Gregor… Nieustannie patrzy na miejsce szefa kuchni… Ha, co za śmiech.
-- **Rozmowa po Uptie #1:** Dążę do tego, by wyróżnić się spośród innych farsowych restauracji. To… jest gastronomia. To sztuka.
-- **Rozmowa po Uptie #2:** Precz, przestań się kręcić przede mną. Nie chcę robić pasztecika z moich stałych bywalców… …Cz, czemu musisz wyglądać aż tak świeżo?
-- **Bezczynność:** …Jeśli nie masz nic do powiedzenia, idę. Nie czas gnuśnieć, jeśli chcę być jedną z 'Ośmiu Szefów'.
-- **Uptie:** Nareszcie, dołączam do Ośmiu— To nie o to chodzi? Cz, nie w tym tedy rzecz.
-- **Wysłanie:** Pokażę wam gotowanie od zera.
-- **Wejście na etap:** Wyczekuję poczęstunku.
-- **Podgląd w bitwie:** Zamówione na wynos?
-- **Rozpoczęcie ataku:** Jak będziesz smakować?
-- **Pochwianie wroga:** Trzeba dopilnować, by spuścić całą krew.
-- **Pochwianie:** Cz…
-- **Zabójstwo wroga:** No, teraz wyglądasz na użyteczne.
-- **Śmierć:** Nigdy nie myślałam… że zostanę składnikiem…
-- **Test zdany:** Mhm. To był dobry przepis.
-- **Test niezdany:** Cholera, spalone.
-- **Okrzyk zwycięstwa:** Kosz pełen składników.
-- **Spełnienie dodatkowych warunków:** Z tymi wszystkimi towarami… Nie będę musiała martwić się o wczesny koniec zapasów.
-- **Jęk przegranej:** Cz… Nieważne. Składniki zawsze można znaleźć gdzie indziej.
+- **Pozyskanie Tożsamości:** Jesteś? Zjesz pasztecik na drogę?
+- **Poranne powitanie:** J.Z. Trwa P.D.O.
+- **Popołudniowe powitanie:** Godziny szczytu. Oby tylko składniki się nie skończyły…
+- **Wieczorne powitanie:** Przykro mi, dzisiejsze paszteciki wyprzedane. …No, gdybyś dał mi to swoje przedramię, coś bym upichciła.
+- **Rozmowa 1:** Stój. Nie… wchodź dalej. Trwa najważniejszy etap.
+- **Rozmowa 2:** Ostatnio urwały mi się wszystkie dostawy, więc smak już nie ten co dawniej… ale pracuję nad tym.
+- **Rozmowa 3:** Gregor… ciągle czai się na stanowisko szefa kuchni… Ha, śmiechu warte.
+- **Rozmowa po synchronizacji 1:** Dążę do tego, by odróżniać się od żałosnych knajp. To… estetyka. Smaku. To sztuka.
+- **Rozmowa po synchronizacji 2:** Cholera, przestań mi się pętać przed oczami. Nie chcę robić pasztecików ze stałych klientów… …Tsk, czemu wyglądasz tak świeżo?
+- **Bezczynność:** …Jak nie masz nic do powiedzenia, to idę. Kto chce trafić do Ośmiu Szefów Kuchni, nie ma czasu na stanie.
+- **Synchronizacja:** Nareszcie jedna z Ośmiu… Nie? Tsk, to mnie nie interesuje.
+- **Wybór do składu:** Pokażę, co znaczy ręka kucharza.
+- **Wejście na etap:** Liczę na smakowite doświadczenie.
+- **Wybór w walce:** Zamówienie z wyprzedzeniem?
+- **Rozpoczęcie ataku:** Ciekawe, jak smakujesz?
+- **Przełamanie wroga:** Krew trzeba porządnie odsączyć.
+- **Przełamanie:** Tsk…
+- **Pokonanie wroga:** No, teraz się do czegoś nadajesz.
+- **Własna śmierć:** Nie myślałam… że sama będę składnikiem…
+- **Udana próba:** Hm. Dobry przepis.
+- **Nieudana próba:** Cholera, przypaliłam.
+- **Zwycięstwo:** Pełno składników.
+- **Zwycięstwo EX CLEAR:** Z takim zapasem… nie muszę się martwić, że wcześnie zabraknie.
+- **Porażka:** Tch… Nic to. Składniki zawsze można znaleźć.
 
 ### 000 W Corp. L3 Agentka Oczyszczania — Ryōshū
 
@@ -591,30 +591,30 @@ gdy sojusznik z najniższym Maks. HP pokona wroga, zyskuje on +3 Liczniki Ładow
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Absurd. Nie wierzę, że zepchnięto mnie do B.S.
-- **Poranne pozdrowienie:** Skup się na porannych lekcjach... I nie zawracaj mi głowy.
-- **Południowe pozdrowienie:** Lunch...? I.D.C. Bycie tu o tej porze to udręka sama w sobie.
-- **Wieczorne pozdrowienie:** Noc, mówisz... Pociąg wkrótce przybędzie. W końcu coś zabawnego.
-- **Rozmowa #1:** „Zwykła robota oczyszczania”…? Ha, to nie jest zwykłe sprzątanie. To forma sztuki.
-- **Rozmowa #2:** Za każdym razem, gdy przechodzę przez drzwi tego pociągu, wita mnie ogromnie odmienne style sztuki. To sposobność, by obserwować jednostkową, odosobnioną historię artystyczną, formowaną i szlifowaną przez tysiące lat. Po prostu elektryzujące, prawda?
-- **Rozmowa #3:** Powinni mnie wysyłać do robót oczyszczania, nie do czułowania nad nowymi pracownikami... Hej, ty. Zaskarż mnie władzom albo coś.
-- **Rozmowa po Uptie #1:** Niektóre... Nieobrobione dzieła sztuki potrafią się wtaczać, a nawet biegać. Zwykle wynika to z połączenia wielu pasażerów w jedno ciało. Muszę przyznać, że samo w sobie to piękny widok... Szkoda tylko, że w końcu trzeba je wszystkie rozdzielić.
-- **Rozmowa po Uptie #2:** Moja ulubiona część tej pracy...? Jasne, nasłuchaj uważnie. To fakt, że kiedy brali ten pociąg z własnej woli, każde pojedyncze z tych dzieł sztuki nie wiedziało, na co się zapisuje. Cóż, może to, że nawet nie chciało wiedzieć. Wykwintna ironia, nieprawdaż?
+- **Pozyskanie Tożsamości:** Absurd. Nie wierzę, że zepchnięto mnie do B.S.
+- **Poranne powitanie:** Skup się na porannych lekcjach... I nie zawracaj mi głowy.
+- **Popołudniowe powitanie:** Lunch...? I.D.C. Bycie tu o tej porze to udręka sama w sobie.
+- **Wieczorne powitanie:** Noc, mówisz... Pociąg wkrótce przybędzie. W końcu coś zabawnego.
+- **Rozmowa 1:** „Zwykła robota oczyszczania”…? Ha, to nie jest zwykłe sprzątanie. To forma sztuki.
+- **Rozmowa 2:** Za każdym razem, gdy przechodzę przez drzwi tego pociągu, wita mnie ogromnie odmienne style sztuki. To sposobność, by obserwować jednostkową, odosobnioną historię artystyczną, formowaną i szlifowaną przez tysiące lat. Po prostu elektryzujące, prawda?
+- **Rozmowa 3:** Powinni mnie wysyłać do robót oczyszczania, nie do czułowania nad nowymi pracownikami... Hej, ty. Zaskarż mnie władzom albo coś.
+- **Rozmowa po synchronizacji 1:** Niektóre... Nieobrobione dzieła sztuki potrafią się wtaczać, a nawet biegać. Zwykle wynika to z połączenia wielu pasażerów w jedno ciało. Muszę przyznać, że samo w sobie to piękny widok... Szkoda tylko, że w końcu trzeba je wszystkie rozdzielić.
+- **Rozmowa po synchronizacji 2:** Moja ulubiona część tej pracy...? Jasne, nasłuchaj uważnie. To fakt, że kiedy brali ten pociąg z własnej woli, każde pojedyncze z tych dzieł sztuki nie wiedziało, na co się zapisuje. Cóż, może to, że nawet nie chciało wiedzieć. Wykwintna ironia, nieprawdaż?
 - **Bezczynność:** Hmmm... Robię się niespokojna. Kiedy w końcu zabierzemy się do roboty?
-- **Uptie:** Hmph. Więc uznajesz moje zdolności. To przydziel mnie do właściwej pracy w terenie, nie do ochronki.
-- **Wysłanie:** W końcu praca w terenie.
+- **Synchronizacja:** Hmph. Więc uznajesz moje zdolności. To przydziel mnie do właściwej pracy w terenie, nie do ochronki.
+- **Wybór do składu:** W końcu praca w terenie.
 - **Wejście na etap:** Czas sprzątnąć.
-- **Podgląd w bitwie:** Zejdź z drogi. Jestem... w swoim żywiole.
+- **Wybór w walce:** Zejdź z drogi. Jestem... w swoim żywiole.
 - **Rozpoczęcie ataku:** Patrzcie na moje dzieło.
-- **Pochwianie wroga:** Już niemal ukończone...
-- **Pochwianie:** Ha.
-- **Zabójstwo wroga:** Ostatnie szlify.
-- **Śmierć:** Hah, i to też... całkiem awangardowe...
-- **Test zdany:** N.P.
-- **Test niezdany:** S.H.I.T.
-- **Okrzyk zwycięstwa:** Było znośnie. Teraz, czekać na następny pociąg.
-- **Spełnienie dodatkowych warunków:** To była niemała wystawa. Może powinnam podziękować im za tak urzekającą kolekcję sztuk?
-- **Jęk przegranej:** Ohydne. ...Nie. Zakładam, że degradacja do L2 dałaby mi więcej pracy w terenie.
+- **Przełamanie wroga:** Już niemal ukończone...
+- **Przełamanie:** Ha.
+- **Pokonanie wroga:** Ostatnie szlify.
+- **Własna śmierć:** Hah, i to też... całkiem awangardowe...
+- **Udana próba:** N.P.
+- **Nieudana próba:** S.H.I.T.
+- **Zwycięstwo:** Było znośnie. Teraz, czekać na następny pociąg.
+- **Zwycięstwo EX CLEAR:** To była niemała wystawa. Może powinnam podziękować im za tak urzekającą kolekcję sztuk?
+- **Porażka:** Ohydne. ...Nie. Zakładam, że degradacja do L2 dałaby mi więcej pracy w terenie.
 
 ### 00 LCCB Zastępca Kierownika — Ryōshū
 
@@ -741,30 +741,30 @@ Gdy 1 Sojusznik z najmniejszym [Amunicja] zużyje ostatnią amunicję monetą, n
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Ryōshū. I.A.L. Hm? To nie jest standardowy protokół łączności? Przestać używać akronimów? Co, czemu? ...Bo jestem nowicjuszką...? Haah...
-- **Poranne pozdrowienie:** Nie masz porannych lekcji? Masz wtedy szczęście. Chętnie podzieliłabym ból powtarzalnych codziennych obowiązków.
-- **Południowe pozdrowienie:** Rada sobie z tym, co przydzielono nam na misję. ... Dużo bardziej wolę smak papierosa.
-- **Wieczorne pozdrowienie:** Czy oni myślą, że coś może się stać, jeśli nie będą urządzać tych zbiórek nowym rekrutom co noc...? Haah...
-- **Rozmowa #1:** 'My, Drużyna Przednia, mamy przydzielone najważniejsze zadanie: oczyścić ścieżkę, zanim zrobi to ktokolwiek inny. Krewawy krok, każdy kawał ciała oddany...' Diabli. Powtarzałam to tyle razy, że zaczęłam wypowiadać to bez powodu.
-- **Rozmowa #2:** Nasza następna misja odbywa się na jakimś portowcu U Corp. Hmph, wątpię, by przydzielili mi coś istotnego do zrobienia.
-- **Rozmowa #3:** B.A.H. Wstąpiłam, słysząc, że Sekcja 3 jest najtwardsza... Ale ta nuda to odmiana twardości, której nie oczekiwałam...
-- **Rozmowa po Uptie #1:** Ta strzelba jest najbardziej użyteczna z całej serii. Skoro Dowódczyni drużyny zostawiła mi ją na pamiątkę... Czas na moje własne wyrażenie wdzięczności.
-- **Rozmowa po Uptie #2:** Ktokolwiek z odrobiną zdrowego rozsądku musiał wyciągnąć z lekcji, że wrzucają nas wszystkich do mielarki do mięsa. Dzięki temu w końcu mam miejsce, gdzie mogę się wyżyć. Czas na S.P.
+- **Pozyskanie Tożsamości:** Ryōshū. I.A.L. Hm? To nie jest standardowy protokół łączności? Przestać używać akronimów? Co, czemu? ...Bo jestem nowicjuszką...? Haah...
+- **Poranne powitanie:** Nie masz porannych lekcji? Masz wtedy szczęście. Chętnie podzieliłabym ból powtarzalnych codziennych obowiązków.
+- **Popołudniowe powitanie:** Rada sobie z tym, co przydzielono nam na misję. ... Dużo bardziej wolę smak papierosa.
+- **Wieczorne powitanie:** Czy oni myślą, że coś może się stać, jeśli nie będą urządzać tych zbiórek nowym rekrutom co noc...? Haah...
+- **Rozmowa 1:** 'My, Drużyna Przednia, mamy przydzielone najważniejsze zadanie: oczyścić ścieżkę, zanim zrobi to ktokolwiek inny. Krewawy krok, każdy kawał ciała oddany...' Diabli. Powtarzałam to tyle razy, że zaczęłam wypowiadać to bez powodu.
+- **Rozmowa 2:** Nasza następna misja odbywa się na jakimś portowcu U Corp. Hmph, wątpię, by przydzielili mi coś istotnego do zrobienia.
+- **Rozmowa 3:** B.A.H. Wstąpiłam, słysząc, że Sekcja 3 jest najtwardsza... Ale ta nuda to odmiana twardości, której nie oczekiwałam...
+- **Rozmowa po synchronizacji 1:** Ta strzelba jest najbardziej użyteczna z całej serii. Skoro Dowódczyni drużyny zostawiła mi ją na pamiątkę... Czas na moje własne wyrażenie wdzięczności.
+- **Rozmowa po synchronizacji 2:** Ktokolwiek z odrobiną zdrowego rozsądku musiał wyciągnąć z lekcji, że wrzucają nas wszystkich do mielarki do mięsa. Dzięki temu w końcu mam miejsce, gdzie mogę się wyżyć. Czas na S.P.
 - **Bezczynność:** Haah... Pragnę... papierosa...
-- **Uptie:** Potwierdzam. Tu Ryōshū. Zgłaszam całkowite unicestwienie jednostki... Huh. Radio również martwe. W końcu... Mogę się wyżyć.
-- **Wysłanie:** Czyż w końcu dostanę jakąś prawdziwą robotę?
+- **Synchronizacja:** Potwierdzam. Tu Ryōshū. Zgłaszam całkowite unicestwienie jednostki... Huh. Radio również martwe. W końcu... Mogę się wyżyć.
+- **Wybór do składu:** Czyż w końcu dostanę jakąś prawdziwą robotę?
 - **Wejście na etap:** Pojedynczy nabój w komorze. Gotowa do ognia.
-- **Podgląd w bitwie:** Oh, czy nadchodzi sygnał? Potwierdzam.
+- **Wybór w walce:** Oh, czy nadchodzi sygnał? Potwierdzam.
 - **Rozpoczęcie ataku:** Skatuję cię i rozwalię na kawałki.
-- **Pochwianie wroga:** Jesteś chwiejny... Następnie rozwalę twoje trzewia na drobiny.
-- **Pochwianie:** Cz...
-- **Zabójstwo wroga:** T.N. To znaczy... Cel Zneutralizowany.
-- **Śmierć:** Akh... Cz, nie myślałam... że pójdę za nimi tak szybko...
-- **Test zdany:** Strzelba to piękny rozwiązywacz problemów. Heh.
-- **Test niezdany:** Nie moja wina. Przydzielili mi śmieciowy sprzęt.
-- **Okrzyk zwycięstwa:** Misja ukończona. Powrót do punktu zbiórki. LCCB / P.O. / Jednostka 3. Powracające jednostki... Tylko jedna.
-- **Spełnienie dodatkowych warunków:** Powrót do bazy ze zmiennymi współrzędnymi. To zdaje się był cel naszej misji. Hmph, od teraz lepiej mnie dobrze traktuj.
-- **Jęk przegranej:** Misja nieudana. Całkowite unicestwienie, i po co? Nic. Cz, jestem pewna, że wyniosłe i możne LCCA zaopiekuje się resztą.
+- **Przełamanie wroga:** Jesteś chwiejny... Następnie rozwalę twoje trzewia na drobiny.
+- **Przełamanie:** Cz...
+- **Pokonanie wroga:** T.N. To znaczy... Cel Zneutralizowany.
+- **Własna śmierć:** Akh... Cz, nie myślałam... że pójdę za nimi tak szybko...
+- **Udana próba:** Strzelba to piękny rozwiązywacz problemów. Heh.
+- **Nieudana próba:** Nie moja wina. Przydzielili mi śmieciowy sprzęt.
+- **Zwycięstwo:** Misja ukończona. Powrót do punktu zbiórki. LCCB / P.O. / Jednostka 3. Powracające jednostki... Tylko jedna.
+- **Zwycięstwo EX CLEAR:** Powrót do bazy ze zmiennymi współrzędnymi. To zdaje się był cel naszej misji. Hmph, od teraz lepiej mnie dobrze traktuj.
+- **Porażka:** Misja nieudana. Całkowite unicestwienie, i po co? Nic. Cz, jestem pewna, że wyniosłe i możne LCCA zaopiekuje się resztą.
 
 ### 00 Południowe Stowarzyszenie Liu Sekcja 4 — Ryōshū
 
@@ -879,30 +879,30 @@ Gdy 1 Sojusznik z najniższą Szybkością pokonuje wroga z [Podpalenie], nakła
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Hmph. Did you wish to witness the art performed in a training room?
-- **Poranne pozdrowienie:** It's getting loud outside... They must be making a ruckus preparing breakfast again. Hmph, no delicious meal can possibly be better than a good training session.
-- **Południowe pozdrowienie:** It's already midday...? I.D.C. Don't call me unless it's for work. I don't intend to leave this room unless it's for a job.
-- **Wieczorne pozdrowienie:** There are no particular conditions for sleeping and waking. Humans sleep when tired and wake up when no longer tired. It doesn't matter where one goes to sleep. Besides, sleeping against this training dummy is more comfortable than you'd expect. Heh.
-- **Rozmowa #1:** Warmth. Kinship. They're the 'core values' of Liu... Hah. Sure, of course. But the only core value of Liu that I've come to know is that it scorches and burns. That's all there is to it.
-- **Rozmowa #2:** The flame is powerful, impressive... but it also carries frailty and fragility. The only way to keep the fire burning is to feed it firewood ceaselessly. And that 'firewood' is endless training.
-- **Rozmowa #3:** Burn marks are like enhancement tattoos; it hurts like hell when drawing them, and they paint parts of your skin in different colors. ... And the more of your skin is covered with them... the stronger you get.
-- **Rozmowa po Uptie #1:** Hah! I can't believe they're more fragile even than a training dummy. It almost feels wasteful to spark my flames against them. ... Hm, though I suppose it can be quite entertaining to watch their distorting shapes as the fire burns them alive.
-- **Rozmowa po Uptie #2:** C.S... then P.S. This flesh-burning, penetrating strike is the perfect finisher to this series of breakneck-speed consecutive strikes. Consider it a glass of wine to a plate of perfectly grilled steak.
+- **Pozyskanie Tożsamości:** Hmph. Did you wish to witness the art performed in a training room?
+- **Poranne powitanie:** It's getting loud outside... They must be making a ruckus preparing breakfast again. Hmph, no delicious meal can possibly be better than a good training session.
+- **Popołudniowe powitanie:** It's already midday...? I.D.C. Don't call me unless it's for work. I don't intend to leave this room unless it's for a job.
+- **Wieczorne powitanie:** There are no particular conditions for sleeping and waking. Humans sleep when tired and wake up when no longer tired. It doesn't matter where one goes to sleep. Besides, sleeping against this training dummy is more comfortable than you'd expect. Heh.
+- **Rozmowa 1:** Warmth. Kinship. They're the 'core values' of Liu... Hah. Sure, of course. But the only core value of Liu that I've come to know is that it scorches and burns. That's all there is to it.
+- **Rozmowa 2:** The flame is powerful, impressive... but it also carries frailty and fragility. The only way to keep the fire burning is to feed it firewood ceaselessly. And that 'firewood' is endless training.
+- **Rozmowa 3:** Burn marks are like enhancement tattoos; it hurts like hell when drawing them, and they paint parts of your skin in different colors. ... And the more of your skin is covered with them... the stronger you get.
+- **Rozmowa po synchronizacji 1:** Hah! I can't believe they're more fragile even than a training dummy. It almost feels wasteful to spark my flames against them. ... Hm, though I suppose it can be quite entertaining to watch their distorting shapes as the fire burns them alive.
+- **Rozmowa po synchronizacji 2:** C.S... then P.S. This flesh-burning, penetrating strike is the perfect finisher to this series of breakneck-speed consecutive strikes. Consider it a glass of wine to a plate of perfectly grilled steak.
 - **Bezczynność:** Hm. What, need some fire?
-- **Uptie:** Section Director... Thought she was a useless loudmouth, but she taught me this particularly useful skill. Heh, I could use this as a finisher.
-- **Wysłanie:** Is this a job? Then I'll be there.
+- **Synchronizacja:** Section Director... Thought she was a useless loudmouth, but she taught me this particularly useful skill. Heh, I could use this as a finisher.
+- **Wybór do składu:** Is this a job? Then I'll be there.
 - **Wejście na etap:** Moving dummies... this could be interesting.
-- **Podgląd w bitwie:** Scram. I'm trying to focus.
+- **Wybór w walce:** Scram. I'm trying to focus.
 - **Rozpoczęcie ataku:** First Form!
-- **Pochwianie wroga:** Get up. A wooden dummy stands taller than you do.
-- **Pochwianie:** Tsk...!
-- **Zabójstwo wroga:** Tsk, already broken. How useless.
-- **Śmierć:** Haah... These... moving dummies must've been... insufficient training material.
-- **Test zdany:** What a waste of time.
-- **Test niezdany:** That is what you get for wasting my time.
-- **Okrzyk zwycięstwa:** It is done. Well, I see that facing moving targets can sometimes be entertaining. It's just disappointing that I saw this outcome from a mile away.
-- **Spełnienie dodatkowych warunków:** They couldn't even measure up to training dummies... This victory was so overwhelming that it was practically dull. I'm going back to training.
-- **Jęk przegranej:** We... lost...? N.W. No way we lost to these fleshy dummies. My training routine cannot possibly be wrong...!
+- **Przełamanie wroga:** Get up. A wooden dummy stands taller than you do.
+- **Przełamanie:** Tsk...!
+- **Pokonanie wroga:** Tsk, already broken. How useless.
+- **Własna śmierć:** Haah... These... moving dummies must've been... insufficient training material.
+- **Udana próba:** What a waste of time.
+- **Nieudana próba:** That is what you get for wasting my time.
+- **Zwycięstwo:** It is done. Well, I see that facing moving targets can sometimes be entertaining. It's just disappointing that I saw this outcome from a mile away.
+- **Zwycięstwo EX CLEAR:** They couldn't even measure up to training dummies... This victory was so overwhelming that it was practically dull. I'm going back to training.
+- **Porażka:** We... lost...? N.W. No way we lost to these fleshy dummies. My training routine cannot possibly be wrong...!
 
 ### 000 Rodzina Edgar Główna Kamerdynerka — Ryōshū
 
@@ -1030,30 +1030,30 @@ Gdy 1 Sojusznik przydzielony najpóźniej wygrywa Starcie, zwiększa Licznik [Od
 
 #### Kwestie
 
-- **Pozyskanie Persony:** S.P.D. You call yourself a Butler? I'll demonstrate, so just shut up and watch. It's all about the Speed, Precision, and Decisiveness...
-- **Poranne pozdrowienie:** Butlers must always start their mornings two hours before their Master does. Get them all out of bed, even if you have to beat them up.
-- **Południowe pozdrowienie:** What the hell is the Kitchen staff doing? Our employers' luncheon has been delayed by 5 minutes. This is completely unacceptable. Any more delay, and I'll S.S.Y.N.C. Is that what you want?
-- **Wieczorne pozdrowienie:** Make sure that your forks and knives are well-whetted. Everything truly enjoyable about being a Butler happens during the 'night watch' missions... heh.
-- **Rozmowa #1:** I personally detest having to talk more than I have to, but... this sloppy work deserves proper scolding. Haah... Chief Butler is quite an exhausting job.
-- **Rozmowa #2:** Look at this mess inside your case. How will you find your utensils in case of an emergency? Unbelievable... I'll give you another demonstration of how to organize your case. The entire process. For the seventh time...
-- **Rozmowa #3:** The hunt is nigh. This time, our target is... well, I don't like that he's an old acquaintance of mine... Tsk. But this is something I have to do myself. You there. Were you able to get in touch with Gregor?
-- **Rozmowa po Uptie #1:** Pull back! He's... Tsk, this is hard to explain. Return to the manor and finish your cleaning duties. Your less-than-ineffective attacks are hardly any help anyway. ... I'll deal with him myself.
-- **Rozmowa po Uptie #2:** So this is how we meet again... What a bizarre feeling this is. As the Chief Butler, I must say that this isn't the kind of reunion I hoped you'd bring. I'll throw you one hell of a homecoming party, though. Heh.
+- **Pozyskanie Tożsamości:** S.P.D. You call yourself a Butler? I'll demonstrate, so just shut up and watch. It's all about the Speed, Precision, and Decisiveness...
+- **Poranne powitanie:** Butlers must always start their mornings two hours before their Master does. Get them all out of bed, even if you have to beat them up.
+- **Popołudniowe powitanie:** What the hell is the Kitchen staff doing? Our employers' luncheon has been delayed by 5 minutes. This is completely unacceptable. Any more delay, and I'll S.S.Y.N.C. Is that what you want?
+- **Wieczorne powitanie:** Make sure that your forks and knives are well-whetted. Everything truly enjoyable about being a Butler happens during the 'night watch' missions... heh.
+- **Rozmowa 1:** I personally detest having to talk more than I have to, but... this sloppy work deserves proper scolding. Haah... Chief Butler is quite an exhausting job.
+- **Rozmowa 2:** Look at this mess inside your case. How will you find your utensils in case of an emergency? Unbelievable... I'll give you another demonstration of how to organize your case. The entire process. For the seventh time...
+- **Rozmowa 3:** The hunt is nigh. This time, our target is... well, I don't like that he's an old acquaintance of mine... Tsk. But this is something I have to do myself. You there. Were you able to get in touch with Gregor?
+- **Rozmowa po synchronizacji 1:** Pull back! He's... Tsk, this is hard to explain. Return to the manor and finish your cleaning duties. Your less-than-ineffective attacks are hardly any help anyway. ... I'll deal with him myself.
+- **Rozmowa po synchronizacji 2:** So this is how we meet again... What a bizarre feeling this is. As the Chief Butler, I must say that this isn't the kind of reunion I hoped you'd bring. I'll throw you one hell of a homecoming party, though. Heh.
 - **Bezczynność:** Quit zoning out and whet your knives. Haah... how many times must I repeat myself?
-- **Uptie:** Very well. It's about time we put an end to this, Heathcliff. Because you're... my 'housekeeping chore' to take care of.
-- **Wysłanie:** Ready, as per that foolish Master's orders.
+- **Synchronizacja:** Very well. It's about time we put an end to this, Heathcliff. Because you're... my 'housekeeping chore' to take care of.
+- **Wybór do składu:** Ready, as per that foolish Master's orders.
 - **Wejście na etap:** Hunting cutlery's at the ready.
-- **Podgląd w bitwie:** Quit it with your idiotic bravado and take cover behind me, you fool of a Master.
+- **Wybór w walce:** Quit it with your idiotic bravado and take cover behind me, you fool of a Master.
 - **Rozpoczęcie ataku:** Headed out for a combat reception.
-- **Pochwianie wroga:** Get ready to close your eyes...
-- **Pochwianie:** Tch…
-- **Zabójstwo wroga:** Go enjoy your dream. Now.
-- **Śmierć:** Cough... I have to... protect my fool of a Master...
-- **Test zdany:** Hmph, housekeeping complete.
-- **Test niezdany:** Well, this was beyond my obligations anyway. Suffer the consequences of your decision.
-- **Okrzyk zwycięstwa:** If the 'housekeeping' is complete... let us return shortly. Don't stay up too late. I'll S.Y.N.C if I see that our morning duties were sloppily carried out.
-- **Spełnienie dodatkowych warunków:** That was a successful combat reception. Your moves weren't half bad... Now let us return to other 'housekeeping' work.
-- **Jęk przegranej:** This hunt was a failure... There is so much that must be addressed. Not only the Butlers, but also... that fool of a Master. They'll need some re-education.
+- **Przełamanie wroga:** Get ready to close your eyes...
+- **Przełamanie:** Tch…
+- **Pokonanie wroga:** Go enjoy your dream. Now.
+- **Własna śmierć:** Cough... I have to... protect my fool of a Master...
+- **Udana próba:** Hmph, housekeeping complete.
+- **Nieudana próba:** Well, this was beyond my obligations anyway. Suffer the consequences of your decision.
+- **Zwycięstwo:** If the 'housekeeping' is complete... let us return shortly. Don't stay up too late. I'll S.Y.N.C if I see that our morning duties were sloppily carried out.
+- **Zwycięstwo EX CLEAR:** That was a successful combat reception. Your moves weren't half bad... Now let us return to other 'housekeeping' work.
+- **Porażka:** This hunt was a failure... There is so much that must be addressed. Not only the Butlers, but also... that fool of a Master. They'll need some re-education.
 
 ### 00 Dystrykt 20 Jurodiwyj — Ryōshū
 
@@ -1162,30 +1162,30 @@ Sojusznik przydzielony na 1. pozycji zyskuje o 1 więcej Licznika [Wstrząs] z e
 
 #### Kwestie
 
-- **Pozyskanie Persony:** 5 excavating screws for a pack of cigs? Sounds like you've got a screw loose yourself.
-- **Poranne pozdrowienie:** ... So busy, so early in the morning? Well, I do approve of your diligence.
-- **Południowe pozdrowienie:** Fools running low on time start stalking the Backstreets around this hour. I enjoy watching them eventually slow to a crawl when they inevitably run out of time; it's quite the amusing sight.
-- **Wieczorne pozdrowienie:** It's getting late... The detective will soon deliver me the ingredients for my art. Ah, I must admit that the thought excites me.
-- **Rozmowa #1:** Is it D.O.N. and T.E. next? Hah, I wasn't talking to you... Clock.
-- **Rozmowa #2:** Currency is just smoke and mirrors. It's much fairer to trade items of immediate worth instead, isn't it? Or even better, use that elbow grease and make your own.
-- **Rozmowa #3:** I prefer to apply a certain... percussive method when it comes to fixing broken machines.
-- **Rozmowa po Uptie #1:** The tip of a lit cig, slowly burning itself away... A metaphor for the impending rider of death, atop the steed of time. It's just like this rich pig whose time we burned away. Heh, quite avant-garde, isn't it?
-- **Rozmowa po Uptie #2:** The Yurodiviye Ideology...? Who cares. I just found the aesthetics of their movement alluring. I don't mind paying for my cigs with items instead of cash, either.
+- **Pozyskanie Tożsamości:** 5 excavating screws for a pack of cigs? Sounds like you've got a screw loose yourself.
+- **Poranne powitanie:** ... So busy, so early in the morning? Well, I do approve of your diligence.
+- **Popołudniowe powitanie:** Fools running low on time start stalking the Backstreets around this hour. I enjoy watching them eventually slow to a crawl when they inevitably run out of time; it's quite the amusing sight.
+- **Wieczorne powitanie:** It's getting late... The detective will soon deliver me the ingredients for my art. Ah, I must admit that the thought excites me.
+- **Rozmowa 1:** Is it D.O.N. and T.E. next? Hah, I wasn't talking to you... Clock.
+- **Rozmowa 2:** Currency is just smoke and mirrors. It's much fairer to trade items of immediate worth instead, isn't it? Or even better, use that elbow grease and make your own.
+- **Rozmowa 3:** I prefer to apply a certain... percussive method when it comes to fixing broken machines.
+- **Rozmowa po synchronizacji 1:** The tip of a lit cig, slowly burning itself away... A metaphor for the impending rider of death, atop the steed of time. It's just like this rich pig whose time we burned away. Heh, quite avant-garde, isn't it?
+- **Rozmowa po synchronizacji 2:** The Yurodiviye Ideology...? Who cares. I just found the aesthetics of their movement alluring. I don't mind paying for my cigs with items instead of cash, either.
 - **Bezczynność:** Yurodiviye... More like you're-all-divvied-up. Pfft.
-- **Uptie:** Hmph, fine—record all you want. Just make sure to get all the blood splatters.
-- **Wysłanie:** This looks fun. I'll take this.
+- **Synchronizacja:** Hmph, fine—record all you want. Just make sure to get all the blood splatters.
+- **Wybór do składu:** This looks fun. I'll take this.
 - **Wejście na etap:** This is a H.I.T. List. List of fools to be Hacked In Two, that is.
-- **Podgląd w bitwie:** They better give us a good fight.
+- **Wybór w walce:** They better give us a good fight.
 - **Rozpoczęcie ataku:** Let's bring them down.
-- **Pochwianie wroga:** Shake down the loaded pigs...
-- **Pochwianie:** Tsk.
-- **Zabójstwo wroga:** ... and share the pilfered time with everyone.
-- **Śmierć:** Even I end up 'redistributed'... Haah. Not bad, not bad...
-- **Test zdany:** Were you watching? Then pay up. Pack of Monkey Cigs per view.
-- **Test niezdany:** ... This bland act isn't my scene.
-- **Okrzyk zwycięstwa:** Hmm, not a bad invention... A bit more grease could've helped, however.
-- **Spełnienie dodatkowych warunków:** Perfection. Now that I've given it some thought, I see the aesthetics in using such a janky invention to crush the janky brains of those who reign over us.
-- **Jęk przegranej:** So this D.O.N.T.E. didn't go as planned, did it? No deconstruction of normalcy, no one's terrified... Well, no matter. I can always make more time as long as I'm breathing.
+- **Przełamanie wroga:** Shake down the loaded pigs...
+- **Przełamanie:** Tsk.
+- **Pokonanie wroga:** ... and share the pilfered time with everyone.
+- **Własna śmierć:** Even I end up 'redistributed'... Haah. Not bad, not bad...
+- **Udana próba:** Were you watching? Then pay up. Pack of Monkey Cigs per view.
+- **Nieudana próba:** ... This bland act isn't my scene.
+- **Zwycięstwo:** Hmm, not a bad invention... A bit more grease could've helped, however.
+- **Zwycięstwo EX CLEAR:** Perfection. Now that I've given it some thought, I see the aesthetics in using such a janky invention to crush the janky brains of those who reign over us.
+- **Porażka:** So this D.O.N.T.E. didn't go as planned, did it? No deconstruction of normalcy, no one's terrified... Well, no matter. I can always make more time as long as I'm breathing.
 
 ### 000 Lobotomy E.G.O:: Czerwone Oczy i Pokuta — Ryōshū
 
@@ -1388,32 +1388,32 @@ Na początku walki:
 
 #### Kwestie
 
-- **Pozyskanie Persony:** I like this new look in your eyes. You've finally understood that I am *not* your prey.
-- **Poranne pozdrowienie:** I suppose forever hanging from the starless, moonless ceiling is like living in an unending night. ... Tsk, I suppose I'm not the one to talk.
-- **Południowe pozdrowienie:** The Noon of Violet, is it? Sounds like an opportunity to see all hell break loose again. Heh, I'm looking forward to getting another look at that mysterious, artistically inspiring stele.
-- **Wieczorne pozdrowienie:** We'll soon be hearing the voices of the fools who went 'missing' in that containment unit. Isn't this a nice lullaby to fall asleep to?
-- **Rozmowa #1:** More cocoons, is it? Disappointing. I thought I'd have some more time to enjoy the show. Not that I'd bother saving them, of course.
-- **Rozmowa #2:** You've been making all these cocoons just to feed your children...? Hmph. It's nothing more than the curse of instinct.
-- **Rozmowa #3:** That green tincan's probably still hopped up on Enkephalin. If you've got any questions about the Safety Team, go ask that depressing guy wearing a coffin like it's a backpack.
-- **Rozmowa po Uptie #1:** I like that my affinity with Spiderhead's allowed me to wield Skullface as well... but their endless chatter is getting annoying. One constantly nagging me for food, the other lecturing me about 'the good' and 'justice' every other minute...
-- **Rozmowa po Uptie #2:** Stay cooped up in the elevator if you're not going to fight, cowards. If you're willing to fight, merge up and stand still. If the manager misses because you couldn't even sit still for a minute... then you better get ready to get F.L.A.T.
+- **Pozyskanie Tożsamości:** I like this new look in your eyes. You've finally understood that I am *not* your prey.
+- **Poranne powitanie:** I suppose forever hanging from the starless, moonless ceiling is like living in an unending night. ... Tsk, I suppose I'm not the one to talk.
+- **Popołudniowe powitanie:** The Noon of Violet, is it? Sounds like an opportunity to see all hell break loose again. Heh, I'm looking forward to getting another look at that mysterious, artistically inspiring stele.
+- **Wieczorne powitanie:** We'll soon be hearing the voices of the fools who went 'missing' in that containment unit. Isn't this a nice lullaby to fall asleep to?
+- **Rozmowa 1:** More cocoons, is it? Disappointing. I thought I'd have some more time to enjoy the show. Not that I'd bother saving them, of course.
+- **Rozmowa 2:** You've been making all these cocoons just to feed your children...? Hmph. It's nothing more than the curse of instinct.
+- **Rozmowa 3:** That green tincan's probably still hopped up on Enkephalin. If you've got any questions about the Safety Team, go ask that depressing guy wearing a coffin like it's a backpack.
+- **Rozmowa po synchronizacji 1:** I like that my affinity with Spiderhead's allowed me to wield Skullface as well... but their endless chatter is getting annoying. One constantly nagging me for food, the other lecturing me about 'the good' and 'justice' every other minute...
+- **Rozmowa po synchronizacji 2:** Stay cooped up in the elevator if you're not going to fight, cowards. If you're willing to fight, merge up and stand still. If the manager misses because you couldn't even sit still for a minute... then you better get ready to get F.L.A.T.
 - **Bezczynność:** This silence... Is that fool of a manager already unloading Execution Bullets?
-- **Uptie:** Ever seen an E.G.O this well-tamed? This multi-eyed one just feels so natural in my hand.
-- **Wysłanie:** Time to go, Skullface and Spiderhead. Let's flatten them.
+- **Synchronizacja:** Ever seen an E.G.O this well-tamed? This multi-eyed one just feels so natural in my hand.
+- **Wybór do składu:** Time to go, Skullface and Spiderhead. Let's flatten them.
 - **Wejście na etap 1:** Shut up, S.F. I decide whose skull to bust.
 - **Wejście na etap 2:** Patience, S.H. I'll feed you something soon.
-- **Podgląd w bitwie:** Don't stare at these eyes for too long. I won't help you if it snares you in its trance.
+- **Wybór w walce:** Don't stare at these eyes for too long. I won't help you if it snares you in its trance.
 - **Rozpoczęcie ataku:** Get ready to have your skull cracked open.
-- **Pochwianie wroga:** Isn't this a nice spread for a meal, S.H?
+- **Przełamanie wroga:** Isn't this a nice spread for a meal, S.H?
 - **Pochwianie 1:** I know. Shut up.
 - **Pochwianie 2:** Agh...
-- **Zabójstwo wroga:** My sins are mine to deal with, S.F.
-- **Śmierć:** The eyes close shut... and the lights... fade...
-- **Test zdany:** That art was worth a closer inspection.
-- **Test niezdany:** Manager. Did you even read the Observation Logs?
-- **Okrzyk zwycięstwa:** Hah, looks like the other departments have been busy. Looking forward to enjoying an art gallery on my way back.
+- **Pokonanie wroga:** My sins are mine to deal with, S.F.
+- **Własna śmierć:** The eyes close shut... and the lights... fade...
+- **Udana próba:** That art was worth a closer inspection.
+- **Nieudana próba:** Manager. Did you even read the Observation Logs?
+- **Zwycięstwo:** Hah, looks like the other departments have been busy. Looking forward to enjoying an art gallery on my way back.
 - **Spełnienie dodatkowych warunków:** Don't delude yourselves, S.F, S.H. I'm not strong because I wield you. I wield you *because* I am strong.
-- **Jęk przegranej:** We'll soon hear the sweet melodies of the trumpets followed by a harmony of screams. The dear manager'll have a hell of a time cleaning this mess up. I'm looking forward to enjoying it... heh.
+- **Porażka:** We'll soon hear the sweet melodies of the trumpets followed by a harmony of screams. The dear manager'll have a hell of a time cleaning this mess up. I'm looking forward to enjoying it... heh.
 
 ### 000 Wataha Heishou - Gałąź Mao — Ryōshū
 
@@ -1554,30 +1554,30 @@ Na koniec tury 1 Sojusznik z najwyższą Szybkością zyskuje w następnej turze
 
 #### Kwestie
 
-- **Pozyskanie Persony:** I still have some time... to finish smoking this L.C.
-- **Poranne pozdrowienie:** Look at those idiots busily prancing about... time to sleep. ... Didn't you know? Hares are nocturnal.
-- **Południowe pozdrowienie:** Last chance today to smoke a cig. Won't get the time later. It's best to keep the night air crisp, unless we're looking to summon the beasts really drenched in shadows.
-- **Wieczorne pozdrowienie:** The moon waxes. Time to hop into another bloodbath... heh, how exciting. I wonder what wonderful streaks of blood I'll get to admire today.
-- **Rozmowa #1:** Only dense idiots compare us to the Rabbits of R Corp. We share the same roots but have grazed on different grass.
-- **Rozmowa #2:** ... Neither Mao nor Heishou can represent who I am; you will address me as Ryōshū, lord.
-- **Rozmowa #3:** The hares are dullards who know nothing about art, but I do like how they don't waste their breath on irrelevant details. Besides, no one chews me out as long as I follow orders.
-- **Rozmowa po Uptie #1:** The glyphs on this weapon aren't there just for show. They're first-rate Q Corp. seals. But it could never measure up to my sword. ... Nothing can.
-- **Rozmowa po Uptie #2:** A beast that shared a meal yesterday is leashed and gagged by a political foe today; the lord to whom I pledged my loyalty today becomes prey to be mauled tomorrow. But it's just another day for us.
+- **Pozyskanie Tożsamości:** I still have some time... to finish smoking this L.C.
+- **Poranne powitanie:** Look at those idiots busily prancing about... time to sleep. ... Didn't you know? Hares are nocturnal.
+- **Popołudniowe powitanie:** Last chance today to smoke a cig. Won't get the time later. It's best to keep the night air crisp, unless we're looking to summon the beasts really drenched in shadows.
+- **Wieczorne powitanie:** The moon waxes. Time to hop into another bloodbath... heh, how exciting. I wonder what wonderful streaks of blood I'll get to admire today.
+- **Rozmowa 1:** Only dense idiots compare us to the Rabbits of R Corp. We share the same roots but have grazed on different grass.
+- **Rozmowa 2:** ... Neither Mao nor Heishou can represent who I am; you will address me as Ryōshū, lord.
+- **Rozmowa 3:** The hares are dullards who know nothing about art, but I do like how they don't waste their breath on irrelevant details. Besides, no one chews me out as long as I follow orders.
+- **Rozmowa po synchronizacji 1:** The glyphs on this weapon aren't there just for show. They're first-rate Q Corp. seals. But it could never measure up to my sword. ... Nothing can.
+- **Rozmowa po synchronizacji 2:** A beast that shared a meal yesterday is leashed and gagged by a political foe today; the lord to whom I pledged my loyalty today becomes prey to be mauled tomorrow. But it's just another day for us.
 - **Bezczynność:** As the old saying goes, don't trust the beasts that are black of fur. Remember that, lord.
-- **Uptie:** How does it feel, as the teeth of a beast you once trusted sink deep into your neck? Explain it slowly, and in detail. I won't rush.
-- **Wysłanie:** You're late. But your wish is my command.
+- **Synchronizacja:** How does it feel, as the teeth of a beast you once trusted sink deep into your neck? Explain it slowly, and in detail. I won't rush.
+- **Wybór do składu:** You're late. But your wish is my command.
 - **Wejście na etap:** Time to hop.
-- **Podgląd w bitwie:** Any more prey I should take care of?
+- **Wybór w walce:** Any more prey I should take care of?
 - **Rozpoczęcie ataku:** Mao branch of the Heishou Pack, ready to hop.
-- **Pochwianie wroga:** Hah. Don't die just yet.
-- **Pochwianie:** Tch, wait...
-- **Zabójstwo wroga:** Hmph, worthless. Die.
-- **Śmierć:** Ah... dammit. That... was... fun.
-- **Test zdany:** Just killing time.
-- **Test niezdany:** You're wasting the Heishou Pack's time on *this*?
-- **Okrzyk zwycięstwa:** What a disappointing hunt. Spilled too much blood for this to be beautiful—we took too long... tsk.
-- **Spełnienie dodatkowych warunków:** Nice... Just look at how vibrant this place has become. Hope the next prey gives a good show, too.
-- **Jęk przegranej:** The hunter becomes the hunted... I don't hate a good paradox, but it is... unpleasant.
+- **Przełamanie wroga:** Hah. Don't die just yet.
+- **Przełamanie:** Tch, wait...
+- **Pokonanie wroga:** Hmph, worthless. Die.
+- **Własna śmierć:** Ah... dammit. That... was... fun.
+- **Udana próba:** Just killing time.
+- **Nieudana próba:** You're wasting the Heishou Pack's time on *this*?
+- **Zwycięstwo:** What a disappointing hunt. Spilled too much blood for this to be beautiful—we took too long... tsk.
+- **Zwycięstwo EX CLEAR:** Nice... Just look at how vibrant this place has become. Hope the next prey gives a good show, too.
+- **Porażka:** The hunter becomes the hunted... I don't hate a good paradox, but it is... unpleasant.
 
 ### 000 E.G.O N Corp.:: Pogarda, Groza — Ryōshū
 
@@ -1875,30 +1875,30 @@ Gdy 1 Sojusznik przydzielony najwcześniej zostaje trafiona przez wroga, nakład
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Why don't you just die standing up? The freshness of your hideous gaze is... decaying by the second.
-- **Poranne pozdrowienie:** Just the right amount of dust in the morning... perfect. Hm... those self-proclaimed "researchers" better not kick any more up with their fussing... I hope.
-- **Południowe pozdrowienie:** Sometimes, I think about the sun. The sun's light that gazes down upon all that is beneath its radiance with contempt. It's... discomforting.
-- **Wieczorne pozdrowienie:** The "Hammers" of this Wing get so busy around this time of day. Off to one of their pointless evening exaltations, I suppose? And so soon after the mess the "Inquisitors" started...
-- **Rozmowa #1:** I.D.C. Don't involve me in that foolish rivalry between Nails and Hammers. I only care about what I get to cut with my sword; the rest of you can scram.
-- **Rozmowa #2:** Ah... Yi Sang. He's my only source of entertainment among the trifles. There's a certain tragic beauty to how someone can harbor so, so much anguish... before turning around and putting a bullet in his comrade's back. I suppose I'll help him out if I get the chance. He's got my permission to shoot me.
-- **Rozmowa #3:** Superpositioned Identities...? Interesting concept. I suppose those crawling sacks of flour dough in the company basement were the failed attempts, then. I thought it was an adequate endeavor toward creating abstract art, but... perhaps they're shooting higher. Maybe that'll get me to stick with this company for a little while.
-- **Rozmowa po Uptie #1:** The One Who Grips... Hah. So the thought process behind that name must be something like... how superiority comes naturally to the one who grips the hammer to sink in the nails? Not a terrible pun. Though, from my elevated perspective... they're all rotting cultists, Hammer or Nail.
-- **Rozmowa po Uptie #2:** Watch how the blackened spout from the squalid. This isn't just any entrails or blood... it's art, "The Contempt", created from our shared brush.
+- **Pozyskanie Tożsamości:** Why don't you just die standing up? The freshness of your hideous gaze is... decaying by the second.
+- **Poranne powitanie:** Just the right amount of dust in the morning... perfect. Hm... those self-proclaimed "researchers" better not kick any more up with their fussing... I hope.
+- **Popołudniowe powitanie:** Sometimes, I think about the sun. The sun's light that gazes down upon all that is beneath its radiance with contempt. It's... discomforting.
+- **Wieczorne powitanie:** The "Hammers" of this Wing get so busy around this time of day. Off to one of their pointless evening exaltations, I suppose? And so soon after the mess the "Inquisitors" started...
+- **Rozmowa 1:** I.D.C. Don't involve me in that foolish rivalry between Nails and Hammers. I only care about what I get to cut with my sword; the rest of you can scram.
+- **Rozmowa 2:** Ah... Yi Sang. He's my only source of entertainment among the trifles. There's a certain tragic beauty to how someone can harbor so, so much anguish... before turning around and putting a bullet in his comrade's back. I suppose I'll help him out if I get the chance. He's got my permission to shoot me.
+- **Rozmowa 3:** Superpositioned Identities...? Interesting concept. I suppose those crawling sacks of flour dough in the company basement were the failed attempts, then. I thought it was an adequate endeavor toward creating abstract art, but... perhaps they're shooting higher. Maybe that'll get me to stick with this company for a little while.
+- **Rozmowa po synchronizacji 1:** The One Who Grips... Hah. So the thought process behind that name must be something like... how superiority comes naturally to the one who grips the hammer to sink in the nails? Not a terrible pun. Though, from my elevated perspective... they're all rotting cultists, Hammer or Nail.
+- **Rozmowa po synchronizacji 2:** Watch how the blackened spout from the squalid. This isn't just any entrails or blood... it's art, "The Contempt", created from our shared brush.
 - **Bezczynność:** If you're going to give this only a tepid gaze, I'd much rather you not make eye contact in the first place. But once you've looked... don't look away.
-- **Uptie:** You squalid thing. Without my touch, that abominable form is unable to change, unable to be hidden. So... scatter.
-- **Wysłanie:** Eyes. On. Me.
+- **Synchronizacja:** You squalid thing. Without my touch, that abominable form is unable to change, unable to be hidden. So... scatter.
+- **Wybór do składu:** Eyes. On. Me.
 - **Wejście na etap:** Don't go blind on me now.
-- **Podgląd w bitwie:** Do you realize who you're talking to?
+- **Wybór w walce:** Do you realize who you're talking to?
 - **Rozpoczęcie ataku:** There's no escaping the 'spiral'.
-- **Pochwianie wroga:** That gaze... how contemptuous.
-- **Pochwianie:** Ngh.
-- **Zabójstwo wroga:** Did you think you could escape?
-- **Śmierć:** Hah... even the gaze that once embraced me... contemns me... How electrifying.
-- **Test zdany:** How incompetent... tsk.
-- **Test niezdany:** That contemptuous gaze drawn toward me... I don't hate it.
-- **Okrzyk zwycięstwa:** Now, that annoying director doesn't have any excuse to gripe to me about how I don't work. I couldn't care less about what the heads of N Corp. are after—just let me slice and dice along with him.
-- **Spełnienie dodatkowych warunków:** Be awed. Or be awestruck. This is the difference between the ordinary and the extraordinary. ... Hah. I shouldn't find satisfaction from being a part of a mere Wing. ... But I'll endure a little longer, to see what those experiments end up becoming.
-- **Jęk przegranej:** Pathetic... Didn't think I'd ever turn tail like a disgusting coward. I can... almost feel the irritating gaze coming from behind me. Tsk, dammit...
+- **Przełamanie wroga:** That gaze... how contemptuous.
+- **Przełamanie:** Ngh.
+- **Pokonanie wroga:** Did you think you could escape?
+- **Własna śmierć:** Hah... even the gaze that once embraced me... contemns me... How electrifying.
+- **Udana próba:** How incompetent... tsk.
+- **Nieudana próba:** That contemptuous gaze drawn toward me... I don't hate it.
+- **Zwycięstwo:** Now, that annoying director doesn't have any excuse to gripe to me about how I don't work. I couldn't care less about what the heads of N Corp. are after—just let me slice and dice along with him.
+- **Zwycięstwo EX CLEAR:** Be awed. Or be awestruck. This is the difference between the ordinary and the extraordinary. ... Hah. I shouldn't find satisfaction from being a part of a mere Wing. ... But I'll endure a little longer, to see what those experiments end up becoming.
+- **Porażka:** Pathetic... Didn't think I'd ever turn tail like a disgusting coward. I can... almost feel the irritating gaze coming from behind me. Tsk, dammit...
 
 ### 000 Wędrowne Ostrze Hongyuan — Ryōshū
 

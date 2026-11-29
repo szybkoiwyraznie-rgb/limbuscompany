@@ -116,27 +116,27 @@ Zadaje +10% obrażeń celom z negatywnymi efektami
 
 #### Kwestie
 
-- **Pozyskanie Persony:** To Faust. Geniusz, z którym przydarzy ci się zetknąć raz w życiu — i to, jeśli masz szczęście.
-- **Poranne pozdrowienie:** Niezmiennie budzę się po trzech godzinach snu. Sądziłam, że to naturalne zjawisko, lecz z czasem odkryłam, że nie dotyczy to każdego.
-- **Południowe pozdrowienie:** Faust uważa krótkie przebywanie na słońcu za czynność użyteczną.
-- **Wieczorne pozdrowienie:** Choć nie zawracam sobie głowy hobby, niegdyś lubiłam obserwować gwiazdy.
-- **Rozmowa #1:** …Jeśli należysz do typu, który najpierw przywołuje innych, a dopiero potem myśli, co powiedzieć, polecam komunikację za pośrednictwem dokumentów.
-- **Rozmowa #2:** Rozważam dopasowanie poziomu rozmowy do poszczególnych Grzeszników. Powtarzanie się dwa razy i więcej bywa dość nieefektywne.
-- **Rozmowa #3:** Dante, pragnę, byś rozumiał: wszechwiedza nie oznacza chęci odpowiadania na każde twoje pytanie.
-- **Bezczynność:** Krótkie uchybienia mieszczą się w dozwolonym zakresie.
-- **Wysłanie:** Pójdę z tobą.
-- **Wejście na etap:** Jestem gotowa tobie towarzyszyć.
-- **Podgląd w bitwie:** Co to za sprawa, Kierowniku?
+- **Pozyskanie Tożsamości:** Faust. Geniusz, jakiego spotyka się w życiu raz, jeśli w ogóle.
+- **Poranne powitanie:** Od zawsze, gdy prześpię ponad trzy godziny, oczy same mi się otwierają. Sądziłam, że to zjawisko naturalne, lecz jak się okazuje, nie u wszystkich.
+- **Popołudniowe powitanie:** Faust uważa krótką ekspozycję na światło słoneczne za czynność pożyteczną.
+- **Wieczorne powitanie:** Nie zadaję sobie trudu, by mieć hobby, ale niegdyś lubiłam obserwować gwiazdy.
+- **Rozmowa 1:** …Jeśli należy pan do osób, które najpierw wołają, a potem zastanawiają się, co powiedzieć, polecam korespondencję pisemną.
+- **Rozmowa 2:** Rozważam dostosowanie poziomu rozmowy do poszczególnych Grzeszników. Powtarzanie czegoś dwa razy lub więcej jest nieefektywne.
+- **Rozmowa 3:** Dante, to, że znam wszystkie odpowiedzi, nie znaczy, że odpowiem na każde pytanie.
+- **Bezczynność:** Chwilowe odstępstwo mieści się w granicach tolerancji.
+- **Wybór do składu:** Pójdę za panem.
+- **Wejście na etap:** Gotowa do wymarszu.
+- **Wybór w walce:** O co chodzi, Kierowniku?
 - **Rozpoczęcie ataku:** Rozpoczynam działanie.
-- **Pochwianie wroga:** Oto nadeszła okazja.
-- **Pochwianie:** Uch!
-- **Zabójstwo wroga:** Oczywisty rezultat.
-- **Śmierć sojusznika:** To nie było zbyt efektywne.
-- **Test zdany:** Staraj się nie przywiązywać do tego sukcesu.
-- **Test niezdany:** Staraj się nie rozmyślać nad tą porażką.
-- **Okrzyk zwycięstwa:** Czy jest powód, by cieszyć się z takiej sprawy?
-- **Spełnienie dodatkowych warunków:** Wydałeś się nieco bardziej kompetentny, niż można było oczekiwać.
-- **Jęk przegranej:** Nie pokładałam w tobie wielkich oczekiwań.
+- **Przełamanie wroga:** Oto okazja.
+- **Przełamanie:** Agh!
+- **Pokonanie wroga:** Wynik oczywisty.
+- **Śmierć sojusznika:** To nie było efektywne.
+- **Udana próba:** Proszę nie przywiązywać się do sukcesu.
+- **Nieudana próba:** Proszę nie rozpamiętywać porażki.
+- **Zwycięstwo:** Czy jest jakiś powód, by się z tego cieszyć?
+- **Zwycięstwo EX CLEAR:** Wynik nieco powyżej oczekiwań, jak widzę.
+- **Porażka:** Nie wiązałam z tym wielkich nadziei.
 
 ### 00 W Corp. L2 Agentka Oczyszczania — Faust
 
@@ -227,30 +227,30 @@ po zakończeniu ataku, losowy sojusznik zyskuje +1 Licznik [Ładowanie]
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Twoje problemy… zostaną załatwione in actum.
-- **Poranne pozdrowienie:** Faust z szczególną niechęcią podróżuje koleją. W podróży nie zawsze to ciało przemieszcza się z miejsca na miejsce.
-- **Południowe pozdrowienie:** Ważne jest, by przejrzeć na wylot istotę rzeczy. Na przykład twój zegar nie jest tak naprawdę zegarem, a pociągi WARP nie wypaczają się wcale.
-- **Wieczorne pozdrowienie:** Nie pozwól, by plotki umknęły twej uwadze, Dante. Każdy kłamstwo wykiełkowuje z okruchu prawdy.
-- **Rozmowa #1:** Mówiąc ci prawdę, Faust nie lubiła sprzątania. Przeciwnie, właściwie.
-- **Rozmowa #2:** Czy cel naprawdę uświęca środki? Czy nieznośny ból, który znosisz, naprawdę jest wart przywracania ich?
-- **Rozmowa #3:** Nie wyglądasz na tak zaciekawionego swoją sytuacją jak Faust. Czyżbyś raczej postanowił ją przyjąć?
-- **Rozmowa po Uptie #1:** Pewnego dnia Faust planuje zebrać wszystkie sekrety Miasta i wypisać je wszystkie na płótnie. Będzie czym podziwiać.
-- **Rozmowa po Uptie #2:** Faust lubi przenosić się z miejsca na miejsce. Nie ma pod tym względem zajęcia lepszego od tego.
-- **Bezczynność:** …Podobno znikają niekiedy bez zapowiedzi. Koniec zapisu.
-- **Uptie:** Zaczynam dobrze rozpoznawać to miejsce.
-- **Wysłanie:** Zrozumiano, ruszamy.
-- **Wejście na etap:** Faust, rozpoczyna bitwę.
-- **Podgląd w bitwie:** Zdąża się dość natłok spraw.
-- **Rozpoczęcie ataku:** Będzie to dzieło szybkości.
-- **Pochwianie wroga:** Zauważona słabość.
-- **Pochwianie:** Cz!
-- **Zabójstwo wroga:** Zadanie wykonane.
-- **Śmierć sojusznika:** Dlatego to właśnie Faust nie znosi pociągów.
-- **Test zdany:** Faust, misja zrealizowana.
-- **Test niezdany:** Może działaliśmy zbyt pośpiesznie?
-- **Okrzyk zwycięstwa:** Spróbujmy następnym razem zająć się tym prędzej.
-- **Spełnienie dodatkowych warunków:** Faust melduje się z kolejnym nieskazitelnie zrealizowanym sukcesem.
-- **Jęk przegranej:** Niektóre osobniki wykonały dość zbyteczne ruchy.
+- **Pozyskanie Tożsamości:** Załatwię to… sprawnie.
+- **Poranne powitanie:** Faust nie lubi podróży pociągiem. Nie zawsze to ciało musi zmieniać miejsce.
+- **Popołudniowe powitanie:** Ważne, by przejrzeć istotę rzeczy. Pański zegar nie jest zegarem, tak jak pociąg Warp wcale nie wykonuje warpu.
+- **Wieczorne powitanie:** Proszę nie puszczać plotek mimo uszu, Dante. Każda plotka zaczyna się od okruchu prawdy.
+- **Rozmowa 1:** Prawdę mówiąc, Faust nie lubiła sprzątania. Wręcz przeciwnie.
+- **Rozmowa 2:** Czy przy doskonałym wyniku droga nie ma znaczenia? Tak jak pan wskrzesza ich w zamian za śmiertelny ból.
+- **Rozmowa 3:** W porównaniu ze mną nie zadaje pan wielu pytań o swoje położenie. A może po prostu postanowił pan je przyjąć?
+- **Rozmowa po synchronizacji 1:** Kiedyś chciałabym zebrać wszystkie sekrety Miasta w jeden obraz. A potem spokojnie go kontemplować.
+- **Rozmowa po synchronizacji 2:** Faust lubi przemierzać Miasto wzdłuż i wszerz. Nie ma do tego lepszego miejsca niż to.
+- **Bezczynność:** …Najwyraźniej czasem znika bez słowa. Koniec nagrania.
+- **Synchronizacja:** Zaczynam coraz lepiej rozumieć to miejsce.
+- **Wybór do składu:** Tak, ruszajmy.
+- **Wejście na etap:** Faust. Rozpoczynam walkę.
+- **Wybór w walce:** W tej chwili jestem nieco zajęta.
+- **Rozpoczęcie ataku:** Załatwię to sprawnie.
+- **Przełamanie wroga:** Słabość zidentyfikowana.
+- **Przełamanie:** Tch!
+- **Pokonanie wroga:** Załatwione.
+- **Śmierć sojusznika:** Oto dlaczego nie lubię pociągów.
+- **Udana próba:** Faust, zadanie wykonane.
+- **Nieudana próba:** Czyżby przez nadmierny pośpiech?
+- **Zwycięstwo:** Następnym razem spróbujmy skończyć szybciej.
+- **Zwycięstwo EX CLEAR:** Faust, kolejna operacja zakończona bezbłędnie.
+- **Porażka:** Niektórzy wykonali zbędne ruchy.
 
 ### 00 Ocalała pracownica Lobotomy Corporation — Faust
 
@@ -336,30 +336,30 @@ Na początku następnej tury przy 4+ Liczniku Oddechu zyskuje 2 Pośpiechu
 
 #### Kwestie
 
-- **Pozyskanie Persony:** To Faust, błogo mi cię poznać.
-- **Poranne pozdrowienie:** Nabrałam nawyku starannego obserwowania otoczenia. Mam też odnotowane twoje obecne przeznaczenie.
-- **Południowe pozdrowienie:** Korzystne jest wyznaczyć pory dnia, kiedy wszyscy możemy odetchnąć. Zarządzanie zdrowiem psychicznym potrafi zaskakująco opierać się wysiłkom.
-- **Wieczorne pozdrowienie:** Przywykłam do ciemności. Raz spędziłam samotnie w ciasnym pokoju bez prądu 59 dni.
-- **Rozmowa #1:** Moje dawne miejsce pracy leżało pod ziemią. Zimne sztuczne światło było wszystkim, co mieliśmy.
-- **Rozmowa #2:** Choć staram się pojąć większość praw i mieszkańców tego świata… Niektóre rzeczy po prostu nie są przeznaczone do zrozumienia.
-- **Rozmowa #3:** …Moje dawne zajęcie też miało kierownika. Choć nigdy nie przyszła mi sposobność rozmowy z nim bezpośrednio, jak teraz. To nowe dla mnie… ale nie złe.
-- **Rozmowa po Uptie #1:** Często musiałam sprzątać ciała wspólników, z którymi dzień wcześniej jadłam obiad. Tu… takich rzeczy nie doświadczam, przynajmniej. Tak, powiedziałabym, że nie jest tu źle.
-- **Rozmowa po Uptie #2:** Nieznośny ból, niezgłębione potwory, umierający koledzy… Tego się nie boję. Raczej…
-- **Bezczynność:** Nagłe zniknięcie. Często widziane.
-- **Uptie:** Przypuszczam, że wkładę wysiłek jeszcze raz.
-- **Wysłanie:** Jestem gotowa.
-- **Wejście na etap:** Oby poszło dobrze.
-- **Podgląd w bitwie:** Co zrobiono źle?
-- **Rozpoczęcie ataku:** Obecnie nie ma żadnego strachu.
-- **Pochwianie wroga:** Ty jesteś następny.
-- **Pochwianie:** Ah!
-- **Zabójstwo wroga:** To nie było straszne.
-- **Śmierć sojusznika:** Dobrze, że chociaż było cię.
-- **Test zdany:** Przygotowanie ułatwia sprawy.
-- **Test niezdany:** Jestem aż nazbyt do tego przywykła.
-- **Okrzyk zwycięstwa:** To daleko od najcięższej bitwy, jaką staczałam.
-- **Spełnienie dodatkowych warunków:** Faust zawsze była kompetentna.
-- **Jęk przegranej:** Szczęściem jest to, że mamy jeszcze jedną szansę.
+- **Pozyskanie Tożsamości:** Tu Faust. Miło mi.
+- **Poranne powitanie:** Wyrobiłam sobie nawyk wnikliwej obserwacji otoczenia. Wiem również, dokąd pan teraz zmierza.
+- **Popołudniowe powitanie:** To korzystne, że jest pora, gdy wszyscy mogą się rozluźnić. Dbanie o zdrowie psychiczne bywa trudniejsze, niż się wydaje.
+- **Wieczorne powitanie:** Przywykłam do ciemności. Spędziłam kiedyś 59 dni sama w ciasnym pokoju bez prądu.
+- **Rozmowa 1:** Moje dawne miejsce pracy znajdowało się pod ziemią. Jedynym światłem było zimne, sztuczne oświetlenie.
+- **Rozmowa 2:** Staram się zrozumieć większość praw rządzących światem… ale istnieją byty, których zrozumienie trzeba sobie odpuścić.
+- **Rozmowa 3:** …Tam również był Kierownik. Choć nigdy nie rozmawiałam z nim tak, twarzą w twarz. To dla mnie obce… a jednak niezłe.
+- **Rozmowa po synchronizacji 1:** Często bywało, że kolega, z którym wczoraj jadłam posiłek, następnego dnia był zwłokami do uprzątnięcia. Tu przynajmniej… tak nie jest. Tak, wcale nieźle.
+- **Rozmowa po synchronizacji 2:** Nieznośny ból, potwory nie wiadomo czym będące, umierający koledzy… Nie tego się boję. Boję się…
+- **Bezczynność:** Nagłe zniknięcie. Znam to.
+- **Synchronizacja:** I tym razem się postaram.
+- **Wybór do składu:** Jestem gotowa.
+- **Wejście na etap:** Oby wszystko poszło dobrze.
+- **Wybór w walce:** Czy popełniłam jakiś błąd?
+- **Rozpoczęcie ataku:** Teraz się nie boję.
+- **Przełamanie wroga:** Reszta należy do was.
+- **Przełamanie:** Ach!
+- **Pokonanie wroga:** Nie było strasznie.
+- **Śmierć sojusznika:** Dobrze, że pan tu jest.
+- **Udana próba:** Z przygotowaniem to łatwe.
+- **Nieudana próba:** Po prostu do tego przywykłam.
+- **Zwycięstwo:** Taka walka należy do łatwiejszych.
+- **Zwycięstwo EX CLEAR:** Faust wszędzie się wyróżniała.
+- **Porażka:** Szczęście, że istnieje coś takiego jak następna szansa.
 
 ### 000 Ta, Która Ściska — Faust
 
@@ -468,30 +468,30 @@ jeżeli sojusznik jest Fanatykiem Korp. N, nakłada 2 [Fanatyzm]
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Czy przyłączysz się do mnie… w wielkim dziele oczyszczenia odrażającego brudu?
-- **Poranne pozdrowienie:** Przybywasz dokładnie na kazania! Huhu, należysz się ci pochwała.
-- **Południowe pozdrowienie:** Och… To już czas lunche na zewnątrz? Chihi… Wybacz, obchodzić mnie to mało obchodzi.
-- **Wieczorne pozdrowienie:** Nastała pora oczyszczenia… godzina, w której zbierzemy brud z gleby czystości.
-- **Rozmowa #1:** Musisz przyjąć ból! Musisz go przenieść ponad siebie… Dopiero wtedy możesz się odrodzić.
-- **Rozmowa #2:** Chodź, podążaj za Faust… Moje dłonie ci ściską… Chihi.
-- **Rozmowa #3:** Czyni człowieka ciało, krew… i kość. Cała reszta to brud. …Twojej masce wyświadczę litość. To w istocie kawałek odzieży.
-- **Rozmowa po Uptie #1:** Czy… nie myjesz rąk, gdy się pobrudzą? Chihi… Widzisz, oczyścić brud to rzecz naturalna.
-- **Rozmowa po Uptie #2:** Spółka… nie zawsze ma właściwą odpowiedź. Niekiedy… trzeba wykuć własną ścieżkę, wiesz?
-- **Bezczynność:** Trzymasz Faust tu bez niczego do powiedzenia…? Hah, wyświadczę ci wybaczenie tylko tym razem.
-- **Uptie:** Wyżej… Jeszcze wyżej! Pozwól mi iść naprzód… ku czystszemu ciału… Huhu!
-- **Wysłanie:** Z młotem w dłoni.
-- **Wejście na etap:** Niech to będzie godne udziału Faust.
-- **Podgląd w bitwie:** Zachowaj spowiedź na później.
-- **Rozpoczęcie ataku:** Oczyścić!
-- **Pochwianie wroga:** Z brudu…
-- **Pochwianie:** …O Boże.
-- **Zabójstwo wroga:** …w brud!
-- **Śmierć:** Jeszcze… niecała…
-- **Test zdany:** Naturalnie!
-- **Test niezdany:** Jakże mogło…?
-- **Okrzyk zwycięstwa:** Czy oczyszczenie się skończyło…? Heheh.
-- **Spełnienie dodatkowych warunków:** Ku światu najczystszemu!
-- **Jęk przegranej:** Porażka…? To niewiarygodne. Gdzie są moje młoty?
+- **Pozyskanie Tożsamości:** Przyłączy się pan…? Do wielkiego dzieła oczyszczenia z plugastwa?
+- **Poranne powitanie:** Przybył pan w samą porę na kazanie! Hu, hu, cóż za gorliwość.
+- **Popołudniowe powitanie:** Ach… na zewnątrz jest teraz pora obiadowa? Hi, hi… Zupełnie mnie to nie obchodzi.
+- **Wieczorne powitanie:** Nadeszła godzina oczyszczenia… godzina, by oderwać plugastwo od czystej ziemi.
+- **Rozmowa 1:** Trzeba przyjąć ból! Dopiero gdy się go przekroczy… można narodzić się na nowo.
+- **Rozmowa 2:** Proszę iść za Faust… Znajdzie się pan w moim uścisku… Hi, hi.
+- **Rozmowa 3:** Człowiek to ciało i krew… i kości. Cała reszta to plugastwo. …Pańską maskę mogę przeoczyć. To nic innego jak odzienie.
+- **Rozmowa po synchronizacji 1:** Czy pan… nie zmywa tego, co przylgnie do dłoni? Hi, hi… No właśnie. Zmywanie plugastwa to rzecz naturalna.
+- **Rozmowa po synchronizacji 2:** Firma… nie zawsze ma rację. Czasem… trzeba samemu wytyczyć sobie drogę, nieprawdaż?
+- **Bezczynność:** Zatrzymał pan Faust, nie mając nic do powiedzenia…? Hm, tym razem puszczę to płazem.
+- **Synchronizacja:** Wyżej… jeszcze wyżej! Ku… czystszemu ciału… Hu, hu!
+- **Wybór do składu:** Z młotem w dłoni.
+- **Wejście na etap:** Oby to miejsce było godne Faust.
+- **Wybór w walce:** Spowiedź później.
+- **Rozpoczęcie ataku:** Oczyszczenie!
+- **Przełamanie wroga:** Z prochu…
+- **Przełamanie:** …Mój Boże.
+- **Pokonanie wroga:** …w proch!
+- **Własna śmierć:** Jeszcze… nie stałam się… pełna…
+- **Udana próba:** Oczywiście!
+- **Nieudana próba:** …Co?
+- **Zwycięstwo:** Oczyszczenie skończone…? He, he.
+- **Zwycięstwo EX CLEAR:** Ku najczystszemu światu!
+- **Porażka:** Porażka…? Nie do wiary. Gdzie są moje młoty?
 
 ### 00 Południowe Stowarzyszenie Zwei Sekcja 4 — Faust
 
@@ -600,30 +600,30 @@ Jeżeli jego HP jest poniżej 50%, nakłada dodatkowo 2 Wzrosty Poziomu Obrony
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Zlecenie przyjęte. To Faust. Wyruszam do lokalizacji chronionego celu.
-- **Poranne pozdrowienie:** Bezpieczny poranek. Jak zawsze zobowiązujemy się zapewnić bezpieczeństwo okolicznych terenów. Miłego dnia.
-- **Południowe pozdrowienie:** Melduję: podczas południowego patrolu nie wykryto żadnych nieprawidłowości. Ah… Nie ma potrzeby martwić się, czy spożyłyśmy posiłek. Podczas gdy Faust je, jej partnerka obsługuje patrol. O, i nie ma potrzeby martwić się o wspominaną partnerkę; Faust pracuje z wybitną jednostką z Sekcji 4. Faust pozostaje jednak nadrzędna.
-- **Wieczorne pozdrowienie:** W porze nocnej… Proszę pozostawać w bliskiej odległości od Faust. Zawężone pole widzenia może opóźnić manewry ochronne.
-- **Rozmowa #1:** Ochrona terytorium wymaga znaczących sił ludzkich, jak i indywidualnych zdolności, skoro personel musi być rozstawiony na całym obszarze kontraktu. Choć usługa jest kosztowna… dodatkowe bezpieczeństwo warte jest ceny.
-- **Rozmowa #2:** Przy kontraktach ochrony terytorium staramy się nosić cywilne ubrania. Lepiej skryć się na jawnym krajobrazie, by rozpoznać tych, którzy chcą skrzywdzić naszych klientów.
-- **Rozmowa #3:** Nie wszyscy agenci Zwei przyjmują kontrakty ochrony terytorium. Oczywiście, ochrona terytorium nie jest też wyłącznym przeznaczeniem Sekcji 4.
-- **Rozmowa po Uptie #1:** Normalnie kontrakty te podpisuje się, gdy klient zleca ochronę kilku celów. Dlatego… często kończy nam się na bronieniu klientów przed wieloma zagrożeniami. I Faust także.
-- **Rozmowa po Uptie #2:** Czy moja praca jest wyczerpująca, pytasz? Takie szczegóły nie wchodzą w zakres moich rozważań. Faust rozważa wyłącznie bezpieczeństwo chronionych przez siebie celów.
+- **Pozyskanie Tożsamości:** Zlecenie przyjęte. To Faust. Wyruszam do lokalizacji chronionego celu.
+- **Poranne powitanie:** Bezpieczny poranek. Jak zawsze zobowiązujemy się zapewnić bezpieczeństwo okolicznych terenów. Miłego dnia.
+- **Popołudniowe powitanie:** Melduję: podczas południowego patrolu nie wykryto żadnych nieprawidłowości. Ah… Nie ma potrzeby martwić się, czy spożyłyśmy posiłek. Podczas gdy Faust je, jej partnerka obsługuje patrol. O, i nie ma potrzeby martwić się o wspominaną partnerkę; Faust pracuje z wybitną jednostką z Sekcji 4. Faust pozostaje jednak nadrzędna.
+- **Wieczorne powitanie:** W porze nocnej… Proszę pozostawać w bliskiej odległości od Faust. Zawężone pole widzenia może opóźnić manewry ochronne.
+- **Rozmowa 1:** Ochrona terytorium wymaga znaczących sił ludzkich, jak i indywidualnych zdolności, skoro personel musi być rozstawiony na całym obszarze kontraktu. Choć usługa jest kosztowna… dodatkowe bezpieczeństwo warte jest ceny.
+- **Rozmowa 2:** Przy kontraktach ochrony terytorium staramy się nosić cywilne ubrania. Lepiej skryć się na jawnym krajobrazie, by rozpoznać tych, którzy chcą skrzywdzić naszych klientów.
+- **Rozmowa 3:** Nie wszyscy agenci Zwei przyjmują kontrakty ochrony terytorium. Oczywiście, ochrona terytorium nie jest też wyłącznym przeznaczeniem Sekcji 4.
+- **Rozmowa po synchronizacji 1:** Normalnie kontrakty te podpisuje się, gdy klient zleca ochronę kilku celów. Dlatego… często kończy nam się na bronieniu klientów przed wieloma zagrożeniami. I Faust także.
+- **Rozmowa po synchronizacji 2:** Czy moja praca jest wyczerpująca, pytasz? Takie szczegóły nie wchodzą w zakres moich rozważań. Faust rozważa wyłącznie bezpieczeństwo chronionych przez siebie celów.
 - **Bezczynność:** Jeśli nic więcej, chciałabym wyruszyć na następny zaplanowany patrol.
-- **Uptie:** Tak, istotnie. To naturalne, że większe zobowiązania powierza się lepszym agentkom. Liczę na owocną współpracę.
-- **Wysłanie:** W pogotowiu.
+- **Synchronizacja:** Tak, istotnie. To naturalne, że większe zobowiązania powierza się lepszym agentkom. Liczę na owocną współpracę.
+- **Wybór do składu:** W pogotowiu.
 - **Wejście na etap:** Otrzymano zlecenie ochrony.
-- **Podgląd w bitwie:** Czy inne terytoria wymagają mej uwagi?
+- **Wybór w walce:** Czy inne terytoria wymagają mej uwagi?
 - **Rozpoczęcie ataku:** Przechodzę do ochrony.
-- **Pochwianie wroga:** Zostałeś unieruchomiony.
-- **Pochwianie:** Ngh...
-- **Zabójstwo wroga:** Wrogowie wyeliminowani.
-- **Śmierć:** Nie martw… się. Moi koledzy… będą… chronić…
-- **Test zdany:** Problem elementarny.
-- **Test niezdany:** To nie leżało w kompetencjach Faust.
-- **Okrzyk zwycięstwa:** Zlecenie ochrony zrealizowane. Powrót do patrolu.
-- **Spełnienie dodatkowych warunków:** Zajęliśmy się wszystkimi potencjalnymi kłopotami w tym terytorium. Zakończmy dzisiejszy patrol tutaj.
-- **Jęk przegranej:** Wszystko… w porządku. W Zwei są inne tarcze. Proszę przemyśleć decyzję o rozwiązaniu naszego kontraktu…
+- **Przełamanie wroga:** Zostałeś unieruchomiony.
+- **Przełamanie:** Ngh...
+- **Pokonanie wroga:** Wrogowie wyeliminowani.
+- **Własna śmierć:** Nie martw… się. Moi koledzy… będą… chronić…
+- **Udana próba:** Problem elementarny.
+- **Nieudana próba:** To nie leżało w kompetencjach Faust.
+- **Zwycięstwo:** Zlecenie ochrony zrealizowane. Powrót do patrolu.
+- **Zwycięstwo EX CLEAR:** Zajęliśmy się wszystkimi potencjalnymi kłopotami w tym terytorium. Zakończmy dzisiejszy patrol tutaj.
+- **Porażka:** Wszystko… w porządku. W Zwei są inne tarcze. Proszę przemyśleć decyzję o rozwiązaniu naszego kontraktu…
 
 ### 000 Południowe Stowarzyszenie Seven Sekcja 4 — Faust
 
@@ -728,30 +728,30 @@ Jeżeli sojusznik, który otrzymał ten efekt, jest Fikserem Stowarzyszenia Seve
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Witamy. Przyjmę tu zamówienie.
-- **Poranne pozdrowienie:** Ta bufetowa nieustannie tętni ruchem, lecz teraz trwa jej największe oblężenie. Całkiem zrozumiałe — przeżyć dzień bez filiżanki herbaty to potykać się przez niego z umysłem na wpół rozbudzonym.
-- **Południowe pozdrowienie:** Wyznaczenie pory na szybkie drugie śniadanie albo pięciogodzinną herbatę to mądry wybór Kierownika, skoro wiadomo, że poprawia sprawność pracy. Przyjmę tu zamówienie.
-- **Wieczorne pozdrowienie:** Przyjmujemy zamówienia do późnych godzin — dla kolegów na nocnych zmianach czy nadgodzinach. Jeśli masz dziś wolne, czy mogę zaparzyć ci porządną herbatę z nutą sherry lub brandy?
-- **Rozmowa #1:** Ta bufetowa to prowadzony przez pracowników lokal, założony przez członków Stowarzyszenia Seven, którzy kochają herbatę ponad wszystko na świecie. Zmiany są całkowicie ochotnicze, a w wolnych chwilach wracamy do naszych zwykłych obowiązków. A, i oczywiście cały zysk idzie na zakupy lepszych gatunkowo liści herbaty i imbryków.
-- **Rozmowa #2:** MLEKO!...powinno już być w filiżance, zanim naleje się herbatę. Tak brzmi nasz… polecany sposób.
-- **Rozmowa #3:** Chciałbyś… lodu? Wybacz, ale ten lokal nie serwuje herbaty 'mrożonej'. Jeśli to niema kłopotu, czy mogę poświęcić chwilę twego czasu, by wyłożyć, czemu czarna herbata musi być delektowana w wysokich temperaturach?
-- **Rozmowa po Uptie #1:** Ah, jestem zajęta w obecnej chwili. Choć zawsze cieszą mnie nasze dysputy herbaciane, muszą poczekać.
-- **Rozmowa po Uptie #2:** Precyzyjna etyka pracy i talent do zaparzania herbaty smaku dokładnego i czystego. Faust uważa to za swoje dwa nadrzędne cele.
+- **Pozyskanie Tożsamości:** Witamy. Przyjmę tu zamówienie.
+- **Poranne powitanie:** Ta bufetowa nieustannie tętni ruchem, lecz teraz trwa jej największe oblężenie. Całkiem zrozumiałe — przeżyć dzień bez filiżanki herbaty to potykać się przez niego z umysłem na wpół rozbudzonym.
+- **Popołudniowe powitanie:** Wyznaczenie pory na szybkie drugie śniadanie albo pięciogodzinną herbatę to mądry wybór Kierownika, skoro wiadomo, że poprawia sprawność pracy. Przyjmę tu zamówienie.
+- **Wieczorne powitanie:** Przyjmujemy zamówienia do późnych godzin — dla kolegów na nocnych zmianach czy nadgodzinach. Jeśli masz dziś wolne, czy mogę zaparzyć ci porządną herbatę z nutą sherry lub brandy?
+- **Rozmowa 1:** Ta bufetowa to prowadzony przez pracowników lokal, założony przez członków Stowarzyszenia Seven, którzy kochają herbatę ponad wszystko na świecie. Zmiany są całkowicie ochotnicze, a w wolnych chwilach wracamy do naszych zwykłych obowiązków. A, i oczywiście cały zysk idzie na zakupy lepszych gatunkowo liści herbaty i imbryków.
+- **Rozmowa 2:** MLEKO!...powinno już być w filiżance, zanim naleje się herbatę. Tak brzmi nasz… polecany sposób.
+- **Rozmowa 3:** Chciałbyś… lodu? Wybacz, ale ten lokal nie serwuje herbaty 'mrożonej'. Jeśli to niema kłopotu, czy mogę poświęcić chwilę twego czasu, by wyłożyć, czemu czarna herbata musi być delektowana w wysokich temperaturach?
+- **Rozmowa po synchronizacji 1:** Ah, jestem zajęta w obecnej chwili. Choć zawsze cieszą mnie nasze dysputy herbaciane, muszą poczekać.
+- **Rozmowa po synchronizacji 2:** Precyzyjna etyka pracy i talent do zaparzania herbaty smaku dokładnego i czystego. Faust uważa to za swoje dwa nadrzędne cele.
 - **Bezczynność:** Przeparzenie herbaty to dopuszczenie do głosu smaków nieczystych. Proszę tego się wystrzegać.
-- **Uptie:** Tak, oczywiście. Możesz przywołać mnie w każdej chwili, gdy zajdzie potrzeba. Chyba że to pora herbaty, rzecz jasna.
-- **Wysłanie:** Pilne zamówienie, prawda?
+- **Synchronizacja:** Tak, oczywiście. Możesz przywołać mnie w każdej chwili, gdy zajdzie potrzeba. Chyba że to pora herbaty, rzecz jasna.
+- **Wybór do składu:** Pilne zamówienie, prawda?
 - **Wejście na etap:** Spotkam się z tobą na polu akcji.
-- **Podgląd w bitwie:** Zanim herbata ostygnie.
+- **Wybór w walce:** Zanim herbata ostygnie.
 - **Rozpoczęcie ataku:** Nieskazitelnie.
-- **Pochwianie wroga:** Jak rozsypane listki herbaty.
-- **Pochwianie:** Ah…
-- **Zabójstwo wroga:** Nie ma już informacji do zdobycia.
-- **Śmierć:** Haah... Ale... nie ma nikogo... kto by mnie zastąpił na następnej zmianie...
-- **Test zdany:** Owoc skrupulatnej obserwacji.
-- **Test niezdany:** …Powinnam była obserwować staranniej.
-- **Okrzyk zwycięstwa:** Misja zakończona sukcesem. Ah, a teraz muszę wyruszyć na moją zmianę w bufecie. Więc, jeśli pozwolisz…
-- **Spełnienie dodatkowych warunków:** Herbatę z mlekiem, proszę. Nalaną, nie wymieszaną. Istotnie, herbata smakuje lepiej, gdy jest ci podana, niż gdy sam ją serwujesz.
-- **Jęk przegranej:** To było… nieoczekiwane. Musimy wypić za mało herbaty. Odczyńmy się na chwilę na herbatę przed następną próbą.
+- **Przełamanie wroga:** Jak rozsypane listki herbaty.
+- **Przełamanie:** Ah…
+- **Pokonanie wroga:** Nie ma już informacji do zdobycia.
+- **Własna śmierć:** Haah... Ale... nie ma nikogo... kto by mnie zastąpił na następnej zmianie...
+- **Udana próba:** Owoc skrupulatnej obserwacji.
+- **Nieudana próba:** …Powinnam była obserwować staranniej.
+- **Zwycięstwo:** Misja zakończona sukcesem. Ah, a teraz muszę wyruszyć na moją zmianę w bufecie. Więc, jeśli pozwolisz…
+- **Zwycięstwo EX CLEAR:** Herbatę z mlekiem, proszę. Nalaną, nie wymieszaną. Istotnie, herbata smakuje lepiej, gdy jest ci podana, niż gdy sam ją serwujesz.
+- **Porażka:** To było… nieoczekiwane. Musimy wypić za mało herbaty. Odczyńmy się na chwilę na herbatę przed następną próbą.
 
 ### 000 Lobotomy E.G.O:: Skrucha — Faust
 
@@ -880,30 +880,30 @@ Gdy 1 Sojusznik z najniższą Szybkością prowadzi Starcie, jeżeli jego cel ma
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Rozpoczynam pracę nad Wyodrębnioną Anomalią T-01-54.
-- **Poranne pozdrowienie:** Dzień dobry, Kierowniku. Proszę o dzisiejszy zstępujący spis Prac nad Anomaliami — przekażę go zespołowi.
-- **Południowe pozdrowienie:** Zdaje mi się, że Urzędnicy smacznie jedzą razem lunche. Nam, agentom Zespołu Kontroli, nie szczególnie podoba się jedzenie w grupach… Ale zastanawiam się, czy tego chciałaby pani Malkuth.
-- **Wieczorne pozdrowienie:** Postęp pracy: 95%. Nie powinno być dziś kłopotu z osiągnięciem naszego celu PE-Boxów. Dobra robota.
-- **Rozmowa #1:** 'Porzucony Morderca'? Hm. Wyróżnia się chyba tym, że nie ma szczególnych preferencji co do jakiejkolwiek Pracy. Zdaje się jednak, że unikanie Pracy Tłumienia jest wskazane.
-- **Rozmowa #2:** Przewiduję niewiele kłopotów, o ile przydzielony pracownik ma porządne rozumienie tej Pracy. Zły wynik może jednak doprowadzić do wyrwania się Anomalii z wyodrębnienia.
-- **Rozmowa #3:** Kombinezony E.G.O przydzielone nam zdają się odpowiednie. Słyszę jednak doniesienia od pracowników o słabszej odporności psychicznej, że wrażenie jest takie, jakby kaftan zaciskał się wokół nich. Te kombinezony są słabe przeciwko BIAŁYM obrażeniom, w końcu…
-- **Rozmowa po Uptie #1:** Ten podarunek E.G.O nie jest tak nieprzyjemny, jak oczekiwałam. Choć wyposażono mnie w niego bez mej wiedzy.
-- **Rozmowa po Uptie #2:** Ciekawi mnie: jak to jest, gdy jego głowa powoli zamienia się w metal? Czy to czuje? Czy głowa mu dzwoni, gdy ten młot miażdży naszych wrogów?
+- **Pozyskanie Tożsamości:** Rozpoczynam pracę nad Wyodrębnioną Anomalią T-01-54.
+- **Poranne powitanie:** Dzień dobry, Kierowniku. Proszę o dzisiejszy zstępujący spis Prac nad Anomaliami — przekażę go zespołowi.
+- **Popołudniowe powitanie:** Zdaje mi się, że Urzędnicy smacznie jedzą razem lunche. Nam, agentom Zespołu Kontroli, nie szczególnie podoba się jedzenie w grupach… Ale zastanawiam się, czy tego chciałaby pani Malkuth.
+- **Wieczorne powitanie:** Postęp pracy: 95%. Nie powinno być dziś kłopotu z osiągnięciem naszego celu PE-Boxów. Dobra robota.
+- **Rozmowa 1:** 'Porzucony Morderca'? Hm. Wyróżnia się chyba tym, że nie ma szczególnych preferencji co do jakiejkolwiek Pracy. Zdaje się jednak, że unikanie Pracy Tłumienia jest wskazane.
+- **Rozmowa 2:** Przewiduję niewiele kłopotów, o ile przydzielony pracownik ma porządne rozumienie tej Pracy. Zły wynik może jednak doprowadzić do wyrwania się Anomalii z wyodrębnienia.
+- **Rozmowa 3:** Kombinezony E.G.O przydzielone nam zdają się odpowiednie. Słyszę jednak doniesienia od pracowników o słabszej odporności psychicznej, że wrażenie jest takie, jakby kaftan zaciskał się wokół nich. Te kombinezony są słabe przeciwko BIAŁYM obrażeniom, w końcu…
+- **Rozmowa po synchronizacji 1:** Ten podarunek E.G.O nie jest tak nieprzyjemny, jak oczekiwałam. Choć wyposażono mnie w niego bez mej wiedzy.
+- **Rozmowa po synchronizacji 2:** Ciekawi mnie: jak to jest, gdy jego głowa powoli zamienia się w metal? Czy to czuje? Czy głowa mu dzwoni, gdy ten młot miażdży naszych wrogów?
 - **Bezczynność:** …Znowu te stukotliwe hałasy…
-- **Uptie:** Kapitan Zespołu Kontroli, agentka Faust. Rozpoczynam stłumienie Próby Zielonego Świtu, zgodnie z rozkazem Kierownika.
-- **Wysłanie:** Jestem gotowa.
+- **Synchronizacja:** Kapitan Zespołu Kontroli, agentka Faust. Rozpoczynam stłumienie Próby Zielonego Świtu, zgodnie z rozkazem Kierownika.
+- **Wybór do składu:** Jestem gotowa.
 - **Wejście na etap:** Przygotowania do stłumienia.
-- **Podgląd w bitwie:** Czy wymagasz wykonania większej ilości Pracy?
+- **Wybór w walce:** Czy wymagasz wykonania większej ilości Pracy?
 - **Rozpoczęcie ataku:** Potwierdzono wyrwanie się z wyodrębnienia.
-- **Pochwianie wroga:** Istota słabnie.
-- **Pochwianie:** Uh...
-- **Zabójstwo wroga:** Wyrwana istota zneutralizowana.
-- **Śmierć:** Praca Tłumienia nieudana...
-- **Test zdany:** To była odpowiednia praca poboczna.
-- **Test niezdany:** Ta Praca nie leży w moich kompetencjach… Odnotuję to w dzienniku.
-- **Okrzyk zwycięstwa:** Możemy tu zakończyć Pracę Tłumienia. Powrót do zarządzania.
-- **Spełnienie dodatkowych warunków:** Zagrożenie stłumione. Polecam zaznajomić się z tymi alarmami. Faust wie, że mamy wiele dni do 50. dnia.
-- **Jęk przegranej:** Praca Tłumienia Zespołu Kontroli nieudana. Zwracam się o wsparcie do innych działów…
+- **Przełamanie wroga:** Istota słabnie.
+- **Przełamanie:** Uh...
+- **Pokonanie wroga:** Wyrwana istota zneutralizowana.
+- **Własna śmierć:** Praca Tłumienia nieudana...
+- **Udana próba:** To była odpowiednia praca poboczna.
+- **Nieudana próba:** Ta Praca nie leży w moich kompetencjach… Odnotuję to w dzienniku.
+- **Zwycięstwo:** Możemy tu zakończyć Pracę Tłumienia. Powrót do zarządzania.
+- **Zwycięstwo EX CLEAR:** Zagrożenie stłumione. Polecam zaznajomić się z tymi alarmami. Faust wie, że mamy wiele dni do 50. dnia.
+- **Porażka:** Praca Tłumienia Zespołu Kontroli nieudana. Zwracam się o wsparcie do innych działów…
 
 ### 000 Ród Ostrza Salsu — Faust
 
@@ -1017,30 +1017,30 @@ Gdy sojusznik z pierwszą kolejnością przydziału trafi krytycznie Umiejętno�
 
 #### Kwestie
 
-- **Pozyskanie Persony:** A night before a battle is always so silent. Ah, and the moon has waxed full tonight, too.
-- **Poranne pozdrowienie:** Good morning. This is an opportune time for a modest meal and a warm cup of tea. There is no need for urgency.
-- **Południowe pozdrowienie:** I plan to postpone my noon training until next time. I... believe that it is best that I review my book of techniques to ensure that I have not left anything behind.
-- **Wieczorne pozdrowienie:** The pale moon glimmers white. With no trace of shadows, bright. Now is the time most apt.
-- **Rozmowa #1:** I once trained my precision by casting the red plum petals under the starry sky... and rending them before they hit the floor. The sight of scattering red petals was... I daresay that it was quite beautiful. I witness that beauty still, from time to time. The only difference is that the petals are more liquid than solid.
-- **Rozmowa #2:** Obsession with the blade is a shared passion among those who are a part of the Lineage. But I believe that I am past the stage of learning via muscle memory. Now, I train with my mind.
-- **Rozmowa #3:** Witness the whirling arc of the blade. Does it not resemble art beyond the realms of martial techniques? Let the sky be the paper upon which my blade draws an arc that breaks not... Ah, I seem to have lost myself for a moment.
-- **Rozmowa po Uptie #1:** After going through so much trouble to advance before our gates under the cover of night... is this all you could muster, Kurokumo Clan? You scatter so helplessly.
-- **Rozmowa po Uptie #2:** They will not, to their last moments of consciousness, understand that they have become naught but red petals blowing in the wind. Though our tools are much alike, I remain a step above them still.
+- **Pozyskanie Tożsamości:** A night before a battle is always so silent. Ah, and the moon has waxed full tonight, too.
+- **Poranne powitanie:** Good morning. This is an opportune time for a modest meal and a warm cup of tea. There is no need for urgency.
+- **Popołudniowe powitanie:** I plan to postpone my noon training until next time. I... believe that it is best that I review my book of techniques to ensure that I have not left anything behind.
+- **Wieczorne powitanie:** The pale moon glimmers white. With no trace of shadows, bright. Now is the time most apt.
+- **Rozmowa 1:** I once trained my precision by casting the red plum petals under the starry sky... and rending them before they hit the floor. The sight of scattering red petals was... I daresay that it was quite beautiful. I witness that beauty still, from time to time. The only difference is that the petals are more liquid than solid.
+- **Rozmowa 2:** Obsession with the blade is a shared passion among those who are a part of the Lineage. But I believe that I am past the stage of learning via muscle memory. Now, I train with my mind.
+- **Rozmowa 3:** Witness the whirling arc of the blade. Does it not resemble art beyond the realms of martial techniques? Let the sky be the paper upon which my blade draws an arc that breaks not... Ah, I seem to have lost myself for a moment.
+- **Rozmowa po synchronizacji 1:** After going through so much trouble to advance before our gates under the cover of night... is this all you could muster, Kurokumo Clan? You scatter so helplessly.
+- **Rozmowa po synchronizacji 2:** They will not, to their last moments of consciousness, understand that they have become naught but red petals blowing in the wind. Though our tools are much alike, I remain a step above them still.
 - **Bezczynność:** You may remain still all day. I shall converse with the moon.
-- **Uptie:** This is a good night to engage in a dance of blades. Particularly exquisite are the flowers blossoming from the tip of a moon-dipped blade. Why not go and appreciate the petals?
-- **Wysłanie:** So we march.
+- **Synchronizacja:** This is a good night to engage in a dance of blades. Particularly exquisite are the flowers blossoming from the tip of a moon-dipped blade. Why not go and appreciate the petals?
+- **Wybór do składu:** So we march.
 - **Wejście na etap:** Let the flowers bloom.
-- **Podgląd w bitwie:** Are you enjoying yourself?
+- **Wybór w walce:** Are you enjoying yourself?
 - **Rozpoczęcie ataku:** Scoundrels.
-- **Pochwianie wroga:** Let it blossom.
-- **Pochwianie:** Mmm.
-- **Zabójstwo wroga:** Like a bed of flowers.
-- **Śmierć:** So... the red plum blossom... blooms from me all the same...
-- **Test zdany:** No cause for it to be amiss.
-- **Test niezdany:** It was fated to be amiss.
-- **Okrzyk zwycięstwa:** I have cast the unsightly flowers from here. Let us see where we will now reside.
-- **Spełnienie dodatkowych warunków:** When the flowers wither, a new tree shall take root here. It will grow to be a pillar that will protect our home. I am certain of that.
-- **Jęk przegranej:** We are... wanderers without destinations. Seeds without soil to take root in... When will our home be found?
+- **Przełamanie wroga:** Let it blossom.
+- **Przełamanie:** Mmm.
+- **Pokonanie wroga:** Like a bed of flowers.
+- **Własna śmierć:** So... the red plum blossom... blooms from me all the same...
+- **Udana próba:** No cause for it to be amiss.
+- **Nieudana próba:** It was fated to be amiss.
+- **Zwycięstwo:** I have cast the unsightly flowers from here. Let us see where we will now reside.
+- **Zwycięstwo EX CLEAR:** When the flowers wither, a new tree shall take root here. It will grow to be a pillar that will protect our home. I am certain of that.
+- **Porażka:** We are... wanderers without destinations. Seeds without soil to take root in... When will our home be found?
 
 ### 00 Wichrowe Wzgórza Kamerdyner — Faust
 
@@ -1143,30 +1143,30 @@ Gdy 1 Sojusznik z najniższą Poczytalnością trafi wroga z 5+ [Zatonięcie], o
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Excuse me. Here is a cup of afternoon tea, courtesy of this house. Please, enjoy your time here.
-- **Poranne pozdrowienie:** We have prepared a simple spread of custard and a glass of wine for your breakfast. Please relax and enjoy; a cup of black tea will be provided after this meal.
-- **Południowe pozdrowienie:** This manor rarely gets any sunlight. Fuel has been added to the wood stove as per Chief Butler Outis' orders. Warm yourself by the flame, if you will.
-- **Wieczorne pozdrowienie:** A warm, thick duck-down bedding has been prepared in anticipation of the cold. Please have a restful night. We must depart to join a meeting regarding a hunt.
-- **Rozmowa #1:** Chief Butler Outis converses day and night with the Mistress in our stead. Some nights, her communication with the mistress lasts until sunrise.
-- **Rozmowa #2:** You may hear some... commotion coming from the basement. The Butlers are training in preparation for the hunt; please do not allow the sounds of clashing metal to worry your mind.
-- **Rozmowa #3:** This tea is prepared using leaves delivered to this location by the Devyat' Association, which are then infused directly without being broken. It would be no hyperbole to say that this tea variety represents the utmost excellence of Wuthering Heights that has been passed down through the generations.
-- **Rozmowa po Uptie #1:** Ah, has the noise disturbed you? Our sincere apologies. An uninvited guest had appeared on the premises... and it took the Butlers quite the effort to persuade them to leave the premises. Please, do understand.
-- **Rozmowa po Uptie #2:** Naturally, any and all damages or stains incurred in response to the uninvited guests will be taken care of by the excellent cleaning-expert Butlers of this manor. There is no need for the Master to worry; it will all be returned to as it was before.
+- **Pozyskanie Tożsamości:** Excuse me. Here is a cup of afternoon tea, courtesy of this house. Please, enjoy your time here.
+- **Poranne powitanie:** We have prepared a simple spread of custard and a glass of wine for your breakfast. Please relax and enjoy; a cup of black tea will be provided after this meal.
+- **Popołudniowe powitanie:** This manor rarely gets any sunlight. Fuel has been added to the wood stove as per Chief Butler Outis' orders. Warm yourself by the flame, if you will.
+- **Wieczorne powitanie:** A warm, thick duck-down bedding has been prepared in anticipation of the cold. Please have a restful night. We must depart to join a meeting regarding a hunt.
+- **Rozmowa 1:** Chief Butler Outis converses day and night with the Mistress in our stead. Some nights, her communication with the mistress lasts until sunrise.
+- **Rozmowa 2:** You may hear some... commotion coming from the basement. The Butlers are training in preparation for the hunt; please do not allow the sounds of clashing metal to worry your mind.
+- **Rozmowa 3:** This tea is prepared using leaves delivered to this location by the Devyat' Association, which are then infused directly without being broken. It would be no hyperbole to say that this tea variety represents the utmost excellence of Wuthering Heights that has been passed down through the generations.
+- **Rozmowa po synchronizacji 1:** Ah, has the noise disturbed you? Our sincere apologies. An uninvited guest had appeared on the premises... and it took the Butlers quite the effort to persuade them to leave the premises. Please, do understand.
+- **Rozmowa po synchronizacji 2:** Naturally, any and all damages or stains incurred in response to the uninvited guests will be taken care of by the excellent cleaning-expert Butlers of this manor. There is no need for the Master to worry; it will all be returned to as it was before.
 - **Bezczynność:** ... If my presence disturbs your deliberation, then the room will be vacated for your sole use.
-- **Uptie:** ... Come this way, dear guests. For any and all uninvited guests, though we sincerely apologize for this impudence, we must ask you to immediately vacate the premises.
-- **Wysłanie:** Always ready to be summoned.
+- **Synchronizacja:** ... Come this way, dear guests. For any and all uninvited guests, though we sincerely apologize for this impudence, we must ask you to immediately vacate the premises.
+- **Wybór do składu:** Always ready to be summoned.
 - **Wejście na etap:** Faust will receive the guests.
-- **Podgląd w bitwie:** Is something not to your liking?
+- **Wybór w walce:** Is something not to your liking?
 - **Rozpoczęcie ataku:** ... This way, please.
-- **Pochwianie wroga:** How ill-mannered.
-- **Pochwianie:** Hup...
-- **Zabójstwo wroga:** Please vacate the premises. Immediately.
-- **Śmierć:** My deepest apologies, Lady Outis, Mistress. I have failed to complete my... duties...
-- **Test zdany:** Effortless.
-- **Test niezdany:** These deficiencies were unexpected...
-- **Okrzyk zwycięstwa:** The uninvited guests have been properly taken care of. A few possible points of failure for the hunt have been identified. They will be addressed.
-- **Spełnienie dodatkowych warunków:** A perfect response. Let this success inspire us to lead the Chief Butler's hunt to victory.
-- **Jęk przegranej:** My most sincere apologies; our response was far from acceptable. ... I shall try my utmost to not disappoint you.
+- **Przełamanie wroga:** How ill-mannered.
+- **Przełamanie:** Hup...
+- **Pokonanie wroga:** Please vacate the premises. Immediately.
+- **Własna śmierć:** My deepest apologies, Lady Outis, Mistress. I have failed to complete my... duties...
+- **Udana próba:** Effortless.
+- **Nieudana próba:** These deficiencies were unexpected...
+- **Zwycięstwo:** The uninvited guests have been properly taken care of. A few possible points of failure for the hunt have been identified. They will be addressed.
+- **Zwycięstwo EX CLEAR:** A perfect response. Let this success inspire us to lead the Chief Butler's hunt to victory.
+- **Porażka:** My most sincere apologies; our response was far from acceptable. ... I shall try my utmost to not disappoint you.
 
 ### 000 Biuro MultiCrack Szefowa — Faust
 
@@ -1283,30 +1283,30 @@ Gdy 1 Sojusznik z najniższym Licznikiem [Ładowanie] zabije wroga, zyskuje 3 Li
 
 #### Kwestie
 
-- **Pozyskanie Persony:** While there are numerous deficiencies and points of failure to this plan, Faust will hone it into utter, unfailing perfection.
-- **Poranne pozdrowienie:** An arm can always be spared for a cup of coffee in the morning. There are three more arms to utilize, after all.
-- **Południowe pozdrowienie:** Please remember to submit the receipts after using a corporate credit card. This Office may no longer provide a lunch budget should the employees continuously fail to submit their receipts.
-- **Wieczorne pozdrowienie:** The prosthetic body does not feel muscular pain, even if it were to be put to work from sunrise to sunset. ... However, a regular maintenance may be needed to prevent creaking.
-- **Rozmowa #1:** If you would ever consider replacing more parts of your body than your head with prostheses, a good recommendation would be the Tres Association certified G10 model prosthetic legs. A high-performance ambulatory apparatus is very useful for making oneself scarce from high-risk situations.
-- **Rozmowa #2:** The WARP train round trip ticket has been purchased via private funds, with Faust reserving a first class seat. I do not yet know why the first class ticket has been purchased instead of the economy class ticket; however, Faust must know of the reason.
-- **Rozmowa #3:** A whole-body prosthetic has been considered, yes. ... However, the upgrade budget for higher-quality prosthetics and the related risks were too significant to be followed through. Faust believed it would be more efficient to slowly upgrade this body toward an increasingly stronger partial prosthetic.
-- **Rozmowa po Uptie #1:** A greatsword of this size can be wielded by any individual as long as they possess sufficient budget, enough time to acclimatize, and the work of a trusted workshop. Of course, it is up to each individual as to what kind of combat style they wish to employ.
-- **Rozmowa po Uptie #2:** Prosthetic bodies are rarely installed with pain receptors. Therefore, Fixers such as ourselves who utilize prosthetic bodies do not fear pain or injury. ... It is much more expensive to fix a prosthetic than it is to heal flesh, however.
+- **Pozyskanie Tożsamości:** While there are numerous deficiencies and points of failure to this plan, Faust will hone it into utter, unfailing perfection.
+- **Poranne powitanie:** An arm can always be spared for a cup of coffee in the morning. There are three more arms to utilize, after all.
+- **Popołudniowe powitanie:** Please remember to submit the receipts after using a corporate credit card. This Office may no longer provide a lunch budget should the employees continuously fail to submit their receipts.
+- **Wieczorne powitanie:** The prosthetic body does not feel muscular pain, even if it were to be put to work from sunrise to sunset. ... However, a regular maintenance may be needed to prevent creaking.
+- **Rozmowa 1:** If you would ever consider replacing more parts of your body than your head with prostheses, a good recommendation would be the Tres Association certified G10 model prosthetic legs. A high-performance ambulatory apparatus is very useful for making oneself scarce from high-risk situations.
+- **Rozmowa 2:** The WARP train round trip ticket has been purchased via private funds, with Faust reserving a first class seat. I do not yet know why the first class ticket has been purchased instead of the economy class ticket; however, Faust must know of the reason.
+- **Rozmowa 3:** A whole-body prosthetic has been considered, yes. ... However, the upgrade budget for higher-quality prosthetics and the related risks were too significant to be followed through. Faust believed it would be more efficient to slowly upgrade this body toward an increasingly stronger partial prosthetic.
+- **Rozmowa po synchronizacji 1:** A greatsword of this size can be wielded by any individual as long as they possess sufficient budget, enough time to acclimatize, and the work of a trusted workshop. Of course, it is up to each individual as to what kind of combat style they wish to employ.
+- **Rozmowa po synchronizacji 2:** Prosthetic bodies are rarely installed with pain receptors. Therefore, Fixers such as ourselves who utilize prosthetic bodies do not fear pain or injury. ... It is much more expensive to fix a prosthetic than it is to heal flesh, however.
 - **Bezczynność:** To summon someone and not address them is a highly inefficient action.
-- **Uptie:** The contract target has been taken care of. The meticulous preparation for this contract expedition has certainly borne fruit.
-- **Wysłanie:** All preparations have been made. Let us depart.
+- **Synchronizacja:** The contract target has been taken care of. The meticulous preparation for this contract expedition has certainly borne fruit.
+- **Wybór do składu:** All preparations have been made. Let us depart.
 - **Wejście na etap:** Model 40Y-3 fully charged. Ready for deployment.
-- **Podgląd w bitwie:** Have you forgotten the plan?
+- **Wybór w walce:** Have you forgotten the plan?
 - **Rozpoczęcie ataku:** Attack range confirmed.
-- **Pochwianie wroga:** Efficiently...
-- **Pochwianie:** Uh...
-- **Zabójstwo wroga:** ... dispatched.
-- **Śmierć:** I have... insurance...
-- **Test zdany:** As per Faust's calculations.
-- **Test niezdany:** There was an error.
-- **Okrzyk zwycięstwa:** A predictable victory, guided by Faust's knowledge.
-- **Spełnienie dodatkowych warunków:** This contract was completed far ahead of schedule. A majority of credit would go to Faust and my expertise, but your effort was at an acceptable level as well.
-- **Jęk przegranej:** This expedition was a failure. Expeditious retreat and prosthetic replacement are necessary before we prepare for the expedition once again.
+- **Przełamanie wroga:** Efficiently...
+- **Przełamanie:** Uh...
+- **Pokonanie wroga:** ... dispatched.
+- **Własna śmierć:** I have... insurance...
+- **Udana próba:** As per Faust's calculations.
+- **Nieudana próba:** There was an error.
+- **Zwycięstwo:** A predictable victory, guided by Faust's knowledge.
+- **Zwycięstwo EX CLEAR:** This contract was completed far ahead of schedule. A majority of credit would go to Faust and my expertise, but your effort was at an acceptable level as well.
+- **Porażka:** This expedition was a failure. Expeditious retreat and prosthetic replacement are necessary before we prepare for the expedition once again.
 
 ### 000 LCE E.G.O:: Gwiazda Żarzącego Kwiatu — Faust
 
@@ -1498,30 +1498,30 @@ Gdy 1 Sojusznik z najniższą Poczytalnością nakłada [Podpalenie] efektem tra
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Subject's engagement threat level: moderately high. However, considering its self-destructive nature under specific circumstances... Ardor Blossom Moth final designation: WAW-5.
-- **Poranne pozdrowienie:** The following tasks must be completed this morning: Distortion progression rate check, Peccatula population inspection, and Abnormality containment work. There is much to be done today.
-- **Południowe pozdrowienie:** The After Team of the Clearance department has captured a new Abnormality, which is currently en route to this facility. It may be best that we replace today's allotted lunchtime with... research time for the new Abnormality.
-- **Wieczorne pozdrowienie:** Yi Sang. Your passion is admirable, but delayed bedtime may adversely affect the efficacy of your research contributions. LCE promotes the timely departure of its employees— ... Well, I don't suppose mere words will make him budge. J-just a moment, I implore you to leave the lights on for now. There is still much—
-- **Rozmowa #1:** Mm. If merit were to be the sole criterion by which one's aptitude for the LCE Chief researcher position may be measured, then that role would have rightly gone to Faust. Yet... that is simply not my place to be as I am now.
-- **Rozmowa #2:** Unless one is a genius of Faust's caliber, one mustn't approach Distortions and Abnormalities equipped with only basic statistics and theories. The other ingredients include intuition to be able to identify and read the trends, passion for the academics, and... some luck.
-- **Rozmowa #3:** LCE extracts Enkephalin in PE-Box forms and even employs a former L Corp. branch researcher... It would be no hyperbole to say that LCE has, in every way that matters, succeeded Lobotomy Corporation. Though we are still quite busy playing catch-up, we will one day surpass them.
-- **Rozmowa po Uptie #1:** Given that wings were not originally a part of the human set of limbs, the very first attempts at flight with this E.G.O gear resulted in several... trials and errors. Using this experience as a lesson, perhaps it would be wise to raise the ceilings of the experiment sector somewhat.
-- **Rozmowa po Uptie #2:** Most researchers here at the LCE were enticed by the promise of new knowledge—like moths drawn to a flicker of flame. So was Faust. Perhaps that explains the assignment of this E.G.O.
+- **Pozyskanie Tożsamości:** Subject's engagement threat level: moderately high. However, considering its self-destructive nature under specific circumstances... Ardor Blossom Moth final designation: WAW-5.
+- **Poranne powitanie:** The following tasks must be completed this morning: Distortion progression rate check, Peccatula population inspection, and Abnormality containment work. There is much to be done today.
+- **Popołudniowe powitanie:** The After Team of the Clearance department has captured a new Abnormality, which is currently en route to this facility. It may be best that we replace today's allotted lunchtime with... research time for the new Abnormality.
+- **Wieczorne powitanie:** Yi Sang. Your passion is admirable, but delayed bedtime may adversely affect the efficacy of your research contributions. LCE promotes the timely departure of its employees— ... Well, I don't suppose mere words will make him budge. J-just a moment, I implore you to leave the lights on for now. There is still much—
+- **Rozmowa 1:** Mm. If merit were to be the sole criterion by which one's aptitude for the LCE Chief researcher position may be measured, then that role would have rightly gone to Faust. Yet... that is simply not my place to be as I am now.
+- **Rozmowa 2:** Unless one is a genius of Faust's caliber, one mustn't approach Distortions and Abnormalities equipped with only basic statistics and theories. The other ingredients include intuition to be able to identify and read the trends, passion for the academics, and... some luck.
+- **Rozmowa 3:** LCE extracts Enkephalin in PE-Box forms and even employs a former L Corp. branch researcher... It would be no hyperbole to say that LCE has, in every way that matters, succeeded Lobotomy Corporation. Though we are still quite busy playing catch-up, we will one day surpass them.
+- **Rozmowa po synchronizacji 1:** Given that wings were not originally a part of the human set of limbs, the very first attempts at flight with this E.G.O gear resulted in several... trials and errors. Using this experience as a lesson, perhaps it would be wise to raise the ceilings of the experiment sector somewhat.
+- **Rozmowa po synchronizacji 2:** Most researchers here at the LCE were enticed by the promise of new knowledge—like moths drawn to a flicker of flame. So was Faust. Perhaps that explains the assignment of this E.G.O.
 - **Bezczynność:** ... If you have completed your observation, it is recommended that you turn off the device.
-- **Uptie:** Those enticed by the lapping flames will be incinerated without a trace.
-- **Wysłanie:** What kind of experiment is it, this time?
+- **Synchronizacja:** Those enticed by the lapping flames will be incinerated without a trace.
+- **Wybór do składu:** What kind of experiment is it, this time?
 - **Wejście na etap:** Subject type identified.
-- **Podgląd w bitwie:** Keep your distance. This flame spreads far.
+- **Wybór w walce:** Keep your distance. This flame spreads far.
 - **Rozpoczęcie ataku:** Proceeding with subject repression.
-- **Pochwianie wroga:** Structural integrity collapse confirmed.
-- **Pochwianie:** Hngh...
-- **Zabójstwo wroga:** Subject incinerated.
-- **Śmierć:** This experiment... will be a failure...
-- **Test zdany:** Experiment success. As expected.
-- **Test niezdany:** ... New variable identified. The hypothesis will have to be updated.
-- **Okrzyk zwycięstwa:** Experiment complete. No progress from the preceding research data. Not a failure, but this can hardly be deemed a success.
-- **Spełnienie dodatkowych warunków:** E.G.O Synchronization rate normal. Subject behavior pattern extraction complete. Progressing to the next research seems viable at this level of success.
-- **Jęk przegranej:** ... E.G.O:Ardor Blossom Star damage level at 70%. Experiment continuation is infeasible. ... Further preparation seems necessary before the continuation of this experiment.
+- **Przełamanie wroga:** Structural integrity collapse confirmed.
+- **Przełamanie:** Hngh...
+- **Pokonanie wroga:** Subject incinerated.
+- **Własna śmierć:** This experiment... will be a failure...
+- **Udana próba:** Experiment success. As expected.
+- **Nieudana próba:** ... New variable identified. The hypothesis will have to be updated.
+- **Zwycięstwo:** Experiment complete. No progress from the preceding research data. Not a failure, but this can hardly be deemed a success.
+- **Zwycięstwo EX CLEAR:** E.G.O Synchronization rate normal. Subject behavior pattern extraction complete. Progressing to the next research seems viable at this level of success.
+- **Porażka:** ... E.G.O:Ardor Blossom Star damage level at 70%. Experiment continuation is infeasible. ... Further preparation seems necessary before the continuation of this experiment.
 
 ### 000 Wataha Heishou - Gałąź Mao, Adept — Faust
 
@@ -1760,30 +1760,30 @@ Gdy sojusznik z najwyższą Szybkością zadaje obrażenia [Rozdarcie], zyskuje 
 
 #### Kwestie
 
-- **Pozyskanie Persony:** That answer will suffice, my lord.
-- **Poranne pozdrowienie:** The outcome of the night's assignment can be reviewed here. All has been done as willed.
-- **Południowe pozdrowienie:** Though there is no immediate path toward learning all of my lord's teachings, I will attempt to acquire them in full while the sun shines. It is Faust's expertise.
-- **Wieczorne pozdrowienie:** My purpose is to fade with the night's glint of the moon. Yet, should I be summoned, I shall stand by my lord as the moon shelters behind the clouds.
-- **Rozmowa #1:** What use is there to learning, to questioning...? A conundrum that had once harrowed my mind. Were it not for my lord... I would have been a mere ordinary human, not Faust.
-- **Rozmowa #2:** A Heishou may be but a tool... but Faust is different. As a beast of the Heishou - Mao Branch... as a Pinky... I am, with my name restored, a loyal blade and a devoted disciple of my lord.
-- **Rozmowa #3:** Accessing the Gesellschaft is... necessary, but I do so with reluctance. They attempt again and again to instruct and enlighten me, but gaining an understanding of my lord's teachings already consumes a majority of my days. ... Yet, one must face their disinclinations for the pursuit of learning.
-- **Rozmowa po Uptie #1:** Cloudsplitting Manifestation(雲解顯現). Beasts of the Mao must follow in my wake, for my lord has bestowed me the leash.
-- **Rozmowa po Uptie #2:** My lord has impressed upon us many times that the righteous do not make weapons of their might. Yet... even I, a brute whose blade swings before her lips speak, persevere toward righteousness... perhaps that is a road, a way(道) for one to walk down.
+- **Pozyskanie Tożsamości:** That answer will suffice, my lord.
+- **Poranne powitanie:** The outcome of the night's assignment can be reviewed here. All has been done as willed.
+- **Popołudniowe powitanie:** Though there is no immediate path toward learning all of my lord's teachings, I will attempt to acquire them in full while the sun shines. It is Faust's expertise.
+- **Wieczorne powitanie:** My purpose is to fade with the night's glint of the moon. Yet, should I be summoned, I shall stand by my lord as the moon shelters behind the clouds.
+- **Rozmowa 1:** What use is there to learning, to questioning...? A conundrum that had once harrowed my mind. Were it not for my lord... I would have been a mere ordinary human, not Faust.
+- **Rozmowa 2:** A Heishou may be but a tool... but Faust is different. As a beast of the Heishou - Mao Branch... as a Pinky... I am, with my name restored, a loyal blade and a devoted disciple of my lord.
+- **Rozmowa 3:** Accessing the Gesellschaft is... necessary, but I do so with reluctance. They attempt again and again to instruct and enlighten me, but gaining an understanding of my lord's teachings already consumes a majority of my days. ... Yet, one must face their disinclinations for the pursuit of learning.
+- **Rozmowa po synchronizacji 1:** Cloudsplitting Manifestation(雲解顯現). Beasts of the Mao must follow in my wake, for my lord has bestowed me the leash.
+- **Rozmowa po synchronizacji 2:** My lord has impressed upon us many times that the righteous do not make weapons of their might. Yet... even I, a brute whose blade swings before her lips speak, persevere toward righteousness... perhaps that is a road, a way(道) for one to walk down.
 - **Bezczynność:** I must be one of the great humans as well, as I have no resentment or covetousness in me. ... My lord, do not laugh.
-- **Uptie:** Your will is understood; that vision of righteousness shall swiftly be realized.
-- **Wysłanie:** To restore the righteousness that was lost.
+- **Synchronizacja:** Your will is understood; that vision of righteousness shall swiftly be realized.
+- **Wybór do składu:** To restore the righteousness that was lost.
 - **Wejście na etap:** Adept Heishou, into the fray.
-- **Podgląd w bitwie:** Command without hesitation.
+- **Wybór w walce:** Command without hesitation.
 - **Rozpoczęcie ataku:** Futility inheres in impossibility(不可違也). I will not be restrained.
-- **Pochwianie wroga:** Futile.
-- **Pochwianie:** ... Indeed.
-- **Zabójstwo wroga:** Find your enlightenment, now.
-- **Śmierć:** ... Please straighten my bamboo hat. Yes. That is... enough...
-- **Test zdany:** There are times when a blade has the makings of a solution.
-- **Test niezdany:** Failed to read the situation at hand.
-- **Okrzyk zwycięstwa:** Perpetual flawlessness is an impossibility. Yet, perseverance in that infinite approach to perfection makes this a non-issue.
-- **Spełnienie dodatkowych warunków:** Today was a day of no shame, for I have made my contributions to bringing about righteousness. I shall face tomorrow with pride.
-- **Jęk przegranej:** ... The rising sun brings me shame. ... My display of incompetence today was no different from my years as an ordinary human.
+- **Przełamanie wroga:** Futile.
+- **Przełamanie:** ... Indeed.
+- **Pokonanie wroga:** Find your enlightenment, now.
+- **Własna śmierć:** ... Please straighten my bamboo hat. Yes. That is... enough...
+- **Udana próba:** There are times when a blade has the makings of a solution.
+- **Nieudana próba:** Failed to read the situation at hand.
+- **Zwycięstwo:** Perpetual flawlessness is an impossibility. Yet, perseverance in that infinite approach to perfection makes this a non-issue.
+- **Zwycięstwo EX CLEAR:** Today was a day of no shame, for I have made my contributions to bringing about righteousness. I shall face tomorrow with pride.
+- **Porażka:** ... The rising sun brings me shame. ... My display of incompetence today was no different from my years as an ordinary human.
 
 ### 000 Wschodnie Stowarzyszenie Shi Sekcja 3 — Faust
 
@@ -2005,31 +2005,31 @@ Na koniec tury nakłada w następnej turze 1 [Wzrost Obrażeń Przebicia] na soj
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Rain pelts awake hearts, Alleyways puddle with steps; The rest is silence.
-- **Poranne pozdrowienie:** It is an unfounded rumor that the Association operates only at night; there is no specific time during which we carry out our operations, as they are practicality-based decisions that vary for each target. We also exist in the liminal space between the first light and the early scent of dawn.
-- **Południowe pozdrowienie:** Will you not take a moment to imbibe a cup of tea? One must never forget to take breaks, even when swamped by continuous work. By disregarding this simple fact, one may even be forced to let live a life that was not supposed to see tomorrow.
-- **Wieczorne pozdrowienie:** The hour is late. Rest, and do not unnecessarily expose yourself to the night air. ... Faust prefers to see only one type of life at this hour: moving targets.
-- **Rozmowa #1:** There is no single correct answer to assassinations. Anything—a sword, an arrow, or even a pebble on the ground—can be an effective tool for the task. Each branch has simply chosen different weapons that fit their environs better. And for us, it happens to be the bowblade.
-- **Rozmowa #2:** One may wonder if the supply is far behind demand in this business... and so does Faust, to a degree. Resentment floods the City like this pouring rain, after all. ... Which is why... it cannot be helped that only a few can carry out the deed.
-- **Rozmowa #3:** A straight shot will always strike true. If it hasn't, there can be only one explanation: an excessive, unnecessary attachment to the target. The target has no face, no history, no family or friends. Those who see them have no place in this business.
-- **Rozmowa po Uptie #1:** Even in the City of inequities, one thing remains fair: death. Fairness for the beggar who kneels over the wet pavement... and for the loan shark who disparages him from above. ... Both contracts completed.
-- **Rozmowa po Uptie #2:** Bows are not universally applicable tools, of course, and that is why it has a blade as well. An assassin equipped for both ranged and melee combat makes for a rather... formidable opponent.
+- **Pozyskanie Tożsamości:** Rain pelts awake hearts, Alleyways puddle with steps; The rest is silence.
+- **Poranne powitanie:** It is an unfounded rumor that the Association operates only at night; there is no specific time during which we carry out our operations, as they are practicality-based decisions that vary for each target. We also exist in the liminal space between the first light and the early scent of dawn.
+- **Popołudniowe powitanie:** Will you not take a moment to imbibe a cup of tea? One must never forget to take breaks, even when swamped by continuous work. By disregarding this simple fact, one may even be forced to let live a life that was not supposed to see tomorrow.
+- **Wieczorne powitanie:** The hour is late. Rest, and do not unnecessarily expose yourself to the night air. ... Faust prefers to see only one type of life at this hour: moving targets.
+- **Rozmowa 1:** There is no single correct answer to assassinations. Anything—a sword, an arrow, or even a pebble on the ground—can be an effective tool for the task. Each branch has simply chosen different weapons that fit their environs better. And for us, it happens to be the bowblade.
+- **Rozmowa 2:** One may wonder if the supply is far behind demand in this business... and so does Faust, to a degree. Resentment floods the City like this pouring rain, after all. ... Which is why... it cannot be helped that only a few can carry out the deed.
+- **Rozmowa 3:** A straight shot will always strike true. If it hasn't, there can be only one explanation: an excessive, unnecessary attachment to the target. The target has no face, no history, no family or friends. Those who see them have no place in this business.
+- **Rozmowa po synchronizacji 1:** Even in the City of inequities, one thing remains fair: death. Fairness for the beggar who kneels over the wet pavement... and for the loan shark who disparages him from above. ... Both contracts completed.
+- **Rozmowa po synchronizacji 2:** Bows are not universally applicable tools, of course, and that is why it has a blade as well. An assassin equipped for both ranged and melee combat makes for a rather... formidable opponent.
 - **Bezczynność:** ... Will you listen to the rain, together?
-- **Uptie:** Nock the arrow, pull, loose—it punches through the target, felling it. It is simple, manual labor with very little chance of error.
-- **Wysłanie:** Has the target been designated?
+- **Synchronizacja:** Nock the arrow, pull, loose—it punches through the target, felling it. It is simple, manual labor with very little chance of error.
+- **Wybór do składu:** Has the target been designated?
 - **Wejście na etap:** Uchiokoshi.
 - **Podgląd w bitwie 1:** Waiting for the right moment.
 - **Podgląd w bitwie 2:** ... Target locked.
 - **Rozpoczęcie ataku:** Let the pelting rain bury you.
-- **Pochwianie wroga:** Clean shot through the lung.
-- **Pochwianie:** Mm...
-- **Zabójstwo wroga:** Bullseye.
-- **Śmierć:** Again, fairness is simply a universal concept—even... for me.
-- **Test zdany:** Elementary work for an assassin.
-- **Test niezdany:** ... Aimed too high.
-- **Okrzyk zwycięstwa:** Contract fulfilled. While having to resort to melee was regrettable... as always, there were no witnesses.
-- **Spełnienie dodatkowych warunków:** The pelting raindrops shroud the falling arrows, and they will die in the downpour without knowing what killed them. This is how the eastern branch kills.
-- **Jęk przegranej:** Though I infused this bow with my very own blood... neither opportunity nor luck were on my side. As a failure to complete a contract results in death... this shall be my end, for I have slipped to the wrong side of the boundary of death.
+- **Przełamanie wroga:** Clean shot through the lung.
+- **Przełamanie:** Mm...
+- **Pokonanie wroga:** Bullseye.
+- **Własna śmierć:** Again, fairness is simply a universal concept—even... for me.
+- **Udana próba:** Elementary work for an assassin.
+- **Nieudana próba:** ... Aimed too high.
+- **Zwycięstwo:** Contract fulfilled. While having to resort to melee was regrettable... as always, there were no witnesses.
+- **Zwycięstwo EX CLEAR:** The pelting raindrops shroud the falling arrows, and they will die in the downpour without knowing what killed them. This is how the eastern branch kills.
+- **Porażka:** Though I infused this bow with my very own blood... neither opportunity nor luck were on my side. As a failure to complete a contract results in death... this shall be my end, for I have slipped to the wrong side of the boundary of death.
 
 ### 000 Akolitka Wskazującego: 【Karteczka】 — Faust
 

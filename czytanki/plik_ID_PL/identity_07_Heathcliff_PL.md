@@ -118,27 +118,27 @@ Jeżeli cel ma wyższe Maks. HP niż ta jednostka, zadaje +10% obrażeń
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Heathcliff. Rozwalać ludzi to moja specjalność. Jasne, tylko jak mam ochotę.
-- **Poranne pozdrowienie:** Odsuń ten zegar mi od twarzy… Drażni.
-- **Południowe pozdrowienie:** Co? Liczyłeś, że wypytam, co jadłeś na obiad, albo rzucę jakieś grzecznościowe bzdury?
-- **Wieczorne pozdrowienie:** No dobra, zamknij dziób. Jeśli znów myślisz o dodatkowym treningu czy misjach, to się dwa razy zastanów.
-- **Rozmowa #1:** Skoro jesteś Kierownikiem, to jeszcze nie znaczy, że możesz mnie strofować albo wpakowywać w chłamowate plany. Ja cudzych rozkazów nie wykonuję.
-- **Rozmowa #2:** Nigdy cię nie kusiło, stary, zajrzeć, co jest po drugiej stronie tego zegara na twoich ramionach? Hahah, żartowałem. No, czemuś się tak zatrząsł jak osika?
-- **Rozmowa #3:** Długie gawędy między nami są zbędne. Choć wymiany ciosów nie odmówię.
-- **Bezczynność:** No to masz ochotę dostać w ryj, co? Stój, gdzie stoisz.
-- **Wysłanie:** Długo nie miałem ruchu. Czas coś porozwalać!
-- **Wejście na etap:** Nie przeciągaj, ruszam!
-- **Podgląd w bitwie:** Co? Po co?
-- **Rozpoczęcie ataku:** Już tam jestem!
-- **Pochwianie wroga:** Hah, jak ci to podoba?
-- **Pochwianie:** Grh…!
-- **Zabójstwo wroga:** Lekkie jak picuch.
-- **Śmierć sojusznika:** Co? Kiedyś zdążył się zmiażdżyć na miazgę?
-- **Test zdany:** Czemu ta dumna mina? To ja to załatwiłem.
-- **Test niezdany:** …To mnie serdecznie wkurza. Nie mówiłem, żebyś posłał kogoś innego?
-- **Okrzyk zwycięstwa:** No, nie zamierzam hychać z drobnego zwycięstwa.
-- **Spełnienie dodatkowych warunków:** Heh, widzisz to? Rozwaliłem to porządnie, jak się patrzy!
-- **Jęk przegranej:** Cholera, to mnie doprowadza do białej gorączki! Nie zostawisz tego tak, co, stary?
+- **Pozyskanie Tożsamości:** Heathcliff. Rozwalanie ludzi to moja specjalność. Jasne, tylko jak mi się zachce.
+- **Poranne powitanie:** Z samego rana zabierz mi ten zegar sprzed gęby… Wkurza mnie.
+- **Popołudniowe powitanie:** Co? Chyba nie przylazłeś tu, żeby usłyszeć “A co pan jadł na obiad?”, co?
+- **Wieczorne powitanie:** A, chwila. Jak znowu chcesz mnie gonić na trening albo jakąś akcję, to lepiej się dwa razy zastanów.
+- **Rozmowa 1:** To, że jesteś Kierownikiem, nie znaczy, że będziesz mi prawić kazania i wymyślać durne plany. Ja nikogo nie słucham.
+- **Rozmowa 2:** Nie ciekawi cię, kolego, jak ten zegar wygląda od środka? Ha, ha. Żartuję, czego się tak trzęsiesz?
+- **Rozmowa 3:** Między nami nie trzeba długich gadek. Chyba że na pięści.
+- **Bezczynność:** Aha, czyli prosisz się, żeby oberwać? No to czekaj.
+- **Wybór do składu:** Akurat mi się kości zastały. Czas coś porozwalać!
+- **Wejście na etap:** Nie ma co przeciągać, wchodzę!
+- **Wybór w walce:** Co? No co?
+- **Rozpoczęcie ataku:** Idę pierwszy!
+- **Przełamanie wroga:** Ha, ha, i jak?
+- **Przełamanie:** Ugh…!
+- **Pokonanie wroga:** Łatwizna.
+- **Śmierć sojusznika:** Co jest, kiedy cię rozgnietli?
+- **Udana próba:** Czego taki dumny? To ja to załatwiłem.
+- **Nieudana próba:** …Szlag mnie trafia. Nie mówiłem, żebyś posłał kogoś innego?
+- **Zwycięstwo:** E tam, nie będę się szczerzył z takiej drobnicy.
+- **Zwycięstwo EX CLEAR:** Hm, widzisz? Rozwaliłem wszystko w drobny mak!
+- **Porażka:** Cholera, ale mnie to wkurza! Kolego, chyba na tym nie skończymy, co?
 
 ### 00 Południowe Stowarzyszenie Shi Sekcja 5 — Heathcliff
 
@@ -224,30 +224,30 @@ Gdy w tej turze otrzyma obrażenia od ataku, zadaje +10% obrażeń.
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Równa śmierć czemuś tam albo… Cz. Nieważne, jestem tu, by rozwalić graty.
-- **Poranne pozdrowienie:** Cholera… Kto to dalej spał, gdy jego budzik zaczaił dzwonić? Każdemu z nich to wyrównam…
-- **Południowe pozdrowienie:** Na lunch… Zjadłbym coś surowego. Takie rzeczy, z których kapała krew.
-- **Wieczorne pozdrowienie:** Widziałeś kiedyś czerwony księżyc, kumplu? To dopiero widok. Zakochałem się w nim od pierwszego wejrzenia.
-- **Rozmowa #1:** …Martwisz się moimi ranami? Psiakrew, co za udręka. Nigdy więcej nie mów mi tego.
-- **Rozmowa #2:** Jeśli nie ma żywych świadków do przywołania, to jest zamach—czego więcej potrzeba? Degeneraci nie przestają mi o to wypominać.
-- **Rozmowa #3:** Ciągłe dźbanie w żyły szyjne to szczerze nudne. Nawet wręcz niezabawne, co?
-- **Rozmowa po Uptie #1:** Moje towarzystwo wciąż powtarza głupie bzdety. Cały ten bełkot o wewnętrznym spokoju i cisi albo coś… Nie lepiej nam wszystkim rozładować syf i ruszyć dalej?
-- **Rozmowa po Uptie #2:** Lubię, że kręcisz tym zegarem bez wielkiego narzekania. Ta dziura, którą ktoś wpiął mi w ramię przed niemało dniami, też musiała być nie lada problemem do wygojenia.
-- **Bezczynność:** Gdzieś się zwinąłeś? Cholera, Ishmael znalazłaby ich w kilka sekund…
-- **Uptie:** Mogę im dalej zarzynać, aż mi każesz przestać!
-- **Wysłanie:** Dobrze, dam ci coś, czego nie pożałujesz!
-- **Wejście na etap:** Po prostu mam zgnieść wszystko, co widzę, tak?
-- **Podgląd w bitwie:** Dobrze, kogo mam zarżnąć?
-- **Rozpoczęcie ataku:** No to idę ich pociąć!
-- **Pochwianie wroga:** No i jak? Boli śmiertelnie, co?
-- **Pochwianie:** Cz…!
-- **Zabójstwo wroga:** Cel wyczyszczony~
-- **Śmierć sojusznika:** Nie wypada wychodzić na otwartą przestrzeń, jeśli nie ma umiejętności, by sobie z tym poradzić.
-- **Test zdany:** Patrz tu. Proces niech się pogrzebie, wszystko wyszło dobrze i pięknie na końcu, tak?
-- **Test niezdany:** Nie pierwszy raz wysyłają mnie do robót, do których nie nadaję.
-- **Okrzyk zwycięstwa:** To było proste. Kogoś jeszcze mam dźgnąć?
-- **Spełnienie dodatkowych warunków:** Wszyscy oni byli dla mnie zdobyczą.
-- **Jęk przegranej:** Mój miecz mówi, że to jeszcze nie koniec! Kumplu, wracamy do walki!
+- **Pozyskanie Tożsamości:** Wszystkim równą śmierć… Tsk. Jak to szło? Dobra, przyszedłem wszystko rozwalić.
+- **Poranne powitanie:** Szlag… Kto to spał w najlepsze, a budzik darł się bez końca? Nie daruję mu…
+- **Popołudniowe powitanie:** Na obiad… zjadłbym coś świeżego i surowego. Takiego, z czego kapie krew.
+- **Wieczorne powitanie:** Widziałeś kiedyś czerwony księżyc, kolego? Piekielnie piękny. Od razu się zakochałem.
+- **Rozmowa 1:** …Martwisz się o moje rany? Aż mnie ciarki przeszły. Nigdy więcej tak nie gadaj.
+- **Rozmowa 2:** Jak wszyscy świadkowie pozdychali, to chyba jest skrytobójstwo, no nie? Cholera, i wszyscy się na mnie wściekają.
+- **Rozmowa 3:** Dźganie tylko w czułe punkty to w sumie nuda. Żadnej frajdy, nie?
+- **Rozmowa po synchronizacji 1:** Wszyscy pletą jakieś bzdury. Uspokój umysł, wycisz się, bla, bla, bla… Nie prościej rozwalić wszystko w drobny mak i mieć spokój?
+- **Rozmowa po synchronizacji 2:** Ale ty, kolego, kręcisz zegarem bez gadania i to mi się podoba. Zwłaszcza ostatnio, z tym przebitym barkiem, musiało cię paskudnie boleć.
+- **Bezczynność:** Gdzie polazł? Cholera, Ishmael by go od razu wytropiła…
+- **Synchronizacja:** Mogę siekać wszystko, dopóki nie każesz mi przestać!
+- **Wybór do składu:** Dobra, nie pożałujesz!
+- **Wejście na etap:** Mam po prostu rozwalić wszystko, co widzę, tak?
+- **Wybór w walce:** No, kogo mam załatwić?
+- **Rozpoczęcie ataku:** Dobra, idziemy ciąć!
+- **Przełamanie wroga:** I jak, czujesz, że zdychasz?
+- **Przełamanie:** Tsk…!
+- **Pokonanie wroga:** Cel zlikwidowany~
+- **Śmierć sojusznika:** Nie umiesz, to się nie wychylaj.
+- **Udana próba:** Patrz. Jak by nie było, wynik dobry, nie?
+- **Nieudana próba:** Wszyscy tacy sami. Każdy mnie wysyła tam, gdzie nie pasuję.
+- **Zwycięstwo:** Taka robota to podstawa. Jest jeszcze coś do dźgnięcia?
+- **Zwycięstwo EX CLEAR:** Wszyscy byli moją zdobyczą.
+- **Porażka:** Moje ostrze jeszcze nie skończyło! Kolego, idziemy jeszcze raz!
 
 ### 000 R Corp. 4 Pack Oddział Królików — Heathcliff
 
@@ -351,30 +351,30 @@ Zawsze aktywne: na początku etapu, zyskuje +3 Amunicji.
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Hip-hop… skok w krop… Królik wskakuje. Żeby zmielić to na mąkę!
-- **Poranne pozdrowienie:** Co? Nigdy nie widział zająca, który wstaje wcześnie, by umyć pysk?
-- **Południowe pozdrowienie:** Masz dla mnie jakieś dobre misje? Takie, od których krew buzuje a oczy żarzą… Jedne z tych porywających.
-- **Wieczorne pozdrowienie:** Może nie wyglądam, ale jestem nocnym stworzeniem— znaczy mrok przepycha mnie dalej.
-- **Rozmowa #1:** Hej tam! Jeśli masz czas na głupie paplaniny, wyślij mnie lepiej na misję.
-- **Rozmowa #2:** Jestem królikiem. Chodzę wszędzie, gdzie jest trawa do skubania.
-- **Rozmowa #3:** Kto mówi, że króliki są słabe? Widziałeś kiedyś, co się dzieje, kiedy próbujesz walczyć z hordą głodnych królików?
-- **Rozmowa po Uptie #1:** Nie bierz zbyt do serca, jeśli cię obijam, gdy walczę, kumplu. To w naturze królika.
-- **Rozmowa po Uptie #2:** Twój zegar zdaje się całkiem użyteczny, więc czemu nie dołączysz do Zespołu Królików i nie poskaczesz ze mną?
-- **Bezczynność:** Wiedziałeś? Królik ma też dobre uszy.
-- **Uptie:** Dobrze, to jest dokładnie to, co lubię widzieć!
-- **Wysłanie:** Dobrze, pora skubać trochę trawy.
-- **Wejście na etap:** Oko moje wypatruje świeżej łaty trawy!
-- **Podgląd w bitwie:** Masz jakiś bombastyczny plan?
-- **Rozpoczęcie ataku:** Skacz!
-- **Pochwianie wroga:** Dalej, oszalej dla mnie!
-- **Pochwianie:** Hah…!
-- **Zabójstwo wroga:** Whew, dobrze się to żuje.
-- **Śmierć sojusznika:** Klasknąłeś już? Czyżbyś tęsknił, albo co.
-- **Test zdany:** Proste jak surówka.
-- **Test niezdany:** Szedłem za rozkazami. Swoje zażalenia możesz powiedzieć wyższym sztosom.
-- **Okrzyk zwycięstwa:** No i jak? Zaskakująco silny i niebywale szybki, co?
-- **Spełnienie dodatkowych warunków:** Moje mięśnie dygotają z ekscytacji. Masz kogoś jeszcze do szarpanki? Dopiero się rozgrzewam!
-- **Jęk przegranej:** Nie czas na odpoczynek. Wracamy od razu do walki!
+- **Pozyskanie Tożsamości:** Kicu-kicu, hop, hop, hop… Oto i królik. Żeby wszystko rozwalić!
+- **Poranne powitanie:** Co? Nie widziałeś jeszcze królika, co o świcie myje pyszczek?
+- **Popołudniowe powitanie:** Nie ma jakiejś porządnej akcji? Takiej, że na samą myśl krew szybciej krąży, a oczy robią się czerwone… Czegoś z ogniem.
+- **Wieczorne powitanie:** Może nie wyglądam, ale jestem nocnym zwierzęciem. Ciemność tylko mnie nakręca.
+- **Rozmowa 1:** Ej! Zamiast siedzieć i strzępić język po próżnicy, wyślij mnie lepiej na następną misję.
+- **Rozmowa 2:** Jestem królikiem. Gdzie jest trawa, tam idę i wyżeram wszystko do gołej ziemi.
+- **Rozmowa 3:** Kto mówi, że króliki są słabe? Widziałeś kiedyś, co się dzieje, jak trafisz na stado zgłodniałych królików?
+- **Rozmowa po synchronizacji 1:** Jakbym w walce przyłożył i tobie, kolego, nie miej za bardzo żalu. Taka królicza natura.
+- **Rozmowa po synchronizacji 2:** Ten twój zegarowy łeb chyba się do czegoś nada. Nie chcesz dołączyć do Zespołu Królików i pokicać ze mną?
+- **Bezczynność:** Wiesz co? Królik ma też dobry słuch.
+- **Synchronizacja:** No, tak trzeba było od razu!
+- **Wybór do składu:** Dobra, czas skubać trawkę.
+- **Wejście na etap:** Widzę świeżą trawkę!
+- **Wybór w walce:** Wpadłeś na jakiś ognisty plan?
+- **Rozpoczęcie ataku:** Hop!
+- **Przełamanie wroga:** Pobrykaj no jeszcze!
+- **Przełamanie:** Ha…!
+- **Pokonanie wroga:** Uff, jest co pogryźć.
+- **Śmierć sojusznika:** Co, samotnie ci było, że już kipnąłeś?
+- **Udana próba:** Łatwizna, jak schrupać sałatę.
+- **Nieudana próba:** Zrobiłem, co kazali. Skargi kieruj na górę.
+- **Zwycięstwo:** I jak? Piekielnie silny i niewiarygodnie szybki, co?
+- **Zwycięstwo EX CLEAR:** Mięśnie aż mi skaczą z radości. Nie ma kogo jeszcze załatwić? Ja się dopiero rozkręcam!
+- **Porażka:** Nie ma czasu na odpoczynek. Wracamy od razu!
 
 ### 00 N Corp. Mały Młot — Heathcliff
 
@@ -464,30 +464,30 @@ jeżeli w drużynie, włącznie z tą jednostką, przetrwa 4 lub więcej Fanatyk
 
 #### Kwestie
 
-- **Pozyskanie Persony:** No, ja—ja jestem… Czekaj, ty nie jesteś przełożonym… Co?
-- **Poranne pozdrowienie:** Jestem zajęty o tej porze dnia. Nie odzywaj się do mnie. Oh… Gdzie położyłem swoją książkę?
-- **Południowe pozdrowienie:** Heretycy zostaną oczysz— Gah. Co to było? Diabli… To wciąż się dzieje po posiłkach.
-- **Wieczorne pozdrowienie:** Ciekawe, czy zaśnę dziś na czas… Ty powinien spać, póki możesz.
-- **Rozmowa #1:** Koniec gadania do mnie. Muszę, by ten fragment utkwił mi w głowie, a ty nie pomagasz.
-- **Rozmowa #2:** Mam nadzieję, że kiedyś dostanę porządnego posiłku. Mam dosyć otwierania tych puszek miazgi…
-- **Rozmowa #3:** Heren—! Ah, cholera… Zdejmiesz w końcu tę ohydną maskę? Prawie cię zabiłem!
-- **Rozmowa po Uptie #1:** Moje oczy wyglądają na zapadnięte…? Tak, nie spałem. Każali mi recytować książkę przez całą noc za pięć minut spóźnienia na ostatnie zebranie.
-- **Rozmowa po Uptie #2:** Jestem… młotem… On, który będzie ściskany… by rozbić brud…
-- **Bezczynność:** …Nikogo nie ma? Zdaje się, że… krótka przerwa nie zaszkodzi.
-- **Uptie:** Ja…? Nie, nie sądzę, bym zasługiwał na tyle… Tyle że nie mogę odmówić, jeśli mówisz poważnie.
-- **Wysłanie:** Tak! Oh… No tak.
-- **Wejście na etap:** Haaa… Nadszedł czas.
-- **Podgląd w bitwie:** Cóż znowu…
-- **Rozpoczęcie ataku:** „Oczy…szczam.” Tak to szło?
-- **Pochwianie wroga:** Wyeliminować heretyka…
-- **Pochwianie:** …Gah! Gdzie ja…
-- **Zabójstwo wroga:** …Jeszcze jeden pada.
-- **Śmierć:** Diabli… Catherine…
-- **Test zdany:** Zrobiłem, jak kazano.
-- **Test niezdany:** Zrobiłem, jak kazano, a jednak…
-- **Okrzyk zwycięstwa:** Udamy się… teraz z powrotem?
-- **Spełnienie dodatkowych warunków:** Jeśli się nie zawiodę… zdołam kiedyś wrócić, prawda?
-- **Jęk przegranej:** Nie, to niemożliwe! Je—Jeśli wrócę w takim stanie… Nrgh!
+- **Pozyskanie Tożsamości:** Tak jest, ja, ja jestem… A, to nie przełożony… Co jest?
+- **Poranne powitanie:** Teraz mam urwanie głowy. Nie zagaduj. Ach… gdzie moja księga?
+- **Popołudniowe powitanie:** Heretyków oczyś… Ech. Co ja przed chwilą powiedziałem? Ach… zawsze tak mam po jedzeniu.
+- **Wieczorne powitanie:** Ciekawe, czy dziś zasnę o czasie… Ty śpij, póki możesz.
+- **Rozmowa 1:** Nie zagaduj ciągle. Wylatuje mi z głowy doktryna, którą właśnie wykułem.
+- **Rozmowa 2:** Chciałbym wreszcie zjeść porządny posiłek. Mam już dość otwierania konserw z jakąś breją…
+- **Rozmowa 3:** Heret…! Ach, szlag… Nie możesz gdzieś zostawiać tej maski? Pomyliłem się i omal cię nie zabiłem!
+- **Rozmowa po synchronizacji 1:** Że mam podkrążone oczy…? Jeszcze nie spałem. Za pięć minut spóźnienia na zgromadzenie kazali mi recytować pisma do wschodu słońca.
+- **Rozmowa po synchronizacji 2:** Jestem… młotem… który tłucze plugastwo, by je oczyścić… tym, który zostanie dzierżony…
+- **Bezczynność:** …Nikogo nie ma? Chwila… odpoczynku chyba nie zaszkodzi.
+- **Synchronizacja:** Ja…? Nie, chyba nie zasługuję… Ale jeśli taka wola, muszę się podporządkować.
+- **Wybór do składu:** Tak jest! Ach… no dobra.
+- **Wejście na etap:** Haa… już czas.
+- **Wybór w walce:** Co znowu…
+- **Rozpoczęcie ataku:** Oczyścić. Tak… to szło?
+- **Przełamanie wroga:** Wyeliminować heretyka…
+- **Przełamanie:** …Hę! Gdzie ja…
+- **Pokonanie wroga:** …Kolejny trup?
+- **Własna śmierć:** Cholera… Catherine…
+- **Udana próba:** Zrobiłem, co kazali.
+- **Nieudana próba:** Zrobiłem, co kazali, a jednak…
+- **Zwycięstwo:** To już… wracamy?
+- **Zwycięstwo EX CLEAR:** Jak tak dalej pójdzie… kiedyś będę mógł wrócić, prawda?
+- **Porażka:** Nie, nie! J-jak tak wrócę… Ugh!
 
 ### 000 Lobotomy E.G.O:: Lisi Deszcz — Heathcliff
 
@@ -595,30 +595,30 @@ Przy trafieniu zyskuje 1 Wzrostu Obrażeń Uderzenia w następnej turze (maks. 3
 
 #### Kwestie
 
-- **Pozyskanie Persony:** ...Odejdź. Nie dziubaj mnie.
-- **Poranne pozdrowienie:** Nie pojmuję, która jest pora, jeśli słońce nie wpadnie... Hej, jest już rano?
-- **Południowe pozdrowienie:** Kiedy budzę się po zasnięciu w tych szatach... Znajduję siebie w zaułkach pełnych śmieci jak tu. To miejsce, które jest takie jak ja.
-- **Wieczorne pozdrowienie:** Lepiej śpij wcześnie. Jeśli zrobi się zbyt późno... czasem robi się za zimno, by zasnąć.
-- **Rozmowa #1:** Nie kręć się tak przede mną, jesteś uciążliwością... Mogę cię skatować tym starym parasolem.
-- **Rozmowa #2:** ...Imię? Nie nadawałem żadnego. Ono może odejść ode mnie w każdej chwili. ...Nie rób tej miny.
-- **Rozmowa #3:** Mnóstwo ciemnych kątów na Zaułkach... Ten pozwala mi odprężyć się najbardziej. Nikt nie przechodzi, nikt nie zwraca na mnie uwagi.
-- **Rozmowa po Uptie #1:** Nie waż się być tak pewny siebie. Zniszczę każdą technologię świata własnymi rękami. ...Jeśli staniesz mi na drodze, dźgnę cię od razu.
-- **Rozmowa po Uptie #2:** Parasole są poręczne... Nie oczekuję od ciebie niczego. Po prostu… śmiało, spróbuj. Pokażę ci, jak bardzo boli mieć postrzępione złamane żebra z wyrzuconego parasola wbite w siebie.
+- **Pozyskanie Tożsamości:** ...Odejdź. Nie dziubaj mnie.
+- **Poranne powitanie:** Nie pojmuję, która jest pora, jeśli słońce nie wpadnie... Hej, jest już rano?
+- **Popołudniowe powitanie:** Kiedy budzę się po zasnięciu w tych szatach... Znajduję siebie w zaułkach pełnych śmieci jak tu. To miejsce, które jest takie jak ja.
+- **Wieczorne powitanie:** Lepiej śpij wcześnie. Jeśli zrobi się zbyt późno... czasem robi się za zimno, by zasnąć.
+- **Rozmowa 1:** Nie kręć się tak przede mną, jesteś uciążliwością... Mogę cię skatować tym starym parasolem.
+- **Rozmowa 2:** ...Imię? Nie nadawałem żadnego. Ono może odejść ode mnie w każdej chwili. ...Nie rób tej miny.
+- **Rozmowa 3:** Mnóstwo ciemnych kątów na Zaułkach... Ten pozwala mi odprężyć się najbardziej. Nikt nie przechodzi, nikt nie zwraca na mnie uwagi.
+- **Rozmowa po synchronizacji 1:** Nie waż się być tak pewny siebie. Zniszczę każdą technologię świata własnymi rękami. ...Jeśli staniesz mi na drodze, dźgnę cię od razu.
+- **Rozmowa po synchronizacji 2:** Parasole są poręczne... Nie oczekuję od ciebie niczego. Po prostu… śmiało, spróbuj. Pokażę ci, jak bardzo boli mieć postrzępione złamane żebra z wyrzuconego parasola wbite w siebie.
 - **Bezczynność:** Hmph. Skończyłeś się ze mną bawić?
-- **Uptie:** Udawać przyzwoitego możesz, ile chcesz... Pozostanę czujny i podejrzliwy wobec ciebie, aż cała technologia zostanie wyzwolona.
-- **Wysłanie:** ...Za wolny świat.
+- **Synchronizacja:** Udawać przyzwoitego możesz, ile chcesz... Pozostanę czujny i podejrzliwy wobec ciebie, aż cała technologia zostanie wyzwolona.
+- **Wybór do składu:** ...Za wolny świat.
 - **Wejście na etap:** Ich zmielę, to jasne.
-- **Podgląd w bitwie:** ...Co?
+- **Wybór w walce:** ...Co?
 - **Rozpoczęcie ataku:** Rozbiję cię na papkę.
-- **Pochwianie wroga:** Haha, popatrz, jak się ślizgają.
-- **Pochwianie:** Diabli wzięli!
-- **Zabójstwo wroga:** Nie lada rozgrzebane, co?
-- **Śmierć:** Jeszcze nie... Wciąż mam sprawy do zrobienia...
-- **Test zdany:** No cóż, to było proste, co?
-- **Test niezdany:** Nie zrobiłem tego celowo. Wiesz o tym, prawda?
-- **Okrzyk zwycięstwa:** Za porzuconych...
-- **Spełnienie dodatkowych warunków:** Haah~ Trochę się postarałem.
-- **Jęk przegranej:** Cz... Znowu porażka. I teraz wyrzucisz mnie?
+- **Przełamanie wroga:** Haha, popatrz, jak się ślizgają.
+- **Przełamanie:** Diabli wzięli!
+- **Pokonanie wroga:** Nie lada rozgrzebane, co?
+- **Własna śmierć:** Jeszcze nie... Wciąż mam sprawy do zrobienia...
+- **Udana próba:** No cóż, to było proste, co?
+- **Nieudana próba:** Nie zrobiłem tego celowo. Wiesz o tym, prawda?
+- **Zwycięstwo:** Za porzuconych...
+- **Zwycięstwo EX CLEAR:** Haah~ Trochę się postarałem.
+- **Porażka:** Cz... Znowu porażka. I teraz wyrzucisz mnie?
 
 ### 00 Południowe Stowarzyszenie Seven Sekcja 4 — Heathcliff
 
@@ -729,30 +729,30 @@ Jeżeli takim sojusznikiem jest Fikser Stowarzyszenia Seven, powyższy efekt nak
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Wszystkie poszlaki wskazują na wniosek, że ta sprawa była… Agh, psiakrew, prawie miałem! Chwila.
-- **Poranne pozdrowienie:** Nie przeszkadzaj mi dziś rano. Staram się pojąć tę sprawę, a nie pragnę żadnych zakłóceń.
-- **Południowe pozdrowienie:** Herbata...? No, południe, więc nie odmówiłbym filiżanki, ale... Haah, trochę niezręcznie tam iść w tej chwili. Mam wieczne zaległości z wnioskiem tej sprawy, a nie chcę, by bufetowa gnała na mnie spojrzenia nad ladą.
-- **Wieczorne pozdrowienie:** Nie jestem tu, bo chcę tu być. Po prostu... Nie mogę mrugnąć okiem, zanim ta sprawa zostanie zakończona. Inaczej będzie mnie gryźć z tyłu głowy całą noc.
-- **Rozmowa #1:** Nie nazywaj mnie profilerem ani innym wielkim tytułem. Nie robię nic wspaniałego... Po prostu snuję domysły na bazie śmieci znalezionych tu i tam.
-- **Rozmowa #2:** Haah... Nie twierdzę, że jestem całkiem pewny, ale popatrz na jego akta. Uważam, że ten palant ma już celę na plecach. Uh, czy ja właśnie—nie, nie. Nie nazwałem naszego klienta 'tym palantem'. Zamknij się, nie nazwałem.
-- **Rozmowa #3:** Cz. Wiesz, co jest trudniejsze niż wyciąganie wniosków o sprawie? Pisanie sprawozdania uzupełniającego. Gdyby tylko jakiś gość mógł uporządkować moje myśli w zgrabne sprawozdanie, podczas gdy je narruję.
-- **Rozmowa po Uptie #1:** Myślę, że jesteśmy całkiem dobrzy w tym sy— znaczy się, zarządzaniu pokontraktowym. Mogę też potwierdzić, czy moje przewidywania były trafne... Poza tym, mogę połamać kilka czaszek. Dość zaangażowałem się w tę sprawę w toku śledztwa, wiesz.
-- **Rozmowa po Uptie #2:** Rzecz jasna, ogarnięcie tych idiotów to o wiele łatwiejsza robota. Nawet nie muszę używać mózgu. Cóż... nie żebym nie lubił analiz spraw. To ma swoje uroki.
+- **Pozyskanie Tożsamości:** Wszystkie poszlaki wskazują na wniosek, że ta sprawa była… Agh, psiakrew, prawie miałem! Chwila.
+- **Poranne powitanie:** Nie przeszkadzaj mi dziś rano. Staram się pojąć tę sprawę, a nie pragnę żadnych zakłóceń.
+- **Popołudniowe powitanie:** Herbata...? No, południe, więc nie odmówiłbym filiżanki, ale... Haah, trochę niezręcznie tam iść w tej chwili. Mam wieczne zaległości z wnioskiem tej sprawy, a nie chcę, by bufetowa gnała na mnie spojrzenia nad ladą.
+- **Wieczorne powitanie:** Nie jestem tu, bo chcę tu być. Po prostu... Nie mogę mrugnąć okiem, zanim ta sprawa zostanie zakończona. Inaczej będzie mnie gryźć z tyłu głowy całą noc.
+- **Rozmowa 1:** Nie nazywaj mnie profilerem ani innym wielkim tytułem. Nie robię nic wspaniałego... Po prostu snuję domysły na bazie śmieci znalezionych tu i tam.
+- **Rozmowa 2:** Haah... Nie twierdzę, że jestem całkiem pewny, ale popatrz na jego akta. Uważam, że ten palant ma już celę na plecach. Uh, czy ja właśnie—nie, nie. Nie nazwałem naszego klienta 'tym palantem'. Zamknij się, nie nazwałem.
+- **Rozmowa 3:** Cz. Wiesz, co jest trudniejsze niż wyciąganie wniosków o sprawie? Pisanie sprawozdania uzupełniającego. Gdyby tylko jakiś gość mógł uporządkować moje myśli w zgrabne sprawozdanie, podczas gdy je narruję.
+- **Rozmowa po synchronizacji 1:** Myślę, że jesteśmy całkiem dobrzy w tym sy— znaczy się, zarządzaniu pokontraktowym. Mogę też potwierdzić, czy moje przewidywania były trafne... Poza tym, mogę połamać kilka czaszek. Dość zaangażowałem się w tę sprawę w toku śledztwa, wiesz.
+- **Rozmowa po synchronizacji 2:** Rzecz jasna, ogarnięcie tych idiotów to o wiele łatwiejsza robota. Nawet nie muszę używać mózgu. Cóż... nie żebym nie lubił analiz spraw. To ma swoje uroki.
 - **Bezczynność:** Czyli... tak to wygl— Haah, no proszę spojrzeć.
-- **Uptie:** Ah. Aha. Zanieś tę myśl. Zaczynam łączyć kropki. ...Ahh, więc tak to się stało... Dobrze. Pogadamy później. Aha, dzięki.
-- **Wysłanie:** Zarządzanie pokontraktowe, tak?
+- **Synchronizacja:** Ah. Aha. Zanieś tę myśl. Zaczynam łączyć kropki. ...Ahh, więc tak to się stało... Dobrze. Pogadamy później. Aha, dzięki.
+- **Wybór do składu:** Zarządzanie pokontraktowe, tak?
 - **Wejście na etap:** Chodźmy rozwiązać tę sprawę, co?
-- **Podgląd w bitwie:** Hm? Co. To nie on? Niemożliwe.
+- **Wybór w walce:** Hm? Co. To nie on? Niemożliwe.
 - **Rozpoczęcie ataku:** To ty?!
-- **Pochwianie wroga:** Chwiejesz się, co?
-- **Pochwianie:** Kah...
-- **Zabójstwo wroga:** No dobrze, ten jest załatwiony.
-- **Śmierć:** Ah... To... dziwne. To odstępuje... od wzorców.
-- **Test zdany:** Hmph, wiedziałem.
-- **Test niezdany:** Nie to? Niemożliwe. Ale moje przeczucie...
-- **Okrzyk zwycięstwa:** Trafiłem w dziesiątkę na końcu, prawda? Nie jestem głupkiem, żebyś wiedział!
-- **Spełnienie dodatkowych warunków:** I to jest tyle, ile zaniesie mnie moja intuicja. Nie mylę się znowu... prawda?
-- **Jęk przegranej:** Psiakrew, nie spodziewałem się, że sprawy pójdą na opak w zarządzaniu pokontraktowym... To wcale nie tak, jak myślałem, że pójdzie.
+- **Przełamanie wroga:** Chwiejesz się, co?
+- **Przełamanie:** Kah...
+- **Pokonanie wroga:** No dobrze, ten jest załatwiony.
+- **Własna śmierć:** Ah... To... dziwne. To odstępuje... od wzorców.
+- **Udana próba:** Hmph, wiedziałem.
+- **Nieudana próba:** Nie to? Niemożliwe. Ale moje przeczucie...
+- **Zwycięstwo:** Trafiłem w dziesiątkę na końcu, prawda? Nie jestem głupkiem, żebyś wiedział!
+- **Zwycięstwo EX CLEAR:** I to jest tyle, ile zaniesie mnie moja intuicja. Nie mylę się znowu... prawda?
+- **Porażka:** Psiakrew, nie spodziewałem się, że sprawy pójdą na opak w zarządzaniu pokontraktowym... To wcale nie tak, jak myślałem, że pójdzie.
 
 ### 000 Pequod Harpuonier — Heathcliff
 
@@ -879,30 +879,30 @@ Zadaje więcej obrażeń w zależności od brakującego HP.
 
 #### Kwestie
 
-- **Pozyskanie Persony:** This rope. Hold on tight. ... Or sink.
-- **Poranne pozdrowienie:** Sunrise. Time to start work. Work hard.
-- **Południowe pozdrowienie:** Mermaid fin jerky. Good nosh. What, not good enough for you?
-- **Wieczorne pozdrowienie:** Nights are good. Sunset comes, before night comes. Shadow covers my body. Covers my tattoos.
-- **Rozmowa #1:** This... is shame. Engraved it myself, on my skin. Want to erase. But can't erase.
-- **Rozmowa #2:** The Middle branded my tongue. My speech. So I cut them up. Cut up my brain and my tongue. Did it to myself.
-- **Rozmowa #3:** This knot, called Desperate's Knot. Used in the Middle. Hard to undo.
-- **Rozmowa po Uptie #1:** Harpooneers kill Whale. Kill the Whale... and it'll be over. This voyage.
-- **Rozmowa po Uptie #2:** Never broke Captain's orders. Never. But no more. My way. Not her way. It's different now. Now... want to know my path.
+- **Pozyskanie Tożsamości:** This rope. Hold on tight. ... Or sink.
+- **Poranne powitanie:** Sunrise. Time to start work. Work hard.
+- **Popołudniowe powitanie:** Mermaid fin jerky. Good nosh. What, not good enough for you?
+- **Wieczorne powitanie:** Nights are good. Sunset comes, before night comes. Shadow covers my body. Covers my tattoos.
+- **Rozmowa 1:** This... is shame. Engraved it myself, on my skin. Want to erase. But can't erase.
+- **Rozmowa 2:** The Middle branded my tongue. My speech. So I cut them up. Cut up my brain and my tongue. Did it to myself.
+- **Rozmowa 3:** This knot, called Desperate's Knot. Used in the Middle. Hard to undo.
+- **Rozmowa po synchronizacji 1:** Harpooneers kill Whale. Kill the Whale... and it'll be over. This voyage.
+- **Rozmowa po synchronizacji 2:** Never broke Captain's orders. Never. But no more. My way. Not her way. It's different now. Now... want to know my path.
 - **Bezczynność:** (Sounds of whetting a harpoon and tying ropes to it)
-- **Uptie:** It is time. Time to kill the Whale. To destroy the Whale-heart. Time to escape.
-- **Wysłanie:** Rope. Knot tight.
+- **Synchronizacja:** It is time. Time to kill the Whale. To destroy the Whale-heart. Time to escape.
+- **Wybór do składu:** Rope. Knot tight.
 - **Wejście na etap:** Let's go. Let's kill.
-- **Podgląd w bitwie:** Want me to tie knot again? Desperate's Knot?
+- **Wybór w walce:** Want me to tie knot again? Desperate's Knot?
 - **Rozpoczęcie ataku:** Stab deep.
-- **Pochwianie wroga:** That one. Slowed. Easy target.
-- **Pochwianie:** Aagh...
-- **Zabójstwo wroga:** End of voyage. Nearing.
-- **Śmierć:** Miss the sunset... the shimmering... sky...
-- **Test zdany:** Did it. Job done.
-- **Test niezdany:** Can't do it. Someone else can do better.
-- **Okrzyk zwycięstwa:** Killed everyone. Let's return. To ship.
-- **Spełnienie dodatkowych warunków:** No more heart beating. Even when all Whale hearts stop beating... to where I return?
-- **Jęk przegranej:** Must build coffin. Send me away. Put me in the coffin. So at least my body... finds way back to Cathy. One day...
+- **Przełamanie wroga:** That one. Slowed. Easy target.
+- **Przełamanie:** Aagh...
+- **Pokonanie wroga:** End of voyage. Nearing.
+- **Własna śmierć:** Miss the sunset... the shimmering... sky...
+- **Udana próba:** Did it. Job done.
+- **Nieudana próba:** Can't do it. Someone else can do better.
+- **Zwycięstwo:** Killed everyone. Let's return. To ship.
+- **Zwycięstwo EX CLEAR:** No more heart beating. Even when all Whale hearts stop beating... to where I return?
+- **Porażka:** Must build coffin. Send me away. Put me in the coffin. So at least my body... finds way back to Cathy. One day...
 
 ### 000 Południowe Stowarzyszenie Öufi Sekcja 3 — Heathcliff
 
@@ -1003,30 +1003,30 @@ Gdy przekształca [Wstrząs] w [Wstrząs - Rozpad] efektami własnych Umiejętno
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Now, we will proceed to review the contract with mutual attendance of both parties. Let's not do anything stupid and waste each other's time, yeah?
-- **Poranne pozdrowienie:** Quit naggin' me... it's only the morn. I've got five different contract attendances lined up today, so let me rest the morning away at least.
-- **Południowe pozdrowienie:** Next.. we will review... Please, as a participating intermediary, I cannot permit the attendees to consume food in the middle of a contract write-up. Get somethin' to eat later.
-- **Wieczorne pozdrowienie:** You there, wake up. We haven't even gone over the most important clauses yet. Yeah, yeah. I want to head home as much as you do, so cooperate. Yeah?
-- **Rozmowa #1:** The Öufi's primary field is mediating and observing contracts. If any poor sod refuses to carry out the terms, or obstructs the contract fulfillment... hmph, then we'll be forced to make them comply.
-- **Rozmowa #2:** Can't say I enjoy this overly posh, uncomfortable clothing, but... these apparently represent the authority of the executors of a contract, or something along those lines. Well, since I can't be caught out of uniform... I suppose I'll have to get used to it. And it *is* quite posh.
-- **Rozmowa #3:** Weapons of the Öufi specialize in amputation. It is an important part of our job to execute those that have failed to carry out the contract, or those who have broken any relevant regulations. Or so they say.
-- **Rozmowa po Uptie #1:** Well... I suppose it is what it is. You should have submitted a formal complaint instead of screamin' and throwin' a tantrum before everyone else during the contract. That's obstruction.
-- **Rozmowa po Uptie #2:** A contract overseen by the Öufi, no matter the conditions, must be fulfilled. It cannot, and should not, fall through. ...Even if it means that there must be blood.
+- **Pozyskanie Tożsamości:** Now, we will proceed to review the contract with mutual attendance of both parties. Let's not do anything stupid and waste each other's time, yeah?
+- **Poranne powitanie:** Quit naggin' me... it's only the morn. I've got five different contract attendances lined up today, so let me rest the morning away at least.
+- **Popołudniowe powitanie:** Next.. we will review... Please, as a participating intermediary, I cannot permit the attendees to consume food in the middle of a contract write-up. Get somethin' to eat later.
+- **Wieczorne powitanie:** You there, wake up. We haven't even gone over the most important clauses yet. Yeah, yeah. I want to head home as much as you do, so cooperate. Yeah?
+- **Rozmowa 1:** The Öufi's primary field is mediating and observing contracts. If any poor sod refuses to carry out the terms, or obstructs the contract fulfillment... hmph, then we'll be forced to make them comply.
+- **Rozmowa 2:** Can't say I enjoy this overly posh, uncomfortable clothing, but... these apparently represent the authority of the executors of a contract, or something along those lines. Well, since I can't be caught out of uniform... I suppose I'll have to get used to it. And it *is* quite posh.
+- **Rozmowa 3:** Weapons of the Öufi specialize in amputation. It is an important part of our job to execute those that have failed to carry out the contract, or those who have broken any relevant regulations. Or so they say.
+- **Rozmowa po synchronizacji 1:** Well... I suppose it is what it is. You should have submitted a formal complaint instead of screamin' and throwin' a tantrum before everyone else during the contract. That's obstruction.
+- **Rozmowa po synchronizacji 2:** A contract overseen by the Öufi, no matter the conditions, must be fulfilled. It cannot, and should not, fall through. ...Even if it means that there must be blood.
 - **Bezczynność:** ... Total silence may also count under negligence to properly review the contract. Say something.
-- **Uptie:** That was your final warning. Now, as obstruction of contract execution has been observed, I am compelled to... beat the shite out of you all!
-- **Wysłanie:** Another broken contract, eh?
+- **Synchronizacja:** That was your final warning. Now, as obstruction of contract execution has been observed, I am compelled to... beat the shite out of you all!
+- **Wybór do składu:** Another broken contract, eh?
 - **Wejście na etap:** I am in attendance.
-- **Podgląd w bitwie:** An unauthorized involvement of a third party is also prohibited.
+- **Wybór w walce:** An unauthorized involvement of a third party is also prohibited.
 - **Rozpoczęcie ataku:** I told you to watch yourself!
-- **Pochwianie wroga:** You better start listening now.
-- **Pochwianie:** Agh...
-- **Zabójstwo wroga:** Now that's one less obstacle in our way.
-- **Śmierć:** You can kill me... but the Öufi will ensure that... the contract is executed to its full extent..
-- **Test zdany:** As stipulated in the contract.
-- **Test niezdany:** ... Did I misunderstand the terms of the contract?
-- **Okrzyk zwycięstwa:** The consequences for an obstruction of contract execution will be carried out no matter what. There will be another from the Öufi... so look forward to it, hmph.
-- **Spełnienie dodatkowych warunków:** Attendance completed. Since the contract's been carried out to the letter... there ain't much else for me to do here!
-- **Jęk przegranej:** Another contract fell through. Haah... this doesn't even get reflected in the performance reviews. Tsk, I suppose I should move on to the next case soon.
+- **Przełamanie wroga:** You better start listening now.
+- **Przełamanie:** Agh...
+- **Pokonanie wroga:** Now that's one less obstacle in our way.
+- **Własna śmierć:** You can kill me... but the Öufi will ensure that... the contract is executed to its full extent..
+- **Udana próba:** As stipulated in the contract.
+- **Nieudana próba:** ... Did I misunderstand the terms of the contract?
+- **Zwycięstwo:** The consequences for an obstruction of contract execution will be carried out no matter what. There will be another from the Öufi... so look forward to it, hmph.
+- **Zwycięstwo EX CLEAR:** Attendance completed. Since the contract's been carried out to the letter... there ain't much else for me to do here!
+- **Porażka:** Another contract fell through. Haah... this doesn't even get reflected in the performance reviews. Tsk, I suppose I should move on to the next case soon.
 
 ### 00 Biuro MultiCrack Fikser — Heathcliff
 
@@ -1142,30 +1142,30 @@ Licznik [Ładowanie] Sojusznika przydzielonego na 1. pozycji +5
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Today's slow as shite, innit...?
-- **Poranne pozdrowienie:** Hopefully there's a field contract waitin' for us at the Office. Beats having to sit on my arse all morning in there.
-- **Południowe pozdrowienie:** Enjoy your lunches, lads. I think I'll get a little shut-eye in the office.
-- **Wieczorne pozdrowienie:** You wanna know why I've the long face when it's time to clock out? 'Cuz clockin' in again tomorrow sounds downright dreadful, that's why.
-- **Rozmowa #1:** X Corp. alloy upper crust excavation contract? Well, I suppose that's alright for some mindless grindin'... Are they renting us their excavation gear?
-- **Rozmowa #2:** I equipped something to expand my eardrums' audible frequency or what have you, but they amplify all kinds of noise... it's gettin' real irritating. Maybe I should swap 'em out for something else? But the cost... tsk, I suppose it'll work out somehow.
-- **Rozmowa #3:** Oi, clock. Wanna see something as neat as that burning head of yours? I can move my forearms on a vertical axis. Human elbows can't do that, yeah? Have a gander, look~!
-- **Rozmowa po Uptie #1:** The MultiCrack Office accepts applications only from Fixers with prosthetics. Somethin' about how having prosthetic bodies helps dull the fear in combat, I think. Well, that's exactly how a lot of 'em bite the dust. How are they to know where they're hurt without pain?
-- **Rozmowa po Uptie #2:** Our business trip is to... huh, T Corp.? That's where that manor is. Well well well, now that I've found me a respectable career, I should— ... Haah, ain't worth it. Why the hell did I even think about going back to that bloody dreadful manor? There's... absolutely no reason for me to crawl back into that hole.
+- **Pozyskanie Tożsamości:** Today's slow as shite, innit...?
+- **Poranne powitanie:** Hopefully there's a field contract waitin' for us at the Office. Beats having to sit on my arse all morning in there.
+- **Popołudniowe powitanie:** Enjoy your lunches, lads. I think I'll get a little shut-eye in the office.
+- **Wieczorne powitanie:** You wanna know why I've the long face when it's time to clock out? 'Cuz clockin' in again tomorrow sounds downright dreadful, that's why.
+- **Rozmowa 1:** X Corp. alloy upper crust excavation contract? Well, I suppose that's alright for some mindless grindin'... Are they renting us their excavation gear?
+- **Rozmowa 2:** I equipped something to expand my eardrums' audible frequency or what have you, but they amplify all kinds of noise... it's gettin' real irritating. Maybe I should swap 'em out for something else? But the cost... tsk, I suppose it'll work out somehow.
+- **Rozmowa 3:** Oi, clock. Wanna see something as neat as that burning head of yours? I can move my forearms on a vertical axis. Human elbows can't do that, yeah? Have a gander, look~!
+- **Rozmowa po synchronizacji 1:** The MultiCrack Office accepts applications only from Fixers with prosthetics. Somethin' about how having prosthetic bodies helps dull the fear in combat, I think. Well, that's exactly how a lot of 'em bite the dust. How are they to know where they're hurt without pain?
+- **Rozmowa po synchronizacji 2:** Our business trip is to... huh, T Corp.? That's where that manor is. Well well well, now that I've found me a respectable career, I should— ... Haah, ain't worth it. Why the hell did I even think about going back to that bloody dreadful manor? There's... absolutely no reason for me to crawl back into that hole.
 - **Bezczynność:** ... Yaaawn.
-- **Uptie:** Oi, hey... This one's dead! Really, did you seriously kick the bucket from getting a few holes punctured on your torso?
-- **Wysłanie:** Ooh...! Is it a field contract?
+- **Synchronizacja:** Oi, hey... This one's dead! Really, did you seriously kick the bucket from getting a few holes punctured on your torso?
+- **Wybór do składu:** Ooh...! Is it a field contract?
 - **Wejście na etap:** Woah, hang on... I ain't fully charged yet.
-- **Podgląd w bitwie:** Come on, out with it.
+- **Wybór w walce:** Come on, out with it.
 - **Rozpoczęcie ataku:** Outta my way! Let me at 'em first!
-- **Pochwianie wroga:** Now sit tight, you...
-- **Pochwianie:** Huh...?
-- **Zabójstwo wroga:** Oi, you dead already?
-- **Śmierć:** Huh, didn't think this would kill me...
-- **Test zdany:** I think this is how it's 'sposed to work... ah, I did it.
-- **Test niezdany:** Oh bollocks, I fried my circuitry. Why'd you make me do this?
-- **Okrzyk zwycięstwa:** We did finish the contract but... hm, how should I put this? It ain't very... fulfilling...
-- **Spełnienie dodatkowych warunków:** Right-o, I think our clients'll be right chuffed to see how much we've wrecked'em. Let's head back.
-- **Jęk przegranej:** If you ain't sure if it's okay to say something, then say nothing. I'm already irritated as it is from this botched contract...
+- **Przełamanie wroga:** Now sit tight, you...
+- **Przełamanie:** Huh...?
+- **Pokonanie wroga:** Oi, you dead already?
+- **Własna śmierć:** Huh, didn't think this would kill me...
+- **Udana próba:** I think this is how it's 'sposed to work... ah, I did it.
+- **Nieudana próba:** Oh bollocks, I fried my circuitry. Why'd you make me do this?
+- **Zwycięstwo:** We did finish the contract but... hm, how should I put this? It ain't very... fulfilling...
+- **Zwycięstwo EX CLEAR:** Right-o, I think our clients'll be right chuffed to see how much we've wrecked'em. Let's head back.
+- **Porażka:** If you ain't sure if it's okay to say something, then say nothing. I'm already irritated as it is from this botched contract...
 
 ### 000 Dziki Gon — Heathcliff
 
@@ -1438,34 +1438,34 @@ Dla celów bez Poczytalności ten sojusznik nakłada o 1 więcej Mocy i Licznika
 
 #### Kwestie
 
-- **Pozyskanie Persony:** I have returned once again. To face Catherine... and the accursed wretches of the manor.
-- **Poranne pozdrowienie:** I stir awake early to the morning of the forest. Especially as the sun rises over a nightmare; in that nightmare, Catherine... fades away. And always, I...
-- **Południowe pozdrowienie:** They must be serving that milksop 'Young Master' a cup of luncheon black tea by now. Heh heh... I'm sure the stump of his arm I mauled off his torso... aches.
-- **Wieczorne pozdrowienie:** Though they have never once invited me to their dinner banquets, Catherine would always visit me with food she took from the kitchen. ... All meaningless recollections of the bygone days, now.
-- **Rozmowa #1:** A timepiece, is it? Good. The 'promised' hour is nigh... I shall keep you in my sight. Patience was never Catherine's strong suit, after all. ... Yet I do not know if she could bring herself to welcome me when I have changed so much.
-- **Rozmowa #2:** This place is rather silent for a forest, isn't it...? That is because I have made all living things here mine. In that silence, memories of Catherine return... and I begin to sink like a rock.
-- **Rozmowa #3:** There once was a woman who cared for me in my youth. Yet here I stand, soon to test my blade against her own. But this time, I shall take her under my fold as she had done for me.
-- **Rozmowa po Uptie #1:** Hah, do you feel the intense rapture of letting the fury take hold?! Ruminations of all kinds have no purpose here; not for you, not for me. All that remains is to settle this once and for all here, atop the storm-broken heights! Who shall remain standing here once it passes, I wonder.
-- **Rozmowa po Uptie #2:** The keen end of my wrath-blade aims true. It is the greatest fuel to my flame of existence. I shall bring utter ruination to you, who have broken my heart... and Wuthering Heights, the cradle of our meeting!
+- **Pozyskanie Tożsamości:** I have returned once again. To face Catherine... and the accursed wretches of the manor.
+- **Poranne powitanie:** I stir awake early to the morning of the forest. Especially as the sun rises over a nightmare; in that nightmare, Catherine... fades away. And always, I...
+- **Popołudniowe powitanie:** They must be serving that milksop 'Young Master' a cup of luncheon black tea by now. Heh heh... I'm sure the stump of his arm I mauled off his torso... aches.
+- **Wieczorne powitanie:** Though they have never once invited me to their dinner banquets, Catherine would always visit me with food she took from the kitchen. ... All meaningless recollections of the bygone days, now.
+- **Rozmowa 1:** A timepiece, is it? Good. The 'promised' hour is nigh... I shall keep you in my sight. Patience was never Catherine's strong suit, after all. ... Yet I do not know if she could bring herself to welcome me when I have changed so much.
+- **Rozmowa 2:** This place is rather silent for a forest, isn't it...? That is because I have made all living things here mine. In that silence, memories of Catherine return... and I begin to sink like a rock.
+- **Rozmowa 3:** There once was a woman who cared for me in my youth. Yet here I stand, soon to test my blade against her own. But this time, I shall take her under my fold as she had done for me.
+- **Rozmowa po synchronizacji 1:** Hah, do you feel the intense rapture of letting the fury take hold?! Ruminations of all kinds have no purpose here; not for you, not for me. All that remains is to settle this once and for all here, atop the storm-broken heights! Who shall remain standing here once it passes, I wonder.
+- **Rozmowa po synchronizacji 2:** The keen end of my wrath-blade aims true. It is the greatest fuel to my flame of existence. I shall bring utter ruination to you, who have broken my heart... and Wuthering Heights, the cradle of our meeting!
 - **Bezczynność:** ... My life ended the day my Catherine departed the world.
-- **Uptie:** The dawn of the promised banquet, the day of the hunt rises. I can feel it even at the tip of my hair... that the destruction of Wuthering Heights is nigh.
-- **Wysłanie:** This howling noise... must be the tempest. Catherine, she weeps...
+- **Synchronizacja:** The dawn of the promised banquet, the day of the hunt rises. I can feel it even at the tip of my hair... that the destruction of Wuthering Heights is nigh.
+- **Wybór do składu:** This howling noise... must be the tempest. Catherine, she weeps...
 - **Wejście na etap:** O Wild Hunt...
 - **Podgląd w bitwie 1:** (Mad Laughter)
 - **Podgląd w bitwie 2:** (Mad Laughter)
 - **Podgląd w bitwie 3:** (Mad Laughter)
 - **Rozpoczęcie ataku:** ... Prepare for your execution...!
 - **Pochwianie wroga:** In the tempest...
-- **Pochwianie:** Again! Again and again, until the storm sleeps!
+- **Przełamanie:** Again! Again and again, until the storm sleeps!
 - **Po zabójstwie 1:** ... You shall slumber in burial.
 - **Po zabójstwie 2:** ... You shall scream.
 - **Po zabójstwie 3:** ... You shall be torn apart.
-- **Śmierć:** Even in death... I... shall...
-- **Test zdany:** For the hunt...
-- **Test niezdany:** The hunt has failed... no matter. This pain will only hone my claws.
-- **Okrzyk zwycięstwa:** No, it is yet incomplete. My Wild Hunt, march forth! Until my cry of love reaches Catherine...!
+- **Własna śmierć:** Even in death... I... shall...
+- **Udana próba:** For the hunt...
+- **Nieudana próba:** The hunt has failed... no matter. This pain will only hone my claws.
+- **Zwycięstwo:** No, it is yet incomplete. My Wild Hunt, march forth! Until my cry of love reaches Catherine...!
 - **Spełnienie dodatkowych warunków:** It is done! I will no longer tremble in the wuthering storm, no longer suffer Catherine's dream to suffocate me in grief, nevermore! I have...! I... I ended it... didn't I?
-- **Jęk przegranej:** What a sorry mess this is... no matter. I will return. I will return again and again until the day I crush Wuthering Heights between my teeth.
+- **Porażka:** What a sorry mess this is... no matter. I will return. I will return again and again until the day I crush Wuthering Heights between my teeth.
 
 ### 000 Biuro Kropka Fikser — Heathcliff
 
@@ -1701,30 +1701,30 @@ Gdy 1 Sojusznik z najmniejszą liczbą [Amunicja] używa Umiejętności zużywaj
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Locked and loaded. Bullet type... Atelier Logic High Velocity Pulverisation Round. Right, then. Ready to fire.
-- **Poranne pozdrowienie:** Is it... morning outside? I 'spose there's still plenty of time left for the event to start. Haah... ow, my back.
-- **Południowe pozdrowienie:** Already preparin' for dinner at lunchtime? Looks like somethin' big's about to go down for sure. I've got to make sure my bullets are all in fine condition...
-- **Wieczorne pozdrowienie:** I'll take the shot when their leader starts the sermon before the worshippers following the dinner. It only takes one bullet.
-- **Rozmowa #1:** Didn't think it'd be this easy to slip by 'em. Must say, I don't quite get what it is with shoving a gear in your noggin' that leaves 'em slobberin' over your words... Anyway, this'll be easier than I'd expected. Thought a capture mission would be more difficult.
-- **Rozmowa #2:** There ain't that many Workshops out there buildin' guns... and there ain't that many Fixer Officers usin' guns... Well, I suppose that's why we don't have any trouble picking up these contracts.
-- **Rozmowa #3:** I don't like what the Church of Gear does. Of course I don't. But... that's that, and a contract's a contract. No point in gettin' too invested about it, it'll just end up messin' up my aim. Can't get a proper return on the investment if I don't make each shot count, given how expensive they are.
-- **Rozmowa po Uptie #1:** Oh bloody hell— I missed! But I had a good shot, straight for the noggin... The hell's goin' on with that 'leader'?!
-- **Rozmowa po Uptie #2:** Blimey, we've really got to wrap this up soon... This gun ain't built to last! If the battle gets any longer, it might overheat until the barrel bursts! Oi, got any bright ideas?
+- **Pozyskanie Tożsamości:** Locked and loaded. Bullet type... Atelier Logic High Velocity Pulverisation Round. Right, then. Ready to fire.
+- **Poranne powitanie:** Is it... morning outside? I 'spose there's still plenty of time left for the event to start. Haah... ow, my back.
+- **Popołudniowe powitanie:** Already preparin' for dinner at lunchtime? Looks like somethin' big's about to go down for sure. I've got to make sure my bullets are all in fine condition...
+- **Wieczorne powitanie:** I'll take the shot when their leader starts the sermon before the worshippers following the dinner. It only takes one bullet.
+- **Rozmowa 1:** Didn't think it'd be this easy to slip by 'em. Must say, I don't quite get what it is with shoving a gear in your noggin' that leaves 'em slobberin' over your words... Anyway, this'll be easier than I'd expected. Thought a capture mission would be more difficult.
+- **Rozmowa 2:** There ain't that many Workshops out there buildin' guns... and there ain't that many Fixer Officers usin' guns... Well, I suppose that's why we don't have any trouble picking up these contracts.
+- **Rozmowa 3:** I don't like what the Church of Gear does. Of course I don't. But... that's that, and a contract's a contract. No point in gettin' too invested about it, it'll just end up messin' up my aim. Can't get a proper return on the investment if I don't make each shot count, given how expensive they are.
+- **Rozmowa po synchronizacji 1:** Oh bloody hell— I missed! But I had a good shot, straight for the noggin... The hell's goin' on with that 'leader'?!
+- **Rozmowa po synchronizacji 2:** Blimey, we've really got to wrap this up soon... This gun ain't built to last! If the battle gets any longer, it might overheat until the barrel bursts! Oi, got any bright ideas?
 - **Bezczynność:** .... Unh, I must've taken a short kip. ...Tsk. Still waiting for 'em to get started, eh?
-- **Uptie:** Oh bugger, they saw us! Fall back! I'll return fire...!
-- **Wysłanie:** Uh, how many bullets should I bring for this contract?
+- **Synchronizacja:** Oh bugger, they saw us! Fall back! I'll return fire...!
+- **Wybór do składu:** Uh, how many bullets should I bring for this contract?
 - **Wejście na etap:** Let's try to make each bullet count. One shot, one kill.
-- **Podgląd w bitwie:** ... Don't try to chat me up when I'm holding my breath, yeah?
+- **Wybór w walce:** ... Don't try to chat me up when I'm holding my breath, yeah?
 - **Rozpoczęcie ataku:** Opening fire!
-- **Pochwianie wroga:** Nice, it's been a breeze so far...!
-- **Pochwianie:** Ngh, dammit...
-- **Zabójstwo wroga:** Clean shot to the head. Bullseye.
-- **Śmierć:** You're shittin' me... I'm not finished yet...
-- **Test zdany:** Right, all chuffed now? The hell's up with askin' a sniper to do shite like this...?
-- **Test niezdany:** Like I said, I'm just some bloke who shoots guns, yeah? Why'd anyone...
-- **Okrzyk zwycięstwa:** 'Nother one down... Hope that did the job. I better not have spent too many bullets on this.
-- **Spełnienie dodatkowych warunków:** Hah, thought you could stop us with that little firepower? C'mon, let's loot the weapons those sods left behind.
-- **Jęk przegranej:** I should've taken a more careful shot... Or maybe I picked the wrong ammunition...? Hah, whatever... What matters is that I wasn't good enough.
+- **Przełamanie wroga:** Nice, it's been a breeze so far...!
+- **Przełamanie:** Ngh, dammit...
+- **Pokonanie wroga:** Clean shot to the head. Bullseye.
+- **Własna śmierć:** You're shittin' me... I'm not finished yet...
+- **Udana próba:** Right, all chuffed now? The hell's up with askin' a sniper to do shite like this...?
+- **Nieudana próba:** Like I said, I'm just some bloke who shoots guns, yeah? Why'd anyone...
+- **Zwycięstwo:** 'Nother one down... Hope that did the job. I better not have spent too many bullets on this.
+- **Zwycięstwo EX CLEAR:** Hah, thought you could stop us with that little firepower? C'mon, let's loot the weapons those sods left behind.
+- **Porażka:** I should've taken a more careful shot... Or maybe I picked the wrong ammunition...? Hah, whatever... What matters is that I wasn't good enough.
 
 ### 000 Klan Kurokumo Wakashu — Heathcliff
 
@@ -1917,30 +1917,30 @@ Jeżeli wróg zabił innego sojusznika albo HP zaatakowanego sojusznika jest pon
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Is chatting politely in a circle all we're doing here? It's a gathering of Syndicates, dammit... When's the showdown anyway?
-- **Poranne pozdrowienie:** Sun's up, time to get off your arses. Think I'll go on a patrol to see if there's anyone stupid enough to loiter around 'our' businesses. Might as well collect some protection money, too.
-- **Południowe pozdrowienie:** Oi, you there. Yeah, you. You've got to be one mad or stupid lad to saunter into our area in the middle of the— Oh, hang on a minute. Were you eyin' my tats? Well, why didn't you say so from the beginning? Fine, take a gander. Just a little bit, though. Now fuck off kindly.
-- **Wieczorne pozdrowienie:** Haah... of course I know how you feel, lads. There ain't nothing wrong with goin' for a few bevvies after work, yeah? But once you do, you better go straight to bed. If any of you lads make a mistake while sloshed, I'll crack your skull open before the Captain even hears of it.
-- **Rozmowa #1:** Didya hear? Apparently three of the Ten Blades of the East'll be showin' up to the meeting. Tsk, our Patriarch would've been one of 'em too if those Thumb fuckers hadn't cut off his wrist.
-- **Rozmowa #2:** Why do I keep one hand in a pocket? Oi, haven't you heard the old Syndicate wisdom? Always keep a trick up your britches, yeah? Wha? It's sleeve, not britches? ... Well, it's all the same to me, ya little nit-pickin' bag of shite.
-- **Rozmowa #3:** That one there's the Teppu Family, the Nekomata Mafia... and... oi, those blokes over there are from the Kyokushin Clan. Huh? How do I know all their names? 'Course I do! Our Captain, that lass, she's been lecturin' me all about them sods since forever.
-- **Rozmowa po Uptie #1:** Oi, have a gander at my enhancement tattoos. I just got these thanks to the Captain. Look at the cloud patterns here... and it's bloody good to boot. A strike that would've cut off my arm leaves only a little cut now, ain't that neat?
-- **Rozmowa po Uptie #2:** Wha...? Some small fries challenged the Captain to a duel? Hah, those sods must've underestimated Ishmael 'coz she's a new Captain... Well, there ain't nothing for us to worry about. We just need to get ready to clean up some dead bodies.
+- **Pozyskanie Tożsamości:** Is chatting politely in a circle all we're doing here? It's a gathering of Syndicates, dammit... When's the showdown anyway?
+- **Poranne powitanie:** Sun's up, time to get off your arses. Think I'll go on a patrol to see if there's anyone stupid enough to loiter around 'our' businesses. Might as well collect some protection money, too.
+- **Popołudniowe powitanie:** Oi, you there. Yeah, you. You've got to be one mad or stupid lad to saunter into our area in the middle of the— Oh, hang on a minute. Were you eyin' my tats? Well, why didn't you say so from the beginning? Fine, take a gander. Just a little bit, though. Now fuck off kindly.
+- **Wieczorne powitanie:** Haah... of course I know how you feel, lads. There ain't nothing wrong with goin' for a few bevvies after work, yeah? But once you do, you better go straight to bed. If any of you lads make a mistake while sloshed, I'll crack your skull open before the Captain even hears of it.
+- **Rozmowa 1:** Didya hear? Apparently three of the Ten Blades of the East'll be showin' up to the meeting. Tsk, our Patriarch would've been one of 'em too if those Thumb fuckers hadn't cut off his wrist.
+- **Rozmowa 2:** Why do I keep one hand in a pocket? Oi, haven't you heard the old Syndicate wisdom? Always keep a trick up your britches, yeah? Wha? It's sleeve, not britches? ... Well, it's all the same to me, ya little nit-pickin' bag of shite.
+- **Rozmowa 3:** That one there's the Teppu Family, the Nekomata Mafia... and... oi, those blokes over there are from the Kyokushin Clan. Huh? How do I know all their names? 'Course I do! Our Captain, that lass, she's been lecturin' me all about them sods since forever.
+- **Rozmowa po synchronizacji 1:** Oi, have a gander at my enhancement tattoos. I just got these thanks to the Captain. Look at the cloud patterns here... and it's bloody good to boot. A strike that would've cut off my arm leaves only a little cut now, ain't that neat?
+- **Rozmowa po synchronizacji 2:** Wha...? Some small fries challenged the Captain to a duel? Hah, those sods must've underestimated Ishmael 'coz she's a new Captain... Well, there ain't nothing for us to worry about. We just need to get ready to clean up some dead bodies.
 - **Bezczynność:** *Yaaaaawn...* Whassit? Wake me up only when something serious happens, yeah?
-- **Uptie:** Hooah...! Anyone else lookin' for a thrashing?
-- **Wysłanie:** About time!
+- **Synchronizacja:** Hooah...! Anyone else lookin' for a thrashing?
+- **Wybór do składu:** About time!
 - **Wejście na etap:** Let's see their stupid mugs, whichever Syndicate they're from.
-- **Podgląd w bitwie:** Phoo... let me catch my breath.
+- **Wybór w walce:** Phoo... let me catch my breath.
 - **Rozpoczęcie ataku:** Kill 'em all!
-- **Pochwianie wroga:** This'll hurt like hell.
-- **Pochwianie:** Agh.
-- **Zabójstwo wroga:** Next! Chop-chop!
-- **Śmierć:** I've cut through enough of 'em... I'll leave the rest to you...
-- **Test zdany:** See? I ain't a Wakashu for nothing.
-- **Test niezdany:** ... I told you, I'm a bit inexperienced in things other than slicing and dicing.
-- **Okrzyk zwycięstwa:** Oi, oi. That's enough. Finger bow-bell's comin' up—let's not make things too awkward for the big boys when they meet.
-- **Spełnienie dodatkowych warunków:** Good work, lads. I'll deal with the Captain, so let's all go for a dip at the bathhouse once we're done with the cleanup.
-- **Jęk przegranej:** Blimey, this is some embarrassin' shite... Oi, I ain't going back until we deal with this mess. Tell the Captain... that I'll be back before our next meeting.
+- **Przełamanie wroga:** This'll hurt like hell.
+- **Przełamanie:** Agh.
+- **Pokonanie wroga:** Next! Chop-chop!
+- **Własna śmierć:** I've cut through enough of 'em... I'll leave the rest to you...
+- **Udana próba:** See? I ain't a Wakashu for nothing.
+- **Nieudana próba:** ... I told you, I'm a bit inexperienced in things other than slicing and dicing.
+- **Zwycięstwo:** Oi, oi. That's enough. Finger bow-bell's comin' up—let's not make things too awkward for the big boys when they meet.
+- **Zwycięstwo EX CLEAR:** Good work, lads. I'll deal with the Captain, so let's all go for a dip at the bathhouse once we're done with the cleanup.
+- **Porażka:** Blimey, this is some embarrassin' shite... Oi, I ain't going back until we deal with this mess. Tell the Captain... that I'll be back before our next meeting.
 
 ### 000 W Corp. L4 Agentka Oczyszczania - CCA — Heathcliff
 

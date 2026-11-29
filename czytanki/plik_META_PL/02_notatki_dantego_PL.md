@@ -43,32 +43,32 @@ Hasła odsyłaczowe encyklopedii Dantego (`StoryTheaterDanteNote*`) oraz pełne 
 
 ### Hasła — zestaw 3
 
-- **Splot Nici**
+- **Interpretacja Anomalii**
 - **R Corp.**
 - **W Corp.**
 - **Synchronizacja Tożsamości**
-- **Ulepszanie Tożsamości**
+- **Wzmacnianie Tożsamości**
 
 ### Hasła — zestaw 4
 
 - **Tylne Drzwi**
 - **Stowarzyszenie Dieci**
-- **Kolej Załamania — Linia 1**
-- **Kolej Załamania — Linia 2**
-- **Mefistofeles**
-- **Lustrzane Lochy**
-- **Kolej Załamania**
+- **Lustrzana Kolej Refrakcyjna, linia 1**
+- **Lustrzana Kolej Refrakcyjna, linia 2**
+- **Mephistopheles**
+- **Lochy Lustra**
+- **Lustrzana Kolej Refrakcyjna**
 - **Lochy Wydobywcze**
 
 ### Hasła — zestaw 5
 
 - **Warsztaty**
 - **Potwory**
-- **Stowarzyszenie Diewiat'**
+- **Stowarzyszenie Devyat'**
 - **Wielkie Jezioro**
 - **Biblioteka**
-- **Procedura Wymazania Pamięci**
-- **Niesklasyfikowane**
+- **Wymazywanie pamięci**
+- **Na razie bez kategorii**
 - **T Corp.**
 - **U Corp.**
 - **Peryferia**
@@ -77,12 +77,12 @@ Hasła odsyłaczowe encyklopedii Dantego (`StoryTheaterDanteNote*`) oraz pełne 
 
 ### Hasła — zestaw 6
 
-- **Poziomy Ryzyka**
-- **Zdolność Bojowa**
-- **Wypaczenia**
+- **Klasy zagrożenia**
+- **Siła bojowa**
+- **Zniekształcenia**
 - **LCA**
 - **LCD**
-- **Kolej Załamania — Linia 3**
+- **Lustrzana Kolej Refrakcyjna, linia 3**
 - **Monolit**
 - **S Corp.**
 - **Peccatula**
@@ -91,8 +91,8 @@ Hasła odsyłaczowe encyklopedii Dantego (`StoryTheaterDanteNote*`) oraz pełne 
 ### Hasła — zestaw 7
 
 - **Kamerdynerzy**
-- **Dystrykty**
-- **Kolej Załamania — Linia 4**
+- **Cechy regionów**
+- **Lustrzana Kolej Refrakcyjna, linia 4**
 - **Terminal PDA**
 
 ### Hasła — zestaw 8
@@ -145,13 +145,13 @@ Hasła odsyłaczowe encyklopedii Dantego (`StoryTheaterDanteNote*`) oraz pełne 
 - **Rozkwitłe E.G.O**
 - **Konserwowe Doświadczenie**
 
-## Dystrykty
+## Cechy regionów
 
 ### Zapiski #1 - 984.12.11
 
-- Zdaje się, że Fikserzy w każdym z kierunków świata Miasta różnią się strojem i praktykami.
+- W Mieście stroje i metody Fikserów różnią się chyba trochę w zależności od strony świata.
 
-- Choć jak dotąd nie miałem z nimi zbyt wielu bezpośrednich doświadczeń… Skoro teraz jesteśmy na północy, jestem pewien, że będzie mnóstwo okazji, żeby zaobserwować te różnice.
+- Nie doświadczyłem tego porządnie, więc nie wiem… ale dotąd byliśmy na południu, a teraz przyjechaliśmy na północ, więc może poznamy te różnice lepiej.
 
 ### Zapiski #2 - 984.12.29
 
@@ -179,7 +179,7 @@ Na początku myślałem, że ta firma istnieje po to, żeby zdobywać Złote Ga�
 
 ### Zapiski #3 - 984.11.04
 
-- Grzesznicy i ja… no, „Zespół Autobusu” jest głównie zadany znajdowaniu Złotych Gałęzi, ale Limbus Company stara się budować reputację firmy świadczącej usługi tłumienia, łapania i zapobiegania Wypaczeniom.
+- Ja i Grzesznicy, czyli tak zwany zespół autobusowy, zajmujemy się głównie szukaniem Złotych Gałęzi, ale oficjalnie firma prowadzi teraz działalność polegającą na obezwładnianiu i chwytaniu Zniekształceń oraz zapobieganiu im.
 
 ## LCB
 
@@ -207,7 +207,7 @@ Tak czy inaczej, trafiamy wszędzie tam, gdzie do następnego celu potrzebne są
 
 Dlaczego Grzesznik wie o firmie więcej niż ja, Kierownik…?
 
-## Mefistofeles
+## Mephistopheles
 
 ### Zapiski #1 - 984.5.17
 
@@ -223,13 +223,13 @@ Od silnika biorą się wszystkie funkcje Mephistophelesa. Nie tylko wiezie nas t
 
 ### Zapiski #2 - 984.5.29
 
-- Huh… Autobus naprawdę zamienił się w łódź.
+- Tak jak zapowiadano… Mephistopheles naprawdę się przeobraził i teraz jest statkiem unoszącym się na wodzie.
 
-Chyba to miały być te „dodatkowe funkcje”…
+To o to chodziło z “dodawaniem funkcji”…
 
-Dalsze modyfikacje i ulepszenia osiągów stały się możliwe dzięki użyciu zarówno kamertonu rezonansowego, jak i silnika Mefistofelesa. (Tamta Mika była w stanie stałego zdumienia, teraz gdy o tym myślę.)
+Podobno dzięki temu, że działał nie tylko kamerton rezonansowy, ale i moc silnika Mephistophelesa, przeróbka i ulepszenia wypadły jeszcze lepiej. (Teraz sobie przypominam, że zachwytom Miki nie było końca).
 
-Heck, wewnątrz jest większy niż na zewnątrz. Nie zdziwię się, jeśli w przyszłości dodadzą mu różnorodne fantastyczne funkcje.
+Skoro ma nawet funkcję, dzięki której w środku jest więcej miejsca, niż się wydaje z zewnątrz, nie zdziwię się, jeśli w przyszłości dojdą jeszcze inne funkcje.
 
 ## Tylne Drzwi
 
@@ -257,131 +257,131 @@ Wciąż pamiętam przerażoną minę Heathcliffa… I to, jak Faust, zupełnie d
 
 - Ryōshū nazywa chyba tę ciągnącą się bez końca przestrzeń “Korytarzem”, ale mam wrażenie, że chodzi jej o coś innego niż zwykły korytarz, jaki przychodzi nam na myśl. Co to właściwie jest…?
 
-## Lustrzane Lochy
+## Lochy Lustra
 
 ### Zapiski #1 - 984.5.18
 
-- To „lochy”, do których mamy dostęp przez Tylne Drzwi.
+- Lochy, do których wchodzi się przez Tylne Drzwi.
 
-Korytarz prowadzący do Lustrzanych Lochów zbudowany jest z zimnego, ciężkiego metalu. Wzbudza inny rodzaj niepokoju niż nasze zwykłe drewniane drzwi i korytarze.
+Korytarz prowadzący do Lochu Lustra jest z zimnego, ciężkiego metalu i budzi zupełnie inny niepokój niż drewniane drzwi Korytarza, którym chodzimy na co dzień.
 
-- Na początku była tylko jedna para drzwi prowadzących do Lustrzanych Lochów, a pozostałe były zamknięte. Pewnego dnia otworzyły się jednak drugie, więc mamy teraz dwie. Skoro Faust dała nam znać, kiedy drzwi się otworzą, zgaduję, że są określone warunki ich otwarcia. A może po prostu trzymają się pewnego harmonogramu.
+- Na początku były tylko drzwi do jednego Lochu Lustra, a pozostałe stały zamknięte, ale teraz otworzyły się kolejne i można iść w dwa miejsca. Skoro Faust zapowiada, kiedy się otworzą, chyba obowiązują jakieś warunki albo terminy.
 
-- Za każdym razem, gdy wchodzę do Lustrzanych Lochów, wychodzę w miejscu przypominającym mglisty kosmos. Do każdego z Lustrzanych Lochów mogę wybrać, których Grzeszników zabiorę ze sobą.
+- Po wejściu do Lochu Lustra rozpościera się mgła i przestrzeń, w której ma się wrażenie, że idzie się przez kosmos. To ja decyduję, których Grzeszników zabiorę do którego Lochu Lustra.
 
 ### Zapiski #2 - 984.5.19
 
-- Według Faust silnik Mefistofelesa aktywnie stabilizuje Lustrzane Lochy, do których wolno nam wejść przez Tylne Drzwi.
+- Według Faust lochy dostępne przez Tylne Drzwi są kontrolowane i stabilizowane mocą silnika Mephistophelesa.
 
-- Ich ostatecznym celem zdaje się być poprawa moich i Grzeszników zdolności. Faust zaleciła, żebyśmy często odwiedzali Lustrzane Lochy za Tylnymi Drzwiami, nawet jeśli kosztowałoby nas to Enkefalinę potrzebną silnikowi.
+- Ich ostatecznym celem i przeznaczeniem jest chyba rozwój mój i Grzeszników. Może dlatego Faust radziła sumiennie korzystać z lochów za Tylnymi Drzwiami, nawet kosztem Enkefaliny, paliwa silnika.
 
 ## Lochy Wydobywcze
 
 ### Zapiski #1 - 984.5.18
 
-- Jeden z typów lochów, do których można wejść przez Tylne Drzwi.
+- Jeden z rodzajów lochów, do których można wejść przez Tylne Drzwi.
 
-- Po wejściu po lewej stronie są Lochy Wydobywcze Biletów Treningu, a po prawej Lochy Wydobywcze Nici.
+- Za drzwiami po lewej jest wejście do Lochu Wydobywczego biletów doświadczenia, a po prawej do Lochu Wydobywczego nici.
 
-- Wygląda na to, że możemy gromadzić surowce do wzmacniania Grzeszników, walcząc z Anomaliami albo przeciwnikami, których już widzieliśmy w przeszłości.
+- Chodzi chyba o to, żeby znów stoczyć walkę z Anomaliami albo wrogami, z którymi już walczyliśmy, i zdobyć surowce potrzebne do rozwoju Grzeszników.
 
-- Musimy wydać Enkefalinę, żeby do nich wejść, bo i one wymagają do działania silnika Mefistofelesa.
+- Tu też działa moc silnika Mephistophelesa, więc podobno potrzeba Enkefaliny.
 
-## Kolej Załamania
+## Lustrzana Kolej Refrakcyjna
 
 ### Zapiski #1 - 984.5.19
 
-- Miejsce dostępne przez Tylne Drzwi.
+- Miejsce, do którego można się dostać przez Tylne Drzwi.
 
-- Gregor mówi mi, że wygląda to bardzo podobnie do stacji metra w Mieście.
+- Gregor mówi, że bardzo przypomina stacje metra w Mieście.
 
-- Widać, że miejsce jest mocno zaniedbane, jakby stało tu od bardzo dawna. Na szynach stoi coś, co wygląda na pociąg metra.
+- Stacja wygląda na starą, jakby minęło wiele czasu, a na torach stoi coś, co wygląda na pociąg.
 
-- Pociąg metra jakoś przypomina naszego Mefistofelesa, tylko że wygląda, jakby od dawna leżał odłogiem.
+- Pociąg kształtem przypomina naszego Mephistophelesa, ale sprawia wrażenie bardziej wysłużonego i zaniedbanego.
 
-- Pociąg metra nie ruszył, gdy w środku był tylko jeden Grzesznik. Kiedy jednak dołączyli pozostali, drzwi same się zamknęły i zabrały nas gdzieś.
+- Gdy wsiadłem sam, ani drgnął, ale kiedy wsiedliśmy ze wszystkimi Grzesznikami, drzwi same się zamknęły i ruszył gdzieś przed siebie.
 
-- Grzesznicy powiedzieli mi, że podwieziono nas do następnej stacji.
+- Grzesznicy mówili, że chyba dojechaliśmy do następnej stacji.
 
-- Z tego, co widzę do tej pory, każda stacja prowadzi do innego otoczenia, a niektóre z nich to miejsca, w których bywaliśmy w przeszłości.
+- Z dotychczasowych doświadczeń wynika, że za każdą stacją kryje się inna przestrzeń, a czasem pojawiają się miejsca, które już widzieliśmy.
 
-- Gdy wysiadamy z pociągu metra na nowej stacji, drzwi zamykają się za nami. Wtedy jakaś Anomalia albo jacyś przeciwnicy bez żadnego powodu na nas atakują, prowadząc od razu do walki.
+- Kiedy wszyscy wysiądziemy na nowej stacji, drzwi pociągu się zamykają. Potem znienacka wyskakują Anomalie albo wrogowie i od razu zaczyna się walka.
 
-- Gdy walka się skończy, drzwi pociągu znów się otwierają. Gdy wszyscy wsiądziemy, zawozi nas do następnej stacji. I tak w kółko, aż dotrzemy do stacji końcowej.
+- Po walce zamknięte drzwi pociągu się otwierają. Gdy wszyscy wsiądą, jedziemy do następnej stacji, i tak w kółko, aż do stacji końcowej.
 
 ### Zapiski #2 - 984.5.20
 
-- Faust mówi mi, że to chyba… „symulacje, czyli szereg miejsc wygenerowanych po to, by poprawić nasze zdolności, podobnie jak funkcje Lustrzanych Lochów czy Lochów Wydobywczych za Tylnymi Drzwiami”.
+- Według Faust to “seria miejsc albo symulacji, które mają podnosić ogólne umiejętności, moje i Grzeszników, podobnie jak Lochy Lustra i Lochy Wydobywcze połączone z Tylnymi Drzwiami”.
 
-To ma sens. Napotkaliśmy tam przeciwników takich jak Kromer, ale jedyne, co robiły, to z nami walczyły. Może i one to tylko symulacje.
+Rzeczywiście, skoro wrogowie, których już spotkaliśmy, na przykład Kromer, tak jak w Lochach Lustra tylko walczyli i nic poza tym, przyszło mi do głowy, że to może być symulacja.
 
-- Nie wiem, czy poddają nam bardzo realistyczną symulację, czy faktycznie zabierają nas tam, gdzie rezydują Anomalie. Nadal za mało wiem o tym miejscu, żeby powiedzieć na pewno.
+- Nie wiem, czy to symulacja naśladująca rzeczywistość, czy naprawdę trafiamy tam, gdzie żyją Anomalie. Za mało informacji.
 
-- Kiedy dotarliśmy do końca trasy metra, pozwolono nam wrócić do autobusu jedną ze stacji.
+- Kiedy pociąg przejechał całą wyznaczoną trasę, mogliśmy wysiąść na stacji, z której da się wrócić do autobusu.
 
-- Jeden z Grzeszników był w furii, narzekając, że wysłali nas na bezsensowne poszukiwania niczego… dopóki nie zobaczył, jak Faust otwiera skrzynkę Rzeczy Znalezionych i wyjmuje z niej całe mnóstwo surowców.
+- Jeden z Grzeszników wściekał się, po co ta cała katorga, ale ucichł, kiedy zobaczył, jak Faust wyjmuje stos surowców ze skrzyni rzeczy znalezionych przy wyjściu.
 
-## Kolej Załamania — Linia 1
+## Lustrzana Kolej Refrakcyjna, linia 1
 
 ### Zapiski #1 - 984.5.20
 
-- Choć jest teraz zamknięta, bywaliśmy już kiedyś na tej stacji.
+- Stacja, na której już byliśmy, ale teraz jest zamknięta.
 
-- Całe miejsce miało niebieskawy odcień.
+- Miejsce skąpane w niebieskawej poświacie.
 
-- Napotkaliśmy i przeszliśmy walki z znajomymi twarzami, ale wiele Anomalii tam to istoty, których dotąd nie spotkaliśmy w Filii Lobotomy Corp.
+- Spotkaliśmy wrogów, z którymi już walczyliśmy, ale też Anomalie, których nie widzieliśmy w żadnej filii.
 
-- Pamiętam, że stykaliśmy się z częścią tych Anomalii wcześniej w Lustrzanych Lochach. Faust mówi, że nasze z nimi spotkania w Lustrzanych Lochach odbywały się przez pewnego rodzaju… przestrzenie. Ich przestrzenie mentalne, ich światy.
+- Spotkaliśmy też Anomalie, z którymi mogliśmy wchodzić w interakcje w Lochach Lustra. Według Faust przestrzenie Anomalii, z którymi w Lochach Lustra dało się porozumieć albo coś zrobić, to ich wewnętrzne obrazy, ich światy.
 
-Chyba kolej zaszła akurat w jeden z tych światów?
+Może pociąg dojechał do jednego z tych światów.
 
-- To może jednak nie jest symulacja? Nie wiem…
+- To może jednak nie symulacja…
 
-## Kolej Załamania — Linia 2
+## Lustrzana Kolej Refrakcyjna, linia 2
 
 ### Zapiski #1 - 984.5.21
 
-- To miejsce ma zielonkawy odcień, w odróżnieniu od Linii 1 z jej niebieską barwą. Założę się, że następna będzie w innym kolorze. I tak dalej, i tak dalej.
+- W przeciwieństwie do linii 1 stacja jest w zielonkawej poświacie. Pewnie każda linia o innym numerze ma inny kolor.
 
-- Znów toczyliśmy walki z Anomaliami, których wcześniej ledwie widzieliśmy z daleka.
+- Tym razem też spotkaliśmy Anomalie, które widzieliśmy w Lochach Lustra, ale z którymi jeszcze nie walczyliśmy.
 
-- Wszyscy wiwatowali, gdy zobaczyli, że Linia 2 ma znacznie mniej stacji niż Linia 1… Dopóki Yi Sang nie spostrzegł symboli na ścianie i nie wysnuł teorii, że tę Linię mamy pokonywać wielokrotnie.
+- Do stacji końcowej dotarliśmy przez dużo mniej stacji niż na linii 1, więc wszyscy wiwatowali, ale kiedy Yi Sang, spojrzawszy na jakiś symbol wyryty na stacji, stwierdził, że to chyba linia okrężna, którą trzeba objechać wiele razy, posypały się narzekania kilku Grzeszników.
 
-- Z każdym nowym Cyklem dodawana była nowa stacja, choć najpierw musieliśmy przechodzić wcześniejsze.
+- Przy każdym okrążeniu mijaliśmy te same stacje, ale pojawiały się też nowe.
 
-- Mniej więcej za czwartym Cyklem Heathcliff zaczął głośno narzekać, że ma dość robienia w kółko tego samego, samego i samego. Niektórzy Grzesznicy też zdawali się tracić spokój, ale kryzys udało się zażegnać dzięki Yi Sangowi, który powiedział, że napis podobno głosi, iż piąty Cykl jest ostatnim, który trzeba wypełnić.
+- Przy czwartym okrążeniu Heathcliff zaczął wrzeszczeć, jak długo jeszcze mamy krążyć, bo on zaraz padnie trupem. Paru Grzeszników się zaniepokoiło, ale na szczęście uspokoili się, kiedy Yi Sang powiedział, że z oznaczeń wynika chyba, że piąte okrążenie będzie ostatnie.
 
-- Kiedy skończyliśmy piąty Cykl, w skrzynce Rzeczy Znalezionych znaleźliśmy wielkie mnóstwo różnorodnych surowców. Z tego, co widzę, każda Linia będzie miała inne trasy i warunki jej przejścia.
+- Po piątym okrążeniu w skrzyni rzeczy znalezionych było sporo różnych surowców. Pewnie od linii zależy, jak przebiega jazda, tak jak tym razem.
 
-## Kolej Załamania — Linia 3
+## Lustrzana Kolej Refrakcyjna, linia 3
 
 ### Zapiski #1 - 984.11.12
 
-- Kolejka jarząca się pomarańczowym światłem. W środku pisze, że to „Linia 3”.
+- Kolej w pomarańczowej poświacie. Napisano na niej: linia 3.
 
-- Tak jak przewidziałem, każda nowa kolej chyba przychodzi w innym kolorze. Jestem pewien, że następna też będzie inna.
+- Tak jak wcześniej myślałem, teraz to już chyba pewne, że każda linia ma własny kolor.
 
-- Pociąg metra podążał po okrężnej trasie i zatrzymywał się na każdej stacji, którą mijał. Po drodze były stacje wypoczynkowe, więc nie było tak źle jak przy tamtej, którą przeszliśmy w cierpieniu.
+- Pociąg jechał przez stacje po okrężnym torze. W przeciwieństwie do poprzedniej kolei można było po drodze dać Grzesznikom odpocząć, więc było mniej morderczo.
 
-- Znów znaleźliśmy Anomalie, których nigdy wcześniej nie widzieliśmy. Jeśli naprawdę jest tak, jak mówiła Faust… jeśli pociągi metra naprawdę zatrzymują się w świecie Anomalii… to może możemy zajść jeszcze dalej?
+- Tym razem też spotkaliśmy Anomalie, z którymi walczyliśmy po raz pierwszy. Jeśli, jak mówi Faust, pociąg dojeżdża do świata Anomalii, to może da się nim zajechać jeszcze dalej.
 
 ### Zapiski #2 - 984.11.13
 
-- Przechodzenie przez Lustrzane Lochy odczuwa się trochę jak brodzenie po abstrakcyjnym oceanie świata… ale Kolej Załamania ma bardziej szczegółowy wygląd, trochę jak korytarz.
+- Lochy Lustra rozumiałem jako przedzieranie się przez abstrakcyjny świat, ale Lustrzana Kolej Refrakcyjna ma stosunkowo konkretny kształt. Trochę jak korytarz.
 
-- Tak wiele niewiadomych. Kto zbudował Stacje? Kto wkłada te nagrody do skrzynki Rzeczy Znalezionych? Skąd przybywa ten pociąg metra, który trochę przypomina Mefistofelesa? Jak w ogóle znalazł się na torach metra?
+- Kto zbudował stacje Lustrzanej Kolei Refrakcyjnej i kto zostawia nagrody w skrzyni rzeczy znalezionych, skąd i jak wziął się ten pociąg podobny do Mephistophelesa… Wciąż za dużo niewiadomych.
 
-## Kolej Załamania — Linia 4
+## Lustrzana Kolej Refrakcyjna, linia 4
 
 ### Zapiski #1 - 984.12.10
 
-- Niebieskawa stacja utrzymana w klimacie sali bankietowej.
+- Stacja urządzona jak niebieska sala bankietowa. Napisano na niej: linia 4.
 
-- Kilka stacji nadciągało jedna za drugą bez przerwy, a nawet mieliśmy Peccatula wyglądające dokładnie jak Tożsamości i E.G.O Grzeszników, które na nas atakowały. Nie dziwi, że Grzesznicy byli tym wyczerpani. Faust nazwała je Peccatula Zazdrości… czyli Peccatulum Invidiae.
+- Na kolejnych stacjach walka goniła walkę, a do tego pojawiły się Peccatula naśladujące Tożsamości i E.G.O Grzeszników, więc Grzesznicy skarżyli się na zmęczenie. Faust powiedziała, że to Peccatula Zazdrości.
 
-- Na szczęście ta kolej była dla nas na tyle łaskawa, że dawała nam przerwy co kilka fal przeciwników. A ponieważ zdołaliśmy przebić się przez wiele stacji naraz, niektórzy Grzesznicy wyrazili, że ta była lepsza od poprzednich, bo przynajmniej skończyła się szybko.
+- Na szczęście miejsc do odpoczynku było dużo, a że za jednym razem pokonywaliśmy kilka stacji, w krótkim czasie dało się zajechać daleko, więc niektórzy Grzesznicy uznali, że ta kolej refrakcyjna jest, o dziwo, lepsza.
 
-- To jednak każe mi się zastanowić. Co stało się z wszystkimi tymi Peccatula Invidiae, które pierwotnie wsiadły do pociągu? Czy zostały zabite na bankiecie Kinga in Binds? A może wciąż snują się gdzieś po stacjach? Kto wie.
+- A właśnie, dokąd podziały się Peccatula Zazdrości, które jako pierwsze wsiadły do pociągu? Zginęły na uczcie Spętanego Króla czy nadal są gdzieś na stacjach? Na razie same niewiadome.
 
 ## Kolej Załamania — Linia 5
 
@@ -423,19 +423,19 @@ Nie spotkałem ich jeszcze osobiście, ale sądząc po strzępach rozmów telefo
 
 ### Zapiski #2 - 984.11.08
 
-- LCCA. Zespół After Team zdaje się mieć o mnie i Grzeszników niskie mniemanie. Patrzy z góry na niemal całość LCB.
+- LCCA. Zespół After nie patrzy chyba przychylnie na LCB, do którego należymy ja i Grzesznicy.
 
-- Chyba myślą, że firma obdarza nas specjalnym traktowaniem albo coś w tym stylu. Myślą, że mamy łatwo? Może powinni spróbować umierać raz za razem, skoro naprawdę uważają nas za pazernią rozpieszczoną gromadkę.
+- Uważają chyba, że firma daje nam jakieś przywileje; mam ochotę powiedzieć, żeby w takim razie sami spróbowali kilka razy umrzeć.
 
-- …Albo odczuć ból śmierci raz, drugi, trzeci. Bez końca.
+- …Albo bez końca czuć ból umierania
 
 ### Zapiski #3 - 984.11.10
 
-- Saude żyje! To korekta, którą przyjmuję z radością.
+- Saude żyje! Że też przyszło mi wprowadzić tak radosną poprawkę.
 
-- Podobno dobrze wyzdrowiała po tym, co się stało, i dostała awans na menedżerkę. Wiem, że tamto wydarzenie ciążyło na sercu Sinclaira. Miejmy nadzieję, że to choć trochę rozluźni serce Sinclaira.
+- Po ewakuacji Saude chyba dobrze doszła do siebie i awansowała nawet na kierowniczkę działu. Sinclair ciągle się tym gryzł, mam nadzieję, że to go choć trochę pocieszy.
 
-- Zespół Before Team, jak Saude i Pilot, przynajmniej pracował u naszego boku… Ale tamta kobieta z LCCA, Caiman, traktowała nas i LCCB jakbyśmy byli pod nią. Poczułem się potem dość okropnie.
+- Z zespołem Before, z Saude czy Pilotem, miałem przynajmniej poczucie, że pracują razem z nami… ale to, jak niejaka Caiman, szefowa zespołu LCCA, traktowała z góry nas i LCCB, nie było przyjemne.
 
 ## Grzesznicy
 
@@ -487,13 +487,13 @@ Kiedy zapytałem, powiedział tylko: “Idzie do centrali”.
 
 ### Zapiski #3 - 984.12.09
 
-- Wciąż nie mam pojęcia, jak działają te Złote Gałęzie. Ale jeśli naprawdę potrafią spełniać życzenia ludzi… to musi być coś niesamowitego.
+- Wciąż nie wiem, jak dokładnie działa Złota Gałąź. Ale jeśli to prawda, że spełnia życzenia, to niesamowity przedmiot.
 
-- Zastanawiając się nad tym, rezonans ze Złotą Gałęzią tworzy pewnego rodzaju loch głębi… czyli Głębię Jaźni, którą musieliśmy przedzierać się w walce.
+- Jak się zastanowić, rezonans ze Złotą Gałęzią tworzy lustrzany loch wewnętrznego obrazu… Głębię Jaźni, po której błąkaliśmy się, walcząc.
 
-- Może moc Złotych Gałęzi polega na urzeczywistnianiu… myśli lub wyobrażeń ludzi. Wiem, że to prawie nie ma sensu… ale co w tej przygodzie ma?
+- …Może Złota Gałąź urzeczywistnia to, co ktoś sobie pomyślał w duchu. Nie wiem, czy to ma sens, ale cała ta podróż nigdy nie miała sensu…
 
-- Cokolwiek by było, te Złote Gałęzie to z pewnością coś. Czego więc Limbus Company chce osiągnąć, zbierając je? Niektórzy mówią, że Złote Gałęzie mają coś wspólnego z technologią Lustra, ale… jak? Każda drobna rzecz, której się dowiaduję, zdaje się prowadzić tylko do kolejnych pytań…
+- Tak czy inaczej, wiem, że to niesamowity przedmiot… ale jakie właściwie życzenie chce spełnić Limbus Company, zbierając wszystkie Złote Gałęzie? Podobno Złote Gałęzie mają związek z technologią luster, ale jaki i w jaki sposób… Im więcej wiem, tym mniej rozumiem.
 
 ### Zapiski #4 - 985.2.22
 
@@ -507,13 +507,13 @@ Kiedy zapytałem, powiedział tylko: “Idzie do centrali”.
 
 ### Zapiski #1 - 984.11.04
 
-- Najbardziej wpływowy departament w Limbus Company.
+- Najbardziej wpływowy dział Limbus Company.
 
-- Nie wiem, od jakich słów składa się ten skrót.
+- Nie wiem jeszcze, co oznacza ten skrót.
 
-- Może działają w tandemie z LCD przy ważnych misjach dotyczących Wypaczeń albo odzysku Monolitu?
+- Może przy ważnych zadaniach, takich jak odzyskiwanie Zniekształceń czy Monolitów, współpracuje z LCD?
 
-- Zespół znany jako jednostka operacji specjalnych jest częścią LCA. Wszyscy, których w nim widzieliśmy, byli wysocy, masywni i odziani na czarno.
+- Podobno do LCA należy zespół operacji specjalnych złożony z rosłych postaci w czarnych strojach.
 
 ## LCD
 
@@ -521,13 +521,13 @@ Kiedy zapytałem, powiedział tylko: “Idzie do centrali”.
 
 - Limbus Company Distortion.
 
-- Wygląda na to, że to departament wyspecjalizowany w zajmowaniu się Wypaczeniami.
+- To chyba dział Limbus Company zajmujący się wyłącznie Zniekształceniami.
 
-- Ten departament powstał, by rozszerzyć interesy Limbus Company w Mieście.
+- Powstał po to, by rozszerzyć działalność Limbus Company w Mieście.
 
-- Pracownica LCD imieniem Ezra aktywnie wspierała nas podczas operacji odzysku Monolitu.
+- Członkini LCD imieniem Ezra pomogła nam, kiedy aktywnie odzyskiwaliśmy Monolit.
 
-- …Wyobrażam sobie, że tak wyglądałaby Don Quixote, gdyby jej osobowość była odrobinę bardziej… dojrzała.
+- …Była jak Don Quixote, która trochę dorosła.
 
 ### Zapiski #2 - 985.2.24
 
@@ -567,9 +567,9 @@ Kiedy zapytałem, powiedział tylko: “Idzie do centrali”.
 
 ### Zapiski #1 - 984.12.08
 
-- To firmowe urządzenie. Piszę na nim wpisy do dziennika jak teraz, a czasem komunikuję się też z Tożsamościami Grzeszników. Chyba jakaś część technologii Lustra była zaangażowana w tworzenie tego urządzenia.
+- Terminal wydany przez firmę. Prowadzę na nim dziennik, tak jak teraz te notatki, i porozumiewam się z Tożsamościami Grzeszników. Pewnie i tu zastosowano coś w rodzaju technologii luster.
 
-- Tego urządzenia używałem, by rozmawiać z Catherine. To musiały być moce Złotej Gałęzi, które pozwoliły mi rozmawiać z nią bezpośrednio. Czy wsadzili Złotą Gałąź do środka tego urządzenia albo coś w tym stylu? Albo… może obecność tamtej Złotej Gałęzi pozwalała mi komunikować się z nią przez jakiś nadprzyrodzony kanał, nawet tak przyziemnym urządzeniem jak to.
+- Przez ten terminal rozmawiałem z Catherine. Chyba mogłem z nią rozmawiać dzięki mocy Złotej Gałęzi. Czy w tym terminalu też jest coś w rodzaju Złotej Gałęzi? A może wystarczy Złota Gałąź, żeby przez dowolne urządzenie porozumiewać się w nadprzyrodzony sposób?
 
 ## Gniazda
 
@@ -647,11 +647,11 @@ Mówią, że tam, gdzie stała, pojawiło się coś jakby… wieża, która pote
 
 ### Zapiski #2 - 984.5.28
 
-- Wygląda na to, że zostawili po sobie część wyposażenia E.G.O, którego Filie Lobotomy Corp. używały kiedyś do zarządzania swoimi Anomaliami.
+- W filiach Lobotomy zostało chyba E.G.O, specjalne wyposażenie, którego używano przy zarządzaniu Anomaliami.
 
-- Myślę, że używanie tego wyposażenia E.G.O, jak broni czy pancerzy, wiąże się z pewnymi warunkami i ryzykiem. Ma to sens, skoro są wydobywane z Anomalii, którymi Lobotomy Corp. kiedyś zarządzała. Zdają się też wpływać na nastrój albo sposób mówienia swoich użytkowników.
+- Broń i pancerze E.G.O wydobywa się z Anomalii, którymi zarządzano, i z nich wytwarza, więc ich używanie wiąże się chyba z pewnym ryzykiem i warunkami. Noszone E.G.O chyba mocno wpływa też na nastrój i sposób mówienia.
 
-- Biorąc pod uwagę, że są tworzone z Anomalii… mogą stanowić problem podczas naszych przyszłych wizyt w Filiach Lobotomy Corp.
+- Skoro wykorzystują cechy Anomalii, dla nas, którzy jeszcze nieraz będziemy zaglądać do filii Lobotomy, to pewnie bardzo kłopotliwe wyposażenie.
 
 ## K Corp.
 
@@ -671,51 +671,51 @@ Z drugiej strony to dzięki tym ampułkom HP moja roztopiona dolna połowa ciał
 
 ### Zapiski #2 - 984.4.23
 
-- Według Samjo, pracownicy, którego spotkaliśmy u Eunbonga, Skrzydło podobno rozwija też technologie spożywcze oparte na Osobliwości.
+- Sądząc z tego, co mówił Samjo, poznany przy sprawie Baru u Eunbong, K Corp. rozwija chyba też technologie spożywcze oparte na Osobliwości.
 
 ### Zapiski #3 - 984.5.22
 
-- Nie bardzo rozumiałem, czemu puszczają całe roje dronów nad miastem, filmując sceny śmierci i bólu… ale wygląda na to, że miał w tym wszystkim sens.
+- Dziwiło mnie, że po całym Gnieździe rozmieszczono drony, które same filmują ludzi umierających albo cierpiących, ale miało to swój powód.
 
-- Dowiedziałem się kilku rzeczy o Gnieździe K Corp., realizując ich zlecenie… Ale nie jestem pewien, czy wypada mi zostawić po tym zapis.
+- Pomagając K Corp. przy jego zleceniu, dowiedziałem się więcej o Gnieździe… i nie wiem, czy powinienem to zapisywać.
 
 ### Zapiski #4 - 984.5.23
 
-- Dobra. Poniżej kilka informacji, których NIE powinniśmy spisywać… Ale i tak chcę je zapisać. Niech będzie.
+- To, co poniżej, to raczej informacje, których nie powinienem zapisywać… ale i tak chcę je jakoś utrwalić, więc zapisuję.
 
-- …Wiedza nie wiadomo kto. Jednego dnia być może i ja zapomnę wszystko.
+- …Bo może i moja pamięć wyparuje, tylko trochę później.
 
-- Wyjaśniono mi, że ampułki HP to w istocie nieskończenie drobne nanoboty wspomagające regenerację ciała. Podobno były tak malutkie, że ich skupisko przypadkiem wyglądało jak zielony płyn.
+- Mówiono nam, że ampułki lecznicze działają tak, że niewiarygodnie małe nanoroboty w jakiś sposób wspomagają leczenie, a są tak drobne, że zebrane razem wyglądają jak zielony płyn.
 
-Ale żadna z tych prawd nie była prawdą. Nie były one niczym nawet zbliżonym do nanobotów. Ampułki po prostu wypełniono jakimś zielonym płynem.
+Tymczasem to wcale nie żadne roboty, tylko po prostu płyn, dokładnie taki, na jaki wygląda.
 
-- Pociski HP K Corp., zwane też ampułkami Regeneracji, nie działają jak maści. One uh… przywracają ciało osoby, do której je wstrzyknięto, do formy, którą ta pamięta jako niezranioną.
+- Pociski HP i ampułki regeneracyjne K Corp. to w gruncie rzeczy nie lek w rodzaju maści, jak zwykle sobie wyobrażamy: przywracają człowieka, któremu je podano, do stanu, który on pamięta… to znaczy do stanu, w którym uważa, że nic go nie boli.
 
-- Stephanette, założycielka K Corp., udała się na rubieże Peryferii i przyprowadziła stamtąd organizm, który nazywają „Tearful Thing”, z którego wyciska się ten płyn.
+- Założycielka K Corp., Stephanette, dotarła aż do miejsca zwanego Zaperyferiami i przywiozła stamtąd istotę zwaną “Płaczącym Czymś”, z której wyciska się płyn do ampułek leczniczych.
 
-- Sądząc po tym, co widziałem przez rezonans ze Złotą Gałęzią, „Tearful Thing” było kiedyś człowiekiem.
+- Z tego, co zobaczyłem dzięki rezonansowi ze Złotą Gałęzią, ta istota, “Płaczące Coś”, też była kiedyś chyba człowiekiem.
 
-- Chyba ich życzeniem było, by nikt nigdy nie cierpiał z powodu bólu. I to życzenie zostało spełnione… w jakiejś tam formie. Teoretycznie rzecz biorąc, jego łzy potrafią uleczyć dosłownie każdą część ciała, dopóki nieuszkodzony jest mózg.
+- Miała chyba życzenie, żeby nikt już nie cierpiał, i to życzenie spełniło się, w takiej czy innej formie. Dlatego teoretycznie da się wyleczyć i zregenerować każdą część ciała, byle został mózg.
 
-- Zgodnie ze swoją nazwą „Tearful Thing” łzawi, gdy czeka je smutek. A przetwarzając lub rozcieńczając jego łzy, wytwarza się ampułki — Osobliwość K Corp.
+- “Płaczące Coś”, jak sama nazwa wskazuje, płacze, kiedy czuje smutek, a z rozcieńczonych czy przetworzonych łez powstają ampułki, Osobliwość K Corp.
 
-- Na początku założycielka Stephanette wyciskała z niego łzy, dzieląc się smutnymi lub wzruszającymi historiami. Ale gdy odeszła, ci, którzy po niej przejęli władzę, zakopali go w nieustannym strumieniu gwałtownych, wstrząsających obrazów, żeby produkować jego łzy wydajniej.
+- Na początku założycielka doprowadzała je do łez, opowiadając mu smutne albo wzruszające historie, ale po jej śmierci, żeby zwiększyć produkcję, zaczęto pokazywać mu sceny przemocy, które szybciej i mocniej wyciskają łzy.
 
-- Dlatego to drony filmowały śmierć ludzi. Żeby zmusić „Tearful Thing” do oglądania tych gwałtownych i wstrząsających tragedii.
+- Drony filmowały umierających ludzi właśnie po to, żeby “Płaczące Coś” oglądało okrutne, drastyczne sceny.
 
-- Wygląda na to, że zmuszanie go do oglądania tej samej tragedii w kółko nie jest tak wydajne. Trzeba wciąż dostarczać mu nowe, różne sceny przemocy. Dlatego importują podobne materiały z innych Gniazd. Planowali użyć technologii szyby ze szkła podobnej do lustra, by zapewnić mu stały dopływ materiałów, ale nasze zaangażowanie zdaje się mieć to zniweczone.
+- Oglądanie tego samego drugi raz chyba słabo działa, więc trzeba mu ciągle pokazywać nowe okrucieństwa, i podobno sprowadza się nawet takie nagrania z innych Gniazd. Żeby nie zależeć od innych Gniazd i zwiększyć produkcję u siebie, planowano stale dostarczać nagrania za pomocą technologii szyb podobnej do technologii luster, ale nasza z Grzesznikami interwencja chyba to udaremniła.
 
-- Biorąc pod uwagę, że „Tearful Thing” jest w końcu organizmem, zdaje się też potrafić wydawać potomstwo. Alfonso nazwała tego, którego widzieliśmy… dzieckiem.
+- “Płaczące Coś” to w gruncie rzeczy żywa istota, więc może chyba mieć potomstwo. Sądząc po tym, że niejaki Alfonso nazwał to, co widzieliśmy, jego dzieckiem…
 
-- Nie wiem jak… ale gdybym miał zgadywać, powiedziałbym, że próbują poprawić swoje stopy produkcji, używając dzieci „Tearful Thing”.
+- Nie wiem, jak to się odbywa, ale zgaduję, że zwiększają produkcję dzięki potomstwu “Płaczącego Czegoś”.
 
 ### Zapiski #5 - 984.5.25
 
-- Jesteśmy tylko trochę ciekawi, ale zastanawiam się, co by się stało, gdyby osobie z protezami wstrzyknięto ampułkę K Corp.?
+- Taka drobna ciekawostka: zastanawiam się, co by się stało, gdyby ktoś z protezami dostał ampułkę K Corp.
 
-- Dowiedzieliśmy się wszystkiego o ich Osobliwości, od jej pochodzenia po metody produkcji, ale gdy poddali nas procedurze wymazania pamięci, jestem jedynym, który ją pamięta. Postanowiłem zejść na dalszy plan i udawać, że procedura zadziałała. Nawet z moją ograniczoną znajomością Miasta czułem, że ta informacja jest chyba całkiem istotna.
+- Chyba poznaliśmy proces produkcji i pochodzenie Osobliwości, ale wszystkim wymazano pamięć i w tym autobusie nikt poza mną tego nie pamięta. Nawet ja, choć słabo znam realia Miasta, czuję, że to ważna informacja, więc na razie siedzę cicho, jakby i mnie wymazano pamięć.
 
-- Zresztą zwykle nie pokazuję tych zapisków Grzesznikom, ale… Od teraz muszę być z tym wyjątkowo ostrożny.
+- Notatek i tak nigdy nie pokazywałem Grzesznikom… ale z tymi muszę być jeszcze ostrożniejszy.
 
 ## N Corp.
 
@@ -749,163 +749,165 @@ Ci pobrzękujący płytowymi zbrojami “Inkwizytorzy”, z którymi się zetkn�
 
 ### Zapiski #1 - 984.5.7
 
-- Gniazdo Dystryktu 18.
+- Gniazdo w Dystrykcie 18.
 
-- Z tego, co słyszałem o R Corp. od powiązanych z nim Grzeszników, wydaje się trochę inne niż pozostałe znane mi dotąd Skrzydła.
+- Z opowieści Grzeszników związanych z R Corp. wynika, że to Skrzydło trochę różni się od tych, o których dotąd słyszałem i które widziałem.
 
-Większość Skrzydeł ułatwia ludziom życie, wykorzystując swoje Osobliwości, natomiast R Corp. handluje głównie usługami zbrojnymi w rodzaju najemnictwa.
+Skrzydła na ogół dzięki Osobliwościom oferują różne wygody, które uprzyjemniają życie, a R Corp. zajmuje się raczej usługami zbrojnymi, czymś w rodzaju najemnictwa.
 
-- Siła R Corp. jako Skrzydła płynie z jakości jego usług zbrojnych.
+- R Corp. jest groźnym Skrzydłem podobno z powodu jakości swoich usług wojskowych.
 
-Outis dodała, że choć liczebność oddziału jest ważna, wiele siły bojowej pochodzi z doświadczenia polowego i stalowych nerwów.
+Outis dodała, że w walce liczy się liczebność, ale też doświadczenie bojowe i nastawienie, czyli silna psychika.
 
-W tym sensie jej bojowcy (żołnierze? pracownicy?) to podobno machiny do zabijania, które odznaczają się niezłomnym duchem w dodatku do świetnej kondycji.
+Pod tym względem bojownicy R Corp. (żołnierze? pracownicy?) są podobno nie tylko liczni, ale każdy z nich to maszyna do zabijania, której nic w walce nie wytrąci z równowagi.
 
-Gregor powiedział, że zwykli żołnierze często tracą wolę walki, uciekają z pola bitwy albo popadają w panikę, a ci, którzy tego nie robią, to wyjątki.
+Gregor wtrącił, że już to, że żołnierze nie tracą ducha walki, nie uciekają z linii frontu i nie wpadają w panikę, jest czymś niezwykłym.
 
-Ciekawe, czy R Corp. prowadzi gry wojenne i symulacje albo coś w tym rodzaju.
+Może mają tam jakąś salę do symulacji wojennych?
 
 ### Zapiski #2 - 984.5.9
 
-- Ze słów Tożsamości R Corp., Skrzydło ma oddział zwany „Czwartą Watahą” z trzema pododziałami: Króliki, Renifery i Nosorożce.
+- Z rozmów z Tożsamościami z R Corp. wynika, że jest tam 4. Stado, podzielone na Zespół Królików, Zespół Reniferów i Zespół Nosorożców.
 
-- Króliki to wszechstronni, wysyłani do szerokiego wachlarza misji.
+- Zespół Królików to podobno wszechstronni bojownicy do różnych operacji.
 
-- Renifery chirurgicznie zyskali poroża, które przetwarzają siłę umysłu w siłę fizyczną.
+- Zespołowi Reniferów po jakimś zabiegu wyrosło na głowie poroże, którym zamieniają siłę umysłu w fizyczne uderzenie.
 
-- Nosorożców jeszcze nie spotkałem, ale podobno specjalizują się w sianiu zniszczenia.
+Dlatego podobno ciągle łupie ich w głowie.
+
+- Zespołu Nosorożców nie spotkałem, ale z tego, co zebrałem, specjalizuje się chyba w rozwalaniu wszystkiego dookoła.
 
 ## W Corp.
 
 ### Zapiski #1 - 984.5.6
 
-- Gniazdo Dystryktu 23.
+- Gniazdo w Dystrykcie 23.
 
-- U nich jeszcze nie byłem, ale dowiedziałem się o nich kilku rzeczy z rozmów z Tożsamościami tego Skrzydła.
+- W samym W Corp. jeszcze nie byłem, ale z rozmów z powiązanymi Tożsamościami wyłowiłem strzępy informacji.
 
-W Corp. podobno prowadzi usługę transportową reklamowaną jako „pociągi WARP”, które w kilka sekund przerzucają pasażerów z peronu na peron.
+W Corp. prowadzi chyba usługę, która w jedną stronę teleportuje na dowolny peron połączony środkiem transportu zwanym pociągiem Warp.
 
-Bilety na pociągi WARP podobno sporo kosztują, a pierwsza klasa to podobno już czysty obłęd.
+Bilety na pociąg Warp są podobno bardzo drogie, a bilety pierwszej klasy wręcz absurdalnie.
 
-- …Czy w takim razie nie taniej byłoby po prostu pojechać autem?
+- …To czy nie można po prostu pojechać samochodem?
 
 ### Zapiski #2 - 984.5.8
 
-- Zapisuję dodatkowe szczegóły, które usłyszałem.
+- Zapisuję, czego jeszcze się dowiedziałem.
 
-- Choć samochód zawiezie cię wszędzie, preferuje się pociągi WARP, bo podróż autem potrafi być niesamowicie skomplikowana.
+- Z pociągu Warp korzysta się podobno dlatego, że samochodem wprawdzie da się dojechać wszędzie, ale to zbyt skomplikowane.
 
-Ma to sens, gdy pomyślimy o procedurach, przez które przeszliśmy, żeby tylko dostać się do Gniazda K Corp.
+W sumie, kiedy przypomnę sobie choćby procedury wjazdu do Gniazda K Corp., to była potworna mordęga.
 
-- Mówiąc więcej, większym problemem chyba jest to, że drogi zbudowano nieefektywnie.
+- Z dalszej rozmowy wyszło, że bardziej niż o formalności chodzi o to, że drogi nie są sensownie połączone.
 
-Są tak powykręcane i poplątane, że przejazd autem między rejonami Zaułków zajmuje nieprzyzwoitą ilość czasu.
+Wiją się i plączą tak, że przejazd samochodem przez Zaułki do innego obszaru Miasta trwa absurdalnie długo.
 
-- Nawet jeśli w linii prostej jest blisko, droga do celu będzie labiryntowa.
+- Nawet jeśli w linii prostej jest blisko, drogi, którymi naprawdę da się dojechać, są potwornie zagmatwane.
 
-Podobno Gniazda łączą szerokie, otwarte drogi zwane autostradami, ale i one mają swoje warunki i koszty.
+Między Gniazdami są podobno szerokie, przelotowe drogi zwane autostradami, ale i korzystanie z nich wiąże się z różnymi warunkami i opłatami.
 
 ### Zapiski #3 - 984.5.9
 
-- Dowiedziałem się szokującej rzeczy w rozmowie z Grzesznikami ubranymi w Tożsamości W Corp.
+- W rozmowie z Grzesznikami w Tożsamościach z W Corp. dowiedziałem się czegoś wstrząsającego.
 
-Choć nie powiedzieli mi tego wprost… podobno podróże pociągami WARP, które z perspektywy postronnego trwają najwyżej kilka minut, sprawiają, że pasażerowie odczuwają straszliwie długi czas, przez co tracą zmysły i deformują się nie do poznania, gdy jazda się wreszcie kończy.
+Wprost mi tego nie powiedziano… ale pociąg Warp jedzie w rzeczywistości raptem kilka minut, za to pasażerowie odczuwają ten czas jako potwornie długi, więc zwykle tracą rozum, a ich ciała przybierają groteskowe kształty.
 
-A potem zadaniem agentów od porządków jest fizyczne sprzątanie tego bałaganu za każdym razem.
+I za każdym razem trzeba to wszystko fizycznie uprzątnąć.
 
-…Na szczęście mamy autobus.
+…Całe szczęście, że jeździmy autobusem.
 
-- To wszystko są domysły z rozmów z Tożsamościami, więc planuję zatrzymać tę informację dla siebie.
+- To tylko domysły z tego, co usłyszałem od Tożsamości Grzeszników, więc nie powiem o tym pozostałym; zapisuję to tylko tutaj.
 
 ### Zapiski #4 - 984.12.13
 
-- Kiedy znalazłem sobie sporo Tożsamości pracowników W Corp. i dowiedziałem się od nich całkiem sporo o pociągach WARP, poczułem się na tyle swobodnie, żeby podzielić się tą informacją z Grzesznikami. Co z perspektywy okazało się dobym ruchem. Katastrofą byłoby musieć tłumaczyć im pociągi WARP w tamtym momencie.
+- Kiedy przybyło Grzeszników z Tożsamościami z W Corp. i nabrałem pewności co do pociągu Warp, podzieliłem się wszystkimi informacjami z Grzesznikami. Dzięki temu udało się zawczasu uniknąć wielkiego zamieszania.
 
-- Oprócz pozwalania nam na hibernacyjny sen w trakcie podróży pociągiem WARP dostaliśmy też gratisowe przekąski w ramach pakietu Pierwszej Klasy. Rozkoszna mina Rodyi (która zjadła i moją porcję, bo nie miałem ust, żeby nimi jeść) dość wyraźnie pokazała, że to całkiem przysmak.
+- Poza tym, że podróż można było przespać w hibernacji, w ramach usługi pierwszej klasy dostaliśmy powitalny poczęstunek. Sądząc po minie Rodii, która zjadła też moją porcję, bo nie mam ust… to musiało być naprawdę pyszne.
 
-- Trochę dziwną wydało mi się to, że pociąg, który — jak wie opinia publiczna — jeździ tylko dziesięć sekund, kwapił się sprzedawać produkty pakietowe albo posiłki w pociągu. Kiedy zapytałem Faust, wyjaśniła, że ich przeznaczenie było mniej praktyczne, a bardziej tematyczne: dać pasażerom wrażenie wybierania się w podróż.
+- Dziwiło mnie, że w pociągu, który jedzie raptem dziesięć sekund, sprzedaje się pakiety i posiłki pokładowe, więc zapytałem Faust; wyjaśniła, że nie chodzi o to, żeby ktoś je naprawdę kupował, tylko o stworzenie atmosfery podróży.
 
-- I jeszcze jedno: na pewno pamiętam, jak tamten pracownik wgramił się do awaryjnej kapsuły uciekowej. To gdzie on się podział?
+- Widziałem wyraźnie, jak pracownik wchodzi do kapsuły ratunkowej dla personelu, a potem zniknął. Dokąd się podział?
 
-- Czemu więc pociągi WARP nie wyspecjalizują się w przewozie cargo? Skoro muszą przechodzić przez tyle kłopotów i angażować tyle ludzi, żeby przewozić pasażerów, czy nie byłoby znacznie wydajniej po prostu przewozić ładunki?
+- Dlaczego pociąg Warp nie przewozi samych towarów? Skoro przewożenie ludzi wymaga tyle zachodu, czy nie byłoby wydajniej wozić tylko ładunki? Pytałem Yi Sanga i Faust, ale dostałem tylko mętne, niepewne odpowiedzi.
 
-- Czekaj, chyba wywołałem debatę—
+- Chwila, zdaje się, że zaczyna się jakaś dyskusja…
 
-- Heathcliff powiedział, że to dlatego, że przewóz ludzi to cały sens istnienia pociągu. Ta sugestia chyba podsunęła Yi Sangowi pomysł.
+- Heathcliff powiedział, że przecież najważniejsze jest przewożenie ludzi. Yi Sangowi chyba coś wtedy przyszło do głowy.
 
-- Yi Sang zauważył, że ze współpracy W Corp. z T Corp. wynika zapewne, iż potrzebują „czasu”, żeby uruchamiać swoje pociągi. Co więcej, Dyrektor Generalny T Corp. powiedział, że emocje nie zmieniają się z czasem; zamiast tego to czas zmienia się z emocjami. Przynajmniej chodziło o coś w tym stylu.
+- Yi Sang stwierdził, że skoro W Corp. współpracuje z T Corp., to z jakiegoś powodu potrzebuje do działania czasu. A prezes T Corp. mówił kiedyś, że to nie upływ czasu zmienia uczucia, tylko zmiany uczuć sprawiają, że czas płynie.
 
-- Na podstawie tego, co powiedzieli wszyscy, doszliśmy do całkiem wiarygodnego wniosku. Że stan emocjonalnie transformującej się świadomości w efektywnej nieskończoności czasu to to, co porusza, albo napędza, pociągi WARP. Albo że ten stan świadomości jest dokładnie tym, do wywoływania czego zbudowano pociągi WARP. Kilku Grzeszników i ja klaszczeliśmy Yi Sangowi i Heathcliffowi za tę hipotezę.
+- Na podstawie opinii tych dwóch powstało całkiem przekonujące przypuszczenie: pociąg Warp napędza obecność ludzi w stanie świadomości, w którym przez nieskończenie długi czas mogą zmieniać się ich uczucia. Albo to właśnie ten stan jest celem pociągu Warp. Ja i kilku Grzeszników, którzy byli w pobliżu, nagrodziliśmy Yi Sanga i Heathcliffa brawami.
 
 ## T Corp.
 
 ### Zapiski #1 - 984.5.26
 
-- Gniazdo Dystryktu 20.
+- Według mapy Gniazdo w Dystrykcie 20.
 
-- Wygląda na to, że wyspecjalizowali się w technologii czasowej.
+- To chyba Gniazdo, które korzysta z technologii związanej z czasem.
 
-- T Corp. znałem tylko przez rezonans ze Złotą Gałęzią. Nigdy faktycznie nie byłem w Gnieździe T Corp., więc nie wiem, jak bardzo tamto doświadczenie było zgodne z prawdą.
+- W samym Gnieździe T Corp. nie byłem; doświadczyłem go pośrednio, przez rezonans ze Złotą Gałęzią, więc nie wiem, na ile to, co widziałem i przeżyłem, odpowiada prawdziwemu T Corp.
 
-- Zdaje się, cenią technologię i wynalazki.
+- Najwyraźniej cenią tam technologię i wynalazki.
 
-- Całe Gniazdo jest dosłownie monochromatyczne. Myślę, że posiadanie jakiegokolwiek koloru to przywilej dozwolony tylko tym, którzy mają władzę. Czarne dymy nieustannie wydobywające się z licznych budynków pociemniły jego niebiosa.
+- Gniazdo, w którym wszystkie kolory są dosłownie wyblakłe. Kolor mogą mieć chyba tylko uprzywilejowani. Z wielu budynków bucha czarny dym, więc niebo jest ciemne.
 
 ### Zapiski #2 - 984.12.12
 
-- Cóż, rozumiem, że przez przypadek manipulowałem mnóstwem czasu. Ale z czystej ciekawości zapytałem Yi Sanga, jak to się stało, że przypadło nam zapłacić ponad dziesięć miliardów Ahn Podatku Czasowego.
+- Rozumiem, że zmanipulowano sporo czasu, ale ciekawiło mnie, według jakiej metody naliczono nam podatek od czasu przekraczający dziesięć miliardów ahn, więc zapytałem Yi Sanga.
 
-- Yi Sang wyjaśnił, że każda osoba ma inną stawkę Podatku Czasowego i że posiadanie większej ilości „czasu” znaczy, że ma się więcej Podatku Czasowego do zapłaty. Potem elaborował różnymi wzorami matematycznymi, ale nie zrozumiałem nawet połowy tego… znaczy, nawet ćwiartki tego, co mówił.
+- Według Yi Sanga podatek od czasu jest u każdego inny, a im więcej ma się czasu, tym więcej czasu trzeba oddać. Objaśnił mi jeszcze metodę liczenia z użyciem różnych wzorów, ale nie zrozumiałem nawet ćwierci.
 
-- Nie ważne, ile ktoś ma czasu, nie może go wykorzystać, chyba że dzień wcześniej wypłaci stan konta czasowego. Z wypłaconym czasem mogą użyć go wszystkiego naraz, żeby wydłużyć swoje dni… albo oszczędzić czas, by zainwestować go w inną okazję. Nie jakby biednych ludzi stać nawet na myślenie o tym drugim.
+- Choćby ktoś miał nie wiadomo ile czasu, nie może go wykorzystać danego dnia, jeśli nie wypłaci go dzień wcześniej. Wypłacony czas można zużyć w całości i przeżyć długi dzień albo wykorzystać o wybranej porze, ale o tym drugim biedni pewnie nawet nie mogą pomarzyć.
 
-- Dyrektorem Generalnym T Corp. był gość zwany „Herbertem”. Nie sądzę, żebym kiedykolwiek spotkał faktycznego szefa całego Skrzydła…
+- Prezesem był niejaki Herbert. Chyba pierwszy raz spotkałem prezesa Skrzydła…
 
-- Herbert pomagał Grzesznikom, udając naszego „asystenta”. Podobno kiedyś dążył do tego, by Miasto było lepszym miejscem… Szczerze, patrząc na stan T Corp., nie jestem pewien, czy kupuję tę opowieść.
+- Herbert ogłosił się asystentem i pomagał Grzesznikom. Podobno kiedyś starał się zmienić Miasto na lepsze… ale patrząc na to, co się dzieje w T Corp., szczerze mówiąc, trudno w to uwierzyć.
 
-- Na początku wydawał się trochę zrezygnowany. Wypuścił z pola widzenia Ligę Dziewięciu Literatów, ignorował obecność Jurodiwych w swoim Gnieździe… Ale coś we mnie zdaje się na nowo go zmotywować. Pytanie brzmi… dlaczego?
+- Celowo wypuścił Koło Dziewięciu, przymykał oko na Jurodiwych. Sprawiał wrażenie zrezygnowanego, ale na mój widok chyba znów się zebrał w sobie. Dlaczego…?
 
-- Zadał mi też złowieszcze ostrzeżenie, że… odwracanie czasu zawsze wiąże się z kosztami.
+- Dał mi dość złowieszczą radę: cofanie czasu zawsze ma swoją cenę.
 
-- …Ale jak miałem nie odwrócić zegara?
+- …Ale przecież nie mogę przestać kręcić zegarem.
 
 ## U Corp.
 
 ### Zapiski #1 - 984.5.26
 
-- Gniazdo Dystryktu 21.
+- Gniazdo w Dystrykcie 21.
 
-- Używają Osobliwości zwanej kamertonem rezonansowym. Potrafi zespawać dwa przedmioty całkiem odmiennej natury w jedno, jakby zawsze byli częścią siebie nawzajem.
+- Korzysta z Osobliwości zwanej kamertonem rezonansowym. Kamerton rezonansowy to narzędzie, które łączy dwa przedmioty o różnej naturze tak, jakby od początku były jednym.
 
-- Jakoś siła kamertonu rezonansowego zespawała broń palną z potwornymi krabami zwanymi Trash Crabs. Potrafili używać tych zespawanych broni tak, jakby urodzili się z nimi.
+- Potworne kraby zwane śmieciokrabami pod wpływem kamertonu rezonansowego zrosły się z bronią, na przykład z karabinami, i używały jej jak części ciała.
 
-- U Corp. jest rozsiane po Wielkim Jeziorze, a większość jego głównych instytucji leży na jego powierzchni.
+- Rozciąga się na Wielkim Jeziorze; sądząc po mapie, większość ważnych obiektów leży na samym Wielkim Jeziorze.
 
-- Co oznacza, że potrzebujemy statku, jeśli chcemy się gdziekolwiek stamtąd udać. Dlatego zmodyfikowaliśmy Mefistofelesa w statek za pomocą kamertonu rezonansowego.
+- Dlatego, żeby na dobre wjechać do U Corp. i się po nim poruszać, potrzebny był statek; za pomocą kamertonu rezonansowego przerobiliśmy Mephistophelesa na statek.
 
-- Zdaje mi się, że nakłada się on na tamten rejon zwany „Peryferiami”… Hmm.
+- Na mapie, jak by nie patrzeć, zachodzi chyba na miejsce zwane Peryferiami… ale na razie nie wiem.
 
 ## S Corp.
 
 ### Zapiski #1 - 984.11.08
 
-- Gniazdo Dystryktu 19.
+- Gniazdo w Dystrykcie 19.
 
-- Wygląda na to, że mają tam… „Króla”…? I ten „Król”, cokolwiek to znaczy, ma „dworzan”.
+- Zarządza nim chyba ktoś w rodzaju… króla…? i jego dworzanie. Co to jest król…
 
-- Dobra, według krótkich wyjaśnień zdaje się to być forma rządów. Trochę jak Gniazda i Skrzydła… ale nie do końca takie same. Oczy Don Quixote błyszczały, gdy słuchała, więc jestem prawie pewien, że daleko mu do standardowego systemu rządów.
+- Po krótkim wyjaśnieniu wygląda na to, że to pewien rodzaj ustroju. Podobny do układu Gniazdo-Skrzydło, ale jednak inny? Don Quixote słuchała obok z błyszczącymi oczami, więc to chyba dość niezwykła kultura.
 
-- Głębiej zakorzenia mi się świadomość, że każde Gniazdo ma odrębną kulturę i własny sposób rządzenia sobą.
+- Teraz naprawdę czuję, co znaczy, że każde Gniazdo ma inną kulturę i inaczej jest zarządzane.
 
-- Nadal nie mam pojęcia, jaką Osobliwością podpierają swoje Gniazdo.
+- Nadal nie wiem, na jakiej Osobliwości opiera się to Gniazdo.
 
 ### Zapiski #2 - 984.11.09
 
-- Yi Sang pochodzi z S Corp. Powiedziano mi, że S Corp. zajmuje się znaczną częścią rolnictwa i przemysłem hodowlanym.
+- Yi Sang mówi, że pochodzi z S Corp., korporacji odpowiadającej za całe rolnictwo i hodowlę.
 
-- Członkowie Blade Lineage, z którymi niedawno się zetknęliśmy, również pochodzili z S Corp. Z ich słów wynika, że opuścili Gniazdo z powodu podobnej do Yi Sanga: wewnętrznych tarć i tyranii skorumpowanych.
+- Ród Ostrza, który niedawno spotkaliśmy, też jest organizacją zbiegłą z S Corp.; podobnie jak Yi Sang odeszli chyba z powodu wewnętrznych problemów i tyranii w S Corp.
 
-- Rzeczy w S Corp. zdają się być niesamowicie chaotyczne… Miejmy nadzieję, że to nie tam zmierzamy następnie.
+- S Corp. to chyba Gniazdo w stanie potwornego chaosu. Obyśmy teraz nie jechali do S Corp.…
 
 ### Zapiski #3 - 985.3.5
 
@@ -1059,63 +1061,63 @@ A potem zadaniem agentów od porządków jest fizyczne sprzątanie tego bałagan
 
 ### Zapiski #1 - 984.4.27
 
-- Chyba tak nazywa się wielkie organizacje zarządzające Fikserami.
+- Chyba tak nazywa się duże organizacje, które zarządzają Fikserami.
 
-- Każde Stowarzyszenie ma chyba wyspecjalizowaną dziedzinę, co ma odpowiadać temu, jak swobodny i otwarty jest zwykle fach Fiksera.
+- Może dlatego, że Fikserzy pracują tak swobodnie i przy tak różnych zleceniach, każde Stowarzyszenie ma chyba ściśle określoną specjalizację.
 
-Wybór jest całkiem spory… Kilka Stowarzyszeń widziałem przez Tożsamości Grzeszników i ich lustrzane światy.
+Jest ich podobno całkiem sporo… Kilka spotkałem nawet w Tożsamościach Grzeszników i w lustrzanych światach.
 
-- Główna różnica względem Fikserów na własną rękę: oni nie mogą wybierać zleceń, które chcą przyjąć.
+- Największa różnica w porównaniu ze zwykłymi Fikserami: członkowie Stowarzyszeń chyba nie mogą sami wybierać, czym się zajmą.
 
 ## Stowarzyszenie Shi
 
 ### Zapiski #1 - 984.4.27
 
-- Chyba wyspecjalizowali się w zleceniach na zabójstwa.
+- Stowarzyszenie wyspecjalizowane w zleceniach na zabójstwa.
 
-- Trzeba zaznaczyć, że nie znaczy to, iż to jedyni Fikserzy, jacy kiedykolwiek biorą się za zabójstwa. Po pierwsze, wynajęcie Fiksera ze Stowarzyszenia to majątek…
+- Co nie znaczy, że inni Fikserzy zabójstw nie biorą. Przede wszystkim wynajęcie Fiksera ze Stowarzyszenia kosztuje majątek…
 
-Poza tym popyt na zabójstwa w Mieście jest strasznie wysoki, więc nawet nieznane Biura na zapadłych ulicach dostają takie zlecenia całkiem często.
+A że w Mieście na zabójstwa jest ciągły popyt, biorą je podobno nawet biura z bezimiennych zaułków.
 
 ## Stowarzyszenie Liu
 
 ### Zapiski #1 - 984.4.28
 
-- Chyba wyspecjalizowali się w zleceniach bojowych z udziałem grup ludzi.
+- Stowarzyszenie wyspecjalizowane w zleceniach na walki grupowe.
 
-- „Choć niewielu Fikserów w Mieście kończy życie, choć raz nie wmieszawszy się w bitwę…” (cytuję za Don Quixote.)
+- Wprawdzie “mało który Fikser w Mieście zdoła ujść bitewnej zawierusze” (cytuję Don Quixote)…
 
-- Stowarzyszenie Liu wyróżnia się chyba tym, że każdy z jego członków potrafi radzić sobie z kilkoma przeciwnikami naraz.
+- Stowarzyszenie Liu wyróżnia chyba to, że każdy jego członek jest wyszkolony do walki z wieloma przeciwnikami naraz.
 
 ### Zapiski #2 - 984.4.29
 
-- Według Don Quixote („Odróżnienie jednych od drugich może być zadaniem zbyt trudnym dla nowicjuszów!”, dodała przy okazji) — Stowarzyszenie Cinq obejmuje sytuacje jeden na jeden, jak pojedynki, a Liu zajmuje się starciami między wieloma walczącymi. Zresztą większość tamtych Tożsamości rzeczywiście ceniła współpracę i koordynację ponad działanie w pojedynkę.
+- Według Don Quixote (dodała też: “Nowicjuszowi niełacno je odróżnić!”) Stowarzyszenie Cinq, stowarzyszenie pojedynków, zajmuje się sprawami jeden na jednego, a Stowarzyszenie Liu starciami wielu na wielu. Jak się nad tym zastanowić, większości Tożsamości z Liu bardziej niż na działaniu w pojedynkę zależało na pracy zespołowej i zgraniu.
 
-Wyglądali też całkiem beztrosko…
+I wyglądały przy tym na dość niefrasobliwe…
 
-- Tożsamość Gregora ze Stowarzyszenia Liu powiedziała mi też, że zdarzało mu się brać na pięści grupy po pięciu czy sześciu naraz. (Nie zapomniał z dumą wspomnieć, że „skopał im tyłki”.)
+- Gregor w Tożsamości ze Stowarzyszenia Liu też mówił, że walki z pięcioma, sześcioma naraz to była u nich codzienność. (Oczywiście nie zapomniał się pochwalić, że wszystkich rozłożył na łopatki).
 
 ### Zapiski #3 - 984.4.30
 
-- Osobną ciekawostką są zapalające urządzenia wbudowane we wszystkie ich bronie.
+- Warto odnotować, że z każdej ich broni buchają płomienie.
 
-- Kiedy zapytałem, dlaczego używają broni wzniecającej ogień, odpowiedzi były różne: „harmonia”, „flow”…
+- Harmonia i przepływ… Kiedy zapytałem, czemu używają broni, która miota ogień, usłyszałem różne odpowiedzi.
 
-Szczerze mówiąc, brzmiały to jak wywody omijające sedno. Moim zdaniem chodzi prawdopodobnie o to, że ogień skutecznie trafia w przeciwników wokół celu. Płomienie się przecież rozprzestrzeniają.
+Szczerze mówiąc, miałem wrażenie, że owijają w bawełnę. Moim zdaniem chodzi o to, że w walce z wieloma przeciwnikami ogień pozwala dosięgnąć też tych wokół celu. W końcu ogień się rozprzestrzenia.
 
 ## Stowarzyszenie Cinq
 
 ### Zapiski #1 - 984.5.1
 
-- Chyba wyspecjalizowali się w zleceniach pojedynczej walki i pojedynków.
+- Stowarzyszenie wyspecjalizowane w zleceniach na pojedynki jeden na jednego.
 
-- Choć rzadko, podobno wciąż zdarzają się ludzie chcący rozstrzygnąć spór uczciwym i honorowym „pojedynkiem”.
+- Choć zdarza się to rzadko, nawet w Mieście wciąż rozstrzyga się podobno spory uczciwym “pojedynkiem”.
 
-- Kiedy ktoś wikła się w pojedynek (albo musi kogoś o niego wyzwać) i dochodzi do wniosku, że przeciwnik wyraźnie mu podrze gardło, wysyła temu Stowarzyszeniu zlecenie. Podobno stają w imieniu klienta albo coś w tym stylu.
+- Zlecenia trafiają do nich chyba wtedy, gdy ktoś przyjął wyzwanie (albo musi je rzucić), a każdy widzi, że zostanie rozszarpany na strzępy. Czyli zastępują kogoś w pojedynku?
 
-- Wszystko, co wiem o tym Stowarzyszeniu, pochodzi od Tożsamości Stowarzyszenia Seven, więc niewiele się dowiedziałem…
+- Wiem tyle, ile usłyszałem od Tożsamości ze Stowarzyszenia Seven, więc niewiele…
 
-Skoro Stowarzyszenie rzadko dostaje zlecenia, podobno odpowiada też za wspólne konferencje i wydarzenia z innymi Stowarzyszeniami.
+Zleceń nie mają zbyt wielu, więc organizują podobno także takie wydarzenia jak turnieje towarzyskie z innymi Stowarzyszeniami.
 
 ### Zapiski #2 - 984.12.30
 
@@ -1131,35 +1133,35 @@ Skoro Stowarzyszenie rzadko dostaje zlecenia, podobno odpowiada też za wspólne
 
 ### Zapiski #1 - 984.5.22
 
-- Chyba wyspecjalizowali się w gromadzeniu i badaniu wiedzy.
+- Stowarzyszenie, które gromadzi i bada wiedzę.
 
-- Mówią, że członkowie Stowarzyszenia używają wyposażenia czerpiącego siłę fizyczną z wiedzy.
+- Jego członkowie zyskują podobno siłę fizyczną dzięki specjalnemu wyposażeniu, za które płacą przyswojoną wiedzą.
 
-- Im trudniej zdobyć wiedzę i im cenniejsza jest ona, tym większą siłę daje użytkownikom. Wygląda jednak na to, że czerpiąc z niej siłę, tracą tę wiedzę.
+- Im trudniejsza i cenniejsza wiedza, tym większą siłę daje, ale w zamian za tę siłę wiedza chyba wyparowuje.
 
-- Widzę, że mają Fikserów walczących pięściami i Fikserów walczących swoimi… kluczami? (Co?)
+- Dzielą się chyba na frakcję walczącą pięściami i frakcję walczącą kluczami. (Co to ma znaczyć?)
 
 ## Stowarzyszenie Seven
 
 ### Zapiski #1 - 984.5.27
 
-- Chyba wyspecjalizowali się w zbieraniu informacji wywiadowczych.
+- Stowarzyszenie Fikserów, które zbiera informacje.
 
-- Informacje, wiedza… Myślałem, że będą dość podobni do Stowarzyszenia Dieci, ale jedna z Tożsamości wyjaśniła mi różnice.
+- Sądziłem, że skoro chodzi o informacje i wiedzę, będzie podobne do Stowarzyszenia Dieci, ale gdy porozmawiałem z powiązaną Tożsamością, zrozumiałem różnicę.
 
-- Podczas gdy Stowarzyszenie Seven wyspecjalizowuje się w używaniu wszelkich środków do zebrania informacji, które zlecono znaleźć, Stowarzyszenie Dieci wyspecjalizowuje się w uczynieniu znalezionej wiedzy swoją własnością poprzez analizę i dekonstrukcję.
+- Można przyjąć, że specjalnością Stowarzyszenia Seven jest zdobywanie zleconych informacji za wszelką cenę, a Stowarzyszenie Dieci specjalizuje się w przyswajaniu, analizowaniu i rozkładaniu na części zdobytej wiedzy.
 
-- Mimo to założę się, że jest między nimi sporo wspólnego, zważywszy na podobne specjalizacje.
+- Tak czy inaczej, to pokrewne dziedziny, więc pewnie mają sporo punktów styku.
 
-## Stowarzyszenie Diewiat'
+## Stowarzyszenie Devyat'
 
 ### Zapiski #1 - 984.5.27
 
-- Chyba wyspecjalizowali się w doręczeniach i transporcie.
+- Stowarzyszenie Fikserów wyspecjalizowane w transporcie i doręczeniach.
 
-- Miasto pełne jest niebezpieczeństw na każdym kroku, więc dostarczenie ważnych przedmiotów lub informacji adresatom na czas, bez ich utraty po drodze, jest strasznie trudne.
+- W Mieście jest tyle niebezpieczeństw, że dostarczenie ważnego przedmiotu albo informacji właściwej osobie, w umówionym czasie i tak, żeby nikt tego po drodze nie przechwycił, jest podobno niezwykle trudne.
 
-- Yi Sang powiedział mi, że: „Choć z lotu ptaka, na który pozwala mapa, Miasto może wydawać się drobiną, podejście, które rozważa jego powierzchnię, a nie to, co pokazuje pojedyncza jego płaszczyzna, ukaże świat niebywale odmienny. Miasto gęsto pęka od wypełniających je budynków i w niebiosach, i pod ziemią; ich labiryntowa zabudowa i Osobliwości malują obraz ukryty za parawanem…”. Nie wiedziałem, o czym mówi, więc przykiwałem tylko.
+- Yi Sang mówi, że choć na mapie Miasto wydaje się małe, to gdy podejść do niego od strony pola powierzchni, z uwagi na budynki gęsto stłoczone w górę i w dół, ich konstrukcje i Osobliwości okazuje się zupełnie inne niż obszar, który widać… Nie bardzo zrozumiałem, co miał na myśli, więc tylko kiwałem głową.
 
 ### Zapiski #2 - 984.12.19
 
@@ -1199,33 +1201,33 @@ Skoro Stowarzyszenie rzadko dostaje zlecenia, podobno odpowiada też za wspólne
 
 ### Zapiski #3 - 984.5.26
 
-- Miałem rację. Stowarzyszenia to nie jedyny rodzaj organizacji, dla której może pracować Fikser. Niektórzy pracują też w biurach. Każde zdaje się wyspecjalizować w czymś innym, tak jak sami Fikserzy.
+- Tak jak przypuszczałem, Fikserzy oprócz Stowarzyszeń należą też do biur. Biura, podobnie jak sami Fikserzy, mają chyba różne specjalizacje.
 
 ## Warsztaty
 
 ### Zapiski #1 - 984.5.28
 
-- Wyspecjalizowali się w budowie i modyfikacji osprzętu używanego przez Fikserów.
+- Miejsca, w których wytwarza się i przerabia narzędzia i sprzęt używane przez Fikserów.
 
-- Formalnie rzecz biorąc, podlegają pod tę samą kategorię co biura. W przeciwieństwie jednak do biur Fikserów o różnorodnych specjalizacjach, ludzie określają te miejsca mianem Warsztatów.
+- W szerokim sensie to podobno to samo co biura. Ale w odróżnieniu od biur Fikserów o innych specjalnościach nazywa się je wyraźnie warsztatami, a nie biurami.
 
-- Przede wszystkim wytwarzają i sprzedają bronie, pancerze i inne narzędzia używane przez Fikserów. Czasem dostają też zlecenia na szyte na miarę wyposażenie. Takie mam wrażenie.
+- Zajmują się chyba głównie wytwarzaniem i sprzedażą broni, pancerzy i innych narzędzi Fikserów albo wykonywaniem ich na zamówienie.
 
-- Biorąc pod uwagę, że również Warsztaty prowadzą Fikserzy, nie stronią one od zleceń z udziałem walki, jeśli trzeba. Tak jak zrobił to na przykład Warsztat Rosespanner.
+- Skoro tworzą je Fikserzy, w razie potrzeby biorą też zlecenia bojowe, jak Warsztat Różany Klucz.
 
 ## Kamerdynerzy
 
 ### Zapiski #1 - 984.12.07
 
-- Don Quixote wyjaśniła, że są to Fikserzy związani długoterminowymi kontraktami — przypisani osobom, rodzinom albo majątkom.
+- Don Quixote powiedziała mi, że to Fikserzy, którzy należą do konkretnej osoby, rodu albo posiadłości i wykonują długoterminowe zadania.
 
-- Ze względu na szeroki zakres ich odpowiedzialności ich płace bywają całkiem lukratywne, więc wielu wysoko stojących Fikserów często zawiera kontrakty Kamerdynerów po przejściu na emeryturę.
+- Muszą zajmować się najróżniejszymi sprawami, więc płacą im nieźle, i sporo Fikserów wysokiego stopnia idzie do tej pracy, gdy kończy karierę.
 
-- …Huh. Czyli ci Fikserzy przechodzą na emeryturę, żeby… stać się innym rodzajem Fikserów?
+- …Hm, czyli kończą karierę Fiksera, żeby znów zostać Fikserami?
 
-- Kamerdynerzy przypisani rodzinom albo majątkom czasem nawet zapominają, na czym pierwotnie polegał ich kontrakt. Ale podobno rezygnacja też jest ryzykowną decyzją, bo mogą ich ścigać łowcy Tabu albo biura powiązane z kontraktami, chcące wypłacić nagrodę.
+- Kamerdynerzy związani z rodem czy posiadłością często podobno pracują, nie wiedząc nawet, jaki kontrakt zawarli. A jeśli rzucą pracę ot tak, mogą ich odwiedzić łowcy Tabu albo biura kontraktowe…
 
-- Jest to nieuczciwe, ale to nie tak, że mają mnóstwo opcji. To jedna z tych rzadkich w Mieście pracy z gwarantowanym długoterminowym zatrudnieniem i przyzwoitą płacą, więc większość godzi się pozostać Kamerdynerami zamiast ryzykować bezrobocie.
+- Uważam, że to niesprawiedliwe, ale chyba nie ma na to rady. Mimo to to jedna z niewielu posad na całe życie, przy których w Mieście mniej trzeba martwić się o chleb, więc mało kto chce odejść.
 
 ## Kolorowi Fikserzy
 
@@ -1483,87 +1485,87 @@ Na szczęście, kiedy przestaje się używać Tożsamości, chyba wracają do si
 
 ### Zapiski #1 - 984.5.6
 
-- Proces synchronizowania *Tożsamości* z tym światem przy użyciu zgromadzonej *Nici*.
+- Proces synchronizowania Tożsamości z naszym światem za pomocą zebranych nici.
 
-- Tak dostosowuje się tę przybyłą z innego świata do Grzesznika z naszego. (Można by to porównać do spięcia obu światów razem?)
+- Podobno chodzi o dopasowanie Tożsamości, możliwości przyniesionej z innego świata, do obecnego Grzesznika. (Czyżby nić wiązała nasz świat z tamtym?)
 
-Sądząc po tym, co widzę, świeżo wydobita Tożsamość nie potrafi od razu przekazać Grzesznikowi całej swojej wiedzy i biegłości bojowej.
+Nawet jeśli świeżo wydobytą Tożsamość od razu nałoży się na Grzesznika, ten nie przejmuje chyba wiedzy ani umiejętności bojowych, które Tożsamość miała w świecie, z którego ją wydobyto.
 
-Dlatego trzeba zużyć Nić, żeby podnieść Tożsamość Uptiem i zwiększyć jej skuteczność.
+Dlatego synchronizuje się ją nicią, co chyba podnosi skuteczność Tożsamości.
 
 ### Zapiski #2 - 984.5.7
 
-- Zapytałem, czy status „MAX Uptie” pokazywany na LCB-PDA to faktycznie najwyższy możliwy szczebel.
+- Zapytałem, czy stan synchronizacji MAX widoczny w PDA, gdy zużyje się na Tożsamość wszystkie nici, to już koniec.
 
-Chciałem wiedzieć, czy znaczy to, że Grzesznik w praktyce staje się tym samym, kim jest postać z innego świata.
+Ciekawiło mnie, czy wtedy Grzesznik naprawdę staje się taki sam jak ten z tamtego świata.
 
-- Powiedziano mi, że teoretycznie tak.
+- Teoretycznie podobno tak.
 
-Jeśli Tożsamość przyniesiona z pewnego punktu w czasie świata, z którego ją wydobyto, zyska więcej doświadczenia (na przykład dalej trenując swoje umiejętności bojowe), może pojawić się nowa możliwość, która pozwoli na dodatkowe etapy Uptie.
+Gdyby Tożsamość wydobyta z określonego momentu w swoim świecie zebrała więcej doświadczenia (na przykład dalej szlifowała umiejętności bojowe), mogłaby powstać nowa możliwość, a z nią dalsza synchronizacja.
 
-Chyba znaczy to, że Tożsamości z pewnych punktów w czasie mogą rosnąć silniejsze pod względem doświadczenia i techniki.
+Tyle że Tożsamość zostaje chyba utrwalona w momencie, z którego ją wydobyto. Nowe umiejętności czy zdolności chyba w niej nie rozkwitną.
 
 ### Zapiski #3 - 984.5.10
 
-- Zapytałem, czy w miarę upływu czasu zdarzają się w światach, z których wydobyto Tożsamości, wydarzenia różniące się od naszej osi czasu.
+- Zapytałem, czy skoro czas płynie dalej, w świecie, z którego wydobyto Tożsamość, dzieją się też kolejne wydarzenia.
 
-- Powiedziano mi, że nie da się tego pewnie wiedzieć i że i tak to bez znaczenia.
+- W odpowiedzi usłyszałem, że dokładnie nie wiadomo i że to nieważne.
 
-Limbus Company interesuje wyłącznie wzmacnianie zdolności bojowych Grzeszników, więc nie obchodzi ich, co dzieje się z Tożsamością ani jej światem, gdy robimy Uptie.
+Limbus Company chodzi tylko o siłę bojową Grzeszników, więc to, co stanie się z tamtym światem albo z Tożsamością po dalszej synchronizacji, chyba nikogo nie obchodzi.
 
-## Ulepszanie Tożsamości
+## Wzmacnianie Tożsamości
 
 ### Zapiski #1 - 984.5.7
 
-- Kiedy Grzesznik drze tego *Biletu Treningu Tożsamości*, pewne doświadczenia chyba wpadają do niego (albo do noszonej Tożsamości).
+- Kiedy Grzesznik (albo Grzesznik w nałożonej Tożsamości) przedrze tak zwany bilet szkoleniowy Tożsamości, wpływają w niego podobno jakieś doświadczenia.
 
-Te doświadczenia mogą uczynić ich silniejszymi, niż byli w oryginalnych światach w momencie wydobycia. (No, tak mówią „odpowiednie teorie”, wedle Faust.)
+Dzięki nim może stać się silniejszy niż Tożsamość w świecie, z którego ją wydobyto. (Tak przynajmniej jest w teorii, mówi Faust).
 
-- Rozumiem, że z dodatkowym doświadczeniem walczą lepiej, ale jak to sprawia, że są też silniejsi fizycznie?
+- Rozumiem, że rośnie biegłość w walce, ale czemu rośnie też siła fizyczna, na przykład wytrzymałość?
 
 ### Zapiski #2 - 984.5.8
 
-- Od Faust i Yi Sanga dostałem odpowiedzi mgliste, ale jakoś sensowne.
+- Od Faust i Yi Sanga usłyszałem niejasne, ale na swój sposób sensowne wyjaśnienia.
 
-Kiedy Tożsamość jest „ulepszana” Biletami, wzmacniana jest sama „rama” Tożsamości.
+Przy wzmocnieniu biletami wzmacnia się samą Tożsamość: jej ramę, szkielet.
 
-- Podsumowując ich wywody: ulepszenia poprawiają wyłącznie cechy fizyczne.
+- Jeśli dobrze to zebrać, przy wzmacnianiu rośnie chyba tylko siła ciała.
 
-Dokonuje się ich w taki sposób, w jaki działałyby w oryginalnych światach, z których Tożsamości pochodzą.
+Wzmacnianie odbywa się podobno na modłę świata, z którego daną Tożsamość wydobyto.
 
-- Poza tym, gdy ulepszana jest Tożsamość z protezami, materiały i podzespoły tych protez chyba robią się trwalsze i tak dalej.
+- Do tego, gdy wzmacnia się Tożsamość, która używa protez, twardnieje chyba na przykład materiał, z którego są zrobione.
 
-- Tak czy inaczej, ulepszenia skupiają się wyłącznie na poprawkach fizycznych.
+- Tak czy inaczej, silniejsze staje się chyba tylko ciało, nie duch.
 
 ### Zapiski #3 - 984.5.9
 
-- Zapytałem, czy nie da się ulepszać Tożsamości ponad ich obecny maksymalny poziom (30 w chwili pisania) pokazywany na LCB-PDA.
+- Zapytałem, czy nie da się wzmocnić Tożsamości powyżej poziomu 30, który widać w PDA.
 
-- Te wartości chyba wiążą się ze Złotymi Gałęziami, które zbieramy. Poza tym powiedziano mi, że na razie nie wytrzymam dalszych ulepszeń.
+- Ta wartość wiąże się podobno ze Złotymi Gałęziami, które zbieramy. Do tego usłyszałem, że dalszego wzmacniania Tożsamości bym nie wytrzymał.
 
-Czy to znaczy, że później będzie dało się ulepszać je bardziej?
+Czyli z czasem będzie można je wzmocnić bardziej niż teraz?
 
-- …Zresztą, skoro te „podpoziomowania” służą tylko wzmacnianiu ich fizycznych ciał, to czemu zwa się je „Biletami Treningu”? Myślałem, że od tego są Uptie?
+- …I właściwie, skoro wzmacnia się samo ciało, to co to ma wspólnego ze szkoleniem? Czemu to się nazywa biletem szkoleniowym? Czy szkolenie nie odbywa się przez synchronizację?
 
-## Zdolność Bojowa
+## Siła bojowa
 
 ### Zapiski #1 - 984.11.13
 
-- Zdaje się, że w Mieście jest więcej niż jeden sposób, by stać się silniejszym. Protezy i procedury wzmocnień, na przykład.
+- W Mieście jest chyba wiele sposobów, by stać się silniejszym. Protezy i zabiegi wzmacniające są chyba na porządku dziennym.
 
-- Ale fizycznie silne ciało to nie wszystko, jeśli chodzi o potęgę; doświadczenie bojowe i techniki też mają znaczenie.
+- Tak samo jak silne ciało, w walce liczy się podobno to, jak się walczy.
 
-- Biura Fikserów, Stowarzyszenia, Syndykaty… każde ma swój unikatowy sposób walki, który czasem ewoluuje w style szermierki, style sztuk walki, dojo i tym podobne.
+- Biura Fikserów, Stowarzyszenia… albo Syndykaty mają każde swój styl walki, a u tych, którzy go szlifują, przeradza się on z czasem w style szermierki, sztuki walki czy całe szkoły.
 
-- Heathcliff mówi mi, że niewytrenowane, niedoświadczone ciało wzmocnione operacjami zamienia cię po prostu w nieco solidniejszy worek treningowy. Ryōshū dopowiedziała, że typ procedury, wybór broni i styl sztuk walki też mają znaczenie.
+- Heathcliff mówi, że samo ciało po zabiegach wzmacniających łatwo robi z człowieka worek treningowy. Ryōshū wtrąciła, że może liczyć się to, jaki zabieg się przeszło i jaką bronią czy w jakiej szkole sztuk walki się ćwiczy.
 
 ### Zapiski #2 - 984.11.14
 
-- Podsłuchałem kilka Tożsamości z dużym doświadczeniem bojowym rozgadujące się… i mówiły, że inwestowanie pieniędzy w ciało poniesie cię tylko tak daleko.
+- Z tego, co podsłuchałem u Tożsamości z dużym doświadczeniem bojowym, żeby stać się silnym w Mieście, nie wystarczy ciało, w które włożono masę pieniędzy.
 
-- Jasne, może uczynić twoje ciało solidniejszym i fizycznie silniejszym, ale potrzebujesz właściwego doświadczenia i treningu, żeby faktycznie użyć tego ciała.
+- Można zrobić sobie twarde i mocne ciało, ale to, jak go użyć w walce, wymaga doświadczenia i wysiłku.
 
-- Ale Rodya wyjaśniła mi, że choć więcej pieniędzy nie znaczy automatycznie więcej potęgi, powinniśmy być gotowi wyliczyć trochę gotówki, jeśli faktycznie chcemy stać się silniejszymi.
+- Ale Rodia powiedziała mi, że cokolwiek by się robiło, kosztuje to masę pieniędzy. Pieniądze nie dają siły same z siebie, ale żeby stać się silnym, potrzeba pieniędzy.
 
 ## Osobliwości
 
@@ -1601,33 +1603,33 @@ Mięso, które z chlupotem odrasta na uciętej ręce, i szczęście, które roś
 
 - Według ostrzeżenia na boku niektórzy podobno to wdychają, żeby mieć halucynacje… Co trzeba mieć w głowie, żeby coś takiego robić?
 
-## Splot Nici
+## Interpretacja Anomalii
 
 ### Zapiski #1 - 984.5.6
 
-- Podobnie jak przy Uptie, to proces wzmacniania E.G.O Grzeszników przy użyciu Nici.
+- Podobnie jak synchronizacja: proces wzmacniania E.G.O Grzeszników za pomocą nici.
 
-…Zastanawiam się tylko, dlaczego znowu *Splot Nici*, a nie „Uptie”?
+…Tylko czemu to się nazywa interpretacją, a nie synchronizacją E.G.O?
 
 ### Zapiski #2 - 984.5.8
 
-- Podobnie jak Tożsamości, E.G.O używane przez Grzeszników to możliwości wyciągnięte z rdzeni pewnych Anomalii dla właściwych osób.
+- E.G.O, którego używają Grzesznicy, to, podobnie jak Tożsamości, możliwość wydobyta z jądra jakiejś Anomalii dla pasującego do niej Grzesznika.
 
-Jednak wykorzystanie E.G.O w pełnym potencjale wymaga zwicia ze sobą głębokiego zrozumienia i świetnie wyrobionej interpretacji Anomalii — dlatego nazywa się to „Splotem Nici”, trochę jak idiom o przędzeniu historii.
+Ale żeby w pełni korzystać z E.G.O, trzeba Anomalię zrozumieć i zinterpretować, stąd nazwa: interpretacja.
 
-- Splot Nici wzbogaca rozumienie obrazu mentalnego Anomalii, wzmacniając jego moc i skuteczność.
+- Im dalej posuwa się interpretacja, tym pełniej rozumie się wewnętrzny obraz Anomalii, z której wywodzi się E.G.O, a dzięki temu rośnie jego siła i skuteczność.
 
-- E.G.O chyba jest przejawem jakiejś siły umysłowej.
+- E.G.O to chyba przejaw jakiejś siły duchowej.
 
-Chyba ma sens, że ważne jest zgłębienie Anomalii i jej E.G.O.
+Nic dziwnego, że interpretacja Anomalii i E.G.O jest taka ważna.
 
 ### Zapiski #3 - 984.5.10
 
-- O ile w Uptie Nić służy spięciu ludzi między światami, o tyle w Splotu Nici działa chyba jak drut, na którym rozwija się rdzeń Anomalii.
+- O ile w synchronizacji nić łączy ludzi z różnych światów, o tyle nić używana w interpretacji przypomina raczej drut, którym rozsupłuje się jądro Anomalii.
 
-- Faust mówi, że w przyszłości być może będziemy w stanie splotć E.G.O dalej, niż jesteśmy w stanie obecnie.
+- Według Faust interpretację też chyba będzie można posunąć dalej niż teraz.
 
-Podobnie jak przy ulepszeniach i Uptie Tożsamości, zbieranie Złotych Gałęzi powinno pozwolić odszyfrować i interpretować je jeszcze dokładniej.
+Podobnie jak przy synchronizacji i wzmacnianiu Tożsamości: gdy zbierzemy więcej Złotych Gałęzi, możliwa będzie podobno dokładniejsza interpretacja.
 
 ## E.G.O
 
@@ -1683,33 +1685,33 @@ W sumie trudno to nazwać podsumowaniem, bo zapisałem niemal słowo w słowo to
 
 Czuję przy tym chyba coś podobnego do tego, co czuję, patrząc na gwiazdę i niebo, które pojawiają się, gdy cofam zegar. Coś jak nabożny podziw.
 
-## Procedura Wymazania Pamięci
+## Wymazywanie pamięci
 
 ### Zapiski #1 - 984.5.25
 
-- Technologia służąca do wymazywania określonych wspomnień.
+- Technologia wymazywania konkretnych wspomnień.
 
-- Pamiętam, że wchodziliśmy na zmianę do jakiegoś pomieszczenia. Procedura dobiegła końca, gdy Grzesznicy wyszli z niego ze wszystkimi powiązanymi wspomnieniami wymazanymi.
+- Jeśli przypomnę sobie, jak to wyglądało u mnie i Grzeszników: wchodziliśmy po kolei do jakiegoś pokoju, a po wyjściu z niego procedura wymazywania pamięci była zakończona.
 
-- Dziwne. Pamiętam wszystko, co K Corp. chciała, żebym zapomniał, ale o tamtym pomieszczeniu… nie pamiętam nic — o samej procedurze wymazania pamięci.
+- Wszystkie inne wspomnienia, które K Corp. chciało wymazać, zostały, za to nie pamiętam, jak właściwie przebiegało wymazywanie pamięci w tamtym pokoju.
 
-- Rodzi to we mnie tak wiele pytań. Czemu procedura na mnie nie zadziałała? Skoro nie zadziałała, czemu nie pamiętam nic o samej procedurze wymazania pamięci?
+- Zostaje mnóstwo pytań: dlaczego tylko mnie nie wymazano pamięci i dlaczego w takim razie nie pamiętam samej procedury?
 
 ## Monolit
 
 ### Zapiski #1 - 984.11.10
 
-- Czarna stela, która „wymusza na ludziach Wypaczenie”. Myślę, że Limbus Company nazywa ją wewnętrznie „Monolitem”.
+- Czarna stela, która wymusza Zniekształcenie. W Limbus Company nazywa się ją chyba Monolitem.
 
-- Chyba robi coś podobnego do Złotych Gałęzi: wywołuje albo wzmacnia Wypaczenia. Ale w przeciwieństwie do Złotych Gałęzi zdaje się, że tylko do tego się nadaje.
+- Podobnie jak Złota Gałąź wywołuje lub wzmacnia Zniekształcenia. Ale w przeciwieństwie do Złotej Gałęzi to przedmiot, który służy chyba wyłącznie wywoływaniu i wzmacnianiu Zniekształceń.
 
-- Widziałem już wystarczająco dużo Złotych Gałęzi, żeby wiedzieć, że Monolit i Złote Gałęzie różnią się od siebie, mimo pewnych podobieństw.
+- Sądząc po tym, jak kilka razy zetknąłem się ze Złotymi Gałęziami, Monolit i Złota Gałąź mają podobne, a jednak różne właściwości.
 
 ### Zapiski #2 - 984.11.11
 
-- Złota Gałąź wzmacnia i uwalnia każde uczucie, od najgorętszych emocji po najcieplejsze. Ale Monolit zmusza ludzi do stawienia czoła temu, co kotłuje się w najgłębszej otchłani samego siebie.
+- Jeśli Złota Gałąź wzmacnia i uwalnia uczucia, od gorących po ciepłe, to Monolit zmusza do zmierzenia się z tym, co wrze w otchłani, aż to coś się przeleje i w końcu wybuchnie.
 
-- W przeciwieństwie do Złotej Gałęzi zdaje się jednak mieć jakiś mechanizm wewnętrzny. Jakby to było w rodzaju urządzenia. Sam mechanizm sterowania był tak skomplikowany, że jakakolwiek moja interakcja z nim czuła się jak nawigacja przez labirynt.
+- W przeciwieństwie do Złotej Gałęzi to chyba jakieś urządzenie, bo da się go włączać i wyłączać. Obsługa przypominała łamigłówkę z labiryntem, więc była bardzo trudna.
 
 ### Zapiski #3 - 984.12.15
 
@@ -1815,75 +1817,75 @@ Czuję przy tym chyba coś podobnego do tego, co czuję, patrząc na gwiazdę i 
 
 ### Zapiski #1 - 984.5.29
 
-- Patrząc na mapę, jest strefa poza ogólnym obszarem, w którym leżą Gniazda. Ta strefa zwie się Peryferiami.
+- Przestrzeń poza obszarem, na którym na mapie rozmieszczone są Gniazda, nazywa się podobno Peryferiami.
 
-- Na Peryferiach są „potwory”. Ishmael i Outis nazwały je „potworami”, a nie „Anomaliami”… Biorąc pod uwagę, że spotkały się już wcześniej z Anomaliami, zgaduję, że tam na zewnątrz są potworne rzeczy, które nie są Anomaliami.
+- Na Peryferiach są podobno potwory, a skoro nawet Ishmael i Outis, które spotkały już Anomalie, mówią o potworach, to chyba istnieje tam coś innego niż Anomalie.
 
-- Cóż, to nie tak, że będziemy kiedykolwiek musieli odwiedzić Peryferia. Wątpię, by nawet Lobotomy Corp. zbudowała Filię poza Miastem.
+- Filii Lobotomy poza Miastem raczej nie ma, więc chyba nie będziemy mieli powodu tam jechać, ale…
 
-- …Właśnie sobie przypomniałem, że Ishmael powiedziała, iż Wielkie Jezioro nakłada się z Peryferiami.
+- …Przypomniałem sobie, że Ishmael mówiła, że Wielkie Jezioro to też część Peryferii.
 
 ### Zapiski #2 - 984.11.14
 
-- Dzięki Heathcliffowi i Don Quixote niedawno, wbrew własnej woli, dowiedziałem się, że na Peryferiach są wsie. Ludzkie wsie, na górę…
+- Na Peryferiach są wioski, w których mieszkają ludzie. Nie planowaliśmy tego badać, dowiedziałem się dzięki Heathcliffowi i Don Quixote, ale…
 
-- Nie pamiętam dokładnie kiedy, ale pamiętam, że słyszałem, jak to na Peryferiach są „Potwory” odrębne od Anomalii albo Wypaczeń. Zdaje się, że są one jednak niemal równie zdeterminowane, by zabijać ludzi.
+- Jak gdzieś zasłyszałem, na Peryferiach są potwory inne niż Anomalie czy Zniekształcenia i chyba chcą zabijać ludzi.
 
 ### Zapiski #3 - 984.11.15
 
-- Krasnoludki i Giganci… Inteligentne istoty nieczłowiecze. Definitywnie różniły się od Anomalii.
+- Spotkaliśmy też gnomy i olbrzymy… istoty, które nie są ludźmi, a mimo to są obdarzone rozumem. Na pewno różniły się od Anomalii.
 
-- Zatrzymaliśmy się tylko przy fabryce na Peryferiach, więc nie ogarniam, jak naprawdę wygląda reszta „Peryferiów”. Poza tą częścią z Wielkim Jeziorem, to jest. Ale skoro mieli tam na dalekim końcu całą fabrykę… Chyba nawet nie powinienem wiedzieć, czego spodziewać się po miejscu takim jak tam.
+- Byliśmy tylko w fabryce gdzieś na Peryferiach, więc nadal słabo sobie wyobrażam, jak wyglądają Peryferia poza jeziorem. Ale skoro jest tam fabryka, to może nie wszystko tam wykracza daleko poza nasze pojęcie o świecie.
 
-- Sinclair powiedział jednak, że, jak powiedział Demian, to może być przyjemniejsze miejsce, niż myślimy. Ishmael natychmiast zdementowała, że żadne miejsce, choćby piękne i bogate, nie można określić mianem „przyjemnego”, gdy jest wypełnione po brzegi rzeczami pełnymi wyłącznie nienawiści do ludzi.
+- Sinclair powiedział, że może, jak mówił Demian, to wcale niezłe miejsce do życia, ale Ishmael zaoponowała, że choćby było nie wiem jak piękne i przyjazne, póki są tam istoty pełne wrogości wobec ludzi, trudno nazwać je dobrym miejscem do życia.
 
 ## Wielkie Jezioro
 
 ### Zapiski #1 - 984.5.29
 
-- Ogromne jezioro na południowym krańcu Miasta. Niektórzy nazywają je morzem albo oceanem.
+- Ogromne jezioro, które na mapie rozciąga się w południowej części Miasta. Niektórzy nazywają je podobno morzem.
 
-- Wielkie Jezioro nie jest po prostu jedną wielką kałużą wody. Dzielą je proste linie na kilka mniejszych sekcji, a każda z nich ma unikatowy kolor. Widziałem tylko trochę, ale przypomina mi łatkowatą tkaninę.
+- Widziałem tylko jego część, ale Wielkie Jezioro to chyba nie jeden wielki zbiornik wody, tylko wiele równo podzielonych akwenów w różnych kolorach. Jak ubranie z łat.
 
-- Według Ishmael Wielkie Jezioro ma być pod korek przepełnione zdradzieckimi katastrofami naturalnymi i potworami.
+- Według Ishmael na Wielkim Jeziorze zdarzają się bardzo groźne zjawiska naturalne i pojawiają się potwory.
 
-Nawet jeśli ma rację, że może być jeszcze za wcześnie, by iść na Wielkie Jezioro… To nie tak, jakbyśmy mieli w tej sprawie coś do powiedzenia. Limbus Company kazała nam iść w tamtym kierunku, więc musimy.
+Tak jak mówiła Ishmael… zastanawiam się, czy nie za wcześnie na Wielkie Jezioro, ale skoro w Limbus Company tak postanowiono, i tak nie da się tego zmienić.
 
-- Chyba ta decyzja sprawiła, że wpadliśmy w te kłopoty… Nadal nie jestem pewien, co mam robić.
+- Przez tę decyzję sytuacja mocno się pogorszyła… a ja nadal nie mam żadnego sensownego pomysłu.
 
-- W pewnym sensie chyba powinniśmy uznać się za szczęściarzy. Jak na razie nie stała się żadna katastrofa. Może wciąż jesteśmy na obszarze przybrzeżnym, o którym mówiła Ishmael.
+- Na szczęście, jeśli można to tak nazwać, na razie nie wydarzyło się nic szczególnego. Może jeszcze nie wypłynęliśmy poza przybrzeżne wody, o których mówiła Ishmael.
 
 ## Noc Walpurgii
 
 ### Zapiski #1 - 984.5.24
 
-- Zdaje się to być szczególny okres, w którym możemy wydobywać Tożsamości i E.G.O, których normalnie nie możemy.
+- Szczególny okres, w którym można wydobywać Tożsamości i E.G.O, których zwykle wydobyć się nie da.
 
-- Choć w tym okresie rozszerzają się osie czasu i światy, do których mamy dostęp, to nie tak, że będziemy wydobywać przypadkowe Tożsamości i E.G.O zewsząd. Faust wyjaśniła, że ktokolwiek wypadnie nam wydobyć w tym okresie, będzie istotny dla nas wszystkich. Istotny… w jakiś sposób dla obecnego stanu Limbus Company.
+- Poszerza się zakres linii czasu i linii świata, z których można wydobywać, ale nie znaczy to, że trafia się coś losowego i niezwiązanego: wydobywa się podobno w zakresie, który jakoś wiąże się ze mną i z Grzesznikami… a może z obecną sytuacją Limbus Company.
 
-- Noc Walpurgii zdaje się przybywać od czasu do czasu. Jak zwykle Faust nie mówi mi wszystkiego, ale przynajmniej mogłem wywnioskować, że następna Noc Walpurgii będzie inna od tej.
+- Taka pora nadchodzi chyba od czasu do czasu, a sądząc ze słów Faust, która nigdy nie mówi wszystkiego, następna Noc Walpurgii może wyglądać inaczej niż ta.
 
 ## Biblioteka
 
 ### Zapiski #1 - 984.5.27
 
-- Słyszałem o tym tylko mimochodem, ale nie sądzę, żeby mówili o byle jakiej bibliotece.
+- Słyszałem o niej tylko mimochodem, ale to chyba nie biblioteka w zwykłym rozumieniu.
 
-- Wspomnieli o tym Fikserzy z Molar Boatworks. Powiedzieli, że tam weszli, stało się coś okropnego, a oni… powrócili z książki? Za mało wiem o Mieście, żeby połączyć te kropki albo wysnuć z nich sensowne domysły, więc po prostu spiszę to, co usłyszałem, i na razie przypnę to do tablicy.
+- Fikserzy ze Stoczni Trzonowiec mówili coś, że poszli do miejsca zwanego Biblioteką, spotkało ich coś strasznego i wrócili z książki… ale z tą wiedzą, którą mam, nie potrafię tego połączyć, więc na razie zapisuję tylko to, co usłyszałem.
 
 ## Potwory
 
 ### Zapiski #1 - 984.5.30
 
-- Myślałem, że wszystkie potwory są albo Anomaliami, albo Wypaczeniami, ale wygląda na to, że jest odwrotnie. Wszystkie Anomalie są potworami, ale nie wszystkie potwory są Anomaliami… Chyba.
+- Myślałem, że wszystkie potwory to Anomalie albo Zniekształcenia, ale wygląda na to, że to wśród potworów są Anomalie. To może potwory to szersza kategoria?
 
-- Mówią, że Trash Crabs są głównym przykładem potworów, które nie są Anomaliami.
+- Agresywne i groźne stworzenia, takie jak śmieciokraby, to podobno typowy przykład potworów, które nie są Anomaliami.
 
-- Choć nie są zbyt powszechne, myślę, że czasem wspominają o nich w mrocznych opowieściach albo legendach Miasta.
+- Nie widuje się ich zbyt często, ale tu i ówdzie w Mieście pojawiają się podobno jak w strasznych opowieściach czy legendach.
 
-- Podobno Peryferia i Wielkie Jezioro roi się od tych „potworów”…
+- Na Peryferiach i na Wielkim Jeziorze jest ich podobno mnóstwo…
 
-- Mimo to oznacza to, że są potwory i w Mieście, i poza nim. Nie wiem jeszcze, jak mam je klasyfikować.
+- Czyli potwory są i w Mieście, i poza nim; nie wiem, jak to sklasyfikować.
 
 ## Krwiożercy
 
@@ -1957,33 +1959,33 @@ Yuri mówiła, że kiedyś w L Corp. klasy przyznawano według wydajności pozys
 
 Limbus Company chyba dzieli je według tych samych klas.
 
-## Poziomy Ryzyka
+## Klasy zagrożenia
 
 ### Zapiski #1 - 984.11.02
 
-- Każda Anomalia zaliczana jest do różnych Poziomów Ryzyka, podzielonych na pięć szczebli.
+- Każda Anomalia ma swoją klasę zagrożenia; klas jest chyba pięć.
 
-- Według krótkiego podręcznika, który dała mi Faust… te pięć szczebli to chyba ZAYIN / TETH / HE / WAW / ALEPH.
+- Według krótkiej instrukcji, którą przekazała mi Faust… dzielą się na pięć klas: ZAYIN / TETH / HE / WAW / ALEPH.
 
-- Zdaje się, że pośmiertne dzienniki obserwacji pisane przez Grzeszników wysyłane są do najwyższych szczebli Limbus Company, a firma używa ich potem do określania Poziomów Ryzyka.
+- Gdy stoczymy walkę z Anomalią, a Grzesznicy zgodnie z wytycznymi wypełnią dziennik obserwacji, jego treść trafia chyba do zarządu Limbus Company. Na tej podstawie zarząd ustala chyba klasę zagrożenia Anomalii.
 
-- Podobno zdarzają się czasy, gdy Poziom Ryzyka niektórych Anomalii był już oceniony, zanim w ogóle złożyliśmy dzienniki obserwacji. (Heathcliff powiedział mi, że gdy w końcu po długim odkładaniu usiadł do dziennika obserwacji, spostrzegł, że już został oznaczony Poziomem Ryzyka.) Skoro te dzienniki są chyba połączone na wprost z centralą Limbus Company, może sprawdzane są dość często?
+- Czasem klasa zagrożenia była już nadana, choć dziennik nie był jeszcze nawet cały wypełniony. (Heathcliff mówił, że gdy po długim odkładaniu wreszcie zabrał się do pisania dziennika, klasa zagrożenia już tam była wpisana). Dziennik jest podobno połączony z centralą Limbus Company, więc może sprawdzają go na bieżąco?
 
 ### Zapiski #2 - 984.11.03
 
-- Zdaje się to dość oczywiste, ale Poziomy Ryzyka ocenia się na podstawie potencjalnej liczby obrażeń, jaką każda Anomalia może wyrządzić, i trudności stawienia jej czoła w walce. Rozumiem… Przypuszczam, że dlatego kazano Grzesznikom skupiać się w dziennikach obserwacji na szczegółach starcia bojowego i charakterystycznych cechach każdej Anomalii.
+- Klasę zagrożenia ustala się chyba, jak można się spodziewać, biorąc pod uwagę potencjalne szkody, jakie może wyrządzić Anomalia, trudność walki i tak dalej. Nic dziwnego… to pewnie dlatego tak naciskano, żeby Grzesznicy, wypełniając dziennik, skupiali się na przebiegu walki i na tym, co było w niej nietypowego.
 
-- Hmm, ale pamiętam też, że niektóre Anomalie niższych Poziomów Ryzyka były trudniejsze i bardziej skomplikowane w walce niż Anomalie wyższych Poziomów.
+- Ale niektóre Anomalie z niższą klasą były chyba trudniejsze i silniejsze.
 
-- Może to Złota Gałąź tłumi siłę Anomalii (zgaduję, że o to chodzi w „Qliphoth Deterrence”)… ale prawdopodobnie po prostu w Poziomach Ryzyka są jakieś błędy.
+- Może to dlatego, że Złota Gałąź tłumi siłę Anomalii (o to chodzi w Tłumieniu Qliphoth?)… ale raczej wydaje mi się, że po prostu rozrzut jest duży.
 
-- Więc zapytałem Faust o te możliwe błędy, a ona przystąpiła do wyjaśnienia kilku pytań, które miałem co do różnicy między Poziomami Ryzyka Anomalii a faktycznym stopniem trudności, jaki odczuwaliśmy, mierząc się z nimi.
+- Zapytałem Faust o ten rozrzut i mniej więcej zrozumiałem, skąd to wrażenie rozdźwięku.
 
-- Standardy oceniania Poziomów Ryzyka każdej Anomalii podążały za definicjami Poziomów Ryzyka wg Lobotomy Corporation, których następnie LCA używało do ich oceniania. Okazało się, że dane od Lobotomy Corporation nie do końca zgadzały się z naszym doświadczeniem bojowym z Anomaliami w polu.
+- Dotąd klasy zagrożenia Anomalii nadawano w LCA na podstawie klas ustalonych przez Lobotomy Corporation, ale chyba nieraz zdarzało się, że te dane nie zgadzały się z rzeczywistymi.
 
-- LCA wie o tej rozbieżności. Brzmi na to, że zamierzają ogłosić jakieś nowe standardy, według których ich skategoryzują.
+- W LCA zdają sobie z tego sprawę i chyba właśnie ogłaszają nowe wytyczne.
 
-- Powiedziano mi, że użyją naszych danych bojowych i próbek zebranych przez Limbus Company, by zreorganizować i przekategoryzować Poziomy Ryzyka.
+- Na podstawie części naszych danych bojowych i wyników zbierania próbek przez Limbus Company klasy zagrożenia mogą podobno zostać skorygowane i ustalone na nowo.
 
 ### Zapiski #3 - 984.12.22
 
@@ -1993,25 +1995,25 @@ Limbus Company chyba dzieli je według tych samych klas.
 
 - Hohenheim kazał nam nie myśleć o tym jako o pojedynczej numerycznej skali mocy, ale… czuje się to bardziej intuicyjnie obok systemu Poziomów Ryzyka używanego wcześniej przez Lobotomy Corporation. W każdym razie technicznie znaczy to, że mogłyby też istnieć istoty ZAYIN-10… Zastanawiam się, jak by to wyglądało.
 
-## Wypaczenia
+## Zniekształcenia
 
 ### Zapiski #1 - 984.11.05
 
-- Zjawisko, w którym człowiek po pewnym wyzwalaczu zamienia się w potworną formę.
+- Zjawisko, w którym człowiek pod wpływem jakiegoś bodźca przybiera potworną postać.
 
-- Jakoś tak wyszło, że w trakcie naszej podróży zmierzyliśmy się kilkakrotnie z ludźmi, którzy przechodzili Wypaczenie… i znalazłem nitkę, która łączy ich wszystkich.
+- Tak się złożyło, że stawialiśmy czoła kilku ludziom, u których ujawniło się Zniekształcenie… i dostrzegłem, co ich łączy.
 
-- Myślę, że ludzie przechodzą Wypaczenie, gdy zostają dopchnięci do krawędzi załamania emocjonalnego.
+- Człowiek staje się chyba Zniekształceniem, kiedy zostaje doprowadzony do emocjonalnej ostateczności.
 
-- Mam tylko jedno pytanie. Z tego, co widziałem w Mieście, jestem całkiem pewien, że dosłownie niezliczone osoby tam na zewnątrz są dopchnięte do swoich emocjonalnych skrajności. Czemu więc nie widzimy więcej Wypaczeń?
+- Jedno mnie zastanawia… Z tego, co widziałem w Mieście, ludzi doprowadzonych emocjonalnie na skraj przepaści jest chyba niezliczenie wielu, a jednak Zniekształceń nie ma na ulicach na pęczki.
 
-- Może jest drugorzędny wyzwalacz, drugorzędny warunek poza dopchnięciem do granic emocji.
+- Czy oprócz emocjonalnej ostateczności jest jeszcze jakiś inny warunek?
 
 ### Zapiski #2 - 984.11.06
 
-- Najwyżsi w Limbus Company do tej pory klasyfikowali Wypaczenia według tych samych Poziomów Ryzyka, jakimi oceniają Anomalie. Ale z tym nowym ogłoszeniem o korektach i przebudowie Poziomów Ryzyka Anomalii postanowili klasyfikować Wypaczenia innym systemem.
+- Zarząd Limbus Company nadawał dotąd Zniekształceniom takie same klasy zagrożenia i numery seryjne jak Anomaliom. Ale teraz, ogłaszając wytyczne dotyczące korekty i reorganizacji klas zagrożenia Anomalii, postanowił chyba klasyfikować Zniekształcenia osobno.
 
-- Wygląda na to, że uznali za największą różnicę między Wypaczeniami a Anomaliami to, że Wypaczenia można zabić na stałe. Zastanawiając się nad tym, Anomalie zawsze powracały do kształtu podobnego do jajka, gdy je pokonywaliśmy.
+- Za największą różnicę względem Anomalii uznano chyba to, że Zniekształcenie da się zabić. Faktycznie, Anomalie, ilekroć je obezwładnialiśmy, wracały do postaci czegoś w rodzaju jaja.
 
 ### Zapiski #3 - 984.12.16
 
@@ -2033,23 +2035,23 @@ Limbus Company chyba dzieli je według tych samych klas.
 
 ### Zapiski #1 - 984.11.05
 
-- Promieniują podobną energią do Wypaczeń, ale tym istotom brakuje wielu charakterystycznych cech między nimi. Przynajmniej między tymi samymi typami.
+- Przypominają Zniekształcenia, ale poszczególne osobniki mają bardzo słabo zarysowaną indywidualność.
 
-- Dotąd potwierdziliśmy sześć typów Peccatulum. Yi Sang mówi, że są jeszcze bliższe bestiom niż Wypaczenia.
+- Dotąd udało się potwierdzić sześć rodzajów Peccatula. Według Yi Sanga Peccatula są osobnikami bliższymi bestiom niż Zniekształcenia.
 
-- Yi Sang mówi, że porównując Peccatula do Wypaczeń na przykładach, jakie do tej pory spotkaliśmy, Peccatula wykazały znacznie wyższe poziomy agresywności i wrogości niż Wypaczenia.
+- Mówił też, że przy porównaniu obu grup kontrolnych Peccatula wykazywały istotnie wyższą skrajną agresję i wrogość.
 
 ### Zapiski #2 - 984.11.07
 
-- Nie wiem, czy to zasługa Złotej Gałęzi w mojej głowie, ale jakimś cudem potrafię odróżnić Anomalie od Wypaczeń samymi uczuciami, które promieniują. Tak jak Anomalie i Wypaczenia są dziwnie podobne, a jednak różne od siebie, tak Peccatula zdają się być dziwnie podobne, a jednak różne od Wypaczeń.
+- Nie wiem, czy to przez Złotą Gałąź w mojej głowie, ale potrafię na wyczucie odróżnić Anomalię od Zniekształcenia. Tak jak Anomalie i Zniekształcenia są do siebie podobne, a jednak różne, tak samo wygląda chyba związek Peccatula ze Zniekształceniami.
 
-- Sinclair to usłyszał i zadumał się, że skoro czują się podobnie, a jednak różnie… to może oba pochodzą z tego samego źródła, a to, co nie zdołało stać się Wypaczeniem, staje się jednym z Peccatula.
+- Sinclair, słysząc to, wysunął przypuszczenie, że skoro atmosfera jest podobna, a jednak trochę inna… to może w gruncie rzeczy mają wspólne źródło, a Peccatula to to, co nie zdołało stać się Zniekształceniem.
 
-- Tak, to ma dla mnie sens. To, co nie stało się Wypaczeniem, staje się Peccatulum… to zdaje się najbardziej prawdopodobny domysł, dopóki nie pojawi się coś nowego.
+- To ma sens. Kto nie zdołał stać się Zniekształceniem, staje się Peccatulum… Na razie to chyba najbardziej prawdopodobne przypuszczenie.
 
-- Oceny Poziomu Ryzyka i numery seryjne każdego Peccatulum też przechodzą przeróbkę. Chyba dzięki tym nowym Peccatula, które widzieliśmy w budynku Yong-jin.
+- Klasy zagrożenia i numery seryjne Peccatula też mają zostać zreorganizowane. Pewnie z powodu nowej postaci Peccatula, którą widzieliśmy w budynku Yong-jin.
 
-- Faust dodała, że nasze spotkanie z nowymi istotami i potrzeba, by firma klasyfikowała Anomalie, Wypaczenia i Peccatula oddzielnie, to co wywołało przebudowę systemu klasyfikacji firmy. Tak, to w zasadzie dokładnie to, o czym myślałem.
+- Tak jak się spodziewałem, Faust dodała, że reorganizację wymusiło odkrycie nowych osobników i potrzeba rozróżnienia Anomalii, Zniekształceń i Peccatula.
 
 ### Zapiski #3 - 984.12.17
 
@@ -2061,21 +2063,21 @@ Limbus Company chyba dzieli je według tych samych klas.
 
 ### Zapiski #1 - 984.11.11
 
-- Napotkaliśmy istotę, która zdawała się być dojrzalszą wersją Peccatula, jakie spotykaliśmy dotąd.
+- Spotkaliśmy osobnika, który w przeciwieństwie do dotychczasowych Peccatula wyglądał na bardziej rozwiniętego.
 
-- Podobno najwyżsi w Limbus Company próbują klasyfikować je według czegoś w rodzaju „stadiów”.
+- Zarząd Limbus Company chce chyba odtąd klasyfikować je według stadiów czy czegoś w tym rodzaju.
 
-- Nie może być przypadkiem, że po tylu spotkaniach z tymi Peccatula dopiero teraz trafiliśmy na Peccatula 2. stadium.
+- To, że spośród tylu napotkanych Peccatula dopiero teraz widzimy Peccatulum 2. stadium, raczej nie jest przypadkiem.
 
 ### Zapiski #2 - 984.11.12
 
-- Grzesznicy naprawdę zdążyli się wzmocnić w trakcie naszej podróży autobusem… ale i Peccatula stały się potężne.
+- Na naszej autobusowej wędrówce Grzesznicy wciąż się rozwijają i stają się silniejsi, ale Peccatula chyba też rosną w siłę.
 
-- Myślałem nad tym i doszedłem do wniosku, że może te nowe typy Peccatula pojawiają się ze względu na Złotą Gałąź. To chyba ma coś wspólnego z tym, że zbieranie Złotych Gałęzi także wzmacnia nasze Tożsamości.
+- Zastanawiałem się nad tym i przybywanie nowych rodzajów Peccatula to chyba jednak wpływ Złotych Gałęzi. Tak samo jak rozwój Tożsamości postępuje w miarę odzyskiwania Złotych Gałęzi.
 
-- Jeśli będziemy zbierać dalej Złote Gałęzie… typy Peccatula także przybędą.
+- Skoro dalej będziemy zbierać Złote Gałęzie… to rodzajów Peccatula oczywiście też przybędzie.
 
-- Złote Gałęzie, Grzesznicy i… Peccatula. A i w mojej głowie jest Złota Gałąź. Jestem pewien, że wszystkie są ze mną powiązane w jakiś sposób… Nie ma innego sposobu, by na to patrzeć.
+- Złote Gałęzie, Grzesznicy… i Peccatula. A do tego Złota Gałąź w mojej głowie. Nie mogę się oprzeć wrażeniu, że to wszystko w końcu w jakiś sposób łączy się ze mną.
 
 ## Peccatula 3. stadium
 

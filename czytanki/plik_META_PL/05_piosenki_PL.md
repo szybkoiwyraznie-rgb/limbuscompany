@@ -48,750 +48,734 @@ W tym piekle wskrzeszając się nawzajem
 
 *(plik `BgmLyrics/BgmLyrics_10948.json`, 7 wierszy)*
 
-*Wersja angielska — bez przekładu.*
-
-Araya is waiting for no one.  
-Once something cannot be remembered anymore, its time is as good as lost.  
-When will you come back? Will you be back tomorrow? Will you ever return?  
-I trusted you. Day and night I waited, hanging onto your promise.  
-The resentment of that day keeps echoing back, no matter how many times I slashed at them...  
-... Not yet. I do not wish... to return yet.  
-It's so dark and... quiet here...
+Araya na nikogo nie czeka.  
+Gdy czegoś nie da się już wspomnieć, jego czas można uznać za stracony.  
+Kiedy wrócisz? Czy wrócisz jutro? Czy w ogóle kiedyś powrócisz?  
+Ufałem ci. Dniem i nocą czekałem, kurczowo trzymając się obietnicy.  
+Choćbym zadał im tysiąc ciosów, uraza tamtego dnia wciąż wraca echem...  
+... Jeszcze nie. Nie chcę... jeszcze wracać.  
+Jest tu tak ciemno i... cicho...
 
 ## Piosenka: Ahab
 
 *(plik `BgmLyrics/BgmLyrics_Ahab.json`, 32 wierszy)*
 
-*Wersja angielska — bez przekładu.*
+*Wierszy bez przekładu: 1/32.*
 
 Bon Voyage  
-Your mermaid's setting sail  
-At last  
-Full speed towards your heart  
-Full speed towards your heart  
-I've had enough  
-I'm reclaiming myself  
-The aft  
-Leaving behind the hurt  
-Leaving behind the hurt  
-When it snapped  
-My compass was swallowed by the sea  
-My compass was swallowed by the sea  
-I cursed this relationship between you and me  
-I wanted blood  
-I wanted black and white  
-Clear cut  
-Your evils predefined  
-Your evils predefined  
-Hold on tight  
-My compass is curiosity  
-My compass is curiosity  
-I'm piercing through the rope that strangled you and me  
-Let us be free  
-High tide,  
-Low tide.  
-High tide,  
-Low tide.  
-High tide,  
-Low tide.  
-High tide,  
-Low tide.
+Twoja syrena podnosi żagle  
+W końcu  
+Pełną prędkości ku twemu sercu  
+Pełną prędkości ku twemu sercu  
+Mam tego dosyć  
+Odzyskuję siebie  
+Na rufie  
+Zostawiając ból w tyle  
+Zostawiając ból w tyle  
+Kiedy pękła  
+Mój kompas pochłonęło morze  
+Mój kompas pochłonęło morze  
+Przekląłem tę więź między tobą a mną  
+Chciałem krwi  
+Chciałem czerni i bieli  
+Ostry podział  
+Z góry naznaczonego zła  
+Z góry naznaczonego zła  
+Trzymaj się mocno  
+Mym kompasem jest ciekawość  
+Mym kompasem jest ciekawość  
+Przebijam linę, która udusiła cię i mnie  
+Bądźmy wolni  
+Przypływ,  
+Odpływ.  
+Przypływ,  
+Odpływ.  
+Przypływ,  
+Odpływ.  
+Przypływ,  
+Odpływ.
 
 ## Piosenka: Credit
 
 *(plik `BgmLyrics/BgmLyrics_Credit.json`, 25 wierszy)*
 
-*Wersja angielska — bez przekładu.*
-
-The old days of chasing down shadows  
-All that remains are vain memories  
-As if a fire swept right over me  
-All that’s in my hands is ash dust  
-I have run all without rest  
-Those times gone by that got me choked up  
-Will I end up missing them too?  
-A long, long ways from right now  
-When I look back on those memories  
-I sure hope that I can smile  
-With whatever time I have left to me now  
-I need to take my steps forward  
-Burning myself up until I’m no more  
-I must look just like a candle  
-Without a moment to breathe  
-I was thrown into turbulent days  
-I hope that I can take my path  
-A long, long ways from right now  
-When I look back on those memories  
-I sure wish that I can smile  
-Let me, let me fly far so far away  
-So I can reach the stars like a bird upon the night sky  
-This night, this night will visit me again, I’m sure, but…  
-It’s alright, since I can live on  
-It’s alright
+Stare dni ganiających za cieniami  
+Pozostają tylko próżne wspomnienia  
+Jakby ogień przemknął po mnie  
+W dłoniach został mi tylko pył popiołu  
+Biegłem bez wytchnienia  
+Te minione czasy, które cisnęły mi gardło  
+Czy i tęsknić będę za nimi?  
+Bardzo, bardzo odległe od tej chwili  
+Kiedy spojrzę wstecz na te wspomnienia  
+Oby naprawdę dało się uśmiechać  
+Z tym, co mi teraz czasu zostało  
+Muszę ruszać krokiem naprzód  
+Płonąc, aż we mnie nic nie zostanie  
+Muszę wyglądać niczym świeca  
+Bez chwili na oddech  
+Rzucono mnie w burzliwe dni  
+Mam nadzieję, że pójdę własną drogą  
+Bardzo, bardzo odległe od tej chwili  
+Kiedy spojrzę wstecz na te wspomnienia  
+Oby mi się udało się uśmiechać  
+Pozwólcie mi, pozwólcie mi polecieć daleko, tak daleko  
+By dosięgnąć gwiazd jak ptak na nocnym niebie  
+Ta noc, ta noc na pewno znów mnie odwiedzi, lecz…  
+Wszystko dobrze, bo mogę żyć dalej  
+Wszystko dobrze
 
 ## Piosenka: Credit10
 
 *(plik `BgmLyrics/BgmLyrics_Credit10.json`, 25 wierszy)*
 
-*Wersja angielska — bez przekładu.*
-
-Days of chasing shadows  
-All that remains are vain memories  
-Like a fire swept over me  
-All that's in my hands is ashen dust  
-I've run without rest  
-The times that choked me  
-Will I miss them as well?  
-A long, long ways from now  
-When I look back to those memories,  
-I hope I can smile  
-With however much time I have left  
-Now I must move forward  
-Burning myself up until I’m no more  
-Like a candle that burns itself up  
-Without a moment to breath  
-I was thrown into turbulent days  
-I hope I can go my way  
-A long, long ways from now  
-When I look back on those memories  
-I sure wish that I can smile  
-Let me, let me fly far so far away  
-So I can reach the stars like a bird upon the night sky  
-This night, this night will visit me again, I’m sure, but…  
-It's alright, since I can live on  
-It's alright
+Dni ganiających za cieniami  
+Pozostają tylko próżne wspomnienia  
+Jakby ogień przemknął po mnie  
+W dłoniach został mi tylko popielny pył  
+Biegłem bez wytchnienia  
+Te czasy, które cisnęły mi gardło  
+Czy i za nimi będę tęsknić?  
+Bardzo, bardzo odległe od teraz  
+Kiedy wspominam tamte chwile,  
+Mam nadzieję, że potrafię się uśmiechać  
+Z tym, ile mi czasu zostało  
+Teraz muszę iść naprzód  
+Płonąc, aż we mnie nic nie zostanie  
+Jak świeca, która sama siebie spala  
+Bez chwili na oddech  
+Rzucono mnie w burzliwe dni  
+Mam nadzieję, że pójdę własną drogą  
+Bardzo, bardzo odległe od teraz  
+Kiedy spojrzę wstecz na te wspomnienia  
+Oby mi się udało się uśmiechać  
+Pozwólcie mi, pozwólcie mi polecieć daleko, tak daleko  
+By dosięgnąć gwiazd jak ptak na nocnym niebie  
+Ta noc, ta noc na pewno znów mnie odwiedzi, lecz…  
+Wszystko dobrze, bo mogę żyć dalej  
+Wszystko dobrze
 
 ## Piosenka: Credit4
 
 *(plik `BgmLyrics/BgmLyrics_Credit4.json`, 36 wierszy)*
 
-*Wersja angielska — bez przekładu.*
-
-*The flower is unseen, the flower is fragrant.*  
-*The fragrance香氣 is in full bloom滿開; I dig a grave for myself there*  
-Days of chasing shadows  
-All that remains are vain memories  
-Like a fire swept over me  
-All that's in my hands is ash-like dust  
-*The fragrance is in full bloom滿開; I dig a grave for myself there*  
-*The grave is unseen; I take a seat in the invisible grave*  
-*I lie down*  
-I've run without rest  
-The times that choked me  
-Will I miss them as well?  
-A long, long ways from right now  
-When I look back on those memories  
-I sure hope that I can smile  
-*The fragrance is in full bloom*  
-*In forgetfulness, I dig another grave墓穴 in the place*  
-*The grave is unseen*  
-*Forgetting the flower, I enter the invisible grave*  
-With however much time I have left  
-Now I must move forward  
-Burning myself up until I’m no more  
-Like a candle that burns itself up  
-Without a moment to breathe  
-I was thrown into turbulent days  
-I hope I can go my way  
-A long, long ways from right now  
-When I look back on those memories  
-I sure wish that I can smile  
-*I lie down for certain; the flower is yet again fragrant*  
-Let me, let me fly far so far away  
-So I can reach the stars like a bird upon the night sky  
-This night, this night will visit me again, I’m sure, but…  
-It’s alright, since I can live on  
-*An unseen flower, an invisible flower*  
-It’s alright
+*Kwiatu nie widać, kwiat pachnie.*  
+*Zapach香氣 rozkwita w pełni滿開; rokopię tam grób dla siebie*  
+Dni ganiających za cieniami  
+Pozostają tylko próżne wspomnienia  
+Jakby ogień przemknął po mnie  
+W dłoniach został mi tylko popielny pył  
+*Zapach香氣 rozkwita w pełni滿開; rokopię tam grób dla siebie*  
+*Grobu nie widać; siadam w niewidzialnym grobie*  
+*Kładę się*  
+Biegłem bez wytchnienia  
+Te czasy, które cisnęły mi gardło  
+Czy i za nimi będę tęsknić?  
+Bardzo, bardzo odległe od tej chwili  
+Kiedy spojrzę wstecz na te wspomnienia  
+Oby naprawdę dało się uśmiechać  
+*Zapach rozkwita w pełni*  
+*W zapomnieniu rokopię kolejny grób墓穴 w tym miejscu*  
+*Grobu nie widać*  
+*Zapominając kwiat, wstępuję do niewidzialnego grobu*  
+Z tym, ile mi czasu zostało  
+Teraz muszę iść naprzód  
+Płonąc, aż we mnie nic nie zostanie  
+Jak świeca, która sama siebie spala  
+Bez chwili na oddech  
+Rzucono mnie w burzliwe dni  
+Mam nadzieję, że pójdę własną drogą  
+Bardzo, bardzo odległe od tej chwili  
+Kiedy spojrzę wstecz na te wspomnienia  
+Oby mi się udało się uśmiechać  
+*Kładę się na pewno; kwiat znów pachnie*  
+Pozwólcie mi, pozwólcie mi polecieć daleko, tak daleko  
+By dosięgnąć gwiazd jak ptak na nocnym niebie  
+Ta noc, ta noc na pewno znów mnie odwiedzi, lecz…  
+Wszystko dobrze, bo mogę żyć dalej  
+*Niewidziany kwiat, niewidzialny kwiat*  
+Wszystko dobrze
 
 ## Piosenka: Credit7
 
 *(plik `BgmLyrics/BgmLyrics_Credit7.json`, 30 wierszy)*
 
-*Wierszy bez przekładu: 29/30.*
-
-Days of chasing shadows  
-All that remains are vain memories  
-Like a fire swept over me  
-All that's in my hands is ashen dust  
-I've run without rest  
-The times that choked me  
-Will I miss them as well?  
-A long, long ways from now  
-When I look back on those memories  
-I sure hope that I can smile  
-With however much time I have left  
-Now I must move forward  
-Burning myself up until I’m no more  
-Like a candle that burns itself up  
-Without a moment to breathe  
-I was thrown into turbulent days  
-I hope I can go my way  
-A long, long ways from now  
-When I look back on those memories  
-I sure wish that I can smile  
-Let me, let me fly far so far away  
-So I can reach the stars like a bird upon the night sky  
-This night, this night will visit me again, I’m sure, but…  
-It’s alright, since I can live on  
-It’s alright  
-Even in the darkest of nights did the star shine brilliantly!  
-Behold, in the far yonder! Let us depart posthaste—to that distant star!  
-If the dream hasn't ended, then...!  
+Dni ganiających za cieniami  
+Pozostają tylko próżne wspomnienia  
+Jakby ogień przemknął po mnie  
+W dłoniach został mi tylko popielny pył  
+Biegłem bez wytchnienia  
+Te czasy, które cisnęły mi gardło  
+Czy i za nimi będę tęsknić?  
+Bardzo, bardzo odległe od teraz  
+Kiedy spojrzę wstecz na te wspomnienia  
+Oby naprawdę dało się uśmiechać  
+Z tym, ile mi czasu zostało  
+Teraz muszę iść naprzód  
+Płonąc, aż we mnie nic nie zostanie  
+Jak świeca, która sama siebie spala  
+Bez chwili na oddech  
+Rzucono mnie w burzliwe dni  
+Mam nadzieję, że pójdę własną drogą  
+Bardzo, bardzo odległe od teraz  
+Kiedy spojrzę wstecz na te wspomnienia  
+Oby mi się udało się uśmiechać  
+Pozwólcie mi, pozwólcie mi polecieć daleko, tak daleko  
+By dosięgnąć gwiazd jak ptak na nocnym niebie  
+Ta noc, ta noc na pewno znów mnie odwiedzi, lecz…  
+Wszystko dobrze, bo mogę żyć dalej  
+Wszystko dobrze  
+Nawet w najciemniejszą noc gwiazda lśniła jaśniejąco!  
+Spójrzcie, daleko stąd! Wyruszajmy śmiało—ku tamtej dalekiej gwieździe!  
+Jeśli sen się nie skończył, to...!  
 W takim razie…  
-Shall we journey to the subsequent canto of this epic?!
+Czy wyruszymy do kolejnego Canto tej epopei?!
 
 ## Piosenka: Credit9
 
 *(plik `BgmLyrics/BgmLyrics_Credit9.json`, 28 wierszy)*
 
-*Wersja angielska — bez przekładu.*
+*Wierszy bez przekładu: 3/28.*
 
-Days of chasing shadows  
-All that remains are vain memories  
-Like a fire swept over me  
-All that's in my hands is ashen dust  
-I've run without rest  
-The times that choked me  
-Will I miss them as well?  
-A long, long ways from now  
-When I look back to those memories,  
-I hope I can smile  
+Dni ganiających za cieniami  
+Pozostają tylko próżne wspomnienia  
+Jakby ogień przemknął po mnie  
+W dłoniach został mi tylko popielny pył  
+Biegłem bez wytchnienia  
+Te czasy, które cisnęły mi gardło  
+Czy i za nimi będę tęsknić?  
+Bardzo, bardzo odległe od teraz  
+Kiedy wspominam tamte chwile,  
+Oby mi się udało się uśmiechać  
 Lalala, lalalala, lalalalala, la la  
 Lalala, lalalala, lalalalala, la la  
-With however much time I have left  
-Now I must move forward  
-Burning myself up until I’m no more  
-Like a candle that burns itself up  
-Without a moment to breathe  
-I was thrown into turbulent days  
-I hope I can go my way  
-A long, long ways from now  
-When I look back on those memories  
-I sure wish that I can smile  
-Let me, let me fly far so far away  
-So I can reach the stars like a bird upon the night sky  
-This night, this night will visit me again, I’m sure, but…  
-It’s alright, since I can live on  
-It’s alright  
+Z tym, ile mi czasu zostało  
+Teraz muszę iść naprzód  
+Płonąc, aż we mnie nic nie zostanie  
+Jak świeca, która sama siebie spala  
+Bez chwili na oddech  
+Rzucono mnie w burzliwe dni  
+Mam nadzieję, że pójdę własną drogą  
+Bardzo, bardzo odległe od teraz  
+Kiedy spojrzę wstecz na te wspomnienia  
+Oby mi się udało się uśmiechać  
+Pozwólcie mi, pozwólcie mi polecieć daleko, tak daleko  
+By dosięgnąć gwiazd jak ptak na nocnym niebie  
+Ta noc, ta noc na pewno znów mnie odwiedzi, lecz…  
+Wszystko dobrze, bo mogę żyć dalej  
+Wszystko dobrze  
 I.A., since I can L.O.
 
 ## Piosenka: Cromer1
 
 *(plik `BgmLyrics/BgmLyrics_Cromer1.json`, 12 wierszy)*
 
-*Wersja angielska — bez przekładu.*
+*Wierszy bez przekładu: 3/12.*
 
 Ooh  
-It’s this time of the year  
-A very so merry night we hold dear  
-So many, so many regrets bring me to tears  
-Not many, not many notice nor care  
+To znów ta pora roku  
+Noc tak wesoła, tak przez nas kochana  
+Tyle, tyle żalów każde mi płakać  
+Mało kto, mało kto widzi i obchodzi  
 Ooh  
-My saviour  
+Mój zbawco  
 Ooh  
-Why does a common fire hold so much power?  
-If only we could be forever naive and pure  
-If only we could lead painless futures  
-If only there could be a forgiving world
+Czemu zwykły ogień ma taką moc?  
+Gdybyśmy mogli być wiecznie naiwni i czyści  
+Gdybyśmy mogli prowadzić przyszłość bez bólu  
+Gdyby świat mógł być wyrozumiały
 
 ## Piosenka: Cromer2
 
 *(plik `BgmLyrics/BgmLyrics_Cromer2.json`, 71 wierszy)*
 
-*Wersja angielska — bez przekładu.*
+*Wierszy bez przekładu: 4/71.*
 
-Maybe that was when  
-I chose to stay fallen  
-Lights  
-A star  
-A voice  
-A twisted thought  
-A touch  
-A kiss  
-A distorted dream  
-Ripples  
-A well  
-A stone  
-A multiplying desire  
-A fruit  
-A sin  
-A holy mother  
-I’m infected, I’m infected  
-You have invaded and re-created me  
-Stepped over my body  
-Found a sunny spot  
-Curled into a ball  
-Spinning out the silk  
-From my head to toe  
-Inside the warm cocoon, I dreamt to be like you  
-Though I know there's no undo  
-What do I have left to lose?  
-Split  
-A sky  
-An earth  
-I fell into a crack  
-A birth  
-An egg  
-A freshly opened membrane  
-A cell  
-A rot  
-A face returned to ashes  
-An art  
-A wound  
-A sentient canvas  
-Breaking breaking breaking the shell  
-Breaking out, oh break it now  
-Show me how, show me how  
-Listen up, my broken child  
-Let’s lament  
-Let’s lament  
-The life, the death, the good, the bad  
-The never ending curse we cast  
-Control, Control, Control, Release  
-Control, Betray, Control, Let Go  
-Conceal, Reveal, Unreal, Surreal  
-Invoke, Evoke, Decode, Reload  
-Let’s lament  
-Let’s lament  
-The past that only got to live in the incomplete holy land  
-Celestial  
+Może to było wtedy  
+Wybrałam trwać w upadku  
+Światła  
+Gwiazda  
+Głos  
+Skręcona myśl  
+Dotyk  
+Pocałunek  
+Zniekształcony sen  
+Fale  
+Studnia  
+Kamień  
+Mnożąca się żądza  
+Owoc  
+Grzech  
+Święta matka  
+Jestem zakażona, jestem zakażona  
+Najechałeś i stworzyłeś mnie na nowo  
+Przekroczywszy moje ciało  
+Znalazłszy słoneczne miejsce  
+Zwinięta w kulkę  
+Prząc jedwab  
+Od mojej głowy do stóp  
+W ciepłym kokonie, śniłam, by być taką jak ty  
+Choć wiem, że cofnąć się nie da  
+Co mi jeszcze pozostało do stracenia?  
+Rozpad  
+Niebo  
+Ziemia  
+Wpadłam w szczelinę  
+Narodziny  
+Jajo  
+Świeżo rozerwana błona  
+Komórka  
+Zgnilizna  
+Twarz powracająca do popiołu  
+Sztuka  
+Rana  
+Świadome płótno  
+Rozbijając rozbijając rozbijając skorupę  
+Wybij się, oh, rozbij ją teraz  
+Pokaż jak, pokaż jak  
+Posłuchaj, moje połamane dziecko  
+Opłakujmy  
+Opłakujmy  
+Życie, śmierć, dobre, złe  
+Nieskończoną klątwę, którą rzucamy  
+Kontroluj, kontroluj, kontroluj, wypuść  
+Kontroluj, zdradź, kontroluj, puść  
+Ukryj, Odsłoń, Nierzeczywiste, Ponadrealne  
+Przyzwij, Przywołaj, Rozkoduj, Przeładuj  
+Opłakujmy  
+Opłakujmy  
+Przeszłość, której dano żyć tylko w niedokończonej świętej ziemi  
+Niebiańska  
 Ayiah  
-We’re astral  
+Jesteśmy astralne  
 Ayiou  
-I’m reborn  
+Odrodziłam się  
 Le rheaiah  
-Total liberation  
+Totalne wyzwolenie  
 Katre o lamenta  
-My tender skin  
-A vagitus song  
-Essential  
-I breathed  
-Eventual  
-And screamed  
-Eternal  
-From my new lungs  
-Inevitable freeing of the soul
+Moja delikatna skóra  
+Pieśń vagitusu  
+Zasadnicza  
+Wzięłam oddech  
+Ostateczna  
+I krzyknęłam  
+Wieczna  
+Z moich nowych płuc  
+Nieuniknione wyzwolenie duszy
 
 ## Piosenka: DistHeath
 
 *(plik `BgmLyrics/BgmLyrics_DistHeath.json`, 9 wierszy)*
 
-*Wersja angielska — bez przekładu.*
-
-Me... a thing lesser than a savage beast... must I keep pretending to be a human?  
-We killed Catherine... we don't deserve to live.  
-I keep... hearing a voice in my head...  
-My vulgar, low birth can't change.  
-I couldn't change. Just a ragged sack full of waste, that's what I am.  
-I don't need to speak as humans do. I only howl.  
-Cathy, I'm back... Please...  
-You and I... shoved into a sack... we must shatter into a thousand pieces.  
-I will drag it all down... to the ends of the inferno.
+Ja... istota niższa od dzikiej bestii... czy mam dalej udawać człowieka?  
+Zabiliśmy Catherine... nie zasługujemy na życie.  
+Wciąż... słyszę głos w mej głowie...  
+Mego wulgarnego, niskiego pochodzenia nie da się zmienić.  
+Nie umiałem się zmienić. Jestem tylko postrzępionym workiem pełnym śmieci.  
+Nie muszę mówić jak ludzie. Ja tylko wyją.  
+Cathy, wróciłem... Proszę...  
+Ty i ja... wtłoczeni w worek... musimy roztrzaskać się na tysiąc kawałków.  
+Porwę to wszystko za sobą... aż po kres piekła.
 
 ## Piosenka: DonQuixote
 
 *(plik `BgmLyrics/BgmLyrics_DonQuixote.json`, 67 wierszy)*
 
-*Wersja angielska — bez przekładu.*
+*Wierszy bez przekładu: 3/67.*
 
-We're swaying on horseback  
-The hills are green  
-And the birdies sing  
-And roses are pink  
-Experience I never had  
-I'm so happy  
-Happy to just be part of your story  
-After you I follow  
-After you I follow  
-The world you show me broaden my horizon  
-Forever my hero  
-Forever my hero  
-I am your biggest fan  
-I am your biggest fan  
-Merry-go-round  
-In a circle I run  
-It's so much fun leaving reality behind  
-I fall down the horseback  
-With my crippled legs  
-And then it starts to rain  
-Showing me it's all fake  
-Raindrops wash down the facade  
-Hills are painted  
-Birdies are robotic  
-Roses are made of clay  
-Excitement that I feel  
-Excitement that I feel  
-Return them to the shelf  
-Cause now I understand  
-Heroes cannot be real  
-Heroes cannot be real  
-I wasn't who I am  
-I don't know who I am  
-¿Who am I?  
-¿Who am I?  
-¿Who am I?  
-Here we go, another lap  
-Prizes to claim  
-Here's a dream for you  
-Here's a dream for me  
-Golden tickets in my bag stay unexchanged  
-Don't you love the thrill of the chase?  
-Just let me be your fan  
-I wanna be your fan  
-I'm still your biggest fan  
-Why is it that some were given the role of villian  
-The moment they were released into this system?  
-Stand up  
-Gallop on  
-Nothing can be done by feeling so sorry for myself  
+Kołysamy się na koniu  
+Wzgórza są zielone  
+A ptaszki śpiewają  
+A róże są różowe  
+Doświadczenie, którego nigdy nie miałam  
+Jestem tak szczęśliwa  
+Szczęśliwa, że mogę być częścią twej historii  
+Za tobą kroczyć będę  
+Za tobą kroczyć będę  
+Świat, który mi pokazujesz, poszerza mój horyzont  
+Na zawsze mój bohater  
+Na zawsze mój bohater  
+Jestem twoją największą fanką  
+Jestem twoją największą fanką  
+Karuzela  
+W kółko biegnę  
+Cudownie zostawić rzeczywistość w tyle  
+Spadam z końskiego grzbietu  
+Z moimi kalekimi nogami  
+I wtedy zaczyna padać  
+Pokazując mi, że to wszystko fałszywe  
+Krople deszczu zmywają fasadę  
+Wzgórza są malowane  
+Ptaszki są robotyczne  
+Róże są z gliny  
+Podniecenie, które czuję  
+Podniecenie, które czuję  
+Zwróć je na półkę  
+Bo teraz rozumiem  
+Bohaterowie nie mogą być prawdziwi  
+Bohaterowie nie mogą być prawdziwi  
+Nie byłam tym, kim jestem  
+Nie wiem, kim jestem  
+¿Kim jestem?  
+¿Kim jestem?  
+¿Kim jestem?  
+No to jedziemy, następne okrążenie  
+Nagrody do odbioru  
+Proszę, sen dla ciebie  
+Proszę, sen dla mnie  
+Złote bilety w mojej torbie niewymienione  
+Czyż nie kochasz dreszczyku pogoni?  
+Pozwól mi po prostu być twoją fanką  
+Chcę być twoją fanką  
+Wciąż jestem twoją największą fanką  
+Czemu niektórym dano rolę łotra  
+W chwili, gdy wypuszczono ich w ten system?  
+Wstań  
+Galopuj dalej  
+Niczego nie zdziałam, tak żałując siebie  
 Hero  
-On a plastic horse  
-Fighting like it's real  
-With a cardboard sword  
-I know  
-Successful or not, I am who I am  
-I am my biggest fan  
-I am my biggest fan  
-I am my enemy and my friend  
+Na plastikowym koniu  
+Walcząc, jakby było prawdziwe  
+Kartonowym mieczem  
+Wiem  
+Ze skutkiem lub bez, jestem tym, kim jestem  
+Jestem swoją największą fanką  
+Jestem swoją największą fanką  
+Jestem swoim wrogiem i swoim przyjacielem  
 Hero  
-Gonna prove my version of justice  
-Is more just than yours  
+Dowiodę, że moja wersja sprawiedliwości  
+Jest sprawiedliwsza niż twoja  
 Uno  
-Remaining on this stage, I am the only one  
-I am my biggest fan  
-I am my biggest fan  
-I am my enemy and my friend
+Pozostając na tej scenie, jestem jedyną  
+Jestem swoją największą fanką  
+Jestem swoją największą fanką  
+Jestem swoim wrogiem i swoim przyjacielem
 
 ## Piosenka: DongLang
 
 *(plik `BgmLyrics/BgmLyrics_DongLang.json`, 36 wierszy)*
 
-*Wersja angielska — bez przekładu.*
+*Wierszy bez przekładu: 1/36.*
 
-Fly, broken wings  
-I know you are still with me  
-All I need is a nudge to get me started  
-Fly, broken wings  
-To somewhere we can free  
-Closer to our  
-Teary eyed  
-Once-gentle soul  
-I watched as you rotted away  
-The mirror says  
-That I still remember hope  
+Lataj, połamane skrzydła  
+Wiem, że wciąż jesteś ze mną  
+Potrzebuję ledwie potrącenia, by ruszyć  
+Lataj, połamane skrzydła  
+Do miejsca, gdzie wolność  
+Bliżej naszych  
+Zalane łzami oczy  
+Kiedyś łagodna dusza  
+Patrzyłem, jak gniłeś  
+Zwierciadło mówi  
+Że nadal pamiętam nadzieję  
 Mmm  
-You're doing what you love  
-Isn't that enough? Isn't that enough?  
-A genius, perfect job  
-Isn't that enough? Isn't that enough?  
-Again and again  
-You locked me down, I locked me down  
-We staked me to the ground  
-The soil gave me warmth  
-Please die, little dreams  
-Kill the camellias in me  
-Wouldn't it be easier to give in?  
-Why are these hands chasing dreams out of my reach?  
-Is my thirst for normalcy  
-Fly, perfect wings  
-(Goodbye, goodbye, goodbye  
-Where have you been hiding?  
-(Goodbye, goodbye, goodbye)  
-Bring me to the mind that got us started  
-Fly, perfect wings  
-(Goodbye, goodbye, goodbye)  
-Show them who I can be  
-(Goodbye, goodbye, goodbye)  
-For the one last time, if you will  
-THAT'S ALL
+Robisz to, co kochasz  
+Czy to nie dość? Czy to nie dość?  
+Geniusz, doskonała robota  
+Czy to nie dość? Czy to nie dość?  
+Znów i znów  
+Ty zamknąłeś mnie, zamknąłem mnie sam  
+Przybieliśmy mnie do ziemi  
+Ziemia dała mi ciepło  
+Umrzyj, proszę, małe sny  
+Zabij we mnie kamelie  
+Czy łatwiej nie byłoby się poddać?  
+Czemu te dłonie gonią sny poza moim zasięgiem?  
+Czy moje pragnienie normalności  
+Lataj, doskonałe skrzydła  
+(Żegnaj, żegnaj, żegnaj  
+Gdzie się kryłeś?  
+(Żegnaj, żegnaj, żegnaj)  
+Zaprowadź mnie do umysłu, który nas ruszył  
+Lataj, doskonałe skrzydła  
+(Żegnaj, żegnaj, żegnaj)  
+Pokaż im, kim mogę być  
+(Żegnaj, żegnaj, żegnaj)  
+Po raz ostatni, jeśli zechcesz  
+TO WSZYSTKO
 
 ## Piosenka: MaouHeath
 
 *(plik `BgmLyrics/BgmLyrics_MaouHeath.json`, 97 wierszy)*
 
-*Wierszy bez przekładu: 93/97.*
+*Wierszy bez przekładu: 5/97.*
 
-How much I wished for another  
-Better happier brighter future  
-Here I am at the gate I stand  
-Dear old times  
-I've made up my mind  
-How much you must have suffered through my anger  
-Vulgar awkward composure  
-How much you must have overlooked your wonder  
-Forward sincere manners  
-Here we are at the fated land  
-I shall make it end  
-Will you watch me end?  
+Jak bardzo pragnąłem innej  
+Lepszą, szczęśliwszą, jaśniejszą przyszłość  
+Oto jestem, stoję przy bramie  
+Drogi stare czasy  
+Podjąłem decyzję  
+Jak wiele musiałaś wycierpieć przez mój gniew  
+Wulgarny niezręczny spokój  
+Jak bardzo musiałaś nie dostrzec swojego cudu  
+Naprzód, szczere maniery  
+Oto my, na ziemi przeznaczenia  
+Położę temu koniec  
+Czy popatrzysz, jak umieram?  
 Oh  
-Round and round we go  
-Holding on to pain  
-Driven by our egos  
-Feelings untold  
-Spinning our own versions of the past  
-That you could never know  
-Cause I know  
-I must be the reason why  
-You have given up your smiles  
-And the hope inside your eyes have been stolen  
-I must be the reason why  
-You must tell me all these lies  
-Wishing you a better life without me by your side  
-The message has already been said through patches of violet  
-How much we must have diverged  
-Hello  
-Goodnight  
-Goodbye  
-Hello  
-Goodnight  
-I'm here  
-Goodbye  
+W kółko i w kółko się kręcimy  
+Kurczowo trzymając się bólu  
+Pędzeni swoimi ego  
+Uczucia niewypowiedziane  
+Kręcąc własnymi wersjami przeszłości  
+Tymi, których nigdy nie mógłbyś poznać  
+Bo wiem  
+To ja muszę być powodem, czemu  
+Porzuciłaś swoje uśmiechy  
+A nadzieję w twoich oczach skradziono  
+To ja muszę być powodem, czemu  
+Musisz mówić mi te wszystkie kłamstwa  
+Życząc ci lepszego życia beze mnie u twego boku  
+Przesłanie już zostało wypowiedziane przez plamy fioletu  
+Jak bardzo musieliśmy się rozejść  
+Witaj  
+Dobrej nocy  
+Żegnaj  
+Witaj  
+Dobrej nocy  
+Jestem tu  
+Żegnaj  
 Waiting  
-Here we are, it's our final chance  
-With your hand  
-Do what must be done  
-Delete  
+Oto my, to nasza ostatnia szansa  
+Twoją ręką  
+Zrób, co trzeba zrobić  
 Usuń  
-Delete  
 Usuń  
-Delete  
 Usuń  
-Delete  
+Usuń  
+Usuń  
+Usuń  
+Usuń  
 Usuń  
 Oh  
-Round and round we go  
-Holding on to pain  
-Driven by our egos  
-Feelings untold  
-Spinning our own versions of the past  
-That you could never know  
-How would I know?  
-I could be the reason why  
-You were able to be kind  
-And the hearts we held so tight won't stay broken  
-Love must be the reason why  
-I still believe in this lie  
-That you'll live a better life without me by your side  
-The message has already been said through patches of violet  
-At the fated land  
+W kółko i w kółko się kręcimy  
+Kurczowo trzymając się bólu  
+Pędzeni swoimi ego  
+Uczucia niewypowiedziane  
+Kręcąc własnymi wersjami przeszłości  
+Tymi, których nigdy nie mógłbyś poznać  
+Skąd miałbym wiedzieć?  
+To ja mogę być powodem, czemu  
+Mogłaś być łagodna  
+A serca, które tak kurczowo trzymaliśmy, nie pozostaną połamane  
+Miłość musi być powodem, czemu  
+Wciąż wierzę w to kłamstwo  
+Że życie twe będzie lepsze beze mnie u twego boku  
+Przesłanie już zostało wypowiedziane przez plamy fioletu  
+Na ziemi przeznaczenia  
 Oh  
-Round and round we go  
-Holding on to pain  
-Driven by our egos  
-Feelings untold  
-Spinning our own versions of the past  
-That you could never know  
-Cause I know  
-I must be the reason why  
-You have given up your smiles  
-And the hope inside your eyes have been stolen  
-I must be the reason why  
-You must tell me all these lies  
-Wishing you a better life without me by your side  
-The message has already been said through patches of violet  
-How much we must have diverged  
-It's our final chance  
-With your hand  
-Do what must be done  
+W kółko i w kółko się kręcimy  
+Kurczowo trzymając się bólu  
+Pędzeni swoimi ego  
+Uczucia niewypowiedziane  
+Kręcąc własnymi wersjami przeszłości  
+Tymi, których nigdy nie mógłbyś poznać  
+Bo wiem  
+To ja muszę być powodem, czemu  
+Porzuciłaś swoje uśmiechy  
+A nadzieję w twoich oczach skradziono  
+To ja muszę być powodem, czemu  
+Musisz mówić mi te wszystkie kłamstwa  
+Życząc ci lepszego życia beze mnie u twego boku  
+Przesłanie już zostało wypowiedziane przez plamy fioletu  
+Jak bardzo musieliśmy się rozejść  
+To nasza ostatnia szansa  
+Twoją ręką  
+Zrób, co trzeba zrobić  
 Oh  
-Round and round we go  
-Holding on to pain  
-Driven by our egos  
-Feelings untold  
-Spinning our own versions of the past  
-That you could never know  
-How would I know?  
-I could be the reason why  
-You were able to be kind  
-And the hearts we held so tight won't stay broken  
-Love must be the reason why  
-I still believe in this lie  
-That you'll live a better life without me by your side  
-The message has already been said through patches of violet
+W kółko i w kółko się kręcimy  
+Kurczowo trzymając się bólu  
+Pędzeni swoimi ego  
+Uczucia niewypowiedziane  
+Kręcąc własnymi wersjami przeszłości  
+Tymi, których nigdy nie mógłbyś poznać  
+Skąd miałbym wiedzieć?  
+To ja mogę być powodem, czemu  
+Mogłaś być łagodna  
+A serca, które tak kurczowo trzymaliśmy, nie pozostaną połamane  
+Miłość musi być powodem, czemu  
+Wciąż wierzę w to kłamstwo  
+Że życie twe będzie lepsze beze mnie u twego boku  
+Przesłanie już zostało wypowiedziane przez plamy fioletu
 
 ## Piosenka: Rendezvous
 
 *(plik `BgmLyrics/BgmLyrics_Rendezvous.json`, 47 wierszy)*
 
-*Wersja angielska — bez przekładu.*
-
-If you're gonna say  
-That life was meant to be wasted wasted away  
-Then why are you so desperate  
-In this heated heated debate?  
-If you're gonna stay afloat  
-Claim drifting is the only only way  
-Then why are you so desperate for control?  
-Chains covered by fancy clothes  
-Again and again I sighed  
-Again and again I was silent  
-Again and again closed my eyes  
-Nauseating light  
-Again and again I climbed  
-Again and again I have fallen  
-Again and again I ignored  
-Voices inside  
-The staircase slips and fades  
-From the elevator you smile and wave  
-If you're gonna say  
-That we were results of unintended unintended fate  
-Then why is it that I always  
-Notice the silhouette the silhouette you display?  
-If you're gonna stay buoyant  
-Claim drifting is the only only way  
-Then why is it that we always  
-End up returning to this place?  
-A spontaneous rendezvous  
-Inhale the perfume on your neck  
-Leaving scratches on my back  
-One more time  
-Again and again I sighed  
-Again and again I was silent  
-Again and again closed my eyes  
-Nauseating light  
-Again and again I climbed  
-Again and again I have fallen  
-Again and again I learned  
-That my bloodied knuckles gave me comfort  
-Even with all this resentment and anger  
-It's still much better than feeling nothing at all  
-Again and again I was hurt  
-Again and again irritated  
-Again and again reaching out  
-To the alluring light  
-Again and again I thought  
-Again and again I discovered  
-Again and again I felt more like myself
+Skoro zamierzasz powiedzieć  
+Że życie miało być zmarnowane, zmarnowane na dobre  
+To czemu tak desperacko  
+W tej gorącej, gorącej debacie?  
+Skoro masz utrzymywać się na wodzie  
+Twierdząc, że dryf to jedyna, jedyna droga  
+To czemu tak desperacko walczysz o kontrolę?  
+Łańcuchy kryte szykownymi ubraniami  
+Znów i znów wzdychałem  
+Znów i znów milczałem  
+Znów i znów zamykałem oczy  
+Mdło rażące światło  
+Znów i znów się wspinałem  
+Znów i znów spadałem  
+Znów i znów ignorowałem  
+Głosy w środku  
+Schody się ześlizgują i gasną  
+Z windy uśmiechasz się i kiwasz  
+Skoro zamierzasz powiedzieć  
+Że byliśmy owocem niezamierzonego, niezamierzonego losu  
+To czemu ja zawsze  
+Dostrzegam sylwetkę, tę sylwetkę, którą prezentujesz?  
+Skoro masz trwać na powierzchni  
+Twierdząc, że dryf to jedyna, jedyna droga  
+To czemu my zawsze  
+Kończymy z powrotem w tym miejscu?  
+Spontaniczna schadzka  
+Wdycham perfumy na twej szyi  
+Zostawiając ślady paznokci na mym plecach  
+Jeszcze raz  
+Znów i znów wzdychałem  
+Znów i znów milczałem  
+Znów i znów zamykałem oczy  
+Mdło rażące światło  
+Znów i znów się wspinałem  
+Znów i znów spadałem  
+Znów i znów się uczyłem  
+Że zakrwawione kostki przynosiły mi ukojenie  
+Nawet z całym tym urazem i gniewem  
+Wciąż o niebo lepiej niż nie czuć niczego  
+Znów i znów bywałem raniony  
+Znów i znów podirytowany  
+Znów i znów wyciągając rękę  
+Ku omamiającemu światłu  
+Znów i znów myślałem  
+Znów i znów odkrywałem  
+Znów i znów czułem się bardziej sobą
 
 ## Piosenka: Saikai
 
 *(plik `BgmLyrics/BgmLyrics_Saikai.json`, 33 wierszy)*
 
-*Wersja angielska — bez przekładu.*
-
-When I was young and lost  
-You showed up, and had my doors unlocked  
-Like threads, petals unfold  
-A red kawara-nadeshiko  
-You have shown me that I am still capable of caring for someone else  
-That I still bare the same innocence inside  
-Cause now I know that  
-Pain cannot define the past  
-We are built to overcome endless mishaps  
-You know, it is not so bad  
-When you are with me  
-Cherish as long as we last  
-Cause S is not for sayonara  
-Let memories play back  
-I knew I must step up  
-You deserve the world and more  
-The truth is that you'd rather  
-Spend our limited time together  
-Protection alone is not enough  
-Providing cannot fill an empty cup thirsting for love  
-I questioned myself a lot–  
-What do I know about love?  
-How can I recreate what I've never had?  
-All I know is that I must keep you thriving  
-If nutrients are what you lack  
-I will water you with every drop of blood I have  
-But now I know that  
-Sacrifice is the easy path  
-My absence cannot ever change the fact  
-I wanted the very best for you, believe me  
-Our threads in red can never be cut  
-And S is not for sayonara  
-Will you forgive me at last?
+Gdy byłam młoda i zagubiona  
+Pojawiłaś się, a moje drzwi się otworzyły  
+Jak nici, płatki się rozwijają  
+Czerwony kawara-nadeshiko  
+Pokazałaś, że wciąż potrafię troszczyć się o kogoś innego  
+Że wciąż noszę w sobie tę samą niewinność  
+Bo teraz wiem, że  
+Ból nie definiuje przeszłości  
+Jesteśmy zbudowani, by pokonywać nieskończone przeciwności  
+Wiesz, to wcale nie jest takie złe  
+Kiedy jesteś przy mnie  
+Chowaj w sercu, dopóki trwamy  
+Bo S nie jest od sayonara  
+Niech wspomnienia odtworzą się od nowa  
+Wiedziałam, że muszę stanąć na wysokości zadania  
+Zasługujesz na świat i więcej  
+Prawda jest taka, że ty raczej  
+Spędzałabyś nasz ograniczony czas razem  
+Samo osłanianie to nie wszystko  
+Zaopatrywanie nie napełni pustego kielicha pragnącego miłości  
+Niejednokrotnie wątpiłam w siebie–  
+Co ja wiem o miłości?  
+Jak mam odtworzyć to, czego nigdy nie miałam?  
+Jedno wiem: muszę pozwolić ci rozkwitać  
+Jeśli brakuje ci pokarmu  
+Podleję cię każdą kroplą krwi, jaką mam  
+Ale teraz wiem, że  
+Poświęcenie to łatwa droga  
+Moja nieobecność nigdy nie zmieni faktu  
+Chciałam dla ciebie samego najlepszego, wierz mi  
+Naszych czerwonych nici nigdy nie da się przeciąć  
+A S nie jest od sayonara  
+Czy w końcu mi wybaczysz?
 
 ## Piosenka: TianTian
 
 *(plik `BgmLyrics/BgmLyrics_TianTian.json`, 85 wierszy)*
 
-*Wersja angielska — bez przekładu.*
+*Wierszy bez przekładu: 16/85.*
 
-Today  
-Tomorrow,  
-Excited for everyday  
-I don't need eternity  
-Cloudy day  
-Sunny day  
-No matter which day  
-Good vibes are limitless  
+Dziś  
+Jutro,  
+Podniecona każdy dzień  
+Nie potrzebuję wieczności  
+Pochmurny dzień  
+Słoneczny dzień  
+Bez względu na to, który dzień  
+Dobre wibracje są nieograniczone  
 Lala lalu lula  
 Tututu…  
-"Hey grandma, how are you?"  
+„Hej babciu, co słychać?”  
 Lala lalu lula  
 Tututu…  
-"Take care, bye bye"  
-I used to think it's not worth it  
-That I just have to endure it  
-Watch me take my steps  
+„Miej się, pa pa”  
+Kiedyś myślałam, że to się nie opłaca  
+Że trzeba to tylko przetrzymać  
+Patrz, jak stawiam kroki  
 (Lalulula lalulula hun)  
-My journey may be short and sweet  
-(Lululu short and sweet)  
-Kindness leads my way  
+Moja podróż może być krótka i słodka  
+(Lululu krótka i słodka)  
+Łagodność prowadzi mnie  
 (Lalulula lalulula hun)  
-(No detours, no detours)  
-Let us not forget  
+(Bez omijania, bez omijania)  
+Nie zapominajmy  
 (Lalulula lalulula hun)  
-We're invited to a lifelong party  
-(Lululu lifelong party)  
-It's rude to overstay  
+Zaproszono nas na przyjęcie trwające całe życie  
+(Lululu przyjęcie na całe życie)  
+Nie wypada zasiadać zbyt długo  
 (Lalulula lalulula hun)  
-(Bad manners, bad manners)  
-When we were born  
-Our natures were good  
-Though our natures were similar  
-Our habits made us different  
-It's alright  
+(Złe maniery, złe maniery)  
+Kiedy przyszliśmy na świat  
+Nasze natury były dobre  
+Choć nasze natury były podobne  
+Nasze nawyki uczyniły nas różnymi  
+Wszystko dobrze  
 Mou man tai  
-It is time  
-Such is life  
+Nastała pora  
+Takie już życie  
 TIAN TIAN  
-"Hey grandma! Something really interesting happened the other day! Let me tell you all about it"  
+„Hej babciu! Kilka dni temu wydarzyło się coś naprawdę ciekawego! Opowiem ci wszystko”  
 TIAN TIAN  
-"See you, grandma! But we'll probably never see each other ever again. Ha ha, Right?"  
-Today  
-Tomorrow  
-Excited for everyday  
-I don't need eternity  
-Cloudy day  
-Sunny day  
-No matter which day  
-Good vibes are limitless  
-I won't pretend that I don't care  
-(limitless)  
-Take in the weight each moment bears  
-(limitless)  
-Fresh air so crisp, water so clear  
-(limitless)  
-Caterpillars dream; butterflies fear  
-(eternity)  
-So what if we can race against the wheels of death?  
-If we are always running, we can't behold the sceneries  
-Hoping that through my finder  
-You'll find another answer  
-The well inside my heart is overflowed with love  
-Watch me take my steps  
+„Pa, babciu! Ale pewnie już nigdy się nie zobaczymy. Ha ha, no nie?”  
+Dziś  
+Jutro  
+Podniecona każdy dzień  
+Nie potrzebuję wieczności  
+Pochmurny dzień  
+Słoneczny dzień  
+Bez względu na to, który dzień  
+Dobre wibracje są nieograniczone  
+Nie będę udawać, że mnie to nie obchodzi  
+(nieograniczone)  
+Przyjmij ciężar, jaki niesie każdy moment  
+(nieograniczone)  
+Świeże powietrze krystaliczne, woda tak czysta  
+(nieograniczone)  
+Gąsienice śnią; motyle się boją  
+(wieczność)  
+I co z tego, że możemy ścigać się z kołami śmierci?  
+Jeśli wciąż biegniemy, nie zdążymy podziwiać krajobrazów  
+Mam nadzieję, że przez mój celownik  
+znajdziesz inną odpowiedź  
+Studnia w moim sercu przelewa się miłością  
+Patrz, jak stawiam kroki  
 (Lalulula lalulula hun)  
-My journey may be short and sweet  
-(Lululu short and sweet)  
-Kindness leads my way  
+Moja podróż może być krótka i słodka  
+(Lululu krótka i słodka)  
+Łagodność prowadzi mnie  
 (Lalulula lalulula hun)  
-(No detours, no detours)  
-Someday I'll be dead  
+(Bez omijania, bez omijania)  
+Kiedyś będę martwa  
 (Lalulula lalulula hun)  
-Don't be jealous of me resting in peace  
-(Lululu resting in peace)  
-With a smile on my face  
+Nie zazdrość mi wiecznego spoczynku  
+(Lululu wiecznego spoczynku)  
+Z uśmiechem na twarzy  
 (Lalulula lalulula hun)  
-(Rest assured, rest assured)  
-When we were born  
-Our natures were good  
-Though our natures were similar  
-Our habits made us different  
-It's alright  
+(Spokojnie, spokojnie)  
+Kiedy przyszliśmy na świat  
+Nasze natury były dobre  
+Choć nasze natury były podobne  
+Nasze nawyki uczyniły nas różnymi  
+Wszystko dobrze  
 Mou man tai  
-It is time  
-Such is life
+Nastała pora  
+Takie już życie

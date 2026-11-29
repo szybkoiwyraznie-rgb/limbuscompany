@@ -121,27 +121,27 @@ Sojusznik z najniższą Poczytalnością: jeżeli w tej turze stracił Poczytaln
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Jestem Yi Sang. Moje imię to wszystko, co mam do powiedzenia.
-- **Poranne pozdrowienie:** Czy nic cię nie doległo tym rankiem? Czy wróciłeś do jawnego świata, nie zostawiwszy po nocy żadnych wspomnień?
-- **Południowe pozdrowienie:** Słońce wpatruje się w moją twarz. Czuję jego żar nawet przy zamkniętych oczach.
-- **Wieczorne pozdrowienie:** Jedynie stałem tu, podczas gdy dzień powoli gasł.
-- **Rozmowa #1:** Czy odkryłeś sposób, by powrócić do przeszłości, czy też sposób, by odprzeć przyszłość?
-- **Rozmowa #2:** Pewnego momentu przerwałem swój bieg i uwięziłem się w tym autobusie.
-- **Rozmowa #3:** Twój zegar zdaje się nie znać zatrzymania. Nieustannie sprowadza mnie z powrotem do domu, za każdym razem, gdy ginę.
-- **Bezczynność:** Czy zlokalizowałeś w końcu swój cel?
-- **Wysłanie:** Prowadź.
-- **Wejście na etap:** Nasz cel ma wiele wybojów.
-- **Podgląd w bitwie:** Czy znalazłeś to, czego szukasz?
-- **Rozpoczęcie ataku:** Usunę te wyboje.
-- **Pochwianie wroga:** Taki to los częstego celu.
-- **Pochwianie:** Hnf…
-- **Zabójstwo wroga:** Zwierciadło tego wyboju pękło.
-- **Śmierć sojusznika:** Twój zegar trzeba będzie naciągnąć.
-- **Test zdany:** Doczekałem się wesołości.
-- **Test niezdany:** Człowiek ma popadać w rozpacz.
-- **Okrzyk zwycięstwa:** Jestem pewien, że to nie potrwa wiecznie. Jestem więc obojętny.
-- **Spełnienie dodatkowych warunków:** Owoce żmudnej pracy. Czuję, jakbym więdł.
-- **Jęk przegranej:** A zatem, we mgle, blaknie…
+- **Pozyskanie Tożsamości:** Nazywam się Yi Sang. Oto cała prezentacja - to cały Yi Sang.
+- **Poranne powitanie:** Czy ranek zastał pana w zdrowiu? Czy wszystko wróciło, a noc niczego nie wymazała z pamięci?
+- **Popołudniowe powitanie:** Słońce wpatruje się w moją twarz. Czuję je, nawet gdy zamknę oczy.
+- **Wieczorne powitanie:** Gdy dzień chylił się ku zmierzchowi, ja jedynie stałem.
+- **Rozmowa 1:** Czy odkrył pan, jak wracać do przeszłości, czy raczej, jak odpychać przyszłość?
+- **Rozmowa 2:** W pewnej chwili po prostu przestałem biec i sam uwięziłem się w tym autobusie.
+- **Rozmowa 3:** Pański zegar nie zna spoczynku. Nie ustaje i wciąż odsyła mnie do domu.
+- **Bezczynność:** Czyżby znalazł pan wreszcie swój cel?
+- **Wybór do składu:** Proszę prowadzić.
+- **Wejście na etap:** U celu guzów co niemiara.
+- **Wybór w walce:** Znalazł pan, czego szukał?
+- **Rozpoczęcie ataku:** Usunę guzy.
+- **Przełamanie wroga:** Ów chwieje się raz po raz.
+- **Przełamanie:** Mph…
+- **Pokonanie wroga:** Lustro guza pękło.
+- **Śmierć sojusznika:** Pański zegar będzie musiał ruszyć.
+- **Udana próba:** Spotkała mnie wesołość.
+- **Nieudana próba:** Człowiecze, rozpaczaj.
+- **Zwycięstwo:** I to nie będzie trwać wiecznie. Dlatego jestem spokojny.
+- **Zwycięstwo EX CLEAR:** Oto zapłata za harówkę wśród guzów. Zda się, że więdnę.
+- **Porażka:** Mgliście… blednie…
 
 ### 00 Południowe Stowarzyszenie Seven Sekcja 6 — Yi Sang
 
@@ -227,30 +227,30 @@ Podczas Starcia Moc Starcia celu -2
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Nie musisz przed mną ukrywać żadnych sekretów.
-- **Poranne pozdrowienie:** Rozmyślaj nad swoim wczoraj. Okaże się pomocne, by wyzwolić teraźniejszość z trwogi.
-- **Południowe pozdrowienie:** Nieskończone widmo promieni składa się na światło słoneczne. Podobnie ten świat skrywa niezliczone sekrety.
-- **Wieczorne pozdrowienie:** W ciemności szepczą się potajemne słowa. Wypada zawsze mieć ucho przy ziemi.
-- **Rozmowa #1:** Chciałbym kiedyś przestudiować twoją głowę, gdyby tylko nadarzyła się taka sposobność.
-- **Rozmowa #2:** Nie ma człowieka bez słabości. Właśnie dlatego żadna ekstrawagancja ani zastraszanie nie zdołają mnie zagrozić.
-- **Rozmowa #3:** Odrobina uwagi potrafi przynieść mnóstwo informacji. Na przykład dowiesz się, że teraz nie jest dobry moment na rozmowę z Heathcliffem.
-- **Rozmowa po Uptie #1:** Jeśli kiedykolwiek zatęsknisz za poznaniem własnej przeszłości, wystarczy mi to zgłosić. …Widzę, że wolisz nie… Dante, jesteś rzeczywiście osobliwym i ciekawym okazem.
-- **Rozmowa po Uptie #2:** Jak dotąd wciąż nie zabrakło mi tu ciekawostek do odkrycia. Radość odkrywania koi mój głód — i ty tak.
-- **Bezczynność:** Hmm… Milczenie także potrafi wiele powiedzieć, w pewien sposób.
-- **Uptie:** Było tak, jak przewidywałem.
-- **Wysłanie:** Pora wzbogacić moją wiedzę.
-- **Wejście na etap:** Co mam tym razem przestudiować?
-- **Podgląd w bitwie:** Co powiesz na zbadanie tamtego?
-- **Rozpoczęcie ataku:** Ukończyłem swoje studia.
-- **Pochwianie wroga:** Tamten stał się podatny.
-- **Pochwianie:** Och…
-- **Zabójstwo wroga:** Popadł w milczenie.
-- **Śmierć sojusznika:** Nie najbardziej sytuacja pochlebcza.
-- **Test zdany:** Zgodnie z przewidywaniem.
-- **Test niezdany:** To było nieoczekiwane…
-- **Okrzyk zwycięstwa:** Z powodzeniem przeanalizowałem zachowanie wroga.
-- **Spełnienie dodatkowych warunków:** To była skuteczna eksploatacja ich słabości.
-- **Jęk przegranej:** Powinniśmy zbadać inne tryby…
+- **Pozyskanie Tożsamości:** Przede mną nie trzeba niczego ukrywać.
+- **Poranne powitanie:** Proszę przetrawić dzień wczorajszy. Nim właśnie ocali pan dzisiejszy.
+- **Popołudniowe powitanie:** W promieniach słońca kryje się niezliczone widmo barw. Tak i ten świat otaczają niezliczone sekrety.
+- **Wieczorne powitanie:** W ciemności szepczą sekretne słowa. Trzeba zawsze nadstawiać ucha.
+- **Rozmowa 1:** Jeśli kiedyś nadarzy się okazja, chętnie zbadałbym pańską głowę.
+- **Rozmowa 2:** Nie ma człowieka bez słabości. Dlatego nawet najwymyślniejsza i najgroźniejsza technika nic przede mną nie znaczy.
+- **Rozmowa 3:** Odrobina uwagi pozwala wiele wywnioskować. Na przykład to, że teraz lepiej nie zagadywać pana Heathcliffa.
+- **Rozmowa po synchronizacji 1:** Gdyby zaciekawiła pana własna przeszłość, proszę mi to zlecić. …Odmawia pan? Dante, z każdym spojrzeniem wydaje się pan dziwniejszy i ciekawszy.
+- **Rozmowa po synchronizacji 2:** Na razie wiele tu dla mnie ciekawostek. Radość odkrycia koi mój głód. Pan również.
+- **Bezczynność:** Hm… Milczenie to także cenna informacja.
+- **Synchronizacja:** Tego się spodziewałem.
+- **Wybór do składu:** Czas pomnożyć wiedzę.
+- **Wejście na etap:** Cóż mam tym razem zbadać?
+- **Wybór w walce:** A może zbada pan tamtego?
+- **Rozpoczęcie ataku:** Badanie zakończone.
+- **Przełamanie wroga:** Oto słabość tamtego.
+- **Przełamanie:** Ach…
+- **Pokonanie wroga:** Umilkł.
+- **Śmierć sojusznika:** Stan nie wygląda najlepiej.
+- **Udana próba:** Zgodnie z przewidywaniem.
+- **Nieudana próba:** Tego nie przewidziałem…
+- **Zwycięstwo:** Udało mi się przeanalizować, jak atakują wrogowie.
+- **Zwycięstwo EX CLEAR:** Skutecznie przejrzałem słabości wszystkich.
+- **Porażka:** Trzeba będzie poszukać innej metody…
 
 ### 000 Ród Ostrza Salsu — Yi Sang
 
@@ -343,30 +343,30 @@ Moc Monet +1 za każde 5 Liczników [Oddech] (maks. 3)
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Znam sposoby, by przeciąć serce z elegancją i ekscentrycznością.
-- **Poranne pozdrowienie:** Znów czas na ucztę szermierki.
-- **Południowe pozdrowienie:** Strzeż się tych, którzy mają w zapasie mnóstwo śmiechu i uśmiechów. Ostry brzeg czai się pod tą zwodniczą miną.
-- **Wieczorne pozdrowienie:** Nie przepadam za blaskiem księżyca. Czyni on jedynie to, co powinno pozostać nieoświetlone, widocznym.
-- **Rozmowa #1:** Te blizny? Już się zagoiły. Powinieneś raczej pytać, co stało się z tymi, którzy mi je zafundowali.
-- **Rozmowa #2:** Najostrzejsze ostrze nie znaczy nic, jeśli leży nieużywane.
-- **Rozmowa #3:** Ciekawi cię moja przeszłość? Takie rzeczy… zostały odcięte już dawno temu.
-- **Rozmowa po Uptie #1:** Powiedzę ci w sekrecie: potrafię poskromić wroga z zamkniętymi oczami i uszami. …Żartowałem. Dante, jesteś istną łatwowierną duszą.
-- **Rozmowa po Uptie #2:** Jak dotąd zegar był dla mnie jedynie bezużyteczną rzeczą. Twój jednak ma w sobie tak osobliwy urok, Dante.
-- **Bezczynność:** Jesteś dość chłodny — odwracasz się w momencie, gdy rozmowa zamiera.
-- **Uptie:** Pozostanę przy twoim boku, aż mój miecz się złamie.
-- **Wysłanie:** Czas wzniecić potop krwi.
-- **Wejście na etap:** Czy potrzebujesz tego ostrza?
-- **Podgląd w bitwie:** Miecz wciąż jest ostry.
-- **Rozpoczęcie ataku:** Wyciosam w tobie ten grzech.
-- **Pochwianie wroga:** To rozlew krwi.
-- **Pochwianie:** Hmh…
-- **Zabójstwo wroga:** Konsekwencja blizn.
-- **Śmierć sojusznika:** To blizny nie zostawi.
-- **Test zdany:** Blizny znaczą doświadczenie.
-- **Test niezdany:** Zdaje się, że wykopalem grób.
-- **Okrzyk zwycięstwa:** Uspokojeni jestem, widząc, że umieją się podporządkować.
-- **Spełnienie dodatkowych warunków:** Poszatkowałem ich na kawałki. Mój umysł jest teraz jaśniejszy niż kiedykolwiek.
-- **Jęk przegranej:** Mój miecz trochę już nacinał. Nic nie stoi na przeszkodzie, bym przyjął ten rezultat.
+- **Pozyskanie Tożsamości:** Znam sztukę przecinania serca z wdziękiem i niepospolitą finezją.
+- **Poranne powitanie:** Znów pora na ucztę ostrzy.
+- **Popołudniowe powitanie:** Proszę się wystrzegać tych, którzy dużo się śmieją. W ich czczym śmiechu kryje się nóż.
+- **Wieczorne powitanie:** Nie lubię blasku księżyca. Uparcie wydobywa na jaw to, co powinno pozostać w cieniu.
+- **Rozmowa 1:** Te blizny? Już się zagoiły. Czy raczej… nie powinien pan zapytać, co się stało z tymi, którzy mi je zadali?
+- **Rozmowa 2:** Choćby najlepiej wykuty miecz, nieużywany jest bezużyteczny.
+- **Rozmowa 3:** Pyta pan o moją przeszłość? Takie rzeczy… dawno już odciąłem.
+- **Rozmowa po synchronizacji 1:** Zdradzę panu sekret: potrafię ciąć wroga z zasłoniętymi oczami i uszami. …Żartowałem. Dante, jest pan doprawdy łatwowierny.
+- **Rozmowa po synchronizacji 2:** Dotąd zegar był dla mnie rzeczą bezużyteczną. Lecz pański zegar, Dante, jest tak dziwny, że aż urzeka.
+- **Bezczynność:** Odwraca się pan, ledwie rozmowa dobiegnie końca. Dość to chłodne.
+- **Synchronizacja:** Będę u pańskiego boku, póki miecz się nie złamie.
+- **Wybór do składu:** Czas, by krew wystąpiła z brzegów.
+- **Wejście na etap:** Potrzebuje pan tego miecza?
+- **Wybór w walce:** Ostrze wciąż ostre.
+- **Rozpoczęcie ataku:** Wyryję na tobie twój grzech.
+- **Przełamanie wroga:** Krew się leje.
+- **Przełamanie:** Hm…
+- **Pokonanie wroga:** Oto skutek blizn.
+- **Śmierć sojusznika:** Blizny nie zostanie.
+- **Udana próba:** Blizna to doświadczenie.
+- **Nieudana próba:** Zda się, że wykopałem sobie grób.
+- **Zwycięstwo:** Na szczęście wiedzą, co to posłuszeństwo.
+- **Zwycięstwo EX CLEAR:** Posiekałem ich na strzępy. Nigdy nie miałem jaśniejszego umysłu.
+- **Porażka:** Mój miecz naciął się do syta. Niczego więc nie żałuję.
 
 ### 000 Rozkwitłe E.G.O:: Spicebush — Yi Sang
 
@@ -471,30 +471,30 @@ Przy atakowaniu 2 lub więcej celów naraz zadaje +30% obrażeń
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Witaj. Cóż mówi twoje serce… o tym, co widzisz w moim?
-- **Poranne pozdrowienie:** Trzymaj drzwi uchylone. Promień słońca… jest dziś po raz pierwszy ciepły.
-- **Południowe pozdrowienie:** Zastanawiam się, czy jadłeś już obiad. Zobaczmy… Co powiecie na ziemniaki? Dość pasują na lunche. …Nie martw się, nie wykiełkowały.
-- **Wieczorne pozdrowienie:** Nie przywykłem jeszcze do nocy… To zasługa ciemności, która nie pozwala mi widzieć dalej niż na wyciągnięcie nosa. Myśl o nowych kolegach, którzy pomarli… ta samotność wzbudza we mnie lęk, że wnet zostanę pochłonięty przez kolejną.
-- **Rozmowa #1:** Chcesz usłyszeć, co myślę o tamtym mężczyźnie z K Corp. On już nie jest towarzyszem ani kimś godnym wzmianki; jest niczym więcej niż robakiem z nędznymi pomysłami, hańbiącym technologię… nie, nie warto brudzić sobie języka.
-- **Rozmowa #2:** …Czy zdarza ci się, gdy widzisz coś niezwykłego, że pragniesz podzielić zdumieniem z innymi? Że chciałoby się, by ktokolwiek doświadczył tej samej chwili, kiedy ujrzałeś to po raz pierwszy?
-- **Rozmowa #3:** Widziałem, jak biją się kury. Mniejsza zawsze dostawała dziobaniem w głowę. Dotąd byliśmy do siebie podobni… ale czy to się utrzyma? Wnet się wyjaśni.
-- **Rozmowa po Uptie #1:** Czyni ostry zapach, prawda? Uderza w zmysły tak intensywnie, że można runąć na ziemię… Głęboki to i pachnący zapach.
-- **Rozmowa po Uptie #2:** Czymże zasłużyłeś na tak wpatrywanie się w moją twarz? Widzę… Czyżbyś na moment zamilkł z zachwytu?
+- **Pozyskanie Tożsamości:** Witaj. Cóż mówi twoje serce… o tym, co widzisz w moim?
+- **Poranne powitanie:** Trzymaj drzwi uchylone. Promień słońca… jest dziś po raz pierwszy ciepły.
+- **Popołudniowe powitanie:** Zastanawiam się, czy jadłeś już obiad. Zobaczmy… Co powiecie na ziemniaki? Dość pasują na lunche. …Nie martw się, nie wykiełkowały.
+- **Wieczorne powitanie:** Nie przywykłem jeszcze do nocy… To zasługa ciemności, która nie pozwala mi widzieć dalej niż na wyciągnięcie nosa. Myśl o nowych kolegach, którzy pomarli… ta samotność wzbudza we mnie lęk, że wnet zostanę pochłonięty przez kolejną.
+- **Rozmowa 1:** Chcesz usłyszeć, co myślę o tamtym mężczyźnie z K Corp. On już nie jest towarzyszem ani kimś godnym wzmianki; jest niczym więcej niż robakiem z nędznymi pomysłami, hańbiącym technologię… nie, nie warto brudzić sobie języka.
+- **Rozmowa 2:** …Czy zdarza ci się, gdy widzisz coś niezwykłego, że pragniesz podzielić zdumieniem z innymi? Że chciałoby się, by ktokolwiek doświadczył tej samej chwili, kiedy ujrzałeś to po raz pierwszy?
+- **Rozmowa 3:** Widziałem, jak biją się kury. Mniejsza zawsze dostawała dziobaniem w głowę. Dotąd byliśmy do siebie podobni… ale czy to się utrzyma? Wnet się wyjaśni.
+- **Rozmowa po synchronizacji 1:** Czyni ostry zapach, prawda? Uderza w zmysły tak intensywnie, że można runąć na ziemię… Głęboki to i pachnący zapach.
+- **Rozmowa po synchronizacji 2:** Czymże zasłużyłeś na tak wpatrywanie się w moją twarz? Widzę… Czyżbyś na moment zamilkł z zachwytu?
 - **Bezczynność:** No dobrze. Wróć do swoich zajęć, skoro tak chcesz. W końcu nic nie znaczy dla nas więcej niż nasze cele.
-- **Uptie:** Teraz… Patrz. Te kwiaty są w pełnym rozkwicie. Gdy wszystkie zostaną zabarwione na czerwono… wtedy rozkwitnie także 'ja'.
-- **Wysłanie:** Nie poganiaj mnie. Pójdę, gdy trzeba będzie.
+- **Synchronizacja:** Teraz… Patrz. Te kwiaty są w pełnym rozkwicie. Gdy wszystkie zostaną zabarwione na czerwono… wtedy rozkwitnie także 'ja'.
+- **Wybór do składu:** Nie poganiaj mnie. Pójdę, gdy trzeba będzie.
 - **Wejście na etap:** …Za niewinne czasy.
-- **Podgląd w bitwie:** Przywołałeś mnie?
+- **Wybór w walce:** Przywołałeś mnie?
 - **Rozpoczęcie ataku:** Rozkwitnijmy to.
-- **Pochwianie wroga:** Iż i oni rozkwitnęli.
-- **Pochwianie:** Ahh… Droga.
-- **Zabójstwo wroga:** Już nikogo nie będą trapić.
+- **Przełamanie wroga:** Iż i oni rozkwitnęli.
+- **Przełamanie:** Ahh… Droga.
+- **Pokonanie wroga:** Już nikogo nie będą trapić.
 - **Śmierć:** Gdy… nadejdzie ten moment… i ja przyjdzie mi zwiędnąć…
-- **Test zdany:** Dziękuję za ukazanie mi takiej chwili.
-- **Test niezdany:** …Przykryjmy tę chwilę ziemią, co?
-- **Okrzyk zwycięstwa:** Pąk się uniósł. Trud wydał owoc.
-- **Spełnienie dodatkowych warunków:** Iż rozkwitło… Chciałbym utrwalić tę chwilę gdziekolwiek.
-- **Jęk przegranej:** Dotąd sprzyjało nam po prostu szczęście… To jedynie ziemia, którą uprawialiśmy, była urodzajna…
+- **Udana próba:** Dziękuję za ukazanie mi takiej chwili.
+- **Nieudana próba:** …Przykryjmy tę chwilę ziemią, co?
+- **Zwycięstwo:** Pąk się uniósł. Trud wydał owoc.
+- **Zwycięstwo EX CLEAR:** Iż rozkwitło… Chciałbym utrwalić tę chwilę gdziekolwiek.
+- **Porażka:** Dotąd sprzyjało nam po prostu szczęście… To jedynie ziemia, którą uprawialiśmy, była urodzajna…
 
 ### 00 Biuro Trzonowca Fixer — Yi Sang
 
@@ -599,30 +599,30 @@ Przy wywołaniu Wybuchu Wstrząsu na wrogu nakłada 1 [Spadek Poziomu Obrony] za
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Niestety, zdaje się, że musimy włączyć się w tę sprawę.
-- **Poranne pozdrowienie:** A zatem jest ranek jak każdy inny, jego rytm niezmienny od zawsze. Jeśli masz sprawę dotyczącą kontraktu, proszę, poczuj się u nas swobodnie w naszym biurze.
-- **Południowe pozdrowienie:** Hmm… Połowa dnia jeszcze pozostała. Jak ci idzie?
-- **Wieczorne pozdrowienie:** Choć mogę wydawać się godny politowania, pracując tak późno w noc… nie jest to całkiem niepożądane, bo znaczy, że jest praca do zrobienia. Wiele biur w tym mieście potrafi czekać dniami, nie ujrzawszy ani jednego porządnego kontraktu.
-- **Rozmowa #1:** By przyjąć zlecenie, musimy najpierw spisać i podpisać urzędowy kontrakt. Cóż… nie ma potrzeby, by się krępować. To jedynie prosty układ między dwiema stronami.
-- **Rozmowa #2:** Siostra jest… zajęta w tej chwili jakąś sprawą na zewnątrz. Jeśli masz jej coś przekazać, możesz powiedzieć to mnie. …Prosić o jej dane kontaktowe… może być nierozsądne. Mogę z całą pewnością rzec, że nie jest ona w stanie odpowiednim do prowadzenia dialogu.
-- **Rozmowa #3:** Pytasz o tę broń? Rzeczywiście, to rękodzieło jakiegoś warsztatu. Modyfikacje…? Hmm, po co miałaby być potrzebna modyfikacja? Ja również nie widzę siebie grzebiącym w jej konstrukcji.
-- **Rozmowa po Uptie #1:** Kontrakty od Stowarzyszeń i kontrakty od Skrzydeł niosą zupełnie różne poziomy znaczenia. Zostać skontraktowanym przez Skrzydło to mieć nasze kompetencje uznane. Tym samym kontrakt od R Corp. jest także… rzeczą nadzwyczaj doniosłą.
-- **Rozmowa po Uptie #2:** Choć żywię pewne wątpliwości… rozumiem też, że może to być nadzwyczajna sposobność. Żywię nadzieję, że zdołamy zrealizować ten kontrakt, o ile okażę się wystarczającym wsparciem dla Siostry.
+- **Pozyskanie Tożsamości:** Niestety, zdaje się, że musimy włączyć się w tę sprawę.
+- **Poranne powitanie:** A zatem jest ranek jak każdy inny, jego rytm niezmienny od zawsze. Jeśli masz sprawę dotyczącą kontraktu, proszę, poczuj się u nas swobodnie w naszym biurze.
+- **Popołudniowe powitanie:** Hmm… Połowa dnia jeszcze pozostała. Jak ci idzie?
+- **Wieczorne powitanie:** Choć mogę wydawać się godny politowania, pracując tak późno w noc… nie jest to całkiem niepożądane, bo znaczy, że jest praca do zrobienia. Wiele biur w tym mieście potrafi czekać dniami, nie ujrzawszy ani jednego porządnego kontraktu.
+- **Rozmowa 1:** By przyjąć zlecenie, musimy najpierw spisać i podpisać urzędowy kontrakt. Cóż… nie ma potrzeby, by się krępować. To jedynie prosty układ między dwiema stronami.
+- **Rozmowa 2:** Siostra jest… zajęta w tej chwili jakąś sprawą na zewnątrz. Jeśli masz jej coś przekazać, możesz powiedzieć to mnie. …Prosić o jej dane kontaktowe… może być nierozsądne. Mogę z całą pewnością rzec, że nie jest ona w stanie odpowiednim do prowadzenia dialogu.
+- **Rozmowa 3:** Pytasz o tę broń? Rzeczywiście, to rękodzieło jakiegoś warsztatu. Modyfikacje…? Hmm, po co miałaby być potrzebna modyfikacja? Ja również nie widzę siebie grzebiącym w jej konstrukcji.
+- **Rozmowa po synchronizacji 1:** Kontrakty od Stowarzyszeń i kontrakty od Skrzydeł niosą zupełnie różne poziomy znaczenia. Zostać skontraktowanym przez Skrzydło to mieć nasze kompetencje uznane. Tym samym kontrakt od R Corp. jest także… rzeczą nadzwyczaj doniosłą.
+- **Rozmowa po synchronizacji 2:** Choć żywię pewne wątpliwości… rozumiem też, że może to być nadzwyczajna sposobność. Żywię nadzieję, że zdołamy zrealizować ten kontrakt, o ile okażę się wystarczającym wsparciem dla Siostry.
 - **Bezczynność:** Wykorzystam ten przestój, by skatalogować nasze dokumenty. Wypada nie gnuśnieć… w takich czasach.
-- **Uptie:** Hm. To niemałe zobowiązanie. Postaram się jak najlepiej sprostać twoim oczekiwaniom.
-- **Wysłanie:** Wyjazd, mówisz? Pozwól, że towarzyszyć ci będę.
+- **Synchronizacja:** Hm. To niemałe zobowiązanie. Postaram się jak najlepiej sprostać twoim oczekiwaniom.
+- **Wybór do składu:** Wyjazd, mówisz? Pozwól, że towarzyszyć ci będę.
 - **Wejście na etap:** Niech to będzie dla nas wszystkich pozytywne doświadczenie.
-- **Podgląd w bitwie:** Sytuacja jest dotąd dość… idealna.
+- **Wybór w walce:** Sytuacja jest dotąd dość… idealna.
 - **Rozpoczęcie ataku:** Zachowaj spokój.
-- **Pochwianie wroga:** To sposobność.
-- **Pochwianie:** Ach…
-- **Zabójstwo wroga:** Nie było się czym martwić.
+- **Przełamanie wroga:** To sposobność.
+- **Przełamanie:** Ach…
+- **Pokonanie wroga:** Nie było się czym martwić.
 - **Śmierć:** …Tyleż i oczekiwałem po sobie.
-- **Test zdany:** Zdaje się, że moja gra przyniosła owoc.
-- **Test niezdany:** …Źle oszacowałem ryzyka tej gry.
-- **Okrzyk zwycięstwa:** …Kontrakt zrealizowany. Zbierzmy się, nim dalsze kłopoty nas znajdą.
-- **Spełnienie dodatkowych warunków:** Zakładając, że pozostaniemy stali, kontrakt takiego kalibru nie powinien stanowić dla nas trudności.
-- **Jęk przegranej:** Nafabrykowałem zbyt wiele błędów… Przepraszam. Nie pomogłem ci w niczym.
+- **Udana próba:** Zdaje się, że moja gra przyniosła owoc.
+- **Nieudana próba:** …Źle oszacowałem ryzyka tej gry.
+- **Zwycięstwo:** …Kontrakt zrealizowany. Zbierzmy się, nim dalsze kłopoty nas znajdą.
+- **Zwycięstwo EX CLEAR:** Zakładając, że pozostaniemy stali, kontrakt takiego kalibru nie powinien stanowić dla nas trudności.
+- **Porażka:** Nafabrykowałem zbyt wiele błędów… Przepraszam. Nie pomogłem ci w niczym.
 
 ### 000 W Corp. L3 Agent Oczyszczania — Yi Sang
 
@@ -741,30 +741,30 @@ Moneta 3: [Przy Zabiciu] Zyskuje 5 Bariery Ładunku
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Wolę, by nie przeszkadzano mi podczas porannego dojazdu… Czego chcesz?
-- **Poranne pozdrowienie:** Niewielka to fortuna, że zdołałem o tej porze dnia zapewnić sobie miejsce w drodze do pracy. Może… dziś… wolno mi będzie na chwilę… drzemnąć…
-- **Południowe pozdrowienie:** Ten dzień jest już w połowie… A jednak po dwóch dalszych połówkach dnia wrócę na to samo miejsce, by czynić to samo, niezmienne dzieło. Nie widzę drogi wyzwolenia z tego cyklicznego jarzma.
-- **Wieczorne pozdrowienie:** Gdy miesiąc kończy się księżycową, ciemną nocą, wszystko ginie w mroku i nic przed mną nie jaśnieje. Takie godziny lubię. Myśli znikają w otchłani… gdy świadomość zagarnia sen.
-- **Rozmowa #1:** Nie myślę o niczym szczególnym. Może trafniej rzec: staram się o niczym nie myśleć. Możliwe, że przywłaszczy sobie nieco spokojniejszą noc… gdybym odpłynął w tym stanie.
-- **Rozmowa #2:** Jest ironicznym humorem brać pociąg, by wysprzątać inny pociąg tak… osobliwej natury, nieprawdaż?
-- **Rozmowa #3:** Powierzono mi ostatnio zadanie szkolenia naszych nowych wspólników. Jest to całkiem przyjemne. O wiele bardziej niż sprzątanie pociągów. Może mam talent do nauczania. Albo przynajmniej zainteresowanie.
-- **Rozmowa po Uptie #1:** Przy pracy tej natury nie myślę o niczym szczególnym. Może trafniej rzec— Ach, te słowa padły już niegdyś. Proszę zrozumieć. Pragnę po prostu zebrać się, zanim zostanę złamany.
-- **Rozmowa po Uptie #2:** Moja wspólniczka, której powierzono to samo zadanie kształcenia nowych rekrutów, ma do takiej pracy wstręt. Wolałbym, by przejęła moją część… tamtej pracy. Lecz mało wiary pokładam w tym, że spółka na taką zmianę pozwoli.
+- **Pozyskanie Tożsamości:** Wolę, by nie przeszkadzano mi podczas porannego dojazdu… Czego chcesz?
+- **Poranne powitanie:** Niewielka to fortuna, że zdołałem o tej porze dnia zapewnić sobie miejsce w drodze do pracy. Może… dziś… wolno mi będzie na chwilę… drzemnąć…
+- **Popołudniowe powitanie:** Ten dzień jest już w połowie… A jednak po dwóch dalszych połówkach dnia wrócę na to samo miejsce, by czynić to samo, niezmienne dzieło. Nie widzę drogi wyzwolenia z tego cyklicznego jarzma.
+- **Wieczorne powitanie:** Gdy miesiąc kończy się księżycową, ciemną nocą, wszystko ginie w mroku i nic przed mną nie jaśnieje. Takie godziny lubię. Myśli znikają w otchłani… gdy świadomość zagarnia sen.
+- **Rozmowa 1:** Nie myślę o niczym szczególnym. Może trafniej rzec: staram się o niczym nie myśleć. Możliwe, że przywłaszczy sobie nieco spokojniejszą noc… gdybym odpłynął w tym stanie.
+- **Rozmowa 2:** Jest ironicznym humorem brać pociąg, by wysprzątać inny pociąg tak… osobliwej natury, nieprawdaż?
+- **Rozmowa 3:** Powierzono mi ostatnio zadanie szkolenia naszych nowych wspólników. Jest to całkiem przyjemne. O wiele bardziej niż sprzątanie pociągów. Może mam talent do nauczania. Albo przynajmniej zainteresowanie.
+- **Rozmowa po synchronizacji 1:** Przy pracy tej natury nie myślę o niczym szczególnym. Może trafniej rzec— Ach, te słowa padły już niegdyś. Proszę zrozumieć. Pragnę po prostu zebrać się, zanim zostanę złamany.
+- **Rozmowa po synchronizacji 2:** Moja wspólniczka, której powierzono to samo zadanie kształcenia nowych rekrutów, ma do takiej pracy wstręt. Wolałbym, by przejęła moją część… tamtej pracy. Lecz mało wiary pokładam w tym, że spółka na taką zmianę pozwoli.
 - **Bezczynność:** Haah… Kiedy ten cykl zostanie przerwany?
-- **Uptie:** Sugestyjne, że jestem dość zdolny? …Bardzo dobrze. …Doceniłbym, gdybyś odnotował także moje zdolności nauczycielskie.
-- **Wysłanie:** W drodze do pracy.
+- **Synchronizacja:** Sugestyjne, że jestem dość zdolny? …Bardzo dobrze. …Doceniłbym, gdybyś odnotował także moje zdolności nauczycielskie.
+- **Wybór do składu:** W drodze do pracy.
 - **Wejście na etap:** Rozpoczynam sprzątanie.
-- **Podgląd w bitwie:** Czy jest coś jeszcze?
+- **Wybór w walce:** Czy jest coś jeszcze?
 - **Rozpoczęcie ataku:** …
-- **Pochwianie wroga:** Teraz…
-- **Pochwianie:** Ah…
-- **Zabójstwo wroga:** Możesz odpocząć.
+- **Przełamanie wroga:** Teraz…
+- **Przełamanie:** Ah…
+- **Pokonanie wroga:** Możesz odpocząć.
 - **Śmierć:** Czyż uwolniłem się w końcu… z jarzma?
-- **Test zdany:** Zostało to załatwione.
-- **Test niezdany:** …Nie dało się tego załatwić.
-- **Okrzyk zwycięstwa:** To sprzątanie jest ukończone. Pozwól sobie drzemnąć do następnego zlecenia.
-- **Spełnienie dodatkowych warunków:** Zdaje się, że rozwiązałem także część odpowiedzialności moich wspólników. Czy za te wyniki przysługuje nagroda? Doceniłbym choćby przeniesienie do innej linii pracy.
-- **Jęk przegranej:** …Proszę, rozejrzyj się uważnie. Nie wierzę już, że nadaję się do tej linii pracy. Zweryfikuj swoją ocenę mojej przydatności, jeśli zechcesz…
+- **Udana próba:** Zostało to załatwione.
+- **Nieudana próba:** …Nie dało się tego załatwić.
+- **Zwycięstwo:** To sprzątanie jest ukończone. Pozwól sobie drzemnąć do następnego zlecenia.
+- **Zwycięstwo EX CLEAR:** Zdaje się, że rozwiązałem także część odpowiedzialności moich wspólników. Czy za te wyniki przysługuje nagroda? Doceniłbym choćby przeniesienie do innej linii pracy.
+- **Porażka:** …Proszę, rozejrzyj się uważnie. Nie wierzę już, że nadaję się do tej linii pracy. Zweryfikuj swoją ocenę mojej przydatności, jeśli zechcesz…
 
 ### 00 Pequod Pierwszy Oficer — Yi Sang
 
@@ -864,30 +864,30 @@ Przy trafieniu krytycznym 1 sojusznik z najwyższym [Oddech] nadaje o 2 więcej 
 
 #### Kwestie
 
-- **Pozyskanie Persony:** You may call me Yi Sang. I am the first mate of the Pequod.
-- **Poranne pozdrowienie:** I pray that the waves did not keep you up at night. The Lake remains tranquil today... Perhaps we may be availed a brief moment to savor its sights for once.
-- **Południowe pozdrowienie:** Hm... I grow weary of this diet of desiccated fins. How do you fare?
-- **Wieczorne pozdrowienie:** Do not sail overlong under the night sky. It is common wisdom that such practice invites peril to a journey. Please, do get yourself some rest.
-- **Rozmowa #1:** See, this is the part of a Whale that you must assail. If a singular, powerful strike is difficult to execute, apply multiple strikes to a single point. Then you should be able to perform effectively.
-- **Rozmowa #2:** Deckhands! Cease your loitering and return to your stations! ... Ah, apologies. That may have been quite loud for you. I apologize.
-- **Rozmowa #3:** The life of a sailor is... Quite all right. Once this endeavor is complete, however, I wish to start a café of my own. I have begun dreaming of a leisurely life, free from urgency.
-- **Rozmowa po Uptie #1:** Do not let go of the rope! To release the rope is to release your hold on life! Be wise... yet bold!
-- **Rozmowa po Uptie #2:** Captain Ishmael has not ordered you to your deaths! We must... All of us must kill it and return to where we belong!
+- **Pozyskanie Tożsamości:** You may call me Yi Sang. I am the first mate of the Pequod.
+- **Poranne powitanie:** I pray that the waves did not keep you up at night. The Lake remains tranquil today... Perhaps we may be availed a brief moment to savor its sights for once.
+- **Popołudniowe powitanie:** Hm... I grow weary of this diet of desiccated fins. How do you fare?
+- **Wieczorne powitanie:** Do not sail overlong under the night sky. It is common wisdom that such practice invites peril to a journey. Please, do get yourself some rest.
+- **Rozmowa 1:** See, this is the part of a Whale that you must assail. If a singular, powerful strike is difficult to execute, apply multiple strikes to a single point. Then you should be able to perform effectively.
+- **Rozmowa 2:** Deckhands! Cease your loitering and return to your stations! ... Ah, apologies. That may have been quite loud for you. I apologize.
+- **Rozmowa 3:** The life of a sailor is... Quite all right. Once this endeavor is complete, however, I wish to start a café of my own. I have begun dreaming of a leisurely life, free from urgency.
+- **Rozmowa po synchronizacji 1:** Do not let go of the rope! To release the rope is to release your hold on life! Be wise... yet bold!
+- **Rozmowa po synchronizacji 2:** Captain Ishmael has not ordered you to your deaths! We must... All of us must kill it and return to where we belong!
 - **Bezczynność:** Hm... All is silent, save for the sound of the vessel hewing across the waters. This is also quite pleasant.
-- **Uptie:** Thus I must step up to the occasion, then...! Very well. Wield the harpoon I shall!
-- **Wysłanie:** It appears that I must let go of the helm and join the fray.
+- **Synchronizacja:** Thus I must step up to the occasion, then...! Very well. Wield the harpoon I shall!
+- **Wybór do składu:** It appears that I must let go of the helm and join the fray.
 - **Wejście na etap:** Do not let go of the harpoon.
-- **Podgląd w bitwie:** Is the Captain in danger?
+- **Wybór w walce:** Is the Captain in danger?
 - **Rozpoczęcie ataku:** Please, allow me to demonstrate.
-- **Pochwianie wroga:** Hm! They appear to be quite spent.
-- **Pochwianie:** Haah...
-- **Zabójstwo wroga:** Tsk. There is no oil to be gleaned from this fellow.
+- **Przełamanie wroga:** Hm! They appear to be quite spent.
+- **Przełamanie:** Haah...
+- **Pokonanie wroga:** Tsk. There is no oil to be gleaned from this fellow.
 - **Śmierć:** Ha ha ha... Thus does my... voyage... end...
-- **Test zdany:** This was a trivial endeavor. Even a third mate should have little trouble accomplishing this task.
-- **Test niezdany:** Ahem... I have very seldom set my foot outside the ship... Do understand.
-- **Okrzyk zwycięstwa:** The end of this voyage rises upon the horizon. Let us persevere but for a little longer!
-- **Spełnienie dodatkowych warunków:** We have done it! Not many pirates or Whales shall dare attack this vessel again. Hm hm, this was quite the satisfactory outcome.
-- **Jęk przegranej:** ... Our vessel is far too damaged to continue... Let us anchor and repair. ... Then we shall set sail to the Lake once again.
+- **Udana próba:** This was a trivial endeavor. Even a third mate should have little trouble accomplishing this task.
+- **Nieudana próba:** Ahem... I have very seldom set my foot outside the ship... Do understand.
+- **Zwycięstwo:** The end of this voyage rises upon the horizon. Let us persevere but for a little longer!
+- **Zwycięstwo EX CLEAR:** We have done it! Not many pirates or Whales shall dare attack this vessel again. Hm hm, this was quite the satisfactory outcome.
+- **Porażka:** ... Our vessel is far too damaged to continue... Let us anchor and repair. ... Then we shall set sail to the Lake once again.
 
 ### 00 Południowe Stowarzyszenie Dieci Sekcja 4 — Yi Sang
 
@@ -1009,30 +1009,30 @@ Gdy 1 sojusznik z najwyższą Szybkością odrzuca Umiejętność, zyskuje Tarcz
 
 #### Kwestie
 
-- **Pozyskanie Persony:** I am Yi Sang. Please remain silent, as you find yourself at the temple of knowledge.
-- **Poranne pozdrowienie:** Ah, so the sun has risen... Mmhm. I feel a scintilla of fatigue setting in. I must rest a little...
-- **Południowe pozdrowienie:** You seek sustenance...? Consuming a meal within these premises is prohibited. If you find yourself growing peckish, turn right at that exit over yonder. There, you shall find a cafeteria.
-- **Wieczorne pozdrowienie:** Mm. Indeed, I noticed on my stroll here that the sun had sunk beyond the horizon. Yet, it is said that erudition comes more naturally under the pale moonlight. I suppose I shall read now, then.
-- **Rozmowa #1:** Knowledge must always be amassed to the full capacity. Occasions in which they may have to be burned for strength... arise with nary a forewarning.
-- **Rozmowa #2:** A decem millennium of knowledge is stored here. What better place to delve deep into an unfamiliar subject? If you would allow me to speak in hyperbole... I would like nothing more than to spend an eternity in here.
-- **Rozmowa #3:** This Association also takes in those without places to go. One by one, the number of knowledge-seekers grows. Is it not a boon to all, to have more of those who simply enjoy the act of learning and understanding?
-- **Rozmowa po Uptie #1:** I seem out of place as a member of the Fists, you say? Hm, one may wonder. Yet I maintain that there is a direct correlation—to learn is to write with my hands. To neutralize my enemies is to smite them with my hands. The distinction is paper-thin, indeed.
-- **Rozmowa po Uptie #2:** To use my powers is to burn my amassed knowledge... yet I care not. Are you aware that reviewing is the most engrossing part of the learning process?
+- **Pozyskanie Tożsamości:** I am Yi Sang. Please remain silent, as you find yourself at the temple of knowledge.
+- **Poranne powitanie:** Ah, so the sun has risen... Mmhm. I feel a scintilla of fatigue setting in. I must rest a little...
+- **Popołudniowe powitanie:** You seek sustenance...? Consuming a meal within these premises is prohibited. If you find yourself growing peckish, turn right at that exit over yonder. There, you shall find a cafeteria.
+- **Wieczorne powitanie:** Mm. Indeed, I noticed on my stroll here that the sun had sunk beyond the horizon. Yet, it is said that erudition comes more naturally under the pale moonlight. I suppose I shall read now, then.
+- **Rozmowa 1:** Knowledge must always be amassed to the full capacity. Occasions in which they may have to be burned for strength... arise with nary a forewarning.
+- **Rozmowa 2:** A decem millennium of knowledge is stored here. What better place to delve deep into an unfamiliar subject? If you would allow me to speak in hyperbole... I would like nothing more than to spend an eternity in here.
+- **Rozmowa 3:** This Association also takes in those without places to go. One by one, the number of knowledge-seekers grows. Is it not a boon to all, to have more of those who simply enjoy the act of learning and understanding?
+- **Rozmowa po synchronizacji 1:** I seem out of place as a member of the Fists, you say? Hm, one may wonder. Yet I maintain that there is a direct correlation—to learn is to write with my hands. To neutralize my enemies is to smite them with my hands. The distinction is paper-thin, indeed.
+- **Rozmowa po synchronizacji 2:** To use my powers is to burn my amassed knowledge... yet I care not. Are you aware that reviewing is the most engrossing part of the learning process?
 - **Bezczynność:** Hmm...
-- **Uptie:** Is that so... Then I must not grow complacent with my studies. I shall persevere.
-- **Wysłanie:** Let us take our leave.
+- **Synchronizacja:** Is that so... Then I must not grow complacent with my studies. I shall persevere.
+- **Wybór do składu:** Let us take our leave.
 - **Wejście na etap:** To reach the understanding of knowledge.
-- **Podgląd w bitwie:** Is there aught you would like to ask?
+- **Wybór w walce:** Is there aught you would like to ask?
 - **Rozpoczęcie ataku:** Pain paves the road to understanding!
-- **Pochwianie wroga:** The path to enlightenment is an excruciating one.
-- **Pochwianie:** Ahm...
-- **Zabójstwo wroga:** Let us finish this.
+- **Przełamanie wroga:** The path to enlightenment is an excruciating one.
+- **Przełamanie:** Ahm...
+- **Pokonanie wroga:** Let us finish this.
 - **Śmierć:** I must have forgotten... the knowledge that would have been my salvation from death...
-- **Test zdany:** As I have read in my books.
-- **Test niezdany:** Hm... I must review my materials.
-- **Okrzyk zwycięstwa:** We were victorious. Yet... these new gaps in my knowledge are rather vexing. I must return and review my materials.
-- **Spełnienie dodatkowych warunków:** The hand is mightier than the key. I am certain that I have smote that understanding into them. And... Hm. I do not recall what I had planned to say hereafter.
-- **Jęk przegranej:** You must be disappointed. It appears that my studies were not enough... I must delve deeper in my erudition.
+- **Udana próba:** As I have read in my books.
+- **Nieudana próba:** Hm... I must review my materials.
+- **Zwycięstwo:** We were victorious. Yet... these new gaps in my knowledge are rather vexing. I must return and review my materials.
+- **Zwycięstwo EX CLEAR:** The hand is mightier than the key. I am certain that I have smote that understanding into them. And... Hm. I do not recall what I had planned to say hereafter.
+- **Porażka:** You must be disappointed. It appears that my studies were not enough... I must delve deeper in my erudition.
 
 ### 000 Pointilliści Serdecznego Student — Yi Sang
 
@@ -1178,30 +1178,30 @@ Jeżeli cel ma [Krwawienie], odzyskuje dodatkowe 3 Poczytalności.
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Will you rekindle the inspiration within me anew? If not... then I can't say that I am terribly interested.
-- **Poranne pozdrowienie:** Open not the curtains; I fear that a sudden light of dawn may disturb the density of this dot I have been pouring my focus in.
-- **Południowe pozdrowienie:** Oh, how I wish there was a meal that could be consumed in five seconds. To waste so much time I could have used to create... on something so pointless yet vital at the exact bisection of a full day... How regrettable.
-- **Wieczorne pozdrowienie:** Sleep shall claim me only when it knocks with death as its companion. Understand that cessation of life is, in turn, a complete elimination of any potential to create. Thus every waking moment must be fully devoted to the creation of art.
-- **Rozmowa #1:** Though I am but an apprentice with a single coil of a ring, there is much that requires my attention. The Maestro's assignments to be completed, the civilians' drab 'artwork' to be evaluated...
-- **Rozmowa #2:** Any disgruntlements, you ask...? Mm, I do find it regrettable that my freedom in wielding the brush extends not to critiquing the artistic merit of works created by Docents. Oft am I compelled to compliment their pieces, when no such sentiment could be found in my heart. This is but a very, very miniscule disgruntlement, mind.
-- **Rozmowa #3:** The past deserves very little care. The art and the surrounding insight must always remain in a constant state of transformative improvement; capricious like quicksilver, if you will. Oh, hm... Reinterpreting past works to remake them could prove interesting, indeed.
-- **Rozmowa po Uptie #1:** F. Hm... another F. ... Ah! B+ for you, my friend; your work is like a solitary lotus, blooming its budded beauty in a mud pit of mediocrity.
-- **Rozmowa po Uptie #2:** I find your entire artistic process—from conceptualization to production—quite satisfactory. Please surprise me further with another creation of yours. I shall do my best to complement your work, should aught need touching up.
+- **Pozyskanie Tożsamości:** Will you rekindle the inspiration within me anew? If not... then I can't say that I am terribly interested.
+- **Poranne powitanie:** Open not the curtains; I fear that a sudden light of dawn may disturb the density of this dot I have been pouring my focus in.
+- **Popołudniowe powitanie:** Oh, how I wish there was a meal that could be consumed in five seconds. To waste so much time I could have used to create... on something so pointless yet vital at the exact bisection of a full day... How regrettable.
+- **Wieczorne powitanie:** Sleep shall claim me only when it knocks with death as its companion. Understand that cessation of life is, in turn, a complete elimination of any potential to create. Thus every waking moment must be fully devoted to the creation of art.
+- **Rozmowa 1:** Though I am but an apprentice with a single coil of a ring, there is much that requires my attention. The Maestro's assignments to be completed, the civilians' drab 'artwork' to be evaluated...
+- **Rozmowa 2:** Any disgruntlements, you ask...? Mm, I do find it regrettable that my freedom in wielding the brush extends not to critiquing the artistic merit of works created by Docents. Oft am I compelled to compliment their pieces, when no such sentiment could be found in my heart. This is but a very, very miniscule disgruntlement, mind.
+- **Rozmowa 3:** The past deserves very little care. The art and the surrounding insight must always remain in a constant state of transformative improvement; capricious like quicksilver, if you will. Oh, hm... Reinterpreting past works to remake them could prove interesting, indeed.
+- **Rozmowa po synchronizacji 1:** F. Hm... another F. ... Ah! B+ for you, my friend; your work is like a solitary lotus, blooming its budded beauty in a mud pit of mediocrity.
+- **Rozmowa po synchronizacji 2:** I find your entire artistic process—from conceptualization to production—quite satisfactory. Please surprise me further with another creation of yours. I shall do my best to complement your work, should aught need touching up.
 - **Bezczynność:** Hm. I shall not disturb you as you meditate on your next project. Well do I understand the import of such hours.
-- **Uptie:** Aha, you wished to watch as I evaluated them? Come hither; allow me to guide you to those that are worth viewing.
-- **Wysłanie:** I suppose the ingredients are ready?
+- **Synchronizacja:** Aha, you wished to watch as I evaluated them? Come hither; allow me to guide you to those that are worth viewing.
+- **Wybór do składu:** I suppose the ingredients are ready?
 - **Wejście na etap:** My, this is quite exciting.
-- **Podgląd w bitwie:** Have you aught to say about my work?
+- **Wybór w walce:** Have you aught to say about my work?
 - **Rozpoczęcie ataku:** Quite the pointed critique!
-- **Pochwianie wroga:** Mm, this piece is off-balance.
-- **Pochwianie:** Kngh...
-- **Zabójstwo wroga:** Finally... it is complete.
+- **Przełamanie wroga:** Mm, this piece is off-balance.
+- **Przełamanie:** Kngh...
+- **Pokonanie wroga:** Finally... it is complete.
 - **Śmierć:** To perish in the process of artistic creation... Truly, there is no... death... more ideal...
-- **Test zdany:** That is a passing grade.
-- **Test niezdany:** Mm... that may be a failing grade.
-- **Okrzyk zwycięstwa:** It is... passable. Though I very much wish that I had more opportunity to wield this brush...
-- **Spełnienie dodatkowych warunków:** Quite the artistic tour de force we have produced... Ah, I cannot help but be overcome with anticipation for the Maestro's critique of this piece.
-- **Jęk przegranej:** How dreadful... The ingredients lay broken, and not an ounce of inspiration remains. I have not felt such shame in a long time.
+- **Udana próba:** That is a passing grade.
+- **Nieudana próba:** Mm... that may be a failing grade.
+- **Zwycięstwo:** It is... passable. Though I very much wish that I had more opportunity to wield this brush...
+- **Zwycięstwo EX CLEAR:** Quite the artistic tour de force we have produced... Ah, I cannot help but be overcome with anticipation for the Maestro's critique of this piece.
+- **Porażka:** How dreadful... The ingredients lay broken, and not an ounce of inspiration remains. I have not felt such shame in a long time.
 
 ### 000 Lobotomy E.G.O:: Uroczysty Lament — Yi Sang
 
@@ -1421,30 +1421,30 @@ Gdy sojusznik trafi Umiejętnością, zużywa 2 [Zatonięcie] celu, by nałoży�
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Well do I understand your sentiment on death. Why not lay rest to the impulses in your heart for a moment and converse with me more?
-- **Poranne pozdrowienie:** I apologize for bothering you in such early hours of the morning. I hope I did not wrest you from a dream.
-- **Południowe pozdrowienie:** I did not lunch, for my contemplation upon our earlier conversation consumed most of the noon away. I suppose you had done the same as you mourned for others, and rightly so.
-- **Wieczorne pozdrowienie:** This will be the last management work of the day. You appear rather spent yourself; why not leave behind the bitter ruminations and seek the sweetness of a brief slumber?
-- **Rozmowa #1:** Where do humans go upon the final egress from life? You ask a rather stimulating question. I have once written my reflections on the end of life; perhaps we may have a chance to discuss it later.
-- **Rozmowa #2:** Even as I wrote my thirteen wills, I could not help but believe that no one would mourn me upon the event of my death. It would have been nice to have those who would lament my passing, yet the remembrance of the dead has no place in the hearts of those who live here.
-- **Rozmowa #3:** The barrel of the gun does not fire bullets of butterflies; it is merely that butterflies, both living and dead, bloom from where the gun points.
-- **Rozmowa po Uptie #1:** This coffin, this gift you have given me to shoulder—it carries quite the weight. The butterflies that have nested in me, those that have been once yours, are also not to be fired with a light heart. I fear letting even the lightest wisp of frivolity upon this lament. ... Thus, it is only right that I wreath solemness upon my heart as I pull their triggers.
-- **Rozmowa po Uptie #2:** There is no need for showy, purple prose in expressing condolences. Some say that the mourner shouldering this coffin is the long-awaited savior to all, yet... ... I am but a feather stuck upon a Wing; the worth of my being, otherwise, nil; for I am also fluttering the path to becoming a butterfly that pollinates no more.
+- **Pozyskanie Tożsamości:** Well do I understand your sentiment on death. Why not lay rest to the impulses in your heart for a moment and converse with me more?
+- **Poranne powitanie:** I apologize for bothering you in such early hours of the morning. I hope I did not wrest you from a dream.
+- **Popołudniowe powitanie:** I did not lunch, for my contemplation upon our earlier conversation consumed most of the noon away. I suppose you had done the same as you mourned for others, and rightly so.
+- **Wieczorne powitanie:** This will be the last management work of the day. You appear rather spent yourself; why not leave behind the bitter ruminations and seek the sweetness of a brief slumber?
+- **Rozmowa 1:** Where do humans go upon the final egress from life? You ask a rather stimulating question. I have once written my reflections on the end of life; perhaps we may have a chance to discuss it later.
+- **Rozmowa 2:** Even as I wrote my thirteen wills, I could not help but believe that no one would mourn me upon the event of my death. It would have been nice to have those who would lament my passing, yet the remembrance of the dead has no place in the hearts of those who live here.
+- **Rozmowa 3:** The barrel of the gun does not fire bullets of butterflies; it is merely that butterflies, both living and dead, bloom from where the gun points.
+- **Rozmowa po synchronizacji 1:** This coffin, this gift you have given me to shoulder—it carries quite the weight. The butterflies that have nested in me, those that have been once yours, are also not to be fired with a light heart. I fear letting even the lightest wisp of frivolity upon this lament. ... Thus, it is only right that I wreath solemness upon my heart as I pull their triggers.
+- **Rozmowa po synchronizacji 2:** There is no need for showy, purple prose in expressing condolences. Some say that the mourner shouldering this coffin is the long-awaited savior to all, yet... ... I am but a feather stuck upon a Wing; the worth of my being, otherwise, nil; for I am also fluttering the path to becoming a butterfly that pollinates no more.
 - **Bezczynność:** I intend to shut the speech-hole beyond the window tight if I were to meet my demise. Only then will the butterfly who rests upon me flutter away.
-- **Uptie:** It is a heavy gift that I shoulder; a twain of wayward souls in each of my palms, fingers held ever-closer. Where lies our destination now?
-- **Wysłanie:** Is it management or lamentation?
+- **Synchronizacja:** It is a heavy gift that I shoulder; a twain of wayward souls in each of my palms, fingers held ever-closer. Where lies our destination now?
+- **Wybór do składu:** Is it management or lamentation?
 - **Wejście na etap:** Death urges suppressed; concept sealed.
-- **Podgląd w bitwie:** Idle chatter is ill-advised in mourning.
+- **Wybór w walce:** Idle chatter is ill-advised in mourning.
 - **Rozpoczęcie ataku:** Please, step forth.
-- **Pochwianie wroga:** Go into the night without worry.
-- **Pochwianie:** Mm...
-- **Zabójstwo wroga:** For your remembrance shall be mine as you sleep.
+- **Przełamanie wroga:** Go into the night without worry.
+- **Przełamanie:** Mm...
+- **Pokonanie wroga:** For your remembrance shall be mine as you sleep.
 - **Śmierć:** Could the small wings... of a butterfly have... fluttered away from this... place...?
-- **Test zdany:** Repression work yielded a more preferable result.
-- **Test niezdany:** Attachment work was quite... the incongruent choice.
-- **Okrzyk zwycięstwa:** A willing flower, for those who slumber. May they bloom the butterflies within.
-- **Spełnienie dodatkowych warunków:** One handgun, a congratulation for the departed dead; the other, a lamentation for the life-bound in living stead. Thus yield into solemnity, all; now grieve them nevermore.
-- **Jęk przegranej:** At the heart of a broken mirror, I see the fading butterfly. A wandering butterfly I cannot bloom, yet the duty of lamentation is mine; thus, it is also mine, this melancholy.
+- **Udana próba:** Repression work yielded a more preferable result.
+- **Nieudana próba:** Attachment work was quite... the incongruent choice.
+- **Zwycięstwo:** A willing flower, for those who slumber. May they bloom the butterflies within.
+- **Zwycięstwo EX CLEAR:** One handgun, a congratulation for the departed dead; the other, a lamentation for the life-bound in living stead. Thus yield into solemnity, all; now grieve them nevermore.
+- **Porażka:** At the heart of a broken mirror, I see the fading butterfly. A wandering butterfly I cannot bloom, yet the duty of lamentation is mine; thus, it is also mine, this melancholy.
 
 ### 00 LCE E.G.O:: Latarnia — Yi Sang
 
@@ -1589,30 +1589,30 @@ Po śmierci 1 sojusznika z najniższym obecnym HP zyskuje po 2 zasobów E.G.O dl
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Ah, rest awhile here, dear fellow. ... And now that you are indeed here, will you assist me in organizing this experiment data? Ah! Abscond from here you will not, for there is no escape until this work is complete.
-- **Poranne pozdrowienie:** I have no significant misgivings about working for the department of Enkephalin... yet a small wish I do maintain, that a tiny terrace to enjoy the morning sun may be built.
-- **Południowe pozdrowienie:** I partook in a rather simple lunch today, for I am quite busy with experiments with the news of a new Abnormality's arrival in the containment chamber. To be truthful, any amount of hunger I once had has long been quashed by the stimulation from fresh experimentation subjects...
-- **Wieczorne pozdrowienie:** Indeed, it is said that the former L Corp. Headquarters and Branches oft engaged in late shifts... but the Enkephalin department prides itself on unconditional adherence to the official office closing hour schedules. Ah... yet, the researchers, including myself, remain here still at such late an hour. We are, however, bound not by policy but by our very own passions for experimentation.
-- **Rozmowa #1:** I had not the experience of laboring for the former L Corp., yet I hear that some researchers employed here at LCE were employed there, once. The bizarre tales of their employment are quite... Mm, they certainly do conjure all kinds of peculiar emotions.
-- **Rozmowa #2:** Ah, you would like to know more of this gear? It is the product of our most recent E.G.O extraction efforts. There were some difficulties in the extraction process, given that this Abnormality was not once observed even within the records of former L Corp., but... as it is plain to see, we have yielded a rather promising result.
-- **Rozmowa #3:** The research to resolve the emergence of emotional instability when equipped with an extracted gear is currently underway. Yet... given that I have acquired quite the taste for entrapping the fellow researchers in jokes of practical nature, perhaps this research need not take precedence over the others.
-- **Rozmowa po Uptie #1:** ... Abnormality containment breaches are a rather commonplace occurrence here. It may perhaps be more frequent than it was at the former L Corp., given that the application for Abnormalities here is more for tasks rather than simple energy generation. Distortion subjects, however, may exhibit signs of calming upon engagement in dialogues. Perhaps this is an indicator that they may indeed be reverted to their human forms—no matter how slim the chance may be.
-- **Rozmowa po Uptie #2:** The apparition by the tail-like apparatus of this gear... Indeed, it appears to exhibit the ability to 'lure' the target, regardless of whether it is an Abnormality or a Distortion that they choose. The core lies elsewhere, indubitably... yet, its bewitching form may lead one to the delusion that the apparition is, indeed, the core.
+- **Pozyskanie Tożsamości:** Ah, rest awhile here, dear fellow. ... And now that you are indeed here, will you assist me in organizing this experiment data? Ah! Abscond from here you will not, for there is no escape until this work is complete.
+- **Poranne powitanie:** I have no significant misgivings about working for the department of Enkephalin... yet a small wish I do maintain, that a tiny terrace to enjoy the morning sun may be built.
+- **Popołudniowe powitanie:** I partook in a rather simple lunch today, for I am quite busy with experiments with the news of a new Abnormality's arrival in the containment chamber. To be truthful, any amount of hunger I once had has long been quashed by the stimulation from fresh experimentation subjects...
+- **Wieczorne powitanie:** Indeed, it is said that the former L Corp. Headquarters and Branches oft engaged in late shifts... but the Enkephalin department prides itself on unconditional adherence to the official office closing hour schedules. Ah... yet, the researchers, including myself, remain here still at such late an hour. We are, however, bound not by policy but by our very own passions for experimentation.
+- **Rozmowa 1:** I had not the experience of laboring for the former L Corp., yet I hear that some researchers employed here at LCE were employed there, once. The bizarre tales of their employment are quite... Mm, they certainly do conjure all kinds of peculiar emotions.
+- **Rozmowa 2:** Ah, you would like to know more of this gear? It is the product of our most recent E.G.O extraction efforts. There were some difficulties in the extraction process, given that this Abnormality was not once observed even within the records of former L Corp., but... as it is plain to see, we have yielded a rather promising result.
+- **Rozmowa 3:** The research to resolve the emergence of emotional instability when equipped with an extracted gear is currently underway. Yet... given that I have acquired quite the taste for entrapping the fellow researchers in jokes of practical nature, perhaps this research need not take precedence over the others.
+- **Rozmowa po synchronizacji 1:** ... Abnormality containment breaches are a rather commonplace occurrence here. It may perhaps be more frequent than it was at the former L Corp., given that the application for Abnormalities here is more for tasks rather than simple energy generation. Distortion subjects, however, may exhibit signs of calming upon engagement in dialogues. Perhaps this is an indicator that they may indeed be reverted to their human forms—no matter how slim the chance may be.
+- **Rozmowa po synchronizacji 2:** The apparition by the tail-like apparatus of this gear... Indeed, it appears to exhibit the ability to 'lure' the target, regardless of whether it is an Abnormality or a Distortion that they choose. The core lies elsewhere, indubitably... yet, its bewitching form may lead one to the delusion that the apparition is, indeed, the core.
 - **Bezczynność:** Ah, this chance meeting is quite the fortunate one. Come, take a seat. ... Ah, worry not, for there is no trap waiting for you this time.
-- **Uptie:** Ah, may I ask you to continue this pretense that you are yet to spy my location? The escaped Abnormality will soon find interest in me and approach... and I shall smite it with a single swing of this hammer.
-- **Wysłanie:** Is this a research briefing session, or... has there been a containment breach?
+- **Synchronizacja:** Ah, may I ask you to continue this pretense that you are yet to spy my location? The escaped Abnormality will soon find interest in me and approach... and I shall smite it with a single swing of this hammer.
+- **Wybór do składu:** Is this a research briefing session, or... has there been a containment breach?
 - **Wejście na etap:** A chance to test its merits.
-- **Podgląd w bitwie:** … It would be deeply appreciated if the exclusion category were not to be necessitated here…
+- **Wybór w walce:** … It would be deeply appreciated if the exclusion category were not to be necessitated here…
 - **Rozpoczęcie ataku:** Subject suppressed.
-- **Pochwianie wroga:** Hm. Thus I leave a recording of this weakness.
-- **Pochwianie:** Ngh...
-- **Zabójstwo wroga:** Stłumienie kompletne.
+- **Przełamanie wroga:** Hm. Thus I leave a recording of this weakness.
+- **Przełamanie:** Ngh...
+- **Pokonanie wroga:** Stłumienie kompletne.
 - **Śmierć:** Haah... yet... there is so much of the unknown... in this world... to be learned...
-- **Test zdany:** A clear, crisp vision of a solution appeared before me.
-- **Test niezdany:** Perchance this issue may be set aside as a long-term research goal...?
-- **Okrzyk zwycięstwa:** Thus completed is the suppression. Yet this effort has caused us quite the delay... We are not availed much time until the deadline for this report. ... Ah, ha ha. Perhaps I must cast another lure to my fellow colleagues.
-- **Spełnienie dodatkowych warunków:** Let the records state that this was a resounding success. Exceptional coordination with the equipment, and... Mm, this report must be completed elsewhere, for there isn't much room here to write the full chronicling of the events.
-- **Jęk przegranej:** Worry not. To researchers, failure is like a shadow—one may not exist without it. Thus, all manner of failures are acceptable as long as they are used as building blocks to forge a path to a singular success.
+- **Udana próba:** A clear, crisp vision of a solution appeared before me.
+- **Nieudana próba:** Perchance this issue may be set aside as a long-term research goal...?
+- **Zwycięstwo:** Thus completed is the suppression. Yet this effort has caused us quite the delay... We are not availed much time until the deadline for this report. ... Ah, ha ha. Perhaps I must cast another lure to my fellow colleagues.
+- **Zwycięstwo EX CLEAR:** Let the records state that this was a resounding success. Exceptional coordination with the equipment, and... Mm, this report must be completed elsewhere, for there isn't much room here to write the full chronicling of the events.
+- **Porażka:** Worry not. To researchers, failure is like a shadow—one may not exist without it. Thus, all manner of failures are acceptable as long as they are used as building blocks to forge a path to a singular success.
 
 ### 000 Południowe Stowarzyszenie Liu Sekcja 3 — Yi Sang
 
@@ -1755,30 +1755,30 @@ Na koniec tury 1 sojusznik z najniższą Poczytalnością (poza tą jednostką o
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Such bustle and busyness this place harbors... Haah, why is it that my fellows find it to be of great difficulty to leave me be in my room?
-- **Poranne pozdrowienie:** To walk the streets and find so many pedestrians at such an early hour... quite the busy lives they must lead. Hm... though the blue sky under which I amble is but a facsimile, to behold it after long hours in the archives makes it a rather... unfamiliar activity.
-- **Południowe pozdrowienie:** At noon... I partake in a simple meal and ask how my Association fellows are faring. Yet the flow of their dialogue oft burns too rapidly for me to find the room to utter a word, it is... mm. It is my intent to familiarize myself further.
-- **Wieczorne pozdrowienie:** At night, information obtained from the training grounds should be put to the test. Merely reading the texts is but a poor method by which one may learn the techniques of the Liu.
-- **Rozmowa #1:** Since I made the ascent the third Section, Thrice have I perused the books of the Association's archives. Were I to be granted volumes of other Sections, I may return them there following my perusal, pristine as though they had not once been removed from their rightful... Ahem. Worry not.
-- **Rozmowa #2:** The sword feels quite unfamiliar in my hand, as thus far I have primarily utilized punches(拳) and kicks(脚) as the means of battle. Knifehand(手刀) techniques learned in Section 4 may have been instrumental steps to familiarize oneself with the blade, one thinks.
-- **Rozmowa #3:** Hm... it seems that my dispatch would find me eastward; perhaps this should be an opportune time to learn of their training methods and combat techniques. Ah, please, do not speak of this to my Association fellows. I prefer not to hurt their feelings, be it not my intention or otherwise.
-- **Rozmowa po Uptie #1:** To put a crowd of enemies at bay by setting alight the air with the sword... Much doubt did I have in the abilities of the sword beyond dueling a single enemy; clearly, my thoughts were yet to have matured then.
-- **Rozmowa po Uptie #2:** It would be best to be in the vanguard, should I find myself on a battlefield. There, I shall have opportunities aplenty to make use of the techniques I have learned; I could be of great assistance to those who follow as I set the embers alight.
+- **Pozyskanie Tożsamości:** Such bustle and busyness this place harbors... Haah, why is it that my fellows find it to be of great difficulty to leave me be in my room?
+- **Poranne powitanie:** To walk the streets and find so many pedestrians at such an early hour... quite the busy lives they must lead. Hm... though the blue sky under which I amble is but a facsimile, to behold it after long hours in the archives makes it a rather... unfamiliar activity.
+- **Popołudniowe powitanie:** At noon... I partake in a simple meal and ask how my Association fellows are faring. Yet the flow of their dialogue oft burns too rapidly for me to find the room to utter a word, it is... mm. It is my intent to familiarize myself further.
+- **Wieczorne powitanie:** At night, information obtained from the training grounds should be put to the test. Merely reading the texts is but a poor method by which one may learn the techniques of the Liu.
+- **Rozmowa 1:** Since I made the ascent the third Section, Thrice have I perused the books of the Association's archives. Were I to be granted volumes of other Sections, I may return them there following my perusal, pristine as though they had not once been removed from their rightful... Ahem. Worry not.
+- **Rozmowa 2:** The sword feels quite unfamiliar in my hand, as thus far I have primarily utilized punches(拳) and kicks(脚) as the means of battle. Knifehand(手刀) techniques learned in Section 4 may have been instrumental steps to familiarize oneself with the blade, one thinks.
+- **Rozmowa 3:** Hm... it seems that my dispatch would find me eastward; perhaps this should be an opportune time to learn of their training methods and combat techniques. Ah, please, do not speak of this to my Association fellows. I prefer not to hurt their feelings, be it not my intention or otherwise.
+- **Rozmowa po synchronizacji 1:** To put a crowd of enemies at bay by setting alight the air with the sword... Much doubt did I have in the abilities of the sword beyond dueling a single enemy; clearly, my thoughts were yet to have matured then.
+- **Rozmowa po synchronizacji 2:** It would be best to be in the vanguard, should I find myself on a battlefield. There, I shall have opportunities aplenty to make use of the techniques I have learned; I could be of great assistance to those who follow as I set the embers alight.
 - **Bezczynność:** Hm... so these are the fundamental forms of Liu South Section 3. I wonder what the weapons and forms of other branches have to offer?
-- **Uptie:** It is unpleasant business to have noise compounded with bustle; I shall bring calm and silence to my presence.
-- **Wysłanie:** An opportunity to test my sword.
+- **Synchronizacja:** It is unpleasant business to have noise compounded with bustle; I shall bring calm and silence to my presence.
+- **Wybór do składu:** An opportunity to test my sword.
 - **Wejście na etap:** To forge the flame itself.
-- **Podgląd w bitwie:** Ah, be wary of the embers.
+- **Wybór w walce:** Ah, be wary of the embers.
 - **Rozpoczęcie ataku:** Flamestrike sword.
-- **Pochwianie wroga:** Cremation...
-- **Pochwianie:** Mm...
-- **Zabójstwo wroga:** ... like a blossom.
+- **Przełamanie wroga:** Cremation...
+- **Przełamanie:** Mm...
+- **Pokonanie wroga:** ... like a blossom.
 - **Śmierć:** What a shame it is... that I... must depart this world... with the void of knowledge... so vast...
-- **Test zdany:** Thus reignited was the spark of resolution to this riddle.
-- **Test niezdany:** Mm. This task must not have been of any critical significance...
-- **Okrzyk zwycięstwa:** A manageable task, handled in the most practicable fashion. Yet, it is regrettable that it did not allow for much chance to spark new flames.
-- **Spełnienie dodatkowych warunków:** I regret not, the choice of taking the forefront of the assault; I have burned hotter than I ever have. This blade-form feels more familiar in the hand as well.
-- **Jęk przegranej:** Ah... an overreliance on text over practice, is it? I must expand my trainings. Should such failures continue, I shan't be selected for dispatches to different regions, let alone claim promotion to Section 2...
+- **Udana próba:** Thus reignited was the spark of resolution to this riddle.
+- **Nieudana próba:** Mm. This task must not have been of any critical significance...
+- **Zwycięstwo:** A manageable task, handled in the most practicable fashion. Yet, it is regrettable that it did not allow for much chance to spark new flames.
+- **Zwycięstwo EX CLEAR:** I regret not, the choice of taking the forefront of the assault; I have burned hotter than I ever have. This blade-form feels more familiar in the hand as well.
+- **Porażka:** Ah... an overreliance on text over practice, is it? I must expand my trainings. Should such failures continue, I shan't be selected for dispatches to different regions, let alone claim promotion to Section 2...
 
 ### 000 E.G.O Korp. N:: Mroczny Pocisk — Yi Sang
 
@@ -1973,30 +1973,30 @@ Gdy sojusznik z najniższą Szybkością zaatakował sojusznika, na koniec ataku
 
 #### Kwestie
 
-- **Pozyskanie Persony:** They would point and jeer at the rags splattered with the blood of fellowship. The fools; only I can grasp the highest degree of tragedy upon this earth.
-- **Poranne pozdrowienie:** Rays of the risen sun prickle my skin. I prefer the moon, the light of which is but a reflection softened. Quite the fitting preference for me, who rains fire by striking my comrades, is it not?
-- **Południowe pozdrowienie:** I do not partake in midday meals. Its absence does not affect me much, and the bloodsteeped scent, I must say, makes it rather unsavory.
-- **Wieczorne pozdrowienie:** ... Ah, you've seen me. Pretend you have seen nothing here, and pass on by. The Director has disallowed me from partaking in studies regarding E.G.O; I thought to use the nocturnal umbra to sift through their research material.
-- **Rozmowa #1:** Ahh... you would like to know more of my old wounds? Yet my memories have all but scattered away now, for I have not deigned to recall it in some time. My fellows have, save for one, all turned from— Thus, I have worked with N Corp. to establish this new League of the Nine, for they understand the technology that deserves to harbor my value. ... Is aught odd about this assessment?
-- **Rozmowa #2:** This E.G.O was simply bestowed upon me by the Director, the choice hardly mine. Does your reason truly dictate that I would have readily accepted the manner of occupation that has me shooting my own comrades to fire at our foes? ... It does? Then it must have been... but a Corrosion.
-- **Rozmowa #3:** One needn't lament for those who are dying. Once we discover the... it shall all... in the end. My fellow and I are toiling incessantly for it; thus, even the comrades whom I have pierced shall soon...
-- **Rozmowa po Uptie #1:** Obsidian shards of blood shatter with echoes of glass; the perforating bullet scatters to a thousand pellets to bore into them all. Thus worthy has it become, the sacrifice of my comrades... no, I can scarcely recall if they were comrades of mine at all!
-- **Rozmowa po Uptie #2:** It whispers to me incessantly, the voice of the rifle, or the ragged cloak... that I am to aim not for my enemies, but for those who still remember love. Destroy it, fire, I shall fi— ... Remind me, where was I?
+- **Pozyskanie Tożsamości:** They would point and jeer at the rags splattered with the blood of fellowship. The fools; only I can grasp the highest degree of tragedy upon this earth.
+- **Poranne powitanie:** Rays of the risen sun prickle my skin. I prefer the moon, the light of which is but a reflection softened. Quite the fitting preference for me, who rains fire by striking my comrades, is it not?
+- **Popołudniowe powitanie:** I do not partake in midday meals. Its absence does not affect me much, and the bloodsteeped scent, I must say, makes it rather unsavory.
+- **Wieczorne powitanie:** ... Ah, you've seen me. Pretend you have seen nothing here, and pass on by. The Director has disallowed me from partaking in studies regarding E.G.O; I thought to use the nocturnal umbra to sift through their research material.
+- **Rozmowa 1:** Ahh... you would like to know more of my old wounds? Yet my memories have all but scattered away now, for I have not deigned to recall it in some time. My fellows have, save for one, all turned from— Thus, I have worked with N Corp. to establish this new League of the Nine, for they understand the technology that deserves to harbor my value. ... Is aught odd about this assessment?
+- **Rozmowa 2:** This E.G.O was simply bestowed upon me by the Director, the choice hardly mine. Does your reason truly dictate that I would have readily accepted the manner of occupation that has me shooting my own comrades to fire at our foes? ... It does? Then it must have been... but a Corrosion.
+- **Rozmowa 3:** One needn't lament for those who are dying. Once we discover the... it shall all... in the end. My fellow and I are toiling incessantly for it; thus, even the comrades whom I have pierced shall soon...
+- **Rozmowa po synchronizacji 1:** Obsidian shards of blood shatter with echoes of glass; the perforating bullet scatters to a thousand pellets to bore into them all. Thus worthy has it become, the sacrifice of my comrades... no, I can scarcely recall if they were comrades of mine at all!
+- **Rozmowa po synchronizacji 2:** It whispers to me incessantly, the voice of the rifle, or the ragged cloak... that I am to aim not for my enemies, but for those who still remember love. Destroy it, fire, I shall fi— ... Remind me, where was I?
 - **Bezczynność:** Hold the pendant in sight I may, but I shan't ever peer into it. A fellow of mine has once spoken thusly to me—*too late, too late*...
-- **Uptie:** Are we to embark on a mission? How many shall accompany us? Mm. I ask, for I must count my bullets ere it begins.
-- **Wysłanie:** I am preoccupied.
+- **Synchronizacja:** Are we to embark on a mission? How many shall accompany us? Mm. I ask, for I must count my bullets ere it begins.
+- **Wybór do składu:** I am preoccupied.
 - **Wejście na etap:** They will shiver with frisson.
-- **Podgląd w bitwie:** Heh heh... mm. Forget you heard the laughter. What is your business here?
+- **Wybór w walce:** Heh heh... mm. Forget you heard the laughter. What is your business here?
 - **Rozpoczęcie ataku:** To pierce and scatter.
-- **Pochwianie wroga:** Become a porous thing—
-- **Pochwianie:** ... Oh.
-- **Zabójstwo wroga:** Thus, you sink into a bottomless slumber.
+- **Przełamanie wroga:** Become a porous thing—
+- **Przełamanie:** ... Oh.
+- **Pokonanie wroga:** Thus, you sink into a bottomless slumber.
 - **Śmierć:** The heart that wished to die... has finally found a knife.
-- **Test zdany:** Behold, for it has transpired exactly as I had planned.
-- **Test niezdany:** ... In my defense, this is not my area of expertise.
-- **Okrzyk zwycięstwa:** Hm, the desired purpose has been accomplished; this will suffice. Our return journey should be quite comfortable, given the reduced population of our team. Wouldn't you agree?
-- **Spełnienie dodatkowych warunków:** This taste of salt—ah, blood of my departed comrade must have splattered there. Hmh... so, this is how it tastes.
-- **Jęk przegranej:** Tsk... we must make ourselves scarce with haste. Those who would assist in our extraction have arrived; now, with me!
+- **Udana próba:** Behold, for it has transpired exactly as I had planned.
+- **Nieudana próba:** ... In my defense, this is not my area of expertise.
+- **Zwycięstwo:** Hm, the desired purpose has been accomplished; this will suffice. Our return journey should be quite comfortable, given the reduced population of our team. Wouldn't you agree?
+- **Zwycięstwo EX CLEAR:** This taste of salt—ah, blood of my departed comrade must have splattered there. Hmh... so, this is how it tastes.
+- **Porażka:** Tsk... we must make ourselves scarce with haste. Those who would assist in our extraction have arrived; now, with me!
 
 ### 000 Adept Watahy Heishou - Gałąź Wu — Yi Sang
 
