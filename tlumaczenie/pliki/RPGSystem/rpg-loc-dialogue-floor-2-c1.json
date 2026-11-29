@@ -6,10 +6,22 @@
       "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
       "origin": "ai"
     },
+    "dataList[key=D2001_C1].texts[#0].text": {
+      "pl": "... Wyjawiłeś wszystko. Teraz nie ma ucieczki od słońca.",
+      "kr_sha256": "a0f31adde3246f5908d53072fc8c3a062a78f1593da397468b22f4736f2d0a5f",
+      "en_sha256": "1e69220d03cdfab073b616d40bd0538448f9876375657c817465e3e4187c9c9a",
+      "origin": "ai"
+    },
     "dataList[key=D2001_C1].texts[#1].speaker": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
       "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
+      "origin": "ai"
+    },
+    "dataList[key=D2001_C1].texts[#1].text": {
+      "pl": "I dlatego... ten los musi zostać cofnięty głębiej w przeszłość... W sposób, który nawet tobie umknie.",
+      "kr_sha256": "4110c8450543022d77edb3ec3fb343d4045766ba8cdb73d7896b3b0582b7632f",
+      "en_sha256": "749263e045105452d303209572c496193b0f51f948b1fcdfe4296b65e4de452d",
       "origin": "ai"
     },
     "dataList[key=D2050].texts[#0].speaker": {
@@ -18,10 +30,22 @@
       "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
       "origin": "ai"
     },
+    "dataList[key=D2050].texts[#0].text": {
+      "pl": "Oddam ci to... gdy naprawdę przełamiesz los.",
+      "kr_sha256": "e88b4e84e7af79309a8ace7848be3437b6066b22a8ce7f2d5037e13978a82171",
+      "en_sha256": "ddbcf25eb9b790098dd506786e4b6551cb4c4f775f97a6478fa60fc1971b7d57",
+      "origin": "ai"
+    },
     "dataList[key=D2050].texts[#1].speaker": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
       "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
+      "origin": "ai"
+    },
+    "dataList[key=D2050].texts[#1].text": {
+      "pl": "Wybierz, jak będziesz powtarzać swoje doświadczenie... wobec tego kruszejącego gmachu...",
+      "kr_sha256": "4ca1d870299962992fa7b860bc4075245e64d8a72d748584d46a98e50cfc9316",
+      "en_sha256": "4e93e3657abf822a68792461c89eec861b60b2ea00998e8d5c61594cb3e43b2c",
       "origin": "ai"
     },
     "dataList[key=D2051].texts[#0].speaker": {
@@ -30,10 +54,22 @@
       "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
       "origin": "ai"
     },
+    "dataList[key=D2051].texts[#0].text": {
+      "pl": "Gwóźdź...",
+      "kr_sha256": "bc51b66488b6650756ebb93a31db55b50151dc160378725b8c2cf396be51dfee",
+      "en_sha256": "7251ceeef5d47a63c845f930c53ebc81ebef0e70d18c95027c53377e54b1f9e0",
+      "origin": "ai"
+    },
     "dataList[key=D2051].texts[#1].speaker": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
       "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
+      "origin": "ai"
+    },
+    "dataList[key=D2051].texts[#1].text": {
+      "pl": "By wbić go w pęknięcia... i spiąć kawały razem...",
+      "kr_sha256": "b369d2eee2df39a95f221e2d814338a01e36183ec8939c308db694a0fe9a3ca6",
+      "en_sha256": "0b782336c2dce8ba82181ebd3444c1a0822557d45a4efc9d04856b4199631a6e",
       "origin": "ai"
     },
     "dataList[key=D2051].texts[#2].speaker": {
@@ -42,10 +78,22 @@
       "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
       "origin": "ai"
     },
+    "dataList[key=D2051].texts[#2].text": {
+      "pl": "By umocować... te, co się chwieją...",
+      "kr_sha256": "53ca0d5a2f4d6d3f61f8a480b1a0a1398908df4a3ec3615c6ffedbf9e1dd3bca",
+      "en_sha256": "beced4aebab2f78c9dfa6a2dbfa618dac07f714401bca54f0674d98727a5434c",
+      "origin": "ai"
+    },
     "dataList[key=D2051].texts[#3].speaker": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
       "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
+      "origin": "ai"
+    },
+    "dataList[key=D2051].texts[#3].text": {
+      "pl": "Więc to jest... droga niesienia wsparcia... temu, co upada...",
+      "kr_sha256": "d2482d026397149ddda585994f6f78bc5d20d247168c4c25a7513a180e529d2e",
+      "en_sha256": "baa726b38bd434f713c7d3882dbb9c5e65cd012830403b34f3ee0c6da1d8d5e1",
       "origin": "ai"
     },
     "dataList[key=D2052].texts[#0].speaker": {
@@ -54,10 +102,22 @@
       "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
       "origin": "ai"
     },
+    "dataList[key=D2052].texts[#0].text": {
+      "pl": "Młot...",
+      "kr_sha256": "8a4e53c09638bd248e2e1be084cefdcad2197c8de2beb744ad6d80a57fd78f80",
+      "en_sha256": "ed6a277af24e8871a3830082b1c77828f834c9780aa3dfac7d6fee7814f4a4d2",
+      "origin": "ai"
+    },
     "dataList[key=D2052].texts[#1].speaker": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
       "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
+      "origin": "ai"
+    },
+    "dataList[key=D2052].texts[#1].text": {
+      "pl": "By własnymi rękami kruszyć... to, co wiek przywiódł do ruiny...",
+      "kr_sha256": "553a87608505a36058736369d6db3484e68239e7461ea6b7f448edd50ebf116e",
+      "en_sha256": "6ed0a0b8e86eb9458f6f1dfb98e122b17a9c5fa438d737cf7b12cf3371bf0642",
       "origin": "ai"
     },
     "dataList[key=D2052].texts[#2].speaker": {
@@ -66,10 +126,22 @@
       "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
       "origin": "ai"
     },
+    "dataList[key=D2052].texts[#2].text": {
+      "pl": "A na jego miejscu, coś nowego...",
+      "kr_sha256": "e76038602d44bb238455bb564ff2570b39896c781f50e553496b8cbb1d4dbe69",
+      "en_sha256": "ca6b43123218db08245eb7f5a40ffe7a824a2f91040e35ba6a6ebc5d1165bf1b",
+      "origin": "ai"
+    },
     "dataList[key=D2052].texts[#3].speaker": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
       "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
+      "origin": "ai"
+    },
+    "dataList[key=D2052].texts[#3].text": {
+      "pl": "Nie opierać się upadkowi... lecz przyśpieszać go...",
+      "kr_sha256": "c00c6fef21c252db60ea60aa4e3312dcc10171e2f4da7299cabc2321241fe73f",
+      "en_sha256": "4cb9a222d301419c0dd8b69f7fffd633f9aa5b15a3f36ba43fbc46af790a9f8b",
       "origin": "ai"
     },
     "dataList[key=D2052].texts[#4].speaker": {
@@ -78,16 +150,34 @@
       "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
       "origin": "ai"
     },
+    "dataList[key=D2052].texts[#4].text": {
+      "pl": "Nowy głos... na ruinach...",
+      "kr_sha256": "fd2e55e7b9be64f46ae734dca1505c8a815197406b2f16052d299987b85d7cc6",
+      "en_sha256": "ab58c07180b106e71dc8b0f71c74c13c2d1c409bc3a5745613ffcb9bb9cb12b1",
+      "origin": "ai"
+    },
     "dataList[key=D2053].texts[#0].speaker": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
       "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
       "origin": "ai"
     },
+    "dataList[key=D2053].texts[#0].text": {
+      "pl": "Pozwól... że wyślę cię tam ponownie...",
+      "kr_sha256": "9b3837f3ed3c8661c2f3788676dc68bac29cf7d756c08afcaae5f1fe1110b518",
+      "en_sha256": "f98d61f6150b20b28d879fcd81498b6b752deea75c53c6444a60bc0925005132",
+      "origin": "ai"
+    },
     "dataList[key=D2054].texts[#0].speaker": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
       "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
+      "origin": "ai"
+    },
+    "dataList[key=D2054].texts[#0].text": {
+      "pl": "Pozwól... że wyślę cię tam ponownie...",
+      "kr_sha256": "9b3837f3ed3c8661c2f3788676dc68bac29cf7d756c08afcaae5f1fe1110b518",
+      "en_sha256": "f98d61f6150b20b28d879fcd81498b6b752deea75c53c6444a60bc0925005132",
       "origin": "ai"
     }
   }

@@ -888,6 +888,12 @@
       "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
       "origin": "ai"
     },
+    "dataList[key=D-1203K].texts[#2].text": {
+      "pl": "... Ale czemu?",
+      "kr_sha256": "45d767cb1bbde396a88d7f4802fadf0648df87b2b0faa7a9578c33519fad25bc",
+      "en_sha256": "ee74ac6630ad6c5376abfd203e5ca0e57d866c37d00c728b6c1e2d16184ff61d",
+      "origin": "ai"
+    },
     "dataList[key=D-1203L].texts[#0].speaker": {
       "pl": "Sous Chef",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",

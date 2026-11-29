@@ -54,10 +54,22 @@
       "en_sha256": "b4288136ae4f99411e7e77d3c59dba9f54b6bc2484089c42c64041ce89ed6200",
       "origin": "ai"
     },
+    "dataList[key=D2002].texts[#13].text": {
+      "pl": "Swoją drogą... Hm, zdaje się, że wasze Poziomy Prestiżu są zbyt niskie, by wpuścić was do Luxury Hall, drodzy klienci. Prosimy zrozumieć: Luxury Hall to najbardziej ekskluzywny lokal na każdym piętrze. Naturalnie, jego klientela musi być rygorystycznie weryfikowana i kuratorowana. To znaczy, nie byle przeciętniak ma prawo wtrącać się na jego teren.",
+      "kr_sha256": "f42128aab9de640c278aae624552c6232c410e200309d3faaffb792cf9172cf6",
+      "en_sha256": "3096e92a003411fbf4632ef3245ece82ec7a7e506aed68eadb6e2709895ee472",
+      "origin": "ai"
+    },
     "dataList[key=D2002].texts[#14].speaker": {
       "pl": "Heathcliff",
       "kr_sha256": "bd7df81561966c0094b4e699fc9be526cbe1f5d1b0683ad4839658d69bf572ae",
       "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec",
+      "origin": "ai"
+    },
+    "dataList[key=D2002].texts[#14].text": {
+      "pl": "Czort wziął Poziom Prestiżu? To nie wpuścicie nas do środka?",
+      "kr_sha256": "700a98ac827f256e5e0360068b49f929de715ecef23160eef572aa523e5e4dd4",
+      "en_sha256": "2a30fff92a5f42e952ae0249daf057bf39ced7af9b898ab2d161b1b2bac64c45",
       "origin": "ai"
     },
     "dataList[key=D2002].texts[#15].speaker": {
@@ -66,10 +78,22 @@
       "en_sha256": "b4288136ae4f99411e7e77d3c59dba9f54b6bc2484089c42c64041ce89ed6200",
       "origin": "ai"
     },
+    "dataList[key=D2002].texts[#15].text": {
+      "pl": "Nie. Obawiam się, że Luxury Hall... to nie ten rodzaj lokalu, który musiałby nachalnie wciskać swój towar klienteli.",
+      "kr_sha256": "ea2f8566e9e42466fcd259cf70ad68146b3dad737e4a3ebe2e5ccaf0e1d6f377",
+      "en_sha256": "3b830980db7772abd9fafcab5ba951a839d1a1a440a38d2995c5df535ce179b7",
+      "origin": "ai"
+    },
     "dataList[key=D2002].texts[#16].speaker": {
       "pl": "Dyrektor Marki",
       "kr_sha256": "7b985b807ef640d50304fd2ea895a402bf29ec9ede0ad7ac8f05bdca9616b2e9",
       "en_sha256": "b4288136ae4f99411e7e77d3c59dba9f54b6bc2484089c42c64041ce89ed6200",
+      "origin": "ai"
+    },
+    "dataList[key=D2002].texts[#16].text": {
+      "pl": "Niedługo remonty zostaną ukończone, wynosząc Luxury Hall ponad nawet jego złote dni od wielkiego otwarcia. Prosimy wrócić po podniesieniu poziomów, jeśli chcielibyście być świadkami wspaniałego widowiska, które nadejdzie.",
+      "kr_sha256": "58c968cec4dae3351747b443124c2ff88d0262814043ae6a7a0db08e2b4fcb4b",
+      "en_sha256": "dde8b286f38ad7eaf9f75fe20c98e0b3fcb64b7930feb6f7ddad370292c8d9a9",
       "origin": "ai"
     },
     "dataList[key=D2002].texts[#17].speaker": {
@@ -1138,6 +1162,18 @@
       "pl": "Strażnik Le Noir",
       "kr_sha256": "d43dc85157b54de7d266d6ccdcf025e44ecf9c321e21dbaee52799cf326b1678",
       "en_sha256": "d4e693387197ba652908b1962a6700781d3b3ce5144abd1a90ea833383c9b9aa",
+      "origin": "ai"
+    },
+    "dataList[key=D2902].texts[#0].text": {
+      "pl": "Zwłoki Rouge. Ostrzowe ramiona zostały wszelkie połamane, pozostawiając ciało rozciągnięte na podłodze.",
+      "kr_sha256": "c24b58c7b0097af64611f39c35e4c40176f0765239fab75ae5cdaa1f2ca65abe",
+      "en_sha256": "b79dfd327f530a707e03c23df7f8303d1f2d32f4580962d4a87e09bb4a1fe0ec",
+      "origin": "ai"
+    },
+    "dataList[key=D2904].texts[#0].text": {
+      "pl": "Zwłoki Rouge. Całe ciało zmiażdżono ciężkim młotem, okaleczone poza rozpoznanie.",
+      "kr_sha256": "460fd2520cfa70d895e85709902e73473e2fb25b11e411b6170b20375bd5a63f",
+      "en_sha256": "568062d458a9e5bede47f6aa0c971ca0fae1577fcfe23eb88d632ec9736055bb",
       "origin": "ai"
     },
     "dataList[key=D2905].texts[#0].text": {

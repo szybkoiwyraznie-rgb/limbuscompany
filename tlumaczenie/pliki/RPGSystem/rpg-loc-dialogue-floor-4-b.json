@@ -774,6 +774,12 @@
       "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
       "origin": "ai"
     },
+    "dataList[key=D40230].texts[#2].text": {
+      "pl": "... Ale czemu?",
+      "kr_sha256": "45d767cb1bbde396a88d7f4802fadf0648df87b2b0faa7a9578c33519fad25bc",
+      "en_sha256": "ee74ac6630ad6c5376abfd203e5ca0e57d866c37d00c728b6c1e2d16184ff61d",
+      "origin": "ai"
+    },
     "dataList[key=D40231B].texts[#0].speaker": {
       "pl": "Pwie",
       "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
