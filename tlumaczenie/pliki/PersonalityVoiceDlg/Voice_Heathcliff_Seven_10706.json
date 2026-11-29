@@ -1,0 +1,292 @@
+{
+  "entries": {
+    "dataList[id=battle_break_10706_1].desc": {
+      "pl": "Pochwianie",
+      "kr_sha256": "57c03eb3b22827fc94b4ea151406cf6f2d4105dd24a17c92899c99c274d79691",
+      "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6",
+      "origin": "ai"
+    },
+    "dataList[id=battle_break_10706_1].dlg": {
+      "pl": "Kah...",
+      "kr_sha256": "838384a0d1b765f8ed31a4172fd6fb547fcbd1b44e805df3957de939ef8f06a1",
+      "en_sha256": "1a680a10403241f510b583552b0d73b44e58973cc1d8a95c312ea63270b5da7a",
+      "origin": "ai"
+    },
+    "dataList[id=battle_clear_10706_1].desc": {
+      "pl": "Okrzyk zwycięstwa",
+      "kr_sha256": "20c307a80057a5550d4707dd81fc5d3468fd507534ae688f005a956eb34a933e",
+      "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895",
+      "origin": "ai"
+    },
+    "dataList[id=battle_clear_10706_1].dlg": {
+      "pl": "Trafiłem w dziesiątkę na końcu, prawda? Nie jestem głupkiem, żebyś wiedział!",
+      "kr_sha256": "dda9ae574154c42675f3ac3b5b26ed01af9593b8e16a4b4f016294514bb31c18",
+      "en_sha256": "c98a783c0b71500819b3c2f6296464e17a95db3faa5f3391249ecf8ff98b9902",
+      "origin": "ai"
+    },
+    "dataList[id=battle_clear_ex_10706_1].desc": {
+      "pl": "Spełnienie dodatkowych warunków",
+      "kr_sha256": "1f31fef088d17c1a0f051c393c8d3c1e429c5c79f155b50a782d7b52e94b8e75",
+      "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a",
+      "origin": "ai"
+    },
+    "dataList[id=battle_clear_ex_10706_1].dlg": {
+      "pl": "I to jest tyle, ile zaniesie mnie moja intuicja. Nie mylę się znowu... prawda?",
+      "kr_sha256": "eb6ac6fa72f463cd30c16959e31a334538fcaa93a84f670afdebaee573339aac",
+      "en_sha256": "12b33cc7bee59bf7d142bf4f1c6c651111bcb54358d5936801607ca19891aed4",
+      "origin": "ai"
+    },
+    "dataList[id=battle_dead_10706_1].desc": {
+      "pl": "Śmierć",
+      "kr_sha256": "c4b7f5fc57477123230170a9edf8d874547315d114e53166753366ecdbcc963a",
+      "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3",
+      "origin": "ai"
+    },
+    "dataList[id=battle_dead_10706_1].dlg": {
+      "pl": "Ah... To... dziwne. To odstępuje... od wzorców.",
+      "kr_sha256": "6b65d31c41291c1cf8417b0cdbc22ae80220c172055e074e36b0a172e884e3c5",
+      "en_sha256": "95b532264ecfa1c7c2222bfd36040126892ebe933770d3578296923d16d5832e",
+      "origin": "ai"
+    },
+    "dataList[id=battle_defeat_10706_1].desc": {
+      "pl": "Jęk przegranej",
+      "kr_sha256": "448c75d266c787bab94bce60c9c5028fc5b71b8d644e8dc4dcc89ee47bc1713c",
+      "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528",
+      "origin": "ai"
+    },
+    "dataList[id=battle_defeat_10706_1].dlg": {
+      "pl": "Psiakrew, nie spodziewałem się, że sprawy pójdą na opak w zarządzaniu pokontraktowym... To wcale nie tak, jak myślałem, że pójdzie.",
+      "kr_sha256": "2d03b345d03758ef2c89bcdce862b515f0fb92f9c5835f1155ef173782fdcc94",
+      "en_sha256": "24cbc6e3ee9d4ac531066b87fc5ac1ab3d36e636ba4d0cbe7133197a3249073f",
+      "origin": "ai"
+    },
+    "dataList[id=battle_endcommand_10706_1].desc": {
+      "pl": "Rozpoczęcie ataku",
+      "kr_sha256": "eb0ffe059790105b7a001a82e5606a91e94fbff97cb64c8b0ca6493fa8428abc",
+      "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce",
+      "origin": "ai"
+    },
+    "dataList[id=battle_endcommand_10706_1].dlg": {
+      "pl": "To ty?!",
+      "kr_sha256": "c165f172e6f541b21402d07031c9e3913e0aacd26b370cec057ddc3fc3ee7ea0",
+      "en_sha256": "a11c1f3c8a938706288b2dabc550c9b96217d197aa2dcf5325dbd2955982025a",
+      "origin": "ai"
+    },
+    "dataList[id=battle_enemy_break_10706_1].desc": {
+      "pl": "Pochwianie wroga",
+      "kr_sha256": "4781a6f9e1398e1d25ece64efa5171bef0e889a049249ea6a12df6a69afb2bc6",
+      "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0",
+      "origin": "ai"
+    },
+    "dataList[id=battle_enemy_break_10706_1].dlg": {
+      "pl": "Chwiejesz się, co?",
+      "kr_sha256": "25aa56ccbeaf0f30a27da0d26f515c1364ee78ae15814755eb1a89ea51aacad7",
+      "en_sha256": "54cbad9e914913586425ebe250cbeef40866b5a4e88867fea9b15056a3b16248",
+      "origin": "ai"
+    },
+    "dataList[id=battle_kill_10706_1].desc": {
+      "pl": "Zabójstwo wroga",
+      "kr_sha256": "7b00596d99f85d1ce99e6a57bfef700b3ac1a3ade7f65c244aef8129af118d0d",
+      "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2",
+      "origin": "ai"
+    },
+    "dataList[id=battle_kill_10706_1].dlg": {
+      "pl": "No dobrze, ten jest załatwiony.",
+      "kr_sha256": "c22076eec1dd2a8ac0399f0a36c4cbb575859102363167d8cfacc01eaa54fdd0",
+      "en_sha256": "6f40b41bb53db33c8c2bd97637c2ce484db88573ecc32d497a4c5cecfa03644f",
+      "origin": "ai"
+    },
+    "dataList[id=battle_select_10706_1].desc": {
+      "pl": "Podgląd w bitwie",
+      "kr_sha256": "818ffb6b332d483706365009db95e8ee8b377d74ba8bfcec69b36dfaddea0cd0",
+      "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b",
+      "origin": "ai"
+    },
+    "dataList[id=battle_select_10706_1].dlg": {
+      "pl": "Hm? Co. To nie on? Niemożliwe.",
+      "kr_sha256": "4bb4d385352249122888bd4e2d68cf3d1fa3111583183accecf1be9555fb19d6",
+      "en_sha256": "313523123735a888998f666f91b3029935a317742cb7f791cb5578ad0046c74f",
+      "origin": "ai"
+    },
+    "dataList[id=battleentry_10706_1].desc": {
+      "pl": "Wejście na etap",
+      "kr_sha256": "313416dc1509fceb95fd454e99c5c056b66e5a5902991d20776d35dd44e700b6",
+      "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206",
+      "origin": "ai"
+    },
+    "dataList[id=battleentry_10706_1].dlg": {
+      "pl": "Chodźmy rozwiązać tę sprawę, co?",
+      "kr_sha256": "eff073e894197de66ded912a9351a35b24995d815b7656172c75a9e5e63945df",
+      "en_sha256": "07b8fa2d279c2266e1e0f34272607f830140d0daf2b1ced5c6611d45dbb38fda",
+      "origin": "ai"
+    },
+    "dataList[id=choice_fail_n_10706_1].desc": {
+      "pl": "Test niezdany",
+      "kr_sha256": "f62b2c06efd76fc326a8f9c186a6c15ed390ffa7fc362aa69e14aff192b78726",
+      "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443",
+      "origin": "ai"
+    },
+    "dataList[id=choice_fail_n_10706_1].dlg": {
+      "pl": "Nie to? Niemożliwe. Ale moje przeczucie...",
+      "kr_sha256": "81f5f1d42dd6f9da30c8bd95135e5a58c5ed943d43f134f1e82c7069613c2d74",
+      "en_sha256": "fe4f513f74114418cc3509ce8fd36a867ae90b4907b023a609552c06abccba4f",
+      "origin": "ai"
+    },
+    "dataList[id=choice_success_p_10706_2].desc": {
+      "pl": "Test zdany",
+      "kr_sha256": "0ade29d5b5c40ee1c13221fe8bbec6295a3e8025739b53515f6c1268acb5fb6c",
+      "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302",
+      "origin": "ai"
+    },
+    "dataList[id=choice_success_p_10706_2].dlg": {
+      "pl": "Hmph, wiedziałem.",
+      "kr_sha256": "786d608a02946a705a6fa721bd0a53d2c3252e3e137d6534b3528e70a3fb58a7",
+      "en_sha256": "b2d8e9bf94ffcd3e624297f456299c373dfa369f55f817a10547241cbbf9da87",
+      "origin": "ai"
+    },
+    "dataList[id=formation_10706_1].desc": {
+      "pl": "Wysłanie",
+      "kr_sha256": "5a395c8fe5a087078de6dc0d515363f6894fac8808305c43e1845dd9f0d0a5d4",
+      "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186",
+      "origin": "ai"
+    },
+    "dataList[id=formation_10706_1].dlg": {
+      "pl": "Zarządzanie pokontraktowe, tak?",
+      "kr_sha256": "cd5b05b6a0216745f93670f111b5c29eb72fa90f3463f336b0f72f27998524d2",
+      "en_sha256": "691270e2adce7b11459d94de5740f217e731b877d87772d251339cfeb3755058",
+      "origin": "ai"
+    },
+    "dataList[id=gacksung_10706_1].desc": {
+      "pl": "Uptie",
+      "kr_sha256": "3f2f3c5aa1f4ddc364e3a26066717df29775612ebcdb3974c40d03d0d16e5359",
+      "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34",
+      "origin": "ai"
+    },
+    "dataList[id=gacksung_10706_1].dlg": {
+      "pl": "Ah. Aha. Zanieś tę myśl. Zaczynam łączyć kropki. ...Ahh, więc tak to się stało... Dobrze. Pogadamy później. Aha, dzięki.",
+      "kr_sha256": "c2feef812c257767592fcddeb0565442e5c28bdb57c9a387db35a9aeebff6619",
+      "en_sha256": "56fd5bd11711accf43c94289ce5a9e031a4b423b837c73b3cbd5cc31e00acdd7",
+      "origin": "ai"
+    },
+    "dataList[id=get_10706_1].desc": {
+      "pl": "Pozyskanie Persony",
+      "kr_sha256": "a664801656f02f3046a898b93d1fa5f25b2a564d3d9dcb540a0364ce700e12f8",
+      "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b",
+      "origin": "ai"
+    },
+    "dataList[id=get_10706_1].dlg": {
+      "pl": "Wszystkie poszlaki wskazują na wniosek, że ta sprawa była… Agh, psiakrew, prawie miałem! Chwila.",
+      "kr_sha256": "b2f57d0450eec23d576a8c962458f182ab5a492473bc10362eec938adc379dc3",
+      "en_sha256": "317394cca7b6f2e6be63ad4941523f4cac611f43f74c956881edc25cd48c0400",
+      "origin": "ai"
+    },
+    "dataList[id=lobby_morning_10706_1].desc": {
+      "pl": "Poranne pozdrowienie",
+      "kr_sha256": "e1c8e90e229e8808de60f2fbac62ba68ef8eea8faf94d1bd81ab29444a922f00",
+      "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4",
+      "origin": "ai"
+    },
+    "dataList[id=lobby_morning_10706_1].dlg": {
+      "pl": "Nie przeszkadzaj mi dziś rano. Staram się pojąć tę sprawę, a nie pragnę żadnych zakłóceń.",
+      "kr_sha256": "af8b380544cec87c5b37871953339763a487bdcc2c5a5e3222d863146d3f5f3b",
+      "en_sha256": "014b25a822aa24bc0c75c9300580034ddc96aa8882a630bdaddf1093a7114d4b",
+      "origin": "ai"
+    },
+    "dataList[id=lobby_night_10706_1].desc": {
+      "pl": "Wieczorne pozdrowienie",
+      "kr_sha256": "549f8a0d2fc9a16309b030899a2c8624dea9c87cf93b22d65741f52ee762a4ed",
+      "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982",
+      "origin": "ai"
+    },
+    "dataList[id=lobby_night_10706_1].dlg": {
+      "pl": "Nie jestem tu, bo chcę tu być. Po prostu... Nie mogę mrugnąć okiem, zanim ta sprawa zostanie zakończona. Inaczej będzie mnie gryźć z tyłu głowy całą noc.",
+      "kr_sha256": "06f833c6c4f65da79136ed8dfb26f727d5d96d70da06fc2aaf4345902a558c0b",
+      "en_sha256": "cc497c582e4eab991a38ed049ad22873c5a40e23d7af50bef1a66b1dbfa1f634",
+      "origin": "ai"
+    },
+    "dataList[id=lobby_noon_10706_1].desc": {
+      "pl": "Południowe pozdrowienie",
+      "kr_sha256": "056f9cbb94b07e7823915898df5aedcb1cba6277bd13ee52c6664b16b03d885c",
+      "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d",
+      "origin": "ai"
+    },
+    "dataList[id=lobby_noon_10706_1].dlg": {
+      "pl": "Herbata...? No, południe, więc nie odmówiłbym filiżanki, ale... Haah, trochę niezręcznie tam iść w tej chwili. Mam wieczne zaległości z wnioskiem tej sprawy, a nie chcę, by bufetowa gnała na mnie spojrzenia nad ladą.",
+      "kr_sha256": "9960880ac86082eec36a6765e8195b50db76d7747d36b6ab686b61de1a944600",
+      "en_sha256": "bfc73c1c8db43637b53f05497dddfffceb098044d230b05a14aa85a68dbfd51b",
+      "origin": "ai"
+    },
+    "dataList[id=neglect_10706_1].desc": {
+      "pl": "Bezczynność",
+      "kr_sha256": "13fdf5681a9bcb1d50a66cf1114f60887b1fa41f77dfde584ffb4551a5169f26",
+      "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd",
+      "origin": "ai"
+    },
+    "dataList[id=neglect_10706_1].dlg": {
+      "pl": "Czyli... tak to wygl— Haah, no proszę spojrzeć.",
+      "kr_sha256": "845dddda067bf9c7a862a43b248e6f9f570294c06f60a5ca2954269731e08484",
+      "en_sha256": "9fdf43a4bd9b9b0ee583311a4056c86dcbf393b8a7e9aaa24fabbf341b8e6735",
+      "origin": "ai"
+    },
+    "dataList[id=smalltalk_10706_1].desc": {
+      "pl": "Rozmowa #1",
+      "kr_sha256": "43da8f2faf5af065a534f87945d13e2671f10c1f1b86cbf5539f9d5668181a0f",
+      "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1",
+      "origin": "ai"
+    },
+    "dataList[id=smalltalk_10706_1].dlg": {
+      "pl": "Nie nazywaj mnie profilerem ani innym wielkim tytułem. Nie robię nic wspaniałego... Po prostu snuję domysły na bazie śmieci znalezionych tu i tam.",
+      "kr_sha256": "ac9f4c77b8e035a1f3c95b66689a3d9a3596a6bce1821a87b98f68e800754623",
+      "en_sha256": "b5099755aec6a7dfb8dc80a07c6b6fbd246cfb6cc050e7d76d4b5c117c370ba9",
+      "origin": "ai"
+    },
+    "dataList[id=smalltalk_10706_2].desc": {
+      "pl": "Rozmowa #2",
+      "kr_sha256": "ae22d4fc09a33be838e1721a7aa26d5dbd2dd2aab86575413ab771d478069747",
+      "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d",
+      "origin": "ai"
+    },
+    "dataList[id=smalltalk_10706_2].dlg": {
+      "pl": "Haah... Nie twierdzę, że jestem całkiem pewny, ale popatrz na jego akta. Uważam, że ten palant ma już celę na plecach. Uh, czy ja właśnie—nie, nie. Nie nazwałem naszego klienta 'tym palantem'. Zamknij się, nie nazwałem.",
+      "kr_sha256": "a48da332b65d2581a07f5f18f51051fbb14a4d79172822cb825a4ad11152e3f0",
+      "en_sha256": "3d910714034eaeb1f925f13e440e3195259a04807170c789e340a91ecfe741dd",
+      "origin": "ai"
+    },
+    "dataList[id=smalltalk_10706_3].desc": {
+      "pl": "Rozmowa #3",
+      "kr_sha256": "65e016ef58165be68acb39554fb899828842c8c1029509638e067da9d0efde1f",
+      "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647",
+      "origin": "ai"
+    },
+    "dataList[id=smalltalk_10706_3].dlg": {
+      "pl": "Cz. Wiesz, co jest trudniejsze niż wyciąganie wniosków o sprawie? Pisanie sprawozdania uzupełniającego. Gdyby tylko jakiś gość mógł uporządkować moje myśli w zgrabne sprawozdanie, podczas gdy je narruję.",
+      "kr_sha256": "92922ebce237634ccaa071d5017d2d29967fe44b99aad6542099f1e279efa8a4",
+      "en_sha256": "3972c239062730e1e7a3c1858e311c938c2c41ad3c546fd9151f06fadaeecfeb",
+      "origin": "ai"
+    },
+    "dataList[id=smalltalk_10706_4].desc": {
+      "pl": "Rozmowa po Uptie #1",
+      "kr_sha256": "e5d82a8beeb0245da4845fe51a4668374a236c0f0c6717796be8507a51eef742",
+      "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252",
+      "origin": "ai"
+    },
+    "dataList[id=smalltalk_10706_4].dlg": {
+      "pl": "Myślę, że jesteśmy całkiem dobrzy w tym sy— znaczy się, zarządzaniu pokontraktowym. Mogę też potwierdzić, czy moje przewidywania były trafne... Poza tym, mogę połamać kilka czaszek. Dość zaangażowałem się w tę sprawę w toku śledztwa, wiesz.",
+      "kr_sha256": "f9b523dc9cd2b6adfd80544c2e6c783316ce712ba96e6a012a1dbeab6a61d326",
+      "en_sha256": "6cefd1900338fb5df79581288404584d310f3f7ef6b9f1df533899e335eacd33",
+      "origin": "ai"
+    },
+    "dataList[id=smalltalk_10706_5].desc": {
+      "pl": "Rozmowa po Uptie #2",
+      "kr_sha256": "84c0b9a53a4fdb0a084aed3120e5e16671c4081479d7377a7cec25cab42eade5",
+      "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6",
+      "origin": "ai"
+    },
+    "dataList[id=smalltalk_10706_5].dlg": {
+      "pl": "Rzecz jasna, ogarnięcie tych idiotów to o wiele łatwiejsza robota. Nawet nie muszę używać mózgu. Cóż... nie żebym nie lubił analiz spraw. To ma swoje uroki.",
+      "kr_sha256": "b2eb5e800acec51794c44d66ba2ba588a6f0bc07cb3288131fa2f3d3e0e4cafb",
+      "en_sha256": "5350d7a07780a1c3b3625af9042fb4c76bec47b855b240336632d367006a10ef",
+      "origin": "ai"
+    }
+  }
+}

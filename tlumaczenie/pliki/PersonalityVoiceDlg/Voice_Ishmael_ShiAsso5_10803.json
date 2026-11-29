@@ -1,0 +1,292 @@
+{
+  "entries": {
+    "dataList[id=battle_allydead_10803_1].desc": {
+      "pl": "Śmierć sojusznika",
+      "kr_sha256": "799f5b4441c724a22ba095d2d03a9467f2ec24c625c3f7e78b1ec6922d00f72a",
+      "en_sha256": "eebaab5b4f511d3e29fd9ffa54b4dd988c5b1b4fe5284777db47909464c4d2a5",
+      "origin": "ai"
+    },
+    "dataList[id=battle_allydead_10803_1].dlg": {
+      "pl": "Whew… Byłoby ci dobrze, gdybyś pozostał ukryty.",
+      "kr_sha256": "7cd2c8f660bf24e29813dedf8697ae3a414fb69b4408af8f6029de1ed0383a8a",
+      "en_sha256": "809a3cad974aebc1950082771052b96035ba81c2b10bd11e457ab31b222d2f8f",
+      "origin": "ai"
+    },
+    "dataList[id=battle_break_10803_1].desc": {
+      "pl": "Pochwianie",
+      "kr_sha256": "57c03eb3b22827fc94b4ea151406cf6f2d4105dd24a17c92899c99c274d79691",
+      "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6",
+      "origin": "ai"
+    },
+    "dataList[id=battle_break_10803_1].dlg": {
+      "pl": "Ah!",
+      "kr_sha256": "24e5a6656c0e001e4e4c8fea5d2ecdbe0e0b8fd18620f47b640697af216fe1e5",
+      "en_sha256": "39d46cac33a71dfd9498b62534ce8034188b52ab82d4c2459a174645ba503886",
+      "origin": "ai"
+    },
+    "dataList[id=battle_clear_10803_1].desc": {
+      "pl": "Okrzyk zwycięstwa",
+      "kr_sha256": "20c307a80057a5550d4707dd81fc5d3468fd507534ae688f005a956eb34a933e",
+      "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895",
+      "origin": "ai"
+    },
+    "dataList[id=battle_clear_10803_1].dlg": {
+      "pl": "Przewidziany wniosek. Jaka jest moja następna misja?",
+      "kr_sha256": "cc1c65a1f0b40c108ce139264e18a701becf88272fec95df5187df286c11d07f",
+      "en_sha256": "c0982d6741241096296b5a623c656bb85a72f4ba04cfd95492b3e3f8305bad75",
+      "origin": "ai"
+    },
+    "dataList[id=battle_clear_ex_10803_1].desc": {
+      "pl": "Spełnienie dodatkowych warunków",
+      "kr_sha256": "1f31fef088d17c1a0f051c393c8d3c1e429c5c79f155b50a782d7b52e94b8e75",
+      "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a",
+      "origin": "ai"
+    },
+    "dataList[id=battle_clear_ex_10803_1].dlg": {
+      "pl": "To była gładka bitwa. Zdołałam przejrzeć na wylot wszystkie słabości wroga.",
+      "kr_sha256": "619b0c66a2cfcc07a9778994f44518a741f97845a9c285b67ecedd099a6c1165",
+      "en_sha256": "62401714aaf8ae79208f048f63d0053da0d2a6a18dd567a04bc5847a930da430",
+      "origin": "ai"
+    },
+    "dataList[id=battle_defeat_10803_1].desc": {
+      "pl": "Jęk przegranej",
+      "kr_sha256": "448c75d266c787bab94bce60c9c5028fc5b71b8d644e8dc4dcc89ee47bc1713c",
+      "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528",
+      "origin": "ai"
+    },
+    "dataList[id=battle_defeat_10803_1].dlg": {
+      "pl": "Czy byłam zbyt szybka, by reszta mogła iść za mną?",
+      "kr_sha256": "39237bfe46d7ed78f5bf4821bf839a63913b0539ddf8e329324863a7869bbbe5",
+      "en_sha256": "5ada67f963adf9ab3bb96419d46871e7c0902748ba3265e20f041c47600b3e40",
+      "origin": "ai"
+    },
+    "dataList[id=battle_endcommand_10803_1].desc": {
+      "pl": "Rozpoczęcie ataku",
+      "kr_sha256": "eb0ffe059790105b7a001a82e5606a91e94fbff97cb64c8b0ca6493fa8428abc",
+      "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce",
+      "origin": "ai"
+    },
+    "dataList[id=battle_endcommand_10803_1].dlg": {
+      "pl": "Niewidziana przez nikogo.",
+      "kr_sha256": "cd33474ec5bf51268308fba57043bf2c7d4ad0c30baace09ab80b490985ac9f1",
+      "en_sha256": "bda6f9f8a2cf5179c3af64597aae8cd4303ceed5f1552a7abb17130902f2a6b7",
+      "origin": "ai"
+    },
+    "dataList[id=battle_enemy_break_10803_1].desc": {
+      "pl": "Pochwianie wroga",
+      "kr_sha256": "4781a6f9e1398e1d25ece64efa5171bef0e889a049249ea6a12df6a69afb2bc6",
+      "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0",
+      "origin": "ai"
+    },
+    "dataList[id=battle_enemy_break_10803_1].dlg": {
+      "pl": "Następny uciszę ciebie.",
+      "kr_sha256": "e1b1fdb4e93daf02206c8a8a0dc9962eb4940d2f7f26b342e1ecd803f5de1c91",
+      "en_sha256": "f73cd6b5c8770efd8318635dc1d28c384f54a056c727efc85a1a45bc34edb62d",
+      "origin": "ai"
+    },
+    "dataList[id=battle_kill_10803_1].desc": {
+      "pl": "Zabójstwo wroga",
+      "kr_sha256": "7b00596d99f85d1ce99e6a57bfef700b3ac1a3ade7f65c244aef8129af118d0d",
+      "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2",
+      "origin": "ai"
+    },
+    "dataList[id=battle_kill_10803_1].dlg": {
+      "pl": "Całkowite milczenie.",
+      "kr_sha256": "963eb3b69a40f4f49d8ce0517c36bcd9ec16c205dfa2b039dd0dd5e63048e1e6",
+      "en_sha256": "f27842257da876e4c5babde28eb7d6465484a6ee945700295d808c9d35ffb0b0",
+      "origin": "ai"
+    },
+    "dataList[id=battle_select_10803_1].desc": {
+      "pl": "Podgląd w bitwie",
+      "kr_sha256": "818ffb6b332d483706365009db95e8ee8b377d74ba8bfcec69b36dfaddea0cd0",
+      "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b",
+      "origin": "ai"
+    },
+    "dataList[id=battle_select_10803_1].dlg": {
+      "pl": "Nie wypada odwiedzać mnie w środku misji…",
+      "kr_sha256": "ae0387361b471cfcd9683c37a7b657464ad2604659a5ed5c998c592b34e486bc",
+      "en_sha256": "1fc55b3ace84c06c2a17e3e1566d1ff0cc0901c71e6dcb9ba7f85cf7cbaf45b5",
+      "origin": "ai"
+    },
+    "dataList[id=battleentry_10803_1].desc": {
+      "pl": "Wejście na etap",
+      "kr_sha256": "313416dc1509fceb95fd454e99c5c056b66e5a5902991d20776d35dd44e700b6",
+      "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206",
+      "origin": "ai"
+    },
+    "dataList[id=battleentry_10803_1].dlg": {
+      "pl": "To mój cel? Powinno być łatwo.",
+      "kr_sha256": "d1fedcb407ca9bac49bf3afc6842062591b9393449d49641f9e4cefd294c513a",
+      "en_sha256": "170ccb91007ab600efaa63d4ea223a50417068200a093187055b8df13b69c388",
+      "origin": "ai"
+    },
+    "dataList[id=choice_fail_n_10803_1].desc": {
+      "pl": "Test niezdany",
+      "kr_sha256": "f62b2c06efd76fc326a8f9c186a6c15ed390ffa7fc362aa69e14aff192b78726",
+      "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443",
+      "origin": "ai"
+    },
+    "dataList[id=choice_fail_n_10803_1].dlg": {
+      "pl": "Jestem pewna, że mówiłam ci prawdopodobieństwo sukcesu tej misji…",
+      "kr_sha256": "c440f9d915f3fb89ac16233cdb4030b1ba76562b627d72d3e9932cec592afad7",
+      "en_sha256": "e49b7bdab46168f38a5307851671ea9b19f7bbae0564ccfc477b43a4a47cf4f9",
+      "origin": "ai"
+    },
+    "dataList[id=choice_success_p_10803_1].desc": {
+      "pl": "Test zdany",
+      "kr_sha256": "0ade29d5b5c40ee1c13221fe8bbec6295a3e8025739b53515f6c1268acb5fb6c",
+      "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302",
+      "origin": "ai"
+    },
+    "dataList[id=choice_success_p_10803_1].dlg": {
+      "pl": "Nawet nie liczyłoby się jako misja niskiego rzędu.",
+      "kr_sha256": "c0f37d6a02cfb2841a31b989d8d7d4db34a8e354f9a76039d48d4c712635b231",
+      "en_sha256": "b90490b3f6e7ba5f7557066311b98d9dd11b9cedf47e4dc78295d2d528736073",
+      "origin": "ai"
+    },
+    "dataList[id=formation_10803_1].desc": {
+      "pl": "Wysłanie",
+      "kr_sha256": "5a395c8fe5a087078de6dc0d515363f6894fac8808305c43e1845dd9f0d0a5d4",
+      "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186",
+      "origin": "ai"
+    },
+    "dataList[id=formation_10803_1].dlg": {
+      "pl": "Wyrównany los dla wszystkich.",
+      "kr_sha256": "ab3beff04802e0cb07737487c303cf0815364617ef6b7a4bfec17c58c7414239",
+      "en_sha256": "be840ba6182947eddc90c2df264b02c583a1cf8f9cd14cc2c2fcb9bc4c49e92b",
+      "origin": "ai"
+    },
+    "dataList[id=gacksung_10803_1].desc": {
+      "pl": "Uptie",
+      "kr_sha256": "3f2f3c5aa1f4ddc364e3a26066717df29775612ebcdb3974c40d03d0d16e5359",
+      "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34",
+      "origin": "ai"
+    },
+    "dataList[id=gacksung_10803_1].dlg": {
+      "pl": "Odpłacę przysługę swoim występem, teraz, gdy jest on bardziej niezawodny i skuteczny.",
+      "kr_sha256": "ef7c673a2aa481d6972140c56b469363e86a3913f80a9ea7de08f4088f3bbe81",
+      "en_sha256": "8111333db9b00f6342de2f94b769fa7ef9d0e8d896c6cd5de72035f69974aeb5",
+      "origin": "ai"
+    },
+    "dataList[id=get_10803_1].desc": {
+      "pl": "Pozyskanie Persony",
+      "kr_sha256": "a664801656f02f3046a898b93d1fa5f25b2a564d3d9dcb540a0364ce700e12f8",
+      "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b",
+      "origin": "ai"
+    },
+    "dataList[id=get_10803_1].dlg": {
+      "pl": "Z nieskazitelną szybkością… uciszę ich.",
+      "kr_sha256": "0d8d23f87ac4c473a68c3dad639e34a800873e145a5d985fdf3533b8985820a3",
+      "en_sha256": "3009ddceb67242fead580f987c94e71a85759b6d945f22b91c5bc619e17250c8",
+      "origin": "ai"
+    },
+    "dataList[id=lobby_morning_10803_1].desc": {
+      "pl": "Poranne pozdrowienie",
+      "kr_sha256": "e1c8e90e229e8808de60f2fbac62ba68ef8eea8faf94d1bd81ab29444a922f00",
+      "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4",
+      "origin": "ai"
+    },
+    "dataList[id=lobby_morning_10803_1].dlg": {
+      "pl": "Poranek zawsze jest cichy. To także zaskakująco zdatna pora na zamach z racji braku przechodniów.",
+      "kr_sha256": "07f652c6ace149af237e297f50fe46434df133ef697596f74ecda40aab554868",
+      "en_sha256": "1ecc7b3f30a8f1b6372074aaaf0092205996fb72fb40f6c6ad213d37b98bb2a9",
+      "origin": "ai"
+    },
+    "dataList[id=lobby_night_10803_1].desc": {
+      "pl": "Wieczorne pozdrowienie",
+      "kr_sha256": "549f8a0d2fc9a16309b030899a2c8624dea9c87cf93b22d65741f52ee762a4ed",
+      "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982",
+      "origin": "ai"
+    },
+    "dataList[id=lobby_night_10803_1].dlg": {
+      "pl": "Księżycowy blask się rozprasza… To sprzyjający dzień, by zatopić się w cieniu.",
+      "kr_sha256": "7970aaf102267b40795d8c4f81846ada3e0eb7b26d681263109a7be836eb1547",
+      "en_sha256": "0a9c97c434539e1e55f959156ee437880239a980e9e383412f774296ae17ed14",
+      "origin": "ai"
+    },
+    "dataList[id=lobby_noon_10803_1].desc": {
+      "pl": "Południowe pozdrowienie",
+      "kr_sha256": "056f9cbb94b07e7823915898df5aedcb1cba6277bd13ee52c6664b16b03d885c",
+      "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d",
+      "origin": "ai"
+    },
+    "dataList[id=lobby_noon_10803_1].dlg": {
+      "pl": "Czy jest coś, co chcesz powiedzieć? Stać mnie na chwilę, by to usłyszeć.",
+      "kr_sha256": "cf0003200fc02f4ea6c12142e98d62ecd9888c25ea4b61f4f26475798c8b2444",
+      "en_sha256": "74816731452d7bd0ba90f3c275574037524486aa8f614c0289d9a7f506b4e0a2",
+      "origin": "ai"
+    },
+    "dataList[id=neglect_10803_1].desc": {
+      "pl": "Bezczynność",
+      "kr_sha256": "13fdf5681a9bcb1d50a66cf1114f60887b1fa41f77dfde584ffb4551a5169f26",
+      "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd",
+      "origin": "ai"
+    },
+    "dataList[id=neglect_10803_1].dlg": {
+      "pl": "Wykonawczy Zarządco…? Naprawdę myślisz, że możesz przede mną się ukryć?",
+      "kr_sha256": "614b64585235a6a99147d310f6c48af3ffe0e6a6893baf6d0197d3732de97c09",
+      "en_sha256": "ba55e5080e292e4714928d16e0e4c1258d5e88f8cefe8fd900b968ca5cd3f342",
+      "origin": "ai"
+    },
+    "dataList[id=smalltalk_10803_1].desc": {
+      "pl": "Rozmowa #1",
+      "kr_sha256": "43da8f2faf5af065a534f87945d13e2671f10c1f1b86cbf5539f9d5668181a0f",
+      "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1",
+      "origin": "ai"
+    },
+    "dataList[id=smalltalk_10803_1].dlg": {
+      "pl": "Zawsze obserwuję, Zarządco. Po prostu przywołaj, gdy czegoś potrzebujesz.",
+      "kr_sha256": "7984bfb17bc2d3f35282957c88199d038ee1ca75d24002c7bca8791c85d0a509",
+      "en_sha256": "9c2bcf509fa17e4d9426fa2495d7d0d8e949184cdeaa54c7326c60ee39bc646a",
+      "origin": "ai"
+    },
+    "dataList[id=smalltalk_10803_2].desc": {
+      "pl": "Rozmowa #2",
+      "kr_sha256": "ae22d4fc09a33be838e1721a7aa26d5dbd2dd2aab86575413ab771d478069747",
+      "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d",
+      "origin": "ai"
+    },
+    "dataList[id=smalltalk_10803_2].dlg": {
+      "pl": "Podaj mi mój następny cel. Załatwię go prędko.",
+      "kr_sha256": "28126a4eafe7c000618d263e887186f5c9bae6e0573a9dd73ed0866634c50d6e",
+      "en_sha256": "5cb46bee2ea209dae29a956f5b9f60b6b1680d5f06549bca656a4d4c9a0ed421",
+      "origin": "ai"
+    },
+    "dataList[id=smalltalk_10803_3].desc": {
+      "pl": "Rozmowa #3",
+      "kr_sha256": "65e016ef58165be68acb39554fb899828842c8c1029509638e067da9d0efde1f",
+      "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647",
+      "origin": "ai"
+    },
+    "dataList[id=smalltalk_10803_3].dlg": {
+      "pl": "Heathcliff ostatnio mnie irytuje… Choć nie mogę zaprzeczyć, że przynosi znośne rezultaty. Ta notatka? …Nic, o co warto się martwić.",
+      "kr_sha256": "407927af6d17b68a7e56db2d1390eff4f9a6ea1f8164e43c8687cc2740a8de34",
+      "en_sha256": "f99a67d30cc037f59e5c82d0e06a2e39959aa7e68074e07f24280cd236a9937f",
+      "origin": "ai"
+    },
+    "dataList[id=smalltalk_10803_4].desc": {
+      "pl": "Rozmowa po Uptie #1",
+      "kr_sha256": "e5d82a8beeb0245da4845fe51a4668374a236c0f0c6717796be8507a51eef742",
+      "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252",
+      "origin": "ai"
+    },
+    "dataList[id=smalltalk_10803_4].dlg": {
+      "pl": "Tam, gdzie kiedyś byłam… czy sprawy potoczyłyby się inaczej, gdybyś tam był z nami? Czy tamto piekło mogłoby być… nieco znośniejsze?",
+      "kr_sha256": "08f6c8651b2c775dc0113b0ae1d8ecf5d39968e26d8eb4fab5b4b034e4bdb2a8",
+      "en_sha256": "a01eb681eed7aa04f978cf5699b17bc9fd523ce6f85a33b6c5d7c15b6111a056",
+      "origin": "ai"
+    },
+    "dataList[id=smalltalk_10803_5].desc": {
+      "pl": "Rozmowa po Uptie #2",
+      "kr_sha256": "84c0b9a53a4fdb0a084aed3120e5e16671c4081479d7377a7cec25cab42eade5",
+      "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6",
+      "origin": "ai"
+    },
+    "dataList[id=smalltalk_10803_5].dlg": {
+      "pl": "Upodobałam sobie barwę czerwoną. Głębszy odcień wyznacza nieustający krwotok i prędko przybywającą zagładę. …Poza tym to też barwa twej głowy.",
+      "kr_sha256": "ba9a1141a8807ea1c8b367a591c861f85ba02838e16d69dff7e27f805e03c631",
+      "en_sha256": "c675f1d8a55591b1589f80ef2fd38a08eff830e915aca972248be8f39fc8b89d",
+      "origin": "ai"
+    }
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "entries": {
+    "dataList[id=battle_allydead_11201_1].desc": {
+      "pl": "Śmierć sojusznika",
+      "kr_sha256": "799f5b4441c724a22ba095d2d03a9467f2ec24c625c3f7e78b1ec6922d00f72a",
+      "en_sha256": "eebaab5b4f511d3e29fd9ffa54b4dd988c5b1b4fe5284777db47909464c4d2a5",
+      "origin": "ai"
+    },
+    "dataList[id=battle_allydead_11201_1].dlg": {
+      "pl": "No i masz robotę, co, Zarządco kolego?",
+      "kr_sha256": "3b1e29994d55468714b47590c005cccd8fd23b6ef36ae77a8b9d3a34394e22cb",
+      "en_sha256": "5ea82177c86138c2ba3221a05e781e218217382be86a4a141fd3721d6415036e",
+      "origin": "ai"
+    },
+    "dataList[id=battle_break_11201_1].desc": {
+      "pl": "Pochwianie",
+      "kr_sha256": "57c03eb3b22827fc94b4ea151406cf6f2d4105dd24a17c92899c99c274d79691",
+      "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6",
+      "origin": "ai"
+    },
+    "dataList[id=battle_break_11201_1].dlg": {
+      "pl": "A, psia kos…",
+      "kr_sha256": "a8bbf03cc16bc6aeb02aad1a3648c1359e330bd32db41afab372298ebaeeda11",
+      "en_sha256": "424bb2e16a7e3cb28e4edda5eed3fe9c470467fba9578e5a4a3e27d29365371b",
+      "origin": "ai"
+    },
+    "dataList[id=battle_clear_11201_1].desc": {
+      "pl": "Okrzyk zwycięstwa",
+      "kr_sha256": "20c307a80057a5550d4707dd81fc5d3468fd507534ae688f005a956eb34a933e",
+      "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895",
+      "origin": "ai"
+    },
+    "dataList[id=battle_clear_11201_1].dlg": {
+      "pl": "Uff~ Jakimś cudem ich przepierzchliśmy. Dobra robota, Zarządco kolego.",
+      "kr_sha256": "6aa432bc5e4171828f3c5a00ad797f7ec850738a2135f8e3fb6722223e22d15f",
+      "en_sha256": "e09454d70ac2487ea4d11823256bdc1ceb9ef56a11c04fa4e6a542ed0c8c9a36",
+      "origin": "ai"
+    },
+    "dataList[id=battle_clear_ex_11201_1].desc": {
+      "pl": "Spełnienie dodatkowych warunków",
+      "kr_sha256": "1f31fef088d17c1a0f051c393c8d3c1e429c5c79f155b50a782d7b52e94b8e75",
+      "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a",
+      "origin": "ai"
+    },
+    "dataList[id=battle_clear_ex_11201_1].dlg": {
+      "pl": "Medale mi niepotrzebne. Papierosy natomiast przyjmuję z obiema rękami.",
+      "kr_sha256": "f30dca4d8d72c8dc41605a321edf5a202d0ec0f02b3edaaebb160979e2bb7aa3",
+      "en_sha256": "57db6c8b2fb9b81ad02e39d8abd2d0dad934b7ecce084be2ddbe7c42b7caa83f",
+      "origin": "ai"
+    },
+    "dataList[id=battle_defeat_11201_1].desc": {
+      "pl": "Jęk przegranej",
+      "kr_sha256": "448c75d266c787bab94bce60c9c5028fc5b71b8d644e8dc4dcc89ee47bc1713c",
+      "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528",
+      "origin": "ai"
+    },
+    "dataList[id=battle_defeat_11201_1].dlg": {
+      "pl": "Przepraszam za to. Coś mi dziś głowa nie leżała do gry. Widać taki dzień.",
+      "kr_sha256": "ea67764484ead499752d6419307157d8e79e2061442e4fce89cb729ded3d117c",
+      "en_sha256": "906052bd39a276c230d958cd3c34ba49276455658fa651199082ac1d60a635e1",
+      "origin": "ai"
+    },
+    "dataList[id=battle_endcommand_11201_1].desc": {
+      "pl": "Rozpoczęcie ataku",
+      "kr_sha256": "eb0ffe059790105b7a001a82e5606a91e94fbff97cb64c8b0ca6493fa8428abc",
+      "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce",
+      "origin": "ai"
+    },
+    "dataList[id=battle_endcommand_11201_1].dlg": {
+      "pl": "No dobrze, ruszam!",
+      "kr_sha256": "9d8114030ebc5c9edba4b01379c7e757fa74dc8ce918fdb5291683412b2d248f",
+      "en_sha256": "4d0b8dcce2aa43fb5a77434a5c0665fdf62fddd90998470436fca1947c4f6746",
+      "origin": "ai"
+    },
+    "dataList[id=battle_enemy_break_11201_1].desc": {
+      "pl": "Pochwianie wroga",
+      "kr_sha256": "4781a6f9e1398e1d25ece64efa5171bef0e889a049249ea6a12df6a69afb2bc6",
+      "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0",
+      "origin": "ai"
+    },
+    "dataList[id=battle_enemy_break_11201_1].dlg": {
+      "pl": "Łii, weszło całkiem czysto.",
+      "kr_sha256": "0cea82b6213769eb50bf5a1d8ba162bffb663260f6db60bf28cf75ec791e45cd",
+      "en_sha256": "9e3c08bcfe3704687434a40e38e44d913f8c350bd3996b89050b1a3dbb891d9e",
+      "origin": "ai"
+    },
+    "dataList[id=battle_kill_11201_1].desc": {
+      "pl": "Zabójstwo wroga",
+      "kr_sha256": "7b00596d99f85d1ce99e6a57bfef700b3ac1a3ade7f65c244aef8129af118d0d",
+      "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2",
+      "origin": "ai"
+    },
+    "dataList[id=battle_kill_11201_1].dlg": {
+      "pl": "To była formalność.",
+      "kr_sha256": "8d230b5a422b1d0e7a6073c9b9e29b47507f094235aa17ac9a7644e84a346cec",
+      "en_sha256": "887c2108c8750e0c2110c07928ca1f8e788f1f2b556af8bd2682b25be286bf21",
+      "origin": "ai"
+    },
+    "dataList[id=battle_select_11201_1].desc": {
+      "pl": "Podgląd w bitwie",
+      "kr_sha256": "818ffb6b332d483706365009db95e8ee8b377d74ba8bfcec69b36dfaddea0cd0",
+      "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b",
+      "origin": "ai"
+    },
+    "dataList[id=battle_select_11201_1].dlg": {
+      "pl": "Co tam? Masz coś do powiedzenia?",
+      "kr_sha256": "187344ff8d9e83ad6dfce58c8f57bb15c6bea3b90b498d22717a84915ca2d811",
+      "en_sha256": "eb5ca70a629db958d7a0813474a32b165fc283d83991461cbf910f2ef648a46f",
+      "origin": "ai"
+    },
+    "dataList[id=battleentry_11201_1].desc": {
+      "pl": "Wejście na etap",
+      "kr_sha256": "313416dc1509fceb95fd454e99c5c056b66e5a5902991d20776d35dd44e700b6",
+      "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206",
+      "origin": "ai"
+    },
+    "dataList[id=battleentry_11201_1].dlg": {
+      "pl": "Iść? Chodzi o mnie…? Uch… No, dam z siebie wszystko.",
+      "kr_sha256": "22e829b2843cd4081de2915904b881d8818728264b3c44fd35a7a0b7bf245636",
+      "en_sha256": "537dd8411bbc6c47eb6d792b0dc8a58fb48f8c1051c85f99713947d1b9ef6c2e",
+      "origin": "ai"
+    },
+    "dataList[id=choice_fail_n_11201_1].desc": {
+      "pl": "Test niezdany",
+      "kr_sha256": "f62b2c06efd76fc326a8f9c186a6c15ed390ffa7fc362aa69e14aff192b78726",
+      "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443",
+      "origin": "ai"
+    },
+    "dataList[id=choice_fail_n_11201_1].dlg": {
+      "pl": "Chyba mówiłem już… To było najlepsze, co mogłem.",
+      "kr_sha256": "cbbf8eae80341ec944adb01398ba65f69890953bfefdc3b07deeafa98f9636e9",
+      "en_sha256": "417e8e4e6eba0746a3a90e90539e41e25ef7d4629698bfdf6d58c398d520b30b",
+      "origin": "ai"
+    },
+    "dataList[id=choice_success_p_11201_1].desc": {
+      "pl": "Test zdany",
+      "kr_sha256": "0ade29d5b5c40ee1c13221fe8bbec6295a3e8025739b53515f6c1268acb5fb6c",
+      "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302",
+      "origin": "ai"
+    },
+    "dataList[id=choice_success_p_11201_1].dlg": {
+      "pl": "No i patrzcie, Zarządco kolego! Całkiem zgrabna robota, co?",
+      "kr_sha256": "b505cf03c42de9754be3b36aca655a34868bdf38dfb9ae79fdeeeeb0ea421c2d",
+      "en_sha256": "b26eef9372ee478c1acceb7029a1490912c3876544a47e9d77fe42da757032a2",
+      "origin": "ai"
+    },
+    "dataList[id=formation_11201_1].desc": {
+      "pl": "Wysłanie",
+      "kr_sha256": "5a395c8fe5a087078de6dc0d515363f6894fac8808305c43e1845dd9f0d0a5d4",
+      "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186",
+      "origin": "ai"
+    },
+    "dataList[id=formation_11201_1].dlg": {
+      "pl": "No dobra, dam radę, co się da.",
+      "kr_sha256": "d0ad48a03bab5e7a5b719762029c75afb1fffd96787c1c4bb794036b6c20f850",
+      "en_sha256": "7a39c5c6bc6fbba9ddac96fd64585206f8bdb73ca2f2e3669b056964acb05ffb",
+      "origin": "ai"
+    },
+    "dataList[id=get_11201_1].desc": {
+      "pl": "Pozyskanie Persony",
+      "kr_sha256": "a664801656f02f3046a898b93d1fa5f25b2a564d3d9dcb540a0364ce700e12f8",
+      "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b",
+      "origin": "ai"
+    },
+    "dataList[id=get_11201_1].dlg": {
+      "pl": "Mm… To Gregor. No, śmiało, zagaduj, kiedy tylko nie śpię.",
+      "kr_sha256": "b2404f18eeb1d61c30174d25ebac1361435d4ef2ca7a82e68e03548edc436f5c",
+      "en_sha256": "7ea498716f97979fc83315049ca5344bfa53baafbbe34e3ab6faaf47954e8ec9",
+      "origin": "ai"
+    },
+    "dataList[id=lobby_morning_11201_1].desc": {
+      "pl": "Poranne pozdrowienie",
+      "kr_sha256": "e1c8e90e229e8808de60f2fbac62ba68ef8eea8faf94d1bd81ab29444a922f00",
+      "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4",
+      "origin": "ai"
+    },
+    "dataList[id=lobby_morning_11201_1].dlg": {
+      "pl": "Niezły zresztą ranek, co?",
+      "kr_sha256": "27080175c021c44dac9a11a6525e81ec8eb831d626328ccb8668ef44e858d838",
+      "en_sha256": "194a5aa2e10c99a780005e07088e759a4da0759653d510bd8ca8ac8c8577ade2",
+      "origin": "ai"
+    },
+    "dataList[id=lobby_night_11201_1].desc": {
+      "pl": "Wieczorne pozdrowienie",
+      "kr_sha256": "549f8a0d2fc9a16309b030899a2c8624dea9c87cf93b22d65741f52ee762a4ed",
+      "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982",
+      "origin": "ai"
+    },
+    "dataList[id=lobby_night_11201_1].dlg": {
+      "pl": "Kolejny ciężki dzień. Dobra robota.",
+      "kr_sha256": "4f94304fea0844c575a35e29014ca0894a4857ad9c60451ea0fe2b9eb08715cf",
+      "en_sha256": "b207bf8f8587c9ce89caa464de3449a402decf57b00f69bc35bfc50c70818f06",
+      "origin": "ai"
+    },
+    "dataList[id=lobby_noon_11201_1].desc": {
+      "pl": "Południowe pozdrowienie",
+      "kr_sha256": "056f9cbb94b07e7823915898df5aedcb1cba6277bd13ee52c6664b16b03d885c",
+      "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d",
+      "origin": "ai"
+    },
+    "dataList[id=lobby_noon_11201_1].dlg": {
+      "pl": "Dobra, wiem, że zaraz, ale obiad i tak trzeba zjeść.",
+      "kr_sha256": "b51d579fa12ed1f72b60b852f440a34d96f689d15ff9b874da3967112268ee40",
+      "en_sha256": "368748f69f314af68fe39fd49405d3d065250d8d65490c675cf87d77f907db9d",
+      "origin": "ai"
+    },
+    "dataList[id=neglect_11201_1].desc": {
+      "pl": "Bezczynność",
+      "kr_sha256": "13fdf5681a9bcb1d50a66cf1114f60887b1fa41f77dfde584ffb4551a5169f26",
+      "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd",
+      "origin": "ai"
+    },
+    "dataList[id=neglect_11201_1].dlg": {
+      "pl": "Hm? Zarządco kolego? Dokądś tak odpadł?",
+      "kr_sha256": "2e2018372eeaa135fb71b9198af2d4097a01806e96f4372e59ba1b8a7a6dd64e",
+      "en_sha256": "b4514f12c85480bdf7978d738312365d12173900392685fabbb8d22e67279f64",
+      "origin": "ai"
+    },
+    "dataList[id=smalltalk_11201_1].desc": {
+      "pl": "Rozmowa #1",
+      "kr_sha256": "43da8f2faf5af065a534f87945d13e2671f10c1f1b86cbf5539f9d5668181a0f",
+      "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1",
+      "origin": "ai"
+    },
+    "dataList[id=smalltalk_11201_1].dlg": {
+      "pl": "No to co, Zarządco kolego, czym zwykłeś się zajmować w wolnej chwili? Chętnie podarowałbym ci papierosa… ale widzę, że niewiele by ci dała.",
+      "kr_sha256": "ccb0ac27dfc1e2c37b0eb80a56f1a85fae7df37236554c2be87407829e2b5b90",
+      "en_sha256": "fbf30219959ea172fc56b20a7c4f27426674327770f5c29b1d8d638703309968",
+      "origin": "ai"
+    },
+    "dataList[id=smalltalk_11201_2].desc": {
+      "pl": "Rozmowa #2",
+      "kr_sha256": "ae22d4fc09a33be838e1721a7aa26d5dbd2dd2aab86575413ab771d478069747",
+      "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d",
+      "origin": "ai"
+    },
+    "dataList[id=smalltalk_11201_2].dlg": {
+      "pl": "Czego najmniej lubię? Te stwory w ciemnych pancerzach z parą długich czułków. Szczególnie nienawidzę ich uporu — żyją nawet zatopione w wodzie.",
+      "kr_sha256": "22ecb0faf2e5d5a3af29fd4849cc1ebe4d0e4a1e8306cb8a250a87857b834cf2",
+      "en_sha256": "8ac6ed5f2f9ff03ce694b8245c3213fae052af1c2cd2402004849d1f9bd5089d",
+      "origin": "ai"
+    },
+    "dataList[id=smalltalk_11201_3].desc": {
+      "pl": "Rozmowa #3",
+      "kr_sha256": "65e016ef58165be68acb39554fb899828842c8c1029509638e067da9d0efde1f",
+      "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647",
+      "origin": "ai"
+    },
+    "dataList[id=smalltalk_11201_3].dlg": {
+      "pl": "Hej, Zarządco kolego, nie masz czasem płynu do szkieł…? Już nic, zapomnij. Ciesz, że nie musisz nosić okularów.",
+      "kr_sha256": "a306ba7c946d24da56c65b446c97e46cf3f5657eaaa238729b14969cff09302e",
+      "en_sha256": "8d971bc81bdabb52930ba3664a603da07b273f5bea7ec9e68ae8e73dfddf2956",
+      "origin": "ai"
+    },
+    "dataList[id=smalltalk_11201_4].desc": {
+      "pl": "Rozmowa #4",
+      "kr_sha256": "27344d8d63ea86c436db6377e925ce4c933aa44f6afca74fef03076d44e234d3",
+      "en_sha256": "1f879fc10170f4454b3df26578a1f4e9e76bf1c87d03f4c0e6b17ae0273c3578",
+      "origin": "ai"
+    },
+    "dataList[id=smalltalk_11201_4].dlg": {
+      "pl": "Wiem, że nie zbyt ładnie mówić to komuś, kto cierpi na amnezję… Ale czasami myślę, że niektóre wspomnienia można by wyrzucić w całości. Rozumiesz, co mam na myśli? Jak czekać na koniec wojny, która nigdy nie nadejdzie.",
+      "kr_sha256": "9a5246f9cb9f77aeb64eea78c32095fb5c9bba560f618881c6a2653542df7b71",
+      "en_sha256": "120fa1653aad966f9da4af4ffd16b448a4c7593c170f99895006658ca13dc31c",
+      "origin": "ai"
+    },
+    "dataList[id=smalltalk_11201_5].desc": {
+      "pl": "Rozmowa #5",
+      "kr_sha256": "8cceaa68ecbf96d515ec7caa920b184dc29cac458ccd138615f510ed3561195f",
+      "en_sha256": "e3548f53ab4f5a2b2ec0b47de69b38e95dbda1e032ada6dc1c8ef0da1f5ce7d2",
+      "origin": "ai"
+    },
+    "dataList[id=smalltalk_11201_5].dlg": {
+      "pl": "Ta rzecz odrastała za każdym razem, gdy próbowałem ją obciąć. Mówię o tym ramieniu. A może nazwać je nogą… W sumie to stało się jak rodzina. To znaczy: musiałem pogodzić się z tym, że ze mną zostaje — albo mi się podoba, albo nie.",
+      "kr_sha256": "bed0fdb9b25f5544a8e7fef0a6f54cea084e5821c02bbeaab347f2d770ae1d8b",
+      "en_sha256": "33e9dffc4380838cb24be716477fa295340b801e03a15c5cfee93a4691d3ad73",
+      "origin": "ai"
+    }
+  }
+}

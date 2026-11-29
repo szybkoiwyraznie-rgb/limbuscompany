@@ -387,7 +387,7 @@ But things don't always work out the way I want them to, do they?*
   *EN: The Nest's nightscape is always fascinating. Shame none of those lights are mine.*
 - **Rozmowa #1:** Hej, to tykanie twego zegara robi mnie nerwowym, możesz pozwolić mi popalić choćby w spokoju...
   *EN: Hey, that ticking of your clock's making me nervous, can you let me smoke in peace at least...*
-- **Rozmowa #2:** Płatności na czas to wszystko, o co proszę. Jeśli jesteś ściski z gotówką, nie będę miał nic przeciwko niektórym użytecznym złomom.
+- **Rozmowa #2:** Płatności na czas to wszystko, o co proszę. Jeśli jesteś w ścisku, nie będę miał nic przeciwko użytecznym złomom.
   *EN: Payments on time are all I ask for. If you're strapped for cash, I won't mind some useful scraps.*
 - **Rozmowa #3:** Czekaj minute, co jest nie tak z... Hę? Oh... Jestem okej. Ta rzecz po prostu czasem kapituluje... Hm? Czemu stoisz aż tak daleko?
   *EN: Wait a minute, what's wrong with... Huh? Oh... I'm fine. This thing just conks out sometimes... Hm? Why are you standing so far away?*
