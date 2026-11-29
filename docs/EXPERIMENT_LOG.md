@@ -1130,3 +1130,13 @@ Nota techniczna: store PL trzyma łamanie wiersza jako literal `\n`
 dymków/tekstów — potwierdzone wieloma wersjami patchy w grze). Przy
 odtworzeniu sandboxa (`local/` czyszczone) repo odtworzono przez
 `git fetch origin <branch> && git reset --hard origin/<branch>`.
+
+**E-038b (decyzja właściciela: „usuń te cudzysłowy w ogóle"):** z 25
+wpisów `BattleSpeechBubbleDlg*` usunięto wszystkie cudzysłowy (23 po
+E-038 + 2, które miały polskie pary już wcześniej: 10SV-032, twth).
+Cudzysłowy nie wracają — dymki bez nich są spójne z większością korpusu.
+Naprawiony przy okazji efekt uboczny czyszczenia (BAT18-06: zjedzona
+spacja po `</i>`). **Patch v17:** 7 679 066 B, SHA-256
+`169438814192cff64d107d6dc7b776b528779fbeb06ffd0e5cb0745ef5a37410`;
+107 777/193 309 liści, 0 diagnostyki; Drive
+`1IIcvLUFOATdCAKIqWCZxw4mbWSNQ7F8r`; v16 w koszu. Testy `76/76`.
