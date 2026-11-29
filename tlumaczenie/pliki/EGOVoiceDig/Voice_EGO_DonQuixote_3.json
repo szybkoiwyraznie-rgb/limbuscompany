@@ -1,9 +1,357 @@
 {
   "entries": {
+    "dataList[id=battle_awaken_20301_1].desc": {
+      "pl": "Aktywacja E.G.O",
+      "kr_sha256": "fafc32bc38e9a188fa9ecbca74c1b76a240bcb51f317ccc636cdaaca7aa08a04",
+      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015",
+      "origin": "ai"
+    },
+    "dataList[id=battle_awaken_20301_1].dlg": {
+      "pl": "Galopuj, Rocinante! Sprawiedliwość zwycięży!",
+      "kr_sha256": "f5eb6f295553213b24f25b75da3a49712e5e56a4ba69bd8e3de01e7dca831213",
+      "en_sha256": "f70e364b8813675289effb987c851e38af22b708695cafdfa6640954c933a899",
+      "origin": "ai"
+    },
+    "dataList[id=battle_awaken_20301_2].desc": {
+      "pl": "Aktywacja E.G.O",
+      "kr_sha256": "fafc32bc38e9a188fa9ecbca74c1b76a240bcb51f317ccc636cdaaca7aa08a04",
+      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015",
+      "origin": "ai"
+    },
+    "dataList[id=battle_awaken_20301_2].dlg": {
+      "pl": "Naprzód, Rocinante! Raz za razem, dopóki sen nie znajdzie się w naszym zasięgu!",
+      "kr_sha256": "ba6f2f6211ae187487325c17240278694c3050ca2c581ed43a9a52d6fe08ba3e",
+      "en_sha256": "729f108951004b7d8ef11abce18c8e765009aea01658f506498cfafde2d7af2c",
+      "origin": "ai"
+    },
+    "dataList[id=battle_awaken_20302_1].desc": {
+      "pl": "Aktywacja E.G.O",
+      "kr_sha256": "fafc32bc38e9a188fa9ecbca74c1b76a240bcb51f317ccc636cdaaca7aa08a04",
+      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015",
+      "origin": "ai"
+    },
+    "dataList[id=battle_awaken_20302_1].dlg": {
+      "pl": "Weź i to na dokładkę!",
+      "kr_sha256": "78e8ffaf26072975978540643e77d2ff43ed47cf4f1f369483d3e56c62fc5d2f",
+      "en_sha256": "c0d9d867c644a94cbae11c3745083b5ec802e57955021aceb5474cb9656605e4",
+      "origin": "ai"
+    },
+    "dataList[id=battle_awaken_20303_1].desc": {
+      "pl": "Aktywacja E.G.O",
+      "kr_sha256": "fafc32bc38e9a188fa9ecbca74c1b76a240bcb51f317ccc636cdaaca7aa08a04",
+      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015",
+      "origin": "ai"
+    },
+    "dataList[id=battle_awaken_20303_1].dlg": {
+      "pl": "Ho! Porazę ich wszystkich prądem!!!",
+      "kr_sha256": "72f8577abfec021902af9644d4936a85e9eab25d0592421dabb97e06cd89dde5",
+      "en_sha256": "92bb4c58581debe38721ea61a2c5ec9c63d22549b0b0a34c43b8abb14f0a9ab7",
+      "origin": "ai"
+    },
+    "dataList[id=battle_awaken_20304_1].desc": {
+      "pl": "Aktywacja E.G.O",
+      "kr_sha256": "fafc32bc38e9a188fa9ecbca74c1b76a240bcb51f317ccc636cdaaca7aa08a04",
+      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015",
+      "origin": "ai"
+    },
+    "dataList[id=battle_awaken_20304_1].dlg": {
+      "pl": "Pozdrowienia!!!!!! Zaklinam cię, byś spróbował tej zupy!!!!",
+      "kr_sha256": "7068407804f907eb639eb6dc0f5ef5ea33039319e2539c630aeb040b817a0266",
+      "en_sha256": "20809e1e853d1a8dddba10d14043d62a122f7b975fa96e1139ccabfe37fbeec2",
+      "origin": "ai"
+    },
+    "dataList[id=battle_awaken_20305_1].desc": {
+      "pl": "Aktywacja E.G.O",
+      "kr_sha256": "fafc32bc38e9a188fa9ecbca74c1b76a240bcb51f317ccc636cdaaca7aa08a04",
+      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015",
+      "origin": "ai"
+    },
+    "dataList[id=battle_awaken_20305_1].dlg": {
+      "pl": "Teraz, wypowiedzmy życzenia!\\nŻyczę, by ten kamień uderzył cię celnie i chętnie!",
+      "kr_sha256": "97821b3af3e2bd971e15ae508f9a2b47663dce5e72a06efd8ad44e680549b6a4",
+      "en_sha256": "a8f08affed9988804d8402421bd639102abf6c5602b517b5cf6f8a8935c33af5",
+      "origin": "ai"
+    },
+    "dataList[id=battle_awaken_20306_1].desc": {
+      "pl": "Aktywacja E.G.O",
+      "kr_sha256": "fafc32bc38e9a188fa9ecbca74c1b76a240bcb51f317ccc636cdaaca7aa08a04",
+      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015",
+      "origin": "ai"
+    },
+    "dataList[id=battle_awaken_20306_1].dlg": {
+      "pl": "Jaki kolor dostrzegają twe oczy w tej elektrycznej iskrze?!",
+      "kr_sha256": "82a94d8dbcd3a6d8084bf93bc14e46812ba1c24aa735fc4b4587b9b953c986dc",
+      "en_sha256": "16cbd32bc0d4c2f8a19cf4e616f7d7d75a40c4b435bd5d70de464ecc775a020c",
+      "origin": "ai"
+    },
+    "dataList[id=battle_awaken_20307_1].desc": {
+      "pl": "Aktywacja E.G.O",
+      "kr_sha256": "fafc32bc38e9a188fa9ecbca74c1b76a240bcb51f317ccc636cdaaca7aa08a04",
+      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015",
+      "origin": "ai"
+    },
+    "dataList[id=battle_awaken_20307_1].dlg": {
+      "pl": "Nasiąknięty krwią wszystkich... tak...!\\nKwitnij w euforii, kwitnij! O, kwitnij!",
+      "kr_sha256": "8a1cd7e3c3a8a742f37b4ecc735c86cca1c4354e7d954ad618133fd596491bde",
+      "en_sha256": "0cfb20d576cd0db63e52366f28f403e4510067b282372612595ef718f839fdfb",
+      "origin": "ai"
+    },
+    "dataList[id=battle_awaken_20308_1].desc": {
+      "pl": "Aktywacja E.G.O",
+      "kr_sha256": "fafc32bc38e9a188fa9ecbca74c1b76a240bcb51f317ccc636cdaaca7aa08a04",
+      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015",
+      "origin": "ai"
+    },
+    "dataList[id=battle_awaken_20308_1].dlg": {
+      "pl": "Heheh! Pełen jesteś życzeń... Które z nich pragniesz widzieć spełnione?!",
+      "kr_sha256": "7ccbccfa9d44eb95b1b67d9cd237d25d7c365b5a74c2f857e9891341bdf139d2",
+      "en_sha256": "dd9d188f23490b244ac90a2c58eb328487616ef32e8505cf456ca151c1c4ca4c",
+      "origin": "ai"
+    },
+    "dataList[id=battle_awaken_20309_1].desc": {
+      "pl": "Aktywacja E.G.O",
+      "kr_sha256": "fafc32bc38e9a188fa9ecbca74c1b76a240bcb51f317ccc636cdaaca7aa08a04",
+      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015",
+      "origin": "ai"
+    },
     "dataList[id=battle_awaken_20309_1].dlg": {
       "pl": "<i>ARCANA SLAVE!</i>",
       "kr_sha256": "f4e98db26bb75bd473ea5e85bd4434cee5ca62357953c5a53c565a7aaa8c88d9",
       "en_sha256": "cb9867c33dd79d98917e81804a649b0d8c09852f95c3b0505ab63953e3feea1c",
+      "origin": "ai"
+    },
+    "dataList[id=battle_awaken_20309_2].desc": {
+      "pl": "Aktywacja E.G.O",
+      "kr_sha256": "fafc32bc38e9a188fa9ecbca74c1b76a240bcb51f317ccc636cdaaca7aa08a04",
+      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015",
+      "origin": "ai"
+    },
+    "dataList[id=battle_awaken_20309_2].dlg": {
+      "pl": "Słuchaj mnie, ty, co jesteś błękitniejszy niż sprawiedliwość i bardziej szkarłatny niż miłość…",
+      "kr_sha256": "0a7a5aaf6c2110474b574ddeb7e9ad3f6318772e70b897a7465198e5232e2ce4",
+      "en_sha256": "e11f1d547909be4c7d0e22246c0a4b6b99236aeb2ab49c700f20eccb4d7b304a",
+      "origin": "ai"
+    },
+    "dataList[id=battle_awaken_20309_3].desc": {
+      "pl": "Aktywacja E.G.O",
+      "kr_sha256": "fafc32bc38e9a188fa9ecbca74c1b76a240bcb51f317ccc636cdaaca7aa08a04",
+      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015",
+      "origin": "ai"
+    },
+    "dataList[id=battle_awaken_20309_3].dlg": {
+      "pl": "W imię tych zakopanych w przeznaczeniu…",
+      "kr_sha256": "762af91016326bd1f5bdfedd4a0e3ad0d68aab79db1a6215bcfe8e367b2e5fad",
+      "en_sha256": "6629c78b62d3152265d1920f9de4b48bb841ae51099edf18419cf91bf250642d",
+      "origin": "ai"
+    },
+    "dataList[id=battle_awaken_20309_4].desc": {
+      "pl": "Aktywacja E.G.O",
+      "kr_sha256": "fafc32bc38e9a188fa9ecbca74c1b76a240bcb51f317ccc636cdaaca7aa08a04",
+      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015",
+      "origin": "ai"
+    },
+    "dataList[id=battle_awaken_20309_4].dlg": {
+      "pl": "Składam tę przysięgę światłu.",
+      "kr_sha256": "f5f23812d80d8a0fef7903eec8dc688950c2c0c31f5cb4b7172e2df3df544bec",
+      "en_sha256": "daa6c1070334ab7a1148dfdc829e3ce588edc1b463241249d9423ff68e40f911",
+      "origin": "ai"
+    },
+    "dataList[id=battle_awaken_20309_5].desc": {
+      "pl": "Aktywacja E.G.O",
+      "kr_sha256": "fafc32bc38e9a188fa9ecbca74c1b76a240bcb51f317ccc636cdaaca7aa08a04",
+      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015",
+      "origin": "ai"
+    },
+    "dataList[id=battle_awaken_20309_5].dlg": {
+      "pl": "Dostrzeż plugawe istoty, które stają przed nami…",
+      "kr_sha256": "43e8c55e7a6ff4df7b7f391d20313e5a601ca2c4e88e998cad4981932e399201",
+      "en_sha256": "62e57f8cdf502ecfc82fdbfc9379460ebc5d5e0775afd2b6adec3ce12bf01cdb",
+      "origin": "ai"
+    },
+    "dataList[id=battle_awaken_20309_6].desc": {
+      "pl": "Aktywacja E.G.O",
+      "kr_sha256": "fafc32bc38e9a188fa9ecbca74c1b76a240bcb51f317ccc636cdaaca7aa08a04",
+      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015",
+      "origin": "ai"
+    },
+    "dataList[id=battle_awaken_20309_6].dlg": {
+      "pl": "Niech twoja siła złączy się z moją,\\nbyśmy mogli ofiarować wszystkim potęgę miłości…",
+      "kr_sha256": "114b7fbcaacd269a95e80df578006dd7aa040c6b0beef2ee71bb4feea46d1c2d",
+      "en_sha256": "f322c2ba1faf6ea0e1bce89d9e075aa42cd486bd56f8e25ee030fefc7b2270f3",
+      "origin": "ai"
+    },
+    "dataList[id=battle_awaken_20310_1].desc": {
+      "pl": "Aktywacja E.G.O",
+      "kr_sha256": "fafc32bc38e9a188fa9ecbca74c1b76a240bcb51f317ccc636cdaaca7aa08a04",
+      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015",
+      "origin": "ai"
+    },
+    "dataList[id=battle_awaken_20310_1].dlg": {
+      "pl": "Przegrałeś! A zasady to zasady... Więc natychmiast oddaj swe ramię!",
+      "kr_sha256": "a35a42f6840dfd7676612afec53b910c0fd11590064ef415c58a6d83f662ec8c",
+      "en_sha256": "2b726446946cc6dbb4e5d7e566a86bcd9a8ace3681e4df70ef2e524012018212",
+      "origin": "ai"
+    },
+    "dataList[id=battle_erosion_20302_1].desc": {
+      "pl": "Korozja E.G.O",
+      "kr_sha256": "a80bd6dd79cdc4404079cfba50eb53bd362ffcdedb0e064fe2e8b68356d823e8",
+      "en_sha256": "6d0a4600ddb5bb6b5d068194dd9f8cb92a193a04579491a240605857f9b6fc8b",
+      "origin": "ai"
+    },
+    "dataList[id=battle_erosion_20302_1].dlg": {
+      "pl": "…Zgnieć ich.",
+      "kr_sha256": "6fe603f50639056ec95ee7f405b024e025aaec03c960321f71ae312a0292260f",
+      "en_sha256": "368bcc69d06514121c2f966941d684eab8ee1a13702312a9b0c2b392f0b517c2",
+      "origin": "ai"
+    },
+    "dataList[id=battle_erosion_20303_1].desc": {
+      "pl": "Korozja E.G.O",
+      "kr_sha256": "a80bd6dd79cdc4404079cfba50eb53bd362ffcdedb0e064fe2e8b68356d823e8",
+      "en_sha256": "6d0a4600ddb5bb6b5d068194dd9f8cb92a193a04579491a240605857f9b6fc8b",
+      "origin": "ai"
+    },
+    "dataList[id=battle_erosion_20304_1].desc": {
+      "pl": "Korozja E.G.O",
+      "kr_sha256": "a80bd6dd79cdc4404079cfba50eb53bd362ffcdedb0e064fe2e8b68356d823e8",
+      "en_sha256": "6d0a4600ddb5bb6b5d068194dd9f8cb92a193a04579491a240605857f9b6fc8b",
+      "origin": "ai"
+    },
+    "dataList[id=battle_erosion_20304_1].dlg": {
+      "pl": "Ewerrgh… S—Skosztuj odrobinę…",
+      "kr_sha256": "3f064b73b0853625cd9cc7fac1261d9cc435a7e2d283ae874e6f08960187dead",
+      "en_sha256": "39ad689da4bb204716962e60c4f1b4fbf9444b928011c2ea93b46f56858b2d5a",
+      "origin": "ai"
+    },
+    "dataList[id=battle_erosion_20305_1].desc": {
+      "pl": "Korozja E.G.O",
+      "kr_sha256": "a80bd6dd79cdc4404079cfba50eb53bd362ffcdedb0e064fe2e8b68356d823e8",
+      "en_sha256": "6d0a4600ddb5bb6b5d068194dd9f8cb92a193a04579491a240605857f9b6fc8b",
+      "origin": "ai"
+    },
+    "dataList[id=battle_erosion_20305_1].dlg": {
+      "pl": "Musisz życzyć... z całego serca... Inaczej... nieszczęście... spadnie na ciebie...",
+      "kr_sha256": "1e1d6aeb20aad6c9b9cea589e7e6dedf9a8a1da7bbc234af8ed31b1aed0a141a",
+      "en_sha256": "ac9c17c4ff4dca106dba431955c7457cc88ede67eddf9a02b138dbe27409e934",
+      "origin": "ai"
+    },
+    "dataList[id=battle_erosion_20306_1].desc": {
+      "pl": "Korozja E.G.O",
+      "kr_sha256": "a80bd6dd79cdc4404079cfba50eb53bd362ffcdedb0e064fe2e8b68356d823e8",
+      "en_sha256": "6d0a4600ddb5bb6b5d068194dd9f8cb92a193a04579491a240605857f9b6fc8b",
+      "origin": "ai"
+    },
+    "dataList[id=battle_erosion_20306_1].dlg": {
+      "pl": "Proszę, przestań... przestań mi zabierać rzeczy...",
+      "kr_sha256": "c8258ce443ee1b2351e38f8aa8f18dd5cf9d0690fe39851f033acbe47ab1bd36",
+      "en_sha256": "54a79a99b5c0f2896c0d5dc6d722a3176c4e38a7e19adffa5cb7f1f5bfeccc3f",
+      "origin": "ai"
+    },
+    "dataList[id=battle_erosion_20307_1].desc": {
+      "pl": "Korozja E.G.O",
+      "kr_sha256": "a80bd6dd79cdc4404079cfba50eb53bd362ffcdedb0e064fe2e8b68356d823e8",
+      "en_sha256": "6d0a4600ddb5bb6b5d068194dd9f8cb92a193a04579491a240605857f9b6fc8b",
+      "origin": "ai"
+    },
+    "dataList[id=battle_erosion_20307_1].dlg": {
+      "pl": "Nie znacie naszego pragnienia! Wezmę waszą krew, jeśli muszę...\\ni... i rozkwitnie... jej szkarłat coraz głębszy!",
+      "kr_sha256": "5bef75947139d58bd22632b1cd59bb3f50246adb5d35500a23f277544581f727",
+      "en_sha256": "b1cd09bafd55eecb53939df6243a9443f50778664ed3824b61f1e54c8a3abda9",
+      "origin": "ai"
+    },
+    "dataList[id=battle_erosion_20308_1].desc": {
+      "pl": "Korozja E.G.O",
+      "kr_sha256": "a80bd6dd79cdc4404079cfba50eb53bd362ffcdedb0e064fe2e8b68356d823e8",
+      "en_sha256": "6d0a4600ddb5bb6b5d068194dd9f8cb92a193a04579491a240605857f9b6fc8b",
+      "origin": "ai"
+    },
+    "dataList[id=battle_erosion_20308_1].dlg": {
+      "pl": "Huuh... nadzieje, pożądania, wszystkie te udręki zostaną złamane...! A ja wyzwolę cię spod ich jarzma!",
+      "kr_sha256": "bc6d30afc6f8ae6f795a245165dfb03b277f0d2512e98e64410a7c6dc7ac6a4c",
+      "en_sha256": "c2a6edb6d42c536a02cb1bb6edf928234d723813b92e15b7520125920709ed92",
+      "origin": "ai"
+    },
+    "dataList[id=battle_erosion_20309_1].desc": {
+      "pl": "Korozja E.G.O",
+      "kr_sha256": "a80bd6dd79cdc4404079cfba50eb53bd362ffcdedb0e064fe2e8b68356d823e8",
+      "en_sha256": "6d0a4600ddb5bb6b5d068194dd9f8cb92a193a04579491a240605857f9b6fc8b",
+      "origin": "ai"
+    },
+    "dataList[id=battle_erosion_20309_1].dlg": {
+      "pl": "Do plugawych istot, które stają na mojej drodze…",
+      "kr_sha256": "fcb36b39a680eee199012aeb9953c9abb1bb3f9f8b75eb7f7b38ed4ac6070d6a",
+      "en_sha256": "c18e16719ef62fa597df82f91e30973a8b41d219a39b29efccd6cc4810b066ee",
+      "origin": "ai"
+    },
+    "dataList[id=battle_erosion_20309_2].desc": {
+      "pl": "Korozja E.G.O",
+      "kr_sha256": "a80bd6dd79cdc4404079cfba50eb53bd362ffcdedb0e064fe2e8b68356d823e8",
+      "en_sha256": "6d0a4600ddb5bb6b5d068194dd9f8cb92a193a04579491a240605857f9b6fc8b",
+      "origin": "ai"
+    },
+    "dataList[id=battle_erosion_20309_2].dlg": {
+      "pl": "Nngh... istoty, które nie są ani dobre, ani złe,\\nistoty, które zasługują na usunięcie...",
+      "kr_sha256": "fc9dbbcdd4f6f2571685ea9ce4d5e4bca2caa64b14fd6e57f3f0b71d352851b7",
+      "en_sha256": "e673d5a87d4f6a8a1f8b8061990c64bf90e445f024a47d3cf6236a294333af82",
+      "origin": "ai"
+    },
+    "dataList[id=battle_erosion_20309_3].desc": {
+      "pl": "Korozja E.G.O",
+      "kr_sha256": "a80bd6dd79cdc4404079cfba50eb53bd362ffcdedb0e064fe2e8b68356d823e8",
+      "en_sha256": "6d0a4600ddb5bb6b5d068194dd9f8cb92a193a04579491a240605857f9b6fc8b",
+      "origin": "ai"
+    },
+    "dataList[id=battle_erosion_20309_3].dlg": {
+      "pl": "Ukażę im wielką potęgę miłości…",
+      "kr_sha256": "36da2e28abca1e42475a6abb27fb736d82767c9e7579ffbff25c1bd736f73ce3",
+      "en_sha256": "0bade4f7ff2252fd3d86d22f4210882d1cecdb7018c5bc2ef0ebdf6d97fe5758",
+      "origin": "ai"
+    },
+    "dataList[id=battle_erosion_20309_4].desc": {
+      "pl": "Korozja E.G.O",
+      "kr_sha256": "a80bd6dd79cdc4404079cfba50eb53bd362ffcdedb0e064fe2e8b68356d823e8",
+      "en_sha256": "6d0a4600ddb5bb6b5d068194dd9f8cb92a193a04579491a240605857f9b6fc8b",
+      "origin": "ai"
+    },
+    "dataList[id=battle_erosion_20309_4].dlg": {
+      "pl": "Hah. Nic z tego nie ma znaczenia.",
+      "kr_sha256": "0b409393925d9907e75deebaacd6444d88bf449b12825d4401e8e8c05c97d48a",
+      "en_sha256": "50726ab89d33d4c32ca82992c3e97a51f023106fbe3ad28d75c88587ef233b1a",
+      "origin": "ai"
+    },
+    "dataList[id=battle_erosion_20309_5].desc": {
+      "pl": "Korozja E.G.O",
+      "kr_sha256": "a80bd6dd79cdc4404079cfba50eb53bd362ffcdedb0e064fe2e8b68356d823e8",
+      "en_sha256": "6d0a4600ddb5bb6b5d068194dd9f8cb92a193a04579491a240605857f9b6fc8b",
+      "origin": "ai"
+    },
+    "dataList[id=battle_erosion_20309_5].dlg": {
+      "pl": "Ktoś musi wcielić się w rolę łotrzyka. I to jesteś ty.",
+      "kr_sha256": "65a27f83e7ab9a0f404dfdee9e28dcd5fd69f8b5e729ffb0ebc2183ea775c347",
+      "en_sha256": "9f0f93e3e761dbe4b46c667381dbcdacbd5d9db0020bd2889e02802c256fea3a",
+      "origin": "ai"
+    },
+    "dataList[id=battle_erosion_20309_6].desc": {
+      "pl": "Korozja E.G.O",
+      "kr_sha256": "a80bd6dd79cdc4404079cfba50eb53bd362ffcdedb0e064fe2e8b68356d823e8",
+      "en_sha256": "6d0a4600ddb5bb6b5d068194dd9f8cb92a193a04579491a240605857f9b6fc8b",
+      "origin": "ai"
+    },
+    "dataList[id=battle_erosion_20309_6].dlg": {
+      "pl": "Jestem wybrana… Nie jestem jak wy… Jestem inna!!!",
+      "kr_sha256": "7b42b0e5d897de0adf46ce64b0ceadd6ece62f7ad9d09dfe4d53ff30eaa2fb86",
+      "en_sha256": "e73e0dabe372773fda22a1b000623af4c1a2b8abc7fed3a5e962caf9efb8b5c5",
+      "origin": "ai"
+    },
+    "dataList[id=battle_erosion_20310_1].desc": {
+      "pl": "Korozja E.G.O",
+      "kr_sha256": "a80bd6dd79cdc4404079cfba50eb53bd362ffcdedb0e064fe2e8b68356d823e8",
+      "en_sha256": "6d0a4600ddb5bb6b5d068194dd9f8cb92a193a04579491a240605857f9b6fc8b",
+      "origin": "ai"
+    },
+    "dataList[id=battle_erosion_20310_1].dlg": {
+      "pl": "Przyjaciel! Przyjaciel przyszedł!\\nPatrz, ja... ja pokażę nożyczki, a ty co wybierasz?",
+      "kr_sha256": "77a8a26cafc7487016e98dbca1605af0405a3898dfa2ac0ce191f1568a2f6389",
+      "en_sha256": "45fdaeaa651d0b46c2d9a1b90da7d0d4d180565a87ab4edb1194750f23aad663",
       "origin": "ai"
     }
   }

@@ -1,9 +1,99 @@
 {
   "entries": {
+    "dataList[id=10SV-067].dlg": {
+      "pl": "Są wątpliwości, które nie chcą ustąpić. Ale… nie wolno nikomu zadawać pytań.",
+      "kr_sha256": "72d04202e8652f73529c9ff8971a926a15e122a79e056efaf54f73ce0cb079dd",
+      "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "origin": "ai"
+    },
+    "dataList[id=7SV-016].dlg": {
+      "pl": "Możesz już przestać galopować.",
+      "kr_sha256": "2bce617d59bd3964d5882254dff6665bbf895db8c0cb8ab83694102f8a466096",
+      "en_sha256": "748d9eee0c806bcf3a5b3d1c3d21917bb9b582a419ef16454612b20c2d125c46",
+      "origin": "ai"
+    },
+    "dataList[id=7SV-017].dlg": {
+      "pl": "Jaką przygodę moglibyście przeżyć, z tak kruchymi duszami?",
+      "kr_sha256": "ee09d3a7720a0e779b37ab0524b13e6f7951aa57327e0d6f6f057c980547e3e8",
+      "en_sha256": "5bd8257c5e8eeba65156547f98f758feb07d439aae329695de9a4fa1e4806abe",
+      "origin": "ai"
+    },
+    "dataList[id=7SV-104-01].dlg": {
+      "pl": "Bez względu na to, jak niemożliwe by to nie było...",
+      "kr_sha256": "726223641f80317a90b23172637b53a6129d30e385a07527c01b922b56e3c6f8",
+      "en_sha256": "96a78af4b44812a732593a5858908b3df42f35162e8c899d44a8e23f14362f0a",
+      "origin": "ai"
+    },
+    "dataList[id=7SV-104-02].dlg": {
+      "pl": "Aż dotrę do tego snu...",
+      "kr_sha256": "660b9293346bbfa5a0ab70ac18004806a91e2e812640c1a6df7570e18eb82de7",
+      "en_sha256": "8ab5574116ca1c062c1f6d0bc116cad929631bfe787afb38a69fec716f79f519",
+      "origin": "ai"
+    },
+    "dataList[id=7SV-104-03].dlg": {
+      "pl": "Będę pędzić naprzód, aż—",
+      "kr_sha256": "6dd78b43f1f828e8620b602b19650ec36fe0cb1b30c05e03b93554acb67fe8a5",
+      "en_sha256": "3b44160c59747463fc99392a9f572433a89ca1be9896a5023e6b3a0a28504b75",
+      "origin": "ai"
+    },
+    "dataList[id=7SV-104-04].dlg": {
+      "pl": "Ejże... Będę galopować naprzód, niezlomny, nieustępliwy do samego końca!!",
+      "kr_sha256": "9b0d9157b9cba86031b11624c7b4bde631e7fd356e47d2803cb2de3bdc114167",
+      "en_sha256": "e99f96883d087522e6b44104d41e5f4b34a113b32a2c790d68a952d79ec165a4",
+      "origin": "ai"
+    },
+    "dataList[id=8SV-033-1].dlg": {
+      "pl": "Ale... Yoshihide...",
+      "kr_sha256": "d123c115983b16df3224ac6b44734efdd66a3a3414223a4bc6c6876e7023c457",
+      "en_sha256": "c05a5df6ff48bb7f6d0e3fae13fa1fe60a5e688f0585573d82aff960aac563e3",
+      "origin": "ai"
+    },
+    "dataList[id=8SV-033-2].dlg": {
+      "pl": "...Gdybyś naprawdę chciał wygrać, powinien był dobyć tego miecza!",
+      "kr_sha256": "e048db9566ff4024c57ecca759aae3beba6b778339255d41c593a5313373743f",
+      "en_sha256": "e023ea485bb0105ad287bf9ae7cb92909b88c5efdd53ff58a35b10dae3649187",
+      "origin": "ai"
+    },
+    "dataList[id=8SV-033].dlg": {
+      "pl": "Powiedzę wprost, państwo. Naprawdę imponujecie, że zepchnęliście mnie aż tutaj.",
+      "kr_sha256": "b78569139641dc4b3678c32fd88d3673e4bc542dceae8b49fab5c00e570ecab6",
+      "en_sha256": "c38e1ebcbd9c58f7e900a7118ac082565517d97b85b79852a476fe58385337ec",
+      "origin": "ai"
+    },
+    "dataList[id=8SV-043].dlg": {
+      "pl": "Czujcie się wyróżnieni, że stojicie przede mną, albowiem wy...\\n...jako pierwsi ujrzycie potęgę tego Bolusa.",
+      "kr_sha256": "657c19414b4445a53a858c76bf079d64780bc5eb449860120ea8a6b3d7632c08",
+      "en_sha256": "a6bf61c9691ac7f77b7fadb3eb390197afd2c53ac843df152b3a44ae4b2eee47",
+      "origin": "ai"
+    },
     "dataList[id=9SV-BAT1-13].dlg": {
       "pl": "...Ścinam go.",
       "kr_sha256": "cbbd2919029b7cf08f5e416b695722f371be8630f887a83f269be9774715a00a",
       "en_sha256": "dc0cb5bbe7f144dc7e4d00d626704e3b56ed41415b5b5dad97906bee72846f0c",
+      "origin": "ai"
+    },
+    "dataList[id=9SV-BAT14-02-1].dlg": {
+      "pl": "Z utęsknieniem czekałem",
+      "kr_sha256": "48743d254dd268dbdab3a1a10a5aa9da6f0bcdb05fbffa5100847ec15698c83e",
+      "en_sha256": "88b58d3be2e5d30f2f0469365897ba90a0b9748585fb3fa960f062aa52d7bfb4",
+      "origin": "ai"
+    },
+    "dataList[id=9SV-BAT14-02-2].dlg": {
+      "pl": "Z rozpaczą pokładałem nadzieję",
+      "kr_sha256": "9a9f489add36574b988567d41ea5222cc0d40c5c33aafbe5c713881482c9ea5c",
+      "en_sha256": "2d1d8cb7163caf5281e368479be2334fc21d26fdc480a86ac5c768acff54f708",
+      "origin": "ai"
+    },
+    "dataList[id=9SV-BAT14-02-3].dlg": {
+      "pl": "Ponad wszelką miarę winiłem",
+      "kr_sha256": "29be1d360e0070f8d8cc1075f18480e0199d610f5c414f297e51b4a51f121d8f",
+      "en_sha256": "a75eead264b862391950c9fda5dfc6a3af7ed30c6242413ce87aabbceab28bbb",
+      "origin": "ai"
+    },
+    "dataList[id=9SV-BAT14-02-4].dlg": {
+      "pl": "Iż i ten moment...\\nma zostać odcięty.",
+      "kr_sha256": "cd215045a0e7ffa525e44eebe9f8df657e44f8812482eb4156003509587b7286",
+      "en_sha256": "a29b0d26c0f7f1c9b6b1a55225d5183d641d35a40eecc246aaa1130702771998",
       "origin": "ai"
     },
     "dataList[id=9SV-BAT2-07-07].dlg": {
@@ -12,10 +102,280 @@
       "en_sha256": "7090e191c87324c6ea10f128c9ce7bf4319dad61647d1b78583d86b4d5d2f361",
       "origin": "ai"
     },
+    "dataList[id=HONGLU_EMOTION_ANGRY].dlg": {
+      "pl": "Gniew",
+      "kr_sha256": "5a90f06f273092fc4e707dda4f38dafc5dc84f8f524b5c8c23612a00daf647d1",
+      "en_sha256": "119acf47524fde99876be2236aa55b13ce5e36be2bf7c17371714763659e050d",
+      "origin": "ai"
+    },
+    "dataList[id=HONGLU_EMOTION_HAPPY].dlg": {
+      "pl": "Radość",
+      "kr_sha256": "a9286a64cba92572f225c71e40aaecfe1c094cbeb2c431764b985738cb463ad3",
+      "en_sha256": "a908cbd5564b2bf149cdc53c4bda0dee4f1a247fc4807da7443da6017e56bb06",
+      "origin": "ai"
+    },
+    "dataList[id=HONGLU_EMOTION_JOY].dlg": {
+      "pl": "Radość",
+      "kr_sha256": "ccac31f91a3b7d56f39589cd1d6f47d0525cc2c7c2ada295fbf57cdfb229277b",
+      "en_sha256": "fe862495e3287d89d94674079e5b1ef9635fdfce0d5f1ed4091b18583f72ca8c",
+      "origin": "ai"
+    },
+    "dataList[id=HONGLU_EMOTION_SAD].dlg": {
+      "pl": "Smutek",
+      "kr_sha256": "eb2c2921b87b169aead533e028223232fc1e3d87f579d33ae4aefda2973f2c21",
+      "en_sha256": "871c47deb97b644a705642f17ef5e2217c6216bc4a607063ab0c47033ed1829a",
+      "origin": "ai"
+    },
+    "dataList[id=S703V-1312].dlg": {
+      "pl": "Moje imię... to Quixote!",
+      "kr_sha256": "cc5955189670b88311633d7d436065c06127d8ef5b6fceedbb2072d17329521b",
+      "en_sha256": "a0429e9c770372cae9947daab55de05d337f6b42f45198eccbf9b9d147e772d0",
+      "origin": "ai"
+    },
+    "dataList[id=S703V-1313].dlg": {
+      "pl": "Ja, Don Quixote, oświadczam na mocy mojego honoru:\\nta włócznia zakończy ten pusty, niedojrzały sen!",
+      "kr_sha256": "fb33199927da7d66d7ec034c078c84f8022b12af70689382083bae993c5b463b",
+      "en_sha256": "210d8317f3d0a6de0d0c12b6534a9fd0a6887853d41c0d557f8ada16e39a2edd",
+      "origin": "ai"
+    },
+    "dataList[id=S703V-1314-1].dlg": {
+      "pl": "A ja, Sancho, oświadczam na mocy mojego honoru:\\nta włócznia zakończy ten gnijący, próżniaczy sen!",
+      "kr_sha256": "c7b1a8e9d431750230a12bc2f53353b4dda5f75c8cf0be1866c9047006cce652",
+      "en_sha256": "6bdfee60aebe6abd1c0a69f8ce40d14462c0ac4c0f4f779786d805b5a9c0f898",
+      "origin": "ai"
+    },
+    "dataList[id=S703V-1314].dlg": {
+      "pl": "Nazywam się Sancho!",
+      "kr_sha256": "90f5d5033d7140a23f77d3911df320b8d1e4c0dbfd2c8abc3b0784118d0b0fad",
+      "en_sha256": "862f588902ac61a81f1940e5dffcca762d323f1f624858d78c4dc811ea210e65",
+      "origin": "ai"
+    },
+    "dataList[id=battle_8099_s2_2-01].desc": {
+      "pl": "Aktywacja Umiejętności",
+      "kr_sha256": "3db490eadbedc8ab54d556f73b732044fee529a7823ce086770a2b669ade9211",
+      "en_sha256": "ca66077d9e8ebaed65da4ae83ab3c1e99a74820d33d84f8853b3c92da1c4a955",
+      "origin": "ai"
+    },
+    "dataList[id=battle_8099_s2_2-01].dlg": {
+      "pl": "Całkowita i doszczętna...",
+      "kr_sha256": "6fb6272fd497668a10cc6793cccc90f19594045f27c0cc5d905349489aafed5b",
+      "en_sha256": "3f8a7a63fa3e072eb2366c6beded935ee4b0f1dcdd069c85579d42ca3bbbcdf1",
+      "origin": "ai"
+    },
+    "dataList[id=battle_8099_s2_2-02].desc": {
+      "pl": "Aktywacja Umiejętności",
+      "kr_sha256": "3db490eadbedc8ab54d556f73b732044fee529a7823ce086770a2b669ade9211",
+      "en_sha256": "ca66077d9e8ebaed65da4ae83ab3c1e99a74820d33d84f8853b3c92da1c4a955",
+      "origin": "ai"
+    },
+    "dataList[id=battle_8099_s2_2-02].dlg": {
+      "pl": "Eksterminacja!",
+      "kr_sha256": "908c64469bcd8138775c5a51c9a79cc79e05782cfd6e57d41d7a9909c91d5c41",
+      "en_sha256": "bd6910b574877ce1108f19d12d5f24b062fd761d33fc50a3b77fa1705c2d24b0",
+      "origin": "ai"
+    },
+    "dataList[id=battle_8099_s4_1-02].desc": {
+      "pl": "Aktywacja Umiejętności",
+      "kr_sha256": "3db490eadbedc8ab54d556f73b732044fee529a7823ce086770a2b669ade9211",
+      "en_sha256": "ca66077d9e8ebaed65da4ae83ab3c1e99a74820d33d84f8853b3c92da1c4a955",
+      "origin": "ai"
+    },
     "dataList[id=battle_8099_s4_1-02].dlg": {
       "pl": "Koniec zabawy.",
       "kr_sha256": "b5d87cd01bf1b767b2d30ad44c6aa09eb040eb2befdf05e66466ea4da19f058d",
       "en_sha256": "fdc70cd1c25a7cc66b917337069f021337a05a037edc45712d60798f8a9a8d55",
+      "origin": "ai"
+    },
+    "dataList[id=battle_8173_kill_1].dlg": {
+      "pl": "Nie, musisz cierpieć bardziej!",
+      "kr_sha256": "536bfff121d2928b3261f22671fed7a92cefd0ab53c6fcf6f569dd9778826cd0",
+      "en_sha256": "5a14fae2cccf271b04f1656ca40731eeffeff040f70d4009dc16fc1751518a6b",
+      "origin": "ai"
+    },
+    "dataList[id=battle_8173_kill_2].dlg": {
+      "pl": "Nawet nie zasługujemy na to, by oddychać tym powietrzem.",
+      "kr_sha256": "614d2f2bc2b5118ac8a89432c37f13df7d3f55f9cdce3840bd9535c5be458ad8",
+      "en_sha256": "0c11d94264d0cde0b1eefc72005063f901c7ee12e4744035e94782825a500ea6",
+      "origin": "ai"
+    },
+    "dataList[id=battle_8173_kill_3].dlg": {
+      "pl": "Przyjmij tę nędzną śmierć.",
+      "kr_sha256": "be2cd64fb5265cb40b5bcc8c4f1f2f0ce522794e79300b03ce2af2fc1f01bad4",
+      "en_sha256": "5ee3b94530618188de3abd4c98476bc7f4bbbc439786fb65287db53776812951",
+      "origin": "ai"
+    },
+    "dataList[id=battle_8173_phase_1_1].dlg": {
+      "pl": "Gdzie jesteś...? Przyjdź w moje objęcia, Catherine!",
+      "kr_sha256": "b7eea4be70c39db89c80ad2a0c2179ba97e179aef0dfe0a26e8b819be1364ff0",
+      "en_sha256": "98d2825ac1ad422e5c80077d5c35e1402e0be2d19bd2300e70c6e6927c3d6ab4",
+      "origin": "ai"
+    },
+    "dataList[id=battle_8173_phase_1_2].dlg": {
+      "pl": "Heathcliff!",
+      "kr_sha256": "446b1650e56c04602c8c07ad3e4b949e9c3e7a7e625611f7f857a0246c7adbb8",
+      "en_sha256": "0e42b93fc2d691d8dd768c883ba7558e0836ac642353696c729fef08dab6dfce",
+      "origin": "ai"
+    },
+    "dataList[id=battle_8173_phase_1_3].dlg": {
+      "pl": "Gdzie... gdzie jest... Słyszę twój głos. O, proszę...",
+      "kr_sha256": "3d4dd00a0f457b434672af0d194680ce1e4aecdaa3d34b130ae6345bcdd0ab0b",
+      "en_sha256": "eb74f7b82aecf5acec17d8b56295406cf83cee908b47c6ab199af53a9824c1bd",
+      "origin": "ai"
+    },
+    "dataList[id=battle_8173_phase_2].dlg": {
+      "pl": "Obyś obudziła się w męce, moja droga Catherine.",
+      "kr_sha256": "49cb23baecb560846a7916e9d798818086f20f9debdf9f9731a9a545a6136fb7",
+      "en_sha256": "8807ae6f87acbe932ff081f40d315ee4e8a307316757c3dc39ab387fc719e8ea",
+      "origin": "ai"
+    },
+    "dataList[id=battle_8173_phase_3].dlg": {
+      "pl": "Proszę, Catherine. Pokaż się przede mną i rozedrzyj mnie na pół.\\nPozwól mi patrzeć ci w oczy, gdy dogorywam.",
+      "kr_sha256": "c1c721bdc7f19818cc74a3c40df899f6d9754b37c8c67ca05d8814aa1c2653e3",
+      "en_sha256": "714d8f75005ee115c773a562935d423f7cbc94009d65629c65f5189bfa70be26",
+      "origin": "ai"
+    },
+    "dataList[id=battle_8173_phaseclear_2].dlg": {
+      "pl": "Jaka obrzydliwość.",
+      "kr_sha256": "69f989ed00be9df0e19cbbd75282895bd6fa98be06e0667b3d9120836e9b91ba",
+      "en_sha256": "e5d0e3559c8a2cb0896c75a20c63e5a44769b33ee6e0c708e74f7a6c2877c0c4",
+      "origin": "ai"
+    },
+    "dataList[id=battle_8173_phaseclear_3].dlg": {
+      "pl": "Żaden odpoczynek nie będzie na nas czekał.",
+      "kr_sha256": "8bdd30c4a64ed2834a5aa1b8c8c27c5c6569c0754bc44c6f2a0e7f8f1b11c79e",
+      "en_sha256": "6d307e42002ee5398e1b8849fdabbd7dcd5f46d74e28c011a53f60eee9af761a",
+      "origin": "ai"
+    },
+    "dataList[id=battle_8173_skill_1].dlg": {
+      "pl": "Chwila ruiny jest bliska.",
+      "kr_sha256": "7ed7ca27d9c9e422e87f8ef7efe7cad8af79940883c66832245ecce32dc5440a",
+      "en_sha256": "c9aee610507715b944c42aebbc022dc06fa7527f5cc7446e50b0a7103dc86fb7",
+      "origin": "ai"
+    },
+    "dataList[id=battle_8173_skill_2].dlg": {
+      "pl": "Niech wszyscy wiją się w najgłębszej przepaści cierpienia!",
+      "kr_sha256": "0177311194800949006cd1d0e8394b92859ef3948bd35087186b5eec14cee79c",
+      "en_sha256": "7c42bf304cf43d91a41013210363719a47ef4821b26c85f3667104f234e42dda",
+      "origin": "ai"
+    },
+    "dataList[id=battle_ak_8105_1-02].desc": {
+      "pl": "Aktywacja Umiejętności",
+      "kr_sha256": "3db490eadbedc8ab54d556f73b732044fee529a7823ce086770a2b669ade9211",
+      "en_sha256": "ca66077d9e8ebaed65da4ae83ab3c1e99a74820d33d84f8853b3c92da1c4a955",
+      "origin": "ai"
+    },
+    "dataList[id=battle_ak_8105_1-02].dlg": {
+      "pl": "Jestem Kapitanem tego Jeziora... tego Miasta...\\nUchwycę serce tej bestii i utnę zło u samych korzeni!",
+      "kr_sha256": "84e52578b937b6d4fafbe9bfa8fa43c8e4237854730d0308085a7fdec08c54fb",
+      "en_sha256": "eb9eb2618309164462aeb62b3024e5bbd102a72fc8c213edcb546f755d288a84",
+      "origin": "ai"
+    },
+    "dataList[id=battle_entry_10001_1].desc": {
+      "pl": "Aktywacja Umiejętności",
+      "kr_sha256": "3db490eadbedc8ab54d556f73b732044fee529a7823ce086770a2b669ade9211",
+      "en_sha256": "ca66077d9e8ebaed65da4ae83ab3c1e99a74820d33d84f8853b3c92da1c4a955",
+      "origin": "ai"
+    },
+    "dataList[id=battle_entry_10001_1].dlg": {
+      "pl": "Gdy tracisz swój szlak z oczu,\\ngdy już nie wiesz, którą drogą iść...",
+      "kr_sha256": "5b17a71a16e3480d4d2f013596b9ba74e9d0fbb91620608b416278d1a08275ca",
+      "en_sha256": "4c269b0c12709b831cecde8615a066cc22c894e0c7a8e299014e52987bb80d90",
+      "origin": "ai"
+    },
+    "dataList[id=battle_entry_10001_2].desc": {
+      "pl": "Aktywacja Umiejętności",
+      "kr_sha256": "3db490eadbedc8ab54d556f73b732044fee529a7823ce086770a2b669ade9211",
+      "en_sha256": "ca66077d9e8ebaed65da4ae83ab3c1e99a74820d33d84f8853b3c92da1c4a955",
+      "origin": "ai"
+    },
+    "dataList[id=battle_entry_10001_2].dlg": {
+      "pl": "Przewodnik wskaże ci drogę,",
+      "kr_sha256": "2c402b0d664f8cba88ca07f1532bd579fff3d904daa20bb19076a127fa54617c",
+      "en_sha256": "dde533dac4a9f09d63ef584d35528b522fcb55bf25a54c4e7e9fe595cf9dd4fa",
+      "origin": "ai"
+    },
+    "dataList[id=battle_entry_10001_3].desc": {
+      "pl": "Aktywacja Umiejętności",
+      "kr_sha256": "3db490eadbedc8ab54d556f73b732044fee529a7823ce086770a2b669ade9211",
+      "en_sha256": "ca66077d9e8ebaed65da4ae83ab3c1e99a74820d33d84f8853b3c92da1c4a955",
+      "origin": "ai"
+    },
+    "dataList[id=battle_entry_10001_3].dlg": {
+      "pl": "Dante.",
+      "kr_sha256": "ec32b42873da9ddf29081348147112119bae1cf32b8ca2a8a12f0bb497b17ac9",
+      "en_sha256": "07ca28a6406c422a07c7dc76b404adc1ccbe91f0e5ce4f24e84198d3865133f3",
+      "origin": "ai"
+    },
+    "dataList[id=battle_order_attack_8106].desc": {
+      "pl": "Atak Wsparcia",
+      "kr_sha256": "93c704af4d99c24746ac3b0411049b05b6aa579f4ed1000117d6d30658e18ffe",
+      "en_sha256": "d0bb0f597419f3332e1f4f11c4999a016843d1d445d32f639639f57bd95d45c6",
+      "origin": "ai"
+    },
+    "dataList[id=battle_order_attack_8106].dlg": {
+      "pl": "Osłoń mnie!",
+      "kr_sha256": "ac283c9803a6a018be6e9d6c7dfe8b73ff9f535bfe2f26075c0cf6c2a72bcac9",
+      "en_sha256": "d0335d68f7fdbfeec4d9dcec755fd2523d030f1bcd7ad48abd6439d03681ead9",
+      "origin": "ai"
+    },
+    "dataList[id=battle_order_defence_8106].desc": {
+      "pl": "Obrona Wsparcia",
+      "kr_sha256": "9e36da243e5c0232d53d43ac5ed413f105e0b3d197de38609bb3bff49e0726d4",
+      "en_sha256": "de461859082d74863600cac17287fc4f6a7233a57e38e69d688120398466d004",
+      "origin": "ai"
+    },
+    "dataList[id=battle_order_defence_8106].dlg": {
+      "pl": "A teraz mnie broń!",
+      "kr_sha256": "2863047220f2b522d9b66d9965556f54e6c55675b7f87533dc62731bf57999cc",
+      "en_sha256": "142088697a96394f27dd88984b0d87116c68c266eff7a5abd1ba2b7b435f94e7",
+      "origin": "ai"
+    },
+    "dataList[id=battle_sacrifice_8106_1].desc": {
+      "pl": "Początek Fazy",
+      "kr_sha256": "043cbce1c5e330e0660ad1a8f3a1a9652d939001cfd01b9665adeee237513e52",
+      "en_sha256": "6c3cc54d5212dea34532cb770e5777b07ac09ce675491363ef356e8d0b13dcf8",
+      "origin": "ai"
+    },
+    "dataList[id=battle_sacrifice_8106_1].dlg": {
+      "pl": "No teraz — rzeźb się w moim zastępstwie!",
+      "kr_sha256": "3f79484b1a492ead9f55fda302fca31b868c99014869838412bc20dca3dad9a1",
+      "en_sha256": "5a712a3aef6dd7e0dfa460fd5c8723b4d5a4e12c9d865150ea556de821ff3097",
+      "origin": "ai"
+    },
+    "dataList[id=battle_sacrifice_8106_2].desc": {
+      "pl": "Początek Fazy",
+      "kr_sha256": "043cbce1c5e330e0660ad1a8f3a1a9652d939001cfd01b9665adeee237513e52",
+      "en_sha256": "6c3cc54d5212dea34532cb770e5777b07ac09ce675491363ef356e8d0b13dcf8",
+      "origin": "ai"
+    },
+    "dataList[id=battle_sacrifice_8106_2].dlg": {
+      "pl": "Wreszcie nadszedł czas, drodzy marynarze!",
+      "kr_sha256": "1aeacde2b76756b46747dc69611077b9469d5ed93a63adf8d4825495a50226bf",
+      "en_sha256": "e790eb1b251ab227065bd830ecb427ff61bafa69dcb97ba4b1510dc77084f950",
+      "origin": "ai"
+    },
+    "dataList[id=battle_selection1_8105_1].desc": {
+      "pl": "Aktywacja Umiejętności",
+      "kr_sha256": "3db490eadbedc8ab54d556f73b732044fee529a7823ce086770a2b669ade9211",
+      "en_sha256": "ca66077d9e8ebaed65da4ae83ab3c1e99a74820d33d84f8853b3c92da1c4a955",
+      "origin": "ai"
+    },
+    "dataList[id=battle_selection1_8105_1].dlg": {
+      "pl": "Tak... Rozbij moje serce i przebij mi czaszkę, Ishmael!",
+      "kr_sha256": "9e54236efe674e1b0840a9e5111afcefca3f6ecd4b754eda11b6ce50e8f57d2b",
+      "en_sha256": "cb368eaec92bf95f150325c0ed97eadf4604a53e7fad386e577d45b2b28a4c99",
+      "origin": "ai"
+    },
+    "dataList[id=battle_selection2_8105_1].desc": {
+      "pl": "Aktywacja Umiejętności",
+      "kr_sha256": "3db490eadbedc8ab54d556f73b732044fee529a7823ce086770a2b669ade9211",
+      "en_sha256": "ca66077d9e8ebaed65da4ae83ab3c1e99a74820d33d84f8853b3c92da1c4a955",
+      "origin": "ai"
+    },
+    "dataList[id=battle_selection2_8105_1].dlg": {
+      "pl": "Kto raz Ahabem... ten Ahabem na wieki...!",
+      "kr_sha256": "4f45dabb8a046926bd9872ab4b3df4c711701b06fc1a26fc6b8e52d034c9099f",
+      "en_sha256": "65b7d9700ab4e9617604ca8942b62742775e7f6802479f948d3528e8b7832ae2",
       "origin": "ai"
     }
   }
