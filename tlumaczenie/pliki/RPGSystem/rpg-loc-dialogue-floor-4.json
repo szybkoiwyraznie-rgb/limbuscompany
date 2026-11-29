@@ -114,6 +114,12 @@
       "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412",
       "origin": "ai"
     },
+    "dataList[key=D40211].texts[#0].text": {
+      "pl": "Aaah... W końcu...",
+      "kr_sha256": "e7460e4177a731557380864f8b0f998a07e2be09f97a39f445f32bfdb830ca8f",
+      "en_sha256": "06291f879efe8425d0f83849fcc1b0dbe1c6b6e4d0b23010e2be8d0eac1d136e",
+      "origin": "ai"
+    },
     "dataList[key=D40211].texts[#1].speaker": {
       "pl": "Four-legs",
       "kr_sha256": "df89bef4104c2b02735dd4347d81d186ccc72244cbc6d79dd852df5189372019",

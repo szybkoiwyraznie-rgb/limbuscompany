@@ -6,10 +6,22 @@
       "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec",
       "origin": "ai"
     },
+    "dataList[key=D2002].texts[#0].text": {
+      "pl": "... Co tu się dzieje?",
+      "kr_sha256": "c3be236af6bad0431428f03dc47e04bbb0be0e9d1a812016c3dc42db7b41352c",
+      "en_sha256": "532a2bd41d47560046e8d3312e3469274036e6ce8118c0534c72a1044c6d3324",
+      "origin": "ai"
+    },
     "dataList[key=D2002].texts[#10].speaker": {
       "pl": "Heathcliff",
       "kr_sha256": "bd7df81561966c0094b4e699fc9be526cbe1f5d1b0683ad4839658d69bf572ae",
       "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec",
+      "origin": "ai"
+    },
+    "dataList[key=D2002].texts[#10].text": {
+      "pl": "No to... co oni tam jedzą? Jakaś uczta kanibalistyczna?",
+      "kr_sha256": "0d61488412530d33514c15852c213137657fd5d4c7181e08bede5ca132b08b0f",
+      "en_sha256": "e076a8adca9764263018ed310022d6dcc04ea28ab9dfecdf70dde300b40935fd",
       "origin": "ai"
     },
     "dataList[key=D2002].texts[#11].speaker": {
@@ -18,10 +30,22 @@
       "en_sha256": "b4288136ae4f99411e7e77d3c59dba9f54b6bc2484089c42c64041ce89ed6200",
       "origin": "ai"
     },
+    "dataList[key=D2002].texts[#11].text": {
+      "pl": "Uczta się Noirami. Choć to niewiele zahamuje nasz głód...",
+      "kr_sha256": "621682058b885a693552f90aa2c9b51870da9199f833acc081d1c97ae7315430",
+      "en_sha256": "e35b5aa80179d2c9e5617aa909462a6841a8407303b1f67e02c98f46eeb2a698",
+      "origin": "ai"
+    },
     "dataList[key=D2002].texts[#12].speaker": {
       "pl": "Dyrektor Marki",
       "kr_sha256": "7b985b807ef640d50304fd2ea895a402bf29ec9ede0ad7ac8f05bdca9616b2e9",
       "en_sha256": "b4288136ae4f99411e7e77d3c59dba9f54b6bc2484089c42c64041ce89ed6200",
+      "origin": "ai"
+    },
+    "dataList[key=D2002].texts[#12].text": {
+      "pl": "Prosimy wrócić, gdy prace budowlane zostaną ukończone. Już wkrótce zobaczycie to miejsce odrodzone w stanie o wiele wspanialszego piękna!",
+      "kr_sha256": "26535419692f2c3f7555766cf5fd4a33f2dbb901add8b4097e4c001538fff8da",
+      "en_sha256": "2dd3d55d5882babb8b89bb1a668108dda656db64c2e9773ad4028777eb46a0a8",
       "origin": "ai"
     },
     "dataList[key=D2002].texts[#13].speaker": {
@@ -54,10 +78,22 @@
       "en_sha256": "b4288136ae4f99411e7e77d3c59dba9f54b6bc2484089c42c64041ce89ed6200",
       "origin": "ai"
     },
+    "dataList[key=D2002].texts[#17].text": {
+      "pl": "(Nuci miłą melodię, zdaje się zadowolona z siebie.)",
+      "kr_sha256": "372bf59e27f81b26092ffc0b6cc02c6962ea89f0077f0c618e7238f889235cd7",
+      "en_sha256": "c33c136b244cf6bdffb58f765cf21be2a61d018bc88520090d85fffe83b48b82",
+      "origin": "ai"
+    },
     "dataList[key=D2002].texts[#18].speaker": {
       "pl": "Faust",
       "kr_sha256": "44a1082366bff13a24a7ae7e53a10b0c8a3ba977f808826e9bd9899dd6911979",
       "en_sha256": "b84cf1bf2ccd36dfb13947043dcbf706443e9c25846ed0793d3ed2fc989a17f8",
+      "origin": "ai"
+    },
+    "dataList[key=D2002].texts[#18].text": {
+      "pl": "... Byłoby roztropnie odwiedzić Luxury Hall ponownie, gdy ich „projekt <i>remontu</i>” zostanie ukończony.",
+      "kr_sha256": "e6bc24ab0ca48e47f81b9419534059e19e12e294fc533de6fa17d727873aef1a",
+      "en_sha256": "be8fd0317adb03dabf19edc0bb225d4e92be979477f209ffc5debb73a66bbadc",
       "origin": "ai"
     },
     "dataList[key=D2002].texts[#19].speaker": {
@@ -84,10 +120,22 @@
       "en_sha256": "b4288136ae4f99411e7e77d3c59dba9f54b6bc2484089c42c64041ce89ed6200",
       "origin": "ai"
     },
+    "dataList[key=D2002].texts[#3].text": {
+      "pl": "Remont wnętrz Luxury Hall trwa, jak widzicie.",
+      "kr_sha256": "e4294604fc8216ce7e03bd62a7b8d1a8a7a40f76ee6273b3ee707277f91fdfed",
+      "en_sha256": "1973c0626a4a6e968440d027716457fc16e737c308f113a885bc87d980e91d95",
+      "origin": "ai"
+    },
     "dataList[key=D2002].texts[#4].speaker": {
       "pl": "Dyrektor Marki",
       "kr_sha256": "7b985b807ef640d50304fd2ea895a402bf29ec9ede0ad7ac8f05bdca9616b2e9",
       "en_sha256": "b4288136ae4f99411e7e77d3c59dba9f54b6bc2484089c42c64041ce89ed6200",
+      "origin": "ai"
+    },
+    "dataList[key=D2002].texts[#4].text": {
+      "pl": "Prosimy uważać na stopnie.",
+      "kr_sha256": "3569af3575052728a38fafee02b2f26d37b9bc530b2da6d7698488e6ca4f9d2e",
+      "en_sha256": "1fe038b61efef742192ca5f1ebe92eee0666d4805a278c8318282729c0db07a6",
       "origin": "ai"
     },
     "dataList[key=D2002].texts[#5].speaker": {
@@ -96,10 +144,22 @@
       "en_sha256": "b4288136ae4f99411e7e77d3c59dba9f54b6bc2484089c42c64041ce89ed6200",
       "origin": "ai"
     },
+    "dataList[key=D2002].texts[#5].text": {
+      "pl": "Ah, przepraszam za hałas. Ten remont to niemały projekt budowlany.",
+      "kr_sha256": "ff93ebe7e7eda25459db9c1363e602f3aa2a6a6776bb84a5235eafba8de34d9a",
+      "en_sha256": "901904c2359b1fa09a93fdce5527b72c0c50e8b37ca8b85d9839b3df1ae5e977",
+      "origin": "ai"
+    },
     "dataList[key=D2002].texts[#6].speaker": {
       "pl": "Heathcliff",
       "kr_sha256": "bd7df81561966c0094b4e699fc9be526cbe1f5d1b0683ad4839658d69bf572ae",
       "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec",
+      "origin": "ai"
+    },
+    "dataList[key=D2002].texts[#6].text": {
+      "pl": "... „Remont”, co?",
+      "kr_sha256": "a411d5cf8b0d58880d755625556e0e8ccd2729e449935384a367bee774241c49",
+      "en_sha256": "259e8d7f1b837dac8e0792f6fd684d23a34c8c275002936474b9b6e9b0398684",
       "origin": "ai"
     },
     "dataList[key=D2002].texts[#7].speaker": {
@@ -114,6 +174,12 @@
       "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec",
       "origin": "ai"
     },
+    "dataList[key=D2002].texts[#8].text": {
+      "pl": "O to ci chodzi, lasko?",
+      "kr_sha256": "d971f20fb4316c5fe0b7195b7b506498ec3c1d2f057956f9208bbba50b83635a",
+      "en_sha256": "48790fba8856ff21c165a7f8a05925b707e2c7f7286621fdce598d9abf3678df",
+      "origin": "ai"
+    },
     "dataList[key=D2002].texts[#9].speaker": {
       "pl": "Dyrektor Marki",
       "kr_sha256": "7b985b807ef640d50304fd2ea895a402bf29ec9ede0ad7ac8f05bdca9616b2e9",
@@ -126,16 +192,34 @@
       "en_sha256": "b4288136ae4f99411e7e77d3c59dba9f54b6bc2484089c42c64041ce89ed6200",
       "origin": "ai"
     },
+    "dataList[key=D2003].texts[#0].text": {
+      "pl": "Podnieście najpierw Poziom Prestiżu i pukajcie ponownie. Wtedy, być może, rozważymy wasze kwalifikacje.",
+      "kr_sha256": "263e7f39c9c43841c6e28fe2f3d25721bafc3dac404d9ba3133d7f3f42b7bd97",
+      "en_sha256": "7bd7a76ac3195dd101023fe4c1ca738d36d380f8c0624adab9e61cc5a8c291af",
+      "origin": "ai"
+    },
     "dataList[key=D2004].texts[#0].speaker": {
       "pl": "Heathcliff",
       "kr_sha256": "bd7df81561966c0094b4e699fc9be526cbe1f5d1b0683ad4839658d69bf572ae",
       "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec",
       "origin": "ai"
     },
+    "dataList[key=D2004].texts[#0].text": {
+      "pl": "Ha! To bułka z masłem, lasko! No patrz, to żaden problem dosięgnąć mojego łok—",
+      "kr_sha256": "d3ed2de9c0a66bd0772e2d11366f9d7ada20f5af4560e9c6ef8a61c127bca43a",
+      "en_sha256": "37bf4114cd1d9eb89ae9b004c50ab2a7fc872c311b10bc1e634d6b8593c866c7",
+      "origin": "ai"
+    },
     "dataList[key=D2005].texts[#0].speaker": {
       "pl": "Heathcliff",
       "kr_sha256": "bd7df81561966c0094b4e699fc9be526cbe1f5d1b0683ad4839658d69bf572ae",
       "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec",
+      "origin": "ai"
+    },
+    "dataList[key=D2005].texts[#0].text": {
+      "pl": "—oooaagh! Matko, gdzie ja jestem!?",
+      "kr_sha256": "ca0688b56bae79d3e706b1892d6be43c082de0dfb6ba7b82dd538b3a1b521d94",
+      "en_sha256": "74f40b56477a1ede6aba5d48e2ed97c98a2a20e1e87bd0446b2475e3739b589f",
       "origin": "ai"
     },
     "dataList[key=D2005].texts[#1].speaker": {
@@ -154,6 +238,12 @@
       "pl": "Faust",
       "kr_sha256": "44a1082366bff13a24a7ae7e53a10b0c8a3ba977f808826e9bd9899dd6911979",
       "en_sha256": "b84cf1bf2ccd36dfb13947043dcbf706443e9c25846ed0793d3ed2fc989a17f8",
+      "origin": "ai"
+    },
+    "dataList[key=D2005].texts[#3].text": {
+      "pl": "Wygląda na to, że odkryłeś środek przemieszczania się między piętrami, Dante.",
+      "kr_sha256": "95a9dafb4a311ca08e1cf3480c068a9a10aed05d025367af99efb74be2c84cf5",
+      "en_sha256": "4fda6b76edda5ace30c473cc26de05f9d3c078e66bda73df1c0935544a0fa54f",
       "origin": "ai"
     },
     "dataList[key=D2005].texts[#4].speaker": {
@@ -256,6 +346,12 @@
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
+      "origin": "ai"
+    },
+    "dataList[key=D2008].texts[#0].text": {
+      "pl": "Nie możemy jeszcze pójść w tym kierunku, Kierowniku.",
+      "kr_sha256": "1037d3efff9d99d9b7a315a462e48c36a74f1356d76cdfebd9ddbc9bb48e9e4b",
+      "en_sha256": "91c34e315e9e069829ff90ce647a1c6abe0a9f30544faf0055ff0a01cfd376d5",
       "origin": "ai"
     },
     "dataList[key=D20091].texts[#10].speaker": {
@@ -432,10 +528,40 @@
       "en_sha256": "f7ff04a00a1b641681c19e9359d20fe135e2be20261eb1075d57b556ba70ace9",
       "origin": "ai"
     },
+    "dataList[key=D201111].texts[#0].speaker": {
+      "pl": "Dying Noir",
+      "kr_sha256": "9c73c8521fc5b61b7bde77159a7de2292882d964f8759b86673334af9fcedc13",
+      "en_sha256": "326b0f78c17f520073f204ec36813f0500c1e6cb6db26845db33aaf07a911de7",
+      "origin": "ai"
+    },
+    "dataList[key=D201111].texts[#1].speaker": {
+      "pl": "Dying Noir",
+      "kr_sha256": "9c73c8521fc5b61b7bde77159a7de2292882d964f8759b86673334af9fcedc13",
+      "en_sha256": "326b0f78c17f520073f204ec36813f0500c1e6cb6db26845db33aaf07a911de7",
+      "origin": "ai"
+    },
+    "dataList[key=D201111].texts[#2].speaker": {
+      "pl": "Dying Noir",
+      "kr_sha256": "9c73c8521fc5b61b7bde77159a7de2292882d964f8759b86673334af9fcedc13",
+      "en_sha256": "326b0f78c17f520073f204ec36813f0500c1e6cb6db26845db33aaf07a911de7",
+      "origin": "ai"
+    },
     "dataList[key=D201112].texts[#0].speaker": {
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
+    "dataList[key=D20111].texts[#0].speaker": {
+      "pl": "Dying Noir",
+      "kr_sha256": "9c73c8521fc5b61b7bde77159a7de2292882d964f8759b86673334af9fcedc13",
+      "en_sha256": "326b0f78c17f520073f204ec36813f0500c1e6cb6db26845db33aaf07a911de7",
+      "origin": "ai"
+    },
+    "dataList[key=D20111].texts[#1].speaker": {
+      "pl": "Dying Noir",
+      "kr_sha256": "9c73c8521fc5b61b7bde77159a7de2292882d964f8759b86673334af9fcedc13",
+      "en_sha256": "326b0f78c17f520073f204ec36813f0500c1e6cb6db26845db33aaf07a911de7",
       "origin": "ai"
     },
     "dataList[key=D20111].texts[#2].speaker": {
@@ -826,6 +952,12 @@
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
+    "dataList[key=D2020].texts[#3].text": {
+      "pl": "<…!?>",
+      "kr_sha256": "780a2f28b7c23ab5ab82ed5438559a18230c43d84090a4f816cb00de500c081f",
+      "en_sha256": "780a2f28b7c23ab5ab82ed5438559a18230c43d84090a4f816cb00de500c081f",
       "origin": "ai"
     },
     "dataList[key=D2020].texts[#4].speaker": {

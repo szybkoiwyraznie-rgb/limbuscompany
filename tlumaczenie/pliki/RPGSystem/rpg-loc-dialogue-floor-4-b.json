@@ -3606,6 +3606,12 @@
       "en_sha256": "6e39a5fbc296fb6c9e665cd4a7779947f218d98e72dbb3c4bb9d9183df2eb353",
       "origin": "ai"
     },
+    "dataList[key=D42070].texts[#1].speaker": {
+      "pl": "Dying Noir",
+      "kr_sha256": "9c73c8521fc5b61b7bde77159a7de2292882d964f8759b86673334af9fcedc13",
+      "en_sha256": "326b0f78c17f520073f204ec36813f0500c1e6cb6db26845db33aaf07a911de7",
+      "origin": "ai"
+    },
     "dataList[key=D42070].texts[#2].speaker": {
       "pl": "Renée",
       "kr_sha256": "28ef9f3c1a3f612d8e062ee74fa460a5c3587ed4fd2f3a9e3e29e2a642a22751",
