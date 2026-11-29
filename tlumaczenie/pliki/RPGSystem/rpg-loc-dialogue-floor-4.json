@@ -2682,6 +2682,12 @@
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
       "origin": "ai"
     },
+    "dataList[key=D41325].texts[#2].text": {
+      "pl": "Tak, Kierowniku.",
+      "kr_sha256": "1213b05304c6b7b15de4b7fb2f613a4b36382c2f46c50e32acd687edbd793e9d",
+      "en_sha256": "50dc50190ba754c23e4c99b33b60577134afe986c7b4adb60ef238a633b7cefa",
+      "origin": "ai"
+    },
     "dataList[key=D41325].texts[#3].speaker": {
       "pl": "Don Quixote",
       "kr_sha256": "8fd85ab396aeecdb6f5c344277292bd6d0b0ffdc3568cf41e2df889e76f41bfc",

@@ -1038,6 +1038,12 @@
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
       "origin": "ai"
     },
+    "dataList[key=D-2013-1].texts[#12].text": {
+      "pl": "<... Zróbmy tak.>",
+      "kr_sha256": "c82f7fc8fd44bbde56e25308aca0aaa194dee31aca4f71515740e41cf77f226a",
+      "en_sha256": "18ffac428bde1471a6a005d2ccfd4ecb0fd5d3d6d7116856319170ceb54db502",
+      "origin": "ai"
+    },
     "dataList[key=D-2013-1].texts[#1].speaker": {
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",

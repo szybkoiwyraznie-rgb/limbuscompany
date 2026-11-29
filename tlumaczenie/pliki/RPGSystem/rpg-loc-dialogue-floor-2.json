@@ -300,6 +300,12 @@
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
       "origin": "ai"
     },
+    "dataList[key=D20091].texts[#15].text": {
+      "pl": "Tak, Kierowniku.",
+      "kr_sha256": "1213b05304c6b7b15de4b7fb2f613a4b36382c2f46c50e32acd687edbd793e9d",
+      "en_sha256": "50dc50190ba754c23e4c99b33b60577134afe986c7b4adb60ef238a633b7cefa",
+      "origin": "ai"
+    },
     "dataList[key=D20091].texts[#16].speaker": {
       "pl": "Faust",
       "kr_sha256": "44a1082366bff13a24a7ae7e53a10b0c8a3ba977f808826e9bd9899dd6911979",

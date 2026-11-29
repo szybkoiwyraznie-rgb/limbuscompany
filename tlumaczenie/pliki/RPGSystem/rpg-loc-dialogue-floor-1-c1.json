@@ -1,9 +1,21 @@
 {
   "entries": {
+    "dataList[key=D10111].texts[#0].text": {
+      "pl": "Po raz trzeci patrzę, jak tamta kobieta zbliża się do nas tak samo, jak ostatnim razem.",
+      "kr_sha256": "d418928b0f55f6a34bb8d584eded35d5789ae72e2730893542f54c6afb91aefa",
+      "en_sha256": "002ee56657889a1407c0b2dbdce5d8d33cde23bfafd4809a3a7927c6542de6df",
+      "origin": "ai"
+    },
     "dataList[key=D1011].texts[#0].speaker": {
       "pl": "Kromer",
       "kr_sha256": "99046ff549139b9031db0470ea4761d8f2d925c9f6555733a47078f837cc07a5",
       "en_sha256": "50654867b5e41b1d2926958744a4e1cacbe55bbb33200a7b849fc8ed7bee674f",
+      "origin": "ai"
+    },
+    "dataList[key=D1011].texts[#0].text": {
+      "pl": "Och, ale ślicznie!",
+      "kr_sha256": "91fcb9ada4b1662a57bf91804e7d916a0fffafb651418f2b24265212b79b3af2",
+      "en_sha256": "a009aa9e1b0bafb8dd8688694def76a5e5a54523af7f1c2476c56aeb2fc9fe31",
       "origin": "ai"
     },
     "dataList[key=D1013].texts[#0].speaker": {
@@ -12,16 +24,34 @@
       "en_sha256": "50654867b5e41b1d2926958744a4e1cacbe55bbb33200a7b849fc8ed7bee674f",
       "origin": "ai"
     },
+    "dataList[key=D1013].texts[#0].text": {
+      "pl": "Co, w końcu łaskawa zechce mnie odprowadzić do toalety?",
+      "kr_sha256": "438005756818d5c52c4f0de08c5738dcacf2af322ea17aab82a56ded1ace0d77",
+      "en_sha256": "96fcf666ee0da1f590df7883f946d2225e3c991aab47327eb62994184063bc3e",
+      "origin": "ai"
+    },
     "dataList[key=D1019].texts[#0].speaker": {
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
       "origin": "ai"
     },
+    "dataList[key=D1019].texts[#0].text": {
+      "pl": "<... Wchodzi Kromer.>",
+      "kr_sha256": "0a74ebf607d2b9d1bbf18fc6184f8313694c7637b0b4a6abbf2ddefb2eddf537",
+      "en_sha256": "976685c065937d23eef8ec92a90ff9a422589bd7ac49129f14d68034a7dca002",
+      "origin": "ai"
+    },
     "dataList[key=D1090].texts[#0].speaker": {
       "pl": "Ishmael",
       "kr_sha256": "c2074a2e5b6aa154dadc947a270215c99355a6f56e08a219d2acdb10a9e1f4e7",
       "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
+      "origin": "ai"
+    },
+    "dataList[key=D1090].texts[#0].text": {
+      "pl": "Szukasz czegoś, Dante? Możemy już zacząć szukać Meursaulta. Nie trzeba—",
+      "kr_sha256": "7011660bede5b086f7a209e87fba2b9ec0a3f21d17cca8978f7cad260eb473f1",
+      "en_sha256": "91d1d22a308359ac065048f39b37fd1a326660f00f60d17d3ec3613f837d9510",
       "origin": "ai"
     },
     "dataList[key=D1090].texts[#1].speaker": {

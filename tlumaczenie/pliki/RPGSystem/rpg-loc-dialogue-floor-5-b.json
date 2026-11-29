@@ -510,6 +510,12 @@
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
       "origin": "ai"
     },
+    "dataList[key=D5025K].texts[#0].text": {
+      "pl": "Tak, Kierowniku.",
+      "kr_sha256": "1213b05304c6b7b15de4b7fb2f613a4b36382c2f46c50e32acd687edbd793e9d",
+      "en_sha256": "50dc50190ba754c23e4c99b33b60577134afe986c7b4adb60ef238a633b7cefa",
+      "origin": "ai"
+    },
     "dataList[key=D5025L].texts[#0].speaker": {
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
