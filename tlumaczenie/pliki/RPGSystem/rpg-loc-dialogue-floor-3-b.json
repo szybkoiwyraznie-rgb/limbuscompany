@@ -3582,10 +3582,22 @@
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
       "origin": "ai"
     },
+    "dataList[key=D3501].texts[#0].text": {
+      "pl": "<Ah, oto ona. „Seria 2”.>",
+      "kr_sha256": "57ab20892c292591993b9ae4ca016c43ead725e076a6897e7a52ecde5db2c689",
+      "en_sha256": "e1a29e174a81a2d57c1da6258b34115b0cc29c95618c41dc48b8221d0ce0e076",
+      "origin": "ai"
+    },
     "dataList[key=D3501].texts[#1].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
+      "origin": "ai"
+    },
+    "dataList[key=D3501].texts[#1].text": {
+      "pl": "Bliskie spojrzenie na podłogę pod instalacją nie ujawniło niczego, Kierowniku.",
+      "kr_sha256": "3cf5c092c15bd7261a736bc81c2042901b8a2377aa27c17db65c22e61f71658d",
+      "en_sha256": "cd08bd89e71da68c53a2291b8f84c57f4528636378bc4424d0f5afb5fda83187",
       "origin": "ai"
     },
     "dataList[key=D3501].texts[#2].speaker": {
@@ -3594,10 +3606,28 @@
       "en_sha256": "91249fea1f9a592b2a3f9d3effee7ed11e2155bf4fd6957d621d4b9827fad871",
       "origin": "ai"
     },
+    "dataList[key=D3501].texts[#2].text": {
+      "pl": "Nngh... Przypuszczam, że wszystkie te „Mannequiny” to też po prostu ludzie.",
+      "kr_sha256": "da33fe65a9a7d8ce900fb6e5829728b241f5558070b98b4e7e1b81d72c968650",
+      "en_sha256": "42657e438cc245ca2073d925c280b3fd362f220375c346201976cca36c063084",
+      "origin": "ai"
+    },
+    "dataList[key=D3501].texts[#3].text": {
+      "pl": "Sinclair poddał „dzieło” wnikliwej analizie z wyraźnym dyskomfortem na twarzy... następnie, jakby coś rozpoznał, wyciągnął ku niemu palec.",
+      "kr_sha256": "ad761c374a9136bfe68fb0448835bf7e8c310a107a1dd7bfbd546fddf1b55eb0",
+      "en_sha256": "a707bdf36b335e06cafd02988731a21672895b74c93fbd01050c65d838d5925c",
+      "origin": "ai"
+    },
     "dataList[key=D3501].texts[#4].speaker": {
       "pl": "Sinclair",
       "kr_sha256": "938bebd5a73c5f421d45abc111557826fcb011f6aa67416c4b1cc9ac689311a4",
       "en_sha256": "91249fea1f9a592b2a3f9d3effee7ed11e2155bf4fd6957d621d4b9827fad871",
+      "origin": "ai"
+    },
+    "dataList[key=D3501].texts[#4].text": {
+      "pl": "Hę? Widzicie tamto? Wygląda jak pierścień.",
+      "kr_sha256": "4adce39d99463a8bd16ba5c41b4d00a07083d1b614d85ac38b00da1520aa454f",
+      "en_sha256": "088eed8f5a8d9852ec54f2f7f52f1b0e5962bdf6b17289f2d7d4f161627961f1",
       "origin": "ai"
     },
     "dataList[key=D3501].texts[#5].speaker": {
@@ -3606,16 +3636,34 @@
       "en_sha256": "1a902be05b7a935924efad11e5354b78977bce10f07d091c8f12bca89dcfd497",
       "origin": "ai"
     },
+    "dataList[key=D3501].texts[#5].text": {
+      "pl": "Pierścień o pojedynczym zwoju... Musiał należeć do Studenta Ringu.",
+      "kr_sha256": "80c128e0e7a37c7fc44749659a0ae15780b519dc39d07117132f6fde44c6a1c8",
+      "en_sha256": "82fd678be12f1cd90d52f62ad9a301c63dbda0e6e478d15dc57131cb6756a94b",
+      "origin": "ai"
+    },
     "dataList[key=D3501].texts[#6].speaker": {
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
       "origin": "ai"
     },
+    "dataList[key=D3501].texts[#6].text": {
+      "pl": "<Ah... jest jednak za wysoko, byśmy dosięgli.>",
+      "kr_sha256": "67d79d9d32356ac7ef2079b0590f30e60d6318dd59b41403a31900ef7903a65c",
+      "en_sha256": "a45f2936b30c75bf233cc9c621b6ab7bd8424d6acf831028b27cbd1aa35e4ae7",
+      "origin": "ai"
+    },
     "dataList[key=D3501].texts[#7].speaker": {
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
+    "dataList[key=D3501].texts[#7].text": {
+      "pl": "<Szukajmy dalej.>",
+      "kr_sha256": "fdd2e1674614d971478455700e68f11a5c10348f4d5e85fee4680e99f4db39ef",
+      "en_sha256": "a8ec8f9adace01cc2679636d8e6d942361afb0ed7d4517000f0af88acc858336",
       "origin": "ai"
     },
     "dataList[key=D3502].texts[#0].text": {
@@ -5238,10 +5286,22 @@
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
       "origin": "ai"
     },
+    "dataList[key=SO303908_C1].texts[#0].text": {
+      "pl": "<Ah, oto ona. „Seria 2”.>",
+      "kr_sha256": "57ab20892c292591993b9ae4ca016c43ead725e076a6897e7a52ecde5db2c689",
+      "en_sha256": "e1a29e174a81a2d57c1da6258b34115b0cc29c95618c41dc48b8221d0ce0e076",
+      "origin": "ai"
+    },
     "dataList[key=SO303908_C1].texts[#1].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
+      "origin": "ai"
+    },
+    "dataList[key=SO303908_C1].texts[#1].text": {
+      "pl": "Bliskie spojrzenie na podłogę pod instalacją nie ujawniło niczego, Kierowniku.",
+      "kr_sha256": "3cf5c092c15bd7261a736bc81c2042901b8a2377aa27c17db65c22e61f71658d",
+      "en_sha256": "cd08bd89e71da68c53a2291b8f84c57f4528636378bc4424d0f5afb5fda83187",
       "origin": "ai"
     },
     "dataList[key=SO303908_C1].texts[#2].speaker": {
@@ -5250,10 +5310,28 @@
       "en_sha256": "91249fea1f9a592b2a3f9d3effee7ed11e2155bf4fd6957d621d4b9827fad871",
       "origin": "ai"
     },
+    "dataList[key=SO303908_C1].texts[#2].text": {
+      "pl": "Nngh... Przypuszczam, że wszystkie te „Mannequiny” to też po prostu ludzie.",
+      "kr_sha256": "da33fe65a9a7d8ce900fb6e5829728b241f5558070b98b4e7e1b81d72c968650",
+      "en_sha256": "42657e438cc245ca2073d925c280b3fd362f220375c346201976cca36c063084",
+      "origin": "ai"
+    },
+    "dataList[key=SO303908_C1].texts[#3].text": {
+      "pl": "Sinclair poddał „dzieło” wnikliwej analizie z wyraźnym dyskomfortem na twarzy... następnie, jakby coś rozpoznał, wyciągnął ku niemu palec.",
+      "kr_sha256": "ad761c374a9136bfe68fb0448835bf7e8c310a107a1dd7bfbd546fddf1b55eb0",
+      "en_sha256": "a707bdf36b335e06cafd02988731a21672895b74c93fbd01050c65d838d5925c",
+      "origin": "ai"
+    },
     "dataList[key=SO303908_C1].texts[#4].speaker": {
       "pl": "Sinclair",
       "kr_sha256": "938bebd5a73c5f421d45abc111557826fcb011f6aa67416c4b1cc9ac689311a4",
       "en_sha256": "91249fea1f9a592b2a3f9d3effee7ed11e2155bf4fd6957d621d4b9827fad871",
+      "origin": "ai"
+    },
+    "dataList[key=SO303908_C1].texts[#4].text": {
+      "pl": "Hę? Widzicie tamto? Wygląda jak pierścień.",
+      "kr_sha256": "4adce39d99463a8bd16ba5c41b4d00a07083d1b614d85ac38b00da1520aa454f",
+      "en_sha256": "088eed8f5a8d9852ec54f2f7f52f1b0e5962bdf6b17289f2d7d4f161627961f1",
       "origin": "ai"
     },
     "dataList[key=SO303908_C1].texts[#5].speaker": {
@@ -5262,16 +5340,34 @@
       "en_sha256": "1a902be05b7a935924efad11e5354b78977bce10f07d091c8f12bca89dcfd497",
       "origin": "ai"
     },
+    "dataList[key=SO303908_C1].texts[#5].text": {
+      "pl": "Pierścień o pojedynczym zwoju... Musiał należeć do Studenta Ringu.",
+      "kr_sha256": "80c128e0e7a37c7fc44749659a0ae15780b519dc39d07117132f6fde44c6a1c8",
+      "en_sha256": "82fd678be12f1cd90d52f62ad9a301c63dbda0e6e478d15dc57131cb6756a94b",
+      "origin": "ai"
+    },
     "dataList[key=SO303908_C1].texts[#6].speaker": {
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
       "origin": "ai"
     },
+    "dataList[key=SO303908_C1].texts[#6].text": {
+      "pl": "<Ah... jest jednak za wysoko, byśmy dosięgli.>",
+      "kr_sha256": "67d79d9d32356ac7ef2079b0590f30e60d6318dd59b41403a31900ef7903a65c",
+      "en_sha256": "a45f2936b30c75bf233cc9c621b6ab7bd8424d6acf831028b27cbd1aa35e4ae7",
+      "origin": "ai"
+    },
     "dataList[key=SO303908_C1].texts[#7].speaker": {
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
+    "dataList[key=SO303908_C1].texts[#7].text": {
+      "pl": "<Szukajmy dalej.>",
+      "kr_sha256": "fdd2e1674614d971478455700e68f11a5c10348f4d5e85fee4680e99f4db39ef",
+      "en_sha256": "a8ec8f9adace01cc2679636d8e6d942361afb0ed7d4517000f0af88acc858336",
       "origin": "ai"
     }
   }
