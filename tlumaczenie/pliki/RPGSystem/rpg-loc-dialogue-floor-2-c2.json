@@ -1,0 +1,22 @@
+{
+  "entries": {
+    "dataList[key=D2502].texts[#0].speaker": {
+      "pl": "Le Néant",
+      "kr_sha256": "cfb611d656410c2ac6122c360bcc4c441eda41edaf337ac19ab26fc064d6cc5c",
+      "en_sha256": "1ce9931b86f46efa9c961becdefa9cb95420b0ef21e8032c2f123e25ad1cde65",
+      "origin": "ai"
+    },
+    "dataList[key=D2502].texts[#1].speaker": {
+      "pl": "Le Néant",
+      "kr_sha256": "cfb611d656410c2ac6122c360bcc4c441eda41edaf337ac19ab26fc064d6cc5c",
+      "en_sha256": "1ce9931b86f46efa9c961becdefa9cb95420b0ef21e8032c2f123e25ad1cde65",
+      "origin": "ai"
+    },
+    "dataList[key=D2503].texts[#0].speaker": {
+      "pl": "Le Néant",
+      "kr_sha256": "cfb611d656410c2ac6122c360bcc4c441eda41edaf337ac19ab26fc064d6cc5c",
+      "en_sha256": "1ce9931b86f46efa9c961becdefa9cb95420b0ef21e8032c2f123e25ad1cde65",
+      "origin": "ai"
+    }
+  }
+}

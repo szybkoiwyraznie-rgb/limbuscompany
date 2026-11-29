@@ -1,0 +1,16 @@
+{
+  "entries": {
+    "dataList[key=DC2050].text": {
+      "pl": "Gwóźdź",
+      "kr_sha256": "89058d16546c11076dd1d9c70b9031394b31effb9b6de9d41888660bacb1edc7",
+      "en_sha256": "20a5f6e0cdf37c628d8a220b4b750eebaa4a1e747cdc449f3940ca9c519076d1",
+      "origin": "ai"
+    },
+    "dataList[key=DC2051].text": {
+      "pl": "Młotek",
+      "kr_sha256": "0fc1cea4aaf324b09ac5e11658f87f1c0440fa65de5f74f2ae6a85ed17fe5f07",
+      "en_sha256": "c157cbf647f56e730a083e3cfd4de511b593e9f0e665b0b81fed4815137358ce",
+      "origin": "ai"
+    }
+  }
+}

@@ -37,6 +37,8 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--fams", default="all")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--partial", action="store_true",
+                    help="pomiń seqi bez tłumaczeń (zamiast błędu) — apply częściowy fam")
     args = ap.parse_args()
 
     fams = None if args.fams == "all" else set(args.fams.split(","))
@@ -55,9 +57,12 @@ def main() -> int:
 
     todo = [r for r in scope if fams is None or r["fam"] in fams]
     missing = [r["seq"] for r in todo if str(r["seq"]) not in values]
-    if missing:
+    if missing and not args.partial:
         print(f"BRAK tłumaczeń dla {len(missing)} seq (pierwsze 10): {missing[:10]}")
         return 1
+    if missing and args.partial:
+        print(f"PARTIAL: pomijam {len(missing)} seq bez tłumaczeń (pierwsze 10): {missing[:10]}")
+        todo = [r for r in todo if str(r["seq"]) in values]
 
     errors = []
     warn = []

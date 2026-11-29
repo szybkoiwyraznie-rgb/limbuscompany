@@ -1,9 +1,27 @@
 {
   "entries": {
+    "dataList[key=D-32011B2].texts[#0].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
     "dataList[key=D-32011B2].texts[#1].speaker": {
       "pl": "Yi Sang",
       "kr_sha256": "e6e77b83100b28e797f155f37162ee0a171cb2b4193e24205fbc9debf6cca32e",
       "en_sha256": "ede46a6556f58fcd83c48b4ae8b59fd1146a044b6b4efe8e310e42e25ef9b48f",
+      "origin": "ai"
+    },
+    "dataList[key=D-32011B2].texts[#2].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
+    "dataList[key=D-32011B2].texts[#3].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
       "origin": "ai"
     },
     "dataList[key=D-32011B2].texts[#4].speaker": {
@@ -12,10 +30,40 @@
       "en_sha256": "ede46a6556f58fcd83c48b4ae8b59fd1146a044b6b4efe8e310e42e25ef9b48f",
       "origin": "ai"
     },
+    "dataList[key=D-32011B2].texts[#5].speaker": {
+      "pl": "Dante",
+      "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
+      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
+    "dataList[key=D-32011B2].texts[#5].text": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "f2b1f73b938c8377d349986378805cf44ae54e6e49198f438d6e72b04c573286",
+      "origin": "ai"
+    },
+    "dataList[key=D-32011B2].texts[#6].speaker": {
+      "pl": "Dante",
+      "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
+      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
     "dataList[key=D-32011B].texts[#0].speaker": {
       "pl": "Yi Sang",
       "kr_sha256": "e6e77b83100b28e797f155f37162ee0a171cb2b4193e24205fbc9debf6cca32e",
       "en_sha256": "ede46a6556f58fcd83c48b4ae8b59fd1146a044b6b4efe8e310e42e25ef9b48f",
+      "origin": "ai"
+    },
+    "dataList[key=D-32011B].texts[#10].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
+    "dataList[key=D-32011B].texts[#11].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
       "origin": "ai"
     },
     "dataList[key=D-32011B].texts[#12].speaker": {
@@ -36,10 +84,34 @@
       "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
       "origin": "ai"
     },
+    "dataList[key=D-32011B].texts[#2].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
+    "dataList[key=D-32011B].texts[#3].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
     "dataList[key=D-32011B].texts[#4].speaker": {
       "pl": "Yi Sang",
       "kr_sha256": "e6e77b83100b28e797f155f37162ee0a171cb2b4193e24205fbc9debf6cca32e",
       "en_sha256": "ede46a6556f58fcd83c48b4ae8b59fd1146a044b6b4efe8e310e42e25ef9b48f",
+      "origin": "ai"
+    },
+    "dataList[key=D-32011B].texts[#5].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
+    "dataList[key=D-32011B].texts[#6].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
       "origin": "ai"
     },
     "dataList[key=D-32011B].texts[#7].speaker": {
@@ -48,10 +120,28 @@
       "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
       "origin": "ai"
     },
+    "dataList[key=D-32011B].texts[#8].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
+    "dataList[key=D-32011B].texts[#9].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
     "dataList[key=D-32011C].texts[#0].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
+      "origin": "ai"
+    },
+    "dataList[key=D-32011C].texts[#10].speaker": {
+      "pl": "Dante",
+      "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
+      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
       "origin": "ai"
     },
     "dataList[key=D-32011C].texts[#11].speaker": {
@@ -60,10 +150,34 @@
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
       "origin": "ai"
     },
+    "dataList[key=D-32011C].texts[#11].text": {
+      "pl": "…Rozumiem.",
+      "kr_sha256": "1f90bc03f1d30b0046b62d66f2c2a8c77e1b4ef58ad58aa67633cb9ccda030ae",
+      "en_sha256": "ae89820d60a361e930c2ca7416bcbab5cb9dc2ec4d0c35ef5f65b5777d5e56e0",
+      "origin": "ai"
+    },
+    "dataList[key=D-32011C].texts[#1].speaker": {
+      "pl": "Dante",
+      "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
+      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
+    "dataList[key=D-32011C].texts[#2].speaker": {
+      "pl": "Dante",
+      "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
+      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
     "dataList[key=D-32011C].texts[#3].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
+      "origin": "ai"
+    },
+    "dataList[key=D-32011C].texts[#4].speaker": {
+      "pl": "Dante",
+      "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
+      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
       "origin": "ai"
     },
     "dataList[key=D-32011C].texts[#5].speaker": {
@@ -72,16 +186,34 @@
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
       "origin": "ai"
     },
+    "dataList[key=D-32011C].texts[#6].speaker": {
+      "pl": "Dante",
+      "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
+      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
     "dataList[key=D-32011C].texts[#7].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
       "origin": "ai"
     },
+    "dataList[key=D-32011C].texts[#8].speaker": {
+      "pl": "Dante",
+      "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
+      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
     "dataList[key=D-32011C].texts[#9].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
+      "origin": "ai"
+    },
+    "dataList[key=D-32011].texts[#0].speaker": {
+      "pl": "Zdrapywacz",
+      "kr_sha256": "78f760efe6052d73b13e051b49f7a8d46e31ab0a2cd1a58c8de26ea38f784c77",
+      "en_sha256": "ebb6552099a973e31ccaf98f81b1b271ac3933fe0b61b817f0b257596fe0581a",
       "origin": "ai"
     },
     "dataList[key=D-32011].texts[#1].speaker": {
@@ -96,10 +228,46 @@
       "en_sha256": "ede46a6556f58fcd83c48b4ae8b59fd1146a044b6b4efe8e310e42e25ef9b48f",
       "origin": "ai"
     },
+    "dataList[key=D-32011].texts[#3].speaker": {
+      "pl": "Zdrapywacz",
+      "kr_sha256": "78f760efe6052d73b13e051b49f7a8d46e31ab0a2cd1a58c8de26ea38f784c77",
+      "en_sha256": "ebb6552099a973e31ccaf98f81b1b271ac3933fe0b61b817f0b257596fe0581a",
+      "origin": "ai"
+    },
+    "dataList[key=D-3201A].texts[#0].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
+      "origin": "ai"
+    },
+    "dataList[key=D-3201A].texts[#1].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
+      "origin": "ai"
+    },
+    "dataList[key=D-3201B].texts[#1].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
+      "origin": "ai"
+    },
+    "dataList[key=D-3201B].texts[#2].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
+      "origin": "ai"
+    },
     "dataList[key=D-3201C].texts[#0].speaker": {
       "pl": "Ishmael",
       "kr_sha256": "c2074a2e5b6aa154dadc947a270215c99355a6f56e08a219d2acdb10a9e1f4e7",
       "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
+      "origin": "ai"
+    },
+    "dataList[key=D-3201C].texts[#0].text": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069",
       "origin": "ai"
     },
     "dataList[key=D-3201C].texts[#3].speaker": {
@@ -108,10 +276,34 @@
       "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
       "origin": "ai"
     },
+    "dataList[key=D-3201C].texts[#3].text": {
+      "pl": "…!",
+      "kr_sha256": "af5f1b79faa03b21e7636e06dc9d72e80218ca64609f456de6f29c2af809c044",
+      "en_sha256": "10069c101bcc95c1e9d82d15bfa09c57f4d2d732534878c2195b5f3a83764abe",
+      "origin": "ai"
+    },
+    "dataList[key=D-3201C].texts[#4].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
+      "origin": "ai"
+    },
     "dataList[key=D-3201D].texts[#2].speaker": {
       "pl": "Ishmael",
       "kr_sha256": "c2074a2e5b6aa154dadc947a270215c99355a6f56e08a219d2acdb10a9e1f4e7",
       "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
+      "origin": "ai"
+    },
+    "dataList[key=D-3201D].texts[#3].speaker": {
+      "pl": "Dante",
+      "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
+      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
+    "dataList[key=D-3201D].texts[#4].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
       "origin": "ai"
     },
     "dataList[key=D-3201E].texts[#0].speaker": {
@@ -120,10 +312,58 @@
       "en_sha256": "ede46a6556f58fcd83c48b4ae8b59fd1146a044b6b4efe8e310e42e25ef9b48f",
       "origin": "ai"
     },
+    "dataList[key=D-3201E].texts[#10].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
+      "origin": "ai"
+    },
+    "dataList[key=D-3201E].texts[#11].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
+    "dataList[key=D-3201E].texts[#12].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
+      "origin": "ai"
+    },
+    "dataList[key=D-3201E].texts[#13].speaker": {
+      "pl": "Dante",
+      "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
+      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
+    "dataList[key=D-3201E].texts[#14].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
+      "origin": "ai"
+    },
     "dataList[key=D-3201E].texts[#15].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
+      "origin": "ai"
+    },
+    "dataList[key=D-3201E].texts[#15].text": {
+      "pl": "My…",
+      "kr_sha256": "54289955155d3ad785179fd672c9e398da391792bcefd8fc08f6831e1577b10e",
+      "en_sha256": "83d80e9417f2fc72648c95b7ae2ce95e3a7e0d65b5d3330f978af9e8b4bb55f0",
+      "origin": "ai"
+    },
+    "dataList[key=D-3201E].texts[#16].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
+      "origin": "ai"
+    },
+    "dataList[key=D-3201E].texts[#17].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
       "origin": "ai"
     },
     "dataList[key=D-3201E].texts[#1].speaker": {
@@ -132,10 +372,34 @@
       "en_sha256": "ede46a6556f58fcd83c48b4ae8b59fd1146a044b6b4efe8e310e42e25ef9b48f",
       "origin": "ai"
     },
+    "dataList[key=D-3201E].texts[#2].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
+      "origin": "ai"
+    },
+    "dataList[key=D-3201E].texts[#3].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
     "dataList[key=D-3201E].texts[#4].speaker": {
       "pl": "Ishmael",
       "kr_sha256": "c2074a2e5b6aa154dadc947a270215c99355a6f56e08a219d2acdb10a9e1f4e7",
       "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
+      "origin": "ai"
+    },
+    "dataList[key=D-3201E].texts[#5].speaker": {
+      "pl": "Dante",
+      "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
+      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
+    "dataList[key=D-3201E].texts[#5].text": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "f2b1f73b938c8377d349986378805cf44ae54e6e49198f438d6e72b04c573286",
       "origin": "ai"
     },
     "dataList[key=D-3201E].texts[#6].speaker": {
@@ -144,16 +408,64 @@
       "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
       "origin": "ai"
     },
+    "dataList[key=D-3201E].texts[#7].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
+    "dataList[key=D-3201E].texts[#8].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
+    "dataList[key=D-3201E].texts[#9].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
+      "origin": "ai"
+    },
+    "dataList[key=D-3201F].texts[#1].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
+    "dataList[key=D-3201G].texts[#0].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
+      "origin": "ai"
+    },
+    "dataList[key=D-3201G].texts[#10].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
+      "origin": "ai"
+    },
     "dataList[key=D-3201G].texts[#11].speaker": {
       "pl": "Ishmael",
       "kr_sha256": "c2074a2e5b6aa154dadc947a270215c99355a6f56e08a219d2acdb10a9e1f4e7",
       "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
       "origin": "ai"
     },
+    "dataList[key=D-3201G].texts[#12].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
+      "origin": "ai"
+    },
     "dataList[key=D-3201G].texts[#13].speaker": {
       "pl": "Yi Sang",
       "kr_sha256": "e6e77b83100b28e797f155f37162ee0a171cb2b4193e24205fbc9debf6cca32e",
       "en_sha256": "ede46a6556f58fcd83c48b4ae8b59fd1146a044b6b4efe8e310e42e25ef9b48f",
+      "origin": "ai"
+    },
+    "dataList[key=D-3201G].texts[#13].text": {
+      "pl": "Hm…",
+      "kr_sha256": "b0f652be87c259202a54fc8e998f9d04bcd28990c7733a7b901cbebb8fabb9d7",
+      "en_sha256": "6ebac8131d5267ac2e41631e3670fc0835e1e39c214b356633f939a1e8a7e74d",
       "origin": "ai"
     },
     "dataList[key=D-3201G].texts[#14].speaker": {
@@ -168,6 +480,12 @@
       "en_sha256": "ede46a6556f58fcd83c48b4ae8b59fd1146a044b6b4efe8e310e42e25ef9b48f",
       "origin": "ai"
     },
+    "dataList[key=D-3201G].texts[#16].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
+      "origin": "ai"
+    },
     "dataList[key=D-3201G].texts[#17].speaker": {
       "pl": "Yi Sang",
       "kr_sha256": "e6e77b83100b28e797f155f37162ee0a171cb2b4193e24205fbc9debf6cca32e",
@@ -178,6 +496,24 @@
       "pl": "Yi Sang",
       "kr_sha256": "e6e77b83100b28e797f155f37162ee0a171cb2b4193e24205fbc9debf6cca32e",
       "en_sha256": "ede46a6556f58fcd83c48b4ae8b59fd1146a044b6b4efe8e310e42e25ef9b48f",
+      "origin": "ai"
+    },
+    "dataList[key=D-3201G].texts[#19].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
+      "origin": "ai"
+    },
+    "dataList[key=D-3201G].texts[#1].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
+      "origin": "ai"
+    },
+    "dataList[key=D-3201G].texts[#20].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
       "origin": "ai"
     },
     "dataList[key=D-3201G].texts[#21].speaker": {
@@ -198,10 +534,100 @@
       "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
       "origin": "ai"
     },
+    "dataList[key=D-3201G].texts[#4].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
+      "origin": "ai"
+    },
+    "dataList[key=D-3201G].texts[#5].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
+      "origin": "ai"
+    },
+    "dataList[key=D-3201G].texts[#6].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
+      "origin": "ai"
+    },
+    "dataList[key=D-3201G].texts[#7].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
+    "dataList[key=D-3201G].texts[#8].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
+      "origin": "ai"
+    },
+    "dataList[key=D-3201G].texts[#9].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
+    "dataList[key=D-3201H].texts[#0].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
+      "origin": "ai"
+    },
+    "dataList[key=D-3201I].texts[#1].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
+      "origin": "ai"
+    },
+    "dataList[key=D-3201I].texts[#2].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
+      "origin": "ai"
+    },
+    "dataList[key=D-3201I].texts[#3].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
+      "origin": "ai"
+    },
+    "dataList[key=D-3201I].texts[#4].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
+      "origin": "ai"
+    },
+    "dataList[key=D-3201].texts[#0].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
+      "origin": "ai"
+    },
+    "dataList[key=D-3201].texts[#10].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
+      "origin": "ai"
+    },
     "dataList[key=D-3201].texts[#1].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
+      "origin": "ai"
+    },
+    "dataList[key=D-3201].texts[#2].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
+      "origin": "ai"
+    },
+    "dataList[key=D-3201].texts[#2].text": {
+      "pl": "Skoro tak…",
+      "kr_sha256": "f20d25765edea86c45b39d06475fb28ae58f8cba46aae60857b2972b64864422",
+      "en_sha256": "dfd6ce47d0d3f836d7f965b954108a5b80f60c00953ec1a6c6ef96f1bec118f0",
       "origin": "ai"
     },
     "dataList[key=D-3201].texts[#4].speaker": {
@@ -210,16 +636,64 @@
       "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
       "origin": "ai"
     },
+    "dataList[key=D-3201].texts[#5].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
+      "origin": "ai"
+    },
     "dataList[key=D-3201].texts[#6].speaker": {
       "pl": "Yi Sang",
       "kr_sha256": "e6e77b83100b28e797f155f37162ee0a171cb2b4193e24205fbc9debf6cca32e",
       "en_sha256": "ede46a6556f58fcd83c48b4ae8b59fd1146a044b6b4efe8e310e42e25ef9b48f",
       "origin": "ai"
     },
+    "dataList[key=D-3201].texts[#7].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
+      "origin": "ai"
+    },
+    "dataList[key=D-3201].texts[#8].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
+      "origin": "ai"
+    },
     "dataList[key=D-3201].texts[#9].speaker": {
       "pl": "Ishmael",
       "kr_sha256": "c2074a2e5b6aa154dadc947a270215c99355a6f56e08a219d2acdb10a9e1f4e7",
       "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
+      "origin": "ai"
+    },
+    "dataList[key=D-3205].texts[#0].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
+      "origin": "ai"
+    },
+    "dataList[key=D-3212].texts[#0].speaker": {
+      "pl": "Garbarnia",
+      "kr_sha256": "0d6795174678a4970b7ef9d3e09fa5efad682b115febfd1b8feffed027bef23a",
+      "en_sha256": "10d24c63de54c74f809d8b5cd7c287e98f2956b404159dcb704cde5858961a38",
+      "origin": "ai"
+    },
+    "dataList[key=D-3213].texts[#0].speaker": {
+      "pl": "Hodowca",
+      "kr_sha256": "11321ad19baaffefdaba97f1ed577ef9a19a011d7086a913b6bc2ea6ef337c52",
+      "en_sha256": "2f2218ef21f690f298892d1eb1f504e15a28531d5a04090ed792e7c33faee609",
+      "origin": "ai"
+    },
+    "dataList[key=D-3214].texts[#0].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
+      "origin": "ai"
+    },
+    "dataList[key=D-3214].texts[#10].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
       "origin": "ai"
     },
     "dataList[key=D-3214].texts[#1].speaker": {
@@ -234,10 +708,22 @@
       "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
       "origin": "ai"
     },
+    "dataList[key=D-3214].texts[#3].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
+      "origin": "ai"
+    },
     "dataList[key=D-3214].texts[#4].speaker": {
       "pl": "Ishmael",
       "kr_sha256": "c2074a2e5b6aa154dadc947a270215c99355a6f56e08a219d2acdb10a9e1f4e7",
       "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
+      "origin": "ai"
+    },
+    "dataList[key=D-3214].texts[#5].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
       "origin": "ai"
     },
     "dataList[key=D-3214].texts[#6].speaker": {
@@ -246,10 +732,34 @@
       "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
       "origin": "ai"
     },
+    "dataList[key=D-3214].texts[#7].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
+      "origin": "ai"
+    },
     "dataList[key=D-3214].texts[#8].speaker": {
       "pl": "Yi Sang",
       "kr_sha256": "e6e77b83100b28e797f155f37162ee0a171cb2b4193e24205fbc9debf6cca32e",
       "en_sha256": "ede46a6556f58fcd83c48b4ae8b59fd1146a044b6b4efe8e310e42e25ef9b48f",
+      "origin": "ai"
+    },
+    "dataList[key=D-3214].texts[#9].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
+      "origin": "ai"
+    },
+    "dataList[key=D-32151].texts[#0].speaker": {
+      "pl": "Garbarz",
+      "kr_sha256": "1fed07f0c73a677ec0678480288cc030793f8b746793301ae88eac53d2e6f7f4",
+      "en_sha256": "e926a996dbe6442bffd0c7965f50c9ec2f9b63856a24f3b67dfcccd69058b609",
+      "origin": "ai"
+    },
+    "dataList[key=D-32151].texts[#1].speaker": {
+      "pl": "Garbarz",
+      "kr_sha256": "1fed07f0c73a677ec0678480288cc030793f8b746793301ae88eac53d2e6f7f4",
+      "en_sha256": "e926a996dbe6442bffd0c7965f50c9ec2f9b63856a24f3b67dfcccd69058b609",
       "origin": "ai"
     },
     "dataList[key=D-32151].texts[#2].speaker": {
@@ -264,10 +774,154 @@
       "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
       "origin": "ai"
     },
+    "dataList[key=D-32151].texts[#4].speaker": {
+      "pl": "Garbarz",
+      "kr_sha256": "1fed07f0c73a677ec0678480288cc030793f8b746793301ae88eac53d2e6f7f4",
+      "en_sha256": "e926a996dbe6442bffd0c7965f50c9ec2f9b63856a24f3b67dfcccd69058b609",
+      "origin": "ai"
+    },
+    "dataList[key=D-32151].texts[#5].speaker": {
+      "pl": "Garbarz",
+      "kr_sha256": "1fed07f0c73a677ec0678480288cc030793f8b746793301ae88eac53d2e6f7f4",
+      "en_sha256": "e926a996dbe6442bffd0c7965f50c9ec2f9b63856a24f3b67dfcccd69058b609",
+      "origin": "ai"
+    },
+    "dataList[key=D-32151].texts[#6].speaker": {
+      "pl": "Garbarz",
+      "kr_sha256": "1fed07f0c73a677ec0678480288cc030793f8b746793301ae88eac53d2e6f7f4",
+      "en_sha256": "e926a996dbe6442bffd0c7965f50c9ec2f9b63856a24f3b67dfcccd69058b609",
+      "origin": "ai"
+    },
+    "dataList[key=D-3215B].texts[#0].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
+    "dataList[key=D-3215B].texts[#1].speaker": {
+      "pl": "Garbarz",
+      "kr_sha256": "1fed07f0c73a677ec0678480288cc030793f8b746793301ae88eac53d2e6f7f4",
+      "en_sha256": "e926a996dbe6442bffd0c7965f50c9ec2f9b63856a24f3b67dfcccd69058b609",
+      "origin": "ai"
+    },
+    "dataList[key=D-3215B].texts[#2].speaker": {
+      "pl": "Garbarz",
+      "kr_sha256": "1fed07f0c73a677ec0678480288cc030793f8b746793301ae88eac53d2e6f7f4",
+      "en_sha256": "e926a996dbe6442bffd0c7965f50c9ec2f9b63856a24f3b67dfcccd69058b609",
+      "origin": "ai"
+    },
+    "dataList[key=D-3215B].texts[#3].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
+    "dataList[key=D-3215B].texts[#4].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
+    "dataList[key=D-3215B].texts[#5].speaker": {
+      "pl": "Dante",
+      "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
+      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
     "dataList[key=D-3215B].texts[#6].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
+      "origin": "ai"
+    },
+    "dataList[key=D-3215B].texts[#7].speaker": {
+      "pl": "Garbarz",
+      "kr_sha256": "1fed07f0c73a677ec0678480288cc030793f8b746793301ae88eac53d2e6f7f4",
+      "en_sha256": "e926a996dbe6442bffd0c7965f50c9ec2f9b63856a24f3b67dfcccd69058b609",
+      "origin": "ai"
+    },
+    "dataList[key=D-3215B].texts[#8].speaker": {
+      "pl": "Garbarz",
+      "kr_sha256": "1fed07f0c73a677ec0678480288cc030793f8b746793301ae88eac53d2e6f7f4",
+      "en_sha256": "e926a996dbe6442bffd0c7965f50c9ec2f9b63856a24f3b67dfcccd69058b609",
+      "origin": "ai"
+    },
+    "dataList[key=D-3215B].texts[#9].speaker": {
+      "pl": "Garbarz",
+      "kr_sha256": "1fed07f0c73a677ec0678480288cc030793f8b746793301ae88eac53d2e6f7f4",
+      "en_sha256": "e926a996dbe6442bffd0c7965f50c9ec2f9b63856a24f3b67dfcccd69058b609",
+      "origin": "ai"
+    },
+    "dataList[key=D-3215C].texts[#1].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
+    "dataList[key=D-3215C].texts[#2].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
+    "dataList[key=D-3215C].texts[#3].speaker": {
+      "pl": "Garbarz",
+      "kr_sha256": "1fed07f0c73a677ec0678480288cc030793f8b746793301ae88eac53d2e6f7f4",
+      "en_sha256": "e926a996dbe6442bffd0c7965f50c9ec2f9b63856a24f3b67dfcccd69058b609",
+      "origin": "ai"
+    },
+    "dataList[key=D-3215C].texts[#4].speaker": {
+      "pl": "Garbarz",
+      "kr_sha256": "1fed07f0c73a677ec0678480288cc030793f8b746793301ae88eac53d2e6f7f4",
+      "en_sha256": "e926a996dbe6442bffd0c7965f50c9ec2f9b63856a24f3b67dfcccd69058b609",
+      "origin": "ai"
+    },
+    "dataList[key=D-3215C].texts[#5].speaker": {
+      "pl": "Garbarz",
+      "kr_sha256": "1fed07f0c73a677ec0678480288cc030793f8b746793301ae88eac53d2e6f7f4",
+      "en_sha256": "e926a996dbe6442bffd0c7965f50c9ec2f9b63856a24f3b67dfcccd69058b609",
+      "origin": "ai"
+    },
+    "dataList[key=D-3215C].texts[#6].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
+    "dataList[key=D-3215C].texts[#6].text": {
+      "pl": "…Mhm.",
+      "kr_sha256": "c3e2fd53a622c72a6ea5b025b8e8828e64129e07c43b5307ae8be203b667690f",
+      "en_sha256": "db807885e71d43bbd39dc93f20e663dbe9ccad77d4928d7e1f31fe8babc2e8aa",
+      "origin": "ai"
+    },
+    "dataList[key=D-3215C].texts[#7].speaker": {
+      "pl": "Garbarz",
+      "kr_sha256": "1fed07f0c73a677ec0678480288cc030793f8b746793301ae88eac53d2e6f7f4",
+      "en_sha256": "e926a996dbe6442bffd0c7965f50c9ec2f9b63856a24f3b67dfcccd69058b609",
+      "origin": "ai"
+    },
+    "dataList[key=D-3215C].texts[#8].speaker": {
+      "pl": "Garbarz",
+      "kr_sha256": "1fed07f0c73a677ec0678480288cc030793f8b746793301ae88eac53d2e6f7f4",
+      "en_sha256": "e926a996dbe6442bffd0c7965f50c9ec2f9b63856a24f3b67dfcccd69058b609",
+      "origin": "ai"
+    },
+    "dataList[key=D-3215C].texts[#9].speaker": {
+      "pl": "Garbarz",
+      "kr_sha256": "1fed07f0c73a677ec0678480288cc030793f8b746793301ae88eac53d2e6f7f4",
+      "en_sha256": "e926a996dbe6442bffd0c7965f50c9ec2f9b63856a24f3b67dfcccd69058b609",
+      "origin": "ai"
+    },
+    "dataList[key=D-3215D].texts[#0].speaker": {
+      "pl": "Garbarz",
+      "kr_sha256": "1fed07f0c73a677ec0678480288cc030793f8b746793301ae88eac53d2e6f7f4",
+      "en_sha256": "e926a996dbe6442bffd0c7965f50c9ec2f9b63856a24f3b67dfcccd69058b609",
+      "origin": "ai"
+    },
+    "dataList[key=D-3215D].texts[#1].speaker": {
+      "pl": "Dante",
+      "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
+      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
       "origin": "ai"
     },
     "dataList[key=D-3215D].texts[#2].speaker": {
@@ -276,10 +930,34 @@
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
       "origin": "ai"
     },
+    "dataList[key=D-3215].texts[#0].speaker": {
+      "pl": "Garbarz",
+      "kr_sha256": "1fed07f0c73a677ec0678480288cc030793f8b746793301ae88eac53d2e6f7f4",
+      "en_sha256": "e926a996dbe6442bffd0c7965f50c9ec2f9b63856a24f3b67dfcccd69058b609",
+      "origin": "ai"
+    },
+    "dataList[key=D-3215].texts[#1].speaker": {
+      "pl": "Garbarz",
+      "kr_sha256": "1fed07f0c73a677ec0678480288cc030793f8b746793301ae88eac53d2e6f7f4",
+      "en_sha256": "e926a996dbe6442bffd0c7965f50c9ec2f9b63856a24f3b67dfcccd69058b609",
+      "origin": "ai"
+    },
+    "dataList[key=D-3215].texts[#2].speaker": {
+      "pl": "Garbarz",
+      "kr_sha256": "1fed07f0c73a677ec0678480288cc030793f8b746793301ae88eac53d2e6f7f4",
+      "en_sha256": "e926a996dbe6442bffd0c7965f50c9ec2f9b63856a24f3b67dfcccd69058b609",
+      "origin": "ai"
+    },
     "dataList[key=D-3215].texts[#3].speaker": {
       "pl": "Yi Sang",
       "kr_sha256": "e6e77b83100b28e797f155f37162ee0a171cb2b4193e24205fbc9debf6cca32e",
       "en_sha256": "ede46a6556f58fcd83c48b4ae8b59fd1146a044b6b4efe8e310e42e25ef9b48f",
+      "origin": "ai"
+    },
+    "dataList[key=D-3216].texts[#0].speaker": {
+      "pl": "Dante",
+      "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
+      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
       "origin": "ai"
     },
     "dataList[key=D-3216].texts[#1].speaker": {
@@ -294,10 +972,34 @@
       "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
       "origin": "ai"
     },
+    "dataList[key=D-3216].texts[#3].speaker": {
+      "pl": "Pełzająca Skóra",
+      "kr_sha256": "77c4b44c38cc61bd608e5f52dda1dc969194d84e27975ef7e4611d63aded3daf",
+      "en_sha256": "fdace1115f818875b62480756bc1a5bbbc200fccfbae8fc0c90ce5d41d323c22",
+      "origin": "ai"
+    },
     "dataList[key=D-3216].texts[#4].speaker": {
       "pl": "Yi Sang",
       "kr_sha256": "e6e77b83100b28e797f155f37162ee0a171cb2b4193e24205fbc9debf6cca32e",
       "en_sha256": "ede46a6556f58fcd83c48b4ae8b59fd1146a044b6b4efe8e310e42e25ef9b48f",
+      "origin": "ai"
+    },
+    "dataList[key=D-3216].texts[#5].speaker": {
+      "pl": "Dante",
+      "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
+      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
+    "dataList[key=D-32171B].texts[#0].speaker": {
+      "pl": "Hodowca",
+      "kr_sha256": "11321ad19baaffefdaba97f1ed577ef9a19a011d7086a913b6bc2ea6ef337c52",
+      "en_sha256": "2f2218ef21f690f298892d1eb1f504e15a28531d5a04090ed792e7c33faee609",
+      "origin": "ai"
+    },
+    "dataList[key=D-32171B].texts[#1].speaker": {
+      "pl": "Hodowca",
+      "kr_sha256": "11321ad19baaffefdaba97f1ed577ef9a19a011d7086a913b6bc2ea6ef337c52",
+      "en_sha256": "2f2218ef21f690f298892d1eb1f504e15a28531d5a04090ed792e7c33faee609",
       "origin": "ai"
     },
     "dataList[key=D-32171C].texts[#0].speaker": {
@@ -306,16 +1008,34 @@
       "en_sha256": "ede46a6556f58fcd83c48b4ae8b59fd1146a044b6b4efe8e310e42e25ef9b48f",
       "origin": "ai"
     },
+    "dataList[key=D-32171C].texts[#1].speaker": {
+      "pl": "Hodowca",
+      "kr_sha256": "11321ad19baaffefdaba97f1ed577ef9a19a011d7086a913b6bc2ea6ef337c52",
+      "en_sha256": "2f2218ef21f690f298892d1eb1f504e15a28531d5a04090ed792e7c33faee609",
+      "origin": "ai"
+    },
     "dataList[key=D-32171C].texts[#2].speaker": {
       "pl": "Ishmael",
       "kr_sha256": "c2074a2e5b6aa154dadc947a270215c99355a6f56e08a219d2acdb10a9e1f4e7",
       "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
       "origin": "ai"
     },
+    "dataList[key=D-32171C].texts[#3].speaker": {
+      "pl": "Hodowca",
+      "kr_sha256": "11321ad19baaffefdaba97f1ed577ef9a19a011d7086a913b6bc2ea6ef337c52",
+      "en_sha256": "2f2218ef21f690f298892d1eb1f504e15a28531d5a04090ed792e7c33faee609",
+      "origin": "ai"
+    },
     "dataList[key=D-32171C].texts[#4].speaker": {
       "pl": "Ishmael",
       "kr_sha256": "c2074a2e5b6aa154dadc947a270215c99355a6f56e08a219d2acdb10a9e1f4e7",
       "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
+      "origin": "ai"
+    },
+    "dataList[key=D-32171D].texts[#0].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
       "origin": "ai"
     },
     "dataList[key=D-32171D].texts[#1].speaker": {
@@ -330,10 +1050,40 @@
       "en_sha256": "5f9a2b795615ba6a3d5455fd5624d773fbca5bcd16249c421fd37411dc9837da",
       "origin": "ai"
     },
+    "dataList[key=D-32171D].texts[#2].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
     "dataList[key=D-32171D].texts[#3].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
+      "origin": "ai"
+    },
+    "dataList[key=D-32171D].texts[#4].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
+    "dataList[key=D-32171E].texts[#0].speaker": {
+      "pl": "Hodowca",
+      "kr_sha256": "11321ad19baaffefdaba97f1ed577ef9a19a011d7086a913b6bc2ea6ef337c52",
+      "en_sha256": "2f2218ef21f690f298892d1eb1f504e15a28531d5a04090ed792e7c33faee609",
+      "origin": "ai"
+    },
+    "dataList[key=D-32171F].texts[#0].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
+    "dataList[key=D-32171].texts[#0].speaker": {
+      "pl": "Hodowca",
+      "kr_sha256": "11321ad19baaffefdaba97f1ed577ef9a19a011d7086a913b6bc2ea6ef337c52",
+      "en_sha256": "2f2218ef21f690f298892d1eb1f504e15a28531d5a04090ed792e7c33faee609",
       "origin": "ai"
     },
     "dataList[key=D-32171].texts[#1].speaker": {
@@ -348,6 +1098,12 @@
       "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
       "origin": "ai"
     },
+    "dataList[key=D-32171].texts[#3].speaker": {
+      "pl": "Hodowca",
+      "kr_sha256": "11321ad19baaffefdaba97f1ed577ef9a19a011d7086a913b6bc2ea6ef337c52",
+      "en_sha256": "2f2218ef21f690f298892d1eb1f504e15a28531d5a04090ed792e7c33faee609",
+      "origin": "ai"
+    },
     "dataList[key=D-32171].texts[#4].speaker": {
       "pl": "Ishmael",
       "kr_sha256": "c2074a2e5b6aa154dadc947a270215c99355a6f56e08a219d2acdb10a9e1f4e7",
@@ -360,10 +1116,28 @@
       "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
       "origin": "ai"
     },
+    "dataList[key=D-32172A].texts[#10].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
     "dataList[key=D-32172A].texts[#11].speaker": {
       "pl": "Ishmael",
       "kr_sha256": "c2074a2e5b6aa154dadc947a270215c99355a6f56e08a219d2acdb10a9e1f4e7",
       "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
+      "origin": "ai"
+    },
+    "dataList[key=D-32172A].texts[#12].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
+    "dataList[key=D-32172A].texts[#13].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
       "origin": "ai"
     },
     "dataList[key=D-32172A].texts[#14].speaker": {
@@ -378,10 +1152,34 @@
       "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
       "origin": "ai"
     },
+    "dataList[key=D-32172A].texts[#2].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
+    "dataList[key=D-32172A].texts[#3].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
+    "dataList[key=D-32172A].texts[#4].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
     "dataList[key=D-32172A].texts[#5].speaker": {
       "pl": "Yi Sang",
       "kr_sha256": "e6e77b83100b28e797f155f37162ee0a171cb2b4193e24205fbc9debf6cca32e",
       "en_sha256": "ede46a6556f58fcd83c48b4ae8b59fd1146a044b6b4efe8e310e42e25ef9b48f",
+      "origin": "ai"
+    },
+    "dataList[key=D-32172A].texts[#6].speaker": {
+      "pl": "Dante",
+      "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
+      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
       "origin": "ai"
     },
     "dataList[key=D-32172A].texts[#7].speaker": {
@@ -402,10 +1200,58 @@
       "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
       "origin": "ai"
     },
+    "dataList[key=D-32172B].texts[#0].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
     "dataList[key=D-32172B].texts[#1].speaker": {
       "pl": "Ishmael",
       "kr_sha256": "c2074a2e5b6aa154dadc947a270215c99355a6f56e08a219d2acdb10a9e1f4e7",
       "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
+      "origin": "ai"
+    },
+    "dataList[key=D-32173A].texts[#0].speaker": {
+      "pl": "Kokon",
+      "kr_sha256": "d3c71198ecbc819bf3253a436a033e08f1d303d6dd44cdf8ca09e5053f81840d",
+      "en_sha256": "d7214f62787d648b76d44ef50f8309baad1c8f7e324595771a0326a73397e8f9",
+      "origin": "ai"
+    },
+    "dataList[key=D-32173A].texts[#1].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
+    "dataList[key=D-32173A].texts[#2].speaker": {
+      "pl": "Dante",
+      "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
+      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
+    "dataList[key=D-32173].texts[#3].speaker": {
+      "pl": "Dante",
+      "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
+      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
+    "dataList[key=D-32173].texts[#4].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
+    "dataList[key=D-32174A].texts[#0].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
+    "dataList[key=D-32174A].texts[#0].text": {
+      "pl": "Ach…",
+      "kr_sha256": "a146d5d856831953da0688760cfdfe5c57d9d1deda605e8b5a7f2b81ef5aaf81",
+      "en_sha256": "474246952e0d1e5099be8ed2036d69959b4d54211e8edcc6f9911c315f55a59a",
       "origin": "ai"
     },
     "dataList[key=D-32174A].texts[#10].speaker": {
@@ -418,6 +1264,60 @@
       "pl": "Yi Sang",
       "kr_sha256": "e6e77b83100b28e797f155f37162ee0a171cb2b4193e24205fbc9debf6cca32e",
       "en_sha256": "ede46a6556f58fcd83c48b4ae8b59fd1146a044b6b4efe8e310e42e25ef9b48f",
+      "origin": "ai"
+    },
+    "dataList[key=D-32174A].texts[#12].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
+    "dataList[key=D-32174A].texts[#3].speaker": {
+      "pl": "Hodowca",
+      "kr_sha256": "11321ad19baaffefdaba97f1ed577ef9a19a011d7086a913b6bc2ea6ef337c52",
+      "en_sha256": "2f2218ef21f690f298892d1eb1f504e15a28531d5a04090ed792e7c33faee609",
+      "origin": "ai"
+    },
+    "dataList[key=D-32174A].texts[#4].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
+    "dataList[key=D-32174A].texts[#5].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
+    "dataList[key=D-32174A].texts[#6].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
+    "dataList[key=D-32174A].texts[#7].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
+    "dataList[key=D-32174A].texts[#8].speaker": {
+      "pl": "Dante",
+      "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
+      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
+    "dataList[key=D-32174A].texts[#8].text": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "origin": "ai"
+    },
+    "dataList[key=D-32174A].texts[#9].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
       "origin": "ai"
     },
     "dataList[key=D-32174].texts[#3].speaker": {
@@ -438,10 +1338,70 @@
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
       "origin": "ai"
     },
+    "dataList[key=D-32174].texts[#6].speaker": {
+      "pl": "Dante",
+      "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
+      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
+    "dataList[key=D-32174].texts[#7].speaker": {
+      "pl": "Dante",
+      "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
+      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
     "dataList[key=D-32174].texts[#8].speaker": {
       "pl": "Ishmael",
       "kr_sha256": "c2074a2e5b6aa154dadc947a270215c99355a6f56e08a219d2acdb10a9e1f4e7",
       "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
+      "origin": "ai"
+    },
+    "dataList[key=D-32175].texts[#0].speaker": {
+      "pl": "Hodowca",
+      "kr_sha256": "11321ad19baaffefdaba97f1ed577ef9a19a011d7086a913b6bc2ea6ef337c52",
+      "en_sha256": "2f2218ef21f690f298892d1eb1f504e15a28531d5a04090ed792e7c33faee609",
+      "origin": "ai"
+    },
+    "dataList[key=D-32175].texts[#1].speaker": {
+      "pl": "Hodowca",
+      "kr_sha256": "11321ad19baaffefdaba97f1ed577ef9a19a011d7086a913b6bc2ea6ef337c52",
+      "en_sha256": "2f2218ef21f690f298892d1eb1f504e15a28531d5a04090ed792e7c33faee609",
+      "origin": "ai"
+    },
+    "dataList[key=D-3217B].texts[#0].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
+    "dataList[key=D-3217C].texts[#0].speaker": {
+      "pl": "Hodowca",
+      "kr_sha256": "11321ad19baaffefdaba97f1ed577ef9a19a011d7086a913b6bc2ea6ef337c52",
+      "en_sha256": "2f2218ef21f690f298892d1eb1f504e15a28531d5a04090ed792e7c33faee609",
+      "origin": "ai"
+    },
+    "dataList[key=D-3217C].texts[#1].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
+    "dataList[key=D-3217D].texts[#0].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
+    "dataList[key=D-3217E].texts[#0].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
+    "dataList[key=D-3217F].texts[#0].speaker": {
+      "pl": "Dante",
+      "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
+      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
       "origin": "ai"
     },
     "dataList[key=D-3217G].texts[#0].speaker": {
@@ -450,10 +1410,40 @@
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
       "origin": "ai"
     },
+    "dataList[key=D-3217G].texts[#0].text": {
+      "pl": "Tak.",
+      "kr_sha256": "8445741d7d6a831276e8794b874cebee94940ba0e963d4f109bf72f437426789",
+      "en_sha256": "5f9a2b795615ba6a3d5455fd5624d773fbca5bcd16249c421fd37411dc9837da",
+      "origin": "ai"
+    },
+    "dataList[key=D-3217H].texts[#0].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
     "dataList[key=D-3217I].texts[#0].speaker": {
       "pl": "Ishmael",
       "kr_sha256": "c2074a2e5b6aa154dadc947a270215c99355a6f56e08a219d2acdb10a9e1f4e7",
       "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
+      "origin": "ai"
+    },
+    "dataList[key=D-3217J].texts[#0].speaker": {
+      "pl": "Hodowca",
+      "kr_sha256": "11321ad19baaffefdaba97f1ed577ef9a19a011d7086a913b6bc2ea6ef337c52",
+      "en_sha256": "2f2218ef21f690f298892d1eb1f504e15a28531d5a04090ed792e7c33faee609",
+      "origin": "ai"
+    },
+    "dataList[key=D-3217K].texts[#0].speaker": {
+      "pl": "Hodowca",
+      "kr_sha256": "11321ad19baaffefdaba97f1ed577ef9a19a011d7086a913b6bc2ea6ef337c52",
+      "en_sha256": "2f2218ef21f690f298892d1eb1f504e15a28531d5a04090ed792e7c33faee609",
+      "origin": "ai"
+    },
+    "dataList[key=D-3217K].texts[#1].speaker": {
+      "pl": "Hodowca",
+      "kr_sha256": "11321ad19baaffefdaba97f1ed577ef9a19a011d7086a913b6bc2ea6ef337c52",
+      "en_sha256": "2f2218ef21f690f298892d1eb1f504e15a28531d5a04090ed792e7c33faee609",
       "origin": "ai"
     },
     "dataList[key=D-3217K].texts[#2].speaker": {
@@ -466,6 +1456,18 @@
       "pl": "Yi Sang",
       "kr_sha256": "e6e77b83100b28e797f155f37162ee0a171cb2b4193e24205fbc9debf6cca32e",
       "en_sha256": "ede46a6556f58fcd83c48b4ae8b59fd1146a044b6b4efe8e310e42e25ef9b48f",
+      "origin": "ai"
+    },
+    "dataList[key=D-3217K].texts[#4].speaker": {
+      "pl": "Hodowca",
+      "kr_sha256": "11321ad19baaffefdaba97f1ed577ef9a19a011d7086a913b6bc2ea6ef337c52",
+      "en_sha256": "2f2218ef21f690f298892d1eb1f504e15a28531d5a04090ed792e7c33faee609",
+      "origin": "ai"
+    },
+    "dataList[key=D-3217L].texts[#0].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
       "origin": "ai"
     },
     "dataList[key=D-3217L].texts[#1].speaker": {
@@ -492,6 +1494,12 @@
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
       "origin": "ai"
     },
+    "dataList[key=D-3217L].texts[#5].speaker": {
+      "pl": "Dante",
+      "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
+      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
     "dataList[key=D-3217L].texts[#6].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
@@ -504,16 +1512,34 @@
       "en_sha256": "ede46a6556f58fcd83c48b4ae8b59fd1146a044b6b4efe8e310e42e25ef9b48f",
       "origin": "ai"
     },
+    "dataList[key=D-3217].texts[#1].speaker": {
+      "pl": "Hodowca",
+      "kr_sha256": "11321ad19baaffefdaba97f1ed577ef9a19a011d7086a913b6bc2ea6ef337c52",
+      "en_sha256": "2f2218ef21f690f298892d1eb1f504e15a28531d5a04090ed792e7c33faee609",
+      "origin": "ai"
+    },
     "dataList[key=D-3217].texts[#2].speaker": {
       "pl": "Ishmael",
       "kr_sha256": "c2074a2e5b6aa154dadc947a270215c99355a6f56e08a219d2acdb10a9e1f4e7",
       "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
       "origin": "ai"
     },
+    "dataList[key=D-3218].texts[#0].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
+      "origin": "ai"
+    },
     "dataList[key=D-3218].texts[#1].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
+      "origin": "ai"
+    },
+    "dataList[key=D-3218].texts[#2].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
       "origin": "ai"
     },
     "dataList[key=D-3221A].texts[#0].speaker": {
@@ -534,10 +1560,28 @@
       "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
       "origin": "ai"
     },
+    "dataList[key=D-3221A].texts[#3].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
+      "origin": "ai"
+    },
+    "dataList[key=D-3221A].texts[#4].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
+      "origin": "ai"
+    },
     "dataList[key=D-3221B].texts[#0].speaker": {
       "pl": "Ishmael",
       "kr_sha256": "c2074a2e5b6aa154dadc947a270215c99355a6f56e08a219d2acdb10a9e1f4e7",
       "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
+      "origin": "ai"
+    },
+    "dataList[key=D-3221].texts[#0].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
       "origin": "ai"
     },
     "dataList[key=D-3221].texts[#1].speaker": {
@@ -546,10 +1590,28 @@
       "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
       "origin": "ai"
     },
+    "dataList[key=D-3221].texts[#2].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
+      "origin": "ai"
+    },
+    "dataList[key=D-3221].texts[#3].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
+      "origin": "ai"
+    },
     "dataList[key=D-3225].texts[#0].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
+      "origin": "ai"
+    },
+    "dataList[key=D-3227].texts[#0].speaker": {
+      "pl": "Kokon",
+      "kr_sha256": "d3c71198ecbc819bf3253a436a033e08f1d303d6dd44cdf8ca09e5053f81840d",
+      "en_sha256": "d7214f62787d648b76d44ef50f8309baad1c8f7e324595771a0326a73397e8f9",
       "origin": "ai"
     },
     "dataList[key=D-3227].texts[#11].speaker": {
@@ -576,10 +1638,22 @@
       "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
       "origin": "ai"
     },
+    "dataList[key=D-3227].texts[#16].speaker": {
+      "pl": "Dante",
+      "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
+      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
     "dataList[key=D-3227].texts[#17].speaker": {
       "pl": "Yi Sang",
       "kr_sha256": "e6e77b83100b28e797f155f37162ee0a171cb2b4193e24205fbc9debf6cca32e",
       "en_sha256": "ede46a6556f58fcd83c48b4ae8b59fd1146a044b6b4efe8e310e42e25ef9b48f",
+      "origin": "ai"
+    },
+    "dataList[key=D-3227].texts[#1].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
       "origin": "ai"
     },
     "dataList[key=D-3227].texts[#2].speaker": {
@@ -588,10 +1662,22 @@
       "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
       "origin": "ai"
     },
+    "dataList[key=D-3227].texts[#3].speaker": {
+      "pl": "Dante",
+      "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
+      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
     "dataList[key=D-3227].texts[#4].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
+      "origin": "ai"
+    },
+    "dataList[key=D-3227].texts[#4].text": {
+      "pl": "…Dobrze.",
+      "kr_sha256": "f6d7ce3b9d88cdc6f9dc336ac821aea94886282176aeb5b17de11461d4ca684e",
+      "en_sha256": "a572a9e0866cc0a6b269237cbbcab6a8dd8f488a93d85c9cca55ab037b921a0a",
       "origin": "ai"
     },
     "dataList[key=D-3261].texts[#1].speaker": {
@@ -618,10 +1704,34 @@
       "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
       "origin": "ai"
     },
+    "dataList[key=D-3262].texts[#10].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
+    "dataList[key=D-3262].texts[#1].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
+    "dataList[key=D-3262].texts[#2].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
     "dataList[key=D-3262].texts[#3].speaker": {
       "pl": "Ishmael",
       "kr_sha256": "c2074a2e5b6aa154dadc947a270215c99355a6f56e08a219d2acdb10a9e1f4e7",
       "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
+      "origin": "ai"
+    },
+    "dataList[key=D-3262].texts[#4].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
       "origin": "ai"
     },
     "dataList[key=D-3262].texts[#5].speaker": {
@@ -634,6 +1744,12 @@
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
+      "origin": "ai"
+    },
+    "dataList[key=D-3262].texts[#7].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
       "origin": "ai"
     },
     "dataList[key=D-3262].texts[#8].speaker": {
@@ -654,10 +1770,22 @@
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
       "origin": "ai"
     },
+    "dataList[key=D-3263].texts[#1].speaker": {
+      "pl": "Dante",
+      "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
+      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
     "dataList[key=D-3263].texts[#4].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
+      "origin": "ai"
+    },
+    "dataList[key=D-3263].texts[#6].speaker": {
+      "pl": "Dante",
+      "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
+      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
       "origin": "ai"
     },
     "dataList[key=D-3263].texts[#7].speaker": {
@@ -666,10 +1794,64 @@
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
       "origin": "ai"
     },
+    "dataList[key=D-3263].texts[#8].speaker": {
+      "pl": "Dante",
+      "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
+      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
+    "dataList[key=D-3263].texts[#9].speaker": {
+      "pl": "Dante",
+      "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
+      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
+    "dataList[key=D-3287].texts[#0].speaker": {
+      "pl": "Zdrapywacz",
+      "kr_sha256": "78f760efe6052d73b13e051b49f7a8d46e31ab0a2cd1a58c8de26ea38f784c77",
+      "en_sha256": "ebb6552099a973e31ccaf98f81b1b271ac3933fe0b61b817f0b257596fe0581a",
+      "origin": "ai"
+    },
+    "dataList[key=D-3288].texts[#0].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
+      "origin": "ai"
+    },
+    "dataList[key=D-3292].texts[#0].speaker": {
+      "pl": "Garbarz",
+      "kr_sha256": "1fed07f0c73a677ec0678480288cc030793f8b746793301ae88eac53d2e6f7f4",
+      "en_sha256": "e926a996dbe6442bffd0c7965f50c9ec2f9b63856a24f3b67dfcccd69058b609",
+      "origin": "ai"
+    },
+    "dataList[key=D-3294].texts[#0].speaker": {
+      "pl": "Dante",
+      "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
+      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
+    "dataList[key=D-3294].texts[#1].speaker": {
+      "pl": "Zdrapywacz",
+      "kr_sha256": "78f760efe6052d73b13e051b49f7a8d46e31ab0a2cd1a58c8de26ea38f784c77",
+      "en_sha256": "ebb6552099a973e31ccaf98f81b1b271ac3933fe0b61b817f0b257596fe0581a",
+      "origin": "ai"
+    },
+    "dataList[key=D-3294].texts[#2].speaker": {
+      "pl": "Dante",
+      "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
+      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
     "dataList[key=D-3294].texts[#3].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
+      "origin": "ai"
+    },
+    "dataList[key=D-PB-CONTROLLER].texts[#0].speaker": {
+      "pl": "Nadzorca",
+      "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+      "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6",
       "origin": "ai"
     },
     "dataList[key=DDS801].texts[#0].speaker": {
@@ -684,10 +1866,52 @@
       "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
       "origin": "ai"
     },
+    "dataList[key=DDS801].texts[#2].speaker": {
+      "pl": "Dante",
+      "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
+      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
     "dataList[key=DDS801].texts[#3].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
+      "origin": "ai"
+    },
+    "dataList[key=DDS801].texts[#4].speaker": {
+      "pl": "Dante",
+      "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
+      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
+    "dataList[key=DDS801].texts[#4].text": {
+      "pl": "<Hm…>",
+      "kr_sha256": "58b3ca248899e553c67871b9d15fa9925f3cc663ebd3a3f67f3b318ce5fffa92",
+      "en_sha256": "50732cdb1f59ef04cd9aa22565c8e4fabffb45b049d4232fd1fe4a97c10f48a5",
+      "origin": "ai"
+    },
+    "dataList[key=DDS801].texts[#5].speaker": {
+      "pl": "Dante",
+      "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
+      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
+    "dataList[key=DDS801].texts[#6].speaker": {
+      "pl": "Dante",
+      "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
+      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
+    "dataList[key=SO-3300].texts[#1].speaker": {
+      "pl": "Niecierpliwy Klient",
+      "kr_sha256": "4e0eeecde16ba3bcdf2f34f43b00f611710687029d7f0e84a4d636b2eda82d91",
+      "en_sha256": "4499ec5f85f33b07122d0771648cd3296c0746bd5cfd782e9c7dccdbf8975f19",
+      "origin": "ai"
+    },
+    "dataList[key=SO-3300].texts[#2].speaker": {
+      "pl": "Niecierpliwy Klient",
+      "kr_sha256": "4e0eeecde16ba3bcdf2f34f43b00f611710687029d7f0e84a4d636b2eda82d91",
+      "en_sha256": "4499ec5f85f33b07122d0771648cd3296c0746bd5cfd782e9c7dccdbf8975f19",
       "origin": "ai"
     }
   }

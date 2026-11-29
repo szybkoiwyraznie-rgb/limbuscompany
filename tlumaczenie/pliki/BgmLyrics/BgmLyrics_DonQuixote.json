@@ -1,0 +1,16 @@
+{
+  "entries": {
+    "dataList[id=50].content": {
+      "pl": "Hero",
+      "kr_sha256": "e2030473cc90345b353fc559d4bfb6e7841761725c10d74eea7bbe7e11e7ca7b",
+      "en_sha256": "72a9345fb29494a4e9667d7bd68f37e8fe1df384270553f17b4c4a06b1f2b5e0",
+      "origin": "ai"
+    },
+    "dataList[id=59].content": {
+      "pl": "Hero",
+      "kr_sha256": "e2030473cc90345b353fc559d4bfb6e7841761725c10d74eea7bbe7e11e7ca7b",
+      "en_sha256": "72a9345fb29494a4e9667d7bd68f37e8fe1df384270553f17b4c4a06b1f2b5e0",
+      "origin": "ai"
+    }
+  }
+}
