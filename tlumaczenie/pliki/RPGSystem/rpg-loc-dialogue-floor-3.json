@@ -1752,6 +1752,12 @@
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
       "origin": "ai"
     },
+    "dataList[key=D3115].texts[#10].text": {
+      "pl": "Zgadza się.",
+      "kr_sha256": "12bf9f726164a3d01929d74bd0f4c9d2ed3628804e9e464adffe81a65e424b2b",
+      "en_sha256": "f6c1472e9afbf083ea771ea9e015424f580d1cebc7a2d70185559afcf5e9aef1",
+      "origin": "ai"
+    },
     "dataList[key=D3115].texts[#11].speaker": {
       "pl": "Outis",
       "kr_sha256": "6a7b35722f0200adb7ccbb1f8997effef21a975f24c21be3e870cf1d5ff5ca78",
