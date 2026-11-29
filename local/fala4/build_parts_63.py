@@ -111,7 +111,7 @@ Chcę, by wszyscy zostali ze mną po końcu.''',
 "6182": '''„- Los umie być łagodny w ten sposób, od czasu do czasu.
 „- C-co to znaczy? Czyż P-Prescripty nie są zawsze takie łagodne?
 „- ... Sora. Nie wszystkim błogosławi przychylność boga. Jeśli ktoś jest kochany, ktoś inny musi być nienawidzony.''',
-"6183": '''„- Muszą natknąć się na wskazówkę, by rozwiązać tę dość zawilo-poskręcaną Preskryptę.
+"6183": '''„- Muszą natknąć się na wskazówkę, by rozwiązać ten dość zawilo-poskręcony Prescript.
 „- N-nie m-martwcie się zbytnio. Los i tak jest już w-wykuty w kamień.''',
 "6184": "Jesteście wszyscy takimi u-uprzejmymi ludźmi... Więc pomożecie swoim p-przyjaciołom w niebezpieczeństwie, prawda?",
 "6185": "To także jest wasz los. Wygląda na to, że Miasto miało niewiele potrzeby was.",
@@ -121,7 +121,7 @@ Chcę, by wszyscy zostali ze mną po końcu.''',
 "6189": '''„- *beep* P-Prokura wykonana.
 „- *beep* Prokura wykonana.''',
 "6190": '''„- Kartka Papieru. Towarzyszyć. Obserwować. Trzynaście... Chyba to są ci.
-„- Jestem pewna, że już wam to przekazano, ale nie zwracajcie na nas uwagi. Musimy jedynie wykonać i prokurować Preskripty, jakie zostały nam wszystkim podane.''',
+„- Jestem pewna, że już wam to przekazano, ale nie zwracajcie na nas uwagi. Musimy jedynie wykonać i prokurować Prescripty, jakie zostały nam wszystkim podane.''',
 "6191": '''„- P-Panie Rien, c-czy mogę dalej wychodzić na te wyprawy z panem od czasu do czasu... n-nawet gdy moja starsza siostra Yoshihide wróci?
 „- Teraz zdaje się być zbyt wczesna pora, by rozważać takie pytania. Ale... Nie widzę, czemu nie.
 „- J-jestem szczęśliwa to słysząc, hehe.''',
