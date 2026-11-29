@@ -1338,10 +1338,22 @@
       "en_sha256": "85794effd6e85e5612a80a6fcbf2e613e534500eb2ca2f312bd16c76f44082bf",
       "origin": "ai"
     },
+    "dataList[key=D-2246].texts[#0].text": {
+      "pl": ".....",
+      "kr_sha256": "f85d30e7d95a052f65167f1f1095186d1190c91502b4ab7aedab460a6eab8870",
+      "en_sha256": "f85d30e7d95a052f65167f1f1095186d1190c91502b4ab7aedab460a6eab8870",
+      "origin": "ai"
+    },
     "dataList[key=D-2246].texts[#1].speaker": {
       "pl": "Putty",
       "kr_sha256": "4ff97d99c8605be8f3de3ca9fbee9eeae2f35397dd1436167f7aa7fcd01e55d6",
       "en_sha256": "9b5fdd443bbeeaa19405d20abfd7866b4a65cd4e82b82f50e68f6a4a53c40a76",
+      "origin": "ai"
+    },
+    "dataList[key=D-2246].texts[#1].text": {
+      "pl": ".....",
+      "kr_sha256": "f85d30e7d95a052f65167f1f1095186d1190c91502b4ab7aedab460a6eab8870",
+      "en_sha256": "f85d30e7d95a052f65167f1f1095186d1190c91502b4ab7aedab460a6eab8870",
       "origin": "ai"
     },
     "dataList[key=D-2247].texts[#0].speaker": {

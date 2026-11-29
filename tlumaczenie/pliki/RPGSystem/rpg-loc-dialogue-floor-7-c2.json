@@ -1,5 +1,11 @@
 {
   "entries": {
+    "dataList[key=D7002_C2].texts[#0].text": {
+      "pl": ".....",
+      "kr_sha256": "f85d30e7d95a052f65167f1f1095186d1190c91502b4ab7aedab460a6eab8870",
+      "en_sha256": "f85d30e7d95a052f65167f1f1095186d1190c91502b4ab7aedab460a6eab8870",
+      "origin": "ai"
+    },
     "dataList[key=D7003_C2].texts[#0].speaker": {
       "pl": "Jeanne",
       "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
@@ -18,10 +24,22 @@
       "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
       "origin": "ai"
     },
+    "dataList[key=D7004_C2].texts[#0].text": {
+      "pl": ".....",
+      "kr_sha256": "f85d30e7d95a052f65167f1f1095186d1190c91502b4ab7aedab460a6eab8870",
+      "en_sha256": "f85d30e7d95a052f65167f1f1095186d1190c91502b4ab7aedab460a6eab8870",
+      "origin": "ai"
+    },
     "dataList[key=D7004_C2].texts[#1].speaker": {
       "pl": "Jeanne",
       "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
       "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
+      "origin": "ai"
+    },
+    "dataList[key=D7004_C2].texts[#1].text": {
+      "pl": ".....",
+      "kr_sha256": "f85d30e7d95a052f65167f1f1095186d1190c91502b4ab7aedab460a6eab8870",
+      "en_sha256": "f85d30e7d95a052f65167f1f1095186d1190c91502b4ab7aedab460a6eab8870",
       "origin": "ai"
     },
     "dataList[key=D7004_C2].texts[#2].speaker": {
@@ -30,10 +48,28 @@
       "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
       "origin": "ai"
     },
+    "dataList[key=D7004_C2].texts[#2].text": {
+      "pl": ".....",
+      "kr_sha256": "f85d30e7d95a052f65167f1f1095186d1190c91502b4ab7aedab460a6eab8870",
+      "en_sha256": "f85d30e7d95a052f65167f1f1095186d1190c91502b4ab7aedab460a6eab8870",
+      "origin": "ai"
+    },
     "dataList[key=D7004_C2].texts[#3].speaker": {
       "pl": "Jeanne",
       "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
       "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
+      "origin": "ai"
+    },
+    "dataList[key=D7004_C2].texts[#3].text": {
+      "pl": ".....",
+      "kr_sha256": "f85d30e7d95a052f65167f1f1095186d1190c91502b4ab7aedab460a6eab8870",
+      "en_sha256": "f85d30e7d95a052f65167f1f1095186d1190c91502b4ab7aedab460a6eab8870",
+      "origin": "ai"
+    },
+    "dataList[key=D7004_C2].texts[#4].text": {
+      "pl": ".....",
+      "kr_sha256": "f85d30e7d95a052f65167f1f1095186d1190c91502b4ab7aedab460a6eab8870",
+      "en_sha256": "f85d30e7d95a052f65167f1f1095186d1190c91502b4ab7aedab460a6eab8870",
       "origin": "ai"
     },
     "dataList[key=D7005_C2].texts[#0].speaker": {
@@ -54,10 +90,22 @@
       "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
       "origin": "ai"
     },
+    "dataList[key=D7006_C2].texts[#0].text": {
+      "pl": ".....",
+      "kr_sha256": "f85d30e7d95a052f65167f1f1095186d1190c91502b4ab7aedab460a6eab8870",
+      "en_sha256": "f85d30e7d95a052f65167f1f1095186d1190c91502b4ab7aedab460a6eab8870",
+      "origin": "ai"
+    },
     "dataList[key=D7006_C2].texts[#1].speaker": {
       "pl": "Jeanne",
       "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
       "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
+      "origin": "ai"
+    },
+    "dataList[key=D7006_C2].texts[#1].text": {
+      "pl": ".....",
+      "kr_sha256": "f85d30e7d95a052f65167f1f1095186d1190c91502b4ab7aedab460a6eab8870",
+      "en_sha256": "f85d30e7d95a052f65167f1f1095186d1190c91502b4ab7aedab460a6eab8870",
       "origin": "ai"
     },
     "dataList[key=D7006_C2].texts[#2].speaker": {
@@ -66,10 +114,22 @@
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
       "origin": "ai"
     },
+    "dataList[key=D7006_C2].texts[#2].text": {
+      "pl": ".....",
+      "kr_sha256": "f85d30e7d95a052f65167f1f1095186d1190c91502b4ab7aedab460a6eab8870",
+      "en_sha256": "f85d30e7d95a052f65167f1f1095186d1190c91502b4ab7aedab460a6eab8870",
+      "origin": "ai"
+    },
     "dataList[key=D7006_C2].texts[#3].speaker": {
       "pl": "Jeanne",
       "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
       "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
+      "origin": "ai"
+    },
+    "dataList[key=D7006_C2].texts[#3].text": {
+      "pl": ".....",
+      "kr_sha256": "f85d30e7d95a052f65167f1f1095186d1190c91502b4ab7aedab460a6eab8870",
+      "en_sha256": "f85d30e7d95a052f65167f1f1095186d1190c91502b4ab7aedab460a6eab8870",
       "origin": "ai"
     },
     "dataList[key=D7006_C2].texts[#4].speaker": {
@@ -78,10 +138,22 @@
       "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
       "origin": "ai"
     },
+    "dataList[key=D7006_C2].texts[#4].text": {
+      "pl": ".....",
+      "kr_sha256": "f85d30e7d95a052f65167f1f1095186d1190c91502b4ab7aedab460a6eab8870",
+      "en_sha256": "f85d30e7d95a052f65167f1f1095186d1190c91502b4ab7aedab460a6eab8870",
+      "origin": "ai"
+    },
     "dataList[key=D7011_C2].texts[#0].speaker": {
       "pl": "Jeanne",
       "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
       "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
+      "origin": "ai"
+    },
+    "dataList[key=D7011_C2].texts[#0].text": {
+      "pl": ".....",
+      "kr_sha256": "f85d30e7d95a052f65167f1f1095186d1190c91502b4ab7aedab460a6eab8870",
+      "en_sha256": "f85d30e7d95a052f65167f1f1095186d1190c91502b4ab7aedab460a6eab8870",
       "origin": "ai"
     },
     "dataList[key=D7012_C2].texts[#0].speaker": {
@@ -90,10 +162,22 @@
       "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
       "origin": "ai"
     },
+    "dataList[key=D7012_C2].texts[#0].text": {
+      "pl": ".....",
+      "kr_sha256": "f85d30e7d95a052f65167f1f1095186d1190c91502b4ab7aedab460a6eab8870",
+      "en_sha256": "f85d30e7d95a052f65167f1f1095186d1190c91502b4ab7aedab460a6eab8870",
+      "origin": "ai"
+    },
     "dataList[key=D7013_C2].texts[#0].speaker": {
       "pl": "Jeanne",
       "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
       "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
+      "origin": "ai"
+    },
+    "dataList[key=D7013_C2].texts[#0].text": {
+      "pl": ".....",
+      "kr_sha256": "f85d30e7d95a052f65167f1f1095186d1190c91502b4ab7aedab460a6eab8870",
+      "en_sha256": "f85d30e7d95a052f65167f1f1095186d1190c91502b4ab7aedab460a6eab8870",
       "origin": "ai"
     },
     "dataList[key=D7040_C2].texts[#0].speaker": {

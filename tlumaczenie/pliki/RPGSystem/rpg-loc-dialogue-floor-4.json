@@ -2790,6 +2790,12 @@
       "en_sha256": "ca223f8d41f5eb9fe1ea7acc081a865b03039d61ed9c0cd64158f880f9eab9a2",
       "origin": "ai"
     },
+    "dataList[key=D40756].texts[#3].text": {
+      "pl": "Będziemy musieli być ostrożni, by nie przyciągać zanadto uwagi szuflad.",
+      "kr_sha256": "fff6c46d2a4aef8bee44b01a8eac2d84773dfa5d6ef9f1c4a7a53cf25cc681d6",
+      "en_sha256": "473a48841f0953d432bba4221dea63d268c11384329d7a3eb6264c2447be740d",
+      "origin": "ai"
+    },
     "dataList[key=D40810].texts[#0].speaker": {
       "pl": "Don Quixote",
       "kr_sha256": "8fd85ab396aeecdb6f5c344277292bd6d0b0ffdc3568cf41e2df889e76f41bfc",
@@ -4212,10 +4218,22 @@
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
       "origin": "ai"
     },
+    "dataList[key=D4960].texts[#0].text": {
+      "pl": "Jak śmiecie, plugawe pospólczeństwa, kłaść swoje ręce na mnie!",
+      "kr_sha256": "af871ff442abfc754970a26597d065d9d897d52536285ac626aa4bc322a7b3e2",
+      "en_sha256": "02bac9cf273f980ca5b4e4b374aad87cea579a5114149f14fc77252fa5000074",
+      "origin": "ai"
+    },
     "dataList[key=D4961].texts[#0].speaker": {
       "pl": "One-leg",
       "kr_sha256": "f2c88decd3785066fd5407ad2b9fa7a43115a7b491233e2120117a438cc147f1",
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
+      "origin": "ai"
+    },
+    "dataList[key=D4961].texts[#0].text": {
+      "pl": "Nigdy nie powinienem był rozważać was jako sojuszników.",
+      "kr_sha256": "b3607335f78836f523cba87546c2292185845b88e772ddf16c91a9be29070793",
+      "en_sha256": "456dd562bf2d337805657dd373affde17d767218c943d1fa88b0c123a368cce8",
       "origin": "ai"
     },
     "dataList[key=D4962].texts[#0].speaker": {
@@ -4224,10 +4242,22 @@
       "en_sha256": "2f6567883779b432bfb3d15820fbd0079e4ce183299306c257c6d7659cfc33e1",
       "origin": "ai"
     },
+    "dataList[key=D4962].texts[#0].text": {
+      "pl": "Proszę, nie róbcie tego. Cóż ja kiedykolwiek wam zrobiłem?",
+      "kr_sha256": "1b93c6d88d9ffdcc2e9ada5f3ead303fed09e41b719b9f15fa054deae42b3c8f",
+      "en_sha256": "88d297091f34521f86ee0f9318e31721d5c577a799e866f0b5412821b5806940",
+      "origin": "ai"
+    },
     "dataList[key=D4963].texts[#0].speaker": {
       "pl": "Dorothea",
       "kr_sha256": "8a4431a476934ef31ebbb89e1d85ce48b12dbe2defb09cfbee8fab0ab1226d33",
       "en_sha256": "2f6567883779b432bfb3d15820fbd0079e4ce183299306c257c6d7659cfc33e1",
+      "origin": "ai"
+    },
+    "dataList[key=D4963].texts[#0].text": {
+      "pl": "Ja tylko chcę wrócić do domu...",
+      "kr_sha256": "e5363b912273e1c8aaebe0b42b35ec35375cc2de41fb3009fce6428481061d01",
+      "en_sha256": "f5aef7d1ab693b76c7bbd4fff81ee525d36c7d044b35675629ab233ab1ad5af7",
       "origin": "ai"
     },
     "dataList[key=D4964].texts[#0].speaker": {
@@ -4236,10 +4266,22 @@
       "en_sha256": "f960f48375b12be30ac233118c66b3ffd3575a8ae23650de2a90967ab2ccfe5d",
       "origin": "ai"
     },
+    "dataList[key=D4964].texts[#0].text": {
+      "pl": "... Wszyscy popełniamy błędy. Uznaję to za jeden...",
+      "kr_sha256": "b5dbe6b5eb3ff539f5a83a283758bdd9184d49468670cbbee24f05c6bd62027a",
+      "en_sha256": "10343bc98655c78c5b689c74690ec80714c08d29c23190ea9fe1afafac06a2b2",
+      "origin": "ai"
+    },
     "dataList[key=D4965].texts[#0].speaker": {
       "pl": "Lampa Łukowa",
       "kr_sha256": "192825d276347307ccb82a0bbf0977fc5ce9246d4cee8120d33c86bd171a3506",
       "en_sha256": "f960f48375b12be30ac233118c66b3ffd3575a8ae23650de2a90967ab2ccfe5d",
+      "origin": "ai"
+    },
+    "dataList[key=D4965].texts[#0].text": {
+      "pl": "Czy próbujecie mnie zniszczyć? Proszę, przestańcie.",
+      "kr_sha256": "9ba8539eb48a076780a18f2a341aca6e671aa656f6cb0cf23c893457654c514e",
+      "en_sha256": "22d10e773102578940273ab2314713d87346d119818de683b402b7b738d56081",
       "origin": "ai"
     },
     "dataList[key=D4966].texts[#0].speaker": {
@@ -4248,10 +4290,22 @@
       "en_sha256": "21da5916c1cd777989f0c47582514aab0cad61edb9b348165cd6bb7eaf102b0e",
       "origin": "ai"
     },
+    "dataList[key=D4966].texts[#0].text": {
+      "pl": "Oh nie! Mój kręg L2!",
+      "kr_sha256": "d65172f2354258d3f984d5d40fb539aa2d90b9a98497a09bbaceb272deb920f1",
+      "en_sha256": "55160beefb36b3cb606d2322dee989f1452007eaeb865477485ec678dfcdf78e",
+      "origin": "ai"
+    },
     "dataList[key=D4967].texts[#0].speaker": {
       "pl": "Kościany Wieszak",
       "kr_sha256": "36858b6276b15f7b4ec46ed5843d4f931571f8cd11f1651b51f24b11632ab42d",
       "en_sha256": "21da5916c1cd777989f0c47582514aab0cad61edb9b348165cd6bb7eaf102b0e",
+      "origin": "ai"
+    },
+    "dataList[key=D4967].texts[#0].text": {
+      "pl": "Arrgh! Łamiecie wszystkie moje stawy!",
+      "kr_sha256": "7da9687be52c9e26d91b2f915d2e05035fba8bb93fbf66c9a668d7d67ea29e8e",
+      "en_sha256": "dea54aa933ad1406c1b2581f956388454d7c1c0ae279f8e68b64407fc1982568",
       "origin": "ai"
     },
     "dataList[key=D4968].texts[#0].speaker": {
@@ -4260,10 +4314,22 @@
       "en_sha256": "deb355631ac522d59ccda04184e902190b25cf705ad18ab9100fcc7d947a3d55",
       "origin": "ai"
     },
+    "dataList[key=D4968].texts[#0].text": {
+      "pl": "Stary. Będę <i>kewl~</i> tym razem, więc nie róbcie tego znowu.",
+      "kr_sha256": "f6842bac4ce90bc5d1bbda9a79dcb643687b8339508f464290f1aa27c3f694a6",
+      "en_sha256": "6122a5f175d6c18978d4230ccfd08acb9b27859bb8dbbcca9fbe7d1910f57e40",
+      "origin": "ai"
+    },
     "dataList[key=D4969].texts[#0].speaker": {
       "pl": "Wypchana Skórzana Kurtyna",
       "kr_sha256": "2223c550073afefc10842054e32da75bbbefe3e65a385c587d71ec93b59bd272",
       "en_sha256": "deb355631ac522d59ccda04184e902190b25cf705ad18ab9100fcc7d947a3d55",
+      "origin": "ai"
+    },
+    "dataList[key=D4969].texts[#0].text": {
+      "pl": "Bądźcie <i>kewl</i>, moi ziomki... Nikt nie kupi mnie, jeśli zrobicie rozdzieranie w moich kurtynach.",
+      "kr_sha256": "e1879313a4ad89a293463ee21dc64ded1bf55b0c7d6ab0564cf94c334306dd76",
+      "en_sha256": "a91d253f4f01ea835f261e3595527f44d3c7df07fd7234e05a9e3cd8212acb5e",
       "origin": "ai"
     },
     "dataList[key=D4970].texts[#0].speaker": {
@@ -4272,10 +4338,22 @@
       "en_sha256": "0886776e6a1e83c07685ee4d1639db18813e88bf18e969b77a5c7e2089856960",
       "origin": "ai"
     },
+    "dataList[key=D4970].texts[#0].text": {
+      "pl": "Ach! Traficie właśnie moje wrażliwe miejsce!",
+      "kr_sha256": "5e21264ba6c5a48ee1e84e3afa74c6d6fc88d5b1bb8700233018c0c79b0b4211",
+      "en_sha256": "ae4d7ebe67a1127dbe61185f577e961d3d9828d12860ac67b4d21a5900ffd6f8",
+      "origin": "ai"
+    },
     "dataList[key=D4971].texts[#0].speaker": {
       "pl": "Taboret z Czerwonym Gąbkiem",
       "kr_sha256": "12468180d1fc1b1cb1cf0083367d353c550b5694200c01842a9b47a53c70b372",
       "en_sha256": "0886776e6a1e83c07685ee4d1639db18813e88bf18e969b77a5c7e2089856960",
+      "origin": "ai"
+    },
+    "dataList[key=D4971].texts[#0].text": {
+      "pl": "Ow! Nie bijcie mnie, jeśli i tak mnie nie kupicie!",
+      "kr_sha256": "8cf9e7eb316863b320ee430059a6f88e0a4b05b195e7ef5baaf630be0cec7070",
+      "en_sha256": "f7e63fb012400b71eea352eb04d8378ef89a82d537777787e7ce96e813639364",
       "origin": "ai"
     },
     "dataList[key=D4972].texts[#0].speaker": {
@@ -4284,10 +4362,22 @@
       "en_sha256": "af53b56615ccedc2db078aacff2b54e4e18a84f553d59e3a87b16aa63c80126a",
       "origin": "ai"
     },
+    "dataList[key=D4972].texts[#0].text": {
+      "pl": "*ziewnięcie* Aww... boli... Lecz ugh... To próbowanie powstrzymania was to taka udręka...",
+      "kr_sha256": "627af04c994dad87aa8c8114e6022c115f85f07932045554009ef7d9d540b6cb",
+      "en_sha256": "ace9cf44e08f9523c3d7031fbda884d717c3526d95bccff310bb01e9f148b9a6",
+      "origin": "ai"
+    },
     "dataList[key=D4973].texts[#0].speaker": {
       "pl": "Spokojne Skórzane Łóżko",
       "kr_sha256": "6835d5c8f01871fa16d5591597bdc7170d200aafaa6236057aac0c8363ad9212",
       "en_sha256": "af53b56615ccedc2db078aacff2b54e4e18a84f553d59e3a87b16aa63c80126a",
+      "origin": "ai"
+    },
+    "dataList[key=D4973].texts[#0].text": {
+      "pl": "Czy próbujecie uśpić mnie znowu?",
+      "kr_sha256": "9266109d92a5d21c74b29dadd87cceb2e80d0c1d511a2a58f92a8b0f89dd3229",
+      "en_sha256": "380f08dd39550633d7d4df647e6442a864fb6eb8cd9c670ef7781287bd71350f",
       "origin": "ai"
     },
     "dataList[key=D4974].texts[#0].speaker": {
@@ -4296,10 +4386,22 @@
       "en_sha256": "b9a1a025067811b5b731ef2aae334968e055abca4a45a2223bd93b4ad129bf9f",
       "origin": "ai"
     },
+    "dataList[key=D4974].texts[#0].text": {
+      "pl": "Auć!\\nAuć!",
+      "kr_sha256": "366259af8bacff91e318ae4e018431f04f2d95c4589ff027b7b36be7dd4e6ee6",
+      "en_sha256": "682579818cad45292c159d65e1a7adb0fa3993ea79ddb69d78124f09f91af251",
+      "origin": "ai"
+    },
     "dataList[key=D4975].texts[#0].speaker": {
       "pl": "Lampa-Bliźniak",
       "kr_sha256": "95df1ea074bd0f9c3861999eeeb8cda6ba96c5e05f71f31b894b97c9ec61352b",
       "en_sha256": "b9a1a025067811b5b731ef2aae334968e055abca4a45a2223bd93b4ad129bf9f",
+      "origin": "ai"
+    },
+    "dataList[key=D4975].texts[#0].text": {
+      "pl": "Boli!\\nBoli!",
+      "kr_sha256": "74b56a0d128f4e921ad1b553ef27c32e6ed31d7d4ddda916d457f7f193a968a9",
+      "en_sha256": "276b020c812ee60ac35dbe33ab9d1b2ecf468906cc484ffd6ddb9768f39c4cb5",
       "origin": "ai"
     },
     "dataList[key=D4976].texts[#0].speaker": {
@@ -4308,10 +4410,22 @@
       "en_sha256": "9bc4e955d066db1456108cc573ccb8edb4123646354d61133da21aaa11b6c3a0",
       "origin": "ai"
     },
+    "dataList[key=D4976].texts[#0].text": {
+      "pl": "Ah, proszę, przestańcie...",
+      "kr_sha256": "fa4dce15bd6d07b17b4d848a7d715837378d1cb8dc09f0036a39511e864f8630",
+      "en_sha256": "f1456c1cb8073924382175c5e0914be38730516094a25b28eff338dca8b806ea",
+      "origin": "ai"
+    },
     "dataList[key=D4977].texts[#0].speaker": {
       "pl": "Sofa ze Skóry",
       "kr_sha256": "b9ec03ef44191106101e5bea298a1b8d2bc054cfe74b6194edecd7c90bf8b04b",
       "en_sha256": "9bc4e955d066db1456108cc573ccb8edb4123646354d61133da21aaa11b6c3a0",
+      "origin": "ai"
+    },
+    "dataList[key=D4977].texts[#0].text": {
+      "pl": "POWIEDZIAŁEM PRZESTAŃCIE, TY KURWY ZAKLEPANE!",
+      "kr_sha256": "a01535377bf3ae903fe368cfb3b09234ec23bf0b786ddc5fe6eba9674f7a0a7d",
+      "en_sha256": "e0a831a2554c1d7dd188838325cc5d27a2ec0bb521296db252b5b369351ab1de",
       "origin": "ai"
     }
   }
