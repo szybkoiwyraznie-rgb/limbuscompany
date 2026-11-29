@@ -118,29 +118,29 @@ Sojusznik z najniższym HP poniżej 50% Maks. HP zyskuje Moc Starcia +1 w starci
 
 #### Kwestie
 
-- **Identity Acquisition:** Call me Ishmael, if you please.
-- **Morning Greeting:** Yeah, another day has begun. Let’s get sailing.
-- **Afternoon Greeting:** We’re halfway through the day. Are you spending your time efficiently?
-- **Evening Greeting:** It’s time to wrap up the day. Let’s finish our remaining tasks and get some rest.
-- **Chatter #1:** I do think it’s fortunate that we have you on our side. Better to have two people who can think straight than just one.
-- **Chatter #2:** I can take care of most orders without much difficulty, provided that they’re based on rational and efficient judgement.
-- **Chatter #3:** I suppose it’s your job to use this motley ensemble of Sinners appropriately.
-- **Chatter #4:** Just to be clear, the remarks I say to you are meant to assist you to ensure the success of our mission. I’m not just saying them with any hard feelings towards you.
-- **Chatter #5:** In my previous occupation, a tiny mistake could compromise all of our safety. My sensitive tendencies come from that experience. Oh… No, I’m not trying to ask for your understanding.
-- **Idle:** Manager? Sigh… I’ll be off then.
-- **Deployment:** Sure, no problem.
-- **Stage Entry:** I’ll follow your orders, as long as they’re efficient.
-- **Viewed in Battle:** I’m busy at the moment, so please keep it brief.
-- **Commencing Attack:** Sounds like a plan. Let’s go.
-- **Enemy Stagger:** The enemy has been stranded.
-- **Staggered:** Nghk…!
-- **Enemy Killed:** Down they sink.
-- **Ally Death:** Looks like you’ve got work to do, Manager.
-- **Check Passed:** Despite it all… I managed somehow.
-- **Check Failed:** You should’ve had someone else deal with it. Don’t blame me for this.
-- **Victory Cry:** I tend not to make a big deal out of such things.
-- **Extra Conditions Fulfilled:** Hmm… If I can be honest here, we did a pretty good job, right?
-- **Defeat Wail:** …Who’s the one that ignored my words and bolted headfirst into the fray?
+- **Pozyskanie Persony:** Nazywaj mnie Ishmael, jeśli tak wolisz.
+- **Poranne pozdrowienie:** Tak, rozpoczął się kolejny dzień. Ruszamy w rejs.
+- **Południowe pozdrowienie:** Połowa dnia za nami. Czy spędzasz go efektywnie?
+- **Wieczorne pozdrowienie:** Czas zamknąć dzień. Dograjmy pozostałe obowiązki i odpocznijmy.
+- **Rozmowa #1:** Uważam, że to szczęście, że mamy cię po swojej stronie. Lepiej mieć dwoje ludzi, którzy myślą trzeźwo, niż jednego.
+- **Rozmowa #2:** Większość rozkazów potrafię wykonać bez większych trudności — o ile opierają się na racjonalnym i efektywnym osądzie.
+- **Rozmowa #3:** Odpowiednie użycie tej kompanii Grzeszników różnej maści to chyba część twojej roli, Zarządco.
+- **Rozmowa #4:** Dla jasności: moje uwagi mają pomóc ci zapewnić powodzenie misji. Nie kieruje nimi żadna zła krew wobec ciebie.
+- **Rozmowa #5:** Na moim poprzednim stanowisku drobny błąd mógł postawić pod znakiem zapytania nasze bezpieczeństwo. Moja skłonność do wrażliwości pochodzi z tamtych doświadczeń. Och… Nie, nie proszę o zrozumienie.
+- **Bezczynność:** Zarządca? Uch… No cóż, to się wycofuję.
+- **Wysłanie:** Jasne, nie ma problemu.
+- **Wejście na etap:** Będę postępować za rozkazami, o ile są efektywne.
+- **Podgląd w bitwie:** Jestem w tej chwili zajęta, proszę więc mówić krótko.
+- **Rozpoczęcie ataku:** Brzmi sensownie. Ruszamy.
+- **Pochwianie wroga:** Wróg osiadł na mieliźnie.
+- **Pochwianie:** Nghk…!
+- **Zabójstwo wroga:** Idą na dno.
+- **Śmierć sojusznika:** Wygląda na to, że Zarządca ma tu robotę do odrobienia.
+- **Test zdany:** Mimo wszystko… jakoś mi się udało.
+- **Test niezdany:** Trzeba było powierzyć to komuś innemu. Nie obwiniaj mnie o to.
+- **Okrzyk zwycięstwa:** Zwykle nie robię z takich rzeczy histerii.
+- **Spełnienie dodatkowych warunków:** Hmm… Skoro wolno mi być szczerym, zrobiliśmy całkiem niezłą robotę, co?
+- **Jęk przegranej:** …Kto to był, kto zignorował moje słowa i pędem runął w środek batalii?
 
 ### 000 R Corp. 4 Pack Zespół Reniferów — Ishmael
 
@@ -258,30 +258,30 @@ jeżeli jednostka nie zada obrażeń w tej turze, traci 15 Poczytalności na kon
 
 #### Kwestie
 
-- **Identity Acquisition:** Huff, let’s skip the formalities. What do I need to do?
-- **Morning Greeting:** I normally spend my morning in meditation. I have to cleanse my mind of distractions.
-- **Afternoon Greeting:** Haah, why is everyone so noisy around noon? Can’t they have their meals quietly?
-- **Evening Greeting:** Phew… I can finally have some peace and quiet. Please don’t talk to me. I need the rest.
-- **Chatter #1:** Knh… Give me a moment. My—my head, it’s splitting… Ahh… I’m better now. It’s been happening a lot recently.
-- **Chatter #2:** I must remain focused at all times. In other words, I cannot afford to engage in unimportant chitchats with you.
-- **Chatter #3:** Unh… If you see my antlers vibrating like they’re about to break, tell everyone to evacuate…
-- **Post-Uptie Chat 1:** Manager, hypothetically speaking… in the slightest chance that I lose my mind… If that does occur… can your clock reverse that, too?
-- **Post-Uptie Chat 2:** Keeping tight reins on my sanity… entails maintaining conscious control even in my sleep. I don’t remember what deep sleep feels like anymore.
-- **Idle:** You’re doing one of my least favorite things: calling me here only to leave me behind.
-- **Uptying:** Hngh… Haah, I feel my power has grown more potent… but my headache’s gotten worse, too…
-- **Deployment:** Kngh… I’m—ready.
-- **Stage Entry:** Let’s hurry up and get to it.
-- **Viewed in Battle:** I’m in my right mind… for now.
-- **Commencing Attack:** Huff… Engaging in combat.
-- **Enemy Stagger:** Your mind… is too easy to blow.
-- **Staggered:** Argh!
-- **Enemy Killed:** Huff… The noise is reduced a little.
-- **Ally Death:** Urgh… My head… Too much noise…
-- **Check Passed:** Task… complete.
-- **Check Failed:** Apologies. …Nrh, my head is pounding.
-- **Victory Cry:** How… fortunate… We managed to end this while I was sane.
-- **Extra Conditions Fulfilled:** Hngh… The electric discharge was too intense. It hurts, but… at least it’s over.
-- **Defeat Wail:** Gah… My head… Are everyone else’s psyches alright?
+- **Pozyskanie Persony:** Whew, odpuśćmy formalności. Co mam zrobić?
+- **Poranne pozdrowienie:** Zwyczajnie spędzam poranek w medytacji. Muszę oczyścić umysł z rozproszeń.
+- **Południowe pozdrowienie:** Haah, czemu wszyscy tak hałasują około południa? Nie mogą jeść swoich posiłków po cichu?
+- **Wieczorne pozdrowienie:** Uff… W końcu mogę mieć trochę pokoju i ciszy. Proszę, nie odzywaj się do mnie. Potrzebuję odpoczynku.
+- **Rozmowa #1:** Knh… Daj mi chwilę. Moja—moja głowa, rozrywa się… Ahh… Już lepiej. Dzieje się to ostatnio bardzo często.
+- **Rozmowa #2:** Muszę pozostać skupiona w każdym czasie. Innymi słowy, nie stać mnie na angażowanie się w nieistotne paplaniny z tobą.
+- **Rozmowa #3:** Unh… Jeśli zobaczysz moje poroże dygotające, jakby zaraz miało pęknąć, każ wszystkim ewakuować się…
+- **Rozmowa po Uptie #1:** Zarządco, hipotetycznie mówiąc… przy najdrobniejszej szansie, że stracę umysł… Jeśli to się faktycznie stanie… czy twój zegar może to odwrócić także?
+- **Rozmowa po Uptie #2:** Trzymanie ciasnych lejców na mojej poczytalności… pociąga utrzymywanie świadomej kontroli nawet we śnie. Nie pamiętam już, jak czuje się głęboki sen.
+- **Bezczynność:** Robisz jedną z moich najmniej ulubionych rzeczy: przywołujesz mnie tu, by potem mnie zostawić.
+- **Uptie:** Hngh… Haah, czuję, że moja moc stała się silniejsza… ale moje bóle głowy też się pogorszyły…
+- **Wysłanie:** Kngh… Jestem—gotowa.
+- **Wejście na etap:** Zabierzmy się do tego prędko.
+- **Podgląd w bitwie:** Jestem przy zdrowych zmysłach… na razie.
+- **Rozpoczęcie ataku:** Whew… Wstępuję w bój.
+- **Pochwianie wroga:** Twój umysł… jest zbytnio łatwy do rozwiania.
+- **Pochwianie:** Argh!
+- **Zabójstwo wroga:** Whew… Hałasu jest o odrobinę mniej.
+- **Śmierć sojusznika:** Urgh… Moja głowa… Za dużo hałasu…
+- **Test zdany:** Zadanie… ukończone.
+- **Test niezdany:** Przepraszam. …Nrh, moja głowa bije.
+- **Okrzyk zwycięstwa:** Jak… szczęśliwie… Udało nam się skończyć to, podczas gdy byłam przy zmysłach.
+- **Spełnienie dodatkowych warunków:** Hngh… Wyładowanie elektryczne było zbyt intensywne. Boli, ale… przynajmniej się skończyło.
+- **Jęk przegranej:** Gah… Moja głowa… Czy psychiki wszystkich innych są w porządku?
 
 ### 00 Południowe Stowarzyszenie Shi Sekcja 5 — Ishmael
 
@@ -372,30 +372,30 @@ Przy HP poniżej 50% zyskuje o 1 więcej Oddechu z efektów Umiejętności
 
 #### Kwestie
 
-- **Identity Acquisition:** With impeccable swiftness… I will render them silent.
-- **Morning Greeting:** The morning is always quiet. It’s also a surprisingly viable time for assassination due to the lack of passersby.
-- **Afternoon Greeting:** Is there anything you want to say? I can afford a moment to hear it.
-- **Evening Greeting:** The moonlight scatters… This is an opportune day for blending into the shade.
-- **Chatter #1:** I’m always watching, Manager. Just call when you need something.
-- **Chatter #2:** Give me my next target. I’ll make quick work of them.
-- **Chatter #3:** Heathcliff has been irritating me lately… Though, I can’t deny that he brings serviceable results with him. This note? …It’s nothing to worry about.
-- **Post-Uptie Chat 1:** Where I used to be… would things have gone differently if you were there with us? Could that hell have been… somewhat bearable?
-- **Post-Uptie Chat 2:** I favor the color red. A deeper hue bespeaks an unstopping hemorrhage and briskly arriving demise. …Plus, it’s the color of your head, too.
-- **Idle:** Executive Manager…? Do you really think you can hide from me?
-- **Uptying:** I’ll repay the favor with my performance, now that it’s more reliable and efficient.
-- **Deployment:** An equal fate to all.
-- **Stage Entry:** Is that my target? Should be easy.
-- **Viewed in Battle:** You aren’t supposed to visit me in the middle of a mission…
-- **Commencing Attack:** Unseen by any.
-- **Enemy Stagger:** I’ll render you silent next.
-- **Staggered:** Ah!
-- **Enemy Killed:** Total silence.
-- **Ally Death:** Huff… You’d have been fine if you stayed hidden.
-- **Check Passed:** Wouldn’t even count as a low rank mission.
-- **Check Failed:** I’m sure I told you the likelihood of success for this mission…
-- **Victory Cry:** A predetermined conclusion. What’s my next mission?
-- **Extra Conditions Fulfilled:** That was a smooth battle. I was able to see through all the enemy’s weaknesses.
-- **Defeat Wail:** Was I too fast for everyone else to follow?
+- **Pozyskanie Persony:** Z nieskazitelną szybkością… uciszę ich.
+- **Poranne pozdrowienie:** Poranek zawsze jest cichy. To także zaskakująco zdatna pora na zamach z racji braku przechodniów.
+- **Południowe pozdrowienie:** Czy jest coś, co chcesz powiedzieć? Stać mnie na chwilę, by to usłyszeć.
+- **Wieczorne pozdrowienie:** Księżycowy blask się rozprasza… To sprzyjający dzień, by zatopić się w cieniu.
+- **Rozmowa #1:** Zawsze obserwuję, Zarządco. Po prostu przywołaj, gdy czegoś potrzebujesz.
+- **Rozmowa #2:** Podaj mi mój następny cel. Załatwię go prędko.
+- **Rozmowa #3:** Heathcliff ostatnio mnie irytuje… Choć nie mogę zaprzeczyć, że przynosi znośne rezultaty. Ta notatka? …Nic, o co warto się martwić.
+- **Rozmowa po Uptie #1:** Tam, gdzie kiedyś byłam… czy sprawy potoczyłyby się inaczej, gdybyś tam był z nami? Czy tamto piekło mogłoby być… nieco znośniejsze?
+- **Rozmowa po Uptie #2:** Upodobałam sobie barwę czerwoną. Głębszy odcień wyznacza nieustający krwotok i prędko przybywającą zagładę. …Poza tym to też barwa twej głowy.
+- **Bezczynność:** Wykonawczy Zarządco…? Naprawdę myślisz, że możesz przede mną się ukryć?
+- **Uptie:** Odpłacę przysługę swoim występem, teraz, gdy jest on bardziej niezawodny i skuteczny.
+- **Wysłanie:** Wyrównany los dla wszystkich.
+- **Wejście na etap:** To mój cel? Powinno być łatwo.
+- **Podgląd w bitwie:** Nie wypada odwiedzać mnie w środku misji…
+- **Rozpoczęcie ataku:** Niewidziana przez nikogo.
+- **Pochwianie wroga:** Następny uciszę ciebie.
+- **Pochwianie:** Ah!
+- **Zabójstwo wroga:** Całkowite milczenie.
+- **Śmierć sojusznika:** Whew… Byłoby ci dobrze, gdybyś pozostał ukryty.
+- **Test zdany:** Nawet nie liczyłoby się jako misja niskiego rzędu.
+- **Test niezdany:** Jestem pewna, że mówiłam ci prawdopodobieństwo sukcesu tej misji…
+- **Okrzyk zwycięstwa:** Przewidziany wniosek. Jaka jest moja następna misja?
+- **Spełnienie dodatkowych warunków:** To była gładka bitwa. Zdołałam przejrzeć na wylot wszystkie słabości wroga.
+- **Jęk przegranej:** Czy byłam zbyt szybka, by reszta mogła iść za mną?
 
 ### 00 LCCB Zastępca Kierownika — Ishmael
 
@@ -496,30 +496,30 @@ Po wygranej w starciu każde trafienie nakłada 1 Wstrząsu
 
 #### Kwestie
 
-- **Identity Acquisition:** Ishmael speaking. Is there anything I can help you with?
-- **Morning Greeting:** Ah, I was… doing my morning routine. I need to warm up my body for what’s to come.
-- **Afternoon Greeting:** I make sure to have a balanced diet at all times. True professionals are not picky eaters.
-- **Evening Greeting:** Did you have an untroubled day, Manager? It looks like I can finally rest.
-- **Chatter #1:** I know better than anyone about efficient mission planning and reconnaissance.
-- **Chatter #2:** One of the key qualities a manager must possess is the ability to utilize the ace members of their team.
-- **Chatter #3:** When carrying out missions, there’s nothing worse than charging in without a thought—like a certain someone. You need to anticipate every variable.
-- **Post-Uptie Chat 1:** I know—I know I can be obsessive about preplanning at times. In my defense, however, you should be well aware that even a small mistake can lead to discordance and consequently a total wipeout.
-- **Post-Uptie Chat 2:** Occasionally… your capabilities reassure me, Manager. But at the same time, it leaves me with this empty feeling. Thinking about my old teammates—they couldn’t even be given a proper burial…
-- **Uptying:** A promotion? Yes, I was aware of it. …I do suppose I owe you some thanks.
-- **Idle:** Sigh… Have you gone off to clean up after the others again?
-- **Deployment:** Mission confirmed, now on stand-by.
-- **Stage Entry:** Preparations are complete. Awaiting orders.
-- **Viewed in Battle:** …Wilco.
-- **Commencing Attack:** Engaging the target.
-- **Enemy Stagger:** Target incapacitated.
-- **Staggered:** Ah!
-- **Enemy Killed:** Target neutralization confirmed.
-- **Ally Death:** …Medic, don’t we have a medical team?
-- **Check Passed:** Ahem, reporting in that we’re all clear.
-- **Check Failed:** Mission status… failure.
-- **Victory Cry:** Mission complete. Returning to base per procedure. Out.
-- **Extra Conditions Fulfilled:** This could earn me a medal… Ah, disregard this transmission! Mission complete. I-Ishmael, out!
-- **Defeat Wail:** My methodology was flawless. If you’re looking for a reason we failed, kindly search elsewhere.
+- **Pozyskanie Persony:** Tu Ishmael. Czy jest coś, w czym mogę pomóc?
+- **Poranne pozdrowienie:** Ah, byłam… przy porannej rutynie. Muszę rozgrzać ciało przed tym, co nadejdzie.
+- **Południowe pozdrowienie:** Pilnuję, by mieć zrównoważoną dietę w każdym czasie. Prawdziwi profesjonaliści nie są wybrednymi jedzaczami.
+- **Wieczorne pozdrowienie:** Czy miałeś nieskłócony dzień, Zarządco? Wygląda na to, że mogę w końcu odpocząć.
+- **Rozmowa #1:** Znam się na wydajnym planowaniu misji i rekonesansie lepiej niż ktokolwiek.
+- **Rozmowa #2:** Jedną z kluczowych jakości, jakie zarządca musi posiadać, jest zdolność wykorzystania asowych członków swej drużyny.
+- **Rozmowa #3:** Podczas wykonywania misji nie ma nic gorszego niż szarżowanie bez myśli— jak pewien ktoś. Trzeba przewidzieć każdą zmienną.
+- **Rozmowa po Uptie #1:** Wiem—wiem, że potrafię być obsesyjna co do planowania z wyprzedzeniem. W mojej obronie jednak powiem: powinieneś dobrze wiedzieć, że nawet mały błąd może doprowadzić do dysharmonii i w konsekwencji totalnej klęski.
+- **Rozmowa po Uptie #2:** Od czasu do czasu… twoje zdolności uspokajają mnie, Zarządco. Ale w tym samym czasie zostawiają mnie z tym pustym uczuciem. Myśląc o moich starych towarzyszach— nie mogli nawet zostać godnie pogrzebani…
+- **Uptie:** Awans? Tak, byłam tego świadoma. …Przypuszczam, że należą ci się podziękowania.
+- **Bezczynność:** Wzdycham… Udałeś się znowu sprzątać po innych?
+- **Wysłanie:** Misja potwierdzona, teraz w pogotowiu.
+- **Wejście na etap:** Przygotowania ukończone. Czekam na rozkazy.
+- **Podgląd w bitwie:** …Wykonuję.
+- **Rozpoczęcie ataku:** Rozpoczynam walkę z celem.
+- **Pochwianie wroga:** Cel wyłączony z boju.
+- **Pochwianie:** Ah!
+- **Zabójstwo wroga:** Potwierdzona neutralizacja celu.
+- **Śmierć sojusznika:** …Sanitariuszu, czyż nie mamy zespołu medycznego?
+- **Test zdany:** Achhem, melduję, że jesteśmy czysti.
+- **Test niezdany:** Status misji… porażka.
+- **Okrzyk zwycięstwa:** Misja ukończona. Powrót do bazy zgodnie z procedurą. Kończę.
+- **Spełnienie dodatkowych warunków:** To może przynieść mi medal… Ah, nie bierz pod uwagę tej transmisji! Misja ukończona. I-Ishmael, kończę!
+- **Jęk przegranej:** Moja metodologia była nieskazitelna. Jeśli szukasz powodu naszej porażki, uprzejmie szukaj gdzie indziej.
 
 ### 00 Lobotomy E.G.O:: Chlupot — Ishmael
 
@@ -617,30 +617,30 @@ Gdy 1 Sojusznik z najwyższą Szybkością wywołuje [Wybuch Wstrząsu], nakład
 
 #### Kwestie
 
-- **Identity Acquisition:** Haah... Please hold that laughter. Does it look like I wore this because I liked it?
-- **Morning Greeting:** It's morning, and I already feel like ass... Oh, sorry, did you hear that? But... it really is true.
-- **Afternoon Greeting:** You know, this sticky thing tastes awful. How do I know...? I couldn't be bothered to take it off during lunchtime, and... let's stop here.
-- **Evening Greeting:** Upsides, you ask... Check this out. The wings glow. Don't have to turn on the lights at night. I guess that's the one upside it has.
-- **Chatter #1:** Weirdly enough... while it drags my mood down to the bottom of the barrel, it's not actually as heavy as it looks.
-- **Chatter #2:** Ahah! ...L-Leave me alone, please... Haah, I keep laughing like drunkards ever since I put this on. It sucks.
-- **Chatter #3:** ...How many times do you have to ask? I can't fly. I mean, look how small these wings are, and... Haah, forget it.
-- **Post-Uptie Chat 1:** Mmm... A glass of fairy wine... What makes me keep saying this stuff? Manager! You know the answer, right?!
-- **Post-Uptie Chat 2:** I still don't know why I have to use this thing... but, it does get more familiar as I keep using it. No! I am NOT talking about this jelly-like thing, I specifically mean the weapon!
-- **Uptying:** Oh, joy... I get recognition for this nonsense... Not sure how I should feel about it.
-- **Idle:** Haah... I don't even feel like sitting, this thing sticks to chairs if I try...
-- **Deployment:** Let's go free some technology. I'm not too used to this, so... I might be a bit slow.
-- **Stage Entry:** Ugh... It's gooey.
-- **Viewed in Battle:** Not in the mood, please make it short.
-- **Commencing Attack:** Here I go!
-- **Enemy Stagger:** A toast! ...I mean, a clean hit, right?
-- **Staggered:** Bwegh...
-- **Enemy Killed:** Knocked out by the booze.
-- **Ally Death:** Bah... You had to keep being sticky... to the bitter end...
-- **Check Passed:** Observing with gluey tenacity paid off.
-- **Check Failed:** Ugh, it's this thing's fault for getting in the way.
-- **Victory Cry:** Phew. That's dealt with somehow. ...This will help free more technologies, right?
-- **Extra Conditions Fulfilled:** Ahah! Now that that's done, let's drink some fairy... Oh, there I go again with the twaddle... Let's get back.
-- **Defeat Wail:** Damn it... We've failed to liberate. Nothing is working out.
+- **Pozyskanie Persony:** Haah... Proszę, wstrzymaj ten śmiech. Czy wygląda na to, że nosiłam to, bo mi się podobało?
+- **Poranne pozdrowienie:** Jest rano, a już czuję się jak ścierwo... Oh, wybacz, słyszałeś to? Ale... to naprawdę prawda.
+- **Południowe pozdrowienie:** Wiesz, ta lepka rzecz ma obrzydliwy smak. Skąd wiem...? Nie chciało mi się zdejmować jej w porze lunche, i... zatrzymajmy się tu.
+- **Wieczorne pozdrowienie:** Plusy, mówisz? Patrz no na to. Skrzydła świecą. Nie trzeba włączać świateł nocą. Zdaje się, że to jedyny plus, jaki ma.
+- **Rozmowa #1:** Dziwnie rzecz biorąc... podczas gdy ciągnie mój nastrój na dno beczki, nie jest właściwie tak ciężki, jak wygląda.
+- **Rozmowa #2:** Ahah! ...D-Daj mi spokój, proszę... Haah, śmieję się jak pijacy, odkąd to założyłam. To beznadziejne.
+- **Rozmowa #3:** ...Ile razy masz pytać? Nie umiem latać. No, spójrz, jak małe są te skrzydła, i... Haah, odpuść.
+- **Rozmowa po Uptie #1:** Mmm... Kieliszek wina baśniowego... Co sprawia, że wciąż powiem takie rzeczy? Zarządco! Znasz odpowiedź, prawda?!
+- **Rozmowa po Uptie #2:** Wciąż nie wiem, czemu muszę używać tej rzeczy... ale, staje się coraz znajomsza, im dalej jej używam. Nie! Nie mówię o tej galaretowatej rzeczy, mam na myśli konkretnie broń!
+- **Uptie:** Oh, radość... Dostaję uznanie za tę bzdurę... Nie jestem pewna, jak mam się z tym czuć.
+- **Bezczynność:** Haah... Nawet nie mam ochoty siadać, ta rzecz przykleja się do krzeseł, jeśli spróbuję...
+- **Wysłanie:** Chodźmy uwolnić trochę technologii. Nie jestem aż tak obita w tym, więc... Mogę być odrobinę powolna.
+- **Wejście na etap:** Ugh... To galaretowate.
+- **Podgląd w bitwie:** Nie w nastroju, proszę krótko.
+- **Rozpoczęcie ataku:** No to ruszam!
+- **Pochwianie wroga:** Toast! ...Mam na myśli, czyste trafienie, prawda?
+- **Pochwianie:** Bwegh...
+- **Zabójstwo wroga:** Zbity przez trunkę.
+- **Śmierć sojusznika:** Bah... Musiałeś pozostać lepkim... aż do gorzkiego końca...
+- **Test zdany:** Obserwacja z kleistą zawziętością opłaciła się.
+- **Test niezdany:** Ugh, to wina tej rzeczy, że wchodzi w drogę.
+- **Okrzyk zwycięstwa:** Uff. To jakoś załatwione. ...To pomoże uwolnić więcej technologii, prawda?
+- **Spełnienie dodatkowych warunków:** Ahah! Skoro to zrobione, napijmy się czegoś baśniowego... Oh, znowu przepadłam w tej bredni... Wracajmy.
+- **Jęk przegranej:** Diabli wzięli... Nie udało się wyzwolić. Nic nie wychodzi.
 
 ### 000 Południowe Stowarzyszenie Liu Sekcja 4 — Ishmael
 
@@ -739,30 +739,30 @@ Zadaje +10% obrażeń Uderzenia za każde 3 Licznika Podpalenia celu (maks. 30%)
 
 #### Kwestie
 
-- **Identity Acquisition:** You called me? Ow, my tongue's burning... Right, how can I help?
-- **Morning Greeting:** As often as we get physical... we still have paperwork to take care of in the morning. There are meetings, too.
-- **Afternoon Greeting:** Alright~ Let's go eat something first. You aren't gonna follow along if it's beef noodles again? I mean, what other place around here serves meals that good?
-- **Evening Greeting:** Haah... Maybe I should wear sunglasses for night training. All the flickering flames are hard on my eyes.
-- **Chatter #1:** This venue? Sure, I go often. I'm a regular.
-- **Chatter #2:** This clothing's embroidery was made with moonlight stones. I heard higher sections get more of these fancyworks.
-- **Chatter #3:** We look like we get along fine? Well... I see how you get that impression. We gather up and rub shoulders with each other pretty much all the time, after all. Hmph, and yet they won't join me to dine nearly as often.
-- **Post-Uptie Chat 1:** Liu Association offers opportunities to learn all kinds of martial arts and techniques, Bajiquan was my personal favorite.
-- **Post-Uptie Chat 2:** Ah... You wanna know how we deal with sharp weapons? Heh, this jacket isn't easily penetrated by the likes of them. The fabric used by my coworkers in higher sections can stop even more, I think?
-- **Uptying:** ...I see. I'll get busier, won't I. Well, I'll be training myself to prepare for it.
-- **Idle:** Hmm... Should I look up... what to eat next?
-- **Deployment:** I'm with you.
-- **Stage Entry:** I'll take the front.
-- **Viewed in Battle:** Keep your distance. You'll get yourself hurt.
-- **Commencing Attack:** I'll end this in a moment.
-- **Enemy Stagger:** That's one...
-- **Staggered:** Kgh...
-- **Enemy Killed:** Down the gutter!
-- **Death:** Agh... I could... really use... a bowl of beef... noodles.
-- **Check Passed:** This is no trouble at all.
-- **Check Failed:** Tch... I've failed.
-- **Victory Cry:** This... wasn't too bad, don't you think?
-- **Extra Conditions Fulfilled:** Whew~ That was a job well done. Wanna have some beef noodles on the way back?
-- **Defeat Wail:** I'll need... more experience and training, it seems...
+- **Pozyskanie Persony:** Przywołałeś mnie? Au, mój język płonie... No tak, w czym mogę pomóc?
+- **Poranne pozdrowienie:** Choć często ćwiczymy fizycznie... wciąż mamy papierologię do ogarnięcia rano. Są też spotkania.
+- **Południowe pozdrowienie:** Dobra~ Chodźmy najpierw coś zjeść. Nie pójdziesz z nami, jeśli znów będzie makaron z wołowiną? Znaczy, jakie inne miejsce tutej serwuje tak dobre posiłki?
+- **Wieczorne pozdrowienie:** Haah... Może powinienem nosić okulary przeciwsłoneczne na nocny trening. Wszystkie te migoczące płomienie męczą moje oczy.
+- **Rozmowa #1:** Ten lokal? Jasne, chodzę tu często. Jestem stałą bywalczynią.
+- **Rozmowa #2:** Haft tej odzieży został zrobiony z kamieni księżycowych. Słyszałam, że wyższe sekcje dostają więcej tych wyszywanek.
+- **Rozmowa #3:** Wyglądamy, jakbyśmy dobrze się rozumeli? Cóż... Widzę, skąd to wrażenie. Zbieramy się i ocieramy ramionami o siebie niemal cały czas, w końcu. Hmph, a jednak nie chcą dołączyć do mnie na posiłek ani niemal tak często.
+- **Rozmowa po Uptie #1:** Stowarzyszenie Liu oferuje sposobności nauki wszelakich sztuk walki i technik, Bajiquan było moim osobistym faworytem.
+- **Rozmowa po Uptie #2:** Ah... Chcesz wiedzieć, jak radzimy sobie z ostrymi broniami? Heh, ta kurtka nie jest łatwa do przebicia przez takie tam. Tkanina używana przez moich wspólników w wyższych sekcjach zatrzymuje jeszcze więcej, sądzę?
+- **Uptie:** ...Rozumiem. Będę zajętsza, czyż nie. No cóż, będę trenować, by się przygotować.
+- **Bezczynność:** Hmm... Powinnam poszukać... co zjeść następnym razem?
+- **Wysłanie:** Jestem z tobą.
+- **Wejście na etap:** Zajmę przód.
+- **Podgląd w bitwie:** Trzymaj dystans. Nabawisz się kontuzji.
+- **Rozpoczęcie ataku:** Zakończę to za moment.
+- **Pochwianie wroga:** To jeden...
+- **Pochwianie:** Kgh...
+- **Zabójstwo wroga:** W rynnę!
+- **Śmierć:** Agh... Przydałaby się... naprawdę... miska makaronu... z wołowiną.
+- **Test zdany:** To nie jest żadnym kłopotem.
+- **Test niezdany:** Cz... Porażka.
+- **Okrzyk zwycięstwa:** To... nie było aż tak złe, nie sądzisz?
+- **Spełnienie dodatkowych warunków:** Uff~ To była robota dobrze wykonana. Chcesz zjeść makaron z wołowiną w drodze powrotnej?
+- **Jęk przegranej:** Potrzebuję... więcej doświadczenia i treningu, zdaje się...
 
 ### 000 Centrum Łodzi Trzonowca Fikser — Ishmael
 
@@ -868,30 +868,30 @@ Gdy Sojusznik z najniższym Maks. HP trafi awersem i efektem monety nakłada Lic
 
 #### Kwestie
 
-- **Identity Acquisition:** Haah, keep your distance. I still have loads of crabs to hunt. Plus... you do NOT want crab guts on you.
-- **Morning Greeting:** Early bird gets the worm, you know. And the dinner. And the time for drinking.
-- **Afternoon Greeting:** Phew... It's sweltering. Seriously. Wanna know what's more? Come midday, this place gets awful humid and begins to reek of fish. It's infuriating.
-- **Evening Greeting:** Well, the sun's gone down, and it's about time I went home for the day. And guess what? Today I pop the cork off my secret wine! Hehe.
-- **Chatter #1:** If only the weather was a bit cooler. Ugh...
-- **Chatter #2:** Hey... Be careful with that crab driver. It's got a makeshift mod with scraps, so it could break your bones if you're not careful.
-- **Chatter #3:** Oh, what am I doing? Uh, we have to pull the scraps off the trash crabs first before processing them... That's how we make new stuff with the scrap, run the workshop, and cook us up dinner.
-- **Post-Uptie Chat 1:** Now that I think about it... the big one once crawled all the way up to our workshop. It killed everyone that helped us get started and... just left. I don't harbor any hatred against it, though. The big guy, me, we're both just fighting to survive. ...I don't even know if it's the same one, either.
-- **Post-Uptie Chat 2:** Hmph~ Quit being a teetotaler and join us sometimes, huh?
-- **Uptying:** Hup... I made a few modifications to the crab driver. I might try using this one to get the big guy.
-- **Idle:** Whew... it's so hot out here...
-- **Deployment:** Grab your tools, everyone.
-- **Stage Entry:** Ready to dive.
-- **Viewed in Battle:** What's up?
-- **Commencing Attack:** I'll harpoon and crack you open.
-- **Enemy Stagger:** How's that? Painful, I'm sure.
-- **Staggered:** Oww...
-- **Enemy Killed:** Crushed it.
-- **Death:** Ah... Haa... Is this... the end?
-- **Check Passed:** Nice, I did it!
-- **Check Failed:** Man, I'm not sure about this...
-- **Victory Cry:** Come on, let's go home 'n clean and rest up.
-- **Extra Conditions Fulfilled:** Hmm... This'll be pretty lucrative. How about we barbecue some land animal for once?
-- **Defeat Wail:** Sigh... Now I gotta pay the penalty fees, don't I?
+- **Pozyskanie Persony:** Haah, trzymaj dystans. Wciąż mam masy krabów do polowania. Poza tym... na pewno NIE chcesz krabich wnętrzności na sobie.
+- **Poranne pozdrowienie:** Wczesny ptak dostaje robaka, wiesz. I kolację. I porę na picie.
+- **Południowe pozdrowienie:** Uff... Parzy jak diabli. Poważnie. Chcesz wiedzieć, co więcej? Około południa to miejsce robi się okropnie wilgotne i zaczyna śmierdzieć rybą. To wkurzające.
+- **Wieczorne pozdrowienie:** No, słońce zaszło, i pora mi wracać do domu na dziś. I zgadnij co? Dziś odkorkuję moje sekretne wino! Hehe.
+- **Rozmowa #1:** Gdyby tylko pogoda była odrobinę chłodniejsza. Ugh...
+- **Rozmowa #2:** Hej... Uważaj z tym napędem kraba. Ma dorabianą przeróbkę ze złomu, więc mógłby połamać twe kości, jeśli nie będziesz uważać.
+- **Rozmowa #3:** Oh, co robię? Uh, trzeba najpierw zdjąć złom ze śmietnikowych krabów, zanim je przetworzymy... Tak robimy nowe rzeczy ze złomu, prowadzimy warsztat i ugotowujemy sobie kolację.
+- **Rozmowa po Uptie #1:** Teraz, kiedy o tym myślę... ten wielki raz wpełzał aż do naszego warsztatu. Zabił wszystkich, którzy pomogli nam stanąć na nogi, i... po prostu odszedł. Nie pielęgnuję jednak żadnej nienawiści do niego. Wielki stwór, ja, oboje walczymy po prostu o przetrwanie. ...Nawet nie wiem, czy to ten sam.
+- **Rozmowa po Uptie #2:** Hmph~ Przestań być abstynentem i dołączaj do nas czasem, co?
+- **Uptie:** Hup... Zrobiłam kilka modyfikacji w napędzie kraba. Mogę spróbować użyć tego, by złapać wielkiego.
+- **Bezczynność:** Uff... tak tu gorąco...
+- **Wysłanie:** Chwytajcie swoje narzędzia, wszyscy.
+- **Wejście na etap:** Gotowa do nurkowania.
+- **Podgląd w bitwie:** Co tam?
+- **Rozpoczęcie ataku:** Harponuję cię i rozłupię.
+- **Pochwianie wroga:** No i jak? Boli, jestem pewna.
+- **Pochwianie:** Au...
+- **Zabójstwo wroga:** Zgnieciona.
+- **Śmierć:** Ah... Haa... Czy to... koniec?
+- **Test zdany:** Świetnie, udało się!
+- **Test niezdany:** Ech, nie jestem co do tego pewna...
+- **Okrzyk zwycięstwa:** No chodź, wracajmy do domu, umyć się i odpocząć.
+- **Spełnienie dodatkowych warunków:** Hmm... To będzie całkiem dochodowe. Co powiecie na grilla z jakiegoś lądowego zwierza, po raz pierwszy?
+- **Jęk przegranej:** Wzdycham... Teraz muszę zapłacić kary pieniężne, czyż nie?
 
 ### 000 Pequod Kapitan — Ishmael
 
@@ -1034,30 +1034,30 @@ Gdy 1 Sojusznik z najwyższą Poczytalnością zabił cel swoim atakiem, zyskuje
 
 #### Kwestie
 
-- **Identity Acquisition:** Welcome aboard, greenhorn! You are able-bodied and ready for the voyage, I trust?
-- **Morning Greeting:** Do not dilly-dally! If I see one slacker among you, I'll tie them to the mast myself! It's a morning, not a mourning; look alive, men!
-- **Afternoon Greeting:** How do you like the taste of that Mermaid fin jerky? You better enjoy it. It'll be our main source of sustenance for a good while. Heh.
-- **Evening Greeting:** The hour may be late, but do not let your guard down. The Waves can come crashing in at any moment—day or night. Keep your eyes wide open, am I clear?
-- **Chatter #1:** We do not fear the unfathomable horrors of the sea! Stand tall! Give them a toothy grin and a wild guffaw! That is what it means to be a crew of the Pequod!
-- **Chatter #2:** None shall enter the Captain's quarters! If you have something to share—share it with the navigator. I grow tired of listening to fools whining, cowering at the Waves of the Great Lake.
-- **Chatter #3:** Whales are... magnificent yet mysterious monsters. Consider it a great honor that you are allowed to hunt them beside me... Hah, I daresay that my fervor for Whaling is unmatched!
-- **Post-Uptie Chat 1:** Harpooneers! Fasten your harpoons! Helmsmen, right hard rudder! OARSMEN!! Pull yourselves together and ROW!!!
-- **Post-Uptie Chat 2:** All hands, heed my command! ... Our finest hour is upon us! Tonight, we hunt the Whale! Tonight, we hunt the All-Withering Crimson Whale!
-- **Uptying:** Thunder and lightning... Yes, the battle of our lifetimes will soon be upon us! We will hunt the Whale of all evils! Hahahahahaha!
-- **Idle:** Haah... These are good winds. I enjoy this particular calm before the storm.
-- **Deployment:** Set course toward the Whale.
-- **Stage Entry:** Light the gases and fire up the engines!
-- **Viewed in Battle:** Focus on the Whale if you have the time to flap your gums!
-- **Commencing Attack:** All hands! CHARGE!
-- **Enemy Stagger:** Our foes cower! This is our opportunity to turn the tide!
-- **Staggered:** Hngh...! Hold your stations! The foe has its eyes on me—use this opportunity to strike them!
-- **Enemy Killed:** Good! Do not stop until we have slaughtered every last one of them! We shall seek no respite until it is done!
-- **Death:** I-I am Captain Ishmael! I will not fall... here...!
-- **Check Passed:** Of course. Has my compass ever led you astray?
-- **Check Failed:** Dammit... The fault lies with you, Manager!
-- **Victory Cry:** Hail not at this mediocre outcome! Set your sights beyond this puerile victory; our Whale is greater, more evil than this!
-- **Extra Conditions Fulfilled:** Not bad, not bad at all... But we are still yet to reach the Whale! Fire the gas turbines again, men! And—
-- **Defeat Wail:** You useless wretches! You dare fall to your knees here? I do not recall ordering any of you to be defeated!
+- **Pozyskanie Persony:** Welcome aboard, greenhorn! You are able-bodied and ready for the voyage, I trust?
+- **Poranne pozdrowienie:** Do not dilly-dally! If I see one slacker among you, I'll tie them to the mast myself! It's a morning, not a mourning; look alive, men!
+- **Południowe pozdrowienie:** How do you like the taste of that Mermaid fin jerky? You better enjoy it. It'll be our main source of sustenance for a good while. Heh.
+- **Wieczorne pozdrowienie:** The hour may be late, but do not let your guard down. The Waves can come crashing in at any moment—day or night. Keep your eyes wide open, am I clear?
+- **Rozmowa #1:** We do not fear the unfathomable horrors of the sea! Stand tall! Give them a toothy grin and a wild guffaw! That is what it means to be a crew of the Pequod!
+- **Rozmowa #2:** None shall enter the Captain's quarters! If you have something to share—share it with the navigator. I grow tired of listening to fools whining, cowering at the Waves of the Great Lake.
+- **Rozmowa #3:** Whales are... magnificent yet mysterious monsters. Consider it a great honor that you are allowed to hunt them beside me... Hah, I daresay that my fervor for Whaling is unmatched!
+- **Rozmowa po Uptie #1:** Harpooneers! Fasten your harpoons! Helmsmen, right hard rudder! OARSMEN!! Pull yourselves together and ROW!!!
+- **Rozmowa po Uptie #2:** All hands, heed my command! ... Our finest hour is upon us! Tonight, we hunt the Whale! Tonight, we hunt the All-Withering Crimson Whale!
+- **Uptie:** Thunder and lightning... Yes, the battle of our lifetimes will soon be upon us! We will hunt the Whale of all evils! Hahahahahaha!
+- **Bezczynność:** Haah... These are good winds. I enjoy this particular calm before the storm.
+- **Wysłanie:** Set course toward the Whale.
+- **Wejście na etap:** Light the gases and fire up the engines!
+- **Podgląd w bitwie:** Focus on the Whale if you have the time to flap your gums!
+- **Rozpoczęcie ataku:** All hands! CHARGE!
+- **Pochwianie wroga:** Our foes cower! This is our opportunity to turn the tide!
+- **Pochwianie:** Hngh...! Hold your stations! The foe has its eyes on me—use this opportunity to strike them!
+- **Zabójstwo wroga:** Good! Do not stop until we have slaughtered every last one of them! We shall seek no respite until it is done!
+- **Śmierć:** I-I am Captain Ishmael! I will not fall... here...!
+- **Test zdany:** Of course. Has my compass ever led you astray?
+- **Test niezdany:** Dammit... The fault lies with you, Manager!
+- **Okrzyk zwycięstwa:** Hail not at this mediocre outcome! Set your sights beyond this puerile victory; our Whale is greater, more evil than this!
+- **Spełnienie dodatkowych warunków:** Not bad, not bad at all... But we are still yet to reach the Whale! Fire the gas turbines again, men! And—
+- **Jęk przegranej:** You useless wretches! You dare fall to your knees here? I do not recall ordering any of you to be defeated!
 
 ### 00 Rod Edgara Kamerdyner — Ishmael
 
@@ -1173,30 +1173,30 @@ Gdy 1 Sojusznik z najwyższą Szybkością atakuje cel z [Zatonięcie], zadaje +
 
 #### Kwestie
 
-- **Identity Acquisition:** Oh, there's some dust left here. Remember. Our Master has respiratory issues, so... No, I'll do it myself.
-- **Morning Greeting:** Good morning, Master. I hope you had a restful sleep. Remember, you have an appointment to attend to after breakfast. Make sure to partake in every meal to keep yourself energized.
-- **Afternoon Greeting:** As per your orders, we focused on cleaning the front gate in anticipation of the guests arriving for the luncheon. Oh, that red stain on the gravel are just leftover marks from dealing with last night's uninvited gue— I'll take care of it right away.
-- **Evening Greeting:** I'm on the night watch duty tonight. I can assure you that any issues that may arise will be quickly and silently taken care of. I will try my utmost so that you may have a restful night, Master.
-- **Chatter #1:** Perhaps you could indulge less... in drinking. Should Lady Ryōshū find out about this, she'll confiscate every bottle of liquor in the manor. If you're having trouble with going to sleep, I will give word to the kitchen staff to prepare a hearty late night snack.
-- **Chatter #2:** Lady Ryōshū's been on edge as of late... probably because the hunt is coming up so soon. I've polished my knives and forks so many times that I can practically use them like mirrors.
-- **Chatter #3:** I know it's pretty cold outside, but do keep your windows open when the winds aren't as wild. You need as much fresh air as you can get, Master. Your health won't ever improve otherwise. ... If it is all right with you, would you mind spending a short while in the reception room? I will warm the room in your absence.
-- **Post-Uptie Chat 1:** They won't even have the time to look away. Any interloper who dares to tread our Master's land... I'll slice & dice them to pieces like a nice plate of steak bites.
-- **Post-Uptie Chat 2:** We're gathering for the hunt, huh... Of course, I'll join. For our Master's safety, for the success of the hunt... I will see my mission to the end through the wuthering storm.
-- **Uptying:** I am a Butler in the employment of your household. What else could I possibly provide other than the utmost competence? I will clean up every fool who seeks to take advantage of your sickness.
-- **Idle:** ... Master? Would you please consider standing elsewhere? It's... difficult to clean the room with you standing in the middle. This way, please...
-- **Deployment:** Housekeeping time.
-- **Stage Entry:** Butler dimensional attache case at the ready.
-- **Viewed in Battle:** Yes? Is there anything I can help you with?
-- **Commencing Attack:** I'll dust them.
-- **Enemy Stagger:** Even the old, crusty dirt...
-- **Staggered:** Hah...!
-- **Enemy Killed:** ... Gets dusted in the end.
-- **Death:** Apolo...gies... Master. I failed... my mission...
-- **Check Passed:** But of course. I am a competent Butler.
-- **Check Failed:** T-this is... my apologies.
-- **Victory Cry:** We made a bit of a ruckus, but we put them all in the bin. Though I'm not sure if this will be to Lady Ryōshū's satisfaction.
-- **Extra Conditions Fulfilled:** Didn't even leave a speck of dust behind. I'm sure Master won't even notice what happened overnight.
-- **Defeat Wail:** Guess I'm due for another scolding from Lady Ryōshū. Well, what can I do?
+- **Pozyskanie Persony:** Oh, there's some dust left here. Remember. Our Master has respiratory issues, so... No, I'll do it myself.
+- **Poranne pozdrowienie:** Good morning, Master. I hope you had a restful sleep. Remember, you have an appointment to attend to after breakfast. Make sure to partake in every meal to keep yourself energized.
+- **Południowe pozdrowienie:** As per your orders, we focused on cleaning the front gate in anticipation of the guests arriving for the luncheon. Oh, that red stain on the gravel are just leftover marks from dealing with last night's uninvited gue— I'll take care of it right away.
+- **Wieczorne pozdrowienie:** I'm on the night watch duty tonight. I can assure you that any issues that may arise will be quickly and silently taken care of. I will try my utmost so that you may have a restful night, Master.
+- **Rozmowa #1:** Perhaps you could indulge less... in drinking. Should Lady Ryōshū find out about this, she'll confiscate every bottle of liquor in the manor. If you're having trouble with going to sleep, I will give word to the kitchen staff to prepare a hearty late night snack.
+- **Rozmowa #2:** Lady Ryōshū's been on edge as of late... probably because the hunt is coming up so soon. I've polished my knives and forks so many times that I can practically use them like mirrors.
+- **Rozmowa #3:** I know it's pretty cold outside, but do keep your windows open when the winds aren't as wild. You need as much fresh air as you can get, Master. Your health won't ever improve otherwise. ... If it is all right with you, would you mind spending a short while in the reception room? I will warm the room in your absence.
+- **Rozmowa po Uptie #1:** They won't even have the time to look away. Any interloper who dares to tread our Master's land... I'll slice & dice them to pieces like a nice plate of steak bites.
+- **Rozmowa po Uptie #2:** We're gathering for the hunt, huh... Of course, I'll join. For our Master's safety, for the success of the hunt... I will see my mission to the end through the wuthering storm.
+- **Uptie:** I am a Butler in the employment of your household. What else could I possibly provide other than the utmost competence? I will clean up every fool who seeks to take advantage of your sickness.
+- **Bezczynność:** ... Master? Would you please consider standing elsewhere? It's... difficult to clean the room with you standing in the middle. This way, please...
+- **Wysłanie:** Housekeeping time.
+- **Wejście na etap:** Butler dimensional attache case at the ready.
+- **Podgląd w bitwie:** Yes? Is there anything I can help you with?
+- **Rozpoczęcie ataku:** I'll dust them.
+- **Pochwianie wroga:** Even the old, crusty dirt...
+- **Pochwianie:** Hah...!
+- **Zabójstwo wroga:** ... Gets dusted in the end.
+- **Śmierć:** Apolo...gies... Master. I failed... my mission...
+- **Test zdany:** But of course. I am a competent Butler.
+- **Test niezdany:** T-this is... my apologies.
+- **Okrzyk zwycięstwa:** We made a bit of a ruckus, but we put them all in the bin. Though I'm not sure if this will be to Lady Ryōshū's satisfaction.
+- **Spełnienie dodatkowych warunków:** Didn't even leave a speck of dust behind. I'm sure Master won't even notice what happened overnight.
+- **Jęk przegranej:** Guess I'm due for another scolding from Lady Ryōshū. Well, what can I do?
 
 ### 000 Zachodnie Stowarzyszenie Zwei Sekcja 3 — Ishmael
 
@@ -1350,30 +1350,30 @@ Na początku walki nakłada 2 [Wzrost Poziomu Obrony] na Tożsamość, której H
 
 #### Kwestie
 
-- **Identity Acquisition:** Zip it and get in line. I'd prefer it if we didn't have to sit through a scolding in the morning assembly.
-- **Morning Greeting:** ... Why aren't morning jogs optional? I don't mind the running, but... I don't like running in a group. Especially through the streets...
-- **Afternoon Greeting:** Maybe we can use these greatswords as tables or chairs during lunch break. How's that for an idea?
-- **Evening Greeting:** Of course, we're always keeping up our patrols in each of our designated zones even during nighttime... but you should still be careful. Even the shield's shadow grows dim under the moonlight.
-- **Chatter #1:** Wow... Do you seriously think this greatsword and a full suit of armor are heavy, unwieldy, and clunky? You know that misconception was debunked forever ago, right? These things are lighter than they look. They're workshop-made, so it should be obvious.
-- **Chatter #2:** Chivalry, really...? Take that to one of those Knight-errant troublemakers. We're just shields working for the Zwei Association, not noble knights from your fairy tales.
-- **Chatter #3:** This is more fulfilling than that insanity that was Whaling, and more exciting than working for a Wing, but... I don't think I'll be here forever. I can't stand the irony of making my living by protecting people... when I live to get my revenge on that bastard.
-- **Post-Uptie Chat 1:** Low-key protection job, pretending like they're not even there... now that's how the southern branch does it. Our job is to stand imposingly next to our clients with these huge swords and intimidate any assailants before they even dare to attack.
-- **Post-Uptie Chat 2:** Don't put too much faith in those 'Knight Orders' of the west unless they're part of a Wing like M Corp.'s Order of the Lunar Visage. Otherwise, they're no different from your usual Fixer Offices, so don't get your hopes up. If you want a proper protection job, always hire experts like the Zwei and stay away from those amateurs.
-- **Uptying:** Don't worry. Not even a single arrow will get through as long as I stand between you and your enemies.
-- **Idle:** Hey, where are you slinking off to? Not thinking of skipping the morning assembly, are you?
-- **Deployment:** Disruption in the territory protection zone confirmed.
-- **Stage Entry:** Advancing to the target location.
-- **Viewed in Battle:** We're mid-battle. Keep it short.
-- **Commencing Attack:** Potentially dangerous individual identified. Moving in to suppress.
-- **Enemy Stagger:** Should've contracted the Zwei...
-- **Staggered:** Wh— huh...?
-- **Enemy Killed:** ... or your head wouldn't have been crushed by my greatsword.
-- **Death:** Dammit, they got us... We need to call for reinforcements...
-- **Check Passed:** Ahem, ahem. I'd say our performance might just warrant a bonus for going above and beyond.
-- **Check Failed:** Not my client anyway.
-- **Victory Cry:** We had some collateral damage... I guess it'll get deducted from the performance review. Hey, at least we managed to protect our client.
-- **Extra Conditions Fulfilled:** No casualties, minimum collateral damage... that was perfect. Hey, if this story gets out, who knows? Maybe some important folks of the City might be hiring us for those dominion protection jobs.
-- **Defeat Wail:** Territory protection failed... Haah... looks like I'll be leaving a mark on the honor of the Zwei.
+- **Pozyskanie Persony:** Zip it and get in line. I'd prefer it if we didn't have to sit through a scolding in the morning assembly.
+- **Poranne pozdrowienie:** ... Why aren't morning jogs optional? I don't mind the running, but... I don't like running in a group. Especially through the streets...
+- **Południowe pozdrowienie:** Maybe we can use these greatswords as tables or chairs during lunch break. How's that for an idea?
+- **Wieczorne pozdrowienie:** Of course, we're always keeping up our patrols in each of our designated zones even during nighttime... but you should still be careful. Even the shield's shadow grows dim under the moonlight.
+- **Rozmowa #1:** Wow... Do you seriously think this greatsword and a full suit of armor are heavy, unwieldy, and clunky? You know that misconception was debunked forever ago, right? These things are lighter than they look. They're workshop-made, so it should be obvious.
+- **Rozmowa #2:** Chivalry, really...? Take that to one of those Knight-errant troublemakers. We're just shields working for the Zwei Association, not noble knights from your fairy tales.
+- **Rozmowa #3:** This is more fulfilling than that insanity that was Whaling, and more exciting than working for a Wing, but... I don't think I'll be here forever. I can't stand the irony of making my living by protecting people... when I live to get my revenge on that bastard.
+- **Rozmowa po Uptie #1:** Low-key protection job, pretending like they're not even there... now that's how the southern branch does it. Our job is to stand imposingly next to our clients with these huge swords and intimidate any assailants before they even dare to attack.
+- **Rozmowa po Uptie #2:** Don't put too much faith in those 'Knight Orders' of the west unless they're part of a Wing like M Corp.'s Order of the Lunar Visage. Otherwise, they're no different from your usual Fixer Offices, so don't get your hopes up. If you want a proper protection job, always hire experts like the Zwei and stay away from those amateurs.
+- **Uptie:** Don't worry. Not even a single arrow will get through as long as I stand between you and your enemies.
+- **Bezczynność:** Hey, where are you slinking off to? Not thinking of skipping the morning assembly, are you?
+- **Wysłanie:** Disruption in the territory protection zone confirmed.
+- **Wejście na etap:** Advancing to the target location.
+- **Podgląd w bitwie:** We're mid-battle. Keep it short.
+- **Rozpoczęcie ataku:** Potentially dangerous individual identified. Moving in to suppress.
+- **Pochwianie wroga:** Should've contracted the Zwei...
+- **Pochwianie:** Wh— huh...?
+- **Zabójstwo wroga:** ... or your head wouldn't have been crushed by my greatsword.
+- **Śmierć:** Dammit, they got us... We need to call for reinforcements...
+- **Test zdany:** Ahem, ahem. I'd say our performance might just warrant a bonus for going above and beyond.
+- **Test niezdany:** Not my client anyway.
+- **Okrzyk zwycięstwa:** We had some collateral damage... I guess it'll get deducted from the performance review. Hey, at least we managed to protect our client.
+- **Spełnienie dodatkowych warunków:** No casualties, minimum collateral damage... that was perfect. Hey, if this story gets out, who knows? Maybe some important folks of the City might be hiring us for those dominion protection jobs.
+- **Jęk przegranej:** Territory protection failed... Haah... looks like I'll be leaving a mark on the honor of the Zwei.
 
 ### 000 Klan Kurokumo Kapitan — Ishmael
 
@@ -1525,30 +1525,30 @@ Na początku walki nakłada 1 [Czarna Chmura] na Tożsamości Klanu Kurokumo prz
 
 #### Kwestie
 
-- **Identity Acquisition:** I would like to ask you to save business until later. I'd like to clean my blade in peace.
-- **Morning Greeting:** Good morning. A bit busy, though... Today, we have the Syndicate gathering to attend and payments to make for the Thumb. Haah, my head's starting to hurt, having to deal with scheduling on top of my other responsibilities. I guess this is what I get for getting shoved into this position last minute.
-- **Afternoon Greeting:** Ah... yeah, the former Captain used to enjoy having lunches with the underlings from time to time. I don't, because I don't really agree with that philosophy. It's exhausting that I have to deal with them at all.
-- **Evening Greeting:** If you've got nothing better to do, quit loitering out here and get your ass—oh. Apologies, I thought you were one of my underlings. When they get drunk and make a mess, it can be a real headache to deal with. Especially when I'm already swamped with work...
-- **Chatter #1:** Kokuuntō... I didn't think I'd receive it so soon. The last we heard of our former Captain was that she got dragged into some Library or something, and... she's been gone ever since. So... Well, I guess the Patriarch also realized that the Captain's seat shouldn't remain vacant for too long. Makes sense he was so anxious to fill it quick.
-- **Chatter #2:** Our Patriarch, he's... well, he's old now and had to replace one of his wrists with a prosthetic, but he used to be someone, you know? One of the Ten Blades of the East. He's a pretty jolly old guy, but when he gets serious... I can feel the chill running down my spine just from looking at him.
-- **Chatter #3:** Haaah… this is the pits. I don’t even get to draw my blade often unless it’s for something important, and I always have to babysit my underlings. I miss the good old times, cutting off the tongues of bastards who thought they were hot shit…
-- **Post-Uptie Chat 1:** Please tell me you didn't involve me in this mess just to deal with these small fries. This is no street brawl, know what I mean? This is a Syndicate Showdown. So... ... you should understand that I can't let this go without seeing your boss's mug.
-- **Post-Uptie Chat 2:** You should get familiar with the rules of the Backstreets. And the rules don't take kindly to people trying to sweet-talk their way out of trouble. ...It’s rather infuriating now that I think about it. I'll be taking your arm as well. ... Oh, huh. I guess the former Captain's habits are rubbing off on me.
-- **Uptying:** My name is Ishmael, thirty-fourth Captain of the Kurokumo Clan... And I accept your Showdown challenge.
-- **Idle:** Stop hesitating and say it straight. You're starting to get on my nerves.
-- **Deployment:** You want *me* to make a move?
-- **Stage Entry:** Nice.
-- **Viewed in Battle:** Anything left to say?
-- **Commencing Attack:** Here I go.
-- **Enemy Stagger:** My, didn't you know? You've been cut.
-- **Staggered:** Ngh...
-- **Enemy Killed:** How are you keeping up with me this well...?
-- **Death:** ... Kuh. So this... is where the thirty-fourth Captain falls...
-- **Check Passed:** Hah. Are you running short on people to do these chores?
-- **Check Failed:** ... These cleanups are underlings' jobs anyway.
-- **Victory Cry:** Let's go, Heathcliff. Clean up this mess, will you? And cut off their heads—about three would do. We'll need something to report back, after all.
-- **Extra Conditions Fulfilled:** That was disappointing... Now that your leader's dead, looks like our Syndicate will be absorbing yours. ... You won't be a part of our family, though, so know your place.
-- **Defeat Wail:** ... Be honest. Which one of you idiots started this ridiculous fight? I *clearly* remember asking all of you not to get into any trouble...
+- **Pozyskanie Persony:** I would like to ask you to save business until later. I'd like to clean my blade in peace.
+- **Poranne pozdrowienie:** Good morning. A bit busy, though... Today, we have the Syndicate gathering to attend and payments to make for the Thumb. Haah, my head's starting to hurt, having to deal with scheduling on top of my other responsibilities. I guess this is what I get for getting shoved into this position last minute.
+- **Południowe pozdrowienie:** Ah... yeah, the former Captain used to enjoy having lunches with the underlings from time to time. I don't, because I don't really agree with that philosophy. It's exhausting that I have to deal with them at all.
+- **Wieczorne pozdrowienie:** If you've got nothing better to do, quit loitering out here and get your ass—oh. Apologies, I thought you were one of my underlings. When they get drunk and make a mess, it can be a real headache to deal with. Especially when I'm already swamped with work...
+- **Rozmowa #1:** Kokuuntō... I didn't think I'd receive it so soon. The last we heard of our former Captain was that she got dragged into some Library or something, and... she's been gone ever since. So... Well, I guess the Patriarch also realized that the Captain's seat shouldn't remain vacant for too long. Makes sense he was so anxious to fill it quick.
+- **Rozmowa #2:** Our Patriarch, he's... well, he's old now and had to replace one of his wrists with a prosthetic, but he used to be someone, you know? One of the Ten Blades of the East. He's a pretty jolly old guy, but when he gets serious... I can feel the chill running down my spine just from looking at him.
+- **Rozmowa #3:** Haaah… this is the pits. I don’t even get to draw my blade often unless it’s for something important, and I always have to babysit my underlings. I miss the good old times, cutting off the tongues of bastards who thought they were hot shit…
+- **Rozmowa po Uptie #1:** Please tell me you didn't involve me in this mess just to deal with these small fries. This is no street brawl, know what I mean? This is a Syndicate Showdown. So... ... you should understand that I can't let this go without seeing your boss's mug.
+- **Rozmowa po Uptie #2:** You should get familiar with the rules of the Backstreets. And the rules don't take kindly to people trying to sweet-talk their way out of trouble. ...It’s rather infuriating now that I think about it. I'll be taking your arm as well. ... Oh, huh. I guess the former Captain's habits are rubbing off on me.
+- **Uptie:** My name is Ishmael, thirty-fourth Captain of the Kurokumo Clan... And I accept your Showdown challenge.
+- **Bezczynność:** Stop hesitating and say it straight. You're starting to get on my nerves.
+- **Wysłanie:** You want *me* to make a move?
+- **Wejście na etap:** Nice.
+- **Podgląd w bitwie:** Anything left to say?
+- **Rozpoczęcie ataku:** Here I go.
+- **Pochwianie wroga:** My, didn't you know? You've been cut.
+- **Pochwianie:** Ngh...
+- **Zabójstwo wroga:** How are you keeping up with me this well...?
+- **Śmierć:** ... Kuh. So this... is where the thirty-fourth Captain falls...
+- **Test zdany:** Hah. Are you running short on people to do these chores?
+- **Test niezdany:** ... These cleanups are underlings' jobs anyway.
+- **Okrzyk zwycięstwa:** Let's go, Heathcliff. Clean up this mess, will you? And cut off their heads—about three would do. We'll need something to report back, after all.
+- **Spełnienie dodatkowych warunków:** That was disappointing... Now that your leader's dead, looks like our Syndicate will be absorbing yours. ... You won't be a part of our family, though, so know your place.
+- **Jęk przegranej:** ... Be honest. Which one of you idiots started this ridiculous fight? I *clearly* remember asking all of you not to get into any trouble...
 
 ### 000 Kandydat na Głowę Rodu — Ishmael
 
@@ -1746,30 +1746,30 @@ Na początku walki Tożsamość z HP równym 50% Maks. HP lub niższym, która u
 
 #### Kwestie
 
-- **Identity Acquisition:** No flower ever endures the fall... or so they say. Hongyuan's certainly not changed one bit. Except for its roads, I suppose.
-- **Morning Greeting:** That was one crazy night... I'm almost surprised to see you in the sun this morning, unharmed. Must've gotten lucky. But you better keep your guard up. Sunshine isn't much of a deterrent for assassins.
-- **Afternoon Greeting:** Manners are learned when the storehouses are made abundant. Let's not waste any money on food, okay? The morale and health of my clan is more important than that.
-- **Evening Greeting:** Haah... pitch-black darkness, huh? We should probably say goodbye to proper sleep from here on out. Wonder how many uninvited 'guests' we'll get tonight.
-- **Chatter #1:** I am Ishmael of the Jia family, candidate for the seat of Family Hierarch of Hongyuan. I have found my clue, and I have returned to Hongyuan. Uh... what... what do you mean, that's weird...? ... Yeah, no. There isn't anything weird about that. Of course I'm a Jia, I was born and raised by the Jia family.
-- **Chatter #2:** They won't even bat an eye at mediocre offerings, but... waters of river Lethe will be sure to get even the venerable Jia Mu's attention. Pretty sure I'm the only candidate who's brought anything from a river in the deep place.
-- **Chatter #3:** My motivation for wanting to become a Family Hierarch? Well that's... I... hm. I never gave it much thought, if I'm being honest. But it's what everyone and the family seniors want? Because I'm a Jia family child? Well, hopefully I'll find out by the time the Evaluation is over. My motivation, separate from that of the family.
-- **Post-Uptie Chat 1:** I've been hearing these strange songs from the Backstreets... I suppose it won't be long before he returns. I just hope I won't ever have to run into him, but... It's inevitable that we'd come to blows sooner or later.
-- **Post-Uptie Chat 2:** Heishou Packs will make for really, really powerful hands in the Family Hierarch Evaluation, but... I don't really have any sponsors, which means that I've only held their leash twice in my life. The first time, I relinquished my leashes to free *** ***. And the other time, well... I lost it thanks to some dumbass from a different family.
-- **Uptying:** Didn't even have the courtesy of showing up to my banquet, but now you're here... at my Nuanxiangwu. Itching for a chance to cut off my head, huh?
-- **Idle:** ... If you've got something to say, say it. Don't just stand there spacing out.
-- **Deployment:** Hm. Good eye. I'm a rare talent around here, you know?
-- **Stage Entry:** Hooh... I just need to do exactly as I prepared...
-- **Viewed in Battle:** Please, I don't need any unnecessary fussing. I prefer the silence.
-- **Commencing Attack:** Let's take them all out. No need to waste our time here.
-- **Enemy Stagger:** Hmph. You're open!
-- **Staggered:** Agh! What the hell—
-- **Enemy Killed:** Nice try.
-- **Death:** What a... short-lived spring this is...
-- **Check Passed:** This is easier than pulling something from my pocket.
-- **Check Failed:** ... Wait, let me try that again. Come on, I said let me try that again!
-- **Victory Cry:** I wouldn't have participated in the Family Hierarch Evaluation if I was someone who'd let this little victory get to my head. Well... why don't you help me out a little more? I'll double, triple, quintuple your rewards should I become the next Hierarch.
-- **Extra Conditions Fulfilled:** Huh, didn't think it'd be that easy. Guess I could afford to be a bit more generous with the bonuses for my clan today... Hey, this is what money's for. To celebrate good tidings.
-- **Defeat Wail:** ... My clan... destroyed...? They didn't... even stand a chance... Haah, it's... ngh, it's nothing. This is all my fault. I... should've been better prepared.
+- **Pozyskanie Persony:** No flower ever endures the fall... or so they say. Hongyuan's certainly not changed one bit. Except for its roads, I suppose.
+- **Poranne pozdrowienie:** That was one crazy night... I'm almost surprised to see you in the sun this morning, unharmed. Must've gotten lucky. But you better keep your guard up. Sunshine isn't much of a deterrent for assassins.
+- **Południowe pozdrowienie:** Manners are learned when the storehouses are made abundant. Let's not waste any money on food, okay? The morale and health of my clan is more important than that.
+- **Wieczorne pozdrowienie:** Haah... pitch-black darkness, huh? We should probably say goodbye to proper sleep from here on out. Wonder how many uninvited 'guests' we'll get tonight.
+- **Rozmowa #1:** I am Ishmael of the Jia family, candidate for the seat of Family Hierarch of Hongyuan. I have found my clue, and I have returned to Hongyuan. Uh... what... what do you mean, that's weird...? ... Yeah, no. There isn't anything weird about that. Of course I'm a Jia, I was born and raised by the Jia family.
+- **Rozmowa #2:** They won't even bat an eye at mediocre offerings, but... waters of river Lethe will be sure to get even the venerable Jia Mu's attention. Pretty sure I'm the only candidate who's brought anything from a river in the deep place.
+- **Rozmowa #3:** My motivation for wanting to become a Family Hierarch? Well that's... I... hm. I never gave it much thought, if I'm being honest. But it's what everyone and the family seniors want? Because I'm a Jia family child? Well, hopefully I'll find out by the time the Evaluation is over. My motivation, separate from that of the family.
+- **Rozmowa po Uptie #1:** I've been hearing these strange songs from the Backstreets... I suppose it won't be long before he returns. I just hope I won't ever have to run into him, but... It's inevitable that we'd come to blows sooner or later.
+- **Rozmowa po Uptie #2:** Heishou Packs will make for really, really powerful hands in the Family Hierarch Evaluation, but... I don't really have any sponsors, which means that I've only held their leash twice in my life. The first time, I relinquished my leashes to free *** ***. And the other time, well... I lost it thanks to some dumbass from a different family.
+- **Uptie:** Didn't even have the courtesy of showing up to my banquet, but now you're here... at my Nuanxiangwu. Itching for a chance to cut off my head, huh?
+- **Bezczynność:** ... If you've got something to say, say it. Don't just stand there spacing out.
+- **Wysłanie:** Hm. Good eye. I'm a rare talent around here, you know?
+- **Wejście na etap:** Hooh... I just need to do exactly as I prepared...
+- **Podgląd w bitwie:** Please, I don't need any unnecessary fussing. I prefer the silence.
+- **Rozpoczęcie ataku:** Let's take them all out. No need to waste our time here.
+- **Pochwianie wroga:** Hmph. You're open!
+- **Pochwianie:** Agh! What the hell—
+- **Zabójstwo wroga:** Nice try.
+- **Śmierć:** What a... short-lived spring this is...
+- **Test zdany:** This is easier than pulling something from my pocket.
+- **Test niezdany:** ... Wait, let me try that again. Come on, I said let me try that again!
+- **Okrzyk zwycięstwa:** I wouldn't have participated in the Family Hierarch Evaluation if I was someone who'd let this little victory get to my head. Well... why don't you help me out a little more? I'll double, triple, quintuple your rewards should I become the next Hierarch.
+- **Spełnienie dodatkowych warunków:** Huh, didn't think it'd be that easy. Guess I could afford to be a bit more generous with the bonuses for my clan today... Hey, this is what money's for. To celebrate good tidings.
+- **Jęk przegranej:** ... My clan... destroyed...? They didn't... even stand a chance... Haah, it's... ngh, it's nothing. This is all my fault. I... should've been better prepared.
 
 ### 000 Biuro Jeonga Rep — Ishmael
 
@@ -1981,30 +1981,30 @@ Na początku walki, gdy 1 Sojusznik z najniższą Poczytalnością trafi awersem
 
 #### Kwestie
 
-- **Identity Acquisition:** You know what they say—sometimes in life, you gotta stop and smell the flowers. Hah, too bad people we deal with often end up pushing daisies.
-- **Morning Greeting:** I know it's a strange question for someone working in this line of business to be asking, but... I wonder how they bankroll themselves? I'm talking about gamblers like those guys over there whose asses are parked in gambling dens all day, all night. ... Well, I guess that explains why they spend most of their days chasing after that one life-changing win before people like us deal with them.
-- **Afternoon Greeting:** Games played with any of those flower cards—Hwatu, Hanafuda—are our specialty. Find different specialists if you're looking for someone to observe games played with other stuff, like poker or mahjong. Well, I guess we *could* take your contract for those games too, but... it's common sense to have a specialist present for high-roller games. Even if you're just playing ddakji with these cards.
-- **Evening Greeting:** Hey, what are you doing loitering around here at night? Don't get yourself in trouble and go someplace safer—it's like a powder keg in here right now. And especially steer clear of those two over there, got that? Yeah, that guy with dead eyes, and that one over there who's just got a hand chopped off.
-- **Chatter #1:** If you feel like you're on a lucky streak that's too good to be true... You might want to pause and see if you're the "sucker" in that game.
-- **Chatter #2:** Well, you know the type. People who accuse their opponents of cheating because they can't admit they lost... You know, sore losers. Our Office's job usually entails making sure they don't kick up a fuss. Yeah, kinda like how Öufi oversees contracts... Which is why we're working under their umbrella, I suppose.
-- **Chatter #3:** One day, I'd like to oversee a Blue Diamond game that takes place way up on the top floor. You know, the Diamond games where only the highest of high-rollers get to participate. Sure, a good payday's nice, but... sometimes, it's not all about the money. It's just that in this business, there's no better acknowledgment of my career than getting called to oversee a game that only employs the best of the best.
-- **Post-Uptie Chat 1:** Had a feeling this game wasn't going to waste any time turning into a shitshow. Alright, you! Stop right there. Anyone who tries to leave this table, touch a card, or so much as even sneeze... I'll chop off your hands.
-- **Post-Uptie Chat 2:** "Low at Night, High at Day." For night games, the smallest draw goes first; for day games, the highest draw. We've been sitting through the daybreak the whole time, folks. Why are we still arguing about this? You lost, so quit arguing and cough it up. Oh, by the way... according to the rules of this game as observed by us, you can also choose to cough up your entrails. Let me know if you need a hand.
-- **Uptying:** Nope. The card's out in the open... there's no forfeiting once the die is cast. No matter how screwed you are.
-- **Idle:** ... *whistle* Gokō? Hard to believe that wasn't a sleight of hand.
-- **Deployment:** Let's head out. Are we attending as observers to a Hwatu Card game for this contract?
-- **Stage Entry:** Alright, bets on the table.
-- **Viewed in Battle:** I'm already carrying out my duties as an observer. Chatting me up is a rule violation.
-- **Commencing Attack:** Hey now, that makes a matching hand!
-- **Enemy Stagger:** Let's go! Koi-koi!
-- **Staggered:** What a shitty hand...
-- **Enemy Killed:** Hmph. You went all-in, didn't you?
-- **Death:** Never thought I'd be cornered like this...
-- **Check Passed:** Hmm. Jangttaeng.
-- **Check Failed:** ... Mangtong? Shit, that's the worst possible hand...
-- **Victory Cry:** Couldn't you have just enjoyed the game without losing your cool? Seriously, you only have yourself to blame for this mess... *sigh* These notes will be processed as per the game rules observed by our party. I should've raised the observer's cut for unclaimed cash in the contract... If only I'd known.
-- **Extra Conditions Fulfilled:** I see now why they hired us for the whole gambling den... This hole's full of cheating bottom dealers. Whew... we should be set for the next month even if we don't pick up a single contract. Hell yeah.
-- **Defeat Wail:** I think I'll... fold this round. Can't finish the contract if I'm too dead to carry it out, right? Hah, I've got to get reinforcements from the office.
+- **Pozyskanie Persony:** You know what they say—sometimes in life, you gotta stop and smell the flowers. Hah, too bad people we deal with often end up pushing daisies.
+- **Poranne pozdrowienie:** I know it's a strange question for someone working in this line of business to be asking, but... I wonder how they bankroll themselves? I'm talking about gamblers like those guys over there whose asses are parked in gambling dens all day, all night. ... Well, I guess that explains why they spend most of their days chasing after that one life-changing win before people like us deal with them.
+- **Południowe pozdrowienie:** Games played with any of those flower cards—Hwatu, Hanafuda—are our specialty. Find different specialists if you're looking for someone to observe games played with other stuff, like poker or mahjong. Well, I guess we *could* take your contract for those games too, but... it's common sense to have a specialist present for high-roller games. Even if you're just playing ddakji with these cards.
+- **Wieczorne pozdrowienie:** Hey, what are you doing loitering around here at night? Don't get yourself in trouble and go someplace safer—it's like a powder keg in here right now. And especially steer clear of those two over there, got that? Yeah, that guy with dead eyes, and that one over there who's just got a hand chopped off.
+- **Rozmowa #1:** If you feel like you're on a lucky streak that's too good to be true... You might want to pause and see if you're the "sucker" in that game.
+- **Rozmowa #2:** Well, you know the type. People who accuse their opponents of cheating because they can't admit they lost... You know, sore losers. Our Office's job usually entails making sure they don't kick up a fuss. Yeah, kinda like how Öufi oversees contracts... Which is why we're working under their umbrella, I suppose.
+- **Rozmowa #3:** One day, I'd like to oversee a Blue Diamond game that takes place way up on the top floor. You know, the Diamond games where only the highest of high-rollers get to participate. Sure, a good payday's nice, but... sometimes, it's not all about the money. It's just that in this business, there's no better acknowledgment of my career than getting called to oversee a game that only employs the best of the best.
+- **Rozmowa po Uptie #1:** Had a feeling this game wasn't going to waste any time turning into a shitshow. Alright, you! Stop right there. Anyone who tries to leave this table, touch a card, or so much as even sneeze... I'll chop off your hands.
+- **Rozmowa po Uptie #2:** "Low at Night, High at Day." For night games, the smallest draw goes first; for day games, the highest draw. We've been sitting through the daybreak the whole time, folks. Why are we still arguing about this? You lost, so quit arguing and cough it up. Oh, by the way... according to the rules of this game as observed by us, you can also choose to cough up your entrails. Let me know if you need a hand.
+- **Uptie:** Nope. The card's out in the open... there's no forfeiting once the die is cast. No matter how screwed you are.
+- **Bezczynność:** ... *whistle* Gokō? Hard to believe that wasn't a sleight of hand.
+- **Wysłanie:** Let's head out. Are we attending as observers to a Hwatu Card game for this contract?
+- **Wejście na etap:** Alright, bets on the table.
+- **Podgląd w bitwie:** I'm already carrying out my duties as an observer. Chatting me up is a rule violation.
+- **Rozpoczęcie ataku:** Hey now, that makes a matching hand!
+- **Pochwianie wroga:** Let's go! Koi-koi!
+- **Pochwianie:** What a shitty hand...
+- **Zabójstwo wroga:** Hmph. You went all-in, didn't you?
+- **Śmierć:** Never thought I'd be cornered like this...
+- **Test zdany:** Hmm. Jangttaeng.
+- **Test niezdany:** ... Mangtong? Shit, that's the worst possible hand...
+- **Okrzyk zwycięstwa:** Couldn't you have just enjoyed the game without losing your cool? Seriously, you only have yourself to blame for this mess... *sigh* These notes will be processed as per the game rules observed by our party. I should've raised the observer's cut for unclaimed cash in the contract... If only I'd known.
+- **Spełnienie dodatkowych warunków:** I see now why they hired us for the whole gambling den... This hole's full of cheating bottom dealers. Whew... we should be set for the next month even if we don't pick up a single contract. Hell yeah.
+- **Jęk przegranej:** I think I'll... fold this round. Can't finish the contract if I'm too dead to carry it out, right? Hah, I've got to get reinforcements from the office.
 
 ### 000 Dom Pajęczyn: Uczeń Środkowego — Ishmael
 
@@ -2178,30 +2178,30 @@ Przy Pełnym Rezonansie Zazdrości, podstawowe Umiejętności Tożsamości przyd
 
 #### Kwestie
 
-- **Identity Acquisition:** *sigh* C'mon, Mama! I thought I asked you to knock before barging into my room! I mean, it's not like I hate you coming in or anything, just... I was just flipping through some *Fixers Monthly* pages. ... Wanna come read with me and see who our next kill's gonna be, if you're not busy?
-- **Morning Greeting:** Bruh, this show was rad as hell. I binged the whole season overnight. I think I'm gonna crash in a bit 'til... *yawn* mama gets home. Gee, 24-episode marathon really takes a lot outta ya.
-- **Afternoon Greeting:** Go out to eat? Eugh, no thankee. I've got all the food I need in my room. Got nachos, cup noodles... Oh, and bop-tarts, every flavor. Just ignore the trash pile—shove it aside and take a seat.
-- **Evening Greeting:** Mama's gotta carry out the Vengeances solo unlike the other bigger Brothers and Sisters, so she always gets home late. What do I do when I'm alone...? Well, same stuff as always. Watch a Fixer livestream, read some comic books, and... if I see some cool tech, well... Guess I'll try to replicate it?
-- **Chatter #1:** Oh yeah, Fixers are peak radical. Duking it out with a badass Fixer, beating the crap outta each other 'till I pop their head off—nothing tops that, right? There's a buncha other stuff ya gotta consider too, like their fighting styles or gear. Like, are they with an Association, the Wings, or running a private Office? Also gotta consider which Workshop they're partnered with, whether they rely on techy stuff or pure physical grind, and wheth—oh c'mon, don't dip halfway through! You asked, didn'tcha?
-- **Chatter #2:** Aw man... I've been tryna sell it to everyone, but apparently they're all too busy to read it. One of 'em's training all day, one of 'em's got "places to be," one of 'em's busy with "art,"... Hah, how come no one's interested in peak fiction? Hey, what about you? What? "Verily, the concept of Fixers of Justice is a self-contradictory logical fallacy"? Bro, who gives a shit if it doesn't make sense? It's a comic book!
-- **Chatter #3:** Strongest Fixer in the City? You mean, excluding the Red Mist's god-tier era? Maaaybe the Indigo Elder, I'd say... Oh, but not Siegfried. Real talk, Athos or the Jade Qilin, sure, but does Siegfried even belong in this convo? Hmm... Siegfried, huh. The clips make him look kinda OP, but... I'm not sold that he's actually in that league.
-- **Post-Uptie Chat 1:** My Brothers and Sisters in The Middle are super chill with me... until they check the Book, and their vibes do a total 180. Like there's some invisible wall between them and me. It's probably 'cuz I'm not one of their Sisters yet, even though I'm mama's daughter, so... yeah. Whatever. I'm good. Mama's all I need. Besides, I'll belong in The Middle with them someday.
-- **Post-Uptie Chat 2:** Duels are cool, sure, but full-on brawls are so much more peak. Like, just look at the Fixer Associations—I mean, come on, Liu farms way more aura than Cinq ever could, no contest. Someday, once I've mastered everything mama teaches me... Maybe I'll get to jump the Liu Association with my Brothers and Sisters in the Middle fam!
-- **Uptying:** Nahh, he folded way too quick. Was tryna see every single move he'd flexed about in interviews and video streams—dude looked exactly like that protagonist from *City Fighter 3* and all... Ugh, I really should've gotten an autograph before I kicked his ass into the afterlife.
-- **Idle:** Leaping across rooftops of the City~ To protect its peace and safety~
-- **Deployment:** Yep, saw this coming a mile away. Was chilling in wait mode for this.
-- **Stage Entry:** Five... Four... Threetwoone! Here I go!
-- **Viewed in Battle:** Didya see that move just now? That detail, man, that was just insane... Is this the way to move? Or—nah, like *this*?
-- **Commencing Attack:** This is gonna be so dope!
-- **Enemy Stagger:** Teehee. You malding, bro? Whatchagonna do about it?
-- **Staggered:** Argh!
-- **Enemy Killed:** Hah! In your dreams, dumbass~
-- **Death:** Ma... ma...
-- **Check Passed:** Hey, I'm my mama's daughter. 'Course I can handle this.
-- **Check Failed:** This totally worked in the comic books... Why's it not working?
-- **Victory Cry:** Ugh... you guys are so lame. I was tryna get home before mama finished work, and now I'm late 'cuz you sad losers kept running away. Looks like I'll only get to watch as far as that Dieci Fixers special episode today in that interview series...
-- **Extra Conditions Fulfilled:** Hello, Mister and Miss Fixerinos, don't feel too bad about getting folded. It's not that you guys were weak or unprepared, I'm just that rad, mmkay? Phew... Well, that takes care of the last of the "Up-and-Coming Fixer Offices" featured in *Fixers Monthly*.
-- **Defeat Wail:** Huh...? Huhhh...!? But mama said... this strat should work for all enemy types... Why...?
+- **Pozyskanie Persony:** *sigh* C'mon, Mama! I thought I asked you to knock before barging into my room! I mean, it's not like I hate you coming in or anything, just... I was just flipping through some *Fixers Monthly* pages. ... Wanna come read with me and see who our next kill's gonna be, if you're not busy?
+- **Poranne pozdrowienie:** Bruh, this show was rad as hell. I binged the whole season overnight. I think I'm gonna crash in a bit 'til... *yawn* mama gets home. Gee, 24-episode marathon really takes a lot outta ya.
+- **Południowe pozdrowienie:** Go out to eat? Eugh, no thankee. I've got all the food I need in my room. Got nachos, cup noodles... Oh, and bop-tarts, every flavor. Just ignore the trash pile—shove it aside and take a seat.
+- **Wieczorne pozdrowienie:** Mama's gotta carry out the Vengeances solo unlike the other bigger Brothers and Sisters, so she always gets home late. What do I do when I'm alone...? Well, same stuff as always. Watch a Fixer livestream, read some comic books, and... if I see some cool tech, well... Guess I'll try to replicate it?
+- **Rozmowa #1:** Oh yeah, Fixers are peak radical. Duking it out with a badass Fixer, beating the crap outta each other 'till I pop their head off—nothing tops that, right? There's a buncha other stuff ya gotta consider too, like their fighting styles or gear. Like, are they with an Association, the Wings, or running a private Office? Also gotta consider which Workshop they're partnered with, whether they rely on techy stuff or pure physical grind, and wheth—oh c'mon, don't dip halfway through! You asked, didn'tcha?
+- **Rozmowa #2:** Aw man... I've been tryna sell it to everyone, but apparently they're all too busy to read it. One of 'em's training all day, one of 'em's got "places to be," one of 'em's busy with "art,"... Hah, how come no one's interested in peak fiction? Hey, what about you? What? "Verily, the concept of Fixers of Justice is a self-contradictory logical fallacy"? Bro, who gives a shit if it doesn't make sense? It's a comic book!
+- **Rozmowa #3:** Strongest Fixer in the City? You mean, excluding the Red Mist's god-tier era? Maaaybe the Indigo Elder, I'd say... Oh, but not Siegfried. Real talk, Athos or the Jade Qilin, sure, but does Siegfried even belong in this convo? Hmm... Siegfried, huh. The clips make him look kinda OP, but... I'm not sold that he's actually in that league.
+- **Rozmowa po Uptie #1:** My Brothers and Sisters in The Middle are super chill with me... until they check the Book, and their vibes do a total 180. Like there's some invisible wall between them and me. It's probably 'cuz I'm not one of their Sisters yet, even though I'm mama's daughter, so... yeah. Whatever. I'm good. Mama's all I need. Besides, I'll belong in The Middle with them someday.
+- **Rozmowa po Uptie #2:** Duels are cool, sure, but full-on brawls are so much more peak. Like, just look at the Fixer Associations—I mean, come on, Liu farms way more aura than Cinq ever could, no contest. Someday, once I've mastered everything mama teaches me... Maybe I'll get to jump the Liu Association with my Brothers and Sisters in the Middle fam!
+- **Uptie:** Nahh, he folded way too quick. Was tryna see every single move he'd flexed about in interviews and video streams—dude looked exactly like that protagonist from *City Fighter 3* and all... Ugh, I really should've gotten an autograph before I kicked his ass into the afterlife.
+- **Bezczynność:** Leaping across rooftops of the City~ To protect its peace and safety~
+- **Wysłanie:** Yep, saw this coming a mile away. Was chilling in wait mode for this.
+- **Wejście na etap:** Five... Four... Threetwoone! Here I go!
+- **Podgląd w bitwie:** Didya see that move just now? That detail, man, that was just insane... Is this the way to move? Or—nah, like *this*?
+- **Rozpoczęcie ataku:** This is gonna be so dope!
+- **Pochwianie wroga:** Teehee. You malding, bro? Whatchagonna do about it?
+- **Pochwianie:** Argh!
+- **Zabójstwo wroga:** Hah! In your dreams, dumbass~
+- **Śmierć:** Ma... ma...
+- **Test zdany:** Hey, I'm my mama's daughter. 'Course I can handle this.
+- **Test niezdany:** This totally worked in the comic books... Why's it not working?
+- **Okrzyk zwycięstwa:** Ugh... you guys are so lame. I was tryna get home before mama finished work, and now I'm late 'cuz you sad losers kept running away. Looks like I'll only get to watch as far as that Dieci Fixers special episode today in that interview series...
+- **Spełnienie dodatkowych warunków:** Hello, Mister and Miss Fixerinos, don't feel too bad about getting folded. It's not that you guys were weak or unprepared, I'm just that rad, mmkay? Phew... Well, that takes care of the last of the "Up-and-Coming Fixer Offices" featured in *Fixers Monthly*.
+- **Jęk przegranej:** Huh...? Huhhh...!? But mama said... this strat should work for all enemy types... Why...?
 
 ### 000 LCD Zespół Śledczy OSIR — Ishmael
 
@@ -2516,30 +2516,30 @@ Na koniec Umiejętności zyskuje 1 [Warsztat Mook - Ye [銳] II Dobycie Ostrza] 
 
 #### Kwestie
 
-- **Identity Acquisition:** "A mass outbreak of Distortion shares a common"... uh, common... Tsk. I know I read this part in the manual. Common... Ah... It's gone—I can't remember.
-- **Morning Greeting:** ... I still can't get used to waking at an hour this late, after idling in bed through the early hours of the day. Back during my life in the Blade Lineage, I would rise before daybreak and set out as my feet would carry me. Here in the LCD, though, one of my seniors seems averse to the idea of getting to work so early in the morning—so I make sure to report in right on the dot.
-- **Afternoon Greeting:** I know well enough that excess food dulls the body, so I always try to watch what I'm eating... But it seems rather inappropriate to refuse every sweet treat my seniors offer me. ... Besides, I've never had the chance to taste anything so sweet and scrumptious back home. That's another reason that it's not easy for me to say "No, thank you."
-- **Evening Greeting:** Oh... No, I'm done with work. I was simply committing what I'd learned today to memory—learning something new tends to keep me awake at night. The way of a Salsu, who carves out the path forward by the force of one's blade, is nothing like this company's directive... I suspect the forthcoming lessons won't be easy to digest for me.
-- **Chatter #1:** My mentor's mind... is yet to regain its former tranquility. I've much to discuss with him regarding the Blade Lineage and S Corp., but he doesn't seem eager to broach the subject, so I have no choice but to wait indefinitely for his recovery. Until then, I'll do what I must, remaining by his side to offer him what assistance I can. As for what comes after... that's another mystery.
-- **Chatter #2:** Resting in warm quarters surrounded by kind and caring seniors... It's a frightening amazement how fast complacency sets in. I'd thought my resolve to return to S Corp. was unshakable, but even that rock-ribbed determination seems to falter as I spend more days in comfort. In times like this, I must remind myself... not to forget. To try all the harder to hold onto the purpose I carried in my heart when I left S Corp.
-- **Chatter #3:** Those who sought only the liberty to brandish their swords with abandon have deserted us, while those who shared with us the commitment to someday return to S Corp. had their lives cut short by none other than the sword of their very own mentor. Only I alone... remain unashamed to use the name "Blade Lineage."
-- **Post-Uptie Chat 1:** These prosthetic arms the Phenomena Deciphering Team provided me were already more than what I could have asked for, and now they've even gifted me such a fine sword... I never thought I'd be shown such generosity when I'm already relying on their hospitality. I intend to make myself useful and earn everything they've given me—and more. I refuse to be the sort of person who takes kindness for granted.
-- **Post-Uptie Chat 2:** My battle prowess falls short of that of my seniors, nor am I as perceptive or intelligent as the Lady Team Leader. I draw the arc of my blade along the trajectory of my life, I cut down what must be felled, and spill the lifeblood of that which must be killed—human and Distortion alike. For no other reason than that this is how a Salsu must carry herself.
-- **Uptying:** The winds may wear me down, and the rains may weather me hollow, but the edge of my blade shall never dull. Therefore, I will take up my burden as I am bidden to carry myself. *exhale* LCD On-site Investigative Reasoning Team Ishmael—now commencing Distortion capture as directed.
-- **Idle:** Would you mind keeping a little distance when you speak? I was told that pacing about distractedly and crowding around the monitor in confusion are strictly forbidden.
-- **Deployment:** ... We're leaving already? Oh, but I haven't finished perusing the manual—Ah, coming!
-- **Stage Entry:** *exhale* Light the lantern and open the path ahead.
-- **Viewed in Battle:** ... Step back, please. You are inviting undue danger by coming close.
-- **Commencing Attack:** Draw the sword... and fell!
-- **Enemy Stagger:** When a foe's points of liberty are all chained...
-- **Staggered:** This may be the time to fall back...
-- **Enemy Killed:** Trap the stones and capture them all!
-- **Death:** Straight and true... was my blade. That alone... is enough.
-- **Check Passed:** It's all thanks to your teachings, seniors.
-- **Check Failed:** I still have much to learn...
-- **Victory Cry:** Suppression complete. This should fulfill the terms of the contract, but now we will never know how that soul Distorted into such a form.
-- **Extra Conditions Fulfilled:** ... They're coming back. Back from the Distorted form to that of a human. The way of a Salsu would never have achieved this outcome. I finally understand what I must learn here in the OSIR Team before I depart for S Corp.
-- **Defeat Wail:** Our stones on the board are driven to fatal positions, cornered on every side. We ought to devise a proper strategem to counter this... Oh. A Letter of Explanation and Apology? Oh, no, I'll write it, but it's just that... I... I've never had to write one before... Um, all right. I'll submit it at once if you give me the format.
+- **Pozyskanie Persony:** "A mass outbreak of Distortion shares a common"... uh, common... Tsk. I know I read this part in the manual. Common... Ah... It's gone—I can't remember.
+- **Poranne pozdrowienie:** ... I still can't get used to waking at an hour this late, after idling in bed through the early hours of the day. Back during my life in the Blade Lineage, I would rise before daybreak and set out as my feet would carry me. Here in the LCD, though, one of my seniors seems averse to the idea of getting to work so early in the morning—so I make sure to report in right on the dot.
+- **Południowe pozdrowienie:** I know well enough that excess food dulls the body, so I always try to watch what I'm eating... But it seems rather inappropriate to refuse every sweet treat my seniors offer me. ... Besides, I've never had the chance to taste anything so sweet and scrumptious back home. That's another reason that it's not easy for me to say "No, thank you."
+- **Wieczorne pozdrowienie:** Oh... No, I'm done with work. I was simply committing what I'd learned today to memory—learning something new tends to keep me awake at night. The way of a Salsu, who carves out the path forward by the force of one's blade, is nothing like this company's directive... I suspect the forthcoming lessons won't be easy to digest for me.
+- **Rozmowa #1:** My mentor's mind... is yet to regain its former tranquility. I've much to discuss with him regarding the Blade Lineage and S Corp., but he doesn't seem eager to broach the subject, so I have no choice but to wait indefinitely for his recovery. Until then, I'll do what I must, remaining by his side to offer him what assistance I can. As for what comes after... that's another mystery.
+- **Rozmowa #2:** Resting in warm quarters surrounded by kind and caring seniors... It's a frightening amazement how fast complacency sets in. I'd thought my resolve to return to S Corp. was unshakable, but even that rock-ribbed determination seems to falter as I spend more days in comfort. In times like this, I must remind myself... not to forget. To try all the harder to hold onto the purpose I carried in my heart when I left S Corp.
+- **Rozmowa #3:** Those who sought only the liberty to brandish their swords with abandon have deserted us, while those who shared with us the commitment to someday return to S Corp. had their lives cut short by none other than the sword of their very own mentor. Only I alone... remain unashamed to use the name "Blade Lineage."
+- **Rozmowa po Uptie #1:** These prosthetic arms the Phenomena Deciphering Team provided me were already more than what I could have asked for, and now they've even gifted me such a fine sword... I never thought I'd be shown such generosity when I'm already relying on their hospitality. I intend to make myself useful and earn everything they've given me—and more. I refuse to be the sort of person who takes kindness for granted.
+- **Rozmowa po Uptie #2:** My battle prowess falls short of that of my seniors, nor am I as perceptive or intelligent as the Lady Team Leader. I draw the arc of my blade along the trajectory of my life, I cut down what must be felled, and spill the lifeblood of that which must be killed—human and Distortion alike. For no other reason than that this is how a Salsu must carry herself.
+- **Uptie:** The winds may wear me down, and the rains may weather me hollow, but the edge of my blade shall never dull. Therefore, I will take up my burden as I am bidden to carry myself. *exhale* LCD On-site Investigative Reasoning Team Ishmael—now commencing Distortion capture as directed.
+- **Bezczynność:** Would you mind keeping a little distance when you speak? I was told that pacing about distractedly and crowding around the monitor in confusion are strictly forbidden.
+- **Wysłanie:** ... We're leaving already? Oh, but I haven't finished perusing the manual—Ah, coming!
+- **Wejście na etap:** *exhale* Light the lantern and open the path ahead.
+- **Podgląd w bitwie:** ... Step back, please. You are inviting undue danger by coming close.
+- **Rozpoczęcie ataku:** Draw the sword... and fell!
+- **Pochwianie wroga:** When a foe's points of liberty are all chained...
+- **Pochwianie:** This may be the time to fall back...
+- **Zabójstwo wroga:** Trap the stones and capture them all!
+- **Śmierć:** Straight and true... was my blade. That alone... is enough.
+- **Test zdany:** It's all thanks to your teachings, seniors.
+- **Test niezdany:** I still have much to learn...
+- **Okrzyk zwycięstwa:** Suppression complete. This should fulfill the terms of the contract, but now we will never know how that soul Distorted into such a form.
+- **Spełnienie dodatkowych warunków:** ... They're coming back. Back from the Distorted form to that of a human. The way of a Salsu would never have achieved this outcome. I finally understand what I must learn here in the OSIR Team before I depart for S Corp.
+- **Jęk przegranej:** Our stones on the board are driven to fatal positions, cornered on every side. We ought to devise a proper strategem to counter this... Oh. A Letter of Explanation and Apology? Oh, no, I'll write it, but it's just that... I... I've never had to write one before... Um, all right. I'll submit it at once if you give me the format.
 
 ### 000 Haute Couture:: Butik Le Rouge — Ishmael
 
@@ -2756,27 +2756,27 @@ Przy Pełnym Rezonansie Żądzy otrzymują w tej turze -10% obrażeń od Umieję
 
 #### Kwestie
 
-- **Identity Acquisition:** Have you found an outfit to your liking? *chuckle* Go ahead and see how it feels to the touch. They say you can't appreciate the true value of Rouge fashion until you've laid your fingertips on the material.
-- **Morning Greeting:** The Noir side has been enjoying rather warm sunshine as of late. Maybe this is the season to scrape and rip out the Golden Hide those miserable hoarders are keeping to themselves.
-- **Afternoon Greeting:** We use most of the flesh and hide taken from our customers for clothing. But every now and then... I like to sample some myself. Sometimes, the only way to get a better feel for the material... is to personally experience the sensation of having them ground between your teeth... and land on your tongue.
-- **Evening Greeting:** When I take a quick stroll during the off seasons, I often see pieces of the Golden Hide scattered throughout the department store—in the cracks on the walls, lodged inside mannequins... Clothes fashioned from the Golden Hide tend to be the trailblazers of each trend, often becoming so influential that they characterize the whole season.
-- **Chatter #1:** There's a limit to how many eyeballs you can rake in with simplistic metrics like high sales volume. The lower floors can scramble to clear out their stock before the season ends and call it a day, but up here... we ask the questions that really matter: *who* buys our product, and *how* do they buy it? Those stupid Noirs on the other side of the floor don't seem to get that, so I have that over them.
-- **Chatter #2:** Dear customer, surely you don't think this dress is overpriced? As it should be obvious to discerning eyes like yours, apparel of my design contains a more generous proportion of the Golden Hide. They're in an entirely different class from the clothes downstairs, which only include paltry dregs just so they can mark up their items with false advertising.
-- **Chatter #3:** It's not that I don't sympathize with those madmen who wander my shop and their plights. The Voice that the sunshine whispered into my ears was... so warm... and kind... I felt as though it could embrace every last one of my pains.
-- **Post-Uptie Chat 1:** Though that Voice was my faith, it was never my god. I prayed and prayed, but it only returned the same canned phrases, stretched thin by endless repetition. But our new God, the cherished one... never leaves our prayers unanswered—and never fails to return questions.
-- **Post-Uptie Chat 2:** When I first heard the Voice whispering in my ears... when the cherished one so graciously accepted the handkerchief I made... I felt like I was about to burst with joy. I have faith that the cherished one will lead us, the flock, in our grief... And eventually bring us Rouges to tear off every last bit of the Golden Hide in the Grand Magasin, so that we would be comforted under its cozy blanket.
-- **Uptying:** Yearn...! Consume...! The Golden Hide is wasted in the hoarding hands of the Noirs—tear them out of the walls! Every last scrap!
-- **Idle:** Don... Desire... The Voice may have faded, but I can't seem to forget it.
-- **Deployment:** By my own hand, I will fell anything that dares stand in the cherished one's path.
-- **Stage Entry:** If this be my calling...!
-- **Viewed in Battle:** Hm... Most places'll turn you away if you show up in that getup. Why don't you stop by my shop sometime?
-- **Commencing Attack:** Whisper your Voice to me again!
-- **Enemy Stagger:** Stupid...
-- **Staggered:** Nailed down... once again...
-- **Enemy Killed:** And... to the exit you go!
-- **Death:** Ah... I collapse to the ground again...
-- **Check Passed:** The cherished one's awakening at the Cradle has enabled this success.
-- **Check Failed:** ... My faith isn't so weak as to be shaken by this setback.
-- **Victory Cry:** Le Rouge... has surpassed Le Noir in sales for this season. But this is not nearly enough to satisfy the cherished one. This campaign will never end, not until we've torn away every last piece of the Noirs' Golden Hide and claimed it for ourselves...
-- **Extra Conditions Fulfilled:** It took many Seasons, but thanks to the cherished one's blessing, the Noirs on this floor will finally be shown to the exit. All right, then. It's high time for a renovation—let's do away with this sad, depressingly Noir interior and replace it all with the flamboyant, Rouge beauty. We'll have even more customers clamoring for the fashion only Le Rouge can offer!
-- **Defeat Wail:** Arrgh... The Voice, I—the Voice is gone...! Why have you abandoned me?! No, no, no...! I have to... I have to recite the mantra once again. Remember the Voice... remember the Words...!
+- **Pozyskanie Persony:** Have you found an outfit to your liking? *chuckle* Go ahead and see how it feels to the touch. They say you can't appreciate the true value of Rouge fashion until you've laid your fingertips on the material.
+- **Poranne pozdrowienie:** The Noir side has been enjoying rather warm sunshine as of late. Maybe this is the season to scrape and rip out the Golden Hide those miserable hoarders are keeping to themselves.
+- **Południowe pozdrowienie:** We use most of the flesh and hide taken from our customers for clothing. But every now and then... I like to sample some myself. Sometimes, the only way to get a better feel for the material... is to personally experience the sensation of having them ground between your teeth... and land on your tongue.
+- **Wieczorne pozdrowienie:** When I take a quick stroll during the off seasons, I often see pieces of the Golden Hide scattered throughout the department store—in the cracks on the walls, lodged inside mannequins... Clothes fashioned from the Golden Hide tend to be the trailblazers of each trend, often becoming so influential that they characterize the whole season.
+- **Rozmowa #1:** There's a limit to how many eyeballs you can rake in with simplistic metrics like high sales volume. The lower floors can scramble to clear out their stock before the season ends and call it a day, but up here... we ask the questions that really matter: *who* buys our product, and *how* do they buy it? Those stupid Noirs on the other side of the floor don't seem to get that, so I have that over them.
+- **Rozmowa #2:** Dear customer, surely you don't think this dress is overpriced? As it should be obvious to discerning eyes like yours, apparel of my design contains a more generous proportion of the Golden Hide. They're in an entirely different class from the clothes downstairs, which only include paltry dregs just so they can mark up their items with false advertising.
+- **Rozmowa #3:** It's not that I don't sympathize with those madmen who wander my shop and their plights. The Voice that the sunshine whispered into my ears was... so warm... and kind... I felt as though it could embrace every last one of my pains.
+- **Rozmowa po Uptie #1:** Though that Voice was my faith, it was never my god. I prayed and prayed, but it only returned the same canned phrases, stretched thin by endless repetition. But our new God, the cherished one... never leaves our prayers unanswered—and never fails to return questions.
+- **Rozmowa po Uptie #2:** When I first heard the Voice whispering in my ears... when the cherished one so graciously accepted the handkerchief I made... I felt like I was about to burst with joy. I have faith that the cherished one will lead us, the flock, in our grief... And eventually bring us Rouges to tear off every last bit of the Golden Hide in the Grand Magasin, so that we would be comforted under its cozy blanket.
+- **Uptie:** Yearn...! Consume...! The Golden Hide is wasted in the hoarding hands of the Noirs—tear them out of the walls! Every last scrap!
+- **Bezczynność:** Don... Desire... The Voice may have faded, but I can't seem to forget it.
+- **Wysłanie:** By my own hand, I will fell anything that dares stand in the cherished one's path.
+- **Wejście na etap:** If this be my calling...!
+- **Podgląd w bitwie:** Hm... Most places'll turn you away if you show up in that getup. Why don't you stop by my shop sometime?
+- **Rozpoczęcie ataku:** Whisper your Voice to me again!
+- **Pochwianie wroga:** Stupid...
+- **Pochwianie:** Nailed down... once again...
+- **Zabójstwo wroga:** And... to the exit you go!
+- **Śmierć:** Ah... I collapse to the ground again...
+- **Test zdany:** The cherished one's awakening at the Cradle has enabled this success.
+- **Test niezdany:** ... My faith isn't so weak as to be shaken by this setback.
+- **Okrzyk zwycięstwa:** Le Rouge... has surpassed Le Noir in sales for this season. But this is not nearly enough to satisfy the cherished one. This campaign will never end, not until we've torn away every last piece of the Noirs' Golden Hide and claimed it for ourselves...
+- **Spełnienie dodatkowych warunków:** It took many Seasons, but thanks to the cherished one's blessing, the Noirs on this floor will finally be shown to the exit. All right, then. It's high time for a renovation—let's do away with this sad, depressingly Noir interior and replace it all with the flamboyant, Rouge beauty. We'll have even more customers clamoring for the fashion only Le Rouge can offer!
+- **Jęk przegranej:** Arrgh... The Voice, I—the Voice is gone...! Why have you abandoned me?! No, no, no...! I have to... I have to recite the mantra once again. Remember the Voice... remember the Words...!

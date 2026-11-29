@@ -122,27 +122,27 @@ Po wygranym Starciu zadaje +10% obrażeń tą Umiejętnością
 
 #### Kwestie
 
-- **Identity Acquisition:** Hath my time come? I am Don Quixote!
-- **Morning Greeting:** Yaaawn… You must be one diligent laborer, Manager Esquire. How on earth do you manage to rouse yourself at this hour…?
-- **Afternoon Greeting:** What plans doth you have for a luncheon today? I, for one, eagerly anticipate Señorita Rodya’s choice of “fancy diner”.
-- **Evening Greeting:** The stars shine bright tonight. Doth you see them as well, Manager Esquire?
-- **Chatter #1:** Manager Esquire, would you lend an eye to these? ‘Tis my trove of treasures, hehe… Some are limited editions which I fought valiantly to lay claim upon!
-- **Chatter #2:** My, cast your gaze upon those Fixers, sprinting forth to bring about justice! Dazzling, are they not?
-- **Chatter #3:** Pray tell, what Fixer is your favorite, Manager Esquire? Would you fancy a pin in their celebration to decorate your attire?
-- **Idle:** Manager Esquire!!!!! To where in the world hast thou disappeared!!!!!!!!!!!
-- **Deployment:** Onward, Rocinante!
-- **Stage Entry:** ‘Tis my time to shine!
-- **Viewed in Battle:** Thine eyes were upon me!
-- **Commencing Attack:** To arms!
-- **Enemy Stagger:** Just as I foresaw!
-- **Staggered:** Ay!
-- **Enemy Killed:** A triumph!
-- **Ally Death:** Manager Esquire, I am counting on you to regain our ground!
-- **Check Passed:** I shan’t bask in glory! I know history will remember this deed, after all!
-- **Check Failed:** Prawdziwy bohater musi potrzebnie umieć pokonać trud. Wysmiemy znów przy następnej sposobności!
-- **Victory Cry:** Insooth! Justice always prevails!
-- **Extra Conditions Fulfilled:** I knew a great Fixer slumbered within me!!!! Mwahahahaha!!!!
-- **Defeat Wail:** Keugh… They shall… pay… for this…
+- **Pozyskanie Persony:** Czyż nastała moja godzina? Jestem Don Quixote!
+- **Poranne pozdrowienie:** Haaam… Wygląda na to, Dostojny Zarządco, że jesteś pilnym pracownikiem. Jakżeż tobie w ogóle udaje się wstawać o tej porze…?
+- **Południowe pozdrowienie:** Co tobie wypada na lunche, Dostojny Zarządco? Ja zaś z zapartym tchem wypatruję wyboru Señority Rodyi — rzekomo wytwornej jadłodajni.
+- **Wieczorne pozdrowienie:** Gwiazdy dziś lśnią jasno. Widzisz je także ty, Dostojny Zarządco?
+- **Rozmowa #1:** Dostojny Zarządco, czy zechciałbyś rzucić na to okiem? To mój skarbiec skarbów, hehe… Niektóre to edycje limitowane, o które walczyłem dzielnie, by je zdobyć!
+- **Rozmowa #2:** O, spójrzcież na owych Fixerów, pędzących, by nieść sprawiedliwość! Czyż nie olśniewają?
+- **Rozmowa #3:** Powiedz mi, który Fixer jest twoim ulubieńcem, Dostojny Zarządco? Daruję ci odznakę z jego uczty — przydaniem by ją nosić przy szacie, prawda?
+- **Bezczynność:** Dostojny Zarządco!!!!! Dokądżeś to zniknął!!!!!!!!!!!
+- **Wysłanie:** Naprzód, Rocinante!
+- **Wejście na etap:** Nadeszła moja chwila chwały!
+- **Podgląd w bitwie:** Twoje oczy na mnie spoczywały!
+- **Rozpoczęcie ataku:** Do broni!
+- **Pochwianie wroga:** Tak właśnie przewidziałem!
+- **Pochwianie:** Ai!
+- **Zabójstwo wroga:** Tryumf!
+- **Śmierć sojusznika:** Dostojny Zarządco, liczę na ciebie, by odbić stracony grunt!
+- **Test zdany:** Nie będę się kąpać w chwale! Historia i tak zapisze ten czyn!
+- **Test niezdany:** Prawdziwy bohater musi potrzebnie umieć pokonać trud. Wysmiemy znów przy następnej sposobności!
+- **Okrzyk zwycięstwa:** Zaiste! Sprawiedliwość zawsze zwycięża!
+- **Spełnienie dodatkowych warunków:** Wiedziałem, że drzemie we mnie wielki Fixer!!!! Mwahahahaha!!!!
+- **Jęk przegranej:** Kgh… Oni… za to… zapłacą…
 
 ### 000 W Corp. L3 Agentka Oczyszczania — Don Quixote
 
@@ -227,30 +227,30 @@ Na początku walki zwiększa w tej turze Licznik Ładowania o (Rezonans Posępno
 
 #### Kwestie
 
-- **Identity Acquisition:** Welcome aboard, dearest passengers!!! I. Have. Arrived!!!
-- **Morning Greeting:** Like the first train breaking the dawn, I shall rush forth with ever-constant vigor!
-- **Afternoon Greeting:** To think that the company provideth midday meals…! I am infatuated! I would remain employed here for eons if I could!
-- **Evening Greeting:** I have done mine utmost to take notes during today’s meeting! Behold, I have utilized a great variety of colors to illuminate the writing! With stars and flowers and…
-- **Chatter #1:** Have you ridden one of W Corp’s trains, Manager Esquire? Not once?! Hold it, I… Give me a moment.
-- **Chatter #2:** What do you think of going on a train trip together, Manager Esquire? I’ll pack our lunch!
-- **Chatter #3:** Have you seen Mistress Rodya anywhere? I promised her earlier that I would give her an extensive lecture on the history of W Corp, yet she’s nowhere to be found!
-- **Post-Uptie Chat 1:** Manager Esquire, is it just me, or is this metallic odor tingling my nose prevalent in the air?
-- **Post-Uptie Chat 2:** Did you know that human life is more resilient than it seems? One may still be breathing even after suffering profuse bleeding and breaking most of one’s bones.
-- **Idle:** …and that is how the achievements of W Corp. came to be widely kno— Hm? Manager Esquire?
-- **Uptying:** Will I finally be given an important task?!
-- **Deployment:** Here we go!
-- **Stage Entry:** I shall rush ahead as would a train!
-- **Viewed in Battle:** I’m always ready to speed forward!
-- **Commencing Attack:** None shall stop me!
-- **Enemy Stagger:** Now seems to be our chance!
-- **Staggered:** Urk!
-- **Enemy Killed:** Where to next?!
-- **Ally Death:** Manager Esquire! I’ll count on you once this is over!
-- **Check Passed:** Manager Esquire! I did a rather impressive job, did I not?
-- **Check Failed:** I am terribly sorry, it was vital that I succeed…
-- **Victory Cry:** Now THERE is a valuable asset to the company!
-- **Extra Conditions Fulfilled:** Have I become a so-called elite?! Promote me, Manager Esquire!
-- **Defeat Wail:** I… shan’t ever give up…
+- **Pozyskanie Persony:** Witajcie na pokładzie, drodzy pasażerowie!!! Ja. Właśnie. Przybyłam!!!
+- **Poranne pozdrowienie:** Niczym pierwszy pociąg przebijający świt, ruszę przed siebie z niegasnącym zapałem!
+- **Południowe pozdrowienie:** Aż trudno uwierzyć, że spółka usługuje posiłki w południe…! Jestem zachwycona! Zostałabym tu w służbie przez eony, gdyby się dało!
+- **Wieczorne pozdrowienie:** Działałam dziś na spotkaniu ze wszech miar pilnie, robiąc notatki! Popatrzcie, użyłam wielkiej rozmaitości barw, by ożywić pismo! Z gwiazdami i kwiatami i…
+- **Rozmowa #1:** Jechał już Dostojny Zarządco którymś z pociągów W Corp.? Ani razu?! Zaczekaj, ja… Daj mi chwilkę.
+- **Rozmowa #2:** Co powiesz na wspólną podróż pociągiem, Dostojny Zarządco? Zbiorę nam prowiant!
+- **Rozmowa #3:** Widział gdziekolwiek Panią Rodyę? Obiecałam jej wcześniej, że wyłożę jej rozległy wykład o historii W Corp., a jej ani śladu!
+- **Rozmowa po Uptie #1:** Dostojny Zarządco, czy to tylko moje wrażenie, czy ten metaliczny odór, który mrowi mój nos, wznosi się w powietrzu?
+- **Rozmowa po Uptie #2:** Czy wiesz, że życie ludzkie jest bardziej wytrzymałe, niż się zdaje? Człowiek może wciąż oddychać nawet po obfitym krwotoku i połamaniu większości kości.
+- **Bezczynność:** …i tak to osiągnięcia W Corp. zyskały powszechną zna— Hm? Dostojny Zarządco?
+- **Uptie:** Czyż w końcu dostanę ważne zadanie?!
+- **Wysłanie:** No to ruszamy!
+- **Wejście na etap:** Popędzę naprzód niczym pociąg!
+- **Podgląd w bitwie:** Zawsze jestem gotowa pędzić naprzód!
+- **Rozpoczęcie ataku:** Nikt nie zdoła mnie powstrzymać!
+- **Pochwianie wroga:** Teraz zdaje się być nasza sposobność!
+- **Pochwianie:** Urk!
+- **Zabójstwo wroga:** Dokąd dalej?!
+- **Śmierć sojusznika:** Dostojny Zarządco! Policzę na ciebie, gdy to się skończy!
+- **Test zdany:** Dostojny Zarządco! Wykonałam dość imponującą robotę, prawda?
+- **Test niezdany:** Strasznie mi przykro, musiałam koniecznie odnieść sukces…
+- **Okrzyk zwycięstwa:** Otóż TO jest wartościowy nabytek dla spółki!
+- **Spełnienie dodatkowych warunków:** Czyż stałam się tak zwaną elitą?! Awansuj mnie, Dostojny Zarządco!
+- **Jęk przegranej:** Ja… nie poddam się nigdy…
 
 ### 00 Południowe Stowarzyszenie Shi Dyrektorka Sekcji 5 — Don Quixote
 
@@ -334,30 +334,30 @@ Zyskuje w następnej turze [Pośpiech] w liczbie (Rezonans Gniewu / 3)
 
 #### Kwestie
 
-- **Identity Acquisition:** Hurrah, justice hath arrived! I shall drive all villains into equal demise!
-- **Morning Greeting:** Shh, quiet, Manager Esquire. I was practicing mine ambush maneuvers. Could you hear my footsteps?
-- **Afternoon Greeting:** You see, Manager Esquire, I aspire to persevere through the storms cast by the world. It ought to be worth the turmoil, as there are more stars in the sky than bare eyes can see.
-- **Evening Greeting:** I feel the passion from mine youth rekindle when I gaze upon the bright moon.
-- **Chatter #1:** Perhaps villains are closer to us than one might have thought. Ah, ‘tis but meaningless rambles. Forget that I spoke.
-- **Chatter #2:** It did take me tremendous pains to learn to strike one’s foe with nary a sound.
-- **Chatter #3:** Hm? I appear fraught with gloom to the eyes? Surely, you are mistaken. I was merely lost in contemplation.
-- **Post-Uptie Chat 1:** Manager Esquire, I thought that all men fought righteous battles in the name of justice as I do. All this complication of political intricacies and derived factions… They’re beyond my grasp…
-- **Post-Uptie Chat 2:** The task of middle management… is truly an arduous one, especially for the mind… Have you endured this struggle as well, Manager Esquire?
-- **Idle:** Have you hidden yourself among the shadows?
-- **Uptying:** I… shall exert greater efforts! Watch me, Manager Esquire!
-- **Deployment:** I shall pursue yon evildoers!
-- **Stage Entry:** What vile deeds have those villains done?
-- **Viewed in Battle:** I was preparing a surprise attack—you were able to detect me?
-- **Commencing Attack:** Let us vanquish these evildoers!
-- **Enemy Stagger:** You shan’t be let a moment of clarity!
-- **Staggered:** Ack…
-- **Enemy Killed:** I slew them!
-- **Ally Death:** I shall avenge thee and vanquish that villain!
-- **Check Passed:** My justice bore fruit!
-- **Check Failed:** Nay, I shan’t submit!
-- **Victory Cry:** Justice shall flourish under the moonlight!
-- **Extra Conditions Fulfilled:** On the darkest night, the brightest star is born! Now is one such moment!
-- **Defeat Wail:** I am certain no longer. The moon wanes. Is there hope of justice’s fulfillment?
+- **Pozyskanie Persony:** Hurra, sprawiedliwość nadeszła! Wpędzę wszystkich łotrów w równą zagładę!
+- **Poranne pozdrowienie:** Cii, cicho, Dostojny Zarządco. Ćwiczyłam moje zasadzkowe manewry. Czy słyszałeś moje kroki?
+- **Południowe pozdrowienie:** Wiesz, Dostojny Zarządco, dążę do tego, by wytrwać przez burze rzucane przez świat. Warto znosić ten zgiełk, bo gwiazd na niebie jest więcej, niż zgołe oko dostrzeże.
+- **Wieczorne pozdrowienie:** Czuję, jak namiętność mej młodości odradza się, kiedy wpatruję się w jasny księżyc.
+- **Rozmowa #1:** Może łotrzy są bliżej nas, niż ktokolwiek przypuszczał. Ach, 'to jedynie bezsensowne dywagacje. Zapomnij, że mówiłam.
+- **Rozmowa #2:** Ogromnych trudu kosztowało mnie nauczenie się, by bić wroga nie wydawszy ani dźwięku.
+- **Rozmowa #3:** Hm? Wydaję się ocierająca mrok? Pewnie ci się wydaje. Zatopiona byłam jedynie w kontemplacji.
+- **Rozmowa po Uptie #1:** Dostojny Zarządco, myślałam, że wszyscy ludzie staczają sprawiedliwe bitwy w imię sprawiedliwości, jak ja. Cały ten spętany zawiłościami politycznymi i wywodzonymi frakcjami układ… Przerasta moje pojęcie…
+- **Rozmowa po Uptie #2:** Zadanie średniego zarządzania… jest prawdziwie mozolne, zwłaszcza dla umysłu… Czy ty także znosisz taką zmagę, Dostojny Zarządco?
+- **Bezczynność:** Czy ukryłeś się między cieniami?
+- **Uptie:** Ja… włożę jeszcze większe starania! Popatrz, Dostojny Zarządco!
+- **Wysłanie:** Będę ścigać owych złoczyńców!
+- **Wejście na etap:** Jakie nikczemne czyny popełnili tamci łotrzy?
+- **Podgląd w bitwie:** Przygotowywałam atak z zaskoczenia — zdołałeś mnie wykryć?
+- **Rozpoczęcie ataku:** Zgładźmy owych złoczyńców!
+- **Pochwianie wroga:** Nie pozwolę ci ani chwili jasnomyślności!
+- **Pochwianie:** Ack…
+- **Zabójstwo wroga:** Zgładziłam ich!
+- **Śmierć sojusznika:** Pomszczę cię i zgładzę owego łotra!
+- **Test zdany:** Moja sprawiedliwość wydała owoc!
+- **Test niezdany:** Nie, nie poddam się!
+- **Okrzyk zwycięstwa:** Sprawiedliwość rozkwitnie w blasku księżyca!
+- **Spełnienie dodatkowych warunków:** W najciemniejszą noc rodzi się najjaśniejsza gwiazda! Takim momentem jest właśnie ten!
+- **Jęk przegranej:** Nie mam już pewności. Księżyc ubywa. Czy jest nadzieja na spełnienie sprawiedliwości?
 
 ### 00 Korporacja N Mittelhammer — Don Quixote
 
@@ -454,30 +454,30 @@ Sojusznik z najniższą Poczytalnością wśród posiadających Fanatyzm zadaje 
 
 #### Kwestie
 
-- **Identity Acquisition:** The hammer of justice purgeth evil. Dost thou require mine aid? Fuhuhu…
-- **Morning Greeting:** …Ah, mine apologies. I give little heed to other sounds whilst I am focused on the doctrine. Hath the time for breakfast come?
-- **Afternoon Greeting:** When the night falleth, I shall be occupied with delivering justice… I must use this time to read the remaining passages…
-- **Evening Greeting:** …Heeheek?! Ah, hah… The masque… Will you please unmasque yourself at ordinary times? The dark made me mistake you for a heretic to purge…
-- **Chatter #1:** In 6:18… “Yet I shall forge a vow with thee…” Heehee! A vow decreed by the One Who Grips… Heeheeheek!
-- **Chatter #2:** An overabundance of evil prevaileth in the world… As the One Who Grips beeth simply too busy to purge them all alone, I aid her.
-- **Chatter #3:** Ahh, so of this parchment you are curious. I transcribed the text myself… I cannot be in company with the passages of the One Who Grips at all times if they are confined to their tomes, can I…? Heeheeh.
-- **Post-Uptie Chat 1:** This hammer beeth like a judge’s gavel to me. With it, I aim for the heart of evil… and deliver judgement upon it.
-- **Post-Uptie Chat 2:** To hear that you aid the One Who Grips in her great task relieveth me. With you, mine own enactment of justice shall make great strides.
-- **Idle:** I cannot let precious rest go to waste.
-- **Uptying:** Keehee! Ahahahah! Upstanding…! Purging.
-- **Deployment:** …Mm, let us advance.
-- **Stage Entry:** Evil shan’t keep its proper form.
-- **Viewed in Battle:** Hahahahah! Ah, you were by the side!
-- **Commencing Attack:** I shall pierce thee!
-- **Enemy Stagger:** *Maniacal Laughter*
-- **Staggered:** *Maniacal Laughter*
-- **Enemy Killed:** Rightly executed.
-- **Death:** Krh… There are still—deeds undone…
-- **Check Passed:** ‘Twasn’t a difficult task.
-- **Check Failed:** …This puzzleth me.
-- **Victory Cry:** Hmm… Doth it be time for rest?
-- **Extra Conditions Fulfilled:** This scenery… Oh, how beautiful the lands become once trodden by the hammer of justice!
-- **Defeat Wail:** Eheeheehee… Perchance… I was powerless… to purge evil.
+- **Pozyskanie Persony:** Młot sprawiedliwości oczyszcza zło. Czy wymagasz mej pomocy? Fuhuhu…
+- **Poranne pozdrowienie:** …Ah, przepraszam. Mało baczę innych dźwięków, kiedy jestem skupiona na doktrynie. Nastała już pora śniadania?
+- **Południowe pozdrowienie:** Gdy noc upadnie, zajmę się wymierzaniem sprawiedliwości… Muszę wykorzystać ten czas, by przeczytać pozostałe fragmenty…
+- **Wieczorne pozdrowienie:** …Hihik?! Ah, hah… Maska… Czy mógłbyś zdejmować ją w zwykłych porach? Ciemność sprawiła, że wzięłam cię za heretyka do oczyszczenia…
+- **Rozmowa #1:** W wersecie 6:18… „Lecz zawieram ślub z tobą…” Hihhi! Ślub nakazany przez Tę, Którą Ściska… Hihhik!
+- **Rozmowa #2:** Nadmiar zła panuje w świecie… Ponieważ Ta, Która Ściska jest po prostu zbyt zajęta, by oczyszczać je wszystkie sama, przychodzę jej z pomocą.
+- **Rozmowa #3:** Ahh, więc to ten pergamin cię zaciekawił. Przepisałam tekst własnoręcznie… Nie mogę być w towarzystwie fragmentów Tej, Której Ściska w każdym czasie, gdy są one uwięzione w tomach, prawda…? Hihhih.
+- **Rozmowa po Uptie #1:** Ten młot jest dla mnie jak sędziowski młotek. Celuję nim w serce zła… i wymierzam mu wyrok.
+- **Rozmowa po Uptie #2:** Słyszeć, że wspierasz Tę, Którą Ściska w jej wielkim dziele, ukojenie mi przynosi. Z tobą moje własne sprawowanie sprawiedliwości poczyni wielkie kroki.
+- **Bezczynność:** Nie mogę pozwolić, by cenny odpoczynek się zmarnował.
+- **Uptie:** Kihhi! Ahahahah! Wyniośle…! Oczyszcza.
+- **Wysłanie:** …Mm, ruszajmy naprzód.
+- **Wejście na etap:** Zło nie zachowa swej właściwej postaci.
+- **Podgląd w bitwie:** Hahahahah! Ah, ty stojasz obok!
+- **Rozpoczęcie ataku:** Cię przebędę!
+- **Pochwianie wroga:** *Maniakalny śmiech*
+- **Pochwianie:** *Maniakalny śmiech*
+- **Zabójstwo wroga:** Sprawiedliwie wymierzone.
+- **Śmierć:** Krh… Jeszcze tyle—czynów niedopełnionych…
+- **Test zdany:** Nie było to trudne zadanie.
+- **Test niezdany:** …To zagadka dla mnie.
+- **Okrzyk zwycięstwa:** Hmm… Czyż nastała pora odpoczynku?
+- **Spełnienie dodatkowych warunków:** Ten krajobraz… Och, jak piękne stają się krainy, gdy raz deptane młotem sprawiedliwości!
+- **Jęk przegranej:** Ehihihihi… Może… Byłam bezsilna… by oczyszczać zło.
 
 ### 000 Południowe Stowarzyszenie Cinq Dyrektorka Sekcji 5 — Don Quixote
 
@@ -572,30 +572,30 @@ Jeżeli Szybkość wszystkich sojuszników przewyższa Szybkość wszystkich wro
 
 #### Kwestie
 
-- **Identity Acquisition:** Aha! Art thou my partner in duel?!
-- **Morning Greeting:** Good morrow! Hmhm, another bright day indeed. Let's see, mayhaps I shall go on a merry stroll?
-- **Afternoon Greeting:** Hm... Midday certainly brings out the crowd. Aha! See yonder! A brawl, perhaps?!
-- **Evening Greeting:** Hast thou supped yet? I have found thee a nice restaurant nearabouts! Their dinner menu features a rather delicious soufflé. Wilt thou accompany me?
-- **Chatter #1:** I mustn't dally! The city abounds with conflict, and many seek those that would take up arms in their place!
-- **Chatter #2:** Strolling through the streets and taking mine own mind off things is an important part of my profession!
-- **Chatter #3:** To throw down my gauntlet is a dignified and honorable declaration of mine intent to duel! 'Tis an indispensable part of a duel's etiquette.
-- **Post-Uptie Chat 1:** Prithee, I cannot help but be perplexed… Wherefore do those struck by my gauntlet turn red with fury? What causeth them to fume, I wonder…? Perhaps their hearts are simply not fit for an honorable duel.
-- **Post-Uptie Chat 2:** The station of a Director is no different from that of mine associates! In truth, I do not call them my subordinates, even. I have but a meager merit in experience, no more. Besides, perchance we may have a newcomer who surpasses my skill in combat!
-- **Idle:** (Hums)
-- **Uptying:** Aha! To be recognized is to be bestowed with honor! I thank thee!
-- **Deployment:** Aha, a dueling request!
-- **Stage Entry:** Perchance a narrow alleyway shall be to my benefit...
-- **Viewed in Battle:** 'Tis ill-advised to speak to me whilst I fight a duel.
-- **Commencing Attack:** Allez!
-- **Enemy Stagger:** Dost thou surrender?
-- **Staggered:** Tsk...
-- **Enemy Killed:** 'Twas a duel most amusing!
-- **Death:** Aah... 'Twas... a shameful display...
-- **Check Passed:** Poetry in motion!
-- **Check Failed:** Ahh, this was... I beg forgiveness.
-- **Victory Cry:** A fervorous duel! You lot were no slouches, yet... Hm, I eagerly await your next challenge.
-- **Extra Conditions Fulfilled:** Wonderful! You were surpassed by my skill, though only by a little.
-- **Defeat Wail:** Ugh... How disgraceful...!
+- **Pozyskanie Persony:** Aha! Czyż to ty jesteś moim towarzyszem pojedynku?!
+- **Poranne pozdrowienie:** Dobry ranek! Hmhm, istotnie kolejny jasny dzień. Zobaczmy, być może wybiorę się na wesoły spacer?
+- **Południowe pozdrowienie:** Hm... Południe istotnie wywabia tłumy. Aha! Spójrz tam! Zwada, być może?!
+- **Wieczorne pozdrowienie:** Czyjadłeś już kolację? Znalazłam ci miłą restaurację nieopodal! Ich kolacyjne menu szczyci się dość pysznym sufletem. Zechcesz mi towarzyszyć?
+- **Rozmowa #1:** Nie mogę gnuśnieć! Miasto obfituje w zwady, a wielu szuka tych, którzy wzięliby broń w ich miejsce!
+- **Rozmowa #2:** Przechadzanie się ulicami i oderwanie mej myśli od trosk to ważna część mojego zawodu!
+- **Rozmowa #3:** Rzucić moją rękawicę to godne i honorowe oświadczenie mej intencji pojedynku! 'To niezastąpiona część etykiety pojedynku.
+- **Rozmowa po Uptie #1:** Zaprawdę, nie mogę przestać być zakłopotana… Czemuż ci, których trafiła moja rękawica, czerwienieją z furii? Co sprawia, że dymią z gniewu, ciekawe…? Może ich serca po prostu nie są godne honorowego pojedynku.
+- **Rozmowa po Uptie #2:** Godność Dyrektorki niczym nie różni się od godności moich towarzyszy! Szczerze mówiąc, nawet nie nazywam ich moimi podwładnymi. Mam jedynie skromną zasługę doświadczenia, nic więcej. A poza tym, może mamy wśród nas nowicjusza przewyższającego mój kunszt bojowy!
+- **Bezczynność:** (Nuci)
+- **Uptie:** Aha! Być uznanym to być obdarzonym honorem! Dziękuję ci!
+- **Wysłanie:** Aha, zlecenie pojedynku!
+- **Wejście na etap:** Może wąska uliczka będzie mi na rękę...
+- **Podgląd w bitwie:** Nierozsądnie jest przemawiać do mnie, kiedy toczę pojedynek.
+- **Rozpoczęcie ataku:** Allez!
+- **Pochwianie wroga:** Czy się poddajesz?
+- **Pochwianie:** Cz...
+- **Zabójstwo wroga:** 'To był pojedynek najbardziej zabawny!
+- **Śmierć:** Aah... 'To był... hańbiący występ...
+- **Test zdany:** Poezja w ruchu!
+- **Test niezdany:** Ahh, to było... Błagam o wybaczenie.
+- **Okrzyk zwycięstwa:** Gorący pojedynek! Wy z was nie lada zaradni, a jednak... Hm, z zapałem wyczekuję waszego następnego wyzwania.
+- **Spełnienie dodatkowych warunków:** Wspaniale! Zostaliście przewyższeni moim kunsztem, choć odrobinę.
+- **Jęk przegranej:** Ugh... Jakie to hańbiące...!
 
 ### 000 Środkowego Młodsza Siostra — Don Quixote
 
@@ -737,30 +737,30 @@ Moneta 4: [Koniec Ataku] Jeżeli cel ginie, 1 Sojusznik z najniższą Poczytalno
 
 #### Kwestie
 
-- **Identity Acquisition:** Call me Don Quixote! A Little Sister of the Middle, and a trusty minion to the Big Brother! Pleased to make thine acquaintance!
-- **Morning Greeting:** 'Tis a wonderful morn! Art thou aware of the goings of the Big Brother today? Share with me such details!
-- **Afternoon Greeting:** The Big Brother invites me to dine out together this lunch! Wilt thou be joining us? Marry, he so generously offered to pay!
-- **Evening Greeting:** 'Tis only proper that a party accompanies a dinner! Our dinners are always party-like, full of busy, jovial chatters.
-- **Chatter #1:** True villainy is to bother a member, a family of the Middle! And to smite our two—no, threefold vengeance upon those curs is true justice!
-- **Chatter #2:** Our Big Brother is one who pays much care to styling his hair. It is said that he frequents a... rather boutique hair shop in one of the portships marked by affluence.
-- **Chatter #3:** Though mine strength may be incomparable to the Big Brother's... I must still muse. Is he stronger than I tenfold? A hundredfold? Hm hm!
-- **Post-Uptie Chat 1:** Ha ha! Wherefore hath thou meddled with one of our own? Now, pay thy price!
-- **Post-Uptie Chat 2:** Lo! Read it well, for this is the Book of Vengeance. Here are tasks that we must complete to achieve justice. Behold, written here is thy name. Wouldst thou like for me to erase it? ... Then thou must perish.
-- **Idle:** 'Tis important to keep the Book organized. For one day I shall rise to become a Big Sister... nay, a Great Sister!
-- **Uptying:** I have been tasked by the Big Brother himself to carry out this quest for the Book of Vengeance! Haha, heigh-ho! I must live up to his expectations!
-- **Deployment:** There be a cur who deserves our vengeance, then?!
-- **Stage Entry:** Allow me!
-- **Viewed in Battle:** Ah! Hath the Big Brother summoned me?
-- **Commencing Attack:** Ha ha! Charge!
-- **Enemy Stagger:** Steel thyself! The Book demands that thy death be carried out in clear mind.
-- **Staggered:** No...!
-- **Enemy Killed:** Vengeance hath been executed.
-- **Death:** To end here... is... No. The Middle... will remember...
-- **Check Passed:** Hah! Bring forth a real challenge!
-- **Check Failed:** Mine conviction must have fallen short...
-- **Victory Cry:** Thus this Vengeance hath been carried out to the end! There is more to boast this evening!
-- **Extra Conditions Fulfilled:** Let's see... Indeed! This entire row may be crossed out. The Big Brother must be pleased, for I have played a significant part in this quest!
-- **Defeat Wail:** Lest you forget... The Middle remembers... The Middle records... And Vengeance shall rain down upon thee tenfold.
+- **Pozyskanie Persony:** Call me Don Quixote! A Little Sister of the Middle, and a trusty minion to the Big Brother! Pleased to make thine acquaintance!
+- **Poranne pozdrowienie:** 'Tis a wonderful morn! Art thou aware of the goings of the Big Brother today? Share with me such details!
+- **Południowe pozdrowienie:** The Big Brother invites me to dine out together this lunch! Wilt thou be joining us? Marry, he so generously offered to pay!
+- **Wieczorne pozdrowienie:** 'Tis only proper that a party accompanies a dinner! Our dinners are always party-like, full of busy, jovial chatters.
+- **Rozmowa #1:** True villainy is to bother a member, a family of the Middle! And to smite our two—no, threefold vengeance upon those curs is true justice!
+- **Rozmowa #2:** Our Big Brother is one who pays much care to styling his hair. It is said that he frequents a... rather boutique hair shop in one of the portships marked by affluence.
+- **Rozmowa #3:** Though mine strength may be incomparable to the Big Brother's... I must still muse. Is he stronger than I tenfold? A hundredfold? Hm hm!
+- **Rozmowa po Uptie #1:** Ha ha! Wherefore hath thou meddled with one of our own? Now, pay thy price!
+- **Rozmowa po Uptie #2:** Lo! Read it well, for this is the Book of Vengeance. Here are tasks that we must complete to achieve justice. Behold, written here is thy name. Wouldst thou like for me to erase it? ... Then thou must perish.
+- **Bezczynność:** 'Tis important to keep the Book organized. For one day I shall rise to become a Big Sister... nay, a Great Sister!
+- **Uptie:** I have been tasked by the Big Brother himself to carry out this quest for the Book of Vengeance! Haha, heigh-ho! I must live up to his expectations!
+- **Wysłanie:** There be a cur who deserves our vengeance, then?!
+- **Wejście na etap:** Allow me!
+- **Podgląd w bitwie:** Ah! Hath the Big Brother summoned me?
+- **Rozpoczęcie ataku:** Ha ha! Charge!
+- **Pochwianie wroga:** Steel thyself! The Book demands that thy death be carried out in clear mind.
+- **Pochwianie:** No...!
+- **Zabójstwo wroga:** Vengeance hath been executed.
+- **Śmierć:** To end here... is... No. The Middle... will remember...
+- **Test zdany:** Hah! Bring forth a real challenge!
+- **Test niezdany:** Mine conviction must have fallen short...
+- **Okrzyk zwycięstwa:** Thus this Vengeance hath been carried out to the end! There is more to boast this evening!
+- **Spełnienie dodatkowych warunków:** Let's see... Indeed! This entire row may be crossed out. The Big Brother must be pleased, for I have played a significant part in this quest!
+- **Jęk przegranej:** Lest you forget... The Middle remembers... The Middle records... And Vengeance shall rain down upon thee tenfold.
 
 ### 00 Lobotomy E.G.O:: Latarnia — Don Quixote
 
@@ -879,30 +879,30 @@ Odzyskuje 6 HP za każde trafienie wroga, który w fazie rozkazów namierzył t�
 
 #### Kwestie
 
-- **Identity Acquisition:** Have thee ever beheld a Lantern so grossly incandescent? Remain at my side, and darkness shall never consume us!
-- **Morning Greeting:** Today is another day! Thus I shall toil to gather more energy. Dost thou not find thyself growing delighted at the notion of numerous happenings in this hallway today?
-- **Afternoon Greeting:** 'Tis time for a midday meal. I am far from famished... alas, these little teeth fellows are chattering expectantly. Heh heh.
-- **Evening Greeting:** Verily, is this not the time for the Lantern to shine?
-- **Chatter #1:** Come hither and behold, Manager Esquire! Is it not so fascinating to see such a beaut of a flower in the middle of a hallway? Lo! If I poke it so, it fidgets and twitches...
-- **Chatter #2:** FIE!!! Didst thou not hear the siren indicating that an Abnormality is on the loose? Make haste, make haste! Make way! 'Tis my chance to shine!
-- **Chatter #3:** Quite warm it is, this furry garb! Ah, take care not to pet it too much. It may nibble thy finger off. Or fingers...!
-- **Post-Uptie Chat 1:** Lady Outis (It's Captain Outis!) has, ahem, shared aught with me... That I may be quite adept at playing the role of a 'bait'! Quickly hide behind me at the first sign of danger, thou must!
-- **Post-Uptie Chat 2:** Behold this Lantern for a while. Dost thou not feel the warm heart and good fortune rumbling within thyself? Even at a place such as this where good fortune seems so ill-available...
-- **Idle:** To where hast thou gone, Manager Esquire?! Thou mustn't let the Lantern ambush and nibble thee!
-- **Uptying:** I cannot contain my joy Manager Esquire!!! Prithee, bring forth more villains for me to thrash!
-- **Deployment:** I! Can be quite the excellent bait, if I do say so myself!
-- **Stage Entry:** Ah, my time to flash has come once again!
-- **Viewed in Battle:** Is there aught else to suppress?!
-- **Commencing Attack:** I shall chew thee to shreds!
-- **Enemy Stagger:** Just thee wait! Thou shall be devoured whole posthaste!
-- **Staggered:** ... 'Twas but a moment of hesitation.
-- **Enemy Killed:** Om nom.
-- **Death:** So I have always... shone so brightly...
-- **Check Passed:** Ah... to follow the Lantern is to walk the path of answers!
-- **Check Failed:** The answer... yet remains out of sight.
-- **Victory Cry:** Have I not flashed so radiantly today?!
-- **Extra Conditions Fulfilled:** Thus I have gobbled them up without a trace! I hope Miss Hod finds it within herself to compliment mine achievements!
-- **Defeat Wail:** Fie, I was the one to be gobbled up by these very fangs...
+- **Pozyskanie Persony:** Have thee ever beheld a Lantern so grossly incandescent? Remain at my side, and darkness shall never consume us!
+- **Poranne pozdrowienie:** Today is another day! Thus I shall toil to gather more energy. Dost thou not find thyself growing delighted at the notion of numerous happenings in this hallway today?
+- **Południowe pozdrowienie:** 'Tis time for a midday meal. I am far from famished... alas, these little teeth fellows are chattering expectantly. Heh heh.
+- **Wieczorne pozdrowienie:** Verily, is this not the time for the Lantern to shine?
+- **Rozmowa #1:** Come hither and behold, Manager Esquire! Is it not so fascinating to see such a beaut of a flower in the middle of a hallway? Lo! If I poke it so, it fidgets and twitches...
+- **Rozmowa #2:** FIE!!! Didst thou not hear the siren indicating that an Abnormality is on the loose? Make haste, make haste! Make way! 'Tis my chance to shine!
+- **Rozmowa #3:** Quite warm it is, this furry garb! Ah, take care not to pet it too much. It may nibble thy finger off. Or fingers...!
+- **Rozmowa po Uptie #1:** Lady Outis (It's Captain Outis!) has, ahem, shared aught with me... That I may be quite adept at playing the role of a 'bait'! Quickly hide behind me at the first sign of danger, thou must!
+- **Rozmowa po Uptie #2:** Behold this Lantern for a while. Dost thou not feel the warm heart and good fortune rumbling within thyself? Even at a place such as this where good fortune seems so ill-available...
+- **Bezczynność:** To where hast thou gone, Manager Esquire?! Thou mustn't let the Lantern ambush and nibble thee!
+- **Uptie:** I cannot contain my joy Manager Esquire!!! Prithee, bring forth more villains for me to thrash!
+- **Wysłanie:** I! Can be quite the excellent bait, if I do say so myself!
+- **Wejście na etap:** Ah, my time to flash has come once again!
+- **Podgląd w bitwie:** Is there aught else to suppress?!
+- **Rozpoczęcie ataku:** I shall chew thee to shreds!
+- **Pochwianie wroga:** Just thee wait! Thou shall be devoured whole posthaste!
+- **Pochwianie:** ... 'Twas but a moment of hesitation.
+- **Zabójstwo wroga:** Om nom.
+- **Śmierć:** So I have always... shone so brightly...
+- **Test zdany:** Ah... to follow the Lantern is to walk the path of answers!
+- **Test niezdany:** The answer... yet remains out of sight.
+- **Okrzyk zwycięstwa:** Have I not flashed so radiantly today?!
+- **Spełnienie dodatkowych warunków:** Thus I have gobbled them up without a trace! I hope Miss Hod finds it within herself to compliment mine achievements!
+- **Jęk przegranej:** Fie, I was the one to be gobbled up by these very fangs...
 
 ### 00 Ród Ostrza Salsu — Don Quixote
 
@@ -1017,30 +1017,30 @@ Sojusznik z najmniejszym [Oddech] zyskuje o 1 więcej Mocy [Oddech], gdy sam zys
 
 #### Kwestie
 
-- **Identity Acquisition:** The way of... Wine? Drinking etiquette? Forsooth, I am quite unacquainted with that subject. Kaugh, 't-tis quite bitter!
-- **Morning Greeting:** Good morrow to thee! Though the weather may be quite dreary, hm~ This crisp smell of daybreak is quite pleasant, is it not? 'Tis the perfect time for a reconnaissance, indeed!
-- **Afternoon Greeting:** Ah, oft do I forgo a midday meal in favor of honing my skills with a blade. Forget that, for I must now narrate the events of my reconnaissance!
-- **Evening Greeting:** Mm... I have heard tale of a culture that oft sups alongside an alcoholic beverage, indeed. Yet it ill-fits my temperament... I merely wish to gorge myself on slabs of meaty yukjeon(meat fritter)!
-- **Chatter #1:** I wish only to twirl and let my blade sing with abandon! Seldom did I expect me to be forced to learn 'the way of wine'...  ... P-prithee, do not let Lady Outis hear of my complaints!
-- **Chatter #2:** Sip from a bottle, sip from a cup... what difference does it make? It ends up in my gullet all the same. I am befuddled at why any would focus on a subject so irrelevant from the blade. Fie, I care not for such trifles. Thou must hear of the mischief the Kurokumo Clan is up to.
-- **Chatter #3:** Tis my belief that to cut something along the arc of my blade is much more satisfying than indulging in a succulent meal! The sensation of that slight resistance as the blade cuts through the mass... 'tis quite exhilarating, wouldst thou not agree?
-- **Post-Uptie Chat 1:** I sensed that we may find ourselves a few unwelcome guests! I deduced it from the untimely stirring, indeed. 'Tis only right that no traveler graces the roads at this time. So I have righted all the wrongs.
-- **Post-Uptie Chat 2:** To slice through the air as I train myself in the way of blades, and to hew the deserving ones as I walk the path... there is very little difference. If I were to make a distinction... mm, I must say, the only difference is the weight in my hands.
-- **Idle:** 'Tis a moonlight most fair... Hath the battle left nicks in my blade...? Whew, not even a speck of dust remains on its edge.
-- **Uptying:** Ah, 'twas naught but the noise outside. Wouldst thou mind if I should go on a little stroll to investigate?
-- **Deployment:** Hm? Ah, give me but a moment—I must first swallow this...
-- **Stage Entry:** I shall scurry there posthaste!
-- **Viewed in Battle:** I am quite busy at the moment!
-- **Commencing Attack:** How thrilling!
-- **Enemy Stagger:** Hm? Aha, I must not have struck true...
-- **Staggered:** Uagh!
-- **Enemy Killed:** Ah, truly! 'Twas a flesh-splitting sensation!
-- **Death:** Aah, haah... Forsooth, well did I expect to be... hewn... myself.
-- **Check Passed:** Heigh-ho! I have done it~!
-- **Check Failed:** Uh-ahm~ I-I suppose I have made a mistake...
-- **Victory Cry:** 'Twas naught but a quick jaunt indeed. Now I return with a lighter heart to... where Lady Outis awaits. Drat...
-- **Extra Conditions Fulfilled:** I have swung my blade with abandon! Ah, how refreshing, how exhilarating! Now, I may have enough patience to sit through such interminable lectures!
-- **Defeat Wail:** A flaw in my techniques... I must have grown complacent. I shall persevere...
+- **Pozyskanie Persony:** The way of... Wine? Drinking etiquette? Forsooth, I am quite unacquainted with that subject. Kaugh, 't-tis quite bitter!
+- **Poranne pozdrowienie:** Good morrow to thee! Though the weather may be quite dreary, hm~ This crisp smell of daybreak is quite pleasant, is it not? 'Tis the perfect time for a reconnaissance, indeed!
+- **Południowe pozdrowienie:** Ah, oft do I forgo a midday meal in favor of honing my skills with a blade. Forget that, for I must now narrate the events of my reconnaissance!
+- **Wieczorne pozdrowienie:** Mm... I have heard tale of a culture that oft sups alongside an alcoholic beverage, indeed. Yet it ill-fits my temperament... I merely wish to gorge myself on slabs of meaty yukjeon(meat fritter)!
+- **Rozmowa #1:** I wish only to twirl and let my blade sing with abandon! Seldom did I expect me to be forced to learn 'the way of wine'...  ... P-prithee, do not let Lady Outis hear of my complaints!
+- **Rozmowa #2:** Sip from a bottle, sip from a cup... what difference does it make? It ends up in my gullet all the same. I am befuddled at why any would focus on a subject so irrelevant from the blade. Fie, I care not for such trifles. Thou must hear of the mischief the Kurokumo Clan is up to.
+- **Rozmowa #3:** Tis my belief that to cut something along the arc of my blade is much more satisfying than indulging in a succulent meal! The sensation of that slight resistance as the blade cuts through the mass... 'tis quite exhilarating, wouldst thou not agree?
+- **Rozmowa po Uptie #1:** I sensed that we may find ourselves a few unwelcome guests! I deduced it from the untimely stirring, indeed. 'Tis only right that no traveler graces the roads at this time. So I have righted all the wrongs.
+- **Rozmowa po Uptie #2:** To slice through the air as I train myself in the way of blades, and to hew the deserving ones as I walk the path... there is very little difference. If I were to make a distinction... mm, I must say, the only difference is the weight in my hands.
+- **Bezczynność:** 'Tis a moonlight most fair... Hath the battle left nicks in my blade...? Whew, not even a speck of dust remains on its edge.
+- **Uptie:** Ah, 'twas naught but the noise outside. Wouldst thou mind if I should go on a little stroll to investigate?
+- **Wysłanie:** Hm? Ah, give me but a moment—I must first swallow this...
+- **Wejście na etap:** I shall scurry there posthaste!
+- **Podgląd w bitwie:** I am quite busy at the moment!
+- **Rozpoczęcie ataku:** How thrilling!
+- **Pochwianie wroga:** Hm? Aha, I must not have struck true...
+- **Pochwianie:** Uagh!
+- **Zabójstwo wroga:** Ah, truly! 'Twas a flesh-splitting sensation!
+- **Śmierć:** Aah, haah... Forsooth, well did I expect to be... hewn... myself.
+- **Test zdany:** Heigh-ho! I have done it~!
+- **Test niezdany:** Uh-ahm~ I-I suppose I have made a mistake...
+- **Okrzyk zwycięstwa:** 'Twas naught but a quick jaunt indeed. Now I return with a lighter heart to... where Lady Outis awaits. Drat...
+- **Spełnienie dodatkowych warunków:** I have swung my blade with abandon! Ah, how refreshing, how exhilarating! Now, I may have enough patience to sit through such interminable lectures!
+- **Jęk przegranej:** A flaw in my techniques... I must have grown complacent. I shall persevere...
 
 ### 000 Korporacja T 3. klasy Personel Poboru — Don Quixote
 
@@ -1160,30 +1160,30 @@ Gdy 1 Sojusznik z najniższą Szybkością otrzymuje obrażenia od wrogów z [Ws
 
 #### Kwestie
 
-- **Identity Acquisition:** Ahem~ Pray, pardon mine intrusion! I am a T Corp. Class 3 Employee of the Time Collections Agency! Thou must already be aware of our reason for visit, indeed?
-- **Morning Greeting:** Good morrow. Ah, mayhap 'tis already time to prepare for a luncheon for thee? It grieveth me to see a slow, unhurried breakfast denied... I understand thy pain.
-- **Afternoon Greeting:** The best of the already wonderful list of employee benefits here at T Corp is, verily, the TT4 Protocol-activated sleeping pod! Heh heh... The device permits me to enjoy a lengthy six-hour slumber over lunch, though only thirty minutes may have passed in the T Corp. Daily Standard Time!
-- **Evening Greeting:** Ah, thus approacheth the night. 'Tis quite mesmerizing, is it not? To watch as the beige sun creeps ever-closer to the horizon ere we depart from work... Though I admit 'tis a shame that, once we clock out of work, the beauty soon gives way to utter darkness.
-- **Chatter #1:** There are many who fail to pay their dues in Time Tax, not to mention those who are caught 'finding' time in unauthorized manners. Forsooth, we Collectors make sure to retrieve every debt that we are owed, with interest, so there is naught for thee to worry!
-- **Chatter #2:** T Corp. Employment also ensures that thou shalt be bestowed with this watch-and-identification! Pay heed to this little clockwork knob! Once I rotate this... I shall be bestowed with extra time to complete my missions!
-- **Chatter #3:** To be allowed residence within a Nest, as a feather of a Wing no less, is quite the glory! I cannot rightly ask for any other work as honorable as assisting a Wing to ensure the just flow of time in the City!
-- **Post-Uptie Chat 1:** The nature of 'time' is like a body of viscous fluid, indeed. 'Twas my impression upon collecting time; it very much resembled a stream or fluid as I drew it!
-- **Post-Uptie Chat 2:** Ah, thou wouldst like to know more of the clockwork machines I wear? 'Tis mine armor, an 'exoskeleton' for field missions. The safety of a collector must be guaranteed for a successful retrieval of time, no?
-- **Idle:** Ah~ worry not thyself to keep me entertained! 'Tis only a brief moment for an employee of my Class. Go do whatever business it is that thou must see to, mind me not!
-- **Uptying:** Commencing Time Collections. Watch thy distance, lest thine own time be siphoned.
-- **Deployment:** A time defaulter, is it?! Get thine watches and collection pickaxes!
-- **Stage Entry:** Commencing Collections, now.
-- **Viewed in Battle:** No need to be hasty in thy speech! For I have all the ti— for I have a moderate sum of time in the world.
-- **Commencing Attack:** It shall be done!
-- **Enemy Stagger:** There is aught else to collect from thee! Breathe not thy final breath!
-- **Staggered:** Agh...!
-- **Enemy Killed:** Fie... target deceased. Collection status: inaccessible.
-- **Death:** There is yet much time that must be collected...
-- **Check Passed:** Another quest, handily completed!
-- **Check Failed:** Aah... 'twas not the wisest use of my time...
-- **Victory Cry:** Mm, 'twas naught exceptional. Now that the necessary time has been collected, let us return.
-- **Extra Conditions Fulfilled:** Fie, I have collected more time than we were owed... Hm, yet... now that the defaulter has unfortunately perished, perchance it would be most just to return all of their remaining time to the T Corp. Time Vault, indeed!
-- **Defeat Wail:** My time collections rate is beneath the baseline...? Ah, thus I am become failure, a fool who knows not how to make the best of her time...
+- **Pozyskanie Persony:** Ahem~ Pray, pardon mine intrusion! I am a T Corp. Class 3 Employee of the Time Collections Agency! Thou must already be aware of our reason for visit, indeed?
+- **Poranne pozdrowienie:** Good morrow. Ah, mayhap 'tis already time to prepare for a luncheon for thee? It grieveth me to see a slow, unhurried breakfast denied... I understand thy pain.
+- **Południowe pozdrowienie:** The best of the already wonderful list of employee benefits here at T Corp is, verily, the TT4 Protocol-activated sleeping pod! Heh heh... The device permits me to enjoy a lengthy six-hour slumber over lunch, though only thirty minutes may have passed in the T Corp. Daily Standard Time!
+- **Wieczorne pozdrowienie:** Ah, thus approacheth the night. 'Tis quite mesmerizing, is it not? To watch as the beige sun creeps ever-closer to the horizon ere we depart from work... Though I admit 'tis a shame that, once we clock out of work, the beauty soon gives way to utter darkness.
+- **Rozmowa #1:** There are many who fail to pay their dues in Time Tax, not to mention those who are caught 'finding' time in unauthorized manners. Forsooth, we Collectors make sure to retrieve every debt that we are owed, with interest, so there is naught for thee to worry!
+- **Rozmowa #2:** T Corp. Employment also ensures that thou shalt be bestowed with this watch-and-identification! Pay heed to this little clockwork knob! Once I rotate this... I shall be bestowed with extra time to complete my missions!
+- **Rozmowa #3:** To be allowed residence within a Nest, as a feather of a Wing no less, is quite the glory! I cannot rightly ask for any other work as honorable as assisting a Wing to ensure the just flow of time in the City!
+- **Rozmowa po Uptie #1:** The nature of 'time' is like a body of viscous fluid, indeed. 'Twas my impression upon collecting time; it very much resembled a stream or fluid as I drew it!
+- **Rozmowa po Uptie #2:** Ah, thou wouldst like to know more of the clockwork machines I wear? 'Tis mine armor, an 'exoskeleton' for field missions. The safety of a collector must be guaranteed for a successful retrieval of time, no?
+- **Bezczynność:** Ah~ worry not thyself to keep me entertained! 'Tis only a brief moment for an employee of my Class. Go do whatever business it is that thou must see to, mind me not!
+- **Uptie:** Commencing Time Collections. Watch thy distance, lest thine own time be siphoned.
+- **Wysłanie:** A time defaulter, is it?! Get thine watches and collection pickaxes!
+- **Wejście na etap:** Commencing Collections, now.
+- **Podgląd w bitwie:** No need to be hasty in thy speech! For I have all the ti— for I have a moderate sum of time in the world.
+- **Rozpoczęcie ataku:** It shall be done!
+- **Pochwianie wroga:** There is aught else to collect from thee! Breathe not thy final breath!
+- **Pochwianie:** Agh...!
+- **Zabójstwo wroga:** Fie... target deceased. Collection status: inaccessible.
+- **Śmierć:** There is yet much time that must be collected...
+- **Test zdany:** Another quest, handily completed!
+- **Test niezdany:** Aah... 'twas not the wisest use of my time...
+- **Okrzyk zwycięstwa:** Mm, 'twas naught exceptional. Now that the necessary time has been collected, let us return.
+- **Spełnienie dodatkowych warunków:** Fie, I have collected more time than we were owed... Hm, yet... now that the defaulter has unfortunately perished, perchance it would be most just to return all of their remaining time to the T Corp. Time Vault, indeed!
+- **Jęk przegranej:** My time collections rate is beneath the baseline...? Ah, thus I am become failure, a fool who knows not how to make the best of her time...
 
 ### 000 Zarząd La Manchaland — Don Quixote
 
@@ -1511,30 +1511,30 @@ Na początku walki 1 Sojusznik z najmniejszym HP zyskuje 1 [Wzrost Obrażeń] za
 
 #### Kwestie
 
-- **Identity Acquisition:** The Family will be well-cared for. ... After all, the onus always fell on me to provide for what you abandoned.
-- **Morning Greeting:** The sun rises... Humans will be arriving soon. Abound with smiles and laughter, their ignorance buried in happiness. All the while the Family is reduced to laughingstocks and forced to endure this burning thirst, clutching their parched throats...
-- **Afternoon Greeting:** I don't suppose locking the castle gates will do aught to deter the Knight from relentlessly knocking upon them. Father will command us to let the Knight in, with that familiar twinkle in his eyes, and... Haah... this hour alone has become a cause for headaches.
-- **Evening Greeting:** The ever-lit lights of the confessional, the ceaseless sounds of the sewing machine from the tailor's room, the tired footsteps echoing from the Parade training hall...  I can no longer abide by this charade as the family starves, suffering and gaoled in Father's dream.
-- **Chatter #1:** Father's strength and will are greater than those of anyone. ... That is precisely why he shall never discern the fathoms of our suffering and our yearning for blood. He will never understand how death encroaches upon us.
-- **Chatter #2:** I did not sire my own Kindreds because... I enjoyed solitude, at first. Then, my reasoning became that I did not wish for my responsibility to be expanded beyond what there was. And now... because I already have my hands full protecting my little sister's Children while Father has absconded from his responsibilities in favor of a futile dream.
-- **Chatter #3:** 'The righteous Fixer of justice'? It is only an illusion. Courage, clemency, and humility that the Knight of the White Moon preached of are all but concepts conjured from a human mind. Let us see if humans can continue to insist on such 'righteousness' were they plagued by the same yearning that ails us.
-- **Post-Uptie Chat 1:** At the end of the road paved by your gilded dream of coexistence lies the ruin of an irresponsible Father who's cast his Children from the sanctuary of their home. Where was your concern for our suffering? Why—why was the burden of sacrifice always ours?!
-- **Post-Uptie Chat 2:** Coexistence is no more; let the hour of the banquet commence. Slaughter them, kill every human you see. Bathe in their blood and break the levees of your repressed emotions. We shall then return to the stake that has impaled the heart, mantled in this stench of blood... and declare with our voices bridled no more. That we shall, henceforth, live as Bloodfiends should.
-- **Idle:** ... Hold your tongue; I will no longer tolerate any more ingenious ideas. I've wasted enough time entertaining those cloud-chasing ruminations.
-- **Uptying:** Was it sweet, your hollow, juvenile dream? It is about time you awakened from it. Take responsibility for those you had once abandoned in the hands of others. Resent us, O Father. For we shall resent you in return.
-- **Deployment:** I shall bear the responsibility for everything.
-- **Stage Entry:** Rebellion comes to La Manchaland.
-- **Viewed in Battle:** I... cannot speak a word.
-- **Commencing Attack:** For the Family...
-- **Enemy Stagger:** From this impalement...
-- **Staggered:** This is nothing.
-- **Enemy Killed:** ... shall it cascade.
-- **Death:** Is this... 'the retribution' you spoke of, Priest...?
-- **Check Passed:** We triumphed for now, yet I do not know what lies in our future.
-- **Check Failed:** ... Your mistake was putting your faith in an impossibility. It was destined for failure.
-- **Victory Cry:** I did not commit the sin of filial impiety for this meager outcome. Blood must continue to flow, to sate more of my family...
-- **Extra Conditions Fulfilled:** When the blood wets our throats, we shall be liberated from the deep thirst and the guilt toward our Father. So drink, drink with abandon, for that is the only dream this existence has permitted us.
-- **Defeat Wail:** This was to be expected, for we do not possess the strength that our Father wields. Thus we retreat for now, but should more blood spill...
+- **Pozyskanie Persony:** The Family will be well-cared for. ... After all, the onus always fell on me to provide for what you abandoned.
+- **Poranne pozdrowienie:** The sun rises... Humans will be arriving soon. Abound with smiles and laughter, their ignorance buried in happiness. All the while the Family is reduced to laughingstocks and forced to endure this burning thirst, clutching their parched throats...
+- **Południowe pozdrowienie:** I don't suppose locking the castle gates will do aught to deter the Knight from relentlessly knocking upon them. Father will command us to let the Knight in, with that familiar twinkle in his eyes, and... Haah... this hour alone has become a cause for headaches.
+- **Wieczorne pozdrowienie:** The ever-lit lights of the confessional, the ceaseless sounds of the sewing machine from the tailor's room, the tired footsteps echoing from the Parade training hall...  I can no longer abide by this charade as the family starves, suffering and gaoled in Father's dream.
+- **Rozmowa #1:** Father's strength and will are greater than those of anyone. ... That is precisely why he shall never discern the fathoms of our suffering and our yearning for blood. He will never understand how death encroaches upon us.
+- **Rozmowa #2:** I did not sire my own Kindreds because... I enjoyed solitude, at first. Then, my reasoning became that I did not wish for my responsibility to be expanded beyond what there was. And now... because I already have my hands full protecting my little sister's Children while Father has absconded from his responsibilities in favor of a futile dream.
+- **Rozmowa #3:** 'The righteous Fixer of justice'? It is only an illusion. Courage, clemency, and humility that the Knight of the White Moon preached of are all but concepts conjured from a human mind. Let us see if humans can continue to insist on such 'righteousness' were they plagued by the same yearning that ails us.
+- **Rozmowa po Uptie #1:** At the end of the road paved by your gilded dream of coexistence lies the ruin of an irresponsible Father who's cast his Children from the sanctuary of their home. Where was your concern for our suffering? Why—why was the burden of sacrifice always ours?!
+- **Rozmowa po Uptie #2:** Coexistence is no more; let the hour of the banquet commence. Slaughter them, kill every human you see. Bathe in their blood and break the levees of your repressed emotions. We shall then return to the stake that has impaled the heart, mantled in this stench of blood... and declare with our voices bridled no more. That we shall, henceforth, live as Bloodfiends should.
+- **Bezczynność:** ... Hold your tongue; I will no longer tolerate any more ingenious ideas. I've wasted enough time entertaining those cloud-chasing ruminations.
+- **Uptie:** Was it sweet, your hollow, juvenile dream? It is about time you awakened from it. Take responsibility for those you had once abandoned in the hands of others. Resent us, O Father. For we shall resent you in return.
+- **Wysłanie:** I shall bear the responsibility for everything.
+- **Wejście na etap:** Rebellion comes to La Manchaland.
+- **Podgląd w bitwie:** I... cannot speak a word.
+- **Rozpoczęcie ataku:** For the Family...
+- **Pochwianie wroga:** From this impalement...
+- **Pochwianie:** This is nothing.
+- **Zabójstwo wroga:** ... shall it cascade.
+- **Śmierć:** Is this... 'the retribution' you spoke of, Priest...?
+- **Test zdany:** We triumphed for now, yet I do not know what lies in our future.
+- **Test niezdany:** ... Your mistake was putting your faith in an impossibility. It was destined for failure.
+- **Okrzyk zwycięstwa:** I did not commit the sin of filial impiety for this meager outcome. Blood must continue to flow, to sate more of my family...
+- **Spełnienie dodatkowych warunków:** When the blood wets our throats, we shall be liberated from the deep thirst and the guilt toward our Father. So drink, drink with abandon, for that is the only dream this existence has permitted us.
+- **Jęk przegranej:** This was to be expected, for we do not possess the strength that our Father wields. Thus we retreat for now, but should more blood spill...
 
 ### 000 Wschodnie Stowarzyszenie Cinq Sekcja 3 — Don Quixote
 
@@ -1690,30 +1690,30 @@ Zadaje +(Moc [Podpalenie] celu)% obrażeń przy trafieniu krytycznym (maks. 15%)
 
 #### Kwestie
 
-- **Identity Acquisition:** Aha, so this explaineth the slight blandness of thy banquet! To prepare such spicy condiments in the form of a brawl... Forsooth, 'twas most unexpected!
-- **Morning Greeting:** Slumbering through such an exciting morn would have been a most tragic affair! Hooie, to launch that chair from such a distance—'tis as dramatic as an episode of a soap opera in the morn!!
-- **Afternoon Greeting:** The eastern branch doth not spend the lunch idly on their behinds. I have heard tell that the western branch enjoyeth a rather lengthy tea-time, yet... Hm, alas. 'Tis one way to lose potential clientele that may be roaming the streets at that very moment.
-- **Evening Greeting:** Ah~ Verily, the eastern branch of the Cinq Association doth hold late-night assignments in disdain! Prithee, might there not be worthier Associations to which thou couldst call for matters of the night? Duels, forsooth, ought to be carried out under the high-noon sun in the audience of countless spectators!
-- **Chatter #1:** Troublemakers such as those cur make my blood run hot... yet we are but Fixers whose subsistence dependeth on our trade. Wouldst thou not say that, thus, we mustn't act without compensation? H-how doest thou know of mine olden foolishness...! Ahem, 'twas but the manifestation of mine inexperience as a newcomer to this Association...!
-- **Chatter #2:** Ahem... Aha! They shalt recognize me in no time, after I remain seated here awhile, and request me to duel in their stead. 'Twould be like striking two birds with one pebble! I shall attain both the completion of a contract, and the silence of those raucous rascals!
-- **Chatter #3:** Ooh... this bowl of biangbiang noodles is... ah, what an utter excellence this is! The crunchi— ack?! Hark! Thou hast cast specks of thy side dishes unto my plates! Keep thy violent parley out of my bowl, pah!
-- **Post-Uptie Chat 1:** Thy bladed instrument poseth little threat to me, amigo. Mine virescent pyrojade shall melt it to nothingness ere it doth me harm!
-- **Post-Uptie Chat 2:** 'Twas a mistake to stir trouble in a tavern afore observing its clientele, amigo. 'Tis a rather spacious establishment—thou should have imagined that there would be a hidden dragon lurking somewhere amongst the shadows, hm?
-- **Idle:** Ooh! Verily, the present yet subtle crunchiness of the noodles maketh quite the perfection!
-- **Uptying:** Oof, apologies to thee. The gentleman there hath requested an 'emergency duel proxy' contract. I shall return in no time!
-- **Deployment:** Aha, a contract!
-- **Stage Entry:** Thou mayest know me as Don Quixote, Fixer of the third Section of Cinq Association East!
-- **Viewed in Battle:** 'Tis an emergency, hm? Do know that it shall cost thee a tad more!
-- **Commencing Attack:** The virescent pyrojade burneth.
-- **Enemy Stagger:** This duel!
-- **Staggered:** Hup?!
-- **Enemy Killed:** Endeth with my victory!
-- **Death:** Ahaaa... 'twas... quite education...al...
-- **Check Passed:** Mm, the conundrum hath been resolved, no?
-- **Check Failed:** Hohh... Ack, should I not have melted that?!
-- **Victory Cry:** Forsooth, this contract was a tad complicated, yet... No task shall remain undone before me, for all that standeth before me scattereth!
-- **Extra Conditions Fulfilled:** Was it not a decision most wise to employ mine emergency services, though more expensive it may have been? Heh heh... oh? Ah, nay. Close thy wallet; thou didst not truly believe that I would charge thee double, hm? To do so~ would be to stray from the way of justice!
-- **Defeat Wail:** Ne'er did I once imagine that I would be defeated, despite the complicatedness of this contract... F-fie... they are to discover that I have absconded from training in favor of roaming the streets...! Agh, what must I do...?!
+- **Pozyskanie Persony:** Aha, so this explaineth the slight blandness of thy banquet! To prepare such spicy condiments in the form of a brawl... Forsooth, 'twas most unexpected!
+- **Poranne pozdrowienie:** Slumbering through such an exciting morn would have been a most tragic affair! Hooie, to launch that chair from such a distance—'tis as dramatic as an episode of a soap opera in the morn!!
+- **Południowe pozdrowienie:** The eastern branch doth not spend the lunch idly on their behinds. I have heard tell that the western branch enjoyeth a rather lengthy tea-time, yet... Hm, alas. 'Tis one way to lose potential clientele that may be roaming the streets at that very moment.
+- **Wieczorne pozdrowienie:** Ah~ Verily, the eastern branch of the Cinq Association doth hold late-night assignments in disdain! Prithee, might there not be worthier Associations to which thou couldst call for matters of the night? Duels, forsooth, ought to be carried out under the high-noon sun in the audience of countless spectators!
+- **Rozmowa #1:** Troublemakers such as those cur make my blood run hot... yet we are but Fixers whose subsistence dependeth on our trade. Wouldst thou not say that, thus, we mustn't act without compensation? H-how doest thou know of mine olden foolishness...! Ahem, 'twas but the manifestation of mine inexperience as a newcomer to this Association...!
+- **Rozmowa #2:** Ahem... Aha! They shalt recognize me in no time, after I remain seated here awhile, and request me to duel in their stead. 'Twould be like striking two birds with one pebble! I shall attain both the completion of a contract, and the silence of those raucous rascals!
+- **Rozmowa #3:** Ooh... this bowl of biangbiang noodles is... ah, what an utter excellence this is! The crunchi— ack?! Hark! Thou hast cast specks of thy side dishes unto my plates! Keep thy violent parley out of my bowl, pah!
+- **Rozmowa po Uptie #1:** Thy bladed instrument poseth little threat to me, amigo. Mine virescent pyrojade shall melt it to nothingness ere it doth me harm!
+- **Rozmowa po Uptie #2:** 'Twas a mistake to stir trouble in a tavern afore observing its clientele, amigo. 'Tis a rather spacious establishment—thou should have imagined that there would be a hidden dragon lurking somewhere amongst the shadows, hm?
+- **Bezczynność:** Ooh! Verily, the present yet subtle crunchiness of the noodles maketh quite the perfection!
+- **Uptie:** Oof, apologies to thee. The gentleman there hath requested an 'emergency duel proxy' contract. I shall return in no time!
+- **Wysłanie:** Aha, a contract!
+- **Wejście na etap:** Thou mayest know me as Don Quixote, Fixer of the third Section of Cinq Association East!
+- **Podgląd w bitwie:** 'Tis an emergency, hm? Do know that it shall cost thee a tad more!
+- **Rozpoczęcie ataku:** The virescent pyrojade burneth.
+- **Pochwianie wroga:** This duel!
+- **Pochwianie:** Hup?!
+- **Zabójstwo wroga:** Endeth with my victory!
+- **Śmierć:** Ahaaa... 'twas... quite education...al...
+- **Test zdany:** Mm, the conundrum hath been resolved, no?
+- **Test niezdany:** Hohh... Ack, should I not have melted that?!
+- **Okrzyk zwycięstwa:** Forsooth, this contract was a tad complicated, yet... No task shall remain undone before me, for all that standeth before me scattereth!
+- **Spełnienie dodatkowych warunków:** Was it not a decision most wise to employ mine emergency services, though more expensive it may have been? Heh heh... oh? Ah, nay. Close thy wallet; thou didst not truly believe that I would charge thee double, hm? To do so~ would be to stray from the way of justice!
+- **Jęk przegranej:** Ne'er did I once imagine that I would be defeated, despite the complicatedness of this contract... F-fie... they are to discover that I have absconded from training in favor of roaming the streets...! Agh, what must I do...?!
 
 ### 000 Lobotomy E.G.O:: W Imię Miłości i Nienawiści — Don Quixote
 
@@ -2002,36 +2002,36 @@ Gdy 1 Sojusznik z najmniejszym Licznikiem [Ładowanie] wśród zyskujących Licz
 
 #### Kwestie
 
-- **Identity Acquisition:** Behold! Herein are chronicled the tales of protectors of love and peace! Heh heh, verily, they are quite like us Magical Maidens! Oooh...! So that's what Fixers do, huh?
-- **Morning Greeting:** Ahhh~ Such early hours of the morn are cause for struggle for Magical Maidens. How is it that the unjust have such predilection for the wee hours of the night? As such, we are always sleep-deprived...
-- **Afternoon Greeting:** Fie, fie! It appeareth that the time for mine luncheon hath arrived already! I hardly noticed the time pass by, for I was engrossed in tales of thine heroism! Hey, hold on! I've got an even more exciting story for you. It's about the time I was ambushed by Arcana... Hm?! That's, uh... v-verily, I shall forgo the midday meal to hear thy tale, then!!!
-- **Evening Greeting:** The hour is late, yet my work continueth... for Lady Magical Girl, my responsibility and a dear friend, hath deigned to enact justice at this hour! Forsooth, as an employee, 'tis mine obligation to assist her. Yaaaawn... Nngh, yet I am quite weary still...
-- **Chatter #1:** Peace and quiet are good qualities to have, are they not? 'Tis a place in which absurd horrors occur with such prevalence, thus... Hm? Ah, verily. 'Tis true that we are having a brief pocket of leisure at this moment. Ah, dost thou, perchance, find thyself mired in boredom? Then I have a remedy for thee! Behold, another issue of Fixers Monthly!
-- **Chatter #2:** In truth, I... ahem. I have been feeling quite indebted to thee. I heard in passing that I owe mine transfer and promotion to a Captain of the Central Command Team to my performance in managing thee... Thou hast not once broken containment succeeding thine assignment to my care, indeed? Hmm... ah, didst thou suppress thyself for my sake?!
-- **Chatter #3:** Nay! We live not in a binary world with a clear-cut demarcation of 'good' and 'evil'! We are all amalgamations that exist in precarious and complicated balance of both. Thus, I implore thee—harbor no such sad sentiments, for the existence of evil is not the sole measure of thine worth.
-- **Post-Uptie Chat 1:** The Second Warning... hm! 'Tis evident! Now is the time for thee to deliver unto them the smiting of justice! Ho! With this hairpin and E.G.O Gear, thy most gracious gift... and do away with this chaos!
-- **Post-Uptie Chat 2:** Even if my life be made forfeit... I shall protect the employees of this establishment and the people of the City! Ho! Arcana... Beats!
-- **Idle:** Hmm... no warnings today, I must wonder... hup! Perish the thought... Nay, nay! I have definitely not harbored thoughts of boredom induced by the lack of eventful action, nay!!
-- **Uptying:** Hark, one and all! Cease thy panicking, for I am here! Cast upon me any task thou seest fit: Abnormality containment breach suppression, containment unit management, insane employee suppression, anything shall do! Prithee, do summon me, as I shall doubtless be of assistance!
-- **Deployment:** Prithee, leave it in my care!
-- **Stage Entry:** In the name of Love and Justice~ Here cometh Magical Maiden!
-- **Viewed in Battle 1:** Gasp! Doth aught requireth mine assistance?
-- **Viewed in Battle 2:** Get out of my head...
-- **Commencing Attack 1:** 'Tis evident this foe shall pose a challenge... allow me!
-- **Commencing Attack 2:** If I am to be of any use...
-- **Enemy Staggered 1:** Heh heh, 'tis light work!
-- **Enemy Staggered 2:** Arcana scum...
-- **Staggered 1:** Ngh, this cannot be...
-- **Staggered 2:** Is it time to pay the price...?
-- **On Kill 1:** Behold, for evil hath been cleansed thus!
-- **On Kill 2:** Ha ha... now peace shall reign, and...?
-- **Death #1:** I... swore I would... protect thee all... to the bitter...
-- **Death #2:** I failed to protect them... just like she failed...
-- **Check Passed:** Hm! Handily managed! Prithee, count on mine assistance next time as well!
-- **Check Failed:** ... I failed. Hast thou no need of me any longer?
-- **Victory Cry:** Heh heh, justice, served! Now... I must forthwith make haste and return to her to regale her with the haaaaai-lights of this suppression!
-- **Extra Conditions Fulfilled:** Dost thou know of the glory of victory and the beauty of the world therein? Nay? All good! For what we behold now, at this very moment... is just that.
-- **Defeat Wail:** So... this is what it hath all come to. I'm just like them. I failed the suppression, I'm a useless— Nngh, get out of my head... The voices, make it stop...!
+- **Pozyskanie Persony:** Behold! Herein are chronicled the tales of protectors of love and peace! Heh heh, verily, they are quite like us Magical Maidens! Oooh...! So that's what Fixers do, huh?
+- **Poranne pozdrowienie:** Ahhh~ Such early hours of the morn are cause for struggle for Magical Maidens. How is it that the unjust have such predilection for the wee hours of the night? As such, we are always sleep-deprived...
+- **Południowe pozdrowienie:** Fie, fie! It appeareth that the time for mine luncheon hath arrived already! I hardly noticed the time pass by, for I was engrossed in tales of thine heroism! Hey, hold on! I've got an even more exciting story for you. It's about the time I was ambushed by Arcana... Hm?! That's, uh... v-verily, I shall forgo the midday meal to hear thy tale, then!!!
+- **Wieczorne pozdrowienie:** The hour is late, yet my work continueth... for Lady Magical Girl, my responsibility and a dear friend, hath deigned to enact justice at this hour! Forsooth, as an employee, 'tis mine obligation to assist her. Yaaaawn... Nngh, yet I am quite weary still...
+- **Rozmowa #1:** Peace and quiet are good qualities to have, are they not? 'Tis a place in which absurd horrors occur with such prevalence, thus... Hm? Ah, verily. 'Tis true that we are having a brief pocket of leisure at this moment. Ah, dost thou, perchance, find thyself mired in boredom? Then I have a remedy for thee! Behold, another issue of Fixers Monthly!
+- **Rozmowa #2:** In truth, I... ahem. I have been feeling quite indebted to thee. I heard in passing that I owe mine transfer and promotion to a Captain of the Central Command Team to my performance in managing thee... Thou hast not once broken containment succeeding thine assignment to my care, indeed? Hmm... ah, didst thou suppress thyself for my sake?!
+- **Rozmowa #3:** Nay! We live not in a binary world with a clear-cut demarcation of 'good' and 'evil'! We are all amalgamations that exist in precarious and complicated balance of both. Thus, I implore thee—harbor no such sad sentiments, for the existence of evil is not the sole measure of thine worth.
+- **Rozmowa po Uptie #1:** The Second Warning... hm! 'Tis evident! Now is the time for thee to deliver unto them the smiting of justice! Ho! With this hairpin and E.G.O Gear, thy most gracious gift... and do away with this chaos!
+- **Rozmowa po Uptie #2:** Even if my life be made forfeit... I shall protect the employees of this establishment and the people of the City! Ho! Arcana... Beats!
+- **Bezczynność:** Hmm... no warnings today, I must wonder... hup! Perish the thought... Nay, nay! I have definitely not harbored thoughts of boredom induced by the lack of eventful action, nay!!
+- **Uptie:** Hark, one and all! Cease thy panicking, for I am here! Cast upon me any task thou seest fit: Abnormality containment breach suppression, containment unit management, insane employee suppression, anything shall do! Prithee, do summon me, as I shall doubtless be of assistance!
+- **Wysłanie:** Prithee, leave it in my care!
+- **Wejście na etap:** In the name of Love and Justice~ Here cometh Magical Maiden!
+- **Podgląd w bitwie 1:** Gasp! Doth aught requireth mine assistance?
+- **Podgląd w bitwie 2:** Get out of my head...
+- **Rozpoczęcie ataku 1:** 'Tis evident this foe shall pose a challenge... allow me!
+- **Rozpoczęcie ataku 2:** If I am to be of any use...
+- **Pochwianie wroga 1:** Heh heh, 'tis light work!
+- **Pochwianie wroga 2:** Arcana scum...
+- **Pochwianie 1:** Ngh, this cannot be...
+- **Pochwianie 2:** Is it time to pay the price...?
+- **Po zabójstwie 1:** Behold, for evil hath been cleansed thus!
+- **Po zabójstwie 2:** Ha ha... now peace shall reign, and...?
+- **Śmierć #1:** I... swore I would... protect thee all... to the bitter...
+- **Śmierć #2:** I failed to protect them... just like she failed...
+- **Test zdany:** Hm! Handily managed! Prithee, count on mine assistance next time as well!
+- **Test niezdany:** ... I failed. Hast thou no need of me any longer?
+- **Okrzyk zwycięstwa:** Heh heh, justice, served! Now... I must forthwith make haste and return to her to regale her with the haaaaai-lights of this suppression!
+- **Spełnienie dodatkowych warunków:** Dost thou know of the glory of victory and the beauty of the world therein? Nay? All good! For what we behold now, at this very moment... is just that.
+- **Jęk przegranej:** So... this is what it hath all come to. I'm just like them. I failed the suppression, I'm a useless— Nngh, get out of my head... The voices, make it stop...!
 
 ### 000 Wataha Heishou - Gałąź Wei — Don Quixote
 
@@ -2212,30 +2212,30 @@ Sojusznik z najwyższą Szybkością: przy trafieniu podstawową Umiejętności�
 
 #### Kwestie
 
-- **Identity Acquisition:** Ye jest, surely... how can ye speak of heat...? By my troth, *groan* I could perish of cold this very moment... Achoo!
-- **Morning Greeting:** Knowest thou this, perchance...? Cold as the dark of night may be... *shiver* 'tis this very moment when the first light breaketh, that the chill is the fiercest... I had hoped 'twould have warmed by now, but alas! *groan*
-- **Afternoon Greeting:** Wherefore doth every shop about sell naught but cold food? ... Aah! That scent, could it be...?! Even in this season and weather, a whale-bread merchant maketh trade! C-c-coin, coin... Ho, friend... Hast thou any coin to spare, perchance?
-- **Evening Greeting:** Nngh... the night air chilleth to the bone... At times such as this, naught beats curling beneath a toasty blanket and drifting to slumber... Ahh... must I head out...? V-very well... I shall prepare... But this blanket hath been warmed to such perfection... Prithee, just 5 minutes more... might we tarry but so long?
-- **Chatter #1:** Hearken to me. In days of yore, I, too, traversed lands afar and wide. I beheld sights unseen... and faced beasts most fearsome... Nngh! Ever since the Wei Bolus hath wrought these horns upon me, oft do I find my mind in a haze—how had I ever the mettle for such feats?
-- **Chatter #2:** Our worth lieth in shattering all that blocketh the path ahead, *sigh* but alas, who among us could perform such frightful toil with a sound mind? When our lord hath need of us, he draweth the leash tight. Then, forsooth, a fretful disquiet taketh hold, as though some unseen burden driveth us onward... and naught doth seem too fearsome anymore.
-- **Chatter #3:** ... Eep?! A-apologies... Whenever my mind wandereth, I am seized with the urge to ram whatever standeth nigh... Pray, I have a favor to ask of thee. Couldst thou fetch me a sack stuffed with straw? Th-this habit of mine... Once I begin, 'tis nigh impossible to cease... I would fain not ram thee, lest thy shinbone be broken. P-prithee, make speed!
-- **Post-Uptie Chat 1:** A chill... creepeth up my back... Haste ye...! We must break through their ranks and press onward! Come! Forth, Battering Ram Horns(衝破角)!
-- **Post-Uptie Chat 2:** Haah... Mine eyes oft grow dim amidst the heat of battle. Be warned and thrash not thus before me, lest I, peradventure, fail to resist the urge to ram thee!
-- **Idle:** Ho, ye... Whither have ye gone to...? Nngh... To be alone, devoid of company, doth trouble me... Rocinante...? Prithee, spin now a tale most wondrous that mine heart may find solace...
-- **Uptying:** Turn back not, I say! There, forward ye charge! The pack of sheep shall break and shatter all that standeth before ye!
-- **Deployment:** Hmm, time for the Wei to join the fray... *groan* 'tis cold...
-- **Stage Entry:** Whew... Let us go forth!
-- **Viewed in Battle:** Charge!!
-- **Commencing Attack:** Topple them ere the battle is afoot!
-- **Enemy Stagger:** Doth not thy brainpan rattle from within?
-- **Staggered:** Hrrk...!
-- **Enemy Killed:** Down they crumble!
-- **Death:** Gah?! Aah... Is... is this... mine end?
-- **Check Passed:** Oh... W-was that... a success, perchance?
-- **Check Failed:** Eeek?! F-f-forgive me...!
-- **Victory Cry:** *pant* *pant* Is it safe to halt here? A-are there yet more upon my heels...? Whew, my shoulders ache grievously... Let's see... Lo! It seemeth I have swept past these wretches!
-- **Extra Conditions Fulfilled:** Hark, fellow herd of mine! Tarry not in your tracks, lest the jaws of our enemies close on us! Put your trust in your mighty horns, and charge forth!
-- **Defeat Wail:** Say... My sight is yet to return. Are those bodies piled yonder the dead of our foes, or...? Ah, I see. 'Tis... a grievous and terrible thing, forsooth...
+- **Pozyskanie Persony:** Ye jest, surely... how can ye speak of heat...? By my troth, *groan* I could perish of cold this very moment... Achoo!
+- **Poranne pozdrowienie:** Knowest thou this, perchance...? Cold as the dark of night may be... *shiver* 'tis this very moment when the first light breaketh, that the chill is the fiercest... I had hoped 'twould have warmed by now, but alas! *groan*
+- **Południowe pozdrowienie:** Wherefore doth every shop about sell naught but cold food? ... Aah! That scent, could it be...?! Even in this season and weather, a whale-bread merchant maketh trade! C-c-coin, coin... Ho, friend... Hast thou any coin to spare, perchance?
+- **Wieczorne pozdrowienie:** Nngh... the night air chilleth to the bone... At times such as this, naught beats curling beneath a toasty blanket and drifting to slumber... Ahh... must I head out...? V-very well... I shall prepare... But this blanket hath been warmed to such perfection... Prithee, just 5 minutes more... might we tarry but so long?
+- **Rozmowa #1:** Hearken to me. In days of yore, I, too, traversed lands afar and wide. I beheld sights unseen... and faced beasts most fearsome... Nngh! Ever since the Wei Bolus hath wrought these horns upon me, oft do I find my mind in a haze—how had I ever the mettle for such feats?
+- **Rozmowa #2:** Our worth lieth in shattering all that blocketh the path ahead, *sigh* but alas, who among us could perform such frightful toil with a sound mind? When our lord hath need of us, he draweth the leash tight. Then, forsooth, a fretful disquiet taketh hold, as though some unseen burden driveth us onward... and naught doth seem too fearsome anymore.
+- **Rozmowa #3:** ... Eep?! A-apologies... Whenever my mind wandereth, I am seized with the urge to ram whatever standeth nigh... Pray, I have a favor to ask of thee. Couldst thou fetch me a sack stuffed with straw? Th-this habit of mine... Once I begin, 'tis nigh impossible to cease... I would fain not ram thee, lest thy shinbone be broken. P-prithee, make speed!
+- **Rozmowa po Uptie #1:** A chill... creepeth up my back... Haste ye...! We must break through their ranks and press onward! Come! Forth, Battering Ram Horns(衝破角)!
+- **Rozmowa po Uptie #2:** Haah... Mine eyes oft grow dim amidst the heat of battle. Be warned and thrash not thus before me, lest I, peradventure, fail to resist the urge to ram thee!
+- **Bezczynność:** Ho, ye... Whither have ye gone to...? Nngh... To be alone, devoid of company, doth trouble me... Rocinante...? Prithee, spin now a tale most wondrous that mine heart may find solace...
+- **Uptie:** Turn back not, I say! There, forward ye charge! The pack of sheep shall break and shatter all that standeth before ye!
+- **Wysłanie:** Hmm, time for the Wei to join the fray... *groan* 'tis cold...
+- **Wejście na etap:** Whew... Let us go forth!
+- **Podgląd w bitwie:** Charge!!
+- **Rozpoczęcie ataku:** Topple them ere the battle is afoot!
+- **Pochwianie wroga:** Doth not thy brainpan rattle from within?
+- **Pochwianie:** Hrrk...!
+- **Zabójstwo wroga:** Down they crumble!
+- **Śmierć:** Gah?! Aah... Is... is this... mine end?
+- **Test zdany:** Oh... W-was that... a success, perchance?
+- **Test niezdany:** Eeek?! F-f-forgive me...!
+- **Okrzyk zwycięstwa:** *pant* *pant* Is it safe to halt here? A-are there yet more upon my heels...? Whew, my shoulders ache grievously... Let's see... Lo! It seemeth I have swept past these wretches!
+- **Spełnienie dodatkowych warunków:** Hark, fellow herd of mine! Tarry not in your tracks, lest the jaws of our enemies close on us! Put your trust in your mighty horns, and charge forth!
+- **Jęk przegranej:** Say... My sight is yet to return. Are those bodies piled yonder the dead of our foes, or...? Ah, I see. 'Tis... a grievous and terrible thing, forsooth...
 
 ### 000 Pełnomocnik Wskazującego - Rozkwitła E.G.O:: Pełnomocnictwo — Don Quixote
 
@@ -2586,30 +2586,30 @@ Na początku walki odzyskuje 15 Poczytalności sojusznika z najniższą Poczytal
 
 #### Kwestie
 
-- **Identity Acquisition:** "Those whose eyes have met, and those whose eyes have not." "72 minutes." "Kill." 'Tis thou. Flee thee not, for the P-Prescript pointeth to thee.
-- **Morning Greeting:** The Great Magicked Beeper and Rocinante both make for excellent partners of mine, yet... they grant me no aid in matters of styling my h-hair... It ruffleth and ruffleth with greater intensity every morn, culminating in th-this... hairstyle.
-- **Afternoon Greeting:** The hour of hunger is nigh. I... Should I be granted an opportunity to dine out, I-I would like nothing more than to sup upon a dish of f-fresh shrimp and garlic. Pray tell, what is it that thou cravest— ... Hm. Hmhm... P-perchance, hast thou entertained the thought of partaking in some chocolate today?
-- **Evening Greeting:** Art thou home, Master? Hm... he must have departed to fulfill a Prescript in mine absence. I ill wish to be alone in m-master's room, for it is bare of aught save white and black... Yet I presume a visit to a n-neighboring room shan't be met with any welcome... Mmmh... What must be done...?
-- **Chatter #1:** There once was a time when I would fall into a puddle of d-dejection, for I was granted no sword, as hath been bestowed upon others. O-of course, now I have become enlightened as to why I was not granted a sword. B-behold! 'Tis not the wieldiest weapon indeed, yet this E.G.O... is the o-one and only *sword* of mine, chosen by the Prescript itself.
-- **Chatter #2:** Hm... Hmmm... "Encounter five." "Unjust ones." "Blunt trauma." R-Rocinante, art thou prepared? Lord Magicked Beeper hath bestowed upon us a most wonderful Prescript... 'Tis high time we galloped on!
-- **Chatter #3:** I-I am quite fond of those who are kind! Though compatriots of mine at the House of Spiders are hardly souls of gentle disposition... Nngh... Upon my return, they shall bully me again, that it was mine inattentiveness that hath left me astray. M-master... I have begun to miss my kind master.
-- **Post-Uptie Chat 1:** ... One requireth more than blind faith in the P-Prescripts to attain a-an unbreakable conviction... on the definitions of good and evil. My master hath spoken that I-I am someone of considerable talent. Talent in regarding Prescripts not only as absolute commands, but as my destiny... as a part of my ego.
-- **Post-Uptie Chat 2:** "Vast are the shadows overall, and petty shadows are aground bewildered." ... Ah, 'tis not the Prescript revealed by the Great Magicked Beeper, but words my master did utter whilst gazing upon mine own E.G.O! ... I did ponder them for 3 and 70 hours, yet mine understanding remaineth vexed... Wherefore are the words of my master harder to f-fathom than the Prescripts themselves?
-- **Idle:** ... Ah. Verily, when worry doth seize me, m-my mind oft strayeth thus into deep contemplation.
-- **Uptying:** Th-they who wander hither without a spiral in their hearts... shall risk the dire displeasure of my master. Yea, nor would the Great Magicked Beeper, nor Rocinante, shall take kindly to such souls. Wouldst thou not agree?
-- **Deployment:** ... 'Tis here.
-- **Stage Entry:** ... And once more, the Will of the Prescript doth align with mine own.
-- **Viewed in Battle:** Prithee, hold awhile. Prescripts delivered by the Great Magicked Beeper are, in sooth, o-obscure to decipher...
-- **Commencing Attack:** Render it unforeseeable.
-- **Enemy Stagger:** Thou art shaken.
-- **Staggered:** Guuh... Th-that paineth me sore...
-- **Enemy Killed:** 'Tis a fate long prescribed.
-- **Death:** ... Prithee... t-tell him... I have... done my utmost...
-- **Check Passed:** Seest thou? Verily, the Prescript is absolute!
-- **Check Failed:** 'Twas but the Will of the Prescript, whispered by the Great Magicked Beeper.
-- **Victory Cry:** O-once again, I have fulfilled the Will of the Prescript to perfection this day. P-prithee, though I b-blush to ask this of thee, couldst thou perchance deliver to my master the news of mine earnest toil? ... The magick of the Great Beeper is not spent... y-yet wherefore doth it withhold its reply...?
-- **Extra Conditions Fulfilled:** If... if, peradventure, I but surmount this next trial... I may then avouch myself the f-family of my master. Sh-should this come to pass... I shall know neither cold nor loneliness more...
-- **Defeat Wail:** ... I did desire... to hear more of my master's words... and the Prescript of the Great Beeper...
+- **Pozyskanie Persony:** "Those whose eyes have met, and those whose eyes have not." "72 minutes." "Kill." 'Tis thou. Flee thee not, for the P-Prescript pointeth to thee.
+- **Poranne pozdrowienie:** The Great Magicked Beeper and Rocinante both make for excellent partners of mine, yet... they grant me no aid in matters of styling my h-hair... It ruffleth and ruffleth with greater intensity every morn, culminating in th-this... hairstyle.
+- **Południowe pozdrowienie:** The hour of hunger is nigh. I... Should I be granted an opportunity to dine out, I-I would like nothing more than to sup upon a dish of f-fresh shrimp and garlic. Pray tell, what is it that thou cravest— ... Hm. Hmhm... P-perchance, hast thou entertained the thought of partaking in some chocolate today?
+- **Wieczorne pozdrowienie:** Art thou home, Master? Hm... he must have departed to fulfill a Prescript in mine absence. I ill wish to be alone in m-master's room, for it is bare of aught save white and black... Yet I presume a visit to a n-neighboring room shan't be met with any welcome... Mmmh... What must be done...?
+- **Rozmowa #1:** There once was a time when I would fall into a puddle of d-dejection, for I was granted no sword, as hath been bestowed upon others. O-of course, now I have become enlightened as to why I was not granted a sword. B-behold! 'Tis not the wieldiest weapon indeed, yet this E.G.O... is the o-one and only *sword* of mine, chosen by the Prescript itself.
+- **Rozmowa #2:** Hm... Hmmm... "Encounter five." "Unjust ones." "Blunt trauma." R-Rocinante, art thou prepared? Lord Magicked Beeper hath bestowed upon us a most wonderful Prescript... 'Tis high time we galloped on!
+- **Rozmowa #3:** I-I am quite fond of those who are kind! Though compatriots of mine at the House of Spiders are hardly souls of gentle disposition... Nngh... Upon my return, they shall bully me again, that it was mine inattentiveness that hath left me astray. M-master... I have begun to miss my kind master.
+- **Rozmowa po Uptie #1:** ... One requireth more than blind faith in the P-Prescripts to attain a-an unbreakable conviction... on the definitions of good and evil. My master hath spoken that I-I am someone of considerable talent. Talent in regarding Prescripts not only as absolute commands, but as my destiny... as a part of my ego.
+- **Rozmowa po Uptie #2:** "Vast are the shadows overall, and petty shadows are aground bewildered." ... Ah, 'tis not the Prescript revealed by the Great Magicked Beeper, but words my master did utter whilst gazing upon mine own E.G.O! ... I did ponder them for 3 and 70 hours, yet mine understanding remaineth vexed... Wherefore are the words of my master harder to f-fathom than the Prescripts themselves?
+- **Bezczynność:** ... Ah. Verily, when worry doth seize me, m-my mind oft strayeth thus into deep contemplation.
+- **Uptie:** Th-they who wander hither without a spiral in their hearts... shall risk the dire displeasure of my master. Yea, nor would the Great Magicked Beeper, nor Rocinante, shall take kindly to such souls. Wouldst thou not agree?
+- **Wysłanie:** ... 'Tis here.
+- **Wejście na etap:** ... And once more, the Will of the Prescript doth align with mine own.
+- **Podgląd w bitwie:** Prithee, hold awhile. Prescripts delivered by the Great Magicked Beeper are, in sooth, o-obscure to decipher...
+- **Rozpoczęcie ataku:** Render it unforeseeable.
+- **Pochwianie wroga:** Thou art shaken.
+- **Pochwianie:** Guuh... Th-that paineth me sore...
+- **Zabójstwo wroga:** 'Tis a fate long prescribed.
+- **Śmierć:** ... Prithee... t-tell him... I have... done my utmost...
+- **Test zdany:** Seest thou? Verily, the Prescript is absolute!
+- **Test niezdany:** 'Twas but the Will of the Prescript, whispered by the Great Magicked Beeper.
+- **Okrzyk zwycięstwa:** O-once again, I have fulfilled the Will of the Prescript to perfection this day. P-prithee, though I b-blush to ask this of thee, couldst thou perchance deliver to my master the news of mine earnest toil? ... The magick of the Great Beeper is not spent... y-yet wherefore doth it withhold its reply...?
+- **Spełnienie dodatkowych warunków:** If... if, peradventure, I but surmount this next trial... I may then avouch myself the f-family of my master. Sh-should this come to pass... I shall know neither cold nor loneliness more...
+- **Jęk przegranej:** ... I did desire... to hear more of my master's words... and the Prescript of the Great Beeper...
 
 ### 000 Haute Couture:: Le Noir Menadżerka Marki — Don Quixote
 
@@ -2966,30 +2966,30 @@ Na początku walki za każdego 1 Sojusznika [Osobowość Ładowania] na polu wsz
 
 #### Kwestie
 
-- **Identity Acquisition:** And thus saith the Lord: "Unto Le Noir be contentment, and unto the Brand Manager be tribulation and hammer." With this sacred duty in mine hand, I call thee to answer: art thou an adherent of the rules, or... a fomenter of anarchy?
-- **Morning Greeting:** Lo, a new season is upon us again. Once more shall we march forth in justice and valor. Lord, give me strength to gallop on through the trials in unfaltering adamance. Let Le Noir be laid upon the pedestal of fashion, which the hundreds of millions of customers at the Grand Magasin may worship and adore.
-- **Afternoon Greeting:** As sunlight groweth intense, those abominable Néants press upon mine eyes... Though selfsame may their ultimate purpose be to the Rouges' endeavor... I would be loath to squander my vigilance on idlers who do naught but bask under the light in torpid indolence.
-- **Evening Greeting:** Thus cometh the season's end. Brutal were the toils, and in our march, the many lames of the armor bestowed upon thee have been weathered and spent. The Alterationist must be quite occupied at the moment... But pray, bestill thy heart, dearest Rocinante, for when today's labors end, we shall pay a visit to the fourth floor.
-- **Chatter #1:** Our reputation hath taken a downward trend following our surrender of the Luxury Hall to the Rouges... In seasons such as these, stratagem of premiumization and artificial scarcity have always proved to prevail. ... To preserve the value and worth of our brand, I hereby issue a general recall. First, let us commence by recalling products sold to Le Kaki.
-- **Chatter #2:** Though we have lost our stronghold on the second floor, prithee, do not lose heart! 'Tis not solely the Luxury Hall wherein the glory of Le Noir lies. I am the Brand Manager—'tis my responsibility to embrace even the Noirs who are ignoble, and assist them to raise their prestige to a level befitting that of Le Noir's name. Do what thou canst to help.
-- **Chatter #3:** Thy warm consolation I receive with gratitude... yet my heart hath already sworn fealty unto a Voice, and I shan't fain abandon my loyalty. ... Though unaware may the Obsidian God be... of my devotion.
-- **Post-Uptie Chat 1:** 'Tis no fancy of mine that the noble Voice showeth strange indifference to the sport of the "false god"... Is the breaking of order, too, but compliant threads of destiny as written...? Or does He see fit to assay my worth? *sigh* I must comb these snarls from mine own thoughts.
-- **Post-Uptie Chat 2:** I had thought I settled this matter beneath silence's cloak, outside even the Floor Managers' peering eyes... So how have the wretched Rouges intercepted the Golden Skein meant for the Alterationist's hands? If none of us Noirs have tattled this tale, then... Could it be—as preposterous a thought it is to entertain—that the false god hath stolen a glimpse of the prophecy?
-- **Idle:** ... Silence hath befallen the shop. O Voice... whither have You gone? We of the Noir await Your coming.
-- **Uptying:** The prophecy shall have its due—the dream of the Rouges will be consumed by stains of evil. I angle these nails mine upon thy dream of avarice and gluttony... and bring this hammer down with all my might.
-- **Deployment:** A hammer once gripped must be brought down—that is simply the natural law.
-- **Stage Entry:** Thou shalt make way in anticipation of my coming. Do this, and thy justice shan't fall to doubt.
-- **Viewed in Battle:** Shh. Witness thou in silence, for the Obsidian God shall bestow upon us a blessing of His Voice anon.
-- **Commencing Attack:** I shall be the vanguard, so that thou mayest find safety behind me.
-- **Enemy Stagger:** Witness thou in silence.
-- **Staggered:** ... Profane.
-- **Enemy Killed:** God's vengeance is swift and final.
-- **Death:** I too... shall be... eternally preserved...
-- **Check Passed:** There can be no hesitation nor failure, for the Obsidian God watcheth over us.
-- **Check Failed:** Despair ye not in the face of misfortune; 'tis but a portent of imminent providence.
-- **Victory Cry:** Though many have fallen to the ground, forsooth... Thou needst not concern thyself, for every moment of our suffering is etched into and remembered by Grand Magasin Sisyphe itself. The fallen Noirs, too, are fabric and pillar... who shall with us together weave eternity.
-- **Extra Conditions Fulfilled:** ... An orderly conclusion, drawn exactly as foretold by fate. Verily, the Obsidian God's wisdom is vast.
-- **Defeat Wail:** I... have followed the path of unerring order... and never veered off course... Even when... the price of that devotion... was to be my life...
+- **Pozyskanie Persony:** And thus saith the Lord: "Unto Le Noir be contentment, and unto the Brand Manager be tribulation and hammer." With this sacred duty in mine hand, I call thee to answer: art thou an adherent of the rules, or... a fomenter of anarchy?
+- **Poranne pozdrowienie:** Lo, a new season is upon us again. Once more shall we march forth in justice and valor. Lord, give me strength to gallop on through the trials in unfaltering adamance. Let Le Noir be laid upon the pedestal of fashion, which the hundreds of millions of customers at the Grand Magasin may worship and adore.
+- **Południowe pozdrowienie:** As sunlight groweth intense, those abominable Néants press upon mine eyes... Though selfsame may their ultimate purpose be to the Rouges' endeavor... I would be loath to squander my vigilance on idlers who do naught but bask under the light in torpid indolence.
+- **Wieczorne pozdrowienie:** Thus cometh the season's end. Brutal were the toils, and in our march, the many lames of the armor bestowed upon thee have been weathered and spent. The Alterationist must be quite occupied at the moment... But pray, bestill thy heart, dearest Rocinante, for when today's labors end, we shall pay a visit to the fourth floor.
+- **Rozmowa #1:** Our reputation hath taken a downward trend following our surrender of the Luxury Hall to the Rouges... In seasons such as these, stratagem of premiumization and artificial scarcity have always proved to prevail. ... To preserve the value and worth of our brand, I hereby issue a general recall. First, let us commence by recalling products sold to Le Kaki.
+- **Rozmowa #2:** Though we have lost our stronghold on the second floor, prithee, do not lose heart! 'Tis not solely the Luxury Hall wherein the glory of Le Noir lies. I am the Brand Manager—'tis my responsibility to embrace even the Noirs who are ignoble, and assist them to raise their prestige to a level befitting that of Le Noir's name. Do what thou canst to help.
+- **Rozmowa #3:** Thy warm consolation I receive with gratitude... yet my heart hath already sworn fealty unto a Voice, and I shan't fain abandon my loyalty. ... Though unaware may the Obsidian God be... of my devotion.
+- **Rozmowa po Uptie #1:** 'Tis no fancy of mine that the noble Voice showeth strange indifference to the sport of the "false god"... Is the breaking of order, too, but compliant threads of destiny as written...? Or does He see fit to assay my worth? *sigh* I must comb these snarls from mine own thoughts.
+- **Rozmowa po Uptie #2:** I had thought I settled this matter beneath silence's cloak, outside even the Floor Managers' peering eyes... So how have the wretched Rouges intercepted the Golden Skein meant for the Alterationist's hands? If none of us Noirs have tattled this tale, then... Could it be—as preposterous a thought it is to entertain—that the false god hath stolen a glimpse of the prophecy?
+- **Bezczynność:** ... Silence hath befallen the shop. O Voice... whither have You gone? We of the Noir await Your coming.
+- **Uptie:** The prophecy shall have its due—the dream of the Rouges will be consumed by stains of evil. I angle these nails mine upon thy dream of avarice and gluttony... and bring this hammer down with all my might.
+- **Wysłanie:** A hammer once gripped must be brought down—that is simply the natural law.
+- **Wejście na etap:** Thou shalt make way in anticipation of my coming. Do this, and thy justice shan't fall to doubt.
+- **Podgląd w bitwie:** Shh. Witness thou in silence, for the Obsidian God shall bestow upon us a blessing of His Voice anon.
+- **Rozpoczęcie ataku:** I shall be the vanguard, so that thou mayest find safety behind me.
+- **Pochwianie wroga:** Witness thou in silence.
+- **Pochwianie:** ... Profane.
+- **Zabójstwo wroga:** God's vengeance is swift and final.
+- **Śmierć:** I too... shall be... eternally preserved...
+- **Test zdany:** There can be no hesitation nor failure, for the Obsidian God watcheth over us.
+- **Test niezdany:** Despair ye not in the face of misfortune; 'tis but a portent of imminent providence.
+- **Okrzyk zwycięstwa:** Though many have fallen to the ground, forsooth... Thou needst not concern thyself, for every moment of our suffering is etched into and remembered by Grand Magasin Sisyphe itself. The fallen Noirs, too, are fabric and pillar... who shall with us together weave eternity.
+- **Spełnienie dodatkowych warunków:** ... An orderly conclusion, drawn exactly as foretold by fate. Verily, the Obsidian God's wisdom is vast.
+- **Jęk przegranej:** I... have followed the path of unerring order... and never veered off course... Even when... the price of that devotion... was to be my life...
 
 ### 000 Biuro Klin Fikser — Don Quixote
 
@@ -3300,27 +3300,27 @@ Gdy 1 Sojusznik z najwyższą Szybkością użyje Umiejętności do Starcia, nak
 
 #### Kwestie
 
-- **Identity Acquisition:** 'Twas my spear that skewered the foe's throat last! Surely that kill is mine to claim? That leaves thee with two, young Sinclair. Fair's fair. What kind of logic is that? We *both* ran that one through—so that's two and a half each. Seriously, how do you say that with a straight face?
-- **Morning Greeting:** Young Sinclair!! Come thee to the cupboard...! Prithee, fetch down the cereal...! Who saw fit to place it at such a lofty height?! ... I did. When I used to be able to reach it. Now I can't. W-well, that's... You know, if you'd actually bothered to read the fine print on the insurance, I wouldn't have been stuck like this...
-- **Afternoon Greeting:** "Tangsu*yuk*". "Yukgae*jang*"! "Jambon-beur*re*". Re... "Reblochon on potato gra*tin*"! Ugh... Tang... "Tangba*o*"...? O... "Omuri*ce*"! What sayest thou to that? Heh. "Smørre*brød*". Ehhhh?! "Ble"? "Bro"? What manner of food is that?! It's an open-faced sandwich. All right, then. Guess you're buying lunch today. *groan* Very well. I shall fetch some omurice... to go.
-- **Evening Greeting:** Nnngh...! *huff* *huff* Every evening... 'tis the same nightmare—those wretches tearing young Sinclair limb from limb, again and again... ...? Did you call me? Ah, n-nay! 'Tis nothing, nothing at all!
-- **Chatter #1:** ... Don Quixote, please tell me you haven't forgotten the upcoming insurance renewal. Hm?! N-nay, of course not...! ... And go over the add-ons. I swear, if you forget to get the clone body's growth shots covered again, I'm gonna... *sigh* 'Twas my fault, forsooth... Have I not admitted my guilt often enough...?
-- **Chatter #2:** Ugh... You know, you're getting *insufferable*. Nobody said you were wrong or anything. Verily, we ought to give him some space, young Sinclair... He hath yet to recover... No, enough is enough. All we said was we'll work together on this one job 'cause Fixers who think like you aren't a good fit for our Office, simple as that. And you had to be a miserable ass about it out of the blue! Could you please... never mind. Look, you little—stop frowning already, would you?
-- **Chatter #3:** A wedge, thou seest, is a weapon most divorced from cleaving and crushing. Behold the pinpoint-keen tip of this spear mine: dost thou see?! 'Tis a weapon of unparalleled efficiency! A strike most singular and focus most fine requireth little strength to execute. Such is the work befitting a "Wedge!" Consequently! Those who seek our Office with a quest in their bosom expect no brute strength, nay; 'tis swiftness and precision... founded upon the bedrock of shrewd and precise situational assessment! Heh heh, *that* is what our Office is!
-- **Post-Uptie Chat 1:** Not exactly the kind of situation where we can afford to be polite. I'll get to skewering you right away. As a Fixer, I can scarce afford proper etiquette when lives stand at stake! Surely thou canst understand!
-- **Post-Uptie Chat 2:** Our Office has particularly low tolerance for dickheads who like to dress themselves up as "selfless." Doubly so when the most selfish of them don't seem to realize that himself.
-- **Idle:** ... How long is that punk going to leech on our Office? Prithee, practice patience! Thou recallest Lady Outis's reassurance, dost thou not? He shall depart anon following this contract's completion.
-- **Uptying:** Hey, don't glare at us now. We just poked you to make sure. Heh heh, I had heard that thou wert supposed to be "nice"—I expect naught else but the maximum generosity from thee!
-- **Deployment:** Prithee, young Sinclair! Stay clear of position mine!
-- **Stage Entry:** Otworzę drogę!
-- **Viewed in Battle:** I must invest my focus entirely upon this battlefield before us! If it's urgent, take it to young Sinclair!
-- **Commencing Attack:** Skewer!
-- **Enemy Stagger:** Thou'rt like a book opened!
-- **Staggered:** Guh... 'Tis wearing me down.
-- **Enemy Killed:** Hoh! 'Twas quite easily read!
-- **Death:** Such... a grave mistake...
-- **Check Passed:** Hoyday! Perchance thou hast forgotten someone to credit for thine success? I daresay the first half was made possible only thanks to my—!!
-- **Check Failed:** Have I not warned thee, that thine approach was misguid—
-- **Victory Cry:** Phew... That be one quest behind us! What sayest thou, young Sinclair, to a moment's respite? We still have some headaches to deal with, but... Eh, it's whatever at this point, right?
-- **Extra Conditions Fulfilled:** They gave us some trouble, but— —verily, once accepted, no contract is beyond us! Yeah, this contract was also— —settled in the Wedgiest fashion! ARRRGH!!!!! Holy shit, can you stop cutting me off for one damn second?!
-- **Defeat Wail:** Damn punk... I knew he'd hightail it the moment shit hit the fan... Alas... 'twas an expected outcome, was it not...? Tsk, don't talk...! You're gonna lose more blood than insurance's willing to cover...
+- **Pozyskanie Persony:** 'Twas my spear that skewered the foe's throat last! Surely that kill is mine to claim? That leaves thee with two, young Sinclair. Fair's fair. What kind of logic is that? We *both* ran that one through—so that's two and a half each. Seriously, how do you say that with a straight face?
+- **Poranne pozdrowienie:** Young Sinclair!! Come thee to the cupboard...! Prithee, fetch down the cereal...! Who saw fit to place it at such a lofty height?! ... I did. When I used to be able to reach it. Now I can't. W-well, that's... You know, if you'd actually bothered to read the fine print on the insurance, I wouldn't have been stuck like this...
+- **Południowe pozdrowienie:** "Tangsu*yuk*". "Yukgae*jang*"! "Jambon-beur*re*". Re... "Reblochon on potato gra*tin*"! Ugh... Tang... "Tangba*o*"...? O... "Omuri*ce*"! What sayest thou to that? Heh. "Smørre*brød*". Ehhhh?! "Ble"? "Bro"? What manner of food is that?! It's an open-faced sandwich. All right, then. Guess you're buying lunch today. *groan* Very well. I shall fetch some omurice... to go.
+- **Wieczorne pozdrowienie:** Nnngh...! *huff* *huff* Every evening... 'tis the same nightmare—those wretches tearing young Sinclair limb from limb, again and again... ...? Did you call me? Ah, n-nay! 'Tis nothing, nothing at all!
+- **Rozmowa #1:** ... Don Quixote, please tell me you haven't forgotten the upcoming insurance renewal. Hm?! N-nay, of course not...! ... And go over the add-ons. I swear, if you forget to get the clone body's growth shots covered again, I'm gonna... *sigh* 'Twas my fault, forsooth... Have I not admitted my guilt often enough...?
+- **Rozmowa #2:** Ugh... You know, you're getting *insufferable*. Nobody said you were wrong or anything. Verily, we ought to give him some space, young Sinclair... He hath yet to recover... No, enough is enough. All we said was we'll work together on this one job 'cause Fixers who think like you aren't a good fit for our Office, simple as that. And you had to be a miserable ass about it out of the blue! Could you please... never mind. Look, you little—stop frowning already, would you?
+- **Rozmowa #3:** A wedge, thou seest, is a weapon most divorced from cleaving and crushing. Behold the pinpoint-keen tip of this spear mine: dost thou see?! 'Tis a weapon of unparalleled efficiency! A strike most singular and focus most fine requireth little strength to execute. Such is the work befitting a "Wedge!" Consequently! Those who seek our Office with a quest in their bosom expect no brute strength, nay; 'tis swiftness and precision... founded upon the bedrock of shrewd and precise situational assessment! Heh heh, *that* is what our Office is!
+- **Rozmowa po Uptie #1:** Not exactly the kind of situation where we can afford to be polite. I'll get to skewering you right away. As a Fixer, I can scarce afford proper etiquette when lives stand at stake! Surely thou canst understand!
+- **Rozmowa po Uptie #2:** Our Office has particularly low tolerance for dickheads who like to dress themselves up as "selfless." Doubly so when the most selfish of them don't seem to realize that himself.
+- **Bezczynność:** ... How long is that punk going to leech on our Office? Prithee, practice patience! Thou recallest Lady Outis's reassurance, dost thou not? He shall depart anon following this contract's completion.
+- **Uptie:** Hey, don't glare at us now. We just poked you to make sure. Heh heh, I had heard that thou wert supposed to be "nice"—I expect naught else but the maximum generosity from thee!
+- **Wysłanie:** Prithee, young Sinclair! Stay clear of position mine!
+- **Wejście na etap:** Otworzę drogę!
+- **Podgląd w bitwie:** I must invest my focus entirely upon this battlefield before us! If it's urgent, take it to young Sinclair!
+- **Rozpoczęcie ataku:** Skewer!
+- **Pochwianie wroga:** Thou'rt like a book opened!
+- **Pochwianie:** Guh... 'Tis wearing me down.
+- **Zabójstwo wroga:** Hoh! 'Twas quite easily read!
+- **Śmierć:** Such... a grave mistake...
+- **Test zdany:** Hoyday! Perchance thou hast forgotten someone to credit for thine success? I daresay the first half was made possible only thanks to my—!!
+- **Test niezdany:** Have I not warned thee, that thine approach was misguid—
+- **Okrzyk zwycięstwa:** Phew... That be one quest behind us! What sayest thou, young Sinclair, to a moment's respite? We still have some headaches to deal with, but... Eh, it's whatever at this point, right?
+- **Spełnienie dodatkowych warunków:** They gave us some trouble, but— —verily, once accepted, no contract is beyond us! Yeah, this contract was also— —settled in the Wedgiest fashion! ARRRGH!!!!! Holy shit, can you stop cutting me off for one damn second?!
+- **Jęk przegranej:** Damn punk... I knew he'd hightail it the moment shit hit the fan... Alas... 'twas an expected outcome, was it not...? Tsk, don't talk...! You're gonna lose more blood than insurance's willing to cover...

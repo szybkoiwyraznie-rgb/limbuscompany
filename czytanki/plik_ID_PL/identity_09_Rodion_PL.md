@@ -126,29 +126,29 @@ Przy trafieniu 50% szansy na nałożenie 1 Krwawienia.
 
 #### Kwestie
 
-- **Identity Acquisition:** Hiya~ I’m Rodya. I have a longer name, but that makes things look cold, so just stick with Rodya~
-- **Morning Greeting:** Yawn~ Up already? I’m gonna get some more sleep. I hope someone makes me breakfast.
-- **Afternoon Greeting:** What’d you have for lunch? As for me, a juicy hunk of meat… was what I wanted, but Faust said no.
-- **Evening Greeting:** Having trouble sleeping? How about a round of poker with me? We’ll play heads-up. Fuhu.
-- **Chatter #1:** People say you should shun money… but that’s a load of crap. Sure, worshipping money is a highway to disaster, but when you’re a lover of money like me, you’re set for success.
-- **Chatter #2:** You gotta take it easy with the work, Dante. Everyone needs a break from time to time. …Why don’t you go out and buy me some sweets, then. Hm?
-- **Chatter #3:** My favorite things… Taking a bite of premium meat and playing card games. And I’ll be the winner no matter what we play.
-- **Chatter #4:** My hometown was freezing cold. This is a total greenhouse compared to that. Sometimes feels a little too warm, though. What about yours, Dante? Oh, right… Tell me when you remember, ‘kay?
-- **Chatter #5:** You really are an odd one, Dante, darling. How can you stand living such a boring life? Did you forget all about your favorite stuff when you lost your head? If so, that’s… Yeah, that’s kinda sad…
-- **Idle:** Dante? Are you out shopping? Can I count on you to get me some grub?
-- **Deployment:** Need a hand?
-- **Stage Entry:** Let’s get this done quickly and get some snackage~
-- **Viewed in Battle:** What? Did you miss me?
-- **Commencing Attack:** Be back in a jiffy~
-- **Enemy Stagger:** Is that all?
-- **Staggered:** Ngh…!
-- **Enemy Killed:** Score! You owe me a treat, Dante~
-- **Ally Death:** Oh, gee… You’ve got some work cut out for you, Dante~
-- **Check Passed:** I bet the others woulda gone bust.
-- **Check Failed:** Bah~ I warned ya.
-- **Victory Cry:** Piece of cake~ Y’know I’m looking forward to a bigger reward than compliments… Ya dig?
-- **Extra Conditions Fulfilled:** Perrrrrfection! Heck, I might even say that was below my level.
-- **Defeat Wail:** You coulda done better~ Just saying, not my fault.
+- **Pozyskanie Persony:** Cześć~ Jestem Rodya. Mam też dłuższe imię, ale to brzmi chłodno, więc mówcie po prostu Rodya~
+- **Poranne pozdrowienie:** Jaaam~ Już wstajesz? Ja posztram jeszcze spać. Oby ktoś zrobił mi śniadanie.
+- **Południowe pozdrowienie:** Co jadłeś na lunche? Ja to soczysty kąsek mięsa… chciałam, ale Faust powiedziała, że nie.
+- **Wieczorne pozdrowienie:** Nie idzie ci spać? Może partyjkę pokera ze mną? Gramy jeden na jeden. Fuhu.
+- **Rozmowa #1:** Podobno należy stronić od pieniędzy… ale to bzdury. Owszem, kult pieniędzy wiedzie prosto na dno, ale kto kocha pieniądze tak jak ja, ten sukces ma w kieszeni.
+- **Rozmowa #2:** Odpuszczaj sobie czasem w robocie, Dante. Każdy potrzebuje chwili wytchnienia. …Więc może wyszedłbyś i kupił mi coś słodkiego. No, co?
+- **Rozmowa #3:** Moje ulubione rzeczy… ugryźć mięso najwyższej próby i pograć w karty. A zwycięzcą i tak zawsze będę ja, w co byśmy nie grali.
+- **Rozmowa #4:** W moim rodzinnym mieście było mroźno. To miejsce to przy tym szklarnia. Czasem tylko trochę za ciepła. A twoje, Dante? A, tak… Odpowiedz, kiedy sobie przypomnisz, dobra?
+- **Rozmowa #5:** Jesteś naprawdę osobliwy, Dante kochany. Jak możesz wytrzymać z tak nudnym życiem? Zapomniałeś o wszystkich ulubionych rzeczach, gdy straciłeś głowę? Jeśli tak, to… No tak, to trochę smutne…
+- **Bezczynność:** Dante? Wyszedłeś na zakupy? Może przywieziesz mi też coś pod ząb?
+- **Wysłanie:** Potrzebujesz wsparcia?
+- **Wejście na etap:** Szybko to skończmy i ruszymy na przekąski~
+- **Podgląd w bitwie:** Co? Za mną tęskniłeś?
+- **Rozpoczęcie ataku:** Zaraz wracam~
+- **Pochwianie wroga:** To wszystko?
+- **Pochwianie:** Ngh…!
+- **Zabójstwo wroga:** Mam jedną! Stawiasz mi przysmak, Dante~
+- **Śmierć sojusznika:** Ojej… Roboty ci przybyło, Dante~
+- **Test zdany:** Obstawiam, że inni by się sypnęli.
+- **Test niezdany:** Bah~ Ostrzegałam.
+- **Okrzyk zwycięstwa:** Bułka z masłem~ No wiesz, liczę na większą nagrodę niż komplementy… Kapujesz?
+- **Spełnienie dodatkowych warunków:** Pe~rfe~kcja! Nawet stwierdzę, że to było poniżej mojego poziomu.
+- **Jęk przegranej:** Mogłeś się lepiej przyłożyć~ Tak tylko mówię, nie moja wina.
 
 ### 000 Klan Kurokumo Wakashu — Rodion
 
@@ -260,30 +260,30 @@ Przy 5+ [Oddech] Kontra używa Umiejętności 3
 
 #### Kwestie
 
-- **Identity Acquisition:** I’m here to split things apart. Be it people, flowing water, drifting clouds, or a beating heart.
-- **Morning Greeting:** My day starts at night~ In other words… Don’t wake me up at this hour.
-- **Afternoon Greeting:** ‘Sup, Dante! What’d you have for lunch? Better not’ve had a better meal than mine.
-- **Evening Greeting:** Earned a hefty sum of protection fees today~ Now where will I spend this? Heehee.
-- **Chatter #1:** My sword is terribly sharp. Pretty darn rash, too. I’m saying it miiiight just fail to hear your orders once in a blue moon. Not me, my sword. Fuhu.
-- **Chatter #2:** Heyo~ That kid just won’t stop pestering me, y’know? Says I’m being too vicious with the way I fight or whatevs… It’s not my fault my foes are too soft for my sharp sword. Whew, what a nuisance.
-- **Chatter #3:** Just letting you know~ I’ll be leaving this place whenever I get bored. Don’t you even think about stopping me~
-- **Post-Uptie Chat 1:** I like the Backstreets~ It’s the right level of grimy—a perfectly humble backdrop for letting my swank swordry shine.
-- **Post-Uptie Chat 2:** Way too many stingy folks in the world. Keeping all that money in a vault is going against the whole point of currency. …So let’s help that stockpiled cash find its true purpose.
-- **Idle:** Mmm~ Keepin’ me waiting is gonna be a tad bit pricey. Think you can pay out?
-- **Uptying:** Ain’t gonna make a wick of difference doing a street dweller like me extra favors. It’s not like I’m here to stay… But still, I guess it’s nice to get something.
-- **Deployment:** Time to pay up~
-- **Stage Entry:** So, Dante, who do I cut down this time?
-- **Viewed in Battle:** My, I don’t like to be bothered when I’m working~
-- **Commencing Attack:** I like some substance in my victims~
-- **Enemy Stagger:** You’re not too soft, huh?
-- **Staggered:** Hngh…
-- **Enemy Killed:** Turned out mushy.
-- **Ally Death:** Yeesh. Don’t try to convince anyone that you’re a tough one~
-- **Check Passed:** Never failed this kind of job!
-- **Check Failed:** Nyeh~ This one’s a flub.
-- **Victory Cry:** That was a pretty crude job. Don’t you have something more fun?
-- **Extra Conditions Fulfilled:** See, there’s nothing I can’t cut.
-- **Defeat Wail:** Things just don’t work out sometimes~ It’s not my sword’s fault.
+- **Pozyskanie Persony:** Jestem tu, by rozłupywać rzeczy. Bądź to ludzie, płynąca woda, dryfujące chmury, albo bijące serce.
+- **Poranne pozdrowienie:** Mój dzień zaczyna się nocą~ Innymi słowami… Nie budź mnie o tej porze.
+- **Południowe pozdrowienie:** Siema, Dante! Co jadłeś na lunch? Lepiej, żebyś nie miał lepszego posiłku niż ja.
+- **Wieczorne pozdrowienie:** Zarobiłam dziś pokaźną sumę opłat ochronnych~ No i gdzie to wydam? Hihhi.
+- **Rozmowa #1:** Mój miecz jest przeraźliwie ostry. Dość zawzięcie porywczy, także. Mówię, że mógłby od czasu do czasu nie usłyszeć twoich rozkazów. Nie ja, mój miecz. Fuhu.
+- **Rozmowa #2:** Ten dzieciak wciąż nie daje mi spokoju, wiesz? Mówi, że jestem zbyt okrutna w walce albo coś… To nie moja wina, że wrogowie są zbytnio miękcy dla mojego ostrego miecza. Uff, co za uciążliwość.
+- **Rozmowa #3:** Tak między nami~ Odejdę stąd, kiedy tylko się znudzę. Ani się waż o myśleć, by mnie powstrzymać~
+- **Rozmowa po Uptie #1:** Lubię Zaułki~ Mają właściwy poziom syfu— doskonale skromne tło, by zabłysła moja szykowna szermierka.
+- **Rozmowa po Uptie #2:** Zbytnio wiele skąpych gości na świecie. Trzymanie tych wszystkich pieniędzy w skarbcu idzie wbrew całemu celowi waluty. …No więc pomóżmy tej nagromadzonej gotówce znaleźć jej prawdziwy cel.
+- **Bezczynność:** Mmm~ Trzymanie mnie w oczekiwaniu będzie odrobinę kosztowne. Myślisz, że zapłacisz?
+- **Uptie:** Nie zrobi żadnej różnicy odsypywanie dodatkowych łask ulicznej wyrobniczce takiej jak ja. Nie tak, jakbym tu miała zostać… A jednak, zdaje się, miło dostać coś.
+- **Wysłanie:** Pora płacić fuchę~
+- **Wejście na etap:** No więc, Dante, kogo tym razem zetnę?
+- **Podgląd w bitwie:** My, nie przepadam, gdy przerywają mi w robocie~
+- **Rozpoczęcie ataku:** Lubię, żeby w moich ofiarach było trochę treści~
+- **Pochwianie wroga:** Nie jesteś aż tak miękki, co?
+- **Pochwianie:** Hngh…
+- **Zabójstwo wroga:** Wyszło papkowato.
+- **Śmierć sojusznika:** Fuj. Nie próbuj nikogo przekonywać, że jesteś hardym~
+- **Test zdany:** Nigdy nie zawiodła mnie tego rodzaju robota!
+- **Test niezdany:** Nyeh~ Ta to wpadka.
+- **Okrzyk zwycięstwa:** To była dość prymitywna robota. Nie masz czegoś zabawniejszego?
+- **Spełnienie dodatkowych warunków:** No i widzisz, nie ma niczego, czego nie mogę ciąć.
+- **Jęk przegranej:** Rzeczy po prostu czasem nie wychodzą~ To nie wina mojego miecza.
 
 ### 00 LCCB Zastępca Kierownika — Rodion
 
@@ -369,30 +369,30 @@ Zadaje +10% obrażeń wrogom, którzy w tej turze użyli Umiejętności obrony.
 
 #### Kwestie
 
-- **Identity Acquisition:** Oh~ So it’s you? You’re the one who’ll be bossing me around?
-- **Morning Greeting:** You really woke up this late? Doesn’t your head have an alarm or something?
-- **Afternoon Greeting:** Weather’s just right for some exercise. Are you gonna stand there and watch? Well, go right on ahead then.
-- **Evening Greeting:** A quiet night. Moon’s not too bright… Perfect for infiltration.
-- **Chatter #1:** You should be grateful that I joined you. You’re gabbing with a skilled worker here.
-- **Chatter #2:** Gotta say~ The crew here is way below my class. Especially that one who screams all the time—ain’t that a sign of hysteria?
-- **Chatter #3:** No need to make it long. Just tell me where to go and what to deal with. I’ll make sure to handle the rest.
-- **Post-Uptie Chat 1:** I wasn’t this confident at the start. …I just had to become like this.
-- **Post-Uptie Chat 2:** The Preliminary Observation Department’s damn expendable if we’re being real. They toss staff into danger all willy-nilly. No wonder it’s got five whole sections… Well, does pay well for what it’s worth.
-- **Idle:** Got a lot of free time on your hands, huh? Why don’tcha quit loitering and come help me document these instead, hun.
-- **Uptying:** A promotion at last? What’s on the table? A raise? Transfer to the After Team? …Neither? Phooey.
-- **Deployment:** Ah, geez. Reporting in~
-- **Stage Entry:** Yeah, yeah. Heading to the mission area~ Rodya out!
-- **Viewed in Battle:** Hm? Ya need something?
-- **Commencing Attack:** Rodya, engaging enemy forces!
-- **Enemy Stagger:** Target’s incapacitated.
-- **Staggered:** Tch…!
-- **Enemy Killed:** Target neutralization confirmed!
-- **Ally Death:** Shoot, we’ve got an injured unit! …Or even worse?
-- **Check Passed:** Had a gut feeling it was the red wire!
-- **Check Failed:** Hmm… Was I supposed to cut the red wire…?
-- **Victory Cry:** Ahh, ahh. Observation complete~ Isn’t this too much of a cakewalk?
-- **Extra Conditions Fulfilled:** Mission objectives all met! Returning to base now~ Rodya out!
-- **Defeat Wail:** Pah… Mission failed. Tsk, talk about a downer.
+- **Pozyskanie Persony:** Oh~ Więc to ty? Ty będziesz mi rozkazywać?
+- **Poranne pozdrowienie:** Naprawdę wstałeś aż tak późno? Czy twej głowie nie ma budzika ani czegoś?
+- **Południowe pozdrowienie:** Pogoda jest w sam raz na trochę ruchu. Będziesz stać i patrzeć? Cóż, to jak najbardziej naprzód.
+- **Wieczorne pozdrowienie:** Cicha noc. Księżyc nie aż tak jasny… Idealnie do infiltracji.
+- **Rozmowa #1:** Powinieneś być wdzięczny, że dołączyłam do ciebie. Gadajesz tu z wykwalifikowaną pracownicą.
+- **Rozmowa #2:** Trzeba przyznać~ Ekipa tu jest daleko poniżej mej klasy. Zwłaszcza ta, która wciąż krzyczy— czy to nie znak histerii?
+- **Rozmowa #3:** Nie trzeba czynić tego długim. Po prostu powiedz mi, dokąd iść i czym się zająć. Dopilnuję reszty.
+- **Rozmowa po Uptie #1:** Nie byłam tak pewna siebie na początku. …Po prostu musiałam się taką stać.
+- **Rozmowa po Uptie #2:** Departament Wstępnej Obserwacji jest diabelnie wymienny, mówiąc szczerze. Wrzucają personel w niebezpieczeństwo niepojętnie. Nic dziwnego, że ma pięć całych sekcji… Cóż, jak na to patrząc, płaci jednak nieźle.
+- **Bezczynność:** Masz mnóstwo wolnego czasu na rękach, co? Czemu nie przestaniesz łachudzić i zamiast tego nie przyjdziesz mi pomóc je udokumentować, słonko.
+- **Uptie:** Awans w końcu? Co na stole? Podwyżka? Przeniesienie do Drużyny Tylniej? …Żadne? Fuj.
+- **Wysłanie:** Ah, no proszę. Melduję się~
+- **Wejście na etap:** Tak, tak. Kieruję się na obszar misji~ Rodya kończy!
+- **Podgląd w bitwie:** Hm? Czegoś potrzebujesz?
+- **Rozpoczęcie ataku:** Rodya, angażuje siły wroga!
+- **Pochwianie wroga:** Cel wyłączony z boju.
+- **Pochwianie:** Cz…!
+- **Zabójstwo wroga:** Neutralizacja celu potwierdzona!
+- **Śmierć sojusznika:** Psia rzecz, mamy ranną jednostkę! …Albo nawet gorzej?
+- **Test zdany:** Miałam przeczucie w żołądku, że to czerwony przewód!
+- **Test niezdany:** Hmm… Czy to czerwony przewód miałam przeciąć…?
+- **Okrzyk zwycięstwa:** Ahh, ahh. Obserwacja ukończona~ Czy to nie za bardzo spacerowa robota?
+- **Spełnienie dodatkowych warunków:** Cele misji spełnione wszystkie! Powrót do bazy teraz~ Rodya kończy!
+- **Jęk przegranej:** Pah… Misja nieudana. Cz, co za psina.
 
 ### 00 Korporacja N Mittelhammer — Rodion
 
@@ -481,30 +481,30 @@ Gdy wróg ginie, Sojusznik z najwyższą Poczytalnością zyskuje w następnej t
 
 #### Kwestie
 
-- **Identity Acquisition:** You’ve decided to use me at last…! Ufu, you certainly won’t regret it.
-- **Morning Greeting:** The morning sermons given by the One Who Grips never fail to fascinate me… Would you like to hear some, too?
-- **Afternoon Greeting:** Have you enjoyed your meal? Oh, me? For myself, I am fasting to attain my purest state.
-- **Evening Greeting:** Let’s see, the area to purify today is… Oh, you’re here. I’m rather busy tonight. Got some purification to do, you see, so let’s talk later. Fuhu.
-- **Chatter #1:** O One Who Grips… For the One Who Grips so desires it…
-- **Chatter #2:** Prosthetics… I dunno why anyone would slap on such things. “What should someone whose arm got lopped off do, then?” Pfh, I mean, can’t you just savor the pain of the moment? Why worry about what comes after?
-- **Chatter #3:** I became a Mittelhammer pretty recently. I earned it for being the most faithful among all the little Klein ones! Fuhu, I am so dang proud of myself…
-- **Post-Uptie Chat 1:** You… Are you a heretic? That clock— Oh, just a mask? Ahaha, got it… This could’ve been a real mess. I was this close to piercing my new acquaintance with a nail.
-- **Post-Uptie Chat 2:** Fuhu, kuhuhu…! With each heretic I p-pierce… I feel myself becoming more and more whole…! …Ahem. How long were you there? That wasn’t exactly appropriate behavior to show you.
-- **Idle:** …In 3:9 it states, “The One Who Grips called their hammers…” Oh, don’t mind me. I’m just studying my doctrines.
-- **Uptying:** I swear, I swear to you! I will return this favor… Fuhu!
-- **Deployment:** I have been waiting.
-- **Stage Entry:** The heretics… shall be punished by steel.
-- **Viewed in Battle:** Did you call for me?
-- **Commencing Attack:** Purge!
-- **Enemy Stagger:** The heretic falters.
-- **Staggered:** Such weakness!
-- **Enemy Killed:** You will repent with your death.
-- **Death:** This… can’t be…
-- **Check Passed:** I answered your trust. Fuhu.
-- **Check Failed:** …I will study again from the beginning.
-- **Victory Cry:** A victory to faith.
-- **Extra Conditions Fulfilled:** Ahaha! W-With this, I shall be exalted to an even higher place…!
-- **Defeat Wail:** This… humiliation… will not be forgotten…
+- **Pozyskanie Persony:** Zdecydowałeś się w końcu użyć mnie…! Ufu, na pewno nie pożałujesz.
+- **Poranne pozdrowienie:** Poranne kazania wygłaszane przez Tę, Którą Ściska nigdy nie zawodzą, by mnie fascynować… Chciałbyś też posłuchać jakichś?
+- **Południowe pozdrowienie:** Smakował ci posiłek? Oh, ja? Co do mnie, poszczę, by osiągnąć mój najczystszy stan.
+- **Wieczorne pozdrowienie:** Zobaczmy, obszar do oczyszczenia dziś to… Oh, ty tu jesteś. Jestem dość zajęta dziś nocą. Mam trochę oczyszczania do zrobienia, widzisz, więc pogadajmy później. Fuhu.
+- **Rozmowa #1:** O Ta, Która Ściska… Albowiem Ta, Która Ściska tego tak pragnie…
+- **Rozmowa #2:** Protezy… Nie wiem, czemu ktokolwiek by nałożył takie rzeczy. „Co powinien robić ktoś, komu odcięto ramię, tedy?” Pfh, no, czy nie możesz po prostu rozkoszować się bólem tej chwili? Czemu martwić się tym, co nadejdzie?
+- **Rozmowa #3:** Zostałam Mittelhammerem całkiem niedawno. Zasłużyłam na to, będąc najwierniejszą spośród wszystkich malutkich Kleinów! Fuhu, jestem tak cholernie dumna z siebie…
+- **Rozmowa po Uptie #1:** Ty… Czy jesteś heretykiem? Ten zegar— Oh, tylko maska? Ahaha, jasne… To mogło być prawdziwym bałaganem. Blisko było, by przebić gwóździem mojego nowego znajomego.
+- **Rozmowa po Uptie #2:** Fuhu, kuhuhu…! Z każdym heretykiem, którego p-przebijam… czuję, że staję się coraz bardziej cała…! …Ahem. Jak długo tam byłeś? To nie było właściwie stosowne zachowanie, by ci pokazywać.
+- **Bezczynność:** …W 3:9 stwierdza się: „Ta, Która Ściska przywołała swoje młoty…” Oh, nie zwracaj na mnie uwagi. Po prostu studiuję moje doktryny.
+- **Uptie:** Przysięgam, przysięgam ci! Zwrócę tę łaskę… Fuhu!
+- **Wysłanie:** Czekałam.
+- **Wejście na etap:** Heretycy… zostaną ukarani stalą.
+- **Podgląd w bitwie:** Przywołałeś mnie?
+- **Rozpoczęcie ataku:** Oczyścić!
+- **Pochwianie wroga:** Heretyk słabnie.
+- **Pochwianie:** Taka słabość!
+- **Zabójstwo wroga:** Będziesz żałować swoją śmiercią.
+- **Śmierć:** To… niemożliwe…
+- **Test zdany:** Odpowiedziałam twemu zaufaniu. Fuhu.
+- **Test niezdany:** …Będę studiować jeszcze raz od początku.
+- **Okrzyk zwycięstwa:** Zwycięstwo wierze.
+- **Spełnienie dodatkowych warunków:** Ahaha! Z-Z tym będę wywyższona na jeszcze wyższe miejsce…!
+- **Jęk przegranej:** To… upokorzenie… nie zostanie zapomniane…
 
 ### 000 Warsztat Różanego Klucza Rep — Rodion
 
@@ -611,30 +611,30 @@ Gdy 1 Sojusznik z najniższą Szybkością wywołuje [Wybuch Wstrząsu], zwięks
 
 #### Kwestie
 
-- **Identity Acquisition:** Hello, privyet~ Presenting the rep of Rosespanner Workshop, I’m Rodya~
-- **Morning Greeting:** Yaaawn… Take it easy, baby~ Get some coffee if you wanna. No need to wear yourself out so early in the morn~
-- **Afternoon Greeting:** You’re here? Check this out! I did it~ Won big again~ I earn more from playing card games during lunch than I do with a week’s work of running this joint~ …Sniffle.
-- **Evening Greeting:** I’ll be going first~ What the, you’re staying for overtime? Oh boy… Got some work cut out, huh. You’ll get paid handsomely, I promise!
-- **Chatter #1:** We make all the weapons we use~ Oh, what’s wrong with this stupid thing… Haha, w—we also fix ‘em all by ourselves.
-- **Chatter #2:** Ooh~ Whuzzat, whuzzat? Got a job for me?
-- **Chatter #3:** Am I not doing any work? Well, you see~ I’m a fieldwork kinda person. Fuhu. It’s gonna be fine, others’ve got the desk work covered, I’m sure~
-- **Post-Uptie Chat 1:** Whaaat~?! Slot machines? Ugh, you dummy. You really think you can win money from that? You gotta use your skills!
-- **Post-Uptie Chat 2:** Alright, take a seat here… Hold the mouse! That’s right. And when you click this~ You get into a game with that bucko! Wha… Four of a kind?!
-- **Idle:** Whoocha~ Guess I’ll lie down for a wee bit~
-- **Uptying:** Hm~? I’m already the rep, I don’t see how I can get to a higher position~ Just get us more work instead!
-- **Deployment:** Aight, let’s go for a round!
-- **Stage Entry:** Let’s get this bread~!
-- **Viewed in Battle:** Mm? Bit busy right now, make it quick!
-- **Commencing Attack:** Let’s go!
-- **Enemy Stagger:** Hmheh, pinched ‘em right!
-- **Staggered:** Kuh…
-- **Enemy Killed:** Yeah, that’s one done!
-- **Death:** If I knew this would happen… I woulda gone for a bigger spree… the other day.
-- **Check Passed:** Hmph, what a piece of rice cake!
-- **Check Failed:** Psh… None of my tools fit.
-- **Victory Cry:** Got it! That should keep us afloat~ And if I wanna pay my bosom buddies a handsome salary, I’ve gotta make more fortune out of it~ Huhu.
-- **Extra Conditions Fulfilled:** Heehey, this is a huge success, ain’t it? Am I gonna get a bonus?
-- **Defeat Wail:** Ha… This might can the contract…
+- **Pozyskanie Persony:** Hello, privyet~ Przedstawiając repa Warsztatu Różanego Klucza, jestem Rodya~
+- **Poranne pozdrowienie:** Yaaawn… Wyluzuj, baby~ Weź trochę kawy, jeśli chcesz. Nie potrzeba zużywać się tak wcześnie rankiem~
+- **Południowe pozdrowienie:** Ty tu jesteś? Popatrz na to! Zrobiłam to~ Wygrałam znów grubo~ Zarabiam więcej z gry w karty podczas lunche niż z tygodnia pracy prowadzenia tego lokalu~ …Chlip.
+- **Wieczorne pozdrowienie:** Ja idę pierwsza~ Co takiego, zostajesz na nadgodziny? No i masz… Masz robotę do wyklepania, co. Zapłacą ci szczodrze, obiecuję!
+- **Rozmowa #1:** Wyrabiamy wszystkie bronie, których używamy~ Oh, co jest nie tak z tym głupim czymś… Haha, m—my też naprawiamy je wszystkie sami.
+- **Rozmowa #2:** Ooh~ Co to, co to? Masz dla mnie fuchę?
+- **Rozmowa #3:** Czy ja nie robię żadnej pracy? No, widzisz~ Jestem osobą od pracy w terenie. Fuhu. Będzie dobrze, inni mają biurkową robotę opanowaną, jestem pewna~
+- **Rozmowa po Uptie #1:** Whaaat~?! Automaty do gry? Ugh, ty ciele. Naprawdę myślisz, że możesz wygrać z tego pieniądze? Trzeba użyć swoich umiejętności!
+- **Rozmowa po Uptie #2:** Dobrze, siadaj tu… Trzymaj myszkę! To to. A kiedy klikniesz to~ Wchodzisz w grę z tamtym gościem! Wha… Karetka?!
+- **Bezczynność:** Whoocha~ No to położę się na chwilkę~
+- **Uptie:** Hm~? Już jestem repem, nie widzę, jak miałabym się dostać na wyższe stanowisko~ Zamiast tego załatw nam więcej roboty!
+- **Wysłanie:** Okej, ruszajmy na rundę!
+- **Wejście na etap:** No to zarabiamy~!
+- **Podgląd w bitwie:** Mm? Trochę zajęta teraz, mów prędko!
+- **Rozpoczęcie ataku:** Ruszamy!
+- **Pochwianie wroga:** Hmheh, szczypnęłam ich porządnie!
+- **Pochwianie:** Kuh…
+- **Zabójstwo wroga:** Tak, to jeden skończony!
+- **Śmierć:** Gdybym wiedziała, że to się stanie… Poszłabym na większe hulanie… tamtego dnia.
+- **Test zdany:** Hmph, co za kawałek ciastka ryżowego!
+- **Test niezdany:** Psh… Żadne z moich narzędzi nie pasuje.
+- **Okrzyk zwycięstwa:** Mam to! To powinno nas podtrzymać na wodzie~ A jeśli chcę płacić moim serdecznym kumplom szczodrą pensję, muszę wyrobić z tego więcej fortuny~ Huhu.
+- **Spełnienie dodatkowych warunków:** Heehey, to jest wielki sukces, nie? Czy dostanę premię?
+- **Jęk przegranej:** Ha… To może pogrzebać kontrakt…
 
 ### 00 Południowe Stowarzyszenie Zwei Sekcja 5 — Rodion
 
@@ -725,30 +725,30 @@ Na początku walki Sojusznik z najniższym procentem HP zyskuje 1 Tarczy za każ
 
 #### Kwestie
 
-- **Identity Acquisition:** Mm~ What nice weather. Right, so who needed my protection?
-- **Morning Greeting:** It's no easy feat to wake up early in the morning... But with weather as nice as this, you just feel refreshed when you get up, yeah?
-- **Afternoon Greeting:** For lunch... let's keep it simple with donuts and coffee. What? You're sick of 'em? Too bad, these are the staple diet of a Fixer on stakeout~!
-- **Evening Greeting:** Aw, geez... Can't I take these sunglasses off? I can't see a thing through this dark tint~
-- **Chatter #1:** My job~ It's to protect appointed persons. Make sure my client doesn't feel bothered at all~ I can be a natural shield like that.
-- **Chatter #2:** ...Fuhu, you think I might stand out? Whew~ I'm more worried about the others, really.
-- **Chatter #3:** A stealth mission like this... ugh, it's too boring... won't anything please happen?
-- **Post-Uptie Chat 1:** Ah~ You're here? Not used to seeing me wear the Association coat? Well, I have many forms~
-- **Post-Uptie Chat 2:** Don't come too close. You'll get blood on you. And that's... not a very good look, is it?
-- **Idle:** Hnnnngh~ Phew. Lemme take a nap for a minute~
-- **Uptying:** It's good to be recognized~ Hm... Though, I'd prefer better pay for the missions~
-- **Deployment:** Sunglasses off~
-- **Stage Entry:** Commencing mission.
-- **Viewed in Battle:** Stay behind my back!
-- **Commencing Attack:** Subduing target!
-- **Enemy Stagger:** Phew~ Did they get knocked out cold?
-- **Staggered:** Oh, oh boy...
-- **Enemy Killed:** Threat, removed~
-- **Death:** Ah... but... my performance records...
-- **Check Passed:** Heh, that's easy~
-- **Check Failed:** T-This isn't one of my specialties, y'know...
-- **Victory Cry:** Whew~ That's another smooth-sailing mission! How about we grab a beer on the way back?
-- **Extra Conditions Fulfilled:** A perfect mission! Fuhu, please hire Zwei again!
-- **Defeat Wail:** Crap... Now I've got letters of explanation to write... Sniffle.
+- **Pozyskanie Persony:** Mm~ Co za ładna pogoda. No dobrze, więc kto potrzebował mej ochrony?
+- **Poranne pozdrowienie:** To nie lada wyczyn wstawać wcześnie rano... Ale przy pogodzie tak ładnej jak ta, po prostu czujesz się odświeżony, kiedy wstajesz, tak?
+- **Południowe pozdrowienie:** Na lunch... trzymajmy prostotę: pączki i kawa. Co? Masz ich dosyć? Twardziele, to jest podstawa diety Fixera na czatach~!
+- **Wieczorne pozdrowienie:** Aw, no proszę... Czyż nie mogę zdjąć tych okularów przeciwsłonecznych? Nie widzę nic przez ten ciemny odcień~
+- **Rozmowa #1:** Moja robota~ To chronić wyznaczonych osobników. Dopilnuj, by mój klient nie czuł się zaniepokojony wcale~ Mogę być tak naturalną tarczą.
+- **Rozmowa #2:** ...Fuhu, myślisz, że mogę się wyróżniać? Whew~ Bardziej martwię się o innych, naprawdę.
+- **Rozmowa #3:** Taka misja skradankowa... ugh, to zbyt nudne... czyż nic nie raczy się wydarzyć?
+- **Rozmowa po Uptie #1:** Ah~ Ty tu jesteś? Nie przywykłeś do widzenia mnie w płaszczu Stowarzyszenia? Cóż, mam wiele form~
+- **Rozmowa po Uptie #2:** Nie przychodź zbyt blisko. Nabawisz się krwi. A to... niezbyt dobrze wygląda, prawda?
+- **Bezczynność:** Hnnnngh~ Uff. Pozwól mi drzemnąć na minutę~
+- **Uptie:** Miło jest być uznaną~ Hm... Choć wolałabym jednak lepsze stawki za misje~
+- **Wysłanie:** Ściągam okulary~
+- **Wejście na etap:** Rozpoczynam misję.
+- **Podgląd w bitwie:** Zostań za moimi plecami!
+- **Rozpoczęcie ataku:** Ujarzmiam cel!
+- **Pochwianie wroga:** Uff~ Czy wywrócili się jak ścięci?
+- **Pochwianie:** Oh, no nie...
+- **Zabójstwo wroga:** Zagrożenie, usunięte~
+- **Śmierć:** Ah... ale... moje akta osiągnięć...
+- **Test zdany:** Heh, to łatwe~
+- **Test niezdany:** T-To nie jest jedna z moich specjalności, wiesz...
+- **Okrzyk zwycięstwa:** Uff~ To kolejna misja w gładkiej żegludze! Co powiecie na piwo w drodze powrotnej?
+- **Spełnienie dodatkowych warunków:** Doskonała misja! Fuhu, proszę, zatrudnijcie Zwei ponownie!
+- **Jęk przegranej:** Psiakrew... Teraz mam listy wyjaśnień do napisania... Chlip.
 
 ### 000 Południowe Stowarzyszenie Dieci Sekcja 4 — Rodion
 
@@ -858,30 +858,30 @@ Na koniec tury przy 3 [Zgłębiona Wiedza] usuwa 1 negatywny efekt nałożony na
 
 #### Kwestie
 
-- **Identity Acquisition:** Shhh...! Hey, eat this. Don't act surprised. Just put it in your mouth and chew—no need to thank me, fuhu.
-- **Morning Greeting:** Ughhh... Can we take at least a day or two off from these morning research sessions? I'm still waking up...
-- **Afternoon Greeting:** I think I'll skip lunch today. What? "As I live and breathe..."? That's because, uhh... Well, I snacked a little... too much at the Association library.
-- **Evening Greeting:** You're going to the late night studies, too? Whew... It's like everyone's nailed their butts to their seats. Wait, did they actually—?!
-- **Chatter #1:** I don't mind sharing, but let's keep this out of the head librarian's eyes, okay? If I get caught snacking again, I don't think it'll end with a weeklong library ban.
-- **Chatter #2:** The key to stealthy snacking...? It's all in the eyes. Make the deadest, most zoned-out eyes ever. Like your brain's been overloaded with so much knowledge... when it's just that your face's been overloaded with pastry.
-- **Chatter #3:** They say that there's nothing as seductive as new knowledge... But aren't these freshly cooked delicacies... about as seductive?
-- **Post-Uptie Chat 1:** How am I so strong? Sigh, how do you not know something so basic? Listen up... 'Knowledge is power'.
-- **Post-Uptie Chat 2:** Our Association has two large divisions: the Keys and the Fists. Which one am I? Fuhu, can'tcha tell? I'll knock some enlightenment into them blockheads with these fists.
-- **Idle:** Nom... Yes? No ma'am. I was just studying.
-- **Uptying:** How'd it go again? With knowledge as my key... I shall continue to devote myself to the opening of the door.
-- **Deployment:** Huh? Me?
-- **Stage Entry:** No knowledge is earned without pain... or whatever, blah blah...
-- **Viewed in Battle:** Ooh? Is it snack time?!
-- **Commencing Attack:** Let the truths be self-evident to them.
-- **Enemy Stagger:** Ignoramuses...
-- **Staggered:** Ah!
-- **Enemy Killed:** Get smacked.
-- **Death:** I should've studied... like my seniors always told me to...
-- **Check Passed:** Ohh! I know this one!
-- **Check Failed:** Agh... But I'm sure I've read about this before?!
-- **Victory Cry:** The only abyss is the abyss of ignorance, and...  And uh... crap. How'd that go again?
-- **Extra Conditions Fulfilled:** Whew, so I'm not falling behind on my studies, right? Hell yeah.
-- **Defeat Wail:** Ugh, maybe I've been eating too much... I feel sluggish, too... I guess I shoulda studied harder...
+- **Pozyskanie Persony:** Ciii...! Hej, zjedz to. Nie udawaj zdziwionego. Po prostu włóż to do buzi i żuj— nie trzeba mi dziękować, fuhu.
+- **Poranne pozdrowienie:** Ughhh... Czy możemy wziąć przynajmniej dzień czy dwa wolnego od tych porannych sesji badawczych? Wciąż wstaję...
+- **Południowe pozdrowienie:** Chyba odpuszczę lunch dziś. Co? „Iż żyję i oddycham…”? To dlatego, że uhh... Cóż, podjadałam odrobinę... aż za dużo w bibliotece Stowarzyszenia.
+- **Wieczorne pozdrowienie:** Idziesz też na nocne studia? Whew... Jakby wszyscy przybili swoje zadek do miejsc. Czekaj, czy oni faktycznie—?!
+- **Rozmowa #1:** Nie mam nic przeciwko dzieleniu, ale trzymajmy to poza oczami głównej bibliotekarki, okej? Jeśli złapią mnie znów na podjadaniu, sądzę, że nie skończy się to tygodniowym zakazem biblioteki.
+- **Rozmowa #2:** Klucz do skradankowego podjadania...? Wszystko w oczach. Zrób najmartwsze, najbardziej oderwane od świata oczy, jakie się da. Jakby twój mózg był przeciążony tak wielką wiedzą… gdy to tylko twoja twarz jest przeciążona ciastem.
+- **Rozmowa #3:** Mówią, że nic nie jest tak pociągające jak nowa wiedza... Ale czyż te świeżo ugotowane przysmaki... nie są mniej więcej tak pociągające?
+- **Rozmowa po Uptie #1:** Skąd we mnie tyle siły? Wzdycham, jak to nie wiesz czegoś tak podstawowego? Słuchaj... 'Wiedza to potęga'.
+- **Rozmowa po Uptie #2:** Nasze Stowarzyszenie ma dwie wielkie dywizje: Klucze i Pięści. Której jestem ja? Fuhu, nie poznajesz? Zbiję tym pięściami trochę oświecenia w tych pałach.
+- **Bezczynność:** Nom... Tak? Nie, pani. Właśnie studiowałam.
+- **Uptie:** Jak to szło jeszcze raz? Z wiedzą jako moim kluczem... Będę dalej poświęcać się otwieraniu drzwi.
+- **Wysłanie:** Hę? Ja?
+- **Wejście na etap:** Żadna wiedza nie jest zdobywana bez bólu... albo co tam, bla bla...
+- **Podgląd w bitwie:** Ooh? Pora podjadania?!
+- **Rozpoczęcie ataku:** Niech prawdy będą im oczywiste same z siebie.
+- **Pochwianie wroga:** Ignoranci...
+- **Pochwianie:** Ah!
+- **Zabójstwo wroga:** Weźcie klapsa.
+- **Śmierć:** Powinnam była studiować... jak moi starsi zawsze mi kazali...
+- **Test zdany:** Ohh! Znam to!
+- **Test niezdany:** Agh... Ale jestem pewna, że czytałam o tym przedtem?!
+- **Okrzyk zwycięstwa:** Jedyną otchłanią jest otchłań niewiedzy, i... I uh... psiakrew. Jak to szło jeszcze raz?
+- **Spełnienie dodatkowych warunków:** Whew, czyli nie zjadam się z tyłu w studiach, tak? No jasne.
+- **Jęk przegranej:** Ugh, może jem aż za dużo... Czuję się ospała, także... Zdaje się, powinnałam studiować ambitniej...
 
 ### 000 Południowe Stowarzyszenie Liu Sekcja 4 Dyrektor — Rodion
 
@@ -997,30 +997,30 @@ Na początku walki, jeżeli wszyscy wrogowie mają 6+ Mocy [Podpalenie], nakład
 
 #### Kwestie
 
-- **Identity Acquisition:** Shopping is totally the greatest pastime in the world~ Okay! What do you wanna eat next?
-- **Morning Greeting:** Always leave early on your day off! If you're going to sleep the same hours anyway, might as well make the best of the daylight, hmm?
-- **Afternoon Greeting:** What should I get for lunch? Dried tofu stir-fry? Mapo tofu? Let's get something hot and spicy!
-- **Evening Greeting:** Phew... what a busy day. My feet are on fire from walking around all day. Haah... if only we had the next two days off too...
-- **Chatter #1:** The position of a director ain't nothing special! We're all like a big, happy family here at Liu. A nice hearty meal together helps not only with morale but also efficiency! Two birds with one stone, huh?
-- **Chatter #2:** Hey! What do you mean I'm 'overspending'? People with dough's gotta spend 'em for the good of everyone else, right? Oh, you meant that I'm... overeating...? W-well, you gotta eat when you gotta eat, right...?
-- **Chatter #3:** This is for *everyone* in the Association, 'kay? It's not like I can eat all of this on my own~ Right, Ishmael?  ... Choose your next words carefully, Ishy~ Who knows? A 'yes' from you could mean more food for you~
-- **Post-Uptie Chat 1:** All right! Leave the big cheese to me. Everyone else, just do your usual thing and keep the lackeys off my back, 'kay?!
-- **Post-Uptie Chat 2:** A power to suppress multiple waves of enemies at once... it all comes from 'firepower'. Doesn't matter how many enemies throw themselves at us if we throw them all into a pit of fire. No chance they're crawling outta that one~ Unless they're also from Liu, that is. Heh.
-- **Idle:** Strawberries... green grapes... tangerines... Which fruit should I eat next~
-- **Uptying:** Focus on a singular point. A single, determined strike against a sole point could hurt just as much as a spear or a sword. Even if you stab 'em bare-handed.
-- **Deployment:** Uhh, wait up! I'm still eating!
-- **Stage Entry:** Phewie, heating up already?
-- **Viewed in Battle:** Whew, watch out for the heat! I can hear ya just as well from a distance, y'know~
-- **Commencing Attack:** With a single strike!
-- **Enemy Stagger:** Stop fighting and just accept it. It'll hurt less that way.
-- **Staggered:** Agh...
-- **Enemy Killed:** Relax. You won't be hurting anymore.
-- **Death:** Cough... Didn't think... I'd be buried in ash myself...
-- **Check Passed:** This kinda thing~ is all about focus!
-- **Check Failed:** Oh... I guess brute force wasn't the right way to go?
-- **Victory Cry:** Nice, we wrapped that up nicely. I'm hankerin' for some grub... we should grab something on our way back!
-- **Extra Conditions Fulfilled:** Beat 'em up and penetrate 'em! Now that's the Section 4 I know and love. Phew, it's so hot... we should go get something cold to cool us down. Bingsu, anyone?!
-- **Defeat Wail:** Welp, ya win some, ya lose some. Let's fill up with some food, train hard, and try again! I'm sure we'll get 'em next time.
+- **Pozyskanie Persony:** Shopping is totally the greatest pastime in the world~ Okay! What do you wanna eat next?
+- **Poranne pozdrowienie:** Always leave early on your day off! If you're going to sleep the same hours anyway, might as well make the best of the daylight, hmm?
+- **Południowe pozdrowienie:** What should I get for lunch? Dried tofu stir-fry? Mapo tofu? Let's get something hot and spicy!
+- **Wieczorne pozdrowienie:** Phew... what a busy day. My feet are on fire from walking around all day. Haah... if only we had the next two days off too...
+- **Rozmowa #1:** The position of a director ain't nothing special! We're all like a big, happy family here at Liu. A nice hearty meal together helps not only with morale but also efficiency! Two birds with one stone, huh?
+- **Rozmowa #2:** Hey! What do you mean I'm 'overspending'? People with dough's gotta spend 'em for the good of everyone else, right? Oh, you meant that I'm... overeating...? W-well, you gotta eat when you gotta eat, right...?
+- **Rozmowa #3:** This is for *everyone* in the Association, 'kay? It's not like I can eat all of this on my own~ Right, Ishmael?  ... Choose your next words carefully, Ishy~ Who knows? A 'yes' from you could mean more food for you~
+- **Rozmowa po Uptie #1:** All right! Leave the big cheese to me. Everyone else, just do your usual thing and keep the lackeys off my back, 'kay?!
+- **Rozmowa po Uptie #2:** A power to suppress multiple waves of enemies at once... it all comes from 'firepower'. Doesn't matter how many enemies throw themselves at us if we throw them all into a pit of fire. No chance they're crawling outta that one~ Unless they're also from Liu, that is. Heh.
+- **Bezczynność:** Strawberries... green grapes... tangerines... Which fruit should I eat next~
+- **Uptie:** Focus on a singular point. A single, determined strike against a sole point could hurt just as much as a spear or a sword. Even if you stab 'em bare-handed.
+- **Wysłanie:** Uhh, wait up! I'm still eating!
+- **Wejście na etap:** Phewie, heating up already?
+- **Podgląd w bitwie:** Whew, watch out for the heat! I can hear ya just as well from a distance, y'know~
+- **Rozpoczęcie ataku:** With a single strike!
+- **Pochwianie wroga:** Stop fighting and just accept it. It'll hurt less that way.
+- **Pochwianie:** Agh...
+- **Zabójstwo wroga:** Relax. You won't be hurting anymore.
+- **Śmierć:** Cough... Didn't think... I'd be buried in ash myself...
+- **Test zdany:** This kinda thing~ is all about focus!
+- **Test niezdany:** Oh... I guess brute force wasn't the right way to go?
+- **Okrzyk zwycięstwa:** Nice, we wrapped that up nicely. I'm hankerin' for some grub... we should grab something on our way back!
+- **Spełnienie dodatkowych warunków:** Beat 'em up and penetrate 'em! Now that's the Section 4 I know and love. Phew, it's so hot... we should go get something cold to cool us down. Bingsu, anyone?!
+- **Jęk przegranej:** Welp, ya win some, ya lose some. Let's fill up with some food, train hard, and try again! I'm sure we'll get 'em next time.
 
 ### 00 T Corp. Klasa 2 Personel Zbierania — Rodion
 
@@ -1142,30 +1142,30 @@ Przy otrzymaniu obrażeń od wrogów posiadających [Zawieszenie Czasu] otrzymuj
 
 #### Kwestie
 
-- **Identity Acquisition:** Haah... I can't believe I'm wasting my time on this gross-colored meat. Makes me wish I'd never seen color growing up.
-- **Morning Greeting:** Just another day, huh. ... Still, good morning. Here's hoping today'll bring something new.
-- **Afternoon Greeting:** Is it still noon? Whew, what a slow day. Y'know, I thought I'd be living in a bit more special time by now. But... given this boring, tedious life, I guess I've still got a ways to go.
-- **Evening Greeting:** The longer I stay in T Corp., the more I enjoy the night. Wanna know why? When the light of day fades... heh, this world of deep sepia becomes slightly more tolerable.
-- **Chatter #1:** Mind calling me over in places with color, Dante? I can't get a clear view of your world through this opaque window, but... it makes me feel better.
-- **Chatter #2:** This place is more hierarchical than it looks. The cocky higher-ups just can't take good-faith criticism, know what I mean? What a bunch of crybabies. Well, my current partner and boss is a bit more flexible, though. Hope I get assigned to people like her more often.
-- **Chatter #3:** I'm a Time Collector, but... if someone owes a lot of Time Tax, or if they're some big shot, they usually send the higher-ranking Staff after them. And if they broke a Taboo... well, they send the Taboo Hunters after them. So I guess all I do are some stop-and-searches, patrols for unregistered inventions, and... yeah, I guess I'm saddled with all the busywork.
-- **Post-Uptie Chat 1:** T Corp. gives an additional monthly time allowance to T Corp. Collector standard-issue timepieces. This is supposed to give us some extra time to use when taking down tax evaders. Hm? Oh, it's nowhere near enough, of course. I heard that higher Class staff are given a lot more time, but... oh well. I guess it'll have to come out of my own pocket watch for now.
-- **Post-Uptie Chat 2:** Hey, don't give me that look. It's simple: I'm just collecting three extra tax hours from them so I can skim a little off the top. Like, that's pocket change. I work hard, so I think I'm pretty justified in taking a little time for myself. C'mon, we're always running out of time too, y'know.
-- **Idle:** Don't make me wait. My time and your time... aren't worth the same.
-- **Uptying:** It's pointless to resist. I'll always be one step ahead of you because I'm pulling time from the future.
-- **Deployment:** How much time will I be robbing from them today, I wonder.
-- **Stage Entry:** Clocking in.
-- **Viewed in Battle:** Can ya speak a bit faster? You're literally wasting my time.
-- **Commencing Attack:** This won't take long.
-- **Enemy Stagger:** If you lack both the capability and the will to make your payments...
-- **Staggered:** Ugh...
-- **Enemy Killed:** ... then I have no choice but to completely drain your time.
-- **Death:** Ha... ha... so this is how... how it ends...?
-- **Check Passed:** Haah... As long as I've got time, this is a piece of cake.
-- **Check Failed:** ... Hey, I didn't have enough time for that.
-- **Victory Cry:** Well, that took more time than I expected. But someone had to do it.
-- **Extra Conditions Fulfilled:** Woah... I think that was a pretty good performance, all things considered. I wonder if I'll finally get some recognition.
-- **Defeat Wail:** We failed this mission, but don't be too hard on yourself. We'll... take our time and try it again. From the start.
+- **Pozyskanie Persony:** Haah... I can't believe I'm wasting my time on this gross-colored meat. Makes me wish I'd never seen color growing up.
+- **Poranne pozdrowienie:** Just another day, huh. ... Still, good morning. Here's hoping today'll bring something new.
+- **Południowe pozdrowienie:** Is it still noon? Whew, what a slow day. Y'know, I thought I'd be living in a bit more special time by now. But... given this boring, tedious life, I guess I've still got a ways to go.
+- **Wieczorne pozdrowienie:** The longer I stay in T Corp., the more I enjoy the night. Wanna know why? When the light of day fades... heh, this world of deep sepia becomes slightly more tolerable.
+- **Rozmowa #1:** Mind calling me over in places with color, Dante? I can't get a clear view of your world through this opaque window, but... it makes me feel better.
+- **Rozmowa #2:** This place is more hierarchical than it looks. The cocky higher-ups just can't take good-faith criticism, know what I mean? What a bunch of crybabies. Well, my current partner and boss is a bit more flexible, though. Hope I get assigned to people like her more often.
+- **Rozmowa #3:** I'm a Time Collector, but... if someone owes a lot of Time Tax, or if they're some big shot, they usually send the higher-ranking Staff after them. And if they broke a Taboo... well, they send the Taboo Hunters after them. So I guess all I do are some stop-and-searches, patrols for unregistered inventions, and... yeah, I guess I'm saddled with all the busywork.
+- **Rozmowa po Uptie #1:** T Corp. gives an additional monthly time allowance to T Corp. Collector standard-issue timepieces. This is supposed to give us some extra time to use when taking down tax evaders. Hm? Oh, it's nowhere near enough, of course. I heard that higher Class staff are given a lot more time, but... oh well. I guess it'll have to come out of my own pocket watch for now.
+- **Rozmowa po Uptie #2:** Hey, don't give me that look. It's simple: I'm just collecting three extra tax hours from them so I can skim a little off the top. Like, that's pocket change. I work hard, so I think I'm pretty justified in taking a little time for myself. C'mon, we're always running out of time too, y'know.
+- **Bezczynność:** Don't make me wait. My time and your time... aren't worth the same.
+- **Uptie:** It's pointless to resist. I'll always be one step ahead of you because I'm pulling time from the future.
+- **Wysłanie:** How much time will I be robbing from them today, I wonder.
+- **Wejście na etap:** Clocking in.
+- **Podgląd w bitwie:** Can ya speak a bit faster? You're literally wasting my time.
+- **Rozpoczęcie ataku:** This won't take long.
+- **Pochwianie wroga:** If you lack both the capability and the will to make your payments...
+- **Pochwianie:** Ugh...
+- **Zabójstwo wroga:** ... then I have no choice but to completely drain your time.
+- **Śmierć:** Ha... ha... so this is how... how it ends...?
+- **Test zdany:** Haah... As long as I've got time, this is a piece of cake.
+- **Test niezdany:** ... Hey, I didn't have enough time for that.
+- **Okrzyk zwycięstwa:** Well, that took more time than I expected. But someone had to do it.
+- **Spełnienie dodatkowych warunków:** Woah... I think that was a pretty good performance, all things considered. I wonder if I'll finally get some recognition.
+- **Jęk przegranej:** We failed this mission, but don't be too hard on yourself. We'll... take our time and try it again. From the start.
 
 ### 000 Północne Stowarzyszenie Devyat' Sekcja 3 — Rodion
 
@@ -1329,32 +1329,32 @@ Przy Odwrócie nakłada 1 [Wzrost Mocy Starcia] w następnej turze na 2 sojuszni
 
 #### Kwestie
 
-- **Identity Acquisition:** Phew... Now that's enough rest. Let's keep on keeping on, everyone. And stay toasty~
-- **Morning Greeting:** Nngh... It's so cold here, even during midday. I'm worried about freezing to death every time I try to sleep on the road. Well, if it does get cold enough to kill me, I guess the trunk will automatically activate its thermal protection function...
-- **Afternoon Greeting:** Right, let's see... we're at checkpoint 17. Nngh~ Let's lunch here, how 'bout that? Aren'tcha tired of munching on energy bars for three meals straight? Open up, Polu!
-- **Evening Greeting:** Better get ready to sleep ASAP when the sun goes down. Remember to flatten the terrain you're about to lie down on, too... Wanna know what happened when we tried to move through the night because we were running low on time? I almost fell into a crevasse and died.
-- **Chatter #1:** Well, I don't do delivery work for fun. I guess there was some sense of purpose at first, but... Oh! Yeah, I still love seeing all the sights as I move across the City, though.
-- **Chatter #2:** You can fit pretty much anything into these trunks~ If they fit the maximum capacity, of course... Still, it's a pretty big plus that the weight doesn't change no matter what you stuff into 'em! *[WARNING. Unauthorized storage of non-designated delivery items is—]* Ehehe, shush, Polu!
-- **Chatter #3:** Ah... what, this trunk? Nah, we don't get personalized trunks. Hmm~ how many people's hands used this trunk, I wonder... Oh, yeah. When someone gets killed in a delivery, we send people to pick it up and it becomes theirs. And when they die, someone else goes out to pick it up, and... ya get the gist, right? Ha ha.
-- **Post-Uptie Chat 1:** Niiice~ This looks like a piece of cake. Quit dragging your feet, let's get a move on, people! And don'tcha dare complain to me later about getting paid a reduced delivery fee~
-- **Post-Uptie Chat 2:** Nngh, so heavy... I heard the guys down south carry around a slimmer suitcase, so what's up with us in the north getting saddled with something so bulky? I feel like I'm going to dislocate my shoulder swingin' this thing around.
-- **Idle:** Hmm... I think I hid a pack of beef jerky somewhere in there... *[Unauthorized lock release outside of delivery coordinates detected]* Crap, how do I wipe that data?! *[Unauthorized behavior detected]*
-- **Uptying:** Courier Trunk activation level 1... Alright, let's take care of this before it gets to 3!
-- **Deployment 1:** Looks like a job... Let's go, Polu. *[Activating]*
-- **Deployment 2:** Welp, this Poludnitsa is kinda boring, but at least she's competent~
-- **Stage Entry:** Guys, we're gonna be late! Run!
-- **Viewed in Battle:** Talk later, hmm? Can't be late for delivery.
-- **Commencing Attack:** Get outta my way, c'mon!
-- **Enemy Stagger:** Stop wasting my time...
-- **Staggered:** Ngh...
-- **Enemy Killed:** ... and get outta my way!
-- **Death #1:** Ah... I'll be... just another trunk recovery mission, huh...
-- **Death #2:** N-no, stop! I'll get moving right now, oka— *[Trunk Activated]*
-- **Check Passed:** Done. Happy now? Jeez, it's not like I'm rolling in time...
-- **Check Failed:** Ah... I'm not so good at these. Ugh, what a waste of my time...
-- **Victory Cry:** That took way longer than I expected, but... eh, better than getting devoured by the delivery box. Alrighty, let's get back on the road!
-- **Extra Condition Fulfilled:** Mm~ we've got plenty of time to spare. I think we can rest up here for a meal? Guys, time to chow down!
-- **Defeat Wail:** ... W-we gotta try this fight again now. C'mon, let's go at 'em right now. I might be late for delivery, for real... T-then...
+- **Pozyskanie Persony:** Phew... Now that's enough rest. Let's keep on keeping on, everyone. And stay toasty~
+- **Poranne pozdrowienie:** Nngh... It's so cold here, even during midday. I'm worried about freezing to death every time I try to sleep on the road. Well, if it does get cold enough to kill me, I guess the trunk will automatically activate its thermal protection function...
+- **Południowe pozdrowienie:** Right, let's see... we're at checkpoint 17. Nngh~ Let's lunch here, how 'bout that? Aren'tcha tired of munching on energy bars for three meals straight? Open up, Polu!
+- **Wieczorne pozdrowienie:** Better get ready to sleep ASAP when the sun goes down. Remember to flatten the terrain you're about to lie down on, too... Wanna know what happened when we tried to move through the night because we were running low on time? I almost fell into a crevasse and died.
+- **Rozmowa #1:** Well, I don't do delivery work for fun. I guess there was some sense of purpose at first, but... Oh! Yeah, I still love seeing all the sights as I move across the City, though.
+- **Rozmowa #2:** You can fit pretty much anything into these trunks~ If they fit the maximum capacity, of course... Still, it's a pretty big plus that the weight doesn't change no matter what you stuff into 'em! *[WARNING. Unauthorized storage of non-designated delivery items is—]* Ehehe, shush, Polu!
+- **Rozmowa #3:** Ah... what, this trunk? Nah, we don't get personalized trunks. Hmm~ how many people's hands used this trunk, I wonder... Oh, yeah. When someone gets killed in a delivery, we send people to pick it up and it becomes theirs. And when they die, someone else goes out to pick it up, and... ya get the gist, right? Ha ha.
+- **Rozmowa po Uptie #1:** Niiice~ This looks like a piece of cake. Quit dragging your feet, let's get a move on, people! And don'tcha dare complain to me later about getting paid a reduced delivery fee~
+- **Rozmowa po Uptie #2:** Nngh, so heavy... I heard the guys down south carry around a slimmer suitcase, so what's up with us in the north getting saddled with something so bulky? I feel like I'm going to dislocate my shoulder swingin' this thing around.
+- **Bezczynność:** Hmm... I think I hid a pack of beef jerky somewhere in there... *[Unauthorized lock release outside of delivery coordinates detected]* Crap, how do I wipe that data?! *[Unauthorized behavior detected]*
+- **Uptie:** Courier Trunk activation level 1... Alright, let's take care of this before it gets to 3!
+- **Wysłanie 1:** Looks like a job... Let's go, Polu. *[Activating]*
+- **Wysłanie 2:** Welp, this Poludnitsa is kinda boring, but at least she's competent~
+- **Wejście na etap:** Guys, we're gonna be late! Run!
+- **Podgląd w bitwie:** Talk later, hmm? Can't be late for delivery.
+- **Rozpoczęcie ataku:** Get outta my way, c'mon!
+- **Pochwianie wroga:** Stop wasting my time...
+- **Pochwianie:** Ngh...
+- **Zabójstwo wroga:** ... and get outta my way!
+- **Śmierć #1:** Ah... I'll be... just another trunk recovery mission, huh...
+- **Śmierć #2:** N-no, stop! I'll get moving right now, oka— *[Trunk Activated]*
+- **Test zdany:** Done. Happy now? Jeez, it's not like I'm rolling in time...
+- **Test niezdany:** Ah... I'm not so good at these. Ugh, what a waste of my time...
+- **Okrzyk zwycięstwa:** That took way longer than I expected, but... eh, better than getting devoured by the delivery box. Alrighty, let's get back on the road!
+- **Spełnienie dodatkowych warunków:** Mm~ we've got plenty of time to spare. I think we can rest up here for a meal? Guys, time to chow down!
+- **Jęk przegranej:** ... W-we gotta try this fight again now. C'mon, let's go at 'em right now. I might be late for delivery, for real... T-then...
 
 ### 000 La Manchaland Księżniczka — Rodion
 
@@ -1564,30 +1564,30 @@ Na koniec tury zmniejsza Moc [Krwawienie] do 6 u 1 Sojusznika z najwyższą Moc�
 
 #### Kwestie
 
-- **Identity Acquisition:** Welcome to the grand Carnival of La Manchaland. ... Will you join us in this... eternal Parade?
-- **Morning Greeting:** Mm... it's a bit rude of you to visit me so early in the morning, isn't it? You know how bad sunlight is for the skin. ... Let's talk about that plan a bit later. Thinking of Father this early in the morning is... stressful.
-- **Afternoon Greeting:** Yeah, it's about time we got started on the Parade prep. ... No, I'll skip lunch. Another hemobar for lunch and I'll... ... I just can't handle it anymore. That we have to subsist on hemobars just to survive. It's... intolerably bad.
-- **Evening Greeting:** The glory of taking center stage, of getting the limelight in the heat of this night is deservedly mine... for how hollow it is. Because I'm just another doll in the Parade. But... once I commit that capital sin... this endless cycle will come to an end.
-- **Chatter #1:** ... Oh, sorry. Just the thought of not being a part of the Parade anymore... that alone is too preposterous to even imagine.  Perhaps it will all end should Father return safely with the helm.
-- **Chatter #2:** Before I became a Bloodfiend...? Well, I don't quite recall what my life was like then. Maybe I was glad to know that my beauty was to be everlasting. I must not have known then, that eternity could be anything other than sweet.
-- **Chatter #3:** My fear, my worst fear... is losing my elegance to that ghastly ugliness of bloodlust. I agree that hemobars were necessary to feed every Kindred, sure. But the core of this problem is, if only Father didn't— ... Haah, can we talk about something else?
-- **Post-Uptie Chat 1:** Take in the raining blood. It's more ecstatically beautiful than colorful explosions of confetti or bright fireworks illuminating the clouds in the night sky. ... We've saddened our Father, but... we're all happy now, aren't we?
-- **Post-Uptie Chat 2:** The Priest always lectures me that enduring the pain is a virtue, but... my virtue lies in beauty. Thus, I always wish nothing but beauty for my Kindreds... and their Children. So... I'm going to stop, now.
-- **Idle:** In this endlessly, this eternally...♬ ♬Blessed Carnival...♬
-- **Uptying:** The Parade will be... different tonight. The real Carnival begins now.
-- **Deployment:** ... Do as you will.
-- **Stage Entry:** Time to draw blood.
-- **Viewed in Battle:** Talking to me in the middle of a Parade isn't so polite, hm?
-- **Commencing Attack:** With grace.
-- **Enemy Stagger:** ... Hideous.
-- **Staggered:** Ah... ha ha.
-- **Enemy Killed:** Your fountain of blood... How pretty.
-- **Death:** Can we... finally come to a stop...?
-- **Check Passed:** Go ask the Barber or the Priest for these menial chores.
-- **Check Failed:** ... Wait. Let me try that again.
-- **Victory Cry:** Another day floats by. And tomorrow will, too. No ups or downs at all, just a flat circle, going round and round.
-- **Extra Conditions Fulfilled:** The fountain of blood burst high into the air, higher than the soaring fireworks. Ahh, no. I shouldn't guffaw so ungracefully. I must remain beautiful... and maintain my dignity as a Second Kindred.
-- **Defeat Wail:** ... Maybe this is a blessing in disguise. I often wondered if anyone would come along to put an end to the Parade. I suppose... I'll rest a little.
+- **Pozyskanie Persony:** Welcome to the grand Carnival of La Manchaland. ... Will you join us in this... eternal Parade?
+- **Poranne pozdrowienie:** Mm... it's a bit rude of you to visit me so early in the morning, isn't it? You know how bad sunlight is for the skin. ... Let's talk about that plan a bit later. Thinking of Father this early in the morning is... stressful.
+- **Południowe pozdrowienie:** Yeah, it's about time we got started on the Parade prep. ... No, I'll skip lunch. Another hemobar for lunch and I'll... ... I just can't handle it anymore. That we have to subsist on hemobars just to survive. It's... intolerably bad.
+- **Wieczorne pozdrowienie:** The glory of taking center stage, of getting the limelight in the heat of this night is deservedly mine... for how hollow it is. Because I'm just another doll in the Parade. But... once I commit that capital sin... this endless cycle will come to an end.
+- **Rozmowa #1:** ... Oh, sorry. Just the thought of not being a part of the Parade anymore... that alone is too preposterous to even imagine.  Perhaps it will all end should Father return safely with the helm.
+- **Rozmowa #2:** Before I became a Bloodfiend...? Well, I don't quite recall what my life was like then. Maybe I was glad to know that my beauty was to be everlasting. I must not have known then, that eternity could be anything other than sweet.
+- **Rozmowa #3:** My fear, my worst fear... is losing my elegance to that ghastly ugliness of bloodlust. I agree that hemobars were necessary to feed every Kindred, sure. But the core of this problem is, if only Father didn't— ... Haah, can we talk about something else?
+- **Rozmowa po Uptie #1:** Take in the raining blood. It's more ecstatically beautiful than colorful explosions of confetti or bright fireworks illuminating the clouds in the night sky. ... We've saddened our Father, but... we're all happy now, aren't we?
+- **Rozmowa po Uptie #2:** The Priest always lectures me that enduring the pain is a virtue, but... my virtue lies in beauty. Thus, I always wish nothing but beauty for my Kindreds... and their Children. So... I'm going to stop, now.
+- **Bezczynność:** In this endlessly, this eternally...♬ ♬Blessed Carnival...♬
+- **Uptie:** The Parade will be... different tonight. The real Carnival begins now.
+- **Wysłanie:** ... Do as you will.
+- **Wejście na etap:** Time to draw blood.
+- **Podgląd w bitwie:** Talking to me in the middle of a Parade isn't so polite, hm?
+- **Rozpoczęcie ataku:** With grace.
+- **Pochwianie wroga:** ... Hideous.
+- **Pochwianie:** Ah... ha ha.
+- **Zabójstwo wroga:** Your fountain of blood... How pretty.
+- **Śmierć:** Can we... finally come to a stop...?
+- **Test zdany:** Go ask the Barber or the Priest for these menial chores.
+- **Test niezdany:** ... Wait. Let me try that again.
+- **Okrzyk zwycięstwa:** Another day floats by. And tomorrow will, too. No ups or downs at all, just a flat circle, going round and round.
+- **Spełnienie dodatkowych warunków:** The fountain of blood burst high into the air, higher than the soaring fireworks. Ahh, no. I shouldn't guffaw so ungracefully. I must remain beautiful... and maintain my dignity as a Second Kindred.
+- **Jęk przegranej:** ... Maybe this is a blessing in disguise. I often wondered if anyone would come along to put an end to the Parade. I suppose... I'll rest a little.
 
 ### 000 Wataha Heishou - Gałąź Si — Rodion
 
@@ -1718,30 +1718,30 @@ Gdy 1 Sojusznik z najwyższą Szybkością zada wrogowi obrażenia [Rozdarcie], 
 
 #### Kwestie
 
-- **Identity Acquisition:** I did everything as I was told... I was fiercely loyal... so... why wasn't it me?
-- **Morning Greeting:** Sun's up, gotta keep m'lord updated. Fuhu, he's gonna love me for it.
-- **Afternoon Greeting:** Once I took the Si Bolus, I lost most of my sense of taste... but hey, I can still enjoy the texture.
-- **Evening Greeting:** I like nights. I get tons 'o missions, and there's always a chance an assassin for me to dramatically defeat might sneak in... If I defeat 'em right as the big shots' eyes are on me... Heh, no better way to make a name for myself, right~?
-- **Chatter #1:** Ya know something? If these lords have surplus claims to the Heishou, they can either give them up or pay up an equivalent value for a single beast... to release a member of the Pack. It means there’s a chance that I don't have to be this kind of featureless silhouette of an animal anymore.
-- **Chatter #2:** A Heishou's loyalty is to the title of the lord, not to the one who wears it. Heard that more times than I can count. But... how could I hope to free myself from this slough and really shine without showing some loyalty to the person who holds my leash? I need 'em to help me molt, after all.
-- **Chatter #3:** It's disgusting and ugly, isn't it? It gets worse with time. I'm going to be like the other snakes, like the other beasts of the Heishou Pack... becoming numb to everything.
-- **Post-Uptie Chat 1:** I-I'm okay. I gave it some thought last night, and... I think it's better to stay leashed as a Heishou. I mean, even if I were to be freed, what other prospects do I have? Get killed after getting dragged into some random, unrelated conspiracy? Besides, our last lord wasn't all that, was he? I'm... too good for him.
-- **Post-Uptie Chat 2:** The Family Hierarch candidates are a bunch of drama queens who act like they got dealt the worst possible hand in life. I mean, those rich kids have everything—silken clothes, good food... what more could they want? Backstreets people got dealt the same shitty hand. All the downsides of living here where life is precarious... except, instead of luxuries, they get tattered rags and starving stomachs.
-- **Idle:** That makes it eighty missions... Just a few more, and I won't have to live like some animal anymore.
-- **Uptying:** Didya see that? Doubt ya did... A crooked snake whips faster than the speed of sound, you know.
-- **Deployment:** Wait! I'll take this mission. Is that okay with ya?
-- **Stage Entry:** You won't find a better snake for this job~
-- **Viewed in Battle:** Didya call, m'lord? Feel free to summon me for anything ya need.
-- **Commencing Attack:** Let's sink our fangs into that thing.
-- **Enemy Stagger:** My, did I catch ya off guard?
-- **Staggered:** Ngh...
-- **Enemy Killed:** So sloppy.
-- **Death:** What... was the point...? All that time... I wasted... for the lord...
-- **Check Passed:** See? I'm better at this than the other snakes.
-- **Check Failed:** This... this was just a slip-up, 'kay? I'll do it right next time.
-- **Victory Cry:** Great, that's ninety successful missions, fulfilled all their extra requests, too... Maybe my lord'll finally consider me to be his number one gal?
-- **Extra Conditions Fulfilled:** Remember the promise ya made, m'lord? Ya know~ ya told me to complete a hundred missions, and you'd... Lord? Don't tell me you already used up all of your claims...? A-are you kidding me...? This isn't what you promised!
-- **Defeat Wail:** ... Looks like this lord's don't got much time left, either. Well, I never expected much from him anyway. I just have to butter up our next lord. And... and one day, I'll...
+- **Pozyskanie Persony:** I did everything as I was told... I was fiercely loyal... so... why wasn't it me?
+- **Poranne pozdrowienie:** Sun's up, gotta keep m'lord updated. Fuhu, he's gonna love me for it.
+- **Południowe pozdrowienie:** Once I took the Si Bolus, I lost most of my sense of taste... but hey, I can still enjoy the texture.
+- **Wieczorne pozdrowienie:** I like nights. I get tons 'o missions, and there's always a chance an assassin for me to dramatically defeat might sneak in... If I defeat 'em right as the big shots' eyes are on me... Heh, no better way to make a name for myself, right~?
+- **Rozmowa #1:** Ya know something? If these lords have surplus claims to the Heishou, they can either give them up or pay up an equivalent value for a single beast... to release a member of the Pack. It means there’s a chance that I don't have to be this kind of featureless silhouette of an animal anymore.
+- **Rozmowa #2:** A Heishou's loyalty is to the title of the lord, not to the one who wears it. Heard that more times than I can count. But... how could I hope to free myself from this slough and really shine without showing some loyalty to the person who holds my leash? I need 'em to help me molt, after all.
+- **Rozmowa #3:** It's disgusting and ugly, isn't it? It gets worse with time. I'm going to be like the other snakes, like the other beasts of the Heishou Pack... becoming numb to everything.
+- **Rozmowa po Uptie #1:** I-I'm okay. I gave it some thought last night, and... I think it's better to stay leashed as a Heishou. I mean, even if I were to be freed, what other prospects do I have? Get killed after getting dragged into some random, unrelated conspiracy? Besides, our last lord wasn't all that, was he? I'm... too good for him.
+- **Rozmowa po Uptie #2:** The Family Hierarch candidates are a bunch of drama queens who act like they got dealt the worst possible hand in life. I mean, those rich kids have everything—silken clothes, good food... what more could they want? Backstreets people got dealt the same shitty hand. All the downsides of living here where life is precarious... except, instead of luxuries, they get tattered rags and starving stomachs.
+- **Bezczynność:** That makes it eighty missions... Just a few more, and I won't have to live like some animal anymore.
+- **Uptie:** Didya see that? Doubt ya did... A crooked snake whips faster than the speed of sound, you know.
+- **Wysłanie:** Wait! I'll take this mission. Is that okay with ya?
+- **Wejście na etap:** You won't find a better snake for this job~
+- **Podgląd w bitwie:** Didya call, m'lord? Feel free to summon me for anything ya need.
+- **Rozpoczęcie ataku:** Let's sink our fangs into that thing.
+- **Pochwianie wroga:** My, did I catch ya off guard?
+- **Pochwianie:** Ngh...
+- **Zabójstwo wroga:** So sloppy.
+- **Śmierć:** What... was the point...? All that time... I wasted... for the lord...
+- **Test zdany:** See? I'm better at this than the other snakes.
+- **Test niezdany:** This... this was just a slip-up, 'kay? I'll do it right next time.
+- **Okrzyk zwycięstwa:** Great, that's ninety successful missions, fulfilled all their extra requests, too... Maybe my lord'll finally consider me to be his number one gal?
+- **Spełnienie dodatkowych warunków:** Remember the promise ya made, m'lord? Ya know~ ya told me to complete a hundred missions, and you'd... Lord? Don't tell me you already used up all of your claims...? A-are you kidding me...? This isn't what you promised!
+- **Jęk przegranej:** ... Looks like this lord's don't got much time left, either. Well, I never expected much from him anyway. I just have to butter up our next lord. And... and one day, I'll...
 
 ### 000 Lobotomy E.G.O:: Miecz Zaostrzony Łzami — Rodion
 
@@ -2111,30 +2111,30 @@ Przy Poczytalności -30 lub niższej zamiast tego Monet Minus zyskują Moc Końc
 
 #### Kwestie
 
-- **Identity Acquisition:** All I had left was the hollow, weathered pride that I was the first one to manage you, and... you'd rather choose that kid...?
-- **Morning Greeting:** Oh... is it time already? Sorry, I was studying WAW Abnormality management all night, didn't even know it was morning. ... I'll tag in in a minute.
-- **Afternoon Greeting:** Welfare team doesn't have any lunch rules. You don't need to ask for my permission to eat, okay? Just go. I'll... just get a sandwich. I've got a lot on my mind and very little appetite.
-- **Evening Greeting:** I look down? Nah, it's gotta be the E.G.O gear... Or, maybe it's just the night getting me all sentimental. Yeah... you know how it is.
-- **Chatter #1:** Who's on O-01-73? Um... it's someone else on my team. So they should know better than I do, right? It's just... it's been a while since I managed that Abnormality.
-- **Chatter #2:** So about knights. Aren't they kind of depressing? Spending life upholding the laws of God and the pursuit of valor and justice... until one day, this feeling of doubt starts creeping in. What if everything I ever did... didn't actually protect or uphold anything? Then why… why do I even exist?
-- **Chatter #3:** I get this idea from time to time. That I got this E.G.O gear not because someone actually acknowledged my skill or anything... but just because I happened to survive long enough. I did everything right. Emotional state analysis, cognitive theory application... everything. If none of that was enough to get her to choose me, then...
-- **Post-Uptie Chat 1:** Yeah... the kid's dead. It probably wasn't your fault. But here you are, wailing with all the despair the world has to offer in your bosom. ... I'm the one who originally managed you, so... I guess you're mine to deal with. Come on... let's go back, O-01-73.
-- **Post-Uptie Chat 2:** All those swords sharpened with your tears... dozens of them... they're hurting everyone. So you don't care if everyone dies, as long as it's not that kid you chose? And you call yourself... a knight? Knights never cry, you said so yourself.
-- **Idle:** ... Mm? O-oh, it's nothing. It's just a thing that happens sometimes. Feeling low over nothing...
-- **Uptying:** I'm going to fight back with those tears and the constellations we extracted from you. It doesn't matter if I was your chosen one or not—I have to carry out the manager's orders.
-- **Deployment:** You need the Welfare Team's help, right?
-- **Stage Entry:** E.G.O Corrosion rate... acceptable. ... Probably.
-- **Viewed in Battle:** Um... can we talk later? I'm feeling a bit low.
-- **Commencing Attack:** Keen... and precise.
-- **Enemy Stagger:** ... Even you must've had someone who cared about you.
-- **Staggered:** I swore to protect, but...
-- **Enemy Killed:** ... I have a lot to protect, too.
-- **Death:** Please... don't wake me up... I... wanna rest.
-- **Check Passed:** See? Trust me... and there'll never be betrayal from me.
-- **Check Failed:** Oh... I shouldn't even have tried. Every time I do, it's...
-- **Victory Cry:** Nice. Let's clean this place up and go support another hallway that needs our help. Can... somebody else handle the report, please? I just want to rest a little. Ha ha.
-- **Extra Conditions Fulfilled:** ... Even I've gotten a lot better than before, I think. Speaking of which, that Abnormality... the kid she blessed is gone, right? ... I wonder if they'll let me manage her again?
-- **Defeat Wail:** I always screw everything up... and in the end, I'll fail to protect anything. Just... just end me, please... So I can't hold a blade ever again.
+- **Pozyskanie Persony:** All I had left was the hollow, weathered pride that I was the first one to manage you, and... you'd rather choose that kid...?
+- **Poranne pozdrowienie:** Oh... is it time already? Sorry, I was studying WAW Abnormality management all night, didn't even know it was morning. ... I'll tag in in a minute.
+- **Południowe pozdrowienie:** Welfare team doesn't have any lunch rules. You don't need to ask for my permission to eat, okay? Just go. I'll... just get a sandwich. I've got a lot on my mind and very little appetite.
+- **Wieczorne pozdrowienie:** I look down? Nah, it's gotta be the E.G.O gear... Or, maybe it's just the night getting me all sentimental. Yeah... you know how it is.
+- **Rozmowa #1:** Who's on O-01-73? Um... it's someone else on my team. So they should know better than I do, right? It's just... it's been a while since I managed that Abnormality.
+- **Rozmowa #2:** So about knights. Aren't they kind of depressing? Spending life upholding the laws of God and the pursuit of valor and justice... until one day, this feeling of doubt starts creeping in. What if everything I ever did... didn't actually protect or uphold anything? Then why… why do I even exist?
+- **Rozmowa #3:** I get this idea from time to time. That I got this E.G.O gear not because someone actually acknowledged my skill or anything... but just because I happened to survive long enough. I did everything right. Emotional state analysis, cognitive theory application... everything. If none of that was enough to get her to choose me, then...
+- **Rozmowa po Uptie #1:** Yeah... the kid's dead. It probably wasn't your fault. But here you are, wailing with all the despair the world has to offer in your bosom. ... I'm the one who originally managed you, so... I guess you're mine to deal with. Come on... let's go back, O-01-73.
+- **Rozmowa po Uptie #2:** All those swords sharpened with your tears... dozens of them... they're hurting everyone. So you don't care if everyone dies, as long as it's not that kid you chose? And you call yourself... a knight? Knights never cry, you said so yourself.
+- **Bezczynność:** ... Mm? O-oh, it's nothing. It's just a thing that happens sometimes. Feeling low over nothing...
+- **Uptie:** I'm going to fight back with those tears and the constellations we extracted from you. It doesn't matter if I was your chosen one or not—I have to carry out the manager's orders.
+- **Wysłanie:** You need the Welfare Team's help, right?
+- **Wejście na etap:** E.G.O Corrosion rate... acceptable. ... Probably.
+- **Podgląd w bitwie:** Um... can we talk later? I'm feeling a bit low.
+- **Rozpoczęcie ataku:** Keen... and precise.
+- **Pochwianie wroga:** ... Even you must've had someone who cared about you.
+- **Pochwianie:** I swore to protect, but...
+- **Zabójstwo wroga:** ... I have a lot to protect, too.
+- **Śmierć:** Please... don't wake me up... I... wanna rest.
+- **Test zdany:** See? Trust me... and there'll never be betrayal from me.
+- **Test niezdany:** Oh... I shouldn't even have tried. Every time I do, it's...
+- **Okrzyk zwycięstwa:** Nice. Let's clean this place up and go support another hallway that needs our help. Can... somebody else handle the report, please? I just want to rest a little. Ha ha.
+- **Spełnienie dodatkowych warunków:** ... Even I've gotten a lot better than before, I think. Speaking of which, that Abnormality... the kid she blessed is gone, right? ... I wonder if they'll let me manage her again?
+- **Jęk przegranej:** I always screw everything up... and in the end, I'll fail to protect anything. Just... just end me, please... So I can't hold a blade ever again.
 
 ### 000 R Corp. 4 Pack Zespół Reniferów — Rodion
 
@@ -2283,30 +2283,30 @@ Przy HP poniżej 35% podstawowe Umiejętności ataku zyskują Moc Końcowa +1
 
 #### Kwestie
 
-- **Identity Acquisition:** Uh... Hang on a sec. I just have to top the tree, and... whew, it's done! Isn't it pretty? ... Huh?! We're setting off *now*?
-- **Morning Greeting:** Days like this, you've gotta be an early reindeer~ We were supposed to go to sleep *after* hanging up the Christmas balls, but with all the sorties and drills... There wasn't even a second to spare. Hey, Ishy, you can start from there and hang the lights~
-- **Afternoon Greeting:** Brace your antlers, 'cause we're having the biggest damn turkey for lunch~ Whew, it's the latest gene-jazzed deluxe bird from K Corp., and it costs a whole paycheck~ Man, good thing I wasn't the one who lost that round of rock-paper-scissors. Heheh.
-- **Evening Greeting:** Ugh... Not this again... the turkey I put in the oven is gonna get cold... and now I'll have to peel off all the decos, too...
-- **Chatter #1:** Sure, the antlers are killing me, but I'm not gonna take those painkillers 'cause today's the day I uncork that bottle! Believe me~ a nice glass of wine always works better than some stupid pill, okay?
-- **Chatter #2:** It's 'cause we look all grumpy, that's why the other packs don't wanna team up with us~ Maybe we can use this chance to cozy up to the others and score a nice friendly dinner too...! ... Oh, so it's not 'cause we're always so sour? They're just scared the mind whip'll zap them...?
-- **Chatter #3:** Mmgh, wish they'd let us ditch these battle suits and chill for a bit... This company's no joke with the rules. Well... guess orange and red capes sorta match the holiday mood, huh~
-- **Post-Uptie Chat 1:** Hah~ What. A shit. Show. Why's this stupid bulb flickering now? It's pissing me off! Agh, ngh! How'd these wires get this tangled?! *sigh* Whatever, we gotta go! Mobilize!
-- **Post-Uptie Chat 2:** Ha ha ha. Isn't that convenient? A quick shower with blood, and I don't even need to go out looking for a costume! And with this dangling from my head, we won't even need a tree! And would you look at that! My helmet's all red and glowy! I'm pretty much a holiday reindeer! Ha ha ha...
-- **Idle:** Better not cry, better not cry~ Hah...
-- **Uptying:** ... Yeah, Merry Christmas to us all. Let there be blessings or whatever to all the poor souls working the holy night away.
-- **Deployment:** Condensed electromagnetic wave focus, charged and ready. Ngh.
-- **Stage Entry:** So it's gonna be cold turkey... for dinner, I mean.
-- **Viewed in Battle:** ... Ha ha. Would ya look at that. Everybody's twinkle-twinkle.
-- **Commencing Attack:** Why's it gotta be today...? Why's it gotta be just the 4th Pack Reindeer, why's it gotta be *just* me and my roomies for this mission, huh...?
-- **Enemy Stagger:** Hah, I'll zap you in all the pretty colors. It's the Christmas special.
-- **Staggered:** Ngh, nngh...
-- **Enemy Killed:** Good kids on the nice list woulda gone easy on you... agh. Too bad we're on the naughty list, huh?
-- **Death:** This... is the worst... I'll be one... morbid Christmas tree...
-- **Check Passed:** Bingo! Here's a present for you!
-- **Check Failed:** Bzzt! ...Ugh. Yeah, today's not our day, huh?
-- **Victory Cry:** 3... 2... 1... And with that, Christmas is officially yesterday... Mission accomplished... and our team's down to 2.
-- **Extra Conditions Fulfilled:** Ooh...? Hey, we wrapped that up ahead of schedule! Y-you guys aren't all tuckered out, right? Let's head back for the Christmas feast! We just gotta reheat 'em a little, y'know...! C'mon, move your butts! We still got, like, 3 hours' til Christmas ends!
-- **Defeat Wail:** Agh... nngh... my antlers... my head... they hurt so much... They're all gone... it's so... silent... Everyone's dead... even the guys... on my team... Was I the one who...? Ah... ahh...! Arrrgggh!!!
+- **Pozyskanie Persony:** Uh... Hang on a sec. I just have to top the tree, and... whew, it's done! Isn't it pretty? ... Huh?! We're setting off *now*?
+- **Poranne pozdrowienie:** Days like this, you've gotta be an early reindeer~ We were supposed to go to sleep *after* hanging up the Christmas balls, but with all the sorties and drills... There wasn't even a second to spare. Hey, Ishy, you can start from there and hang the lights~
+- **Południowe pozdrowienie:** Brace your antlers, 'cause we're having the biggest damn turkey for lunch~ Whew, it's the latest gene-jazzed deluxe bird from K Corp., and it costs a whole paycheck~ Man, good thing I wasn't the one who lost that round of rock-paper-scissors. Heheh.
+- **Wieczorne pozdrowienie:** Ugh... Not this again... the turkey I put in the oven is gonna get cold... and now I'll have to peel off all the decos, too...
+- **Rozmowa #1:** Sure, the antlers are killing me, but I'm not gonna take those painkillers 'cause today's the day I uncork that bottle! Believe me~ a nice glass of wine always works better than some stupid pill, okay?
+- **Rozmowa #2:** It's 'cause we look all grumpy, that's why the other packs don't wanna team up with us~ Maybe we can use this chance to cozy up to the others and score a nice friendly dinner too...! ... Oh, so it's not 'cause we're always so sour? They're just scared the mind whip'll zap them...?
+- **Rozmowa #3:** Mmgh, wish they'd let us ditch these battle suits and chill for a bit... This company's no joke with the rules. Well... guess orange and red capes sorta match the holiday mood, huh~
+- **Rozmowa po Uptie #1:** Hah~ What. A shit. Show. Why's this stupid bulb flickering now? It's pissing me off! Agh, ngh! How'd these wires get this tangled?! *sigh* Whatever, we gotta go! Mobilize!
+- **Rozmowa po Uptie #2:** Ha ha ha. Isn't that convenient? A quick shower with blood, and I don't even need to go out looking for a costume! And with this dangling from my head, we won't even need a tree! And would you look at that! My helmet's all red and glowy! I'm pretty much a holiday reindeer! Ha ha ha...
+- **Bezczynność:** Better not cry, better not cry~ Hah...
+- **Uptie:** ... Yeah, Merry Christmas to us all. Let there be blessings or whatever to all the poor souls working the holy night away.
+- **Wysłanie:** Condensed electromagnetic wave focus, charged and ready. Ngh.
+- **Wejście na etap:** So it's gonna be cold turkey... for dinner, I mean.
+- **Podgląd w bitwie:** ... Ha ha. Would ya look at that. Everybody's twinkle-twinkle.
+- **Rozpoczęcie ataku:** Why's it gotta be today...? Why's it gotta be just the 4th Pack Reindeer, why's it gotta be *just* me and my roomies for this mission, huh...?
+- **Pochwianie wroga:** Hah, I'll zap you in all the pretty colors. It's the Christmas special.
+- **Pochwianie:** Ngh, nngh...
+- **Zabójstwo wroga:** Good kids on the nice list woulda gone easy on you... agh. Too bad we're on the naughty list, huh?
+- **Śmierć:** This... is the worst... I'll be one... morbid Christmas tree...
+- **Test zdany:** Bingo! Here's a present for you!
+- **Test niezdany:** Bzzt! ...Ugh. Yeah, today's not our day, huh?
+- **Okrzyk zwycięstwa:** 3... 2... 1... And with that, Christmas is officially yesterday... Mission accomplished... and our team's down to 2.
+- **Spełnienie dodatkowych warunków:** Ooh...? Hey, we wrapped that up ahead of schedule! Y-you guys aren't all tuckered out, right? Let's head back for the Christmas feast! We just gotta reheat 'em a little, y'know...! C'mon, move your butts! We still got, like, 3 hours' til Christmas ends!
+- **Jęk przegranej:** Agh... nngh... my antlers... my head... they hurt so much... They're all gone... it's so... silent... Everyone's dead... even the guys... on my team... Was I the one who...? Ah... ahh...! Arrrgggh!!!
 
 ### 000 Dom Ringu Fowizmu Docent — Rodion
 
@@ -2575,30 +2575,30 @@ Nakłada poniższe efekty na Tożsamość przydzieloną najwcześniej na pozycji
 
 #### Kwestie
 
-- **Identity Acquisition:** I distinctly remember you people calling my work "unrefined," "savage"... So why are ya having trouble looking away now? Look at you—it's like you're in love.
-- **Morning Greeting:** Ugh~ My body says a hard "no" to starting the day with books~ But hey, what can I do about it? Newbies these days are coming in with real sharp elbows. Slack off and skip studying, and before ya know it, these Students'll be eating you for breakfast.
-- **Afternoon Greeting:** That ceratotaurus from before—the one we de-horned and de-hooved for that project—it's still there, right? Can you get me a few tongues from what's left? Heard something interesting when I visited District 23's gallery last time. Apparently, ceratotaurus tongues are great for sandwich fillings. Thought I'd try making one for myself!
-- **Evening Greeting:** Ever heard a wolf howl in the middle of the night? That low, heavy hum, brushing against every nerve fiber like fog creeping under your skin... *chuckle* The moment I heard it, I knew. That was it—I knew exactly the perfect beast I wanted to reshape and paint over.
-- **Chatter #1:** Ta-da! Whaddaya think? "Artwork: Dead Lake". With the Great Lake's patchwork texture as my inspiration, I took the hides of different Whales from the lake and stitched them together. Call it my signature piece! Hehe... It might even be good enough for a VIP auction, who knows? Or maybe even a pedestal of its own at the Biennale...
-- **Chatter #2:** The moment I saw that monster of a bear, I realized this arm had to be mine. Check it out: the springy tension in the muscle fibers, the coarse, stiff fur, and these unbreakable claws! I thought it'd be a bold, creative attempt to stitch and mesh this part with another creature that had a slightly different twist. The result? Jackpot, of course!
-- **Chatter #3:** Hmm... yeah, no. Turn this in as is, and the best I can give you is a D+. Art's supposed to be ferocious, vicious—enough to seize attention with just a single glimpse. Still too basic to do that? Then at least try something that drags the spectators in by the collar—give them an impression of a lifetime. That's what Fauvism's all about, you know this! If you'd rather create some half-hearted nonsense like this, go join another school.
-- **Post-Uptie Chat 1:** I've got no use for sham spectators who panic and rinse their brains clean because they can't stomach the tableau. If you've already breathed in the sight, then let it dig a scar in your sensibilities for life. That raw, visceral affect—that's the only fauve touch laypeople like you can add to art, isn't it?
-- **Post-Uptie Chat 2:** I never gave much of a hoot about art 'cuz I thought it was a pauper's passion. Then one day... yup, I caught a whiff. There it was, drowned out under all that musky stink of beasts... the amazing perfume of cash.
-- **Idle:** Hello? So it was you staring? Almost thought you were one of those blue-helmet pests sneaking around the Corridor uninvited.
-- **Uptying:** Hear that? That's the feral melody of bones, all taken from different creatures, finally locking together. There—just a few tendons tugged, and it all clicks right into place, clean and snug... Hey, wait up. Are ya not even gonna pretend to hear me out before making a break for it? Well, if you don't wanna... Guess I'll just have to carve it into your bones instead. That tends to leave an unforgettable *impression*.
-- **Deployment:** Back for another look? Knew you'd pine for my work.
-- **Stage Entry:** Let's tear open some flesh and get more red into the mix.
-- **Viewed in Battle:** Careful. You're undressing the artwork with your eyes.
-- **Commencing Attack:** Paletą barw, jakiej nie zobaczysz nigdzie indziej.
-- **Enemy Stagger:** What's wrong? Did my claws get under your skin?
-- **Staggered:** Hmm. This material's got more bite than it looks.
-- **Enemy Killed:** Adieu.
-- **Death:** Hah... Wasn't planning... on marking up my stuff... with a posthumous premium this soon.
-- **Check Passed:** *chuckle* See that? Just a little touch from me and the tableau pops out with an extra kick~
-- **Check Failed:** Needs a rougher touch for this part... Eeep! It broke!
-- **Victory Cry:** Oh, wow! That's a way bigger haul than I expected. This technique... yeah, it looks useful—I'll keep that. I'll take this one too, it's got some potential as a weapon. Heh, that makes the cut. Time to head back! Just ditch the rest of these mediocre pieces.
-- **Extra Conditions Fulfilled:** Rough, jagged arc... and scars like threads ripped loose from a seam. Hang on, does that mean the House of Spiders actually did it? Okay, this isn't the time to be loitering here... The Maestro needs to hear this. Somewhere in this Corridor... there's a magnum opus that every Finger'll be drooling to get their hands on.
-- **Defeat Wail:** Merde! This doesn't make any sense! I know Corporism's washed-up, but how could a Maestro's gallery be filled with mass-produced trash...? Going back empty-handed's kinda lame, though... Ah! I should probably pick up some usable tools at least. Mediocre ones too, if we can attach some kinda story to tug at the heartstrings.
+- **Pozyskanie Persony:** I distinctly remember you people calling my work "unrefined," "savage"... So why are ya having trouble looking away now? Look at you—it's like you're in love.
+- **Poranne pozdrowienie:** Ugh~ My body says a hard "no" to starting the day with books~ But hey, what can I do about it? Newbies these days are coming in with real sharp elbows. Slack off and skip studying, and before ya know it, these Students'll be eating you for breakfast.
+- **Południowe pozdrowienie:** That ceratotaurus from before—the one we de-horned and de-hooved for that project—it's still there, right? Can you get me a few tongues from what's left? Heard something interesting when I visited District 23's gallery last time. Apparently, ceratotaurus tongues are great for sandwich fillings. Thought I'd try making one for myself!
+- **Wieczorne pozdrowienie:** Ever heard a wolf howl in the middle of the night? That low, heavy hum, brushing against every nerve fiber like fog creeping under your skin... *chuckle* The moment I heard it, I knew. That was it—I knew exactly the perfect beast I wanted to reshape and paint over.
+- **Rozmowa #1:** Ta-da! Whaddaya think? "Artwork: Dead Lake". With the Great Lake's patchwork texture as my inspiration, I took the hides of different Whales from the lake and stitched them together. Call it my signature piece! Hehe... It might even be good enough for a VIP auction, who knows? Or maybe even a pedestal of its own at the Biennale...
+- **Rozmowa #2:** The moment I saw that monster of a bear, I realized this arm had to be mine. Check it out: the springy tension in the muscle fibers, the coarse, stiff fur, and these unbreakable claws! I thought it'd be a bold, creative attempt to stitch and mesh this part with another creature that had a slightly different twist. The result? Jackpot, of course!
+- **Rozmowa #3:** Hmm... yeah, no. Turn this in as is, and the best I can give you is a D+. Art's supposed to be ferocious, vicious—enough to seize attention with just a single glimpse. Still too basic to do that? Then at least try something that drags the spectators in by the collar—give them an impression of a lifetime. That's what Fauvism's all about, you know this! If you'd rather create some half-hearted nonsense like this, go join another school.
+- **Rozmowa po Uptie #1:** I've got no use for sham spectators who panic and rinse their brains clean because they can't stomach the tableau. If you've already breathed in the sight, then let it dig a scar in your sensibilities for life. That raw, visceral affect—that's the only fauve touch laypeople like you can add to art, isn't it?
+- **Rozmowa po Uptie #2:** I never gave much of a hoot about art 'cuz I thought it was a pauper's passion. Then one day... yup, I caught a whiff. There it was, drowned out under all that musky stink of beasts... the amazing perfume of cash.
+- **Bezczynność:** Hello? So it was you staring? Almost thought you were one of those blue-helmet pests sneaking around the Corridor uninvited.
+- **Uptie:** Hear that? That's the feral melody of bones, all taken from different creatures, finally locking together. There—just a few tendons tugged, and it all clicks right into place, clean and snug... Hey, wait up. Are ya not even gonna pretend to hear me out before making a break for it? Well, if you don't wanna... Guess I'll just have to carve it into your bones instead. That tends to leave an unforgettable *impression*.
+- **Wysłanie:** Back for another look? Knew you'd pine for my work.
+- **Wejście na etap:** Let's tear open some flesh and get more red into the mix.
+- **Podgląd w bitwie:** Careful. You're undressing the artwork with your eyes.
+- **Rozpoczęcie ataku:** Paletą barw, jakiej nie zobaczysz nigdzie indziej.
+- **Pochwianie wroga:** What's wrong? Did my claws get under your skin?
+- **Pochwianie:** Hmm. This material's got more bite than it looks.
+- **Zabójstwo wroga:** Adieu.
+- **Śmierć:** Hah... Wasn't planning... on marking up my stuff... with a posthumous premium this soon.
+- **Test zdany:** *chuckle* See that? Just a little touch from me and the tableau pops out with an extra kick~
+- **Test niezdany:** Needs a rougher touch for this part... Eeep! It broke!
+- **Okrzyk zwycięstwa:** Oh, wow! That's a way bigger haul than I expected. This technique... yeah, it looks useful—I'll keep that. I'll take this one too, it's got some potential as a weapon. Heh, that makes the cut. Time to head back! Just ditch the rest of these mediocre pieces.
+- **Spełnienie dodatkowych warunków:** Rough, jagged arc... and scars like threads ripped loose from a seam. Hang on, does that mean the House of Spiders actually did it? Okay, this isn't the time to be loitering here... The Maestro needs to hear this. Somewhere in this Corridor... there's a magnum opus that every Finger'll be drooling to get their hands on.
+- **Jęk przegranej:** Merde! This doesn't make any sense! I know Corporism's washed-up, but how could a Maestro's gallery be filled with mass-produced trash...? Going back empty-handed's kinda lame, though... Ah! I should probably pick up some usable tools at least. Mediocre ones too, if we can attach some kinda story to tug at the heartstrings.
 
 ### 000 Dom Pajęczyn: Abi Kciuka — Rodion
 
@@ -3034,30 +3034,30 @@ Gdy 1 Sojusznik z najwyższą Szybkością wywołuje [Wybuch Wstrząsu] na wrogu
 
 #### Kwestie
 
-- **Identity Acquisition:** ... I've already waited way past what anyone oughta put up with. And right when I thought I was finally getting my ass outta this goddamn cold, what happens? My Ticket turns into blank scrap paper, all because of that mongrel brat! Ha... Haha... Gimme a fucking break.
-- **Morning Greeting:** Nngh... My fucking head's killin' me... A few bottles of vodka and I feel like I'm gonna puke my fuckin' guts out. *cough* Hey, Heathcliff! Get me some hair of the dog, stat!
-- **Afternoon Greeting:** Heathcliff! Ya half-assin' that drill I gave ya—Well, shit. You're actually doing it right. That's it~ Keep it up. It's pointless to question and think. Just do *exactly* as I taught ya. I gotta swing by Central for a bit. Table better be squeaky clean by the time I'm back, ya hear me? And go grab yourself something to eat in the meantime.
-- **Evening Greeting:** ... Fuck me, already showin' bottom? *exhale* Heathcliff, get your ass over to the shelf and get me anothe—The hell? Where the fuck did that little mutt crawl off to? Hey, Heathcliff!! You called for me, Master? Whaddaya think, dipshit?! Ya heard a ghost screamin' your name or something?! My sincerest apologies. Tsk. Tighten the fuck up! Next time I call, you'll wanna show up right that second, or I'll... Capisce? Yes, ma'am.
-- **Chatter #1:** Frickin' hell... After all that I went through teaching Ticket, I gotta start over from baby steps with her little brat?! This is bullshit!  *puff* That Consigliere bitch from Central hasn't said jack shit yet... And that brick-headed nutjob Yi Sang says there's no problem, either... Tsk. Fine. Guess I should get started, then.
-- **Chatter #2:** Yoshihide's severed more than a few things on the run, hasn't she? The price she paid's just too damn huge for her to give up that Relic—the Tiansha Star's Blade. ... Tsk. Well, havin' at least one Textbook prepped for her ain't a bad call. For all I know, she might've picked up some fuck-knows-what swordfighting style while she was gone—or got her education all messed up with nobody around to beat the proper stance into her.
-- **Chatter #3:** Once this shitshow is over, I'm gonna get that central Consigliere bitch to give me something for the trouble. Every last rotten bit of bullshit I'm eatin' out here better be worth a damn. First, I'll get myself reinstated, and get those bastards to cough up some cash to fix my half-crippled Ticket... And hell, Textbook can already hold his own sorry ass pretty well—might as well slap a Capo title on him... Yup, not a bad picture.
-- **Post-Uptie Chat 1:** Yoshihide, all I gotta do is see that you're completed, and I can get it all back... My rank, tossed down the shitter... All those years wasted rotting in this filthy cesspool... And my Ticket, busted and dragging herself around like some half-dead corpse! I'll fix it all! It'll all be worth it in the end!
-- **Post-Uptie Chat 2:** Whacked a few Nursefathers? Thinkin' you're hot shit now, are ya? ... Too bad, I'm not them. I'm not one of those washed-up morons! Ha... Haha! I'm *Rodion*. Rodion, the War Hero of Famiglia Bognatelli! I'm the motherfucker who lopped that ugly head off the Lord of Flies and lived to raise a glass to it! You? You're just some piece-of-shit brat—that pencil neck'll be hella lot easier to chop off!
-- **Idle:** ... Tsk. Great. Not a single damn idiot left to call over for a drink... Bunch of weak-ass pushovers. Got chewed up by those disgusting bugs and died like trash.
-- **Uptying:** Haha... Do you even have any idea who you forgot... what you threw away to get this far? From the first day her baby hands held a sword, all the way to the day she brought you here, I... You got any idea how I honed that Ticket of mine, day after day...? Ungrateful little bitch, how dare you forget my Ticket!
-- **Deployment:** Sonuvabitch... Think I'm some fuckin' pushover? C'mon, bring it on. Should've brought a Color Fixer if ya wanted the slightest bit of chance to survive this, you miserable cocksuckers...
-- **Stage Entry:** Keep those eyes wide open and watch.
-- **Viewed in Battle:** Fall back—you're gettin' in the way. Tsk. I just can't with greenhorns who haven't had a taste of the War...
-- **Commencing Attack:** Feelin' confident? Then parry this, asshole.
-- **Enemy Stagger:** Ya know, you're one tap away from bitin' it.
-- **Staggered:** You've gotta be fucking kidding me...
-- **Enemy Killed:** Hah! Next!
-- **Death:** ... I... How could I... lose...? What... the fu...
-- **Check Passed:** *scoff* *This* is what you needed me for? Get Textbook to run your errands next time.
-- **Check Failed:** Fuck if I know... Do I have to bother knowing shit like this...?
-- **Victory Cry:** ... So *this* is the "Blade" the Fingers were clamorin' for? All this time, we busted our asses just for some fuckin' landfill? Hah, what a sick joke... And it doesn't even have a punchline. Hey, Heathcliff—on your feet, don't be a bitch! I'm callin' up Central. Ya go check which of the poor motherfuckers bought the farm.
-- **Extra Conditions Fulfilled:** ... What, surprised? Told ya, didn't I? I don't lose duels. Never have, never will.
-- **Defeat Wail:** You... you little...! Heathcliff... You... You dare betray me, after everything...? Gah...
+- **Pozyskanie Persony:** ... I've already waited way past what anyone oughta put up with. And right when I thought I was finally getting my ass outta this goddamn cold, what happens? My Ticket turns into blank scrap paper, all because of that mongrel brat! Ha... Haha... Gimme a fucking break.
+- **Poranne pozdrowienie:** Nngh... My fucking head's killin' me... A few bottles of vodka and I feel like I'm gonna puke my fuckin' guts out. *cough* Hey, Heathcliff! Get me some hair of the dog, stat!
+- **Południowe pozdrowienie:** Heathcliff! Ya half-assin' that drill I gave ya—Well, shit. You're actually doing it right. That's it~ Keep it up. It's pointless to question and think. Just do *exactly* as I taught ya. I gotta swing by Central for a bit. Table better be squeaky clean by the time I'm back, ya hear me? And go grab yourself something to eat in the meantime.
+- **Wieczorne pozdrowienie:** ... Fuck me, already showin' bottom? *exhale* Heathcliff, get your ass over to the shelf and get me anothe—The hell? Where the fuck did that little mutt crawl off to? Hey, Heathcliff!! You called for me, Master? Whaddaya think, dipshit?! Ya heard a ghost screamin' your name or something?! My sincerest apologies. Tsk. Tighten the fuck up! Next time I call, you'll wanna show up right that second, or I'll... Capisce? Yes, ma'am.
+- **Rozmowa #1:** Frickin' hell... After all that I went through teaching Ticket, I gotta start over from baby steps with her little brat?! This is bullshit!  *puff* That Consigliere bitch from Central hasn't said jack shit yet... And that brick-headed nutjob Yi Sang says there's no problem, either... Tsk. Fine. Guess I should get started, then.
+- **Rozmowa #2:** Yoshihide's severed more than a few things on the run, hasn't she? The price she paid's just too damn huge for her to give up that Relic—the Tiansha Star's Blade. ... Tsk. Well, havin' at least one Textbook prepped for her ain't a bad call. For all I know, she might've picked up some fuck-knows-what swordfighting style while she was gone—or got her education all messed up with nobody around to beat the proper stance into her.
+- **Rozmowa #3:** Once this shitshow is over, I'm gonna get that central Consigliere bitch to give me something for the trouble. Every last rotten bit of bullshit I'm eatin' out here better be worth a damn. First, I'll get myself reinstated, and get those bastards to cough up some cash to fix my half-crippled Ticket... And hell, Textbook can already hold his own sorry ass pretty well—might as well slap a Capo title on him... Yup, not a bad picture.
+- **Rozmowa po Uptie #1:** Yoshihide, all I gotta do is see that you're completed, and I can get it all back... My rank, tossed down the shitter... All those years wasted rotting in this filthy cesspool... And my Ticket, busted and dragging herself around like some half-dead corpse! I'll fix it all! It'll all be worth it in the end!
+- **Rozmowa po Uptie #2:** Whacked a few Nursefathers? Thinkin' you're hot shit now, are ya? ... Too bad, I'm not them. I'm not one of those washed-up morons! Ha... Haha! I'm *Rodion*. Rodion, the War Hero of Famiglia Bognatelli! I'm the motherfucker who lopped that ugly head off the Lord of Flies and lived to raise a glass to it! You? You're just some piece-of-shit brat—that pencil neck'll be hella lot easier to chop off!
+- **Bezczynność:** ... Tsk. Great. Not a single damn idiot left to call over for a drink... Bunch of weak-ass pushovers. Got chewed up by those disgusting bugs and died like trash.
+- **Uptie:** Haha... Do you even have any idea who you forgot... what you threw away to get this far? From the first day her baby hands held a sword, all the way to the day she brought you here, I... You got any idea how I honed that Ticket of mine, day after day...? Ungrateful little bitch, how dare you forget my Ticket!
+- **Wysłanie:** Sonuvabitch... Think I'm some fuckin' pushover? C'mon, bring it on. Should've brought a Color Fixer if ya wanted the slightest bit of chance to survive this, you miserable cocksuckers...
+- **Wejście na etap:** Keep those eyes wide open and watch.
+- **Podgląd w bitwie:** Fall back—you're gettin' in the way. Tsk. I just can't with greenhorns who haven't had a taste of the War...
+- **Rozpoczęcie ataku:** Feelin' confident? Then parry this, asshole.
+- **Pochwianie wroga:** Ya know, you're one tap away from bitin' it.
+- **Pochwianie:** You've gotta be fucking kidding me...
+- **Zabójstwo wroga:** Hah! Next!
+- **Śmierć:** ... I... How could I... lose...? What... the fu...
+- **Test zdany:** *scoff* *This* is what you needed me for? Get Textbook to run your errands next time.
+- **Test niezdany:** Fuck if I know... Do I have to bother knowing shit like this...?
+- **Okrzyk zwycięstwa:** ... So *this* is the "Blade" the Fingers were clamorin' for? All this time, we busted our asses just for some fuckin' landfill? Hah, what a sick joke... And it doesn't even have a punchline. Hey, Heathcliff—on your feet, don't be a bitch! I'm callin' up Central. Ya go check which of the poor motherfuckers bought the farm.
+- **Spełnienie dodatkowych warunków:** ... What, surprised? Told ya, didn't I? I don't lose duels. Never have, never will.
+- **Jęk przegranej:** You... you little...! Heathcliff... You... You dare betray me, after everything...? Gah...
 
 ### 000 Haute Couture:: Pracownia Przeróbek — Rodion
 
@@ -3277,27 +3277,27 @@ Przy 2+/3+/5+ Mocy [Bezwładność Dryfu] podstawowe Umiejętności zyskują Moc
 
 #### Kwestie
 
-- **Identity Acquisition:** Shoulder seams hanging a touch too low... hems of the arm a span too short. And that loose thread sticking out of your collar would look much cleaner snipped away. Fuhu~ Lots of work to be done, this customer. So, which part would you like to have altered first?
-- **Morning Greeting:** Oh, the light's finally reaching the front door—Two-piece must've cleared out. And that means... every Noir customer who's been waiting forever for me to open is about to rush this place at once. ... The Noirs are not so fond of strangers. Buy what you need and be on your way while you still can.
-- **Afternoon Greeting:** The sun feels especially gentle at this hour. It warms my hair and shoulders so, so cozily that I can hardly keep my eyes open... If I'm not careful, I may doze off and forget that anyone ever came into the shop.
-- **Evening Greeting:** This season's bookings are already closed. I can still patch a tear or stitch up something simple, but... if you're after quality fabric, you'll have to settle in for a wait. There isn't much left here besides second-rate thread, and no amount of skill can coax fabrics of elegance and style out of that.
-- **Chatter #1:** As you can see, this place you've stumbled into is quite unlike the other stores. This isn't a place of exhibition, nor is it a place for finalized pieces. This is where I sell the fabrics I've been sitting here patching up in silence. Want something sturdy with fray-resistant fabric? Or if that doesn't suit your taste, I could find you a lighter checked fabric waiting to be given shape.
-- **Chatter #2:** Some threads have knotted themselves past the point of untangling. Others are packed so densely that there isn't room to slip the shears through. This department store is littered with loose ends and lint that nobody has bothered to trim. Every time I spot one, I feel the urge to take my scissors to it... Whatever that loose end happens to be.
-- **Chatter #3:** The light leaking from the Golden Resin has been drawing more worshipers these days. Did they need more than what the stern Voice of Le Noir could give them...? Then again, nothing feels quite as warm or comforting as sunlight when you're freezing your fingers off.
-- **Post-Uptie Chat 1:** Oh, I've heard all about those red ones. *chuckle* The thread they've stitched their innards with is so conspicuously crimson that their intentions are showing through the exterior... and it can't be more obvious. Sooner or later, they'll visit to see me snipped away—they covet my Golden Fabric, and I'd be a fool not to notice how they fear all the garments my scissors may create.
-- **Post-Uptie Chat 2:** The fabric that goes into every article of clothing within the Grand Magasin, be it desired or abhorred, begins with a single thread. Procure the thread, and we need only a nail to complete the rest. And my scissorblades, of course.
-- **Idle:** ... There, done and done. I put in a careful whipstitch. The edge won't unravel again for a good long while.
-- **Uptying:** Torn or burnt—bring the imperfect to me, and by my fingers they will be made whole. Even the unborn... and those drifting into sleep.
-- **Deployment:** I can see the desire to go *snip-snip!* in your eyes. Why don't you tell me what you'd like to put the scissors to?
-- **Stage Entry:** Are you prepared to be snipped away?
-- **Viewed in Battle:** ... Which patch of fabric should I lay over that one to make the stitching easier?
-- **Commencing Attack:** From thread to needle.
-- **Enemy Stagger:** Cut away along the grain...
-- **Staggered:** ... Life hanging by a thread.
-- **Enemy Killed:** ... to finish the seam.
-- **Death:** So it's all coming apart now... every last thread...
-- **Check Passed:** Told you, didn't I? Once I've properly folded a piece of fabric, it doesn't fray so easily.
-- **Check Failed:** Looks like the fit was wrong. I'll have to make a few alterations.
-- **Victory Cry:** You went quietly without much fuss. I suppose you really were prepared to be snipped away, hmm? As for the pieces you've left behind... Hmm, sure. I'll stitch them together nice and neat. The Noirs ought to love this.
-- **Extra Conditions Fulfilled:** The fabric's been cut to a flattering shape, and the needle's all threaded... Now all that's left is to stitch it in place, overcast the edges, and conceal the finish with a blind stitch. Come find me again if you ever need anything else altered. But next time... I'll be charging more eyeballs, okay?
-- **Defeat Wail:** ... You're pretty good. Now that you've snipped me away, you've denied the Noirs any possibility of procuring my fabrics again. Those eyes of yours have beheld such a fierce pulse... So I'm sure... you'll make good use of whatever remains of me.
+- **Pozyskanie Persony:** Shoulder seams hanging a touch too low... hems of the arm a span too short. And that loose thread sticking out of your collar would look much cleaner snipped away. Fuhu~ Lots of work to be done, this customer. So, which part would you like to have altered first?
+- **Poranne pozdrowienie:** Oh, the light's finally reaching the front door—Two-piece must've cleared out. And that means... every Noir customer who's been waiting forever for me to open is about to rush this place at once. ... The Noirs are not so fond of strangers. Buy what you need and be on your way while you still can.
+- **Południowe pozdrowienie:** The sun feels especially gentle at this hour. It warms my hair and shoulders so, so cozily that I can hardly keep my eyes open... If I'm not careful, I may doze off and forget that anyone ever came into the shop.
+- **Wieczorne pozdrowienie:** This season's bookings are already closed. I can still patch a tear or stitch up something simple, but... if you're after quality fabric, you'll have to settle in for a wait. There isn't much left here besides second-rate thread, and no amount of skill can coax fabrics of elegance and style out of that.
+- **Rozmowa #1:** As you can see, this place you've stumbled into is quite unlike the other stores. This isn't a place of exhibition, nor is it a place for finalized pieces. This is where I sell the fabrics I've been sitting here patching up in silence. Want something sturdy with fray-resistant fabric? Or if that doesn't suit your taste, I could find you a lighter checked fabric waiting to be given shape.
+- **Rozmowa #2:** Some threads have knotted themselves past the point of untangling. Others are packed so densely that there isn't room to slip the shears through. This department store is littered with loose ends and lint that nobody has bothered to trim. Every time I spot one, I feel the urge to take my scissors to it... Whatever that loose end happens to be.
+- **Rozmowa #3:** The light leaking from the Golden Resin has been drawing more worshipers these days. Did they need more than what the stern Voice of Le Noir could give them...? Then again, nothing feels quite as warm or comforting as sunlight when you're freezing your fingers off.
+- **Rozmowa po Uptie #1:** Oh, I've heard all about those red ones. *chuckle* The thread they've stitched their innards with is so conspicuously crimson that their intentions are showing through the exterior... and it can't be more obvious. Sooner or later, they'll visit to see me snipped away—they covet my Golden Fabric, and I'd be a fool not to notice how they fear all the garments my scissors may create.
+- **Rozmowa po Uptie #2:** The fabric that goes into every article of clothing within the Grand Magasin, be it desired or abhorred, begins with a single thread. Procure the thread, and we need only a nail to complete the rest. And my scissorblades, of course.
+- **Bezczynność:** ... There, done and done. I put in a careful whipstitch. The edge won't unravel again for a good long while.
+- **Uptie:** Torn or burnt—bring the imperfect to me, and by my fingers they will be made whole. Even the unborn... and those drifting into sleep.
+- **Wysłanie:** I can see the desire to go *snip-snip!* in your eyes. Why don't you tell me what you'd like to put the scissors to?
+- **Wejście na etap:** Are you prepared to be snipped away?
+- **Podgląd w bitwie:** ... Which patch of fabric should I lay over that one to make the stitching easier?
+- **Rozpoczęcie ataku:** From thread to needle.
+- **Pochwianie wroga:** Cut away along the grain...
+- **Pochwianie:** ... Life hanging by a thread.
+- **Zabójstwo wroga:** ... to finish the seam.
+- **Śmierć:** So it's all coming apart now... every last thread...
+- **Test zdany:** Told you, didn't I? Once I've properly folded a piece of fabric, it doesn't fray so easily.
+- **Test niezdany:** Looks like the fit was wrong. I'll have to make a few alterations.
+- **Okrzyk zwycięstwa:** You went quietly without much fuss. I suppose you really were prepared to be snipped away, hmm? As for the pieces you've left behind... Hmm, sure. I'll stitch them together nice and neat. The Noirs ought to love this.
+- **Spełnienie dodatkowych warunków:** The fabric's been cut to a flattering shape, and the needle's all threaded... Now all that's left is to stitch it in place, overcast the edges, and conceal the finish with a blind stitch. Come find me again if you ever need anything else altered. But next time... I'll be charging more eyeballs, okay?
+- **Jęk przegranej:** ... You're pretty good. Now that you've snipped me away, you've denied the Noirs any possibility of procuring my fabrics again. Those eyes of yours have beheld such a fierce pulse... So I'm sure... you'll make good use of whatever remains of me.
