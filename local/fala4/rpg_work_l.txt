@@ -1,0 +1,409 @@
+14071 | RPGSystem/rpg-loc-dialogue-floor-2.json
+... I'd rather not return at all, actually.
+####
+14072 | RPGSystem/rpg-loc-dialogue-floor-2.json
+Oi... Are those Distortions over there?
+####
+14073 | RPGSystem/rpg-loc-dialogue-floor-2.json
+<Uh... Kind of. No one <i>recognizes</i> them as Distortions, and this place has a different name for them, but... they are Distortions.>
+####
+14074 | RPGSystem/rpg-loc-dialogue-floor-2.json
+My old bossman used to say "grab yer tools, lads! We're headin' out to <i>renovate</i> a whole lotta mugs!" whenever we went after other Syndicates.
+####
+14075 | RPGSystem/rpg-loc-dialogue-floor-2.json
+Not exactly, no; this is just a very special refitting, quite unlike any before it—more than just switching out a few out-of-fashion displays. This time, the project is to build a cradle... in anticipation of the advent of a very important someone.
+####
+14076 | RPGSystem/rpg-loc-dialogue-floor-2.json
+<color=#515aee>For this floor...</color>
+####
+14077 | RPGSystem/rpg-loc-dialogue-floor-2.json
+<color=#515aee>Intuition... reinforced by reason...</color>
+####
+14078 | RPGSystem/rpg-loc-dialogue-floor-2.json
+<Uh... What's up?>
+####
+14079 | RPGSystem/rpg-loc-dialogue-floor-2.json
+L-listen, me and the lads in the restroom were just, uhm, doin' a bet, that's all. Tryin' to see if it's possible to lick one's own elbow... *cough*
+####
+14080 | RPGSystem/rpg-loc-dialogue-floor-2.json
+<Yeah, spending the money—I mean, "eyeballs"—we earned here raised our spending tier and allowed us to rise to a higher floor.>
+####
+14081 | RPGSystem/rpg-loc-dialogue-floor-2.json
+<... Anyway, where's Dubois?>
+####
+14082 | RPGSystem/rpg-loc-dialogue-floor-2.json
+Dubois? What's that?
+####
+14083 | RPGSystem/rpg-loc-dialogue-floor-2.json
+<Oh, Dubois's the guy we met on the first floor. He was supposed to work with us...>
+####
+14084 | RPGSystem/rpg-loc-dialogue-floor-2.json
+<Huh, where'd he go?>
+####
+14085 | RPGSystem/rpg-loc-dialogue-floor-2.json
+Question is, where are we pokin' first?
+####
+14086 | RPGSystem/rpg-loc-dialogue-floor-2.json
+<First, let's get our bearings and see what's on this floor.>
+####
+14087 | RPGSystem/rpg-loc-dialogue-floor-2.json
+It is likely that he has arrived at... a different "second floor" from ours.
+####
+14088 | RPGSystem/rpg-loc-dialogue-floor-2.json
+<But he got on the escalator with us. Are you saying that the same escalator can lead to two different places at once?>
+####
+14089 | RPGSystem/rpg-loc-dialogue-floor-2.json
+The total surface area and population of the Grand Magasin Sisyphe are both many times greater than its appearance might suggest.
+####
+14090 | RPGSystem/rpg-loc-dialogue-floor-2.json
+If he has gone astray somewhere in the middle, it is entirely possible to end up at a different destination despite having shared the same point of departure.
+####
+14091 | RPGSystem/rpg-loc-dialogue-floor-2.json
+Meursault gave a light nod, affirming Faust's explanation.
+####
+14092 | RPGSystem/rpg-loc-dialogue-floor-2.json
+And just how do you know that, lass...?
+####
+14093 | RPGSystem/rpg-loc-dialogue-floor-2.json
+Faust knows it all. That's how.
+####
+14094 | RPGSystem/rpg-loc-dialogue-floor-2.json
+... Anyway, if that's all there is to it, I'm sure we'll run into him after pokin' around for a while.
+####
+14095 | RPGSystem/rpg-loc-dialogue-floor-2.json
+A wall made of flesh and bone blocks the way. There are bodies of dead Noirs splayed around the floor past the wall.
+####
+14096 | RPGSystem/rpg-loc-dialogue-floor-2.json
+... I see. It is an honor to serve esteemed customers such as yourselves.
+####
+14097 | RPGSystem/rpg-loc-dialogue-floor-2.json
+<We're just here to pick up the Golden Bough we can supposedly obtain once we reach the top floor of the Grand Magasin...>
+####
+14098 | RPGSystem/rpg-loc-dialogue-floor-2.json
+<... and escape this place alongside Meursault.>
+####
+14099 | RPGSystem/rpg-loc-dialogue-floor-2.json
+<It just so happens that right now, working with the Noirs seems to give us the best chance at achieving that goal.>
+####
+14100 | RPGSystem/rpg-loc-dialogue-floor-2.json
+<... Faust? Meursault?>
+####
+14102 | RPGSystem/rpg-loc-dialogue-floor-2.json
+<I'd like to ask for your opinions, too.>
+####
+14103 | RPGSystem/rpg-loc-dialogue-floor-2.json
+<Do you think I'm making the right choice here? We—>
+####
+14104 | RPGSystem/rpg-loc-dialogue-floor-2.json
+If that is something of your choosing.
+####
+14105 | RPGSystem/rpg-loc-dialogue-floor-2.json
+Do you have it with you, the... Golden Nail?
+####
+14106 | RPGSystem/rpg-loc-dialogue-floor-2.json
+There are no right or wrong choices.
+####
+14107 | RPGSystem/rpg-loc-dialogue-floor-2.json
+The important thing is—
+####
+14108 | RPGSystem/rpg-loc-dialogue-floor-2.json
+... It's nothing. I will follow your judgment, Manager.
+####
+14109 | RPGSystem/rpg-loc-dialogue-floor-2.json
+Meursault strode forward without saying another word.
+####
+14110 | RPGSystem/rpg-loc-dialogue-floor-2.json
+Jeanne will be saddened.
+####
+14111 | RPGSystem/rpg-loc-dialogue-floor-2.json
+...? What did you just...?
+####
+14112 | RPGSystem/rpg-loc-dialogue-floor-2.json
+... It seems the situation within is dire.
+####
+14113 | RPGSystem/rpg-loc-dialogue-floor-2.json
+I pray you make haste.
+####
+14114 | RPGSystem/rpg-loc-dialogue-floor-2.json
+Yes. An explanation of the current circumstances would be most appreciated—
+####
+14115 | RPGSystem/rpg-loc-dialogue-floor-2.json
+Thanks to your efforts, we are now privy to the knowledge that the Rouge God has truly forsaken them. Naught remains to stay our assault.
+####
+14116 | RPGSystem/rpg-loc-dialogue-floor-2.json
+Thus, we have marched here to cut off once and for all the voracious maws of the Rouge that greedily gnaw at the Golden Resin.
+####
+14117 | RPGSystem/rpg-loc-dialogue-floor-2.json
+As written in this letter, we shall offer you all the items in this Luxury Hall without charging a single pair of eyeballs.
+####
+14118 | RPGSystem/rpg-loc-dialogue-floor-2.json
+... You need only take the Golden Nail and rip apart the horrible false god the blasphemous Rouge are birthing into this world.
+####
+14119 | RPGSystem/rpg-loc-dialogue-floor-2.json
+Are we takin' this deal, Clock?
+####
+14120 | RPGSystem/rpg-loc-dialogue-floor-2.json
+<If I'm being honest, it doesn't really seem all that important to me if we're working for the right side, whether that's the Rouges or the Noirs.>
+####
+14121 | RPGSystem/rpg-loc-dialogue-floor-2.json
+<color=#7d7d7d>Bask in the eternal light shall the Noir.</color>
+####
+14122 | RPGSystem/rpg-loc-dialogue-floor-2.json
+<color=#7d7d7d>True permanence of the Grand Magasin... shall soon be upon us...
+The very bones and bricks of the Grand Magasin shall crumble and liquefy in the absence of the Golden Resin...</color>
+####
+14123 | RPGSystem/rpg-loc-dialogue-floor-2.json
+What in the bloody...?
+####
+14124 | RPGSystem/rpg-loc-dialogue-floor-2.json
+The massacre has progressed further than it had on our last visit.
+####
+14125 | RPGSystem/rpg-loc-dialogue-floor-2.json
+Umar
+####
+14126 | RPGSystem/rpg-loc-dialogue-floor-2.json
+Stop right there. The interior design renovation is still—
+####
+14127 | RPGSystem/rpg-loc-dialogue-floor-2.json
+... Wait, that letter...
+####
+14128 | RPGSystem/rpg-loc-dialogue-floor-2.json
+<Okay, we're here with the Nail. What now?>
+####
+14130 | RPGSystem/rpg-loc-dialogue-floor-2.json
+Aaargh!!
+####
+14131 | RPGSystem/rpg-loc-dialogue-floor-2.json
+The Voice... they built...
+####
+14132 | RPGSystem/rpg-loc-dialogue-floor-2.json
+The Voice of apostasy... woven from nothing but strings and desire... Unguided by any divine message...
+####
+14133 | RPGSystem/rpg-loc-dialogue-floor-2.json
+It is horror that awaits... from within...
+####
+14134 | RPGSystem/rpg-loc-dialogue-floor-2.json
+<Finding a way to deal with that barrier is one thing, but we're first going to have to put her down.>
+####
+14135 | RPGSystem/rpg-loc-dialogue-floor-2.json
+All we need... to do... is enter the Tabernacle...
+####
+14136 | RPGSystem/rpg-loc-dialogue-floor-2.json
+... But... Why... can't we...?
+####
+14137 | RPGSystem/rpg-loc-dialogue-floor-2.json
+That Tabernacle...
+####
+14138 | RPGSystem/rpg-loc-dialogue-floor-2.json
+... Is a barrier against evil and a sieve for the good.
+####
+14139 | RPGSystem/rpg-loc-dialogue-floor-2.json
+Though I am but a humble servant who may be defeated by difficult customers, no evil shall penetrate it before the Slumbering One is born.
+####
+14140 | RPGSystem/rpg-loc-dialogue-floor-2.json
+So there <i>was</i> somethin' else she was bankin' on aside from herself... She's basically guarding a safe.
+####
+14141 | RPGSystem/rpg-loc-dialogue-floor-2.json
+Ah... though impregnable be the tabernacle, I must still maintain a clear path for the Slumbering One for their waking.
+####
+14142 | RPGSystem/rpg-loc-dialogue-floor-2.json
+Oh... Please do not approach so heedlessly. Muffle your steps in here, if you would.
+####
+14143 | RPGSystem/rpg-loc-dialogue-floor-2.json
+... She is preparing to attack, Manager.
+####
+14144 | RPGSystem/rpg-loc-dialogue-floor-2.json
+There is a 90% chance of complete annihilation, should we fail to respond properly to her attacks.
+####
+14145 | RPGSystem/rpg-loc-dialogue-floor-2.json
+I have committed your countenances to my memory. You will never be permitted entry to this hall as its customers, even after the completion of the renovation project.
+####
+14146 | RPGSystem/rpg-loc-dialogue-floor-2.json
+Along with the Noirs in that stifling black fabric...
+####
+14147 | RPGSystem/rpg-loc-dialogue-floor-2.json
+... you are heretofore blacklisted.
+####
+14148 | RPGSystem/rpg-loc-dialogue-floor-2.json
+<... Looks like we're past the point of no return.>
+####
+14149 | RPGSystem/rpg-loc-dialogue-floor-2.json
+The Slumbering One mustn't yet wake.
+####
+14150 | RPGSystem/rpg-loc-dialogue-floor-2.json
+Do not worry. They are sound asleep in their cradle, listening to the tender rhythms of lullabies, wrapped in the softest layers...
+####
+14151 | RPGSystem/rpg-loc-dialogue-floor-2.json
+I unravel the flesh of all life and weave them anew, so that they may return as blankets to enwrap the Slumbering One in their cradle.
+####
+14152 | RPGSystem/rpg-loc-dialogue-floor-2.json
+Don't you hear it, too? The somnolent, rhythmic inhale... and exhale, enveloped by the warmth of this nest?
+####
+14153 | RPGSystem/rpg-loc-dialogue-floor-2.json
+Oi, that's the same one who stood in our way earlier, innit...?
+####
+14154 | RPGSystem/rpg-loc-dialogue-floor-2.json
+<I'll be honest, she was already pretty intimidating when things were peaceful earlier...>
+####
+14155 | RPGSystem/rpg-loc-dialogue-floor-2.json
+Ah, I remember you. You were last here to shop, weren't you?
+####
+14156 | RPGSystem/rpg-loc-dialogue-floor-2.json
+I see that you've grown sophisticated enough to enter since your last visit, but... Dragging dirt and all kinds of grime in here without wiping your shoes?
+####
+14157 | RPGSystem/rpg-loc-dialogue-floor-2.json
+It seems you still lack the manners to be permitted entry.
+####
+14158 | RPGSystem/rpg-loc-dialogue-floor-2.json
+<The Chaplain...? Ah, the Voice we heard on the first floor...!>
+####
+14159 | RPGSystem/rpg-loc-dialogue-floor-2.json
+<color=#7d7d7d>Thus I proclaim: the divine retribution for the recalcitrant who insisted on deafness before the Voice of God, for those whose final defiance shall be their demise.</color>
+####
+14160 | RPGSystem/rpg-loc-dialogue-floor-2.json
+<color=#7d7d7d>Wield my vengeance in thy hammer of justice, my faithful child. Deliver my judgment and smite the servants of the false Crimson God.</color>
+####
+14161 | RPGSystem/rpg-loc-dialogue-floor-2.json
+I answer your calling, Lord.
+####
+14162 | RPGSystem/rpg-loc-dialogue-floor-2.json
+<color=#7d7d7d>Bring vengeance of ruination upon the unclothed, upon those who dared not fear the gaze. Only then shalt peace be with those who act.</color>
+####
+14163 | RPGSystem/rpg-loc-dialogue-floor-2.json
+<Who's saying this...?>
+####
+14164 | RPGSystem/rpg-loc-dialogue-floor-2.json
+This is the Voice of the Chaplain.
+####
+14165 | RPGSystem/rpg-loc-dialogue-floor-2.json
+The Giant of Le Noir has made the judgment call.
+####
+14166 | RPGSystem/rpg-loc-dialogue-floor-2.json
+It seems there is a strange membrane that is repelling everyone trying to enter. Let's see if the knight out front knows anything.
+####
+14167 | RPGSystem/rpg-loc-dialogue-floor-2.json
+<color=#E1B643>A nailed cradle, an egg cast unprepared into the world.</color>
+####
+14168 | RPGSystem/rpg-loc-dialogue-floor-2.json
+<color=#E1B643>When its beating heart draws to a close... The world may find eternity.</color>
+####
+14169 | RPGSystem/rpg-loc-dialogue-floor-2.json
+Wait, that voice just now—
+####
+14170 | RPGSystem/rpg-loc-dialogue-floor-2.json
+Dammit, that bloody voice... I remember that voice...!
+####
+14171 | RPGSystem/rpg-loc-dialogue-floor-2.json
+<... It's getting clearer and clearer.>
+####
+14172 | RPGSystem/rpg-loc-dialogue-floor-2.json
+<color=#E1B643>If you have decided what is to be done with the child who slumbers... Then go as your steps take you.</color>
+####
+14173 | RPGSystem/rpg-loc-dialogue-floor-2.json
+There is no point in letting it linger in your eyes.
+####
+14174 | RPGSystem/rpg-loc-dialogue-floor-2.json
+Make a judgment call, Manager.
+####
+14175 | RPGSystem/rpg-loc-dialogue-floor-2.json
+What to do?
+####
+14176 | RPGSystem/rpg-loc-dialogue-floor-2.json
+Raised the Golden Nail against the cradle.
+####
+14177 | RPGSystem/rpg-loc-dialogue-floor-2.json
+<Looks like the construction is finally over.>
+####
+14178 | RPGSystem/rpg-loc-dialogue-floor-2.json
+Let us return upstairs first.
+####
+14179 | RPGSystem/rpg-loc-dialogue-floor-2.json
+<... Stranger from the Fount, huh.>
+####
+14180 | RPGSystem/rpg-loc-dialogue-floor-2.json
+<We... can slip beyond some of the rules and common sense that govern this place. And we belong to neither the Rouges nor the Noirs.>
+####
+14181 | RPGSystem/rpg-loc-dialogue-floor-2.json
+... I see.
+####
+14182 | RPGSystem/rpg-loc-dialogue-floor-2.json
+If the freedom to travel between floors is equivalent to estrangement and the lack of belonging thereof...
+####
+14183 | RPGSystem/rpg-loc-dialogue-floor-2.json
+There is a possibility that we may likewise be exempt from the barrier that blocks the Noirs.
+####
+14184 | RPGSystem/rpg-loc-dialogue-floor-2.json
+Meursault walked up to the barrier...
+####
+14186 | RPGSystem/rpg-loc-dialogue-floor-2.json
+... and was sucked inside as though the wall itself was but an illusion.
+####
+14187 | RPGSystem/rpg-loc-dialogue-floor-2.json
+<Got it. Let's go.>
+####
+14188 | RPGSystem/rpg-loc-dialogue-floor-2.json
+W-whoa!
+####
+14189 | RPGSystem/rpg-loc-dialogue-floor-2.json
+The Le Noir of the third floor spake thus: soon shall a false idol be wrought in the depths below. The hour hath therefore come to draw back the veil.
+####
+14190 | RPGSystem/rpg-loc-dialogue-floor-2.json
+And God did answer: "Receive the 'Golden Nail', which shall stand in the hammer's stead. Do so, and eternity shall be bestowed upon thee."
+####
+14191 | RPGSystem/rpg-loc-dialogue-floor-2.json
+... And thus it is that I now stand before ye.
+####
+14192 | RPGSystem/rpg-loc-dialogue-floor-2.json
+Listen, you big lass. We're just doin' whatever we chose—
+####
+14193 | RPGSystem/rpg-loc-dialogue-floor-2.json
+I said, hold thy silence.
+####
+14194 | RPGSystem/rpg-loc-dialogue-floor-2.json
+With your Golden Nail, ye are to pierce through the cradle of that horror soon to be born, and rend it asunder.
+####
+14195 | RPGSystem/rpg-loc-dialogue-floor-2.json
+I shall hold back the Rouges making for this place. Make haste, and see your ordained fate fulfilled.
+####
+14196 | RPGSystem/rpg-loc-dialogue-floor-2.json
+<But... it didn't look like there was any way through that veil.>
+####
+14197 | RPGSystem/rpg-loc-dialogue-floor-2.json
+<We'd better ask if there's a way to get in there.>
+####
+14198 | RPGSystem/rpg-loc-dialogue-floor-2.json
+Question.
+####
+14200 | RPGSystem/rpg-loc-dialogue-floor-2.json
+I know full well who ye are.
+####
+14201 | RPGSystem/rpg-loc-dialogue-floor-2.json
+Be thou silent...
+####
+14202 | RPGSystem/rpg-loc-dialogue-floor-2.json
+... Hold. This gaze...
+####
+14203 | RPGSystem/rpg-loc-dialogue-floor-2.json
+Thou...
+####
+14204 | RPGSystem/rpg-loc-dialogue-floor-2.json
+The tabernacle's barrier cannot be torn nor permeated. How are we to progress?
+####
+14205 | RPGSystem/rpg-loc-dialogue-floor-2.json
+Thou, what...
+####
+14206 | RPGSystem/rpg-loc-dialogue-floor-2.json
+What bond hast thou with the voice...?
+####
+14207 | RPGSystem/rpg-loc-dialogue-floor-2.json
+... Nay. Perhaps this, too, is but another trial laid upon me. I shall not doubt.
+####
+14208 | RPGSystem/rpg-loc-dialogue-floor-2.json
+Thou art but a stranger from the Fount, whom God hath made ready for this hour.
+####
+14209 | RPGSystem/rpg-loc-dialogue-floor-2.json
+Ye must be wielders of the "Golden Nail" the Lord hath prophesied.
+####
+14210 | RPGSystem/rpg-loc-dialogue-floor-2.json
+The voice that counteth out the hours findeth no purchase upon mine ears.
+####
