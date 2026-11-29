@@ -83,7 +83,7 @@ RAW = {
 "12596": "<Wszystko w porządku. Powinienem iść z wami.>",
 "12597": "Jak przystało na Kierownika Wykonawczego. Jest wzorem dla każdej jednostki pod twoim dowództwem...",
 "12598": "Outis zalewa mnie pochwałami. Nie wiedziałem, że publiczne toalety mają też prysznice.",
-"12599": "Zobaczę pojawia się płonąca głowa zegara. Ani ubiór, ani wskazówki zegara nie różnią się od zwykłego stanu.",
+"12599": "W polu widzenia pojawia się płonąca głowa zegara. Ani ubiór, ani wskazówki zegara nie różnią się od zwykłego stanu.",
 "12600": "*puk* *puk*",
 "12601": "Jest ktoś? Nie ma nikogo~?",
 "12602": "<Drzwi są zamknięte... Czy nie ma nikogo w środku?>",
