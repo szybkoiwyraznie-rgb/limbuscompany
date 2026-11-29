@@ -1644,6 +1644,12 @@
       "en_sha256": "9bc4e955d066db1456108cc573ccb8edb4123646354d61133da21aaa11b6c3a0",
       "origin": "ai"
     },
+    "dataList[key=D40714].texts[#14].text": {
+      "pl": "Na co patrzysz! Spierdalaj, ty chuju!",
+      "kr_sha256": "35e0ecff2eba69a93f0e222035d3cddc99202c8d4ca6af9b072b8e161c0223c5",
+      "en_sha256": "9f5eeb1e2fff021b9f295ad7a514cd686c2ed916d41eedbf0bf9c4a898505fec",
+      "origin": "ai"
+    },
     "dataList[key=D40714].texts[#1].speaker": {
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",

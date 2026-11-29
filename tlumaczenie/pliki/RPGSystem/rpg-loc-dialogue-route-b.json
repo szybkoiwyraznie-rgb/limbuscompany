@@ -12,6 +12,12 @@
       "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
       "origin": "ai"
     },
+    "dataList[key=D-9185].texts[#0].text": {
+      "pl": "Zwłoki Noira. Nawet tkanina, z której byli tak dumni, nie zdołała ocalić ich od tego losu.",
+      "kr_sha256": "87197e24b82b602ed0547e63a386d9ebc4301988f53d6b167753b2b30b53eae5",
+      "en_sha256": "d4bab5385cefde0b2d605e96e20662d09d93a55519edc7254b8db271c1f1a051",
+      "origin": "ai"
+    },
     "dataList[key=D-9186].texts[#0].text": {
       "pl": "Zwłoki Noira. Krew wnika w czarny garnitur, ciemniejąc go do krwistoczerwieni.",
       "kr_sha256": "3209f868446dbec4686f52c87c680419dd67dc25d8266657bea620601c9d3b82",
