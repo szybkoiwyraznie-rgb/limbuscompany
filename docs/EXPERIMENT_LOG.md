@@ -1524,3 +1524,52 @@ Arayashiki EN 1:1, Głos Przeznaczenia, „Zegarze” (Clock), godzina
 wyrzutu, Certyfikat Autentyczności, Prestiżowy Tier, skórownicy,
 Izba Cięcia, garbarnia, Cichy Deathmatch, „kłutki-kłucie”, „Zakres”
 — język systemowy B3 CAPS→PL CAPS.
+
+## E-080…E-084 · 2026-12-01 · Fala 4 finał: RPGSystem parts_127…130 KOMPLETNY (18971–19405) + resztki PV/StoryTheater — patch v28
+
+Cztery chunki + sprzątanie w jednej turze; sandbox restart ×1 (recovery
+fetch+reset --hard origin skuteczna):
+- **parts_127** (18971–19110, 139; dup 2 = 19056+19100 reuse z en2pl):
+  ostateczna kontrola szycia giganta (KONTROLA SZYCIA UKOŃCZONA, MOTYWACJA
+  ROŚNIE, FAKT ZREWIDOWANY, CHCIWOŚĆ PRZEKRACZAJĄCA BEZPIECZNE POZIOMY),
+  **Złote Haute Couture** EN 1:1, **Nadzorca** (Overseer ≠ Kierownik Piętra,
+  zabity!), Ishmael dołącza (Heathcliff „babysitting”), ostatnie piętro
+  podziemne, **Złoty Całun** Pwie (Golden Shroud), ekspozycje skór garbarni
+  (ludzkie skóry, „Proszę, rozedrzyjcie mnie”, „Wstrętny zdrajca”), kadzie
+  chemii, Pwie „Pachnie soczyście i bogato” (suszenie jedzenia), **Wailer**
+  EN 1:1 (śmiertelny krzyk kokonu), Wieloryb Porowatej Ręki/Syreny/Wielkie
+  Jezioro; WSZYSTKIE TWARZE OSIĄGNĘŁY MAKSYMALNY POZIOM CHCIWOŚCI.
+- **parts_128** (19111–19250, 139; dup 4 = 19166–19169 reuse): **Nieugięty
+  Klient** (Adamant Customer, rozbijanie skóry), toaleta-powrót (Meursault:
+  „zwróceni”, Grand Magasin zresetowany; potwór z gwoździami = nie Wypaczenie
+  ani Osobliwość — „człowiekiem?”), Źródło (Pwie przytłumione), **Dozorca**
+  (Warden) „Będzie bezpiecznie... jeśli zatonicie”, **41 szyfrów symbolowych
+  19180–19220 KOPIA 1:1** (mowa Fałszywego Głosu), retrospekcje pętli
+  (Hong Lu/Heathcliff/Ishmael/Rodya), Faust „Wyrok... słuszny”.
+- **parts_129** (19251–19390, 138; dup 1 = 19284 reuse): **Cinéma Sisyphe**
+  EN 1:1 + **Konserwowe Doświadczenie** (Canned Experience — kanon z reuse),
+  para J (czerwony płaszcz/zegarowa głowa w ogniu — „ja” w lustrze) +
+  **Gwiazda** (Star = #ffe066, ona), nicość/obcość, prawdziwy zachód słońca
+  vs z puszki, szal→„słoneczne miejsce”, walka z Dozorcą (świeca), hill:
+  **Głaz** (boulder), Ayin „narzędzia”/Ubrania (Carmen: „wierzyłam”,
+  „mój młodszy”), Głos archaiczny przykazania (Powstrzymywał będziesz...),
+  Pożądaj/Desideruj (#cf0000), modelki/wybieg (kanon), Meur EN 1:1.
+- **parts_130** (19391–19405, 15): finał serii — Gwiazda „puść na moment”,
+  czerwony głos = **głos Le Rouge** (taśmy, czytał manual słowo w słowo;
+  pragnienia mieszkańców = surowy materiał na Konserwowe Doświadczenia),
+  Jeanne osady pięter + sterty gałek ocznych, Gwiazda półmetek/linia startu.
+- **E-084**: resztki PersonVoice (59 par) + StoryTheater-lore (1 para)
+  z apply idempotentnego — WSZYSTKIE famy fali 4 = 0 braków poza **PV 2895
+  seq bez PL** (odłożona decyzja usera: „PV post-Canto V — osobna decyzja”).
+
+**Odkrycie strukturalne**: RPGSystem realnie kończy się na **19405** —
+seqy 19406+ (138 szt.) są w pool (wykluczone); stary szacunek „missing 977,
+koniec ≈19950” był błędny. Total do tłumaczenia = scope minus pool =
+**6742** → **6742/6742 DONE**. Progress-licznik „5765/6043/6182” liczył
+liście par, nie seqy — mylący; prawdziwy stan weryfikowany dry-runem
+(`pomijam 15` po parts_129).
+
+**Patch v28:** 7 695 807 B, SHA-256
+`3607a0bef899c4d08ee07c8277de065ed7e3b0a4708bb72b0d71b3e7c1da77ff`;
+2424 JSON (1892 zm.), **114 977/193 311 liści = 59,48%**, 0 diagnostyki;
+Drive `1vf7BIr2ExkV57nQvyAR0OCyCG06momtO`; v27 w koszu.
