@@ -1169,3 +1169,50 @@ wyświetlany — triage, nie blokuje). MANIFEST: **100 729/193 309**
 `1rwaUlVo2jWOB1MurGh8ha2hmdqSrO_Is`; v17 w koszu. RPGSystem stan:
 **684+137=821/6742**; missing 5921 od seq 13371 (rpg_work_g.txt do
 wygenerowania).
+
+## E-040…E-046 · 2026-11-29 · Fala 4 ciąg dalszy: RPGSystem parts_87…93 (13371–14350) — patch v19
+
+Siedem chunków w jednej turze (957 seq, ~136–138 każdy; każdy: dump
+`rpg_work_[g–m].txt` → builder → 1. run ✓ → apply `--partial` → testy
+76/76 → commit+push bezzwłocznie):
+- **parts_87** (13371–13510, 138): floor-1-c1/c2 — pętla po Kapelanie,
+  Źródło (Fount), Zlikwidowane, zapiski Pwie na słupie, gałki=waluta
+  (siostra Kromer), rozmowy w toalecie (czworo/piętro, kalambur
+  W.C./W.Z.), Meursault „w magazynie”, układ z pracownikiem.
+- **parts_88** (13511–13650, 137): Symboliczny/Cień explicite, Le Kaki
+  porwania, Konserwowe Doświadczenia (canon z notatek Dantego),
+  podróbki Gustave'a (Bernard/Laura, kaucja, Gniazdo, Zaułki), pun
+  „rzeczowo”/„rzecz oczywistą”, Wieża Sisyphe/kadź.
+- **parts_89** (13651–13790, 137 = 104 nowe + 33 reuse): frakcje
+  Noir/Rouge/Kaki, materiał=klienci, łaty Złotej Żywicy, Wypaczenia,
+  floor-2-b start (głos #515aee). **Nowe narzędzie:** `rpg_reuse.py`
+  buduje `en2pl.json` (EN→PL z przetłumaczonych parts) — buildery
+  od parts_89 automatycznie recyklingują identyczne EN (duplikaty
+  floor-1-b w floor-1).
+- **parts_90** (13791–13930, 136): Kołyska (Cradle canon) budowa,
+  Rouge uczta na Noirach, karmienie kokonu, nożyczki Alterationist,
+  Konserwowe Widowisko („ma puce” FR 1:1, 78 odsłon), narodziny
+  dziecka, **Dying Noir EN 1:1**, Dyrektorka Marki, Heathcliff vs
+  dzieciak (bebop EN 1:1).
+- **parts_91** (13931–14070, 137): Pwie noworodkiem (14015), Faust o
+  instynkcie, śmierć Dyrektorki, Złota Skóra Dyrektorki, Luxury Hall:
+  Poziomy Prestiżu, incydent z kuponem na włosy, gwóźdź/młot (wybór
+  drogi), floor-2-c1 (głos o słońcu).
+- **parts_92** (14071–14210, 136): **Złoty Gwóźdź** (Golden Nail),
+  Głos Boga #7d7d7d (polski archaiczny), Kapelan/**Przybytek**
+  (Tabernacle), **Umar EN 1:1**, Jeanne 1:1, czarna lista klientów,
+  głos #E1B643 o gwoźdźowanej Kołysce, 14122 z łamem literal.
+- **parts_93** (14211–14350, 136): **Le Noir Hammer EN 1:1**, śmierć
+  dziecka (urywana kołysanka), Gesellschaft/Faustów, floor-3-b:
+  Jeanne ponownie, kramarka przybita gwoździami, matka Meursaulta
+  na taśmie magnetofonowej, „Ubeeerrz” (#cf0000, donned→ubrany),
+  Two-piece EN 1:1.
+
+**Patch v19:** 7 679 977 B, SHA-256
+`fb82f973830d767b0a86c3628b98e0729bfffaf5d1dbd605cb8d0b14b083e170`;
+2422 JSON (1887 zm.), **109 063/193 309 liści**, 0 diagnostyki;
+Drive `1I2kgkIDjkNxfhyMDNtP7pYSsmDXq60dL`; v18 w koszu.
+
+RPGSystem: **1778/6742** (missing 4964, od 14351; zrzut
+`rpg_work_n.txt` gotowy). Sandbox zrestartowany między turami —
+repo odtworzone fetch+reset --hard (jeszcze raz; procedura żywa).
