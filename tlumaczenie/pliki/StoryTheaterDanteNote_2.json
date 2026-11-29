@@ -8,14 +8,12 @@
     "dataList[id=Association].content": {
       "pl": "Stowarzyszenia",
       "kr_sha256": "678449a5835f45cb5d13ef7eddfc7dde0c3083aacb161a65b7efd8c30625c118",
-      "en_sha256": "e22f5ad814367a67a6caaba89d7cd071f05158b94ce394283390d28f5ae1191e",
-      "origin": "ai"
+      "en_sha256": "e22f5ad814367a67a6caaba89d7cd071f05158b94ce394283390d28f5ae1191e"
     },
     "dataList[id=Cinq].content": {
       "pl": "Stowarzyszenie Cinq",
       "kr_sha256": "f3f7d5dcf38f2e534970c0b65abcaf33ab72032e2a9a02d9d298c429737a21c6",
-      "en_sha256": "8dde3e917cb6561e5a6036ea9fc9bbfda2c8fac0951de1900dc4bee3462694f7",
-      "origin": "ai"
+      "en_sha256": "8dde3e917cb6561e5a6036ea9fc9bbfda2c8fac0951de1900dc4bee3462694f7"
     },
     "dataList[id=Enkephalin].content": {
       "pl": "Enkefalina",
@@ -25,8 +23,7 @@
     "dataList[id=LiuAsso].content": {
       "pl": "Stowarzyszenie Liu",
       "kr_sha256": "99dd06aa0d41cf5d486da1082e2499213aef43adcbe816a3514f382032b217ff",
-      "en_sha256": "6471314f09127016e9be00dddb3ec3d64a54c539847cee8a7b5fa3e68f65f318",
-      "origin": "ai"
+      "en_sha256": "6471314f09127016e9be00dddb3ec3d64a54c539847cee8a7b5fa3e68f65f318"
     },
     "dataList[id=LobotomyCorp].content": {
       "pl": "Lobotomy Corporation",
@@ -41,8 +38,7 @@
     "dataList[id=ShiAsso].content": {
       "pl": "Stowarzyszenie Shi",
       "kr_sha256": "cb7314458d06232fa13583c5bf52c493d966d9dd03f75025ccd5140b0abe46f1",
-      "en_sha256": "90e9a6ce361618aa93e9a4a8e0bdca2a0cdee56a0eed974fe356b42bd436c7b5",
-      "origin": "ai"
+      "en_sha256": "90e9a6ce361618aa93e9a4a8e0bdca2a0cdee56a0eed974fe356b42bd436c7b5"
     },
     "dataList[id=Singularity].content": {
       "pl": "Osobliwości",

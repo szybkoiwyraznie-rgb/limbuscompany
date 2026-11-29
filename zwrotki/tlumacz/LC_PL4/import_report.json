@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "files_read": 13,
+  "items_seen": 13917,
+  "translated_items": 1681,
+  "inherited_repeats": 3263,
+  "untranslated_items": 7438,
+  "addresses_updated": 4944,
+  "story_glossary_updated": 0,
+  "view_glossary_updated": 0,
+  "skipped_human_existing": 0,
+  "replaced_ai": 4775,
+  "error_count": 0,
+  "warning_count": 0,
+  "errors": [],
+  "warnings": []
+}
