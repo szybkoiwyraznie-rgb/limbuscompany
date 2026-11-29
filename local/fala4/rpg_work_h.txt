@@ -1,0 +1,411 @@
+13511 | RPGSystem/rpg-loc-dialogue-floor-1.json
+As far as I'm aware, entry to Sisyphe is beyond ordinary means.
+####
+13512 | RPGSystem/rpg-loc-dialogue-floor-1.json
+If you were not brought here via the Sisyphe Penalty, then you must have taken another, unknown route.
+####
+13513 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<... That's right. Hermann and her lackeys helped us.>
+####
+13515 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Forget about that. Just what have you been doing here all this time, Meursault?
+####
+13516 | RPGSystem/rpg-loc-dialogue-floor-1.json
+And what is this place?
+####
+13517 | RPGSystem/rpg-loc-dialogue-floor-1.json
+However, standing behind me in a line will allow for a limited degree of interactivity with the environment, though it will not be sufficient to engage these entities in battle.
+####
+13518 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<Huh. And why is that...?>
+####
+13519 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Because this place belongs to the Symbolic, Manager.
+####
+13520 | RPGSystem/rpg-loc-dialogue-floor-1.json
+It will be possible in the Shadowed.
+####
+13521 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Symbolic, Shadowed... What are those?
+####
+13522 | RPGSystem/rpg-loc-dialogue-floor-1.json
+They are names for the constituent worlds of this department store.
+####
+13523 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Uh... That's not much of an answer, is it.
+####
+13524 | RPGSystem/rpg-loc-dialogue-floor-1.json
+A more thorough explanation than this would require a significant time investment.
+####
+13525 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<... Either way, we do need Meursault with us if we're going to make any real progress, right?>
+####
+13526 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Okay, then... we'll help them to the exit.
+####
+13527 | RPGSystem/rpg-loc-dialogue-floor-1.json
+That is correct, Manager.
+####
+13528 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<Then you should take the lead, Meursault.>
+####
+13529 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<I'll tell you which way to go.>
+####
+13530 | RPGSystem/rpg-loc-dialogue-floor-1.json
+It will be done.
+####
+13531 | RPGSystem/rpg-loc-dialogue-floor-1.json
+They need me to accompany them in order to fulfill the work you assigned to us. May I step away for a short while?
+####
+13532 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Yeah, sure.
+####
+13533 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<... Wait, we have Meursault now. What if we just split and never came back?>
+####
+13534 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Fleeing would not prevent me from being placed in storage, Manager.
+####
+13535 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Okay... so you're saying runnin' away with you would cause trouble for us, right?
+####
+13536 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Good choice. You only need to help three Mannequins to the exit.
+####
+13537 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Maybe this place has its own Laws—just like the Great Lake.
+####
+13538 | RPGSystem/rpg-loc-dialogue-floor-1.json
+*sigh* Let's do as Meursault says. I don't know why or how, but he seems to be well-acquainted with the department store.
+####
+13539 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<Right. Sounds like a plan.>
+####
+13540 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<We'll be back, so stay in storage—I mean, wait for us here, Meursault.>
+####
+13541 | RPGSystem/rpg-loc-dialogue-floor-1.json
+... I must accompany you, Manager.
+####
+13542 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<What for?>
+####
+13543 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Aw~ You're thinkin' we're not up to the task, aren'tcha?
+####
+13544 | RPGSystem/rpg-loc-dialogue-floor-1.json
+A question, Manager. It is likely that you have encountered entities they refer to as "Mannequins" on your way to this room. Did you try making physical contact with them?
+####
+13545 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<Uh... I'm not sure exactly what counts as a "Mannequin," but I haven't tried touching any of them just yet. Some didn't seem to perceive me at all, actually...>
+####
+13546 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Indeed. Contact would have been impossible. I am likely the only person capable of direct intervention with the entities that exist in here.
+####
+13547 | RPGSystem/rpg-loc-dialogue-floor-1.json
+"Help them to the exit"? Okay, now I'm confused, too. Just what are we supposed to do?
+####
+13548 | RPGSystem/rpg-loc-dialogue-floor-1.json
+You should understand that, in this place, the word "common sense" may be received differently from its conventional usage.
+####
+13549 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Well? Are you helping those Mannequins to the exit or not?
+####
+13550 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Give us a sec~ Haha... We're just taking a quick look around your shop... These clothes are o-out of this world!
+####
+13551 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Oh, okay! Buy this, and I'll throw in that outfit as well. We're holding an end-of-season sale.
+####
+13552 | RPGSystem/rpg-loc-dialogue-floor-1.json
+So what's it gonna be? If we wanna save Meursault, we kill the things this person calls Mannequins—is that correct?
+####
+13553 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Correct.
+####
+13554 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Haven't you been browsing long enough? Don't you think you ought to buy something after that much window-shopping?
+####
+13555 | RPGSystem/rpg-loc-dialogue-floor-1.json
+The request is simple.
+####
+13556 | RPGSystem/rpg-loc-dialogue-floor-1.json
+We are to eliminate the entities they call "Mannequins."
+####
+13557 | RPGSystem/rpg-loc-dialogue-floor-1.json
+You mean kill them?
+####
+13558 | RPGSystem/rpg-loc-dialogue-floor-1.json
+You are asking more questions than usual.
+####
+13559 | RPGSystem/rpg-loc-dialogue-floor-1.json
+What do you expect? I can't understand half of what anyone here says.
+####
+13561 | RPGSystem/rpg-loc-dialogue-floor-1.json
+You <i>see</i> what?
+####
+13562 | RPGSystem/rpg-loc-dialogue-floor-1.json
+I have realized that things here might appear inscrutable from your perspective.
+####
+13563 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Why did they seize you in the first place?
+####
+13564 | RPGSystem/rpg-loc-dialogue-floor-1.json
+They believed I belonged to Le Kaki.
+####
+13565 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<Le Kaki? What's that?>
+####
+13566 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Questions and doubts everywhere—understandable, because Meursault showed no intention of explaining matters proactively, and even the words we thought we knew held completely different meanings to the entities in this place.
+####
+13567 | RPGSystem/rpg-loc-dialogue-floor-1.json
+The customers of the department store can be classified into four principal groups, Manager.
+####
+13568 | RPGSystem/rpg-loc-dialogue-floor-1.json
+The mainstream groups are called Le Noir and Le Rouge. Those belonging to neither are known as Le Kaki. Lastly, there are those who never reveal themselves, nor are they called upon by others.
+####
+13569 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Do these... "Kaki" people... often get kidnapped like that?
+####
+13570 | RPGSystem/rpg-loc-dialogue-floor-1.json
+It is inaccurate to label what happened to me as "kidnapping." The Kakis' existence is defined by the current's flow; therefore, they are sometimes used as tools or as materials for clothing production.
+####
+13571 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Most Kakis aim to purchase and wear the garments they desire. I possessed no such objective, which made it possible for them to use me as material.
+####
+13572 | RPGSystem/rpg-loc-dialogue-floor-1.json
+With every answer breeding more questions, I had no choice but to cut in and ask the one fundamental subject someone had to ask.
+####
+13573 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<So, now that all's said and done, Meursault, could you tell us...>
+####
+13574 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<Where exactly we are?>
+####
+13575 | RPGSystem/rpg-loc-dialogue-floor-1.json
+The 12 bodies belonging to you and the other Sinners are likely inside the group Suicide Vending Machine you used.
+####
+13576 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Then... our minds have been moved here...
+####
+13577 | RPGSystem/rpg-loc-dialogue-floor-1.json
+And this is a virtual space inhabited by the minds of those sentenced to Sisyphe Penalty?
+####
+13578 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Sisyphe...
+####
+13579 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<Yes, I know we're in Grand Magasin Sisyphe, and yes, it's a department store. But what I'm asking is...>
+####
+13580 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<Where in N Corp. is this building located? And what are all these people doing in here?>
+####
+13581 | RPGSystem/rpg-loc-dialogue-floor-1.json
+What can we do to get out of this place?
+####
+13582 | RPGSystem/rpg-loc-dialogue-floor-1.json
+The barrage of questions were unrelenting, but Meursault kept his gaze trained on me without moving so much as an eyebrow.
+####
+13583 | RPGSystem/rpg-loc-dialogue-floor-1.json
+There are more than a few questions, so I will address them individually.
+####
+13584 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Point one: This is not a physically constructed building, Manager.
+####
+13585 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<Not physically constructed...?>
+####
+13586 | RPGSystem/rpg-loc-dialogue-floor-1.json
+My body currently lies unconscious inside a vat at the Sisyphe Tower, somewhere within N Corp.
+####
+13587 | RPGSystem/rpg-loc-dialogue-floor-1.json
+I see. So that's why they made that disturbing experience an entry passage leading here...
+####
+13588 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Moving on, Manager.
+####
+13589 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Point two: Every person who enters the Grand Magasin Sisyphe is designated a "customer" who will do one of two things—manufacture clothing, or consume it.
+####
+13590 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Then I suppose everything we saw earlier counts as clothing too, right?
+####
+13591 | RPGSystem/rpg-loc-dialogue-floor-1.json
+But I thought this place was supposed to be a Canned Experience factory. Imprisoning people's minds in a virtual space, making them manufacture clothing instead of cans—I mean, why do any of that?
+####
+13592 | RPGSystem/rpg-loc-dialogue-floor-1.json
+That is... not a question easily answered.
+####
+13593 | RPGSystem/rpg-loc-dialogue-floor-1.json
+... and yet, having experienced enough ordeals throughout our journey, we knew all too well that it was easier said than done.
+####
+13594 | RPGSystem/rpg-loc-dialogue-floor-1.json
+The question of how and why human beings exist does not admit any attempt at discovering an ultimate answer and, moreover, is a futile one to ask.
+####
+13595 | RPGSystem/rpg-loc-dialogue-floor-1.json
+The questions of why the customers of Grand Magasin Sisyphe seek to purchase and wear clothing, and of why and through what process the department store came into existence... are likewise unfathomable subjects.
+####
+13596 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Sorry, why are we suddenly getting all existential? I was just asking what clothes and cans have to do with each other...
+####
+13597 | RPGSystem/rpg-loc-dialogue-floor-1.json
+It is an apt juxtaposition insofar as both are unanswerable, yet accepted by human perception.
+####
+13598 | RPGSystem/rpg-loc-dialogue-floor-1.json
+What are you even—
+####
+13599 | RPGSystem/rpg-loc-dialogue-floor-1.json
+All right, that's enough. I don't wanna keep going in circles over pointless gibberish. Any more of this and I'm gonna go crazy like the other wackos in here.
+####
+13600 | RPGSystem/rpg-loc-dialogue-floor-1.json
+So, let's summarize: this place looks real, but it's a virtual space where only our minds exist—like brains in a vat. Our bodies are all slumber partyin' nice and cozy inside that Suicide Vending Machine. The residents here are all nutjobs. Done. All cleared up.
+####
+13601 | RPGSystem/rpg-loc-dialogue-floor-1.json
+With that, our plan is simple: rescue Meur—we did that—find him in one piece—he is—yoink the Golden Bough on the rooftop, and get ourselves outta here. Everyone agree?
+####
+13603 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Point three:
+####
+13604 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<Please, no...>
+####
+13605 | RPGSystem/rpg-loc-dialogue-floor-1.json
+There is no method by which an individual who enters Sisyphe...
+####
+13606 | RPGSystem/rpg-loc-dialogue-floor-1.json
+... may leave and return to the outside world at present.
+####
+13607 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Meursault delivered every grave word of the catastrophic verdict without a moment's hesitation.
+####
+13608 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<... Nothing we can even try? A loose Backdoor somewhere...? Maybe defeat a guard in here and leave...?>
+####
+13609 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Although it assumes the characteristics of a building, this is a symbolic space, Manager.
+####
+13610 | RPGSystem/rpg-loc-dialogue-floor-1.json
+It has no entrance or exit in the conventional sense.
+####
+13611 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Accordingly, even if we were to cross through some apparent passage leading to an "exit," it would only be a "representative" act—without resulting in our actual departure.
+####
+13612 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Y'know, it makes it even worse when ya say that awful conclusion so matter-of-factly...
+####
+13613 | RPGSystem/rpg-loc-dialogue-floor-1.json
+I did not speak matter-of-factly. I spoke the matter of fact.
+####
+13614 | RPGSystem/rpg-loc-dialogue-floor-1.json
+But if nobody who enters can ever leave, how could anyone have told you—*sigh* never mind. Rodya's right. We're talking in circles now.
+####
+13615 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Anyway, it all comes down to us having to retrieve the Golden Bough, right? Even though there's no "proper" exit we can find.
+####
+13616 | RPGSystem/rpg-loc-dialogue-floor-1.json
+I considered for a moment whether it would be wise to point out that the ship had come equipped with a coordinates tracker to tell us where we were, but decided to bite my proverbial tongue. Deadpan truths are not always helpful.
+####
+13617 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Virtual or not, as the Manager of the team, there was only one thing I could ever say.
+####
+13618 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<Then let's keep moving. There should be stairs or something else that can take us to the next floor.>
+####
+13619 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<Does that mean... there's no way out whatsoever for us?>
+####
+13620 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Dante, can you not jinx us like that...?
+####
+13621 | RPGSystem/rpg-loc-dialogue-floor-1.json
+You and the others entered this place by means that cannot be described as conventional, Manager. An exit may exist in your case.
+####
+13622 | RPGSystem/rpg-loc-dialogue-floor-1.json
+However, that possibility does not guarantee that I can be removed from this place.
+####
+13623 | RPGSystem/rpg-loc-dialogue-floor-1.json
+This place is reserved for criminals sentenced to the Sisyphe Penalty. Residents who have not violated N Corp.'s laws cannot arrive here through ordinary means.
+####
+13624 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Then how do you know so much about it?
+####
+13625 | RPGSystem/rpg-loc-dialogue-floor-1.json
+... I acquired the information while working for N Corp.
+####
+13626 | RPGSystem/rpg-loc-dialogue-floor-1.json
+It was difficult to imagine Meursault in an idle conversation with other people, with a cup in his hands.
+####
+13627 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Thank goodness. I got sent here after being sentenced to the Sisyphe Penalty, but nobody would explain anything to me! All anyone says are riddles and nonsense when it comes to this place—and I mean people <i>outside</i> as well. The ones here? They even get angry and complain about me not having common sense!
+####
+13628 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Whoa. How did you guess?
+####
+13629 | RPGSystem/rpg-loc-dialogue-floor-1.json
+... I mean, it's obvious. Why else would they give you the Sisyphe Penalty?
+####
+13630 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Wow. You sound exactly like that prosecutor at my trial!
+####
+13631 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Everyone in the courtroom reprimanded me so hard once my trial began. They said something about how I was sowing confusion and unrest among the residents of N Corp. by distributing products like that...
+####
+13632 | RPGSystem/rpg-loc-dialogue-floor-1.json
+What exactly did you make?
+####
+13633 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Counterfeit Canned Experience. Oh, I'm the one who designed the label, by the way—I've been quite an artist since I was little. Laura was in charge of the contents. It's easy stuff. All you need is some flour, chalk dust, and a pinch of powdered milk. The ratio of the ingredients is where you need to be careful.
+####
+13634 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Counterfeit Canned Experience...? That's a thing?
+####
+13635 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Huh? Why wouldn't it be? I mean, you only need to make it <i>look</i> the same. Believe me, there are plenty of people in the Backstreets who make a living by making fake Canned Experiences. People can't get enough of anything labeled "experience," after all.
+####
+13636 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Anyway, this is the first time I've experienced the Sisyphe Penalty. Maybe they'll let me out sooner if I can post bail. Bernard said he'd try to raise the money from selling the fake cans.
+####
+13637 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Right... And what happened to your face...? Did they hurt you or something?
+####
+13638 | RPGSystem/rpg-loc-dialogue-floor-1.json
+And guess what, one person even asked if they could use me as material. Must be some kind of jargon they use in here.
+####
+13639 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Oh, I got this from a fire that broke out in the orphanage I grew up in. I couldn't get proper treatment in time what with being an urchin and all, and... well. Bernard has it worse—he's left with a permanent limp. Even worse for Laura. Breathing in smoke really messed up her lungs, so she can't run for too long. Say goodbye to ever working in a Nest with scars like these, right?
+####
+13640 | RPGSystem/rpg-loc-dialogue-floor-1.json
+But hey, at least this prison's pretty snazzy. And I've never seen or heard of a prison where they let you wander around without locking you up in a cell.
+####
+13641 | RPGSystem/rpg-loc-dialogue-floor-1.json
+This guy...
+####
+13642 | RPGSystem/rpg-loc-dialogue-floor-1.json
+He has no idea what is happening. Just like us a little while ago...
+####
+13643 | RPGSystem/rpg-loc-dialogue-floor-1.json
+I don't know, I... kinda feel bad for him...
+####
+13644 | RPGSystem/rpg-loc-dialogue-floor-1.json
+And, uh... he's kinda neurotic, too, jumping from one subject to the other.
+####
+13645 | RPGSystem/rpg-loc-dialogue-floor-1.json
+By the way... If this is a prison, where are the guards...? Shouldn't jails have wardens or something?
+####
+13646 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Who knows...
+####
+13647 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Oh, and... Do you happen to know how to get upstairs? There might be a phone booth or something up there on the upper floors. I need to call my friends.
+####
+13648 | RPGSystem/rpg-loc-dialogue-floor-1.json
+We're looking for a way up too.
+####
+13649 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Oh, I see... Okay. I'll let you know if I manage to find one.
+####
+13650 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<Yup, that's the reaction of someone who just came from the outside world.>
+####
