@@ -192,10 +192,22 @@
       "en_sha256": "15bd0f7d5677a709f255905ecf8eec7abd53dee8cc5c490d8d3a8a92e5cac7b1",
       "origin": "ai"
     },
+    "dataList[key=D-1007].texts[#0].text": {
+      "pl": "Zasada 5 godzin, stary... To wciąż jedzenie... Kto znalazł, ten zatrzymał...",
+      "kr_sha256": "de3d0372f40963b01c87e1e219f1240550dec4863108bd5c362f4b3e8e59e1ca",
+      "en_sha256": "31a890135fe7408805f42a05f346a5498aafa93c53a3c286c0b3e31f93533e6b",
+      "origin": "ai"
+    },
     "dataList[key=D-1008].texts[#0].speaker": {
       "pl": "Hungry Kaki",
       "kr_sha256": "9198c387fbc2b258b047c2a94d87d9ab0ff9141d495e57d70dcd580e92065e33",
       "en_sha256": "15bd0f7d5677a709f255905ecf8eec7abd53dee8cc5c490d8d3a8a92e5cac7b1",
+      "origin": "ai"
+    },
+    "dataList[key=D-1008].texts[#0].text": {
+      "pl": "*glhhrrrk* *glhhrrrk*",
+      "kr_sha256": "56f1f106d51f0e31c0ff1bfb2875176ed82244bc620365f3fc729ec7960f964a",
+      "en_sha256": "d2e01d8d60b601ea978c6853b1d6c2129e10bb241a61cd68a53eabf5f5f7d947",
       "origin": "ai"
     },
     "dataList[key=D-1009].texts[#0].speaker": {
@@ -768,6 +780,24 @@
       "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069",
       "origin": "ai"
     },
+    "dataList[key=D-1014].texts[#0].text": {
+      "pl": "Kawałek rib eye, marmurkowa kwitnąca jak kwiat... dosłownie.",
+      "kr_sha256": "266906662ca6d2a0c5ce851b394b0dafc40ab277b8e749080d6b635ed3cda507",
+      "en_sha256": "652015bfbea616bb9b268fbbc41c5de35065f60e08721a0a381a98014578a41e",
+      "origin": "ai"
+    },
+    "dataList[key=D-1015].texts[#0].text": {
+      "pl": "To, co tam kwitnie, jest zgnilizna. Czy to w ogóle jadalne?",
+      "kr_sha256": "e218b62c99ac1a8275e1c4cbe2234f0b29a40fe6388afcb1f31499ecbda522dc",
+      "en_sha256": "555b77fb43d3a54ac90e395d9df4fc678cbae0441368ccd90bcda3fea934c40a",
+      "origin": "ai"
+    },
+    "dataList[key=D-1016].texts[#0].text": {
+      "pl": "Jego sok zamarzł i zrobił się niebieski. To <i>jest</i> sok mięsny, prawda...?",
+      "kr_sha256": "66a47994b61ee95f92c2d75f7bed404faf95443a0548ed7cbd683d1dd50f5094",
+      "en_sha256": "b3944cc5ae695484a4d967e906db7fdefeaec56062551ed68e1f5e74ddc9e875",
+      "origin": "ai"
+    },
     "dataList[key=D-1017].texts[#1].speaker": {
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
@@ -1074,6 +1104,12 @@
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
       "origin": "ai"
     },
+    "dataList[key=D-1040].texts[#0].text": {
+      "pl": "Drzwi są zablokowane. Przyłożenie ucha do nich ujawnia plejadę hałasów zza nich—głosy, kroki, i więcej.",
+      "kr_sha256": "d7267ebe2e7d878af2f54731d3097687b5dd522fd43a8e7354cc2c747af8e2dd",
+      "en_sha256": "a3a4049fe9c387fba3a3ab10faf2c146838f4c1c323c00fb3573477e1f090001",
+      "origin": "ai"
+    },
     "dataList[key=D-1040].texts[#1].speaker": {
       "pl": "Gregor",
       "kr_sha256": "4ebcc8275825abfd08fe88d8abcbfb1643d12082ab7223d1605df8850e42189e",
@@ -1098,6 +1134,30 @@
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
       "origin": "ai"
     },
+    "dataList[key=D-1041].texts[#0].text": {
+      "pl": "Drzwi są zablokowane. Przyłożenie ucha do nich ujawnia plejadę hałasów zza nich—głosy, kroki, i więcej.",
+      "kr_sha256": "d7267ebe2e7d878af2f54731d3097687b5dd522fd43a8e7354cc2c747af8e2dd",
+      "en_sha256": "a3a4049fe9c387fba3a3ab10faf2c146838f4c1c323c00fb3573477e1f090001",
+      "origin": "ai"
+    },
+    "dataList[key=D-1043].texts[#0].text": {
+      "pl": "Oni łuskają sodę z twarzami zanurzonymi, aż po brzeg utopienia. Niektórzy zatrzymali się już całkowicie.",
+      "kr_sha256": "a7c08f8b75447474d2f1d01e3d401ef0a737d921c125ba4f51882ad479b92677",
+      "en_sha256": "f9289d302a6012a9a5482fe0a551553b1da4873e8f5ed1a0d12aa8ba3f444c84",
+      "origin": "ai"
+    },
+    "dataList[key=D-1044].texts[#0].text": {
+      "pl": "Mięsna Soda jest gotowa. Wątpię, czy zdołałbym zmusić się, by spróbować, nawet gdybym był podmiotem Symbolicznego, który mógłby interagować z nią lepiej niż Meursault.",
+      "kr_sha256": "05cf8fe0b1abf88aebd4b71e081ced8306e9aa064c0dfc6e6f22820ae68ce99f",
+      "en_sha256": "2fe0e3d103bffc7fab43a3dd162ee92ffa2113d78a4bcfcf7fb34ba493c87959",
+      "origin": "ai"
+    },
+    "dataList[key=D-1045].texts[#0].text": {
+      "pl": "Nienagannie biały stół. Rozmaite kawałki mięsa i skór leżą ułożone na nim.",
+      "kr_sha256": "40ab13fa46f2c4b0d85f9a44707ec98a21d0519703517636bf77305e6daf9d7e",
+      "en_sha256": "64230472113098dfd051e0c7a144f936c7f5493b11c7a7a4dedf7b16ca5c743d",
+      "origin": "ai"
+    },
     "dataList[key=D-1049].texts[#0].speaker": {
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
@@ -1116,6 +1176,12 @@
       "en_sha256": "b84cf1bf2ccd36dfb13947043dcbf706443e9c25846ed0793d3ed2fc989a17f8",
       "origin": "ai"
     },
+    "dataList[key=D-1049].texts[#3].text": {
+      "pl": "Drzwi otwierają się na pustą przestrzeń utopioną w ciemności.",
+      "kr_sha256": "723eee13c7ea25b6b994a56df38260911f9e4388807c8cb8b6001c1d61d763da",
+      "en_sha256": "e30129c86fc7a35b77d6e967e078450e92a302c7933496248d53fd6d9c7b3bb1",
+      "origin": "ai"
+    },
     "dataList[key=D-1049].texts[#4].speaker": {
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
@@ -1132,6 +1198,12 @@
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
+    "dataList[key=D-1052].texts[#0].text": {
+      "pl": "Wydają się zajęte układaniem tkaniny.",
+      "kr_sha256": "3b36e3c3fa08b8e8a857a22ae8b246f1154e2b0dc3679a4b6a258a0d12ef365a",
+      "en_sha256": "3380599183f3bcebb2bc80a98fe21c2fa8f3ab61a87cba7b98abbf33a5c3e22d",
       "origin": "ai"
     },
     "dataList[key=D-1053].texts[#0].speaker": {
@@ -1206,10 +1278,22 @@
       "en_sha256": "311ef49f7172e76845509e0af40360487d02197263712fc7bded517d3e6d0073",
       "origin": "ai"
     },
+    "dataList[key=D-1054].texts[#0].text": {
+      "pl": "Oh. Przynieśliście rzecz najcenniejszą istotnie.",
+      "kr_sha256": "dfc78d33e267fa6dddf36d2853ec2bba1c207967464676d17b9ce48947feecc7",
+      "en_sha256": "358f922260d6a3d4c1ec9626fb223fd716294b53fda986e46b1e75298b0570a0",
+      "origin": "ai"
+    },
     "dataList[key=D-1054].texts[#1].speaker": {
       "pl": "Tragarz Le Noir",
       "kr_sha256": "c5c1c5081192d799e44885c4373849a9defc13a0a2d663b31f5aad10294903ed",
       "en_sha256": "311ef49f7172e76845509e0af40360487d02197263712fc7bded517d3e6d0073",
+      "origin": "ai"
+    },
+    "dataList[key=D-1054].texts[#1].text": {
+      "pl": "Niech wasz zstęp będzie bez kłopotów, Obcy.",
+      "kr_sha256": "9a877939f2ef6c59dcee6e0a72b38a65606dcc16676f072dd6b4044f0d447fe6",
+      "en_sha256": "bf107682cb44e2bca558d3fd8d968e2707e12e262d32bd5d5a0bb7d1b69bd55f",
       "origin": "ai"
     },
     "dataList[key=D-1055].texts[#0].speaker": {
@@ -1218,10 +1302,22 @@
       "en_sha256": "311ef49f7172e76845509e0af40360487d02197263712fc7bded517d3e6d0073",
       "origin": "ai"
     },
+    "dataList[key=D-1055].texts[#0].text": {
+      "pl": "Niech wasz zstęp będzie bez kłopotów, Obcy.",
+      "kr_sha256": "9a877939f2ef6c59dcee6e0a72b38a65606dcc16676f072dd6b4044f0d447fe6",
+      "en_sha256": "bf107682cb44e2bca558d3fd8d968e2707e12e262d32bd5d5a0bb7d1b69bd55f",
+      "origin": "ai"
+    },
     "dataList[key=D-1056].texts[#0].speaker": {
       "pl": "Tragarz Le Rouge",
       "kr_sha256": "a92112722155520a59010abeae5d492ce59dc274e930838236089c8a3a157b4a",
       "en_sha256": "97984ca0b1f9c0f8d335d820892bbd04931e0d90cabc6e16b105c12bf9a6b17b",
+      "origin": "ai"
+    },
+    "dataList[key=D-1056].texts[#0].text": {
+      "pl": "Powinno się było przyprowadzić drugą parę rąk...",
+      "kr_sha256": "f9ffb6264094d1d9e837380f3fad6a2fc9fc624c5c0847091f0799d23bf1a6d3",
+      "en_sha256": "c28de758310a33d0712f06ec36073aaffb5e8978308a0e867c6590a4a3ef25d3",
       "origin": "ai"
     },
     "dataList[key=D-1056].texts[#1].speaker": {
@@ -1236,10 +1332,22 @@
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
       "origin": "ai"
     },
+    "dataList[key=D-1056].texts[#2].text": {
+      "pl": "<Czy czekacie tu na coś?>",
+      "kr_sha256": "1da93d157243810c5b6fa876e90206ea9b2ae007913ea114a63da763df7e7299",
+      "en_sha256": "8f455d8915e51e1bc4724f9e350c556ea2e7b4beb9f91db58981f72c237865aa",
+      "origin": "ai"
+    },
     "dataList[key=D-1056].texts[#3].speaker": {
       "pl": "Faust",
       "kr_sha256": "44a1082366bff13a24a7ae7e53a10b0c8a3ba977f808826e9bd9899dd6911979",
       "en_sha256": "b84cf1bf2ccd36dfb13947043dcbf706443e9c25846ed0793d3ed2fc989a17f8",
+      "origin": "ai"
+    },
+    "dataList[key=D-1056].texts[#3].text": {
+      "pl": "Jesteśmy ciekawi, na co wy tu czekacie.",
+      "kr_sha256": "b02e041404d47f6ef7c3d0df9a3f3f56db44d8e228d0f8b01da1d028246c237e",
+      "en_sha256": "02aa4fb84f7ada8e9c06aea87ac1d97ea68a38ad399aa58245dea28f93f0a8f4",
       "origin": "ai"
     },
     "dataList[key=D-1056].texts[#4].speaker": {
@@ -1248,10 +1356,46 @@
       "en_sha256": "97984ca0b1f9c0f8d335d820892bbd04931e0d90cabc6e16b105c12bf9a6b17b",
       "origin": "ai"
     },
+    "dataList[key=D-1056].texts[#4].text": {
+      "pl": "Trzeba zdjąć Skóry z B3 i zawlec je z powrotem. Nie wiem czemu, ale dostawy nie przychodzą ostatnio—",
+      "kr_sha256": "00fa8acfe4d6e37177dbf77561481511587bb14cab92e5fb573c0ac3a2a49641",
+      "en_sha256": "9c8bc51da864993d0de6c0352101f9bedfd8e986478ba2b4add78794efc8214d",
+      "origin": "ai"
+    },
     "dataList[key=D-1056].texts[#5].speaker": {
       "pl": "Tragarz Le Rouge",
       "kr_sha256": "a92112722155520a59010abeae5d492ce59dc274e930838236089c8a3a157b4a",
       "en_sha256": "97984ca0b1f9c0f8d335d820892bbd04931e0d90cabc6e16b105c12bf9a6b17b",
+      "origin": "ai"
+    },
+    "dataList[key=D-1056].texts[#5].text": {
+      "pl": "...! Zaraz. Ssz... Słyszę Głos znowu!",
+      "kr_sha256": "9809d63465927a944db67129c2a3b0eb3ec41e9222ee81edb5a42f17980412b8",
+      "en_sha256": "aed5e54f5f539ce088e90c3bd582eda594d3562fdfd015c0fe7376a6b8955504",
+      "origin": "ai"
+    },
+    "dataList[key=D-1056].texts[#6].text": {
+      "pl": "Porter Rouge przepchnął się obok nas, przytknął się do ściany i rozszedł w rozkoszny uśmiech.",
+      "kr_sha256": "a3fd1fa3a8d04fe14093e03a8ca04cd963302c37038af882507a4710f838f3ee",
+      "en_sha256": "5654b2b7b4dd1318e260061da66280aff98ebf03ebe9d6319ba22229c3de120b",
+      "origin": "ai"
+    },
+    "dataList[key=D-1057].texts[#0].text": {
+      "pl": "Oni są przytknięci do ściany z rozkosznym uśmiechem.",
+      "kr_sha256": "d1a2422cd79e6544e20a75a8426705ef7bca5754785288ae4b41f7e80fb2acef",
+      "en_sha256": "d2bc5886d0e9a5364e09578d20d88e1af4bbf0294c541e346dd10039bdd565d2",
+      "origin": "ai"
+    },
+    "dataList[key=D-1058].texts[#0].text": {
+      "pl": "Wysuszony klocek mięsa. Oddaje zimny, rybi odor.",
+      "kr_sha256": "3f20044c6c8a003c1e7da18d02a082babe535744f08de6793003ef290b439584",
+      "en_sha256": "d24153b6964d280df454179bf227e954469f550f1578256baae3b77787bd8b2b",
+      "origin": "ai"
+    },
+    "dataList[key=D-1059].texts[#0].text": {
+      "pl": "Dom przypominający zwyczajną prywatną rezydencję. Nikt nie odpowiada, gdy pukamy.",
+      "kr_sha256": "06845a5bdf62962a8dac61420f476dc2992270e2c2a862b493e0876cd6023c05",
+      "en_sha256": "738994cef320e4c5df11f28ae1da7df16092da52a39c1cad0d0c9154fe2e6970",
       "origin": "ai"
     },
     "dataList[key=D-1071].texts[#2].speaker": {

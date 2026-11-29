@@ -1584,10 +1584,28 @@
       "en_sha256": "50654867b5e41b1d2926958744a4e1cacbe55bbb33200a7b849fc8ed7bee674f",
       "origin": "ai"
     },
+    "dataList[key=D5036_C2].texts[#1].text": {
+      "pl": "Bravo! Czy mogę usłyszeć „komplementy dla kucharza”?",
+      "kr_sha256": "46772e36e96325a02223318d7f1ade12ab036da5e4903b9676e67d196acd44e4",
+      "en_sha256": "5608f21c761777582a2ab8df30dfd589bf55a7a36198f466fb08352ce1acf6c3",
+      "origin": "ai"
+    },
     "dataList[key=D5036_C2].texts[#2].speaker": {
       "pl": "Kromer",
       "kr_sha256": "99046ff549139b9031db0470ea4761d8f2d925c9f6555733a47078f837cc07a5",
       "en_sha256": "50654867b5e41b1d2926958744a4e1cacbe55bbb33200a7b849fc8ed7bee674f",
+      "origin": "ai"
+    },
+    "dataList[key=D5036_C2].texts[#2].text": {
+      "pl": "Miejmy nadzieję, że przy naszym następnym spotkaniu dojdziemy w końcu do etapu „obcinania wam głowy”!",
+      "kr_sha256": "5790d0fcab8284e6e1589d39664b4748bcb52756c6a2a63a35ef4da37f66b925",
+      "en_sha256": "9f94e4957ea9957d37a9af2c043706176e2f042b3890eedf413c107a0a10e545",
+      "origin": "ai"
+    },
+    "dataList[key=D5036_C2].texts[#3].text": {
+      "pl": "Opusciliśmy stół, by wstąpić na szóste piętro, a Kromer żegnała nas machając tak entuzjastycznie jak zawsze.",
+      "kr_sha256": "9be74a505cc0176c9196a34adbcb16b69d0efb375897ee5f86d9e152e47df667",
+      "en_sha256": "2619c69066ec7b05e429841eedef0b7d60b879f3aa8755afe4795887f2bcd8e3",
       "origin": "ai"
     },
     "dataList[key=D5037_C2].texts[#0].speaker": {
@@ -1596,10 +1614,46 @@
       "en_sha256": "50654867b5e41b1d2926958744a4e1cacbe55bbb33200a7b849fc8ed7bee674f",
       "origin": "ai"
     },
+    "dataList[key=D5037_C2].texts[#0].text": {
+      "pl": "*hums* No dobrze~ Jesteśmy! Czekaliście <i>taaak</i> cierpliwie.",
+      "kr_sha256": "3b6e33b6f1ac733da328f05a45adfad2176e398a3ecf601b2664d9e2f027320f",
+      "en_sha256": "d6e19cb157846ab6f510c66f1af299f34d96604347cb54c8b4122a3b96d6216f",
+      "origin": "ai"
+    },
     "dataList[key=D5037_C2].texts[#1].speaker": {
       "pl": "Kromer",
       "kr_sha256": "99046ff549139b9031db0470ea4761d8f2d925c9f6555733a47078f837cc07a5",
       "en_sha256": "50654867b5e41b1d2926958744a4e1cacbe55bbb33200a7b849fc8ed7bee674f",
+      "origin": "ai"
+    },
+    "dataList[key=D5037_C2].texts[#1].text": {
+      "pl": "To tyczy też mnie, btw. Nie macie pojęcia, jak długo trwało czekanie dla mnie. Byłem <i>tak</i> blisko utraty umysłu.",
+      "kr_sha256": "27611b5b9aecce34ef25c3c53db28104d73dca8db7492d749a01eacc30e335c7",
+      "en_sha256": "dfe54fcde3e85c85db7a91bd2bf1a2b330a34d1908f63170edc7fa6d6750fcb1",
+      "origin": "ai"
+    },
+    "dataList[key=D5038_C2].texts[#0].text": {
+      "pl": "Nie miałem ust, by jeść, ale nawet gdybym mógł, jedzenie było ostatnią rzeczą na moim umyśle.",
+      "kr_sha256": "5732735bd75421c83870537173c8f227c47d663bf1f2f7f2765cd739f4919dc1",
+      "en_sha256": "69b72f8e74ac016d07104d21b1f18eac18326fe816285a329f572904b08d5f68",
+      "origin": "ai"
+    },
+    "dataList[key=D5038_C2].texts[#1].text": {
+      "pl": "Meursault, jednakowoż, starannie podniósł swoją łyżeczkę.",
+      "kr_sha256": "3e981e6a768de52eabcfe94a4703dede9b83e68f20d57246e48fbd4989e62ec2",
+      "en_sha256": "844e67123d119d50a594eab54a35561f16ada00dfb16a815165618c1aee3aeaf",
+      "origin": "ai"
+    },
+    "dataList[key=D5039_C2].texts[#0].text": {
+      "pl": "Prawdziwa uczta złożona jest na wierzchu złamanego stołu jadalnego. Wygląda na wspinaczną.",
+      "kr_sha256": "c56bfc5f2fc11852607f78eb1ecd0b882717795c94c2801187d7397a75b25a26",
+      "en_sha256": "b39c39ffb9a6fe5ca6d93f075b1deb80136c7d28f50cff4f71699027eb660863",
+      "origin": "ai"
+    },
+    "dataList[key=D5040_C2].texts[#0].text": {
+      "pl": "Starannie ułożony asortyment dań na stole jadalnym, czekający na swojego pana.",
+      "kr_sha256": "02bcc34d2350861d22388473a8b138139e354b00051fb45c63cfeeabac226937",
+      "en_sha256": "51856980ec453d0445356bd6c8a72c5827ce5ac951ce131857bd2ed4b9d9d2c6",
       "origin": "ai"
     },
     "dataList[key=D5041_C2].texts[#0].speaker": {
@@ -1612,6 +1666,42 @@
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
+      "origin": "ai"
+    },
+    "dataList[key=D5041_C2].texts[#1].text": {
+      "pl": "Pwie.",
+      "kr_sha256": "2ee973021129b4e5c0f7f5714cea23a19862204af0abe3e75075f2b20151ffe6",
+      "en_sha256": "a4c888af2ad36a5a2921d3938a2567263896e07f98b6f748980bfaedd27040a2",
+      "origin": "ai"
+    },
+    "dataList[key=D5503].texts[#0].text": {
+      "pl": "Buffet... <i>Pwie</i> przestało iść naprzód z powodu wspomnień, które dzieliło z nami.",
+      "kr_sha256": "fef87e34e23b329dd00c7e9b4fa881114010d614e3093abebd87a2366f3b3fe4",
+      "en_sha256": "8f9cbc0af5959977315904d09998cbe4d4ecf21627571e77bdb427c8b5b46803",
+      "origin": "ai"
+    },
+    "dataList[key=D5503].texts[#1].text": {
+      "pl": "A jednak, zdecydowaliśmy iść dalej, mimo wspomnień dzielonych z Pwie.",
+      "kr_sha256": "cb87adcf2c63e65c9a652fbc9e1753e6c6f0612cbe5efb2715c6d04cfa6d6a43",
+      "en_sha256": "799009cc80298f1249f8436af3d07f05825b3f4a558a8c4c01f7698891faf96d",
+      "origin": "ai"
+    },
+    "dataList[key=D5503].texts[#2].text": {
+      "pl": "Jeśli Meursault miał mówić prawdę, jeśli Meursault nie skłamał Pwie, gdy leżało umierając... zdumiewa mnie, czy Pwie wciąż nie czułoby żadnego żalu nad wyborem zatrzymania się.",
+      "kr_sha256": "99aa2f2967e07cce3a3ecca83aca4f2ef6eee0e237bbe6750b3408270db3b48d",
+      "en_sha256": "a85379189587b588244791a37ca757ab30a479b2ff8b7f1c8fdef7e4f19ded98",
+      "origin": "ai"
+    },
+    "dataList[key=D5503].texts[#3].text": {
+      "pl": "... Może Pwie wybrało zatrzymać się nie z powodu wspomnień z nami, lecz...",
+      "kr_sha256": "55d1fb17749decb114fc9f55f8cf9d58984e41a8798f1863b6557e98d41ee0c9",
+      "en_sha256": "9930b21113e1b7562949518738fd8e50e097288f56fd2fd0c83c5ef6c348d175",
+      "origin": "ai"
+    },
+    "dataList[key=D5503].texts[#4].text": {
+      "pl": "... oczekiwania, że może zdoła doświadczyć tych wspomnień znowu.",
+      "kr_sha256": "03cf3c2b5c9c64c86e0ba38193fef328025ac3f134a9fd9efef2de96358a08ee",
+      "en_sha256": "fba305a32fbc506901a1d1c794b818767de2622595fd34eb1ffd7b6ab8ff676d",
       "origin": "ai"
     }
   }

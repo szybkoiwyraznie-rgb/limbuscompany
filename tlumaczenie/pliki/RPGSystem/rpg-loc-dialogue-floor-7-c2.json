@@ -12,10 +12,22 @@
       "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
       "origin": "ai"
     },
+    "dataList[key=D7003_C2].texts[#0].text": {
+      "pl": "Usiądź, ma puce.",
+      "kr_sha256": "9d5551f2b85b383210e0984602d9bf53477a8267ec732cdb8ce4036b68241660",
+      "en_sha256": "84b0acd2d5f95502b9c76dac3783de89ef2779ce285aa5ba80fffe369cf529db",
+      "origin": "ai"
+    },
     "dataList[key=D7003_C2].texts[#1].speaker": {
       "pl": "Jeanne",
       "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
       "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
+      "origin": "ai"
+    },
+    "dataList[key=D7003_C2].texts[#1].text": {
+      "pl": "Nie daliście sobie jeszcze szansy odpocząć stopom od wejścia tutaj, co?",
+      "kr_sha256": "cb8fa2c9a37aba6ba6c6ff3e5bd47c169816fc5453e04f6dd123099885de70e2",
+      "en_sha256": "f67c27a5d00d844af6c2f7e76a44ad331cb6a11500fa7a0814e498a98bcc17ee",
       "origin": "ai"
     },
     "dataList[key=D7004_C2].texts[#0].speaker": {
@@ -78,10 +90,22 @@
       "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
       "origin": "ai"
     },
+    "dataList[key=D7005_C2].texts[#0].text": {
+      "pl": "Witajcie, ma puce... i obcy, którzy przyszli z Źródła.",
+      "kr_sha256": "3c57365a70b8d98260405ee443abb1c94d783ae5be05ebe5741fadb91605af04",
+      "en_sha256": "01984af49fdb8130f1065eb44bb0b0174aea29726461f5c1e657d603f27c6e63",
+      "origin": "ai"
+    },
     "dataList[key=D7005_C2].texts[#1].speaker": {
       "pl": "Jeanne",
       "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
       "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
+      "origin": "ai"
+    },
+    "dataList[key=D7005_C2].texts[#1].text": {
+      "pl": "Nie musicie już wspinać się tak ciężko—to <i>jest</i> ostatnie piętro Grand Magasin. Innymi słowy... „dach”.",
+      "kr_sha256": "c79b5431153250e5bac05366858366b2bcda8759067257230dd589a3f3b9b277",
+      "en_sha256": "e38b7ad33eceb917f8de6d18ebca1028872ce538326bfd84632550dc9de75397",
       "origin": "ai"
     },
     "dataList[key=D7006_C2].texts[#0].speaker": {
@@ -180,10 +204,88 @@
       "en_sha256": "f85d30e7d95a052f65167f1f1095186d1190c91502b4ab7aedab460a6eab8870",
       "origin": "ai"
     },
+    "dataList[key=D7022_C2].texts[#0].text": {
+      "pl": "Kącik mojego umysłu zawsze gościł trochę ciekawości dla tego, co Matka robiła w tamtym zimnym pokoju.",
+      "kr_sha256": "9c3165d61143019aabfe81ae672577205eb44016e50939ed3218332403f98e64",
+      "en_sha256": "2b0ffcbc462798089a5d54b8c02038540dd8a8326e1a6e22a3a38f4fe7e20735",
+      "origin": "ai"
+    },
+    "dataList[key=D7022_C2].texts[#1].text": {
+      "pl": "Ponieważ ona zawsze ostrzegała mnie, bym nie wchodził, nigdy nie uległem tej ciekawości.",
+      "kr_sha256": "33f51611112056a5142182d377e024b0c3c2c8e0f3377d9cdf1c145169d2591a",
+      "en_sha256": "e3dbde7e06fb0b077c596f4782f34262ad8d9cc1bf6b99cdb02ef01f07e2d28b",
+      "origin": "ai"
+    },
+    "dataList[key=D7023_C2].texts[#0].text": {
+      "pl": "Nigdy nie opuszczam podlewania i regularnie aplikuję Nawóz Doświadczeń. Lecz liście witają i opadają tak czy siak.",
+      "kr_sha256": "3a10a0e499c089ce51965034d5814dd7802871c8b76e568a9e0bcb6c1999e8a3",
+      "en_sha256": "34c928a284caf4b056f4dede920e828d734a2d6e6abec6e5220450177099f15d",
+      "origin": "ai"
+    },
+    "dataList[key=D7024_C2].texts[#0].text": {
+      "pl": "Puste Konserwowe Doświadczenia leżą porozrzucane.",
+      "kr_sha256": "04ccdc1e32b55a1e0b94d5b1f235f91fdc9ba10137b7fea266dae09eebbd02f6",
+      "en_sha256": "fbdea9401155fbb1aada07bf8e935324b0f899afa60628f7f9872f3c2fadf776",
+      "origin": "ai"
+    },
+    "dataList[key=D7024_C2].texts[#1].text": {
+      "pl": "Czuję małe poczucie ulgi w tym nieładzie. Nie ma niczego takiego w doświadczeniach zapieczętowanych w tych puszkach.",
+      "kr_sha256": "db1548bb52af9d42f6f0e077913503371b74cf0f2d41e45e888c0727fc5530f7",
+      "en_sha256": "99252adfa957fec850fafb6eae759202bf22e135ffd8a42e255f8772b69ed967",
+      "origin": "ai"
+    },
+    "dataList[key=D7026_C2].texts[#0].text": {
+      "pl": "Nawet z kurtynami odsuniętymi, jedynie słabe promienie światła świecą przez.",
+      "kr_sha256": "a6a89df3e5e746415c2cf575f48bf8dc0f6e0df4c96d272a8dcd1b07b57332bf",
+      "en_sha256": "0b8674fba3e85cf0301d3a762f4936cb6f1ebd3d92772b1935f20c857023eb86",
+      "origin": "ai"
+    },
+    "dataList[key=D7026_C2].texts[#1].text": {
+      "pl": "Wciąż muszę zamknąć je znowu, zanim Matka wyjdzie.",
+      "kr_sha256": "a7c368613d79acc4354adc54caeaf7d6f8934616d569be82a83062792d112f77",
+      "en_sha256": "d7d59664f863afbff519d46da20ac84d60a9e97cd29e7455001153efc7d7ead9",
+      "origin": "ai"
+    },
+    "dataList[key=D7026_C2].texts[#2].text": {
+      "pl": "Ona nie chce ani odłamka światła wpuszczonego do środka.",
+      "kr_sha256": "875729ad5e4d2a52ad819aec7ebe6ef2971a50e8854188f2fd299d670d55c596",
+      "en_sha256": "4815322d0be4166ae6be49e49f03072f79dcb37e3c0028967d0c594c0df611f0",
+      "origin": "ai"
+    },
+    "dataList[key=D7028_C2].texts[#0].text": {
+      "pl": "Płaszcz, który kupiłem Matce z mojej pierwszej wypłaty.",
+      "kr_sha256": "aca327e619254ad79da5d02249f70f8960582f6a9c2c89a50434099fb6866cab",
+      "en_sha256": "6d915811cd2ebe4e456ef3fe263ba2a5b8812495270c8e04d2de045f8261828d",
+      "origin": "ai"
+    },
+    "dataList[key=D7028_C2].texts[#1].text": {
+      "pl": "Był identyczny z tym, który zawsze nosiła. Mimo to, mój podarunek uszczęśliwił ją.",
+      "kr_sha256": "00f7b3ea5669b0c5dd003bdd9566cb3a2dd3da4b10e521933ddb9ad9ef27f3fd",
+      "en_sha256": "f8d9f49ab860ec1b0b1c7db6cc34110063522074b123fd3f40eeddc13b568788",
+      "origin": "ai"
+    },
+    "dataList[key=D7028_C2].texts[#2].text": {
+      "pl": "... Nie. To była jedynie moja subiektywna percepcja. Ona dała mi jedynie słaby uśmiech. Nigdy nie powiedziała, że uszczęśliwił ją.",
+      "kr_sha256": "3d71416c7cc32a1a6d0d0b304fc898d748b9762f424bf9e2378982900a791984",
+      "en_sha256": "4b05c8d8ec42bba1a35d52c73dc9b26ccb5eed1954f35d9bcbc6e71f8dee0939",
+      "origin": "ai"
+    },
+    "dataList[key=D7029_C2].texts[#0].text": {
+      "pl": "Łańcuchy, które trzymały spojrzenie.",
+      "kr_sha256": "cb17d87428eff0af983cec6bb4a65981c29c68a5520ec91fe33939450cc4e151",
+      "en_sha256": "4fd53811234734f9ee5a5c4e9ad89806700783d5e329f1c03e8d1214ece8d231",
+      "origin": "ai"
+    },
     "dataList[key=D7040_C2].texts[#0].speaker": {
       "pl": "Jeanne",
       "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
       "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
+      "origin": "ai"
+    },
+    "dataList[key=D7040_C2].texts[#0].text": {
+      "pl": "Nawet nie zamierzacie wahać się, by mnie uderzyć? To tylko mój awatar, ale... to mnie smuci.",
+      "kr_sha256": "831174f8bc28153d03482c8dfc99702193a885f4e79787f4223c6588e4aaa4b0",
+      "en_sha256": "0e9468ab97d1ad415ae7a2f0b9542f7120360fc7f0a0924d3741d2e26b1f7b66",
       "origin": "ai"
     },
     "dataList[key=D7040_C2].texts[#1].speaker": {
@@ -192,10 +294,94 @@
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
       "origin": "ai"
     },
+    "dataList[key=D7040_C2].texts[#1].text": {
+      "pl": "... Przepraszam.",
+      "kr_sha256": "44649416dbae8b027c9fb668dde0389054e35df3c2ea70ebb1e066821eb14bcf",
+      "en_sha256": "42d79e56d518e87a23b5b7f787618913cb9283db6b5e100de6afd289b737fbb2",
+      "origin": "ai"
+    },
+    "dataList[key=D7050_C2].texts[#0].text": {
+      "pl": "Lecz tamte drzwi... są teraz otwarte. Moje spojrzenie wciąż grawituje ku wąskiej szczelinie.",
+      "kr_sha256": "f8fa04b3aa620a2176830ee7c2417a0c4aa6e78e9e78d0f5819ce05aedefaf73",
+      "en_sha256": "05c82a4bce38a679e9abb7ed42585ebd1e22044ed92d18cf2b73d702ca9c31de",
+      "origin": "ai"
+    },
+    "dataList[key=D7051_C2].texts[#0].text": {
+      "pl": "Co było w tym pokoju, co przynosiło jej komfort?",
+      "kr_sha256": "1fe52d56943af3dedf567da26949fa67aa4518931ab3769700bce9652a83570e",
+      "en_sha256": "47a927aab7de9778020340b0f7bb9b8f56bdb8f643c79340987515d131fd1192",
+      "origin": "ai"
+    },
+    "dataList[key=D7051_C2].texts[#1].text": {
+      "pl": "Czy coś się jej stało?",
+      "kr_sha256": "d1c80b45e14753e0814871d31756a87380c51154325471c5318dca0671db9a80",
+      "en_sha256": "178b0ad66b18fa09ea131f0defb802f418004e48b99c6b0fb032786997bdbe93",
+      "origin": "ai"
+    },
+    "dataList[key=D7051_C2].texts[#2].text": {
+      "pl": "Moje myśli rosną coraz głośniejsze, lecz ciemny salon wokół mnie pozostaje idealnie nieruchomy. Ani szelestu przeciągu, by zakłócić tamtą ciszę.",
+      "kr_sha256": "02b3e7ccb257f78e04f7ae287d9a40b23978ebf45540b5cc6f67c7d436d586cd",
+      "en_sha256": "45812379c15db478bcb40388024affd30dc79b6eb6d350608899187cf865eed7",
+      "origin": "ai"
+    },
+    "dataList[key=D7052_C2].texts[#1].text": {
+      "pl": "Potrzebowałem pewności. Czegoś, co złożyłoby to niepokojenie do snu.",
+      "kr_sha256": "4cb2ce19677686ede6bb45fcb865787e6a1bdb23453f7eb7129d24a222592e47",
+      "en_sha256": "3d9a971cff9023cb7bc4caed73e3cec222ae1ef28f4acf9aa757b7cac817022b",
+      "origin": "ai"
+    },
     "dataList[key=D7053_C2].texts[#0].text": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069",
+      "origin": "ai"
+    },
+    "dataList[key=D7060_C2].texts[#0].text": {
+      "pl": "Światło wewnątrz jest boleśnie jasne. Mój brew zaciska się przeciw niemu, a mój widok rozmywa się.",
+      "kr_sha256": "80673ef7f3d5eccafe520304ba70845f85ac00b40db4c484dae203e3fb0b558e",
+      "en_sha256": "f8c4a49bd8acd62b65d0c201ee4fff6ca1952930279a639710967fba60fc1c79",
+      "origin": "ai"
+    },
+    "dataList[key=D7060_C2].texts[#1].text": {
+      "pl": "Jedyne, co zdołam wyróżnić, to pusty, jasno oświetlony pokój i słabą sylwetkę Matki.",
+      "kr_sha256": "27df35bd1efa533d1dfc533a1490ab78b8c9c6e5093fdeaaa4b44d194cbf42cd",
+      "en_sha256": "efd54f14bd300b982aba5edd8da47080e1df04b5bb8bec9e3d6a5290b5aa0f44",
+      "origin": "ai"
+    },
+    "dataList[key=D7061_C2].texts[#0].text": {
+      "pl": "Małymi kroczkami, moje oczy adaptują się do światła. Nieokreślona sylwetka Matki wchodzi w fokus.\\n",
+      "kr_sha256": "dd68db9220587979afed3a1e4016876f5c357d827f311c108f70edbb35c1bd64",
+      "en_sha256": "57a0dbea5a5a4e1a63747e4eef1f51c6199211d9f0bc1eb693bda9f3cb987e0f",
+      "origin": "ai"
+    },
+    "dataList[key=D7061_C2].texts[#1].text": {
+      "pl": "Ona nie porusza się. Nie ma wstawania ani opadania rozmytej formy, którą jest.",
+      "kr_sha256": "e058568ea813d568ed7a34eab586b406a318111dbe15ef7d021711736f4e4978",
+      "en_sha256": "5ece2689d6689e1f597314ab67cb6b2be787f1b1bbe0313b043c15fd76be2d84",
+      "origin": "ai"
+    },
+    "dataList[key=D7061_C2].texts[#2].text": {
+      "pl": "Słabe napięcie czmycha na mój grzbiet. Zanim długo, staje się troską, potem strachem, i ostatecznie osiada w niepokojeniu.",
+      "kr_sha256": "9a410b927f265804d7badf8d77289d66ce8f850c2aa0425471501bd93376f4d9",
+      "en_sha256": "e4a1f8d35caf9e31752e994d860c7fcb982d115ff9c45778938860d562c2a32f",
+      "origin": "ai"
+    },
+    "dataList[key=D7062_C2].texts[#0].text": {
+      "pl": "Matka była... leżąca na podłodze.",
+      "kr_sha256": "96659516c5603d26da435b920d4800a62f1c704a8b96bd26e2101c4bf9cf4423",
+      "en_sha256": "3b459d0bd0a73bd64730f5b4c35f1f790b4c5068ee4ca796190d6121ddcfb8e2",
+      "origin": "ai"
+    },
+    "dataList[key=D7062_C2].texts[#1].text": {
+      "pl": "Ona nie jadła z żadnego Konserwowego Doświadczenia, ani nie modliła się do niczego...",
+      "kr_sha256": "54222304fba5e67e858055fc96fbb990206fb572c0c4cf27857261b8f5e0b6db",
+      "en_sha256": "d9cf79e8e40f993dee86757ecdef89ffb6cd28f47d0cc2a4a111d28635b73735",
+      "origin": "ai"
+    },
+    "dataList[key=D7062_C2].texts[#2].text": {
+      "pl": "Przez cały ten czas, ona pozostawała idealnie nieruchoma w tym jasnym pokoju,",
+      "kr_sha256": "69e5ebbc4644a2c8009586bbef799be4158bd4a5c5d7599c70c4e9ed2341b2e5",
+      "en_sha256": "48521c2eb5d73cbd461e1153ddf5f94b3ffa5eccf4be834ace25bdd709292663",
       "origin": "ai"
     },
     "dataList[key=D7063_C2].texts[#0].speaker": {
@@ -204,10 +390,34 @@
       "en_sha256": "86605cac7f0646867f62ff0f03ca6af9dc3ce860f772a8673cdb6cd34dffc3b1",
       "origin": "ai"
     },
+    "dataList[key=D7063_C2].texts[#0].text": {
+      "pl": "<i>AAAAAHHHHH!</i>",
+      "kr_sha256": "4c80b3609afc52e948a6084d38061a009da8bef4f22dcedf7c924665a17ca17e",
+      "en_sha256": "3a033b2fce5b1a43fcfb4bef751aa8d6d211818e9629b8eccdd60d58b60a4e46",
+      "origin": "ai"
+    },
+    "dataList[key=D7064_C2].texts[#0].text": {
+      "pl": "wpatrując się w drzwi przez cały ten czas.",
+      "kr_sha256": "edcf6a07b1750b977cb3f82d1ed7f24fe0694cbe85002b5f81f42da83a03e01c",
+      "en_sha256": "5a51b43d6004fec10e3f000231f07afa636a5dbb0a2addc195ecf09cf9a28604",
+      "origin": "ai"
+    },
+    "dataList[key=D7070_C2].texts[#0].text": {
+      "pl": "Tego dnia, zauważyłem, że drzwi do pokoju Matki zostały pozostawione lekko uchylone.",
+      "kr_sha256": "5a7cab04d5ed30bc560b7387d76583f836df1eefb17b3db080ff28aeb89cd3eb",
+      "en_sha256": "b56fe5c570f2c657b87a5074cc6d982499b4be53cc94751095a03ad7ae135b5a",
+      "origin": "ai"
+    },
     "dataList[key=D7081_C2].texts[#0].speaker": {
       "pl": "Jeanne",
       "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
       "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
+      "origin": "ai"
+    },
+    "dataList[key=D7081_C2].texts[#0].text": {
+      "pl": "Dosięgnęliście tak daleko, a teraz próbujecie uciekać?",
+      "kr_sha256": "c6e8daca58c1be122e5a7dfad8644f4806e25b398cee4096bc3fca256a865c66",
+      "en_sha256": "84dc6b2f054427a1541e8525e9faf0ccb9ca8cac8522afe324d76761c777813f",
       "origin": "ai"
     },
     "dataList[key=D7082_C2].texts[#0].speaker": {
@@ -216,10 +426,22 @@
       "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
       "origin": "ai"
     },
+    "dataList[key=D7082_C2].texts[#0].text": {
+      "pl": "To na próżno, ma puce. Wiecie o tym.",
+      "kr_sha256": "b091ae60795919e4c32f0df96c962f7ff1fcd896d7d9c05cb3fc652864f208e6",
+      "en_sha256": "5126301669ce33327706e3e9a779809ded5717b3c6e0b23ad1d54e3e44bde594",
+      "origin": "ai"
+    },
     "dataList[key=D7083_C2].texts[#0].speaker": {
       "pl": "Jeanne",
       "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
       "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
+      "origin": "ai"
+    },
+    "dataList[key=D7083_C2].texts[#0].text": {
+      "pl": "... Czy to twój pomysł na żart? Przesadzone żarty nigdy nie są takie smieszne, wiesz. Czemu nie przestaniesz szaleć i nie usiądziesz?",
+      "kr_sha256": "c47c932af67e2795f1dd78c55d3dd749428d8d26c8050c49eda52aca8931afd9",
+      "en_sha256": "b3da8a463cfc925a8e8e1c86dad4f6258629215196f9880a85733e59b90dbee5",
       "origin": "ai"
     }
   }
