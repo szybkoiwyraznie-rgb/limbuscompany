@@ -1,0 +1,417 @@
+16591 | RPGSystem/rpg-loc-dialogue-floor-4.json
+... "normal humans of the City?" was perhaps what she'd intended to say. But she let her words trail off, the rest of her thoughts unspoken.
+####
+16592 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Correct. That is one of the responsibilities assigned to the Giants.
+####
+16593 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Then, pray—would one be correct in assuming that the role of a Giant is given to those who revel in the suffering of others?
+####
+16594 | RPGSystem/rpg-loc-dialogue-floor-4.json
+No. It is the opposite.
+####
+16595 | RPGSystem/rpg-loc-dialogue-floor-4.json
+The opposite?
+####
+16596 | RPGSystem/rpg-loc-dialogue-floor-4.json
+The Giants are all...
+####
+16597 | RPGSystem/rpg-loc-dialogue-floor-4.json
+... those who are afraid.
+####
+16598 | RPGSystem/rpg-loc-dialogue-floor-4.json
+What?! Manager Esquire, wherefore hast thou returned to this floor? Perchance there be an unfinished business here?
+####
+16599 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Hm, going by Dante's confused ticking... I think they just took a wrong turn somewhere.
+####
+16600 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<... "Shoes" was probably the wrong choice, then. Let's go back to B1 and try the escalator again.>
+####
+16602 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Amidst the quiet, we noticed that the Happy Closet... had gone completely still. Only the remnants of the pillaging remained.
+####
+16603 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Hong Lu leaned in and picked up a small piece of paper from what was left behind.
+####
+16604 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Rubbish, that's what! I have no need of it.
+####
+16605 | RPGSystem/rpg-loc-dialogue-floor-4.json
+I'll generously part with that piece of trash should you like to take it.
+####
+16606 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Stunned, Don Quixote stared blankly at the closet's remains.
+####
+16607 | RPGSystem/rpg-loc-dialogue-floor-4.json
+There is something written on the paper, Manager. It may contain information that is worth reading.
+####
+16608 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<O-oh, yeah. Let's read what it says...>
+####
+16609 | RPGSystem/rpg-loc-dialogue-floor-4.json
+"All shall be awakened by the Golden Fabric and the Nail; so too shall they lull them all to sleep."
+####
+16610 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<The Golden Fabric and the Nail, huh...>
+####
+16611 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<Could this be the legendary weapon that One-leg mentioned...?>
+####
+16612 | RPGSystem/rpg-loc-dialogue-floor-4.json
+That's definitely possible.
+####
+16613 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<Well, we did promise to update her if we came across anything important.>
+####
+16614 | RPGSystem/rpg-loc-dialogue-floor-4.json
+So, such ruin is what awaits those whose generosity is untempered.
+####
+16615 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<... Yeah.>
+####
+16616 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Oh hello, dear customers.
+####
+16617 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Does anything catch your eye? No? Look around anyway—something might!
+####
+16618 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Um... have you given up on selling yourself?
+####
+16619 | RPGSystem/rpg-loc-dialogue-floor-4.json
+With so many items draped over me, I'm afraid I may have become a tad unaffordable.
+####
+16620 | RPGSystem/rpg-loc-dialogue-floor-4.json
+So I thought perhaps I would do well to sell off some of these useless trinkets.
+####
+16621 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Since you were of <i>some</i> help to me, I'll make an exception and sell them to you without the markup.
+####
+16622 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Don't expect any discounts, of course.
+####
+16623 | RPGSystem/rpg-loc-dialogue-floor-4.json
+We came across this recipe in the Furniture Hall.
+####
+16624 | RPGSystem/rpg-loc-dialogue-floor-4.json
+The sheer exclusivity of that floor makes it so that not even I, a One-leg, may enter freely. Though my singular footwear be of unparalleled beauty, the rest of my outfit must be up to its stringent standards as well.
+####
+16625 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Th-then what is it that we must do?
+####
+16626 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Wear something more... exceptional, of course. Perhaps something truly premium from a Luxury label, at the very least.
+####
+16627 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<Luxury label? Sounds like something from the Luxury Hall on the second floor...>
+####
+16628 | RPGSystem/rpg-loc-dialogue-floor-4.json
+That Hall was not in any condition to be open for business.
+####
+16629 | RPGSystem/rpg-loc-dialogue-floor-4.json
+The only task I have for you at the moment, lowly plebeians, is to bring this note to the Noirs on the lower floor.
+####
+16630 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Not to say that it is a trivial task, no. You're special customers carrying a special missive from the illustrious and elevated One-leg—the outcome shall be just as outstanding, I'm sure.
+####
+16631 | RPGSystem/rpg-loc-dialogue-floor-4.json
+If it be so elevated, then how is it that the second floor—whose elevation is, indeed, beneath that of the fourth floor—holds greater prestige than that of the fourth floor, where thou residest?
+####
+16632 | RPGSystem/rpg-loc-dialogue-floor-4.json
+The One-leg stared at us, stumped. I could see all kinds of thoughts and answers and concerns racing through her mind behind those eyes. Then, after a moment that felt like an eternity...
+####
+16633 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<i>It just is, okay?!</i>
+####
+16634 | RPGSystem/rpg-loc-dialogue-floor-4.json
+This is... Huh. Can't believe something this precious was in possession of those pathetic Furnishings.
+####
+16635 | RPGSystem/rpg-loc-dialogue-floor-4.json
+My decision to ally with you Two-legs is looking better and better.
+####
+16636 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Perhaps maintaining a degree of connection to the humble and the downtrodden <i>is</i> a virtue, pathetic as your peasantry might be.
+####
+16637 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<... Did she just call us humble and downtrodden?>
+####
+16638 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Take this to the Noirs on the lower floor.
+####
+16639 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<Hold on, before we go... Can you ask her if she knows how we can get to the fifth floor?>
+####
+16640 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Excuse me, how do we get to the fifth floor?
+####
+16641 | RPGSystem/rpg-loc-dialogue-floor-4.json
+The fifth floor...?
+####
+16642 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Only those of exalted nobility may enter that floor, Two-legs. You've first got to be up to parity with their dress code.
+####
+16643 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Feel free to take a look around. You might find something to your liking.
+####
+16644 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Strangely enough, though they won't ever regain the courage to stand up, they look to be more at peace now...
+####
+16645 | RPGSystem/rpg-loc-dialogue-floor-4.json
+That set something off.
+Mere seconds after I laid my hands on the black couch, the distinct shuffling of Furnishings begin creeping up toward us from the shadows.
+####
+16646 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Probably shouldn't have touched that...
+I hear the Furnishings creeping awake and shambling toward us from who knows where.
+####
+16647 | RPGSystem/rpg-loc-dialogue-floor-4.json
+I wipe off a thick layer of dust that has settled on the black couch.
+Furnishings of all kinds creak to life from all around us... and begin to creep in our direction.
+####
+16648 | RPGSystem/rpg-loc-dialogue-floor-4.json
+I guess people do shop here...? Empty spots in the display stand out to me.
+####
+16649 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Unlike the somber black shoes we've seen so far, these ones are more ostentatious.
+####
+16650 | RPGSystem/rpg-loc-dialogue-floor-4.json
+This isn't the most apt expression for shoes, but... There's a "canopy" of shoes hanging from the ceiling.
+####
+16651 | RPGSystem/rpg-loc-dialogue-floor-4.json
+These shoes look pretty elaborate. But... they're at least in the realm of what one might categorize as "normal."
+####
+16652 | RPGSystem/rpg-loc-dialogue-floor-4.json
+If this pair of shoes contains the Golden Hide, it's not obvious. The price looks comparatively low, too.
+####
+16653 | RPGSystem/rpg-loc-dialogue-floor-4.json
+It's just become clear how they managed to achieve such a glossy <i>red</i> finish...
+####
+16654 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Flesh Lamp
+####
+16655 | RPGSystem/rpg-loc-dialogue-floor-4.json
+This is the shoe stand Don Quixote got dangerously close to poking with her nose. Its design is quite similar to Rocinante's.
+####
+16656 | RPGSystem/rpg-loc-dialogue-floor-4.json
+These don't look like artificial plants... Maybe someone's been watering them regularly?
+####
+16657 | RPGSystem/rpg-loc-dialogue-floor-4.json
+That is unlikely, Manager.
+####
+16658 | RPGSystem/rpg-loc-dialogue-floor-4.json
+The inhabitants of the fourth floor would rather decorate themselves with the trinket than keep it hidden.
+####
+16659 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<Then... let's take it with us.>
+####
+16660 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Meursault picked up 10 eyeballs.
+####
+16661 | RPGSystem/rpg-loc-dialogue-floor-4.json
+The soil is dry. It is likely that this plant is a type that thrives on little to no water— Mm.
+####
+16662 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Meursault picked something up.
+####
+16663 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<... Why would anyone put <i>that</i> in a plant pot?>
+####
+16664 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Hoh? Hast thou never stored aught of great importance within a pot of plant, Manager Esquire?
+####
+16665 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<No...? What about you guys?>
+####
+16666 | RPGSystem/rpg-loc-dialogue-floor-4.json
+I have. When we were young, Xichun would find pretty rocks and petals and gift them to me. I'd keep those hidden in the flower pots at Yihongyuan.
+####
+16667 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Haha... Though this be not a tale of mine, I know that Nicolina had always hidden a key of hers in one of the flower pots decorating the front gates of our castle.
+####
+16668 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Oft did I scold her for such carelessness, that a villain might come and snatch the keys for their own ill use... Alas, the key remained secret and safe until the day we tore the castle down.
+####
+16669 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<Do you think that's why they've hidden it here...? For safekeeping?>
+####
+16670 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Stumbled and fell.
+####
+16671 | RPGSystem/rpg-loc-dialogue-floor-4.json
+... It's gotten a bit dark.
+####
+16672 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+Sorrow beyond understanding is leaching out from between the black threads.
+####
+16673 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+Currents of dark, black waves weave around our ankles, trying to sweep us away.
+####
+16674 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+Phew... we made it here, but... huh. I can't say if we can even get through the entrance.
+####
+16675 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+The entrance appears obstructed by something decidedly unusual... I much doubt brute force shall avail us.
+####
+16676 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+only to lower it again with a shake of the head.
+####
+16677 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+Pwie silently placed a hand against the entrance to the fifth floor,
+####
+16678 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+... We can't go in. Both you and me.
+####
+16679 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+We don't have... enough virtue yet...
+####
+16680 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+<"Virtue"...?>
+####
+16681 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+Bingo. That little runt is just waaay too lacking in virtue... Still nowhere near refined enough for a highbrow place like this.
+####
+16682 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+Kromer...!
+####
+16683 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+Their tiny hand reaches out toward the curtain...
+####
+16684 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+The curtain ripples gently. The way is now open.
+####
+16685 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+<I think we can get inside now.>
+####
+16686 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+That's when Pwie pushed past the others and walked up to the curtain.
+####
+16688 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+Thus spake the Voice: verily, here lieth the archenemy, seedbed of avarice and excess, hunger and thirst. Only void shall exist at the uttermost end of its rebirth.
+####
+16689 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+With a great hammer in her hands, the giant figure slowly stomps toward us—toward Pwie's cocoon.
+####
+16690 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+Just our luck... Cornered at the one time the kid can't even run...
+####
+16691 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+Judging by the Voice now resounding... it may have bided its hour until young Pwie fell aslumber.
+####
+16692 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+<color=#7d7d7d>The strangers of the Fount have welcomed flesh and blood into the song. Thus have they made themselves witnesses to depletion.</color>
+####
+16693 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+<color=#7d7d7d>My faithful child, champion of mine. Smite with thy hammer the nascency and deliver it to death, for it is good that all births end in death. Only then shalt thou stand eternal beneath the name of Sisyphe.</color>
+####
+16694 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+<We've climbed this far... Hopefully they won't be able to chase us further.>
+####
+16695 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+It seems... we have emerged atop a dining table. I hope our arrival has not unduly intruded upon their meal...
+####
+16696 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+Well, we're not exactly in a position to mind our table manners. At least now we can finally catch our breath...
+####
+16697 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+<color=#7d7d7d>O children who know not nobility, I say to thee: thine every fall of foot shall bore a nail; rise thou might, yet thine shall be the lot to halt at every floor.</color>
+####
+16698 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+Yup. Me and my fat mouth...
+####
+16699 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+Why is your mouth fat?
+####
+16700 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+*huff* Let's just say... sometimes you need to keep your mouth shut.
+####
+16701 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+Laid my hands on the curtain, and it began to ripple as though I'd just touched the surface of water.
+####
+16702 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+... Is it over?
+####
+16703 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+Oof... Fighting all day really takes it out of you. Or am I supposed to say my mind's the part running on fumes? It's a simulated world, after all...
+####
+16704 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+<... I don't think any more Le Noirs will make it this far.>
+####
+16705 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+<Is Pwie all right...?>
+####
+16706 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+Unharmed. And... likely to awaken soon.
+####
+16707 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+Dream of sweetness, Pwie.
+####
+16708 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+I... keep yawning.
+####
+16709 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+Like you were before... Like you are now.
+####
+16710 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+... We will do so.
+####
+16711 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+Rest your worries and sleep.
+####
+16712 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+I'm sleepy... My eyes feel so heavy...
+####
+16713 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+... like... I'm about to fall asleep again...
+####
+16714 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+The battle was arduous indeed. There is no harm in stealing a brief rest.
+####
+16715 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+Maybe... it won't be too brief after all...
+####
+16716 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+Be that as it may, it is well.
+####
+16717 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+<Yeah... We should take a moment to get a breather, too.>
+####
+16718 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+I hope you'll still be here...
+####
+16719 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+... when I wake up.
+####
+16720 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+The layered crimson folds swelled and sank like some enormous organ breathing in its sleep...
+####
+16721 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+Whew... Clothes really do make the kid, huh? So, can we get into the restaurant now?
+####
+16722 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+Hm... Your voice is mellow and your shoulders hang low... Does your mind yet linger with Wriggley?
+####
+16723 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+Wriggley? Oh... that little screecher floating over Meursault's shoulder going "scree" every time?
+####
+16724 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+What exactly happened down there...?
+####
+16725 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+<Pwie... ate Wriggley. And they'd cared so much for it, too...>
+####
+16726 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+A-ate it? Huh... Is that supposed to be normal in the weird common sense of this place? Didn't the kid love that thing to bits?
+####
+16727 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+Then, just like the cocoon we had encountered before... a red membrane closed over the child.
+####
+16728 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+They became a cocoon...
+####
+16729 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+Certain creatures... must shed their former shape through metamorphosis afore they mature. The butterflies of my homeland behaved thus.
+####
+16730 | RPGSystem/rpg-loc-dialogue-floor-5-b.json
+Like a chrysalis, huh...
+####
