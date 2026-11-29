@@ -589,29 +589,29 @@ Moneta 3: [Początek Monety] zużywa wszystkie [Splecione Życie [羅生]] i zad
 
 ## Kwestie E.G.O
 
-- **E.G.O Activation:** O.S.H.A.R.E. (Obligate style hearkens aflame this robust earth.)
-- **E.G.O Activation:** O.S.H.A.R.E. (Overcome the Searing Hellfire for Araya, to Reality's Extinction.)
-- **E.G.O Activation:** This flame, too, is artful ecstasy.
-- **E.G.O Activation:** Now, let's have a taste.
-- **E.G.O Activation:** I've... always had my eye on you.
-- **E.G.O Activation:** Go on, open wide. Relax and cram this drink down your throats, heheh.
-- **E.G.O Activation:** Right, then. Open wide, all of you.
-- **E.G.O Activation:** I am the only one who moves in these waves. ... Shatter.
-- **E.G.O Activation:** Scatter. Every gaze shall be drawn to this squalidity.
-- **E.G.O Activation:** Resentment, penance... all of it, to no avail. I was only reaching out to grasp onto something, anything.
-- **E.G.O Activation:** The three severings: Reforge the past a thousandfold to cut it apart, retrace the future a thousandfold to rip it apart, rive the kṣaṇa of circumvolution another thousandfold. Sanzendaisekai (三千大世界).
-- **E.G.O Activation:** The three severings:
-- **E.G.O Activation:** Reforge the past a thousandfold to cut it apart,
-- **E.G.O Activation:** retrace the future a thousandfold to rip it apart,
-- **E.G.O Activation:** rive the kṣaṇa of circumvolution another thousandfold. Sanzendaisekai (三千大世界).
-- **E.G.O Corrosion:** The all-consuming fire…
-- **E.G.O Corrosion:** Time to serve as nutrition... Heh.
-- **E.G.O Corrosion:** Turns out no one's come to save you... Kehehe.
-- **E.G.O Corrosion:** Starting to feel drowsy... aren't you?
-- **E.G.O Corrosion:** Sit tight... I'll skewer you with the fluorescent light!
-- **E.G.O Corrosion:** Contempt...! Pulse, burst with this burning, piercing scorn!
-- **E.G.O Corrosion:** I breathe in... and out... but it won't stop hurting...
-- **E.G.O Corrosion:** Destroy the starborn future.
-- **E.G.O Corrosion:** Dwell in the glorious past.
-- **E.G.O Corrosion:** Dissever all with Bhadrakalpa's singular strike.
-- **E.G.O Corrosion:** Sanzendaisekai (三千大世界).
+- **Aktywacja E.G.O:** O.S.H.A.R.E. (Obligate style hearkens aflame this robust earth.)
+- **Aktywacja E.G.O:** O.S.H.A.R.E. (Overcome the Searing Hellfire for Araya, to Reality's Extinction.)
+- **Aktywacja E.G.O:** I ten płomień to artystyczna ekstaza.
+- **Aktywacja E.G.O:** No, czas skosztować.
+- **Aktywacja E.G.O:** Zawsze... śledziłam cię wzrokiem.
+- **Aktywacja E.G.O:** No dalej, otwórzcie szeroko. Rozluźnijcie się i wlejcie ten napój w gardła, heheh.
+- **Aktywacja E.G.O:** No to dobrze. Otwórzcie szeroko, wszyscy.
+- **Aktywacja E.G.O:** Jedynie ja poruszam się w tych falach. ... Roztrzaskajcie się.
+- **Aktywacja E.G.O:** Rozprosz się. Do tej plugawości przyciągnięte będą wszystkie spojrzenia.
+- **Aktywacja E.G.O:** Uraza, pokuta... wszystko to na nic. Jedynie sięgałam, by uchwycić coś, cokolwiek.
+- **Aktywacja E.G.O:** Trzy odcięcia: Przekuj przeszłość tysiąckroć, by ją przeciąć, cofnij przyszłość tysiąckroć, by ją rozedrzeć, rozeszarpnij kṣaṇę obrotu o kolejne tysiąc. Sanzendaisekai (三千大世界).
+- **Aktywacja E.G.O:** Trzy odcięcia:
+- **Aktywacja E.G.O:** Przekuj przeszłość tysiąckroć, by ją przeciąć,
+- **Aktywacja E.G.O:** cofnij przyszłość tysiąckroć, by ją rozedrzeć,
+- **Aktywacja E.G.O:** rozeszarpnij kṣaṇę obrotu o kolejne tysiąc. Sanzendaisekai (三千大世界).
+- **Korozja E.G.O:** Ogień pożerający wszystko…
+- **Korozja E.G.O:** Czas służyć jako pożywka... Heh.
+- **Korozja E.G.O:** Nikt jednak nie przyszedł cię ratować... Kehehe.
+- **Korozja E.G.O:** Zaczyna cię brać senność... co nie?
+- **Korozja E.G.O:** Siedź cicho... Nabiję cię na tę świetlówkę!
+- **Korozja E.G.O:** Pogarda...! Pulsuj, eksploduj tym parzącym, przebijającym obrzydzeniem!
+- **Korozja E.G.O:** Wdech... i wydech... a ból nie ustępuje...
+- **Korozja E.G.O:** Zniszcz przyszłość zrodzoną z gwiazd.
+- **Korozja E.G.O:** Trwaj w świetnej przeszłości.
+- **Korozja E.G.O:** Rozetnij wszystko pojedynczym ciosem Bhadrakalpy.
+- **Korozja E.G.O:** Sanzendaisekai (三千大世界).

@@ -615,26 +615,26 @@ Moneta 4: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstr
 
 ## Kwestie E.G.O
 
-- **E.G.O Activation:** That bastard… has to be alive still.
-- **E.G.O Activation:** This is how I will chart my own path…
-- **E.G.O Activation:** Before pleasure swallows me whole…
-- **E.G.O Activation:** Though I can’t guide you… I can offer a warm embrace.
-- **E.G.O Activation:** Come on… This way!
-- **E.G.O Activation:** All hands, full speed toward where the lights flicker. The waves... will lay waste to everything in our way.
-- **E.G.O Activation:** Very good. Sit still and be gentle. Scarred meat isn't... tasty.
-- **E.G.O Activation:** By the command of my master, I... will cleanse you from this place.
-- **E.G.O Activation:** A monster? What are you... You've got to be hallucinating or something. Haah. ... No one saw that, right?
-- **E.G.O Activation:** Unfathomable Infinity. If your faith. Was emboldened. You should have cast those foolish doubts from your heart!
-- **E.G.O Activation:** Don’t look away, for the waves… will carry you out of your element!
-- **E.G.O Corrosion:** Wheehee! I’ll enwrap it… enrapture it.
-- **E.G.O Corrosion:** Do you see? My writhing struggle, hoping the world is cocooned in flames with me…
-- **E.G.O Corrosion:** Must be here… Oh, was it that way?
-- **E.G.O Corrosion:** To the sea, to the sea. All hands, abandon ship and descend. Into the flickering depths we sink.
-- **E.G.O Corrosion:** To the sea, to the sea. All hands, abandon ship and descend. Into the flickering depths we sink.
-- **E.G.O Corrosion:** Y-you suspected me, didn't you...? Bastards harboring such evil thoughts must be...!
-- **E.G.O Corrosion:** There's no end to this cleaning... You! Stop leaving your mess all over the manor!
-- **E.G.O Corrosion:** Curiosity is a dangerous thing, you know... too much of it, and the darkness will eat you whole!
-- **E.G.O Corrosion:** No doubts. Engrave faith. Pray in the dark... Pray with obsession.
-- **E.G.O Corrosion:** Rise from the long dark, journey with the torturous nightmare to your sea!
-- **E.G.O Activation:** This is going to be one bumpy voyage. Everyone, hold on to something!
-- **E.G.O Activation:** Chart your own way. Your path. That is my wish.
+- **Aktywacja E.G.O:** Ten drań… na pewno jeszcze żyje.
+- **Aktywacja E.G.O:** Taka będzie moja własna droga…
+- **Aktywacja E.G.O:** Zanim rozkosz połknie mnie w całości…
+- **Aktywacja E.G.O:** Choć nie zdołam cię poprowadzić… mogę zaoferować ciepły uścisk.
+- **Aktywacja E.G.O:** Chodź… Tędy!
+- **Aktywacja E.G.O:** Wszyscy na pokład, pełną naprzód, ku migającym światłom. Fale... zmiotą wszystko, co stanie nam na drodze.
+- **Aktywacja E.G.O:** Bardzo dobrze. Siedź spokojnie i bądź potulny. Mięso z bliznami nie jest... smaczne.
+- **Aktywacja E.G.O:** Na rozkaz mojego pana... oczyszczę cię z tego miejsca.
+- **Aktywacja E.G.O:** Potwór? Co ty... Musisz mieć omamy czy coś. Haah. ... Nikt tego nie widział, co?
+- **Aktywacja E.G.O:** Niezgłębiona Nieskończoność. Gdyby twoja wiara. Była umocniona. Nie powinieneś był nosić w sercu tych głupich wątpliwości!
+- **Aktywacja E.G.O:** Nie odwracaj wzroku, bo fale… porwą cię poza twój żywioł!
+- **Korozja E.G.O:** Hihii! Owinę to… i się nim upiję.
+- **Korozja E.G.O:** Widzisz? Moje wijące się zmagania — niech świat spłonie w kokonie płomieni razem ze mną…
+- **Korozja E.G.O:** Chyba tutaj… A, może tamtędy?
+- **Korozja E.G.O:** Do morza, do morza. Wszyscy na pokład, opuszczamy statek i zniżamy. W migoczące głębiny toniemy.
+- **Korozja E.G.O:** Do morza, do morza. Wszyscy na pokład, opuszczamy statek i zniżamy. W migoczące głębiny toniemy.
+- **Korozja E.G.O:** T-ty podejrzewałeś mnie, prawda...? Drań z takimi plugawymi myślami w głowie musi...!
+- **Korozja E.G.O:** To sprzątanie nie ma końca... Ty! Przestań zaśmiecać cały dwór!
+- **Korozja E.G.O:** Ciekawość bywa groźna, wiesz... zbyt jej dużo, i ciemność pożre cię w całości!
+- **Korozja E.G.O:** Bez wątpliwości. Wyryj wiarę. Módl się w ciemności... Módl się z obsesją.
+- **Korozja E.G.O:** Wznieś się z długiej ciemności, rusz z torturowym koszmarem do twojego morza!
+- **Aktywacja E.G.O:** To będzie wyboista podróż. Wszyscy, trzymajcie się czegokolwiek!
+- **Aktywacja E.G.O:** Wyznaczaj własną drogę. Twój szlak. To moje życzenie.

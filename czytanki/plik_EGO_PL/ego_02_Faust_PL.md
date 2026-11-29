@@ -780,32 +780,32 @@ Moneta 3: [Moneta Niezniszczalna]
 
 ## Kwestie E.G.O
 
-- **E.G.O Activation:** Faust knows all outcomes.
-- **E.G.O Activation:** This battle will conclude with victory.
-- **E.G.O Activation:** Pierce… to the profundities of the heart…
-- **E.G.O Activation:** Lightning: Fully charged.
-- **E.G.O Activation:** It is now written. All that remains... is to set you free.
-- **E.G.O Activation:** How does it appear, my form in your eyes? Perhaps within the clockwork of time the answer lies?
-- **E.G.O Activation:** Follow the predetermined path of the tale. Be ensnared, for that is only right.
-- **E.G.O Activation:** Do you recall the moment when you could breathe free for the first time? For me... that moment is now.
-- **E.G.O Activation:** In this long journey, in times of restlessness, search for hope and a future. Find your own answer.
-- **E.G.O Activation:** I may not be able to guide you into this flame-broidered starcloud... But in my embrace, you may yet be made into a glint of starlight.
-- **E.G.O Activation:** I may not be able to guide you into this flame-broidered starcloud...
-- **E.G.O Activation:** But in my embrace, you may yet be made into a glint of starlight.
-- **E.G.O Activation:** Misfortune, once it takes aim, is destined to return with a bite. Thus man has become null, leaving only the ashen behind.
-- **E.G.O Activation:** Misfortune, once it takes aim, is destined to return with a bite. Thus man has become null,
-- **E.G.O Activation:** leaving only the ashen behind.
-- **E.G.O Corrosion:** Even if I must disgorge everything…
-- **E.G.O Corrosion:** Come here… I’ll hug you tight…
-- **E.G.O Corrosion:** Truth, the truth is right before me... Heheh, Eheheheh, heheh!!!
-- **E.G.O Corrosion:** Thus. You cease to move. Trapped in the stopped time. For eternity.
-- **E.G.O Corrosion:** Get lost...! The apple, the apple...! Where did you hide it?!
-- **E.G.O Corrosion:** Take a deep breath... For it will be your last.
-- **E.G.O Corrosion:** Execute Command: Meltdown. Walk across the dust, grasp the solitude, and forge on toward the faint and far future.
-- **E.G.O Corrosion:** Once more and yet again, until we touch the blazing haze...! Together, we shall burn.
-- **E.G.O Corrosion:** Once more and yet again,
-- **E.G.O Corrosion:** until we touch the blazing haze...!
-- **E.G.O Corrosion:** Together, we shall burn.
-- **E.G.O Corrosion:** Gazes beyond reckoning, bullets beyond counting. The lone hammer strikes twenty-four times...
-- **E.G.O Corrosion:** and the barrage, restless under the shade,
-- **E.G.O Corrosion:** shall fall like torrential rain.
+- **Aktywacja E.G.O:** Faust zna wszystkie rezultaty.
+- **Aktywacja E.G.O:** Ta bitwa zakończy się zwycięstwem.
+- **Aktywacja E.G.O:** Przebij… aż do najgłębszych otchłani serca…
+- **Aktywacja E.G.O:** Piorun: w pełni naładowany.
+- **Aktywacja E.G.O:** Zapis jest ukończony. Pozostało... uczynić cię wolnym.
+- **Aktywacja E.G.O:** Jak jawi się moja postać w twoich oczach? Może w trybach zegara czasu kryje się odpowiedź?
+- **Aktywacja E.G.O:** Idź wyznaczoną opowieści drogą. Daj się pochwycić, albowiem tak tylko jest słusznie.
+- **Aktywacja E.G.O:** Czy pamiętasz moment, gdy po raz pierwszy odetchnąłeś wolno? Dla mnie... ten moment jest teraz.
+- **Aktywacja E.G.O:** W tej długiej podróży, w czasach niepokoju, szukaj nadziei i przyszłości. Odnajdź własną odpowiedź.
+- **Aktywacja E.G.O:** Choć nie zdołam cię poprowadzić w tę ogniem haftowaną chmurę gwiazd... W moim uścisku możesz wciąż stać się promykiem światła gwiazd.
+- **Aktywacja E.G.O:** Choć nie zdołam cię poprowadzić w tę ogniem haftowaną chmurę gwiazd...
+- **Aktywacja E.G.O:** W moim uścisku możesz wciąż stać się promykiem światła gwiazd.
+- **Aktywacja E.G.O:** Nieszczęście, gdy raz wyceluje, niezmiennie wraca z ukąszeniem. Tak człowiek staje się nicością, a zostaje jedynie popiół.
+- **Aktywacja E.G.O:** Nieszczęście, gdy raz wyceluje, niezmiennie wraca z ukąszeniem. Tak człowiek staje się nicością,
+- **Aktywacja E.G.O:** pozostawiając jedynie popiół.
+- **Korozja E.G.O:** Nawet jeśli muszę zwrócić wszystko…
+- **Korozja E.G.O:** Podejdź… Przytulę cię mocno…
+- **Korozja E.G.O:** Prawda, prawda jest tuż przede mną... Hihih, Hihihih, hihih!!!
+- **Korozja E.G.O:** W takim razie. Przestajesz się poruszać. Uwięziony w zatrzymanym czasie. Na wieczność.
+- **Korozja E.G.O:** Zejdź mi z oczu...! Jabłko, jabłko...! Gdzie je ukryłeś?!
+- **Korozja E.G.O:** Weź głęboki oddech... Będzie to twój ostatni.
+- **Korozja E.G.O:** Wykonaj Rozkaz: Rozpad. Przejdź przez pył, uchwyć samotność i posuwaj się naprzód ku bladej, odległej przyszłości.
+- **Korozja E.G.O:** Jeszcze raz i znów, aż dotkniemy płonącej mgławicy...! Razem, spłoniemy.
+- **Korozja E.G.O:** Jeszcze raz i znów,
+- **Korozja E.G.O:** aż dotkniemy płonącej mgławicy...!
+- **Korozja E.G.O:** Razem, spłoniemy.
+- **Korozja E.G.O:** Spojrzenia ponad wszelką miarą, kule ponad wszelkim liczeniem. Samotny młot uderza dwadzieścia cztery razy...
+- **Korozja E.G.O:** a salwa, niestrudzona w cieniu,
+- **Korozja E.G.O:** spadnie jak ulewna.

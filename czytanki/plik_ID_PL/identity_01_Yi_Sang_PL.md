@@ -138,7 +138,7 @@ Sojusznik z najniższą Poczytalnością: jeżeli w tej turze stracił Poczytaln
 - **Enemy Killed:** The mirror of this bump has shattered.
 - **Ally Death:** Your clock shall have to wind.
 - **Check Passed:** I was met with mirth.
-- **Check Failed:** Man will despair.
+- **Check Failed:** Człowiek ma popadać w rozpacz.
 - **Victory Cry:** I’m certain this shan’t last forever. I am therefore apathetic.
 - **Extra Conditions Fulfilled:** The fruits of arduous labor. I feel as though I’m withering.
 - **Defeat Wail:** Thus, in a haze, it pales…

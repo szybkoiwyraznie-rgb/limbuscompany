@@ -134,8 +134,8 @@ Na początku walki przy HP poniżej 50% zyskuje 1 Ochrony
 - **Staggered:** Ugh!
 - **Enemy Killed:** Done accordingly.
 - **Ally Death:** Please take care of this by the rules.
-- **Check Passed:** I made it.
-- **Check Failed:** I failed.
+- **Check Passed:** Udało mi się.
+- **Check Failed:** Nie udało mi się.
 - **Victory Cry:** I simply followed orders.
 - **Extra Conditions Fulfilled:** It’s what should have been done; compliments are redundant.
 - **Defeat Wail:** I implore you to revise the strategy.

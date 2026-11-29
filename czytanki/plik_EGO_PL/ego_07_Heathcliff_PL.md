@@ -557,24 +557,24 @@ Moneta 3: [Przy Zabiciu] zyskuje +2 Licznika [Ładowanie]
 
 ## Kwestie E.G.O
 
-- **E.G.O Activation:** You’ll… get shoved in this bag too!
-- **E.G.O Activation:** I... have to meet Catherine. And everything that stands in my way will...
-- **E.G.O Activation:** Even if you are forgotten to the world... I'll get you back.
-- **E.G.O Activation:** Alright, I’ll sear you down to your guts!
-- **E.G.O Activation:** Kahahaha! I'll fry you... all the way to the heart!
-- **E.G.O Activation:** One. Two. The weight of your Karma returns with each rumbling of the earth.
-- **E.G.O Activation:** Hah, you'll make a fine gift!
-- **E.G.O Activation:** I am bound to reign alone atop this solitary throne...
-- **E.G.O Activation:** Leg it, if you want. My scattering bullets... ...will turn your brain into fireworks no matter where you run.
-- **E.G.O Activation:** I ain't off balance—I was just swayin' this side to smack 'em even harder on the comeback!
-- **E.G.O Activation:** Easy—halt. You've... gone and left the tour souvenir behind, haven't you? Stay right where you are... I'll slot it in you now!
-- **E.G.O Corrosion:** It's my turn to torment you now... Need some shock in your system?!
-- **E.G.O Corrosion:** The wheel of samsara turns once. And you are forthwith no more. For that is existence. For that is I.
-- **E.G.O Corrosion:** JOLLY! KIDS! DESERVE! PRESENTS!
-- **E.G.O Corrosion:** These strands bandage and shackle me... When shall I be released?!!
-- **E.G.O Corrosion:** A single bullet ain't enough... Until echoes of gunshots and plumes of smoke bury all that I've ever remembered...!
-- **E.G.O Corrosion:** You could've helped me... Before I fell apart...!
-- **E.G.O Corrosion:** Enjoyed your Town Tour, did you, dear gues—tosser?! Goodbye, farewell. Farewell, FarewellFarewellFarewellFarewell... Sod off!!
-- **Frenzied E.G.O Activation:** You... and everything that crushed me under their feet, built this wall between me and Cathy...
-- **Frenzied E.G.O Activation:** I'll shove all of it in this bag... drag it to the end of inferno...
-- **Frenzied E.G.O Activation:** ... and pummel it as hard as my strength would allow...!
+- **Aktywacja E.G.O:** Ty też… zostaniesz wciśnięty do tego worka!
+- **Aktywacja E.G.O:** Ja... muszę spotkać Catherine. A wszystko, co stanie mi na drodze, zostanie...
+- **Aktywacja E.G.O:** Nawet jeśli świat o tobie zapomni... odzyskam cię.
+- **Aktywacja E.G.O:** Dobrze, przypieczę cię aż do trzewi!
+- **Aktywacja E.G.O:** Kahahaha! Usmażę cię... aż do samego serca!
+- **Aktywacja E.G.O:** Jeden. Dwa. Z każdym wstrząsem ziemi wraca ciężar twojej Karmy.
+- **Aktywacja E.G.O:** Ha, będzie z ciebie znakomity podarunek!
+- **Aktywacja E.G.O:** Jestem skazany panować samotnie na tym opuszczonym tronie...
+- **Aktywacja E.G.O:** Uciekaj, jeśli chcesz. Moje rozsypujące się kule... ...zamienią twój mózg w fajerwerki, gdziekolwiek biegasz.
+- **Aktywacja E.G.O:** Nie tracę równowagi — bujałem się tylko w tę stronę, żeby na powrocie uderzyć ich jeszcze mocniej!
+- **Aktywacja E.G.O:** Spokojnie—stop. Zostawiłeś... pamiątkę z wycieczki, prawda? Stój dokładnie tak, jak stoisz... Włożę ci ją teraz!
+- **Korozja E.G.O:** Teraz moja kolej, by cię torturować... Potrzebujesz odrobiny prądu w żyłach?!
+- **Korozja E.G.O:** Koło sansary obraca się raz. I ty natychmiast przestajesz istnieć. Albowiem tak jest istnienie. Albowiem tak jestem ja.
+- **Korozja E.G.O:** WESOŁE! DZIECI! ZASŁUGUJĄ! NA PODARUNKI!
+- **Korozja E.G.O:** Te nici bandażują i okuwają mnie... Kiedy w końcu mnie uwolnią?!!
+- **Korozja E.G.O:** Jedna kula to za mało... Aż echa strzałów i kłęby dymu pogrzebią wszystko, co kiedykolwiek pamiętałem...!
+- **Korozja E.G.O:** Mogłeś mi pomóc... Zanim się rozpadłem...!
+- **Korozja E.G.O:** Podobała ci się Wycieczka po Miasteczku, drogi goś—łobuzie?! Do widzenia, żegnaj. Żegnaj, ŻegnajŻegnajŻegnajŻegnaj... Spadaj!!
+- **Aktywacja Oszalałego E.G.O:** Ty... i wszystko, co deptało mnie pod stopami, wzniosło tę ścianę między mną a Cathy...
+- **Aktywacja Oszalałego E.G.O:** Wciskam to wszystko do tego worka... i wlokę aż po kres piekieł...
+- **Aktywacja Oszalałego E.G.O:** ...i pretuję, na ile pozwoli mi siła...!

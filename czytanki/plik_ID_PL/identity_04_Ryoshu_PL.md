@@ -136,7 +136,7 @@ Zadaje i otrzymuje +25% obrażeń.
 - **Staggered:** Tch!
 - **Enemy Killed:** Could’ve been more beautiful.
 - **Ally Death:** Not what I like to see.
-- **Check Passed:** Got a fine piece of work out of it.
+- **Check Passed:** Powstało z tego piękne dzieło.
 - **Check Failed:** I did as I was told.
 - **Victory Cry:** Didn’t even break a sweat. It’ll take more than this to excite me.
 - **Extra Conditions Fulfilled:** You’re not a true artist if this is enough to rouse you.

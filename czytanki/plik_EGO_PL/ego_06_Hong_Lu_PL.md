@@ -814,38 +814,38 @@ Moneta 3: [Przy Trafieniu] następnej tury zyskuje 1 [Wzrost Obrażeń Pychy] (1
 
 ## Kwestie E.G.O
 
-- **E.G.O Activation:** Let’s visit the world of wonders.
-- **E.G.O Activation:** The cleansing of all impermanence and detachment may be meaningless. Still, I cast myself into that troubled world all the same.
-- **E.G.O Activation:** I’ll tie you up just enough.
-- **E.G.O Activation:** To bound over to the next world… Huzzah! Off we go!
-- **E.G.O Activation:** Tadaa~ Transformation complete! Hah, we've a boatload!
-- **E.G.O Activation:** It'll sting~ It won't come off once you're cut.
-- **E.G.O Activation:** A heart shaken by sorrow bursts... like this.
-- **E.G.O Activation:** Run along the flow and voilà~ There you are!
-- **E.G.O Activation:** With solemn grace, I accept this deserved punishment.
-- **E.G.O Activation:** With contemplation, I shall darken the clear skies above; with my sacrifice, I shall exsanguinate my carnal blood upon this earth.
-- **E.G.O Activation:** Faint lamplight spreads over the neatly folded paper; a poem's brushstroke becomes a loong atop a dry inkstone.
-- **E.G.O Activation:** Someday, you'll find yourself longing for it too... the world that was ours. Ah—Aah—!
-- **E.G.O Activation:** Someday, you'll find yourself longing for it too... the world that was ours.
-- **E.G.O Activation:** Aa—
-- **E.G.O Activation:** Aa—
-- **E.G.O Activation:** Aah—!
-- **E.G.O Activation:** Aah—!
-- **E.G.O Activation:** This sword, sharpened with unkept vows... ... must know a grief deeper than any other... ... with no one left to share the sorrow.
-- **E.G.O Activation:** This sword, sharpened with unkept vows...
-- **E.G.O Activation:** Must know a grief deeper than any other...
-- **E.G.O Activation:** With no one left to share the sorrow.
-- **E.G.O Activation:** I'll share the burden of your sorrow...
-- **E.G.O Activation:** And bind it with these weathered vows...
-- **E.G.O Activation:** May it sink to the profundities of the heart...
-- **E.G.O Corrosion:** Ankle-to-ankle, clip… clop…
-- **E.G.O Corrosion:** Nothing says… that I must be located there… Heheh.
-- **E.G.O Corrosion:** The seagulls... They keep crying and screaming away...!
-- **E.G.O Corrosion:** Filth nests inside me... so that they may be reborn as something useful.
-- **E.G.O Corrosion:** Cry with me... Let's cry until our bodies burst.
-- **E.G.O Corrosion:** Hahah! Gotcha~! This is what happens when you don't know your place and run away, fugitive.
-- **E.G.O Corrosion:** The heavens have spoken: this tarnished, filthy body has no skies to rise to…  Oh, all the fell things in this world, remain here with me for eternity!
-- **E.G.O Corrosion:** A singular breath brings down the blue sky;
-- **E.G.O Corrosion:** The fused reverberation shall resonate the bells of gloaming!
-- **E.G.O Corrosion:** No! No, no! Stay away from me! Don't reach your hand out to me!!
-- **E.G.O Corrosion:** The vows that could not be upheld... and the weathered pride... Let them all curdle and fade away.
+- **Aktywacja E.G.O:** Odwiedźmy świat cudów.
+- **Aktywacja E.G.O:** Oczyszczenie wszelkiej nietrwałości i obojętności może być niczym. Mimo to i tak rzucam się w ten świat zamętu.
+- **Aktywacja E.G.O:** Związuję cię dokładnie na tyle.
+- **Aktywacja E.G.O:** Aby przeskoczyć do następnego świata… Hurra! Ruszamy!
+- **Aktywacja E.G.O:** Tadaa~ Transformacja zakończona! Hah, mamy tu całą łódź!
+- **Aktywacja E.G.O:** Będzie szczypać~ Nie zejdzie, gdy już cię pokroję.
+- **Aktywacja E.G.O:** Serce poruszone smutkiem pęka... właśnie tak.
+- **Aktywacja E.G.O:** Pobiegnij z nurtem i voilà~ Już cię mam!
+- **Aktywacja E.G.O:** Z uroczystą łaską przyjmuję tę zasłużoną karę.
+- **Aktywacja E.G.O:** Rozmyślaniem zaciemnię jasne niebiosa nade mną; poświęceniem wyleję swoją cielesną krew na tę ziemię.
+- **Aktywacja E.G.O:** Blady blask lampy rozlewa się po starannie złożonym papierze; kreska pędzla z wiersza staje się loongiem na wyschłym kamieniu kałamarza.
+- **Aktywacja E.G.O:** Pewnego dnia i ty zaczniesz za nim tęsknić... za światem, który był nasz. Ah—Aah—!
+- **Aktywacja E.G.O:** Pewnego dnia i ty zaczniesz za nim tęsknić... za światem, który był nasz.
+- **Aktywacja E.G.O:** Aa—
+- **Aktywacja E.G.O:** Aa—
+- **Aktywacja E.G.O:** Aah—!
+- **Aktywacja E.G.O:** Aah—!
+- **Aktywacja E.G.O:** Ten miecz, naostrzony niedotrzymanymi przysięgami... ...musi znać żal głębszy niż jakikolwiek inny... ...gdy nie pozostał już nikt, by podzielić smutek.
+- **Aktywacja E.G.O:** Ten miecz, naostrzony niedotrzymanymi przysięgami...
+- **Aktywacja E.G.O:** Musi znać żal głębszy niż jakikolwiek inny...
+- **Aktywacja E.G.O:** Gdy nie pozostał już nikt, by podzielić smutek.
+- **Aktywacja E.G.O:** Przyjmę na siebie ciężar twojego smutku...
+- **Aktywacja E.G.O:** I zwiążę go tymi wytartymi przysięgami...
+- **Aktywacja E.G.O:** Niech osiądzie w najgłębszych otchłaniach serca...
+- **Korozja E.G.O:** Stęp w stęp, cłup… cłup…
+- **Korozja E.G.O:** Nic nie mówi… że muszę się tam znajdować… Heheh.
+- **Korozja E.G.O:** Mewy... Nie przestają krzyczeć i wrzeszczeć...!
+- **Korozja E.G.O:** Brud gniazduje we mnie... by mógł się odradzać jako coś użytecznego.
+- **Korozja E.G.O:** Płacz ze mną... Płaćmy, aż nasze ciała pękną.
+- **Korozja E.G.O:** Hahah! Mam cię~! Tak dzieje się, gdy nie znasz swojego miejsca i uciekasz, zbiegu.
+- **Korozja E.G.O:** Niebiosa przemówiły: to splamione, plugawe ciało nie ma nieba, ku któremu mogłoby wzlecieć… O, wszystkie złośliwe rzeczy tego świata, trwajcie tu ze mną na wieczność!
+- **Korozja E.G.O:** Jeden oddech zwala błękitne niebo;
+- **Korozja E.G.O:** Zlany w jedno pogłos rozdzwoni dzwony zmierzchu!
+- **Korozja E.G.O:** Nie! Nie, nie! Trzymaj się ode mnie z daleka! Nie wyciągaj do mnie ręki!!
+- **Korozja E.G.O:** Przysięgi, których nie dotrzymano... i wytarta duma... Niech wszystkie skwierkną i zbledną.

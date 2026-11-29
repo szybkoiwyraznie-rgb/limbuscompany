@@ -629,22 +629,22 @@ Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstr
 
 ## Kwestie E.G.O
 
-- **E.G.O Activation:** I couldn’t undo a thing…
-- **E.G.O Activation:** If fervent flames can thaw the heart…
-- **E.G.O Activation:** Well, I can’t shiver in the cold forever.
-- **E.G.O Activation:** It's pretty sticky... You won't dodge this!
-- **E.G.O Activation:** You will be executed... as it is written.
-- **E.G.O Activation:** I must be the only one to dance this beautiful dance... So once I chop off your ankles...!
-- **E.G.O Activation:** Now, little teddy~ Dance after me! Ta-da!
-- **E.G.O Activation:** Hang them, burn them. Reduce their bones to cinders.
-- **E.G.O Activation:** I know... Wasn't it tiring coming all the way here? Why don't you stop for a moment and take a breather? The sight alone will warm your heart.
-- **E.G.O Activation:** All the minds that left you to wander... I'll gather them into my arms, hold them tight... and carry them into this hollow phantasm of mine.
-- **E.G.O Corrosion:** To ashes… To dust…
-- **E.G.O Corrosion:** Stay frozen… and there will be no pain.
-- **E.G.O Corrosion:** Hmm... Ach, yuck. Not even worth turning into a pearl!
-- **E.G.O Corrosion:** All shall be executed as it is written.
-- **E.G.O Corrosion:** Ahahaha! I'll carve it 'till it's sharp... All for a more sanguine, luscious hue of red...!
-- **E.G.O Corrosion:** Now, little Rodya. Hurt them with your own hands. Fuhu, ta-da!
-- **E.G.O Corrosion:** Who will it be? Is it you, or... you? Which of you shall burn with more grace... I wonder?
-- **E.G.O Corrosion:** You look awfully busy... But really, you should take a breather. Look! These little ones are itching to tag along with you.
-- **E.G.O Corrosion:** I need to hold something... clutch it in my own hands... anything. I don't want to be hollowed out like this!
+- **Aktywacja E.G.O:** Nie mogłam odwrócić niczego…
+- **Aktywacja E.G.O:** Jeśli żarliwe płomienie mogą roztopić serce…
+- **Aktywacja E.G.O:** No cóż, nie mogę drżeć z zimna na wieki.
+- **Aktywacja E.G.O:** To dość lepkie... Nie unikniesz tego!
+- **Aktywacja E.G.O:** Zostaniesz stracony... tak jak zapisano.
+- **Aktywacja E.G.O:** Jedynie ja mogę tańczyć ten piękny taniec... Więc gdy utnę ci kostki...!
+- **Aktywacja E.G.O:** No dalej, miśku~ Tańcz za mną! Tada!
+- **Aktywacja E.G.O:** Powiesić ich, spalić ich. Zmieńcie ich kości w popiół.
+- **Aktywacja E.G.O:** Wiem... Męczące było dojście aż tu? Czemu nie zatrzymasz się na chwilę i nie odetchniesz? Sam ten widok ogrzeje twe serce.
+- **Aktywacja E.G.O:** Wszystkie umysły, które opuściły cię, by błądzić... Zgromadzę je w ramionach, przytulę mocno... i zaniosę do tej mojej wydrążonej zjawy.
+- **Korozja E.G.O:** W popiół… W pył…
+- **Korozja E.G.O:** Zamarznij… a bólu nie będzie.
+- **Korozja E.G.O:** Hmm... Ach, fujka. Nawet nie warte zamiany w perłę!
+- **Korozja E.G.O:** Wszystko zostanie stracone, tak jak zapisano.
+- **Korozja E.G.O:** Ahahaha! Zaostrzę to na tyle, by skrało... Wszystko dla bardziej krwawego, soczystego odcienia czerwieni...!
+- **Korozja E.G.O:** No więc, Rodya. Skrzywdź ich własnymi rękami. Fuhu, tada!
+- **Korozja E.G.O:** Kto to będzie? Ty, czy... ty? Który z was spłoni z większą gracją... Ciekawi mnie?
+- **Korozja E.G.O:** Wyglądasz na strasznie zajętego... Ale naprawdę, zatrzymaj się na chwilę. Spójrz! Te maluchy aż się pchają, by pójść z tobą.
+- **Korozja E.G.O:** Muszę coś trzymać... ściskać to własnymi dłońmi... cokolwiek. Nie chcę zostać wydrążona tak, jak teraz!

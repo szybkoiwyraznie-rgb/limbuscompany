@@ -575,32 +575,32 @@ Moneta 3: [Przy Trafieniu] nakłada 1 [Gwóźdź]
 
 ## Kwestie E.G.O
 
-- **E.G.O Activation:** The odyssey had a purpose…
-- **E.G.O Activation:** If this is to seize victory…
-- **E.G.O Activation:** Karma shall find its way back to you, and rest atop your head.
-- **E.G.O Activation:** I don't need... any pointless attention!
-- **E.G.O Activation:** I'll stuff your futile wrath in this gift sack... and hurl it right back at your face.
-- **E.G.O Activation:** How insipid... Must I deal with it myself?
-- **E.G.O Activation:** Do not avert your eyes even for a moment, lest you be ensnared in an eternal wandering.
-- **E.G.O Activation:** It really is as you say; this is a magic bullet that will never miss.
-- **E.G.O Activation:** My bullet inevitably flies in the same direction, its trajectory preordained. There are no coincidences.
-- **E.G.O Activation:** There's no going back when I've already come this far by firing the bullet. Even if this road I walk is an inevitable path to inferno.
-- **E.G.O Activation:** Do not seek my mercy, for only desolation awaits those who stand in my path.
-- **E.G.O Activation:** Remain unshaken. Grant silence to all that stands before you. Follow the land horizon.
-- **E.G.O Activation:** The despairing heart is burnt black, never to fade away. Only the shearing cold floods within.
-- **E.G.O Activation:** Though it was despair that I sought, the bullet's trajectory... ... is predetermined!
-- **E.G.O Activation:** ... So you didn't trust me. I told you I'd play scissors!
-- **E.G.O Corrosion:** Just a little more…
-- **E.G.O Corrosion:** Fall silent… As if there were no suffering in the first place…
-- **E.G.O Corrosion:** Don't—leave me this time...
-- **E.G.O Corrosion:** Even crying, pouting kids... got the presents...!
-- **E.G.O Corrosion:** You dare... challenge my authority?!
-- **E.G.O Corrosion:** It's not there... not behind any of these doors... My path remains in shadows... my path is...!
-- **E.G.O Corrosion:** A bullet was fired, a magic bullet that will never miss.
-- **E.G.O Corrosion:** Welcome this fate, for this bullet's flight will always strike true.
-- **E.G.O Corrosion:** As long as this bullet has been in my possession, I have been overcome with an extreme sense of omnipotence.
-- **E.G.O Corrosion:** No justice, no malice. Only a finger that pulls the trigger.
-- **E.G.O Corrosion:** Remain immutable. Follow the sea horizon; weave the bullet through them all.
-- **E.G.O Corrosion:** I'll be left alone in this inferno at the end of the road.
-- **E.G.O Corrosion:** Though I may lack the will to move forward... ... the bullet's forward-momentum cannot be stopped.
-- **E.G.O Corrosion:** Scissors beats rock. Teehee! That means you lose!
+- **Aktywacja E.G.O:** Ta odyseja miała swój cel…
+- **Aktywacja E.G.O:** Jeśli tym celem jest zwycięstwo…
+- **Aktywacja E.G.O:** Karma znajdzie do ciebie drogę i osiadnie ci na głowie.
+- **Aktywacja E.G.O:** Nie potrzebuję... żadnej bezsensownej uwagi!
+- **Aktywacja E.G.O:** Upcham twoją daremną furię w tym worze na podarki... i ciskam ci ją prosto w twarz.
+- **Aktywacja E.G.O:** Jak nędznie... Czyż mam zająć się tym osobiście?
+- **Aktywacja E.G.O:** Nie odwracaj oczu ani na chwilę, byś nie utknął w wiecznym błądzeniu.
+- **Aktywacja E.G.O:** Naprawdę masz rację; to magiczna kula, która nigdy nie chybi.
+- **Aktywacja E.G.O:** Moja kula niezmiennie leci w tym samym kierunku, jej trajektoria przeznaczona. Nie ma przypadków.
+- **Aktywacja E.G.O:** Nie ma powrotu, skoro tak daleko zaszłam, wystrzeliwując tę kulę. Nawet jeśli ta droga, którą idę, to nieuchronna ścieżka do piekieł.
+- **Aktywacja E.G.O:** Nie szukaj mojej łaski, bo jedynie spustoszenie czeka tych, którzy stają mi na drodze.
+- **Aktywacja E.G.O:** Trwaj niezachwianie. Zamilcz wszystko, co stanie przed tobą. Podążaj za horyzontem lądu.
+- **Aktywacja E.G.O:** Rozpaczające serce spłonęło na czarno, by już nie zblednąć. Jedynie ścinający chłód wypełnia wnętrze.
+- **Aktywacja E.G.O:** Choć szukałam rozpaczy, trajektoria kuli... ...jest przesądzona!
+- **Aktywacja E.G.O:** ... No więc nie zaufałeś. Mówiłam, że wydam nożyczki!
+- **Korozja E.G.O:** Jeszcze tylko odrobinę…
+- **Korozja E.G.O:** Zamilknij… Tak, jakby cierpienia nigdy nie było…
+- **Korozja E.G.O:** Nie—odchodź od mnie tym razem...
+- **Korozja E.G.O:** Nawet płaczące, marudzące dzieci... dostały podarki...!
+- **Korozja E.G.O:** Ośmielasz się... podważać mój autorytet?!
+- **Korozja E.G.O:** Nie ma go tam... ani za żadnymi z tych drzwi... Mój szlak tkwi w cieniu... mój szlak jest...!
+- **Korozja E.G.O:** Wystrzelono kulę — magiczną kulę, która nigdy nie chybi.
+- **Korozja E.G.O:** Przyjmij ten los, bo lot tej kuli zawsze trafi celnie.
+- **Korozja E.G.O:** Odkąd ta kula jest w moim posiadaniu, ogarnia mnie skrajne poczucie wszechmocy.
+- **Korozja E.G.O:** Ani sprawiedliwości, ani zła. Jedynie palec, który naciska spust.
+- **Korozja E.G.O:** Trwaj niezmienna. Podążaj za horyzontem morza; przepleć kulę przez wszystkie.
+- **Korozja E.G.O:** Na końcu drogi zostanę sama w tym piekle.
+- **Korozja E.G.O:** Choć może zabraknie mi woli, by iść naprzód... ...rozpędu kuli nie da się zatrzymać.
+- **Korozja E.G.O:** Nożyczki biją kamień. Tichihi! To znaczy, że przegrywasz!

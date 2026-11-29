@@ -138,7 +138,7 @@ Gdy Poczytalność celu jest poniżej 0, zadaje +10% obrażeń
 - **Staggered:** Ugh!
 - **Enemy Killed:** A sound strategy.
 - **Ally Death:** Rookies.
-- **Check Passed:** This victory can only be attributed to your excellent planning.
+- **Check Passed:** To zwycięstwo można przypisać wyłącznie waszemu doskonałemu planowaniu.
 - **Check Failed:** The fault is mine…
 - **Victory Cry:** Splendid as always, Executive Manager!
 - **Extra Conditions Fulfilled:** This was 99% your brilliant leadership and 1% my competence!

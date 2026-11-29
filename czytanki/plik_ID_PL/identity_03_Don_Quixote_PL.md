@@ -139,7 +139,7 @@ Po wygranym Starciu zadaje +10% obrażeń tą Umiejętnością
 - **Enemy Killed:** A triumph!
 - **Ally Death:** Manager Esquire, I am counting on you to regain our ground!
 - **Check Passed:** I shan’t bask in glory! I know history will remember this deed, after all!
-- **Check Failed:** A true hero must needs be able to overcome hardship. We shall sally forth once more next time!
+- **Check Failed:** Prawdziwy bohater musi potrzebnie umieć pokonać trud. Wysmiemy znów przy następnej sposobności!
 - **Victory Cry:** Insooth! Justice always prevails!
 - **Extra Conditions Fulfilled:** I knew a great Fixer slumbered within me!!!! Mwahahahaha!!!!
 - **Defeat Wail:** Keugh… They shall… pay… for this…

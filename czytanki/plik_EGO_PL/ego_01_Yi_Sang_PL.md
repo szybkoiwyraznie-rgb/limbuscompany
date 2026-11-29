@@ -654,36 +654,36 @@ Moneta 3: [Przy Trafieniu] zadaje obrażenia Posępności równe Siły [Zatonię
 
 ## Kwestie E.G.O
 
-- **E.G.O Activation:** Utter to me what you think the ideal is.
-- **E.G.O Activation:** I burn what I wish to burn.
-- **E.G.O Activation:** If it is fortune you seek—pray with all sincerity.
-- **E.G.O Activation:** Such enchanting colors… The path is intent on thwarting all attempts to memorize it.
-- **E.G.O Activation:** I worry that this seeping rain may leak through the umbrella.
-- **E.G.O Activation:** This is a portrait of theirs. Will you observe... a little closer?
-- **E.G.O Activation:** I shall feel the ponderous mass of the gun barrel rest upon my viscera. Let this accursed bullet pierce through them...!
-- **E.G.O Activation:** Fracture the present a thousandfold. Fracture the futures cast upon the shards yet another thousandfold. At long last, the ruined past shall finally lie shattered, the constitution of the universe in the wake of a singular, inevitable circumvolution—Trisāhasramahāsāhasra.
-- **E.G.O Activation:** Fracture the present a thousandfold (一千).
-- **E.G.O Activation:** Fracture the futures cast upon the shards yet another thousandfold (二千).
-- **E.G.O Activation:** At long last, the ruined past shall finally lie shattered,
-- **E.G.O Activation:** the constitution of the universe in the wake of a singular, inevitable circumvolution—Trisāhasramahāsāhasra (三千大天)!
-- **E.G.O Activation:** The First Death Knell. I come bearing an obituary, for your funeral pyre shall come alight in the grievous fusillade of butterflies! ... And in its wake, naught shall remain.
-- **E.G.O Activation:** For the dead, the first bell tolls.
-- **E.G.O Activation:** I come bearing an obituary,
-- **E.G.O Activation:** For your funeral pyre shall come alight in the grievous fusillade of butterflies!
-- **E.G.O Activation:** ... And in its wake, naught shall remain.
-- **E.G.O Corrosion:** It will… turn all to ash.
-- **E.G.O Corrosion:** Speak unto me your wish… Vocalize your eagerness…
-- **E.G.O Corrosion:** As a matter of fact, the alley is an open one.
-- **E.G.O Corrosion:** The air is too cold... and raindrops only grow thicker.
-- **E.G.O Corrosion:** Leave at once, interloper! Leave this place...!
-- **E.G.O Corrosion:** There is neither; no fragments of memories, no need to look into them... fire, only fire!
-- **E.G.O Corrosion:** There is neither; no fragments of memories, no need to look into them... fire, only fire!
-- **E.G.O Corrosion:** May the manifold worlds of five hundred thousand nayuta asaṃkhyeya be dyed anew.
-- **E.G.O Corrosion:** Within them shall I come to visit me, who has been broken into kalapas, whose immeasurable kalpas of the future have been shattered.
-- **E.G.O Corrosion:** The histories of myself, ground into dust, shall, at last, scatter... and meet annihilation.
-- **E.G.O Corrosion:** For the dead, the first bell tolls.
-- **E.G.O Corrosion:** The proximal and distal points cross the arc, a lepidopteran proboscis transfixing the umstroke of nectaries.
-- **E.G.O Corrosion:** And at the committal,
-- **E.G.O Corrosion:** My linear self shall bear the circle to rest.
-- **E.G.O Liberation:** Break the birdcage,
-- **E.G.O Liberation:** And be free.
+- **Aktywacja E.G.O:** Powiedz mi, czym jest twoim zdaniem ideał.
+- **Aktywacja E.G.O:** Palę to, co chcę palić.
+- **Aktywacja E.G.O:** Jeśli szukasz fortuny—módl się z całą szczerością.
+- **Aktywacja E.G.O:** Jakie czarujące barwy… Ta droga konsekwentnie krzyżuje wszelkie próby zapamiętania jej.
+- **Aktywacja E.G.O:** Boję się, że ten sączący się deszcz przeciekać będzie przez parasol.
+- **Aktywacja E.G.O:** To portret tej osoby. Chcesz się przyjrzeć... odrobinę bliżej?
+- **Aktywacja E.G.O:** Poczuję ciężar lufy, spoczywający na moich trzewiach. Niech przeklęta kula przebije je na wylot...!
+- **Aktywacja E.G.O:** Rozszarpnij teraźniejszość tysiąckroć. Rozszarpnij przyszłości rzucone na odłamki o kolejne tysiąckroć. Na koniec zrujnowana przeszłość legnie roztrzaskana — konstytucja wszechświata w ślad za jedynym, nieuchronnym obrotem—Trisāhasramahāsāhasra.
+- **Aktywacja E.G.O:** Rozszarpnij teraźniejszość tysiąckroć (一千).
+- **Aktywacja E.G.O:** Rozszarpnij przyszłości rzucone na odłamki o kolejne tysiąckroć (二千).
+- **Aktywacja E.G.O:** Na koniec zrujnowana przeszłość legnie roztrzaskana,
+- **Aktywacja E.G.O:** konstytucja wszechświata w ślad za jedynym, nieuchronnym obrotem—Trisāhasramahāsāhasra (三千大天)!
+- **Aktywacja E.G.O:** Pierwszy Dzwon Śmierci. Przybywam z nekrologiem, albowiem twój stos pogrzebowy zajmie się w żałobnej salwie motyli! ... A po nim nie zostanie nic.
+- **Aktywacja E.G.O:** Dla umarłych bije pierwszy dzwon.
+- **Aktywacja E.G.O:** Przybywam z nekrologiem,
+- **Aktywacja E.G.O:** Bo twój stos pogrzebowy zajmie się w żałobnej salwie motyli!
+- **Aktywacja E.G.O:** ... A po nim nie zostanie nic.
+- **Korozja E.G.O:** Ono… zamieni wszystko w popiół.
+- **Korozja E.G.O:** Wypowiedz mi swoje życzenie… Wyraź swą żarliwość…
+- **Korozja E.G.O:** Nawiasem mówiąc, zaułek jest otwarty.
+- **Korozja E.G.O:** Jest zbyt zimno... a krople deszczu tylko gęstnieją.
+- **Korozja E.G.O:** Odejdź natychmiast, natręcie! Opuść to miejsce...!
+- **Korozja E.G.O:** Nie ma nic; ani odłamków wspomnień, ani potrzeby w nie zaglądać... ogień, tylko ogień!
+- **Korozja E.G.O:** Nie ma nic; ani odłamków wspomnień, ani potrzeby w nie zaglądać... ogień, tylko ogień!
+- **Korozja E.G.O:** Niech mnogie światy pięciuset tysięcy nayuta asaṃkhyeya znowu się zabarwią.
+- **Korozja E.G.O:** W nich przyjdę odwiedzić siebie, rozbitego na kalapy, którego niezliczone kalpy przyszłości legły rozszarpane.
+- **Korozja E.G.O:** Historie mnie samego, zmielone w pył, w końcu się rozpraszają... i spotka je zagłada.
+- **Korozja E.G.O:** Dla umarłych bije pierwszy dzwon.
+- **Korozja E.G.O:** Punkty proksymalny i dystalny przecinają łuk, ssawka motyla przeszywa obwódkę nektarników.
+- **Korozja E.G.O:** I przy pochówku,
+- **Korozja E.G.O:** Moje liniowe ja uśpi okrąg.
+- **Wyzwolenie E.G.O:** Złam klatkę ptaka,
+- **Wyzwolenie E.G.O:** I bądź wolny.

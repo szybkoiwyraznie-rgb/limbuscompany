@@ -805,28 +805,28 @@ Moneta 2: [Przy Trafieniu] Zwiększa Licznik [Zatonięcie] o 3
 
 ## Kwestie E.G.O
 
-- **E.G.O Activation:** The multitude tightens its hold…
-- **E.G.O Activation:** Though the gaze of the multitude may always tighten its hold... I will gladly—!
-- **E.G.O Activation:** Eliminating target under procedure.
-- **E.G.O Activation:** I will pray for you, so that you shall surely break.
-- **E.G.O Activation:** …Halt. You may not escape.
-- **E.G.O Activation:** This straight-jacket... isn't nearly enough to hold my violence back.
-- **E.G.O Activation:** This electricity is all I have left... I can't...!
-- **E.G.O Activation:** Blossom from the blood, O beautiful flower. I shall gladly claim you as mine!
-- **E.G.O Activation:** Steam compression piston pressure cap removed. Observed temporal vector calculation complete... Transform Accumulated Past; maintain moment value... Launch.
-- **E.G.O Activation:** Awash in the yearning moonlight, I hew your throat and claim the breath that remains!
-- **E.G.O Activation:** Awash in the yearning moonlight, I hew your throat!
-- **E.G.O Activation:** I claim the breath that remains!
-- **E.G.O Activation:** A single gunshot.  Fired into the dark night's reflection on the glimmering sight, the bullet... will meet the gaze of another.
-- **E.G.O Activation:** A single gunshot.  Fired into the dark night's reflection on the glimmering sight, the bullet...
-- **E.G.O Activation:** ... will meet the gaze of another.
-- **E.G.O Corrosion:** Obstacles will be quelled.
-- **E.G.O Corrosion:** Before anyone else, you… shan’t pardon me.
-- **E.G.O Corrosion:** I will gore you myself.
-- **E.G.O Corrosion:** Head... turning into... metal... brain... flattened... Ends, Begins. ENDS, BEGINS!
-- **E.G.O Corrosion:** More, more! This can't quench this scorching thirst... Burst the dams...! Penetrate them with the roots!!!
-- **E.G.O Corrosion:** Compress. Compress. Ignore steam reflux... cannot ignore. Past corroded. Memory corroded. User affected by temporal reflux, nngh...  Comprehension... failure...
-- **E.G.O Corrosion:** Death!
-- **E.G.O Corrosion:** En joue, train the muzzle upon the human head.
-- **E.G.O Corrosion:** Sight the bullet on the sunspot...
-- **E.G.O Corrosion:** .... and take a clean shot through the blinding glare.
+- **Aktywacja E.G.O:** Mnóstwo zacieśnia swój uchwyt…
+- **Aktywacja E.G.O:** Choć spojrzenie mnóstwa zawsze zacieśnia swój uchwyt... Ja chętnie—!
+- **Aktywacja E.G.O:** Usuwanie celu zgodnie z procedurą.
+- **Aktywacja E.G.O:** Będę się za ciebie modlić, byś na pewno pękł.
+- **Aktywacja E.G.O:** …Stop. Nie uciekniesz.
+- **Aktywacja E.G.O:** Ten kaftan bezpieczeństwa... nie wystarcza w najmniejszym stopniu, by powstrzymać moją przemoc.
+- **Aktywacja E.G.O:** Ten prąd to wszystko, co mi zostało... Nie dam rady...!
+- **Aktywacja E.G.O:** Rozkwitaj z krwi, o piękny kwiecie. Chętnie uczynię cię swoim!
+- **Aktywacja E.G.O:** Zdjęto limit ciśnienia tłoka sprężania pary. Obliczenie obserwowanego wektora czasu ukończone... Przekształć Zgromadzoną Przeszłość; utrzymaj wartość momentu... Start.
+- **Aktywacja E.G.O:** Skąpane w tęsknym blasku księżyca, rżnę twoje gardło i zabieram ostatni oddech!
+- **Aktywacja E.G.O:** Skąpane w tęsknym blasku księżyca, rżnę twoje gardło!
+- **Aktywacja E.G.O:** Zabieram ostatni oddech!
+- **Aktywacja E.G.O:** Pojedynczy strzał. Wycelowany w odbicie ciemnej nocy na lśniącej muszce, kula... spotka spojrzenie innego.
+- **Aktywacja E.G.O:** Pojedynczy strzał. Wycelowany w odbicie ciemnej nocy na lśniącej muszce, kula...
+- **Aktywacja E.G.O:** ...spotka spojrzenie innego.
+- **Korozja E.G.O:** Przeszkody zostaną stłumione.
+- **Korozja E.G.O:** Ty bardziej niż ktokolwiek… nie masz mi przebaczyć.
+- **Korozja E.G.O:** Przebiję cię osobiście.
+- **Korozja E.G.O:** Głowa... zamienia się... w metal... mózg... gładki... Koniec, Początek. KONIEC, POCZĄTEK!
+- **Korozja E.G.O:** Jeszcze, jeszcze! To nie ugasi tego parzącego pragnienia... Przerwij tamy...! Wbij w nie korzenie!!!
+- **Korozja E.G.O:** Kompresuj. Kompresuj. Ignoruj cofanie pary... nie da się ignorować. Przeszłość skorodowana. Pamięć skorodowana. Użytkownik dotknięty cofaniem czasu, nngh... Zrozumienie... niemożliwe...
+- **Korozja E.G.O:** Śmierć!
+- **Korozja E.G.O:** En joue, wyceluj lufę w ludzką głowę.
+- **Korozja E.G.O:** Wyceluj kulę w plamę słońca...
+- **Korozja E.G.O:** .... i oddaj czysty strzał przez oślepiający blask.
