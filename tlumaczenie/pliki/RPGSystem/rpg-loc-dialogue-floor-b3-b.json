@@ -870,6 +870,12 @@
       "en_sha256": "e926a996dbe6442bffd0c7965f50c9ec2f9b63856a24f3b67dfcccd69058b609",
       "origin": "ai"
     },
+    "dataList[key=D-3215C].texts[#3].text": {
+      "pl": "Jak sobie życzysz.",
+      "kr_sha256": "31ed163142377e5da9a129edb7c078710db5f96062f71485607a1f8aa0b9d91b",
+      "en_sha256": "bb4c5f3714954e893d65f1a16da77ccc4379aa0723756a5ed0e50e75f337835a",
+      "origin": "ai"
+    },
     "dataList[key=D-3215C].texts[#4].speaker": {
       "pl": "Garbarz",
       "kr_sha256": "1fed07f0c73a677ec0678480288cc030793f8b746793301ae88eac53d2e6f7f4",
