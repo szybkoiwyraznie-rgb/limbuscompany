@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_clear_ex_11001_1].dlg": {
-      "pl": "Nie sądzę, by to była moja zasługa. Niemniej dziękuję za komplement, Zarządco. Na moment przypomniała mi się matka.",
+      "pl": "Nie sądzę, by to była moja zasługa. Niemniej dziękuję za komplement, Kierowniku. Na moment przypomniała mi się matka.",
       "kr_sha256": "4e778b6b4cdaaa780ddcacc2b46ad0663190fa7914b5a8e76d1dd9bd374f708c",
       "en_sha256": "eccac8ec13255749920fd22975b881d284c6a29b891b700508fbfd2ea3a971d6",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=lobby_morning_11001_1].dlg": {
-      "pl": "Dzień dobry! Czy wypoczął… A, Zarządca też może spać… prawda?",
+      "pl": "Dzień dobry! Czy wypoczął… A, Kierownik też może spać… prawda?",
       "kr_sha256": "6a1075bba364e76202096a7912b4f24bb246ae7da4bf12a72018d41e4c51e93a",
       "en_sha256": "46bbb92a41c7015a9b57423073e62ae2f89e5e20c7562532993c4ce20c2398ea",
       "origin": "ai"
@@ -199,7 +199,7 @@
       "origin": "ai"
     },
     "dataList[id=lobby_noon_11001_1].dlg": {
-      "pl": "O tej porze dnia czuję się najswobodniej. Niech popołudnie będzie przyjemne i dla Zarządcy.",
+      "pl": "O tej porze dnia czuję się najswobodniej. Niech popołudnie będzie przyjemne i dla Kierownika.",
       "kr_sha256": "11619b3d534d441d0b1e71b7883ccfb2177f130e29fe5c18a9f22ba2275cc1fd",
       "en_sha256": "63d3eebc3418cf51ff9b4af8f4d26b9e4195aa7425dbea1585a81cb4f0e872ee",
       "origin": "ai"
@@ -211,7 +211,7 @@
       "origin": "ai"
     },
     "dataList[id=neglect_11001_1].dlg": {
-      "pl": "Um, Zarządco…? Gdzie się podział Zarządca? Zajęty?",
+      "pl": "Um, Kierowniku…? Gdzie się podział Kierownik? Zajęty?",
       "kr_sha256": "b9f81c86164c1a2e6c4e9bfaf21163cf201aa1142101f11c1d8a3a3662253f9b",
       "en_sha256": "69d74985db07bcfd0e931570a96ebb6048a47dd3d8854d553d8a55937e49ac10",
       "origin": "ai"
@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[id=smalltalk_11001_2].dlg": {
-      "pl": "Zarządco, Pan naprawdę niezwykły… Ja wciąż się zgrzytam i nie mogę się przystosować, a Pan prowadzi nas jak zawodowiec, mimo utraty pamięci.",
+      "pl": "Kierowniku, Pan naprawdę niezwykły… Ja wciąż się zgrzytam i nie mogę się przystosować, a Pan prowadzi nas jak zawodowiec, mimo utraty pamięci.",
       "kr_sha256": "24c4b69008aaeca9e6314fbb37a129f0a281620465081ed3020e87d1f0e85605",
       "en_sha256": "bf021840159eab3da992271de2192060f42a130ac4273e70b073c9611c3c3781",
       "origin": "ai"

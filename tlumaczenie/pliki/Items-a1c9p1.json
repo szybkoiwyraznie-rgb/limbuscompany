@@ -283,7 +283,7 @@
       "origin": "ai"
     },
     "dataList[id=1207].flavor": {
-      "pl": "Skrzynia pozwalająca zdobyć odłamki E.G.O wybranego Grzesznika.\nWedle Faust zawartość zostaje utwierdzona w momencie wyboru dokonanego przez Zarządcę otwierającego skrzynię.",
+      "pl": "Skrzynia pozwalająca zdobyć odłamki E.G.O wybranego Grzesznika.\nWedle Faust zawartość zostaje utwierdzona w momencie wyboru dokonanego przez Kierownika otwierającego skrzynię.",
       "kr_sha256": "9aa5ffb24315ad47a7fe63c2f0fb6a517d7ebc00eec5027f318aa1a70f70e497",
       "en_sha256": "8a143590ca32a2b1bc30b0149e86f2ac26bec3c6b584d4a490540bd0206edb6c",
       "origin": "ai"

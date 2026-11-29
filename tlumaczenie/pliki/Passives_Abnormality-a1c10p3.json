@@ -379,7 +379,7 @@
       "origin": "ai"
     },
     "dataList[id=148711].desc": {
-      "pl": "Początek tury: losowi Grzesznicy zyskują [GoldenHideWarderThirdPhase] i [GoldenFabricWarderThirdPhase]\n\n<color=#ff6000><mark=#ff000040><b><u>gdy „Zarządca” podejmie określone działanie, The Chaplain zadaje losowemu Grzesznikowi obrażenia proporcjonalne do Maks. HP tego Grzesznika i nakłada na niego [GoldenNail]</u></b></mark></color>\n\n<color=#ff6000><mark=#ff000040><b><u>gdy HP spadnie poniżej 50%, The Chaplain manipuluje swoim statusem na poziomie systemu</u></b></mark></color>\n<color=#ff6000><mark=#ff000040><b><u>przywraca HP i SP do maksimum i usuwa wszystkie negatywne efekty z siebie</u></b></mark></color>",
+      "pl": "Początek tury: losowi Grzesznicy zyskują [GoldenHideWarderThirdPhase] i [GoldenFabricWarderThirdPhase]\n\n<color=#ff6000><mark=#ff000040><b><u>gdy „Kierownik” podejmie określone działanie, The Chaplain zadaje losowemu Grzesznikowi obrażenia proporcjonalne do Maks. HP tego Grzesznika i nakłada na niego [GoldenNail]</u></b></mark></color>\n\n<color=#ff6000><mark=#ff000040><b><u>gdy HP spadnie poniżej 50%, The Chaplain manipuluje swoim statusem na poziomie systemu</u></b></mark></color>\n<color=#ff6000><mark=#ff000040><b><u>przywraca HP i SP do maksimum i usuwa wszystkie negatywne efekty z siebie</u></b></mark></color>",
       "kr_sha256": "6588ca37562e197863372e5375bf4716a1f6e3a0d93ff13325d166cb3513c3a7",
       "en_sha256": "24f3f1fbacedb269fc4f1311adfa13aa5b0ef6f61e221f0ee1a3a8c32ab47a05",
       "origin": "ai"

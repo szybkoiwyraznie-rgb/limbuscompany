@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_select_10501_1].dlg": {
-      "pl": "Czy jest jakiś problem, Zarządco?",
+      "pl": "Czy jest jakiś problem, Kierowniku?",
       "kr_sha256": "4a0ec0f11385ab2739994fc9b9b6449c62c1eda031875a4540e9630a06de20d4",
       "en_sha256": "0ae76d93e2a45ba091c354b68398c86304f6c33b415fb076d595170167e88fba",
       "origin": "ai"
@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=formation_10501_1].dlg": {
-      "pl": "Tak, jeśli tego chce Zarządca.",
+      "pl": "Tak, jeśli tego chce Kierownik.",
       "kr_sha256": "a0ccf26a4ba55b046a616a2251b8e00052b956ed62be42ebfc0a31700294aab4",
       "en_sha256": "5149f2eae9d5ba09510fff204858325abc42884e5eafdeb2d638d0f4ff34b9dc",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=get_10501_1].dlg": {
-      "pl": "Meursault. Proszę tak właśnie mnie nazywać, Zarządco.",
+      "pl": "Meursault. Proszę tak właśnie mnie nazywać, Kierowniku.",
       "kr_sha256": "2ecfdcb7ecff42e70c46ebd9d42235deb0767991934e03dfd9e4624093a68640",
       "en_sha256": "189ec587046540d85845b3850bc9c36a6528bdb5abed0e0d0fb78fdcef835f8d",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=lobby_morning_10501_1].dlg": {
-      "pl": "Regulamin firmy stanowi, że pracownicy wstają o wyznaczonych godzinach. Wygląda na to, że większość Grzeszników nie zdaje sobie z tego sprawy — tak jak i Zarządca.",
+      "pl": "Regulamin firmy stanowi, że pracownicy wstają o wyznaczonych godzinach. Wygląda na to, że większość Grzeszników nie zdaje sobie z tego sprawy — tak jak i Kierownik.",
       "kr_sha256": "cf6860f9ded1fafaff8009044a9ca6260aeb7f551bc39da780e94cbe3e8159b6",
       "en_sha256": "7f718b06fbd44aed469d5f927c1e1b5c026023ea714985f3d9e900d8974c591b",
       "origin": "ai"
@@ -199,7 +199,7 @@
       "origin": "ai"
     },
     "dataList[id=lobby_noon_10501_1].dlg": {
-      "pl": "Jeśli Zarządca pyta, jak zamierzam spędzić popołudnie… Żadne przepisy tego nie określają.",
+      "pl": "Jeśli Kierownik pyta, jak zamierzam spędzić popołudnie… Żadne przepisy tego nie określają.",
       "kr_sha256": "7c3a6aa730a4650f1c863559e526940b11895ffb02508b3b0685c69aa4333c1c",
       "en_sha256": "aac53e6df4a0cacddba0fd9d7d134613642e3909b644d921f6f561f00af7dd2e",
       "origin": "ai"
@@ -211,7 +211,7 @@
       "origin": "ai"
     },
     "dataList[id=neglect_10501_1].dlg": {
-      "pl": "Będę czekać tutaj do powrotu Zarządcy.",
+      "pl": "Będę czekać tutaj do powrotu Kierownika.",
       "kr_sha256": "4e653520c423436d613579a44ad27c307754ed8da2dd97af01bb4ccb163b46aa",
       "en_sha256": "b02a3a3626d7e688d239b84a2e4c91ccd606c4017a6a97f7ec997dafba9425f3",
       "origin": "ai"
@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=smalltalk_10501_1].dlg": {
-      "pl": "Czy ma Zarządca do mnie jakąś sprawę? Jeśli istnieje konkretny powód, proszę go jasno przedstawić.",
+      "pl": "Czy ma Kierownik do mnie jakąś sprawę? Jeśli istnieje konkretny powód, proszę go jasno przedstawić.",
       "kr_sha256": "89253f1961fc721acb184cddf84f63043a18605481e4f4d88fe3bcb3b23c6226",
       "en_sha256": "a64f658731b83b651b308064d3e9c06ecba33fe204e552c4e3163f1af4349742",
       "origin": "ai"
@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[id=smalltalk_10501_2].dlg": {
-      "pl": "Ludzie radzą mi częściej się uśmiechać. Czy Zarządca również tego sobie życzy?",
+      "pl": "Ludzie radzą mi częściej się uśmiechać. Czy Kierownik również tego sobie życzy?",
       "kr_sha256": "29b5423251866f6ae6f29ade5c52789e7723589df5a9fbf8a8c3cf08b9872b03",
       "en_sha256": "2b5829a310e531e0ffdc098f103de95c30054152bf74387763d4f72937bbff9d",
       "origin": "ai"
@@ -247,7 +247,7 @@
       "origin": "ai"
     },
     "dataList[id=smalltalk_10501_3].dlg": {
-      "pl": "…Zarządca nieustannie ze mną rozmawia. Czy przepisy nakazują tak postępować?",
+      "pl": "…Kierownik nieustannie ze mną rozmawia. Czy przepisy nakazują tak postępować?",
       "kr_sha256": "23245d9a13347ff4f8736dff5d948350ced16d8c028817608430eecb7ce1d28a",
       "en_sha256": "15963c2ec4b3b11154120fa9d6fc0d74f8e006e74b62adfe251f70c4cd2f5d12",
       "origin": "ai"

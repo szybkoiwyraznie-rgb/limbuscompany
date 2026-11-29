@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_allydead_10302_1].dlg": {
-      "pl": "Dostojny Zarządco! Policzę na ciebie, gdy to się skończy!",
+      "pl": "Dostojny Kierowniku! Policzę na ciebie, gdy to się skończy!",
       "kr_sha256": "e7e54f307174950bdc16051cb90f28bb8ae050ec500b57d3156fe62bdb314af1",
       "en_sha256": "3709ad195192ffbc2181de74de24212b5f19d74aad2a89f7b398353c5df896b3",
       "origin": "ai"
@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_clear_ex_10302_1].dlg": {
-      "pl": "Czyż stałam się tak zwaną elitą?! Awansuj mnie, Dostojny Zarządco!",
+      "pl": "Czyż stałam się tak zwaną elitą?! Awansuj mnie, Dostojny Kierowniku!",
       "kr_sha256": "9b4660a453853045d96aa08da11c65ea355294aa1b5f41e8ff85a3d5e86a845e",
       "en_sha256": "6ee2a2152311ec0ee968badc6382759496ccfbc14f55f371968091404caf055b",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=choice_success_p_10302_1].dlg": {
-      "pl": "Dostojny Zarządco! Wykonałam dość imponującą robotę, prawda?",
+      "pl": "Dostojny Kierowniku! Wykonałam dość imponującą robotę, prawda?",
       "kr_sha256": "3adde1099e46537d1dd37913dc37b40432fb1f97f3de5f992334a29617859a3d",
       "en_sha256": "aa0571af3e795c58725c8830de085522feb9b288bd1d05831f17e6490251aef2",
       "origin": "ai"
@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=neglect_10302_1].dlg": {
-      "pl": "…i tak to osiągnięcia W Corp. zyskały powszechną zna— Hm? Dostojny Zarządco?",
+      "pl": "…i tak to osiągnięcia W Corp. zyskały powszechną zna— Hm? Dostojny Kierowniku?",
       "kr_sha256": "1b2c3f9d30c389205f0934aeed8d55e5fdf61a1131feeb6cfdb821e744093e8d",
       "en_sha256": "53dd0e0205c4b9e9914d54253b107331dfaed43beb8e8afff70a9c6647ec7db8",
       "origin": "ai"
@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[id=smalltalk_10302_1].dlg": {
-      "pl": "Jechał już Dostojny Zarządco którymś z pociągów W Corp.? Ani razu?! Zaczekaj, ja… Daj mi chwilkę.",
+      "pl": "Jechał już Dostojny Kierowniku którymś z pociągów W Corp.? Ani razu?! Zaczekaj, ja… Daj mi chwilkę.",
       "kr_sha256": "167016830e1a0838dad6af067366e06a0456aea4838baeb0bb566dc6ffcf960c",
       "en_sha256": "f48f7fbd8d93a654747b84a1df25a16d7e3e737cdb9f908baa17349504f0895c",
       "origin": "ai"
@@ -247,7 +247,7 @@
       "origin": "ai"
     },
     "dataList[id=smalltalk_10302_2].dlg": {
-      "pl": "Co powiesz na wspólną podróż pociągiem, Dostojny Zarządco? Zbiorę nam prowiant!",
+      "pl": "Co powiesz na wspólną podróż pociągiem, Dostojny Kierowniku? Zbiorę nam prowiant!",
       "kr_sha256": "7553ec8c6bf86f8d5d8df9b4b46430238635baf439f0dab7e42f3bea39998224",
       "en_sha256": "e22800a94b8418c10040934defe57999e9b25392412ba755ed87052e96aac3bb",
       "origin": "ai"
@@ -271,7 +271,7 @@
       "origin": "ai"
     },
     "dataList[id=smalltalk_10302_4].dlg": {
-      "pl": "Dostojny Zarządco, czy to tylko moje wrażenie, czy ten metaliczny odór, który mrowi mój nos, wznosi się w powietrzu?",
+      "pl": "Dostojny Kierowniku, czy to tylko moje wrażenie, czy ten metaliczny odór, który mrowi mój nos, wznosi się w powietrzu?",
       "kr_sha256": "d82ab0e106ae1a470cd36245d9f69ef6be891287efc198d83b170ce09bcc46bc",
       "en_sha256": "44100eee2dfb376a6def3104a34adb924e8b727a1b580964749d3ff394021bfb",
       "origin": "ai"

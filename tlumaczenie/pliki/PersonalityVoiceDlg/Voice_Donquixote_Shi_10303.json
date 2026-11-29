@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=gacksung_10303_1].dlg": {
-      "pl": "Ja… włożę jeszcze większe starania! Popatrz, Dostojny Zarządco!",
+      "pl": "Ja… włożę jeszcze większe starania! Popatrz, Dostojny Kierowniku!",
       "kr_sha256": "9fc610ad34b29606a722e9c1da8fe5fbebd60dde517666eb2f14bf9ab6d58f42",
       "en_sha256": "968bc60d4e123a66c365c0c7253b966a528ba22c4cc609d41c597c82cde464c5",
       "origin": "ai"
@@ -187,7 +187,7 @@
       "origin": "ai"
     },
     "dataList[id=lobby_morning_10303_1].dlg": {
-      "pl": "Cii, cicho, Dostojny Zarządco. Ćwiczyłam moje zasadzkowe manewry. Czy słyszałeś moje kroki?",
+      "pl": "Cii, cicho, Dostojny Kierowniku. Ćwiczyłam moje zasadzkowe manewry. Czy słyszałeś moje kroki?",
       "kr_sha256": "6c1998d8b4c0cef25dd8a9cd07cb8321f75bffb87d3d91a789d2cda7a55c6adb",
       "en_sha256": "f3873ef94000286d4f5cc6483e44d8f339abc6dbe046c13f407355497873cee0",
       "origin": "ai"
@@ -211,7 +211,7 @@
       "origin": "ai"
     },
     "dataList[id=lobby_noon_10303_1].dlg": {
-      "pl": "Wiesz, Dostojny Zarządco, dążę do tego, by wytrwać przez burze rzucane przez świat. Warto znosić ten zgiełk, bo gwiazd na niebie jest więcej, niż zgołe oko dostrzeże.",
+      "pl": "Wiesz, Dostojny Kierowniku, dążę do tego, by wytrwać przez burze rzucane przez świat. Warto znosić ten zgiełk, bo gwiazd na niebie jest więcej, niż zgołe oko dostrzeże.",
       "kr_sha256": "a073ab77f56911f79491cab5e3969e9d4accfe93243bd4c3f104f73c2f0adafe",
       "en_sha256": "38bab14ec22bb06c533abd36c4e4e72a672e35e3eab85c294248456cde5bd140",
       "origin": "ai"
@@ -271,7 +271,7 @@
       "origin": "ai"
     },
     "dataList[id=smalltalk_10303_4].dlg": {
-      "pl": "Dostojny Zarządco, myślałam, że wszyscy ludzie staczają sprawiedliwe bitwy w imię sprawiedliwości, jak ja. Cały ten spętany zawiłościami politycznymi i wywodzonymi frakcjami układ… Przerasta moje pojęcie…",
+      "pl": "Dostojny Kierowniku, myślałam, że wszyscy ludzie staczają sprawiedliwe bitwy w imię sprawiedliwości, jak ja. Cały ten spętany zawiłościami politycznymi i wywodzonymi frakcjami układ… Przerasta moje pojęcie…",
       "kr_sha256": "7dacc68f084e8b9d2903648f735e47038cfc5b01136fa0a3f92a6453714aefc2",
       "en_sha256": "90520940c8f50d957ecacc8d242fe23f6b04569d4ad114560240ed7f16b2fe79",
       "origin": "ai"
@@ -283,7 +283,7 @@
       "origin": "ai"
     },
     "dataList[id=smalltalk_10303_5].dlg": {
-      "pl": "Zadanie średniego zarządzania… jest prawdziwie mozolne, zwłaszcza dla umysłu… Czy ty także znosisz taką zmagę, Dostojny Zarządco?",
+      "pl": "Zadanie średniego zarządzania… jest prawdziwie mozolne, zwłaszcza dla umysłu… Czy ty także znosisz taką zmagę, Dostojny Kierowniku?",
       "kr_sha256": "95ec499a6908067b6b2c3b22e21ae47ee3391c3db5cdd171392673eb7e61c9a4",
       "en_sha256": "1509c48302efdfa3238f69cee0795d05ea48ea134557856245e4f646c475dee1",
       "origin": "ai"

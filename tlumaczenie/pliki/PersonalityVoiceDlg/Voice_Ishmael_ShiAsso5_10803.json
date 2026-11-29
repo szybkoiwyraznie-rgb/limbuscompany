@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=neglect_10803_1].dlg": {
-      "pl": "Wykonawczy Zarządco…? Naprawdę myślisz, że możesz przede mną się ukryć?",
+      "pl": "Wykonawczy Kierowniku…? Naprawdę myślisz, że możesz przede mną się ukryć?",
       "kr_sha256": "614b64585235a6a99147d310f6c48af3ffe0e6a6893baf6d0197d3732de97c09",
       "en_sha256": "ba55e5080e292e4714928d16e0e4c1258d5e88f8cefe8fd900b968ca5cd3f342",
       "origin": "ai"
@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[id=smalltalk_10803_1].dlg": {
-      "pl": "Zawsze obserwuję, Zarządco. Po prostu przywołaj, gdy czegoś potrzebujesz.",
+      "pl": "Zawsze obserwuję, Kierowniku. Po prostu przywołaj, gdy czegoś potrzebujesz.",
       "kr_sha256": "7984bfb17bc2d3f35282957c88199d038ee1ca75d24002c7bca8791c85d0a509",
       "en_sha256": "9c2bcf509fa17e4d9426fa2495d7d0d8e949184cdeaa54c7326c60ee39bc646a",
       "origin": "ai"

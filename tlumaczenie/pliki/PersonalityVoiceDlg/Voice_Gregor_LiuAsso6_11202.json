@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_select_11202_1].dlg": {
-      "pl": "Cóż, Zarządco kolego?",
+      "pl": "Cóż, Kierowniku kolego?",
       "kr_sha256": "640b33c9e4193265dc12d20efffdc604e0d1d00075fb44f394f2430d5da4aae6",
       "en_sha256": "d8e0ea15b81c8d01226123cd5c5029efb26153838663a940c6bc021bd00fbc05",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=get_11202_1].dlg": {
-      "pl": "No powiedz, Zarządco kolego, lubisz fajerwerki?",
+      "pl": "No powiedz, Kierowniku kolego, lubisz fajerwerki?",
       "kr_sha256": "fc1579363c7a7d572e1091740fca55031cb47fe236cb61fc598ed2bd912c675c",
       "en_sha256": "ae2a83eff666b1a61e5ea9fd06dee806852a3a3f8fc6a0c181caf4dfb144bc2c",
       "origin": "ai"
@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=neglect_11202_1].dlg": {
-      "pl": "Gdzieś się podział, Zarządco kolego? No cóż, chyba wezmę przerwę na dymka…",
+      "pl": "Gdzieś się podział, Kierowniku kolego? No cóż, chyba wezmę przerwę na dymka…",
       "kr_sha256": "e733f900cc286573fc91efda998b56d1b1a0fe74300f035dfb95e774ed44c727",
       "en_sha256": "7f33ad21e73deed5fc29eb36f98f85b13f7812847b00e09cdcc04668aa987317",
       "origin": "ai"
@@ -247,7 +247,7 @@
       "origin": "ai"
     },
     "dataList[id=smalltalk_11202_2].dlg": {
-      "pl": "Popatrz na to, Zarządco kolego. Dzięki temu tutaj, nie muszę nosić przy sobie zapalniczki. Próbowałem dać Ryōshū ogień przed niemało dniami, ale podskoczyła, nazywając to 'nieartystycznym' albo coś.",
+      "pl": "Popatrz na to, Kierowniku kolego. Dzięki temu tutaj, nie muszę nosić przy sobie zapalniczki. Próbowałem dać Ryōshū ogień przed niemało dniami, ale podskoczyła, nazywając to 'nieartystycznym' albo coś.",
       "kr_sha256": "262f6924527cd70f8880193cb9c8c5e1ff938aee93d084a6e5b27358863a326a",
       "en_sha256": "dc33dd1cec58b402a4ae8db8c4fba10f886ae36b08cdb54dc103bbb923a92390",
       "origin": "ai"

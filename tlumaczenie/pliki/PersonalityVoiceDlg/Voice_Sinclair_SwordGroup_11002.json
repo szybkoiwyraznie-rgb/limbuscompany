@@ -211,7 +211,7 @@
       "origin": "ai"
     },
     "dataList[id=lobby_noon_11002_1].dlg": {
-      "pl": "Zarządco, z kim zwykle jesz lunch? Um… Co do mnie, skłaniam się do jedzenia samotnie. Czuję się tak swobodniej.",
+      "pl": "Kierowniku, z kim zwykle jesz lunch? Um… Co do mnie, skłaniam się do jedzenia samotnie. Czuję się tak swobodniej.",
       "kr_sha256": "3180916f0b39b000e66f46eb0ee836ac36cd771e87035c860cda88626d659060",
       "en_sha256": "d9e47c9b994b22b95f43ff258895567b8143a5f92cf9ac64d721af160dd191cc",
       "origin": "ai"
@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=neglect_11002_1].dlg": {
-      "pl": "Hę? Zarządco, gdzie poszedłeś? Czy to jakiś rodzaj figla?",
+      "pl": "Hę? Kierowniku, gdzie poszedłeś? Czy to jakiś rodzaj figla?",
       "kr_sha256": "07abab70d3226ae20bdef5ba5ad18a52276a4dd6832d52fb6413a511d99476b5",
       "en_sha256": "39342708bda14617ddf268be0433ab8142222f4808fdf5aed7bbbad0ac11e386",
       "origin": "ai"
@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[id=smalltalk_11002_1].dlg": {
-      "pl": "Czy jesteś zadowolony z tego, co robisz, Zarządco? Czy twoja robota daje ci spełnienie?",
+      "pl": "Czy jesteś zadowolony z tego, co robisz, Kierowniku? Czy twoja robota daje ci spełnienie?",
       "kr_sha256": "284c8b366f2583b7990903b7f8f24aadd399ee5d0ad0d351c7cacd13819c247e",
       "en_sha256": "aa9274bef501461004c69a60fe653887969c922ad829c8a0319f86dd68ca35c3",
       "origin": "ai"
@@ -247,7 +247,7 @@
       "origin": "ai"
     },
     "dataList[id=smalltalk_11002_2].dlg": {
-      "pl": "Oh, hej, Zarządco! Właśnie stawiałem wartę. Dołączysz do mnie…? Mmm… Pewnie! Proszę bardzo.",
+      "pl": "Oh, hej, Kierowniku! Właśnie stawiałem wartę. Dołączysz do mnie…? Mmm… Pewnie! Proszę bardzo.",
       "kr_sha256": "5fd2bf0d17cc94a4bdbd7d4a877bbf744613e4d235dfdcd77ba4e6e4fe21ea9a",
       "en_sha256": "c6c12ac18bdee8f72f9c1d007d2053ba6dd6addd4e477c0126662ef2a792ac47",
       "origin": "ai"

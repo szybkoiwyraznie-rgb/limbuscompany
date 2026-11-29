@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=get_11003_1].dlg": {
-      "pl": "Będę cię chronić ze wszystkich sił, Zarządco! Oh, um… Nie odchodź zbyt daleko naprzód…",
+      "pl": "Będę cię chronić ze wszystkich sił, Kierowniku! Oh, um… Nie odchodź zbyt daleko naprzód…",
       "kr_sha256": "e18196625155159b1ad88f885d8603dd06f7d48f4dc8989318d162fc4685a806",
       "en_sha256": "290e56747fd72b720db674cbbe4013b29e915354035b698cbdbb88ef65624e25",
       "origin": "ai"
@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=neglect_11003_1].dlg": {
-      "pl": "Zarządco…? Proszę, daj mi znać z wyprzedzeniem, jeśli planujesz gdzieś iść… Jestem chory z martwienia.",
+      "pl": "Kierowniku…? Proszę, daj mi znać z wyprzedzeniem, jeśli planujesz gdzieś iść… Jestem chory z martwienia.",
       "kr_sha256": "0f5e7dea97dc0a6d877321a8fd0a048d5a4483894b508508c2d4cda2bc8e117d",
       "en_sha256": "6ca89f650f90ee1e0231d12df79ceec006b28db664ff575e578ab910fb0abe84",
       "origin": "ai"

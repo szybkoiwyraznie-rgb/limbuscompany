@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=gacksung_10207_1].dlg": {
-      "pl": "Kapitan Zespołu Kontroli, agentka Faust. Rozpoczynam stłumienie Próby Zielonego Świtu, zgodnie z rozkazem Zarządcy.",
+      "pl": "Kapitan Zespołu Kontroli, agentka Faust. Rozpoczynam stłumienie Próby Zielonego Świtu, zgodnie z rozkazem Kierownika.",
       "kr_sha256": "c477023f4325e832be70ad38f0036a2f11740d8272df9314f8dfe25ef1fc363f",
       "en_sha256": "7dd5115ef7750d7398795637def747e9e57513f15e6b259e3328df61f6b22a9b",
       "origin": "ai"
@@ -187,7 +187,7 @@
       "origin": "ai"
     },
     "dataList[id=lobby_morning_10207_1].dlg": {
-      "pl": "Dzień dobry, Zarządco. Proszę o dzisiejszy zstępujący spis Prac nad Anomaliami — przekażę go zespołowi.",
+      "pl": "Dzień dobry, Kierowniku. Proszę o dzisiejszy zstępujący spis Prac nad Anomaliami — przekażę go zespołowi.",
       "kr_sha256": "f6c709ab9c8682175c146599c9f477682524ad1d0198407740764c810531af08",
       "en_sha256": "00c6662bd796bf16a501b3d689cbdd0705fef43153b668226d0d4a3efdf7cbd2",
       "origin": "ai"

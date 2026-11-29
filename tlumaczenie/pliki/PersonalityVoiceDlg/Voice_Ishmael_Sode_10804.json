@@ -199,7 +199,7 @@
       "origin": "ai"
     },
     "dataList[id=lobby_night_10804_1].dlg": {
-      "pl": "Czy miałeś nieskłócony dzień, Zarządco? Wygląda na to, że mogę w końcu odpocząć.",
+      "pl": "Czy miałeś nieskłócony dzień, Kierowniku? Wygląda na to, że mogę w końcu odpocząć.",
       "kr_sha256": "664afec2b2f11a1dfff53fc987b52ffa1bd97e04062eddf64c8460547d9abced",
       "en_sha256": "9922535d8e45efcc99ba32206014525e6193f55aea74908805c4be6a38d234c8",
       "origin": "ai"
@@ -247,7 +247,7 @@
       "origin": "ai"
     },
     "dataList[id=smalltalk_10804_2].dlg": {
-      "pl": "Jedną z kluczowych jakości, jakie zarządca musi posiadać, jest zdolność wykorzystania asowych członków swej drużyny.",
+      "pl": "Jedną z kluczowych jakości, jakie kierownik musi posiadać, jest zdolność wykorzystania asowych członków swej drużyny.",
       "kr_sha256": "fa57e71ee5597ac1f1f96044a8f3c4b7afbc5df6e5e0f1a11306724a0168e06e",
       "en_sha256": "92737b2740b4e84f2a88110ccb28548e1264d7cc96433c9b81ca405fe036f368",
       "origin": "ai"
@@ -283,7 +283,7 @@
       "origin": "ai"
     },
     "dataList[id=smalltalk_10804_5].dlg": {
-      "pl": "Od czasu do czasu… twoje zdolności uspokajają mnie, Zarządco. Ale w tym samym czasie zostawiają mnie z tym pustym uczuciem. Myśląc o moich starych towarzyszach— nie mogli nawet zostać godnie pogrzebani…",
+      "pl": "Od czasu do czasu… twoje zdolności uspokajają mnie, Kierowniku. Ale w tym samym czasie zostawiają mnie z tym pustym uczuciem. Myśląc o moich starych towarzyszach— nie mogli nawet zostać godnie pogrzebani…",
       "kr_sha256": "3ec29fbe3658685f1b5c94a8e15e2fe6f988272c2babde466f7154887749cd88",
       "en_sha256": "73f6d5df32655e5274d400c4773f4da1cd9b1eb3c6c65f1b1f9ead55c371f618",
       "origin": "ai"

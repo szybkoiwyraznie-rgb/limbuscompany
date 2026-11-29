@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_clear_11101_1].dlg": {
-      "pl": "Olśniewająco jak zawsze, Panie Zarządco!",
+      "pl": "Olśniewająco jak zawsze, Panie Kierowniku!",
       "kr_sha256": "a4a6c6e764bf95f1803ff249048567fc07cea700a60f0c55308e9b9b7e151b68",
       "en_sha256": "dc1b21ff97e3f31edd14756e7f0f4fcaa4f348aa9ae835e948e450085577b68b",
       "origin": "ai"
@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_defeat_11101_1].dlg": {
-      "pl": "Jak by nie patrzeć, wina ani Pana, ani moja, Panie Zarządco.",
+      "pl": "Jak by nie patrzeć, wina ani Pana, ani moja, Panie Kierowniku.",
       "kr_sha256": "93217b8dcaa87378a922dd1f904e55ec433176283249dbd8bd8983c39ed1af1a",
       "en_sha256": "44b25b1bbd31576019aba0a071e281b4c8cc36232dc647536669cc5ab4d09256",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_select_11101_1].dlg": {
-      "pl": "Czy ma Pan do mnie jakąś sprawę, Panie Zarządco?",
+      "pl": "Czy ma Pan do mnie jakąś sprawę, Panie Kierowniku?",
       "kr_sha256": "8901d2cebc16e69f58f2636af56be3152772fa36fe5464ba18b233a1b4e8105c",
       "en_sha256": "9965ffa6536c67e3ecda2a8ae16d84dfbf9b9c309bda129c204ceefaeec59a94",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=get_11101_1].dlg": {
-      "pl": "Nazywam się Outis. Proszę ją sobie dobrze zapamiętać, Panie Zarządco.",
+      "pl": "Nazywam się Outis. Proszę ją sobie dobrze zapamiętać, Panie Kierowniku.",
       "kr_sha256": "d68fe2e6b4d310bf4c95ff2b73b83576d7c85a76622916067c64b53c10f857fa",
       "en_sha256": "2190ffeb55da93f79b86fd76711f216c3c757dc3e3916396e60f953c0854f26c",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=lobby_morning_11101_1].dlg": {
-      "pl": "Piękny ranek, Panie Zarządco! Czy spożył Pan śniadanie? Wygląda Pan niepokojąco blado — wolno mi przypomnieć, że zrównoważona dieta to sprawa najwyższej wagi!",
+      "pl": "Piękny ranek, Panie Kierowniku! Czy spożył Pan śniadanie? Wygląda Pan niepokojąco blado — wolno mi przypomnieć, że zrównoważona dieta to sprawa najwyższej wagi!",
       "kr_sha256": "878c063584e7b7b56fc9d2f0c55fb485591ef300182b7662e804a3fb5f2fadbc",
       "en_sha256": "177a6447029c1f55e80eb4e2bd3317d5cbf9fc57aa33c0c294ecb034cbdce8a1",
       "origin": "ai"
@@ -211,7 +211,7 @@
       "origin": "ai"
     },
     "dataList[id=neglect_11101_1].dlg": {
-      "pl": "Panie Zarządco! Niebezpiecznie wychodzić samemu, zwłaszcza komuś tak pozbawionemu zdolności bojowych!",
+      "pl": "Panie Kierowniku! Niebezpiecznie wychodzić samemu, zwłaszcza komuś tak pozbawionemu zdolności bojowych!",
       "kr_sha256": "7fcfa05401b23f7305fa515f3d051d0e0a0e99cc8868c669708c3385524a1dac",
       "en_sha256": "2f17f7a63bdab7ffca4e7e55e9dd13af4c5d41f81f3d28e9b1aeaa48126f7f9d",
       "origin": "ai"
@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=smalltalk_11101_1].dlg": {
-      "pl": "Choć jestem zajęta, skoro Zarządca przywoła, natychmiast przerwę wszystkie moje sprawy i przybędę.",
+      "pl": "Choć jestem zajęta, skoro Kierownik przywoła, natychmiast przerwę wszystkie moje sprawy i przybędę.",
       "kr_sha256": "7b2bb499adee14fb93b11c8ef26d544f0caffa0d0f39cb6dc9683fd53dcb2eca",
       "en_sha256": "613b9b1b586a08baa7e8582f99650e91f415e0e99ad20f88f76a089809c46408",
       "origin": "ai"
@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[id=smalltalk_11101_2].dlg": {
-      "pl": "Ile jest Zarządca gotów poświęcić dla zwycięstwa? Jak wiele z samego siebie jest Pan gotów porzucić, byle zwyciężyć…?",
+      "pl": "Ile jest Kierownik gotów poświęcić dla zwycięstwa? Jak wiele z samego siebie jest Pan gotów porzucić, byle zwyciężyć…?",
       "kr_sha256": "e6870bcbeb13f0bd486a5963d207bb41bcbe8a94c5fc5c9f87588634c908b7c9",
       "en_sha256": "f0669edc923196b42dc39f15ea1611da805050361c38cfd82fae347445c23840",
       "origin": "ai"
@@ -247,7 +247,7 @@
       "origin": "ai"
     },
     "dataList[id=smalltalk_11101_3].dlg": {
-      "pl": "Absurd polega na tym, że trzeba wykonywać misje z młodzikami, którzy realnego pola bitwy nawet nie tknęli… A, rzecz jasna, nie mówię tu o Zarządcy.",
+      "pl": "Absurd polega na tym, że trzeba wykonywać misje z młodzikami, którzy realnego pola bitwy nawet nie tknęli… A, rzecz jasna, nie mówię tu o Kierownika.",
       "kr_sha256": "1dbe2f0276b00e3fcf7455212dde24d4d03855984a0f50eb77342ac5fc4adc38",
       "en_sha256": "595e7df5fdab07610fe03ea4c7b5759b3aeedac3ef6ed69b19282041e475e19f",
       "origin": "ai"

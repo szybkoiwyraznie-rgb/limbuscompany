@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_clear_11203_1].dlg": {
-      "pl": "To wszystko dzięki tobie, Zarządco. Twe taktyczne kunszty zabłysły.",
+      "pl": "To wszystko dzięki tobie, Kierowniku. Twe taktyczne kunszty zabłysły.",
       "kr_sha256": "4c6a2d3e859fcfc6ec51ee787b45d3419c93c1dc9dbf20e967b5d27cb1d37ec7",
       "en_sha256": "6d5311fb7263c06a4a0b4cc3f7ee228cca523249374fd1baea15b478e55addf6",
       "origin": "ai"
@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_clear_ex_11203_1].dlg": {
-      "pl": "To zwycięstwo było w całości dzięki tobie, Wykonawczy Zarządco.",
+      "pl": "To zwycięstwo było w całości dzięki tobie, Wykonawczy Kierowniku.",
       "kr_sha256": "b87a0ed0ca59b7d5cf03be68c3dc1ee737fc56d33a83ee91724bb86c321dd834",
       "en_sha256": "4aa312342699e393bb4bda685c8e34d0d6196a32da831e3a1ad15fe72ed89c3f",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=choice_success_p_11203_1].dlg": {
-      "pl": "Wspaniała strategia, Zarządco!",
+      "pl": "Wspaniała strategia, Kierowniku!",
       "kr_sha256": "372229e55f8d2ee7f3e7fa34d52cda7b2494b41bbd5d057a913e5046891f5eec",
       "en_sha256": "013092d4a816aaf57bc4982ebb09b32f0baa082be55cf393070aa330c5adc530",
       "origin": "ai"
@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=formation_11203_1].dlg": {
-      "pl": "To zaszczyt, Zarządco!",
+      "pl": "To zaszczyt, Kierowniku!",
       "kr_sha256": "7adc8ab1f47250a8bf8389ee8d46ae94e856c7fc57c59e9d1c029389b5bc612a",
       "en_sha256": "0ef5f1907ce2388005e24b506d248c3739ec0f84f0bdfd5f340df237a66adfbd",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=gacksung_11203_1].dlg": {
-      "pl": "Pozdrowienia! Będę nadal wspierać cię według najlepszych moich zdolności, Zarządco!",
+      "pl": "Pozdrowienia! Będę nadal wspierać cię według najlepszych moich zdolności, Kierowniku!",
       "kr_sha256": "2a15b954b39e3fd1e565a78b164795a37c6aa5e80b32f5249dd3d70b99fb2832",
       "en_sha256": "7d2bc40c3eec77c0aa179510d0387ffe0a5c7a6b9d74f0d58c72abb444ca13b5",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=get_11203_1].dlg": {
-      "pl": "Pracownik Gregor, melduje się do służby! To zaszczyt przyłączyć się do twej misji, Zarządco!",
+      "pl": "Pracownik Gregor, melduje się do służby! To zaszczyt przyłączyć się do twej misji, Kierowniku!",
       "kr_sha256": "68f1bb2745e8da122657713febdec58b2a7f5b67413eb6524643f0c26f778fea",
       "en_sha256": "603c0bd9499a0601bbfbfefa7d7546120d150c5c75ca9f2da20f64ed9156e8ff",
       "origin": "ai"
@@ -187,7 +187,7 @@
       "origin": "ai"
     },
     "dataList[id=lobby_morning_11203_1].dlg": {
-      "pl": "Dzień dobry, Zarządco! Poranny apel przebiegł bez zastrzeżeń!",
+      "pl": "Dzień dobry, Kierowniku! Poranny apel przebiegł bez zastrzeżeń!",
       "kr_sha256": "6479cb2250afc83130c6e2b44005a6df1116bcb4132871d11fd1cf611f8a24d8",
       "en_sha256": "40e97baaf57f12abf243faee0ccc191be9bb63029315c93fce3a0a2fe5d27188",
       "origin": "ai"
@@ -199,7 +199,7 @@
       "origin": "ai"
     },
     "dataList[id=lobby_night_11203_1].dlg": {
-      "pl": "Nic do zameldowania, Zarządco Dante!",
+      "pl": "Nic do zameldowania, Kierowniku Dante!",
       "kr_sha256": "7326fb791bded467602b8e748219e06ab5b77cdba93617cd250f50c29dab4e92",
       "en_sha256": "98859b26133a6b2d2b140c048e6fd9473d3bd1a6650cdc001fca5aeac0ab43a6",
       "origin": "ai"
@@ -211,7 +211,7 @@
       "origin": "ai"
     },
     "dataList[id=lobby_noon_11203_1].dlg": {
-      "pl": "Są godziny lunche, Zarządco! Wykonam pozostałe zadania ze stosowną pilnością!",
+      "pl": "Są godziny lunche, Kierowniku! Wykonam pozostałe zadania ze stosowną pilnością!",
       "kr_sha256": "b265647f2b346a02ebf9b8427538dc7a30c605f9700ee442a7cee5a12e555b29",
       "en_sha256": "b260764571ff63eec7b9da798bd2bbdfd9e61f5b8cd9777f2d196ac1a77e81e3",
       "origin": "ai"
@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=neglect_11203_1].dlg": {
-      "pl": "Zarządco? Widzę, że wziąłeś chwilowy urlop. Będę w pogotowiu.",
+      "pl": "Kierowniku? Widzę, że wziąłeś chwilowy urlop. Będę w pogotowiu.",
       "kr_sha256": "729ea2d3dcf5ecfb8e0f4e7f1831c87304a9e49be73fc357552c01f16ecb84e4",
       "en_sha256": "31f5cf7b2ee66db9cec0cdfc43b12d8f3f69589d3d2f5d50f940dac518c80990",
       "origin": "ai"
@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[id=smalltalk_11203_1].dlg": {
-      "pl": "Zarządco! Wciąż przystosowuję się do życia tu… ale dzięki pomocy wszystkich jestem bez kłopotu. Pani Rodya często ma niestosowne komentarze, ale… Haha, wszystko okej.",
+      "pl": "Kierowniku! Wciąż przystosowuję się do życia tu… ale dzięki pomocy wszystkich jestem bez kłopotu. Pani Rodya często ma niestosowne komentarze, ale… Haha, wszystko okej.",
       "kr_sha256": "26ebc4e914de298b2f29803e5067432bce1b9ce8281b9d169802451b24a8e0e3",
       "en_sha256": "769888d6bbb522a0b93ae379150d30f32e6a991afb2d827913fb274c82f97140",
       "origin": "ai"

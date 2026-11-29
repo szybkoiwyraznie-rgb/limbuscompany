@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=40].dialog": {
-      "pl": "Ten wybór uczyniłby decyzję o ustanowieniu cię naszym Zarządcą decyzją żałowaną.",
+      "pl": "Ten wybór uczyniłby decyzję o ustanowieniu cię naszym Kierownikiem decyzją żałowaną.",
       "kr_sha256": "7d158082d928861be2cf1b5625dabc1a4d4bcc87cc7a2d681dbb31dc3e5de2db",
       "en_sha256": "65f2fc5a8d4c9f961c3202fd7c1f5a4bece2c1e206a815e33b9dd09d6a77baee",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=5].dialog": {
-      "pl": "Ten wybór uczyniłby decyzję o ustanowieniu cię naszym Zarządcą decyzją żałowaną.",
+      "pl": "Ten wybór uczyniłby decyzję o ustanowieniu cię naszym Kierownikiem decyzją żałowaną.",
       "kr_sha256": "7d158082d928861be2cf1b5625dabc1a4d4bcc87cc7a2d681dbb31dc3e5de2db",
       "en_sha256": "65f2fc5a8d4c9f961c3202fd7c1f5a4bece2c1e206a815e33b9dd09d6a77baee",
       "origin": "ai"

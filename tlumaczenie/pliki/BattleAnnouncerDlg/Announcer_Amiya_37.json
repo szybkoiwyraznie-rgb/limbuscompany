@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_ally_specialdebuff_37_1].dlg": {
-      "pl": "„Zarządco, proszę sprawdzić statusy Grzeszników!",
+      "pl": "„Kierowniku, proszę sprawdzić statusy Grzeszników!",
       "kr_sha256": "fb72ca7395b59beeb75f13b5963336d969052fd02c61577e3edc0e7e665b6198",
       "en_sha256": "6fefbc866136a463010ee24648b6e14c3e8e92b3a3f6645bd50de5397d761bbc",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_equip_37_1].dlg": {
-      "pl": "„Chyba jesteś Zarządcą Dante. To ja, Amiya z Rhodes Island—będę odpowiedzialna za odprawę. Do dzieła.",
+      "pl": "„Chyba jesteś Kierownikiem Dante. To ja, Amiya z Rhodes Island—będę odpowiedzialna za odprawę. Do dzieła.",
       "kr_sha256": "658f9743c4c91ddc7b755dec823f03e9efed216f95e8953f4b4e996a1b74e69a",
       "en_sha256": "98fd98f224988cad4d938ff258aabfb786b0d5cc73961a5937af29f089863fb4",
       "origin": "ai"
@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_neglect_37_2].dlg": {
-      "pl": "„Zarządco, dowodzenie...!",
+      "pl": "„Kierowniku, dowodzenie...!",
       "kr_sha256": "28dc7681f20ef8012a0f198a254766ce4b9b62ad8a8e90bbc9233ebe37031d06",
       "en_sha256": "a429502c9312d67e1e202d5f01f9138f329f6b54c65b149fa4b940f53a631c97",
       "origin": "ai"

@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_allydead_11102_1].dlg": {
-      "pl": "To musi być trudne do wydobrania, Wykonawczy Zarządco.",
+      "pl": "To musi być trudne do wydobrania, Wykonawczy Kierowniku.",
       "kr_sha256": "d43aed1a59082ed7bb1704015a90c692bbebf90d2a0453131ab89db75093b664",
       "en_sha256": "e856ff3498aa8006c5b1958ec927b98ab7a6d8656a6895f37e11cd188107b586",
       "origin": "ai"
@@ -283,7 +283,7 @@
       "origin": "ai"
     },
     "dataList[id=smalltalk_11102_5].dlg": {
-      "pl": "Do jakich granic jesteś gotów iść dla dobra twego celu, Wykonawczy Zarządco? Wraz z tym… ile z siebie możesz znieść się do utraty?",
+      "pl": "Do jakich granic jesteś gotów iść dla dobra twego celu, Wykonawczy Kierowniku? Wraz z tym… ile z siebie możesz znieść się do utraty?",
       "kr_sha256": "95dc2f80afa69c05fe313036cac100396e30a343ae3e8311bea114d053510d0d",
       "en_sha256": "7e92c5c9f81a78beda47ea782c2d6b240673c4d0b5539f1e718b73f88d801fd1",
       "origin": "ai"

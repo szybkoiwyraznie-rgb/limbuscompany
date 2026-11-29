@@ -199,7 +199,7 @@
       "origin": "ai"
     },
     "dataList[id=lobby_night_10503_1].dlg": {
-      "pl": "Niewielu ludzi lubi ze mną rozmawiać. To czyniłoby z ciebie osobnika osobliwego, Zarządco.",
+      "pl": "Niewielu ludzi lubi ze mną rozmawiać. To czyniłoby z ciebie osobnika osobliwego, Kierowniku.",
       "kr_sha256": "e58c7bcbcb6e3f4ffa03de2495284d6d98c7cf517dae78b13d2aae413a268ff6",
       "en_sha256": "f4f31e5fb2e3af09efcdc9d2f33faf4484c280c71faa13085885734261d3dc7a",
       "origin": "ai"
@@ -259,7 +259,7 @@
       "origin": "ai"
     },
     "dataList[id=smalltalk_10503_3].dlg": {
-      "pl": "Jeśli kiedykolwiek pojedziesz pociągiem WARP, możesz mi dać znać, Zarządco. Osobiście zbiorę twe części.",
+      "pl": "Jeśli kiedykolwiek pojedziesz pociągiem WARP, możesz mi dać znać, Kierowniku. Osobiście zbiorę twe części.",
       "kr_sha256": "28ff77de69c0e1430f2a5f612eb83d0798adae5da2ccf56d6d609d332da5ed20",
       "en_sha256": "06ffe5ed2e29c976e1fe08880aa88bdb3df2dbf65e8d05877e24c1cd4d3bb355",
       "origin": "ai"

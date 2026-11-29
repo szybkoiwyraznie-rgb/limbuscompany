@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=101001].options[#2].result[#0]": {
-      "pl": "\"Zarządco, czy śruby ci się odkręciły?\"\\n\\nGrzesznicy zdają się być rozgniewani twoją decyzją.",
+      "pl": "\"Kierowniku, czy śruby ci się odkręciły?\"\\n\\nGrzesznicy zdają się być rozgniewani twoją decyzją.",
       "kr_sha256": "2afc2f1c43f47ad889a4764d3e44e09b8809a689e61e6f4bb2227498403a827d",
       "en_sha256": "95629a8fb08d05b7befc1a8a60abbbc42cf8e55291860d722f2765a2cdec1319",
       "origin": "ai"
@@ -847,7 +847,7 @@
       "origin": "ai"
     },
     "dataList[id=10305].options[#0].result[#0]": {
-      "pl": "Choć scena jest przerażająca, nie jesteśmy dzielnymi rycerzami.\\nRozsądny zarządca nie narażałby wszystkich Grzeszników przez jakiś młodzieńczy impuls.\\nW takim razie…\\n\\n\"… Rozumiem.\"\\n\\nSinclair spojrzał krzywdząco na kładącego mu rękę na ramieniu, lecz wkrótce skłonił głowę i przytaknął.\\n\\n… Chyba postąpiłem dobrze.\\nNa razie trzeba poczekać, aż tortury się skończą.",
+      "pl": "Choć scena jest przerażająca, nie jesteśmy dzielnymi rycerzami.\\nRozsądny kierownik nie narażałby wszystkich Grzeszników przez jakiś młodzieńczy impuls.\\nW takim razie…\\n\\n\"… Rozumiem.\"\\n\\nSinclair spojrzał krzywdząco na kładącego mu rękę na ramieniu, lecz wkrótce skłonił głowę i przytaknął.\\n\\n… Chyba postąpiłem dobrze.\\nNa razie trzeba poczekać, aż tortury się skończą.",
       "kr_sha256": "0cea43d009d601ec8203735214c0108e340deeb0231950bb5e588e0b16821db2",
       "en_sha256": "2523679da494ffd80a7844516c18d95f6bd119cb9de3e77504ea7b1cdda31940",
       "origin": "ai"
@@ -1273,7 +1273,7 @@
       "origin": "ai"
     },
     "dataList[id=10314].options[#2].result[#0]": {
-      "pl": "Wygląda na to, że przemoc będzie naszym najbardziej oczywistym rozwiązaniem.\\n\\n\"… He-etyk.\"\\n\\nGłos sączący się z drżącego żuchwa musi być czystą wrogością.\\n\\n\"Zezwól, bym pomógł... Zarządco.\"\\n\\nSinclair zaciągnął chwyt na broni, determinacja cicho płonąca w jego oczach.",
+      "pl": "Wygląda na to, że przemoc będzie naszym najbardziej oczywistym rozwiązaniem.\\n\\n\"… He-etyk.\"\\n\\nGłos sączący się z drżącego żuchwa musi być czystą wrogością.\\n\\n\"Zezwól, bym pomógł... Kierowniku.\"\\n\\nSinclair zaciągnął chwyt na broni, determinacja cicho płonąca w jego oczach.",
       "kr_sha256": "6f23b5ef07d84c4fef3f1881efb1f7bb4dc0b7dbe5e2c6a54ca629583e00270d",
       "en_sha256": "2a0eeb97233af7f50e6db5d70f90133e511f70d3d748b97f665fa4d407ccb620",
       "origin": "ai"

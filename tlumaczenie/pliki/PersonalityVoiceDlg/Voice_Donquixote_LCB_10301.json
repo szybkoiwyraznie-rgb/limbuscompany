@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_allydead_10301_1].dlg": {
-      "pl": "Dostojny Zarządco, liczę na ciebie, by odbić stracony grunt!",
+      "pl": "Dostojny Kierowniku, liczę na ciebie, by odbić stracony grunt!",
       "kr_sha256": "1c1b3e1702faea881b7f440a9730bf3b677640a3a8ebe5cd0b9201f731679f93",
       "en_sha256": "478ad7ce353f97ae414cded6804ef3e68c19bbe232e7753366750ad5b5621d01",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=lobby_morning_10301_1].dlg": {
-      "pl": "Haaam… Wygląda na to, Dostojny Zarządco, że jesteś pilnym pracownikiem. Jakżeż tobie w ogóle udaje się wstawać o tej porze…?",
+      "pl": "Haaam… Wygląda na to, Dostojny Kierowniku, że jesteś pilnym pracownikiem. Jakżeż tobie w ogóle udaje się wstawać o tej porze…?",
       "kr_sha256": "4144020c97212e57a6282c4c04d2bc1d2c453cbbc9af9ca53eab1e9626c76a97",
       "en_sha256": "f48527ef467c75fa47a3dab957ef651350fb6709c2f40c5dea73a6cbe505cd04",
       "origin": "ai"
@@ -187,7 +187,7 @@
       "origin": "ai"
     },
     "dataList[id=lobby_night_10301_1].dlg": {
-      "pl": "Gwiazdy dziś lśnią jasno. Widzisz je także ty, Dostojny Zarządco?",
+      "pl": "Gwiazdy dziś lśnią jasno. Widzisz je także ty, Dostojny Kierowniku?",
       "kr_sha256": "fa5ddfbfe0bc8a7fce0845dea9b7c1d0b70e60647515453e8190907748f3294e",
       "en_sha256": "c9eae9d45601dfc56f969a1221525c89b8c595861c2d41acf66d75823bd7d2b7",
       "origin": "ai"
@@ -199,7 +199,7 @@
       "origin": "ai"
     },
     "dataList[id=lobby_noon_10301_1].dlg": {
-      "pl": "Co tobie wypada na lunche, Dostojny Zarządco? Ja zaś z zapartym tchem wypatruję wyboru Señority Rodyi — rzekomo wytwornej jadłodajni.",
+      "pl": "Co tobie wypada na lunche, Dostojny Kierowniku? Ja zaś z zapartym tchem wypatruję wyboru Señority Rodyi — rzekomo wytwornej jadłodajni.",
       "kr_sha256": "baf6cfffedd10f0b9bd44c70bca85f23de39916272e0f7c2816c758e4c2ae131",
       "en_sha256": "a00662fc09d9ff009a63d776021dbe17bd8221c456f55f2a9a10606c77a9f2e8",
       "origin": "ai"
@@ -211,7 +211,7 @@
       "origin": "ai"
     },
     "dataList[id=neglect_10301_1].dlg": {
-      "pl": "Dostojny Zarządco!!!!! Dokądżeś to zniknął!!!!!!!!!!!",
+      "pl": "Dostojny Kierowniku!!!!! Dokądżeś to zniknął!!!!!!!!!!!",
       "kr_sha256": "ba72ed055107dd5b948a65af82f5251698c384f1b503b12d3b6df0c77609135c",
       "en_sha256": "f3930a9e38e1cd744532cc2bb24307050d4a5c300f64d927798c127d04628c37",
       "origin": "ai"
@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=smalltalk_10301_1].dlg": {
-      "pl": "Dostojny Zarządco, czy zechciałbyś rzucić na to okiem? To mój skarbiec skarbów, hehe… Niektóre to edycje limitowane, o które walczyłem dzielnie, by je zdobyć!",
+      "pl": "Dostojny Kierowniku, czy zechciałbyś rzucić na to okiem? To mój skarbiec skarbów, hehe… Niektóre to edycje limitowane, o które walczyłem dzielnie, by je zdobyć!",
       "kr_sha256": "5ad9370af6514d597f4fcdca444f2ec9555ab4af823f7c9139132116acd05f75",
       "en_sha256": "284da64e74e7e361c8bfdb6ee3c13e33a66e1fbf352ab6016e5d0a8e568ae978",
       "origin": "ai"
@@ -247,7 +247,7 @@
       "origin": "ai"
     },
     "dataList[id=smalltalk_10301_3].dlg": {
-      "pl": "Powiedz mi, który Fixer jest twoim ulubieńcem, Dostojny Zarządco? Daruję ci odznakę z jego uczty — przydaniem by ją nosić przy szacie, prawda?",
+      "pl": "Powiedz mi, który Fixer jest twoim ulubieńcem, Dostojny Kierowniku? Daruję ci odznakę z jego uczty — przydaniem by ją nosić przy szacie, prawda?",
       "kr_sha256": "736febb4a534fb0487fc63141d1eeafd1b762e99710c142a2408e99e08c6de68",
       "en_sha256": "841152075b5d6c4501432e1341d46c25643c7d988140fd2d8c96c7ef4adc4bd6",
       "origin": "ai"

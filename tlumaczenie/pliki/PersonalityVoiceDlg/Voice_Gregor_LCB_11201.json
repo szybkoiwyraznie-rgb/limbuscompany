@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_allydead_11201_1].dlg": {
-      "pl": "No i masz robotę, co, Zarządco kolego?",
+      "pl": "No i masz robotę, co, Kierowniku kolego?",
       "kr_sha256": "3b1e29994d55468714b47590c005cccd8fd23b6ef36ae77a8b9d3a34394e22cb",
       "en_sha256": "5ea82177c86138c2ba3221a05e781e218217382be86a4a141fd3721d6415036e",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_clear_11201_1].dlg": {
-      "pl": "Uff~ Jakimś cudem ich przepierzchliśmy. Dobra robota, Zarządco kolego.",
+      "pl": "Uff~ Jakimś cudem ich przepierzchliśmy. Dobra robota, Kierowniku kolego.",
       "kr_sha256": "6aa432bc5e4171828f3c5a00ad797f7ec850738a2135f8e3fb6722223e22d15f",
       "en_sha256": "e09454d70ac2487ea4d11823256bdc1ceb9ef56a11c04fa4e6a542ed0c8c9a36",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=choice_success_p_11201_1].dlg": {
-      "pl": "No i patrzcie, Zarządco kolego! Całkiem zgrabna robota, co?",
+      "pl": "No i patrzcie, Kierowniku kolego! Całkiem zgrabna robota, co?",
       "kr_sha256": "b505cf03c42de9754be3b36aca655a34868bdf38dfb9ae79fdeeeeb0ea421c2d",
       "en_sha256": "b26eef9372ee478c1acceb7029a1490912c3876544a47e9d77fe42da757032a2",
       "origin": "ai"
@@ -211,7 +211,7 @@
       "origin": "ai"
     },
     "dataList[id=neglect_11201_1].dlg": {
-      "pl": "Hm? Zarządco kolego? Dokądś tak odpadł?",
+      "pl": "Hm? Kierowniku kolego? Dokądś tak odpadł?",
       "kr_sha256": "2e2018372eeaa135fb71b9198af2d4097a01806e96f4372e59ba1b8a7a6dd64e",
       "en_sha256": "b4514f12c85480bdf7978d738312365d12173900392685fabbb8d22e67279f64",
       "origin": "ai"
@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=smalltalk_11201_1].dlg": {
-      "pl": "No to co, Zarządco kolego, czym zwykłeś się zajmować w wolnej chwili? Chętnie podarowałbym ci papierosa… ale widzę, że niewiele by ci dała.",
+      "pl": "No to co, Kierowniku kolego, czym zwykłeś się zajmować w wolnej chwili? Chętnie podarowałbym ci papierosa… ale widzę, że niewiele by ci dała.",
       "kr_sha256": "ccb0ac27dfc1e2c37b0eb80a56f1a85fae7df37236554c2be87407829e2b5b90",
       "en_sha256": "fbf30219959ea172fc56b20a7c4f27426674327770f5c29b1d8d638703309968",
       "origin": "ai"
@@ -247,7 +247,7 @@
       "origin": "ai"
     },
     "dataList[id=smalltalk_11201_3].dlg": {
-      "pl": "Hej, Zarządco kolego, nie masz czasem płynu do szkieł…? Już nic, zapomnij. Ciesz, że nie musisz nosić okularów.",
+      "pl": "Hej, Kierowniku kolego, nie masz czasem płynu do szkieł…? Już nic, zapomnij. Ciesz, że nie musisz nosić okularów.",
       "kr_sha256": "a306ba7c946d24da56c65b446c97e46cf3f5657eaaa238729b14969cff09302e",
       "en_sha256": "8d971bc81bdabb52930ba3664a603da07b273f5bea7ec9e68ae8e73dfddf2956",
       "origin": "ai"

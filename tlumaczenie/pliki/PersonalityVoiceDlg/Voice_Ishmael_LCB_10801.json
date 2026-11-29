@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_allydead_10801_1].dlg": {
-      "pl": "Wygląda na to, że Zarządca ma tu robotę do odrobienia.",
+      "pl": "Wygląda na to, że Kierownik ma tu robotę do odrobienia.",
       "kr_sha256": "d8a9ffedbb56bbbe1934d16ae22529e4bbb4fe652375ac0a4c58e4a9974bddd9",
       "en_sha256": "2ed9f485a6bddb0523e6bece675f89da987a2d30fde2073ce20273a5a16ef19c",
       "origin": "ai"
@@ -211,7 +211,7 @@
       "origin": "ai"
     },
     "dataList[id=neglect_10801_1].dlg": {
-      "pl": "Zarządca? Uch… No cóż, to się wycofuję.",
+      "pl": "Kierownik? Uch… No cóż, to się wycofuję.",
       "kr_sha256": "58965ffb915d485df4d76d82ed4bf7d7b9ab1bb4591036d19397f98b837f95c4",
       "en_sha256": "b5d9808354329021d9e3961885c806146c9dfe5127f5e9d2e25781f167812fea",
       "origin": "ai"
@@ -247,7 +247,7 @@
       "origin": "ai"
     },
     "dataList[id=smalltalk_10801_3].dlg": {
-      "pl": "Odpowiednie użycie tej kompanii Grzeszników różnej maści to chyba część twojej roli, Zarządco.",
+      "pl": "Odpowiednie użycie tej kompanii Grzeszników różnej maści to chyba część twojej roli, Kierowniku.",
       "kr_sha256": "f00044d1a07df6595e09f254a97447fcc10ba1b24d88f5b7374c0e0a9062258f",
       "en_sha256": "ba7e47bd79b9ecb1f6f04e57d15a3ff41e4ee98fdca0aaf7252724ba13e3b2a0",
       "origin": "ai"

@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=971062].desc": {
-      "pl": "Na biurku pracownika Central Command Team leży raport.\\n\\n<Raport Posprzedażowy Usługi Badawczej DAY ■■, ■■ ■■>\\n\\nRaport był częściowo ocenzurowany, ale zdawał się mówić o nowo opracowanej tarczy nabojowej.\\n\\n'Trauma Shield może chronić użytkownika przed psychologicznymi szkodami z zewnętrznych źródeł przez ■■ ■■, lub ■■■.'\\n\\n'Jeśli potrzebna jest tarcza nabojowa ■■, zwróć się do zarządcy albo ■■■ o pomoc.'\\n\\nObok mocno zredagowanego raportu stoi pudełko oznaczone 'Trauma Shield sample & manual'.",
+      "pl": "Na biurku pracownika Central Command Team leży raport.\\n\\n<Raport Posprzedażowy Usługi Badawczej DAY ■■, ■■ ■■>\\n\\nRaport był częściowo ocenzurowany, ale zdawał się mówić o nowo opracowanej tarczy nabojowej.\\n\\n'Trauma Shield może chronić użytkownika przed psychologicznymi szkodami z zewnętrznych źródeł przez ■■ ■■, lub ■■■.'\\n\\n'Jeśli potrzebna jest tarcza nabojowa ■■, zwróć się do Kierownika albo ■■■ o pomoc.'\\n\\nObok mocno zredagowanego raportu stoi pudełko oznaczone 'Trauma Shield sample & manual'.",
       "kr_sha256": "1c63dfd91603c5447498afd47eecbb7bc3be02de973c6dc98bea3e28b052d315",
       "en_sha256": "ae444502e711fd69bd07b95c054a8d951d4c175d371e29ae84a0c13aca4fe6be",
       "origin": "ai"
@@ -121,7 +121,7 @@
       "origin": "ai"
     },
     "dataList[id=971063].desc": {
-      "pl": "Jesteśmy w pomieszczeniu magazynowym Lobotomy Corporation.\\n\\nWśród wraków zepsutej maszyny pomieszane są kawałki wyglądające jak mięso.\\n\\n\"Co... to jest? Dlaczego to leży w magazynie?\"\\n\\n\"Faust wyjaśnia, że to pozostałość poprzedniej iteracji Sephirah, zutylizowana przy wymianie.\"\\n\\n\"... Czyli zwłoki?\"\\n\\n\"Niezupłanie. Resetowane są tylko wspomnienia; przy wymianie odtwarzana jest identyczna wersja Sephirah z momentu jej początkowej produkcji.\"\\n\\n\"Zdaje się niemal tak samo, jak my jesteśmy cofani.\"\\n\\n\"E, trochę jak my, co?\"\\n\\nZrobiło się odrobinę niezręcznie.\\n\\nCo mogę powiedzieć jako zarządca, by poprawić humor?",
+      "pl": "Jesteśmy w pomieszczeniu magazynowym Lobotomy Corporation.\\n\\nWśród wraków zepsutej maszyny pomieszane są kawałki wyglądające jak mięso.\\n\\n\"Co... to jest? Dlaczego to leży w magazynie?\"\\n\\n\"Faust wyjaśnia, że to pozostałość poprzedniej iteracji Sephirah, zutylizowana przy wymianie.\"\\n\\n\"... Czyli zwłoki?\"\\n\\n\"Niezupłanie. Resetowane są tylko wspomnienia; przy wymianie odtwarzana jest identyczna wersja Sephirah z momentu jej początkowej produkcji.\"\\n\\n\"Zdaje się niemal tak samo, jak my jesteśmy cofani.\"\\n\\n\"E, trochę jak my, co?\"\\n\\nZrobiło się odrobinę niezręcznie.\\n\\nCo mogę powiedzieć jako kierownik, by poprawić humor?",
       "kr_sha256": "342048a434a9ec4f0b77ba2b0e94bac4a62224fa83fdcf1de447a36b8a3e6f52",
       "en_sha256": "5bad4481ae0602f1356b6ca37c7c3ac2a7c456475c9687382b32e9503a12dd9a",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=971063].options[#1].result[#0]": {
-      "pl": "\"Toż to... pewnie trzeba to powiedzieć w takim momencie...?\"\\n\\n\"Głupcze, czy nie pojmujesz, że to ledwie demonstracja wybornego, wykwintnego humoru Wykonawczego Zarządcy — doskonałego lekarstwa na ten skrępowany milczący ciężar?\"\\n\\n\"Co...?\"\\n\\nWbrew moim obawom, to zdołało błyskawicznie podnieść ducha zespołu.",
+      "pl": "\"Toż to... pewnie trzeba to powiedzieć w takim momencie...?\"\\n\\n\"Głupcze, czy nie pojmujesz, że to ledwie demonstracja wybornego, wykwintnego humoru Wykonawczego Kierownika — doskonałego lekarstwa na ten skrępowany milczący ciężar?\"\\n\\n\"Co...?\"\\n\\nWbrew moim obawom, to zdołało błyskawicznie podnieść ducha zespołu.",
       "kr_sha256": "ad19d988e37a2268258ea446899d019a9a454bdf29e29114fd973f7b6faca01b",
       "en_sha256": "313cc3f0cd2c623c35d168bf51660390913e34abdaae0e866297d95c989f8c17",
       "origin": "ai"

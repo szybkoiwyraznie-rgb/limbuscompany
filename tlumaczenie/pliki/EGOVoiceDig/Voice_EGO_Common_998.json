@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_awaken_205011_1].dlg": {
-      "pl": "Związałem wroga, Zarządco. Ten manewr,\\nchoć na krótko, obniży ich skuteczność bojową.",
+      "pl": "Związałem wroga, Kierowniku. Ten manewr,\\nchoć na krótko, obniży ich skuteczność bojową.",
       "kr_sha256": "e9f9f741dee99e6261d6707603f7e7c43ef508d4dadcbe5aa999e12fe5a9f4a8",
       "en_sha256": "960f645fa73faac815458eda20adb102437e4d85ba5cf52d3afea63c449181bb",
       "origin": "ai"
@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_awaken_211011_1].dlg": {
-      "pl": "Tutaj temu położę kres, Wykonawczy Zarządco.\\nStrzał z bliska!",
+      "pl": "Tutaj temu położę kres, Wykonawczy Kierowniku.\\nStrzał z bliska!",
       "kr_sha256": "c9379ea361937eceb14ef5e702a73644ef7df3642fe7b65c6ba7ca278d45a550",
       "en_sha256": "c4aa1f3ae513eb913092ee52cdaef3b86f37db30f1770b87076d8eb15c3d1ecc",
       "origin": "ai"

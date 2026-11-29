@@ -385,7 +385,7 @@
       "origin": "ai"
     },
     "dataList[id=3].desc": {
-      "pl": "Zdobyto z wydarzenia nagród obecności nowo zatrudnionych Zarządców.",
+      "pl": "Zdobyto z wydarzenia nagród obecności nowo zatrudnionych Kierowników.",
       "kr_sha256": "f5b596984e106d8e9924abf096530865f0c56dee93573762cdf29aed9acb31d9",
       "en_sha256": "63889fb9061fd70a32a24476e20c35d68b811924cbeca6fde334241a7416200a",
       "origin": "ai"
@@ -517,13 +517,13 @@
       "origin": "ai"
     },
     "dataList[id=4].desc": {
-      "pl": "Zdobyto z wydarzenia nagród obecności nowo zatrudnionych Zarządców.",
+      "pl": "Zdobyto z wydarzenia nagród obecności nowo zatrudnionych Kierowników.",
       "kr_sha256": "f5b596984e106d8e9924abf096530865f0c56dee93573762cdf29aed9acb31d9",
       "en_sha256": "63889fb9061fd70a32a24476e20c35d68b811924cbeca6fde334241a7416200a",
       "origin": "ai"
     },
     "dataList[id=4].name": {
-      "pl": "Łagodny Zarządca",
+      "pl": "Łagodny Kierownik",
       "kr_sha256": "ab565d9d1d6b106b6d6a2ec63df9724e21b6c7cdaa4e52c45c3a8fa14f470697",
       "en_sha256": "f57b68285dc8025e7d1b270c5a84cc543703555af38f21765dea5947fab9b592",
       "origin": "ai"
