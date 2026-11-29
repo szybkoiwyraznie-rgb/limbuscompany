@@ -1974,6 +1974,18 @@
       "en_sha256": "85794effd6e85e5612a80a6fcbf2e613e534500eb2ca2f312bd16c76f44082bf",
       "origin": "ai"
     },
+    "dataList[key=D20222001].texts[#0].text": {
+      "pl": "Coś jak plan domu towarowego jest przyklejony na automacie z napojami. Zniszczenia zatarły większość napisów.",
+      "kr_sha256": "251b770f8a780ee896234f423bbda64f13bf405751cea0a9fec4864f12d96192",
+      "en_sha256": "497daa847d57097fd17f3662f7be5261bf9d5f02b8c7812947a86ee1d71789bd",
+      "origin": "ai"
+    },
+    "dataList[key=D20222002].texts[#0].text": {
+      "pl": "Coś jak plan domu towarowego jest przyklejony na automacie z napojami. Zniszczenia zatarły większość napisów.",
+      "kr_sha256": "251b770f8a780ee896234f423bbda64f13bf405751cea0a9fec4864f12d96192",
+      "en_sha256": "497daa847d57097fd17f3662f7be5261bf9d5f02b8c7812947a86ee1d71789bd",
+      "origin": "ai"
+    },
     "dataList[key=DDS701].texts[#0].speaker": {
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",

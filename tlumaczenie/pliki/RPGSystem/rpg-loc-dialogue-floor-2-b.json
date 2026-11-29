@@ -1,5 +1,29 @@
 {
   "entries": {
+    "dataList[key=D2002B].texts[#0].text": {
+      "pl": "Trzymałem szczegóły pętli przy sobie, nie dzieląc nimi z Grzesznikami, bo robienie tego, nim sam zrozumiałem, jak działa, mogłoby ich tylko pogrążyć w dalszej niepewności.",
+      "kr_sha256": "03cc2da7d163c71409b34a2701af145fd5278b2f8d8b17b9aa04ffe7dc3e8318",
+      "en_sha256": "36aa003ff57e288d3ce647fcfabdb47145c26d01c1d0b3888f84a82ca95baa43",
+      "origin": "ai"
+    },
+    "dataList[key=D2002B].texts[#1].text": {
+      "pl": "Ale skoro zaszedłem tak daleko, może, gdybym dał im znać o... samej pętli, zdołaliby wnieść dalszy wgląd.",
+      "kr_sha256": "057ed4d8de71bf805069e25471ee6cd598aae2f485c98c791942ccca95a93383",
+      "en_sha256": "a65fe0d43c5c0e40e7e93cef12afd199c975ca21dd98c8242433553fab52e31f",
+      "origin": "ai"
+    },
+    "dataList[key=D2002B].texts[#2].text": {
+      "pl": "Ledwo pomyślałem o tym, kiedy odległy głos, przebijający się przez niezgłębione rozstępy, wdarł mi do głowy.",
+      "kr_sha256": "cdf76937f41407fe1ee5eea4d3bd9183e103a990bf5f1c4f2d656e8c35ec04ba",
+      "en_sha256": "c22dbd1ea2ec6ef3531ed38e17da239c3ff7ccd820b5492c2c7f9f17716ebece",
+      "origin": "ai"
+    },
+    "dataList[key=D2002C].texts[#0].text": {
+      "pl": "<color=#515aee>Nie wolno ci...</color>",
+      "kr_sha256": "d57523d1c274c820a04bfa57330aa0cbbadab5482561c25d40bf59251e2f7828",
+      "en_sha256": "722c8d3f63ae2501ad670f32fc82c7799e3967eb639dd32708bd3518eba146b2",
+      "origin": "ai"
+    },
     "dataList[key=D2002D].texts[#0].speaker": {
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",

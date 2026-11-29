@@ -366,6 +366,12 @@
       "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e",
       "origin": "ai"
     },
+    "dataList[key=D-1084].texts[#0].text": {
+      "pl": "Coś jak plan domu towarowego jest przyklejony na automacie z napojami. Zniszczenia zatarły większość napisów.",
+      "kr_sha256": "251b770f8a780ee896234f423bbda64f13bf405751cea0a9fec4864f12d96192",
+      "en_sha256": "497daa847d57097fd17f3662f7be5261bf9d5f02b8c7812947a86ee1d71789bd",
+      "origin": "ai"
+    },
     "dataList[key=D-1181].texts[#1].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
