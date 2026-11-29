@@ -1,0 +1,417 @@
+19251 | RPGSystem/rpg-loc-dialogue-route-c2.json
+Outis's over-the-top praise doesn't make me feel as uncomfortable as it used to at the start of our journey.
+####
+19252 | RPGSystem/rpg-loc-dialogue-route-c2.json
+Boy, I'm sore all over... I'm all out of gas.
+####
+19253 | RPGSystem/rpg-loc-dialogue-route-c2.json
+Let's take it easy once we're out of here. You've gone through hell and back yourself, haven't you? You deserve the rest, Manager Bud.
+####
+19254 | RPGSystem/rpg-loc-dialogue-route-c2.json
+Groused about corporate with Gregor.
+####
+19255 | RPGSystem/rpg-loc-dialogue-route-c2.json
+Now, we may ascend.
+####
+19256 | RPGSystem/rpg-loc-dialogue-route-c2.json
+Meursault is as unflappable as ever.
+####
+19257 | RPGSystem/rpg-loc-dialogue-route-c2.json
+... I don't think we'll ever get to learn what's beyond these doors of the Fount.
+####
+19258 | RPGSystem/rpg-loc-dialogue-route-c2.json
+Red coat. Clock head on fire.
+####
+19259 | RPGSystem/rpg-loc-dialogue-route-c2.json
+It's "me" in the mirror.
+####
+19260 | RPGSystem/rpg-loc-dialogue-route-c2.json
+Their style doesn't resemble that of Le Rouge, nor that of Le Noir.
+####
+19261 | RPGSystem/rpg-loc-dialogue-route-c2.json
+... Why did this Mannequin pursue us?
+####
+19262 | RPGSystem/rpg-loc-dialogue-route-c2.json
+Children in the park were eating Canned Experiences of skipping stones. We watched them in silence.
+####
+19263 | RPGSystem/rpg-loc-dialogue-route-c2.json
+With you... I didn't have to try to explain. Didn't have to torture myself trying to come up with justifications for all that...
+####
+19264 | RPGSystem/rpg-loc-dialogue-route-c2.json
+... nastiness and heartlessness.
+####
+19265 | RPGSystem/rpg-loc-dialogue-route-c2.json
+... That connection is what naturally led to the formation of our relationship.
+####
+19266 | RPGSystem/rpg-loc-dialogue-route-c2.json
+Regular rendezvous. Accepting, desiring each other.
+####
+19267 | RPGSystem/rpg-loc-dialogue-route-c2.json
+Look at our audience and ask yourself: among those who are hearing this conversation...
+####
+19268 | RPGSystem/rpg-loc-dialogue-route-c2.json
+... how many truly understand us?
+####
+19269 | RPGSystem/rpg-loc-dialogue-route-c2.json
+No one. Not even a single one.
+####
+19270 | RPGSystem/rpg-loc-dialogue-route-c2.json
+They are people who have been thrown into the world before a rain of nails pinned them into what they've become. They'll never understand our world.
+####
+19271 | RPGSystem/rpg-loc-dialogue-route-c2.json
+To others, we painted the image of a romantic couple out on a lovely but typical date.
+####
+19272 | RPGSystem/rpg-loc-dialogue-route-c2.json
+But despite appearances, all I felt was alienation. I was afraid of the unfamiliarity that surrounded me; I was sick with fear and nausea.
+####
+19273 | RPGSystem/rpg-loc-dialogue-route-c2.json
+In that moment... I felt that same fear blossoming in your eyes. And you must have felt the same in mine.
+####
+19274 | RPGSystem/rpg-loc-dialogue-route-c2.json
+I've... exchanged words with many, many people in my life. But I don't think I'd ever truly spoken with anyone before that point.
+####
+19275 | RPGSystem/rpg-loc-dialogue-route-c2.json
+I can't help but gaze askance at what people see, and they, in turn, cannot see what I gaze at. No matter whom I explain this nausea to, none of them understand.
+####
+19276 | RPGSystem/rpg-loc-dialogue-route-c2.json
+... I, too, have yet to find an appropriate word to define that "nothingness" you describe. I still have not.
+####
+19277 | RPGSystem/rpg-loc-dialogue-route-c2.json
+That is why our conversations were brief. There was no need to elaborate.
+####
+19278 | RPGSystem/rpg-loc-dialogue-route-c2.json
+And I liked that.
+####
+19279 | RPGSystem/rpg-loc-dialogue-route-c2.json
+The Canned Experience comes to an end, fading away from the motionless screen.
+####
+19280 | RPGSystem/rpg-loc-dialogue-route-c2.json
+The people who have consumed the same Canned Experience rise from their seats.
+####
+19281 | RPGSystem/rpg-loc-dialogue-route-c2.json
+Some talk excitedly about what they'd seen, while others remain seated, stunned and moved by the experience. There are those who are grousing and grumbling about the movie as well, which was clearly not up to their standards.
+####
+19282 | RPGSystem/rpg-loc-dialogue-route-c2.json
+Did we really share the same Canned Experience? Have they undergone the same experience that we have?
+####
+19283 | RPGSystem/rpg-loc-dialogue-route-c2.json
+Links upon links upon links of questions finally come to an end. I know without looking around that only Jeanne and I are left in the theater.
+####
+19284 | RPGSystem/rpg-loc-dialogue-route-c2.json
+You'll never answer that, I know. The City won't either. You'll both hold onto your silences until the end of days.
+####
+19285 | RPGSystem/rpg-loc-dialogue-route-c2.json
+It was a beautiful sunset. The bright red blaze filled my vision with its dazzling light.
+####
+19286 | RPGSystem/rpg-loc-dialogue-route-c2.json
+I felt the seaside breeze and the salty air tickle my face. The warm grains of sand shifting under my feet.
+####
+19287 | RPGSystem/rpg-loc-dialogue-route-c2.json
+But... it was all fake. We were just sitting wordlessly in this dark room.
+####
+19288 | RPGSystem/rpg-loc-dialogue-route-c2.json
+And yet, people seem to like all this fakery anyway.
+####
+19289 | RPGSystem/rpg-loc-dialogue-route-c2.json
+Confidently calling what isn't wind "wind," calling that fake sunset "sunset" with nary a hesitation.
+####
+19290 | RPGSystem/rpg-loc-dialogue-route-c2.json
+... To think that we're the only two people in this whole cinema who are afraid of all of that...
+####
+19291 | RPGSystem/rpg-loc-dialogue-route-c2.json
+Absurd, isn't it?
+####
+19292 | RPGSystem/rpg-loc-dialogue-route-c2.json
+... Maybe.
+####
+19293 | RPGSystem/rpg-loc-dialogue-route-c2.json
+A cinema.
+####
+19294 | RPGSystem/rpg-loc-dialogue-route-c2.json
+"Cinéma Sisyphe." It's a nice place. Dark, cozy, yet refined, just like you.
+####
+19295 | RPGSystem/rpg-loc-dialogue-route-c2.json
+So, care to share your thoughts?
+####
+19296 | RPGSystem/rpg-loc-dialogue-route-c2.json
+When the movie begins, the countless people who fill the cinema immediately become indifferent to me.
+####
+19297 | RPGSystem/rpg-loc-dialogue-route-c2.json
+The spellbinding moments on the screen capture their gaze, like... chains.
+####
+19298 | RPGSystem/rpg-loc-dialogue-route-c2.json
+... It is quiet. And therefore relaxing.
+####
+19299 | RPGSystem/rpg-loc-dialogue-route-c2.json
+The cinema was closed that day.
+####
+19300 | RPGSystem/rpg-loc-dialogue-route-c2.json
+Nothing could deny our existence.
+####
+19301 | RPGSystem/rpg-loc-dialogue-route-c2.json
+With our plans derailed by that unexpected variable, we wandered onto a small, artificial spring a little out of the way from downtown.
+####
+19302 | RPGSystem/rpg-loc-dialogue-route-c2.json
+Beaten down by the heat of the afternoon sun, we sat down on a bench facing the pond...
+####
+19303 | RPGSystem/rpg-loc-dialogue-route-c2.json
+... and, after some time...
+####
+19304 | RPGSystem/rpg-loc-dialogue-route-c2.json
+... we were silently watching the evening sun sink into the horizon.
+####
+19305 | RPGSystem/rpg-loc-dialogue-route-c2.json
+Its fading blaze was a red smolder now, gentle to our eyes...
+####
+19306 | RPGSystem/rpg-loc-dialogue-route-c2.json
+As we rested, our sweat dried and our breathing steadied.
+####
+19307 | RPGSystem/rpg-loc-dialogue-route-c2.json
+And in the silence born from that moment...
+####
+19308 | RPGSystem/rpg-loc-dialogue-route-c2.json
+That <i>real</i> sunset we happened upon... not the one we consumed from a can...
+####
+19309 | RPGSystem/rpg-loc-dialogue-route-c2.json
+... the way those dying flames smoldered as they sank tenderly beyond the horizon was so...
+####
+19310 | RPGSystem/rpg-loc-dialogue-route-c2.json
+... beautiful, so breathtaking beyond words, that...
+####
+19311 | RPGSystem/rpg-loc-dialogue-route-c2.json
+... I wished I could catch its flame and burn just as brightly.
+####
+19312 | RPGSystem/rpg-loc-dialogue-route-c2.json
+There. Then...
+####
+19313 | RPGSystem/rpg-loc-dialogue-route-c2.json
+... you need only move forward on that path.
+####
+19314 | RPGSystem/rpg-loc-dialogue-route-c2.json
+Put this on... and head to the sunshine...
+####
+19315 | RPGSystem/rpg-loc-dialogue-route-c2.json
+A restless heart... is fine...
+####
+19316 | RPGSystem/rpg-loc-dialogue-route-c2.json
+If you sink farther... You won't be able to go up...
+####
+19317 | RPGSystem/rpg-loc-dialogue-theater-b.json
+
+####
+19318 | RPGSystem/rpg-loc-narration-common-warden-boss-a1c10p2.json
+Not of the same caliber... won't reach...
+####
+19319 | RPGSystem/rpg-loc-narration-common-warden-boss-a1c10p3.json
+Haha...! You've got no idea how long I've waited for this moment, strangers!
+####
+19320 | RPGSystem/rpg-loc-narration-common-warden-boss-a1c10p3.json
+Draw the attack to the candle, and... Well, let's just say you'll love what happens next!
+####
+19321 | RPGSystem/rpg-loc-narration-floor-3-b.json
+<color=#cf0000>Desire. And to the measure of your desire, consume all.</color>
+####
+19322 | RPGSystem/rpg-loc-narration-floor-3-b.json
+<color=#cf0000>Don yourself with all. Devour without restraint.</color>
+####
+19323 | RPGSystem/rpg-loc-narration-floor-3-b.json
+<color=#cf0000>Desiderate. And to the measure of your desideration, deplete all.</color>
+####
+19324 | RPGSystem/rpg-loc-narration-floor-3-b.json
+<color=#7d7d7d>Though thou canst sate thyself, thou shalt not. Though thou canst indulge, thou shalt refrain.</color>
+####
+19325 | RPGSystem/rpg-loc-narration-floor-3-b.json
+<color=#7d7d7d>Thou shalt refrain from excess. Thou shalt abide by the commandments of order.</color>
+####
+19326 | RPGSystem/rpg-loc-narration-floor-3-b.json
+<color=#7d7d7d>Thou shalt not defy the rules. Every moment of thy suffering is etched into and remembered by Sisyphe itself.</color>
+####
+19327 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#e1b643>You've finally reached it. The top of the hill.</color>
+####
+19328 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#e1b643>You can let go now.</color>
+####
+19329 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#e1b643>The boulder will roll back down. But... that isn't what matters, is it?</color>
+####
+19330 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#e1b643>Now come and see that child. Come see the Grand Magasin... Come see <i>me</i>.</color>
+####
+19331 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#e1b643>The boulder will roll back down, but that's all right.</color>
+####
+19332 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#cf0000>Starting for the first time and returning to the starting point are entirely different things, Meursault.</color>
+####
+19333 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#cf0000>First times are always the same—you have nothing to lose because you're oblivious to what's involved. But the second time starting over, and then the next... You know how far up you need to push the boulder again.</color>
+####
+19334 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#ffe066>Pfft... Oops, I wasn't laughing at you!</color>
+####
+19335 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#ffe066>Or maybe you expected me to offer you some sort of platitude?</color>
+####
+19336 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#ffe066>Here's what I think, actually. Sometimes, failure is just failure. Not every defeat comes with a lesson to be learned.</color>
+####
+19338 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#7d7d7d>Does it anger you? That is what a prison is for.</color>
+####
+19339 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#7d7d7d>To keep pushing, knowing it will roll back down... To believe that this time you will reach the end, only to have that certainty shattered to pieces. That is your punishment.</color>
+####
+19340 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#7d7d7d>This is the path of penance. A road of suffering... laid to punish you, O Sinful One.</color>
+####
+19341 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#e1b643>Come see me now.</color>
+####
+19342 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#ebcaa2>Come see me now.</color>
+####
+19343 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#7d7d7d>Come see me now.</color>
+####
+19344 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#ffe066>Come see me now.</color>
+####
+19345 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#cf0000>Come see me now.</color>
+####
+19346 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+You should be allowed to be who you are.
+Not bound by anyone or anything.
+####
+19347 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+There is a river that flows at the very bottom of the world.
+####
+19348 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+As beings born as humans, we can't help but be affected by the dream of humanity that the river shares.
+I won't deny that. It's just part of being human.
+####
+19349 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+But "culture," which is acquired and unnatural, things that are determined by others... shouldn't define the shape.
+####
+19350 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+I want you to be wholly yourself, even for a moment. In fact, I want mankind itself to be able to experience that.
+####
+19351 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+I want to provide that opportunity, to grant the strength to achieve that.
+####
+19352 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+After years upon years of toil and reflection, my junior's reached a certain enlightenment—and his philosophy was eventually set in a way that diverges from mine.
+####
+19353 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+Ayin has the values I used to believe in and sought to convey to the world, and now seeks to give people... "tools." Clothes.
+####
+19354 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+But my answer remains the same.
+####
+19355 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+"You" must be allowed to remain wholly yourself.
+Unshackled by anything.
+####
+19356 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#ebcaa2>Thanks for joining this journey so willingly.</color>
+####
+19357 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#ffe066>Models. Walking the runway.</color>
+####
+19358 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#ffe066>They walk to the end, turn around... and walk back. Right where they started. Around they turn, and off they go again.</color>
+####
+19359 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#ffe066>Hah! Ring any bells? Looks rather like what you're doing, doesn't it?</color>
+####
+19360 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#ebcaa2>How are your arms holding up, by the way? I'd love to make you some tea... but perhaps not. You'd have to let go of that boulder to hold the teacup, after all.</color>
+####
+19361 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#ebcaa2>So... I suppose you want to ask, "Where are we?" It's a difficult place to put a name to. It belongs to the <i>concept</i> of the sixth floor, but it's also where all the floors you've passed through flow backward, mixing and grinding together into sediment.</color>
+####
+19362 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#ebcaa2>Unsold inventory, out-of-season stock, carryovers, returns, and things passed over until even the store forgot they were there. Those distinctions mean nothing here, because everything you've gone through so far has been crushed and mixed up in the same heap beneath your feet.</color>
+####
+19363 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#ebcaa2>Layer pressed upon layer... until they all became this hard, slippery hill.</color>
+####
+19364 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#ebcaa2>Try not to give too much thought, whatever you happen to tread on.</color>
+####
+19365 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#cf0000>Your task is simple, Meursault. Push the boulder all the way to the top.</color>
+####
+19366 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#cf0000>There's no trick to it. Just apply some force, hold your course, and keep pushing.</color>
+####
+19367 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#cf0000>Some stretches may be too slippery. Others may be too steep.</color>
+####
+19368 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#cf0000>But <i>you</i> can do it, Meursault. Remember all that training I put you through?</color>
+####
+19369 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#ffe066>Well, would you look at that.</color>
+####
+19370 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#ebcaa2>It's all right to stop.</color>
+####
+19371 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#ffe066>Oh, you can't stop now!</color>
+####
+19372 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#7d7d7d>To bear the weight in full and do nothing but ascend. That is the lot of a sinner.</color>
+####
+19373 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#cf0000>The summit isn't what matters, Meursault. The important thing is...</color>
+####
+19375 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#e1b643>People like to judge the journey by where it gets you.</color>
+####
+19376 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#e1b643>Then again... we eat, only to grow hungry again.</color>
+####
+19377 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#e1b643>We wash up, and become dirty again.</color>
+####
+19378 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#e1b643>We sleep only to grow tired again. Each of us knows this is the truth. And yet...</color>
+####
+19379 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#e1b643>We continue to prepare dinner, warm the bathwater, and turn out the light, saying "sleep tight"s and "good night"s.</color>
+####
+19380 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#e1b643>Why do you force yourself to climb this hill, Meur?</color>
+####
+19381 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#e1b643>You could have wrapped yourself in those chains and found peace of your own.</color>
+####
+19382 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#ebcaa2>Models don't stop once the runway show begins.</color>
+####
+19383 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#ebcaa2>I wonder if that's what makes their walk beautiful.</color>
+####
+19384 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#ebcaa2>Or is it the other way around? Do they keep walking because they have to look beautiful?</color>
+####
+19385 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#cf0000>To become a model was the dream of everyone living in Grand Magasin Sisyphe.</color>
+####
+19386 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#cf0000>It's a dream realized only by wearing expensive clothes and being the subject of countless gazes. That is why everyone was so desperate to climb even one floor higher.</color>
+####
+19387 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#ebcaa2>And yet, after climbing and climbing...</color>
+####
+19388 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#ebcaa2>There's nothing left to do but to keep walking on the runway. What a thing to congratulate, hmm?</color>
+####
+19389 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#ffe066>Say, have you ever wondered...</color>
+####
+19390 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#ffe066>... whether you're pushing the boulder, or if the boulder is pulling <i>you</i> uphill?</color>
+####
