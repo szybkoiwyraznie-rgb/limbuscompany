@@ -1216,3 +1216,55 @@ Drive `1I2kgkIDjkNxfhyMDNtP7pYSsmDXq60dL`; v18 w koszu.
 RPGSystem: **1778/6742** (missing 4964, od 14351; zrzut
 `rpg_work_n.txt` gotowy). Sandbox zrestartowany między turami —
 repo odtworzone fetch+reset --hard (jeszcze raz; procedura żywa).
+
+## E-047…E-051 · 2026-11-29 · Fala 4 ciąg dalszy: RPGSystem parts_94…98 (14351–15049) — patch v20
+
+Pięć chunków w jednej turze (692 seq; sandbox restart na starcie —
+recovery fetch+reset, zrzut `rpg_work_n.txt` regenerowany):
+- **parts_94** (14351–14490, 138): koniec pętli floor-3-b („stagnacja”,
+  filary, asymilacja), **Jeanne o Liquidacji**: nie pętla czasu, lecz
+  czyszczenie wspomnień klientów (T Corp., upadek Lobotomy
+  Corporation, restart systemu), 4 Olbrzymy warunkiem pełnego resetu,
+  Noiry wrogami (Dyrektorka Marki), Złota Żywica jako opoka domu,
+  Alterationist przygotowana na ścięcie („ciach-ciach”).
+- **parts_95** (14491–14630, 139 = 137+2 reuse): śmierć Alterationist
+  (nożyczki = szkielet), narady pełzających Noirów (Punkt obrad,
+  protokół, smak narady słony jak łzy), dar dziecka przyjęty przez
+  kramarkę (czerwona chusteczka, „błogosławiona”), instalacje-artefakty
+  na skórze (zapiski twórcy), centrala łączności, **Otrzymano Martwego
+  Ptaka** (HUD canon), skarpety-funkcjonalne.
+- **parts_96** (14631–14770, 137 = 136+1 reuse): ekspozycje floor-3-b:
+  **Origami CollectioN° 92** (etykiety EN 1:1 z zachowaną spacją
+  „CollectioN °”), **Prêt-à-porter**, **Złota Przędza** (Yarn) 0,00015%,
+  sztaboret (strawer), kaftan/formalny garnitur, **Differential of
+  Falling** (Seria 1–3: Cynthia/Siegel/Stockmann), Les Oiseaux, Jeanne
+  o „kradzieży” i „zniszczeniu mienia”, walka z Rouge (szarża, wcięcia
+  w ścianach), Mobiles EN 1:1.
+- **parts_97** (14771–14910, 139): ruiny floor-3-c2 (zwalone filary,
+  martwe ptaki, stare taśmy z Głosem), list do Kierownika Piętra 3F,
+  Certyfikaty Autentyczności Le Noir, floor-3: Meursault o matce i
+  romantycznych (Sisyphe System, N Corp.), „zasłonięte” religie,
+  kramarka ukarana gwoździami (jej „kara”), **Kierownik Piętra 3F:
+  Narrator Nieskończoności**, klatka z **Taśmą Magnetofonową Systemu
+  PA** (Otrzymano …), !CIENIOWA BITWA!.
+- **parts_98** (14911–15049, 138): kramarka w rozpaczy (kokon
+  czerwonych dłoni — narodziny Wypaczenia), narady ciąg dalszy
+  (Outis/Meursault o torturach), głowa Meursaulta otwarta przez
+  Alterationist („szuflady” bez zgody — kodeks), **Enthralled Noir EN
+  1:1**, „wycofanie” produktów marki (recall), rzadkość=scenariusz
+  luksusu, **Jeanne: śmierć w symulacji jest ostateczna** (B1 dla
+  świeżego startu — niegdyś), ciała w N Corp. się rozpadają.
+
+**Patch v20:** 7 683 049 B, SHA-256
+`13eeea4310b5470c392d351cbc789ac2bb94ecd7e5094265b0108ae9389cbd7f`;
+2422 JSON (1887 zm.), **109 896/193 309 liści**, 0 diagnostyki;
+Drive `1XD5IM39QTL0PkJLcmScRkew8Zk7QjT0h`; v19 w koszu.
+
+RPGSystem: **2469/6742** (missing 4273, od 15051; zrzut
+`rpg_work_s.txt` gotowy). `rpg_reuse.py` → en2pl **2404**
+(parts_81..98, range (81,99)). Nowy kanon: Liquidacja (Liquidation
+1:1), Złota Przędza (Golden Yarn), Złota Tkanina (Golden Fabric),
+Martwy Ptak (Dead Bird), narada (meeting), Punkt obrad (Agenda),
+Kierownik Piętra (Floor Manager), Narrator Nieskończoności, Enthralled
+Noir EN 1:1, „wycofanie” (recall), Mobilność nie — Mobiles EN 1:1,
+Mannequin=mannequin rozróżnienie wielkie/małe.

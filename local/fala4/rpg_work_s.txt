@@ -1,0 +1,416 @@
+15051 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<color=#ebcaa2>Yes, had a feeling you'd say that. Don't fret, it's only a matter of time before I figure things out myself.</color>
+####
+15052 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Whew... Good work. I was getting sick of seeing our brand splashed all over like a street uniform.
+####
+15053 | RPGSystem/rpg-loc-dialogue-floor-3.json
+And if you ever come across any more useful information in your journey, would you return to us and share them?
+####
+15054 | RPGSystem/rpg-loc-dialogue-floor-3.json
+You are the only ones who can traverse between floors freely—so you're also the only ones who can carry out that task.
+####
+15055 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<Seems simple enough... We're trying to go upstairs, anyway.>
+####
+15056 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Yes, Executive Manager. As you wish.
+####
+15057 | RPGSystem/rpg-loc-dialogue-floor-3.json
+O-okay.
+####
+15058 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Thank you. You have our gratitude.
+####
+15059 | RPGSystem/rpg-loc-dialogue-floor-3.json
+We're relying entirely on the information you provide us—as we've said, we're not free to travel between floors.
+####
+15060 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<I guess we've won the Noirs over now...?>
+####
+15061 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Yeah. Not sure if that's a good thing, though.
+####
+15062 | RPGSystem/rpg-loc-dialogue-floor-3.json
+We're quite averse to giving discounts, but... you're our VIPs now, and VIPs get deals.
+####
+15063 | RPGSystem/rpg-loc-dialogue-floor-3.json
+So, strangers... are you planning to continue your climb to higher floors?
+####
+15064 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Yep, that's the idea.
+####
+15065 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Take this with you.
+####
+15066 | RPGSystem/rpg-loc-dialogue-floor-3.json
+What is this?
+####
+15067 | RPGSystem/rpg-loc-dialogue-floor-3.json
+An Authenticity Certificate, proof of your great contribution to the Noirs' cause. Consider it recompense for bringing the news about the Rouges and assisting us with the recall.
+####
+15068 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Present it to any other Noir, and they will extend to you the same hospitality we showed you—the lavish kind.
+####
+15069 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<Ooh...>
+####
+15070 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Would you pass along to the Noirs of the higher floor what you learned of the Rouge who no longer hears her Voice?
+####
+15071 | RPGSystem/rpg-loc-dialogue-floor-3.json
+That opened the shop for us, but... I'm not sure if I like how we got here.
+####
+15072 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<color=#ebcaa2>Though, I'm sure dear Meursault wouldn't have any qualms telling them the truth as it is. Isn't that right?</color>
+####
+15073 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<color=#ebcaa2>There's no hiding the elephant in the room. The consequences of a Giant's disappearance are clear enough: cracks have formed in the walls of the Grand Magasin, and the departed no longer return.</color>
+####
+15074 | RPGSystem/rpg-loc-dialogue-floor-3.json
+There's something I've been meaning to ask... Why do you call yourselves "Giants"?
+####
+15075 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<color=#ebcaa2>Why do <i>you</i> think we call ourselves "Giants"?</color>
+####
+15076 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Because you are pillars to something greater than yourselves.
+####
+15077 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<color=#ebcaa2>Sharp. Yes, the only things ensuring the continued existence of the Grand Magasin Sisyphe... are us. Without us shouldering the weight of this whole enterprise, its days are numbered.</color>
+####
+15078 | RPGSystem/rpg-loc-dialogue-floor-3.json
+And there are multiple "Giants," naturally.
+####
+15079 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<color=#ebcaa2>Naturally. You think there's anyone in the world who can handle this all on their own? If there were...</color>
+####
+15080 | RPGSystem/rpg-loc-dialogue-floor-3.json
+So what, is the Grand Magasin nothing more than a show to you? Every bizarreness, every absurdity just some entertainment for Giants to watch from the outside like it's none of your business?
+####
+15081 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<color=#ebcaa2>Naturally. What you revealed to her is a truth that should never have come to light.</color>
+####
+15082 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<color=#ebcaa2>Not at all. In our eyes, every one of these sights is...</color>
+####
+15083 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<color=#ebcaa2>... nauseating and terrifying. Yes, I've always been so afraid of it all.</color>
+####
+15084 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<Afraid?>
+####
+15085 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<color=#ebcaa2>Ah. I've got to go—something I need to be there for.</color>
+####
+15086 | RPGSystem/rpg-loc-dialogue-floor-3.json
+She's gone quiet again.
+####
+15087 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<I don't think we can go up to the fourth floor just yet... Do we have anywhere else to explore?>
+####
+15088 | RPGSystem/rpg-loc-dialogue-floor-3.json
+How about we check the corridor to the right again, Manager?
+####
+15089 | RPGSystem/rpg-loc-dialogue-floor-3.json
+No meeting, however long, could possibly still be in session after all this time.
+####
+15090 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<That's true... Let's see if anything's changed.>
+####
+15091 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<color=#ebcaa2>That audiotape contains the truth the Rouges have tried to keep buried for many years.</color>
+####
+15092 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<color=#ebcaa2>It reveals that they have only been deluding themselves into believing that a unique Voice personally whispered into each and every one of their ears...</color>
+####
+15093 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<color=#ebcaa2>... and that the Voice they have so fervently followed for so many years... was only an ancient recording playing on repeat.</color>
+####
+15094 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<color=#ebcaa2>I don't know for sure, since I've never lived here myself, but...</color>
+####
+15095 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<color=#ebcaa2>... that audiotape must've been recorded about... 10 years ago in Sisyphe's time. Or 200? Maybe it was 500 years ago, even—it doesn't matter. What matters is that it <i>feels</i> like an appropriately ancient recording to those inside.</color>
+####
+15096 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<color=#ebcaa2>It's been playing on repeat for a long time, loop after loop... No wonder the tape's been stretched to its limits.</color>
+####
+15097 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<color=#ebcaa2>Some of the high-tier Rouges in the Luxury Hall must've had their suspicions, I'm sure...</color>
+####
+15098 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<color=#ebcaa2>But they can't possibly say outright that the Voice their faction so fervently follows will never say anything new again—that their Giant has abandoned them, for all intents and purposes—when the Noirs are waiting with bated breath to gain the upper hand.</color>
+####
+15099 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Strangers, if I might ask...
+####
+15100 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Have you come in contact with the Rouge nailed to the ground and with her eyes removed?
+####
+15101 | RPGSystem/rpg-loc-dialogue-floor-3.json
+... What is it to you?
+####
+15102 | RPGSystem/rpg-loc-dialogue-floor-3.json
+There are those among us who... despair that the Voice has abandoned their ears. They have taken to condemning the pipes of the PA room for the silence, prodding them to no avail. It's all a rather profane affair.
+####
+15103 | RPGSystem/rpg-loc-dialogue-floor-3.json
+The Voice is but one manifestation of faith; our duties remain all the same. We need only unwaveringly flay the Golden Hide the Grand Magasin has so generously granted us, so that we may weave and don it ourselves as raiments.
+####
+15104 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Those who desiderate for the Voice's reply fail to grasp that concept. The Voice exists not to give us faith, but to distinguish the faithless from the doubtful.
+####
+15105 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Though we may not be blessed with new tales now, our "Voice" will soon return our pleas. In a new, unprecedented form...
+####
+15106 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<A new form...>
+####
+15107 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Apologies for the disturbance to your shopping experience. Please, enjoy your spending.
+####
+15109 | RPGSystem/rpg-loc-dialogue-floor-3.json
+... The broadcast has stopped.
+####
+15110 | RPGSystem/rpg-loc-dialogue-floor-3.json
+You will be able to reach the Public Address Room via the corridor below... Please, I need the Voice...
+####
+15112 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<color=#ebcaa2>Sounds like I'm coming through.</color>
+####
+15113 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Just as Meursault replied...
+####
+15114 | RPGSystem/rpg-loc-dialogue-floor-3.json
+... what I presumed to be the "Voice" the people of the Grand Magasin had mentioned began coming through with clarity. Though if I were to guess the speaker's mood, I'd say she carried... a faint note of discontent.
+####
+15115 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<color=#ebcaa2>Now seems to be as good a time as any to introduce myself.</color>
+####
+15116 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<color=#ebcaa2>My name is... Jeanne. That's the name of the Voice I've so graciously chosen to share with you.</color>
+####
+15117 | RPGSystem/rpg-loc-dialogue-floor-3.json
+The collaborative kind.
+####
+15118 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Though she didn't specify who, I had a pretty good guess that the "hey" in question was directed at Meursault.
+####
+15119 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Ask.
+####
+15120 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Have you been here before?
+####
+15121 | RPGSystem/rpg-loc-dialogue-floor-3.json
+It was the same question Ishmael had asked earlier. A reasonable one, too, as it was hard not to wonder how Meursault has so much detailed knowledge about this strange place, as though he were entirely familiar with it.
+####
+15122 | RPGSystem/rpg-loc-dialogue-floor-3.json
+No. I have not been in here before.
+####
+15123 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Then explain just how you happen to know so much about this place.
+####
+15124 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Outis narrowed her eyes. That usually indicates that she's either suspicious of someone, or has already engaged her "interrogation mode."
+####
+15125 | RPGSystem/rpg-loc-dialogue-floor-3.json
+... I was told about it.
+####
+15126 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Then your source was at least in a managerial position within the Grand Magasin, I'd wager. If they were just another lifer like the rest of the prisoners here, I doubt they would've had the means to reach you.
+####
+15127 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<color=#E1B643>Leave her be for now. Only now have scabs grown over the wound in this child's heart. She'll need time.</color>
+####
+15128 | RPGSystem/rpg-loc-dialogue-floor-3.json
+This voice... Who is this? She doesn't sound like Miss Jeanne.
+####
+15129 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Meursault looked away, his expression hardened.
+####
+15130 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Hey... Is this another voice you recognize?
+####
+15131 | RPGSystem/rpg-loc-dialogue-floor-3.json
+... It's the sunshine.
+####
+15132 | RPGSystem/rpg-loc-dialogue-floor-3.json
+I wasn't sure if it was the rare look of annoyance on Meursault's face, or if she caught some hint in the word "sunshine," but...
+####
+15133 | RPGSystem/rpg-loc-dialogue-floor-3.json
+... Outis backed away from the cocoon without asking further.
+####
+15134 | RPGSystem/rpg-loc-dialogue-floor-3.json
+I don't think we can talk to her yet.
+####
+15135 | RPGSystem/rpg-loc-dialogue-floor-3.json
+She's trembling in fear and alarm. I don't think she's in any state to receive the audiotape...
+####
+15136 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Maybe this has something to do with "one of them" talk we heard in the PA room.
+####
+15137 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<So this is the legendary weapon capable of piercing any fabric, no matter its weave...>
+####
+15138 | RPGSystem/rpg-loc-dialogue-floor-3.json
+That golden glow... You've really done it...
+####
+15139 | RPGSystem/rpg-loc-dialogue-floor-3.json
+A mere "thank you" couldn't possibly express our gratitude, so we'll dispense with the formalities and get straight to the point.
+####
+15140 | RPGSystem/rpg-loc-dialogue-floor-3.json
+We Noirs will <i>never</i> forget the tremendous contribution you have made in service of our cause. Rest assured, your names will be forever etched on our VIP list, dear customers.
+####
+15141 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Even I have never set foot in the Luxury Hall. I could look at it from a distance when we stopped by that floor, but they've never let us see what's inside.
+####
+15142 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Whoever wants admittance is going to need to meet some stringent qualifications...
+####
+15143 | RPGSystem/rpg-loc-dialogue-floor-3.json
+... Which... I'm sorry to say, is a task that only customers like yourselves, who are unbound by the rules of each Floor, can complete.
+####
+15144 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Those bereaved of the Voice believe they can weave themselves a new one, do they...? Preposterous. Ignorant and presumptuous to the bitter end, they are.
+####
+15145 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Make your preparations, and head to the Luxury Hall.
+####
+15146 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Whatever it is they're planning... Utterly crush their resistance so that they may never even dream of attempting such a thing again.
+####
+15147 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Only then shall eternity come to the Grand Magasin... Held together by the Golden Resin...
+####
+15148 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<Let's do that.>
+####
+15149 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<... Should we try talking to those things?>
+####
+15150 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Come on, let's get moving. These bums are dragging our brand image down as we speak.
+####
+15151 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Come back after you're done issuing recalls, and I promise you we'll give you a once-in-a-lifetime discount.
+####
+15152 | RPGSystem/rpg-loc-dialogue-floor-3.json
+These are highly exclusive VIP prices... So don't go telling any other schmuck about it.
+####
+15153 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Can't even move it an inch... Must be heavier than it looks.
+####
+15154 | RPGSystem/rpg-loc-dialogue-floor-3.json
+What a strange-looking die. What is it doing in a PA room...?
+####
+15155 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<Anybody know what this is...? Must have something to do with broadcasting since we're in the PA room.>
+####
+15156 | RPGSystem/rpg-loc-dialogue-floor-3.json
+This appears to be a form of manual communication switchboard, Executive Manager.
+####
+15157 | RPGSystem/rpg-loc-dialogue-floor-3.json
+What's a communication switchboard?
+####
+15158 | RPGSystem/rpg-loc-dialogue-floor-3.json
+A device used to manage and connect circuits of telephones.
+####
+15159 | RPGSystem/rpg-loc-dialogue-floor-3.json
+I've never seen anything like this... So phones used to have to go through these to connect?
+####
+15160 | RPGSystem/rpg-loc-dialogue-floor-3.json
+These have mostly gone out of use nowadays. I've not seen one in a long time myself, in fact. Used to have a similar device back in... the CCC, or the Command and Control Center.
+####
+15161 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Wired access via the manual switchboard allows for a much more stable connection as long as the wires are intact, meaning that it maintains operational capacity even in adverse communication conditions caused by devices such as signal jammers.
+####
+15162 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Precisely. Which explains its longevity in the military context.
+####
+15163 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Though dealing with the wide network of wires was always a headache for my men...
+####
+15164 | RPGSystem/rpg-loc-dialogue-floor-3.json
+... imagining that someone might be listening in on my every word, giving me commands from where I can't see... a strange trepidation gurgles from the pit of my stomach.
+####
+15165 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Hmm... if that's the arrangement, then yes. I can part with them.
+####
+15166 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Take them.
+####
+15167 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Looking quite pleased with herself, Outis pointed to the socks... and Meursault collected them.
+####
+15168 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<Now that you mention it...>
+####
+15169 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Taken a liking to those socks?
+####
+15170 | RPGSystem/rpg-loc-dialogue-floor-3.json
+...? Those are socks that have become quite popular among the customers on the fourth floor. The kind you can put on simply by wearing them.
+####
+15171 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Functional socks. One merely slips them on without having to go through the trouble of bending over.
+####
+15172 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Oh? Intriguing. In that case, could you include these socks as additional compensation?
+####
+15173 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<O-Outis...?>
+####
+15174 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Even for a VIP customer, these are...
+####
+15175 | RPGSystem/rpg-loc-dialogue-floor-3.json
+I may be persuaded to pass on any intel I learn about those hide-clad Rouge bastards. Free of charge, of course.
+####
+15176 | RPGSystem/rpg-loc-dialogue-floor-3.json
+It says [Origami CollectioN° 92, 4 of 5.]
+Doesn't look very different from the first one, actually.
+####
+15177 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<The ones on the other side at least made small changes between each iteration, but these ones are... Honestly, everything in this "collection" looks the same to me.>
+####
+15178 | RPGSystem/rpg-loc-dialogue-floor-3.json
+That might be what we're looking at here, actually. Maybe there really isn't any difference between each iteration.
+####
+15179 | RPGSystem/rpg-loc-dialogue-floor-3.json
+The gaze that pierces an object straight down to its essence, unswayed by its surface-level label... No common person could have noticed such a subtle detail. I expected no less of our Executive Manager!
+####
+15180 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<... These probably look the same to most people, though...>
+####
+15181 | RPGSystem/rpg-loc-dialogue-floor-3.json
+It says [Off-Season / Prêt-à-porter]
+####
+15182 | RPGSystem/rpg-loc-dialogue-floor-3.json
+It says [Off-Season / Prêt-à-porter].
+Some price tags have been taped over. Must be on sale.
+####
+15183 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<Huh, look at the tags. Why are these clothes more expensive than the others?>
+####
+15184 | RPGSystem/rpg-loc-dialogue-floor-3.json
+That is because the display you are looking at is for this season's Prêt-à-porter items.
+####
+15185 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<Prêt-à-porter?>
+####
+15186 | RPGSystem/rpg-loc-dialogue-floor-3.json
+It refers to made-to-stock, ready-to-wear items; those of higher quality and prestige, in particular.
+####
+15187 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<Prestige but ready-to-wear, huh...>
+####
+15188 | RPGSystem/rpg-loc-dialogue-floor-3.json
+I take a closer look with Meursault's explanation in mind... But I'm not entirely sure what's supposed to be so prestige and quality about these...
+####
+15189 | RPGSystem/rpg-loc-dialogue-floor-3.json
+This couch is disturbingly shiny. Tried slumping down on it as one would on a normal couch, but it's so taut that it doesn't even feel like I'm sitting...
+####
+15190 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Obtained some eyeballs that were hidden between the cracks in the couch.
+####
