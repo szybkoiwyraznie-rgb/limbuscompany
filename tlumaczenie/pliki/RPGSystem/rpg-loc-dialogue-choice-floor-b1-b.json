@@ -1,0 +1,82 @@
+{
+  "entries": {
+    "dataList[key=DC-1061].text": {
+      "pl": "Wejść.",
+      "kr_sha256": "0a175a5d5674fafd9b3265a6a7bbb0f89f364a84ffd05aa364a8ab55937d4a0a",
+      "en_sha256": "37b6f46e473ce8362a457b7328acc62305b2c8afeb758a986b6275645f5209ad",
+      "origin": "ai"
+    },
+    "dataList[key=DC-1062].text": {
+      "pl": "Nie wchodzić.",
+      "kr_sha256": "66dbc4f55e588ef15a788c5a25f84486096e932103c06bb3e298de74132ad02b",
+      "en_sha256": "189a25bfd361c2efa8b8ac29f1e0c4ad83e20fd0519e46c2dc2920e8831116d1",
+      "origin": "ai"
+    },
+    "dataList[key=DC-1063].text": {
+      "pl": "Wejść.",
+      "kr_sha256": "0a175a5d5674fafd9b3265a6a7bbb0f89f364a84ffd05aa364a8ab55937d4a0a",
+      "en_sha256": "37b6f46e473ce8362a457b7328acc62305b2c8afeb758a986b6275645f5209ad",
+      "origin": "ai"
+    },
+    "dataList[key=DC-1064].text": {
+      "pl": "Nie wchodzić.",
+      "kr_sha256": "66dbc4f55e588ef15a788c5a25f84486096e932103c06bb3e298de74132ad02b",
+      "en_sha256": "189a25bfd361c2efa8b8ac29f1e0c4ad83e20fd0519e46c2dc2920e8831116d1",
+      "origin": "ai"
+    },
+    "dataList[key=DC-1065].text": {
+      "pl": "Wejść.",
+      "kr_sha256": "0a175a5d5674fafd9b3265a6a7bbb0f89f364a84ffd05aa364a8ab55937d4a0a",
+      "en_sha256": "37b6f46e473ce8362a457b7328acc62305b2c8afeb758a986b6275645f5209ad",
+      "origin": "ai"
+    },
+    "dataList[key=DC-1066].text": {
+      "pl": "Nie wchodzić.",
+      "kr_sha256": "66dbc4f55e588ef15a788c5a25f84486096e932103c06bb3e298de74132ad02b",
+      "en_sha256": "189a25bfd361c2efa8b8ac29f1e0c4ad83e20fd0519e46c2dc2920e8831116d1",
+      "origin": "ai"
+    },
+    "dataList[key=DC-1067].text": {
+      "pl": "Wejść.",
+      "kr_sha256": "0a175a5d5674fafd9b3265a6a7bbb0f89f364a84ffd05aa364a8ab55937d4a0a",
+      "en_sha256": "37b6f46e473ce8362a457b7328acc62305b2c8afeb758a986b6275645f5209ad",
+      "origin": "ai"
+    },
+    "dataList[key=DC-1068].text": {
+      "pl": "Nie wchodzić.",
+      "kr_sha256": "66dbc4f55e588ef15a788c5a25f84486096e932103c06bb3e298de74132ad02b",
+      "en_sha256": "189a25bfd361c2efa8b8ac29f1e0c4ad83e20fd0519e46c2dc2920e8831116d1",
+      "origin": "ai"
+    },
+    "dataList[key=DC-1069].text": {
+      "pl": "Iść.",
+      "kr_sha256": "ade102bfb2ec24b487fb7f5e46e8f4da8b55d51877c8b6611fdbb9865028ca4b",
+      "en_sha256": "c48cb036011bfeb22c4c44c420aac3b3e88c1a2d9f0b127c97fcfecf004f2558",
+      "origin": "ai"
+    },
+    "dataList[key=DC-1070].text": {
+      "pl": "Nie iść.",
+      "kr_sha256": "1a1fabb128f11e04ded8003df01ad3d3a825513c6bdf587e7ba2e3ba636c8a34",
+      "en_sha256": "08f6abff90e8ce792879bb6320db291972774592498521948b9a5042b7d7f4e2",
+      "origin": "ai"
+    },
+    "dataList[key=DC-1294A].text": {
+      "pl": "Damy ci rękę Gregora.",
+      "kr_sha256": "a75a2eaf11ee2a26125439f09fb12956480f205634ea65aa644364b75fd427af",
+      "en_sha256": "b4596e1b6828a5799e5f5065992cf480bc0e37bebdbb67ba255657fb3231266d",
+      "origin": "ai"
+    },
+    "dataList[key=DC-1294B].text": {
+      "pl": "Damy ci kości na rosół.",
+      "kr_sha256": "d26fb18389ee773c8778a640ba0d50aa5c3ccb4dd0898a0238d0770f90ed5094",
+      "en_sha256": "b227b0ba6883adeb52f32e834587be8890fe473059e8a7bf8cddb851b4deaf66",
+      "origin": "ai"
+    },
+    "dataList[key=DC-1294C].text": {
+      "pl": "Damy ci masę gałek ocznych.",
+      "kr_sha256": "8a7ee12258aa845f6fd04f3b38c3ed4f3cc0cae1bf85de6554f8338e52a2b64b",
+      "en_sha256": "6a88926b3fded8ca5edb4bf2db840425d48332673bdc85d5c7d9ba7fae203397",
+      "origin": "ai"
+    }
+  }
+}

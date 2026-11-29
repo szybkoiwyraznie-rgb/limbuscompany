@@ -1,0 +1,196 @@
+{
+  "entries": {
+    "dataList[id=announcer_advatk_attr_40_1].dlg": {
+      "pl": "No dobra, dobra... Teraz wasze. Z jednego rzutka jasne, co wypada dać, nie?",
+      "kr_sha256": "2aad7f3993a11b21e69a8e63fefff8e59068f5ac3e0f7b39aee66f64f4bde0da",
+      "en_sha256": "345fe4f50c08446d4257bbc79116e75a9aa03eeadf4092284af472212f1c0b0c",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_advatk_physical_40_1].dlg": {
+      "pl": "No i o to chodziło. Trzeba dać właściwe narzędzie do roboty. Nie było przecie trudne, co?",
+      "kr_sha256": "6bd5d2381b16f7ea549b560d8070dcea7fe3b1ce43b112162ef8a44148ad567f",
+      "en_sha256": "90b120e028a4659b576fe6303f4188a6d9cca7b123c6b2b059ef3ec4db15de32",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_adv_40_1].dlg": {
+      "pl": "*puff* Aha, waszym zdaniem to nie przez rękę, jak wyjdę na papierosa? Mniemam, że dadzą sobie radę, jak nie będę wisiał im nad głowami.",
+      "kr_sha256": "66e90bf6dc0ba8b70c996d617070c180887b86f909c9fef71aa2a0f3185f7819",
+      "en_sha256": "01711740260f3b4cf24ed7827b7926fdc4aafea119b515a3fe10284d0ccaabac",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_advex_40_1].dlg": {
+      "pl": "Patrzcie-że, niet ma nic, co by mi się bardziej podobało niż ten oszalały wzrok w okach gościa, jak ma umrzeć. To ten rodzaj morderczej obsesji, co ją naprawdę cenię, rozumiecie?\\nMnie to pasuje! Pójdźmy aż do końca i zobaczmy, kto się utrzyma!",
+      "kr_sha256": "28a3fb3815aa86edf962d3257622efe10987ba2f3dc084ceed994e72c7598667",
+      "en_sha256": "403a115b9537d94ffb9548b0852674f5187903593c380cd14046c594a1e82441",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_break_40_1].dlg": {
+      "pl": "Ech... co ten niezdarny bałwan wyprawia? Pomóżcie mu, chłopcy. Albo... zetnijcie go, jak nic z niego nie będzie.",
+      "kr_sha256": "df6c1e76b4a6d5f9342de356669afb070124499bb9be2bf30b9c408677f525ae",
+      "en_sha256": "d3e28bbfaee498e84ca76e06a5eb4ff55315ff299741e0566b060a81b953addd",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_dead_40_1].dlg": {
+      "pl": "Hoo... Niet tracicie teraz głów, ludzie. Co ja mogę? Mówiłem im w kółko, a tamci sobie dali się tak rzezać. No cóż, teraz chodzi o resztę z was!",
+      "kr_sha256": "6ca387cfe62d23b82ae088cac6d2427346fca79ae3faa9ac951efcef040cec2e",
+      "en_sha256": "0347788f7342e4167d8d72f0eb270df72cc7ae571e2a1b4fa83d4c3e576e4384",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_specialbuff_40_1].dlg": {
+      "pl": "Co? Ktoś strzelił wam prosto przez łba, czy co? Czemu się uśmiechacie, jakby osioł chrupał ciernie?",
+      "kr_sha256": "089ae69b0cf605a46f49d9c30be599bcd3c5e163f2c853438bf0fd0851db5ede",
+      "en_sha256": "c2b924e8bdae41c16435f24be237af9257c21f8749d9fb3f4c1ee6858695a371",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_specialdebuff_40_1].dlg": {
+      "pl": "Serio wzdychacie, jak zasięgam wam zaszczytu słuchania mnie? Dajcie spokój... niet zapominajmy o manierach w żarze bitwy... wiecie, o co mi?",
+      "kr_sha256": "eed58ab2bf745be4dbf41630f47192a7602a206dfa20607307cee3b3b26715b0",
+      "en_sha256": "aab3c5ee482d7bb63536599a5ec018f84e3faa272c1f7edec733765857454039",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_battle_defeat_40_1].dlg": {
+      "pl": "Czasem, jak wylądujesz w łajennym potoku bez wiosła, to znaczy śmierć, i... niet wiele można na to poradzić. Zapytajcie ich, czy oszczędzą wam życie, a jak powiedzą «nie», to pora się poddać. Tak trwać przy życiu to już trochę nie w smak, no nie?",
+      "kr_sha256": "27c92f47adb6ea0f9291a32d5467791e7d9ff45c1b849a5b5ef81252fd30654e",
+      "en_sha256": "45ef2ca29038190dfc8f4f774850859ca75bcc1b6a77a7aaf3600ed033a63b8f",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_battle_win_40_1].dlg": {
+      "pl": "Chłopcy, wybiliście się tam na zabawę? No to zbierajmy się w mig i do domu! Dobra robota dzisiaj, ludzie!",
+      "kr_sha256": "153994805739f95be5be65dee723d8e891e8e24823f9743eaddbf35d8da0af65",
+      "en_sha256": "5e20674e3821e92e33bf6910fbcbfc0f67c30fcba80f642126bfad258a47e537",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_cheer_40_1].dlg": {
+      "pl": "No, popatrzmy... gotowi powalić niektóre łby? Ech, niet siedźcie tam i gapcie się na nich! Mniemam, że ściąłbym ich wszystkich w trzy albo tak cięcia.",
+      "kr_sha256": "78ca31fe8e7d799913dc3489d53383ff4e03189e171d38ffc11f1529c2dca993",
+      "en_sha256": "6486714367661dfafc6f8690588b40a35ded73469aa9bf1a08ad8190320ad4bd",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_cheer_40_2].dlg": {
+      "pl": "*puff* Mam nadzieję, że tamci ludzie zamierzają dać nam dobry czas! Nie przyszłoby im do głowy rozczarować nas wysyłając słabeuszki, gdyby mieli jakiś rozum. Nie sądzicie?",
+      "kr_sha256": "661a1d9d10656f702bb5bee11581827b918c89aa4a7bf5a9f1a6f1be623ae3c0",
+      "en_sha256": "65cd909262d644280852698623115fd5afa2e0ac9ccaf83ea0f2bde397595e3e",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_danger_40_1].dlg": {
+      "pl": "To jedna potężnie cienka lina, po której chodzicie... Mały ślizg pośle was wrzeszczeć w wąwozy.",
+      "kr_sha256": "b4fc43145bd7ba6226dd2543d54660a61225c2fe2468cfa8111b416c27273571",
+      "en_sha256": "8ee3d82f60f40e8a1af87a6201846a12f189f2ede9581c5e58c42081f1377c37",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_disadvatk_attr_40_1].dlg": {
+      "pl": "Czy wy próbujecie... zagasić ogień, wlewając <i>oliwę</i>? Po prostu hwa—*sigh* Wiecie co? Niet mam nic. Błogosławieństwa waszym sercom—już nawet nie obchodzi mnie to.",
+      "kr_sha256": "b7417163bfecd50c6cb4095412362db7b6ee2d600ae847075b3a6483b0cfb099",
+      "en_sha256": "ff7287f73c1eea14257a72920d071840d58bb32dcc66c3a92b84c5beadfa761c",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_disadvatk_physical_40_1].dlg": {
+      "pl": "... <i>Hwat</i> po diable wyprawiacie? Zeby mój wzrok nie siadł z wiekiem, czy... wy naprawdę jesteście aż tak słabi? To nie jest miejsce, gdzie miecz ma być wbity!",
+      "kr_sha256": "264e9b96e6ae3131d8ed314c2f76aaa4bd037fc892156738f347aa83dd3bcd10",
+      "en_sha256": "3d0ad3aca4de5b56b8aeda09ea7d9c1158dbf55ff788f1115a2bc42af523ab27",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_adv_40_1].dlg": {
+      "pl": "Późno na rozum, co? Ruszcie w ten ostatni honorowy szturm, chłopcy. Zawsze mogę przywołać więcej Soldatos, by zapełnili szeregi, jak padniecie.",
+      "kr_sha256": "3a40bb2009f8f33aad47bf983d70923222fed43f9d6966eccc21ca1c14ead61e",
+      "en_sha256": "33b0fd18ab5d3e67951891ace6d306d6a7690538f935a91b044e43f2ab7aaab5",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_break_40_1].dlg": {
+      "pl": "No nie, patrzcie. Musieliście wybić temu rozum z łba. To potężnie brzydki widok, więc czemu nie zafundujecie mu stare dobre «ścinam ci głowę»?",
+      "kr_sha256": "213bc392f0d6d2260fb936dc96b1295edb25b038c5e41b58bd261035f3f95b14",
+      "en_sha256": "b3855ba51e36151fd8bb4261713080195c1be8d503da00b8128d1be3c87af541",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_destroy_40_1].dlg": {
+      "pl": "Naprawdę rozwaliliście tę część na drobiny! Wolę swoje bójki z kopytem, powiadam wam!",
+      "kr_sha256": "10766a9e0e3cbfa2b2d7190da2ccefcdbd807a02589944e0a94b562e7e734dfa",
+      "en_sha256": "fdbf755ae10ea24bbcb9d3c298efad72eb81eff10af5aec64f3bccc7be98af81",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_destroy_40_2].dlg": {
+      "pl": "Teraz to wygląda znacznie lepiej, jak rozwaliliście tę część na perzynę, nie? Teraz zarżnijcie ją, zanim pojmie, co się dzieje.",
+      "kr_sha256": "9962657012fdded7650f524ebb7cf8ad5bb74cffda38a8aac761fe3b27657ae1",
+      "en_sha256": "2f2a1d203ceaf70160248e76d97e4ea4e7e28a51ba1976780cc2f5c9d09d7c26",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialbuff_40_1].dlg": {
+      "pl": "Czujecie to, chłopcy? Warczą, gotowe do skoku... To znaczy, że teraz najlepszy czas na polowanie, nie sądzicie?",
+      "kr_sha256": "b333a6929ea0b522a0e8b1cdcc317449d76aa7621cac05296af770b084425032",
+      "en_sha256": "d5b7276fe382b64f54913f30216c52836e0b858fac462ee0c7a6fe81a83dac84",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialdebuff_40_1].dlg": {
+      "pl": "Ach, po prostu zgasło, co? Niet ma zabawy w zabijanie kogoś, kto nawet nie stawia oporu... No, robota to robota, mniemam.",
+      "kr_sha256": "bc536541ff2a34c70d26cae8fd5379478c437c325c264d3f0fc44aec59e2ecf8",
+      "en_sha256": "ce0b015f608f684a9f27e6f1e72780d7d585ce3df0fa85179d9d4b4313f17024",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialgimmick_40_1].dlg": {
+      "pl": "Przestańcie biegać jak kura bez głowy, zanim to faktycznie się stanie. Tamci ludzie próbują naciąć was wszystkich, bo goła siła nie działa, rozumiecie?",
+      "kr_sha256": "e39e8821973ca054cd65aa5b9cc0d3a2f5a00fd06ed08e3c35e666d4fe68ca53",
+      "en_sha256": "a76ea0630dacce06dbfd963a260ab6b248e8ac72ee8bf47f86ba847623301ab9",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialskill_40_1].dlg": {
+      "pl": "Teraz gotujemy na oleju arachidowym... Wzmocnijcie postawy! Śmiejcie się oszczędzać amunicji...! Phoo-ie, aż mnie parzy od samego patrzenia...",
+      "kr_sha256": "fe865aa35b91c4bd866ef4bbe19713ab2cab797794f3eeb7acf4eb7804ac58c3",
+      "en_sha256": "cceec69d23d4efb5154ca23b475d7194d0be670703fb7f4726d60407d1cdfcd9",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_equip_40_1].dlg": {
+      "pl": "<i>Hwat</i>...? Znowu jedno z tych dziwacznych zleceń dla mnie? No, to... mówić moje imię i gadać w mikrofon, jakbym wrzeszczał rozkazy do chłopców Kciuka?\\nNo dobrze, w takim razie. Lei Heng to imię, i nie ma innego, którego bym wolał. Ludzie niet mają kręgosłupa, by tak mnie wołać... ha!",
+      "kr_sha256": "25d59924c3b881505ef01e59a9008b7e9b284b63ab2563c46f440623a9f8feee",
+      "en_sha256": "c9de21f0c73a433f26d7b57a4fef5a43c9f6f0b095fa7dab617caf7331021681",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_killenemy_40_1].dlg": {
+      "pl": "Hot diggity! Zrywanie im głów tak po kolei—no, to jest widowisko, o węże. Może zajmiemy się resztą i zwiniemy to w mgnieniu oka?",
+      "kr_sha256": "1dbb1577ef65ec1e9e3d83e0ba791796857f378912d68c9f39a40f441eee171f",
+      "en_sha256": "15af3608d80fce7e4cfd2e57c753b78bded5cb3625ac2ee07d61a66badb6fdf5",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_multikillenemy_40_1].dlg": {
+      "pl": "*whistle* Ha! Zastanawia mnie, czy to nie jest podobne do tego, co tamci ludzie próbowali stworzyć, potając gości w lewo i w prawo...\\nWidzę ten urok, że wam przecię...",
+      "kr_sha256": "a58362d3d4684c3b622ae1d83a22ccf8010fed6e9316bccfb5873d0af15efef2",
+      "en_sha256": "892062df0b9fc4daeec2820c003fd1be91b504e7e2b602f6a9325afd0e43e382",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_givebigdmg_40_1].dlg": {
+      "pl": "... O! Prawie poparzyłem się papierosem. Czemuście tego nie zrobili wcześniej, skoro umieliście? Ha ha.",
+      "kr_sha256": "fc7aef6860050617c0050590db2d7f33054624786473da09468b8bc800c59cd4",
+      "en_sha256": "8261dfe3fcb5c40426a0b2cb1dd31e711eaf087de362768ee4d4f1dc1cf03663",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_givebigdmg_40_2].dlg": {
+      "pl": "No, to mnie cofa. Zajmowałem się raz tutorstwem — każę jej zabić jeden cel, a ona wraca, wybiwszy wszystkich około... Ha! Nie lada coś.",
+      "kr_sha256": "cc4039447007316295bfa7b30aa6d896a8598629704cc760f354da47a46b2426",
+      "en_sha256": "2b8b88ee9db6b26d3600eab84895d12a6b342d26597b835264fe072f36d7501d",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_takebigdmg_40_1].dlg": {
+      "pl": "No, proszę pana...! To musiało boleć porządnie. Hot damn... Życzyłbym sobie być tam dołem sam, z wyciągniętym mieczem, tarając się z tamtym.",
+      "kr_sha256": "b87b15c10a49d7ae4558d7fe52f96ed9e6a3b64a3f0a1068d234201626912de4",
+      "en_sha256": "e813b214f3cfb4ab66dbfa6ab0a09c87ce1067bc5cc82b46aec18afefe9f3848",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_takebigdmg_40_2].dlg": {
+      "pl": "No... szkoda chłopców, co zdechli, ale niektóre rzeczy w życiu niet da się pomóc, słabość będąc jedną z nich. No to, jak czuć? Czujecie te mrowienie na końcach palców? Nie wiem, tamci goście zdają się być na tym samym poziomie co wy wszyscy.",
+      "kr_sha256": "3e2659691fb30a61b98b4f7634e64877fb3d526d82ab85dfc13638018b843a03",
+      "en_sha256": "ecfb38f1206435a57146ac2200448c50aee63050bdb0b26536a2ef00302e0bba",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_specialcheer_40_1].dlg": {
+      "pl": "Chłopcy, chłopcy... czy to naprawdę wasza najlepsza gra? Hot damn, jesteście sini, cární na całym! Naprawdę przykopali wam w zadki, co?",
+      "kr_sha256": "1a5b4440bafa973552a802d1a6b1f05d214bd163504160b0cb955e689a6910a8",
+      "en_sha256": "0c4c184c6c0e246eaac7b478ac9b3c6d14a3f4bb67e02d60d2a8d2be27c5c1c7",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_specialcheer_40_2].dlg": {
+      "pl": "No dobrze, co to diabli jest? Przestańcie dmuchać, chłopcy... No, ę— Czemu nie przestaniecie się kompromitować i nie wrócicie do domu? Jak to?",
+      "kr_sha256": "47a472d8ba262a59dc3a63a6c20e79e8225d4be2862c1f9943eae9c05bcf8a7b",
+      "en_sha256": "b06c32f274a74e75a4c01758d4697592f1f8c57286ad3fa3bedc991fe8800869",
+      "origin": "ai"
+    }
+  }
+}

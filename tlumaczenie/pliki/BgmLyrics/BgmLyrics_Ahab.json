@@ -1,0 +1,196 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Bon Voyage",
+      "kr_sha256": "ec2a2f686948eb1c717a4a33ab5a51e743f93e269ff565bb0db449f6cee5fb9c",
+      "en_sha256": "ec2a2f686948eb1c717a4a33ab5a51e743f93e269ff565bb0db449f6cee5fb9c",
+      "origin": "ai"
+    },
+    "dataList[id=10].content": {
+      "pl": "Kiedy pękła",
+      "kr_sha256": "75487101d8f058e2d8f028f70d038b36c25fc695a9d5d97e9afed50d486f8c9d",
+      "en_sha256": "35a4ad01bfda3888f33c538db5e7cab6776acfdb81d937e55d3c6bb5f3473ada",
+      "origin": "ai"
+    },
+    "dataList[id=11].content": {
+      "pl": "Mój kompas pochłonęło morze",
+      "kr_sha256": "b760ebc3cffaedde3ae5545f26aa7977ae9f04bd10c7ca5a829e667dc28ad883",
+      "en_sha256": "ee755a57f5f90f10352dc23dcdce8aa543a0aff86cd562fe2565ce3faf3945d5",
+      "origin": "ai"
+    },
+    "dataList[id=12].content": {
+      "pl": "Mój kompas pochłonęło morze",
+      "kr_sha256": "b760ebc3cffaedde3ae5545f26aa7977ae9f04bd10c7ca5a829e667dc28ad883",
+      "en_sha256": "ee755a57f5f90f10352dc23dcdce8aa543a0aff86cd562fe2565ce3faf3945d5",
+      "origin": "ai"
+    },
+    "dataList[id=13].content": {
+      "pl": "Przekląłem tę więź między tobą a mną",
+      "kr_sha256": "1e88906f85d25908419236f5aea8ebbcd0e4b82356d696504e3142259c9033ce",
+      "en_sha256": "a5e3e6873759cbcefb4899f6e92dbcc9a6003107605e86432f4a15b7b5317ed2",
+      "origin": "ai"
+    },
+    "dataList[id=14].content": {
+      "pl": "<style=\"den\">Chciałem krwi",
+      "kr_sha256": "a2ebfed4462d21c7803e1c90991b3618a8ce6b5a1e3fcf295a0819eb8fe252c0",
+      "en_sha256": "1b954871be493d0dd30ec4595b896f7ff4ed160217a54733bed65c374eb06dee",
+      "origin": "ai"
+    },
+    "dataList[id=15].content": {
+      "pl": "<style=\"den\">Chciałem czerni i bieli",
+      "kr_sha256": "f9517cc73149da81dbb43f8c2e90bc68146681a3e99116d0f37ead5aba51c4a5",
+      "en_sha256": "9847735e6d9d895422a4f85185b7e753f76d0fe4f2ca664b872cfa32d98f7d4a",
+      "origin": "ai"
+    },
+    "dataList[id=16].content": {
+      "pl": "<style=\"den\">Ostry podział",
+      "kr_sha256": "a157278075c1273a28ef9d15f260b7f9a78b2cb198b254db59c7e473ba05d07e",
+      "en_sha256": "ad3a5b45c070fe683d7b845d1ad52a15dfe6327369934b2daf907a57eb5f3fd9",
+      "origin": "ai"
+    },
+    "dataList[id=17].content": {
+      "pl": "<style=\"den\">Z góry naznaczonego zła",
+      "kr_sha256": "f58913f47c7f4447bd3df01e6774a991c3fb3ccdde905cc4889ec81a37b188f2",
+      "en_sha256": "1a101efe02c9097d09831ddace5c5b087f690e2d8a4a2fd23516e2b360a267d1",
+      "origin": "ai"
+    },
+    "dataList[id=18].content": {
+      "pl": "<style=\"den\">Z góry naznaczonego zła",
+      "kr_sha256": "f58913f47c7f4447bd3df01e6774a991c3fb3ccdde905cc4889ec81a37b188f2",
+      "en_sha256": "1a101efe02c9097d09831ddace5c5b087f690e2d8a4a2fd23516e2b360a267d1",
+      "origin": "ai"
+    },
+    "dataList[id=19].content": {
+      "pl": "Trzymaj się mocno",
+      "kr_sha256": "750331cbe2f9e193f6040bbea344ed2fd0d50681605f9225c1571c27257ca277",
+      "en_sha256": "d42870802f23a6d234882c8b80ced6cb501e60793bd7140fdbd643dcad5366e9",
+      "origin": "ai"
+    },
+    "dataList[id=1].content": {
+      "pl": "Twoja syrena podnosi żagle",
+      "kr_sha256": "e2348461a6584aa9454168d4515cdaa286d9656176717641fbd1bb6b5795525f",
+      "en_sha256": "0e6cbe66ec1339004573aa8f506eb07ced655b2e52b50ae539c41cef542515ed",
+      "origin": "ai"
+    },
+    "dataList[id=20].content": {
+      "pl": "Mym kompasem jest ciekawość",
+      "kr_sha256": "9993a890d665dd064323047cdd043b255e2612d00c2ca855781af6b624a45580",
+      "en_sha256": "7efd8394740185ed62ca81a8861a26f4eb318fc84540e4aba9a2ed213dd08705",
+      "origin": "ai"
+    },
+    "dataList[id=21].content": {
+      "pl": "Mym kompasem jest ciekawość",
+      "kr_sha256": "9993a890d665dd064323047cdd043b255e2612d00c2ca855781af6b624a45580",
+      "en_sha256": "7efd8394740185ed62ca81a8861a26f4eb318fc84540e4aba9a2ed213dd08705",
+      "origin": "ai"
+    },
+    "dataList[id=22].content": {
+      "pl": "Przebijam linę, która udusiła cię i mnie",
+      "kr_sha256": "0d3002e990016232e40191bb22f52c605bcea69c476617655490327400017b42",
+      "en_sha256": "4a48a242442142aa7b0701b8bc99926c840c04c346d3d10af2d7f8665ea3d160",
+      "origin": "ai"
+    },
+    "dataList[id=23].content": {
+      "pl": "Bądźmy wolni",
+      "kr_sha256": "273ac15ffae1b7a145fd7f240fc130efb25d8d76d43eba2268c4f3eb500de502",
+      "en_sha256": "e1ea60b9567fa311582167add217050231a0d2cb67429e8f7af2641a9fbb2ca7",
+      "origin": "ai"
+    },
+    "dataList[id=24].content": {
+      "pl": "Przypływ,",
+      "kr_sha256": "fd5df12cc8cf5814917c631aeef3c3321442a6c4e2ca9025299d06844afb9e5f",
+      "en_sha256": "ae359fac5a1e3597f04118a56772943c717f9040b70a2420453260bbf2ece07c",
+      "origin": "ai"
+    },
+    "dataList[id=25].content": {
+      "pl": "Odpływ.",
+      "kr_sha256": "e47dad1e38c099168caf63078ed69d7eea14af9b0ee1d22b2e1f6d5ba186c3ba",
+      "en_sha256": "c4f8110529d225d5763404bacafbe2eb6be9d3550beb2c75b78d6f17dbf08a93",
+      "origin": "ai"
+    },
+    "dataList[id=26].content": {
+      "pl": "Przypływ,",
+      "kr_sha256": "fd5df12cc8cf5814917c631aeef3c3321442a6c4e2ca9025299d06844afb9e5f",
+      "en_sha256": "ae359fac5a1e3597f04118a56772943c717f9040b70a2420453260bbf2ece07c",
+      "origin": "ai"
+    },
+    "dataList[id=27].content": {
+      "pl": "Odpływ.",
+      "kr_sha256": "e47dad1e38c099168caf63078ed69d7eea14af9b0ee1d22b2e1f6d5ba186c3ba",
+      "en_sha256": "c4f8110529d225d5763404bacafbe2eb6be9d3550beb2c75b78d6f17dbf08a93",
+      "origin": "ai"
+    },
+    "dataList[id=28].content": {
+      "pl": "Przypływ,",
+      "kr_sha256": "fd5df12cc8cf5814917c631aeef3c3321442a6c4e2ca9025299d06844afb9e5f",
+      "en_sha256": "ae359fac5a1e3597f04118a56772943c717f9040b70a2420453260bbf2ece07c",
+      "origin": "ai"
+    },
+    "dataList[id=29].content": {
+      "pl": "Odpływ.",
+      "kr_sha256": "e47dad1e38c099168caf63078ed69d7eea14af9b0ee1d22b2e1f6d5ba186c3ba",
+      "en_sha256": "c4f8110529d225d5763404bacafbe2eb6be9d3550beb2c75b78d6f17dbf08a93",
+      "origin": "ai"
+    },
+    "dataList[id=2].content": {
+      "pl": "W końcu",
+      "kr_sha256": "602f624e8317e73e8c808b40b2dfa5a5d2f907b4f7dd8bc0b36cdd0cbbb1e2b4",
+      "en_sha256": "0b64af116d9de1fd13c61f724bfca5a2a432d31375aab772adb0cc19c92b690a",
+      "origin": "ai"
+    },
+    "dataList[id=30].content": {
+      "pl": "Przypływ,",
+      "kr_sha256": "fd5df12cc8cf5814917c631aeef3c3321442a6c4e2ca9025299d06844afb9e5f",
+      "en_sha256": "ae359fac5a1e3597f04118a56772943c717f9040b70a2420453260bbf2ece07c",
+      "origin": "ai"
+    },
+    "dataList[id=31].content": {
+      "pl": "Odpływ.",
+      "kr_sha256": "e47dad1e38c099168caf63078ed69d7eea14af9b0ee1d22b2e1f6d5ba186c3ba",
+      "en_sha256": "c4f8110529d225d5763404bacafbe2eb6be9d3550beb2c75b78d6f17dbf08a93",
+      "origin": "ai"
+    },
+    "dataList[id=3].content": {
+      "pl": "Pełną prędkości ku twemu sercu",
+      "kr_sha256": "797895a89ea4ea213fa15d9f460b5e87c16237c0800eb7f1a5a82b61af9d7998",
+      "en_sha256": "a290400ecd27ec98ecc071ae355d8ffcbe7436c16951e14b762a6bef38e36a57",
+      "origin": "ai"
+    },
+    "dataList[id=4].content": {
+      "pl": "Pełną prędkości ku twemu sercu",
+      "kr_sha256": "797895a89ea4ea213fa15d9f460b5e87c16237c0800eb7f1a5a82b61af9d7998",
+      "en_sha256": "a290400ecd27ec98ecc071ae355d8ffcbe7436c16951e14b762a6bef38e36a57",
+      "origin": "ai"
+    },
+    "dataList[id=5].content": {
+      "pl": "Mam tego dosyć",
+      "kr_sha256": "79e5f3cdc202d2619881fda6a2177263ac9bb1b3a219cf0c29d10c26c3d3dfb0",
+      "en_sha256": "94c2c6ba8526bd9d41e34f85a6b3bd869fa9144e1990f8fa96badae1acd7a351",
+      "origin": "ai"
+    },
+    "dataList[id=6].content": {
+      "pl": "Odzyskuję siebie",
+      "kr_sha256": "e68f6a2134f5c946063d989b6fd861dd7eba76617aa3dc9d58652939bf9ede43",
+      "en_sha256": "6c11d66e760c49b8ba66a0256b6705716c82df4903fbf35ba6d4bbe8a27eb629",
+      "origin": "ai"
+    },
+    "dataList[id=7].content": {
+      "pl": "Na rufie",
+      "kr_sha256": "eb13ab5e9229c92db2ff5ed2e1eaee01e91cab4e02112cef860546f786dfcbfc",
+      "en_sha256": "29351e112f92457cc7dc198de1f23127fe931430ade0232370c6279f3d79eba4",
+      "origin": "ai"
+    },
+    "dataList[id=8].content": {
+      "pl": "Zostawiając ból w tyle",
+      "kr_sha256": "55463b16b060b9958d6789c13e6f3e3cf3efde59f1f554e6fd5c4d26a54bc220",
+      "en_sha256": "b419ea101418fd84c41a5ab6108cc7567b930ba3b900d63525cb9df0f9164621",
+      "origin": "ai"
+    },
+    "dataList[id=9].content": {
+      "pl": "Zostawiając ból w tyle",
+      "kr_sha256": "55463b16b060b9958d6789c13e6f3e3cf3efde59f1f554e6fd5c4d26a54bc220",
+      "en_sha256": "b419ea101418fd84c41a5ab6108cc7567b930ba3b900d63525cb9df0f9164621",
+      "origin": "ai"
+    }
+  }
+}

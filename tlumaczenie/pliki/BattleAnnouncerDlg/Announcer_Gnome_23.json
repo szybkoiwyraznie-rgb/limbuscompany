@@ -1,0 +1,178 @@
+{
+  "entries": {
+    "dataList[id=announcer_advatk_attr_23_1].dlg": {
+      "pl": "„- Właśnie drgnął-um!\\n„- Wbijajcie dokładnie tam, gdzie boli-um!",
+      "kr_sha256": "1f205e086b0ef40838e772aadfcc51da9efca695772bde18b62f5450db389c76",
+      "en_sha256": "22cb296924efa7e6a24bf04a167e9bfac578fa5f9c694df8560780976e6d04bf",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_advatk_physical_23_1].dlg": {
+      "pl": "„- Warsztatowa zręczność robi wrażenie-um!\\n„- Czy w wolnych chwilach tylko ćwiczycie robótki ręczne-um?",
+      "kr_sha256": "eefd292f9a45edf981cc512ed47acd04119ea72811aa7cf6f4c89fb4a9e5e8b1",
+      "en_sha256": "7deffb0e725f6bd3b67885d3666bf3a79968c5f9a72fd08a1de2c4ddcd9b4223",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_advex_23_1].dlg": {
+      "pl": "„- Jeszcze odrobinę siły-um!\\n„- No właśnie-um! Pomyślcie, jak ucieszą się przyjaciele, gdy otworzą podarunki-um!\\n„- Niech radość przetrwa dłużej niż ból-um!",
+      "kr_sha256": "39783756cb0597ea59158b9bc8e8848caa9a447ed3c4a624ec880404ab15d231",
+      "en_sha256": "1c0a66933eaa18203bee6b22b4f3d501a8b36b3791acdf99a123b1ba1f5fe727",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_break_23_1].dlg": {
+      "pl": "„- Przestańcie filutrować-um!\\n„- Ogarnijcie się-um! Niech tylko dyrektor Dodoru to zobaczy-um!",
+      "kr_sha256": "decf10f4acd1a43742936ad759822a5fcfcb5c87f09f7afc6f25de30c5612546",
+      "en_sha256": "64d0b3806756c15d6ccdd999586e77be1818648cbc4a9ae36a9209f1659a88ce",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_dead_23_1].dlg": {
+      "pl": "„- Um!!! To chyba był sojusznik-um?\\n„- Um, um! Teraz już samo zwłoko-um!",
+      "kr_sha256": "2b7ff8b750f9d24307fe7f295abe17d9e1ec760a2690c15a341c739de07acc60",
+      "en_sha256": "2e7ab434629e94bc915057df055a76761c3340b451cc5ae1afe0b510cc4ce42f",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_specialbuff_23_1].dlg": {
+      "pl": "„- Czy tylko mi się wydaje, czy wszyscy pracują prędzej-um?\\n„- Dobre materiały dodają zapędu-um!",
+      "kr_sha256": "694e0a27ff3eff47b68e47c69ebacd3228bd2c5c37c7f0141de8767fbf20405f",
+      "en_sha256": "81ae0787df14c09905da11fb834886641ac1b18d3e307fb426c984e9e1a9bd77",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_specialdebuff_23_1].dlg": {
+      "pl": "„- Um? Co się z wami dzieje-um?\\n„- Skąd mam wiedzieć-um. Zapomnieliście masek gazowych przy sypkim proszku nasennym-um?",
+      "kr_sha256": "2bf7d56b76b1f963d85997d2d2d776b9629eae1d300d7b3edfa9a48f46db5fde",
+      "en_sha256": "1e31d36e42807d41f1169107b13435cc459bf4acd156f541b4f141d84a450464",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_cheer_23_1].dlg": {
+      "pl": "„- Um!!! Mnóstwo materiału-um!\\n„- Gdzie-um? Gdzie on jest-um!?\\n„- Tam-um! Narzędzia w łapy i w biega-um!",
+      "kr_sha256": "2c309156aca2f065670a9d8ce9a80df9c3d95147da033102864f50eddee0bd98",
+      "en_sha256": "8579864da01692ecf3f1c708b394efd2c15d846fe39f5fd8208d261c8a247c2b",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_cheer_23_2].dlg": {
+      "pl": "„- Uum! Można z tego zrobić łopy podarunków-um!\\n„- Um, um! Co za dzień radości i krzątaniny-um!",
+      "kr_sha256": "dc4409357cda23274dcfe078c22003400072ead403ac12b9b0eb3eed8792dfda",
+      "en_sha256": "a6a644d8f174f4bedce94526419b972236d763a893fd8aa35111d24f2e63c3fb",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_danger_23_1].dlg": {
+      "pl": "„- A-alarm-um! Alarm-um!\\n„- Surowiec zaraz się zepsuje-um! Nie zrobimy z niego podarunków-um!\\n„- Cisza-um! Przestańcie krzyczeć i prędzej pomagajcie-um!",
+      "kr_sha256": "b3babbfb9385869511eb5011fab50ead1417424a73fa0bba2905e19e01a4d667",
+      "en_sha256": "022990b8e457f44ddbf232cd9e1ae6a20d05086ed2921d2bf8561d91f3a72e79",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_disadvatk_attr_23_1].dlg": {
+      "pl": "„- Co to za fuszerek z pakowaniem podarunków-um!\\n„- Damy znać dyrektorowi Dodoru-um!",
+      "kr_sha256": "99311499ad8298292910cffd4b38df7804ab8b6be2e331168237c6be4b3e1af8",
+      "en_sha256": "4efac997c521b8e0aacf06fb68d140a9f3f7f45b702e7f17a710cdf3e44fd61f",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_disadvatk_physical_23_1].dlg": {
+      "pl": "„- A...! Wzięliście nie to narzędzie-um!\\n„- Uum! Weźcie inne-um!",
+      "kr_sha256": "70b70c279ad87c02028b203f5efe12ff7a578130586466edb94b9830d46dd0d4",
+      "en_sha256": "85c27b4c3e61af032d1ff2f8f525fda7d2996b2c0051d27c29e619090a379698",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_adv_23_1].dlg": {
+      "pl": "„- Alez-um? Co tu się wyprawia-um?\\n„- Zróbmy sobie przerwkę i wróćmy, gdy ucichnie-um!",
+      "kr_sha256": "a57ecbc510e981d5e7588cdc9c2b60f4417746def683b49c7e65075327bff0c3",
+      "en_sha256": "d95e1d1adedbc887da0963abdc7bb7161409d2e33e13cf4ff6e6db553a7b5f20",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_break_23_1].dlg": {
+      "pl": "„- Surowiec tam, ale jak zleżał-um!\\n„- Um! Obcinać, natychmiast-um!",
+      "kr_sha256": "796aefd9666690fcd6c0987ce4a54155da8bb990488010b7e0686991397be5ef",
+      "en_sha256": "ddd7de5faade19888d0efb8eebd06af366328e005c4b9b0c2cd4f5dbf02265a5",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_destroy_23_1].dlg": {
+      "pl": "„- Wygląda na skończone obcinanie-um!\\n„- No to prędko do następnych-um!",
+      "kr_sha256": "03f50af1ae3ed09f973d072bfe2df9bb401921af201310a069f89c555bfc6003",
+      "en_sha256": "f585a3589af84abcc9633e9a765080b032d2a01690e7813c0b8fc87dbf19fb44",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_destroy_23_2].dlg": {
+      "pl": "„- Um, um! Dobra robota-um!\\n„- To jest dopiero zgrabne cięcie-um!",
+      "kr_sha256": "7facef8b7f6afc7cdd5a21f4f8b19242c9ef244dd6c834323401719a137a2f48",
+      "en_sha256": "52876d09988f22a0055feadb3fd52b67ad870a9a5108fe162dad373607e96451",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialbuff_23_1].dlg": {
+      "pl": "„- Z awanturujących się surowców wychodzą najlepsze podarunki-um!\\n„- Ściśle to prawda-um!",
+      "kr_sha256": "72757247760c625fcab0e7c2c587d62819f76488b2091bbceaf3b6442a127aa3",
+      "en_sha256": "e84d5a34beea509bd983757991d1b4b61cc0a0d467956adad2d5f3bfbeb40e0d",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialdebuff_23_1].dlg": {
+      "pl": "„- Um! Proszek nasenny sypie się ładnie-um!\\n„- Rzadkie, lekkie ciałko prosto w zabawkową formę-um!",
+      "kr_sha256": "069a58ace1c1bc7d4afa4e7bada0173bc2cc46e267eb2fe9d83b785905c86460",
+      "en_sha256": "9b5dd60a369d77eae1335750566c17d2790f1d7ed768588e54762af1538a150d",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialgimmick_23_1].dlg": {
+      "pl": "„- Coś tu osobliwie pachnie-um!\\n„- Przypomina, jak dyrektor fabryki wpada w szał-um...\\n„- Wtedy trzeba uciekać-um!!!",
+      "kr_sha256": "be718cb44ca8bbf4bfa59868a89ef1ffd25cdb171637db5aaf8c67dbc78ab560",
+      "en_sha256": "d58dc71075faf430a995d94179a966184c872962f7a3abdd59e7e803cb1fe411",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialskill_23_1].dlg": {
+      "pl": "„- Um? Ktoś inny słyszał ten dziwny dźwięk-um?\\n„- Uum!? Patrzcie tam-um!\\n„- Zaraz stanie się coś złego-um!",
+      "kr_sha256": "60d325c81d62e54a1639a7f4744614e226371bea84f5065aa91c2bfcf421d516",
+      "en_sha256": "bde0ec8ede58c3b1b7c0278249bc2c4b348badaa4c860e6809740c8d26a13f93",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_equip_23_1].dlg": {
+      "pl": "„- Um!\\n„- Uum!\\n„- Uuuum!",
+      "kr_sha256": "36f95dfa6b5a5aafc9daeb284e056c4c2dc5caac3449841ba7e76d4a1f28f961",
+      "en_sha256": "8d80d9d3a382f15aa5043173c5f0d02bf0eb19811fab8aee48c00f8c2f48124d",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_killenemy_23_1].dlg": {
+      "pl": "„- Można już zaciągać-um!\\n„- Prędko, prędko, przenoście-um!",
+      "kr_sha256": "fd8dfa5a21f3b5e6f075a81fbcfa8f22b50759bcc6a7309829ae40651f46ce73",
+      "en_sha256": "90894b1485a6466d5fdd74e9e10a2369ea7901fe0a55aa22bac539b1f66533c8",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_multikillenemy_23_1].dlg": {
+      "pl": "„- Jeden-um, dwa-um, trzy-um, uuuum!!\\n„- O gromy-um!",
+      "kr_sha256": "dd4c9b4476ddc9f774ad4de71e4221e474b30cfde340ef2d4569a3faa89d8db7",
+      "en_sha256": "9f94b71d98c2ce00c2e71369da4aed456964a8322c3ee2bf2b21e5f131a5b225",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_givebigdmg_23_1].dlg": {
+      "pl": "„- Um!?\\n„- Uuum!?\\n„- Uuuuuuum!!!",
+      "kr_sha256": "02329788136ee6c191da42ada997d4066336b75e9f20d345eec774bfd9ef657a",
+      "en_sha256": "9d92ef2f58dead5dcb13b6fbf4250367b50ad7235d1194d935d6442df61ce209",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_givebigdmg_23_2].dlg": {
+      "pl": "„- Gwu! Obcinanie materiału już aż tam-um?\\n„- Może dziś zwolnimy z fabryki wcześniej-um!",
+      "kr_sha256": "b9bef0adc4b40e458b594e7bb383720c3593d544f1fb3e914150b2f80d811c93",
+      "en_sha256": "c1bb69bc6fbcc478b098d2b59b6e2fed741e98145ae032551d6aaddfbcc2a5aa",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_takebigdmg_23_1].dlg": {
+      "pl": "„- Um?\\n„- Um?\\n„- Um?",
+      "kr_sha256": "252c7d58f9866acce38373bddc11f87671f8721f4982cfdb231721d4cfeb21f1",
+      "en_sha256": "01a89c5cbebb8b3a4fc53f82943ba64a633c9cc7d3e6b56c24fa40700c6b36a4",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_takebigdmg_23_2].dlg": {
+      "pl": "„- Co ty wyprawiasz-um! Bierzcie się prosto-um!\\n„- Niech surowiec was nie zje-um!",
+      "kr_sha256": "dd4da65eb943db81e9868b3d52d604e76255cdab9abb9baf58c6637782c392df",
+      "en_sha256": "b50137a50911cc5f15d6caeec1e6e87424707190c13d1e9e2890bd7777a2e840",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_specialcheer_23_1].dlg": {
+      "pl": "„- Czemu wszyscy tak opadnięci-um!?\\n„- Cóż, gnaty grindujemy już całkiem długo bez przerwy-um...",
+      "kr_sha256": "55a330404e59c03d5ca6c3e13725f51da8885313da6fbc79618363dbeda6720d",
+      "en_sha256": "0de1988ddc69dc0f57e4902ab42f499875243e42f7af87ddf04e7e21e7f4a4c7",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_specialcheer_23_2].dlg": {
+      "pl": "„- Ból pleców się wytrzymuje-um! Żadnego filutrowania-um!\\n„- Odpoczynek się robi po pracy-um!",
+      "kr_sha256": "16dfb7b340836804b6549e3c3f582062f2aa1ff2cc49e6181cfe0bb279c01e65",
+      "en_sha256": "705151a9312493c7f98c839c80326ed3909a38d1a57f6027615d2bc490f5c222",
+      "origin": "ai"
+    }
+  }
+}

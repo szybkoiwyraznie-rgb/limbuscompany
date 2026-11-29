@@ -1,0 +1,256 @@
+{
+  "entries": {
+    "dataList[id=announcer_advatk_attr_28_1].dlg": {
+      "pl": "Na waszym miejscu zrobiłbym to samo. Dobrze.",
+      "kr_sha256": "d23f8d0818e052a9eba794d73bd688d9a1ac4910d11e6b256bf02218d6a64127",
+      "en_sha256": "68881bb9cc09c9280fea3cedf4f14074d58bb9cefdcac38a2f16557ce5c4a6d9",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_advatk_physical_28_1].dlg": {
+      "pl": "Zatem całe to doświadczenie bojowe nie poszło na marne, jak widzę. To była dobra decyzja, Dante.",
+      "kr_sha256": "c2ebdb3bb6f42bada7991fecf3750689c384d2714ddea7d9f0e54b420b76063f",
+      "en_sha256": "fadde6d9968f560bb5df16d764d1a7a5ec2a9cd2f1e02d36655408ec7ff7a746",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_advex_28_1].dlg": {
+      "pl": "Hm... szansa wciąż jest. Sytuacja może wydawać się beznadziejna, lecz droga wyjścia istnieje, Kierowniku Dante. Trzeba tylko znaleźć właściwą drogę.",
+      "kr_sha256": "ba7a8f1c79714c2b4eee5e0dcde9735fcc56425307a8bbdb333af495335495eb",
+      "en_sha256": "aaef4322a647f518e70b0d62a2a8a06a9eb57ece7020b83217db9db48c17df38",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_break_28_1].dlg": {
+      "pl": "Z pewnym niesmakiem patrzę, jak ich narażacie... Koncentracja, Kierowniku. Nie zostawiajcie Grzeszników na pastwę losu.",
+      "kr_sha256": "7422fe0f779ef9fed227caa4aac0e51cacd9ec2e18eaff9c549c3629d2e0d2ee",
+      "en_sha256": "6dc760e425d2715e14e012695fc89f406078d0d5fc48b396e9ab6d89bf31e239",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_dead_28_1].dlg": {
+      "pl": "Pozwalanie Grzesznikom umierać tylko wam zaszkodzi... Tylko nie mówcie, że przyzwyczailiście się zbytnio do kręcenia tym swoim zegarem.",
+      "kr_sha256": "d8e4f6088a629ff729c3b62e8a45b2bccbd210ee846e5e4b868b6c0266386b0a",
+      "en_sha256": "62a6f4496681f26e8c9f339afab352b43e69cb4973fe26a2684ef2e558243190",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_specialbuff_28_1].dlg": {
+      "pl": "Nie bez powodu kupuję Grzesznikom przekąski, Dante. Liczyłem na takie pozytywne skutki.",
+      "kr_sha256": "e25bccac254b60c3f6d64193994d7efb3edec1756a57312cdd027d8261c4199a",
+      "en_sha256": "12395babc50f7386cfecf81f43fca76e2aecd197a69bb63dea881c72fba651e6",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_specialdebuff_28_1].dlg": {
+      "pl": "Czemu ta ponura mina? Coś nieprzyjemnego zobaczyliście? Hm...",
+      "kr_sha256": "2682d8a56903a22a7ec5385dd93d938041325b792c88b35e76461e247a905bb5",
+      "en_sha256": "b34dc586254e5486ca46f9dcc75c8a800a7511af31629a43bb59d7240b05d4bd",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_cheer_28_1].dlg": {
+      "pl": "To zdaje się sposobność, by zobaczyć wasze zdolności dowódcze na własne oczy, Dante. Proszę działać po swojemu.",
+      "kr_sha256": "168346be75b6516ebafa41da7ea163efe20cc5a13cab58f68171aa965c157bca",
+      "en_sha256": "a7502db5d03fc69e368a2380c22331adf30ec2dcd4a8d0edcf35cb55a0441ca4",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_cheer_28_2].dlg": {
+      "pl": "Wyżsi musieli mieć powód, by wybrać was na Kierownika... Będę z niecierpliwością śledzić wasze czyny, Kierowniku Dante.",
+      "kr_sha256": "b31b389fd0d95f88c67e017148093ebcd12b7af3652f46ae87d0637014097c45",
+      "en_sha256": "9f061241a5e0b55a36195c887751d52735b95a456e1d6454b3855393638f62d2",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_danger_28_1].dlg": {
+      "pl": "Czas to ograniczony zasób, Dante. Dokończcie to. Pamiętajcie o dwóch prawdach—nic nie jest nieskończone, nic nie jest darmowe... hah.",
+      "kr_sha256": "27e3000e88c8aa36724baf9973aa53d5d56aac0b87a9cf4034c57c26207d02e9",
+      "en_sha256": "a5950c561c53e83f1bf796ae6e1e30603a0244355aef7661cf90f647ea27f119",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_disadvatk_attr_28_1].dlg": {
+      "pl": "Być może przyczyną nieskutecznego dowodzenia jest brak rzeczywistego doświadczenia bojowego Kierownika. Hm... Mógłbym zasugerować, by Kierownikowi przydzielono także kilka sesji treningu bojowego.",
+      "kr_sha256": "c078769fc890703a50ddcb7e4787ac4fe9a9077fb1a8eacd627f593e76222bbc",
+      "en_sha256": "aa6bdbf545420a8554c988a9baa9ecaa6e2011b3d50295ddad4be7b32eb1ff39",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_disadvatk_physical_28_1].dlg": {
+      "pl": "Co za... <i>twórcza</i> decyzja. Wolałbym, by te dziwne eksperymenty zostawialiście na później.",
+      "kr_sha256": "ffec923d08357685617471dea3d11a23bf162f9fe1938c294f5ec4fdefec2340",
+      "en_sha256": "601e7bb4b581da9f1607ef831a3f307a3c257caa38392a8b43b5e557bf344730",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_adv_28_1].dlg": {
+      "pl": "To nie wystarczy... Jak wiecie, nie będę tam, by służyć pomocą. To, co słuchacie, to przecież zaledwie nagranie głosu. Wycofajcie się i ułóżcie lepszą strategię... albo nie. Wybór należy do was.",
+      "kr_sha256": "235569e36f58507fc1e5d519f018eb9d4c2f11e537906b27ca19ffc7504e484d",
+      "en_sha256": "a66bf6c31bdcc9448abf4d188091be40fc8797dc7c8f8b1b92408bd7000dce7d",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_break_28_1].dlg": {
+      "pl": "Oh. Ledwo żyją... teraz skończenie ich nie powinno sprawiać kłopotu. Proszę, Kierowniku Dante. Pozwólcie Grzesznikom robić to, w czym są najlepsi.",
+      "kr_sha256": "6efb6932c577f0e465e5388456fe18deda0f95bb8dad0ace9b08b2ccf2e122a3",
+      "en_sha256": "552e91bcf6fdcf437be12b70a4509aab18f86e41c82658bebe57907982f0ba4f",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_destroy_28_1].dlg": {
+      "pl": "Wydaje mi się, że Grzesznicy zmiażdżyli część, która sprawiłaby im kłopot, Kierowniku. Mam nadzieję, że to był cel o wysokim priorytecie.",
+      "kr_sha256": "ea0839df6c8d07199801aa078019b6b2dbc7f17d63e34649dd4897b45f039d34",
+      "en_sha256": "f7e61049f711c5fbfcc52895eb05700f82eefb17fbf0383a171876aac6a75a35",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_destroy_28_2].dlg": {
+      "pl": "Hm, ciekawie. Więc tak wygląda rozerwanie tej części od tego wroga. Urządzacie mi całkiem widowisko, Dante.",
+      "kr_sha256": "e557808e911b3c2e2ff864dab70945c71f0efd480eb8c0ca861bdfcadd2331b7",
+      "en_sha256": "266c7fa1b50228ff246b51dbf6f8a34cf58b6ed9fb69a2d7ee427335290dfecc",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialbuff_28_1].dlg": {
+      "pl": "Spójrzcie na tych idiotów, jak się cieszą. Chociaż najpewniej mają ku temu dobry powód. Teraz zidentyfikujcie i wyeliminujcie ten powód.",
+      "kr_sha256": "cf693e7818254da8647731e1e695e763a8aef621499f6e045518a60f420dcd2d",
+      "en_sha256": "35f6e7b07bdc8f0262d231b1597f97608451aeb30041aabde00fea869d243fb9",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialdebuff_28_1].dlg": {
+      "pl": "Paranoja, strach i niepokój... to jest ich moment słabości. Rozumiecie? Teraz nacierać.",
+      "kr_sha256": "bd8ed129a23b4601d2f6518d6af9536f6fa783bc35b1582dfcaa573f224c068b",
+      "en_sha256": "87380adc60f248899e71ed8c6fae9a61ba37c3b4234b53444cf4c7ae1b7f8814",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialgimmick_28_1].dlg": {
+      "pl": "Przytłaczający wyczyn siły powinien móc zmiażdżyć ten cyrkowy pokaz, który urządzają. Chociaż przypuszczam, że to nie jest dla was opcja.",
+      "kr_sha256": "9db32f3e2e1b2fc1a51a75f70daea9b644f8cd76e2a49ad7fb85da3454634258",
+      "en_sha256": "1171c6149be9a2f2ff9b9ac75de7d02bc0278d4e8bd3d7b781b97e522b9da8f6",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialskill_28_1].dlg": {
+      "pl": "Nie wolno odwracać wzroku. Patrzcie prosto w uzębioną paszczę bestii i mierzcie się z nią z czoła.",
+      "kr_sha256": "4baf1ccb74671f268e7e4d99b618d80923de6795ec3fbd84ddb509f89e1e9fd4",
+      "en_sha256": "92aa3af8769365cdbe28bfb6a0fed864195950b5eda8e015ca1b6a7085fd89b5",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_equip_28_1].dlg": {
+      "pl": "Czy naprawdę muszą zmuszać mnie do czegoś tak bezsensownego...? Ciężka praca za ciężką pracą... haah.",
+      "kr_sha256": "f7240a78de3946c6dadb2f699ed094414ee330b99051a7d2035fc77eb37c318d",
+      "en_sha256": "3aea0f1462b59e7e759e0d488c7be71310f88df243fa0bc39c6a307a1f5783cd",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_killenemy_28_1].dlg": {
+      "pl": "Nieźle, Dante. Zredukowaliście swoje zmartwienia do stosu czerwonego mięsa.",
+      "kr_sha256": "4c1f2dd252cd0801477874eedf58fa8aa53812a5a6b7bb5d1856ee5b80cf7682",
+      "en_sha256": "0405037da6d068e434a77fceb5927661b48f70b4f362323c552b3627787a89d5",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_multikillenemy_28_1].dlg": {
+      "pl": "Zapamiętam czyny tego Grzesznika, Dante. Wyżsi rozkazali chwalić tam, gdzie to się należy, podczas rozmów.",
+      "kr_sha256": "aff299eb85364da942b53a19d1d7cf58e783630b7e2f8489b3af3cec6797ddef",
+      "en_sha256": "31d783aa97d2d85151f32c190ef8f2167b707f6a32a4ca6a1b6ae23e9ad67923",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_givebigdmg_28_1].dlg": {
+      "pl": "Bardzo dobrze. To coś warte poświęcenia wzroku. Zdecydowanie wolę prezesować nad tymi, którzy wiedzą, co robią.",
+      "kr_sha256": "af897735882a6741e99e8f35f9887f58349934fb8a917a36f8c9ef2ad86b301d",
+      "en_sha256": "58d5c8ca89b077c8ad8d9fb2c499fba9a13af0718ba63c4aa2b0421e47c80830",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_givebigdmg_28_2].dlg": {
+      "pl": "Potężny atak robi więcej niż tylko unicestwia wroga, w którego celuje. Unieruchamia ocalałych wrogów, paraliżując ich strachem, że to sami mogą być następnym celem...",
+      "kr_sha256": "df4acae24757d3ab96eaa3ee80d1a47177a1e894889e53ed616baba017d328b6",
+      "en_sha256": "ed99ae902d7772d35aa4ce43e65aff0c3b523d62a8cff85550a92e79d06107c9",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_takebigdmg_28_1].dlg": {
+      "pl": "... Cóż. Nie będę wam tej gafy wytykać, skoro ich atak zdawał się przyjść z zupełnie lewej strony. Przecież nie mogliście świadomie pozwolić Grzesznikom przyjąć pełne uderzenie tego ataku, hm?",
+      "kr_sha256": "e16af6a1d7c0b76096af7d5fc95b9c0352a0181d01a8175a69b079dc67bdf37e",
+      "en_sha256": "6a052b422a2e2dc6173d45b7bca55b27fdf9842c0c214eb38f4ece92a2e31cfb",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_takebigdmg_28_2].dlg": {
+      "pl": "Nie ma dość czasu, by skręcić zegar, Kierowniku. Myślcie szybko. Rozważcie wycofanie tych, którzy przeżyli swoją użyteczność.",
+      "kr_sha256": "aeb9aaaadffd5b9728185dca3610e647b666972f540ba5ea5561c8d17cd9405c",
+      "en_sha256": "44b1ee69a66719fd1bfacfe3bc9718dfaa0f30cfa721746497ceb9cb055e0207",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_special_sinner_28_10].dlg": {
+      "pl": "Znowu macie na sobie krew, #11. ... Hm, przypuszczam, że faktycznie trochę dojrzałeście w ostatnim czasie. Myślałem, że już na kolanach wyjecie.",
+      "kr_sha256": "0adfe1c7c41bd4e24ab2eeeb261f5cb39ddb6ba2da7eaa9794bf1d1a65872011",
+      "en_sha256": "74d025dd07afba9b56234306b78f0f4369908965ab1cdd59fbce150be4872b8d",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_special_sinner_28_11].dlg": {
+      "pl": "Co to ma być, porucniczko? Jak to się stało, że daliście się pociąć na kawałki? Będziecie największym obciążeniem dla waszego dostojnego Executive Managera.",
+      "kr_sha256": "144be1a2b4ea133725b87ad0fa7860c38c1e4f3e313a66e07e51f9dcf34257fa",
+      "en_sha256": "081170e2370fef8c81c1e80a51426ea33528331770b10a5689d7b6fbdca6c441",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_special_sinner_28_12].dlg": {
+      "pl": "To nie czas na waszą postawę defetysty, Grzeszniku #13. Na nogi i naprzód jak żołnierz. Gdzie wasze zwykłe usposobienie, hm?",
+      "kr_sha256": "3ddc345e8cb739a54a8d07a253ca2fbdb29527e42890e4fe40387477cce60a3a",
+      "en_sha256": "9afb8632913c791853943b35eeebdd3dfd0757673f8b21712cb4012f391e3a68",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_special_sinner_28_1].dlg": {
+      "pl": "Imponujące, Grzeszniku #1. Wydajecie się mieć zaskakująco wysokie predyspozycje do używania Identity i E.G.O.",
+      "kr_sha256": "cd9965498812d1c8ed7bcf44e6e33873b9e72a57dc735cdce1600d3563e84b92",
+      "en_sha256": "dcb7f7821af5e1d5bef36f6f3fe15b178362fdd701e7f8a8d3f329d8683eb6dc",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_special_sinner_28_2].dlg": {
+      "pl": "Pani Faust... Wiedziała Pani, że ta część wroga w końcu sprawi kłopot, prawda?",
+      "kr_sha256": "d7957a70e157f51a8467b14d50be3e65f15de2bdb88d222004cfa765e298f0d2",
+      "en_sha256": "eee250d9721fe14b394f57c71aab6870035dd4d098b1f0b7d84d6bd1d9a50d3f",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_special_sinner_28_3].dlg": {
+      "pl": "... Co tym razem narobił Grzesznik #3? Haah...",
+      "kr_sha256": "a0c0b3c0c55bb95158bfd53a69e666d96bf17dc6eea7dd51fc4b1badae0a6872",
+      "en_sha256": "fc66c20aa121639f572777dbfd96aa30a7ffb7bfc8709e94ffd463fd05a39386",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_special_sinner_28_4].dlg": {
+      "pl": "Hm, wyczucie bitwy jest równie znakomite, nawet jako Grzesznik. Teraz, czy coś da się zrobić z waszą niezrozumiałą manierą mowy, Grzeszniku #4?",
+      "kr_sha256": "0202ab2f4f75e4d0322fee49652d3fd39230d8ff4ea6ae9b51ba9be4237cf8f3",
+      "en_sha256": "b899bca1288135289543f5c6b9aa1ef29e1f2e49bcdb65727859d8d9299c654f",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_special_sinner_28_5].dlg": {
+      "pl": "Znakomicie, Grzeszniku #5. Słyszałem, że wasze prędkie działania zapobiegły niejednej katastrofie.",
+      "kr_sha256": "0f9aa775f5c0d3f9d95a0112f3f030b0778894bae1ac1efe1a3d4d71fd8445ba",
+      "en_sha256": "6dc4ff94aefb15692f278f27d48f25aa5856f168cd2a5f5dbeb05b2ac1b6035e",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_special_sinner_28_6].dlg": {
+      "pl": "... Nie myślcie, że przykryjecie uśmiechem niewiniątka wasz potwornie nieskuteczny atak, Grzeszniku #6.",
+      "kr_sha256": "840e97c4325ba803924770459d054186955f6b64b25beca3c28b5844d34b30e5",
+      "en_sha256": "4cedd6901beea70c3d0dc1a6ebb811ae67984d4188acd7e0a3eda35d655b7526",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_special_sinner_28_7].dlg": {
+      "pl": "Grzeszniku #7. Myślałem, że w końcu nauczyliście się używać tej swojej głowy... Minęło już trochę czasu od naszej ostatniej rozmowy, prawda?",
+      "kr_sha256": "309493e210c36c94fa0d735d4925653e0077fd9df76018d6ef1bee905bfb08fa",
+      "en_sha256": "54dde9e6f2d2a1d5d5e6b9fb66f60ecf3acaaa814dae4541081cfac9704a741d",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_special_sinner_28_8].dlg": {
+      "pl": "Słyszałem, że jesteście teraz przewodniczącym klasy, Grzeszniku #8? To chyba pora wziąć ster w swoje ręce.",
+      "kr_sha256": "20ec7a594ce2161edc92c035a6c91028b74fa481e6a74724a7e97cd942ebf1bf",
+      "en_sha256": "a5108b1fc64738b4bfb36dfc1f3b7d913dd02af0ac9e66726f0fb6df654e02ab",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_special_sinner_28_9].dlg": {
+      "pl": "Doceniam, jak łatwo was ucieszyć, Grzeszniku #9. Możecie spodziewać się słodkości, jeśli dobrze się sprawdzicie w tej bitwie, oczywiście.",
+      "kr_sha256": "04a3faf04e6e8122e080cba5b8d24ccc9b453dd4bf3dfcb28a7edbf06be9665c",
+      "en_sha256": "779307414f830e0489bd8573d600b2de082b207af9d9469372fc8d894b6fef3a",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_specialcheer_28_1].dlg": {
+      "pl": "Sytuacja... nie zdaje się sprzyjać ich stronie. Czy zdołają to wygrać bez kręcenia Zegarem, martwię się.",
+      "kr_sha256": "0af89ba59008ef6f2f00e41caf83c00cc3f7fbcea6936f24921d01ae29dfd5b2",
+      "en_sha256": "f31ddbc47d3d8890e702322cf708cc4fe27f077965bab1fba4bf6cd362e589cc",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_specialcheer_28_2].dlg": {
+      "pl": "Hm, zredukowani do strzępów... Czy jestecie pewni, że ogarniecie to tylko z pozostałymi Grzesznikami?",
+      "kr_sha256": "a6face0ce8931925bbdab99754cace9fb67fd73a39511d7dadca394bc6b0fbde",
+      "en_sha256": "42761a629384b653348801367db605e45bf71d4b0e6a180fbf5d9fd678ab4e10",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_wait_28_1].dlg": {
+      "pl": "... Hm. Czy to coś się zepsuło? Tylko nie mówcie, że odpływacie w środku bitwy, Dantehhh...",
+      "kr_sha256": "15df6413189640ab7b3b574d473a2f1223d3b85238ee3c3c05ecfc8ddf7f3ecd",
+      "en_sha256": "6ba04b5a0181bca276f0e44d794d7c5fa96cbee9fe6d60454a4be02607df6cd3",
+      "origin": "ai"
+    }
+  }
+}

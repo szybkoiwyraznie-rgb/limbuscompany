@@ -1,0 +1,40 @@
+{
+  "entries": {
+    "dataList[key=DC11_C1].text": {
+      "pl": "Czy możesz nam jeszcze raz powiedzieć, gdzie jesteśmy?",
+      "kr_sha256": "3088b4f522dc457e31513e1a7b95f187126287aaa0a18bd839f2c8c186725b4a",
+      "en_sha256": "56d1424e4ba8f9789d77a6997ebb95d6eb8494313d2d2a50194eec723bc7d7a4",
+      "origin": "ai"
+    },
+    "dataList[key=DC12_C1].text": {
+      "pl": "Jaka jest twoja relacja z Demianem?",
+      "kr_sha256": "902fed94540ef9b15b63237812b49a8ea02d2eaca71aea706f7b52c51237074a",
+      "en_sha256": "c48d2a879d757a061b8d88d050e9d385a5b06b8160f2fa903e50324c44fbea26",
+      "origin": "ai"
+    },
+    "dataList[key=DC13_C1].text": {
+      "pl": "Co ty właściwie jesteś za istota?",
+      "kr_sha256": "4c6f502cc6b8d2f910b069b5b0cb4783781613de2972b4aa9f4fadafafde4ca7",
+      "en_sha256": "5fe899b05889e3019de5b7dab42d83576dd01d7ea2e15ee81646623251e8ae4e",
+      "origin": "ai"
+    },
+    "dataList[key=DC15_C1].text": {
+      "pl": "Możesz powtórzyć?",
+      "kr_sha256": "6a4a788da1ac93e362b69bfbad1184a988c31fd66640b48f3e0a767a6ac83e9d",
+      "en_sha256": "4f939ee2818f42ed63f351d06e84dbad5fe01ddc530aae3f5e7e909fe087ff5c",
+      "origin": "ai"
+    },
+    "dataList[key=DCRSCW01_C1].text": {
+      "pl": "Iść łatwą ścieżką.",
+      "kr_sha256": "921662023135cbd1d60a5babd34a8e2bdec41aca7cf21449e3416386d94e1553",
+      "en_sha256": "04603d939fd609d3b943b77be2e9a3b316cc22abacff6156c0d81230c5673dab",
+      "origin": "ai"
+    },
+    "dataList[key=DCRSCW02_C1].text": {
+      "pl": "Próbować dalej.",
+      "kr_sha256": "a0906132081af87621d0f7c1a9b179577ad86a7dd64d7a88cf24819f784e7ed1",
+      "en_sha256": "26f913510c4062054c44a22a062b143721f81ea63d8cc20255a539fba23b2387",
+      "origin": "ai"
+    }
+  }
+}

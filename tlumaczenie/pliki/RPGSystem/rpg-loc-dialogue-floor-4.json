@@ -2904,6 +2904,12 @@
       "en_sha256": "2f6567883779b432bfb3d15820fbd0079e4ce183299306c257c6d7659cfc33e1",
       "origin": "ai"
     },
+    "dataList[key=D41901].texts[#0].text": {
+      "pl": "Droga naprzód jest całkowicie zablokowana. Nie wypada, by dało się nią przejść na razie.",
+      "kr_sha256": "dd8275a5ecf10d39cc29a3574aaf2343186613131a698f886f18a558c2eb7370",
+      "en_sha256": "e04df392af286ecc1ea64630af919685d27b658b288ce02d7e5c6923a729088d",
+      "origin": "ai"
+    },
     "dataList[key=D41950].texts[#0].speaker": {
       "pl": "Hong Lu",
       "kr_sha256": "2b369f13319577b09b369b2b7ac7848ec9782c844f41d033b3b0ad4ad1fd2233",

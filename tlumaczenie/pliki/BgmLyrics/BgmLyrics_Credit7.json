@@ -1,9 +1,183 @@
 {
   "entries": {
+    "dataList[id=0].content": {
+      "pl": "Dni ganiających za cieniami",
+      "kr_sha256": "8e44ed90233497fb0ab2a417a7f2c9cec392302a0aea02025d9d0a21d8ed2329",
+      "en_sha256": "0e125bf2b2097642927da2db12d3663f2e87add766f75ed022ca5b092c1cd21b",
+      "origin": "ai"
+    },
+    "dataList[id=10].content": {
+      "pl": "Z tym, ile mi czasu zostało",
+      "kr_sha256": "329c8df0360e88af192665ade398e960e7feac6eb3814d8df23bed3a711fa512",
+      "en_sha256": "fe436e5735188312c6ba98e53ce67e6c3b18f6ba32ee06760518adea0ddcc587",
+      "origin": "ai"
+    },
+    "dataList[id=11].content": {
+      "pl": "Teraz muszę iść naprzód",
+      "kr_sha256": "b29035801324004d0dbcee5810c5f5ab69ca6c6af9b3301cdb4a06c677448a71",
+      "en_sha256": "7f9faa8605c48da29d3b94aeee16bd28dce123d05c8fb29c881dcb97bed418aa",
+      "origin": "ai"
+    },
+    "dataList[id=12].content": {
+      "pl": "Płonąc, aż we mnie nic nie zostanie",
+      "kr_sha256": "d5a13eac7a67ee0b0b015e193991a3f95c3355a4af5754937a81ff519b36fb70",
+      "en_sha256": "ff419316489ec978795f215243d3a59d47cd60e78bb88576f03d1afe1501b8ef",
+      "origin": "ai"
+    },
+    "dataList[id=13].content": {
+      "pl": "Jak świeca, która sama siebie spala",
+      "kr_sha256": "3dbaa911c56994c2411183169b12083d7310d43b9fecbd1e434ce7568ec577ee",
+      "en_sha256": "2f8a9f5ad14052ae2bdf74355a307679fd329760b61a0063ea1bad7a582c2705",
+      "origin": "ai"
+    },
+    "dataList[id=14].content": {
+      "pl": "Bez chwili na oddech",
+      "kr_sha256": "8a2b546eef08d7e2910b3c109f1adbc74ed46d42d80f3b5f5738f515d8467c51",
+      "en_sha256": "2fb9c0e6c9a8dc794dc05cb5678661226c634e4590710439e37206f3d297beb7",
+      "origin": "ai"
+    },
+    "dataList[id=15].content": {
+      "pl": "Rzucono mnie w burzliwe dni",
+      "kr_sha256": "2ba53a835901cef7132cab2069994b096e9aec14abeb495d64383c0bfe915c1a",
+      "en_sha256": "e3bab473f413c138f8a792e82ed304f45637d4ee7bbe746c4ce87a38ac0debda",
+      "origin": "ai"
+    },
+    "dataList[id=16].content": {
+      "pl": "Mam nadzieję, że pójdę własną drogą",
+      "kr_sha256": "589a0492418920a42a2536f2d04ae5d8ef37ad958a4cc72a3ff293d7bbb80c42",
+      "en_sha256": "4eeca8ff6bb9524194f3b8b5c8ce58043cbc608496c9e34d262cb4098822f7aa",
+      "origin": "ai"
+    },
+    "dataList[id=17].content": {
+      "pl": "Bardzo, bardzo odległe od teraz",
+      "kr_sha256": "fe55c9eec75c193deddca0d223c8a5f5deb6afb55e12a457b4de8361e02c064a",
+      "en_sha256": "6bf3b1154f2a9960e97100e9a2dd179c2b50da46d5144cdd83e69dfa78c0c9f5",
+      "origin": "ai"
+    },
+    "dataList[id=18].content": {
+      "pl": "Kiedy spojrzę wstecz na te wspomnienia",
+      "kr_sha256": "86c31eb6db6410fa95eb208a3a8f218257213b096db446408b1e50fe84fc33ba",
+      "en_sha256": "84af9b2f3d8d41454aca236a6875f4907e1207922c4ac46791ceee04197c9a48",
+      "origin": "ai"
+    },
+    "dataList[id=19].content": {
+      "pl": "Oby mi się udało się uśmiechać",
+      "kr_sha256": "1b35ad6483ee407b894a739d97de8f015a413de717f8fa56ca53f34896536bdc",
+      "en_sha256": "e9bb9c4ccc6a5be4635e076dfa24f86519375a0369bfe5b7368366aaeea1723f",
+      "origin": "ai"
+    },
+    "dataList[id=1].content": {
+      "pl": "Pozostają tylko próżne wspomnienia",
+      "kr_sha256": "66d110b4d054b581de96ccf51f62c3e029e0864a004cbe4af8bbd1428237c7be",
+      "en_sha256": "2aba80b916413bf51085473804b23197cbaea1534bfca3ad03a6324a09aec5b4",
+      "origin": "ai"
+    },
+    "dataList[id=20].content": {
+      "pl": "Pozwólcie mi, pozwólcie mi polecieć daleko, tak daleko",
+      "kr_sha256": "d57f459aa7f5d3f85f89a8dd0ccf1a461344c1803256d27b9a9a01b8c6e4b375",
+      "en_sha256": "94637b89cf63ede13c7351d164beeee8f754fceb14b2b5e9c422468e73414556",
+      "origin": "ai"
+    },
+    "dataList[id=21].content": {
+      "pl": "By dosięgnąć gwiazd jak ptak na nocnym niebie",
+      "kr_sha256": "c719d4db3f80cbe182ee9f9db6044644303081bcebd9978f44ff1c8f1ee9fa95",
+      "en_sha256": "32885a33506a3300dbeaea147a92215ea5fe813321626de5a20127efc0cfb162",
+      "origin": "ai"
+    },
+    "dataList[id=22].content": {
+      "pl": "Ta noc, ta noc na pewno znów mnie odwiedzi, lecz…",
+      "kr_sha256": "b6e38ba634a2cb5d91ffb125078382c4ffcecf5b7ebfce026ff24df083b243cb",
+      "en_sha256": "344f534aaaf0c78735d3e69547df299d8705d28ba26bf9ace4d03559e875e4af",
+      "origin": "ai"
+    },
+    "dataList[id=23].content": {
+      "pl": "Wszystko dobrze, bo mogę żyć dalej",
+      "kr_sha256": "01d38cfe0455b44857b207e42bec9a39d9e5b330d3dfc3549c54f860c1da7fdf",
+      "en_sha256": "0bfda4be94b45d603c7f83c605e832e1877b06b042563eda39794d11bbf3fb25",
+      "origin": "ai"
+    },
+    "dataList[id=24].content": {
+      "pl": "Wszystko dobrze",
+      "kr_sha256": "87dea6f32ecb5a9bbac824dc8a420f5ded80ab933d633fd240d713a1ded8fb4b",
+      "en_sha256": "f2403c604fcf3c9c1062b42eae6d2a27c1d5be09db9fe4cb0ba1a5ccba4abc8c",
+      "origin": "ai"
+    },
+    "dataList[id=25].content": {
+      "pl": "Nawet w najciemniejszą noc gwiazda lśniła jaśniejąco!",
+      "kr_sha256": "5a73da97e4028188e26d251df6507da822cd2fa0c91cd7f353a22d47adc14f89",
+      "en_sha256": "1e0995fcf2be6922bad8eeab1b74abd1155a04a51e3603c45c29049803a7b30b",
+      "origin": "ai"
+    },
+    "dataList[id=26].content": {
+      "pl": "Spójrzcie, daleko stąd! Wyruszajmy śmiało—ku tamtej dalekiej gwieździe!",
+      "kr_sha256": "5ae2eece767c67cc1cf39af9513bba532b99f75fd147abff8ae20c0720ba475f",
+      "en_sha256": "7e580870b9d7d08f56441e00913f772b777ca88b16f5d6593c01e2c51df5c005",
+      "origin": "ai"
+    },
+    "dataList[id=27].content": {
+      "pl": "Jeśli sen się nie skończył, to...!",
+      "kr_sha256": "cf2d5d89d7623963bdbb6db8dec7dbddf9262376a388b178d0ae0f4b0bd30312",
+      "en_sha256": "2570f251bdcf94adfabcf5f6d4173b076ea3e53d1d7ed46d6b73b0984d5da882",
+      "origin": "ai"
+    },
     "dataList[id=28].content": {
       "pl": "W takim razie…",
       "kr_sha256": "b466596d2fadc61b6a5cbda74d1c6e555f7f7b3b964c30308b634db322d9e638",
       "en_sha256": "9d84a66e1123d940f5a84bde97023f97fde726efb97433d77333ab3c8b66561b",
+      "origin": "ai"
+    },
+    "dataList[id=29].content": {
+      "pl": "Czy wyruszymy do kolejnego Canto tej epopei?!",
+      "kr_sha256": "b78743bcf9af162ab05f6ad27e9302a2612acdd9d07d9accb5d2c27a7d2028ac",
+      "en_sha256": "85b805b075f16fc372285edb67b2ab49d897ef1b15c9815e3d9da7dea8b4f50b",
+      "origin": "ai"
+    },
+    "dataList[id=2].content": {
+      "pl": "Jakby ogień przemknął po mnie",
+      "kr_sha256": "4425884b8095c8e0b006840303344215f7863be1f6561849388b86136019e0ff",
+      "en_sha256": "2d8af62bed9111bae09d34a99baf8500ea43d5bf6b8d1e73ffadf339b151cafc",
+      "origin": "ai"
+    },
+    "dataList[id=3].content": {
+      "pl": "W dłoniach został mi tylko popielny pył",
+      "kr_sha256": "b5381e549ae721a8a25d2c67b72fbbdb33516619b8d97970eca100589b12af4d",
+      "en_sha256": "4ac6b9edd541e2564333dc03dfd3d44801ea164d11b3c3c67e1d609581d7d48e",
+      "origin": "ai"
+    },
+    "dataList[id=4].content": {
+      "pl": "Biegłem bez wytchnienia",
+      "kr_sha256": "b7eb3899a5031b23b0396108848eeb476afe7b606266f73031961188b3c2cafb",
+      "en_sha256": "15d1a540716653759ca35aaf2cea2cdb70f993be588516e02c0cd01fd8e0e06e",
+      "origin": "ai"
+    },
+    "dataList[id=5].content": {
+      "pl": "Te czasy, które cisnęły mi gardło",
+      "kr_sha256": "677d759e1f3686c253bf7b19eadb2b4b96d1f55b4dbe187d751ba5df171785bc",
+      "en_sha256": "56b002952f6b954e738bea1754d7530d73a91f5f5f02a7a2723a2d85dc137e9d",
+      "origin": "ai"
+    },
+    "dataList[id=6].content": {
+      "pl": "Czy i za nimi będę tęsknić?",
+      "kr_sha256": "0d64bb9bec839c2a2ef0c54b161ea7ea75af70e0f633b998f2af458479a4c44b",
+      "en_sha256": "120a47e619b2968c2195bb5fcf63b41556dd14cfb87cbcc97bc625e07ff07824",
+      "origin": "ai"
+    },
+    "dataList[id=7].content": {
+      "pl": "Bardzo, bardzo odległe od teraz",
+      "kr_sha256": "fe55c9eec75c193deddca0d223c8a5f5deb6afb55e12a457b4de8361e02c064a",
+      "en_sha256": "6bf3b1154f2a9960e97100e9a2dd179c2b50da46d5144cdd83e69dfa78c0c9f5",
+      "origin": "ai"
+    },
+    "dataList[id=8].content": {
+      "pl": "Kiedy spojrzę wstecz na te wspomnienia",
+      "kr_sha256": "86c31eb6db6410fa95eb208a3a8f218257213b096db446408b1e50fe84fc33ba",
+      "en_sha256": "84af9b2f3d8d41454aca236a6875f4907e1207922c4ac46791ceee04197c9a48",
+      "origin": "ai"
+    },
+    "dataList[id=9].content": {
+      "pl": "Oby naprawdę dało się uśmiechać",
+      "kr_sha256": "276a1a65d85d1104125fa52020764f3d448830505535d29b5d0b082464b723d7",
+      "en_sha256": "cfbe673e321bbd9b0c276579ff99a35aedc4cb3a898991bd3fa9ff0d7d44b531",
       "origin": "ai"
     }
   }

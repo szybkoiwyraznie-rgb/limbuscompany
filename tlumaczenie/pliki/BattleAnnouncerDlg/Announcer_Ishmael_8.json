@@ -1,0 +1,178 @@
+{
+  "entries": {
+    "dataList[id=announcer_advatk_attr_8_1].dlg": {
+      "pl": "Zdumiewający rozkaz...! Czytacie wroga jak otwartą księgę.",
+      "kr_sha256": "b214a4b7a1bd48d4793540708d59468046e2ccee86bbb1a5ca51ddc2fa453885",
+      "en_sha256": "f0fbc7944b3cb1af3488dced035e2c4a2d88d71f4cdf5f8bf0e5dd4788d3b9fd",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_advatk_physical_8_1].dlg": {
+      "pl": "To było skuteczne. Warto zapamiętać, co działa.",
+      "kr_sha256": "836f7603c11e528abb7f1095c04dd8c73f21760c8e8ad9de7a59b3494fd35b0d",
+      "en_sha256": "50e9d0c058788cd2bf62de0d31180a0f7ebc622d88cdda77912022c930da0de6",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_advex_8_1].dlg": {
+      "pl": "Ha. Niespodzianka. Nawet w takiej sytuacji jakoś widać koniec... Wciśnijmy jeszcze trochę.",
+      "kr_sha256": "0c9ba652a76f56f601a6be35aecd4fe8800db07d93f73ebe6c36f48e46b87ede",
+      "en_sha256": "4d82015c50788ed1dfef6d5b8974c0b93ccb2dbce4e1e122e38190cc404fe99b",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_break_8_1].dlg": {
+      "pl": "Och... Kilku z naszych towarzyszy potrzebuje uwagi, Kierowniku.",
+      "kr_sha256": "fa78d6547815403846c8197cde2e530d9b7545711f69ed438511755965504231",
+      "en_sha256": "73e717c0908511a3a5aefbb4177a425e45e515d8fcad191da28c98190a5cd92c",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_dead_8_1].dlg": {
+      "pl": "Haah... Kierowniku, pora nakręcić zegar.",
+      "kr_sha256": "2996855d25df9b7b13ca9509e89df93e9b4381b813fab3931b5efc353a4d3578",
+      "en_sha256": "8d4d228b2045554c4b6f1cd52311d9c42a9e210d8acdcec7345b339bf5b45025",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_specialbuff_8_1].dlg": {
+      "pl": "Wygląda, że wszystkich napełniły siły. Teraz idealna pora, by ich rzucić.",
+      "kr_sha256": "8e608ff82b7d1421539c5f528bd1005e344e75e9cca198e141fe8eef0317990f",
+      "en_sha256": "308602e2ad24388402d0a6e2f518e5274bc40f53f5c61025f1714fc03505e15f",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_specialdebuff_8_1].dlg": {
+      "pl": "Hm... nie wiem, co uczynili, ale wszyscy mają miny jak zepsuta ryba... Hm. Pójdźmy na razie defensywnie.",
+      "kr_sha256": "5b3fd2c2246393f2e2d112512b5533aa9994ed4d81fd3aad8d4e598ecd35be3d",
+      "en_sha256": "041758aaa59bbd4ce95a6e9885c058756d907ad638b1f71f3334b50ef5b944ce",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_cheer_8_1].dlg": {
+      "pl": "No, popatrzmy im w oczy. Taka drobna fala to dla nas nic!",
+      "kr_sha256": "3c3fa7df49e589a402d3ef65aa07c50b7b050bcb0624acee4ea08440341e780e",
+      "en_sha256": "353c8979f5feceb505d442d1a08fc15fed20ffbcd3d6e612b5d1d2d2127bb491",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_cheer_8_2].dlg": {
+      "pl": "Taki rejs należy uznać za gładki. I wiatr idealny.",
+      "kr_sha256": "6895851636edf880955930f6fe16d85bedc50376aa64d90b21092edfaa6387ca",
+      "en_sha256": "620cd3256f3f34299b43612974a2294431228455ddd81f111c7f7c9aa449439c",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_danger_8_1].dlg": {
+      "pl": "Ostatnia szansa. Przemyślcie to porządnie... żeby potem nie żałować.",
+      "kr_sha256": "11171f353e78231712d716ad97663ce3933126ce9798a0d079fcf02382842f34",
+      "en_sha256": "f9284714138307dfe37be5dca81272221b6a5e9871c8f28464cc4947b3b27a61",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_disadvatk_attr_8_1].dlg": {
+      "pl": "Um... Pewnie mieliście swoje powody, lecz w tej chwili trudno mi je pojąć...",
+      "kr_sha256": "7e9dcf7d69969d6ca885729b0c943d19426b76d24b75645d340ee0e0fe77fa97",
+      "en_sha256": "e38b7c831d87b6c08943a287673969623b532b08256d1b3a825ae594f89f121d",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_disadvatk_physical_8_1].dlg": {
+      "pl": "... Nie, to... um. Zostawmy temat...",
+      "kr_sha256": "c8a5ee44fcd559a59f307c1400ca0310505f7fcbd20fb28eb407d9d3cd279911",
+      "en_sha256": "06c82678195083cd9d2532dc8963e02dbef4fdec53c0ca802b95c5946b4b8cb6",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_adv_8_1].dlg": {
+      "pl": "W tym tempie poniesiemy wrak. Rozumiecie?!",
+      "kr_sha256": "a9ff683dfce422afaf7ac75c0a038510d054368d95d363e5d09d8bce7c08cc11",
+      "en_sha256": "1eebf231c92a098990cdbeee58c981ac2092c17b706192109ba0847aeb75f632",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_break_8_1].dlg": {
+      "pl": "Tamten, kołyszący się jak boja na sztormie. To nasz cel numer jeden.... Skończmy z nim.",
+      "kr_sha256": "b6671d68955cac380c61e74e076915c806c5577bcf78857cca589a072dac2440",
+      "en_sha256": "b6c8246a005f0add9ee375573ec4ee93f40d3192adc04cb81a2f5febdce6bece",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_destroy_8_1].dlg": {
+      "pl": "Część złamana! Dobra robota. To jak przerwać maszty statku.",
+      "kr_sha256": "65a8fe4754f80250f4abba7586f4a92156cb5cdcdc27e30421fb2f6fdab23d4e",
+      "en_sha256": "ac7d04010adf1da2f179988679dc095e35744e2cda3e73fe5a2ef0edc46ab1fa",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_destroy_8_2].dlg": {
+      "pl": "Teraz będzie odrobinę łatwiej, Kierowniku, skoro złamała się już ta część.",
+      "kr_sha256": "7ba64a187c3c1eab3c05e97c2b1eaafaa2496198116dc2b572407bd1fa80799b",
+      "en_sha256": "e5282f59ff0bad06763dfcf3dd805e60957f7f4dd91fa2e6965dd205228fe7c8",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialbuff_8_1].dlg": {
+      "pl": "Oni... wyglądają całkiem ożywieni. Może brali coś, co wybujało im siły.",
+      "kr_sha256": "2769cc3f6622887fd0dd5f543f2fc44adeb04ce40f37800ebbfad74e4f4d02e0",
+      "en_sha256": "9d8bed622cb583d78641b44f0d4696a70840d4f2bc22ffcf070265e0f13b22aa",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialdebuff_8_1].dlg": {
+      "pl": "... Heh, popatrzcie na ich twarze. Jakby ktoś polał ich zgniłym atramentem. Chyba zadziałało.",
+      "kr_sha256": "40728d70bc1d179f8b8b0dfa16d06c59aa2c943fc818b6df416258d4ff221d76",
+      "en_sha256": "326c14028c538dd6a738f8fd91eee22d3c0039c7b6f8a6247fa6ec357b05819a",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialgimmick_8_1].dlg": {
+      "pl": "To pachnie tak jak... tuż przed Uderzeniem Fal.",
+      "kr_sha256": "4bee412b74b0a177df1ed5369e4e0616b14c84ee86c8eee4e6e00095294a75a1",
+      "en_sha256": "3c351bd4713e68f70b4beaae000f80f8ff33df2e2abdae929f7f031363961fcd",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialskill_8_1].dlg": {
+      "pl": "Ziemia dygocze... Jak Fale, które zbierają siłę przed uderzeniem...",
+      "kr_sha256": "8dbf99a590a59b468f2c40204ee9a2221af3700f905aa91f2bea6142a4633172",
+      "en_sha256": "63086d67733446aad7eec844323a43c3bcda6811fefd6ca9cf519cf19ff6284c",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_equip_8_1].dlg": {
+      "pl": "Naprawdę? Tak szybko po pracy...? No cóż, nie tak, żebym nie lubiła być nawigatorką przygody.",
+      "kr_sha256": "4d94336e5af04e5ccf1fc95076fffd1d5bcc9220bf0c28f06b11f1585e0f1938",
+      "en_sha256": "6f422def5c78833a0f18cd46f82b81ae0bd8785c8a8eade81cc074a8b12603c7",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_killenemy_8_1].dlg": {
+      "pl": "To było udane polowanie. Idźmy tym nurtem i skończmy ten łów.",
+      "kr_sha256": "ca1bd5ecc2dbeb833acb8aa3d13b134d5b4abb37a6e6b818379bab8c48e4be9e",
+      "en_sha256": "a2d6668ffc8ad047044e282833ae10197991693643d1b5594ec7385117b6e77a",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_multikillenemy_8_1].dlg": {
+      "pl": "Jednym ciosem... aż tyle...?",
+      "kr_sha256": "6dcb135ec175b15e4dc9824d7bac27f725e1f582542404e75090d48da2a74dea",
+      "en_sha256": "63e25dee981b9a7717f2ab91ca91b788e2d1c234add28cf993a407238902a824",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_givebigdmg_8_1].dlg": {
+      "pl": "O...! A, to... Achm. Niezależnie od tego — wspaniały cios.",
+      "kr_sha256": "93dfaa6c22e83e2c4a93c214e82fbcad3373617f314990c8fe3f3793161dac10",
+      "en_sha256": "9ab239ff1dd30588a04a31504232e9969fa71b8fedda1d95645ed88d5169ac0f",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_givebigdmg_8_2].dlg": {
+      "pl": "To była imponująca wprawa bojowa. W tym tempie żaden Wiel nie byłby poza naszym zasięgiem.",
+      "kr_sha256": "816f940a4df58ebf3b4a62be4ad455714e70da5c6e47000cfd9b6d5a8b7c3759",
+      "en_sha256": "6f059e4be0083156564b823c84206ca6c6e87b8c99d852a8a63d5b7ceb99be7d",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_takebigdmg_8_1].dlg": {
+      "pl": "Ugh...! To było surowsze, niż się spodziewałam.",
+      "kr_sha256": "5adc6c8a0f80278378208119b573dae8a21570c0cb3e6dfe27c31fe1126b40dd",
+      "en_sha256": "6f01cf9d61dd8fea91dee74153d21ecb14c77d48bda20b0381e316e7b3f9b0e5",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_takebigdmg_8_2].dlg": {
+      "pl": "Tamte Fale zostawiły jednego z naszych z obrażeniami krytycznymi. Powinniście się tym zająć...",
+      "kr_sha256": "293a7e5ddc15ad64cfcc0e177e66c03d036164fd0d4f2c8f1dbe7c7ceddf13e6",
+      "en_sha256": "7c1355ace2fe6b6390260085a1f5f9eb3d999f010e5ad0a6c6d2020ff0c65b62",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_specialcheer_8_1].dlg": {
+      "pl": "Ła, w tym tempie rozbije nas wszystkich. Czy na pewno to dobry plan?",
+      "kr_sha256": "8112008c5b70ff06fb401f333d6dcdaa19619d0e1368c46ca08e4d08bbd78bcc",
+      "en_sha256": "ada34870269e13f01053baa6135dfe41b0b734aaca769c75a6d94d302f1eb52a",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_specialcheer_8_2].dlg": {
+      "pl": "Um... Wiem, że nie do mnie to należy, ale chyba lepiej byłoby obrócić statek.",
+      "kr_sha256": "8afa1516cd35dbd95d5681088d7c80c666b0781a843706df7b1dbdc4c8710a52",
+      "en_sha256": "f783a25b251735d4e9daa100fb43b3bf91f1729b4f524b6863307dac4f601eee",
+      "origin": "ai"
+    }
+  }
+}

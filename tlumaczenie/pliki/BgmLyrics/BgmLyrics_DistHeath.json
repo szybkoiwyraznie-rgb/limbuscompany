@@ -1,0 +1,58 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "<style=\"den_CP6_1\">Ja... istota niższa od dzikiej bestii... czy mam dalej udawać człowieka?",
+      "kr_sha256": "2de5e9117be48df20974584a5bc151284a61f919f2a0046320f0bcdc0a6739f6",
+      "en_sha256": "dfe2b63f3dfb0d73d8db1daeb0bc13da7965d8ac7e2d5d3aae3c43a734f39970",
+      "origin": "ai"
+    },
+    "dataList[id=1].content": {
+      "pl": "<style=\"den_CP6_1\">Zabiliśmy Catherine... nie zasługujemy na życie.",
+      "kr_sha256": "1b2aee3d0ef317010f4ed12edbc8512ba473dfd2b5c5fa98ffea54026968001c",
+      "en_sha256": "8fda1eeb0d67b7ec2f21e6a0e50bd2212e1b620c83b870ec2e947a5be602bb96",
+      "origin": "ai"
+    },
+    "dataList[id=2].content": {
+      "pl": "<style=\"den_CP6_1\">Wciąż... słyszę głos w mej głowie...",
+      "kr_sha256": "dfec1db2e290d007f8bd5b63c7e816f536a5a651e209dc4f68c8dca9c32194fd",
+      "en_sha256": "a3aed3b237ad80a459c44fd0376f97f11a8915db767dd3d5241aff2e912d8302",
+      "origin": "ai"
+    },
+    "dataList[id=3].content": {
+      "pl": "<style=\"den_CP6_1\">Mego wulgarnego, niskiego pochodzenia nie da się zmienić.",
+      "kr_sha256": "bb19dc71d0741ca137d7554a5cf9dc080c5c1b6285aa6b7195f547d82af1b5f6",
+      "en_sha256": "515d59589be460f3c79d190cc42391c34ae719dbce4ea0f38a54bc6660314f6b",
+      "origin": "ai"
+    },
+    "dataList[id=4].content": {
+      "pl": "<style=\"den_CP6_1\">Nie umiałem się zmienić. Jestem tylko postrzępionym workiem pełnym śmieci.",
+      "kr_sha256": "01afdd0e13a8b7dd74a937a58b41ae62e6a0a619af2d5a60f8ec65ccee423032",
+      "en_sha256": "3dd993ec886ccdbd30b0b099916d75b6aba80bfd503411b2bbaac65ceddd1fc5",
+      "origin": "ai"
+    },
+    "dataList[id=5].content": {
+      "pl": "<style=\"den_CP6_1\">Nie muszę mówić jak ludzie. Ja tylko wyją.",
+      "kr_sha256": "c74793a1531ec804b5abc599193689314858621b9728f26e2b2f16d463fd0951",
+      "en_sha256": "6d45a86d2b4cf913b4b4f8ae40f63b0055ac873bc7e8a36374e4d81b47f469cf",
+      "origin": "ai"
+    },
+    "dataList[id=6].content": {
+      "pl": "<style=\"den_CP6_1\">Cathy, wróciłem... Proszę...",
+      "kr_sha256": "d76f82c35a31f0d94ee2805d43f71f173be7e92b6e38bd2dc541ea1e06f9ac22",
+      "en_sha256": "7de4923c91878379672f2ae49d87d30c39247f423b43d38ad9be01c9e1e050a7",
+      "origin": "ai"
+    },
+    "dataList[id=7].content": {
+      "pl": "<style=\"den_CP6_1\">Ty i ja... wtłoczeni w worek... musimy roztrzaskać się na tysiąc kawałków.",
+      "kr_sha256": "131b7939ef1550c1e8f2dfee66eaeb23f23836e67ce106a60cfb27c55630706f",
+      "en_sha256": "54f6148013a15548f2a52b25562b0c14fd552a8f1da6399e3131362c0d5f0593",
+      "origin": "ai"
+    },
+    "dataList[id=8].content": {
+      "pl": "<style=\"den_CP6_1\">Porwę to wszystko za sobą... aż po kres piekła.",
+      "kr_sha256": "8d26235b62c1a50746e9dcc0ceb6a63bd45f5281502d0ff7c1e728ef4b7b7431",
+      "en_sha256": "fa18ae4df5e84b14d482b6b777799ba537513f4c16b358959bd5d7914bcb931c",
+      "origin": "ai"
+    }
+  }
+}

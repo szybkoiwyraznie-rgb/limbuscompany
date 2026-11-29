@@ -1,9 +1,207 @@
 {
   "entries": {
+    "dataList[id=0].content": {
+      "pl": "<style=\"den_CP6_2\">Jak bardzo pragnąłem innej",
+      "kr_sha256": "776a0734b3769a7e6faf2c5ba8fc751fb719b0c407614e6699735267f9c2515a",
+      "en_sha256": "5e5192666ce8d3d1326d71515a0cc7318b785a553a25e2b12d2b07b6a67b272b",
+      "origin": "ai"
+    },
+    "dataList[id=10].content": {
+      "pl": "<style=\"den_CP6_2\">Położę temu koniec",
+      "kr_sha256": "16420091970d2fe787d9730787f318d265ba5ccf2e6b0c48d9406eb5e78e6c45",
+      "en_sha256": "1a1cb59e66b344308ee271e9aee2b0923fab07285bfbf27ea53ab0afd8600339",
+      "origin": "ai"
+    },
+    "dataList[id=11].content": {
+      "pl": "Czy popatrzysz, jak umieram?",
+      "kr_sha256": "fdafe2ae3f70c4dfd2ebd5d89539a50df7fa019a60db828ba2b4ea1b04258b8c",
+      "en_sha256": "5c430b94535b838dc88adb9dd74e334fe926422c22dbbb8994ccd1cbbacedb02",
+      "origin": "ai"
+    },
+    "dataList[id=12].content": {
+      "pl": "<style=\"den_CP6_2\">Oh",
+      "kr_sha256": "455faef7541df356ecf8d1d6ae02be2458cadef5eb4c44ca713d9764cd0ad2fe",
+      "en_sha256": "45b7dd54ceaacc1aa991ae895fb97f81ae0d8878b595f363be3003f05163c5f4",
+      "origin": "ai"
+    },
+    "dataList[id=13].content": {
+      "pl": "<style=\"den_CP6_2\">W kółko i w kółko się kręcimy",
+      "kr_sha256": "080c36acbfcfdf7c37d92fb2075065e652324e12010a21bc18acef4480865606",
+      "en_sha256": "a99f862c65f0af637a31a24bded392d3d0b856ef8a62cd052cf2da44fbadf7de",
+      "origin": "ai"
+    },
+    "dataList[id=14].content": {
+      "pl": "<style=\"den_CP6_2\">Kurczowo trzymając się bólu",
+      "kr_sha256": "97dc0d2807a19ddc51f4f89c7d54678b56a3b1e3f61a1565338711caeae2e04d",
+      "en_sha256": "8a494540b3cbedd4d60f4ac8089332075927cbe590b32a20888c2742bfba6e98",
+      "origin": "ai"
+    },
+    "dataList[id=15].content": {
+      "pl": "<style=\"den_CP6_2\">Pędzeni swoimi ego",
+      "kr_sha256": "4a6a52e594c2999e253049386a8dfbba2e4e32175a242d2d3019ec4e25f28a0e",
+      "en_sha256": "90fa967cdb5bc1408c5bc81fd264bc2982adaa6f9b6a1c99c46bc20675724193",
+      "origin": "ai"
+    },
+    "dataList[id=16].content": {
+      "pl": "<style=\"den_CP6_2\">Uczucia niewypowiedziane",
+      "kr_sha256": "ccb5f708be7e4a834cd90e5ecac6af7be15c5177fe15d4b64f25d943e75887d1",
+      "en_sha256": "c36cb3d881c80567e5d540df7eb4b8199239ee8ae58f3b7252666f927b9097d5",
+      "origin": "ai"
+    },
+    "dataList[id=17].content": {
+      "pl": "<style=\"den_CP6_2\">Kręcąc własnymi wersjami przeszłości",
+      "kr_sha256": "b850b0a705545fd534fd5e3e757579acddb9eda4429a107cd9b6edd4e933c695",
+      "en_sha256": "adc6966d130b603fc534a0b6128adc924cb8f447a300227d4a02a06a865396fe",
+      "origin": "ai"
+    },
+    "dataList[id=18].content": {
+      "pl": "<style=\"den_CP6_2\">Tymi, których nigdy nie mógłbyś poznać",
+      "kr_sha256": "f05604e4f532344ae8ded1997720e379e0f79734462f5cfb3d63233105cbf76f",
+      "en_sha256": "a6e620d78de7c1bd73c65f65135d77a2ff102a7cfbadfb3210113099dc927008",
+      "origin": "ai"
+    },
+    "dataList[id=19].content": {
+      "pl": "<style=\"den_CP6_2\">Bo wiem",
+      "kr_sha256": "1335eff1458a8dc1b301e11249de19b37d625802d32d140d97f9f47e3f1c3fa8",
+      "en_sha256": "87f6cd22314e465da10529f4d54c069e06a7296e082a10e0ff193d5af6c43a2f",
+      "origin": "ai"
+    },
+    "dataList[id=1].content": {
+      "pl": "<style=\"den_CP6_2\">Lepszą, szczęśliwszą, jaśniejszą przyszłość",
+      "kr_sha256": "2d444b0f6c286d722105fab7d416a233dcaba604a30143da4fa33e7548bd30b0",
+      "en_sha256": "136788a76d344a520f8ff6fee32e458a08f8dbbda76ad0010ce51b589138a9fc",
+      "origin": "ai"
+    },
+    "dataList[id=20].content": {
+      "pl": "<style=\"den_CP6_2\">To ja muszę być powodem, czemu",
+      "kr_sha256": "fad8d715fa4788bf93b5bb0ad31890b071480b8e583c95aa1923142837a5a0b6",
+      "en_sha256": "f87289709f29bc611f9670713b1c5466617fa92a9e4c698cfc5e784c162383a3",
+      "origin": "ai"
+    },
+    "dataList[id=21].content": {
+      "pl": "<style=\"den_CP6_2\">Porzuciłaś swoje uśmiechy",
+      "kr_sha256": "4502f89e14652cd56e9fc27b93bd12f9952d4d23476de4accd363aae7e9efd08",
+      "en_sha256": "e05a037db910511e6ce87232e324148d79b03c635652a69b52ac91b3da0e19f0",
+      "origin": "ai"
+    },
+    "dataList[id=22].content": {
+      "pl": "<style=\"den_CP6_2\">A nadzieję w twoich oczach skradziono",
+      "kr_sha256": "bf32ccf67cd9db0b81ee464c76b50e047e0357a0ec85784059feb18b2b580658",
+      "en_sha256": "588916ccf4aa90249720279bb8681c675dacc33acf87edad43eb7d98d3f91d2f",
+      "origin": "ai"
+    },
+    "dataList[id=23].content": {
+      "pl": "<style=\"den_CP6_2\">To ja muszę być powodem, czemu",
+      "kr_sha256": "fad8d715fa4788bf93b5bb0ad31890b071480b8e583c95aa1923142837a5a0b6",
+      "en_sha256": "f87289709f29bc611f9670713b1c5466617fa92a9e4c698cfc5e784c162383a3",
+      "origin": "ai"
+    },
+    "dataList[id=24].content": {
+      "pl": "<style=\"den_CP6_2\">Musisz mówić mi te wszystkie kłamstwa",
+      "kr_sha256": "8282efc4bb9d94b90d18be3679f6e4c8ca1332da126f52a9eb36d72b6f7be141",
+      "en_sha256": "36c983c3ad678da513dbd343959c24301c14eccdcbd88c1f42fffc5b245ea8f2",
+      "origin": "ai"
+    },
+    "dataList[id=25].content": {
+      "pl": "<style=\"den_CP6_2\">Życząc ci lepszego życia beze mnie u twego boku",
+      "kr_sha256": "50f9f23e51f4e43271e3fdb2d83cf26b59fd8499bd55c9ee1bc0f8ad8252ea9b",
+      "en_sha256": "798650cf5655fe7f1b64497b89b18518e6b15cd382168c882878cfb1efd961d6",
+      "origin": "ai"
+    },
+    "dataList[id=26].content": {
+      "pl": "<style=\"den_CP6_2\">Przesłanie już zostało wypowiedziane przez plamy fioletu",
+      "kr_sha256": "2b29a684841c8f868631506d7f138205b374a43ac7999dc76bf2572033b13e4f",
+      "en_sha256": "290078e8fedde083ac634ef6812671a36f9a9015886016ac259c4a535243ec77",
+      "origin": "ai"
+    },
+    "dataList[id=27].content": {
+      "pl": "<style=\"den_CP6_2\">Jak bardzo musieliśmy się rozejść",
+      "kr_sha256": "218936120863cc1f98b2196b4d83904202bf42c9438a5cf62a30675c324446dc",
+      "en_sha256": "d3c58b8f8351775860f31242c5b843c035ba430f13e38ba6cebacf57bfc9e03f",
+      "origin": "ai"
+    },
+    "dataList[id=28].content": {
+      "pl": "<style=\"den_CP6_2\">Witaj",
+      "kr_sha256": "b88eae01b110954c1c3f59d87ab9997bdd9d9b8c90d8895c711bc1b3e7e516a2",
+      "en_sha256": "87e29e3232534df0d2d9a45c62fe6adf987efc99c340528429b3f8fc6bb1bf11",
+      "origin": "ai"
+    },
+    "dataList[id=29].content": {
+      "pl": "Dobrej nocy",
+      "kr_sha256": "275b5a123b9f69a54020529e6344c9de6c70834964221e832243837991fb4cec",
+      "en_sha256": "e107f49b0e97fd319423f0c089a6fe3fe1fdd63e9a6bd363a3f8df9f42451e6c",
+      "origin": "ai"
+    },
+    "dataList[id=2].content": {
+      "pl": "<style=\"den_CP6_2\">Oto jestem, stoję przy bramie",
+      "kr_sha256": "ed8c105c07c423c10553a2aa0b635e66c9246e2ea4d60c7417910bdeba890ebe",
+      "en_sha256": "c1d8c2b71fee80eb2ac4549f93c7080b09a97b56db4a551572b39d0122d3e631",
+      "origin": "ai"
+    },
+    "dataList[id=30].content": {
+      "pl": "<style=\"den_CP6_2\">Żegnaj",
+      "kr_sha256": "a0c8ba7125c8abde136139541d2ad2113e558c322bbdff9e275182d775933dd0",
+      "en_sha256": "76d78f49c625c7dee4861401d34ef59e267e9dfc0584bcd5310a7af24c93f123",
+      "origin": "ai"
+    },
+    "dataList[id=31].content": {
+      "pl": "Witaj",
+      "kr_sha256": "e8f817f346d1d411cc59d5bdda64fab3763890e1f0f8f4c15805cf78874d68bf",
+      "en_sha256": "185f8db32271fe25f561a6fc938b2e264306ec304eda518007d1764826381969",
+      "origin": "ai"
+    },
+    "dataList[id=32].content": {
+      "pl": "<style=\"den_CP6_2\">Dobrej nocy",
+      "kr_sha256": "acbbdad23f2988365ff696734cbf91c7000b87f5c99077ae064e6d7ec0d3fce9",
+      "en_sha256": "bc9cf11a39582fc1e3e6bf5c1e1c51a49b3c4b7e05baba8ff519486af7df6632",
+      "origin": "ai"
+    },
+    "dataList[id=33].content": {
+      "pl": "Jestem tu",
+      "kr_sha256": "ca4530a120e52f0d14c64250a2a04076055dc4d12a4a5e38d56668fc47a26cc7",
+      "en_sha256": "82a5571186dc3c5905f22f6e667b7fc0e3c1098307f7d5e73c92cadfe6579444",
+      "origin": "ai"
+    },
+    "dataList[id=34].content": {
+      "pl": "<style=\"den_CP6_2\">Żegnaj",
+      "kr_sha256": "a0c8ba7125c8abde136139541d2ad2113e558c322bbdff9e275182d775933dd0",
+      "en_sha256": "76d78f49c625c7dee4861401d34ef59e267e9dfc0584bcd5310a7af24c93f123",
+      "origin": "ai"
+    },
     "dataList[id=35].content": {
       "pl": "Waiting",
       "kr_sha256": "dbde7625c5c07b6f8abb091fec172acde98b065109048cca69434bec00154933",
       "en_sha256": "6e293a8c009e001103199768f7bcbea1729c59f9fc1ef2748958757f47ab99ed",
+      "origin": "ai"
+    },
+    "dataList[id=36].content": {
+      "pl": "<style=\"den_CP6_2\">Oto my, to nasza ostatnia szansa",
+      "kr_sha256": "2258c3fbb3ecaba7a0e68c063631bc6a18d3d571a4a7b3d3196cf320797f05ad",
+      "en_sha256": "708d587703c308fbbdf61ddc9249cc181c0a1ee2adcfa1fe0ad60b4bde69b187",
+      "origin": "ai"
+    },
+    "dataList[id=37].content": {
+      "pl": "<style=\"den_CP6_2\">Twoją ręką",
+      "kr_sha256": "8de157718728e4e1c8d2b888da38ce5b51016ed9d3ea5cd593f2d87f1d22eacd",
+      "en_sha256": "cb2cd00c46739743bda1992f532f8239558eaf7cb9178e5c1a936c4c45a0a43c",
+      "origin": "ai"
+    },
+    "dataList[id=38].content": {
+      "pl": "<style=\"den_CP6_2\">Zrób, co trzeba zrobić",
+      "kr_sha256": "9fa89ae0c7efde3d360aad3c9a61370bf46e566a15a7d092872faa4100e3a318",
+      "en_sha256": "891aab17799f27c752743265eacba68b686f5a43d9789613279c2259e0224976",
+      "origin": "ai"
+    },
+    "dataList[id=39].content": {
+      "pl": "<style=\"den_CP6_2\">Usuń",
+      "kr_sha256": "b851da605a29b2d913c57efe02b14b23d6b797a910f171e9026d05d877f73168",
+      "en_sha256": "7f06ed28d9b29eee01e9f5ae8a65ea4b783b859bb9828c3a423b969fab8dacfa",
+      "origin": "ai"
+    },
+    "dataList[id=3].content": {
+      "pl": "<style=\"den_CP6_2\">Drogi stare czasy",
+      "kr_sha256": "60b5713e796d5b37d4974c6bbb96430fa42c60d8fe831b3e7eef5fac62803cc7",
+      "en_sha256": "51c191f18ad475e2ed5d986c3cc5e5806f14881322e27cd5df27b3b5526a6d8f",
       "origin": "ai"
     },
     "dataList[id=40].content": {
@@ -12,10 +210,22 @@
       "en_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
       "origin": "ai"
     },
+    "dataList[id=41].content": {
+      "pl": "<style=\"den_CP6_2\">Usuń",
+      "kr_sha256": "b851da605a29b2d913c57efe02b14b23d6b797a910f171e9026d05d877f73168",
+      "en_sha256": "7f06ed28d9b29eee01e9f5ae8a65ea4b783b859bb9828c3a423b969fab8dacfa",
+      "origin": "ai"
+    },
     "dataList[id=42].content": {
       "pl": "Usuń",
       "kr_sha256": "6139b6c3ed73cd4aa3849fcf25698abce9b6d870ddb9fcb0565ad1372a97c06c",
       "en_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+      "origin": "ai"
+    },
+    "dataList[id=43].content": {
+      "pl": "<style=\"den_CP6_2\">Usuń",
+      "kr_sha256": "b851da605a29b2d913c57efe02b14b23d6b797a910f171e9026d05d877f73168",
+      "en_sha256": "7f06ed28d9b29eee01e9f5ae8a65ea4b783b859bb9828c3a423b969fab8dacfa",
       "origin": "ai"
     },
     "dataList[id=44].content": {
@@ -24,10 +234,352 @@
       "en_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
       "origin": "ai"
     },
+    "dataList[id=45].content": {
+      "pl": "<style=\"den_CP6_2\">Usuń",
+      "kr_sha256": "b851da605a29b2d913c57efe02b14b23d6b797a910f171e9026d05d877f73168",
+      "en_sha256": "7f06ed28d9b29eee01e9f5ae8a65ea4b783b859bb9828c3a423b969fab8dacfa",
+      "origin": "ai"
+    },
     "dataList[id=46].content": {
       "pl": "Usuń",
       "kr_sha256": "6139b6c3ed73cd4aa3849fcf25698abce9b6d870ddb9fcb0565ad1372a97c06c",
       "en_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+      "origin": "ai"
+    },
+    "dataList[id=47].content": {
+      "pl": "<style=\"den_CP6_2\">Oh",
+      "kr_sha256": "455faef7541df356ecf8d1d6ae02be2458cadef5eb4c44ca713d9764cd0ad2fe",
+      "en_sha256": "45b7dd54ceaacc1aa991ae895fb97f81ae0d8878b595f363be3003f05163c5f4",
+      "origin": "ai"
+    },
+    "dataList[id=48].content": {
+      "pl": "<style=\"den_CP6_2\">W kółko i w kółko się kręcimy",
+      "kr_sha256": "080c36acbfcfdf7c37d92fb2075065e652324e12010a21bc18acef4480865606",
+      "en_sha256": "a99f862c65f0af637a31a24bded392d3d0b856ef8a62cd052cf2da44fbadf7de",
+      "origin": "ai"
+    },
+    "dataList[id=49].content": {
+      "pl": "<style=\"den_CP6_2\">Kurczowo trzymając się bólu",
+      "kr_sha256": "97dc0d2807a19ddc51f4f89c7d54678b56a3b1e3f61a1565338711caeae2e04d",
+      "en_sha256": "8a494540b3cbedd4d60f4ac8089332075927cbe590b32a20888c2742bfba6e98",
+      "origin": "ai"
+    },
+    "dataList[id=4].content": {
+      "pl": "<style=\"den_CP6_2\">Podjąłem decyzję",
+      "kr_sha256": "9d6501967945f8543b9ae44300da71cb667cf91d7f53566b5bc2863ce95c5a38",
+      "en_sha256": "af1be72cc0c1bbbbe164f0d535e0ce6ced0654ab725865da2d78fd2135d05c3c",
+      "origin": "ai"
+    },
+    "dataList[id=50].content": {
+      "pl": "<style=\"den_CP6_2\">Pędzeni swoimi ego",
+      "kr_sha256": "4a6a52e594c2999e253049386a8dfbba2e4e32175a242d2d3019ec4e25f28a0e",
+      "en_sha256": "90fa967cdb5bc1408c5bc81fd264bc2982adaa6f9b6a1c99c46bc20675724193",
+      "origin": "ai"
+    },
+    "dataList[id=51].content": {
+      "pl": "<style=\"den_CP6_2\">Uczucia niewypowiedziane",
+      "kr_sha256": "ccb5f708be7e4a834cd90e5ecac6af7be15c5177fe15d4b64f25d943e75887d1",
+      "en_sha256": "c36cb3d881c80567e5d540df7eb4b8199239ee8ae58f3b7252666f927b9097d5",
+      "origin": "ai"
+    },
+    "dataList[id=52].content": {
+      "pl": "<style=\"den_CP6_2\">Kręcąc własnymi wersjami przeszłości",
+      "kr_sha256": "b850b0a705545fd534fd5e3e757579acddb9eda4429a107cd9b6edd4e933c695",
+      "en_sha256": "adc6966d130b603fc534a0b6128adc924cb8f447a300227d4a02a06a865396fe",
+      "origin": "ai"
+    },
+    "dataList[id=53].content": {
+      "pl": "<style=\"den_CP6_2\">Tymi, których nigdy nie mógłbyś poznać",
+      "kr_sha256": "f05604e4f532344ae8ded1997720e379e0f79734462f5cfb3d63233105cbf76f",
+      "en_sha256": "a6e620d78de7c1bd73c65f65135d77a2ff102a7cfbadfb3210113099dc927008",
+      "origin": "ai"
+    },
+    "dataList[id=54].content": {
+      "pl": "<style=\"den_CP6_2\">Skąd miałbym wiedzieć?",
+      "kr_sha256": "c96c3f180169a40184147e5d6c0be55f37fc36aa9cd3ca93e8679f6a34905629",
+      "en_sha256": "227c9447e4cea90e2d4e3629c103b6a5dd393dd6d5c5059336cfaca2848be015",
+      "origin": "ai"
+    },
+    "dataList[id=55].content": {
+      "pl": "<style=\"den_CP6_2\">To ja mogę być powodem, czemu",
+      "kr_sha256": "dfca70ee35a5b901d1e2c63871f060ea846514a0a74ea7c63fedbc1eb5329d35",
+      "en_sha256": "918c82874160670048f530e0b5319338bf0e6b7229c674f5fedb51e822a97ed1",
+      "origin": "ai"
+    },
+    "dataList[id=56].content": {
+      "pl": "<style=\"den_CP6_2\">Mogłaś być łagodna",
+      "kr_sha256": "5bf2c1774b5fb659103ab7d0cc1dde97324d2726bfb4b63ca6dba00dc573c912",
+      "en_sha256": "8f0ad93249b43edf8db9853805046ecc90ceb422ded8724ef57155da7ca4130f",
+      "origin": "ai"
+    },
+    "dataList[id=57].content": {
+      "pl": "<style=\"den_CP6_2\">A serca, które tak kurczowo trzymaliśmy, nie pozostaną połamane",
+      "kr_sha256": "2345b0ef400361d31298bedbbc36be99ed7dcad06b35529f15561d6c5945cd64",
+      "en_sha256": "2299d630dba995798da999470465a5422d6080a3e4d2f9ab0eff50a75d5e5885",
+      "origin": "ai"
+    },
+    "dataList[id=58].content": {
+      "pl": "<style=\"den_CP6_2\">Miłość musi być powodem, czemu",
+      "kr_sha256": "feea525acb581bb2a28cc723ff622b562e7c9d55cd46671ff0621572026624d2",
+      "en_sha256": "290375a88e0b2a7009bdafca50388160dbcc063e9980552c9195845b041fcf5d",
+      "origin": "ai"
+    },
+    "dataList[id=59].content": {
+      "pl": "<style=\"den_CP6_2\">Wciąż wierzę w to kłamstwo",
+      "kr_sha256": "4e86e3a7b14f449ca0d0533b27e7fd4213f166dd396c128c12ace52850e1cec8",
+      "en_sha256": "dc52a55b4934146704070487e30b2509661a2e95feb37f2cb43758ff5b74b60c",
+      "origin": "ai"
+    },
+    "dataList[id=5].content": {
+      "pl": "<style=\"den_CP6_2\">Jak wiele musiałaś wycierpieć przez mój gniew",
+      "kr_sha256": "61324917d9aa290376db13fd9de3c40403604828d6d8518cbee4a7c83b4f7a0a",
+      "en_sha256": "2ced1a727cff04abca56b063f2818b9c1e72f8e034febe186fdaaf82730d416c",
+      "origin": "ai"
+    },
+    "dataList[id=60].content": {
+      "pl": "<style=\"den_CP6_2\">Że życie twe będzie lepsze beze mnie u twego boku",
+      "kr_sha256": "5bb08a36b412bdce81e7840d2db00606c9c7f14aec34a2155c6376ec94d3d2af",
+      "en_sha256": "939c7840b93e442eb485c8d635c67f2252c4438b7b801ea560dd5e5f1a484760",
+      "origin": "ai"
+    },
+    "dataList[id=61].content": {
+      "pl": "<style=\"den_CP6_2\">Przesłanie już zostało wypowiedziane przez plamy fioletu",
+      "kr_sha256": "2b29a684841c8f868631506d7f138205b374a43ac7999dc76bf2572033b13e4f",
+      "en_sha256": "290078e8fedde083ac634ef6812671a36f9a9015886016ac259c4a535243ec77",
+      "origin": "ai"
+    },
+    "dataList[id=6].content": {
+      "pl": "<style=\"den_CP6_2\">Wulgarny niezręczny spokój",
+      "kr_sha256": "c0fa1e230d80068126b5e15c196ee6975b385af56a4caa39a4f5631e263e12cc",
+      "en_sha256": "4e5f7576817f4899e0029f71d2061dae18f4e7041ae0d05e670002a4776095f0",
+      "origin": "ai"
+    },
+    "dataList[id=7].content": {
+      "pl": "Jak bardzo musiałaś nie dostrzec swojego cudu",
+      "kr_sha256": "baf4ecbb4e2eac1a125d7da0cb18f1b4cfb2960caa1a41d7be4ee91333f0a3d4",
+      "en_sha256": "39ab6cadd80eadfa7340ac1a3b04cb15068ae84290dcbe22573452ccf3510e48",
+      "origin": "ai"
+    },
+    "dataList[id=8].content": {
+      "pl": "Naprzód, szczere maniery",
+      "kr_sha256": "e664b6e729d791b9ea26296f377e07e5dd9c7e3c7c8fd354b9bffafadc707352",
+      "en_sha256": "2fdb56fbd118612d09fd407aca2901f4f3cfb474a6932f04c42fcf8317814dba",
+      "origin": "ai"
+    },
+    "dataList[id=909].content": {
+      "pl": "Na ziemi przeznaczenia",
+      "kr_sha256": "3e1fb990b89c21b0fea6608cb147370f37e0cfa0024352795c33991ed4a502ae",
+      "en_sha256": "ddd301e733f054562c1821e90c5c97c9ec28cbb12f34a753f00437bf0378ec64",
+      "origin": "ai"
+    },
+    "dataList[id=912].content": {
+      "pl": "Oh",
+      "kr_sha256": "c0ccf82e09f1e8734531bfc1e37cb7ba0e061c3caa131f23614fc27e9078759f",
+      "en_sha256": "ec5acd5e21ac22d556a4783140a064054939e9c8b9217b0fe94f3496024a84d3",
+      "origin": "ai"
+    },
+    "dataList[id=913].content": {
+      "pl": "W kółko i w kółko się kręcimy",
+      "kr_sha256": "c74440fa01681690c560babd9384b0c1267ac4a2cfefe06c0d772226fa65fd52",
+      "en_sha256": "f31c55bd96e7a97d631a33fa3ebab987b1072d469e4e5bd5de9c9fb1926ebd47",
+      "origin": "ai"
+    },
+    "dataList[id=914].content": {
+      "pl": "Kurczowo trzymając się bólu",
+      "kr_sha256": "a0ca15e97c8008319bfb15a522409e7cb37ab3da1d03fb7e8ed9a8ab09d9d86b",
+      "en_sha256": "9cba6b9c9001c538f25ff5954920b718bbaabb8daae352c535e032ead28775fc",
+      "origin": "ai"
+    },
+    "dataList[id=915].content": {
+      "pl": "Pędzeni swoimi ego",
+      "kr_sha256": "011da11aceedaf275aec00216022cac204e2ea12a379953d08603067f5d377fe",
+      "en_sha256": "762e159c52271310f326f9c15f171901ee0433e70bf0d2f8c69be427219783b7",
+      "origin": "ai"
+    },
+    "dataList[id=916].content": {
+      "pl": "Uczucia niewypowiedziane",
+      "kr_sha256": "e0255ff65a791de85cf2e0974b5ffb90a692d3ad157d46bfb7b56d13c3be1f1d",
+      "en_sha256": "fe6e15da53ceb3800214e6ae21764be99c53e5aa57926dd511de41d8c77e85ed",
+      "origin": "ai"
+    },
+    "dataList[id=917].content": {
+      "pl": "Kręcąc własnymi wersjami przeszłości",
+      "kr_sha256": "1e3b8e60da7edfbae654a85f704b867a0a99c4b1c8aa1bf250d74b64ebbe63a2",
+      "en_sha256": "a77126e4b51c1afb0c2fcedacc5bde33f614684b448bc94a63b238d164f24f30",
+      "origin": "ai"
+    },
+    "dataList[id=918].content": {
+      "pl": "Tymi, których nigdy nie mógłbyś poznać",
+      "kr_sha256": "3cc3f86ba65d14554ab78ce4c7b53691d9da5d2f4624fe6826b84742d3e9d77d",
+      "en_sha256": "f3ce2559ed32fc4c74e1f12afe0a9e6c5fd0d41114087c6976dcd209e038eabf",
+      "origin": "ai"
+    },
+    "dataList[id=919].content": {
+      "pl": "Bo wiem",
+      "kr_sha256": "4b4e92e9caef723a0e1cc83bb9a575844f061420580c4cfb33377ae81bdbc2e3",
+      "en_sha256": "eac99a1e138353ab660315f333fdf8ebcb126eeea9786dd57ca3eddf6bdbbbb4",
+      "origin": "ai"
+    },
+    "dataList[id=920].content": {
+      "pl": "To ja muszę być powodem, czemu",
+      "kr_sha256": "03b0d7742af1f21b763882d108a4823fea2e3a7d2e84080fb64aa9e7d30962b7",
+      "en_sha256": "2587037fbebbf63ef6e3dbea579364874e0e8475482f6877bac40a38fac4198b",
+      "origin": "ai"
+    },
+    "dataList[id=921].content": {
+      "pl": "Porzuciłaś swoje uśmiechy",
+      "kr_sha256": "13b81e474cd9e8445b52b1f9236faf7493a35db4ed7c2e27e0d12baf37a4e4cc",
+      "en_sha256": "86810879ceb2e21ced21335f0900f59e7839e2020d5246f7e0ea417c425400f0",
+      "origin": "ai"
+    },
+    "dataList[id=922].content": {
+      "pl": "A nadzieję w twoich oczach skradziono",
+      "kr_sha256": "33cb3227b5745176f08000bfc884271e9df189dda9c9c1b84e05cd15744013dc",
+      "en_sha256": "c3855068605697a67998daf44fea4a80de34784c95abfa16451a9bfc953f8b04",
+      "origin": "ai"
+    },
+    "dataList[id=923].content": {
+      "pl": "To ja muszę być powodem, czemu",
+      "kr_sha256": "03b0d7742af1f21b763882d108a4823fea2e3a7d2e84080fb64aa9e7d30962b7",
+      "en_sha256": "2587037fbebbf63ef6e3dbea579364874e0e8475482f6877bac40a38fac4198b",
+      "origin": "ai"
+    },
+    "dataList[id=924].content": {
+      "pl": "Musisz mówić mi te wszystkie kłamstwa",
+      "kr_sha256": "e2feb40f38b0156162e306af35b7eba77aeb11a75f4dda63db866652b00337ff",
+      "en_sha256": "d13b18e48046815c45f3860c75d492cb1becd0a4b59c26a90d4319392af92d5d",
+      "origin": "ai"
+    },
+    "dataList[id=925].content": {
+      "pl": "Życząc ci lepszego życia beze mnie u twego boku",
+      "kr_sha256": "6403d3500038ca2f3767003eb27c179e267abc55afc598904871071d503dfd42",
+      "en_sha256": "3de339d3c574cdd95c2d43645b880fc9508a5a3a10d81867b0f333108df5adfa",
+      "origin": "ai"
+    },
+    "dataList[id=926].content": {
+      "pl": "Przesłanie już zostało wypowiedziane przez plamy fioletu",
+      "kr_sha256": "f27a308c98dd26b4bf2fd071ca25dc33d097c4fd3449ad41e7aca7e6da13791f",
+      "en_sha256": "8191581d07742355271c731f1a2fe5dc0d9b6100855e33a9d1835affa9408c45",
+      "origin": "ai"
+    },
+    "dataList[id=927].content": {
+      "pl": "Jak bardzo musieliśmy się rozejść",
+      "kr_sha256": "8fc52c04fd28fe1cc5521af42bdb2241fc10ff03e1f814007f787d0ec708596a",
+      "en_sha256": "feb964d6c50ab2d4dce139997c6eb2752e578ebb5da2bd385e8ba52b07597d71",
+      "origin": "ai"
+    },
+    "dataList[id=936].content": {
+      "pl": "To nasza ostatnia szansa",
+      "kr_sha256": "a8a9fc1a6835c12555edf1ec109f3ee9faccaa0037ab533a6c5aa5676e1db31a",
+      "en_sha256": "84f1bdf4552c1658d442bfa61b0056fd3a61950f8e676bc568bb492c1a789815",
+      "origin": "ai"
+    },
+    "dataList[id=937].content": {
+      "pl": "Twoją ręką",
+      "kr_sha256": "a8546cc8ad06b089da98921ab19cc682da8e03ea80edefe69c7b29a409bad6b1",
+      "en_sha256": "8cd6b4b50d70a028dfc20e5ca90072e1a11666ae1bceb32ff83cd0cc1c86f32e",
+      "origin": "ai"
+    },
+    "dataList[id=938].content": {
+      "pl": "Zrób, co trzeba zrobić",
+      "kr_sha256": "bf003562137f18afe30f99fd7cd8b22f5b8c0d7f52910395588c435b1885d592",
+      "en_sha256": "ef3d67c3326626b190627acd89b8846c0f798b921f0559a12c88859f928000de",
+      "origin": "ai"
+    },
+    "dataList[id=947].content": {
+      "pl": "Oh",
+      "kr_sha256": "c0ccf82e09f1e8734531bfc1e37cb7ba0e061c3caa131f23614fc27e9078759f",
+      "en_sha256": "ec5acd5e21ac22d556a4783140a064054939e9c8b9217b0fe94f3496024a84d3",
+      "origin": "ai"
+    },
+    "dataList[id=948].content": {
+      "pl": "W kółko i w kółko się kręcimy",
+      "kr_sha256": "c74440fa01681690c560babd9384b0c1267ac4a2cfefe06c0d772226fa65fd52",
+      "en_sha256": "f31c55bd96e7a97d631a33fa3ebab987b1072d469e4e5bd5de9c9fb1926ebd47",
+      "origin": "ai"
+    },
+    "dataList[id=949].content": {
+      "pl": "Kurczowo trzymając się bólu",
+      "kr_sha256": "a0ca15e97c8008319bfb15a522409e7cb37ab3da1d03fb7e8ed9a8ab09d9d86b",
+      "en_sha256": "9cba6b9c9001c538f25ff5954920b718bbaabb8daae352c535e032ead28775fc",
+      "origin": "ai"
+    },
+    "dataList[id=950].content": {
+      "pl": "Pędzeni swoimi ego",
+      "kr_sha256": "011da11aceedaf275aec00216022cac204e2ea12a379953d08603067f5d377fe",
+      "en_sha256": "762e159c52271310f326f9c15f171901ee0433e70bf0d2f8c69be427219783b7",
+      "origin": "ai"
+    },
+    "dataList[id=951].content": {
+      "pl": "Uczucia niewypowiedziane",
+      "kr_sha256": "e0255ff65a791de85cf2e0974b5ffb90a692d3ad157d46bfb7b56d13c3be1f1d",
+      "en_sha256": "fe6e15da53ceb3800214e6ae21764be99c53e5aa57926dd511de41d8c77e85ed",
+      "origin": "ai"
+    },
+    "dataList[id=952].content": {
+      "pl": "Kręcąc własnymi wersjami przeszłości",
+      "kr_sha256": "1e3b8e60da7edfbae654a85f704b867a0a99c4b1c8aa1bf250d74b64ebbe63a2",
+      "en_sha256": "a77126e4b51c1afb0c2fcedacc5bde33f614684b448bc94a63b238d164f24f30",
+      "origin": "ai"
+    },
+    "dataList[id=953].content": {
+      "pl": "Tymi, których nigdy nie mógłbyś poznać",
+      "kr_sha256": "3cc3f86ba65d14554ab78ce4c7b53691d9da5d2f4624fe6826b84742d3e9d77d",
+      "en_sha256": "f3ce2559ed32fc4c74e1f12afe0a9e6c5fd0d41114087c6976dcd209e038eabf",
+      "origin": "ai"
+    },
+    "dataList[id=954].content": {
+      "pl": "Skąd miałbym wiedzieć?",
+      "kr_sha256": "d2de809dad098def92b28e4ff2e1cf6f90630bada2dbe1055aed2486865de89d",
+      "en_sha256": "c5037ea46a58a1d789df4e7a32721b934e21374c59251b61d6cd8f67a8d7b33d",
+      "origin": "ai"
+    },
+    "dataList[id=955].content": {
+      "pl": "To ja mogę być powodem, czemu",
+      "kr_sha256": "0cbc998356fe2915a9a2a7d871cd3716073bc54bc012286f74cb7f8fb52a03fb",
+      "en_sha256": "125b57ce60ee85308d50c9f3c5751f2b100dd1d0e20eeaadc08383af123e5c26",
+      "origin": "ai"
+    },
+    "dataList[id=956].content": {
+      "pl": "Mogłaś być łagodna",
+      "kr_sha256": "ca6de8243bcafd4e72754266d8af7b8ca4c7177d573f0714edea4f2c229d83bb",
+      "en_sha256": "19c84eaaebe063e719bba145906ff431ef64ed4375d914546ed0cad78a57001e",
+      "origin": "ai"
+    },
+    "dataList[id=957].content": {
+      "pl": "A serca, które tak kurczowo trzymaliśmy, nie pozostaną połamane",
+      "kr_sha256": "26d04103a2d5c01464a4213395eb1dc658cee58a6d65e880af3b6c5412a88089",
+      "en_sha256": "4ff0c128221f4569edf5efa24c6d0b3834b70bdc40c7c0ea2b41429f6c7988df",
+      "origin": "ai"
+    },
+    "dataList[id=958].content": {
+      "pl": "Miłość musi być powodem, czemu",
+      "kr_sha256": "9d708492e1e66f40a014990600c0aa1a70f8a1c3d0a124e5814a3b581173d4d7",
+      "en_sha256": "ec77860c89060fd9853d3837c3439cb670334f5401b85df984bd1a3c3bce04a6",
+      "origin": "ai"
+    },
+    "dataList[id=959].content": {
+      "pl": "Wciąż wierzę w to kłamstwo",
+      "kr_sha256": "93f1827201a2efca689b5102fd9d4c8a0e544c7f038f674e9243d61de21db804",
+      "en_sha256": "bdeb7568a492f819460316fe4dc787bcbf6b45ae35a40a5d9f82901eaf989ae3",
+      "origin": "ai"
+    },
+    "dataList[id=960].content": {
+      "pl": "Że życie twe będzie lepsze beze mnie u twego boku",
+      "kr_sha256": "c7b0022ff03adbe04024db876bc37e16400adb5300070aa385dfe20c9abe1454",
+      "en_sha256": "c55cdd4cb7a6a7c3b4ef4bedca8039dfcf68be2d48619a7ba54d4e3c8c573655",
+      "origin": "ai"
+    },
+    "dataList[id=961].content": {
+      "pl": "Przesłanie już zostało wypowiedziane przez plamy fioletu",
+      "kr_sha256": "f27a308c98dd26b4bf2fd071ca25dc33d097c4fd3449ad41e7aca7e6da13791f",
+      "en_sha256": "8191581d07742355271c731f1a2fe5dc0d9b6100855e33a9d1835affa9408c45",
+      "origin": "ai"
+    },
+    "dataList[id=9].content": {
+      "pl": "<style=\"den_CP6_2\">Oto my, na ziemi przeznaczenia",
+      "kr_sha256": "04c610634bf81fe217638702ff8cc5773afef4e732cce56c40c3494c82194e66",
+      "en_sha256": "bc226f0823a967e413824d689145a3db0fd1793dd66ce59f631d70a9f3167280",
       "origin": "ai"
     }
   }

@@ -2856,6 +2856,12 @@
       "en_sha256": "f960f48375b12be30ac233118c66b3ffd3575a8ae23650de2a90967ab2ccfe5d",
       "origin": "ai"
     },
+    "dataList[key=D41901].texts[#0].text": {
+      "pl": "Droga naprzód jest całkowicie zablokowana. Nie wypada, by dało się nią przejść na razie.",
+      "kr_sha256": "dd8275a5ecf10d39cc29a3574aaf2343186613131a698f886f18a558c2eb7370",
+      "en_sha256": "e04df392af286ecc1ea64630af919685d27b658b288ce02d7e5c6923a729088d",
+      "origin": "ai"
+    },
     "dataList[key=D41907].texts[#1].speaker": {
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",

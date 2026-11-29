@@ -1,0 +1,28 @@
+{
+  "entries": {
+    "dataList[key=DCRSC01_C2].text": {
+      "pl": "Iść łatwą ścieżką.",
+      "kr_sha256": "921662023135cbd1d60a5babd34a8e2bdec41aca7cf21449e3416386d94e1553",
+      "en_sha256": "04603d939fd609d3b943b77be2e9a3b316cc22abacff6156c0d81230c5673dab",
+      "origin": "ai"
+    },
+    "dataList[key=DCRSC02_C2].text": {
+      "pl": "Próbować dalej.",
+      "kr_sha256": "a0906132081af87621d0f7c1a9b179577ad86a7dd64d7a88cf24819f784e7ed1",
+      "en_sha256": "26f913510c4062054c44a22a062b143721f81ea63d8cc20255a539fba23b2387",
+      "origin": "ai"
+    },
+    "dataList[key=DCRSC03_C2].text": {
+      "pl": "Iść łatwą ścieżką.",
+      "kr_sha256": "921662023135cbd1d60a5babd34a8e2bdec41aca7cf21449e3416386d94e1553",
+      "en_sha256": "04603d939fd609d3b943b77be2e9a3b316cc22abacff6156c0d81230c5673dab",
+      "origin": "ai"
+    },
+    "dataList[key=DCRSC04_C2].text": {
+      "pl": "Próbować dalej.",
+      "kr_sha256": "a0906132081af87621d0f7c1a9b179577ad86a7dd64d7a88cf24819f784e7ed1",
+      "en_sha256": "26f913510c4062054c44a22a062b143721f81ea63d8cc20255a539fba23b2387",
+      "origin": "ai"
+    }
+  }
+}

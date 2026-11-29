@@ -1,0 +1,196 @@
+{
+  "entries": {
+    "dataList[id=announcer_advatk_attr_16_1].dlg": {
+      "pl": "Celny cios w ich słabość. Widzę, że przybyliście tu przygotowani.",
+      "kr_sha256": "a16aad5fcfeef580a51b52f3a75a99ffe90c6e2601b5a39d331a4892e7235dde",
+      "en_sha256": "fc582b268c4af332be6b7a4c8a9f8378d70493268dd56110b8685f10087338df",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_advatk_physical_16_1].dlg": {
+      "pl": "To był właściwy sposób uderzenia w tę Anomalię. To jest siła informacji.",
+      "kr_sha256": "cc8539544cf2eaba3e4a25787be8f9b7098f14b10dd52cc206507fc54b4f1725",
+      "en_sha256": "84b53147775c532e16446983fbe4bbce905d284ebff00269db191b89feee3445",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_adv_16_1].dlg": {
+      "pl": "Mamy nad nimi przewagę. Już widzę kilku pracowników, którzy złamali zasady zapisane w podręczniku... ale tym zajmiemy się później.",
+      "kr_sha256": "1e30a48c858ebc65c3a471fe592c6fe45eba0bb165f7f2f45b03d54ee66fe53c",
+      "en_sha256": "918dc29d3097fc8fce7b0a603ef1e8ccea0a4b7632c81a6f589dcdd15f2a1eb2",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_break_16_1].dlg": {
+      "pl": "Tak, wiem, że są ranni pracownicy. Proszę, odrzucić półsercowe poczucie empatii.",
+      "kr_sha256": "fea48201d8320a833813d445551498b8502324fa485a670f0f741c63a20b222b",
+      "en_sha256": "5290689be1acf61291b01d74a0f72a97b60a6c8fb3f4ee6edfec97e60da7d8bd",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_break_16_2].dlg": {
+      "pl": "Jeden z pracowników stracił spokój. Uwaga, by wróg się o tej słabości nie dowiedział.",
+      "kr_sha256": "f669afe2681e6c62a29ca509a78a6b64cd999582d8a06441a40bbf364643f7bf",
+      "en_sha256": "34d1ddeac772475e88ad486f3e6828975342376a44dc1db3150c46c7d8cf1403",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_dead_16_1].dlg": {
+      "pl": "Ponieśliśmy straty w personelu. Ta pilność jest ważniejsza niż szukanie winnych. Pośpieszmy się.",
+      "kr_sha256": "6c389d646e7238ae34219ffaa904c47fcdf7e4ffd3f54361d5b0969805bcd553",
+      "en_sha256": "991fa8efc3a32017dce5d85637248bd35a08f111bad119a0ba484913a1531c6f",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_specialbuff_16_1].dlg": {
+      "pl": "Mamy przewagę. Zwycięstwo może nie być tak daleko, jeśli będziemy nacierać.",
+      "kr_sha256": "a7eb729f7a77c86a85b01e1f0de4b30503f74584d7ceb022855f8d7881547d0f",
+      "en_sha256": "b3a8d69a155a0dbe53049a450a4ea0817da4db572c7f4973973fad8db7f1415a",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_specialdebuff_16_1].dlg": {
+      "pl": "Anomalia zrobiła... coś. Ta bitwa może potrwać dłużej, niż przeczuwałem.",
+      "kr_sha256": "9fd1b0a4edf9fe5c5c47c92eb5f20a149ca4fe03e6df6fade16adeae540d3893",
+      "en_sha256": "9fc197b5064119245e0157be4f30e6336ddfbdbf79e6d1c9f7380cf39dfe1b6d",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_cheer_16_1].dlg": {
+      "pl": "Zakończyliście inspekcję mundurów pracowników? Gdybym znowu zobaczył pracownika tłumiącego z rozpiętymi rękawami jak ostatnio...",
+      "kr_sha256": "aca723d9817c4b8720e09125de4481a4875e8d6d01d8b646a32bc1db1e47451d",
+      "en_sha256": "b2df91127af61c551f5a615c85470dd6a6ca3baf3f37f0ec64b63a232bb76741",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_cheer_16_2].dlg": {
+      "pl": "«Kibicowanie» to nic więcej niż ukojenie, na które pragną słabi woli. Zespół Informacyjny dąży do czegoś bardziej... wartościowego, prawda?",
+      "kr_sha256": "3d082b8d250e7a55a57298844c4c042c5c5950944585c258f50b09621ff33030",
+      "en_sha256": "5d84ce2374746a58217f15a5df758d51074e289ce4131238d570b152099696d9",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_danger_16_1].dlg": {
+      "pl": "Jeden z pracowników ryzykuje śmierć. Proszę o koncentrację.",
+      "kr_sha256": "04b52072d3640c74f0f98cff7d941715e5d05c906e4afdecb0ec8a22386fd58e",
+      "en_sha256": "3c504bc1fe8a82489c4a082b15e71357024e23de7f71a67f45cd8774f8a6fc42",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_disadvatk_attr_16_1].dlg": {
+      "pl": "To nie był skuteczny typ ataku przeciw tej Anomalii. Proszę — jesteśmy «Informacyjnym» Zespołem. Wypada z tego korzystać.",
+      "kr_sha256": "ec1abf4fad90c699cc309d82e96f699d6ae1158d9041d4777b17006bb141362d",
+      "en_sha256": "30bb45cbb79a1e7bdab5fc446a7dba295c27e18526fa12c441e348fdbdc0e769",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_disadvatk_physical_16_1].dlg": {
+      "pl": "To był nieefektywny cios. Widzę, że niektórzy pracownicy wyraźnie zaniedbali choćby przejrzenie zapisów o wrogach.",
+      "kr_sha256": "8080b120a3c5c5954248a0d8975e33e832c4a8519c952de550337981b1e4a2de",
+      "en_sha256": "1deeb61330dbdd607c35faf55d03c55ded020f5141c4bec2c47546a95bf028d6",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_adv_16_1].dlg": {
+      "pl": "Anomalie mają w tym momencie przewagę nad nami. Nie spodziewałem się takiej rozpiętości zdolności; zabrakło nam dość informacji, by to przewidzieć.",
+      "kr_sha256": "8a6fa2d2e014e24e64d1c6bf899722bde660cc198a0d2f17cd927640b2301cdf",
+      "en_sha256": "d2c38f05a536ad29c834bb164535dad10998fc3da647c52c026fbc21949dbe25",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_break_16_1].dlg": {
+      "pl": "Cel tłumienia jest przyduszony. Właściwy cios mógłby dać bardzo skuteczny rezultat.",
+      "kr_sha256": "c5fa90afafa76ce0112de3826af0b08f60c8ce53ba23bc8720d2765e7275e926",
+      "en_sha256": "1f54bad56fcaa9f6d523f900023c32cad07f9c48680ca60d584a7d89f8ed8463",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_break_16_2].dlg": {
+      "pl": "Anomalia czeka na nasz cios. Ogarnijmy to efektywnie.",
+      "kr_sha256": "c60866d55250aae2b3c347b3c5c763126a19ab32fc65c0cf165a73359b6a9f13",
+      "en_sha256": "645787d35c1931b5db226e0b518bf46f1074005070a8300447bed191089d21e0",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_destroy_16_1].dlg": {
+      "pl": "Część Anomalii jest zniszczona. Widzę, że przynajmniej przeczytaliście podręcznik.",
+      "kr_sha256": "71afba04b81fa421d12bd567ac33aa7c8ff6ed20e7fc93c3f8130ee115c61c98",
+      "en_sha256": "8689fad6e4fd9d22598641f6f759c62dc11bd8453737d58f8a88fd19e0e8e603",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_destroy_16_2].dlg": {
+      "pl": "Jest Anomalia z zniszczoną częścią. Szybko zniszczcie też pozostałe jej części.",
+      "kr_sha256": "6735f2efd0b7df3d0a043bf38b78477fac587a8d1fc4c164a04337e1fa5bfc1b",
+      "en_sha256": "510b3fb93cd4fd2d33df622f005588cefad34e9736dcada9d79575c5489ed0fe",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_destroy_16_3].dlg": {
+      "pl": "Anomalia ma zniszczoną część. Okoliczności nie mogły być dla nas bardziej idealne.",
+      "kr_sha256": "07be08c997f35e2f40f3f5a21309be1c581566ab22cdfb5d1e98c3e340037574",
+      "en_sha256": "cb0c7f6dae7dae1dfb5912d859c5b36513e4d1c5d439a7c69d51d6fd1132da1a",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialbuff_16_1].dlg": {
+      "pl": "Zdaje się, że ta Anomalia ma pewną przewagę. Trzymajmy na nią oko.",
+      "kr_sha256": "85150068f5e9052643091ddbbc54660d6123f873fdfbd4bed0e79b82f8d06d6a",
+      "en_sha256": "ec8db9298ae4a02dc52786dd3359ab1621c81bf4d3df006f8795595a42b571de",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialdebuff_16_1].dlg": {
+      "pl": "Anomalia jest w pewnym nieprzyjaznym położeniu. Teraz pomyślimy, jak wykorzystać tę sposobność na naszą korzyść.",
+      "kr_sha256": "9a0fb37fa8273c162d14662bace98b7fc7d618654b80d13dc273c027dbf6e4f6",
+      "en_sha256": "c9ebe40acdc6b64ecfc9b1b2788f632f5c60c01e56e5af74f63824125e23826a",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialgimmick_16_1].dlg": {
+      "pl": "Trudno odczytać ich obecną strategię. Proszę o koncentrację i uważną obserwację ich ruchów.",
+      "kr_sha256": "9a231790139e84de1731f0f809d05b2b6bd722fcb812bbed7daa328d9422fc14",
+      "en_sha256": "8dcdd71dbebc71949ffa38fb97692849770f80ceaed441ef4e448500a2052621",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialskill_16_1].dlg": {
+      "pl": "Anomalie zadały potężny cios naszym pracownikom. Przewiduję, że poniesiemy ciężkie straty.",
+      "kr_sha256": "a8e1ec929d13261393a4eefbdc54f6931d7aaf821b6747071a2a5a44ab8ff70f",
+      "en_sha256": "e4e68867ee1fcef72aa969df902a6de29169abd38bbf1660fd5e73a988ec4dc3",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_equip_16_1].dlg": {
+      "pl": "Jestem Yesod z Zespołu Informacyjnego. Wykorzystajmy najbardziej efektywne informacje, by szybko Tłumić naszych wrogów.",
+      "kr_sha256": "b2eba3336a3a2b50419927963e5e022dfb1c8b7d4a3215ede7e61ffc97616740",
+      "en_sha256": "826867a5508812bf2468fbef7abaed05f268bda5d294117f7bdb83edcf2575f3",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_killenemy_16_1].dlg": {
+      "pl": "Cel tłumienia pokonany. Ogarnijmy pozostałe Anomalie z tą samą skutecznością.",
+      "kr_sha256": "4b3a5a069f8f62469419a8fc4e577670636ef39603ea4f8aada0c2d321907bb1",
+      "en_sha256": "64c28993c91b5db33dae1624ee27b6850696b8778ae7d28a08de61cc09118be5",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_multikillenemy_16_1].dlg": {
+      "pl": "Oh, cóż za rzadkość — mamy pracownika, który może być wzorem dla wszystkich. To był bardzo efektywny sposób ogarnięcia Anomalii, osiągnięcie godne znakomitych zdolności Zespołu Informacyjnego.",
+      "kr_sha256": "8e88cdedc113b31c22af9466501865bbb9fb2cac36476795ede1da322bacb2fa",
+      "en_sha256": "35758b2a90a64e05e8a8f5d3330b990484d8982be93f760ae6f0f07edb1e70b4",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_givebigdmg_16_1].dlg": {
+      "pl": "Zadaliście skuteczny, śmiertelny cios Anomalii. Mam nadzieję, że w nadchodzących bitwach także pokażecie takie przenikliwe taktyki.",
+      "kr_sha256": "0e86d32c497eebba033cfe064b8953f2d3b6e37ff7231ed703ce0719fe225d9d",
+      "en_sha256": "8b4d4e58915f0fe9ab5c45e91186f5e90ac9b7dfab68d43dee24034f3fea2ac6",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_givebigdmg_16_2].dlg": {
+      "pl": "Spróbujcie tego samego śmiertelnego ciosu na Anomalii.",
+      "kr_sha256": "8eb833ec2df7e54241798763bb100d8fe016c9d49509854134dabe223736acf2",
+      "en_sha256": "c8015319e9ffc2a4a0c6c80ad3f0edd47ef0366aad1fc5df746b9199087a8124",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_takebigdmg_16_1].dlg": {
+      "pl": "Jeden z pracowników odniósł śmiertelne rany. Wszystkie śmierci są bez znaczenia, jak lubię powtarzać. Teraz najlepiej wypracować sposób łagodzenia tych strat.",
+      "kr_sha256": "c2026202fd8f02f2462ab667b3b812312f00f542fbea634369102d356f3e6598",
+      "en_sha256": "767c1851ffdb14b22dcb5abb2cb90146249ab46873d8828d6e4606e0c14968d4",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_takebigdmg_16_2].dlg": {
+      "pl": "Jeden z pracowników jest w stanie krytycznym. Stłumcie Anomalię, zanim poniesiecie większe straty.",
+      "kr_sha256": "cb821b32d45c326e452346b8edbded8acf371e9e132d862532e08ad71ec87484",
+      "en_sha256": "9c46175717bb4be2feb11efb35636e4b7d97d0ab20269223007a4c2a241c7977",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_specialcheer_16_1].dlg": {
+      "pl": "Wiem, że większość pracowników jest pod obecnym czasem pod dużym stresem. Zakończmy prędko tę bitwę.",
+      "kr_sha256": "b9d393d09dc1e5d626cf3d980f4995d189669b06d5cc721e185cdbd87be2d1d8",
+      "en_sha256": "709923c5969269fe755729bb35dd18e70db68125416cc6630ac6288cb85aef4c",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_specialcheer_16_2].dlg": {
+      "pl": "Żaden zwrot nie jest tak bez znaczenia i nieefektywny jak tamto «trzymajcie się». Dlatego odmawiam go wypowiedzenia.",
+      "kr_sha256": "6cff9eca3419d2597441be89d3316e9013989f2563d31b02723125589543dbfb",
+      "en_sha256": "59f1059395882cbe2886dbec1afc3cf5480cff6db1a8242324b52539f56f1c82",
+      "origin": "ai"
+    }
+  }
+}

@@ -96,6 +96,12 @@
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
       "origin": "ai"
     },
+    "dataList[key=D-2000-3].texts[#14].text": {
+      "pl": "<T-tak...>",
+      "kr_sha256": "578eca562ae0f3196021fda2cd622d66d1bb931b492b02cc8ae7e74c69f6935a",
+      "en_sha256": "0b0f4b17968a866ba9e94bc4fff918c812ffc72baecbf0280bbe5cf0b9dfcffe",
+      "origin": "ai"
+    },
     "dataList[key=D-2000-3].texts[#15].speaker": {
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
@@ -1348,6 +1354,30 @@
       "pl": "Kierownik Piętra -2",
       "kr_sha256": "5dc66910f2075edb5351cc55f6bc13906b08ea7dbc7853b7762c94a41d1e0149",
       "en_sha256": "6a9e6d305e2f87c7110241ce21227a7356af2bb3020f4e22136c77bdd2db7a9c",
+      "origin": "ai"
+    },
+    "dataList[key=D-209008].texts[#0].text": {
+      "pl": "<To tylko zwłoki.>",
+      "kr_sha256": "b426b87b99ab9b8201b279ac3941d8581799b04de7221ad7f7eab7071bc76273",
+      "en_sha256": "273a354f1ecad39d1e691429ea15b95dd5cdb9f4d96c2abd65744c0d295f6120",
+      "origin": "ai"
+    },
+    "dataList[key=D-209009].texts[#0].text": {
+      "pl": "<To tylko zwłoki.>",
+      "kr_sha256": "b426b87b99ab9b8201b279ac3941d8581799b04de7221ad7f7eab7071bc76273",
+      "en_sha256": "273a354f1ecad39d1e691429ea15b95dd5cdb9f4d96c2abd65744c0d295f6120",
+      "origin": "ai"
+    },
+    "dataList[key=D-209010].texts[#0].text": {
+      "pl": "<To tylko zwłoki.>",
+      "kr_sha256": "b426b87b99ab9b8201b279ac3941d8581799b04de7221ad7f7eab7071bc76273",
+      "en_sha256": "273a354f1ecad39d1e691429ea15b95dd5cdb9f4d96c2abd65744c0d295f6120",
+      "origin": "ai"
+    },
+    "dataList[key=D-209011].texts[#0].text": {
+      "pl": "<To tylko zwłoki.>",
+      "kr_sha256": "b426b87b99ab9b8201b279ac3941d8581799b04de7221ad7f7eab7071bc76273",
+      "en_sha256": "273a354f1ecad39d1e691429ea15b95dd5cdb9f4d96c2abd65744c0d295f6120",
       "origin": "ai"
     },
     "dataList[key=D-209060].texts[#0].speaker": {

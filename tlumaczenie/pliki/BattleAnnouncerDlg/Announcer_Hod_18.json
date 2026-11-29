@@ -1,0 +1,196 @@
+{
+  "entries": {
+    "dataList[id=announcer_add_18_1].dlg": {
+      "pl": "Kierowniku, wskaźnik Rozpadu Qliphoth rośnie. W tym tempie Próba pojawi się o każdej chwili!",
+      "kr_sha256": "20190466978efb1768a960a4ff76ca824371d518ff67b54d6a805ad5758d2e28",
+      "en_sha256": "7008e958a80e59d0d869906dcd83806374952e6c05c7e6c336307b435ec22faa",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_add_18_2].dlg": {
+      "pl": "Kierowniku, został już jeden pasek wskaźnika Rozpadu Qliphoth! Przygotujcie się na Południe Violet!",
+      "kr_sha256": "11cbe50cfa2093961418c0060380aa3de20f9a9e6e0fc78fadaed2ab6625aee5",
+      "en_sha256": "698f1f71670a4eb370d4ce0d87f026d17b093c9d1c7c27a48321a29ff10e02ff",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_add_18_3].dlg": {
+      "pl": "Tarcza Interwencji Fizycznej ochroniła pracowników. Ogromna ulga, że zdołaliśmy przywrócić Regenerator.",
+      "kr_sha256": "0a4b24960b0bf86225d7a2df0b14a05ed3495ac30b561557e1753b0993ba7d3a",
+      "en_sha256": "6c3e6549429a39c98ad9096dd129726693232577491fcb5fd86a8222ab676bc6",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_advatk_attr_18_1].dlg": {
+      "pl": "Doskonale — zrobiliście dokładnie tak, jak radziłam na sesji doradczej! I wiedziałam... że mój program doradczy to był świetny pomysł.",
+      "kr_sha256": "712f0c5d38dd1d156fc33fc3dbe9645323d9af4b0995ea3e5114d321e6610a2f",
+      "en_sha256": "878e27b5a1fe88cbefa8ab2eabfa2b79dcc067770242accdaf55a9afcf86cd58",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_advatk_physical_18_1].dlg": {
+      "pl": "Może powtórzylibyście ten sam atak na tamtej jednostce? Mogłabyśmy nagrać go na wideo — dla pozostałych pracowników będzie to całkiem pozytywny przykład!",
+      "kr_sha256": "8ae48cdbca52a5596aee4535e9ebd224214ffe9504359ab49121778bf2fbabbe",
+      "en_sha256": "19a7afe5bab96a9f4cc63fe1f1363fbef7a8c3bb50d891a2aff4f898746dfb77",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_adv_18_1].dlg": {
+      "pl": "Popatrzcie, Kierowniku! Wszyscy pokonali przeciwności i stali się zdolnymi pracownikami! Czy ja... pomogłam tym razem?",
+      "kr_sha256": "756d5d061b0c8e79313f7cd047d57321259f93ea6a8be7ab0f18457ff6f65a68",
+      "en_sha256": "c02f58e1cf4fccc6de37d59a78e8d0e756548ddc500e1ff6a0127675cd96fa67",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_break_18_1].dlg": {
+      "pl": "Jeden z pracowników wygląda na mocno wytrąconego. Oby ktoś wkrótce pomógł mu dojść do siebie...",
+      "kr_sha256": "44ae23af5ded52b5957cf0aeda04deac127ad76739f918e51a433c8c02c8d2c9",
+      "en_sha256": "463a2b7c4cebcaa73225e9610c4bf21c4604b449945cdc25af88a048ed78b6e8",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_dead_18_1].dlg": {
+      "pl": "Widziałam, Kierowniku. Widziałam rozpaczliwą twarz umierającego pracownika... Czyżby moje szkolenie było zbyt ubogie...?",
+      "kr_sha256": "5876db1cb133c47bae9da181e71b6df83a339072a87f2650972b69dafb2a8b22",
+      "en_sha256": "b4e3969412a15fc71742f86f7c908e8ea3977cc70e43ff13e7cf84c269ed9da3",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_specialbuff_18_1].dlg": {
+      "pl": "Wygląda na to... że pracownicy mają przewagę. Może uda się wykorzystać ją, by stłumić jednostkę...",
+      "kr_sha256": "7d681a629c4e7f75d4c3a8f543c7efe654f1f6a8f0bb271f76bc681d0ff3bf8d",
+      "en_sha256": "8076ec902bed9ea98c0d26675b08b59645415fb5b054f27c25c50d92b4d5f381",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_specialdebuff_18_1].dlg": {
+      "pl": "Coś nie tak z tym pracownikiem... No właśnie, widzicie. Bez moich sesji doradczych nic nie działa, jak należy.",
+      "kr_sha256": "b8a5659596f495b63f8daf32d5eb413a27f05be0c4553c6b0be22e89292f36de",
+      "en_sha256": "e72c49b4e02988c9fb8dee56bb9913cf1645143d821d72835eb27bf26c9a09b9",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_cheer_18_1].dlg": {
+      "pl": "Jeżeli tylko przejdziecie przez tę próbę, będziecie mogli rozwinąć swoje zdatności. Może po drodze pojawią się ofiary... ale ja, jako wasza Sephira, dołożę wszelkich starań, byście przeżyli.",
+      "kr_sha256": "4ef320334b915951712bf7e70712970848b66126d01d515b92eaa261607253cd",
+      "en_sha256": "022b2c887797613f6d2e00d402c8a18f9ae0119e87ca5c0d02257c5fefaffc93",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_cheer_18_2].dlg": {
+      "pl": "Czy jest coś, o czym chcielibyście porozmawiać? Wiecie przecież, że zawsze chętnie was wysłucham na sesji doradczej.",
+      "kr_sha256": "ce13ee617020b932b740c0f5989b38e3e7eaaa7539f097f67ef0dd6c778c8e3d",
+      "en_sha256": "6dc506d7a523a1cde549bc1049e830c292ef4048761858d4f8a93ffa334365d4",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_danger_18_1].dlg": {
+      "pl": "Wiem, że zrobiło się gorzej, ale... zrobiłam, co mogłam... Czemu nie potraficie docenić, jak się staram — jak jestem życzliwa? Gdyby nie moja pomoc, wszyscy już dawno zglibyście niczym robaki!",
+      "kr_sha256": "edf37cd7a9b68bbe3acb6091b5764166977dcd739fac673b4a11104e0f339525",
+      "en_sha256": "7c1c5352e47d4656ad3a510050b65e321c0018dc557d343581d87050cc35fddb",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_disadvatk_attr_18_1].dlg": {
+      "pl": "Przecież ten pracownik przeszedł już sesję doradczą... Czemu zaatakował jednostkę w taki sposób...?",
+      "kr_sha256": "ba8d70703960a28c24085f251d939f380b87d09c36d9669edaf406e97e503d23",
+      "en_sha256": "56d6b355dd72a6c2445f0366a7ae7fe5ab010f992ef67e3c575a1edb491f0a05",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_disadvatk_physical_18_1].dlg": {
+      "pl": "To nie była najlepsza kontrmiara, lecz o niebo lepsza niż nic. Następnym razem postarajcie się bardziej.",
+      "kr_sha256": "25eb13b4c9093e6b005a5f94385a0434ea928f51a648242f3a02d3d1f9a3fb1b",
+      "en_sha256": "87aede0b4f77c8960606f72a1849792ac0ff2701372a3aeaf747b9640c64e1c6",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_adv_18_1].dlg": {
+      "pl": "Proszę, nie mówcie, że to wszystko moja wina, Kierowniku... Nie wolno tak postępować. Przecież jestem dobrą Sephirą, nieprawdaż?",
+      "kr_sha256": "3dec597c485b9c2e6fd7226cea7209d1be26d7a4787018c7d30d66571d0b9391",
+      "en_sha256": "bcbc57e90a6deeed6563f60df28502812d52054949e9dc0b22d18934990a48b5",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_break_18_1].dlg": {
+      "pl": "Stłumiona jednostka się zachwiała. Dociśnijmy jeszcze, wszyscy!",
+      "kr_sha256": "382220a81b54730f9c469630cb64b84989e7540d9fb0dc40baad99a29d423324",
+      "en_sha256": "ee4c51359d35968486d1c577eb04faa9e36527295f241f18a02b41156a6152d4",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_destroy_18_1].dlg": {
+      "pl": "Nasi pracownicy odłamkowali część jednostki! Mówiłam, że wcześniejsze szkolenie się przyda, nieprawdaż?",
+      "kr_sha256": "3d20522ceb6e0892637252ba4831161561315c5908702b94db9daa78a3176f38",
+      "en_sha256": "fa2df86e3bf4820b060de5959bae9c2c274e188b08148a8f19875b5d22b36740",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_destroy_18_2].dlg": {
+      "pl": "Część jednostki została zniszczona. Wykorzystajmy tę sposobność, by prędko ją stłumić — wtedy mniej pracowników ucierpi, Kierowniku!",
+      "kr_sha256": "c77b13ebb518433c5569c27c80db63ec8c62fe778f81b6efbdee36f0cdb2607e",
+      "en_sha256": "b83e76555cc33d32184292b630e3cade7fd9dc1814b341dd5e22db842cc9e14b",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialbuff_18_1].dlg": {
+      "pl": "To odbiega od danych z Zespołu Informacji, lecz... nie panikujcie, Kierowniku! Wszystko będzie dobrze, o ile zachowamy zimną krew.",
+      "kr_sha256": "e5f169230e405f79a82a3159b4631f9d806d9e42b7853142c9832ec638ff8306",
+      "en_sha256": "93aa08ce0309a67080eb3ded5c35a6abdf2e081bffe320d80b3d170266845338",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialdebuff_18_1].dlg": {
+      "pl": "Stłumiona jednostka jest w kiepskim stanie! Uf, obawiałam się, że trzeba będzie prosić Geburę o wezwanie Zespołu Rabbitów.",
+      "kr_sha256": "1b2204b9d38f6e1d972e1d3439755b983767eaad6da319057075a155338f6fa8",
+      "en_sha256": "786df83b7f39b65b2b57a5e74a856c42a0c863acfda931419d88cb6e5256d828",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialgimmick_18_1].dlg": {
+      "pl": "Proszę o skupienie, wszyscy. Jednostka, którą dziś stłumimy, wymaga nieco innej kontrmiary niż poprzednie.",
+      "kr_sha256": "e9b5971f947183ece35c293b2d2b74cda7746339199cc316a1877b1fff664b77",
+      "en_sha256": "dcc116ab454300468d2aa0f02b370e6a667f26b967ea02a5bcd8f964f248cda5",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialskill_18_1].dlg": {
+      "pl": "Kierowniku! Proszę, prędko rozpoznajcie cechy wrogiej jednostki! Inaczej rannych pracowników przybędzie!",
+      "kr_sha256": "1724844461bd6b9aaec91ccca9886942d5ce14663eb8b49fc86df45042cc8f50",
+      "en_sha256": "282a1999725eb55096e8d0c22ced5542a3cd9da1ddb6a53a6c384891dab4081e",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_equip_18_1].dlg": {
+      "pl": "Witam, wszystkich! Proszę uśmiechnąć się jasno do kamery~ Jako Sephira Zespołu Szkoleniowego dołączę dziś do was, by nagrać wideo szkoleniowe ze stłumienia wrogich jednostek!",
+      "kr_sha256": "bf387ad0baa25ea7f84b3ea1853ee387a2f89197c646b8753c45636b801383d6",
+      "en_sha256": "761c5e26883f0e06ea256bbed4b85edc13df90ac2182ff66b7dff209fe24761d",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_killenemy_18_1].dlg": {
+      "pl": "Pracownicy zdołali stłumić jednostkę. To z pewnością zapobiegnie wielu szkodom w przyszłości!",
+      "kr_sha256": "24efef396b4c85c36e4a1a7745b9cc4f78afdeff7ae87f6a104849540fbdae00",
+      "en_sha256": "5ae64a1d4dc5a5a2313e8a4e4bb9a843b52ef1765147a6c58f2f8f58aeeb92c1",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_multikillenemy_18_1].dlg": {
+      "pl": "Oho, powinniśmy pokazać ten atak pozostałym Zespołom! Na pewno nauczą się z niego mnóstwa.",
+      "kr_sha256": "1989ccc8b5373fcb02783de10986e3aed8dbd914c68d751fcea35c7ce1db99dc",
+      "en_sha256": "67787dd2a48fea4be4ef14ea551b2d262a4b4d444ef7ea5a6ea0016905e8734e",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_givebigdmg_18_1].dlg": {
+      "pl": "Zadaliście stłumionej jednostce porządny cios! Perfekcyjne uderzenie, jak na pracownika Zespołu Szkoleniowego.",
+      "kr_sha256": "bf40adaaf166eaf5b1d898c355c57275038ad3859369e7551d902ed53bcb654d",
+      "en_sha256": "2e685e0fdd0270f7ee997e8b0d28b42386ffb72c0997ecce02a46edac28517f0",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_givebigdmg_18_2].dlg": {
+      "pl": "Dociśnijmy jeszcze odrobinę! Do stłumienia tej jednostki naprawdę już niewiele brakuje!",
+      "kr_sha256": "a57b56a41383884ed22731dc4d2f42204853c31d627887ccdf59b1d7a7043ffe",
+      "en_sha256": "0e55680dbb6f962255284ddbb01f12adf106146eba8533255edd024cd70b108d",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_takebigdmg_18_1].dlg": {
+      "pl": "Ty! Ogarnij się! Gdy się zabijesz, to oskarżysz mnie, prawda?! Czy... czy próbujesz zrobić ze mnie złą Sephirę?",
+      "kr_sha256": "f498936fd26ae73c64047dee2456726a6d3d8a77ad522d8b9aebbd7033f908a0",
+      "en_sha256": "be03df92740446b8369792148e8cff41d175e30e9c04f49ddf14d9f370b5426d",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_takebigdmg_18_2].dlg": {
+      "pl": "Słuchajcie mnie! Jestem jedyną z Sephirot, któremu zależy choć trochę na waszym bezpieczeństwie... Czemu więc nie robicie, jak nauczyłam...?",
+      "kr_sha256": "7f7f68b55c2ba98efbbd35fd2279c1182b320b399d368c5a8724b2eb2de68d8d",
+      "en_sha256": "f8e46b75f62f432ff3ea0e30618532596f76ad292bebd9bb8f59b576cc5b7903",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_specialcheer_18_1].dlg": {
+      "pl": "W-widzisz, Tiffany? Widzisz, jak się wszystko psuje, gdy mnie nie słuchasz...? Och... To... nic takiego. Przepraszam. Wciąż słyszę jakiś osobliwy hałas...",
+      "kr_sha256": "322c2ac27aa5c1266989721fd55411aad13f6b0ad6388791aedab350162fd2e4",
+      "en_sha256": "38acffc9b875244a4a33c88c6b5f958c1ac75da28f204007060589ccbaa60378",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_specialcheer_18_2].dlg": {
+      "pl": "To niemożliwe... Prawie wszyscy pracownicy są powaleni... A tyle się starałam... Czyżby moja pomoc naprawdę była bezwartościowa...?",
+      "kr_sha256": "752e494738779f978aa246e90e7ba160e8989febbda34e01504530e9c2e219c1",
+      "en_sha256": "4746d33cd2408ad824446bdde50517f907656384344d17a98e29449954db7931",
+      "origin": "ai"
+    }
+  }
+}

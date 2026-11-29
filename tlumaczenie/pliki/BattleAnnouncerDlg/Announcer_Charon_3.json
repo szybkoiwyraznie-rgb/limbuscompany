@@ -1,0 +1,178 @@
+{
+  "entries": {
+    "dataList[id=announcer_advatk_attr_3_1].dlg": {
+      "pl": "„Mówiono, że zacząć to od poznania, co poszło nie tak.",
+      "kr_sha256": "a6ca0e80accc1da91722f825ae3698a72110c162f198693e73afb7dcfa7f242c",
+      "en_sha256": "287fc8b915a13309d512fa6885b8af0870f358467d3e1bc0d83fad4ad866910c",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_advatk_physical_3_1].dlg": {
+      "pl": "„Pasażer przywalił im z kopyta.",
+      "kr_sha256": "b4d750822519abd0dd3c3bea76a56cfa49dbd9610212039f122ba8b0d479057d",
+      "en_sha256": "647434b8c8c78d9845af215a7a2c404d9ed6a2256a4027841674f60e68ed5181",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_adv_3_1].dlg": {
+      "pl": "„Juhu. Ta strona — strona zwycięzców.",
+      "kr_sha256": "4caf12e89031c6df95a5db410b0b0f641dd1535e557e7550c2cb70996f8f2c74",
+      "en_sha256": "d6c106f8b34e94aca2fe79a13e441bcdb16d17f71b7a3cd187a18f34967a83b9",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_break_3_1].dlg": {
+      "pl": "„Charon przecież mówiła: pasy zapinać.",
+      "kr_sha256": "43007823aa304f58922af2b29aabd4e2b5160e7a5197b110997237b91bcc77f1",
+      "en_sha256": "df0aac5276610e0904793d20e79ef9cb92f9306f2b801d9e0c0a82086296c1c7",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_dead_3_1].dlg": {
+      "pl": "„Pasażer zamilkł zupełnie. Potem trzeba będzie mu ponatykać tik-taka.",
+      "kr_sha256": "dcef3ddebef6139b7b737d4f1c6e4662269fdae964d35bf6c0da48b05fbb809e",
+      "en_sha256": "faeb893e2ea337312e0db9514b0da430618a2f9b3705661aeaa9d4cbff1c72b4",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_specialbuff_3_1].dlg": {
+      "pl": "„Pasażerom przydarzyło się coś przyjemnego?",
+      "kr_sha256": "30b716b13cb9d4e63c9abb76b62f5f18edd8730c22fe80968490c915ef328f1e",
+      "en_sha256": "d1d31e0c89281d308f1473c47f7a49999664ca320b239d76dc460339092c247e",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_specialdebuff_3_1].dlg": {
+      "pl": "„...Torby na chorobę macie pod siedzeniami. Nie urzywać na Mephiego.",
+      "kr_sha256": "a9b2fb44a1d609251437a694e70e849ad51d674a853f39cbdca4206e8603577c",
+      "en_sha256": "09a04f4a75017f653fb880e0e004ed40a21ef4938203fffbebfeec1772558e18",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_cheer_3_1].dlg": {
+      "pl": "„Charon źle znosi czekanie. Daję wam 100 sekund.",
+      "kr_sha256": "f850337e8d119db9a8a6955eb600f09c99050ab9243ffbcd905a04b0a9280adc",
+      "en_sha256": "857edd603823b534d77e6aff42ac68f78c3ebc81a7c6ec027bd64dbe158996ce",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_cheer_3_2].dlg": {
+      "pl": "„Spóźnicie się — odjadę z Mephim.",
+      "kr_sha256": "d0aba4cd3ad47bca9ce7daff836f3f0a58ddc5f44f3f4dc4fb1f332f5b1a7abe",
+      "en_sha256": "a475d39b5ea70c7467cf331bf8d8b3058e7dc24f5a5bdc7292c4b8d57bc0920c",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_danger_3_1].dlg": {
+      "pl": "„...Zagrożenie życia? Ta fraza była na lekcji.",
+      "kr_sha256": "e180fcd4f8a77c524c8d0c0cda4432a9fa01a0b7f7bc15e5110f172f1d0ed29a",
+      "en_sha256": "850dd5f9f2b71938cae5981d309148b0650d423a69511cda6b8a3c17cfd4976e",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_disadvatk_attr_3_1].dlg": {
+      "pl": "„W ogóle wiecie, co źle zrobiłyście? ...Tego nauczyłam się z serialu.",
+      "kr_sha256": "46edccb71de3fd2ad551e92394b4c91174980ad6791e2bda668a9aeb50a20ab7",
+      "en_sha256": "d3fe09ec577918df507cc782cc5fd7db0948c382a8c6482394aeca7be244506f",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_disadvatk_physical_3_1].dlg": {
+      "pl": "„To nic nie dało. Głuptasku.",
+      "kr_sha256": "8c2cc4ae9f4051f26850e093ffcb327e0955fe98fac9a7ec4b78602388033f1c",
+      "en_sha256": "c92dbc54ae35099d021f641ed1a3f4728a8bf3195bd969875936b73d22981e05",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_adv_3_1].dlg": {
+      "pl": "„Źli właśnie wygrywają. Charon może po prostu odpłynie.",
+      "kr_sha256": "e160f4e38b8879dfbca6ac45d71072bf60100b2628cba2a547f7cf13018be1f3",
+      "en_sha256": "64f59f754b6f7513d0fe15eb9919f772b86221cefe59d4b5038d8c52db136ac9",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_break_3_1].dlg": {
+      "pl": "„Wrogowie kołyszą się bujają. Sposobność, co nie?",
+      "kr_sha256": "f72eb3e41da2478edfc897c2b26262fc12986f9f2aaf239b032f31aaba0c325e",
+      "en_sha256": "a45fee184d24ae464ede6182606e898725057f34c33260cbd6ade70d59acb929",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_destroy_3_1].dlg": {
+      "pl": "„Klanczyk. Kawałek się rozpadł. Można pchać dalej.",
+      "kr_sha256": "1414eccfce5d8f6dea7560053b51e3e3380ff13d4e39d3e9a04c320805e38364",
+      "en_sha256": "83beb2c7366acc13f7236eda5705ddcd1aa285bafb9c97dc2f77d03cb3ff3fc2",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_destroy_3_2].dlg": {
+      "pl": "„Pasażerowie właśnie to rozbiły. Nikt nie każe płacić za szkody, więc można dalej.",
+      "kr_sha256": "6d909aaed2d17ecbc6369b4643706972490281dbec108cd3fccd2e2ae76e64e5",
+      "en_sha256": "351f91448f9b7fe30d46cfb4d6ba2c6eccc01c51a634b9b6dcd033a82080b063",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialbuff_3_1].dlg": {
+      "pl": "„Tamci łotrzykowie wyglądają, jakby miały dobry humor. Charonowi przykro.",
+      "kr_sha256": "6c047dda423ac9aa89aaa71a4d8d26a6f81c16238b7bc0510ff3cdda5d495e3c",
+      "en_sha256": "c5fda35ed458325ffd6c8224235ae6c3f063bd088cfcf44befacbfefeffd2432",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialdebuff_3_1].dlg": {
+      "pl": "„Spójrzcie na nich. Zaraz im wyjdzie żarcie.",
+      "kr_sha256": "a77f5f0dcd8419afc4c048920e39420b253a195341cb1b0f0028f04d6c4c5331",
+      "en_sha256": "ed0fcf5cc5d37ae5d93a0990b8ce2af4203f61cf297c7f7b570823c4015a876f",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialgimmick_3_1].dlg": {
+      "pl": "„Zagadka. Nie wiadomo, co wyskoczy.",
+      "kr_sha256": "7ee50f8deff5fa1a57eeda58148d15786b707292d5a35541ad9539743c2b3d08",
+      "en_sha256": "f4bddd84708195590c8105e5a38226d58dabd9f93c88b401af2ac3ff84382fdd",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialskill_3_1].dlg": {
+      "pl": "„Ziemia się trzęsie. Charon też kołysze się buja.",
+      "kr_sha256": "41e1f181ce78628fbdf9ab33ad12c5d45878c3a1bf3c78e1b83a5d59259286a7",
+      "en_sha256": "522a6a294c0718564bdc380b3dd54381f718290266cb6558e118820a313a3b94",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_equip_3_1].dlg": {
+      "pl": "„Charon się pojawia. Wszyscy się radują.",
+      "kr_sha256": "7b001b8c9450c9ad09791ad5db328de4444fed17256660c705ac9eeafa1439da",
+      "en_sha256": "f81608b7de878b2d2fb62effdfb7e13216dabf61da0d2709b5fad231d0db576d",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_killenemy_3_1].dlg": {
+      "pl": "„Mephi była głodniutka. Ładna robota, co?",
+      "kr_sha256": "54b0bf65e4b62ba39a081135ad6bf5c75d5bef6b11b8f47169c4b920c3d0a8f3",
+      "en_sha256": "12438d4d21ad30354d6f1ce6c10ab036b73d47fe6d38ce40d170472074f1dd45",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_multikillenemy_3_1].dlg": {
+      "pl": "„„Dwa szczury na jednym kamieniu”, nie? Charon pogłaska was w nagrodę.",
+      "kr_sha256": "7c30ca5e1e6dc4948db677378de1fcf97fc2f67c011417f700929cabe34731fc",
+      "en_sha256": "43d11373430aee622a0fd7afa76fed4c19dda6bf2c6d6dda7152ce761c39e325",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_givebigdmg_3_1].dlg": {
+      "pl": "„Wielki sukces. Charon podekscytowana. Zezwolenie na zaśpiew?",
+      "kr_sha256": "92db268063ca5d064450e53313c8e6fb883eba9f1ebc92211822de44e159003c",
+      "en_sha256": "c52bc4df9c128f060f5918912fe594553b239613b17dea9ed37c171a4e02dc1c",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_givebigdmg_3_2].dlg": {
+      "pl": "„Uła! Charon też zdziwiona.",
+      "kr_sha256": "ba0e5feb39d76cb201f58ffb475d399248880fee13b0ebffc038399d9642f651",
+      "en_sha256": "a677d244822ad85b26f42154c34d02e04600380148b29afd90774953d031b410",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_takebigdmg_3_1].dlg": {
+      "pl": "„Charon wirowato się kręci.",
+      "kr_sha256": "ec53cda401b6ef44e32d9f9bec5663abfcb1fdb3c11f2a006da1ee522e66c4d9",
+      "en_sha256": "08b2a69f73ae8fe7d266e6031c007f2f9f39b244c7abb92181801c6c4570f672",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_takebigdmg_3_2].dlg": {
+      "pl": "„Au, wygląda na boli.",
+      "kr_sha256": "a67416b92f627aff92bbec766a4f532d2b3df18813df130ad3af66d71ea1ec2c",
+      "en_sha256": "c807677951aebfab0acf201cd914672dd25189bd0238435fb8623d3464f55537",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_specialcheer_3_1].dlg": {
+      "pl": "„Pasażerom boli. Nie płakać.",
+      "kr_sha256": "b136fa22b844dadb23bff2a5dc0851960ecd627477839280202ec69d0d8ae86c",
+      "en_sha256": "e09efad2bfd55c82ab1ae1c36b48108ff2164167b57e0810899c10c61594dccd",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_specialcheer_3_2].dlg": {
+      "pl": "„Czemu stali się przysmakami Mephiego? Charonowi smutno.",
+      "kr_sha256": "39e6fdc7d4bd780a7e86ce5b7d6e216f427d9da5d4d9e37f761cf7b76e0f7f9b",
+      "en_sha256": "0a82440aa82e570a083dc8dad9f624fc2dddd5268a00d8b2a5abba45730322a4",
+      "origin": "ai"
+    }
+  }
+}

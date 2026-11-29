@@ -258,6 +258,12 @@
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
       "origin": "ai"
     },
+    "dataList[key=D20151].texts[#1].text": {
+      "pl": "<Nigdy nie wiadomo...>",
+      "kr_sha256": "2a06aef9b008af5b438eaadfe54b504b06a090ec36b41caafba7ab7453a23955",
+      "en_sha256": "92d6828704dba4b93351cb203e01bfc16e1c09eb9281360b76ee0569627ec938",
+      "origin": "ai"
+    },
     "dataList[key=D20151].texts[#4].speaker": {
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
@@ -1156,6 +1162,12 @@
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
+    "dataList[key=D2905].texts[#0].text": {
+      "pl": "<To tylko zwłoki.>",
+      "kr_sha256": "b426b87b99ab9b8201b279ac3941d8581799b04de7221ad7f7eab7071bc76273",
+      "en_sha256": "273a354f1ecad39d1e691429ea15b95dd5cdb9f4d96c2abd65744c0d295f6120",
       "origin": "ai"
     },
     "dataList[key=D2910].texts[#0].speaker": {

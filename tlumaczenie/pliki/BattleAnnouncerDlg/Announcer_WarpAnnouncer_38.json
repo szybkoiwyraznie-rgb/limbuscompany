@@ -1,0 +1,184 @@
+{
+  "entries": {
+    "dataList[id=announcer_advatk_attr_38_1].dlg": {
+      "pl": "System obliczeniowy pociągu WARP uznał, że wybrana metoda Porządkowania była zadowalająca. Godna pochwały robota.",
+      "kr_sha256": "0f6e30ee9c118dca433fc66a1a0bc44b1ebe04dd8f525a043c8ba17a3d68f1f0",
+      "en_sha256": "cdaf4e54be78bf9130d0adad1a6f19d59897f1fc86cf5c64d5608966750c1407",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_advatk_physical_38_1].dlg": {
+      "pl": "Potwierdzono wzorcową strategię Porządkowania. Przesyłamy do Departamentu Zasobów Ludzkich ocenę performansu rozpatrywanego Agenta.",
+      "kr_sha256": "58e3ecf215672cc8aae0b18740ed55f81137bd15d4267e04c3a8b05bb8486d62",
+      "en_sha256": "afc65e0720dc74d157ec7aaabeb561795d8fa9c6dfada4702abe386623b92b27",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_adv_38_1].dlg": {
+      "pl": "Prawdopodobieństwo stłumienia przemocy powyżej 50%. Wykryto problemy u małego wycinka populacji pasażerów; system obliczeniowy pociągu WARP uznał jednak, że te punkty danych mają znaczenie trywialne. Dziękujemy za służbę.",
+      "kr_sha256": "e32897a69f08249863abbe4cf3e81a1ab23045e8d27db608515df0322845b3bc",
+      "en_sha256": "ed1e8d21bbc622aa941f6e1fba38ca73896fe60c2f1b5ff62696e52f98892eaf",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_advex_38_1].dlg": {
+      "pl": "Wykryto suboptymalny performans Agenta Porządkowego. Prawdopodobieństwo kontroli sytuacji wskazuje jednak wciąż wysoką szansę powodzenia. O ile to szacowanie nie jest skutkiem błędu systemu obliczeniowego, ta sytuacja zostanie Uporządkowana. Gratulacje.",
+      "kr_sha256": "d48358312a258a8e8d6f717e20853fe48ac5b66864de2ebd374919b8f40e8de9",
+      "en_sha256": "054b8a43a30b16456c7c9b721dbcb8bf6f95f0473f90dc0f1e43d03edd904513",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_break_38_1].dlg": {
+      "pl": "Wykryto stan śpiączki w funkcjach życiowych niektórych Agentów Porządkowych. Prosimy podjąć właściwe środki lub ewakuować ich poza pociąg, by utrzymać regularny harmonogram Porządkowania.",
+      "kr_sha256": "cf5ba7181b94784cc823841bc83a69c289ba045f3c7d26bbee6c63d349b58e67",
+      "en_sha256": "8242ce58327354655a67eadb9d23aa12ce380798f1c4170a1494a88edcc26498",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_dead_38_1].dlg": {
+      "pl": "Utrata oznak życiowych u niektórych Agentów Porządkowych. Uwaga: w kabinach serwisowych wagonów nr 2 każdego pociągu WARP znajdują się worki na ciała mieszczące zwłoki Agenta. Prosimy o aktywne korzystanie z tej usługi dla utrzymania wysokiej dokładności odzysku.",
+      "kr_sha256": "d6c58a637c10e14749523f81451a56de3b391bd9a3d99399b9870ee4edd395b9",
+      "en_sha256": "dd153c9513d697eb90ecc236e41d6c4c20a7037fc1014eb65091d8674f127131",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_specialbuff_38_1].dlg": {
+      "pl": "Wskaźnik wykrywania nieregularności zidentyfikował jednostkę Porządkowania Typu G. Oznaki życiowe Agentów rosną.",
+      "kr_sha256": "285b17a84e4969ac5b9adbf4cc9feba16b02733de5723cee3bfeb5f32e942c96",
+      "en_sha256": "e23d08c28ef16c62e50722195988571ef0c9ce5b15f5ecb9015bddde99c65cc0",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_specialdebuff_38_1].dlg": {
+      "pl": "Wskaźnik wykrywania nieregularności zidentyfikował jednostkę Porządkowania Typu R. Agenci proszeni są o sprawdzenie stanu oraz zweryfikowanie, czy w otoczeniu nie pojawia się nieprzyjemny zapach lub dźwięk.",
+      "kr_sha256": "ee770d50bb11d69f00580fc1703438f0aca842c99ae48c5b4d15e1ed12f32d1b",
+      "en_sha256": "6d6c93c2c8fe124daf7db150cda929787651b300e1772aa6dcaeba6dd325e00d",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_cheer_38_1].dlg": {
+      "pl": "Do całego personelu Zespołu Porządkowego w pociągu: w jednym z wagonów wybuchła rebelia. Prosimy o natychmiastowe wysłanie.",
+      "kr_sha256": "39b1298a8cfb5c766de8e5598574ff096dd3a39cd2eb51f7a92c9c0c6a4746e0",
+      "en_sha256": "d20c66826470fee92167114e3dbf82932f1660ec2812209e381b5f9da3431e98",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_cheer_38_2].dlg": {
+      "pl": "Trwa eskalacja przemocy. Pozostały personel Zespołu Porządkowego, prosimy o zwiększenie starań, by okiełznać sytuację.",
+      "kr_sha256": "10b65da7f4a8134cd7b2c812d40b57583e3c90d43d64e146584c9b96f32cff10",
+      "en_sha256": "94cc2ca274498ed897c3da052a2f216953a47dca1aaa2a9a3976e35bbe01aa0f",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_danger_38_1].dlg": {
+      "pl": "Prosimy o uwagę: do końca wyznaczonego okna czasowego Porządkowania pozostało niewiele czasu. Agenci proszeni są o podjęcie rozsądnych i zdecydowanych działań, by ukończyć Porządkowanie przed zejściem z pociągu.",
+      "kr_sha256": "3caedb6c7507cee395f87fc0bb735d6465fac808411a7cbf3341ab64d0b28e6e",
+      "en_sha256": "8cec57602338cbe620435110213b798053058373fd2cb8b1f6158ee4e4e1db77",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_disadvatk_attr_38_1].dlg": {
+      "pl": "Ostrzeżenie. Wybrana metoda Porządkowania może istotnie obniżyć prawdopodobieństwo Uporządkowania tej sytuacji.",
+      "kr_sha256": "cc891b3c52f948d3ec02f39834787e7b62672d5f2930f2a289770487398e9352",
+      "en_sha256": "f0b960a2eb09c7d2e71a4f4da3f240e7ef59f5352aa2422823417ec3ed063fc5",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_disadvatk_physical_38_1].dlg": {
+      "pl": "Wskaźnik agresywności wykrył niski potencjał produktywności w metodach Porządkowania Agenta. Zalecane rozważenie alternatywnego podejścia.",
+      "kr_sha256": "faf168ed52c3a7ba8775fc542fa32416c9d4d1acaad3e505fae5920bf489e6e0",
+      "en_sha256": "99ae3dab454175768c32b4d213a9b6d5b3867ddf7e3d715e817e81f830c82c3c",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_adv_38_1].dlg": {
+      "pl": "Stan awaryjny. Prawdopodobieństwo kontroli sytuacji spadło do 6%. Wykryto dalszy spadek prawdopodobieństwa. Dane dotyczące waszej performansji zostaną przesłane do Departamentu Zasobów Ludzkich. Uwaga: przeżycie niektórych Agentów Porządkowych nie będzie gwarantowane.",
+      "kr_sha256": "f294ba98c617148b0987a1eabb47213daa7068afbd795f63b0e634bc4807578a",
+      "en_sha256": "f1291e625f46dd5f680f351442bebbccbb28f40eef491a36c7bcb001526cb23d",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_break_38_1].dlg": {
+      "pl": "Współczynnik powodzenia misji Agenta wzrósł o 4.188%. Gratulacje.",
+      "kr_sha256": "480b842d9ae2c58e566d1e5d58c17a759c14f60381c22520b05f6979bdc16d9c",
+      "en_sha256": "aadebb59f88d2b8c9ff48abbfce07429ddd48511a33d453bee84fc89956840e5",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_destroy_38_1].dlg": {
+      "pl": "Wykryto usunięcie elementów ryzyka. Dziękujemy za służbę.",
+      "kr_sha256": "f65722f07f1a82464c828cc16a96f3c4cf925638744468ea086cb6adbe59b00b",
+      "en_sha256": "e753b159178335462cd53c47295029a73dd8481ebaccbfa1463c8742ff157f99",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_destroy_38_2].dlg": {
+      "pl": "Wskaźnik agresywności nie wykrywa już zapowiedzi pewnych schematów ataków. Decyzja o eliminacji tej części okazała się wysoko skuteczna.",
+      "kr_sha256": "a2678d5fafc2b40b1b3c51a0fad69ed1673ff674c680fd32d9b6f84d995dbf8e",
+      "en_sha256": "51a1d1b2d02c6167641c5b7a6b773b3992d2add15faaf34bbd82bab6d3a33b32",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialbuff_38_1].dlg": {
+      "pl": "Wskaźnik wykrywania nieregularności zidentyfikował jednostkę Porządkowania Typu Y. Zalecane potwierdzenie na miejscu podwyższonej aktywności osoby wysokiego ryzyka.",
+      "kr_sha256": "24b69c1493278ba340f73aa060649dc353cab4e563093d07b86da5c556bdd433",
+      "en_sha256": "5d400c53656e6873237f54b389ef01878cc80b4fe9fb9cd8b788831da5a42447",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialdebuff_38_1].dlg": {
+      "pl": "Wskaźnik wykrywania nieregularności zidentyfikował jednostkę Porządkowania Typu B. Osoba wysokiego ryzyka uznana za przyjmującą postawę defensywną.",
+      "kr_sha256": "64ebdeca02bcc36c5763c40fb35a5d115f7e1dc2d35c5c4db3f89ea9945a45ef",
+      "en_sha256": "9d7272289ff51ec690ab67186d7081a6d0a81acc1341dd098cb055dc6234e47f",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialgimmick_38_1].dlg": {
+      "pl": "Wskaźnik wykrywania nieregularności przewiduje rzadką aberrację w zachowaniu wroga.",
+      "kr_sha256": "3e89cff9996dcf67241cc01fab1b41d635c6032284746e360dbfa2804a60f522",
+      "en_sha256": "a869f54d5983491cce2987b00599eca436b71d0901d951449072faedf9dc4ccb",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialskill_38_1].dlg": {
+      "pl": "Wskaźnik agresywności przewiduje nadchodzący atak wysokiego ryzyka.",
+      "kr_sha256": "32d614809280013f1931d276682f933168f4a0559fe872a3d8ed7ea700ed290b",
+      "en_sha256": "536ce809c02da46687c4dbf9b9be21df2a612170888702db0c644f569fc6513d",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_equip_38_1].dlg": {
+      "pl": "Witamy pasażerów na pokładzie. Będziemy nadzorować podróż do następnego celu. Dziękujemy za wybranie WARP Train W Corp. Miłej podróży.",
+      "kr_sha256": "e39e5bb200ac1e375c31d7f6dc2138ad7bd215b32a8be55ef31687ad8a1dbd2a",
+      "en_sha256": "af1c91ff3fd4c79ee4a80daf5079d696059083094b57c3e86baddd563d7e222f",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_killenemy_38_1].dlg": {
+      "pl": "Uwaga. Prawdopodobieństwo kontroli sytuacji wciąż rośnie. Agenci Porządkowi proszeni są o ekspediowanie protokołów reakcji i stabilizację sytuacji w szybszym tempie.",
+      "kr_sha256": "3e135b0fffc30d75fe7f8279b810ffdcd5bc5a71e4aa81e14c61b98c39bd1927",
+      "en_sha256": "3ccaec3f560c0b55e350ff2690d756988e2371c3a1bf760fb5c9febd03e42cf4",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_multikillenemy_38_1].dlg": {
+      "pl": "Wykryto eliminację wielu osób wysokiego ryzyka. Efektywne Porządkowanie; potwierdźcie, czy ważne urządzenia elektroniczne lub siedziska nie zostały uszkodzone.",
+      "kr_sha256": "ee05f7021dc7fe935285de5c6ea7f4cc6a434538d029e6053937d8fdd02b3d89",
+      "en_sha256": "5d092991ea78e555a12b85e2940e3fd2fe1dd2d16c917fba9638d5730653d1f5",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_givebigdmg_38_1].dlg": {
+      "pl": "Wysoce skuteczna decyzja Porządkowania. System obliczeniowy pociągu WARP uznał, że ten manewr przyczynił się do około 14% wysiłku Porządkowania.",
+      "kr_sha256": "2af6a02022a50047532d8cab8f892105e349969d1f33738000bb246040232b20",
+      "en_sha256": "9a4c524ee83a0e31eed840c01e26a885ccb3d1d34c128d1516f5dd5c99b04331",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_givebigdmg_38_2].dlg": {
+      "pl": "Do Agenta, który wykonał ten manewr: Departament Zarządzania Talentami W Corp. właśnie wysłał automatyczną rekomendację awansu na wasz adres. Prosimy zapoznać się ze szczegółami w dokumencie.",
+      "kr_sha256": "bc22e59df68c232bf05dc14bc5279388e58b98d9c2a13d7efdc7b1cc10f97e97",
+      "en_sha256": "c48d1f0ebb90ac22629956928d98c5e3d6b1289b8f73524feb7e7539e3dc459a",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_takebigdmg_38_1].dlg": {
+      "pl": "Wykryto aktywację sprzętu podtrzymywania życia. W obecności ciężko rannego Agenta działajcie szybko i otwórzcie panel urządzenia, a następnie—",
+      "kr_sha256": "8b1104faf8f0de15e6d16153c0e856088d8ef219b918107e8ab127f548970753",
+      "en_sha256": "1451c18ce5c496836ed9f53ce1131bf51268474094d676472412bbdd08d126b5",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_takebigdmg_38_2].dlg": {
+      "pl": "Wykryto krytyczne poziomy funkcji życiowych Agenta. Jeśli Agent wciąż zdolny jest do poruszania się, musi opuścić korytarz i unikać przeszkadzania w Porządkowaniu innych Agentów.",
+      "kr_sha256": "0e095ee5ab5e8d36e8180ef3141357e8bb8d121f61be5a73e0d94383ad0df188",
+      "en_sha256": "d0f98a2c1014e2bb1617cb047690867c38afb0a1f977e80a27dee784ad316cf7",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_specialcheer_38_1].dlg": {
+      "pl": "Wykryto niskie poziomy żywotności wśród Agentów Porządkowych. Agenci Porządkowi wyższej rangi muszą policzyć zmarły personel w celu obliczenia zakresu kolejnego procesu rekrutacji.",
+      "kr_sha256": "6e0e616589d919b4b510eeda18267dd0fd0181d11536f785ed95eb8027a0a206",
+      "en_sha256": "6c8cdfa583afd345d84ad894a7be97f745a8b89c10ebcd7c06509351e1105efe",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_specialcheer_38_2].dlg": {
+      "pl": "Diagnostyka Usługi Monitorowania pociągu WARP: Agent Porządkowy w stanie krytycznym.\\nW Corp. nie przewiduje instrukcji dla takich przypadków. Prosimy o samodzielne leczenie wedle uznania.",
+      "kr_sha256": "863adf4a964f9d4c23faf356b44a461e7ad94328aa7b8cc9d22eec6d63681591",
+      "en_sha256": "6e1e18c6a98de07838f987c4c5270d12c6966b2bc5beae3fb3ccc72aae3a4d98",
+      "origin": "ai"
+    }
+  }
+}

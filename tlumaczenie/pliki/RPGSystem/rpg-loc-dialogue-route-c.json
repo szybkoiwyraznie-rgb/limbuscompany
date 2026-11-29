@@ -12,10 +12,22 @@
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
       "origin": "ai"
     },
+    "dataList[key=D10141_C1].texts[#1].text": {
+      "pl": "<Jasne...>",
+      "kr_sha256": "28856a61b52a18e3a033084eedae1b36e37c208cda3628a53575f4dd6851d9f1",
+      "en_sha256": "9a15675545e0942cf9e5f6aa15235aa3fa1c357c51a3677f4761eae9a1aee420",
+      "origin": "ai"
+    },
     "dataList[key=D10141_C1].texts[#2].speaker": {
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
+    "dataList[key=D10141_C1].texts[#2].text": {
+      "pl": "<Zaraz... Ona potrafi interpretować moje tykanie?!>",
+      "kr_sha256": "0557b1658de9e84f0c267b816dfa33e97976fce309614daa5c076e47574a066e",
+      "en_sha256": "c9cf04f9e2aaebfbf1edb73a9843dc794b5d2ae4ba5f2cdb14ff5ac20c0f5f66",
       "origin": "ai"
     },
     "dataList[key=D10141_C1].texts[#3].speaker": {
@@ -30,16 +42,34 @@
       "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
       "origin": "ai"
     },
+    "dataList[key=D10142_C1].texts[#0].text": {
+      "pl": "... Trzymaj się gwiazdy, a kiedyś...",
+      "kr_sha256": "36ff02796767ebdd803c8f8050e495375c8a3f957fe1a0350926ae07e6cedd2c",
+      "en_sha256": "f2ad32918a3f0cf860cecd4d46ac0c7d8310b392ecef1c1265674e0d29752823",
+      "origin": "ai"
+    },
     "dataList[key=D10142_C1].texts[#1].speaker": {
       "pl": "Sinclair",
       "kr_sha256": "938bebd5a73c5f421d45abc111557826fcb011f6aa67416c4b1cc9ac689311a4",
       "en_sha256": "91249fea1f9a592b2a3f9d3effee7ed11e2155bf4fd6957d621d4b9827fad871",
       "origin": "ai"
     },
+    "dataList[key=D10142_C1].texts[#2].text": {
+      "pl": "Sinclair zdaje się zamykać w sobie, pogrążony w głębokich myślach.",
+      "kr_sha256": "1eecc20a878fbe4482af79378a11808371e019d29114d9f1b561234b753c31d8",
+      "en_sha256": "dade1450adfa13778f089a7be44905e166642c38cdf795790bfee4878a7b752f",
+      "origin": "ai"
+    },
     "dataList[key=D10143_C1].texts[#0].speaker": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
       "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
+      "origin": "ai"
+    },
+    "dataList[key=D10143_C1].texts[#0].text": {
+      "pl": "(Nie odpowiada. Zdaje się, że każda próba rozwikłania jej tożsamości okaże się daremna.)",
+      "kr_sha256": "b1dd5db238e3b943b85810eac9661fef11bb8ae089e60b6050a31690446fe163",
+      "en_sha256": "9ba39d1851ecb9cdddf187b075945f2a504e228d999dc0db225c055897f5ec7e",
       "origin": "ai"
     },
     "dataList[key=D1014_C1].texts[#0].speaker": {

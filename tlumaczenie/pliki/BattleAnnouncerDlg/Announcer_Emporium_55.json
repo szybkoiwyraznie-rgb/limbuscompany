@@ -1,0 +1,196 @@
+{
+  "entries": {
+    "dataList[id=announcer_advatk_attr_55_1].dlg": {
+      "pl": "„Każdy towar Grand Magasin Sisyphe prezentowany jest w tym sezonie w formie i na miejscu najlepiej mu odpowiadających.",
+      "kr_sha256": "2ead9f2f6f590c79f412966a98dc3232444fe28c45577c9c9fba650806977a05",
+      "en_sha256": "05dac0db8db096c1b480b0a458190874c71bd2ab36e947e413984553c67f3ae6",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_advatk_physical_55_1].dlg": {
+      "pl": "„Dla wygody naszych klientów ekspozycja Mannequinów i trasy przejść są na nowo uregulowane w każdym sklepie.",
+      "kr_sha256": "e49ad46ce2621a866dc62f8c0267b80e73ea96fceec8900cebe7a9fcf5af68dd",
+      "en_sha256": "6ae997715927a85c344a5585fbfeae900ecfe52c611be6cbd42110ad49c72232",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_adv_55_1].dlg": {
+      "pl": "„Teraźniejszość szyta według przeszłości. Przyszłość utrzymana w kształcie dziś. Grand Magasin Sisyphe kwitnie w tym sezonie, jak zawsze, dzięki wartościowemu i cennemu konsumpcji naszych klientów.",
+      "kr_sha256": "c008e4a8b0a68e439db57961d66f74be3e09f41fb8cb0abec465a26b7bc2db79",
+      "en_sha256": "a7cd48b29bd49aab330ca0707a36ac74f861af7612baec61629b98409b4739ff",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_advex_55_1].dlg": {
+      "pl": "„Miło nam poinformować, że wyprzedany asortyment ponownie jest dostępny w sprzedaży.",
+      "kr_sha256": "6317d55f4efefc7c72e7d04b55353d3a9a6cbaacac2ef15df77e435dba0441c4",
+      "en_sha256": "7aab4132c8b3a4a721a91647bd3e3ee948c96e18140a8d88bb51657db1fc1f76",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_break_55_1].dlg": {
+      "pl": "„Aby zachować bezpieczne i wyrafinowane doświadczenie zakupowe, prosimy zdeponować wszystkie złote akcesoria w skrytce lub zabezpieczonej szafie na wartościowe rzeczy. Ruchomość utracona może zostać przeniesiona do nowej własności.",
+      "kr_sha256": "27451aa576443d3d363fdf2378cdc2ae606a93e07dce008407f1f403ccb12a73",
+      "en_sha256": "9e4fc1648921c43d550c89ff704c51b8d9c25de38e1315267a78672f3837d801",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_dead_55_1].dlg": {
+      "pl": "„Chcemy przekazać ogłoszenie z Centrali Zaginionych Dzieci na 4. piętrze. Klientów poszukujących zaginionych dzieci zachęcamy do powrotu do domów.",
+      "kr_sha256": "40b764c89350be6dfa9c76884f2c87452257170f22a4fea815233fe17b752792",
+      "en_sha256": "2d5ef531390f4fc83849e6d52a26cb53cb2cc370d9472c0720a39e7254bbc77f",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_specialbuff_55_1].dlg": {
+      "pl": "„Strefa Gastronomiczna organizuje wyprzedaż limitowaną przed końcem sezonu. Klientów tęskniących za nostalgicznym smakiem zapraszamy na poziom -1.",
+      "kr_sha256": "26f2191fdf8777dfbf818cc6881f45b4b234ff0d00bb9d9071e6fbda5a5b73b3",
+      "en_sha256": "4f598a9cbf5f47b9e274e0c5e745dea2c59d8fb3b056eee22123c67fee0e9f94",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_specialdebuff_55_1].dlg": {
+      "pl": "„Na terenie domu towarowego palenie dozwolone jest wszędzie poza miejscami, gdzie jest ono zakazane. Polityka ta ma na celu prewencję pożarów. Liczymy na współpracę klientów.",
+      "kr_sha256": "ca29869d4b518f0ee27b2c4bcfce67817d50300b208e8066b08a6dac82bac397",
+      "en_sha256": "51b4748f6e3a9399bc02e702e70b428d67473ff50d30354ee42c20c5fc4dc427",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_battle_defeat_55_1].dlg": {
+      "pl": "„Dziękujemy za kolejny sezon wielkodusznego patronatu.\\n*westchnienie* ... A wy, ludzie, miejmy nadzieję, że kiedyś zdołacie się znowu wspiąć.",
+      "kr_sha256": "593c00f986e9134e93cab03f88c357781d67305d414e09ceb421a698d7b3171c",
+      "en_sha256": "3880ef3263830b7ed77bc886bf047967bb5360b2a16375961bf2f5b302ffd670",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_battle_win_55_1].dlg": {
+      "pl": "„Życzymy udanych zakupów w kolejnym sezonie.",
+      "kr_sha256": "811d446753643777e503c8932b14bd7b1d107d19d6ef9db2fdcfbc9fed713616",
+      "en_sha256": "8f677f48c88a7833a622516be1a1b2e2480205aea67134dc94c30c4fb15e880d",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_cheer_55_1].dlg": {
+      "pl": "„Kolekcja Le Noir w tym sezonie zbudowana jest wokół stonowanych barw i precyzyjnej krawieckiej roboty. Klientów pragnących kroju ściskającego serce zapraszamy do Contemporary Hall Le Noir na 1. piętrze.",
+      "kr_sha256": "e97ef02a54524c51ff9be412ec243d5a83549a9710914ea0f85297634ca8ffe3",
+      "en_sha256": "bd0281a3da02893e1eaa89415b9c84baace48aeb69704e642175ac8e1ed38ed4",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_cheer_55_2].dlg": {
+      "pl": "„Sezonowa, limitowana kolekcja pasków Le Rouge wydobywa w ostrości smukłe linie skóry i kości. Klientom zainteresowanym krojem tak wyrazistym, jak przecinające się krzywe, polecamy Contemporary Hall Le Rouge na 1. piętrze.",
+      "kr_sha256": "5eef4579a8b1b21eb06855b77bedb98e7a4216bdd921308f9b562783d61d77ef",
+      "en_sha256": "36812759d986df23b0ac347f0c3d18820e4ba43a93bd35c18cc9d3464d60ee2f",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_danger_55_1].dlg": {
+      "pl": "„Uwaga, prosimy. Sezon Python wkrótce dobiegnie końca. W następnym sezonie dołożymy wszelkich starań, by zaoferować jeszcze wspanialsze doświadczenie. Dziękujemy.",
+      "kr_sha256": "6dd4249884aa052ab500a10bb7548ea01cf1b5962e011247ead35365100ca958",
+      "en_sha256": "28b8d0541bccae1410708a93355f2cf03b9347881bc3a8e922a26ea2a52604d2",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_disadvatk_attr_55_1].dlg": {
+      "pl": "„Przygotowany zapas tego produktu został w całości wyczerpany.",
+      "kr_sha256": "05490788381f53555547c0cd94422b67f5c32326750ec975dd7c9cad6d4d3e14",
+      "en_sha256": "a212148ec1af2f0b97aeb62f5e5baa67937ac944304c1109c82245c1b49573ba",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_disadvatk_physical_55_1].dlg": {
+      "pl": "„Wykryto nieprzewidziane uszkodzenia na wybranych Mannequinach i ekspozycyjnych ensemble'ach. Działanie sklepów na 3. piętrze zostanie czasowo zawieszone, aż przywrócone zostaną ich wyglądy.",
+      "kr_sha256": "96846ded724fa352f972e0c0be036b4c61da9430ec6a517addcf2f7fc15ed845",
+      "en_sha256": "66b1b36997607ed0e29355f60d2a993643f18346179f87a909747479afd1e2b3",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_adv_55_1].dlg": {
+      "pl": "„To piętro notuje duży ruch klientów, więc kontakty z Mannequinami zdarzają się często. Dla płynnego przepływu prosimy o niewstrzymywanie się w korytarzach.",
+      "kr_sha256": "a0f0a51e9995cdf0413bdac7aae71ec2d5f78ed36abc2c50b03dfc4c4c06246b",
+      "en_sha256": "fcfe50c9e469a999962d94ed7d5293b0bbb97bea4a6489cb4c207e292982533a",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_break_55_1].dlg": {
+      "pl": "„Dla podniesienia elegancji naszych ekspozycji wybrane Mannequiny otrzymują sezonowe stylizacje. W trakcie ich ubierania ich ruch pozostaje ograniczony. Dziękujemy za cierpliwość.",
+      "kr_sha256": "0849bf6f60064860f7f7d555d79150fd715fcebb402ee3953b3287b95c6f1999",
+      "en_sha256": "bbb8ee5080495fda19decb448f181d28febe2726c4cb77b7ecf973696bb7b231",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_destroy_55_1].dlg": {
+      "pl": "„Zwroty i wymiany mogą nie zostać przyjęte, jeśli towar nie znajduje się w oryginalnym stanie z przymocowaną Złotą Skórą.",
+      "kr_sha256": "af06e2f6d7545df1dbe08fceea72c8f3ee3a05eea6e1b3b8f50d0ffb29792ea0",
+      "en_sha256": "8ed1c6323533803bb9a1ac170c025cc36e434a19f2ee68b69c71b4d6e14e2a0a",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_destroy_55_2].dlg": {
+      "pl": "„Uwaga, prosimy. Udając się do sklepu w celu zwrotu towaru, prosimy zabrać ze sobą Złotą Żywicę lub Złotą Skórę o zawartości i czystości równych oryginalnemu towarowi.",
+      "kr_sha256": "c1d436efccccc95cb4ef1d913b405c158ad6099d7773d797d2b994b3aceb3aa0",
+      "en_sha256": "1c0cee29ae0b27cacceea55433aa9e915c251bfb33e25ae11f0c21d76ab477b8",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialbuff_55_1].dlg": {
+      "pl": "„Nowy sezon kończy oczekiwanie każdego klienta. Drabiny można odtąd używać do wznoszenia się i zniżania. Aby uniknąć przypadkowych upadków, prosimy uważać, by nie mylić drabin z eskalatorami, pochyłościami i innymi konstrukcjami.",
+      "kr_sha256": "838295b89fe85ce353b16dc16eb9301a19f92e528f8a9001f2fd8606d35756cc",
+      "en_sha256": "b2ae67fa5575f7ef32fbae5b5a69f409eedd3113b516e91a81228198bf61cf23",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialdebuff_55_1].dlg": {
+      "pl": "„Meble, które przeżyły swoją użyteczność, prosimy zwracać do Halli Meblowej na 4. piętrze. Aby nie zabłądzić w drodze zwrotu, prosimy iść za przelewającym się światłem słonecznym.",
+      "kr_sha256": "635df1b3b54e3cbae566ca66d4ac54e346945836b7ea78af65c9c2eae9acac7f",
+      "en_sha256": "eb3d775534de255ddebf7d3054aae2e703fcae9eea7dc2b634d0bc7fb31f0aee",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialgimmick_55_1].dlg": {
+      "pl": "„Uwaga, prosimy. Na 3. piętrze trwają korekty układu związane z wejściem nowej marki. Niektóre urządzenia mogą już nie znajdować się tam, gdzie wskazuje obecny katalog. Prosimy o czujność wobec otoczenia.",
+      "kr_sha256": "2b26967f28682c1ca64622e86437d04fc8118ecdc835a35243a839324c55111e",
+      "en_sha256": "113f001a7a3333cda32a87072cea308b169f7ae2ee236594d499a6b207cfef7c",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialskill_55_1].dlg": {
+      "pl": "„Do korytarzy mocno przelewa się obecnie światło słoneczne. Klientom bez parasoli radzimy pozostać w sklepach. Przypominamy także, że fizyczny kontakt między klientami a Mannequinami jest wzajemnie dozwolony.",
+      "kr_sha256": "c9520729d45211dd1a5976d30a040e6da4ae7bb025eb1409780654a25e3c0c88",
+      "en_sha256": "0868044ca7962fb06af570bbcc2b2e63ed9b4fcd46b42f3aa1dff81bc14c70c6",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_equip_55_1].dlg": {
+      "pl": "„Najserdeczniejsze powitanie kierujemy do cenionych gości Grand Magasin Sisyphe odwiedzających nas dziś. Grand Magasin Sisyphe zawsze z pełnym zaangażowaniem ceni każde doświadczenie, jakie nasi klienci nabywają w naszych murach.",
+      "kr_sha256": "a8bc2e42ddfaeed7e7202d029e3c0a90b8c816d21a2d4040467768c12b8aa1a6",
+      "en_sha256": "5b6ccae5f67574c682d590079ba278f6e9bec2f9bd901f4c901d6e7a89578832",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_killenemy_55_1].dlg": {
+      "pl": "„Klientów pragnących odzyskać materiał odzieżowy z podłogi zapraszamy do Strefy Gastronomicznej na poziomie -1.",
+      "kr_sha256": "d5a80ac29601c60af927bf5a3bda02dc415a6d9965bfa59b5b1deadf667c9e9a",
+      "en_sha256": "c3d3894fb3c0cd00b6321eb3c3e21c84ecc21db5a0f05fa2a5dea58e195436bd",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_multikillenemy_55_1].dlg": {
+      "pl": "„Trwają obecnie przeglądy Poziomu Prestiżu klientów, których historia zakupów spełniła wymagany próg.",
+      "kr_sha256": "b0a9900b945e02926a22c7d11f6ea47bc8aca678fe368f8bc1b3def01d6f59bb",
+      "en_sha256": "6baa6923dd977df82a27f53fb349a7cf4d1cffdfb3a4efdf3196b25f6f4b6bc1",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_givebigdmg_55_1].dlg": {
+      "pl": "„Ze względu na częste kontakty między klientami a Mannequinami na wybranych witrynach sklepowych wkrótce zamontowane zostaną zasłony. Prosimy o uwzględnienie tego przy zakupach i oglądaniu ekspozycji.",
+      "kr_sha256": "f8824675132aae16a98809009b7606fee4e3217be0d0951d585ec9fbc3eaa22d",
+      "en_sha256": "8011a34f76b9cd42de0c4b6ad3f53a1de18cbd5e2fb7bf7d91e4a8d7a403b50c",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_givebigdmg_55_2].dlg": {
+      "pl": "„Dla jeszcze przyjemniejszych zakupów regulujemy liczbę Mannequinów w wybranych sklepach. Odzyskane Mannequiny zostaną przeznaczone na materiał odzieżowy lub odstawione osobno na podziemnym parkingu.",
+      "kr_sha256": "ab5f50088961bf628b97fe9f3e007ebdc69f6d98667d7fa2788e612a44d1698c",
+      "en_sha256": "d58df7bb1b09c0bb444e80a0a792d770934713c9b12c28b470e5b25d3c81ec24",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_takebigdmg_55_1].dlg": {
+      "pl": "„Klientom, którzy pozostali w tyle za aktualnymi trendami, ogranicza się wstęp do niektórych sklepów oraz przemieszczanie między piętrami.",
+      "kr_sha256": "656c1385f40a3987cba7d3da6956c42aca9c24ea9e331a585de645e9ebe99f90",
+      "en_sha256": "713d13b36ab2c18c53ab1e564681a0d430780b7b9670e580455078a0637523ce",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_takebigdmg_55_2].dlg": {
+      "pl": "„Prosimy przyjąć informację, że Grand Magasin Sisyphe oferuje usługę poprawek, która czyni z klientów towary. Jeśli budżet na gałki oczne jest ograniczony albo pozostaliście w tyle za najnowszymi trendami mody, zapraszamy do przerobienia na produkty.",
+      "kr_sha256": "f433268948ef93816747571263e2c8b0445c0e97d269b639f9d5fdc8c8480d2d",
+      "en_sha256": "178d1bc03020a659fffc1537ef4189586f5b28e14fccbbbd2fd5df8ec590fd72",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_specialcheer_55_1].dlg": {
+      "pl": "„Duża liczba klientów powoduje obecnie zator na eskalatorach.",
+      "kr_sha256": "1de5c3e3fb7fd002bade7de12f3569ecd905ae1c68dae572a3d61ca9f6b12bc1",
+      "en_sha256": "911c99c207364eaf0cfd84b08467fdece2a06f44de89151cc81b834022f5b54e",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_specialcheer_55_2].dlg": {
+      "pl": "„Usługa może ulec opóźnieniu. Klientów zabiegających o szybszy przejazd prosimy o polubowne porozumienie z Mannequinami.",
+      "kr_sha256": "d42d7463216b1dff3ef40dfcbcc4475973b2afbc8b70c98b90615004f31d83d8",
+      "en_sha256": "232ebcbf8484673380bb590a1eafd073f6b60f09398211a861e2d8f9f71b4997",
+      "origin": "ai"
+    }
+  }
+}

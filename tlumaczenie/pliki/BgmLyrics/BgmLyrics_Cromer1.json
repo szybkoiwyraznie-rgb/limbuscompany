@@ -1,0 +1,76 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Ooh",
+      "kr_sha256": "331fda2775a06b13915772dc00f31ec4b5e9c0ef1116b1ceac51441eb9738993",
+      "en_sha256": "0146a1bf758dd50310b2289f5b14d46feefc2a18158a436fb98836c2bfc6e849",
+      "origin": "ai"
+    },
+    "dataList[id=10].content": {
+      "pl": "Gdybyśmy mogli prowadzić przyszłość bez bólu",
+      "kr_sha256": "47aaa6fd5f2129809817eb092e0acb9c00c3683141a04ff440dfa12923f7a173",
+      "en_sha256": "696d455d243958c6a8dbecd2acebabd7ef01a3caeef0a1fb995a5ac4a3419abc",
+      "origin": "ai"
+    },
+    "dataList[id=11].content": {
+      "pl": "Gdyby świat mógł być wyrozumiały",
+      "kr_sha256": "180b0872d6bfd2f82575cf383e43d345f00f061ed283555bd97b895bc91845c8",
+      "en_sha256": "8d7d975f52eac484296ec6b126f43ceaec2e8a47cb31fb9a0d667793a42d96ec",
+      "origin": "ai"
+    },
+    "dataList[id=1].content": {
+      "pl": "To znów ta pora roku",
+      "kr_sha256": "efa0a9fd6337321a96a30ebd0355f40f522dffd88fc4f45301b60026880c0f32",
+      "en_sha256": "5cbfb7dc3b5dcbb4ffcfeead913dc897ba18b444a1d32517c60c6902ce0960f8",
+      "origin": "ai"
+    },
+    "dataList[id=2].content": {
+      "pl": "Noc tak wesoła, tak przez nas kochana",
+      "kr_sha256": "363275d55b9e82423eb30937bb457f37fabb4675052bd7acb31203cc9e8a9c34",
+      "en_sha256": "6cfbbf4825b74754f1d1fb677804e048462fc893eaa107691a67a58db184e710",
+      "origin": "ai"
+    },
+    "dataList[id=3].content": {
+      "pl": "Tyle, tyle żalów każde mi płakać",
+      "kr_sha256": "05dc8c845dede170825619e45b927d4ed70dd1f538f47ddce815f3d19a2b30e9",
+      "en_sha256": "9b39d14c86d057b954aa4aa7766fc155721cb4b27c750c9f40ac0b83507f42b1",
+      "origin": "ai"
+    },
+    "dataList[id=4].content": {
+      "pl": "Mało kto, mało kto widzi i obchodzi",
+      "kr_sha256": "99597ec0ad3060c07b270aa187f3056f85b328c084dd5d3b7992eb7d10e6f310",
+      "en_sha256": "ae2759b157a63c2b365b11fbf23c8cc9f8fc58f703147488bb929564676dc591",
+      "origin": "ai"
+    },
+    "dataList[id=5].content": {
+      "pl": "Ooh",
+      "kr_sha256": "331fda2775a06b13915772dc00f31ec4b5e9c0ef1116b1ceac51441eb9738993",
+      "en_sha256": "0146a1bf758dd50310b2289f5b14d46feefc2a18158a436fb98836c2bfc6e849",
+      "origin": "ai"
+    },
+    "dataList[id=6].content": {
+      "pl": "Mój zbawco",
+      "kr_sha256": "396e3f8f224555a656a364ba1215776125fe4fbf36eeb32f2daa615a285fe8ba",
+      "en_sha256": "4729c22840788f9ad72d51c98dfb5961218b68d3a531a4f02e6356ec8ebb9828",
+      "origin": "ai"
+    },
+    "dataList[id=7].content": {
+      "pl": "Ooh",
+      "kr_sha256": "331fda2775a06b13915772dc00f31ec4b5e9c0ef1116b1ceac51441eb9738993",
+      "en_sha256": "0146a1bf758dd50310b2289f5b14d46feefc2a18158a436fb98836c2bfc6e849",
+      "origin": "ai"
+    },
+    "dataList[id=8].content": {
+      "pl": "Czemu zwykły ogień ma taką moc?",
+      "kr_sha256": "e7f2343b859e18c89fb4f22833d5142c5f41f9a61bc1fc9505f4654832d58754",
+      "en_sha256": "d55d3094099cda81144dd9c048c41de65b067353ba9744582e79cc003566b73d",
+      "origin": "ai"
+    },
+    "dataList[id=9].content": {
+      "pl": "Gdybyśmy mogli być wiecznie naiwni i czyści",
+      "kr_sha256": "7bd36450924072e62eb03be143feaaf9820045ac4db2eee03f11f64b64343f94",
+      "en_sha256": "a977b44de940048322777c8090b2ff6d9dc9836cdfe2816cf88ba21972395398",
+      "origin": "ai"
+    }
+  }
+}

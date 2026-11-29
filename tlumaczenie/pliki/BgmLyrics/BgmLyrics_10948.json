@@ -1,0 +1,46 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "<style=\"DEN_CP9_1\">Araya na nikogo nie czeka.",
+      "kr_sha256": "08ed904cf3f40f6f33e63e1ba57afad1422046b8491fde2c20e8fcb44961a8db",
+      "en_sha256": "d713f34683a9c883c4dbfd3a6d7e4d242c4911aadc5454194676d8d3bf6f4d45",
+      "origin": "ai"
+    },
+    "dataList[id=1].content": {
+      "pl": "<style=\"DEN_CP9_1\">Gdy czegoś nie da się już wspomnieć, jego czas można uznać za stracony.",
+      "kr_sha256": "46203f237931e92e1abf91e4ed590ef203cab439d0ca9a01f07edeb4678a6cfd",
+      "en_sha256": "8a8d713202a7cc432edf3b89c1abfb982794e322e90167ca44821ea9946a186f",
+      "origin": "ai"
+    },
+    "dataList[id=2].content": {
+      "pl": "<style=\"DEN_CP9_1\">Kiedy wrócisz? Czy wrócisz jutro? Czy w ogóle kiedyś powrócisz?",
+      "kr_sha256": "5bfb461564a6e56e17b16ac30192fda521fe8af1217cafb0404836441b6d7fb1",
+      "en_sha256": "fb71526b5a086bb9ed799e4bab9513515b38bd46e3721b4aea6a03dc7e38a420",
+      "origin": "ai"
+    },
+    "dataList[id=3].content": {
+      "pl": "<style=\"DEN_CP9_1\">Ufałem ci. Dniem i nocą czekałem, kurczowo trzymając się obietnicy.",
+      "kr_sha256": "330bfe59d8c803df205f4dbf41aee247465609135804e0fe1b69c357522cbcfa",
+      "en_sha256": "011fda526d2cfc580333cf8b2d4325a2fad94e3cce0e2d0fecb4c7b9c8b261e6",
+      "origin": "ai"
+    },
+    "dataList[id=4].content": {
+      "pl": "<style=\"DEN_CP9_1\">Choćbym zadał im tysiąc ciosów, uraza tamtego dnia wciąż wraca echem...",
+      "kr_sha256": "6bae245b108f8ed930a333d78f588791c99a5809d9663b853fe3502259cf2c59",
+      "en_sha256": "93cccaed435c4a95f909a2f8a75e6d27a5d0004b37b0de54c46840a7d0a6b7b0",
+      "origin": "ai"
+    },
+    "dataList[id=5].content": {
+      "pl": "<style=\"DEN_CP9_1\">... Jeszcze nie. Nie chcę... jeszcze wracać.",
+      "kr_sha256": "44e185869e61b62227c6d25c921e6a706c1eb458660524577669ab1f77eabf96",
+      "en_sha256": "37c0c9631bc8366798359684af175f590908a189eb2f0dafb1cda046266a7a97",
+      "origin": "ai"
+    },
+    "dataList[id=6].content": {
+      "pl": "<style=\"DEN_CP9_1\">Jest tu tak ciemno i... cicho...",
+      "kr_sha256": "64c4cb020a6de42e422abd4cf3c19470dfdc2d3e0849b614d26cf5bc0473f1be",
+      "en_sha256": "79435f26cd58b0856a08378bf90cd0d53f0c1441bd19d9b883a3db9430895b8a",
+      "origin": "ai"
+    }
+  }
+}

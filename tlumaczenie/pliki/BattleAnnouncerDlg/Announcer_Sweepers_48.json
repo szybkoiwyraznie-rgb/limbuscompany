@@ -1,0 +1,196 @@
+{
+  "entries": {
+    "dataList[id=announcer_advatk_attr_48_1].dlg": {
+      "pl": "„- Rejestracja zamieszkania... właśnie wygasła.\\n„- Wygasła! W takim razie to nic więcej niż śmieć do zebrania i utylizacji!",
+      "kr_sha256": "8ab9ed462b64dbb8359ebdf770f251da84b00d249d66e3bf1be54c65cdcf43d9",
+      "en_sha256": "5369462ccfee64d65e51071bca409a6c23a119f923dfc49b092a3f9dffa8dfa2",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_advatk_physical_48_1].dlg": {
+      "pl": "Hak zapada się bez oporu. Paliwo da się ekstrahować ze stosunkową łatwością.",
+      "kr_sha256": "10832e2c169921c8019d98371a6e24572ffea337187863c41f29ba649824e30d",
+      "en_sha256": "cfe41a24644c199048f9a2322c1448d3380f771abbbf1e9013263f28873f4b3b",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_adv_48_1].dlg": {
+      "pl": "„- Odkąd pamiętam... taka spokojna pora posiłku.\\n„- Nikt przed nami nie rokuje szansy wytrzymania fal. Dziś będzie noc wyłącznie Sweeperów i nikogo innego — noc całkowicie nasza.",
+      "kr_sha256": "21835fa1c52d2f34696b09b34e634756e7d0552e804e14021a653f4ced677a5a",
+      "en_sha256": "267adc490366494b1a7690d48250f11446a0de95721e2e5f503113c186c689f3",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_advex_48_1].dlg": {
+      "pl": "„- Słyszę ich! Głosy sąsiadów donośne i wyraźne!\\n„- W przeciwieństwie do nas, którzy odzyskaliśmy paliwo sąsiadów i rodzin i znów jesteśmy nienaruszeni, oni są wyczerpani.\\n„- Sposobność, by wznowić nasz marsz.",
+      "kr_sha256": "28de5a65af52197a3b12d6f483a55bfab62eaa849ec190299f6fe446d19e3ce9",
+      "en_sha256": "5155a3a6a8e1bffe2fccd6adfa58b4e732a81dcb64d25367ea1aa65d25d5c315",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_break_48_1].dlg": {
+      "pl": "Spadamy! Lecimy! Runiemy! Zachowajcie ostrożność, drodzy sąsiedzi, by i was nie porywało i nie wymiatało w<size=90%>lo</size><size=80%>lo</size><size=70%>o!!!</size>",
+      "kr_sha256": "78b2f93ae2a5d3acffc93de76a814333f0b3dabd504594505124e2b6219b2d5a",
+      "en_sha256": "1322b545d9f5759245ee6b5726b748139c91292a9ec7aba47dafcd82b2230a77",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_dead_48_1].dlg": {
+      "pl": "„- Życie kolejnego sąsiada dogasło. Ogarnia mnie niewyrażalny smutek po tej tragedii.\\n„- Zbierać! Trzeba chociaż zebrać i znaleźć zastosowanie dla resztek paliwa naszych poległych sąsiadów!",
+      "kr_sha256": "36dc96a577fbe99799d2f880a421c64460aa60058e11c7003d2912f270882712",
+      "en_sha256": "f3bfda0e9283f636458a74c21886346ef770e162b8f706d3573938b4dd8dd23d",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_specialbuff_48_1].dlg": {
+      "pl": "Nasi sąsiedzi przybyli z bakami pełnymi paliwa. To bardzo krzepiąca wiadomość.",
+      "kr_sha256": "34c030526d8aea7b5bb31ed388c56e5671fd29483739598b6793cc9914f97e35",
+      "en_sha256": "28244e56ab00543dfd4b9fa7656b01a92f38348dddb56fadf8d297beb293ec0a",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_specialdebuff_48_1].dlg": {
+      "pl": "„- Zdaję się, że znaleźliśmy się w opałach.\\n„- Nieważne! Nasz cel jest jeden, a i kierunek, którym musimy podążyć, także!",
+      "kr_sha256": "aa819d8adb12dd96b093437e1181562f816b957db86c08c67261347cba042263",
+      "en_sha256": "d5beffa4c933b2dd9e2def538d07152064996fec4faf4ae7b4b3539e8ce86b98",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_battle_defeat_48_1].dlg": {
+      "pl": "„- Koniec zmiany! Czas po robocie! Czas wrócić do den—nasze dzieci czekają!\\n„- P-pospieszmy się z powrotem... Pokazywanie naszych form za dnia... może niepokoić mieszkańców Zaułków.",
+      "kr_sha256": "579a4e800b147f4c915315fbc5eb515d3dc0934ed0193d27a6f0abb0f6d5ab63",
+      "en_sha256": "0a812dc63410f51c2a1dd6ed8c3639d9fc8ad8e8c3baf7204cc0e3b84836039b",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_battle_win_48_1].dlg": {
+      "pl": "„- Nasi sąsiedzi wszyscy ucztowali do syta.\\n„- Radość Matki! Już teraz zdaję się ją czuć!",
+      "kr_sha256": "9c0fde663a1484b5501c187355bf4c238718257a7991778ba1b216860b83f4f4",
+      "en_sha256": "0f4bff398909a7d62b79ffcbe49c95e98393a210346e5d251a7d3514e6bbbc11",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_cheer_48_1].dlg": {
+      "pl": "„- Krąży pogłos, słyszany od rodziny, że w Hongyuan wkrótce powtórzy się tragedia bratobójcza.\\n„- Żałosna sprawa, tak, lecz w niej kryje się dla nas sposobność! Liczba miejsc naszych uczt wzrośnie!",
+      "kr_sha256": "db4f57bc86ebcc571b908965a0d37c1cf588d8596e5336271ed8d62fc092e171",
+      "en_sha256": "1868b57d9ab920b00018279bac8eb727021db5d847dc7fe1620498b5e6508013",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_cheer_48_2].dlg": {
+      "pl": "„- Jak się miewają dzieci waszego sąsiada, drogi sąsiedzie?\\n„- Widzę wiele zmartwień... Nagabuję ich, by zaklinali nasze den z powodu wścibskich nieznajomych... a mimo to zapominają.\\n„- Wychowanie młodzieży to zawsze uciążliwa sprawa.",
+      "kr_sha256": "cd89b5825617029a9c39e783de5705fc5c8d06f6d3c8e6fa3f570fc554ecca6d",
+      "en_sha256": "22c4db05d4a4e6f03d6d88e9c71a03ae5f9c89e9f153924e77f0516d21827a4e",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_danger_48_1].dlg": {
+      "pl": "„- M-my jesteśmy dziś trzecia fala?\\n„- Jesteśmy. Noc dobiega końca. Godzina uczt naszych rodzin i sąsiadów zbliża się do finiszu.",
+      "kr_sha256": "fde24cd20e9406ff394f4422ef2c340830bbe019fc73de5781cac83bbb054e27",
+      "en_sha256": "575bd071fe48fae41ba458dbbb3c69ee0c7f7cfbb622e1fc5769bcb9adc0216e",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_disadvatk_attr_48_1].dlg": {
+      "pl": "Potwierdzam aktywny okres rejestracji zamieszkania. O-obczamamy się.",
+      "kr_sha256": "860feb66bbaf5f767cd015ab3709a2abcb739a5b567e4abbeea6b5f467e6a4d5",
+      "en_sha256": "b7ce52f5e7640ba4345c6af6bd66e08b3a09c6c90d10d2ef1d21823dd91b1271",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_disadvatk_physical_48_1].dlg": {
+      "pl": "Zatrzymać się! Zatrzymać się natychmiast! Nad sufitem leży siedziba! Wyjmijcie hak, drogi sąsiedzie!",
+      "kr_sha256": "e443b06d876c5c8bea0619efcdcf0721f17a2acc904c977c875dab63c320a588",
+      "en_sha256": "cfd7c4d68866310fab777e808aef2dce8670f06c33401b30627f062e4b83b877",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_adv_48_1].dlg": {
+      "pl": "„- Musimy oczyścić Zaułki ze wszystkiego, co nieupoważnione. Opłakujcie śmierć rodziny, lecz nie oglądajcie się za siebie.\\n„- Naprzód! Naprzód! Wiecznie naciskamy!",
+      "kr_sha256": "3f79539da78176266aa13b75ee670d1b0afb2d369b80adbe9e9f3b97d705b5f7",
+      "en_sha256": "55da48abd9d153241eaac8c2a7fb3d8a9ac0aa7a85fbab620dd32c4362140b99",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_break_48_1].dlg": {
+      "pl": "Uczta została nam podana. Kieruję wszystkich sąsiadów potrzebujących posiłku ku tej uczcie.",
+      "kr_sha256": "e2338c1994f8ed5b4677c16a92df954bab2a2098ab1abd2100bbe337349d0989",
+      "en_sha256": "8ddda6283aa756b99cff843fe1a6850f7b914a7da3dae2e020abc1cc17f41d67",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_destroy_48_1].dlg": {
+      "pl": "Rozburzono strukturę nieupoważnioną.",
+      "kr_sha256": "b0672372df8a03afe9e2df82cf6a02657f6c0bc7c412c782ee31b87d2119dc79",
+      "en_sha256": "f220d7d6dc8a0513a9911a9c3f136756d7f448fdebc46c588b17a4605e1d2229",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_destroy_48_2].dlg": {
+      "pl": "„- Rozbieraj! Rozwalaj! Rozpuszczaj! Radosna, suto uczta!\\n„- Za wcześnie na ekscytację... W Zaułkach wciąż leży mnóstwo śmieci do wyczyszczenia.",
+      "kr_sha256": "fbd2315ad11c280c9e818f51cac5503bfed1254fa61051ec8ff57574f3987a50",
+      "en_sha256": "8058dd19dd974ad810060faf866e147e83d44fa9c2826a3830c8e0619067c816",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialbuff_48_1].dlg": {
+      "pl": "„- Anomalia! Nie w porządku! Ci, co tarasują nam marsz, wykazują odstające znaki!\\n„- Lecz nie wolno się zatrzymać... Ruszajmy... ostrożnie.",
+      "kr_sha256": "69ea08ba5a0a04748b17e0a8e915877663156ad3263e3e236c22cfc1660a7d46",
+      "en_sha256": "31238b8bd6b55da94f0773d04e7f1e70149acceacc228949c2c88f392b1f075a",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialdebuff_48_1].dlg": {
+      "pl": "Ci, co tarasują nam marsz, są wyczerpani! Wymiataliśmy ich w odpowiednim czasie!",
+      "kr_sha256": "e218dc143517a2a7e6d307ce1525597a199bd8867dbe34e0f78e4f19953bec2d",
+      "en_sha256": "f044044ac903320d6371aaeb9481339e1854bc86619f47abe2f4d76f0adbd2e9",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialgimmick_48_1].dlg": {
+      "pl": "Dzień Restrukturyzacji wkrótce się rozpocznie. Prosimy uważać na zmienne ruchy budynków, drodzy sąsiedzi.",
+      "kr_sha256": "90732aa97746ad3fca625cfcf66c68cfe90df8a728f98c7875f7e094ed9a8fa8",
+      "en_sha256": "b9428595826bd3a7a00632c7291e8ffbf226a165ac8285cf232e3036770f4ea0",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialskill_48_1].dlg": {
+      "pl": "„- Słyszę ich! Czy to wołają nasi sąsiedzi...?\\n„- To nie jest żaden dźwięk naszych sąsiadów. Bądźcie czujni. Naprzód może być Heishou. Przygotujcie się na konfrontację.",
+      "kr_sha256": "9687528dfbb9acde77ae9321b69e343e6b10acd95b2f9b93d65079131d5dffe9",
+      "en_sha256": "916833e1578b5caf1c7389844507b4ea9a5505cb7211bcdea74f70e26add1466",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_equip_48_1].dlg": {
+      "pl": "„- Wymiatać! Godzina żąda od nas wymiatania do czysta!\\n„- Ulice Hongyuan faktycznie zrobiły się burzliwe w ostatnich czasach—lecz ramię w ramię z naszymi sąsiadami przezwyciężymy tę przeciwność.\\n„- O-by życzliwe nam było dziś czyste i bezpieczne wymiatanie...",
+      "kr_sha256": "90ab3e2891c713bda5e35d3e0745e522d68ef53d68f1bd876b37579988aad8bc",
+      "en_sha256": "7888a33f749c1706761ccc2bbc7309d8e98b96da462186b9006e4ddbf07ac5e5",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_killenemy_48_1].dlg": {
+      "pl": "Śmieć potwierdzony! Zebrać! Utylizować!",
+      "kr_sha256": "cb24486173891ae02a033edc4c6942629fd7e1106c907cf012eaecc220b56196",
+      "en_sha256": "e7edb997b12b6cc63380a956437d3e6f4f1519f8c32b1b03c61d4d07ee774302",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_multikillenemy_48_1].dlg": {
+      "pl": "„- Cóż za wspaniała uczta. Dziękuję za tę szczodrość.\\n„- P-pomaganie sobie tak nawzajem... tworzy szczęśliwe rodziny, szczęśliwych sąsiadów i szczęśliwe dzieci.",
+      "kr_sha256": "595100229e6cadc959bb4c300ad4205250ec772cac0f8326cc20cb34460d5dca",
+      "en_sha256": "4a80c3c1ab8388b3f794a73f79d8dda6d252b4009f8499e91c5740e89a26606c",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_givebigdmg_48_1].dlg": {
+      "pl": "Oblężenie! Godzina dostatku nadeszła!",
+      "kr_sha256": "93158a72297354860f4272fe9796ec6e4a951481c7aa28c8ab4d0de63137e196",
+      "en_sha256": "05a9a8c5401028f9177cd1e1e37266052be39e884a3067d574291bdd1a77267e",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_givebigdmg_48_2].dlg": {
+      "pl": "Nie gubcie kierunku! To właśnie tutaj jest miejsce uczt! Napełnijcie baki paliwa do cna, nim ruszycie, drogi sąsiedzie!",
+      "kr_sha256": "d35154070bd6a46cf070ac472629b9d3ea24b4ccdc405b1f1f90d54d065693fd",
+      "en_sha256": "d6eaae573d3001ca16484952557c58be4d0541516e467e207b39159e69887b07",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_takebigdmg_48_1].dlg": {
+      "pl": "„- Znów?!\\n„- Za wielu naszych sąsiadów poległo. Noce Hongyuan i tak bywają długie... Czemu ci ludzie... zamierzają także naruszać naszą?",
+      "kr_sha256": "7536e60a0123f718fb6051cde3e5149f3ec4d164793164283a65c509457d02ec",
+      "en_sha256": "25eb77baeb4e4b1ae47a7f7a4a9c7f40ea5aea2f4f080fc0230a69a71e303886",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_takebigdmg_48_2].dlg": {
+      "pl": "„- Noce wczorajsze, dzisiejsze i jutrzejsze... Powinny należeć do nas. Dla nas.\\n„- Liczne frakcje spierają się o panowanie nad ulicami nawet o tak późnej porze. Trzeba donieść Matce, zanim nasze rodziny zaczną głodować.",
+      "kr_sha256": "2ebf2811755c4f169357b713b4e49d9f558f420f639ffe70b36e802de4f1f315",
+      "en_sha256": "58be352a7c7f1e7d465d6c79e2fd91d57fd910c7605ee7c785be9e49ce0c3253",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_specialcheer_48_1].dlg": {
+      "pl": "Ktoś staje między rodziną a jej ucztą...",
+      "kr_sha256": "2b07bd73d634e894df678f75a40016a913d9aca291c1883fc15cbc6ac84ceefc",
+      "en_sha256": "82e6a2446aa3c46ecaffd12ebc1485a20543ed888688ba31a7e714107644ce58",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_specialcheer_48_2].dlg": {
+      "pl": "„- Zator! Zator! Droga zatyka się na amen!\\n„- Zwłoka tu... skutkuje niedomkniętym wymiataniem. Nacierajmy, moi sąsiedzi!",
+      "kr_sha256": "f7143a64fd40938c65be7364f7e867357788e91fa0f282e27d1ab2d2901602e7",
+      "en_sha256": "720336ccfe6878210e0bc3aa233aec222a70346e1249262483d97b0b6fcd00bb",
+      "origin": "ai"
+    }
+  }
+}

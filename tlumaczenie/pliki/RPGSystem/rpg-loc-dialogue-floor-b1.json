@@ -1368,6 +1368,18 @@
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
     },
+    "dataList[key=D-1099].texts[#0].text": {
+      "pl": "<To tylko zwłoki.>",
+      "kr_sha256": "b426b87b99ab9b8201b279ac3941d8581799b04de7221ad7f7eab7071bc76273",
+      "en_sha256": "273a354f1ecad39d1e691429ea15b95dd5cdb9f4d96c2abd65744c0d295f6120",
+      "origin": "ai"
+    },
+    "dataList[key=D-1100].texts[#0].text": {
+      "pl": "<To tylko zwłoki.>",
+      "kr_sha256": "b426b87b99ab9b8201b279ac3941d8581799b04de7221ad7f7eab7071bc76273",
+      "en_sha256": "273a354f1ecad39d1e691429ea15b95dd5cdb9f4d96c2abd65744c0d295f6120",
+      "origin": "ai"
+    },
     "dataList[key=D-1102].texts[#0].speaker": {
       "pl": "Thirsty Kaki",
       "kr_sha256": "7c6f60f38f85007abac6dbc330c6849b4191e558e5aba06df335f79aeb8dfd57",

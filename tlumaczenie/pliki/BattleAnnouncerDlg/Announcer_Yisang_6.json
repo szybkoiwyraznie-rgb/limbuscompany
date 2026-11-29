@@ -1,0 +1,178 @@
+{
+  "entries": {
+    "dataList[id=announcer_advatk_attr_6_1].dlg": {
+      "pl": "O. Roztropna decyzja.",
+      "kr_sha256": "b3f1faf6734509a8d22685881c2ee51c6a0fef7377ae83cf7ee230b4f9b8b4d6",
+      "en_sha256": "5c188d449b26e912bd378c4e88b9e5b0b45b50745a45cf422b45f4bdd629490d",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_advatk_physical_6_1].dlg": {
+      "pl": "Precyzyjny ruch.",
+      "kr_sha256": "7796f05e970316d4b99de890ab9a0b003c2fea226eae25b76550f3880f28e05f",
+      "en_sha256": "719b2e0fd234a3f3393a9e0914925fad210cec48e1b58d17c8927629ec9dc4bd",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_adv_6_1].dlg": {
+      "pl": "Pozostajemy w nieznacznej przewadze.",
+      "kr_sha256": "b023c87ccb5b898aca5ca6ec67af9ccdbf9e0a9a0d459aeb81ad760e09864eba",
+      "en_sha256": "0c74efb2664beeabd512ea827ad12cbde7b46c9d89a4bbaff84a4ae1d1d66362",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_break_6_1].dlg": {
+      "pl": "Mówią, że rany posuwają wzrost. Wierzę, że moi towarzysze są tego zdolni.",
+      "kr_sha256": "5f47c68b3d412173c10ee6bde130776616123040f6630331f9621ee5ea17ee42",
+      "en_sha256": "0e1f4c5cd8e87373d203e48776f64a55798985a5fc08c5c964fe6660fdbb042b",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_dead_6_1].dlg": {
+      "pl": "Z czasem wrócą. Przez tę krótką chwilę... odpocznijcie, jak trzeba.",
+      "kr_sha256": "3668627c29116e741ffb671a299bc487678b6c4c86a1287a3c8db0dfcc2ed2ee",
+      "en_sha256": "dc467dd1eee8539c3d8aecb2e1776e7455428568d0e9da280b25dd06c71c25bd",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_specialbuff_6_1].dlg": {
+      "pl": "Wasze oblicza zdają się jasne i ożywione.",
+      "kr_sha256": "995e7ecdb43749ce5571535754e355ff5d7eaee68d07d2c8271c5e1f44bda6b8",
+      "en_sha256": "10cf909d4287fcff945536e342f824ec825560e296d809857f97c21c54c2d8f2",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_specialdebuff_6_1].dlg": {
+      "pl": "Czuję upiorną obecność...",
+      "kr_sha256": "207293ac9a1bf63840bbc11c803aa5ca016c868bd6388b8b4f010cf38ef0e610",
+      "en_sha256": "06cca71ec6c6bca5b3bfc5d269dc2ce74ce4d3f68efdaf028e7b0f8e153aba6e",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_cheer_6_1].dlg": {
+      "pl": "Będę oczekiwał bitwy bez żalu.",
+      "kr_sha256": "e07912364e1c4b51096c03766e66e59a2bfc42c80f07c3e66d3f204b4d253097",
+      "en_sha256": "9a757d7bdedceed6ac07c9c1a09ae64e8e6937ef7beeefcf009f775a27b81cf5",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_cheer_6_2].dlg": {
+      "pl": "Nie chwiejcie się. Dopóki pozostaje ostatnia krwinka, życie jakoś zostanie zachowane.",
+      "kr_sha256": "10b6f2c79c562ff165c6e4d2a3a9eb600f1d865eb2091c825d8012b4659df63a",
+      "en_sha256": "530f351b73e1cb08faeb567cc3f1a598ee4b24139753445abce1f0f5e7c1958e",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_danger_6_1].dlg": {
+      "pl": "Sytuacja przypomina hubkę. Nie będzie trwać wiecznie, więc dobrze będzie pokazać zdecydowanie.",
+      "kr_sha256": "dfb76b626e51e263d3324d09ecf135b37917973d7fee64ea75a2a7447ad5b43b",
+      "en_sha256": "665def42960ff4496e315b2805489961ead6bd94ca23a1ccf0a4890166c51817",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_disadvatk_attr_6_1].dlg": {
+      "pl": "Ah... To było raczej... zdumiewające... Z pewnością mieliście swoje powody.",
+      "kr_sha256": "3f0c3a3056795d7e9eeea2eb2b5dda9d805bf42dfbbb362d6af25b8f6497eab0",
+      "en_sha256": "f509a88fa544750d740001aadd9f57e7fa47349e91802a5c695a714c46a79b3a",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_disadvatk_physical_6_1].dlg": {
+      "pl": "Choć to nie był wybór, jakiego dokonano by w zwykłych okolicznościach... Wierzę, że mieliście swoje powody.",
+      "kr_sha256": "6eddc5db3a4735d56d4b8f2e7892700b9a714b6cbac813a7e14dd97995897f69",
+      "en_sha256": "bf257f38b296e2a7843df73b12ac3b9f6ef55c8613a29d43638c8ab1eb36ca0d",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_adv_6_1].dlg": {
+      "pl": "To serpentyn trudów... Zamiast rozpraszać się, rozsądniej może zawrócić i szukać nowych ścieżek, Kierowniku.",
+      "kr_sha256": "f997992dc4950dd213d90323d619905ceae6f78b51d50774877aae65d56bfe48",
+      "en_sha256": "22f2df967a4536304f9d14dfdeb63d9baa3c53b14790cb1c274859ce94116595",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_break_6_1].dlg": {
+      "pl": "Chwieją się jak jesienny wiatr. Sytuacja po naszej korzyść, nieprawdaż?",
+      "kr_sha256": "238d17ac76bbb1e4c63225cc84cafdd6152a54977abf5714c74bc1d82927de77",
+      "en_sha256": "9009374ab9e3b073bd79522d013f135e14f0ad55d945e404bee14b53e97962d5",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_destroy_6_1].dlg": {
+      "pl": "Więc gałąź ulega załamaniu.",
+      "kr_sha256": "9c12732c16eaa702c1ec1d7993bc9e62c38c804fb3458abc2daff0610c968524",
+      "en_sha256": "ef5b284354877066797988e5bd09e66239d5db5fbb94cd4b6a8cddf536510d7f",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_destroy_6_2].dlg": {
+      "pl": "Gałąź w końcu pękła. W takim stanie nie udźwignie nawet ciężaru motyla.",
+      "kr_sha256": "05d130f4bd39223ac2e8fdc14da4779dfe70ebdc34cd9beaacfaaecc92b3b343",
+      "en_sha256": "5d5e021bc6db472bdad5f63e69a0ae98220a83a07632fc29f9d0dbf641aa8b2c",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialbuff_6_1].dlg": {
+      "pl": "Mm, wyczuwa się osobliwą energię. Może warto by uważnie rozpoznać, co się dzieje.",
+      "kr_sha256": "9353b3d8fc98c05f20836c96843de8ddde5670566692569864f3a25d7fad1663",
+      "en_sha256": "bef5080dba62f8f0ca7e4e975a4b8f04fa28a782bc711ad2ed9c7ecdd8ee2ccb",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialdebuff_6_1].dlg": {
+      "pl": "Od nich... dociera do mnie woń grobów.",
+      "kr_sha256": "c45789a1c1c604dca2ef26231aca5bf3beeea86f017f07dfd43febc1efab9d8f",
+      "en_sha256": "eefed14f0fdeb3b174b8c2ab95c54225e4ae30f85d4a05c64c8c258a34ded9df",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialgimmick_6_1].dlg": {
+      "pl": "Czuję, jakby upiorna siła wnikała w mój szpik.",
+      "kr_sha256": "57c3f461edff607075b58c5d772497e53076718265417da65acaed137145900f",
+      "en_sha256": "bfa33bf9d25a3c6a71cb9a07de08348c21b602259c11a92f5110010348afa8db",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialskill_6_1].dlg": {
+      "pl": "Mam przeczucie, że wkrótce płuca napełnią się czymś ciężkim...",
+      "kr_sha256": "e330f6fbfd7db1058da1a34055003bda579175233e9d07d2df2b2d0813f4a8f6",
+      "en_sha256": "9db2e486322cb81b9f5abb89abb791febaeedbe5f2645a0959fb454e9f50f501",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_equip_6_1].dlg": {
+      "pl": "...To ja, Yi Sang.",
+      "kr_sha256": "9937aeaf656ca356eb8e2ccae46afbd1f30e9e4e2ee3428f1da8cd48441b21b8",
+      "en_sha256": "792ae18be8e56be710a9919389275c383a5c73f61eee3365b4cf379867d6a36a",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_killenemy_6_1].dlg": {
+      "pl": "Ich performans w tak niedawnym starciu był nad wyraz dobry.",
+      "kr_sha256": "2b2d67ea14a50bbbec4e0008ef53b1d4dd73fe68ff9f3da5c9aac100a8472c92",
+      "en_sha256": "717712bbf0f497329728b1f69dd271e7f5348970b5c2f7008ed0105b94a067f6",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_multikillenemy_6_1].dlg": {
+      "pl": "Z lekkością jednym zamachem zmiateli wszystkich stojących naprzeciw.",
+      "kr_sha256": "8606726a9d5c3b87e708200e692f1e0300c489948491eb06df3d0b93527d6b44",
+      "en_sha256": "c0f7dd1e150367d834891d8d83b093808a87d3247651446ad41f9311d8b0da3e",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_givebigdmg_6_1].dlg": {
+      "pl": "Znakomicie. Nie mam powodu dodawać więcej słów.",
+      "kr_sha256": "11cce8de0ba906888bf3864a2d05936a0a79b6d60c398af81fe44861fd9c814e",
+      "en_sha256": "6d0ebed5ce71e7c3b943dc53fa283be0b1d983d025a610b68f8f27e00f5605c6",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_givebigdmg_6_2].dlg": {
+      "pl": "To był wybór najbardziej idealny, Kierowniku.",
+      "kr_sha256": "804b46809a283f1b662eb62e946ef0059c769d00baa28a475556a10a5d12be7e",
+      "en_sha256": "ca1ce32ac9ece6b300fa6ca44b19856f7ac72feae49da8e7748532dc3ea7586b",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_takebigdmg_6_1].dlg": {
+      "pl": "To był dość mocny wstrząs. Czy moi towarzysze cało?",
+      "kr_sha256": "194a4745a378948ab8558545d98f8780850dffc32fcfbc907ac345c7daef0fc3",
+      "en_sha256": "f7ba652464cc0406ba67974d78050b18b8d84c311ff7f4209f771e113c5b7847",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_takebigdmg_6_2].dlg": {
+      "pl": "Ta wymiana była śmiertelna... Obawiam się, że nie będzie drugiej szansy, Kierowniku.",
+      "kr_sha256": "e4a2a048496b7f4759f393f7d3b9e3dec160fbe2cddfef227a0068b091fcf530",
+      "en_sha256": "0503814c7266918fee087f395d2197721d6d7772a9f1bfb548cecaf00ade751b",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_specialcheer_6_1].dlg": {
+      "pl": "Krew to nie urzekające widzisko... Nie cieszy mnie widok krwawiących towarzyszy.",
+      "kr_sha256": "213896f11809ab02cc8bda797a2806f0f9974cef9b61da6fe4e0668a84797701",
+      "en_sha256": "99cab797b90cca10a0cba03bcfa6f45399c8b10fc0c9b20e1612aab86f00e387",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_specialcheer_6_2].dlg": {
+      "pl": "Moi koledzy zdają się bezwitalni. Niekorzystnie byłoby kontynuować natarcie.",
+      "kr_sha256": "9d0e5a1b9a0d12a321ad5d8169383c2f73a099d712132fb9b164a78f6b041eae",
+      "en_sha256": "0ed37d73874f113dc191dcfb4475f64b10620381fb00644fb935834e8d9ba4af",
+      "origin": "ai"
+    }
+  }
+}

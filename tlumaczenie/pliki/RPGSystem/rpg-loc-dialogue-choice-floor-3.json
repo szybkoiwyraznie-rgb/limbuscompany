@@ -1,0 +1,70 @@
+{
+  "entries": {
+    "dataList[key=DC3111].text": {
+      "pl": "Tym większym stanie się twoje ja.",
+      "kr_sha256": "26dd940c20fd7281707f1b30aae0d460f70085bfdb8e39b471a3a2ca7f91905b",
+      "en_sha256": "304612705463f4debb024473b2d3ed2340f8ce1520a61fe2b73b7d65ceffa496",
+      "origin": "ai"
+    },
+    "dataList[key=DC3112].text": {
+      "pl": "Tym większym stanie się nasze my.",
+      "kr_sha256": "1f5082be12288916826ff307288b948f3825e93d0071efb9bc67643f57b327dc",
+      "en_sha256": "e3b45ac143a37845e0647e7e8b9429846515a4569e054782e3a10444ed60a93f",
+      "origin": "ai"
+    },
+    "dataList[key=DC3113].text": {
+      "pl": "Tym wyższą stanie się jego cena.",
+      "kr_sha256": "06926b4562f7d8bc8691eab0f14b1dee642eaf245a7b64f700ffa67328847181",
+      "en_sha256": "07ed3dd92be327281cc20bc96b69eb61a50fb22d0dbdce86e53e9bb6056c413c",
+      "origin": "ai"
+    },
+    "dataList[key=DC3121].text": {
+      "pl": "Zostanie przywdziane.",
+      "kr_sha256": "bad39ff71077f4466cc30404af1ab511f003c3f6edf5f65ba36e7001fb408b1a",
+      "en_sha256": "f9974e72a7583d5bb3ab6ea421d10e7ec79cf8965d1d47256fa02742a73b75e9",
+      "origin": "ai"
+    },
+    "dataList[key=DC3122].text": {
+      "pl": "Zostanie wyprzedane.",
+      "kr_sha256": "b77578db81c25f0298aee6b4e208ec3a96a93160a03f115f4cd62695b244d74d",
+      "en_sha256": "2449d61af9fb4a4ff587323b17d0d12b4baf1d2f514ee7b4e82fa2d5ce2178c2",
+      "origin": "ai"
+    },
+    "dataList[key=DC3123].text": {
+      "pl": "Zostanie ukończone.",
+      "kr_sha256": "aba36a363269d0b36f47cf1d42f1f9a0d49e245c20351c5717d6f1dbd82d5722",
+      "en_sha256": "bb13876d3692cb82d12e21bff608343097f9388938958e6b63c895aa9f8ad425",
+      "origin": "ai"
+    },
+    "dataList[key=DC3131].text": {
+      "pl": "Pożreć żądzę.",
+      "kr_sha256": "57419a792b8382158f796aa228ac74daed36fcec49a1ae8e531a9589ad86dada",
+      "en_sha256": "03dd6c0f249bf12c79e339fa780590c3298906d27891881b122d06e10a7b5c17",
+      "origin": "ai"
+    },
+    "dataList[key=DC3132].text": {
+      "pl": "Pożreć radość.",
+      "kr_sha256": "face891db221334b4916d6a7b1f1088406476515b09b9f26d5ecb6469499e6eb",
+      "en_sha256": "dcdc731435a50d96f50fb4c43e23db62d340f21b89343d9a99fc1b5522bb709d",
+      "origin": "ai"
+    },
+    "dataList[key=DC3133].text": {
+      "pl": "Pożreć miłość.",
+      "kr_sha256": "d6f62ae58329c75977e050ad9526f432f6307d8f5679888fb627ef58471a058a",
+      "en_sha256": "5066e9a91aad5201e2f0eab124b2e40ccaa923cd6267fcbfb8be6fe0a0f1e4b1",
+      "origin": "ai"
+    },
+    "dataList[key=DC39161].text": {
+      "pl": "Wziąć.",
+      "kr_sha256": "c784833962b0d1ed80d18cf389cab6ddb951af953fdca40d649be65293d4a404",
+      "en_sha256": "ee32b371f2b98aaff573fed6105d2e2e2cabaec60aff4db86d20ec05b7d10931",
+      "origin": "ai"
+    },
+    "dataList[key=DC39162].text": {
+      "pl": "Zostawić.",
+      "kr_sha256": "1eb366d1c809e9f3b4e4315d0d0d9e3568d1a18a723910670ca95f5603a07216",
+      "en_sha256": "c7cc6b64ada2c34f5537d90d0a56bc58f3bc34e74d275c7ed8d1080ff56da570",
+      "origin": "ai"
+    }
+  }
+}

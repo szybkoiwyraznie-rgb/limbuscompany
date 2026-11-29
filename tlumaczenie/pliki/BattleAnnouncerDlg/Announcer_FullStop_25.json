@@ -1,0 +1,196 @@
+{
+  "entries": {
+    "dataList[id=announcer_advatk_attr_25_1].dlg": {
+      "pl": "„- O, dobra decyzja.\\n„- Ważniejsza od strzelania na oślep jest uważna obserwacja wrogów.",
+      "kr_sha256": "96eb31a5b62cd2ffe0322b8d32a6b609dae6eca3de0dd15942ea76ef445b7c6e",
+      "en_sha256": "1d91e45b3b13aaf6e189bb7b8d79f62e9307e578d13d0991f39f43af6ac27a31",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_advatk_physical_25_1].dlg": {
+      "pl": "„- Ogień na cel. Bardzo dobrze.\\n„- Aha. Trzymajcie tempo.",
+      "kr_sha256": "8bfcaff4f26ca66783f003192d837bb7b427ebf22985bf5e6fd39d71eab25ba4",
+      "en_sha256": "2257c2291af7e477eca04ee55ea5eddee3b50e07a0268e65bf7882dac075646f",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_advex_25_1].dlg": {
+      "pl": "„- Lubię dobre odwrócenie losu.\\n„- Odwrócenie losu, mój... zawsze ledwo uchodzimy z misji z życiem.\\n„- W końcu zawsze wygrywaliśmy. Tym się liczy.",
+      "kr_sha256": "46e27e7e7298f37fa98f150b70abacdbf7e6ade5d0fb5b383f691807b2b12581",
+      "en_sha256": "08c3f07e064890f1e3084f87fa1160c62113cce1ab9b91602d187d0776d87285",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_break_25_1].dlg": {
+      "pl": "„- W takim tempie wszyscy pomrą.\\n„- Ciasniejsza formacja może pomóc przetrwać kolejne fale.",
+      "kr_sha256": "93da4f1072f53f8be3d722e22e4d9af9de30d398b3f41e98639977ef047a2a68",
+      "en_sha256": "71e2095ade1701f58ec0569b09b5159567491efacc826209416032748f38193c",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_dead_25_1].dlg": {
+      "pl": "„- Szeregi się przerzedzają...\\n„- Cóż, takim właśnie jest Miasto. Nie na czatach, albo padniesz pierwszy w kolejce do rzeźni.",
+      "kr_sha256": "5164ebfa33cfddb182dcb9a38061042c6314ab42e40dbf307f27903b07d55358",
+      "en_sha256": "756d251aa83504a92557d0f3d66b008e09998a335ad46c5908f3ff5a55410d9d",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_specialbuff_25_1].dlg": {
+      "pl": "„- Wyglądają dobrze.\\n„- W tym tempie mogliby nawet powalczyć o zlecenia wyższej trudności.",
+      "kr_sha256": "f1cfc638c3103f94ba7b65912be2dde67332da2a435b88411a48dbbfbd76d69a",
+      "en_sha256": "a8fc76564ab6404b02510fb1188ba951374bb659c3cad556a6b63525c9082791",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_specialdebuff_25_1].dlg": {
+      "pl": "„- Psycha mi puszcz... Na co oni czekają?\\n„- Może upadek morale. Chyba warto dać im chwilę na oddech.",
+      "kr_sha256": "1d18e05c44d21ff8fa22ec883da11a855248fb9a0a522cf63651a795ab45396c",
+      "en_sha256": "c862f266f0714cf9596b30149b7e7ffec6442445dfee10f22b6267d6e08b2d50",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_cheer_25_1].dlg": {
+      "pl": "„- Hm. Na twoim miejscu cofnąłbym ich nieco do tyłu.\\n„- Hej, jest tu napisane, że mamy ich dopingować, a nie doradzać taktycznie.",
+      "kr_sha256": "98f9d8530d823ff4621c139ac5dbfdacbf3fb1b354cdd719441a253cac29fe64",
+      "en_sha256": "9a3f6f403bb60a6da0d158b0989ac03358502432dcdfdce459ed9c555ac35862",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_cheer_25_2].dlg": {
+      "pl": "„- Misja rozpoczęta.\\n„- Rozgryźcie schematy i nie gubcie skupienia, dobrze?\\n„- A gdy się zacznie... nie przestawajcie naciskać spustu, aż się skończy.",
+      "kr_sha256": "d7d256987063dcadfc69f5b602d73795095c33c9ae997f2a6e13d8d7c7eed93a",
+      "en_sha256": "c2551c09abe4ccea91ac0ea417daffb6d50b109fdf808866cb708c0c6bcd73b4",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_danger_25_1].dlg": {
+      "pl": "„- Pamiętasz ten jeden raz? Mieliśmy wtedy jedną kulę na dwóch.\\n„- I trzech pozostałych wrogów. Tamaki skończył ich jednym strzałem.\\n„- Może zdziałają coś podobnego.",
+      "kr_sha256": "f91becd2afccd1a57829fb1fb8f358578a8b7070c4bfd7d27523fb7d4af48245",
+      "en_sha256": "e6a4d459c4a74558aca0dade09329e72a6d427a6fac25a175b2d0a52f0b7a539",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_disadvatk_attr_25_1].dlg": {
+      "pl": "„- Właściwa kula na właściwy cel.\\n„- No... pewnie rada, która dotyczy więcej niż samych kul. Pewnie.",
+      "kr_sha256": "3d273bc2de93fa10210c9aa2e9e98f193955ad4f95b8b38976e1b1387c6d9971",
+      "en_sha256": "0a5532f94dedbdc91480ffc94ea8435a9b023611e4c783c7cb5ef9174f1fcd58",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_disadvatk_physical_25_1].dlg": {
+      "pl": "„- Czysty przepał na amunicji...\\n„- Ile ich tam leją w coś, przez co i tak nie przebije?",
+      "kr_sha256": "8268cd9945b0fd0ce91b010d0ab6b10c53031fe86ab8ca47dbcf3f3e2b298c6f",
+      "en_sha256": "558212d09906526019217c971a5afec72de7032e8402c6f6542b249cd1a0e8f6",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_adv_25_1].dlg": {
+      "pl": "„- Wciąż walczą? Powinni po prostu porzucić broń i—\\n„- Co ty za brednie?!\\n„- Nie porzuca się tak po prostu broni.",
+      "kr_sha256": "603ca065ca0ca98c9bd9b3ab876631a4dbccd9300337074651528200191e6779",
+      "en_sha256": "e791cd32a95fea0af95f06e63b96378bf86d991df409034dd6cf2f5749e6b307",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_break_25_1].dlg": {
+      "pl": "„- Macie otwarcie. Czysty strzał...\\n„- Wystarczy jeden strzał.\\n„- ... Ludzie, to nie nasze zlecenie.",
+      "kr_sha256": "471b9e95d309da80d5713bcad62211786a4173d7d976622c8c6a547236b17b50",
+      "en_sha256": "75b32bbf71f302dcb6a3e182ea94463331095b5ecf180ea523bd388c5f42e6fb",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_destroy_25_1].dlg": {
+      "pl": "„- Części celu odłamkowane.\\n„- Dobrze. Jedna dziura załatana.",
+      "kr_sha256": "0321a18170b162e7a284529a16f8d1759148a175272c0afa63273b6e32d597df",
+      "en_sha256": "e6150046616c7882a787353c46ca48d08f7597d9040bd1e62990ff7373b06c1e",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_destroy_25_2].dlg": {
+      "pl": "„- Jest! Teraz ogień!\\n„- Prawidłowo. Bez ekscytacji, powoli—\\n„- Powoli, mój... Nie mogą po prostu zmasować ognia na rozbitej części?",
+      "kr_sha256": "092ee964e1d9b37869da57c50bcfc613c38266294e2dfef9a5ba4c83a77bf3cd",
+      "en_sha256": "9d59e6d1003aa40be78996fcfc8eaf0ea526a680a9b171c3dfe2b3d6a598646b",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialbuff_25_1].dlg": {
+      "pl": "„- Wyglądają rozpaleni... Może coś wzięli.\\n„- Tak, nie. To nie jest dobry moment na atak.",
+      "kr_sha256": "a2e64df313226a5b70772c367222ee37ae7f27f8825815a7765fe6e350426338",
+      "en_sha256": "fc3d86335da24e13b4309c95f7a4c627cc3224b02f2cbf3df01861ed43710b0e",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialdebuff_25_1].dlg": {
+      "pl": "„- Przybliż tutaj.\\n„- Hm... Nie wyglądają najlepiej. Czas nacisnąć atak.",
+      "kr_sha256": "df9587fffdef23e75c51a6b29511f5b796651961de1f187c5fe72f122addb1da",
+      "en_sha256": "9d0ec67117681d6cc6e8e7d5d3788bc2168589c57e9e74f990ed4bf8190e57a4",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialgimmick_25_1].dlg": {
+      "pl": "„- Z jakiego to Warsztatu? Nigdy czegoś takiego nie—\\n„- Może wcale nie z Warsztatu. A gdyby broń oparta na Singularities?",
+      "kr_sha256": "70877936fcd741285611b75de6fa4f3a7e2346b35037de1b6c54829735fe6962",
+      "en_sha256": "c75139d5e558965593d79182517dd1715b4b06cc2df4c7fc809b9354f2b617d9",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialskill_25_1].dlg": {
+      "pl": "„- Coś się tam dzieje...\\n„- Tamten. Szykuje coś, na pewno.",
+      "kr_sha256": "d644a8486bbdf790daf79b40c63388ebfa4ca35bb09ff82ef54acf550287117b",
+      "en_sha256": "21cf76c94d179d5e9222031df8cafacf5366e3a51e3af7919f974250f4da6e46",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_equip_25_1].dlg": {
+      "pl": "„- Proste zlecenie w tym miesiącu. Siedzimy, oglądamy nagranie i komentarzujemy.\\n„- Ładnie~ Wygląda na oszczędność na amunicji.\\n„- Doceniam sposobności do niegwałtownej pracy.",
+      "kr_sha256": "e2a096e6eb45c99a29f19c10159996a453bdf834f18467cadb9bd3d200cd2861",
+      "en_sha256": "70ca02a8197a86a07c7945667ab2a0e68caaf71a77d8b14fe5789a3e9525b0a1",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_killenemy_25_1].dlg": {
+      "pl": "„- Eliminacja celu potwierdzona.\\n„- Pozytywny znak. Nie tracicie jednak skupienia.",
+      "kr_sha256": "4b8b1a61b1b6c1230c986fc45c572727a042807c77bfc2c0ea664858ea92e313",
+      "en_sha256": "b4d951cd2ceda48f169f0d0156af2754ab28e4efd8cff5b193d5893c58722297",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_multikillenemy_25_1].dlg": {
+      "pl": "„- Ła, rzadki widok~ Nieźle!\\n„- Warto będzie to potem przeanalizować.\\n„- Mhm. Zapamiętam.",
+      "kr_sha256": "cc956e6ead0ab088763d82da32e2b0c56a1d882d87da72fb6175296cc9ae666c",
+      "en_sha256": "e42b5e0565d2e0007d3d39961ff2d751788b7520908aa56624b0382a7804bd69",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_givebigdmg_25_1].dlg": {
+      "pl": "„- Takich ludzi trzeba by zwerbować...\\n„- Nie stać nas finansowo na więcej osób.",
+      "kr_sha256": "228eeee45bdcb87bc219e16e3fffb42845175f6e222a5ea5d511693290e601db",
+      "en_sha256": "284480bba1ae98160b948ae46ccd9783c5b9b28a34241f5623753dea0c06ac38",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_givebigdmg_25_2].dlg": {
+      "pl": "„- To było imponujące.\\n„- Tyle obrażeń od jednej osoby. Coś niezwykłego.",
+      "kr_sha256": "e0094fc9990da311128d2b480983c14162b333bb26585948a6137de15c65798c",
+      "en_sha256": "cf9966c1936681d2da50ec4a0dd3c1e1e133265793a6da99c5de92497b945411",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_takebigdmg_25_1].dlg": {
+      "pl": "„- Nie widzę, co innego mogliby zrobić z tymi wrogami.\\n„- Ja też nie widzę drogi na zniwelowanie tej różnicy. Wygląda, że mają pecha po uszy.",
+      "kr_sha256": "59386cbdb5d01811e019febfcbeeba6a3290e407e62a8fbf79a9138ecb345b93",
+      "en_sha256": "992b87d4a9abc5be936ef7b30d5e74ea97ccdcb445243c968b6b84b673478b3d",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_takebigdmg_25_2].dlg": {
+      "pl": "„- Z czystej ciekawości: co zrobisz, jeśli taki atak poszarpa mnie niemal na śmierć?\\n„- Zostawię cię. Nic nie poradzę.\\n„- ... No tak, tej odpowiedzi można się było spodziewać. I tak.",
+      "kr_sha256": "28eae361ad484118fc8903f49e74578408a47a82b7df35bdc423c25c29fcd391",
+      "en_sha256": "9a96431134f27e0724ced11fc3699659eef238c662d80302428297577c712225",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_special_25_1].dlg": {
+      "pl": "Ludzie Kościoła zaraz was zaleją... Ogarnijcie się i sprawdźcie broń!",
+      "kr_sha256": "d8537e83cb51089b7865a49182105f16019ab7c1973fce8ad727d911f4aee048",
+      "en_sha256": "c55547216e00e30a6eb66957194a1e685ff0ac1eff9e71ff45a8caf112055d05",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_special_25_2].dlg": {
+      "pl": "Nie ma końca tym osobnikom z trybikami wpasowanymi w głowy... Pilnujcie licznika amunicji, dobrze?",
+      "kr_sha256": "bdab3a3d8e5a69071134e645a697a87d14e4e5c6c9d91819b92fdc5b1276238d",
+      "en_sha256": "f20bf1deaf69149013eeb166db54d2465be278406d780060a09f3da937c59ec4",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_special_25_3].dlg": {
+      "pl": "Chyba to ostatni... Ale coś mi mówi, że jest groźny. Walczcie na czujność.",
+      "kr_sha256": "9206777c4cdf985023a2406635f7fa2cfe51edc0ba3fee8afa4ce7fcfebf67fc",
+      "en_sha256": "3d472a1be91744b652f9e861a0ef8a08067fb3fc47b3f63da1fc7d0b017e6a2a",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_specialcheer_25_1].dlg": {
+      "pl": "„- Wycofanie i przegrupowanie może mieć sens.\\n„- Z tyłu wrogów brak. Jeśli się wycofywać, to teraz.\\n„- Myślę, że jeszcze im się to uda. Póki mają coś w rękawie...",
+      "kr_sha256": "069e2623a874c9321041eb9deaa8b8eb31c7d0ffc6af35d40bb5125e461f7ab0",
+      "en_sha256": "41c24614b7f5bca518d597e17f2566673357637a50c23b26216616a0a914b659",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_specialcheer_25_2].dlg": {
+      "pl": "„- Hm... Wyglądają na wyczerpanych.\\n„- I tak to się kończy.\\n„- Nie mówiąc o karach umownych za zerwanie zlecenia.",
+      "kr_sha256": "13b243adbcdda10d8f592f09af48a3076a425cbc957c4907701866bdba97041c",
+      "en_sha256": "20f52cedba6c6c98aee3eece373102ca60f13a6e9b6dd23ca25ab28f91485116",
+      "origin": "ai"
+    }
+  }
+}

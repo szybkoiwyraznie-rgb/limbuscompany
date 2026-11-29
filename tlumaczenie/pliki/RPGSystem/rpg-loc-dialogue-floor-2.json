@@ -1002,6 +1002,12 @@
       "en_sha256": "d4e693387197ba652908b1962a6700781d3b3ce5144abd1a90ea833383c9b9aa",
       "origin": "ai"
     },
+    "dataList[key=D2905].texts[#0].text": {
+      "pl": "<To tylko zwłoki.>",
+      "kr_sha256": "b426b87b99ab9b8201b279ac3941d8581799b04de7221ad7f7eab7071bc76273",
+      "en_sha256": "273a354f1ecad39d1e691429ea15b95dd5cdb9f4d96c2abd65744c0d295f6120",
+      "origin": "ai"
+    },
     "dataList[key=D2906].texts[#0].speaker": {
       "pl": "Faust",
       "kr_sha256": "44a1082366bff13a24a7ae7e53a10b0c8a3ba977f808826e9bd9899dd6911979",

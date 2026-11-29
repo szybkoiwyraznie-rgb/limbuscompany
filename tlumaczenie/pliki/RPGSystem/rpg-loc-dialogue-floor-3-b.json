@@ -1890,6 +1890,12 @@
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
       "origin": "ai"
     },
+    "dataList[key=D3903].texts[#0].text": {
+      "pl": "Zwłoki Rouge'a. Ich żyły przestały się wijać, wysychając i szarzejąc.",
+      "kr_sha256": "e17642314486d95494adc06d0a1196e5eb8d5b8f0dc1671362e6e7b88369289b",
+      "en_sha256": "b2786b1ebdd4d9d18ae9c7bc7da6802fa46986544fb7c4b2187f6760a6f44c3f",
+      "origin": "ai"
+    },
     "dataList[key=D39161].texts[#0].speaker": {
       "pl": "Sinclair",
       "kr_sha256": "938bebd5a73c5f421d45abc111557826fcb011f6aa67416c4b1cc9ac689311a4",

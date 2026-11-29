@@ -1,0 +1,196 @@
+{
+  "entries": {
+    "dataList[id=announcer_advatk_attr_60_1].dlg": {
+      "pl": "To znakomity przykład właściwego garbowania chromowego. Skóra powinna być pięknie podatna na barwienie. PROCEDURE DEEMED SOUND.",
+      "kr_sha256": "85187e50509d39cd9fabadc5ab477e447d75cd2f2b6243c2192783a54c3e54f5",
+      "en_sha256": "d2fa58c20135a048ffc5d35fe743c07e6b96b6f0f9f796c3e88cbd6f3416d4be",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_advatk_physical_60_1].dlg": {
+      "pl": "Co za czyste obłuszczenie. RZEMIOSŁO GODNE POCHWALY.",
+      "kr_sha256": "aab744d9842dfa576350806f962fe64afde90cdd3ba788240f6e5dcfd98ec3bf",
+      "en_sha256": "f339d42ad7694c5c068c583fa4c935bc1b6ed79975c044f5130f62ac04928c5e",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_adv_60_1].dlg": {
+      "pl": "Wszystko przebiega zgodnie z procedurą. PROCEDURAL VALIDITY CONFIRMED.",
+      "kr_sha256": "4f76eb781ddef0a6a487bca6b22ea464b50d3af22bb97fe559055a403b971266",
+      "en_sha256": "84d1846d904b4d8a5cb195cdd0d3fcdf31aebbef722c538663ec0d7181992057",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_advex_60_1].dlg": {
+      "pl": "Niektórzy klienci zamawiają specjalne dzieła: przedmioty ze skóry stwardniałej przez przeciwności, z każdą boleścią zapisaną w niej. Hmm... obecne okoliczności powinny gładko spełnić ich potrzeby. DESIRED PATINA ACHIEVED.",
+      "kr_sha256": "13ae09e37a79bc0d9f04c4598225c4d08ddc15a07945b7380f7e37f53cfb5a69",
+      "en_sha256": "07826213c5ed2ba6113f40425d51ce9d87d2b2bd57df3e953e85562e1b548e22",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_break_60_1].dlg": {
+      "pl": "Hmm... Nie jesteśmy już pod kontrolą, prawda? REINCARCERATION UNDER REVIEW.",
+      "kr_sha256": "ca7ecfbd68a481561299e2a9e53084b2b968e2951e38f86bee5f428aa32be36e",
+      "en_sha256": "5199e5261ac3115458adf8442eab16c8af702eb85c8a804e21ecd9b88e4ed1dc",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_dead_60_1].dlg": {
+      "pl": "Następny więźniu, proszę być gotowym~ PERSONNEL REPLENISHMENT.",
+      "kr_sha256": "53de18cb161db8b640da043914ac4abab3f3ef2ebf3d0bb1d32f0412c746b469",
+      "en_sha256": "da657b422dba2d246913c1077a69fe35e46fe283ee13c859783779b337f039bb",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_specialbuff_60_1].dlg": {
+      "pl": "Oh... czy mogę spytać, co zdołaliście pozyskać? Wy więźniowie nabyliście całkiem powab wyrafinowania. ADDITIONAL SERVICE WELCOMED.",
+      "kr_sha256": "35126301476b526d866ad922778cfcf64901f291435f8328799b8017f3775060",
+      "en_sha256": "98162458de2f39bcbcf92cd5b52e94a75fe8a628dc2c8d6c72c9320fbb2d4fea",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_specialdebuff_60_1].dlg": {
+      "pl": "Och nie! Znaleźć olejowo garbowaną skórę w takim stanie suchości. Chyba prosiłem, byście przywiązywali bliższą uwagę do szczotkowania. DUTIES NEGLECTED.",
+      "kr_sha256": "75b7e1e605ce27496817ae1c6b2e5912fc8c8705b5ef12bfd70587746cc5eb5c",
+      "en_sha256": "2f2530e8062150ba71d2ac041755df63df251228257cd01bb40da81b27a1b563",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_battle_defeat_60_1].dlg": {
+      "pl": "Regulaminy... naruszone. Procedury... zignorowane. Rezultat... to poniżej nawet skóry klejonej... Wy więźniowie, proszę się zebrać. FURTHER TANNING... SCHEDULED.",
+      "kr_sha256": "d3a20d914969ef3c00ca76505f730541b8d9bf161d15503acd60ac0a949cca8d",
+      "en_sha256": "b8d8b9cc250e11db23d1486b64f4423dd601b3fe414d4fed34c6d0afaa47fd2e",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_battle_win_60_1].dlg": {
+      "pl": "Wady...? Zero, oczywiście. Mój proces był bez skazy. PERFECTION CONFIRMED.",
+      "kr_sha256": "6d34f103e41281b411702612af4eebbd9a3de4f427df83bad7df5b0eb6f9bb42",
+      "en_sha256": "ee66e797fdafcacd4cae306b7c360dd6cb97f1b57edf7b44f95a78685181dc1b",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_cheer_60_1].dlg": {
+      "pl": "Dobra skóra wymaga właściwej procedury i uważnego nadzoru. Uszyjcie z niej strój, a być może dotrzecie do pięter wyżej, a nawet zajmiejcie miejsce na runway. PASSABLE LOOK.",
+      "kr_sha256": "731a4bfcfb58ccc190cd872386207ab6c3114ffee833c51d2b967626a203bebc",
+      "en_sha256": "08277407dbbf38143c049e888c38c9ed08fefafc3d3a80833792d37ee88a5c5a",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_cheer_60_2].dlg": {
+      "pl": "Klienci zostawiają swoje skóry, gdy przechodzą do domknięcia. Mannequiny robią to samo, oczywiście. RETRIEVING THE DECEASED'S EFFECTS.",
+      "kr_sha256": "50c5a66dec830d184272f1eded62868c83300b40f48bfe8201bc991c5a9921fa",
+      "en_sha256": "e11a4cd6e36bb1cba5630bfcf831fa3d91f28abe2555de3a8bc9eb7f89a434b0",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_danger_60_1].dlg": {
+      "pl": "Zostało nam jedynie końcowe polerowanie. Na pewno nie zechcecie zepsuć roboty na tym etapie? AMBITION DRIVE STIMULATED.",
+      "kr_sha256": "9184deb2f7e02a50ec433cd8524a9099a3e75c492306f9c846b18f7a8a92afd7",
+      "en_sha256": "7a340b8267a5b4a20e17912b3a43e377968e3cc4a231b4e8d176377a82b61328",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_disadvatk_attr_60_1].dlg": {
+      "pl": "Co za zawstydzająca decyzja. SECONDHAND EMBARRASSMENT.",
+      "kr_sha256": "928272787be584bffe377f7eb4e0173612d808ed7f599efb23070ecc4e750a32",
+      "en_sha256": "79181b6c639f8e3947cfd61f34d7ad3f3b8c2fe2a2304affb9bb4bf35be85322",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_disadvatk_physical_60_1].dlg": {
+      "pl": "Czy mogę spytać, czy w ogóle raczyliście zajrzeć do regulaminów cięcia? INDOLENCE DETECTED.",
+      "kr_sha256": "33eeb2edff5d3cac603b7802d3feb3d996aee7fecd69f713f59b05ff750e7fd7",
+      "en_sha256": "29e9c2c11ab3f4b3a2d4103c347451c00d9a736478d590354c348c2545f29b04",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_adv_60_1].dlg": {
+      "pl": "Szkoda uszkodzenia powierzchni, ale... nieważne. Ja też robię znakomitą suede. EPIDERMAL SHAVING.",
+      "kr_sha256": "6ee2b9a9944ae9104d3da519b95255c65b0d75675af5a3ae29a91dc64c3884aa",
+      "en_sha256": "6ae5929fa7a4707c39b4b1e5ce93d531beaa61217c230c75bb1257617f586e6c",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_break_60_1].dlg": {
+      "pl": "Hrrrngh...! Widzicie to także? Ta surowa skóra... wkrótce zawita w moje ramiona! ANTICIPATION RISING.",
+      "kr_sha256": "ee9f418f43b172a15fadfbc3113d0352ed8cef3db7dead6cd1746d3af702ef46",
+      "en_sha256": "388972ff35edc4f1fe4e3f24d66182158a418f65c8ebb55a5bca4628d333e1e9",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_destroy_60_1].dlg": {
+      "pl": "Ta świeżo struziona strzępina to dokładnie to, co potrzeba do lekkiego płaszcza. DESIRE EXPRESSED.",
+      "kr_sha256": "1afd60558a0ff0e7ad3ddde02fa404455b956374cb4a7074f455a44fee1c6c51",
+      "en_sha256": "4fb80f5e005339e74d0ae1ca5d5c4b4b4efb6c40265f8531d782a082f3b6f10d",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_destroy_60_2].dlg": {
+      "pl": "Ah, proszę, niech oderwane strzępy mięsa trafią do strefy wstępnej obróbki. I proszę dopilnować, by nosiły moje stempelkowe logo. SURPLUS INVENTORY SECURED.",
+      "kr_sha256": "d0f57e8b2a1e9c3027a1e4b83fc89fd2408036bfaf36104678ffb5e441a0e9db",
+      "en_sha256": "f37c4f84a8ca4f59f8d82df965297a3a250f98ae981e81213f87d52c2a13206c",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialbuff_60_1].dlg": {
+      "pl": "Wyczuwam zapach dość kosztownych chemikaliów. Czy mogę spytać, co zostało użyte? ASSESSING RIVAL PRODUCTS.",
+      "kr_sha256": "8b37b756be138216b458fad015e3d6e23a28407d722e196d9c93f4e153a7fcf9",
+      "en_sha256": "68ddd068908888de58acda375779a3594bf2426afed72ef3e158096c846386dd",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialdebuff_60_1].dlg": {
+      "pl": "Proszę zacząć od usunięcia partii, gdzie zagnieździły się larwy. AGGRESSIVE TRIMMING REQUIRED.",
+      "kr_sha256": "7d9e51c1e20fe21ab2adeb7548eae744b8b0544290a0aefa9c5757286ff85910",
+      "en_sha256": "1748a5aac19f7a38b0451dbf8c4aacc65601cff2d1967b9d3969f953a054becb",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialgimmick_60_1].dlg": {
+      "pl": "OBSERVATION ONGOING... Hmm. To zdaje się być wyjątkiem od zwykłej procedury. EXCEPTION PROCESSING REQUESTED.",
+      "kr_sha256": "1cb642ce5458ae716245b117948e03eeb3346b3d4c516c6bdd5db77751ad0193",
+      "en_sha256": "c23661c57f6e2e19b335490d58b7411f8bdc7b9ae9c8616b23e1c1d39c48b9d0",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialskill_60_1].dlg": {
+      "pl": "Ngh... Czuję to... Arkusze skóry miotają się w agonii, kwilą, zaciśnięte w rozciągaczu... RUPTURE INDICATORS DETECTED.",
+      "kr_sha256": "6a5e7a14a4704c7f0c4108c2bce5dd0713136e248486b375509b7b3fb8930139",
+      "en_sha256": "97aaf9ae6d43a62af88bb8a40d9e6c6dc2985ef63e7f1abc82fd368598d1d4aa",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_equip_60_1].dlg": {
+      "pl": "Czas rozpocząć pracę, jeśli wolno~ PRISONERS ASSIGNED. Pod moim nadzorem garbowanie, które wykonamy, będzie <i>eleganckie</i> jak zawsze. COMMENCING OPERATIONS.",
+      "kr_sha256": "e1c6f2765ce7b095dfc0541d31201ad4592dfd4274b710b0b2cef107976f65ff",
+      "en_sha256": "549dc8bbd1ea71e4bb780399171eb484485f1cbe98dba6ace22ed38be32577c0",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_killenemy_60_1].dlg": {
+      "pl": "Czas żniw. Proszę wyczyścić podłogę z każdej gałki ocznej i strzępu surowej skóry. OWNERSHIP REASSIGNED.",
+      "kr_sha256": "5901c747178f80cb7d5c0eaa686f4f2bc66059700e001b5d2c2402a9d2135823",
+      "en_sha256": "affdf00df0e85932114d79560e0aa298363fd2d6a916e9271a7e463c1993efc8",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_multikillenemy_60_1].dlg": {
+      "pl": "Co za nienaganna technika usuwania kończyn, na tyle okazów jeszcze! Muszę złożyć wam najwyższe komplementy. MERITORIOUS WORK RECOGNIZED.",
+      "kr_sha256": "3ea5a300fd21491b97b5f29dbef6f0aec7cab20c67acfae2a8744635cd1b2b83",
+      "en_sha256": "f544c9508bb8023c6c4d3029d293d582500d3c6021f26c67dc3658c34d60ffcc",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_givebigdmg_60_1].dlg": {
+      "pl": "Ah... AMAZEMENT AND COMPLIMENTS.",
+      "kr_sha256": "66ab07b3d683fecbc00ab8956e4bf4385113939f7687fb2592a259b9026bbf85",
+      "en_sha256": "b86cc375b4420bee9e072803cb492bee64fe1411027e028507a9137262a48ea6",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_givebigdmg_60_2].dlg": {
+      "pl": "Bardzo dobrze. Dokładnie tak. Odrobina więcej uwagi, proszę. Proste cięcie od karku, potem delikatnie uwolnić... i surowa skóra powinna pozostać nienaruszona. FIELD DRESSING UNDERWAY.",
+      "kr_sha256": "fb979423070de4804f02bd911f92c9c6e8931663308a4cec2574b461185d7237",
+      "en_sha256": "b58bccbb44f501ad368478a7f2a54288dd7210255ab433ef9b3e4f9503c41233",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_takebigdmg_60_1].dlg": {
+      "pl": "Zachowanie nieprzystające do zdrowego rozsądku. QUESTIONING SUBJECT'S INTELLIGENCE.",
+      "kr_sha256": "23d05bc7fba09cc0fe5c27e8c990c31da16278f22974fa9cfa133b4b472aa022",
+      "en_sha256": "cc4be84aa4a0eb293f844cfcd01ebbe6eff4ea330b3b9cb7b68ac4f6be17f37f",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_takebigdmg_60_2].dlg": {
+      "pl": "Czy wytnęliście te dziury na oczy na twarzy nie po to, by widzieć, lecz by zrekompensować niedobór skóry ziarnistej? NEW DOUBT FORMED.",
+      "kr_sha256": "e7662a00c20c45a138e121cf7ab0549267f16c1bd5d80f039a241c8648200dd8",
+      "en_sha256": "15d1357b6be4693720e9a3bef84562768ad79bb81f34fada48e4129bb6b4a79c",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_specialcheer_60_1].dlg": {
+      "pl": "Obawiam się, że skóra wykazuje pokaźne zużycie. RAW STOCK DETERIORATION.",
+      "kr_sha256": "b648abce7b695a74338398a35c85c8bf9f2353240b732eaa5d786a7b6ad20acd",
+      "en_sha256": "9c2407356ef614c4fdf05016ab126b2b337cabee027294db8d350c4cd127e639",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_specialcheer_60_2].dlg": {
+      "pl": "Wyglądacie dość poszarpanie. Chyba wkrótce będzie wystarczająco materiałów na przedmiot patchworkowy. DRAFTING NEW PATTERN.",
+      "kr_sha256": "4eb064bb798ec31e767edffc9aa380f941e1a90c179b79ad4faad561814fd08d",
+      "en_sha256": "af844a2e6fa6ade49d6dd7ae16aa7ec6bc10a90fd56cab2fdbed74852a9fc5c1",
+      "origin": "ai"
+    }
+  }
+}

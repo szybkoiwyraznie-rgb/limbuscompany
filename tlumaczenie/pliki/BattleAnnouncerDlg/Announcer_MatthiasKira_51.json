@@ -1,0 +1,196 @@
+{
+  "entries": {
+    "dataList[id=announcer_advatk_attr_51_1].dlg": {
+      "pl": "„- Hm, cóż... Dobra robota, podobno.\\n„- Brzmisz tak obojętnie. Znów ci się znudził ten nowy, tato?\\n„- Tata niet jest fanem forsowanych walk strategicznych, wiesz~ *sigh* Goła siła przeciwko gołej sile! To dopiero prawdziwa walka!",
+      "kr_sha256": "83e056df173853b79f3845c592c37c55adfb68fd4aa9f9dc37d5f45fef9d6b62",
+      "en_sha256": "8262291414b16d296e2e3308d707a17275a0ec06459b6d6ecd54f9661f1a04b2",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_advatk_physical_51_1].dlg": {
+      "pl": "Badass! To zasługuje na naklejkę «dobrze zrobione!».",
+      "kr_sha256": "8338374c1509b25992b862e300214d85c42df644490eaddbdd8efbccb13792c7",
+      "en_sha256": "674b8ae92f20202c0a3b16b102ea73b9be5e74b5b3500c2cf3d063a762049629",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_adv_51_1].dlg": {
+      "pl": "„- Co nie tak? Nudzi cię to, dzieciaku?\\n„- No... To robi się staro, gdy każda walka to curbstomp.\\n„- Nie lubisz OP protagów...? To jest to! Dziś wieczorem marathon klasyków power fantasy!\\n„- Uh... Ale ja... no dobrze.",
+      "kr_sha256": "5e99b7f538bb1f7bce5ddf281c9592860cd0f29fcce45f778a7f0bb58457aa7a",
+      "en_sha256": "eb551529c7b93c3fda55aaa63c05962f7c4b1dd5a1f465833f5ea12a67df2415",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_advex_51_1].dlg": {
+      "pl": "„- Jedno machnięcie OP miecza taty i wszystkie byłyby toast...\\n„- Wciąż trzymają się mocno, choć dygocą w butach... To godna pochwały hart.\\n„- Jest <i>taki</i> trop dla takich postaci—Odrobina przestoju i zrobią swoje «to nasz ostatni strzał!!» i skasują bossa.",
+      "kr_sha256": "535a4614ad2ae14dca09dd2ceb9c235d62eb04960c85ef9f1b17e7b5799f95a9",
+      "en_sha256": "4071abbd040524b10846d7c8c62c4baa0e374ec21d1c9107044f8b013c4af743",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_break_51_1].dlg": {
+      "pl": "Bruh... zero komórek mózgowych. W komiksach zawsze jest ten jeden cholerny troll—facet, który powinien grać bezpiecznie, ale ciągle gada i farmi klipy z przodu, aż go złożą.",
+      "kr_sha256": "f9de9da803c170a5ec665e0669a32fbbca13406b8242d63aae5b0251f998c583",
+      "en_sha256": "da9cd0bb15130f3861a1dba580cb47a6d30afc02b58e21a878251d8358e31a8a",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_dead_51_1].dlg": {
+      "pl": "Serio? Padacie już teraz...? Hej, ktoś powinien sprawdzić, kto siedzi na padzie, bo nie mają pojęcia, co robią!",
+      "kr_sha256": "59e7d4b577331b3ce24b75b205bd712495df55620c527ce27aae24999541cc67",
+      "en_sha256": "ecda2b0a3acf31caaaeb58be1bfa9fad6120c414919e5d9a31c5db45532940bc",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_specialbuff_51_1].dlg": {
+      "pl": "„- Tamci faceci to totalnie sus. Co, tato?\\n„- Może ustawiają... to jak to zwą, gun? Hm. Nie wiem, czy lubię takie kruczaste ficzery.",
+      "kr_sha256": "07bc9a6cd289d8c8437edec9e42d8015035fba66f7eacaa18f03e57f150ec02b",
+      "en_sha256": "c6e29a9d27a96baa273688e5bc97b65e22567e483cf66d783c597f6859fa8732",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_specialdebuff_51_1].dlg": {
+      "pl": "„- Trzeba po prostu—\\n„- Hart! Wszystko chodzi o hart!\\n„- Piekielnie tak, to moja dziewczyna! Właśnie—Trzeba zaciąść zęby i przetrzymać!",
+      "kr_sha256": "28b4b9abc0d69adb9de277a335fe282d57a8496dd8f1bb8d9d740e2e5c0e11b0",
+      "en_sha256": "d6e4c67bd4d9a1676c20e14b6ee154e2ee1bb389329dd6171cd2eab5fb604a2e",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_battle_defeat_51_1].dlg": {
+      "pl": "„- <i>To</i> jest to zakończenie, które wybrali? Jest tak cholernie scuffed...!\\n„- Słuchaj, dzieciaku... W sad endingach jest coś, czego nie dostaniesz z—\\n„- Halo, tato? Możesz, no, nie? Nie wolno im tak gotować! Hej! To nie był koniec odcinka, prawda? <i>Prawda?!</i>",
+      "kr_sha256": "83b37f4d432e074ecfc146b8c65cd6a6481f7504e1f55359826a1a28c785f460",
+      "en_sha256": "b93a6e759224d29d9b702ce4004dca70f75df16a44e7bd44c550846a4a66ed7f",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_battle_win_51_1].dlg": {
+      "pl": "„- O, stary... To był dobry seans. Prawie jakbyśmy wynajęli całe kino, co?\\n„- Były kawałki, których dosłownie nie załapałam, bo wył, tuż obok mnie, tato... Eh, ale to w zasadzie każde watch party z tobą.",
+      "kr_sha256": "4dc1cfa5d5b5f804a4df86208652eb82d61e59b1323e26fcf7f206a81d3ad1f7",
+      "en_sha256": "545c2b176251206a1a2ee81c2ac91d4a708e23be3fff8aeaa6944e8d3e1fd833",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_cheer_51_1].dlg": {
+      "pl": "„- No zobaczmy... Popcorn, jest. Nachosy... są.\\n„- Tato! Cola jak zwykle? Bez lodu?\\n„- Dokładnie tak, dzieciaku! No, wszystko się zgadza... No, to ruszamy z widowiskiem!",
+      "kr_sha256": "f9ce4f195e797e2456f557d9c90fd91b3bf87f64fd2ec76b315170009ed55db9",
+      "en_sha256": "7b1a778f527ffbc828b27927c9ca2be505ae73d23036f321d0ce241a6e7656cb",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_cheer_51_2].dlg": {
+      "pl": "„- Ooh~ Ładowanie... Ładowanie... i zderzenie!\\n„- Hmm~ Tata niet traci czasu na mierzenie ich. Wpadłbym od razu i <i>BAM!</i> Rozbiłbym jego głowę na truskawkowy dżem.\\n„- Hę? W <i>głowę</i>, tato? To zła strategia! Ostatnio mówiłeś mi, by chwycić greatsword i zrobić donuta z jego «Ciała»—to jest gimmick!",
+      "kr_sha256": "83d285bacbd0d1a5483a5c41bdd5eb739c5861ff25ff082c583f446466226ff1",
+      "en_sha256": "d4b3294b9801bc0b1b75e0a756951608225eced3f8a15cab75828f9bedaff2f8",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_danger_51_1].dlg": {
+      "pl": "„- *crunch* *munch* Oooh...!!\\n„- *glug* *glug* Phoo...\\n„- Hej, tato, myślisz, że—\\n„- Szcit, dzieciaku. Ważna scena nadchodzi.",
+      "kr_sha256": "91cf34ca62c70fba4e1863df4d85e87a8573434cb1965317705cf581cfe65def",
+      "en_sha256": "f932db21b6b52968aec24bc7cac1e707b368f9b028efe730a578f6663a19d9a8",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_disadvatk_attr_51_1].dlg": {
+      "pl": "„- Eh? Jesteś pewien, że to właściwa strategia...?\\n„- Dobrze, źle, komu to przeszkadza? Wszystko jest DPS checkiem, jak masz dość gołej siły!\\n„- .......",
+      "kr_sha256": "dc3f7f9521945c1792968dfc06f9998bbb0fbc713e1f5be0e82794eff17334b6",
+      "en_sha256": "33967f9448531bcbc34938e2088d00c24ea4ac6b41c7b8f8380cc46909d04e05",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_disadvatk_physical_51_1].dlg": {
+      "pl": "„- Z-z-co to—co to w ogóle...? Co to diabli miało—ach, nieważne...\\n„- Jakiś nowy hybrydowy gatunek...? Akcyjna komedia...?",
+      "kr_sha256": "28aa7770517843ca0af7985f6f784545787970f2258283edab2289c8d22f2ce8",
+      "en_sha256": "a8de06d2714ba8a64a2bb728627a84e286499fe75241586134031806e624a040",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_adv_51_1].dlg": {
+      "pl": "Ooh... Napięcie zaraz eksploduje! Czas, by bohater się pojawił i odpalił badassowy ruch z samopoświęceniem, bo to byłoby absolutnie szczytowe!",
+      "kr_sha256": "7e1d5611e6c84826b6491e8ce70cbcbf245d9def1ccdbf5d8e9ce81611cbba78",
+      "en_sha256": "3d072cacd53c92280513f2319fc104a35e782a13645b681fcf6d31a0dc00527f",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_break_51_1].dlg": {
+      "pl": "„- Ooh! Okno staggera! Ok, spam pełnego bursta i ult, ruszajcie!\\n„- Zwolnij trochę, dzieciaku. To strategia z gry bijatyki.\\n„- Hę? Zaczekaj. To ma się grać jak w strategii czy coś?\\n„- No właśnie. Wykorzystajcie to okno, by powalić ich wszystkich do niskiego HP.",
+      "kr_sha256": "1a86a0e24bad84e4ad26906716d6198297f82613e54cc75867fe5c2676329f57",
+      "en_sha256": "e61a537e159c3b807a333cfd9a702e05b0ccab8650c0c5965c3a2095e4df48cf",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_destroy_51_1].dlg": {
+      "pl": "Hę. Rozpakowali warstwę, co? Ci zdaje się słabną, im więcej warstw zdejmiecie.",
+      "kr_sha256": "ad1c879ba122cd20e6a08c95a92b94b30df138145bffc05e480a621a10eecd8e",
+      "en_sha256": "558907cac0614b42d9261fbefa82039c9068e19b2dc65e3ab466160ab0c5fbb4",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_destroy_51_2].dlg": {
+      "pl": "„- Powinni byli nukleować tę część wieki temu. Stary, nienawidzę fillerów...\\n„- Pamiętasz, dzieciaku? To nudne «odcinki wypełniacze» budują albo burzą dramatyczny punkt kulminacyjny każdej historii! Setup i payoff, rozumiesz?\\n„- Tato... Czyż odcinki wypełniacze nie są trochę old-school...?",
+      "kr_sha256": "9f5e840ecb9d6b5c1c9944674f01fd6dd9a6820e5eb06f8ab5a3b0f3721e915f",
+      "en_sha256": "c9a8a7e6fc0c1f8a85f198aa6830555a957f3deaedb4b08eb8443d892490b56a",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialbuff_51_1].dlg": {
+      "pl": "„- Tato! Myślisz, że tamci faceci też mogą być Rodziną?\\n„- Eh...? Ja... chyba nie? Czemu pytasz, dzieciaku?\\n„- Bo nagle wyglądają hella naładowani... Jakby aktywowali swoje tatuaże tak jak my, albo coś. Dziwne...",
+      "kr_sha256": "c1cadc39ff17ae33fee177fcca2bf7393e2c2fb9e2d5ab598f3cfa69a3d448a1",
+      "en_sha256": "87a7250946fd16544c8ddbd9a00542063d08d7960e9cb99b13dd480e10a8ad2f",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialdebuff_51_1].dlg": {
+      "pl": "„- Smęcą jak potwór z debuffami ułożonymi aż do nieba... Hej, dzieciaku. Pamiętasz, co tata zawsze każe ci robić, gdy razem robimy rajdy?\\n„- Hehe... Odpalić pełną rotację bursta, zanim okno buffa opadnie!!",
+      "kr_sha256": "5d64e9dbe53e96750d65e34a756057677adc3852164512490eb395f86dcb12d3",
+      "en_sha256": "99f53d7f48293b9c151ec43f7ee71b2a87b60f5b8be7da308e39169e9451339d",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialgimmick_51_1].dlg": {
+      "pl": "„- Co oni tam z tyłu wyprawiają—próbują mnie zwabić, co? *huff* Jam jest <i>tamtym jedynym</i> Matthiasem! Naprawdę myśleliście, że wpadnę w ten marny sid?\\n„- Jak mówiłem, tato... To przecież nie ty sterujecie ich kontem...",
+      "kr_sha256": "0e2dc09fa9a32fe205ce75f77df7593fc4828ff2bf2af5be94c7f4f112967d9a",
+      "en_sha256": "f8a498849ec2ca05cacabaf559990ebfd2140c13c2336806f3a1cdf1b5db2023",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialskill_51_1].dlg": {
+      "pl": "Nadchodzi...! Faza ulta na party wipe!",
+      "kr_sha256": "9a1bf2fb2c6167071f70c88e47df58aee223f9ca51f28d9dc82d23b1dd4ad627",
+      "en_sha256": "6c5f44c751bda05ed941fefd97247ccb284de7d19923ad1452c40ee7218e90c6",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_equip_51_1].dlg": {
+      "pl": "„- Yo, dzieciaku! Chodź tu, zerknij na to!\\n„- Hę? Co to?\\n„- Tata przyniósł do domu—hup!—ekscytujący mały projekt-pracę domową, do zrobienia razem!\\n„- Czy to mikrofon...? Nie ma cholerniej mowy... Robię swój debiut idola pop?!\\n„- ... Co? Nie, to nie to w ogóle...",
+      "kr_sha256": "d91f0b1beb1eb4c05e138e056722661174ab254e8cf53b97226a19ec98c7f464",
+      "en_sha256": "9edab8bf08a096d07c1827f02bb482fe4befb495d797f69f4459c3708d211950",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_killenemy_51_1].dlg": {
+      "pl": "„- Bwahahaha! Mam ich! Co powiesz, dzieciaku? Czy tata gra na poziomie pro-gamera, czy co?\\n„- Hmm? Uh, ale to przecież nie ty sterujecie ich kontem, tato...",
+      "kr_sha256": "b393e91c45ff98d21b1f1b6492c25a7a1647ee2d81fbc0ff0963dbd9d0036916",
+      "en_sha256": "181ff3f262f706d2560de807e93270b791537905730899502db79a34a85d4009",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_multikillenemy_51_1].dlg": {
+      "pl": "To dokładnie jak w sezonie 2, odcinku 4 «Iron Host: The Animated Series»...! Ledwie zamierzacie odpuścić protagonistę, którego <i>myśleliście</i>, że umie tylko bić się w pojedynkach jeden na jednego, on w końcu przebudza swoją prawdziwą moc, i...",
+      "kr_sha256": "a756094cd832cdd0b93c2eb1f02f2aed0daa0544f674a3830c88139a9d98137a",
+      "en_sha256": "589651c7cf79a13c20d11e3975d482f4616da65a0338c4eb659fa81cf61dd0c9",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_givebigdmg_51_1].dlg": {
+      "pl": "Ha! Bullseye! Jak to, dzieciaku?!",
+      "kr_sha256": "c26221ee7f42642d0e7913f99a7d7c2b945260408170a4721da32991fd931dba",
+      "en_sha256": "18f5b6566e620d344d45216a070c8ac3bb2b81351aa8ff09769d8270903fdd7f",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_givebigdmg_51_2].dlg": {
+      "pl": "„- Widzisz to, dzieciaku? <i>To</i> dopiero nazywam slasherem—prawdziwym thrillerem! Dajcie krwi! Dajcie gore! Dajcie akcji!\\n„- No tak, ale czy nie powinno być w historii więcej niż tylko hack-and-slash? Badassowy lore Fixerów, może... Eeek!!\\n„- ... Nie musimy już mieć więcej «lekcji mediowych», prawda?",
+      "kr_sha256": "f3d07cc7cca3cc2dfe2e266c5db3fc6b69cf3c7d4dd1a12b96969f4cd9de6f7a",
+      "en_sha256": "d44e21407c11ca42e92d49f09a1a2df48019b15eab0156f9df77b10948733c1c",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_takebigdmg_51_1].dlg": {
+      "pl": "„- Cholera... To dopiero ruch!\\n„- Uh, tato...? To nasi ludzie oberwali.\\n„- Jak to «nasi ludzie», dzieciaku? Nie ma tam ani jednego «naszego człowieka»! Po prostu badass, nic więcej... Cholera...",
+      "kr_sha256": "9cbd0bc580aa50ffde11f89b99ec9141702a1bcf020f7d7d0649ca4a1cb9f840",
+      "en_sha256": "c60c179a5cba30a9dcb20d60d820ff79c5c1e9ea31ec089064d541bfb234ac01",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_takebigdmg_51_2].dlg": {
+      "pl": "Tak, czasem zostaje się ugotowanym, ale to tylko chwilowe. Wielka sprawa... bohaterowie obrywają na początku walki—by zablokować następną chwilę i trafić w arc comebacku! To jest, jakby, klasyk!",
+      "kr_sha256": "6903e7e0261637f615ee48db6b5fa8b6ff70133d05dfbfe20055aad5b41f6352",
+      "en_sha256": "4ce7f5da67ecd202127c5667b85546c76cddb04cafbe00afe460aaa8d2d4b0e5",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_specialcheer_51_1].dlg": {
+      "pl": "„- Nadciąga! Arc kryzysu! «W końcu, odwiecznie wzywane zagrożenie zstępuje! Czy dadzą radę?!»\\n„- Nie ekscytuj się jeszcze, dzieciaku. Te seriale czasem skaczą prosto z arcu kryzysu do sad endingu, nigdy nie docierając do punktu kulminacyjnego.",
+      "kr_sha256": "60c6ee2b6b7eaf52ff69b6ecd4889ba7d971ae9eba0fb79686e73cc18bd2e891",
+      "en_sha256": "05109b92aff62657811b492476e4d4ac79be23ba7f0cd30bde84c277644995f0",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_specialcheer_51_2].dlg": {
+      "pl": "Hmm... Dziwne, gry, w które grałem, zawsze miały postaci healerów... Czyż ci faceci nie mają jednego? Jak do diabła sprawa się dzieje, najpierw spam heal, a potem reszta.",
+      "kr_sha256": "5cae5adfd4776c4136c4126d8f798f91f588b08232e4a22c8b6f180617a2e6c5",
+      "en_sha256": "f577d3c51e81625b8afc5529a66778fa332ca06065ab3da97837cc7e6c47be40",
+      "origin": "ai"
+    }
+  }
+}

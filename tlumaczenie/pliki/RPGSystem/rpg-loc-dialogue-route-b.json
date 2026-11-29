@@ -12,6 +12,12 @@
       "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
       "origin": "ai"
     },
+    "dataList[key=D-9186].texts[#0].text": {
+      "pl": "Zwłoki Noira. Krew wnika w czarny garnitur, ciemniejąc go do krwistoczerwieni.",
+      "kr_sha256": "3209f868446dbec4686f52c87c680419dd67dc25d8266657bea620601c9d3b82",
+      "en_sha256": "383a6fd7b23c4852c6b71801a53096992e13928b7c4c9798029aa3ff26d90dc8",
+      "origin": "ai"
+    },
     "dataList[key=D999999].texts[#0].speaker": {
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",

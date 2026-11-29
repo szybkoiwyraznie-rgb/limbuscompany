@@ -1,0 +1,178 @@
+{
+  "entries": {
+    "dataList[id=announcer_advatk_attr_2_1].dlg": {
+      "pl": "Sehr gut, to była rozsądna strategia. Naciskajmy dalej.",
+      "kr_sha256": "6e8514f4044b81661ccbfe600ad025506ea6f61edf9de39f2ec7e94b0041f2e0",
+      "en_sha256": "f91313b7765630a3ed0aec18f0867b46628d9f440f3cd485279a1b7caf3fd3fc",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_advatk_physical_2_1].dlg": {
+      "pl": "Trafiony cios był skuteczny. Dobrze, trzymajcie fokus.",
+      "kr_sha256": "29e57d5eeb41cb4d385547da5cd3302c718648d55428cad473adf718c5548b87",
+      "en_sha256": "3f2228d48a651f261376e225645ed51e0edf53056e9069c7d5c7b1285113ddaf",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_adv_2_1].dlg": {
+      "pl": "Rzuty idą po naszej myśli. Skończmy to prędko.",
+      "kr_sha256": "eec93f221b7eb0e834c93fb95472b88f37e2d69f3c6d2e9829864a252b5e486b",
+      "en_sha256": "09498dc4190c81e72254d2ba7b3230562c43ceabe5ed5680f4f921bc8b7ca624",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_break_2_1].dlg": {
+      "pl": "Kłopot, nasza formacja się rozsypała. Wypadałoby przegrupować.",
+      "kr_sha256": "a8a6219b55e0fbf7a8db2a6611e3a4ff0a2ea93df5fccd6b2a5d3022d73d717e",
+      "en_sha256": "ba4be471da43729848e90ebb8da4dddfa159182972fa31d28d0662196b097b86",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_dead_2_1].dlg": {
+      "pl": "Ranny wypadł z szyku. Ugh... Samo patrzenie boli... Kierowniku Brachu!",
+      "kr_sha256": "1c67b6f5e1ea1da4a0473bc07f5340a3052eb57c6aab6e143e1c2b2a54b14977",
+      "en_sha256": "d04f125418390c3bf4f348e40e0e04d6bffd84265eb0809d4c2400d06488834d",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_specialbuff_2_1].dlg": {
+      "pl": "Morale podskoczyło. Pora pokazać przeciwnikom, na nas stać?",
+      "kr_sha256": "8cabfe50136ff5387d87c9c9d65d534bf5e8befedbc3b71735247f0513597cd7",
+      "en_sha256": "fe241182e985272e24b780b2dd6ee4edd33c11bc249e263ef7b4be96a3d07bcc",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_specialdebuff_2_1].dlg": {
+      "pl": "Nasi kumple wyglądają na zakwaszone. Hej, czy utrzymywanie ich w kondycji to nie robota Kierownika?",
+      "kr_sha256": "e6eeead89019a367cd05e5473eab9d34188f76c7ad77186483f554970ca9c8dc",
+      "en_sha256": "97bd6ae394a5e14db89e5b3eee0e22b81557d52f15763b55ce3abfc66b6a897c",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_cheer_2_1].dlg": {
+      "pl": "Dam z siebie wszystko. ...Kto to powiedział, że nie będzie słuchał robaka?",
+      "kr_sha256": "f2dde6880dfe9e7a4a6d60af55ec478d2aa3565e34b5e1e23aab8a505f60c199",
+      "en_sha256": "bc787cbee210b6b94e42228d05b4aacb317a3e2f19e7e392d286707113e9ad2a",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_cheer_2_2].dlg": {
+      "pl": "Nie wiem, czy moje dopingowanie pomaga... ale spróbuję, co tam.",
+      "kr_sha256": "29fc29c6551be757f00d2b40698ca6c4ffbc616aa5855377de746da51873a642",
+      "en_sha256": "9f993b6c7969e02f567ec3824aac8cc5ab8a63cac7096589fcd0bbc933361e38",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_danger_2_1].dlg": {
+      "pl": "...Zły przeczucie. Decyzje podjęte w tym miejscu mogą mieć duże znaczenie.",
+      "kr_sha256": "cf08c5528f7412883bde3b6659149d178a1d2d847818f243213326f72b5ef2b2",
+      "en_sha256": "2aeec8d557041b7f6d3a4bc945417004a4898318dc8c42f54386e2c40d4eee52",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_disadvatk_attr_2_1].dlg": {
+      "pl": "Nie najlepszy wybór. No cóż... ochłońmy z głowami i spróbujmy jeszcze raz.",
+      "kr_sha256": "cf028b34db3be8bd012d547de8229f0837c484f92bba440db09c8a5675f5c24f",
+      "en_sha256": "7b565f49f765073a75114480423629c6fea354477d930ce500c0540265b7418d",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_disadvatk_physical_2_1].dlg": {
+      "pl": "Ups... To nie było zbyt dobre. No, dumm gelaufen. Przetrwamy, o ile nie podłożymy broni.",
+      "kr_sha256": "5fd4ef1a37f50f1873eefb062440c3aaf96e05b10232006da7faf8db9d78392e",
+      "en_sha256": "a3824121116f56858ae7ac6ca801e47ec428ecb6691ef24e0587720d33dbb65e",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_adv_2_1].dlg": {
+      "pl": "...Wiesz, że przy tym tempie posmakujemy ziemi, prawda?",
+      "kr_sha256": "c217dc365a1ba27d3a5676783af7c5b6e781d3c34eff12e409cf1be949f8d9a1",
+      "en_sha256": "e15802193f2c4f3a9fbfed01fcd317f52d418112d362df63b6b64ab26aac304e",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_break_2_1].dlg": {
+      "pl": "Zadali im porządnie. Zbierzmy ten rozpęd i przebijmy ich szeregi.",
+      "kr_sha256": "151c56a29166820ca6a43af4fea7be2e99d7a6e9518cdbacc4f52935799925b4",
+      "en_sha256": "16b8b70729155c7c4c32a0207d42568ae46cb2e32db215c62f976c1519ecebbc",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_destroy_2_1].dlg": {
+      "pl": "Świetnie, udało się jedna część. Nie dajcie mu ani cala na odbudowę.",
+      "kr_sha256": "11121339acb9cc261d4a640c349646666b6e78a38b980d1f9f5d0fc862b97f99",
+      "en_sha256": "f2ea4790c0aa203c3065cb96974d75eeddee5a97fa00eb97de2b8f2057b48d1b",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_destroy_2_2].dlg": {
+      "pl": "Jedna z części pękła. Gładki to był cios.",
+      "kr_sha256": "2bfbbe1d3f46de24766d34dde9e0ef46e539df3b3492ea12b552fc04829b4230",
+      "en_sha256": "f1acf95a95a05f94818eb2b9595b71ab20de2ba2985320451236f7c8e592f5d7",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialbuff_2_1].dlg": {
+      "pl": "Dostali dopalacze...? Wrogom chyba przybyło sił.",
+      "kr_sha256": "45e6a9ce4511073404443c788bf6aec1c18dfd35fa5a3dc187c86a9e1f439095",
+      "en_sha256": "38d5fa8d5208e6c3d12b6ea85a5fe329dca7d7aea2ca11d7dedd0c3912581bb4",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialdebuff_2_1].dlg": {
+      "pl": "Morale się im podłamało. Teraz nasza szansa, by ich zbić w konfiturę.",
+      "kr_sha256": "c5c4b2de7428ecfe253d2915228233a84aafaab6a6c516212e3e6561f0d5ed77",
+      "en_sha256": "7f45c74cf61c6dd732c3086f78ff4872cb7b2490c7f2bfc74a0b6ed54b848b4a",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialgimmick_2_1].dlg": {
+      "pl": "Wygląda, że wrogowie szykują jakąś osobliwą taktykę. Zobaczmy, co wykombinują.",
+      "kr_sha256": "866fcf957221c0abcae0c92e9a0170ab7b31d180fa59c5148b388a7b41ab3f69",
+      "en_sha256": "11eab21693a0603325cea180cc10a330056715639917be57042e0f884c0d8f50",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialskill_2_1].dlg": {
+      "pl": "Oni jakoś dziwnie się kręcą? Jak tracimy fokus, to zaraz nas złapią.",
+      "kr_sha256": "bffd44a5fb555bf3bfc375555e295f1e6390b3c461e295c5df0c46b58c0ee625",
+      "en_sha256": "2af05e98fba219a6664f1e4720891ed9e04f40571a7c971212f1e722c453e8d9",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_equip_2_1].dlg": {
+      "pl": "Achm... Gregor melduje. Ahh... Ahhh... Można najpierw odchrząknąć?",
+      "kr_sha256": "c6a5087423f58f6c9cd75839e8a2b5c2024d5b7180a0607a10a812383f5a87ae",
+      "en_sha256": "f4867d09de25cdbe134939de8ed2d7e0e6eb40c6eec0f0eb92d3e383618ebdb2",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_killenemy_2_1].dlg": {
+      "pl": "Tango down— hopla, stare nawyki... Wróg zlikwidowany. Dobrze.",
+      "kr_sha256": "5e24198949542cef57b15516e0dd8a24a64d1518ed43358878c30a01d5a29e78",
+      "en_sha256": "951627bbde8a2f3e7af5e7441d16f292ce2c7315ca2c46738a0d44131858609f",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_multikillenemy_2_1].dlg": {
+      "pl": "Teraz najlepsza pora na natarcie. Zwycięstwo na wyciągnięcie ręki. Medali mi, jednak, nie dawać.",
+      "kr_sha256": "386fb5d4b75374bfbb6cb52fe859f59014fe1643663caa5f538b9ac910e9e1d6",
+      "en_sha256": "37a78dbb68ad2783fb34f4090e2824ef001d04030c755a259217866d0f682fc4",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_givebigdmg_2_1].dlg": {
+      "pl": "Tylko trzymajcie ten rytm. Ta bitwa zapięta w worek.",
+      "kr_sha256": "c8e13f93aa33bd31b46ea73b2107b4701c72930cf03c082baa1ea8475f478448",
+      "en_sha256": "c3edebfbd573904079bfb2b0d2ec33d9e3d9981834d4e58800a0dadc728bed06",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_givebigdmg_2_2].dlg": {
+      "pl": "Whew, to była porządna robota. Jak wrócimy, postawię im piwo.",
+      "kr_sha256": "d377704278b4477aa628dd56ee5f8878d237b81da50732bacdf692eb01535a0c",
+      "en_sha256": "d4b3f2483f1539fa8753031cc6436f4ac1f7fd90e03f7b30898537066507b9b0",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_takebigdmg_2_1].dlg": {
+      "pl": "Wygląda, że jeden z naszych dostał mocno w kość. Dajcie radę wytrzymać?",
+      "kr_sha256": "4983952b7a2b95e1cb448a918418ec45f1272ff0fbbf2f8fcc480780ee706221",
+      "en_sha256": "648b0a93992e595019f316cdd08cd200440807d6afd4a7788c2e631b58e7e9ff",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_takebigdmg_2_2].dlg": {
+      "pl": "Verdammt... Hej, wszystko w porządku?",
+      "kr_sha256": "0f1d9799f093974dc83a7fe4f0f3827259335a59c5d960e77a5b9c478ac65005",
+      "en_sha256": "13943f1c464ce5c3862e78a93a7a4429ddc5da3e4876ff8390d9123e6f392fd2",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_specialcheer_2_1].dlg": {
+      "pl": "Wyglądają teraz mocno wyeksploatowani. Macie jakiś plan awaryjny?",
+      "kr_sha256": "dc668531c2ed3ea88e581ef2620e62e5c53c9312ba25588475686812f970b080",
+      "en_sha256": "47ec8400feebb5e5e4ff19c62eeb9f7ab349052125e0518db248fce212fcc3ec",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_specialcheer_2_2].dlg": {
+      "pl": "Wyglądacie, jakby was przygwożdżono. Pewni, że jesteście w porządku?",
+      "kr_sha256": "42753fede0ff6bc1423be38dc8cbcc2855cdf9b1671601851378f8fe4fa05c18",
+      "en_sha256": "01578cbcfeeab4e643854016f848a263a33545fd3552bc58494c56f73b9530a8",
+      "origin": "ai"
+    }
+  }
+}

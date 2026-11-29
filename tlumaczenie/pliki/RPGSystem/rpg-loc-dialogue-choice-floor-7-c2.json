@@ -1,0 +1,64 @@
+{
+  "entries": {
+    "dataList[key=DC7050_C2].text": {
+      "pl": "Spojrzeć przez szczelinę.",
+      "kr_sha256": "c9c90995e4a624df7a422e65d68e04659827ff7c2e7b22a76deaeb1e91e4246e",
+      "en_sha256": "8c9d014d23ae8b127980cd3800ea3a29e3c41c45605aed850b5c3305b9a9c2b9",
+      "origin": "ai"
+    },
+    "dataList[key=DC7051_C2].text": {
+      "pl": "Spojrzeć na Matkę.",
+      "kr_sha256": "3f04edf412f0fde26b68abaf6490f29b1fef9694c8fcef6a512f437504834aa7",
+      "en_sha256": "4629310a494a4b94672f26c27b4309c6c7e3200c8bf6c3c5ad94a84ed2b908ba",
+      "origin": "ai"
+    },
+    "dataList[key=DC7052_C2].text": {
+      "pl": "Bliżej.",
+      "kr_sha256": "4252d245b52c29fa3810487369d0efd9dfd4ac0a694a9bb4c80c08a6b00d8557",
+      "en_sha256": "d5f1e0a7c4a296f5fdd36b9e678e75b4aca95ef1c49c6965ea34ac5206af929b",
+      "origin": "ai"
+    },
+    "dataList[key=DC7053_C2].text": {
+      "pl": "Patrzeć.",
+      "kr_sha256": "20bd4c5cc0a5466bb72883d0cb81de2865fd664627315af8a3dd133c74fb7809",
+      "en_sha256": "8c22b8f945c7b5563810ffb39af266eb6fbc306e28ad97fa087ce71fc090ab69",
+      "origin": "ai"
+    },
+    "dataList[key=DC7054_C2].text": {
+      "pl": "Spojrzeć przez szczelinę.",
+      "kr_sha256": "c9c90995e4a624df7a422e65d68e04659827ff7c2e7b22a76deaeb1e91e4246e",
+      "en_sha256": "8c9d014d23ae8b127980cd3800ea3a29e3c41c45605aed850b5c3305b9a9c2b9",
+      "origin": "ai"
+    },
+    "dataList[key=DC7055_C2].text": {
+      "pl": "Spojrzeć przez szczelinę.",
+      "kr_sha256": "c9c90995e4a624df7a422e65d68e04659827ff7c2e7b22a76deaeb1e91e4246e",
+      "en_sha256": "8c9d014d23ae8b127980cd3800ea3a29e3c41c45605aed850b5c3305b9a9c2b9",
+      "origin": "ai"
+    },
+    "dataList[key=DC7056_C2].text": {
+      "pl": "Bliżej.",
+      "kr_sha256": "4252d245b52c29fa3810487369d0efd9dfd4ac0a694a9bb4c80c08a6b00d8557",
+      "en_sha256": "d5f1e0a7c4a296f5fdd36b9e678e75b4aca95ef1c49c6965ea34ac5206af929b",
+      "origin": "ai"
+    },
+    "dataList[key=DC7057_C2].text": {
+      "pl": "Bliżej.",
+      "kr_sha256": "4252d245b52c29fa3810487369d0efd9dfd4ac0a694a9bb4c80c08a6b00d8557",
+      "en_sha256": "d5f1e0a7c4a296f5fdd36b9e678e75b4aca95ef1c49c6965ea34ac5206af929b",
+      "origin": "ai"
+    },
+    "dataList[key=DC7058_C2].text": {
+      "pl": "Spojrzeć na Matkę.",
+      "kr_sha256": "3f04edf412f0fde26b68abaf6490f29b1fef9694c8fcef6a512f437504834aa7",
+      "en_sha256": "4629310a494a4b94672f26c27b4309c6c7e3200c8bf6c3c5ad94a84ed2b908ba",
+      "origin": "ai"
+    },
+    "dataList[key=DC7059_C2].text": {
+      "pl": "Spojrzeć na Matkę.",
+      "kr_sha256": "3f04edf412f0fde26b68abaf6490f29b1fef9694c8fcef6a512f437504834aa7",
+      "en_sha256": "4629310a494a4b94672f26c27b4309c6c7e3200c8bf6c3c5ad94a84ed2b908ba",
+      "origin": "ai"
+    }
+  }
+}

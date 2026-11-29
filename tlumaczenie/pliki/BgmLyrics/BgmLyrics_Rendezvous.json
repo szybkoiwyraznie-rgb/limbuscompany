@@ -1,0 +1,286 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Skoro zamierzasz powiedzieć",
+      "kr_sha256": "fce83d2c8f13371fa27c8e1e3942d159d40a36b47d5091ff6448e8423091036b",
+      "en_sha256": "15f5719545c992a077c3c2ba2fc92340c1446ebb07debd57db4918fdb454a98b",
+      "origin": "ai"
+    },
+    "dataList[id=10].content": {
+      "pl": "Znów i znów zamykałem oczy",
+      "kr_sha256": "5684ee6a91b223ded38293b9618fa4330171dec6c1486991bb2655b9bb2dedae",
+      "en_sha256": "f4915adc15c8a15017ad424eb9d64040381d74d3c82f0f3041425cc10c0a12ba",
+      "origin": "ai"
+    },
+    "dataList[id=11].content": {
+      "pl": "Mdło rażące światło",
+      "kr_sha256": "b5e0213bc80f2746a05089d5366b2f950439b8730cc7962836fb73129548de7c",
+      "en_sha256": "8004291e158f0917899cc09873ade78b49dfdb3b2bc73fb3d90e2b48a27ac35c",
+      "origin": "ai"
+    },
+    "dataList[id=12].content": {
+      "pl": "Znów i znów się wspinałem",
+      "kr_sha256": "6bb18e29d46f645cedcb109f4d425d4adce4b9b9e92349febbd41792a0271b29",
+      "en_sha256": "c7068fbe10722a9a943fc1263583e9f2bf37235dbf8e10764777ade3050bbefb",
+      "origin": "ai"
+    },
+    "dataList[id=13].content": {
+      "pl": "Znów i znów spadałem",
+      "kr_sha256": "3500df4f2921c5d3e8ecdb8f7991f4ecc594eea45bc07c429900587021babcdd",
+      "en_sha256": "41ca55cf346ab52e1e248014759eb75815d45da2cd350c4e6d5078b5ec1f827b",
+      "origin": "ai"
+    },
+    "dataList[id=14].content": {
+      "pl": "Znów i znów ignorowałem",
+      "kr_sha256": "21c388b802d9bdb02ab97bf31e475211daf90772206161f30b7a469023b351d6",
+      "en_sha256": "db7a26c243e8d1b04373e99ddf73a2ca66fcd3fb6cb321d43d6098e649200868",
+      "origin": "ai"
+    },
+    "dataList[id=15].content": {
+      "pl": "Głosy w środku",
+      "kr_sha256": "3fc7371b287fbe9f2297e294c56a8bd06ab5cbe2c9ee1ca45b25f0df1cf204a3",
+      "en_sha256": "8c2f45f2dd3723176c17544575cd602b4d253e985c197bb2fdbd437426db39d5",
+      "origin": "ai"
+    },
+    "dataList[id=16].content": {
+      "pl": "Schody się ześlizgują i gasną",
+      "kr_sha256": "b2aa4db543c1072a4f3bfcd21a09d2617ebe7b03abf2ea6ef0d41276683c0ed5",
+      "en_sha256": "d527247104dfd12d675ca01c3492d1f01606a56e4ca9f4309ff96cafd82adb04",
+      "origin": "ai"
+    },
+    "dataList[id=17].content": {
+      "pl": "Z windy uśmiechasz się i kiwasz",
+      "kr_sha256": "a2c0cc23ca4ff8ef4a0e477dd4b994c678e701fd37fc4f5855f664fa90e830d5",
+      "en_sha256": "c66ed32a3a01f19883d81cf86fd67413f29dd3b9e15a31b6561089e19adab133",
+      "origin": "ai"
+    },
+    "dataList[id=18].content": {
+      "pl": "Skoro zamierzasz powiedzieć",
+      "kr_sha256": "fce83d2c8f13371fa27c8e1e3942d159d40a36b47d5091ff6448e8423091036b",
+      "en_sha256": "15f5719545c992a077c3c2ba2fc92340c1446ebb07debd57db4918fdb454a98b",
+      "origin": "ai"
+    },
+    "dataList[id=19].content": {
+      "pl": "Że byliśmy owocem niezamierzonego, niezamierzonego losu",
+      "kr_sha256": "ddf38ab4b5204460f7e3156935180566715d76b4f6c61144e55333faba41f046",
+      "en_sha256": "214342e468071df3d9bff67d7e6d51856f0849af514477470144102e876a5a01",
+      "origin": "ai"
+    },
+    "dataList[id=1].content": {
+      "pl": "Że życie miało być zmarnowane, zmarnowane na dobre",
+      "kr_sha256": "0c802ec69866ee36f2bb5360aacb35928bc0730215b3272a474782b04eac9919",
+      "en_sha256": "bc9ad1917c193d537a0412c33bb84626a0109b107fe593fd12f7ce67e43220e5",
+      "origin": "ai"
+    },
+    "dataList[id=20].content": {
+      "pl": "To czemu ja zawsze",
+      "kr_sha256": "34e1a93dc9880e1bd8b8d27642c25db1a9a7e2bb922ee8e0df95e59da038fc4b",
+      "en_sha256": "7f3e98f85484f4debf8193592133630067cc30ea319419d487e868a115f20bb6",
+      "origin": "ai"
+    },
+    "dataList[id=21].content": {
+      "pl": "Dostrzegam sylwetkę, tę sylwetkę, którą prezentujesz?",
+      "kr_sha256": "e1eec035a40077ee8997b741e10fbac573dda7a3055e54e10bd37ecf98a010d4",
+      "en_sha256": "be4aab85ed756e3b35ab173cf2c1f46ece4019b4b6270b678d8646bc2d7857c3",
+      "origin": "ai"
+    },
+    "dataList[id=22].content": {
+      "pl": "Skoro masz trwać na powierzchni",
+      "kr_sha256": "cc1185343803428553e8f93f51e625b7df5e388a165c04ada0949332d1d336ab",
+      "en_sha256": "34d5b1a16e72577558878e2e13f7e464fdf99f631e73c7d6e8cc629cbb819c86",
+      "origin": "ai"
+    },
+    "dataList[id=23].content": {
+      "pl": "Twierdząc, że dryf to jedyna, jedyna droga",
+      "kr_sha256": "7e20332538b817be10fb865d1b550ae4e02a0a0239fd488d87d341f272ec09db",
+      "en_sha256": "04316389721d3afc7a81279bfed63b6f08d3a5fdaad4f39e73288ced37cd9509",
+      "origin": "ai"
+    },
+    "dataList[id=24].content": {
+      "pl": "To czemu my zawsze",
+      "kr_sha256": "1d80e9c703bb522075c78840f518ea729f5d1c6541813b26ae666eee7f64a936",
+      "en_sha256": "4b6c03e7a24bf95f276c2882025a6900e2aca3bb0ff57b21211a907f5a04b995",
+      "origin": "ai"
+    },
+    "dataList[id=25].content": {
+      "pl": "Kończymy z powrotem w tym miejscu?",
+      "kr_sha256": "6d8ac757bfaa68e2cdaf939381dfb48a30f98d92ea9ffcefbc2f290ff099e651",
+      "en_sha256": "c5052ac1dea8ea0209caff34d166c375ce4d54f907f28cfe287f6b6d281f4e50",
+      "origin": "ai"
+    },
+    "dataList[id=26].content": {
+      "pl": "Spontaniczna schadzka",
+      "kr_sha256": "f805eae325d0ded7ca28b313e6747c41ecfddb34671e000b7ccec9585a9bcf69",
+      "en_sha256": "57f135ae9a55a5914cadd612ce35cfa3557312b970eb6222e25c416533351a85",
+      "origin": "ai"
+    },
+    "dataList[id=27].content": {
+      "pl": "Wdycham perfumy na twej szyi",
+      "kr_sha256": "faf67632c65fc5d3b7e4b54ad7e90ee3ceb39f3f10e3dd24a72d245dd138ce06",
+      "en_sha256": "19782ab35bea53617bacbe541bec19e90b4ed9506c3cbec359bd735f1ed57076",
+      "origin": "ai"
+    },
+    "dataList[id=28].content": {
+      "pl": "Zostawiając ślady paznokci na mym plecach",
+      "kr_sha256": "f933b273f21a37143809be5d4d28c435169164b8be9129d44788753b58a4dcba",
+      "en_sha256": "64dbe9522cfa31b45574efe9cef2748b08507c53aca5fe5fb3537ab22384bc05",
+      "origin": "ai"
+    },
+    "dataList[id=29].content": {
+      "pl": "Jeszcze raz",
+      "kr_sha256": "632d2f010385f0f79b5aeff5ff29389bbf6a05846c574775d4fbe948666c0f42",
+      "en_sha256": "43e213767082733896cd0e55bb63701ca85fadab9363d18ca81460bc33a295cf",
+      "origin": "ai"
+    },
+    "dataList[id=2].content": {
+      "pl": "To czemu tak desperacko",
+      "kr_sha256": "d6ae9bed0bc70ac6b1c24920a00970992f10d36e718391c0b505e4672474ede9",
+      "en_sha256": "646cc20a560a896ba4b6ee13e77df576ad928e86a93598c0ae0b68e48dfe2fea",
+      "origin": "ai"
+    },
+    "dataList[id=30].content": {
+      "pl": "Znów i znów wzdychałem",
+      "kr_sha256": "0fad7d0a8ab00fad9ca050d0be7d1c2b00d16e36348f6b657e2d1ed44c64a4fb",
+      "en_sha256": "7f80ebdf2cb10e728cfa85da392dc2e193958f3d73ec3f5b04402fdf5e014a4f",
+      "origin": "ai"
+    },
+    "dataList[id=31].content": {
+      "pl": "Znów i znów milczałem",
+      "kr_sha256": "600808fb6f4b22936119e4415710a1f7b0f195ea5f4a97d5d38a408eb04a59c7",
+      "en_sha256": "695aef6cf029ba58c9893fef27289c12acd2309403784cd584c00c69768213c2",
+      "origin": "ai"
+    },
+    "dataList[id=32].content": {
+      "pl": "Znów i znów zamykałem oczy",
+      "kr_sha256": "5684ee6a91b223ded38293b9618fa4330171dec6c1486991bb2655b9bb2dedae",
+      "en_sha256": "f4915adc15c8a15017ad424eb9d64040381d74d3c82f0f3041425cc10c0a12ba",
+      "origin": "ai"
+    },
+    "dataList[id=33].content": {
+      "pl": "Mdło rażące światło",
+      "kr_sha256": "b5e0213bc80f2746a05089d5366b2f950439b8730cc7962836fb73129548de7c",
+      "en_sha256": "8004291e158f0917899cc09873ade78b49dfdb3b2bc73fb3d90e2b48a27ac35c",
+      "origin": "ai"
+    },
+    "dataList[id=34].content": {
+      "pl": "Znów i znów się wspinałem",
+      "kr_sha256": "6bb18e29d46f645cedcb109f4d425d4adce4b9b9e92349febbd41792a0271b29",
+      "en_sha256": "c7068fbe10722a9a943fc1263583e9f2bf37235dbf8e10764777ade3050bbefb",
+      "origin": "ai"
+    },
+    "dataList[id=35].content": {
+      "pl": "Znów i znów spadałem",
+      "kr_sha256": "3500df4f2921c5d3e8ecdb8f7991f4ecc594eea45bc07c429900587021babcdd",
+      "en_sha256": "41ca55cf346ab52e1e248014759eb75815d45da2cd350c4e6d5078b5ec1f827b",
+      "origin": "ai"
+    },
+    "dataList[id=36].content": {
+      "pl": "Znów i znów się uczyłem",
+      "kr_sha256": "d506627203750e64c579a45a17bca7b15ff441567893ac608eea0970531dd80b",
+      "en_sha256": "45fa85f0c789058c7fc8fb9790c8871ff12f32472e486d91c476995213591822",
+      "origin": "ai"
+    },
+    "dataList[id=37].content": {
+      "pl": "Że zakrwawione kostki przynosiły mi ukojenie",
+      "kr_sha256": "07a2c20d76a1df5440b6b9ab4cd0fa4ca5000bd7f798a0088f79b0d972ea1068",
+      "en_sha256": "36a7bef66b529a38aaa861e56942aac286930aa46aa55bd1b06be2dddee893cf",
+      "origin": "ai"
+    },
+    "dataList[id=38].content": {
+      "pl": "Nawet z całym tym urazem i gniewem",
+      "kr_sha256": "2a2060d9f374c4633b1d30f0db4328212885ac9971705e6532aff6016479fb6e",
+      "en_sha256": "c1e8212479720cb57586d00222efb9f7deb3372e993c4929e840ef3d0257785f",
+      "origin": "ai"
+    },
+    "dataList[id=39].content": {
+      "pl": "Wciąż o niebo lepiej niż nie czuć niczego",
+      "kr_sha256": "168a018b21b360ef6b4f299e423486b0c147859cff53071f0124ae7d95e99bc1",
+      "en_sha256": "5367897bcc0b992d6b04ee2d04d4f0a74dc95d22a6e480a8fcded09fe6c90108",
+      "origin": "ai"
+    },
+    "dataList[id=3].content": {
+      "pl": "W tej gorącej, gorącej debacie?",
+      "kr_sha256": "64d67cdd86cb1fc1c3e6433ada8a235596338eed16fee6ed55db0e9ba59e7653",
+      "en_sha256": "29d66d9927c267d32a82f323b0ad09e28c49aaf0c662b8e4d1e25d16f1f11e62",
+      "origin": "ai"
+    },
+    "dataList[id=40].content": {
+      "pl": "Znów i znów bywałem raniony",
+      "kr_sha256": "75e588d1518064b3c28ba3fa06e10271a623b9176cb7bce0cfa3eca45674fc27",
+      "en_sha256": "e39f32ecbdf85a838af2c8ba98a5b47879d210a633b7f4104109d48a818510fb",
+      "origin": "ai"
+    },
+    "dataList[id=41].content": {
+      "pl": "Znów i znów podirytowany",
+      "kr_sha256": "cca5310d0077fc1512cc8b5c021b012bb6bfa6ee65e4626425c36049b3a537ea",
+      "en_sha256": "8298460667d09a1e322f74aa583b9a4edaef3f22682dd6512ec62ef2745b4201",
+      "origin": "ai"
+    },
+    "dataList[id=42].content": {
+      "pl": "Znów i znów wyciągając rękę",
+      "kr_sha256": "ce7e7b7d0a95d27e1a7b648389ca4d3f76a5b39448c7e25763ac0a69ec4c5131",
+      "en_sha256": "adb16d57ae8ef65802c41516e3433c2774234516a849977f54a850aab4077348",
+      "origin": "ai"
+    },
+    "dataList[id=43].content": {
+      "pl": "Ku omamiającemu światłu",
+      "kr_sha256": "794d709a62e5e6864c1ddb24c5138551086383ce11ce0863101aea55d207fe85",
+      "en_sha256": "9864547454c68819d96e68618401b4d43597539e7f0eab0e78efc4e7e512e60f",
+      "origin": "ai"
+    },
+    "dataList[id=44].content": {
+      "pl": "Znów i znów myślałem",
+      "kr_sha256": "b3a754a7154aee385ec08d63c62bf2ed7c88bf972e0e6cddfca372f1586e7750",
+      "en_sha256": "425996bdf6184833538c042be4b2497e2f26f2dcb648ac568fc4380f345a1b50",
+      "origin": "ai"
+    },
+    "dataList[id=45].content": {
+      "pl": "Znów i znów odkrywałem",
+      "kr_sha256": "2235d907d81de095a81d3e4bea1b0e98bd840e8305d2eb934dc6caf092e3c592",
+      "en_sha256": "16fb23cb2e7a1a8367107c8a3105c8044f22fb32a03b942c86e8c140b851cab9",
+      "origin": "ai"
+    },
+    "dataList[id=46].content": {
+      "pl": "Znów i znów czułem się bardziej sobą",
+      "kr_sha256": "0f8fada28e36cbc84a245353ab86e5677a1c43ddb92ee8d751b8150dc1d7e710",
+      "en_sha256": "7e98dcdf156a0123a84a8127c7d641110522bc295e77ffc63730712c9b6f52f7",
+      "origin": "ai"
+    },
+    "dataList[id=4].content": {
+      "pl": "Skoro masz utrzymywać się na wodzie",
+      "kr_sha256": "cc1185343803428553e8f93f51e625b7df5e388a165c04ada0949332d1d336ab",
+      "en_sha256": "d580327e82acaec10a851c7bda982a84e739420022fa96c3f8852cf1d51236ee",
+      "origin": "ai"
+    },
+    "dataList[id=5].content": {
+      "pl": "Twierdząc, że dryf to jedyna, jedyna droga",
+      "kr_sha256": "9a56dbcd0b1fdfb63e6dea88c72839d7d4340b6eeab803adce3b8633820ccde2",
+      "en_sha256": "04316389721d3afc7a81279bfed63b6f08d3a5fdaad4f39e73288ced37cd9509",
+      "origin": "ai"
+    },
+    "dataList[id=6].content": {
+      "pl": "To czemu tak desperacko walczysz o kontrolę?",
+      "kr_sha256": "914bdf8672fb786886569bbc36ba6b9fa3c2fd09b01619cf2d19af39f48cbce7",
+      "en_sha256": "a4f99bac1b937bb65ab38b4dc7fe8ca6061cf62512dfa6e78fbf7f2b1527c844",
+      "origin": "ai"
+    },
+    "dataList[id=7].content": {
+      "pl": "Łańcuchy kryte szykownymi ubraniami",
+      "kr_sha256": "3b704194ebffb20444e7a9cbf27fc876998290e2e4389645f2e4366085b1dae7",
+      "en_sha256": "4dd7d2d2e4568eb0bc0953b5a2ebdd9ed887a3c18d60c171f8097e503d0db7e5",
+      "origin": "ai"
+    },
+    "dataList[id=8].content": {
+      "pl": "Znów i znów wzdychałem",
+      "kr_sha256": "027a807f310d3883f1a153c7a212d1495177a878bd1105deda8fca9bf399c364",
+      "en_sha256": "7f80ebdf2cb10e728cfa85da392dc2e193958f3d73ec3f5b04402fdf5e014a4f",
+      "origin": "ai"
+    },
+    "dataList[id=9].content": {
+      "pl": "Znów i znów milczałem",
+      "kr_sha256": "600808fb6f4b22936119e4415710a1f7b0f195ea5f4a97d5d38a408eb04a59c7",
+      "en_sha256": "695aef6cf029ba58c9893fef27289c12acd2309403784cd584c00c69768213c2",
+      "origin": "ai"
+    }
+  }
+}

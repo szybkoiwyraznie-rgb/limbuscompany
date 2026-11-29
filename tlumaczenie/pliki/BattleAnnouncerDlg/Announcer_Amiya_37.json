@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_ally_specialdebuff_37_1].dlg": {
-      "pl": "„Kierowniku, proszę sprawdzić statusy Grzeszników!",
+      "pl": "„Zarządco, proszę sprawdzić statusy Grzeszników!",
       "kr_sha256": "fb72ca7395b59beeb75f13b5963336d969052fd02c61577e3edc0e7e665b6198",
       "en_sha256": "6fefbc866136a463010ee24648b6e14c3e8e92b3a3f6645bd50de5397d761bbc",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_equip_37_1].dlg": {
-      "pl": "„Chyba jesteś Kierownikiem Dante. To ja, Amiya z Rhodes Island—będę odpowiedzialna za odprawę. Do dzieła.",
+      "pl": "„Chyba jesteś Zarządcą Dante. To ja, Amiya z Rhodes Island—będę odpowiedzialna za odprawę. Do dzieła.",
       "kr_sha256": "658f9743c4c91ddc7b755dec823f03e9efed216f95e8953f4b4e996a1b74e69a",
       "en_sha256": "98fd98f224988cad4d938ff258aabfb786b0d5cc73961a5937af29f089863fb4",
       "origin": "ai"
@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_neglect_37_2].dlg": {
-      "pl": "„Kierowniku, dowodzenie...!",
+      "pl": "„Zarządco, dowodzenie...!",
       "kr_sha256": "28dc7681f20ef8012a0f198a254766ce4b9b62ad8a8e90bbc9233ebe37031d06",
       "en_sha256": "a429502c9312d67e1e202d5f01f9138f329f6b54c65b149fa4b940f53a631c97",
       "origin": "ai"
@@ -196,6 +196,138 @@
       "pl": "„Wróg został ciężko zrany.",
       "kr_sha256": "c9110176e227084764349a3ef60e63e58163fb0304d4c0846b664e0c9466da86",
       "en_sha256": "b0db41b530f70fed793b5cc5d7f5acd211904481cc56dd1104727c64cc248583",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_takebigdmg_37_1].dlg": {
+      "pl": "„Grzesznik poniósł obrażenia krytyczne! Potrzebujemy natychmiastowej reakcji!”",
+      "kr_sha256": "6f07810367e030283fef2fecab269b7b2c1601adfb9bb810e5af22168968d663",
+      "en_sha256": "3434e637cde8e798cea4c5f3b7a9627093cc32e62b7c270ee628ba0a259e07fe",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_takebigdmg_37_2].dlg": {
+      "pl": "„Nawet to było częścią planu...? Więc to tak walczy Limbus Company...",
+      "kr_sha256": "fc1dfbdce73d9885c500cb2ab9559541b0fc0d880fd5a8c4883b8766b5973ce4",
+      "en_sha256": "76f26c7c8e696c6c98addb070477eddece19c17707e504fb1c664b7b43c810d1",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_special_37_1-01].dlg": {
+      "pl": "„Ah... Czuję twoje myśli, Yi Sang. To... he? Głębokie umiłowanie kawy o smaku miętowym...?”",
+      "kr_sha256": "57b34673a7c45ef5ebd5137ea2b03f53c48e98df7ae31688503071364f408a60",
+      "en_sha256": "e3f708c4d372e4f48d75d696a9d3212a8bc618870051aabfe80981cdee11217d",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_special_37_10].dlg": {
+      "pl": "„Sinclair, ten smutek, który dźwigasz... Wierzę, że stanie się siłą, która popchnie cię naprzód.",
+      "kr_sha256": "506e8774a295069bce644ecb14983a0bcc64976f6921d842c6bd89dcf813f178",
+      "en_sha256": "d2f89f577a6707cca9978cb079280ecc34f5c35b630685da24a4708135a9758f",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_special_37_11-01].dlg": {
+      "pl": "„Agh... Outis, co... co to za emocje, te wspomnienia...?”",
+      "kr_sha256": "b1f18ce12e24b7a3c24449a7daccb1355f17879ee688a2739ba0e33fc23c4520",
+      "en_sha256": "4cee209357d449ee418d1f9dfebd8e3e0f9aed404a111302266236f72533003f",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_special_37_11].dlg": {
+      "pl": "„Outis, troszczysz się o Kierownika tak, jak ja o Doktora.",
+      "kr_sha256": "9388c33fef4684ed8d8432c42e58b9056205a6923b4bdd1af56c82d7ff88bc1d",
+      "en_sha256": "1ec8d582bcf69cd55f019c79c01a4b62ab4254f8ae37c190c71f86dc02e73a25",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_special_37_12-01].dlg": {
+      "pl": "„Gregorze... Tyle smutku, tyle bolesnych wspomnień... Musiało być ciężko.",
+      "kr_sha256": "2bddff00660f37348866f965aeea78f1da4bcf96e477ce94a26243c26a60c7c1",
+      "en_sha256": "019bbe5a8c800a903d4a2d28c7aea9100620e7db406ec3b92b97e7a2a5032ec3",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_special_37_12].dlg": {
+      "pl": "„Może wygląda na to, Gregorze, że robisz wszystko z połowy gestów, ale gdy już się naprawdę zabierasz, jesteś poważniejszy niż ktokolwiek!”",
+      "kr_sha256": "12bbe41d658292e7f9b1a3ce8090073229584feef7235f04ffe990b7a8ebbfa8",
+      "en_sha256": "a58855a9ccf300af5e5cc20abfc83c97b4e73455baa06739dbcafc2e93ee9a54",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_special_37_1].dlg": {
+      "pl": "„Yi Sang, wciąż utyskujesz za przeszłością, która nie jest już w twoim zasięgu... Lecz widzę, jak trzepoczesz skrzydłami, by ruszyć naprzód.",
+      "kr_sha256": "487fc00d6bf64df7ef8561610a2e941f4994845602b0c052ab39daaf7b9e69e5",
+      "en_sha256": "e352b09ef7a69bdc2df4ed88ed99c9bb8e18e9ae1d8ddc161f60f222dd0527b5",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_special_37_2].dlg": {
+      "pl": "„Faust, ty... agh, tak wiele myśli... Kręci mi się w głowie.",
+      "kr_sha256": "0f2201dc762f4396270baa783a6e1c1faf079b5e019946268c4ca82e5cb13178",
+      "en_sha256": "c8d45619b742d2186f0da4491236502dda533054369b7f64112443a1c9418bc5",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_special_37_3].dlg": {
+      "pl": "„Twoja niezłomna wola, Don Quixote, przypomina mi pewną Operatorkę z Rhodes Island.",
+      "kr_sha256": "087229ec43e836d6a22e96b38a86894a541ff03d1090b52fc326a7e991d30831",
+      "en_sha256": "eb742fa18b57cf1319740c5c48f07c641cc665367dacb765dfd56be6b41981c3",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_special_37_4].dlg": {
+      "pl": "„He... Ryōshū, ty też skracasz swoje myśli do skrótowców? Nie rozumiem... Ale kiedyś uda mi się je odczytać, prawda?”",
+      "kr_sha256": "0da850c191fd870a6f510355a90e1bcc1fe73fc5f30f2f10a7d9263ce9f0930b",
+      "en_sha256": "3a46f5dd6665cc43e5746045dbe72efe19f7f2f09c0af87015503e60a4059934",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_special_37_5].dlg": {
+      "pl": "„Meursault, twoje myśli są tak... trudne do wyrażenia. Więc jedynym twoim życzeniem jest przyjmować?",
+      "kr_sha256": "e2ae543d9cd9a794a33aa2e29bd3246d6ae87629a720806b7bf30bf8294b0106",
+      "en_sha256": "e24caf3546974466374ba1ebb6439dfc54b380c1dd7e0ecb22a624725d080b07",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_special_37_6].dlg": {
+      "pl": "„Hong Lu, twoje serce jest rozległe jak wielka rzeka... Tak życzliwe, choć pędzi nieubłaganie... płynie, lecz nie wylewa z brzegów.",
+      "kr_sha256": "4bda2842b5d3e13424b993005ae537711cc89e26628220d98dabd22151232bab",
+      "en_sha256": "a5ebfa014f56fa530acf54901fa431637b0064163c9481742918044fe32f418a",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_special_37_7-01].dlg": {
+      "pl": "„Czuję, jak serce komuś przepełnia miłość, ale... nie wiem... komu?”",
+      "kr_sha256": "933b6fcee9562883ccc2e4b51b554f82ffa007ec843f926d9c495a4848a52fe7",
+      "en_sha256": "97394495c6bc9958203ae0518eb062868bf6675a684792215651a7a2e37f389d",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_special_37_7].dlg": {
+      "pl": "„Heathcliff, wiem, że kipisz złością, ale proszę, nie zakasuj rękawów, by bić towarzyszy...!”",
+      "kr_sha256": "ea24244f08c33247d73e5c259d03eee39527f9770daff5ea2f08fc758132e2f7",
+      "en_sha256": "361bf2fa9895568844c2fe6ba516481c814f43a45cfa2646b38beeaccd2888f5",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_special_37_8-01].dlg": {
+      "pl": "„Twój marynarski duch przygody co jakiś czas przebija na zewnątrz, Ishmael. I moje serce też przyspiesza.",
+      "kr_sha256": "d738132fea706e6934abe26e31aff50482f3924dc1ba8f2440fca5a1ea6107e3",
+      "en_sha256": "c8562e9b626bb87e3e40995d8c4da7a184057c6a54a18c874478ce4c4b7ec86c",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_special_37_8].dlg": {
+      "pl": "„Zawsze drobiazgowo rozważasz rozmaite sytuacje, Ishmael.",
+      "kr_sha256": "7168f7a12fe4fecc4587ea8b14b4cbf7e35b4e17a853926ffee997a00c43cf43",
+      "en_sha256": "fb3f4f360b2096c2c7073106e5411da7a2655d5046160b5b3a593543f8e2ec4f",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_special_37_9-01].dlg": {
+      "pl": "„Rodya, twoje serce bywa od czasu do czasu... zimnym lodem...",
+      "kr_sha256": "7dc9696dc1881d7b550dda3bfcf598de652001fb219781a3f18c3631bf82beae",
+      "en_sha256": "23fd13854b13f21cb658ab9d50fa9a934e648f5e7b94f1f0b0c42192f7b72311",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_special_37_9].dlg": {
+      "pl": "„Rodya, myślenie o kolacji zostawmy na po misji!",
+      "kr_sha256": "2eb8066ff45ab05327568e8dab3d5b0bdf3dbd43c56fdcc4ed027625b4ddcff8",
+      "en_sha256": "b1452d45a608e8291b17aaaec2c38d1504042c3f68e9fd2f9e026ce7a71372fd",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_specialcheer_37_1].dlg": {
+      "pl": "„Jestem pewna, że Grzesznicy dadzą sobie radę. Wierzę w was wszystkich.",
+      "kr_sha256": "87e7e510b17110081097ee336a702f7995644896ad740ba2ca763b8e257abc7e",
+      "en_sha256": "911692d2f7897c7940036999e5a95759f82ae549912990245980d477300e53dc",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_specialcheer_37_2].dlg": {
+      "pl": "„Ah... Więc tak wygląda walka Limbus Company. Dużo się nauczyłam.",
+      "kr_sha256": "3912690cf9747522864b730e82e3773417ed71a651c56b0246816026976898fb",
+      "en_sha256": "682d4c40d16073a9332b19974548057d3192c971f52a02f2910e86174fdc0174",
       "origin": "ai"
     }
   }

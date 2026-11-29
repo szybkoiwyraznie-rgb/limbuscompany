@@ -42,16 +42,34 @@
       "en_sha256": "cdc363d53e27f293f3fe1d54db1fd9edf502feb4145e376ae79827225bc65143",
       "origin": "ai"
     },
+    "dataList[key=D1091].texts[#0].text": {
+      "pl": "Co <i>to</i> w ogóle jest?!",
+      "kr_sha256": "feef293a3819634e5899d4c56fd025627bbb3cad1d882df0c6ad76377e25ff60",
+      "en_sha256": "ac4e066713498c916664e5cc18b4db5eeb756472be12b980f394e854d63f9762",
+      "origin": "ai"
+    },
     "dataList[key=D1091].texts[#1].speaker": {
       "pl": "Gregor",
       "kr_sha256": "4ebcc8275825abfd08fe88d8abcbfb1643d12082ab7223d1605df8850e42189e",
       "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e",
       "origin": "ai"
     },
+    "dataList[key=D1091].texts[#1].text": {
+      "pl": "Nie wiem, ale cokolwiek to jest, coś <i>ogromnego</i>...",
+      "kr_sha256": "394af38a4c7140191aae76547968b651fb4e4522356912f844f72b02ad943879",
+      "en_sha256": "72464501d47a3cb8b217b93180d9973cdc3d7f59c0b4adf6040d44afa9c6a130",
+      "origin": "ai"
+    },
     "dataList[key=D1091].texts[#2].speaker": {
       "pl": "Yi Sang",
       "kr_sha256": "e6e77b83100b28e797f155f37162ee0a171cb2b4193e24205fbc9debf6cca32e",
       "en_sha256": "ede46a6556f58fcd83c48b4ae8b59fd1146a044b6b4efe8e310e42e25ef9b48f",
+      "origin": "ai"
+    },
+    "dataList[key=D1091].texts[#2].text": {
+      "pl": "... spadło z góry.",
+      "kr_sha256": "ba1d65fa37743d20dfc69a9b4bad6274cac3f6cde7eb993db94a283bd1f2424d",
+      "en_sha256": "dedaf46d4288be90553b1309a51a5df5557159773f29aac5fc365c88a237d9aa",
       "origin": "ai"
     },
     "dataList[key=D1091].texts[#3].speaker": {
@@ -66,6 +84,12 @@
       "en_sha256": "b84cf1bf2ccd36dfb13947043dcbf706443e9c25846ed0793d3ed2fc989a17f8",
       "origin": "ai"
     },
+    "dataList[key=D1091].texts[#4].text": {
+      "pl": "Zdaje się to być... ogromna masa ludzkich ciał splecionych ze sobą, choć szczątki są nazbyt okropnie posiekane, by rozeznać jakiekolwiek jednostkowe formy.",
+      "kr_sha256": "a190e8ed5ea1b508f3bece859a844b9da75d4355a3e4f0be51b72ebfe951d2f7",
+      "en_sha256": "a4f12de57e4a6abcee098f537a07640c1bb330f873f59227b5b69620a8d604cb",
+      "origin": "ai"
+    },
     "dataList[key=D1092].texts[#0].speaker": {
       "pl": "Zdesperowany Klient",
       "kr_sha256": "7213451817908befdebbe2f4d4565f8f31697cd605029ddc6bf04b8a23ae62c9",
@@ -78,10 +102,22 @@
       "en_sha256": "3691ba716db427bdb3b9f5b7694b0679ee1e4fbef6a8ddcebfad6d99007973fc",
       "origin": "ai"
     },
+    "dataList[key=D1093].texts[#0].text": {
+      "pl": "Szlag, nie mam pustych butelek! Hej, ty pożyczyłeś ode mnie trzy w ostatnim sezonie. Kiedy mi je oddasz?!",
+      "kr_sha256": "784bc143c05de4aa0ecbd0e7b3c78c0c592f796f11d482041978719226552ed5",
+      "en_sha256": "e9d0ca8dc1b3d671efc956e982072045a1f9422f9e3cac08e0e94d0687cd7987",
+      "origin": "ai"
+    },
     "dataList[key=D1093].texts[#1].speaker": {
       "pl": "Niecierpliwy Klient",
       "kr_sha256": "4e0eeecde16ba3bcdf2f34f43b00f611710687029d7f0e84a4d636b2eda82d91",
       "en_sha256": "4499ec5f85f33b07122d0771648cd3296c0746bd5cfd782e9c7dccdbf8975f19",
+      "origin": "ai"
+    },
+    "dataList[key=D1093].texts[#1].text": {
+      "pl": "Odpierdol się! Nowy spadek tego sezonu jest cały... cały mój. Nikogo innego!",
+      "kr_sha256": "0c26b58c74924274e11a095b3568fe7a68bfd9fc30f175c508efa156766f0e75",
+      "en_sha256": "730b2af82678a3235cc33c01f85b2b53777d765a1d9dd012fe2728f61374c105",
       "origin": "ai"
     }
   }
