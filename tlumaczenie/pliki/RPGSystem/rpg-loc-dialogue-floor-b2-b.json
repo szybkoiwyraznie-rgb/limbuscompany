@@ -1776,6 +1776,12 @@
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
       "origin": "ai"
     },
+    "dataList[key=D20221501].texts[#0].text": {
+      "pl": "Farbowane tkaniny są ułożone wysoko.",
+      "kr_sha256": "1faaee8ef21bcd2201f349c865c312e287a1da26a0f823a52c672d484f7bfdc2",
+      "en_sha256": "c1cc3980e2bcbc18ac00bc264a56216eca5b3967dfb88be041acb0f73f1086ee",
+      "origin": "ai"
+    },
     "dataList[key=D20221521].texts[#0].speaker": {
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",

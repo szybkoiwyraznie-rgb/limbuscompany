@@ -1008,10 +1008,22 @@
       "en_sha256": "73bf36cf3331e83cfa77e00ba76998d7f6bd1a5d00b9381ca065c5ec38d6f26f",
       "origin": "ai"
     },
+    "dataList[key=D-1009].texts[#8].text": {
+      "pl": "Faust skinęła głową i kroknęła naprzód.",
+      "kr_sha256": "08e79ef1827da55b26798dc4a5dd887fc3bd25758a60fe76066c9d7e1752394d",
+      "en_sha256": "994ab8b66e613f4e9f639731cba50c0070dcb7e781a8c46bc16cd1f347930f85",
+      "origin": "ai"
+    },
     "dataList[key=D-1009].texts[#9].speaker": {
       "pl": "Faust",
       "kr_sha256": "44a1082366bff13a24a7ae7e53a10b0c8a3ba977f808826e9bd9899dd6911979",
       "en_sha256": "b84cf1bf2ccd36dfb13947043dcbf706443e9c25846ed0793d3ed2fc989a17f8",
+      "origin": "ai"
+    },
+    "dataList[key=D-1009].texts[#9].text": {
+      "pl": "... Szukamy Złotego Kokonu.",
+      "kr_sha256": "99e5c23a0fab386cbcdafe5009705848d21b1c32ec0df6d2aa5503f5112490e2",
+      "en_sha256": "964c81f3fd0879376bd18f51ad8676237476d2497da1c547d01fb8072e86fef4",
       "origin": "ai"
     },
     "dataList[key=D-1010].texts[#0].speaker": {
@@ -1044,10 +1056,22 @@
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
     },
+    "dataList[key=D-1010].texts[#2].text": {
+      "pl": "Lecz... ja <i>neeeditam</i> robaczego ramienia, słyszycie...? Potrzebuję tamtego robaczo-robaczego smaku...",
+      "kr_sha256": "97413ee06c33a7bec7e973d9a95b1562ab10e1cac3ac53dc0a8c2d649868ed35",
+      "en_sha256": "9df55cba982ed628bc51749bbbc516b0c50ad7291991f6aee382d28f230908e7",
+      "origin": "ai"
+    },
     "dataList[key=D-1010].texts[#3].speaker": {
       "pl": "Gregor",
       "kr_sha256": "4ebcc8275825abfd08fe88d8abcbfb1643d12082ab7223d1605df8850e42189e",
       "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e",
+      "origin": "ai"
+    },
+    "dataList[key=D-1010].texts[#3].text": {
+      "pl": "Dobrze, dość robactwa z ciebie. Naprawdę zaczynasz—",
+      "kr_sha256": "48c82715fb3e6cc517ee308c43777e6842cd57cc354f0b13c741021227f35e62",
+      "en_sha256": "c5fe20b47001f32220e9b8b0b1aa567ce96072afc506dc16a8b24b4d904c2952",
       "origin": "ai"
     },
     "dataList[key=D-1010].texts[#4].speaker": {
@@ -1056,10 +1080,22 @@
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
     },
+    "dataList[key=D-1010].texts[#4].text": {
+      "pl": "Heeeeugh! W-w lepiej nie bijcie mnie znowu, słyszycie?! Ja się spieprzam, słyszycie?!",
+      "kr_sha256": "4a057700f90e08efddcd0b49137aa89bf937e65d981643aa76bebf5d63f7c8c5",
+      "en_sha256": "8ca41dcad832a166527f62d6b54a8ddd251a29ad9859c8c4dd6d235e0ce975f5",
+      "origin": "ai"
+    },
     "dataList[key=D-1010].texts[#5].speaker": {
       "pl": "Gregor",
       "kr_sha256": "4ebcc8275825abfd08fe88d8abcbfb1643d12082ab7223d1605df8850e42189e",
       "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e",
+      "origin": "ai"
+    },
+    "dataList[key=D-1010].texts[#5].text": {
+      "pl": "Jak rzekłem, to nie my zaczęliśmy—hej?! Ona ucieka!",
+      "kr_sha256": "11606e474c556408570e798f3d1f1652d2bee6d419c2e10d5164075a72ef1189",
+      "en_sha256": "bcad056e3aaebf5f40897c37b0e1661ce6909405930c8547f6927968bacb97d8",
       "origin": "ai"
     },
     "dataList[key=D-1010].texts[#6].speaker": {
@@ -1068,10 +1104,22 @@
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
       "origin": "ai"
     },
+    "dataList[key=D-1010].texts[#6].text": {
+      "pl": "<... I zniknęła. Co teraz?>",
+      "kr_sha256": "e76df7d58fef439c606bff889ff81bcc3e481861252716c7509dfcf91bc1b947",
+      "en_sha256": "ed9a67bd97315713e7e31d6d051b1b7f26dfc3248410815cb42384e1cb41f64a",
+      "origin": "ai"
+    },
     "dataList[key=D-1010].texts[#7].speaker": {
       "pl": "Faust",
       "kr_sha256": "44a1082366bff13a24a7ae7e53a10b0c8a3ba977f808826e9bd9899dd6911979",
       "en_sha256": "b84cf1bf2ccd36dfb13947043dcbf706443e9c25846ed0793d3ed2fc989a17f8",
+      "origin": "ai"
+    },
+    "dataList[key=D-1010].texts[#7].text": {
+      "pl": "Wciąż mamy więcej pytań do zadania. Pogoń byłaby optymalnym kursem działania.",
+      "kr_sha256": "a9ea0ec967d718c12803769624cb7662894b032ba685251b4f0aa47dfe98647f",
+      "en_sha256": "4a34f873074849c56e71fb7fa912381e6a6d55d6ed32bf09085d1c7daa530130",
       "origin": "ai"
     },
     "dataList[key=D-1011].texts[#0].speaker": {
@@ -1092,10 +1140,22 @@
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
     },
+    "dataList[key=D-1011].texts[#10].text": {
+      "pl": "Już się robi, słyszycie?",
+      "kr_sha256": "2d36bc892f848b17037776d0f67b8ab1283c1e8c528c0c1b9ce658f695575fde",
+      "en_sha256": "0976b76d833b6d632b6da554b2ec0f61bc312231f59db5d9b14a082e49ece88b",
+      "origin": "ai"
+    },
     "dataList[key=D-1011].texts[#11].speaker": {
       "pl": "Sous Chef",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
+      "origin": "ai"
+    },
+    "dataList[key=D-1011].texts[#11].text": {
+      "pl": "Jest tylko jedna wciąż oddychająca, słyszycie?",
+      "kr_sha256": "4f92d0eb8eacfe17f38328e9849649b022b2b4e1bf8c33431c953ee75699ffa5",
+      "en_sha256": "8863983069d01c09f981a390b5df7f4cb3ed89f5772f4929db99dfa7a22a63b8",
       "origin": "ai"
     },
     "dataList[key=D-1011].texts[#12].speaker": {
@@ -1104,10 +1164,22 @@
       "en_sha256": "b8aa0fbbabf4e4ce43ab7336e346c2f17240180f80d142b8caa2d7b95e0fa811",
       "origin": "ai"
     },
+    "dataList[key=D-1011].texts[#12].text": {
+      "pl": "... Tylko jedna? Jak to się stało?",
+      "kr_sha256": "4ec3d27e8b40492c2eccdcf7fcfaf3aab1e826bfacbd3361a13f6e54811aa477",
+      "en_sha256": "3fa628f54c0d6939f1633d7e1346fa415f5b6c68aa2f69a9f74c1930466c0c09",
+      "origin": "ai"
+    },
     "dataList[key=D-1011].texts[#13].speaker": {
       "pl": "Sous Chef",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
+      "origin": "ai"
+    },
+    "dataList[key=D-1011].texts[#13].text": {
+      "pl": "Bo używaliśmy larw do smakowania sody pora po porze, słyszycie?",
+      "kr_sha256": "ea05e31008d967731abbc9d568e4263a01cff98f22122b2fa085811795393ade",
+      "en_sha256": "939992cb0a2b2c347aef938ae579a620bfa7fe12bb02a667049f7f7bfc77cfa7",
       "origin": "ai"
     },
     "dataList[key=D-1011].texts[#14].speaker": {
@@ -1116,10 +1188,22 @@
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
     },
+    "dataList[key=D-1011].texts[#14].text": {
+      "pl": "Dostanie żywych larw stało się realnym trudnikiem w te dni, słyszycie?",
+      "kr_sha256": "ed2d94aee5abb7915d0637ec7160a706d815c5e6b657afdb36e782172c49e726",
+      "en_sha256": "d71df547f8d7b449a066439796a7bca84a2ae6ee90239989772ccb699cd67f8e",
+      "origin": "ai"
+    },
     "dataList[key=D-1011].texts[#15].speaker": {
       "pl": "Boucher",
       "kr_sha256": "ee2a783250648ab1c03aed1fba12c4b7f7a927c660bc506c11cdfc57bec164aa",
       "en_sha256": "b8aa0fbbabf4e4ce43ab7336e346c2f17240180f80d142b8caa2d7b95e0fa811",
+      "origin": "ai"
+    },
+    "dataList[key=D-1011].texts[#15].text": {
+      "pl": "Więc nie ma już więcej larw, by wmywały się na brzeg. Przyjmuję, tutaj ostatnie pozostałości poprzedniej ery w końcu znikają bez śladu...",
+      "kr_sha256": "378e6de8fd9fb061aeac37c997fe729bec95f295126264fed3aa37a8d03e141d",
+      "en_sha256": "2fae9e0fabaaf6f6759180a13f8e67ce6cd1404e2cadd309e84eb1dc2e6d0e54",
       "origin": "ai"
     },
     "dataList[key=D-1011].texts[#16].speaker": {
@@ -1128,10 +1212,22 @@
       "en_sha256": "b8aa0fbbabf4e4ce43ab7336e346c2f17240180f80d142b8caa2d7b95e0fa811",
       "origin": "ai"
     },
+    "dataList[key=D-1011].texts[#16].text": {
+      "pl": "... Może nadszedł czas zacząć używać czegoś innego jako składnika bazowego. Jakie zamienniki mamy?",
+      "kr_sha256": "be667840f0ac2046caf61ac41f951904ffd28b152983426a30d0701eedc0687b",
+      "en_sha256": "972a87194ee5716450351fc9595075b9b881c01527e10df6babbc5da55c194d3",
+      "origin": "ai"
+    },
     "dataList[key=D-1011].texts[#17].speaker": {
       "pl": "Sous Chef",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
+      "origin": "ai"
+    },
+    "dataList[key=D-1011].texts[#17].text": {
+      "pl": "Camemblack Scabbardfish... Złota Żywica... Rozmyślania Zdobyczy... i robaczo-robacze ramię, słyszycie?",
+      "kr_sha256": "6dd1922656f2da481b804653ae9fc39b49cbd3d85a0bf4af3654391ce55f9253",
+      "en_sha256": "96a558cb6ea4a32543b1244f19df5b584e36c24384f4348b07efd0441c3cc7b4",
       "origin": "ai"
     },
     "dataList[key=D-1011].texts[#18].speaker": {
@@ -1140,10 +1236,22 @@
       "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e",
       "origin": "ai"
     },
+    "dataList[key=D-1011].texts[#18].text": {
+      "pl": "... Moje ramię odpada, słyszycie? Przestać naciskać.",
+      "kr_sha256": "44582b9ed6453264ae5dbdc5ff4a64220dca3d945bdf87a31d95535c19c2222d",
+      "en_sha256": "a2d2ddf232b0426a5ea203bf465bc78e9619573a499ad31d84914a32aa7146af",
+      "origin": "ai"
+    },
     "dataList[key=D-1011].texts[#19].speaker": {
       "pl": "Gregor",
       "kr_sha256": "4ebcc8275825abfd08fe88d8abcbfb1643d12082ab7223d1605df8850e42189e",
       "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e",
+      "origin": "ai"
+    },
+    "dataList[key=D-1011].texts[#19].text": {
+      "pl": "Tak czy siak, ta „larwa”, którą wspomnieliście—czy to Złoty Kokon?",
+      "kr_sha256": "b7672f331143df2095bc8d317653730e75d273bfd44ad39d52ac6b2c8ec4bba3",
+      "en_sha256": "0a930f060da6bdbb5e82494603334a777c956c2c1fb55bc5bed1795c88247768",
       "origin": "ai"
     },
     "dataList[key=D-1011].texts[#1].speaker": {
@@ -1164,10 +1272,22 @@
       "en_sha256": "b8aa0fbbabf4e4ce43ab7336e346c2f17240180f80d142b8caa2d7b95e0fa811",
       "origin": "ai"
     },
+    "dataList[key=D-1011].texts[#20].text": {
+      "pl": "Słusznie. To jedynie najbardziej smakowita część przymocowana do larwy.",
+      "kr_sha256": "b02201dd60a8eb309a6e0e26304c071e06b54cb4ac4b1303810bf7d10805b4cd",
+      "en_sha256": "0298a4a0f9e28435969404aff5ea1e39e63ef20b3924b72e3c6ad13f3db6227e",
+      "origin": "ai"
+    },
     "dataList[key=D-1011].texts[#21].speaker": {
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
+    "dataList[key=D-1011].texts[#21].text": {
+      "pl": "<Więc naprawdę była jedzeniem...>",
+      "kr_sha256": "9d13add2a6051d2691faefff673fce9d9d0b511f756992ebed965898fa7690c0",
+      "en_sha256": "8616a8448bf09a3abffa4ad9bd01183b146ebec6ca2c60aa589617e2074c85ad",
       "origin": "ai"
     },
     "dataList[key=D-1011].texts[#22].speaker": {
@@ -1176,10 +1296,22 @@
       "en_sha256": "b8aa0fbbabf4e4ce43ab7336e346c2f17240180f80d142b8caa2d7b95e0fa811",
       "origin": "ai"
     },
+    "dataList[key=D-1011].texts[#22].text": {
+      "pl": "Rozmyślania Zdobyczy. Tak, tamten kawał mięsa będzie się nadawał. Nie używaliśmy go wiele z racji bycia trudnym do zdobycia, więc powinniście zdołać dostać świeży kawał w swoje ręce.",
+      "kr_sha256": "53b25d2ee512a90256a14404b3b33f8b6f063e79259bb55ec775effaba923085",
+      "en_sha256": "902f544ca62848795f6f72bf78e105f980a4a3db12d35ff422629e0d9519b80d",
+      "origin": "ai"
+    },
     "dataList[key=D-1011].texts[#23].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
+      "origin": "ai"
+    },
+    "dataList[key=D-1011].texts[#23].text": {
+      "pl": "Gdzie możemy go pozyskać?",
+      "kr_sha256": "2eca1a468c3dc8425b82a29334db92bc6144642e7d86e817b26f7caa49560d00",
+      "en_sha256": "4f6bcc3997ec010194e0be1f75137b1dfbe9656c6edef0161c8e13b1983651fb",
       "origin": "ai"
     },
     "dataList[key=D-1011].texts[#24].speaker": {
@@ -1188,16 +1320,34 @@
       "en_sha256": "b8aa0fbbabf4e4ce43ab7336e346c2f17240180f80d142b8caa2d7b95e0fa811",
       "origin": "ai"
     },
+    "dataList[key=D-1011].texts[#24].text": {
+      "pl": "Więc przyniesiecie go tutaj? Bardzo dobrze. Dostarczycie nam składnik, a my oderwiemy Złoty Kokon od pozostałej larwy dla was.",
+      "kr_sha256": "530cbafb2f59f981a4b1e6774bcbf8cc291500e6f459d5d0ab33c884fbe8b209",
+      "en_sha256": "7653e070928ba82848198388e24cebf34f6360915fd320d14097b4cab18e2307",
+      "origin": "ai"
+    },
     "dataList[key=D-1011].texts[#25].speaker": {
       "pl": "Sous Chef",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
     },
+    "dataList[key=D-1011].texts[#25].text": {
+      "pl": "Ona zwisa-dzwisa z sufitu, słyszycie? Dojrzewana na sucho w warstwach Złotej Skóry, słyszycie?!",
+      "kr_sha256": "7e9476e4d87fc9c1ef74de1d4ff8b1b6cf38bb49fcdc4c9ff7cccc28ed3282e6",
+      "en_sha256": "1f9d6fd1fa2eeefc08f4fbf90cc6c30e6d2578e708354c71d1b22c2d1aa6884b",
+      "origin": "ai"
+    },
     "dataList[key=D-1011].texts[#26].speaker": {
       "pl": "Boucher",
       "kr_sha256": "ee2a783250648ab1c03aed1fba12c4b7f7a927c660bc506c11cdfc57bec164aa",
       "en_sha256": "b8aa0fbbabf4e4ce43ab7336e346c2f17240180f80d142b8caa2d7b95e0fa811",
+      "origin": "ai"
+    },
+    "dataList[key=D-1011].texts[#26].text": {
+      "pl": "Food testerzy w Sekcji Świeżego Mięsa mają pewnie jedno piekło z dojrzewania go, więc zdobycie go będzie pewnie trochę bardziej złożone niż zejście tam i zerwanie go z haka. No, zostawię wam zajmowanie się denerwującą częścią roboty.",
+      "kr_sha256": "248e72e1cbe1e0c1b0a01e60b36a3b8cd4c077bcd68600a8bf6fdb2f94915384",
+      "en_sha256": "9e21f3fc422eb1005e4477b618a8dab74a4e5ae8ab7656781baa2287663ccc92",
       "origin": "ai"
     },
     "dataList[key=D-1011].texts[#2].speaker": {
@@ -1242,10 +1392,22 @@
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
     },
+    "dataList[key=D-1011].texts[#5].text": {
+      "pl": "Przyprowadziłam ich, bo potrzebują towaru specjalnego ze składu, słyszycie?",
+      "kr_sha256": "6cbf0f1ba410e0b701824784aaea98fa318ad71f013b44a23b11f35b4cc47df1",
+      "en_sha256": "9ba48cdf1cc65134a432b1da25474f9ab1d40de5e0b41a541db5a57ec05da6eb",
+      "origin": "ai"
+    },
     "dataList[key=D-1011].texts[#6].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
+      "origin": "ai"
+    },
+    "dataList[key=D-1011].texts[#6].text": {
+      "pl": "Mówiąc dokładniej, wymagamy Złotego Kokonu. Nie możemy oddać ramienia Gregora, lecz moglibyśmy zaoferować gałki oczne—",
+      "kr_sha256": "3cec68cae051cb2e8eaa6e053e182b396d55fbecc6ac782db859290e61c1074e",
+      "en_sha256": "4628eb696b5f36b5bb9956337923ca7a3f35b0531530406247119c66f21c2ea5",
       "origin": "ai"
     },
     "dataList[key=D-1011].texts[#7].speaker": {
@@ -1254,10 +1416,22 @@
       "en_sha256": "b8aa0fbbabf4e4ce43ab7336e346c2f17240180f80d142b8caa2d7b95e0fa811",
       "origin": "ai"
     },
+    "dataList[key=D-1011].texts[#7].text": {
+      "pl": "Nie potrzebuję gałek ocznych—mam już więcej niż wiem co z nimi począć.",
+      "kr_sha256": "2e53163914315d3bfcc4b843f624808f1c1fcc8053e5610d35f93dffc9e4c2ed",
+      "en_sha256": "0e17edceeee52ac55c4e3be505c58ab6853084587de4126da1f6e2f24b7e6349",
+      "origin": "ai"
+    },
     "dataList[key=D-1011].texts[#8].speaker": {
       "pl": "Boucher",
       "kr_sha256": "ee2a783250648ab1c03aed1fba12c4b7f7a927c660bc506c11cdfc57bec164aa",
       "en_sha256": "b8aa0fbbabf4e4ce43ab7336e346c2f17240180f80d142b8caa2d7b95e0fa811",
+      "origin": "ai"
+    },
+    "dataList[key=D-1011].texts[#8].text": {
+      "pl": "Poza tym nie wiem, czy w ogóle mamy jakieś pozostałe w magazynie... Pora prawie się kończy, widzicie.",
+      "kr_sha256": "2cb561259cd1bdec9f1017f7212b363729b03c47d9df363a80493f24573e28e0",
+      "en_sha256": "83f73b143eafc5ff5971a7ba13ae94d08882f1cc548189146e866aba8a753fee",
       "origin": "ai"
     },
     "dataList[key=D-1011].texts[#9].speaker": {
@@ -1266,10 +1440,22 @@
       "en_sha256": "b8aa0fbbabf4e4ce43ab7336e346c2f17240180f80d142b8caa2d7b95e0fa811",
       "origin": "ai"
     },
+    "dataList[key=D-1011].texts[#9].text": {
+      "pl": "Sous Chef, idź sprawdź ile wyrzuconych na brzeg larw mamy w składzie.",
+      "kr_sha256": "e0829d27db835a91ab4cbcc9c32d17a89dc3626cc29067cd2f6918e76171f99f",
+      "en_sha256": "7e3ef4fe910438ed903e897cb194a75259024df191d542cf97077aa94c12cb27",
+      "origin": "ai"
+    },
     "dataList[key=D-1012].texts[#0].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
+      "origin": "ai"
+    },
+    "dataList[key=D-1012].texts[#0].text": {
+      "pl": "Sous Chef. Mam pytanie.",
+      "kr_sha256": "f834ba6e22126a58c35f99c7c673f05879fe60a0e48ba4e6dba2e79a2e5ce5cb",
+      "en_sha256": "267804beddaea73b1e897b592027b90b59a1d230e3ff0b019bc0313538b07ce9",
       "origin": "ai"
     },
     "dataList[key=D-1012].texts[#10].speaker": {
@@ -1278,10 +1464,22 @@
       "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e",
       "origin": "ai"
     },
+    "dataList[key=D-1012].texts[#10].text": {
+      "pl": "Jak mamy wam dostarczyć to Rozmyślania-rzecz, skoro nawet nie powiedziecie nam, jak wygląda? No dalej, próbujemy poczynić „przyczynienie”—jesteście Sous Chef, nie? Zachowujcie się jak jedna.",
+      "kr_sha256": "820d2119d72bd06f2234f78689266da8f6fb8c74df459ec90976ad50be229728",
+      "en_sha256": "ac9dcd3e099d06038eab71aac8ec77e6056af0c191202ed65045e3af3a742f60",
+      "origin": "ai"
+    },
     "dataList[key=D-1012].texts[#11].speaker": {
       "pl": "Sous Chef",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
+      "origin": "ai"
+    },
+    "dataList[key=D-1012].texts[#11].text": {
+      "pl": "Robaczo-robacze ramię byłoby perfekcyjnym... lecz Mięsna Soda ma więcej znaczenia dla dobra wszystkich, słyszycie? Odpowiem, bo jestem dobrą, odpowiedzialną Sous Chef, słyszycie?",
+      "kr_sha256": "aa55bcf92d608450d93b69c5cdfbe4f515b76c1c3c22068910609064fd9175ea",
+      "en_sha256": "9442bf2d2e28da6c8e4b9fcd62d1e4b332bc16aecb9ffc3559c67e0579a779a1",
       "origin": "ai"
     },
     "dataList[key=D-1012].texts[#12].speaker": {
@@ -1290,10 +1488,22 @@
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
     },
+    "dataList[key=D-1012].texts[#12].text": {
+      "pl": "Rozmyślania Zdobyczy zwisają najdalej po lewej, słyszycie? Zwisają-dzwisają, słyszycie? Coś mignie między żebrami, słyszycie?",
+      "kr_sha256": "ea7748327e925d1e2ca8ff3d9fc6058480f126683da5db488f194a517c0afda6",
+      "en_sha256": "d98e422b7fcfce86f77a5e83816bc8c8a005289b7d121114ebf75d395509a4cc",
+      "origin": "ai"
+    },
     "dataList[key=D-1012].texts[#13].speaker": {
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
+    "dataList[key=D-1012].texts[#13].text": {
+      "pl": "<... Wtedy powinniśmy szukać kawałka mięsa z Złotą Skórą przymocowaną.>",
+      "kr_sha256": "0bc64cb24c34a3875dc8361218feeaf276134eba969a39cd98e0fb1524914f23",
+      "en_sha256": "43f41f8895a50ea8862ec7aac8709f03c53a5027a976d83a35a416ae506aef42",
       "origin": "ai"
     },
     "dataList[key=D-1012].texts[#14].speaker": {
@@ -1302,10 +1512,22 @@
       "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e",
       "origin": "ai"
     },
+    "dataList[key=D-1012].texts[#14].text": {
+      "pl": "Oh? Mogliście powiedzieć nam od początku, wiecie. Zaoszczędziłoby nam obojgu sporo kłopotu.",
+      "kr_sha256": "f9ede35fd38aad8d1b934666d0fe36153e593c55550bec348f02be750270e208",
+      "en_sha256": "48e9edb16ba592992c3288714136227c2731ee10218ad7d4c7a58f28ca31115b",
+      "origin": "ai"
+    },
     "dataList[key=D-1012].texts[#15].speaker": {
       "pl": "Sous Chef",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
+      "origin": "ai"
+    },
+    "dataList[key=D-1012].texts[#15].text": {
+      "pl": "Zastanawiam się, czy nie nienawidzisz tamtego ramienia, słyszycie?",
+      "kr_sha256": "814e42dca485f34d804edc9e35e404078227bf4ec5f819526c427016633d4c29",
+      "en_sha256": "146daecbefe9124117b69ca92b0760c9d6be52fc96e15b1cc26acaae043ea60a",
       "origin": "ai"
     },
     "dataList[key=D-1012].texts[#16].speaker": {
@@ -1314,10 +1536,22 @@
       "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e",
       "origin": "ai"
     },
+    "dataList[key=D-1012].texts[#16].text": {
+      "pl": "... Nienawidzę go. Tak, jakbyście nie uwierzyli. Nie mija dzień, bym nie chciał oderwać go czysto od mojego ciała.",
+      "kr_sha256": "9f8fb5b6ca9ecb84b3254a82047df4dcb0209d842f7e178a9e24d8633262a567",
+      "en_sha256": "a796f4140ac3459c49657508913ed10a9787f45ae8a72a91383d15a0cd744a7d",
+      "origin": "ai"
+    },
     "dataList[key=D-1012].texts[#17].speaker": {
       "pl": "Sous Chef",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
+      "origin": "ai"
+    },
+    "dataList[key=D-1012].texts[#17].text": {
+      "pl": "To możecie po prostu przyczynić, słyszycie? Zastanawiam się czemu nie, słyszycie?",
+      "kr_sha256": "48b3b1af75fd2ab0d1a96cfbf11afb71572aa993228955d8efc0deec365632f3",
+      "en_sha256": "494c1f5cfd38146e9956caa71a4236b3cb9e11d932d946769ef5868092989214",
       "origin": "ai"
     },
     "dataList[key=D-1012].texts[#18].speaker": {
@@ -1326,10 +1560,22 @@
       "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e",
       "origin": "ai"
     },
+    "dataList[key=D-1012].texts[#18].text": {
+      "pl": "Czasami, Sous Chef... są rzeczy, które przyklejają się do ciebie, choćbyście ich nienawidzili ile wlezie, słyszycie?",
+      "kr_sha256": "26201e44b033139a72f4b29c019f5e30e1d6bd003aa259915fb68bd837a4a95f",
+      "en_sha256": "8fdd6469721bf626f6efa396f6bd1fef606022abd8c54a6c7687ab772a5e486c",
+      "origin": "ai"
+    },
     "dataList[key=D-1012].texts[#19].speaker": {
       "pl": "Sous Chef",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
+      "origin": "ai"
+    },
+    "dataList[key=D-1012].texts[#19].text": {
+      "pl": "Ja wciąż go chcę... Lecz jeśli tak jest, kochajcie go, słyszycie? Teraz muszę iść, słyszycie? Nie jesteście jedynymi zajęty, słyszycie?",
+      "kr_sha256": "acfb8509563e5c0b4c163523944afb0078364e859db0b1d97030bf9e11472417",
+      "en_sha256": "951e75467fb9025d657418f279f87e9d8725464276983720318668db7279b4aa",
       "origin": "ai"
     },
     "dataList[key=D-1012].texts[#1].speaker": {
@@ -1338,10 +1584,22 @@
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
     },
+    "dataList[key=D-1012].texts[#1].text": {
+      "pl": "C-co to jest, słyszycie?",
+      "kr_sha256": "ebb6ac3bb17dc859b2df53fe09ba0b86e454a3205d3c945f2c2c3318af403575",
+      "en_sha256": "10cac677d315f54ccf9e721cc86f3c07554bea630d1d8928e7f92e93349b9f09",
+      "origin": "ai"
+    },
     "dataList[key=D-1012].texts[#20].speaker": {
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
+    "dataList[key=D-1012].texts[#20].text": {
+      "pl": "<Oh, wow.>",
+      "kr_sha256": "626b53453e0b0ff45d9205202558018c952c053746f433117ac4e79768dd7742",
+      "en_sha256": "eb9021be28d9ecc777b8b59cf01a1bd7de6ab2e6b33cb10765c4af242802d0e6",
       "origin": "ai"
     },
     "dataList[key=D-1012].texts[#21].speaker": {
@@ -1350,10 +1608,22 @@
       "en_sha256": "b84cf1bf2ccd36dfb13947043dcbf706443e9c25846ed0793d3ed2fc989a17f8",
       "origin": "ai"
     },
+    "dataList[key=D-1012].texts[#21].text": {
+      "pl": "Przeszedłeś między perswazją a zastraszaniem ze znaczącą płynnością, Gregorze. Faust musi przyznać, że Faust nauczyła się czegoś dziś.",
+      "kr_sha256": "fd4a82e8725de19a8f10682c401625edbaf27e773f77f957776a4fded3cc6db7",
+      "en_sha256": "1aa6485935b8f7aa5f94ec67aad31111fabaeef939bef2c4ffdd016652289878",
+      "origin": "ai"
+    },
     "dataList[key=D-1012].texts[#22].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
+      "origin": "ai"
+    },
+    "dataList[key=D-1012].texts[#22].text": {
+      "pl": "Była wyjątkowo skuteczną metodą.",
+      "kr_sha256": "c8b64a419629d6fb6ee4ab3b2d5b31890aa12d70cc13cd41bbffde4dbedd209c",
+      "en_sha256": "0828077c06bef9d3b720d42c3b6f91819611293e31cfcb1102b3c20c5516a55e",
       "origin": "ai"
     },
     "dataList[key=D-1012].texts[#23].speaker": {
@@ -1362,10 +1632,22 @@
       "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e",
       "origin": "ai"
     },
+    "dataList[key=D-1012].texts[#23].text": {
+      "pl": "Eh... Od kiedy zaczęliście dawać mi komplementy takie jak tamte, fellas? ... Ahem. Tak czy siak... Ruszajmy.",
+      "kr_sha256": "73822824ae02c425c150a325ecad8c819a3167f6772484775dd159de6f1bb30a",
+      "en_sha256": "bdd1f82645213b1971201140bb40e58415ea9c21f587891ace2964b33c832633",
+      "origin": "ai"
+    },
     "dataList[key=D-1012].texts[#2].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
+      "origin": "ai"
+    },
+    "dataList[key=D-1012].texts[#2].text": {
+      "pl": "Chcę wiedzieć jaką formę przyjmują Rozmyślania Zdobyczy i wedle jakich kryteriów mogą być zidentyfikowane.",
+      "kr_sha256": "187697b3133936fa88f5f7d0cb8b55cafddac5cab6cc913e9b300c9a735f4fc7",
+      "en_sha256": "22f18a17079d7ac2ea121e6cd5727b0aebbf4d8525be1505a1f8d52221e83950",
       "origin": "ai"
     },
     "dataList[key=D-1012].texts[#3].speaker": {
@@ -1374,10 +1656,22 @@
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
     },
+    "dataList[key=D-1012].texts[#3].text": {
+      "pl": "Nie wiem, słyszycie?",
+      "kr_sha256": "9158d3d07a7a58f4030da8cbe155c1b0c17ce13736cc72b1966e10d0b0a86a42",
+      "en_sha256": "ed14f6229722918c3c60ae1e1b4ea8e3a7db0d3988ef557fd3b0cee4269bd5b1",
+      "origin": "ai"
+    },
     "dataList[key=D-1012].texts[#4].speaker": {
       "pl": "Faust",
       "kr_sha256": "44a1082366bff13a24a7ae7e53a10b0c8a3ba977f808826e9bd9899dd6911979",
       "en_sha256": "b84cf1bf2ccd36dfb13947043dcbf706443e9c25846ed0793d3ed2fc989a17f8",
+      "origin": "ai"
+    },
+    "dataList[key=D-1012].texts[#4].text": {
+      "pl": "Zamierzamy przyczynić do Mięsnej Sody. Wasze prowadzenie byłoby docenione.",
+      "kr_sha256": "556a7cab3b1b11eecf31f39a2bb60863f338029b0980172e20f3f8b725e661e5",
+      "en_sha256": "9017fa243deffea091af5b7b777e21fab6ac73e6634cbfeba5981caef7540e48",
       "origin": "ai"
     },
     "dataList[key=D-1012].texts[#5].speaker": {
@@ -1398,16 +1692,34 @@
       "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e",
       "origin": "ai"
     },
+    "dataList[key=D-1012].texts[#6].text": {
+      "pl": "Hej... Zupa Chef.",
+      "kr_sha256": "6b17340e390998cf3b11a334b1f6a6b9f216a94be5a9474a06facf8d1c573968",
+      "en_sha256": "eb06c196c2759a7c09e900f4b9812903d1fc607dab9e5f0c38627f5b0c51dece",
+      "origin": "ai"
+    },
     "dataList[key=D-1012].texts[#7].speaker": {
       "pl": "Sous Chef",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
     },
+    "dataList[key=D-1012].texts[#7].text": {
+      "pl": "Nie wiem, słyszycie?! Nie wiem!",
+      "kr_sha256": "eca83a4f252f9a0c5a459f88dd0f2bcc720ba7f012c9894b56375876fca49e5c",
+      "en_sha256": "ad44418fe688c4f6e44acccbdac99177e3e0d53d50e0deb9aec663c61900ba6d",
+      "origin": "ai"
+    },
     "dataList[key=D-1012].texts[#8].speaker": {
       "pl": "Gregor",
       "kr_sha256": "4ebcc8275825abfd08fe88d8abcbfb1643d12082ab7223d1605df8850e42189e",
       "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e",
+      "origin": "ai"
+    },
+    "dataList[key=D-1012].texts[#8].text": {
+      "pl": "O Boże... *puff* No dobrze, „Sous Chef”.",
+      "kr_sha256": "9822ff82515cd560240d2b5938e887b5f9670d77e06e2d1a4556a0a9cc80d5a9",
+      "en_sha256": "9a635c0d61bfe567037d0732af74861cbdb79abaa57bf26f8df204a1c756ab14",
       "origin": "ai"
     },
     "dataList[key=D-1012].texts[#9].speaker": {
@@ -1420,6 +1732,12 @@
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069",
+      "origin": "ai"
+    },
+    "dataList[key=D-1013].texts[#0].text": {
+      "pl": "Wysuszony klocek mięsa, bliższy suszonej wołowiny niż czegokolwiek innego. Opis upiera się, że jest wyjątkowo świeży...",
+      "kr_sha256": "63ef172e8a729251b3e8221b8dff02735c2fdf6afb83e6f0129571ba90b1dbae",
+      "en_sha256": "40714421e11fdad713308d2111ab3a218520aeaaece729e42cdbcce3336d9427",
       "origin": "ai"
     },
     "dataList[key=D-1014].texts[#0].text": {
@@ -1440,10 +1758,22 @@
       "en_sha256": "b3944cc5ae695484a4d967e906db7fdefeaec56062551ed68e1f5e74ddc9e875",
       "origin": "ai"
     },
+    "dataList[key=D-1017].texts[#0].text": {
+      "pl": "Otrzymano „Rozmyślania Zdobyczy”.",
+      "kr_sha256": "96b4b494e145c9200a95232335ef3036d42b5c9dc0ad8831b5cee32502f81169",
+      "en_sha256": "1cf0e76b29ee7fc8897abe991a0f74446464764c8e731fcdb272d410e012401b",
+      "origin": "ai"
+    },
     "dataList[key=D-1017].texts[#1].speaker": {
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
+    "dataList[key=D-1017].texts[#1].text": {
+      "pl": "<Uff. To nie trwało zbyt długo.>",
+      "kr_sha256": "0a997fce2b3a7e9f8cd769daade52e5010bef651e2d3ec56c8781334bce67292",
+      "en_sha256": "238a56625f819d984c5a3b459db3ca1433414e77598bbccd812680668525c7f8",
       "origin": "ai"
     },
     "dataList[key=D-1017].texts[#2].speaker": {
@@ -1452,10 +1782,22 @@
       "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e",
       "origin": "ai"
     },
+    "dataList[key=D-1017].texts[#2].text": {
+      "pl": "Boltający-za-wiele runt jest dość irytujący, lecz wszyscy tamci inni dranie śliniący się nad mięsem są gorsi. Tch.",
+      "kr_sha256": "22cca1ae760d351a98381ea7e29fb4a459ef0b2501111ee45b612c050d7efb67",
+      "en_sha256": "c7a4e051f70c0df106350c66fbba6e54ad9b9bc8fdbc31ef856c0739c4494553",
+      "origin": "ai"
+    },
     "dataList[key=D-1017].texts[#3].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
+      "origin": "ai"
+    },
+    "dataList[key=D-1017].texts[#3].text": {
+      "pl": "Mięso zawiera minute ilości Złotej Skóry. Rzeczywiste jest, że chcą go dla siebie.",
+      "kr_sha256": "4567e28bf642302b06735de6feb639766e0ce2dc13ffc5b60851c9d6ea7fd0f1",
+      "en_sha256": "acbb0db94b994fc900667ac1693b48f98439987f41bcfee4a385490cfbf7043e",
       "origin": "ai"
     },
     "dataList[key=D-1017].texts[#4].speaker": {
@@ -1464,10 +1806,22 @@
       "en_sha256": "b84cf1bf2ccd36dfb13947043dcbf706443e9c25846ed0793d3ed2fc989a17f8",
       "origin": "ai"
     },
+    "dataList[key=D-1017].texts[#4].text": {
+      "pl": "Powinniśmy teraz wrócić do Boucher.",
+      "kr_sha256": "9f1c061fc47b0fd6e0300c89687fdafb1476856c4c336f7969fd9a0d846d3789",
+      "en_sha256": "cf90d642801c7a23f598901ca5d86ac6fa28c402b7fc21bdf42198c120bc3cba",
+      "origin": "ai"
+    },
     "dataList[key=D-1017].texts[#5].speaker": {
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
+    "dataList[key=D-1017].texts[#5].text": {
+      "pl": "<Chodźmy.>",
+      "kr_sha256": "1500a3c45b4e49fdc7009d993fb291206da0a10338a643fc350f438c6f76c033",
+      "en_sha256": "c91cfed2903e21b2469849a6e15b386d9ecd69ad9d7c4bbd6298ed33440c54d5",
       "origin": "ai"
     },
     "dataList[key=D-1018].texts[#0].speaker": {
@@ -1476,10 +1830,22 @@
       "en_sha256": "b8aa0fbbabf4e4ce43ab7336e346c2f17240180f80d142b8caa2d7b95e0fa811",
       "origin": "ai"
     },
+    "dataList[key=D-1018].texts[#0].text": {
+      "pl": "W jednym kawałku z powrotem, widzę. Myślałem, że znajdę przynajmniej cztery ramiona zwisające z haków do mięsa obok flambé-głowy.",
+      "kr_sha256": "229a3d08f5a8e02d526544c44c1203577a689abb5bb85482d978545f57cf6ae2",
+      "en_sha256": "e93c9d4c45ee141daa670d78a31f3966244ab8643ec6ea23e34db8ce466555ab",
+      "origin": "ai"
+    },
     "dataList[key=D-1018].texts[#1].speaker": {
       "pl": "Boucher",
       "kr_sha256": "ee2a783250648ab1c03aed1fba12c4b7f7a927c660bc506c11cdfc57bec164aa",
       "en_sha256": "b8aa0fbbabf4e4ce43ab7336e346c2f17240180f80d142b8caa2d7b95e0fa811",
+      "origin": "ai"
+    },
+    "dataList[key=D-1018].texts[#1].text": {
+      "pl": "Gdzie są Rozmyślania Zdobyczy?",
+      "kr_sha256": "ace942df788ff8649a61b0c96fabc9b45c07f76c29a5acbaf8e4805170c07fd9",
+      "en_sha256": "0eec02a473442efacb39510aa1abaec108955d9d214a09cb86a5ee6f22165ba6",
       "origin": "ai"
     },
     "dataList[key=D-1018].texts[#2].speaker": {
@@ -1488,10 +1854,22 @@
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
     },
+    "dataList[key=D-1018].texts[#2].text": {
+      "pl": "*sniff* *sniff* Zapach, słyszycie? Zdołam powąchać, słyszycie? Dostaliście właściwą, słyszycie?",
+      "kr_sha256": "f73a0733acb36f98bddada64cf2ba4c3d7a9354160b7fc7b1c03e4c90443c244",
+      "en_sha256": "7e2c0b51c45be9e3a73351f25214986fd57bd63f44f4dedf2c830e6b77001e5d",
+      "origin": "ai"
+    },
     "dataList[key=D-1018].texts[#3].speaker": {
       "pl": "Boucher",
       "kr_sha256": "ee2a783250648ab1c03aed1fba12c4b7f7a927c660bc506c11cdfc57bec164aa",
       "en_sha256": "b8aa0fbbabf4e4ce43ab7336e346c2f17240180f80d142b8caa2d7b95e0fa811",
+      "origin": "ai"
+    },
+    "dataList[key=D-1018].texts[#3].text": {
+      "pl": "Złoście do składu, póki się nie zepsuje.",
+      "kr_sha256": "c67bbdb2e67954f3d9d7feb57774fe8f579aaf509affee83e77f99c1888f56ca",
+      "en_sha256": "ef74dad8b145a87005ebfb13ef926b1487e0b77b3231610f4e214779a9e7450f",
       "origin": "ai"
     },
     "dataList[key=D-1018].texts[#4].speaker": {
@@ -1500,10 +1878,94 @@
       "en_sha256": "b8aa0fbbabf4e4ce43ab7336e346c2f17240180f80d142b8caa2d7b95e0fa811",
       "origin": "ai"
     },
+    "dataList[key=D-1018].texts[#4].text": {
+      "pl": "A my zobaczymy, że dostaną uczciwą nagrodę za to. Przyprowadźcie larwę tutaj—tę, która wciąż się wierci.",
+      "kr_sha256": "c8d40a567dde29223e5f0029a45733f7e0ed2debf618a329887eee11d6b94671",
+      "en_sha256": "d0189668fe1ddc86b0d9e7cbf1f8b8106f7fd64e10832ed4d3b3a4cc2ebd5bf0",
+      "origin": "ai"
+    },
     "dataList[key=D-1018].texts[#5].speaker": {
       "pl": "Sous Chef",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
+      "origin": "ai"
+    },
+    "dataList[key=D-1018].texts[#5].text": {
+      "pl": "Zaraz wracam, słyszycie?!",
+      "kr_sha256": "2d36bc892f848b17037776d0f67b8ab1283c1e8c528c0c1b9ce658f695575fde",
+      "en_sha256": "81cfab240ac1cb7c25b382e664e8ffd5abf0e77d55d6f16063aad4ba02e645df",
+      "origin": "ai"
+    },
+    "dataList[key=D-1019].texts[#0].text": {
+      "pl": "Wchodzę na pierwsze schody za Meursaultem.",
+      "kr_sha256": "cea95c925b43f2cef387eadfd586853df3ca476d15ae43719a8816524c4a0fd4",
+      "en_sha256": "61d66b145561542e23bb2593dcdfbb3db245a8e39a558cd35e44a48fcef06ab8",
+      "origin": "ai"
+    },
+    "dataList[key=D-1019].texts[#1].text": {
+      "pl": "Każdy mój krok czuje się niemożliwie lekki.",
+      "kr_sha256": "66fb42bafe9381887d12dea884a0978ac0d1d4f54befbc78fba21242d5857c47",
+      "en_sha256": "8798eda8bfa426372b01aeda0a4ce8c1a10f8896391d738a289a498a4c3ce167",
+      "origin": "ai"
+    },
+    "dataList[key=D-1019].texts[#2].text": {
+      "pl": "Nie jestem dość pewien, czy wstępuję, czy zstępuję, lecz czuję miękkie wrażenie poduszki opowijające czubki moich stóp.",
+      "kr_sha256": "5e23e931a4ec7fb726655b24d788036fe5177773e4d315b629e140f0605abc7f",
+      "en_sha256": "df12b1a913181d8ac72f2381480a4ce30f5f1b29762605c13d9ab2233517ee16",
+      "origin": "ai"
+    },
+    "dataList[key=D-1020].texts[#0].text": {
+      "pl": "Wchodzę na pierwsze schody za Meursaultem.",
+      "kr_sha256": "cea95c925b43f2cef387eadfd586853df3ca476d15ae43719a8816524c4a0fd4",
+      "en_sha256": "61d66b145561542e23bb2593dcdfbb3db245a8e39a558cd35e44a48fcef06ab8",
+      "origin": "ai"
+    },
+    "dataList[key=D-1020].texts[#1].text": {
+      "pl": "Słaba bryza mija, a światło stopniowo przybliża się.",
+      "kr_sha256": "1b3891b93c9d59a71292229b340169a859d1db27771a04c3d4a366d6892141a9",
+      "en_sha256": "42d1669ed0b09e797f50e64fffa7ccccd3d300bbbb51b514a400eab62083da74",
+      "origin": "ai"
+    },
+    "dataList[key=D-1020].texts[#2].text": {
+      "pl": "Na moment, czuje się, jakbyśmy wspinali. Wtedy zbocze powoli wyrównuje, a nasze kroki prowadzą nas do zstępu.",
+      "kr_sha256": "2b6f540a97e836fb60a9aeefc3fb9c6830c39dfa565405e437e80277d6838995",
+      "en_sha256": "12a2ee198cb5689044e2dc845ab1cbd83cb558269a0990f76de3e6ba599ede3c",
+      "origin": "ai"
+    },
+    "dataList[key=D-1021].texts[#0].text": {
+      "pl": "Wchodzę na pierwsze schody za Meursaultem.",
+      "kr_sha256": "cea95c925b43f2cef387eadfd586853df3ca476d15ae43719a8816524c4a0fd4",
+      "en_sha256": "61d66b145561542e23bb2593dcdfbb3db245a8e39a558cd35e44a48fcef06ab8",
+      "origin": "ai"
+    },
+    "dataList[key=D-1021].texts[#1].text": {
+      "pl": "On nie jest nawet taki stromy, lecz nie mogę strząsnąć wrażenia, że moje ciało przechyla się w dół.",
+      "kr_sha256": "4759dae120dba9436d77e9595c03de4dd939f83a5e60311c67f5b84f52206116",
+      "en_sha256": "5fa864fc0d6f2f7a5f41e89f7b35f4cf7b51a587eb56709f08fca546342d3572",
+      "origin": "ai"
+    },
+    "dataList[key=D-1021].texts[#2].text": {
+      "pl": "Pospiesznie chwytam oba boki i zstępuję jeden staranny krok na raz.",
+      "kr_sha256": "7d29a1273a9cb0b2e356fdab3a851dd8f6a8b4e2e65e35df4a24b611e5cce6de",
+      "en_sha256": "df0956241d21a1a6ba9cdc73ef16b99deb680ef71897925510158b18cc840e5c",
+      "origin": "ai"
+    },
+    "dataList[key=D-1021].texts[#3].text": {
+      "pl": "<color=#ebcaa2>Gratulacje, ma puce.</color>",
+      "kr_sha256": "55f85513a18d251eb1c55bbefbfe73eab6c7b87098380df82edd141387f42138",
+      "en_sha256": "45aa5721dd82db96afe1527bb2b1059e0d50140e21b40a511dcf0649dc2bcf8a",
+      "origin": "ai"
+    },
+    "dataList[key=D-1021].texts[#4].text": {
+      "pl": "<color=#ebcaa2>Przybiłeś kolejny.</color>",
+      "kr_sha256": "beb6039feefac0a2a395e84ad77e3e3e38316f9afc6607eb6cc955b40739f2b3",
+      "en_sha256": "b202396c6cb9c1fcc96a86db06729bc8dd33bfdd50ac321f4b60dd3e5e84f7f3",
+      "origin": "ai"
+    },
+    "dataList[key=D-1021].texts[#5].text": {
+      "pl": "Głos Jeanne wygasa, niosąc ślad goryczy. A wtedy...",
+      "kr_sha256": "1923012e0a0069758c8e12f8cd522ec1a812cc036fb2479453add8df53643611",
+      "en_sha256": "8bb0ee70d1961daf079bb501858e053c7cbf40cd9f33db99350355ab8d3d5618",
       "origin": "ai"
     },
     "dataList[key=D-1022].texts[#0].speaker": {
@@ -1512,16 +1974,34 @@
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
       "origin": "ai"
     },
+    "dataList[key=D-1022].texts[#0].text": {
+      "pl": "... Drabina.",
+      "kr_sha256": "65c75780c96ba804d425d576e9ed2273043b8fc75bb36b953206a79e0940bef3",
+      "en_sha256": "8667a35c34192a4fe6593b770c2f779fa94a9a6e8a06744cbf185185d3e6f797",
+      "origin": "ai"
+    },
     "dataList[key=D-1022].texts[#1].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
       "origin": "ai"
     },
+    "dataList[key=D-1022].texts[#1].text": {
+      "pl": "Albo wzgórze—albo but.",
+      "kr_sha256": "00c215888a8fb37dd5eb2c4d75f2d3bab377673949eef0403eca0eb55ea9f318",
+      "en_sha256": "88b9d0dec001aabf9d21cbcef47f2d252a7e7916da29b54f98f3224ec4042cf2",
+      "origin": "ai"
+    },
     "dataList[key=D-1022].texts[#2].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
+      "origin": "ai"
+    },
+    "dataList[key=D-1022].texts[#2].text": {
+      "pl": "Jak powinno być zdefiniowane, Kierowniku?",
+      "kr_sha256": "534f893192df692a78467e84f603d6352bcc2413e456140faf7f3389b9503297",
+      "en_sha256": "b06798ab603caace43c0a337faca8e3b89f9a57d4f5257df06fcebf0b4552ba1",
       "origin": "ai"
     },
     "dataList[key=D-1022].texts[#3].speaker": {
@@ -1536,6 +2016,18 @@
       "en_sha256": "42d19ddde903c81198c283f5c41d1d18dfe5006cd0ed62dfd2e0ac790b3a0ff7",
       "origin": "ai"
     },
+    "dataList[key=D-1022].texts[#4].text": {
+      "pl": "<color=#ebcaa2>... Więc pozwolisz im wydać ostateczny wyrok, po wszystkim.</color>",
+      "kr_sha256": "906dfa2cc4f82797ea054709762fb3c43edf599d9fdf119e635537d06565df4e",
+      "en_sha256": "ac67dc0b8572cd1ce297948e635b607051f9ecefdebc49eb924ed03dfd3ba290",
+      "origin": "ai"
+    },
+    "dataList[key=D-1022].texts[#5].text": {
+      "pl": "<color=#ebcaa2>Wiesz, czasami myślę, że jesteś jeszcze większym tchórzem niż ja.</color>",
+      "kr_sha256": "000aea0ab73774daca1eca71f873247a1daf4be13ebd372c1ba2277ab38e3e1f",
+      "en_sha256": "aca05545d6577b920a58d2ab0adecfdc7c824c14bfd15099eb3e84609d337e86",
+      "origin": "ai"
+    },
     "dataList[key=D-1022].texts[#6].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
@@ -1548,10 +2040,34 @@
       "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069",
       "origin": "ai"
     },
+    "dataList[key=D-1022].texts[#7].text": {
+      "pl": "Meursault nie dał Jeanne odpowiedzi. Jedyne spojrzał na mnie i czekał na odpowiedź.",
+      "kr_sha256": "ce5dd4367d664d44404c209b1f01461512c055cc094263e5789bf3e5a6238a5d",
+      "en_sha256": "63c0248da8bd26b7cd54251b7720ef2f22fc38684b78f9804527a77f3bb9ede6",
+      "origin": "ai"
+    },
+    "dataList[key=D-1024].texts[#0].text": {
+      "pl": "Idziemy na B2.",
+      "kr_sha256": "bb6118854e42e63b4d5250595079cd6bd1f3c9cf656e7c38957957a3352db058",
+      "en_sha256": "e633c7b3ecf1bf46cb25b79a40f604d253d89cde037192b4ecb36ba4ff063f60",
+      "origin": "ai"
+    },
+    "dataList[key=D-1025].texts[#0].text": {
+      "pl": "Czym powinno być zdefiniowane?",
+      "kr_sha256": "ab7ceec1e9618e48aa108f9038367a51a9b694a8470b9f27213f6886159f1154",
+      "en_sha256": "709f8531d6dc2914f0a33f5435a98fc28bda135baab317b011d02970c9003fbe",
+      "origin": "ai"
+    },
     "dataList[key=D-1026].texts[#0].speaker": {
       "pl": "Gregor",
       "kr_sha256": "4ebcc8275825abfd08fe88d8abcbfb1643d12082ab7223d1605df8850e42189e",
       "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e",
+      "origin": "ai"
+    },
+    "dataList[key=D-1026].texts[#0].text": {
+      "pl": "Nie jestem pewien, czy nazwałbym to miejsce „Salą Jedzenia”...",
+      "kr_sha256": "403dcc0102d95913c54b84e071ca72983b69817a4ee7b7f5bd1ed1f0cf23a287",
+      "en_sha256": "bd432abb0c1b16ba179902ebb613bc14bcd9c48f5247d1517e22439ba07f06f7",
       "origin": "ai"
     },
     "dataList[key=D-1027].texts[#0].speaker": {
@@ -1560,10 +2076,28 @@
       "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e",
       "origin": "ai"
     },
+    "dataList[key=D-1027].texts[#0].text": {
+      "pl": "Ona ruszyła pędem tamtą drogą. No dalej, pospieszmy za nią.",
+      "kr_sha256": "241812d2f234da55606d40389c944ce622c439eb15481277c8d2ae4365c8f5c7",
+      "en_sha256": "23fd2573c7d2db00b4611cebb920826a95ee8614704d24bf54cede2cd85d5464",
+      "origin": "ai"
+    },
     "dataList[key=D-1028].texts[#0].speaker": {
       "pl": "Gregor",
       "kr_sha256": "4ebcc8275825abfd08fe88d8abcbfb1643d12082ab7223d1605df8850e42189e",
       "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e",
+      "origin": "ai"
+    },
+    "dataList[key=D-1028].texts[#0].text": {
+      "pl": "Whew... Naprawdę długo biegałaś. Spójrz, nie utrudniajmy rzeczy nam obojgu.",
+      "kr_sha256": "e321b1048e1f8f27b79719049f911a4344712cb9e17832a254cf81378bf58f63",
+      "en_sha256": "fde1cbc462a7dce33db374fee475f48fe68346fb894b448a47f351cde1017aed",
+      "origin": "ai"
+    },
+    "dataList[key=D-1028].texts[#10].text": {
+      "pl": "Twarz Gregora skręciła się, jakby skóra miała spaść z jego twarzy.",
+      "kr_sha256": "a2f0a021ebc00895d7860bcad7480a344e53fd6ac3b7b31603e68061502e83ce",
+      "en_sha256": "bc7b4bc705669ed33e30ff54ebb3e7e95982cd6a1ec6683a2b87e8c2c7f5ed54",
       "origin": "ai"
     },
     "dataList[key=D-1028].texts[#11].speaker": {
@@ -1572,10 +2106,22 @@
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
       "origin": "ai"
     },
+    "dataList[key=D-1028].texts[#11].text": {
+      "pl": "<To znaczy, jeśli wszystko czego chce to liznięcie czy dwa, wtedy...>",
+      "kr_sha256": "13d71b8a193270cc8fed3f16d1d99dc5d19b08991c0b95b7691e1ff5f61bc691",
+      "en_sha256": "d7f1796b03a5e5359220c3cb9d175b30110b892d36ac842436708e3ce9cce858",
+      "origin": "ai"
+    },
     "dataList[key=D-1028].texts[#12].speaker": {
       "pl": "Gregor",
       "kr_sha256": "4ebcc8275825abfd08fe88d8abcbfb1643d12082ab7223d1605df8850e42189e",
       "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e",
+      "origin": "ai"
+    },
+    "dataList[key=D-1028].texts[#12].text": {
+      "pl": "Łatwo ci mówić, Szefie kolego. To nie twoje ramię jest lizane, co?",
+      "kr_sha256": "a77c3932aba1cfe72c4e71aa66ce3dac0f3aac17e7f6fdca58ce961617ba57c0",
+      "en_sha256": "94b4509b82fc8572bf225ba974a82b2758c35e630b39c9dee3ccfdc61509a9c2",
       "origin": "ai"
     },
     "dataList[key=D-1028].texts[#13].speaker": {
@@ -1584,10 +2130,22 @@
       "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e",
       "origin": "ai"
     },
+    "dataList[key=D-1028].texts[#13].text": {
+      "pl": "Spróbuj wcielić się w moje buty. Załóż, że tamten mały fella zapytał cię, czy ona może przebiegać dłońmi przez twoje ogniste włosy 3 razy. Nie czułoby się to obrzydkie?",
+      "kr_sha256": "aebcb90e6a37d4dba2e7a897e393424eefd6fdf87178c3c3d94d5f032703f2cb",
+      "en_sha256": "0bae52134dea5863a380f763016045ef5d012585962ed40a1d848cc4fe9d17ab",
+      "origin": "ai"
+    },
     "dataList[key=D-1028].texts[#14].speaker": {
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
+    "dataList[key=D-1028].texts[#14].text": {
+      "pl": "<Pamiętasz, co Bamboo-hatted Kim zrobił mi tamtego dnia? Wierz mi, wiem, jakie to jest, ale to nic, czego nie zdołasz znieść.>",
+      "kr_sha256": "950e0d3b52e47f22a5c9a790e4ea45c2335aa5a0f8f492484b86619cbee59e67",
+      "en_sha256": "c1e9d825d596f27354e307a17027b0375d10b627b765e78d6d45e0c2e3d8f3f3",
       "origin": "ai"
     },
     "dataList[key=D-1028].texts[#15].speaker": {
@@ -1602,10 +2160,22 @@
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
       "origin": "ai"
     },
+    "dataList[key=D-1028].texts[#16].text": {
+      "pl": "Warunki są korzystne dla nas.",
+      "kr_sha256": "392bbeca546fee490540a2e3aae40e745faa63586ec73ec4be6730bf650f391c",
+      "en_sha256": "9bc0a7c1a9c82d6588dcb8e0c048eb4542d21ca314d55c64c66efa8f6308abca",
+      "origin": "ai"
+    },
     "dataList[key=D-1028].texts[#17].speaker": {
       "pl": "Sous Chef",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
+      "origin": "ai"
+    },
+    "dataList[key=D-1028].texts[#17].text": {
+      "pl": "... Proszę, powiedz tak, słyszycie?",
+      "kr_sha256": "c05c0776d5595a302fd8b12094e1d06a0da6bc9dea0f77b64872702b8e00b7c2",
+      "en_sha256": "c9693356fef0407da1482be62031bc0f42ccfe3646be60d25896e0291ab3b95f",
       "origin": "ai"
     },
     "dataList[key=D-1028].texts[#18].speaker": {
@@ -1614,10 +2184,22 @@
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
       "origin": "ai"
     },
+    "dataList[key=D-1028].texts[#18].text": {
+      "pl": "<Lizanie jest o wiele mniej niebezpieczne w porównaniu do, no, amputacji...>",
+      "kr_sha256": "6464025ce43be90992857e60a4fe9b9d7d359cd1c56be29f3532c7528fcbbf62",
+      "en_sha256": "2fdd7d75a49ee949c3a4e5f7ca428a91ba2ddf988f81463f7bd22c4b0eef2485",
+      "origin": "ai"
+    },
     "dataList[key=D-1028].texts[#19].speaker": {
       "pl": "Gregor",
       "kr_sha256": "4ebcc8275825abfd08fe88d8abcbfb1643d12082ab7223d1605df8850e42189e",
       "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e",
+      "origin": "ai"
+    },
+    "dataList[key=D-1028].texts[#19].text": {
+      "pl": "To tylko ja przeciw światu, co...? Dobrze, róbcie co chcecie.",
+      "kr_sha256": "7a6aa82806f548eb142a3a5c1ac40bf3d74a428a8c7ff08536989070ae93fd9e",
+      "en_sha256": "5d37c7eeab03f7239b6d64f5bd8a5fa9ecc00ddc97a72c41959901d47378e716",
       "origin": "ai"
     },
     "dataList[key=D-1028].texts[#1].speaker": {
@@ -1626,10 +2208,28 @@
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
     },
+    "dataList[key=D-1028].texts[#1].text": {
+      "pl": "N-nie podchodźcie bliżej, słyszycie?!",
+      "kr_sha256": "5fbdaf19191e5d2dc2c44e60abb7e3de7e929fbcfd9acdc07650db1d797d7b87",
+      "en_sha256": "8aa3f09d1f07aa0f592978aec63994b5e09cbbd7f25fb5aeac986ea2f3287f2b",
+      "origin": "ai"
+    },
+    "dataList[key=D-1028].texts[#20].text": {
+      "pl": "Sous Chef wskazała na rzeźnię powyżej, wtedy uchwyciła ramienia Gregora.",
+      "kr_sha256": "5d5b46161458a10aa85443192fea10e5ac9ef18524cb6f40620b3562fe383202",
+      "en_sha256": "0d98c7335c0518afd50bf4fd48f7cdbd228ed90d0b7a015042f1e4734b88ec24",
+      "origin": "ai"
+    },
     "dataList[key=D-1028].texts[#21].speaker": {
       "pl": "Sous Chef",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
+      "origin": "ai"
+    },
+    "dataList[key=D-1028].texts[#21].text": {
+      "pl": "Boucher jest w tej dużej rzeźni tam wyżej, słyszycie?",
+      "kr_sha256": "9e3e9e66a2457657d770264872f7f4d281fbeb64216209e47a48a313b147edf0",
+      "en_sha256": "5d65359fabcfef31108914a80a7de53787043a014f8191aac6aec3b6ade8026f",
       "origin": "ai"
     },
     "dataList[key=D-1028].texts[#22].speaker": {
@@ -1638,10 +2238,22 @@
       "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e",
       "origin": "ai"
     },
+    "dataList[key=D-1028].texts[#22].text": {
+      "pl": "Ughhh... *jęk* przeklęstwo...!",
+      "kr_sha256": "e789c032d5bd0e6800ab857da44f7ea2092516b3ccbdb60fe2969527d2c0babc",
+      "en_sha256": "4931b1cc012558ead5a94f3227c7ca9f015fd347dea088d209e68cd014191dbe",
+      "origin": "ai"
+    },
     "dataList[key=D-1028].texts[#23].speaker": {
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
+    "dataList[key=D-1028].texts[#23].text": {
+      "pl": "<Rzeźnia... Co dokładnie Boucher robi, zresztą?>",
+      "kr_sha256": "91e9b64e47b769cfcaab3181560da9d958f1850c1c113f862b3bbf71fd2211dc",
+      "en_sha256": "f764b3223da333853ac84c80537b497289041e91f21c460a6a473199524f4b6c",
       "origin": "ai"
     },
     "dataList[key=D-1028].texts[#24].speaker": {
@@ -1650,10 +2262,22 @@
       "en_sha256": "b84cf1bf2ccd36dfb13947043dcbf706443e9c25846ed0793d3ed2fc989a17f8",
       "origin": "ai"
     },
+    "dataList[key=D-1028].texts[#24].text": {
+      "pl": "Kierownik pragnie wiedzieć, jakiego sortu jednostką jest Boucher.",
+      "kr_sha256": "426fad608587a4ad501154cf93bd8558d9497b5ab9397fe67322d5dfca23f2bd",
+      "en_sha256": "8eefa189ab10f7d94923f0e7ad9df06272672aa586fad13dd113806d455335d1",
+      "origin": "ai"
+    },
     "dataList[key=D-1028].texts[#25].speaker": {
       "pl": "Sous Chef",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
+      "origin": "ai"
+    },
+    "dataList[key=D-1028].texts[#25].text": {
+      "pl": "Boucher jest Kierownikiem Piętra, słyszycie? On prowadzi wszelki sort pracy po B1, słyszycie?",
+      "kr_sha256": "0d972032566d9b317841789def531b28ed05bbf61eeaaf496885b8c5636f5df8",
+      "en_sha256": "c0c7b6132ba2ea61776ee966cc9128f5bdf57db8e7bfb9cedb1dc9679c5e5138",
       "origin": "ai"
     },
     "dataList[key=D-1028].texts[#26].speaker": {
@@ -1662,10 +2286,22 @@
       "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e",
       "origin": "ai"
     },
+    "dataList[key=D-1028].texts[#26].text": {
+      "pl": "Wtedy co <i>ty</i> robisz? Hej, <i>HEJ!</i> przestań lizać! Rzekłaś trzy lizania tylko!",
+      "kr_sha256": "5d9309fab6e0f2e1239e16355473394b844735cf81a907e6c7cc13099b6e0beb",
+      "en_sha256": "3e0738c580a624a60b18926332a074bbb77269c3feb1df684f43762194f876f0",
+      "origin": "ai"
+    },
     "dataList[key=D-1028].texts[#27].speaker": {
       "pl": "Sous Chef",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
+      "origin": "ai"
+    },
+    "dataList[key=D-1028].texts[#27].text": {
+      "pl": "To było nigdzie nie dość, słyszycie...?",
+      "kr_sha256": "6d859430b0a9e72f7a051a240356e7ed10a1c03f911bdd7cccab194ad782fb84",
+      "en_sha256": "6acd43c375d2591c4c78d77a37b5eecbf2ccb4ab2bcaec9c455bc2856a75729f",
       "origin": "ai"
     },
     "dataList[key=D-1028].texts[#28].speaker": {
@@ -1674,10 +2310,22 @@
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
     },
+    "dataList[key=D-1028].texts[#28].text": {
+      "pl": "A ja jestem Sous Chef, słyszycie? Oczywiście, że to ja odpowiadam za smakowanie Sali Jedzenia sody, słyszycie?",
+      "kr_sha256": "9361b99fc194f28da73d5558481d4679ba136d3ad0b9325f05d06e25b60ac2a9",
+      "en_sha256": "e506fdd9976c92fc5190af18f7852e3ba097e4f9b6ce541bfd0fad935838ca3e",
+      "origin": "ai"
+    },
     "dataList[key=D-1028].texts[#29].speaker": {
       "pl": "Sous Chef",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
+      "origin": "ai"
+    },
+    "dataList[key=D-1028].texts[#29].text": {
+      "pl": "T-to... był łaskoczaczem kubków smakowych, słyszycie? Chcę więcej... ale dobrze, chodźmy, słyszycie?",
+      "kr_sha256": "818e82c5df245a4a6911218d0186714d84fbc10f6fba68cf462e9ca36108ce67",
+      "en_sha256": "d6ece8600f07c5b0e18ca43d084e9ab38bea474eb41ccdbdd8fb405c97c1e094",
       "origin": "ai"
     },
     "dataList[key=D-1028].texts[#2].speaker": {
@@ -1686,10 +2334,22 @@
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
       "origin": "ai"
     },
+    "dataList[key=D-1028].texts[#2].text": {
+      "pl": "Powiedzcie nam, gdzie ulokowany jest Boucher, a przerwiemy naszą pogoń.",
+      "kr_sha256": "6860d6399dc8269d001e6360c5ba80245b7b327ad605d6ee8f4c259bae63f40d",
+      "en_sha256": "b2913c7d69dd65fec3a33a165b42f4693285f18d5a8a9861fc0ca7c565f7e30e",
+      "origin": "ai"
+    },
     "dataList[key=D-1028].texts[#3].speaker": {
       "pl": "Sous Chef",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
+      "origin": "ai"
+    },
+    "dataList[key=D-1028].texts[#3].text": {
+      "pl": "B-Boucher i tak nie odda towaru specjalnego, słyszycie? On jest rzadki i gourmet, słyszycie? On idzie do sody, słyszycie?!",
+      "kr_sha256": "988a16b49effa89fbf05b84e2484cd6c2f7413e1a25288beac86555bf043141d",
+      "en_sha256": "a53151ac9d32e477eb6dbc9708a685a3eb485d1ea51608e20046fa8c5edadbec",
       "origin": "ai"
     },
     "dataList[key=D-1028].texts[#4].speaker": {
@@ -1698,10 +2358,22 @@
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
     },
+    "dataList[key=D-1028].texts[#4].text": {
+      "pl": "Powinniście byli odciąć robaczo-robacze ramię dla nas, słyszycie? Wstawiłabym dobre słowo i pomogłabym wam je handlować, słyszycie?",
+      "kr_sha256": "bbc8c9eb300ccc3250345ba6ac730e59ae2455f53512404907858d4e594f8632",
+      "en_sha256": "070d185bd12a000ea761dd304dea8fa0da8ba50e05b740115e6e473f156acd78",
+      "origin": "ai"
+    },
     "dataList[key=D-1028].texts[#5].speaker": {
       "pl": "Gregor",
       "kr_sha256": "4ebcc8275825abfd08fe88d8abcbfb1643d12082ab7223d1605df8850e42189e",
       "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e",
+      "origin": "ai"
+    },
+    "dataList[key=D-1028].texts[#5].text": {
+      "pl": "No dalej~ Nigdy się nie dowiemy, dopóki nie pogadamy, prawda? Po prostu przedstaw nas Boucher i pozwól nam ogarnąć resztę.",
+      "kr_sha256": "2bcb3f68b3c25bb0f657ef2625b763d577f5c084b2e3083a9816ecf316290827",
+      "en_sha256": "39496a8e3feb3737c05886edf7b998b8a58cd42152d463a317a250bc0a10e718",
       "origin": "ai"
     },
     "dataList[key=D-1028].texts[#6].speaker": {
@@ -1710,16 +2382,34 @@
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
     },
+    "dataList[key=D-1028].texts[#6].text": {
+      "pl": "O-okej, ale tylko jeśli wyrobicie mi przysługę, słyszycie?",
+      "kr_sha256": "d735208e7b043082f94b902f625387a003de26e5f51178db07bcb7f02a7f12eb",
+      "en_sha256": "45886286625ca818f57431c5c62150219019c245090ca22b90be9f97a86ac580",
+      "origin": "ai"
+    },
     "dataList[key=D-1028].texts[#7].speaker": {
       "pl": "Gregor",
       "kr_sha256": "4ebcc8275825abfd08fe88d8abcbfb1643d12082ab7223d1605df8850e42189e",
       "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e",
       "origin": "ai"
     },
+    "dataList[key=D-1028].texts[#7].text": {
+      "pl": "<i>Nareszcie</i> kręcimy się do przodu. Dobra, czego chcesz?",
+      "kr_sha256": "4e28f63e01974002c2b90e6f1a56ef0734f8b244f2d13d317eba8367dd3a0244",
+      "en_sha256": "c5dd78b8b4da5b9526588bbe7be9e820723c338927bab52625c64bbd4e39792b",
+      "origin": "ai"
+    },
     "dataList[key=D-1028].texts[#8].speaker": {
       "pl": "Sous Chef",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
+      "origin": "ai"
+    },
+    "dataList[key=D-1028].texts[#8].text": {
+      "pl": "Pozwól mi lizać to robaczo-robacze ramię, słyszycie? Tylko trzy razy, słyszycie?",
+      "kr_sha256": "2a7af1cbee37d3324ab454a61dd61a24087f0d26e8f8b9d66dbd7b67978ebc21",
+      "en_sha256": "ad54b65b143b4278c4b1d1b89fa59ae3889334afeeee64a1d085a0b994fe9e3e",
       "origin": "ai"
     },
     "dataList[key=D-1028].texts[#9].speaker": {
@@ -1746,16 +2436,46 @@
       "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
       "origin": "ai"
     },
+    "dataList[key=D-1031].texts[#0].text": {
+      "pl": "Jestem zajęty. Ogarnijcie to sami.",
+      "kr_sha256": "26c98c023e7728bb70ca4b5d1adccea0c07e5c6e031ac2059a5710ef4d6c37a5",
+      "en_sha256": "57042359da1a7422885a862176a2e8c18df9c94dce50a00d18a39064a879f1a4",
+      "origin": "ai"
+    },
+    "dataList[key=D-1032].texts[#0].text": {
+      "pl": "Wchodzę na pierwsze schody za Meursaultem.",
+      "kr_sha256": "ffdb398e68934891f0dcbdd9b980cb854ac0d205c9249201798e31a399bc3922",
+      "en_sha256": "61d66b145561542e23bb2593dcdfbb3db245a8e39a558cd35e44a48fcef06ab8",
+      "origin": "ai"
+    },
+    "dataList[key=D-1032].texts[#1].text": {
+      "pl": "On go dotknął, wspiął się góra-dół i zapukał w niego, by posłuchać dźwięku, jaki zrobił.",
+      "kr_sha256": "b4156b476151619884d3f7a3c6a73e9db91d48828b4d75b4e488e0560d21a655",
+      "en_sha256": "20d0abc681e52aa33be45d452949e241c907f7daa635ce7bcfc5ba5c5fc91623",
+      "origin": "ai"
+    },
     "dataList[key=D-1033].texts[#0].speaker": {
       "pl": "Sous Chef",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
     },
+    "dataList[key=D-1033].texts[#0].text": {
+      "pl": "Rozmyślania Zdobyczy zwisają najdalej po lewej, słyszycie? Zwisają-dzwisają, słyszycie?",
+      "kr_sha256": "d93c9f770b9c071f4181c2074f46c5239e6fc9ff514afdf27f86f5539497a758",
+      "en_sha256": "219665d8080fb6c8e54290fc9b6e2d68f39281612b2efb90d54b231a143753bd",
+      "origin": "ai"
+    },
     "dataList[key=D-1034].texts[#0].speaker": {
       "pl": "Sous Chef",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
+      "origin": "ai"
+    },
+    "dataList[key=D-1034].texts[#0].text": {
+      "pl": "To pożegnanie teraz, słyszycie?",
+      "kr_sha256": "4c8dbe098ca297750cafa7737c77da183d966aea40a26a74af69013fa756da92",
+      "en_sha256": "101a583a0f31bea22d5e6d56b3d3582b72a3259edb78a71a869cdbed0d22e861",
       "origin": "ai"
     },
     "dataList[key=D-1035].texts[#0].speaker": {
@@ -1776,6 +2496,18 @@
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
       "origin": "ai"
     },
+    "dataList[key=D-1036].texts[#0].text": {
+      "pl": "Obszar Sali Jedzenia jest oznaczony symbolem spiralnym na podłodze, Kierowniku.",
+      "kr_sha256": "40267a7c0448580888683fa84227710ae57572f613f3c4e57c43272c37b445c2",
+      "en_sha256": "1c592f44b1a8527c3300721cea923ef33158ddfe7a88b059f7740b901d2e2650",
+      "origin": "ai"
+    },
+    "dataList[key=D-1039].texts[#0].text": {
+      "pl": "Słony smród dryfuje nieopodal. Droga przed nami jest zapakowana szczelnie tkaniną.",
+      "kr_sha256": "316ffe7d9f252e4bded9e67437be501e86e73bc3a6fa22d64a187a4f0cb65deb",
+      "en_sha256": "d83f9b8cb9465896848f7a5a5fa616573ac6c8c16d96daf2eecb011d9f20e788",
+      "origin": "ai"
+    },
     "dataList[key=D-1040].texts[#0].text": {
       "pl": "Drzwi są zablokowane. Przyłożenie ucha do nich ujawnia plejadę hałasów zza nich—głosy, kroki, i więcej.",
       "kr_sha256": "d7267ebe2e7d878af2f54731d3097687b5dd522fd43a8e7354cc2c747af8e2dd",
@@ -1788,10 +2520,22 @@
       "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e",
       "origin": "ai"
     },
+    "dataList[key=D-1040].texts[#1].text": {
+      "pl": "No, przez tutaj nie przejdziemy, to pewne. Rzecz nie weźmie nawet rysy.",
+      "kr_sha256": "27035ff008c0241049908394ae7c7d0f803b845ca609df4a46251062a34287d7",
+      "en_sha256": "66e979c5725e2c63bfe7643303c3c0f58c949e43f6ed4512a8f87ed3092b7241",
+      "origin": "ai"
+    },
     "dataList[key=D-1040].texts[#2].speaker": {
       "pl": "Faust",
       "kr_sha256": "44a1082366bff13a24a7ae7e53a10b0c8a3ba977f808826e9bd9899dd6911979",
       "en_sha256": "b84cf1bf2ccd36dfb13947043dcbf706443e9c25846ed0793d3ed2fc989a17f8",
+      "origin": "ai"
+    },
+    "dataList[key=D-1040].texts[#2].text": {
+      "pl": "Ona prawdopodobnie prowadzi do innego obszaru B1. Dostęp może stać się możliwy, gdy szczególny warunek zostanie spełniony... lecz informacja o prerekwizycie nie jest jeszcze dostępna.",
+      "kr_sha256": "86e94fc92137339702d51d92fa9bf283e46a7d27c411a6d8ded1da0ec153029b",
+      "en_sha256": "a883b1982ddbcbe3de3c695ad58f485ab6770f88a3b80d5d6dc442e848166fde",
       "origin": "ai"
     },
     "dataList[key=D-1040].texts[#3].speaker": {
@@ -1800,16 +2544,40 @@
       "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e",
       "origin": "ai"
     },
+    "dataList[key=D-1040].texts[#3].text": {
+      "pl": "Huh! Jak ogromny właściwie jest ten dom towarowy...?",
+      "kr_sha256": "d80e7681a827ccdbeb592571db09f1341845d413d10bbb6bf147931e00fcb5c7",
+      "en_sha256": "7743a4113b7c34452891e156a1585b572c726e6f6ae55b17b44bef30e55befa2",
+      "origin": "ai"
+    },
+    "dataList[key=D-1040].texts[#4].text": {
+      "pl": "<color=#ebcaa2>Tak rozległa jak wyobraźnia Olbrzyma. To jest ten sort miejsca.</color>",
+      "kr_sha256": "fed44c6829d59e012e52be0e20776b58606491d1c3d7fc0281ab20508bf0d6cc",
+      "en_sha256": "295686229bc82ed3e0b4e896df92258883215fec170678d5f6ee013720d848e4",
+      "origin": "ai"
+    },
     "dataList[key=D-1040].texts[#5].speaker": {
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
       "origin": "ai"
     },
+    "dataList[key=D-1040].texts[#5].text": {
+      "pl": "<Wyobraźnia Olbrzyma...>",
+      "kr_sha256": "5d874790fe73a2e1bd2e845735e24b6d0837281449a24ffd469a72e915312641",
+      "en_sha256": "e29410288ea01f8c08da7a790bc7bbc75aa0bc24473399ea058cd8844e4d6e1d",
+      "origin": "ai"
+    },
     "dataList[key=D-1041].texts[#0].text": {
       "pl": "Drzwi są zablokowane. Przyłożenie ucha do nich ujawnia plejadę hałasów zza nich—głosy, kroki, i więcej.",
       "kr_sha256": "d7267ebe2e7d878af2f54731d3097687b5dd522fd43a8e7354cc2c747af8e2dd",
       "en_sha256": "a3a4049fe9c387fba3a3ab10faf2c146838f4c1c323c00fb3573477e1f090001",
+      "origin": "ai"
+    },
+    "dataList[key=D-1042].texts[#0].text": {
+      "pl": "Kilku klientów ma swoje głowy zanurzone w fontannie.",
+      "kr_sha256": "e07e5ca07b3655e219669619b278aa30706d98feb582426dc1c34977b3cc08aa",
+      "en_sha256": "7beb47c733fbd82b807e930b7151fec01f8d00a06905999817cd44f3a36b247a",
       "origin": "ai"
     },
     "dataList[key=D-1043].texts[#0].text": {
@@ -1830,10 +2598,34 @@
       "en_sha256": "64230472113098dfd051e0c7a144f936c7f5493b11c7a7a4dedf7b16ca5c743d",
       "origin": "ai"
     },
+    "dataList[key=D-1046].texts[#0].text": {
+      "pl": "Wśród kawałków mięsa siedzi danie zrobione z gałek ocznych. Możemy zdołać zabrać je ze sobą.",
+      "kr_sha256": "a796db471950e78e450bf49d5f4dfb2be1b07ec6cb0d897a591bc410746b2ad7",
+      "en_sha256": "a5516d5d0c2d81df33efa6a622ae0145863e21219a4ff1ff2e2f4893f63fc063",
+      "origin": "ai"
+    },
+    "dataList[key=D-1047].texts[#0].text": {
+      "pl": "Wśród kawałków mięsa siedzi danie zrobione z gałek ocznych. Możemy zdołać zabrać je ze sobą.",
+      "kr_sha256": "a796db471950e78e450bf49d5f4dfb2be1b07ec6cb0d897a591bc410746b2ad7",
+      "en_sha256": "a5516d5d0c2d81df33efa6a622ae0145863e21219a4ff1ff2e2f4893f63fc063",
+      "origin": "ai"
+    },
+    "dataList[key=D-1048].texts[#0].text": {
+      "pl": "Wśród kawałków mięsa siedzi danie zrobione z gałek ocznych. Możemy zdołać zabrać je ze sobą.",
+      "kr_sha256": "a796db471950e78e450bf49d5f4dfb2be1b07ec6cb0d897a591bc410746b2ad7",
+      "en_sha256": "a5516d5d0c2d81df33efa6a622ae0145863e21219a4ff1ff2e2f4893f63fc063",
+      "origin": "ai"
+    },
     "dataList[key=D-1049].texts[#0].speaker": {
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
+    "dataList[key=D-1049].texts[#0].text": {
+      "pl": "<Nie oczekiwałem zobaczyć drzwi w miejscu takim jak to.>",
+      "kr_sha256": "4dbd16c306c941eb0cac3392cd70d5560293bef771d5b715b041936ff553fc06",
+      "en_sha256": "95587197e91230d494a3c26899c4c50067fafed3b7a865255bc32e4ab7b31701",
       "origin": "ai"
     },
     "dataList[key=D-1049].texts[#1].speaker": {
@@ -1842,10 +2634,22 @@
       "en_sha256": "b84cf1bf2ccd36dfb13947043dcbf706443e9c25846ed0793d3ed2fc989a17f8",
       "origin": "ai"
     },
+    "dataList[key=D-1049].texts[#1].text": {
+      "pl": "Biorąc pod uwagę, dokąd stoi, otwarcie go ma wysokie prawdopodobieństwo połączenia nas z Halą Jedzenia...",
+      "kr_sha256": "84e8271aed7977c241ce2fb89d9d2d9b7d1592a7f8c3d0d3f175a03fb536eabc",
+      "en_sha256": "b491a0cc1ecf9e8e0000257dc1f0500185be304bb352e4c73c3160e61fdf4fac",
+      "origin": "ai"
+    },
     "dataList[key=D-1049].texts[#2].speaker": {
       "pl": "Faust",
       "kr_sha256": "44a1082366bff13a24a7ae7e53a10b0c8a3ba977f808826e9bd9899dd6911979",
       "en_sha256": "b84cf1bf2ccd36dfb13947043dcbf706443e9c25846ed0793d3ed2fc989a17f8",
+      "origin": "ai"
+    },
+    "dataList[key=D-1049].texts[#2].text": {
+      "pl": "... Choć dostępne poszlaki są niewystarczające, by być absolutnie pewnym.",
+      "kr_sha256": "cbc20bd405dccbcb60e0e456d59f2ca08318b00499c8b775a6045e7a4ecae060",
+      "en_sha256": "d2eabf1fe6a854e849e8b360b778aada090d6a037c0ef86e1580832457744436",
       "origin": "ai"
     },
     "dataList[key=D-1049].texts[#3].text": {
@@ -1860,16 +2664,52 @@
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
       "origin": "ai"
     },
+    "dataList[key=D-1049].texts[#4].text": {
+      "pl": "<Uh...>",
+      "kr_sha256": "4148a23ee6e0fcfa99f11ac79866745af22c4cc53a0c514cf94df91ecdc9a664",
+      "en_sha256": "d846d7c40b40190b8ccf063014a62cd462309ce3f8d171b7ac1f686e0ac2d83a",
+      "origin": "ai"
+    },
     "dataList[key=D-1049].texts[#5].speaker": {
       "pl": "Gregor",
       "kr_sha256": "4ebcc8275825abfd08fe88d8abcbfb1643d12082ab7223d1605df8850e42189e",
       "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e",
       "origin": "ai"
     },
+    "dataList[key=D-1049].texts[#5].text": {
+      "pl": "Uh... Nie będziemy tam wchodzić, co, Szefie kolego?",
+      "kr_sha256": "ba9848f180ddc868c1893a5c8daa903eb77ecd4c6dab0a29f5ae47d5a64d1d64",
+      "en_sha256": "67a4b637553877a0fc3eda2ca001bdb5edbeea69dee2156f86aacc1a8493d495",
+      "origin": "ai"
+    },
     "dataList[key=D-1049].texts[#6].speaker": {
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
+    "dataList[key=D-1049].texts[#6].text": {
+      "pl": "<... Weźmy korytarz. Może być bezpieczniej tak.>",
+      "kr_sha256": "63f822771c9e1ad226ff5fed480bb9937626236dbe4a121e4987204e3b1aecce",
+      "en_sha256": "461fb9d4afee04fc4e48fef4e86169d115e8b9db35e432f17894ae58df9dace9",
+      "origin": "ai"
+    },
+    "dataList[key=D-1050].texts[#0].text": {
+      "pl": "Nic poza nieprzeniknialną ciemnością leży za drzwiami.",
+      "kr_sha256": "9a862a2fe54943de3258d8e42ec8dc01b889bd1a233a7ccc61e96a412e1b2e60",
+      "en_sha256": "0337d1569a1f3d63fa4c82561a7a252f81f8f044a142b7c381f196944000e9b2",
+      "origin": "ai"
+    },
+    "dataList[key=D-1050].texts[#1].text": {
+      "pl": "... Powinniśmy zignorować ryzyko i ruszyć w ciemność?",
+      "kr_sha256": "ec903e7356a51c6b88fe9ecf08da6ab70cc9c28a611dd1257415c0d8e950cf28",
+      "en_sha256": "e4344d9d830ba0df05df0050a8f393f0d14dedc92f5be8bc9f937dcc4773b011",
+      "origin": "ai"
+    },
+    "dataList[key=D-1051].texts[#0].text": {
+      "pl": "Farbowane tkaniny są ułożone wysoko.",
+      "kr_sha256": "1faaee8ef21bcd2201f349c865c312e287a1da26a0f823a52c672d484f7bfdc2",
+      "en_sha256": "c1cc3980e2bcbc18ac00bc264a56216eca5b3967dfb88be041acb0f73f1086ee",
       "origin": "ai"
     },
     "dataList[key=D-1052].texts[#0].text": {
@@ -1884,10 +2724,22 @@
       "en_sha256": "311ef49f7172e76845509e0af40360487d02197263712fc7bded517d3e6d0073",
       "origin": "ai"
     },
+    "dataList[key=D-1053].texts[#0].text": {
+      "pl": "... Zdaje się, będę tu czekać przez jakiś czas.",
+      "kr_sha256": "760bdb3c97b4075f3c66dad43ca2f2f0a1dcda01fa29a9d79223d9b414dda900",
+      "en_sha256": "090dee4270c3ae858b49a0cf4ff27b6b79ebea5dcf1396693cdd7893076d80a7",
+      "origin": "ai"
+    },
     "dataList[key=D-1053].texts[#10].speaker": {
       "pl": "Gregor",
       "kr_sha256": "4ebcc8275825abfd08fe88d8abcbfb1643d12082ab7223d1605df8850e42189e",
       "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e",
+      "origin": "ai"
+    },
+    "dataList[key=D-1053].texts[#10].text": {
+      "pl": "Psst... To w ogóle nie pomaga.",
+      "kr_sha256": "8def76830aa6a4b30e679a6da9c1531e715e968df579293b1528517c1c0f14f5",
+      "en_sha256": "7b07a58fc7096c71610ffe0d647ed02869a7bd50ad22812a72c9cc32af018cf8",
       "origin": "ai"
     },
     "dataList[key=D-1053].texts[#1].speaker": {
