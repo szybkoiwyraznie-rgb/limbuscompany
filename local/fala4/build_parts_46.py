@@ -95,7 +95,7 @@ Lepiej zaatakować okazję w jej korpusie, niż czekać, aż zaatakuje nas.
 
 Co robimy?''',
 "4486": "Celujemy w korpus.",
-"4487": "Wybierz, by osłabić odporności wroga, ale podnieść jego obrażenia krytyczne",
+"4487": "Wybierz, by osłabić odporności Anomalii, ale podnieść jej obrażenia krytyczne",
 "4488": '''Grzesznicy z przedniej linii błyskawicznie wbiegli w szczelinę i celnym ciosem ostrzelali korpus istoty.
 
 Pęknięcie na jej korpusie pogłębia się, otwierając w szczelinę.
@@ -113,20 +113,20 @@ Pewna ulotna intuicja powstrzymuje moją dłoń. Nie powinniśmy działać pocho
 Lecz czy nawet tej zalewowej ilości krwi było jej mało?
 
 Jej lśniące oczy żarliwie patrzą na Grzesznika spomiędzy płatków.''',
-"4493": "Wybierz, by podnieść Moc Ataku wroga, obniżając jego Poziom Obrony",
+"4493": "Wybierz, by podnieść Moc Ataku Anomalii, obniżając jej Poziom Obrony",
 "4494": '''Postanowiliśmy nie dawać mu krwi.
 
 Niezaspokojone pragnienie rodzi frustrację, jak się zdaje.
 
 Róża stroszy ostre kolce i szarżuje na Grzeszników.''',
 "4495": "Każdy Grzesznik oddaje mu nieco krwi.",
-"4496": "Wybierz, by skonsumować PŻ sojuszników, obniżając Moc Ataku wroga i podnosząc jego Poziom Obrony",
+"4496": "Wybierz, by skonsumować PŻ sojuszników, obniżając Moc Ataku Anomalii i podnosząc jej Poziom Obrony",
 "4497": '''Kiedy rozdaliśmy krwi Grzeszników, róża wydaje się zadowolona.
 
 Róża chowa swój lśniący wzrok i kurzy płatki.''',
 "4498": "Każdy Grzesznik oddaje mu umiarkowaną ilość krwi.",
 "4499": "Kazujemy Grzesznikom posprzątać krew",
-"4500": "Wybierz, by częściowo usunąć Krwawą Ucztę, podnieść Moc Ataku wroga i obniżyć jego Poziom Obrony",
+"4500": "Wybierz, by częściowo usunąć Krwawą Ucztę, podnieść Moc Ataku Anomalii i obniżyć jej Poziom Obrony",
 "4501": '''Grzesznicy sprawnie rozbiegli się, sprzątając ile w ich mocy krwi z otoczenia.
 
 Przede wszystkim dlatego, że krwi do picia jest jeszcze mniej...
@@ -162,7 +162,7 @@ Przede wszystkim dlatego, że krwi do picia jest jeszcze mniej...
 "4513": "Postanowiliśmy ruszać dalej razem z motylami.<size=0%>",
 "4514": "Odmawiamy pomocy.",
 "4515": "Postanowiliśmy stawić czoła walce bez żadnej pomocy.<size=0%>",
-"4516": '''Udało nam się zdjąć pasma czerwonej nici owinięte wokół wroga.
+"4516": '''Udało nam się zdjąć pasma czerwonej nici owinięte wokół Anomalii.
 
 Co robimy dalej?<size=0%>''',
 "4517": "Iluzoryczny Motyl Splątanego Żywotu::Wydarzenie Wyboru — Przeszłość",
