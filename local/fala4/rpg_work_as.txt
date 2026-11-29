@@ -1,0 +1,399 @@
+18691 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+... I can't do anything for you if you don't have a numbered ticket.
+####
+18692 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Queueing Customer
+####
+18693 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Don't even think about cutting in line...
+####
+18694 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+How long have I been here...? I've lost track...
+####
+18695 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+I'm busy right now. I've got to finish this before the color starts to turn.
+####
+18696 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Oww...!
+####
+18697 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+The fabric that hang here are vibrant—they stand out amidst the drab palette of the other clothes in the area.
+####
+18698 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Someone put a quite a lot of care into gathering these here.
+####
+18699 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+They're standing in line, waiting their turn.
+####
+18700 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+A line of tiny customers waits ahead. They'll probably prick us with those needles if we try to squeeze past.
+####
+18701 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+<A passage leading to the dye storage. It's sealed tight for now.>
+####
+18702 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+It seems to be a spinning machine of sorts. The contraption is spewing strands of threads at a constant, even pace.
+####
+18703 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Strands of thread spill forth, winding themselves around the spool. Where could they be coming from?
+####
+18704 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+<Oh, wow...>
+####
+18705 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Three buttons appear on the display Outis indicates.
+####
+18706 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Huh. These threads are O. of a K.
+####
+18707 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Don't you think you're going a little too fast? Slow down with the threads over there!
+####
+18708 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Neatly folded stacks of dyed fabric are piled here.
+####
+18709 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+A sound resembling the rumble of a train comes from beyond the door.
+####
+18710 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+As I move closer to investigate, the light leaking through the gap grows steadily brighter.
+####
+18711 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+<Aaargh!!>
+####
+18712 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+...! Executive Manager!
+####
+18713 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Are you unharmed?! What did you see?
+####
+18714 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+<I heard something like a train... and then this huge flash of light came through...>
+####
+18715 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Outis scrutinizes every inch of the gap, then points as though she has found something.
+####
+18716 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Something is lodged inside. Meursault, can you remove it?
+####
+18717 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+I can.
+####
+18718 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Meursault removes an eyeball from the gap.
+####
+18719 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+The intermittent sounds of train horns and people murmuring are coming through the gap.
+####
+18720 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+A note beside it reads, "Dye under testing. If you intend to use it, take only a little..."
+####
+18721 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Looking at it brings a sense of serenity.
+####
+18722 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+A bucket full of blue dye.
+####
+18723 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Tried opening it, but the seal would not give.
+####
+18724 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Whenever I try to sit, the person beside Palette fixes me with a vicious glare.
+####
+18725 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Ryōshū levels her with a reciprocative glare of her own. Her scabbard sways behind her. Somehow, the motion seems like the wave of a hand of someone trying to stop a fight.
+####
+18726 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+It's not "bug." It's "Wriggley."
+####
+18727 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+M-my apologies. You, too, care for Wriggley enough to spare it from pain, do you not? Yet Wriggley has paid no price for such tenderness.
+####
+18728 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+That's... because...
+####
+18729 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+... I dunno how to explain it.
+####
+18730 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Then perhaps we are much the same in that regard. Language often fails where the heart has already chosen.
+####
+18731 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+<I'm feeling a bit conflicted.>
+####
+18732 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+It seems a thorny road lies ahead.
+####
+18733 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+That's why you're strange.
+####
+18734 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Even now, you're sighing... But you're still trying to make clothes for me.
+####
+18735 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Just as malice is not always born of reason, kindness need not be weighed upon a merchant's scale.
+####
+18736 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Consider this, Pwie: you, too, care for this bug—
+####
+18737 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+*sigh* No way around it, I guess.
+####
+18738 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+You're sighing. Sigh is for hard times.
+####
+18739 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Making clothes must be hard, then.
+####
+18740 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Perhaps it is simply that young Pwie's garment is uniquely difficult to make...
+####
+18741 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Why?
+####
+18742 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Is it because I'm... both noble and abominable in this department store?
+####
+18743 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Hmm... more like "special," I'd say.
+####
+18744 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+You don't worship me, and you don't find me disgusting.
+####
+18745 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+You don't ask me for eyeballs. Instead, you pay eyeballs to buy me things.
+####
+18746 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+May I ask why, Manager?
+####
+18747 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+<... Probably. Still... I don't want to look away from what I'm feeling...>
+####
+18749 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+<The truth is, we...>
+####
+18750 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+<On the surface, it looks as though we're making these clothes entirely for Pwie's sake, but...>
+####
+18751 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Yes. Strictly speaking, our objective is not aimed at altruism, but at producing a different outcome from the previous one.
+####
+18752 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+<Right. But Pwie doesn't know that.>
+####
+18753 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Even if we told Pwie, the entity would not comprehend the full premise.
+####
+18754 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+<I know, but... it still feels awful, like we're deceiving Pwie without meaning to.>
+####
+18755 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+The entity we call "Pwie" can exist only here, as you are already aware. It cannot exist outside the Grand Magasin.
+####
+18756 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+<I know... But what about all the talking and time we spent together? We have a real connection with them now.>
+####
+18757 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+It's a dilemma that has no answer. Dwelling on such feelings will only worsen your distress, Manager.
+####
+18759 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Ledger updated!
+####
+18760 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Uh-huh... Right.
+####
+18761 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Nothing in the world comes without a price tag. Even here, in the confines of <i>this</i> department store...
+####
+18762 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+There used to be more hideworkers—more hides to go around. Now only the retired ones are left. Business is so tight that we scrape meat from leftover rawhide and sell it by the scrap.
+####
+18764 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Arrival by escalator. UNCOMMON PHENOMENON.
+####
+18765 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+What business? Looking forward to it. WASTE DISPOSAL EXCEPTION FLAGGED.
+####
+18766 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+The owner of the voice was so enormous that we had to crane our necks to their limit merely to find his face.
+####
+18767 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+You are anomalous. Objects reaching this floor don't normally arrive on an escalator. OUT-OF-RANGE ENTITIES.
+####
+18768 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Not consistent with common sense. IDENTIFICATION REQUIRED.
+####
+18769 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+I expected Ishmael to come back with something about what counted as common sense and what didn't, but she stayed quiet. I suppose she had seen too much by this point to split hairs over semantics.
+####
+18770 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+The being suddenly bent his massive body down until it was eye to eye with Ishmael.
+####
+18772 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Please remain calm. NO HOSTILE INTENT AT PRESENT.
+####
+18773 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Its massive carapace was riddled with holes, each one holding something like a round face that stared straight at us.
+####
+18774 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+The faces swiveled independently within the shell, peering every which way. The sight stirred a dread I could neither name nor shake.
+####
+18775 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+... It reminds me of a Whale.
+####
+18776 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+<... Now that you mention it, the Whale of the Porous Hand had a part that looked like this entity's carapace...>
+####
+18777 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+... Hm. OBSERVING.
+####
+18778 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+There seems... little cause to let terror take root just yet.
+####
+18779 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+You carry... a fragrance. The scent of a customer of high Prestige...
+####
+18780 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Me...?
+####
+18781 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+... PRIORITY HOSPITALITY REQUIRED.
+####
+18782 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+<Maybe it just smells a fat wallet...>
+####
+18783 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Looking for a particular hide? Coming all the way down to the "bottom" means you're in a rush, yes? RUSH ORDER. SURCHARGE REQUIRED.
+####
+18785 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Understood. You require bespoke attire.
+####
+18786 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Intended wearer... confirmed.
+####
+18787 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+It may merely be indulging its curiosity.
+####
+18788 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Logical cognition taking priority over desire. MANNEQUIN CLASSIFICATION UNLIKELY.
+####
+18789 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+What's a Whale?
+####
+18790 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+... You want me to explain Whales? There's the 1-hour crash course, or the 12-hour crash lecture if you're feeling brave...
+####
+18791 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+That was a joke. I'll give you chapter and verse another time. Another time...
+####
+18792 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+When is "another time"?
+####
+18793 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Are there no Whales here in the department store?
+####
+18794 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Understood. Understanding verified. OBSERVATION CLOSED.
+####
+18795 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+The being bent lower still, bringing its face level not with any of us... but with Pwie.
+####
+18796 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Accompanying customers are temporary entities expected to return upstairs. LONG-TERM RESIDENCY IMPROBABLE. STRANGER CLASSIFICATION CONFIRMED.
+####
+18797 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Scattered throughout the department store. Every corner.
+####
+18798 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+You can't seriously mean we have to search every nook and cranny of the department store ourselves.
+####
+18799 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Of course not. No customer could search the entire department store. It is always changing and returning.
+####
+18801 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Perhaps... you, too, wish to behold such a work with your own eyes? A Golden Hide garment woven from many sheets of Golden Hide.
+####
+18802 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+For an inquiring soul with a passion for the sartorial arts, such a desire would be only natural...
+####
+18803 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Hm. The proposal has merit. Golden Hide garments have been absent for many seasons and may never be available again. REGRET AND ANTICIPATION INTERSECT.
+####
+18804 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Moreover, one possessing your seasoned eye... should surely know which Golden Hides must be gathered... would you not?
+####
+18805 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Are you not a professional who spent a lifetime in this trade, with hide ever beneath your hands?
+####
+18806 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+I like how you call me a "professional." AMBITION DRIVE STIMULATED.
+####
+18807 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+I am curious as to the nature of the strangers' existence. To return a lost being to their original position: the strangers' lot? NEW QUERY FORMED.
+####
+18808 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+I will scan the department store's remaining Golden Hides and determine the specimens required for this commission.
+####
+18809 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+That's a relief. For a moment, I thought we had to wander around this whole place forever...
+####
+18810 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Even we who bear our existence cannot say where its compass truly points...
+####
+18811 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Then... are you the one who can make the outfit? We have a budget, but we are not exactly made of eyeballs, so... we can't pay much.
+####
+18812 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Eyeballs are incidental. The material is what is important.
+####
+18813 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+A Golden Hide garment requires a large amount of Golden Hide, but we have none left. STOCK DEPLETED.
+####
+18814 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+... We used to receive many premium commissions like this. Those were the exciting days. DISAPPOINTMENT EXPRESSED.
+####
+18815 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+There used to be a lot?
+####
+18816 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Indeed. It was so many seasons ago that I barely remember... but this floor once held a great deal of Golden Hide. AGE OF ABUNDANCE.
+####
+18817 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Where did all of it go?
+####
+18818 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Hrrrngh...!
+####
+18819 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+At the entity's cry of exertion, several of the faces embedded across the carapace vanished at once.
+####
+18820 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+I can see it... TARGET LOCKED.
+####
+18821 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Golden Hides the customers must gather. Golden Hides we must fashion. Golden Hides that slipped from our hands...
+####
+18822 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Every one of them is located. TRAIL CONFIRMED.
+####
+18823 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Completion requires Golden Hides to intersect the customers' prior routes. PUZZLE PIECED.
+####
+18824 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Their task apparently complete, the vanished faces slid back into their individual sockets across the carapace.
+####
+18825 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+I will tell you the location of the Hides. You can remember things, can't you? DOUBTING STRANGERS' INTELLIGENCE.
+####
+18826 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Of course, the eyeballs are a separate matter. UPDATE LEDGER.
+####
+18827 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+List the locations. I will remember them.
+####
+18829 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+The being recited the complete list of Golden Hides we would have to obtain.
+####
+18830 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+So... the Golden Hide has to come from someone we've already met or passed along the way?
+####
