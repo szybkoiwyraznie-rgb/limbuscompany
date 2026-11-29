@@ -1506,6 +1506,12 @@
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
       "origin": "ai"
     },
+    "dataList[key=D-3217L].texts[#6].text": {
+      "pl": "Zrozumiano.",
+      "kr_sha256": "4011389a2cd3c3315b1b1c54bcad9f475093031aab0df8dad804f9e881cf22bb",
+      "en_sha256": "334328a126b2f6fb3fe237920c70a4e64c64ca657fde58eee492f624684de3e4",
+      "origin": "ai"
+    },
     "dataList[key=D-3217].texts[#0].speaker": {
       "pl": "Yi Sang",
       "kr_sha256": "e6e77b83100b28e797f155f37162ee0a171cb2b4193e24205fbc9debf6cca32e",

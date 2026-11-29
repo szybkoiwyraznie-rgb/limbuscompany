@@ -1788,6 +1788,12 @@
       "en_sha256": "f1ddfa6568aaecb44299de348c2b07ea64ec4c80170447e534326acb480f3a2d",
       "origin": "ai"
     },
+    "dataList[key=D3102].texts[#0].text": {
+      "pl": "…?",
+      "kr_sha256": "be0c3978e6706e92c5ae017b61691752b2e2d218df5380fbfdf01dd020fa5704",
+      "en_sha256": "be0c3978e6706e92c5ae017b61691752b2e2d218df5380fbfdf01dd020fa5704",
+      "origin": "ai"
+    },
     "dataList[key=D3104].texts[#0].speaker": {
       "pl": "L'Inamovible",
       "kr_sha256": "586c2622db03b8d40407ab2c21cb4db82fea0e4d6c6a7b43d42cad32efb9e965",
@@ -2040,10 +2046,22 @@
       "en_sha256": "91249fea1f9a592b2a3f9d3effee7ed11e2155bf4fd6957d621d4b9827fad871",
       "origin": "ai"
     },
+    "dataList[key=D3301].texts[#0].text": {
+      "pl": "Hm, wygląda na to, że blokują przejście.",
+      "kr_sha256": "43dbec4b70db774a867f8fa2d0ee6b580826b01340e2f0db613339df8f897e16",
+      "en_sha256": "9d13107174ed74c80ca55fb93ba898b29fb9b9040b3ddb403f99039c3fa1bc45",
+      "origin": "ai"
+    },
     "dataList[key=D3301].texts[#10].speaker": {
       "pl": "Garnitur Dzielony",
       "kr_sha256": "e053c26031ac350424d6221f361c75fd37c56c35f82a704d90886069c541119d",
       "en_sha256": "74eb5de9f4e04bd48ea563e38bb31c6b30f0e0992808c01b3e95fe8ef53b83cf",
+      "origin": "ai"
+    },
+    "dataList[key=D3301].texts[#10].text": {
+      "pl": "Punkt obrad 1: Kto jest tkaniną wierzchnią, a kto podszewką?",
+      "kr_sha256": "016ae37ea0edba097e2d1ba20fb77169c4c52bede5a632dd43c834c004e425a0",
+      "en_sha256": "8d9922bf2759f535326f10d565d1efa053ceea2b1bac720cf3eae125b5397737",
       "origin": "ai"
     },
     "dataList[key=D3301].texts[#11].speaker": {
@@ -2052,16 +2070,34 @@
       "en_sha256": "74eb5de9f4e04bd48ea563e38bb31c6b30f0e0992808c01b3e95fe8ef53b83cf",
       "origin": "ai"
     },
+    "dataList[key=D3301].texts[#11].text": {
+      "pl": "Punkt obrad 2: Kto jest prawą ręką, a kto lewą ręką?",
+      "kr_sha256": "9a416397fb99594207e633f5caa81b57e3990a013721724ae0b7aa258918386b",
+      "en_sha256": "24552f23708e524718c3d42b12fa7efa9e0df5c78a84b4fd0d61f5d0bd2c91b4",
+      "origin": "ai"
+    },
     "dataList[key=D3301].texts[#12].speaker": {
       "pl": "Garnitur Dzielony",
       "kr_sha256": "e053c26031ac350424d6221f361c75fd37c56c35f82a704d90886069c541119d",
       "en_sha256": "74eb5de9f4e04bd48ea563e38bb31c6b30f0e0992808c01b3e95fe8ef53b83cf",
       "origin": "ai"
     },
+    "dataList[key=D3301].texts[#12].text": {
+      "pl": "Mmm, mmm. Dobre punkty. Wpiszmy je oba do protokołu.",
+      "kr_sha256": "4d0645f0c7de55bb0e69c9c19bc1a3fb9cc029993d6b6b4cf5bb3fe6e4835acd",
+      "en_sha256": "73e7514f918e16d028cc56e001f8450bcce1f817b17761821b283e4b2b45f23d",
+      "origin": "ai"
+    },
     "dataList[key=D3301].texts[#13].speaker": {
       "pl": "Sinclair",
       "kr_sha256": "938bebd5a73c5f421d45abc111557826fcb011f6aa67416c4b1cc9ac689311a4",
       "en_sha256": "91249fea1f9a592b2a3f9d3effee7ed11e2155bf4fd6957d621d4b9827fad871",
+      "origin": "ai"
+    },
+    "dataList[key=D3301].texts[#13].text": {
+      "pl": "Podchodzenie do nich może być niebezpieczne... Powinniśmy wrócić tu później?",
+      "kr_sha256": "ba7ef808ad48b24fd03924ccc91fc3b366e17a0c7222d1f7bc306926fd4b382a",
+      "en_sha256": "22edf8280d441b199fa472022b85b579a45a3281fb8f78b5f8648ed0cf14dd78",
       "origin": "ai"
     },
     "dataList[key=D3301].texts[#14].speaker": {
@@ -2082,6 +2118,12 @@
       "en_sha256": "91249fea1f9a592b2a3f9d3effee7ed11e2155bf4fd6957d621d4b9827fad871",
       "origin": "ai"
     },
+    "dataList[key=D3301].texts[#2].text": {
+      "pl": "Przepraszamy, pozwolilibyście wejść do sklepu za wami?",
+      "kr_sha256": "1a167de492ca8632629d80085f844a809d9a568da5e6f2fd7898a2206f81689b",
+      "en_sha256": "0049e9b3609e3390c90aed7c51a0534db4d271e2246268abbd44cde5fb3c4a27",
+      "origin": "ai"
+    },
     "dataList[key=D3301].texts[#3].speaker": {
       "pl": "Garnitur Dzielony",
       "kr_sha256": "e053c26031ac350424d6221f361c75fd37c56c35f82a704d90886069c541119d",
@@ -2100,10 +2142,22 @@
       "en_sha256": "74eb5de9f4e04bd48ea563e38bb31c6b30f0e0992808c01b3e95fe8ef53b83cf",
       "origin": "ai"
     },
+    "dataList[key=D3301].texts[#4].text": {
+      "pl": "Narada! Tyle narady!",
+      "kr_sha256": "6d2265dac62fd2d5b29b851c999a83715866dc62a72256c56780c9cbd0d22d93",
+      "en_sha256": "b5ca4cfc23b931e426717d099f88fca506a4be13dfbf7a969cc5ac4df11c7213",
+      "origin": "ai"
+    },
     "dataList[key=D3301].texts[#5].speaker": {
       "pl": "Garnitur Dzielony",
       "kr_sha256": "e053c26031ac350424d6221f361c75fd37c56c35f82a704d90886069c541119d",
       "en_sha256": "74eb5de9f4e04bd48ea563e38bb31c6b30f0e0992808c01b3e95fe8ef53b83cf",
+      "origin": "ai"
+    },
+    "dataList[key=D3301].texts[#5].text": {
+      "pl": "Więc nie wejście. Nie ma miejsca na nic innego.",
+      "kr_sha256": "639f523cd78550c3830d2fd8ebb678904ef552268b4b024891bae0391b86ba5e",
+      "en_sha256": "4cbdfe465ce29bdfaad69093a3dbfb5db4bf43d0bc5b9a29d347c34f72c2f701",
       "origin": "ai"
     },
     "dataList[key=D3301].texts[#6].speaker": {
@@ -2112,10 +2166,22 @@
       "en_sha256": "74eb5de9f4e04bd48ea563e38bb31c6b30f0e0992808c01b3e95fe8ef53b83cf",
       "origin": "ai"
     },
+    "dataList[key=D3301].texts[#6].text": {
+      "pl": "Jaki smak ma narada?",
+      "kr_sha256": "ed68a01bee81baa4e8bb57ce4516d3e249136bbff145ba6a911933c491f68278",
+      "en_sha256": "d1a4563d540fa43921f5989a3a856f42d3e7bcb6d70f6ab1ed577df7b198853c",
+      "origin": "ai"
+    },
     "dataList[key=D3301].texts[#7].speaker": {
       "pl": "Garnitur Dzielony",
       "kr_sha256": "e053c26031ac350424d6221f361c75fd37c56c35f82a704d90886069c541119d",
       "en_sha256": "74eb5de9f4e04bd48ea563e38bb31c6b30f0e0992808c01b3e95fe8ef53b83cf",
+      "origin": "ai"
+    },
+    "dataList[key=D3301].texts[#7].text": {
+      "pl": "Słony, tak słony. Słony jak łzy. Zbyt słony, by ktokolwiek go przełknął.",
+      "kr_sha256": "b960af5eb037e613787cf12d362ccef508fb5ed59bc297e6d39b42271a1e98ba",
+      "en_sha256": "1c6d3a05526d5944729be04c19f2ad7adcb97241ddc6ebba899aacb54d125f8a",
       "origin": "ai"
     },
     "dataList[key=D3301].texts[#8].speaker": {
@@ -2124,10 +2190,22 @@
       "en_sha256": "74eb5de9f4e04bd48ea563e38bb31c6b30f0e0992808c01b3e95fe8ef53b83cf",
       "origin": "ai"
     },
+    "dataList[key=D3301].texts[#8].text": {
+      "pl": "Narada się nie skończy. Przełknij naradę, by skończyć debatę. Lecz nie da się przełknąć.",
+      "kr_sha256": "9b45243f22b60b98529fdd989b50b77e8dc92c219c17cb8eb897e503eb005b61",
+      "en_sha256": "c6155ccefa59cfb28dc6a8b9feb08bced3c9a4dc114344058de694243c8663da",
+      "origin": "ai"
+    },
     "dataList[key=D3301].texts[#9].speaker": {
       "pl": "Outis",
       "kr_sha256": "6a7b35722f0200adb7ccbb1f8997effef21a975f24c21be3e870cf1d5ff5ca78",
       "en_sha256": "1a902be05b7a935924efad11e5354b78977bce10f07d091c8f12bca89dcfd497",
+      "origin": "ai"
+    },
+    "dataList[key=D3301].texts[#9].text": {
+      "pl": "... No, to o czym jest ta narada?",
+      "kr_sha256": "6a26f9c4d59aeb64dca3b48eff85f7f2295a193c6c0c3864141544199686cc7f",
+      "en_sha256": "d09b986b173073471c86d8fea98172d1590a701c1c9c67cde1b3fc674ff67eff",
       "origin": "ai"
     },
     "dataList[key=D3303].texts[#0].speaker": {
@@ -2176,6 +2254,72 @@
       "pl": "Felt",
       "kr_sha256": "69b431d3efe68cfd19c8431ebe2c2ca0993c66fb9d7ba31d11ce95969474dd62",
       "en_sha256": "61a44eaf1609cec4f50a29b7d0396472615b910f5e92270a487181f2c611ea17",
+      "origin": "ai"
+    },
+    "dataList[key=D3801].texts[#0].text": {
+      "pl": "Jest tu mnóstwo dziur. Możliwe, żeby coś w nie wpinać.",
+      "kr_sha256": "6ce6339d294744be498cd363230adf833af528f118ccd46abf3e1eb847cf8b63",
+      "en_sha256": "23b086ecd1ec741ef5c480702ad716333296d58031966b2fd259d8c1247238e5",
+      "origin": "ai"
+    },
+    "dataList[key=D3802].texts[#0].text": {
+      "pl": "Te nie były połączone od dłuższego czasu. Gniazdka pełne kurzu.",
+      "kr_sha256": "6aa4afee9d1d874b841f133d80bbdbc698e81a8623a088bd73ed7c1ef993a568",
+      "en_sha256": "091671a0244e134784e36a701e186abf8cb4ade66da0508aa7eb6a7a4ca89c73",
+      "origin": "ai"
+    },
+    "dataList[key=D3803].texts[#0].text": {
+      "pl": "Każda dziura ma taśmą przyklejoną metkę u góry. Na metkach kiedyś coś było napisane, lecz teraz są wyblakłe i nieczytelne.",
+      "kr_sha256": "43f3c14670a2b167a746b9f90d4a80aa4feadf9d00d37bd9c99fcd7d425905c4",
+      "en_sha256": "cab15e90008a68e5327942bda902709b68fb0b87465ed4c119130c53201fff9e",
+      "origin": "ai"
+    },
+    "dataList[key=D3804].texts[#0].text": {
+      "pl": "Nie słychać niczego.",
+      "kr_sha256": "53e01a9b5dff25581d654848da48c09916cac3906dfaf9356118260f852c2e01",
+      "en_sha256": "ae20a01540c6df730e769c3897cdd7907d69992f1e7fd3f756df48c4056cedd9",
+      "origin": "ai"
+    },
+    "dataList[key=D3805].texts[#0].text": {
+      "pl": "Brzmi jak gwar odległego tłumu.",
+      "kr_sha256": "0d270215d45d993a75801bf2c2f7de6de7c7b8469ceb70f3c2dfe812ad92058a",
+      "en_sha256": "0c113aa9fc1161cbbcbefe9e70ea4315a109b50f2b959f0c954d1f12ccc96e65",
+      "origin": "ai"
+    },
+    "dataList[key=D3806].texts[#0].text": {
+      "pl": "Cicho. Pewnie pomylono z jakimś innym dźwiękiem.",
+      "kr_sha256": "1726104e1e8c8ba3bb97d5505c705574a114064297b228b055da908c968d4381",
+      "en_sha256": "6382c681c6315851cf2dae7c43e0b292ff6439a3b755a3694079685de7b21285",
+      "origin": "ai"
+    },
+    "dataList[key=D3807].texts[#0].text": {
+      "pl": "To urządzenie wygląda jak wentylator. \\nW środku tak zakurzone... Musiał być zepsuty od jakiegoś czasu.",
+      "kr_sha256": "f55efa7274a306228963681910887147a72f3deb7ea2777788d8608f1c3e48b1",
+      "en_sha256": "6480d2424ecc40491d56064932a24b20b11f302e2199a1b3b2a74624c5de5cfb",
+      "origin": "ai"
+    },
+    "dataList[key=D3810].texts[#0].text": {
+      "pl": "Cienka warstewka... kurzu wewnątrz długiej szczeliny.",
+      "kr_sha256": "06155eecf912a1f636a3785c6d08c1cd6501a0ccf70a4bfc7107a0d5287c4de4",
+      "en_sha256": "d54c7436954b3525e11c038d3e14a98a0500376bd4fdd829efa322fd2753cb22",
+      "origin": "ai"
+    },
+    "dataList[key=D3812].texts[#0].text": {
+      "pl": "Zwalone gruzy blokują drogę. Nie ma drogi ponad ani wokół nich.",
+      "kr_sha256": "822c1666fd8f974a190b60feb9e5da4977fca95845c8f4e8e6012cf06a0214c4",
+      "en_sha256": "64c1134eacd57e888f676b7048168284f153b97bd45fc725db5a1d4f67ea984c",
+      "origin": "ai"
+    },
+    "dataList[key=D3813].texts[#0].text": {
+      "pl": "Nie znam żadnych gier, które używają tych kości.",
+      "kr_sha256": "1b0abfc3f6e57e8d6a200b765ad57b3d9ab5a1463905e411cdd86ecdf0a4d461",
+      "en_sha256": "fdd0f7cac131dba9c02fc7671ca9b54b4a58ef0ef28304883202d43f1434524a",
+      "origin": "ai"
+    },
+    "dataList[key=D3814].texts[#0].text": {
+      "pl": "Przypadkowe oczka i litery rozrzucone na jego ścianach bez rymu ani racji.",
+      "kr_sha256": "e976ef8b26892b25ac44d7a0147a7498c46f91f86bcb834d755f1546b8ee6518",
+      "en_sha256": "df59a5d01b25c679352508cbd2aaaab3b48b4d5ffcd3ad6f618f4b43c1a275be",
       "origin": "ai"
     },
     "dataList[key=D3817].texts[#0].speaker": {
@@ -2232,10 +2376,70 @@
       "en_sha256": "1a902be05b7a935924efad11e5354b78977bce10f07d091c8f12bca89dcfd497",
       "origin": "ai"
     },
+    "dataList[key=D3818].texts[#0].text": {
+      "pl": "Sposób, jakim te rurki obijają ścianę, przypomina mi masywne organy piszczałkowe.",
+      "kr_sha256": "a5c745848eb742d431f518d183c79a988a109b3279282968f4647f072ec58b63",
+      "en_sha256": "c268815b3987e487df3656ef7cd05f56c34b34a275d0411fbe9acfeaee942b9b",
+      "origin": "ai"
+    },
+    "dataList[key=D3818].texts[#1].text": {
+      "pl": "Choć nie wiem, czy to do słuchania, czy przekaźnictwa, ale...",
+      "kr_sha256": "31c925e3e7e1db6c1deba0f3fb593e1453f6365d83af49f7e3510b2726d6d758",
+      "en_sha256": "10db51615170de8c095ce59ecd0e58d718452059c4f569cef470dfe7facc52ea",
+      "origin": "ai"
+    },
+    "dataList[key=D3818].texts[#3].text": {
+      "pl": "Spojrzenie nie jest związane ograniczeniami widzenia, zdaje się.",
+      "kr_sha256": "a6c016671e249c6a10b04ea79900d2d4c6a6c701e9c21bc4f8e079a1df9d333c",
+      "en_sha256": "36cc42d076692bce68e854391f1329e4987f5a6a112c2873acca07a92e3ea969",
+      "origin": "ai"
+    },
+    "dataList[key=D3819].texts[#0].text": {
+      "pl": "Kilka ptaków leży pod długą, trąbkowatą rurą.",
+      "kr_sha256": "1ac15e73ea587a74b7602c42524fcc6a51ea1beb744d82c69f252906a0f9f81f",
+      "en_sha256": "847c29afa3aed6633c89c394c950f89bf8b58d52eb33b253cbb23daeaffee7bd",
+      "origin": "ai"
+    },
+    "dataList[key=D3819].texts[#1].text": {
+      "pl": "<color=#cf0000>Nie... nie pojmuje tego... nie wolno ci pojąć...</color>",
+      "kr_sha256": "b11cfe5f702c7b9d1c27c1d932612a6810bcd376afc8034581342a35805daf1c",
+      "en_sha256": "f1dd5c73346b91fa17941737eb8db966f7f1f433cfbada35e745cb7021f14183",
+      "origin": "ai"
+    },
+    "dataList[key=D3819].texts[#2].text": {
+      "pl": "Gdy podnoszę jednego z ptaków, głos się urywa.",
+      "kr_sha256": "c57787267653316e1126ad157e348a6b3449ca101ac71c07f93ddc6c4c20e40d",
+      "en_sha256": "2b0baf109ef7f1f752ae44801402602066a4e79f1bd947536e77845fbe607a36",
+      "origin": "ai"
+    },
+    "dataList[key=D3819].texts[#3].text": {
+      "pl": "Otrzymano Martwego Ptaka.",
+      "kr_sha256": "3c58bd6e103dd2b148f8f2198d875c1f88fc455b33d2f0e075b60f0662de9a66",
+      "en_sha256": "6861c73737f2169184f2f702dc115871de3c1b0c80f1fae359ef7d1a311f112f",
+      "origin": "ai"
+    },
+    "dataList[key=D3820].texts[#0].text": {
+      "pl": "Coś migocze między smugami światła słonecznego.",
+      "kr_sha256": "fab51c0ed226b04bf7a59a214c22bfdfd2d760f5f6cd46e5cb0b1c721118b179",
+      "en_sha256": "9e190cc9f516c6d1a0301f036a755e0d2afa3e3ffac54660210469f52bb17211",
+      "origin": "ai"
+    },
+    "dataList[key=D3820].texts[#1].text": {
+      "pl": "Meursault wyciągnął migoczący przedmiot. To stary dyktafon.",
+      "kr_sha256": "abb3f5802e778269de43a16f0f1dd5dc479ae79205be2e6628e37879080949d6",
+      "en_sha256": "d94884919a5953123e98938b93b284798e1c0f54e5575ca79f43f3e705e064b4",
+      "origin": "ai"
+    },
     "dataList[key=D3821].texts[#0].speaker": {
       "pl": "Sinclair",
       "kr_sha256": "938bebd5a73c5f421d45abc111557826fcb011f6aa67416c4b1cc9ac689311a4",
       "en_sha256": "91249fea1f9a592b2a3f9d3effee7ed11e2155bf4fd6957d621d4b9827fad871",
+      "origin": "ai"
+    },
+    "dataList[key=D3821].texts[#0].text": {
+      "pl": "... Czy to tylko ja, czy ten płaszcz się kurczy?",
+      "kr_sha256": "cf1ad59e95d027588c54bc792f3861f43edc40a8c195592a69fb1d0e0b462cc6",
+      "en_sha256": "2f1ff58421a7ba170971a60b1a881d9b6d892ca735b796a1b21f9548b549c584",
       "origin": "ai"
     },
     "dataList[key=D3821].texts[#10].speaker": {
@@ -2266,6 +2470,12 @@
       "pl": "Sinclair",
       "kr_sha256": "938bebd5a73c5f421d45abc111557826fcb011f6aa67416c4b1cc9ac689311a4",
       "en_sha256": "91249fea1f9a592b2a3f9d3effee7ed11e2155bf4fd6957d621d4b9827fad871",
+      "origin": "ai"
+    },
+    "dataList[key=D3821].texts[#3].text": {
+      "pl": "S-Skarpety? To płaszcz!",
+      "kr_sha256": "f14fac9597289c562759f83203865b472f522ac7e4919eefc3c1627b80b5253a",
+      "en_sha256": "da7696b12d2dc7f7a817be82b47db0f7d81f0913c875d6ce307a2aa50b17dd92",
       "origin": "ai"
     },
     "dataList[key=D3821].texts[#4].speaker": {
@@ -2514,10 +2724,22 @@
       "en_sha256": "74eb5de9f4e04bd48ea563e38bb31c6b30f0e0992808c01b3e95fe8ef53b83cf",
       "origin": "ai"
     },
+    "dataList[key=D3962].texts[#0].text": {
+      "pl": "... Wciąż pełno narady.",
+      "kr_sha256": "51046ba8056fc8f4da203959f836e30c063910ad2b22c654570beae10e008ddf",
+      "en_sha256": "eda256267278269311795a522b308b02a13c7600ac07837dd5f93e92198c90f1",
+      "origin": "ai"
+    },
     "dataList[key=D3962].texts[#1].speaker": {
       "pl": "Garnitur Dzielony",
       "kr_sha256": "e053c26031ac350424d6221f361c75fd37c56c35f82a704d90886069c541119d",
       "en_sha256": "74eb5de9f4e04bd48ea563e38bb31c6b30f0e0992808c01b3e95fe8ef53b83cf",
+      "origin": "ai"
+    },
+    "dataList[key=D3962].texts[#1].text": {
+      "pl": "Przerwiesz naradę, a staniesz się dwoma.",
+      "kr_sha256": "368802c32267f6599fef8bc28c5540c8dbbdf93d4c7cdfa6f7d79a367af2405a",
+      "en_sha256": "3ca51879bfe751ec77b573895dc16ce6c61d25812f32adef03354231ecd993c2",
       "origin": "ai"
     },
     "dataList[key=D3963].texts[#0].speaker": {

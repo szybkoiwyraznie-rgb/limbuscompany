@@ -2970,6 +2970,12 @@
       "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
       "origin": "ai"
     },
+    "dataList[key=D41912].texts[#0].text": {
+      "pl": "…?",
+      "kr_sha256": "be0c3978e6706e92c5ae017b61691752b2e2d218df5380fbfdf01dd020fa5704",
+      "en_sha256": "be0c3978e6706e92c5ae017b61691752b2e2d218df5380fbfdf01dd020fa5704",
+      "origin": "ai"
+    },
     "dataList[key=D41941].texts[#0].speaker": {
       "pl": "Projektant Salonu Torebek Le Noir",
       "kr_sha256": "be48e2662e54e753ae3580027139a3c9249ac015200b9e9a346386e4cd44480b",
@@ -4924,6 +4930,12 @@
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
+      "origin": "ai"
+    },
+    "dataList[key=D42103].texts[#0].text": {
+      "pl": "Bezużyteczna, ciężka kość.",
+      "kr_sha256": "7c21e1785acfb89d78b5b18ee8ca1caf79ea2ef1601d9c5dfd5d96473cea2633",
+      "en_sha256": "10a167a375020c91121bc5c9d514fe0cccb8fdba66ae6f25ab71106a82585e28",
       "origin": "ai"
     },
     "dataList[key=D42109].texts[#0].speaker": {
