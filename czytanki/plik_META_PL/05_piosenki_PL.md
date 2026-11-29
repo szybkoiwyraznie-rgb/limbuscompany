@@ -208,7 +208,7 @@ It’s alright
 
 *(plik `BgmLyrics/BgmLyrics_Credit7.json`, 30 wierszy)*
 
-*Wersja angielska — bez przekładu.*
+*Wierszy bez przekładu: 29/30.*
 
 Days of chasing shadows  
 All that remains are vain memories  
@@ -238,7 +238,7 @@ It’s alright
 Even in the darkest of nights did the star shine brilliantly!  
 Behold, in the far yonder! Let us depart posthaste—to that distant star!  
 If the dream hasn't ended, then...!  
-Then...  
+W takim razie…  
 Shall we journey to the subsequent canto of this epic?!
 
 ## Piosenka: Credit9
@@ -510,7 +510,7 @@ THAT'S ALL
 
 *(plik `BgmLyrics/BgmLyrics_MaouHeath.json`, 97 wierszy)*
 
-*Wersja angielska — bez przekładu.*
+*Wierszy bez przekładu: 93/97.*
 
 How much I wished for another  
 Better happier brighter future  
@@ -552,13 +552,13 @@ Here we are, it's our final chance
 With your hand  
 Do what must be done  
 Delete  
+Usuń  
 Delete  
+Usuń  
 Delete  
+Usuń  
 Delete  
-Delete  
-Delete  
-Delete  
-Delete  
+Usuń  
 Oh  
 Round and round we go  
 Holding on to pain  
