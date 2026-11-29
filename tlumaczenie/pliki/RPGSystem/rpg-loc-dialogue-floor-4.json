@@ -84,6 +84,12 @@
       "en_sha256": "20ca82105a33e01a508a42c5fe4af89a6e16c5a1f3c99e15af3becf39282e08e",
       "origin": "ai"
     },
+    "dataList[key=D40210].texts[#0].text": {
+      "pl": "Ooooh... To jakbyśmy przeszli przez portal do innego świata.",
+      "kr_sha256": "24cfae4f9fe5e96a1455bfadcd7d1b9300d5092d84e632d543476062d34b3619",
+      "en_sha256": "8aa9e717b5c65f5f75c80b7fd478e841b9087a5a401dad326fd47dd7c7da6148",
+      "origin": "ai"
+    },
     "dataList[key=D40210].texts[#1].speaker": {
       "pl": "Hong Lu",
       "kr_sha256": "2b369f13319577b09b369b2b7ac7848ec9782c844f41d033b3b0ad4ad1fd2233",
@@ -108,10 +114,22 @@
       "en_sha256": "ca223f8d41f5eb9fe1ea7acc081a865b03039d61ed9c0cd64158f880f9eab9a2",
       "origin": "ai"
     },
+    "dataList[key=D40210].texts[#4].text": {
+      "pl": "Pochylisz się bliżej, a możesz skończyć, zjadając but, Don Quixote.",
+      "kr_sha256": "816079fbc3fc5b0d341abea3574857dfc2038c999bdc115d5f6f1e0e68d73b2b",
+      "en_sha256": "d47979e3b9fec1967ddd5b48d024b56e140c40081f100e84a69753059f6b3f54",
+      "origin": "ai"
+    },
     "dataList[key=D40210].texts[#5].speaker": {
       "pl": "Don Quixote",
       "kr_sha256": "8fd85ab396aeecdb6f5c344277292bd6d0b0ffdc3568cf41e2df889e76f41bfc",
       "en_sha256": "20ca82105a33e01a508a42c5fe4af89a6e16c5a1f3c99e15af3becf39282e08e",
+      "origin": "ai"
+    },
+    "dataList[key=D40210].texts[#5].text": {
+      "pl": "Chm, to jedynie bliskie oględziny, nic więcej...",
+      "kr_sha256": "838ba39c7cb93263e79889c65427665031c0f435feb1288d2f265e5159631327",
+      "en_sha256": "612137bf7327643eb6c969c934c1ab9030029be659d636bf33fbe1d608b840ed",
       "origin": "ai"
     },
     "dataList[key=D40211].texts[#0].speaker": {
@@ -138,6 +156,12 @@
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
       "origin": "ai"
     },
+    "dataList[key=D40212].texts[#0].text": {
+      "pl": "Co za hańba z ciebie, Cztery Nogi. Powierzono ci jedynie jeden obowiązek—jeden—czystość sklepu. Tymczasem widzę spektakularną porażkę w tym prostym zadaniu.",
+      "kr_sha256": "e047636d77fd2d259ce58eab96794780a627a04a234dde754d53ae30cf2ee4c2",
+      "en_sha256": "4d8abbeb39dca7d3db96e76721905c3a32d56c7072cfa85e385a1fe0fbd539e2",
+      "origin": "ai"
+    },
     "dataList[key=D40212].texts[#1].speaker": {
       "pl": "Four-legs",
       "kr_sha256": "df89bef4104c2b02735dd4347d81d186ccc72244cbc6d79dd852df5189372019",
@@ -150,10 +174,22 @@
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
       "origin": "ai"
     },
+    "dataList[key=D40212].texts[#2].text": {
+      "pl": "Jest powód, dla którego zmuszono cię ciągnąć te nieestetyczne nogi z sobą, Cztery Nogi. Przypominaj sobie o tym z każdym krokiem, jaki uczynisz.",
+      "kr_sha256": "1234c25c796e81a6faf06c1ffdd306b4c0cd16748ac8be455507977289a1667c",
+      "en_sha256": "8085a7076e825136c3e7dc684c37135db4649d093bc94eb02565e3cbb60fc9e8",
+      "origin": "ai"
+    },
     "dataList[key=D40212].texts[#3].speaker": {
       "pl": "Four-legs",
       "kr_sha256": "df89bef4104c2b02735dd4347d81d186ccc72244cbc6d79dd852df5189372019",
       "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412",
+      "origin": "ai"
+    },
+    "dataList[key=D40212].texts[#3].text": {
+      "pl": "... Rozumiem, Jedna Noga. Moje najgłębsze przeprosiny.",
+      "kr_sha256": "0523738485b10095496796e4144b7c7f16fcaf3f416c3881462acbfa44acca0d",
+      "en_sha256": "0bdfb838dc6d9d25c7cfb7e323dca7790403b2c0900a7c7fdfed7a8c36db151e",
       "origin": "ai"
     },
     "dataList[key=D40213].texts[#0].speaker": {
@@ -162,16 +198,34 @@
       "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412",
       "origin": "ai"
     },
+    "dataList[key=D40213].texts[#0].text": {
+      "pl": "Wybaczcie ten wstydny pokaz, drogi kliencie. Choć niski rodem, teraz ja zajmę się tobą. ... Oczywiście, o ile tolerować moją pospolitą obecność.",
+      "kr_sha256": "886e01c6b966ddbe8c616f1daf0be8a42981895ef73923ad79c1546efc53bed6",
+      "en_sha256": "26e635ff112909e57c764baf2d6834089a9580a2f7c903af277f3283dd1c022c",
+      "origin": "ai"
+    },
     "dataList[key=D40213].texts[#10].speaker": {
       "pl": "Four-legs",
       "kr_sha256": "df89bef4104c2b02735dd4347d81d186ccc72244cbc6d79dd852df5189372019",
       "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412",
       "origin": "ai"
     },
+    "dataList[key=D40213].texts[#10].text": {
+      "pl": "Z— Jesteście z dołu...? Wtedy czy moglibyście być tymi klientami, o których wszyscy szepczą...? Klientami niepowiązanymi z piętrami...?",
+      "kr_sha256": "ce14490de93a649722e925301f0979036bbfc7a71c6987c0a96fa69338421794",
+      "en_sha256": "4cb3c62f08f993fe1b73ab39c3118abd5397a0794352f19b6ac9a507f255c9f2",
+      "origin": "ai"
+    },
     "dataList[key=D40213].texts[#11].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
+      "origin": "ai"
+    },
+    "dataList[key=D40213].texts[#11].text": {
+      "pl": "Mm. Możemy podróżować między piętrami bez ograniczeń.",
+      "kr_sha256": "3355d66d4395aa5b4f6217edf351af7df4c68499d1461b3cb8ab0cb829bc4fe7",
+      "en_sha256": "7bce439784cede3fe9c31d44ba47685b2b3751c9e47aea366f2d823a08b0c360",
       "origin": "ai"
     },
     "dataList[key=D40213].texts[#12].speaker": {
@@ -192,10 +246,22 @@
       "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412",
       "origin": "ai"
     },
+    "dataList[key=D40213].texts[#14].text": {
+      "pl": "Rozumiem. Plotki były prawdą. Jedynie plotkom wolno podróżować między każdym piętrem tego domu towarowego, więc nigdy nie wiemy, czy są prawdziwe, czy fałszywe.",
+      "kr_sha256": "2ffc6ac87dc94090d93cef5ea0f558c81b7abc3de17c5c02a39d95de0e8b2e2b",
+      "en_sha256": "129c68d4ede21ebbf186a92320fbda4f0c2fd4454a531e53ce210a10d88fa76b",
+      "origin": "ai"
+    },
     "dataList[key=D40213].texts[#15].speaker": {
       "pl": "Four-legs",
       "kr_sha256": "df89bef4104c2b02735dd4347d81d186ccc72244cbc6d79dd852df5189372019",
       "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412",
+      "origin": "ai"
+    },
+    "dataList[key=D40213].texts[#15].text": {
+      "pl": "Wtedy... czy moglibyście potwierdzić dla mnie prawdziwość innej plotki?",
+      "kr_sha256": "a4f11bc12aad25f2f406288101dc3599151dcfb25a5a28c27aa84a2dcbcb9396",
+      "en_sha256": "336bf4fb03b38e220ba00cefffc42fa211554cddd1523d470726affe2616a32e",
       "origin": "ai"
     },
     "dataList[key=D40213].texts[#16].speaker": {
@@ -204,10 +270,22 @@
       "en_sha256": "ca223f8d41f5eb9fe1ea7acc081a865b03039d61ed9c0cd64158f880f9eab9a2",
       "origin": "ai"
     },
+    "dataList[key=D40213].texts[#16].text": {
+      "pl": "Hm, jakiej plotki?",
+      "kr_sha256": "41f6f59058b9678b33be122ca03c38928cdf1202601f26391bf55faee9d76ec0",
+      "en_sha256": "51d6ffdc0513a92f51d4517e914336327b5c0858e214327b2c18f5e5658dfbfa",
+      "origin": "ai"
+    },
     "dataList[key=D40213].texts[#17].speaker": {
       "pl": "Four-legs",
       "kr_sha256": "df89bef4104c2b02735dd4347d81d186ccc72244cbc6d79dd852df5189372019",
       "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412",
+      "origin": "ai"
+    },
+    "dataList[key=D40213].texts[#17].text": {
+      "pl": "Kiedyś klienci Grand Magasin, którzy upadli, mogli znów wstać na niższych piętrach. Nieważne ile razy upadli, mogli zacząć od nowa od samego początku.",
+      "kr_sha256": "930f1d056da811dd69927551a4a9314956770f46eb63c607afdd883ade8a11a7",
+      "en_sha256": "c1ffaaed34a3a074fe25fd1bb77dd43c3ae7ac5f4d0191b651f52706c87e8dc0",
       "origin": "ai"
     },
     "dataList[key=D40213].texts[#18].speaker": {
@@ -216,10 +294,22 @@
       "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412",
       "origin": "ai"
     },
+    "dataList[key=D40213].texts[#18].text": {
+      "pl": "Lecz od dnia, gdy pęknięcia powstały na ścianach... słyszę, że upadli klienci już nie wstają—nie tylko tu, lecz też na niższych piętrach.",
+      "kr_sha256": "ad9dacd0dfbe2f3be91d86193645e1c016de244996be2e6798f405e2fdfa02b6",
+      "en_sha256": "78e70c39b957602798e826d118e620d748b14024686332d68d23951c30b6406e",
+      "origin": "ai"
+    },
     "dataList[key=D40213].texts[#19].speaker": {
       "pl": "Four-legs",
       "kr_sha256": "df89bef4104c2b02735dd4347d81d186ccc72244cbc6d79dd852df5189372019",
       "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412",
+      "origin": "ai"
+    },
+    "dataList[key=D40213].texts[#19].text": {
+      "pl": "Czy jest tam jakiekolwiek... ziarno prawdy?",
+      "kr_sha256": "a96602dfd3c1f0c721b19ca107e955aefdee94ad64959b5f0010a5995a4cb54b",
+      "en_sha256": "2c020139a77d6a30122f68d498a2aef8cccb5edcc30445d8b744edec190063ae",
       "origin": "ai"
     },
     "dataList[key=D40213].texts[#1].speaker": {
@@ -228,10 +318,22 @@
       "en_sha256": "20ca82105a33e01a508a42c5fe4af89a6e16c5a1f3c99e15af3becf39282e08e",
       "origin": "ai"
     },
+    "dataList[key=D40213].texts[#1].text": {
+      "pl": "Czy... czy wszystko w porządku? Tamta jednonoga zdawała się tyranizować cię dość srogo.",
+      "kr_sha256": "e7febd99fcd27ea676fb0a7a4ebc2c879393ec4018cd17cd6f8375b40ac14349",
+      "en_sha256": "24ea6f4e19cbf55d8319b3a6823147a3b38ca51909a33c796c9959252a8b5b00",
+      "origin": "ai"
+    },
     "dataList[key=D40213].texts[#20].speaker": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
+      "origin": "ai"
+    },
+    "dataList[key=D40213].texts[#20].text": {
+      "pl": "To prawda. Odrodzenie nie jest już tu możliwe.",
+      "kr_sha256": "4be1ae84288c5d7cd0032c7feaf092a4a5711697ad486ddc6c4d0c95c1039f58",
+      "en_sha256": "f0dbbcec4f0abfa3c1b2015d07aa2396253c163d29a9160a8b0092d9f0d36516",
       "origin": "ai"
     },
     "dataList[key=D40213].texts[#21].speaker": {
@@ -250,6 +352,12 @@
       "pl": "Four-legs",
       "kr_sha256": "df89bef4104c2b02735dd4347d81d186ccc72244cbc6d79dd852df5189372019",
       "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412",
+      "origin": "ai"
+    },
+    "dataList[key=D40213].texts[#23].text": {
+      "pl": "Zawsze podziwiałem Jedne Nogi... i ich majestatyczną postawę, gdy opierali się o ziemię samą siłą jednej nogi, całość ich istnienia skupiona na jednym punkcie. Ale to zawsze było poza moim zasięgiem, nieważne jak ciężko się natrudziłem.",
+      "kr_sha256": "9cacda246308dd9f05f18efc2fd8a14ebbc3ef2d331ff87c2d195ba3f1b66b5d",
+      "en_sha256": "b947f68b967281ff579dacdf468d68cf0a11a2e21036a35d97543223bb3be4ad",
       "origin": "ai"
     },
     "dataList[key=D40213].texts[#24].speaker": {
@@ -342,10 +450,22 @@
       "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412",
       "origin": "ai"
     },
+    "dataList[key=D40213].texts[#3].text": {
+      "pl": "Jak wskazują nasze imiona, nisko urodzone Cztery Nogi jak ja chodzą po ziemi z zanadto wieloma odnóżami...",
+      "kr_sha256": "79ad635410332d61d591cce268a29ba1abffa93bc0eeb7107e3780fd8ea1327f",
+      "en_sha256": "8d0611ee0a71f55a7d644332b297ab67e04602e2ca688e2cf14e3de29066865c",
+      "origin": "ai"
+    },
     "dataList[key=D40213].texts[#4].speaker": {
       "pl": "Four-legs",
       "kr_sha256": "df89bef4104c2b02735dd4347d81d186ccc72244cbc6d79dd852df5189372019",
       "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412",
+      "origin": "ai"
+    },
+    "dataList[key=D40213].texts[#4].text": {
+      "pl": "Uniwersalna aspiracja pracowników Hali Obuwniczej to wznosić się do wyższego stanu bytu—„Jedna Noga”, której sama egzystencja równoważy się dumnie na jednej nodze.",
+      "kr_sha256": "081db0a00ca421fc6f2eac3d827c10b315d213de24bab0ca6a68d0da98ea64bb",
+      "en_sha256": "68648c1cdadf279afeaba796429385e4cfd73e13a7701382e39d47929bd1e247",
       "origin": "ai"
     },
     "dataList[key=D40213].texts[#5].speaker": {
@@ -354,10 +474,22 @@
       "en_sha256": "20ca82105a33e01a508a42c5fe4af89a6e16c5a1f3c99e15af3becf39282e08e",
       "origin": "ai"
     },
+    "dataList[key=D40213].texts[#5].text": {
+      "pl": "N-no... Jeśli tak mówisz... To co trzeba uczynić, by stać się... „Jedną Nogą”?",
+      "kr_sha256": "6cf86b0d1b578c4f0014bb414b9a91f6974294b4afe9eb6138d1282847b6542a",
+      "en_sha256": "27781f44dd7cd6cfbf31df1ae54c1dee05ff9b5f369e1dc945f90fd21d25d096",
+      "origin": "ai"
+    },
     "dataList[key=D40213].texts[#6].speaker": {
       "pl": "Four-legs",
       "kr_sha256": "df89bef4104c2b02735dd4347d81d186ccc72244cbc6d79dd852df5189372019",
       "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412",
+      "origin": "ai"
+    },
+    "dataList[key=D40213].texts[#6].text": {
+      "pl": "Kuj buty z nienasyconą pobożnością. Sprzedawaj je z wiernością. Dyscyplinuj ciało, by coraz mniej stóp mogło stąpać po ziemi. Wytrwałość i upór będą naszym zbawieniem—",
+      "kr_sha256": "07c90514a210bf54677fa5ad38b82a7ff46449477fb3fcbd0aef3e75c3c9a9e7",
+      "en_sha256": "2d88b46475336351dc72c9a8bd5c4d836820b529128e6d8aa903fac2d9772e91",
       "origin": "ai"
     },
     "dataList[key=D40213].texts[#7].speaker": {
@@ -376,6 +508,12 @@
       "pl": "Hong Lu",
       "kr_sha256": "2b369f13319577b09b369b2b7ac7848ec9782c844f41d033b3b0ad4ad1fd2233",
       "en_sha256": "ca223f8d41f5eb9fe1ea7acc081a865b03039d61ed9c0cd64158f880f9eab9a2",
+      "origin": "ai"
+    },
+    "dataList[key=D40213].texts[#9].text": {
+      "pl": "Tak, jesteśmy. Przyszliśmy z pięter niższych.",
+      "kr_sha256": "08a2e19ce1125b215201d5f0d66ce423f1c3c4b95296b459584ef3c517998408",
+      "en_sha256": "555eb65d1700ccbe69f159f37293749aab5d44bbaa009c6e6498f25271a2eb1d",
       "origin": "ai"
     },
     "dataList[key=D40220].texts[#10].speaker": {
@@ -426,16 +564,34 @@
       "en_sha256": "ca223f8d41f5eb9fe1ea7acc081a865b03039d61ed9c0cd64158f880f9eab9a2",
       "origin": "ai"
     },
+    "dataList[key=D40222].texts[#3].text": {
+      "pl": "... No, według pani Jeanne... Złota Gałąź jest ostatnią rzeczą trzymającą Grand Magasin razem.",
+      "kr_sha256": "b05d1c99049471d24de8580aa3100dabad0ccdcde32aad329bbd8076740b6e45",
+      "en_sha256": "55bc984b26e88b724834ec6593f958df1f83ac41f0f900945833f2ee5ff35185",
+      "origin": "ai"
+    },
     "dataList[key=D40222].texts[#4].speaker": {
       "pl": "Hong Lu",
       "kr_sha256": "2b369f13319577b09b369b2b7ac7848ec9782c844f41d033b3b0ad4ad1fd2233",
       "en_sha256": "ca223f8d41f5eb9fe1ea7acc081a865b03039d61ed9c0cd64158f880f9eab9a2",
       "origin": "ai"
     },
+    "dataList[key=D40222].texts[#4].text": {
+      "pl": "Wtedy... co stałoby się z tym miejscem, gdybyśmy ją usunęli?",
+      "kr_sha256": "92960212e9489fdc487197077deee90f5542e438f0d1b7ad217e6b050d08c239",
+      "en_sha256": "4791fc7f492eab40a894dc4dd36a912dd9d743548f59df767015a8d2b667f649",
+      "origin": "ai"
+    },
     "dataList[key=D40222].texts[#5].speaker": {
       "pl": "Don Quixote",
       "kr_sha256": "8fd85ab396aeecdb6f5c344277292bd6d0b0ffdc3568cf41e2df889e76f41bfc",
       "en_sha256": "20ca82105a33e01a508a42c5fe4af89a6e16c5a1f3c99e15af3becf39282e08e",
+      "origin": "ai"
+    },
+    "dataList[key=D40222].texts[#5].text": {
+      "pl": "Hm... Prawdziwie, „żywica” zalepiająca szczeliny by zniknęła... po czym zawalenie domu towarowego z pewnością by nastąpiło...",
+      "kr_sha256": "dd331e813d3b106a7b7010d4d261e477987ca7e7fac4959d94ffaaab33d9673a",
+      "en_sha256": "afce26acf0f98a9d629b410cb7c1aeb4cd2d6a2d163bb237c18de2709c0d7079",
       "origin": "ai"
     },
     "dataList[key=D40222].texts[#6].speaker": {
@@ -462,10 +618,22 @@
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
       "origin": "ai"
     },
+    "dataList[key=D40230].texts[#0].text": {
+      "pl": "... Głupia, niegłowi śmierć... Doskonale jak na Cztery Nogi.",
+      "kr_sha256": "933a90a219c7ef2b26fdc225e2269f93781d02757f88ab39f004a9ecbcf5e7ce",
+      "en_sha256": "8677f935575774a82ca06cfcdbe8c89394191c7b215a9d23103410262b20ed4e",
+      "origin": "ai"
+    },
     "dataList[key=D40230].texts[#1].speaker": {
       "pl": "One-leg",
       "kr_sha256": "f2c88decd3785066fd5407ad2b9fa7a43115a7b491233e2120117a438cc147f1",
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
+      "origin": "ai"
+    },
+    "dataList[key=D40230].texts[#1].text": {
+      "pl": "Ono nigdy nie pojęło porządku naturalnego rządzącego Halą Obuwniczą. Cyklu, w którym jedynym celem niskiego istnienia Czterech Nóg jest wznoszenie nas, Jednych Nóg, do czci.",
+      "kr_sha256": "c2a36ab822c2c01706f864355e288ba356de6034d6bf59cf985d6ebedff108fd",
+      "en_sha256": "99521b8cd1383de884ff40703611ba71f10753c176efb28afa9052b1ae4287ca",
       "origin": "ai"
     },
     "dataList[key=D40230].texts[#2].speaker": {
