@@ -6,10 +6,22 @@
       "en_sha256": "20ca82105a33e01a508a42c5fe4af89a6e16c5a1f3c99e15af3becf39282e08e",
       "origin": "ai"
     },
+    "dataList[key=D40110].texts[#0].text": {
+      "pl": "Ah... Wreszcie, zaszczycić się słodkim wyzwoleniem z więzienia, jakim była toaleta...",
+      "kr_sha256": "b9be62db5fdceab59265891a81358d5b272e74c9a1e4f2d19f80821138e285d4",
+      "en_sha256": "48bbbab04e794df9e7469c3adf061bf3b6c1456be0032f09897ff7f14adb9751",
+      "origin": "ai"
+    },
     "dataList[key=D40110].texts[#10].speaker": {
       "pl": "Don Quixote",
       "kr_sha256": "8fd85ab396aeecdb6f5c344277292bd6d0b0ffdc3568cf41e2df889e76f41bfc",
       "en_sha256": "20ca82105a33e01a508a42c5fe4af89a6e16c5a1f3c99e15af3becf39282e08e",
+      "origin": "ai"
+    },
+    "dataList[key=D40110].texts[#10].text": {
+      "pl": "„Podniesiono” dziecko, mówisz...?",
+      "kr_sha256": "838774800c5201e04a922163abb0b44348605846930967fc64a6b60bc84d4ac7",
+      "en_sha256": "e00b0490f6300bbdcfea6e4ad87e378bc32036db628d70d1cd5b8b98317c23de",
       "origin": "ai"
     },
     "dataList[key=D40110].texts[#11].speaker": {
@@ -18,16 +30,34 @@
       "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
       "origin": "ai"
     },
+    "dataList[key=D40110].texts[#11].text": {
+      "pl": "Zaszła wzajemna zgoda natury niewyrażonej słowami.",
+      "kr_sha256": "ffa8f4531ab8304ac7d285a9ddc51cb45faaf799760694cd17a09a0a24e6f9e7",
+      "en_sha256": "b56824a940e95aa96ec295ca92db097558ad198550a2aeede867863afdd7b810",
+      "origin": "ai"
+    },
     "dataList[key=D40110].texts[#12].speaker": {
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
       "origin": "ai"
     },
+    "dataList[key=D40110].texts[#12].text": {
+      "pl": "<Rouge poprosiły, byśmy zawieźli je na piąte piętro...>",
+      "kr_sha256": "ab3c3311df08ae17d2cab9bcc6a679330883b197a6692ee233901a1c1a55ef3d",
+      "en_sha256": "ed1018444a9f9f00008a8aa00b410efa32388d6ac024a83a21e6226afeaba54e",
+      "origin": "ai"
+    },
     "dataList[key=D40110].texts[#13].speaker": {
       "pl": "Don Quixote",
       "kr_sha256": "8fd85ab396aeecdb6f5c344277292bd6d0b0ffdc3568cf41e2df889e76f41bfc",
       "en_sha256": "20ca82105a33e01a508a42c5fe4af89a6e16c5a1f3c99e15af3becf39282e08e",
+      "origin": "ai"
+    },
+    "dataList[key=D40110].texts[#13].text": {
+      "pl": "Ooh, zle<i>cenie</i>, mówisz? To więc kontrakt! Dobrze was spotkać, jestem Don Quixote! Jest moim snem stać się najlepszym z Fikserów, jaki istnieje! A kimże ty być możesz?!",
+      "kr_sha256": "aef502e686e0dd7168d73e56b597309611f775f22feed8cbfd5dd6da356bb352",
+      "en_sha256": "6b7df6fcfa6abf74a9508ed6f4bdfe6653e6998d0f06f3c0a27f6a944921aa28",
       "origin": "ai"
     },
     "dataList[key=D40110].texts[#14].speaker": {
@@ -48,10 +78,22 @@
       "en_sha256": "20ca82105a33e01a508a42c5fe4af89a6e16c5a1f3c99e15af3becf39282e08e",
       "origin": "ai"
     },
+    "dataList[key=D40110].texts[#15].text": {
+      "pl": "W-kimże...?",
+      "kr_sha256": "b29b6c1b6928b5cce8742208e0892a532f1754b7ede6d1ab5c53f88497880250",
+      "en_sha256": "95dc120422a7607066f4846cc5615aba6615730ce7fbbbbc2ddff27e82446c3d",
+      "origin": "ai"
+    },
     "dataList[key=D40110].texts[#16].speaker": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
       "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
+      "origin": "ai"
+    },
+    "dataList[key=D40110].texts[#16].text": {
+      "pl": "Uuh... eeh...",
+      "kr_sha256": "a358c0a4d9f6927b7bc2c0a293f500b44d4fb2c22817ba611816fbea55cd32d5",
+      "en_sha256": "ebd0feeb1aef6941b0a0719c4947a7f6ff7a4f2d3ddcb6802938002f1ee69ffb",
       "origin": "ai"
     },
     "dataList[key=D40110].texts[#17].speaker": {
@@ -108,6 +150,12 @@
       "en_sha256": "20ca82105a33e01a508a42c5fe4af89a6e16c5a1f3c99e15af3becf39282e08e",
       "origin": "ai"
     },
+    "dataList[key=D40110].texts[#21].text": {
+      "pl": "Eh, Dostojny Kierowniku Esquire? Zechciałbyś uczynić zaszczyt przedstawienia...? Bardzo bym chciał zwać to dziecko imieniem, choć może ono nie wyrzeknie własnego...",
+      "kr_sha256": "85a8a1b977ca4822fa0ff7ce03297171b899b95d684bdbf7545b9887de9a3370",
+      "en_sha256": "e017527851f6ba5ccc927595b9e5fa26ecc5f95bb32c093b7612b80ffc054088",
+      "origin": "ai"
+    },
     "dataList[key=D40110].texts[#22].speaker": {
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
@@ -124,6 +172,12 @@
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
       "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
+    "dataList[key=D40110].texts[#23].text": {
+      "pl": "<H-he, nigdy nie pytaliśmy o ich imię...>",
+      "kr_sha256": "1166cf03821bbf933ad792bea2fb3bd31b4cc4d9a0c12a597d20792656eccffb",
+      "en_sha256": "13731a8eeb1dd4e01e53e4ada1bf5ed49bff89f57a94af213c1006c318644c17",
       "origin": "ai"
     },
     "dataList[key=D40110].texts[#24].speaker": {

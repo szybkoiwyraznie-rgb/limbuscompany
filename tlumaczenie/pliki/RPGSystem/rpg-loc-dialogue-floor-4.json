@@ -6,6 +6,12 @@
       "en_sha256": "20ca82105a33e01a508a42c5fe4af89a6e16c5a1f3c99e15af3becf39282e08e",
       "origin": "ai"
     },
+    "dataList[key=D40110].texts[#0].text": {
+      "pl": "Ah... Wreszcie, zaszczycić się słodkim wyzwoleniem z więzienia, jakim była toaleta...",
+      "kr_sha256": "b9be62db5fdceab59265891a81358d5b272e74c9a1e4f2d19f80821138e285d4",
+      "en_sha256": "48bbbab04e794df9e7469c3adf061bf3b6c1456be0032f09897ff7f14adb9751",
+      "origin": "ai"
+    },
     "dataList[key=D40110].texts[#10].speaker": {
       "pl": "Don Quixote",
       "kr_sha256": "8fd85ab396aeecdb6f5c344277292bd6d0b0ffdc3568cf41e2df889e76f41bfc",
