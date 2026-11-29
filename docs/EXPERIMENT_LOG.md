@@ -1466,3 +1466,61 @@ Fragment), Hala Odzieży Codziennej (Casualwear Hall), Hala Jedzenia
 (Fresh Meat Section), Executive Manager EN 1:1, Queueing Needlekin
 EN 1:1, Camemblack Scabbardfish EN 1:1, Zupa Chef (Soup Chef),
 Cieniowe (the Shadowed), „robaczy-robaczy” (buggy-buggy).
+
+## E-073…E-079 · 2026-12-01 · Fala 4 ciąg dalszy: RPGSystem parts_120…126 (17991–18970) — patch v27
+
+Siedem chunków w jednej turze (915 seq, 134/139/140/136/138/133/135; dup
+0/0/0/0/0/0/1):
+- **parts_120** (17991–18130): B2 Oficer Le Noir, Złota Farba, Pwie/Wriggley
+  (Cichy Deathmatch, A.A.A. = widownia w każdym wieku, „C.-enzurowane”),
+  Fałszywy Głos, rewizja „od rąbka do kołnierza”, Palette z Farbiarni
+  (siostra Pwie? M.Q.), układ motka za drogę w dół; „obcy” potwierdzone.
+- **parts_121** (18131–18270): Głos Przeznaczenia, skrzyżowane nici, A.Y.B.D.
+  („czy jesteś ślepy, dureń”), Kierownik Personelu Le Noir (chwali się),
+  Annette Alterationist, nożyczki↔Złota Żywica, ulubiony kolor siotry =
+  błękit nieba, Putty EN 1:1, L'Incolore, „Im wyższe słońce, tym krótszy
+  cień”; typo 18106 złapane pre-run („zablokowała m ją”).
+- **parts_122** (18271–18410): Południowy Błękit, filozofia kolejki (Yi
+  Sang), Kromer przeniknęła w ścianę, maszyna: ekstrakcja/przędzenie/
+  barwienie, nici ze skóry Meursaulta (S.I.T./S.E.N.I.T. „rozdziel każdy
+  nerw w nici”), Araya radzi przestać jak dziecko, farby z etykietami,
+  T.A.R.T. „palący i rapsodyczny smak”, kanapa; typy 18307/18399 pre-run.
+- **parts_123** (18411–18550): Kromer/#515aee „jak zawsze…”, skróty Ryōshū
+  EN 1:1 (I.O.T./D.D./D.E./N.O.W./C.H./M.B./W.W.A./A.B.), „Zegarze”
+  (Clock), Kapelan, godzina wyrzutu, Jeanne #ebcaa2 (głośnik, „Jak zawsze
+  dżentelmen”), Meursault↔Jeanne „granie boga”, Prestiżowy Tier, L'Incolore
+  (głębinowa farba, bez kolejki), „bulgot-bąble” w łzy, S.L.O.P. (gloss EN);
+  EN-remnant 18411 („thanks”) złapany pre-run; 18524/18561 EN trailing
+  space zachowane w PL.
+- **parts_124** (18551–18690): L'Incolore u Nakeda (serce zmechaciałe =
+  pilled), Outis sprzedaż („Naprawdę coś ty”), Naked: piąte piętro
+  marzeniem; trzy twarze Kierownika Piętra B2F przyjmują kokon, „Starodawna
+  rzecz przychodzi”, M.U.G. = „Śmiertelnie Pilny Prezent”, T.M. =
+  „Zegarze, ruszaj” vs „czas zmanipulowany”, kokon pożarty a wraca (związany
+  z Meursaultem), pokój Kierownika Piętra, sprzedawca igieł.
+- **parts_125** (18691–18830): koniec B2 + **start B3**: skórownicy
+  (hideworkers), gigant z twarzami w pancerzu (język systemowy → PL
+  KAPITALIKI: ERA OBFITOŚCI, WĄTPIĄC W INTELIGENCJĘ OBCYCH, Księga
+  zaktualizowana!), Wieloryb Porowatej Ręki (Ishmael), Prestiż, pilne
+  zamówienie/dopłata, Ryōshū „profesjonalistką”, MANNEQUIN CLASSIFICATION
+  UNLIKELY.
+- **parts_126** (18831–18970): **Garbarz** (Tanner, F) i **Opiekun**
+  (Nurturer, M — EN „he”), przymiarka Pwie („Zmierzcie też Wriggleya”),
+  szycie = lizanie (*slurp* *smack*), klapy (rybi pysk), wyżęcie Złotego
+  Kokonu (8 skrętów), Pwie odmawia → rozdarcie („Urodziłem się, bo…”,
+  Don Quixote apetyt) → **pożera Wriggleya**, Rouges oślepieni światłem;
+  reuse 18897 („… Słusznie.”); LEN 18848 skrócone.
+
+**Patch v27:** 7 694 109 B, SHA-256
+`51bd54d07b00fcb5aacad1a950397fa28421bdb0f4e67f22bfcab131c343b484`;
+2422 JSON (1887 zm.), **114 349/193 309 liści**, 0 diagnostyki;
+Drive `1-qyASzdpwiHebT2L70HGAGOlfixsMz-H`; v26 w koszu.
+
+RPGSystem: **5765/6742** (missing 977, od 18971; zrzut
+`rpg_work_au.txt` do wygenerowania). Nowy kanon: Garbarz (Tanner),
+Opiekun (Nurturer), Wieloryb Porowatej Ręki, Kolejkujący Klient,
+Kierownik Personelu Le Noir, Annette Alterationist EN 1:1, Putty/Araya/
+Arayashiki EN 1:1, Głos Przeznaczenia, „Zegarze” (Clock), godzina
+wyrzutu, Certyfikat Autentyczności, Prestiżowy Tier, skórownicy,
+Izba Cięcia, garbarnia, Cichy Deathmatch, „kłutki-kłucie”, „Zakres”
+— język systemowy B3 CAPS→PL CAPS.
