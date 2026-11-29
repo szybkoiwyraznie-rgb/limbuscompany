@@ -1572,6 +1572,12 @@
       "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
       "origin": "ai"
     },
+    "dataList[key=D-2850].texts[#1].text": {
+      "pl": "Co to jest?",
+      "kr_sha256": "01ff00821d6430711221fc2ef14ea621add976fd5bbb352116db96c7ffae4f41",
+      "en_sha256": "ddfd032cce17828b78f39a45ec9eb7e08706234daff45da0498cf931407c07a6",
+      "origin": "ai"
+    },
     "dataList[key=D-2850].texts[#2].speaker": {
       "pl": "Ryōshū",
       "kr_sha256": "ed92a97535b3299fe97b2c1723df9b0e9c98e104dd56179b5a84eb1663e1d39a",
