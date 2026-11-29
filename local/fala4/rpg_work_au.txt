@@ -1,0 +1,417 @@
+18971 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+We were told the Golden Hide garment could be sewn here...
+####
+18972 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+... The sharp thrilling sound when cloth goes into a hot sewing machine. The feeling of peeling the film off a new purchase in one long riiiiip. The satisfying clean pull when a receipt tears exactly along the dotted line...
+####
+18973 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+... What sort of game are we playing now?
+####
+18974 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+... I see my children have completed the Golden Hide garment. APPEALING SHEEN.
+####
+18975 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Yes. What is your price?
+####
+18976 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Final inspection must be performed here. Please wait. MOTIVATION RISING.
+####
+18977 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+He appears to clutch the garment more tightly with every passing breath...
+####
+18978 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Give it back. We'll pay however many eyeballs you want...
+####
+18979 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+You know that eyeballs are not enough... to become the owner of Golden Hide. FACT REVISED.
+####
+18980 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Much too good for strangers. This is the Golden Haute Couture, our finest masterpiece. No one can have it... COMMENCING ATTACK.
+####
+18981 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+... Oh, for the love of—
+####
+18982 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+... Ah, so this is what it feels like. The grain is beautifully preserved. Golden haute couture, after so many seasons... my faces are throbbing. STITCHING INSPECTION COMPLETE.
+####
+18983 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Can we have it back if you're done?
+####
+18984 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+One moment... one final check for loose threads, stains, or contamination...
+####
+18985 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Naturally, no defect will exist. Our process is flawless... GREED EXCEEDING SAFE LEVELS.
+####
+18986 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+No need to activate the machine again.
+####
+18987 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+We cannot leave before the processing is complete.
+####
+18988 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Only after killing the Overseer could we finally take the completed Golden Hide garment back.
+####
+18989 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+*scree*
+####
+18990 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+But that uncertainty was the point. We needed the chance to make something, anything, turn out differently.
+####
+18991 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Indeed, the key to the fifth floor is that the child be arrayed in clothing fashioned from Golden Hide...
+####
+18992 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+And since everyone here seems desperate to own Golden Hide, making the outfit is not going to be a walk in the park.
+####
+18993 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Do we still have enough eyeballs? We should do the math before anyone starts asking for prices through the roof...
+####
+18994 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Ishmael looked ready to balance a ledger down to the last eyeball.
+####
+18995 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Wait. We paid through the nose in eyeballs... for this one item? *sigh*
+####
+18996 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+<I mean, it was the best option we had at the time...>
+####
+18997 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+The price has already been paid. There is little recourse but to put the purchase to good use...
+####
+18998 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Another person I don't know.
+####
+18999 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+What the... What is all this? Heathcliff kept going on and on about babysitting, so I just took it as his usual grumbling, and turns out...
+####
+19000 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+<... It's a long story. Meursault, can you explain to her what happened?>
+####
+19002 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Meursault caught Ishmael up to speed.
+####
+19003 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+This place, meanwhile, was the final underground floor.
+####
+19004 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Neither Meursault nor I had reached this place before.
+####
+19005 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+This is where we have to fashion Pwie's Golden Shroud—an outfit made from Golden Hide.
+####
+19006 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+What would happen if Pwie entered the fifth floor wearing it was anyone's guess.
+####
+19007 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+A Rouge's corpse.
+####
+19008 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+The stitches have all burst, leaving it a shredded mess.
+####
+19009 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Several pieces of thinly split leather are hanging on the rack.
+####
+19010 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+They've been split so thinly that the other side is visible.
+####
+19011 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+It's still bleeding, soaking the ground beneath it.
+####
+19012 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Thick, full grain leather. Looks pretty weighty.
+####
+19013 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+This piece of leather is moist to the touch.
+####
+19014 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+This piece of leather has been desiccated and shrunk into a wrinkly mess.
+####
+19015 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+The cross-section of this cut of leather looks as though it's been cut by an incredibly keen blade.
+####
+19016 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+The cross-section of this cut of leather—if it can be called that—clearly communicates that it's been ripped by a dull knife.
+####
+19017 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+There are multiple... pustules on this cut of leather. It emits a horrible stench.
+####
+19018 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Human leather that's been laid out to dry.
+####
+19019 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+There are blackened beads of blood with clear signs of discoloration inside.
+####
+19020 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+There are strange holes reminiscent of gills on the jaw area.
+####
+19021 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+These pieces of leather still retain their reddish hue. Must've been flayed recently.
+####
+19022 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Lifting a small corner of it immediately releases a rush of revolting stench.
+####
+19023 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+There are <i>green</i> patches of leather inside. Must be rotten.
+####
+19024 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Lifting a small corner of it immediately releases a rush of revolting stench.
+####
+19025 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Maybe these are discarded leather, like those piles of clothes discarded in corners of the first floor...?
+####
+19026 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Scraps of leather. Must've been saving these to be used as extra patches.
+####
+19027 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+This one still has fingernails...
+####
+19028 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Pieces of leather haphazardly strewn about.
+####
+19029 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Dark-red patches of dried blood have caught some strands of hair.
+####
+19030 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+It's full of macerated leather.
+####
+19031 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+The note reads: [DISPOSAL].
+####
+19032 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Must've been a while since this was used. Parts of it has rusted.
+####
+19033 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+More taxidermy than leather.
+####
+19034 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+This piece of leather is practically glistening. It looks to be of a higher quality than the ones drying outside.
+####
+19035 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+It's got a pleasant expression, this... patch of face skin.
+####
+19036 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Doesn't smell like anything. Must've gone through some sort of treatment process.
+####
+19037 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Each strand of hair is glistening with vitality. Looks lively.
+####
+19038 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+This piece of leather is still quite moist.
+####
+19039 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Where do all these pieces of leather come from?
+####
+19040 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+... This is disgusting.
+####
+19041 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+It is as though they have <i>unfolded</i> the body, akin to the planar figure of a polyhedron, only human...
+####
+19042 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+This is a sight most inapt for the eyes of children.
+####
+19043 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Yi Sang carefully moved to the side, blocking Pwie from looking at the piece of leather.
+####
+19044 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Considering where we are, however... I don't think it'll do much good.
+####
+19045 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Ugh... That smell... It's even worse than Whale odor.
+####
+19046 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+What's the difference?
+####
+19047 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Meursault patiently answered Pwie's questions as they kept coming.
+####
+19048 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Smells good.
+####
+19049 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+... Really? <i>This</i> smell?
+####
+19050 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Mhm. Smells savory and rich.
+####
+19051 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+It is not so out of the ordinary for them to perceive it as such.
+####
+19052 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Food dehydration is a process by which the ingredient's unique flavors may be more vividly conveyed.
+####
+19053 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Does it smell tasty to you too, Meursault?
+####
+19054 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Had this been jerky rather than leather... I imagine it would have smelled good to me, too.
+####
+19055 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Air rushes out of the pile of leather with a <i>shhh</i>.
+####
+19056 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Yes, Manager.
+####
+19057 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Meursault pulls on the piece of leather, slowly tearing it in half.
+####
+19058 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+The leather smiles ecstatically as its skin is slowly ripped apart.
+####
+19059 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+<... What's going on in there? Meursault, let's take a look.>
+####
+19060 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Meursault lifts the pile of leather, and the sound of escaping air slowly turns into wheezing to our ears.
+####
+19061 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+After some searching, we managed to find the piece of leather that was making the noise.
+####
+19062 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+... The words "Disgusting turncoat," is inscribed here, Manager.
+####
+19063 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Meursault unrolled the piece of leather. Its full form now visible. the... "mouth" opened and closed, trying to communicate something.
+####
+19064 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+<Is it... saying something? What is it saying?>
+####
+19065 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+... "Please rip me." Repeatedly.
+####
+19066 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+<Let's do as it asks.>
+####
+19067 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Looks like an... installation with its skin tissue removed.
+####
+19068 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+I can feel the smallest hint of air escaping its mouth. It's still alive.
+####
+19069 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Flayed leather that has been pulled into the shape of a pair of wings.
+####
+19070 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Melted skin tissue has merged to the floor.
+####
+19071 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+This piece of leather must've been just removed from processing. It's still quite warm to the touch.
+####
+19072 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+It's hard to see what's inside the dark barrel.
+####
+19073 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Almost sounds like it's groaning in pain.
+####
+19074 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+It's a big vat... or a barrel capable of bulk-processing a large amount of leather.
+####
+19075 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+It's been split into many, many thin layers, making it difficult to guess its original form.
+####
+19076 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Patches of hair are liquefying and melting off from the chemical-soaked leather.
+####
+19077 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+A sharp stench stings the nose.
+####
+19078 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Chemical fluid is swishing inside. Touching it will clearly have... adverse effects for the skin.
+####
+19079 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+The liquid smells sour.
+####
+19080 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+These patches of leather are pulled taut.
+####
+19081 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Are they going through some sort of special treatment process?
+####
+19082 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+A vat of fluid, with various half-melted dregs mixed into blood.
+####
+19083 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Bubbles lazily float up the viscous fluid before popping.
+####
+19084 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+I notice a white layer of fat floating among the greasy fluid.
+####
+19085 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+... Did something melt the floor?
+####
+19086 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+This smells disgusting.
+####
+19087 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Unrecognizable bits of flesh are floating about the fluid.
+####
+19088 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+This is clearly a cocktail of highly toxic chemicals.
+####
+19089 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+... Caught the briefest glimpse of a large, white glob with hair growing out of it.
+####
+19090 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Are you a customer? Wait here, let me get my ledger.
+####
+19091 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Getting a whiff of a high-Prestige customer's fragrance. Loaded strangers are always welcome.
+####
+19092 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Viscous, black blood wells up in each of its pores.
+####
+19093 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+There are bits of meat sticking out of the haphazardly patched-up leather.
+####
+19094 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+A skull smashed in like a watermelon. There are small patches of hair still attached to it.
+####
+19095 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+It was an honor to work on such precious leather after such a long drought of it. Take good care of it.
+####
+19096 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+The palm is curled inward, as though still clutching something.
+####
+19097 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+<We need to get away. I think it caught the cocoon's death cry... and now it's following the sound straight back to us.>
+####
+19098 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Trying to run? You won't shake the Wailer unless the Voice puts wind at your back.
+####
+19099 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+<It's close. I don't care if we arrive at the restroom or the upper floor—we need to go <i>now</i>. Meursault! Do your thing!>
+####
+19100 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+It will be done.
+####
+19101 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Found some eyeballs buried between chunks of meat.
+####
+19102 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+What a perfectly crafted Haute Couture of gold... Can't let you strangers have it. ALL FACES MAXIMUM GREED LEVEL REACHED.
+####
+19103 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+It was a most unexpected development to fall under the assault of the artisan.
+####
+19104 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Okay, so when it shakes its body, uh... <i>people</i> crawl out of its hole. Its behavior is surprisingly similar to the Whale of the Porous hand, just not in its usual habitat of the Great Lake.
+####
+19105 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+<At least those tiny Mermaids were bound to the Whale...>
+####
+19106 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Will you adjust your strategy?
+####
+19107 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+<Let's try to watch out when it's getting ready to charge at us.>
+####
+19108 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+<And... yeah, quickly dispatch its minions that crawled out of its back.>
+####
+19109 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+...A strong oily smell hangs in the air. There's nothing appetizing about it.
+####
+19110 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Murky, strange-colored oil crackles and spits as though on the verge of boiling over.
+####
