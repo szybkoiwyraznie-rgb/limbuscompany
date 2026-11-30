@@ -7,7 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endured).
+- **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
 ## Akta więźnia
@@ -47,19 +47,19 @@
 
 > Pierwsza Tożsamość Ryōshū
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 0                                                           |
-| Sezon                     | 0                                                           |
-| HP                        | 66 (+2,28 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                       |
-| Poziom obrony             | poziom −4                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×1 (Normal), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                             |
-| Grzech wyróżniony         | Obżar.                                                      |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                          |
-| Słowa kluczowe            | Oddech                                                      |
-| Data aktualizacji         | 20230227                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 0                                                              |
+| Sezon                     | 0                                                              |
+| HP                        | 66 (+2,28 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                          |
+| Poziom obrony             | poziom −4                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Obżar.                                                         |
+| Przynależność             | Limbus_Company, Limbus_Company_Lcb                             |
+| Słowa kluczowe            | Oddech                                                         |
+| Data aktualizacji         | 20230227                                                       |
 
 #### Umiejętność 1 (×3): Malowanie
 
@@ -146,19 +146,19 @@ Zadaje i otrzymuje +25% obrażeń.
 
 > Druga Tożsamość Ryōshū
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | 0                                                           |
-| HP                        | 63 (+2,17 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                       |
-| Poziom obrony             | poziom −4                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×1 (Normal), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                             |
-| Grzech wyróżniony         | Lenistwo                                                    |
-| Przynależność             | Seven                                                       |
-| Słowa kluczowe            | Rozdarcie                                                   |
-| Data aktualizacji         | 20230227                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | 0                                                              |
+| HP                        | 63 (+2,17 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                          |
+| Poziom obrony             | poziom −4                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Lenistwo                                                       |
+| Przynależność             | Seven                                                          |
+| Słowa kluczowe            | Rozdarcie                                                      |
+| Data aktualizacji         | 20230227                                                       |
 
 #### Umiejętność 1 (×3): Cięcie
 
@@ -247,19 +247,19 @@ Zadaje +10% obrażeń Cięcia w tej turze.
 
 > Trzecia Tożsamość Ryōshū
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 0                                                           |
-| HP                        | 73 (+2,51 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                       |
-| Poziom obrony             | poziom +0                                                   |
-| Odporności                | Cięcie ×2 (Fatal), Kłucie ×0,5 (Endured), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                             |
-| Grzech wyróżniony         | Obżar.                                                      |
-| Przynależność             | Black_Cloud                                                 |
-| Słowa kluczowe            | Krwawienie                                                  |
-| Data aktualizacji         | 20230227                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 0                                                              |
+| HP                        | 73 (+2,51 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                          |
+| Poziom obrony             | poziom +0                                                      |
+| Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Obżar.                                                         |
+| Przynależność             | Black_Cloud                                                    |
+| Słowa kluczowe            | Krwawienie                                                     |
+| Data aktualizacji         | 20230227                                                       |
 
 #### Umiejętność 1 (×3): Skupione Uderzenie
 
@@ -359,19 +359,19 @@ Zadaje +10% obrażeń celom z [Krwawienie]
 
 > Czwarta Tożsamość Ryōshū
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 1                                                           |
-| HP                        | 70 (+2,4 za poziom)                                         |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                       |
-| Poziom obrony             | poziom −2                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×2 (Fatal), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                             |
-| Grzech wyróżniony         | Żądza                                                       |
-| Przynależność             | Backstreet_Cook                                             |
-| Słowa kluczowe            | Krwawienie                                                  |
-| Data aktualizacji         | 20230420                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 1                                                              |
+| HP                        | 70 (+2,4 za poziom)                                            |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                          |
+| Poziom obrony             | poziom −2                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                                |
+| Grzech wyróżniony         | Żądza                                                          |
+| Przynależność             | Backstreet_Cook                                                |
+| Słowa kluczowe            | Krwawienie                                                     |
+| Data aktualizacji         | 20230420                                                       |
 
 #### Umiejętność 1 (×3): P. C.
 
@@ -473,19 +473,19 @@ Gdy wróg ginie, 1 Sojusznik z najmniejszym HP odzyskuje 15 HP. (1 raz na turę.
 
 > Piąta Tożsamość Ryōshū
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 0                                                           |
-| HP                        | 66 (+2,28 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                       |
-| Poziom obrony             | poziom −4                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×1 (Normal), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                             |
-| Grzech wyróżniony         | Pycha                                                       |
-| Przynależność             | W_Corp                                                      |
-| Słowa kluczowe            | Ładowanie                                                   |
-| Data aktualizacji         | 20230824                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 0                                                              |
+| HP                        | 66 (+2,28 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                          |
+| Poziom obrony             | poziom −4                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Pycha                                                          |
+| Przynależność             | W_Corp                                                         |
+| Słowa kluczowe            | Ładowanie                                                      |
+| Data aktualizacji         | 20230824                                                       |
 
 #### Umiejętność 1 (×3): E. C.
 
@@ -607,7 +607,7 @@ gdy sojusznik z najniższym Maks. HP pokona wroga, zyskuje on +3 Liczniki Ładow
 - **Wybór w walce:** Zejdź z drogi. Jestem... w swoim żywiole.
 - **Rozpoczęcie ataku:** Patrzcie na moje dzieło.
 - **Przełamanie wroga:** Już niemal ukończone...
-- **Przełamanie:** Ha.
+- **Przełamanie:** Ech.
 - **Pokonanie wroga:** Ostatnie szlify.
 - **Własna śmierć:** Hah, i to też... całkiem awangardowe...
 - **Udana próba:** N.P.
@@ -620,19 +620,19 @@ gdy sojusznik z najniższym Maks. HP pokona wroga, zyskuje on +3 Liczniki Ładow
 
 > Szósta Tożsamość Ryōshū
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | 3                                                           |
-| HP                        | 76 (+2,6 za poziom)                                         |
-| Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                                       |
-| Poziom obrony             | poziom +0                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×0,5 (Endured), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35%                                                   |
-| Grzech wyróżniony         | Żądza                                                       |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcc                          |
-| Słowa kluczowe            | Oddech, Wstrząs, Rozdarcie                                  |
-| Data aktualizacji         | 20231116                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | 3                                                              |
+| HP                        | 76 (+2,6 za poziom)                                            |
+| Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                                          |
+| Poziom obrony             | poziom +0                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 65% / 35%                                                      |
+| Grzech wyróżniony         | Żądza                                                          |
+| Przynależność             | Limbus_Company, Limbus_Company_Lcc                             |
+| Słowa kluczowe            | Oddech, Wstrząs, Rozdarcie                                     |
+| Data aktualizacji         | 20231116                                                       |
 
 #### Umiejętność 1 (×3): Odepchnięcie
 
@@ -770,19 +770,19 @@ Gdy 1 Sojusznik z najmniejszym [Amunicja] zużyje ostatnią amunicję monetą, n
 
 > Siódma Tożsamość Ryōshū
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | 0                                                           |
-| HP                        | 76 (+2,6 za poziom)                                         |
-| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                       |
-| Poziom obrony             | poziom −1                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×2 (Fatal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                             |
-| Grzech wyróżniony         | Obżar.                                                      |
-| Przynależność             | Liu                                                         |
-| Słowa kluczowe            | Podpalenie                                                  |
-| Data aktualizacji         | 20240307                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | 0                                                              |
+| HP                        | 76 (+2,6 za poziom)                                            |
+| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                          |
+| Poziom obrony             | poziom −1                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                                |
+| Grzech wyróżniony         | Obżar.                                                         |
+| Przynależność             | Liu                                                            |
+| Słowa kluczowe            | Podpalenie                                                     |
+| Data aktualizacji         | 20240307                                                       |
 
 #### Umiejętność 1 (×3): Wojna na Śmierć i Życie
 
@@ -908,19 +908,19 @@ Gdy 1 Sojusznik z najniższą Szybkością pokonuje wroga z [Podpalenie], nakła
 
 > Ósma Tożsamość Ryōshū
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 4                                                           |
-| HP                        | 70 (+2,4 za poziom)                                         |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                       |
-| Poziom obrony             | poziom −2                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×2 (Fatal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                             |
-| Grzech wyróżniony         | Pycha                                                       |
-| Przynależność             | Linton                                                      |
-| Słowa kluczowe            | Oddech                                                      |
-| Data aktualizacji         | 20240418                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 4                                                              |
+| HP                        | 70 (+2,4 za poziom)                                            |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                          |
+| Poziom obrony             | poziom −2                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Pycha                                                          |
+| Przynależność             | Linton                                                         |
+| Słowa kluczowe            | Oddech                                                         |
+| Data aktualizacji         | 20240418                                                       |
 
 #### Umiejętność 1 (×3): Sztuka Gościny 1: Polowanie
 
@@ -1059,19 +1059,19 @@ Gdy 1 Sojusznik przydzielony najpóźniej wygrywa Starcie, zwiększa Licznik [Od
 
 > Dziewiąta Tożsamość Ryōshū
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | 4                                                           |
-| HP                        | 71 (+2,4 za poziom)                                         |
-| Szybkość (ulepszenia 1–4) | 4–6 / 4–6 / 4–7 / 4–7                                       |
-| Poziom obrony             | poziom +0                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×0,5 (Endured), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                             |
-| Grzech wyróżniony         | Żądza                                                       |
-| Przynależność             | Yurodivy                                                    |
-| Słowa kluczowe            | Wstrząs                                                     |
-| Data aktualizacji         | 20240613                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | 4                                                              |
+| HP                        | 71 (+2,4 za poziom)                                            |
+| Szybkość (ulepszenia 1–4) | 4–6 / 4–6 / 4–7 / 4–7                                          |
+| Poziom obrony             | poziom +0                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Żądza                                                          |
+| Przynależność             | Yurodivy                                                       |
+| Słowa kluczowe            | Wstrząs                                                        |
+| Data aktualizacji         | 20240613                                                       |
 
 #### Umiejętność 1 (×3): Czy Śrubę Kręci Przewrotka?
 
@@ -1191,19 +1191,19 @@ Sojusznik przydzielony na 1. pozycji zyskuje o 1 więcej Licznika [Wstrząs] z e
 
 > Dziesiąta Tożsamość Ryōshū
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | wydarzenie 9104                                             |
-| HP                        | 69 (+2,34 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                       |
-| Poziom obrony             | poziom +0                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×2 (Fatal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 65% / 35%                                                   |
-| Grzech wyróżniony         | Posępność                                                   |
-| Przynależność             | L_Corp                                                      |
-| Słowa kluczowe            | Ładowanie, Krwawienie                                       |
-| Data aktualizacji         | 20240905                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | wydarzenie 9104                                                |
+| HP                        | 69 (+2,34 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                          |
+| Poziom obrony             | poziom +0                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 65% / 35%                                                      |
+| Grzech wyróżniony         | Posępność                                                      |
+| Przynależność             | L_Corp                                                         |
+| Słowa kluczowe            | Ładowanie, Krwawienie                                          |
+| Data aktualizacji         | 20240905                                                       |
 
 #### Umiejętność 1 (×3): Oboje, Cisza
 
@@ -1405,33 +1405,33 @@ Na początku walki:
 - **Wybór w walce:** Don't stare at these eyes for too long. I won't help you if it snares you in its trance.
 - **Rozpoczęcie ataku:** Get ready to have your skull cracked open.
 - **Przełamanie wroga:** Isn't this a nice spread for a meal, S.H?
-- **Pochwianie 1:** I know. Shut up.
-- **Pochwianie 2:** Agh...
+- **Przełamanie 1:** I know. Shut up.
+- **Przełamanie 2:** Agh...
 - **Pokonanie wroga:** My sins are mine to deal with, S.F.
 - **Własna śmierć:** The eyes close shut... and the lights... fade...
 - **Udana próba:** That art was worth a closer inspection.
 - **Nieudana próba:** Manager. Did you even read the Observation Logs?
 - **Zwycięstwo:** Hah, looks like the other departments have been busy. Looking forward to enjoying an art gallery on my way back.
-- **Spełnienie dodatkowych warunków:** Don't delude yourselves, S.F, S.H. I'm not strong because I wield you. I wield you *because* I am strong.
+- **Zwycięstwo EX CLEAR:** Don't delude yourselves, S.F, S.H. I'm not strong because I wield you. I wield you *because* I am strong.
 - **Porażka:** We'll soon hear the sweet melodies of the trumpets followed by a harmony of screams. The dear manager'll have a hell of a time cleaning this mess up. I'm looking forward to enjoying it... heh.
 
 ### 000 Wataha Heishou - Gałąź Mao — Ryōshū
 
 > Jedenasta Tożsamość Ryōshū
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 5                                                           |
-| HP                        | 69 (+2,34 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                       |
-| Poziom obrony             | poziom −2                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×1 (Normal), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35%                                                   |
-| Grzech wyróżniony         | Żądza                                                       |
-| Przynależność             | Black_Beast_Rabbit, H_Corp                                  |
-| Słowa kluczowe            | Rozdarcie                                                   |
-| Data aktualizacji         | 20250320                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 5                                                              |
+| HP                        | 69 (+2,34 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                          |
+| Poziom obrony             | poziom −2                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 65% / 35%                                                      |
+| Grzech wyróżniony         | Żądza                                                          |
+| Przynależność             | Black_Beast_Rabbit, H_Corp                                     |
+| Słowa kluczowe            | Rozdarcie                                                      |
+| Data aktualizacji         | 20250320                                                       |
 
 #### Umiejętność 1 (×3): Szybki Krok
 
@@ -1583,19 +1583,19 @@ Na koniec tury 1 Sojusznik z najwyższą Szybkością zyskuje w następnej turze
 
 > Dwunasta Tożsamość Ryōshū
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 6                                                           |
-| HP                        | 69 (+2,39 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                       |
-| Poziom obrony             | poziom −2                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×0,5 (Endured), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 50%                                                         |
-| Grzech wyróżniony         | Zawiść                                                      |
-| Przynależność             | N_Corp                                                      |
-| Słowa kluczowe            | Krwawienie, Wstrząs                                         |
-| Data aktualizacji         | 20250911                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 6                                                              |
+| HP                        | 69 (+2,39 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                          |
+| Poziom obrony             | poziom −2                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 50%                                                            |
+| Grzech wyróżniony         | Zawiść                                                         |
+| Przynależność             | N_Corp                                                         |
+| Słowa kluczowe            | Krwawienie, Wstrząs                                            |
+| Data aktualizacji         | 20250911                                                       |
 
 #### Umiejętność 1 (×3): Rzecz Pełna Pogardy
 
@@ -1904,19 +1904,19 @@ Gdy 1 Sojusznik przydzielony najwcześniej zostaje trafiona przez wroga, nakład
 
 > Trzynasta Tożsamość Ryōshū
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 6                                                           |
-| HP                        | 82 (+2,82 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–6 / 4–6 / 4–7 / 4–7                                       |
-| Poziom obrony             | poziom +2                                                   |
-| Odporności                | Cięcie ×2 (Fatal), Kłucie ×0,5 (Endured), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 30%                                                         |
-| Grzech wyróżniony         | Posępność                                                   |
-| Przynależność             | H_Corp                                                      |
-| Słowa kluczowe            | Oddech, Rozdarcie                                           |
-| Data aktualizacji         | 20251204                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 6                                                              |
+| HP                        | 82 (+2,82 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–6 / 4–6 / 4–7 / 4–7                                          |
+| Poziom obrony             | poziom +2                                                      |
+| Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 30%                                                            |
+| Grzech wyróżniony         | Posępność                                                      |
+| Przynależność             | H_Corp                                                         |
+| Słowa kluczowe            | Oddech, Rozdarcie                                              |
+| Data aktualizacji         | 20251204                                                       |
 
 #### Umiejętność 1 (×3): Hej, Odstąp
 
@@ -2058,48 +2058,48 @@ Na początku walki 1 Sojusznik przydzielony najwcześniej zyskuje 1 Tarczy za ka
 
 #### Kwestie
 
-- **Pozyskanie Persony:** What else remains for me to cut down when I have already failed the one I was meant to protect? Do *you* know? ... Right, I didn't think so.
-- **Poranne pozdrowienie:** B.O.D.Y... But One Day a Year. A single day is all that it takes for things to fall and scatter—be it the glory of bygone days, or the prospective candidacy of Family Hierarch. That's why mornings work best when they don't linger. Holding my gaze on what I know will be a fleeting nothingness... it turns my stomach.
-- **Południowe pozdrowienie:** I'll live with a sword in hand, fighting in the service of others... to the last of my days. And every time that false light of Hongyuan's sky ceiling flickers on and off... I'll be reminded of that guard duty I failed.
-- **Wieczorne pozdrowienie:** Who will I be working for tonight? The coin doesn't matter. ... Best if it's some fool thirsting for ambition enough to brush Daguanyuan's walls. Sharing a target makes things simpler.
-- **Rozmowa #1:** Songs praising the new Family Hierarch are already making rounds in Hongyuan's market squares. Laughable... If only they were there to see how violently my lord's throat was torn open.
-- **Rozmowa #2:** Even a drifting blade knows to repay a favor. That... I don't forget. Unlike the rest... of my memories.
-- **Rozmowa #3:** Candidates of the Shi and Wang Families... Pawns with no real reach to get me closer to the Hierarch. If I want to dig further... the Xue Family is the door to knock on.
-- **Rozmowa po Uptie #1:** Restructuring Day... My fool of a lord used to say he wanted to reform it. For someone from Daguanyuan, he was... radical. Progressive. This newly-ascended idiot doesn't seem to share that outlook at all... Makes me wonder what the lord I laid in the ground would make of this farce.
-- **Rozmowa po Uptie #2:** So they thought throwing numbers would do me in... Rats this time, huh? Hah... bring it on. Good to know my name makes those cowards hiding behind the Heishou rattle.
+- **Pozyskanie Tożsamości:** What else remains for me to cut down when I have already failed the one I was meant to protect? Do *you* know? ... Right, I didn't think so.
+- **Poranne powitanie:** B.O.D.Y... But One Day a Year. A single day is all that it takes for things to fall and scatter—be it the glory of bygone days, or the prospective candidacy of Family Hierarch. That's why mornings work best when they don't linger. Holding my gaze on what I know will be a fleeting nothingness... it turns my stomach.
+- **Popołudniowe powitanie:** I'll live with a sword in hand, fighting in the service of others... to the last of my days. And every time that false light of Hongyuan's sky ceiling flickers on and off... I'll be reminded of that guard duty I failed.
+- **Wieczorne powitanie:** Who will I be working for tonight? The coin doesn't matter. ... Best if it's some fool thirsting for ambition enough to brush Daguanyuan's walls. Sharing a target makes things simpler.
+- **Rozmowa 1:** Songs praising the new Family Hierarch are already making rounds in Hongyuan's market squares. Laughable... If only they were there to see how violently my lord's throat was torn open.
+- **Rozmowa 2:** Even a drifting blade knows to repay a favor. That... I don't forget. Unlike the rest... of my memories.
+- **Rozmowa 3:** Candidates of the Shi and Wang Families... Pawns with no real reach to get me closer to the Hierarch. If I want to dig further... the Xue Family is the door to knock on.
+- **Rozmowa po synchronizacji 1:** Restructuring Day... My fool of a lord used to say he wanted to reform it. For someone from Daguanyuan, he was... radical. Progressive. This newly-ascended idiot doesn't seem to share that outlook at all... Makes me wonder what the lord I laid in the ground would make of this farce.
+- **Rozmowa po synchronizacji 2:** So they thought throwing numbers would do me in... Rats this time, huh? Hah... bring it on. Good to know my name makes those cowards hiding behind the Heishou rattle.
 - **Bezczynność:** I buried the flower that had wilted... But once I'm dead, there will be no one left... to bury me.
-- **Uptie:** I drift aimlessly with no lord to serve, yet still they insist on standing in my way... Hah. No doubt Daguanyuan knows it's the body in the grave that guides the tip of my spear.
-- **Wysłanie:** Walk with me for a while. Where are you headed?
+- **Synchronizacja:** I drift aimlessly with no lord to serve, yet still they insist on standing in my way... Hah. No doubt Daguanyuan knows it's the body in the grave that guides the tip of my spear.
+- **Wybór do składu:** Walk with me for a while. Where are you headed?
 - **Wejście na etap:** Our paths align. I'll lend you a hand.
-- **Podgląd w bitwie:** Straying from my back isn't a smart choice.
+- **Wybór w walce:** Straying from my back isn't a smart choice.
 - **Rozpoczęcie ataku:** Gladly.
-- **Pochwianie wroga:** Storm them without mercy...
-- **Pochwianie:** ... Hah.
-- **Zabójstwo wroga:** Scatter, never again to be found.
-- **Śmierć:** My only regret... is that I die without avenging... that foolish lord of mine.
-- **Test zdany:** Only doing what I was paid for.
-- **Test niezdany:** ... Don't make me do anything that doesn't involve using a spear.
-- **Okrzyk zwycięstwa:** You don't look pleased... I know. It's not an outcome worth praising. ... I won't take your coin. In return, stand with me when the day comes—the day I cut off that usurper's head in Daguanyuan.
-- **Spełnienie dodatkowych warunków:** Keep me in your employ. I might look like a crackpot among Hongyuan's many blades, but soon you'll see I'm leagues above even the Heishou. And by the time you realize that... the objective will have been accomplished—yours and mine.
-- **Jęk przegranej:** Looks like... my spear's lost its bite. Makes sense I failed him that day too... Hah. Be seeing you soon, my foolish lord.
+- **Przełamanie wroga:** Storm them without mercy...
+- **Przełamanie:** …Ha.
+- **Pokonanie wroga:** Scatter, never again to be found.
+- **Własna śmierć:** My only regret... is that I die without avenging... that foolish lord of mine.
+- **Udana próba:** Only doing what I was paid for.
+- **Nieudana próba:** ... Don't make me do anything that doesn't involve using a spear.
+- **Zwycięstwo:** You don't look pleased... I know. It's not an outcome worth praising. ... I won't take your coin. In return, stand with me when the day comes—the day I cut off that usurper's head in Daguanyuan.
+- **Zwycięstwo EX CLEAR:** Keep me in your employ. I might look like a crackpot among Hongyuan's many blades, but soon you'll see I'm leagues above even the Heishou. And by the time you realize that... the objective will have been accomplished—yours and mine.
+- **Porażka:** Looks like... my spear's lost its bite. Makes sense I failed him that day too... Hah. Be seeing you soon, my foolish lord.
 
 ### 000 Lobotomy E.G.O:: Nikła Woń i Samotność — Ryōshū
 
 > Czternasta Tożsamość Ryōshū
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | wydarzenie 9108                                             |
-| HP                        | 75 (+2,17 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                       |
-| Poziom obrony             | poziom +0                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×0,5 (Endured), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35%                                                   |
-| Grzech wyróżniony         | Lenistwo                                                    |
-| Przynależność             | L_Corp                                                      |
-| Słowa kluczowe            | Zatonięcie, Wstrząs                                         |
-| Data aktualizacji         | 20260305                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | wydarzenie 9108                                                |
+| HP                        | 75 (+2,17 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                          |
+| Poziom obrony             | poziom +0                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 65% / 35%                                                      |
+| Grzech wyróżniony         | Lenistwo                                                       |
+| Przynależność             | L_Corp                                                         |
+| Słowa kluczowe            | Zatonięcie, Wstrząs                                            |
+| Data aktualizacji         | 20260305                                                       |
 
 #### Umiejętność 1 (×3): Kabum. Kabum.
 
@@ -2280,48 +2280,48 @@ Gdy 1 Sojusznik z najwyższą Szybkością trafia wroga Umiejętnością nakład
 
 #### Kwestie
 
-- **Pozyskanie Persony:** ... To think that the fairy tale would wither into such an anticlimactic ending. Hah. Should've spared myself the trouble of hearing it out.
-- **Poranne pozdrowienie:** ... It's too quiet. I'll be waiting at C.C. until that fool of a manager wakes up. *puff* The B.T.C. seems to be at home here, but I've got no taste for still-as-a-grave enclosures washed blue all over.
-- **Południowe pozdrowienie:** The coffee's aroma managed to cut through the forest's scent—it must be of somewhat passable quality this time. Still, I have no intention of taking a sip. Better to light one up than waste the time on a cup of B.C.
-- **Wieczorne pozdrowienie:** ... Not sure what that feeble stick-in-the-mud is scheming with the manager... but our clockout time is shifting earlier these days. Fewer hours of drudgery I like, but shaving down my A.A.T... not so much.
-- **Rozmowa #1:** I endure wearing this tasteless P.G. without whining for one reason alone—because A.U. has shown me art worth enduring it for. The sight of unwithering flowers blooming uncontrollably, pouring out a refreshing scent rather than the metallic tang of blood... *puff* Far from my tastes, yet inspiring nonetheless.
-- **Rozmowa #2:** Did you know? Whenever I return from working on other monsters, the O.L.'s containment unit turns pitch-black. Visit it then... and you'll get to hear stories worth your time—from macabre tales not of this world to gruesome narratives with no discernible origin.
-- **Rozmowa #3:** Unlike coffee, some things don't get cold no matter how long you leave them neglected. Resentment, anger, yearning... Flowers will never bloom in hearts wounded by such sentiments.
-- **Rozmowa po Uptie #1:** Ever heard the rumor that the bugs' fluids taste of apple? E.P.-addled fools spouting bullshit... Still, that imbecile of a Team Captain struts around correcting the employees that it's an orange flavor, not apple. *puff* Have they all gone nuts, the lot of them?
-- **Rozmowa po Uptie #2:** What do you want me to do? Good or Bad, Work Results don't seem to matter—that thing breaks containment either way. The A.U. escaping is not mine to answer for, Manager. Have the Team Captain deal with chasing that monster around every floor. I'll sit back and admire the floral carnage that will decorate the corridors.
+- **Pozyskanie Tożsamości:** ... To think that the fairy tale would wither into such an anticlimactic ending. Hah. Should've spared myself the trouble of hearing it out.
+- **Poranne powitanie:** ... It's too quiet. I'll be waiting at C.C. until that fool of a manager wakes up. *puff* The B.T.C. seems to be at home here, but I've got no taste for still-as-a-grave enclosures washed blue all over.
+- **Popołudniowe powitanie:** The coffee's aroma managed to cut through the forest's scent—it must be of somewhat passable quality this time. Still, I have no intention of taking a sip. Better to light one up than waste the time on a cup of B.C.
+- **Wieczorne powitanie:** ... Not sure what that feeble stick-in-the-mud is scheming with the manager... but our clockout time is shifting earlier these days. Fewer hours of drudgery I like, but shaving down my A.A.T... not so much.
+- **Rozmowa 1:** I endure wearing this tasteless P.G. without whining for one reason alone—because A.U. has shown me art worth enduring it for. The sight of unwithering flowers blooming uncontrollably, pouring out a refreshing scent rather than the metallic tang of blood... *puff* Far from my tastes, yet inspiring nonetheless.
+- **Rozmowa 2:** Did you know? Whenever I return from working on other monsters, the O.L.'s containment unit turns pitch-black. Visit it then... and you'll get to hear stories worth your time—from macabre tales not of this world to gruesome narratives with no discernible origin.
+- **Rozmowa 3:** Unlike coffee, some things don't get cold no matter how long you leave them neglected. Resentment, anger, yearning... Flowers will never bloom in hearts wounded by such sentiments.
+- **Rozmowa po synchronizacji 1:** Ever heard the rumor that the bugs' fluids taste of apple? E.P.-addled fools spouting bullshit... Still, that imbecile of a Team Captain struts around correcting the employees that it's an orange flavor, not apple. *puff* Have they all gone nuts, the lot of them?
+- **Rozmowa po synchronizacji 2:** What do you want me to do? Good or Bad, Work Results don't seem to matter—that thing breaks containment either way. The A.U. escaping is not mine to answer for, Manager. Have the Team Captain deal with chasing that monster around every floor. I'll sit back and admire the floral carnage that will decorate the corridors.
 - **Bezczynność:** *blow* Well? Did that clear your head?
-- **Uptie:** If a single bolt won't pierce through it, then emptying the whole cylinder of this six-shooter gets the job done. *puff* See that? That's how you use an E.G.O weapon, amateurs.
-- **Wysłanie:** A rusty gun and a dull arrowhead. Heh. Gears are in perfect condition.
+- **Synchronizacja:** If a single bolt won't pierce through it, then emptying the whole cylinder of this six-shooter gets the job done. *puff* See that? That's how you use an E.G.O weapon, amateurs.
+- **Wybór do składu:** A rusty gun and a dull arrowhead. Heh. Gears are in perfect condition.
 - **Wejście na etap:** I'll fire into you a void that cannot be filled.
-- **Podgląd w bitwie:** Give me a heads-up if you're gonna use a HP Recovery Bullet on me. Pull that trigger without warning like last time, and I'll slap away your fancy bullet with my scabbard again.
+- **Wybór w walce:** Give me a heads-up if you're gonna use a HP Recovery Bullet on me. Pull that trigger without warning like last time, and I'll slap away your fancy bullet with my scabbard again.
 - **Rozpoczęcie ataku:** Time to burrow deep, F.A., S.
-- **Pochwianie wroga:** Let the flowers lull you to sleep...
-- **Pochwianie:** Tsk. I get this sweet smell even in my mouth...
-- **Zabójstwo wroga:** ... Be buried in the dust.
-- **Śmierć:** ... Sleepy. Has the time come... for my spring hibernation...?
-- **Test zdany:** Work Result Good? Manager, A.U.'s gonna break containment soon.
-- **Test niezdany:** Work Result, Bad. *puff* ... It's gonna escape again.
-- **Okrzyk zwycięstwa:** Not a single Agent casualty—just a heap of clueless Clerks lying dead. Hah. Makes you think it's a waste to let those fools have their own guns and bullets, doesn't it? What C.E.s really need to get themselves out of these pickles is not HP Recovery Bullets, but a single shot to blow their own brains out.
-- **Spełnienie dodatkowych warunków:** Thought I'd get to admire some decent artistry for once, but I've already filled the E.Q. ... No accidents to prevent, no aftermath to clean up. Tsk. Let's go back.
-- **Jęk przegranej:** Heh. So this is the day I finally get to see that Dusk Ordeal... with my own eyes. ... This unpleasant feeling... It's starting again. Time is being rewound once more...
+- **Przełamanie wroga:** Let the flowers lull you to sleep...
+- **Przełamanie:** Tsk. I get this sweet smell even in my mouth...
+- **Pokonanie wroga:** ... Be buried in the dust.
+- **Własna śmierć:** ... Sleepy. Has the time come... for my spring hibernation...?
+- **Udana próba:** Work Result Good? Manager, A.U.'s gonna break containment soon.
+- **Nieudana próba:** Work Result, Bad. *puff* ... It's gonna escape again.
+- **Zwycięstwo:** Not a single Agent casualty—just a heap of clueless Clerks lying dead. Hah. Makes you think it's a waste to let those fools have their own guns and bullets, doesn't it? What C.E.s really need to get themselves out of these pickles is not HP Recovery Bullets, but a single shot to blow their own brains out.
+- **Zwycięstwo EX CLEAR:** Thought I'd get to admire some decent artistry for once, but I've already filled the E.Q. ... No accidents to prevent, no aftermath to clean up. Tsk. Let's go back.
+- **Porażka:** Heh. So this is the day I finally get to see that Dusk Ordeal... with my own eyes. ... This unpleasant feeling... It's starting again. Time is being rewound once more...
 
 ### 000 Ostrze Domu Pajęczyn — Ryōshū
 
 > Piętnasta Tożsamość Ryōshū
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 7                                                           |
-| HP                        | 66 (+3,03 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                       |
-| Poziom obrony             | poziom +2                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×2 (Fatal), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 40%                                                         |
-| Grzech wyróżniony         | Obżar.                                                      |
-| Przynależność             | Little_Finger, Spider_House                                 |
-| Słowa kluczowe            | Podpalenie, Krwawienie, Oddech                              |
-| Data aktualizacji         | 20260514                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 7                                                              |
+| HP                        | 66 (+3,03 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                          |
+| Poziom obrony             | poziom +2                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 40%                                                            |
+| Grzech wyróżniony         | Obżar.                                                         |
+| Przynależność             | Little_Finger, Spider_House                                    |
+| Słowa kluczowe            | Podpalenie, Krwawienie, Oddech                                 |
+| Data aktualizacji         | 20260514                                                       |
 
 #### Umiejętność 1 (×3): Potrójne Cięcie [三連]
 
@@ -2685,48 +2685,48 @@ Gdy 1 Sojusznik przydzielony najwcześniej użyje podstawowej Umiejętności, zy
 
 #### Kwestie
 
-- **Pozyskanie Persony:** I will take you to hell. If that's what it takes to burn and cut through the Nursefathers... Then yes, I will gladly become a bottomless pit for you to cast down every ugly secret you would rather forget and never see surfaced again. So come. There in its depths... await all of me from every path, waiting with our blades drawn to cut down all of you.
-- **Poranne pozdrowienie:** Was I born here and raised by your hands, or am I merely a product of entanglement that was born from and nurtured by itself? To me, it is a distinction without a difference. In my world, the dawn crows and eventide glows in the same heartbeat... Even the waves of sunlight and time slip by without touching me.
-- **Południowe pozdrowienie:** This house, so vast yet so narrow at the same time, offers everything needed to sustain a life. Hearty food to fill my belly every meal, pillows and bedding soft enough to enjoy a nap, and even amusements fit for pastimes. But that's where it stops. That's all there is. Not a single thing... worth leaving my heart behind for.
-- **Wieczorne pozdrowienie:** In these vile, revolting moments, I am again and again dragged before sights I wish I'd never have to recall. What would it have been like, I wonder, if I was spared such torture when I close my eyes and beg for sleep? If only that'd been the case... then perhaps I would never have grown to abhor the inescapable promise of nightfall.
-- **Rozmowa #1:** I've thought of leaving, once. Wanted to tear myself free from the House of Spiders, even if it meant I'd be doomed to wander aimlessly through the endless Corridors. But in the end, all the freedom in the world won't give me the happiness and liberation I crave. Not so long as I escaped the House with the Nursefathers still alive and kicking.
-- **Rozmowa #2:** I banged and banged on that door more times than I could count, trapped between moments that came entangling in all their horrendousness... until an awful realization dawned on me—that while I was the only one who could open the Time Vault, there was nothing stopping any Nursefather of the House of Spiders from keeping it locked. Even my intuition and perspective in sensing the flow of time gave me no reprieve. In the end... I became helplessly entangled beyond any hope of undoing the threads.
-- **Rozmowa #3:** I am... waiting still, even now. In this place no one can escape from—a place ever suspended, ever barred from touching the sky... Waiting for the day when I will slash and scorch through the Nursefathers until they are severed away. How I yearn for that moment.
-- **Rozmowa po Uptie #1:** I'm the only one who always deserved to cry. Not a single day passed that I didn't want to weep from the moment I first learned what the Nursefathers wanted from me. And that's why... none of you are allowed to shed even a single drop of tear! Not from sorrow, not from joy, not for any reason at all! You have no right... to cry.
-- **Rozmowa po Uptie #2:** If emotion is the only thing that remains, and the memory itself no longer exists... Could I finally lay down this hatred? No, that is impossible. Not when every thread that has entangled with my world is shaking with the intent to kill. And so nothing must be allowed to remain here. Not memory, not time, not even the heart to hold them. *That* is the ending you, who have made me into who I am, and I, will meet.
+- **Pozyskanie Tożsamości:** I will take you to hell. If that's what it takes to burn and cut through the Nursefathers... Then yes, I will gladly become a bottomless pit for you to cast down every ugly secret you would rather forget and never see surfaced again. So come. There in its depths... await all of me from every path, waiting with our blades drawn to cut down all of you.
+- **Poranne powitanie:** Was I born here and raised by your hands, or am I merely a product of entanglement that was born from and nurtured by itself? To me, it is a distinction without a difference. In my world, the dawn crows and eventide glows in the same heartbeat... Even the waves of sunlight and time slip by without touching me.
+- **Popołudniowe powitanie:** This house, so vast yet so narrow at the same time, offers everything needed to sustain a life. Hearty food to fill my belly every meal, pillows and bedding soft enough to enjoy a nap, and even amusements fit for pastimes. But that's where it stops. That's all there is. Not a single thing... worth leaving my heart behind for.
+- **Wieczorne powitanie:** In these vile, revolting moments, I am again and again dragged before sights I wish I'd never have to recall. What would it have been like, I wonder, if I was spared such torture when I close my eyes and beg for sleep? If only that'd been the case... then perhaps I would never have grown to abhor the inescapable promise of nightfall.
+- **Rozmowa 1:** I've thought of leaving, once. Wanted to tear myself free from the House of Spiders, even if it meant I'd be doomed to wander aimlessly through the endless Corridors. But in the end, all the freedom in the world won't give me the happiness and liberation I crave. Not so long as I escaped the House with the Nursefathers still alive and kicking.
+- **Rozmowa 2:** I banged and banged on that door more times than I could count, trapped between moments that came entangling in all their horrendousness... until an awful realization dawned on me—that while I was the only one who could open the Time Vault, there was nothing stopping any Nursefather of the House of Spiders from keeping it locked. Even my intuition and perspective in sensing the flow of time gave me no reprieve. In the end... I became helplessly entangled beyond any hope of undoing the threads.
+- **Rozmowa 3:** I am... waiting still, even now. In this place no one can escape from—a place ever suspended, ever barred from touching the sky... Waiting for the day when I will slash and scorch through the Nursefathers until they are severed away. How I yearn for that moment.
+- **Rozmowa po synchronizacji 1:** I'm the only one who always deserved to cry. Not a single day passed that I didn't want to weep from the moment I first learned what the Nursefathers wanted from me. And that's why... none of you are allowed to shed even a single drop of tear! Not from sorrow, not from joy, not for any reason at all! You have no right... to cry.
+- **Rozmowa po synchronizacji 2:** If emotion is the only thing that remains, and the memory itself no longer exists... Could I finally lay down this hatred? No, that is impossible. Not when every thread that has entangled with my world is shaking with the intent to kill. And so nothing must be allowed to remain here. Not memory, not time, not even the heart to hold them. *That* is the ending you, who have made me into who I am, and I, will meet.
 - **Bezczynność:** La... lala... lala... lala...
-- **Uptie:** I will cut down every one of you across every world... Scrape every last trace of you out of reality... And then, I alone will hold all that has been severed... It's nothing more than a return to a state of Arayashiki.
-- **Wysłanie:** I cannot be free from here. Not without severing the spider's thread...
+- **Synchronizacja:** I will cut down every one of you across every world... Scrape every last trace of you out of reality... And then, I alone will hold all that has been severed... It's nothing more than a return to a state of Arayashiki.
+- **Wybór do składu:** I cannot be free from here. Not without severing the spider's thread...
 - **Wejście na etap:** I will cut down every one of them. The Nursefathers, the House of Spiders, all that has been and all that will be.
-- **Podgląd w bitwie:** ... This ticking, too, will break away in the end.
+- **Wybór w walce:** ... This ticking, too, will break away in the end.
 - **Rozpoczęcie ataku:** As painted.
-- **Pochwianie wroga:** The more I cut...
-- **Pochwianie:** Not now... I don't want to return yet...
-- **Zabójstwo wroga:** ... Does resentment dull, too?
-- **Śmierć:** Even in death... It still won't be severed...
-- **Test zdany:** This is hardly a challenge compared to the homework I've done so far.
-- **Test niezdany:** *puff* "SMH," was it.
-- **Okrzyk zwycięstwa:** Isn't it only fair that you Nursefathers despair just as much as I have resented? Let us forget all. Erase all. I will forget and erase myself, and you too, will be forgotten—ripped out from the world until not even a trace of you remains.
-- **Spełnienie dodatkowych warunków:** …….
-- **Jęk przegranej:** It's... not... over yet. Soon... soon, I'll become the bottomless well *just* like you wished in your deepest desires—the abyss where everything and anything can be ground beyond the veil of oblivion. And when I do, you'll be the first in line to be cast into me, all of you in the House of Spiders... Yes, you, the rejects of your own homes... Your own families want nothing more than to forget about you... Haha... Hahaha...
+- **Przełamanie wroga:** The more I cut...
+- **Przełamanie:** Not now... I don't want to return yet...
+- **Pokonanie wroga:** ... Does resentment dull, too?
+- **Własna śmierć:** Even in death... It still won't be severed...
+- **Udana próba:** This is hardly a challenge compared to the homework I've done so far.
+- **Nieudana próba:** *puff* "SMH," was it.
+- **Zwycięstwo:** Isn't it only fair that you Nursefathers despair just as much as I have resented? Let us forget all. Erase all. I will forget and erase myself, and you too, will be forgotten—ripped out from the world until not even a trace of you remains.
+- **Zwycięstwo EX CLEAR:** …
+- **Porażka:** It's... not... over yet. Soon... soon, I'll become the bottomless well *just* like you wished in your deepest desires—the abyss where everything and anything can be ground beyond the veil of oblivion. And when I do, you'll be the first in line to be cast into me, all of you in the House of Spiders... Yes, you, the rejects of your own homes... Your own families want nothing more than to forget about you... Haha... Hahaha...
 
 ### 000 Haute Couture:: Le Noir Galeria Obuwia — Ryōshū
 
 > Szesnasta Tożsamość Ryōshū
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 8                                                           |
-| HP                        | 73 (+3,21 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                       |
-| Poziom obrony             | poziom +2                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×1 (Normal), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 60% / 30%                                                   |
-| Grzech wyróżniony         | Lenistwo                                                    |
-| Przynależność             | Le_Noir, Sisyphe                                            |
-| Słowa kluczowe            | Ładowanie, Wstrząs                                          |
-| Data aktualizacji         | 20260917                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 8                                                              |
+| HP                        | 73 (+3,21 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                          |
+| Poziom obrony             | poziom +2                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 60% / 30%                                                      |
+| Grzech wyróżniony         | Lenistwo                                                       |
+| Przynależność             | Le_Noir, Sisyphe                                               |
+| Słowa kluczowe            | Ładowanie, Wstrząs                                             |
+| Data aktualizacji         | 20260917                                                       |
 
 #### Umiejętność 1 (×3): Obrzydliwa Ty.
 
@@ -3015,27 +3015,27 @@ Wśród sojuszników z [Ładowanie] lub Specjalnym [Ładowanie] 1 Sojusznik przy
 
 #### Kwestie
 
-- **Pozyskanie Persony:** The number of legs that touch the ground is a symbol of divine providence in the Footwear Hall. So why should I, a One-leg, stoop to serve ignoble clientele who chase after every à la mode fad that passes by?
-- **Poranne pozdrowienie:** ... A single season was all it took for the store to get filthy again. Tch... maybe I should've kept anything with too many legs from coming in at all.
-- **Południowe pozdrowienie:** Work boots, burnished with the Golden Resin under the sunlight... Looks like I've inadvertently created a work of art far too precious to be sold to customers. This pair of boots... belongs on an exalted Noir like myself.
-- **Wieczorne pozdrowienie:** Sold out. This season's clientele was not entirely blind to beauty. Hey, F.L.L., we're closing. Check every shoe for the slightest sun fade *and* clean every disgusting track off the floor before you go. That's the only thing four-legged lowlives like you are good for.
-- **Rozmowa #1:** Don't you dare lump me in with those wretched Two-legs. I've devoted myself to crafting shoes, selling them, and treading the ground—that places me right on the boundary between two legs and one. So... It's 1.1. Infinitely close to One-leg, and far more exalted than any Two-legs.
-- **Rozmowa #2:** The Brand Manager tells me... that the Rouges have begun worshipping a false god. It seems those unexalted creatures have installed themselves in the Luxury Hall as well... This will make for one décadent fashion show. Good. We can finally settle whether black or red belongs on top.
-- **Rozmowa #3:** Rumors started making the rounds on this floor two arboreal seasons ago, about a legendary sword hidden in some store Le Kaki are squatting in. Hmph... doubt there's anything exalted about it next to my blade.
-- **Rozmowa po Uptie #1:** The aesthetics of Le Noir are rooted in temperance. The Rouges are so busy trying to flaunt themselves that they can't even begin to understand our fashion philosophy. Those plebeians always put far too many highlights into a single look—that lack of focal point only makes me want to S.A.P them.
-- **Rozmowa po Uptie #2:** Shoes are works of art made to tread the ground. The less of the sole that touches the ground, the more sublime the work becomes, and the higher its value as fashion. Rouge designers who reject that common sense and stamp all over the ground without a second thought... deserve nothing less than to be shoved to the E.W.
+- **Pozyskanie Tożsamości:** The number of legs that touch the ground is a symbol of divine providence in the Footwear Hall. So why should I, a One-leg, stoop to serve ignoble clientele who chase after every à la mode fad that passes by?
+- **Poranne powitanie:** ... A single season was all it took for the store to get filthy again. Tch... maybe I should've kept anything with too many legs from coming in at all.
+- **Popołudniowe powitanie:** Work boots, burnished with the Golden Resin under the sunlight... Looks like I've inadvertently created a work of art far too precious to be sold to customers. This pair of boots... belongs on an exalted Noir like myself.
+- **Wieczorne powitanie:** Sold out. This season's clientele was not entirely blind to beauty. Hey, F.L.L., we're closing. Check every shoe for the slightest sun fade *and* clean every disgusting track off the floor before you go. That's the only thing four-legged lowlives like you are good for.
+- **Rozmowa 1:** Don't you dare lump me in with those wretched Two-legs. I've devoted myself to crafting shoes, selling them, and treading the ground—that places me right on the boundary between two legs and one. So... It's 1.1. Infinitely close to One-leg, and far more exalted than any Two-legs.
+- **Rozmowa 2:** The Brand Manager tells me... that the Rouges have begun worshipping a false god. It seems those unexalted creatures have installed themselves in the Luxury Hall as well... This will make for one décadent fashion show. Good. We can finally settle whether black or red belongs on top.
+- **Rozmowa 3:** Rumors started making the rounds on this floor two arboreal seasons ago, about a legendary sword hidden in some store Le Kaki are squatting in. Hmph... doubt there's anything exalted about it next to my blade.
+- **Rozmowa po synchronizacji 1:** The aesthetics of Le Noir are rooted in temperance. The Rouges are so busy trying to flaunt themselves that they can't even begin to understand our fashion philosophy. Those plebeians always put far too many highlights into a single look—that lack of focal point only makes me want to S.A.P them.
+- **Rozmowa po synchronizacji 2:** Shoes are works of art made to tread the ground. The less of the sole that touches the ground, the more sublime the work becomes, and the higher its value as fashion. Rouge designers who reject that common sense and stamp all over the ground without a second thought... deserve nothing less than to be shoved to the E.W.
 - **Bezczynność:** ... This customer walks on two legs. Hah! Still nowhere near noble, but compared to the disgusting way the Four-legs scuttle around... I suppose it's almost tolerable.
-- **Uptie:** Ever tried holding your entire body up on a single leg? If you can't comprehend the nobility behind this gait, then you're bound to trip and fall.
-- **Wysłanie:** Time to put an end to the Rouges' U.S.
+- **Synchronizacja:** Ever tried holding your entire body up on a single leg? If you can't comprehend the nobility behind this gait, then you're bound to trip and fall.
+- **Wybór do składu:** Time to put an end to the Rouges' U.S.
 - **Wejście na etap:** As befits the natural order. As befits the elevated.
-- **Podgląd w bitwie:** Hm... Too many. I don't deal with customers who stand on S.M.L.
+- **Wybór w walce:** Hm... Too many. I don't deal with customers who stand on S.M.L.
 - **Rozpoczęcie ataku:** I'll make an exception and receive you.
-- **Pochwianie wroga:** Insole-ent fools.
-- **Pochwianie:** Khh...!
-- **Zabójstwo wroga:** A *fitting* end.
-- **Śmierć:** How... imperfect...
-- **Test zdany:** Remember T.A.P. The "when and where" are the first things to consider when choosing what to wear.
-- **Test niezdany:** Spending too long around things of B.E. dulled my eye...
-- **Okrzyk zwycięstwa:** Such tough and avaricious hide... Guess these Rouges do have some use. Their flayed skin is perfect for insoles.
-- **Spełnienie dodatkowych warunków:** Finally, every last Golden Resin left in the Footwear Hall is now mine. Heh... This should be enough to furnish the atelier the way I've always wanted.
-- **Jęk przegranej:** What... a disgrace... To see the exalted Footwear Hall... trampled under the disgusting feet... of the Rouges...
+- **Przełamanie wroga:** Insole-ent fools.
+- **Przełamanie:** Khh...!
+- **Pokonanie wroga:** A *fitting* end.
+- **Własna śmierć:** How... imperfect...
+- **Udana próba:** Remember T.A.P. The "when and where" are the first things to consider when choosing what to wear.
+- **Nieudana próba:** Spending too long around things of B.E. dulled my eye...
+- **Zwycięstwo:** Such tough and avaricious hide... Guess these Rouges do have some use. Their flayed skin is perfect for insoles.
+- **Zwycięstwo EX CLEAR:** Finally, every last Golden Resin left in the Footwear Hall is now mine. Heh... This should be enough to furnish the atelier the way I've always wanted.
+- **Porażka:** What... a disgrace... To see the exalted Footwear Hall... trampled under the disgusting feet... of the Rouges...

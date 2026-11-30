@@ -7,7 +7,7 @@
 - Teksty w wersji `kr`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endured).
+- **Odporności**: mnożnik obrażeń danego typu (×2 = 취약, ×0,5 = 견딤).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
 ## Akta więźnia
@@ -21,24 +21,25 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                     |           Sezon | Grzech wyróżniony | Słowa kluczowe |
-| -------: | ---------------------------- | --------------: | ----------------- | -------------- |
-|        0 | LCB 수감자                   |               0 | 우울              | 침잠           |
-|       00 | 남부 세븐 협회 6과           |               0 | 우울              | 파열           |
-|      000 | 검계 살수                    |               0 | 오만              | 호흡           |
-|      000 | 개화 E.G.O:: 동백            |               2 | 나태              | 진동, 침잠     |
-|       00 | 어금니 사무소 해결사         |               2 | 나태              | 진동           |
-|      000 | W사 3등급 정리 요원          |               0 | 질투              | 충전, 파열     |
-|       00 | 피쿼드호 일등 항해사         |               3 | 오만              | 출혈, 호흡     |
-|       00 | 남부 디에치 협회 4과         |               0 | 탐식              | 침잠           |
-|      000 | 약지 점묘파 스튜던트         |               0 | 색욕              | 출혈           |
-|      000 | 로보토미 E.G.O:: 엄숙한 애도 | wydarzenie 9104 | 우울              | 침잠           |
-|       00 | LCE E.G.O:: 초롱             |               5 | 탐식              | 파열           |
-|      000 | 남부 리우 협회 3과           |               0 | 나태              | 화상           |
-|      000 | N사 E.G.O:: 흉탄             |               6 | 분노              | 출혈, 호흡     |
-|      000 | 흑수 - 오 필두               |               6 | 나태              | 파열, 진동     |
-|      000 | 거미집 검지 아비             |               7 | 탐식              | 침잠, 호흡     |
-|      000 | LCE E.G.O:: 차원찢개         |               7 | 오만              | 충전, 파열     |
+| Rzadkość | Identity                         |           Sezon | Grzech wyróżniony | Słowa kluczowe |
+| -------: | -------------------------------- | --------------: | ----------------- | -------------- |
+|        0 | LCB 수감자                       |               0 | 우울              | 침잠           |
+|       00 | 남부 세븐 협회 6과               |               0 | 우울              | 파열           |
+|      000 | 검계 살수                        |               0 | 오만              | 호흡           |
+|      000 | 개화 E.G.O:: 동백                |               2 | 나태              | 진동, 침잠     |
+|       00 | 어금니 사무소 해결사             |               2 | 나태              | 진동           |
+|      000 | W사 3등급 정리 요원              |               0 | 질투              | 충전, 파열     |
+|       00 | 피쿼드호 일등 항해사             |               3 | 오만              | 출혈, 호흡     |
+|       00 | 남부 디에치 협회 4과             |               0 | 탐식              | 침잠           |
+|      000 | 약지 점묘파 스튜던트             |               0 | 색욕              | 출혈           |
+|      000 | 로보토미 E.G.O:: 엄숙한 애도     | wydarzenie 9104 | 우울              | 침잠           |
+|       00 | LCE E.G.O:: 초롱                 |               5 | 탐식              | 파열           |
+|      000 | 남부 리우 협회 3과               |               0 | 나태              | 화상           |
+|      000 | N사 E.G.O:: 흉탄                 |               6 | 분노              | 출혈, 호흡     |
+|      000 | 흑수 - 오 필두                   |               6 | 나태              | 파열, 진동     |
+|      000 | 거미집 검지 아비                 |               7 | 탐식              | 침잠, 호흡     |
+|      000 | LCE E.G.O:: 차원찢개             |               7 | 오만              | 충전, 파열     |
+|      000 | 오트쿠튀르:: 르누아르 B3F 건조장 |               8 | 탐식              | 충전, 진동     |
 
 ## Profile
 
@@ -46,19 +47,19 @@
 
 > 이상의 첫번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 0                                                      |
-| Sezon                     | 0                                                      |
-| HP                        | 72 (+2,48 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                  |
-| Poziom obrony             | poziom −2                                              |
-| Odporności                | 참격 ×2 (Fatal), 관통 ×0,5 (Endured), 타격 ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                        |
-| Grzech wyróżniony         | 우울                                                   |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                     |
-| Słowa kluczowe            | 침잠                                                   |
-| Data aktualizacji         | 20230227                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 0                                                |
+| Sezon                     | 0                                                |
+| HP                        | 72 (+2,48 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                            |
+| Poziom obrony             | poziom −2                                        |
+| Odporności                | 참격 ×2 (취약), 관통 ×0,5 (견딤), 타격 ×1 (보통) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                  |
+| Grzech wyróżniony         | 우울                                             |
+| Przynależność             | Limbus_Company, Limbus_Company_Lcb               |
+| Słowa kluczowe            | 침잠                                             |
+| Data aktualizacji         | 20230227                                         |
 
 #### Umiejętność 1 (×3): 쳐내기
 
@@ -147,19 +148,19 @@ Moneta 3: [적중시] 대상의 정신력이 0미만이면 다음 턴에 취약 
 
 > 이상의 두번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 00                                                     |
-| Sezon                     | 0                                                      |
-| HP                        | 82 (+2,82 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 5–6 / 5–7 / 5–8 / 5–8                                  |
-| Poziom obrony             | poziom +2                                              |
-| Odporności                | 참격 ×1 (Normal), 관통 ×0,5 (Endured), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 60% / 30%                                              |
-| Grzech wyróżniony         | 우울                                                   |
-| Przynależność             | Seven                                                  |
-| Słowa kluczowe            | 파열                                                   |
-| Data aktualizacji         | 20230227                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 00                                               |
+| Sezon                     | 0                                                |
+| HP                        | 82 (+2,82 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 5–6 / 5–7 / 5–8 / 5–8                            |
+| Poziom obrony             | poziom +2                                        |
+| Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
+| Progi Oszołomienia (HP)   | 60% / 30%                                        |
+| Grzech wyróżniony         | 우울                                             |
+| Przynależność             | Seven                                            |
+| Słowa kluczowe            | 파열                                             |
+| Data aktualizacji         | 20230227                                         |
 
 #### Umiejętność 1 (×3): 플레쉬
 
@@ -256,19 +257,19 @@ Moneta 3: [적중시] 파열 1 부여
 
 > 이상의 세번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 0                                                      |
-| HP                        | 66 (+2,28 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                  |
-| Poziom obrony             | poziom −4                                              |
-| Odporności                | 참격 ×0,5 (Endured), 관통 ×2 (Fatal), 타격 ×1 (Normal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                        |
-| Grzech wyróżniony         | 오만                                                   |
-| Przynależność             | Blade_Lineage                                          |
-| Słowa kluczowe            | 호흡                                                   |
-| Data aktualizacji         | 20230227                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 0                                                |
+| HP                        | 66 (+2,28 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
+| Poziom obrony             | poziom −4                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                  |
+| Grzech wyróżniony         | 오만                                             |
+| Przynależność             | Blade_Lineage                                    |
+| Słowa kluczowe            | 호흡                                             |
+| Data aktualizacji         | 20230227                                         |
 
 #### Umiejętność 1 (×3): 격세
 
@@ -372,19 +373,19 @@ Moneta 3: 크리티컬 피해량 +70%
 
 > 이상의 네번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 2                                                      |
-| HP                        | 66 (+2,28 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                  |
-| Poziom obrony             | poziom −4                                              |
-| Odporności                | 참격 ×1 (Normal), 관통 ×0,5 (Endured), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                        |
-| Grzech wyróżniony         | 나태                                                   |
-| Przynależność             | Atl                                                    |
-| Słowa kluczowe            | 진동, 침잠                                             |
-| Data aktualizacji         | 20230615                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 2                                                |
+| HP                        | 66 (+2,28 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
+| Poziom obrony             | poziom −4                                        |
+| Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                  |
+| Grzech wyróżniony         | 나태                                             |
+| Przynależność             | Atl                                              |
+| Słowa kluczowe            | 진동, 침잠                                       |
+| Data aktualizacji         | 20230615                                         |
 
 #### Umiejętność 1 (×3): 움트는 봉우리
 
@@ -500,19 +501,19 @@ Moneta 3: [적중시] 자신의 진동 횟수가 10 이상이면, 피해량의 4
 
 > 이상의 다섯번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 00                                                     |
-| Sezon                     | 2                                                      |
-| HP                        | 73 (+2,51 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–6 / 4–6 / 4–7 / 4–7                                  |
-| Poziom obrony             | poziom −2                                              |
-| Odporności                | 참격 ×0,5 (Endured), 관통 ×2 (Fatal), 타격 ×1 (Normal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                        |
-| Grzech wyróżniony         | 나태                                                   |
-| Przynależność             | Molar                                                  |
-| Słowa kluczowe            | 진동                                                   |
-| Data aktualizacji         | 20230920                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 00                                               |
+| Sezon                     | 2                                                |
+| HP                        | 73 (+2,51 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–6 / 4–6 / 4–7 / 4–7                            |
+| Poziom obrony             | poziom −2                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                  |
+| Grzech wyróżniony         | 나태                                             |
+| Przynależność             | Molar                                            |
+| Słowa kluczowe            | 진동                                             |
+| Data aktualizacji         | 20230920                                         |
 
 #### Umiejętność 1 (×3): 침착하게
 
@@ -628,19 +629,19 @@ Moneta 3: [적중시] 스킬 사용 시 진동 횟수를 소모했으면, 진동
 
 > 이상의 여섯번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 0                                                      |
-| HP                        | 79 (+2,73 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                  |
-| Poziom obrony             | poziom −2                                              |
-| Odporności                | 참격 ×1 (Normal), 관통 ×0,5 (Endured), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35%                                              |
-| Grzech wyróżniony         | 질투                                                   |
-| Przynależność             | W_Corp                                                 |
-| Słowa kluczowe            | 충전, 파열                                             |
-| Data aktualizacji         | 20231109                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 0                                                |
+| HP                        | 79 (+2,73 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
+| Poziom obrony             | poziom −2                                        |
+| Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
+| Progi Oszołomienia (HP)   | 65% / 35%                                        |
+| Grzech wyróżniony         | 질투                                             |
+| Przynależność             | W_Corp                                           |
+| Słowa kluczowe            | 충전, 파열                                       |
+| Data aktualizacji         | 20231109                                         |
 
 #### Umiejętność 1 (×3): 차원 긋기
 
@@ -770,19 +771,19 @@ Moneta 3: [적 처치 시] 충전 역장 5 얻음
 
 > 이상의 일곱번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 00                                                     |
-| Sezon                     | 3                                                      |
-| HP                        | 69 (+2,39 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 4–7 / 4–7                                  |
-| Poziom obrony             | poziom −3                                              |
-| Odporności                | 참격 ×2 (Fatal), 관통 ×0,5 (Endured), 타격 ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                        |
-| Grzech wyróżniony         | 오만                                                   |
-| Przynależność             | Pequod_Crew                                            |
-| Słowa kluczowe            | 출혈, 호흡                                             |
-| Data aktualizacji         | 20231207                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 00                                               |
+| Sezon                     | 3                                                |
+| HP                        | 69 (+2,39 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 4–7 / 4–7                            |
+| Poziom obrony             | poziom −3                                        |
+| Odporności                | 참격 ×2 (취약), 관통 ×0,5 (견딤), 타격 ×1 (보통) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                  |
+| Grzech wyróżniony         | 오만                                             |
+| Przynależność             | Pequod_Crew                                      |
+| Słowa kluczowe            | 출혈, 호흡                                       |
+| Data aktualizacji         | 20231207                                         |
 
 #### Umiejętność 1 (×3): 후벼파기
 
@@ -893,19 +894,19 @@ Moneta 2: [크리티컬 적중 시] 출혈 횟수 6 증가
 
 > 이상의 여덟번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 00                                                     |
-| Sezon                     | 0                                                      |
-| HP                        | 82 (+2,82 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                  |
-| Poziom obrony             | poziom +3                                              |
-| Odporności                | 참격 ×1 (Normal), 관통 ×2 (Fatal), 타격 ×0,5 (Endured) |
-| Progi Stagger (HP)        | 60% / 30%                                              |
-| Grzech wyróżniony         | 탐식                                                   |
-| Przynależność             | Dieci                                                  |
-| Słowa kluczowe            | 침잠                                                   |
-| Data aktualizacji         | 20240125                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 00                                               |
+| Sezon                     | 0                                                |
+| HP                        | 82 (+2,82 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                            |
+| Poziom obrony             | poziom +3                                        |
+| Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
+| Progi Oszołomienia (HP)   | 60% / 30%                                        |
+| Grzech wyróżniony         | 탐식                                             |
+| Przynależność             | Dieci                                            |
+| Słowa kluczowe            | 침잠                                             |
+| Data aktualizacji         | 20240125                                         |
 
 #### Umiejętność 1 (×3): 지식 소모
 
@@ -1038,19 +1039,19 @@ Moneta 4: [적중시] [침잠] 횟수 3 증가
 
 > 이상의 아홉번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 0                                                      |
-| HP                        | 70 (+2,4 za poziom)                                    |
-| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                  |
-| Poziom obrony             | poziom −2                                              |
-| Odporności                | 참격 ×1 (Normal), 관통 ×0,5 (Endured), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                        |
-| Grzech wyróżniony         | 색욕                                                   |
-| Przynależność             | Ring_Finger_Pointillism, Ring_Finger                   |
-| Słowa kluczowe            | 출혈                                                   |
-| Data aktualizacji         | 20240516                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 0                                                |
+| HP                        | 70 (+2,4 za poziom)                              |
+| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                            |
+| Poziom obrony             | poziom −2                                        |
+| Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                  |
+| Grzech wyróżniony         | 색욕                                             |
+| Przynależność             | Ring_Finger_Pointillism, Ring_Finger             |
+| Słowa kluczowe            | 출혈                                             |
+| Data aktualizacji         | 20240516                                         |
 
 #### Umiejętność 1 (×3): 덧칠
 
@@ -1207,19 +1208,19 @@ Moneta 4: [공격 종료시] 대상이 흐트러졌거나 사망했으면, 부�
 
 > 이상의 열번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | wydarzenie 9104                                        |
-| HP                        | 66 (+2,28 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                  |
-| Poziom obrony             | poziom +2                                              |
-| Odporności                | 참격 ×1 (Normal), 관통 ×0,5 (Endured), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 60% / 30% / 15%                                        |
-| Grzech wyróżniony         | 우울                                                   |
-| Przynależność             | L_Corp                                                 |
-| Słowa kluczowe            | 침잠                                                   |
-| Data aktualizacji         | 20240905                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | wydarzenie 9104                                  |
+| HP                        | 66 (+2,28 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                            |
+| Poziom obrony             | poziom +2                                        |
+| Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
+| Progi Oszołomienia (HP)   | 60% / 30% / 15%                                  |
+| Grzech wyróżniony         | 우울                                             |
+| Przynależność             | L_Corp                                           |
+| Słowa kluczowe            | 침잠                                             |
+| Data aktualizacji         | 20240905                                         |
 
 #### Umiejętność 1 (×3): 떠난이에게 축하를
 
@@ -1450,19 +1451,19 @@ Moneta 4: [적중시] 대상의 모든 [나비]만큼 우울 피해
 
 > 이상의 열한번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 00                                                     |
-| Sezon                     | 5                                                      |
-| HP                        | 73 (+2,51 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                  |
-| Poziom obrony             | poziom +0                                              |
-| Odporności                | 참격 ×2 (Fatal), 관통 ×1 (Normal), 타격 ×0,5 (Endured) |
-| Progi Stagger (HP)        | 50%                                                    |
-| Grzech wyróżniony         | 탐식                                                   |
-| Przynależność             | Limbus_Company, Limbus_Company_Lce                     |
-| Słowa kluczowe            | 파열                                                   |
-| Data aktualizacji         | 20250123                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 00                                               |
+| Sezon                     | 5                                                |
+| HP                        | 73 (+2,51 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                            |
+| Poziom obrony             | poziom +0                                        |
+| Odporności                | 참격 ×2 (취약), 관통 ×1 (보통), 타격 ×0,5 (견딤) |
+| Progi Oszołomienia (HP)   | 50%                                              |
+| Grzech wyróżniony         | 탐식                                             |
+| Przynależność             | Limbus_Company, Limbus_Company_Lce               |
+| Słowa kluczowe            | 파열                                             |
+| Data aktualizacji         | 20250123                                         |
 
 #### Umiejętność 1 (×3): E.G.O는 제식 장비라 할지라도,
 
@@ -1618,19 +1619,19 @@ Moneta 1: [적중시] [파열] 횟수 2 증가
 
 > 이상의 열두번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 0                                                      |
-| HP                        | 66 (+2,73 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                  |
-| Poziom obrony             | poziom +2                                              |
-| Odporności                | 참격 ×0,5 (Endured), 관통 ×1 (Normal), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                        |
-| Grzech wyróżniony         | 나태                                                   |
-| Przynależność             | Liu                                                    |
-| Słowa kluczowe            | 화상                                                   |
-| Data aktualizacji         | 20250220                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 0                                                |
+| HP                        | 66 (+2,73 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                            |
+| Poziom obrony             | poziom +2                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                  |
+| Grzech wyróżniony         | 나태                                             |
+| Przynależność             | Liu                                              |
+| Słowa kluczowe            | 화상                                             |
+| Data aktualizacji         | 20250220                                         |
 
 #### Umiejętność 1 (×3): 염참
 
@@ -1784,19 +1785,19 @@ Moneta 2: [앞면 적중시] [화상] 1 부여
 
 > 이상의 열세번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 6                                                      |
-| HP                        | 66 (+2,28 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                  |
-| Poziom obrony             | poziom +2                                              |
-| Odporności                | 참격 ×0,5 (Endured), 관통 ×1 (Normal), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 30% / 15%                                        |
-| Grzech wyróżniony         | 분노                                                   |
-| Przynależność             | N_Corp                                                 |
-| Słowa kluczowe            | 출혈, 호흡                                             |
-| Data aktualizacji         | 20250703                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 6                                                |
+| HP                        | 66 (+2,28 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                            |
+| Poziom obrony             | poziom +2                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
+| Progi Oszołomienia (HP)   | 70% / 30% / 15%                                  |
+| Grzech wyróżniony         | 분노                                             |
+| Przynależność             | N_Corp                                           |
+| Słowa kluczowe            | 출혈, 호흡                                       |
+| Data aktualizacji         | 20250703                                         |
 
 #### Umiejętność 1 (×3): 헛점 파악
 
@@ -2002,19 +2003,19 @@ Moneta 1: [적중시] 자신의 [호흡] 횟수 2 증가
 
 > 이상의 열네번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 6                                                      |
-| HP                        | 66 (+3,41 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                  |
-| Poziom obrony             | poziom +5                                              |
-| Odporności                | 참격 ×0,5 (Endured), 관통 ×2 (Fatal), 타격 ×1 (Normal) |
-| Progi Stagger (HP)        | 60% / 30%                                              |
-| Grzech wyróżniony         | 나태                                                   |
-| Przynależność             | Family_Ga, Black_Beast_Horse, H_Corp                   |
-| Słowa kluczowe            | 파열, 진동                                             |
-| Data aktualizacji         | 20250828                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 6                                                |
+| HP                        | 66 (+3,41 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                            |
+| Poziom obrony             | poziom +5                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
+| Progi Oszołomienia (HP)   | 60% / 30%                                        |
+| Grzech wyróżniony         | 나태                                             |
+| Przynależność             | Family_Ga, Black_Beast_Horse, H_Corp             |
+| Słowa kluczowe            | 파열, 진동                                       |
+| Data aktualizacji         | 20250828                                         |
 
 #### Umiejętność 1 (×3): 베어 무너뜨리리
 
@@ -2288,19 +2289,19 @@ Moneta 1: [파괴 불가 코인]
 
 > 이상의 열다섯번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 7                                                      |
-| HP                        | 66 (+3,03 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                  |
-| Poziom obrony             | poziom +2                                              |
-| Odporności                | 참격 ×0,5 (Endured), 관통 ×2 (Fatal), 타격 ×1 (Normal) |
-| Progi Stagger (HP)        | 65%                                                    |
-| Grzech wyróżniony         | 탐식                                                   |
-| Przynależność             | Index_Finger, Spider_House                             |
-| Słowa kluczowe            | 침잠, 호흡                                             |
-| Data aktualizacji         | 20260219                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 7                                                |
+| HP                        | 66 (+3,03 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                            |
+| Poziom obrony             | poziom +2                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
+| Progi Oszołomienia (HP)   | 65%                                              |
+| Grzech wyróżniony         | 탐식                                             |
+| Przynależność             | Index_Finger, Spider_House                       |
+| Słowa kluczowe            | 침잠, 호흡                                       |
+| Data aktualizacji         | 20260219                                         |
 
 #### Umiejętność 1 (×3): 얼어붙은 피를 삼백삼십 휘감아
 
@@ -2727,19 +2728,19 @@ Moneta 9: [파괴되지 않고 적중시] 침잠 횟수 3 증가
 
 > 이상의 열여섯번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 7                                                      |
-| HP                        | 60 (+3,03 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                  |
-| Poziom obrony             | poziom −2                                              |
-| Odporności                | 참격 ×0,5 (Endured), 관통 ×1 (Normal), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                        |
-| Grzech wyróżniony         | 오만                                                   |
-| Przynależność             | Limbus_Company, Limbus_Company_Lce                     |
-| Słowa kluczowe            | 충전, 파열                                             |
-| Data aktualizacji         | 20260805                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 7                                                |
+| HP                        | 60 (+3,03 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
+| Poziom obrony             | poziom −2                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                  |
+| Grzech wyróżniony         | 오만                                             |
+| Przynależność             | Limbus_Company, Limbus_Company_Lce               |
+| Słowa kluczowe            | 충전, 파열                                       |
+| Data aktualizacji         | 20260805                                         |
 
 #### Umiejętność 1 (×3): 차원 베기
 
@@ -2937,3 +2938,325 @@ Moneta 4: [적중시] 자신의 [충전] 위력이 5 이상이면, 이 코인 �
 - **전투 승리:** 적잖이 헤매었지만, 목적지에 도달하였소. 헌데, 마중나온 건 참담한 고요뿐… 과연 이 마지막을 내 목적지라 말할 수 있을지 모르겠구료. 어쩌면… 길을 잃은 것일지도…
 - **EX CLEAR 전투 승리:** 길을 잃지도, 늦지도 않았소. 다행히도… 하아, 정말 다행히도.
 - **전투 패배:** 기실… 막다른 골목이오.
+
+### 000 오트쿠튀르:: 르누아르 B3F 건조장 — 이상
+
+> 이상의 열일곱번째 인격
+
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 8                                                |
+| HP                        | 82 (+2,82 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 3–7 / 3–7                            |
+| Poziom obrony             | poziom +2                                        |
+| Odporności                | 참격 ×2 (취약), 관통 ×1 (보통), 타격 ×0,5 (견딤) |
+| Progi Oszołomienia (HP)   | 60% / 30%                                        |
+| Grzech wyróżniony         | 탐식                                             |
+| Przynależność             | Le_Noir, Sisyphe                                 |
+| Słowa kluczowe            | 충전, 진동                                       |
+| Data aktualizacji         | 20261126                                         |
+
+#### Umiejętność 1 (×3): 가죽 뜯기
+
+| Ulepszenie | Grzech | Typ  | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------ | ---- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | 탐식   | 타격 |          2 |         +4 |      2 |           +2 |    1 |
+|          3 | 탐식   | 타격 |          3 |         +4 |      2 |           +2 |    1 |
+
+*Od ulepszenia 1:* [사용시] 자신의 [보존] 횟수를 3 소모하여, 최종 위력 +1  
+[합 패배] 자신의 최대 체력의 5%만큼 보호막을 얻고, 자신의 [보존] 횟수 4 증가 (턴당 1회)  
+Moneta 1: [적중시] 자신의 [보존] 횟수 6 증가  
+Moneta 2: [적중시] [진동] 1 부여
+
+*Od ulepszenia 2:* [사용시] 자신의 [보존] 횟수를 3 소모하여, 최종 위력 +1  
+[사용시] 자신의 [보존] 위력이 3 이상이면, 코인 위력 +1, 피해량 +10%  
+[합 패배] 자신의 최대 체력의 5%만큼 보호막을 얻고, 자신의 [보존] 횟수 4 증가 (턴당 1회)  
+Moneta 1: [적중시] 자신의 [보존] 횟수 6 증가  
+Moneta 2: [적중시] [진동] 2 부여
+
+*Od ulepszenia 4:* [사용시] 대상의 [진동] 위력과 [무두질된 죄수]의 합 4당, 최종 위력 +1 (최대 3)  
+[사용시] 자신의 [보존] 횟수를 3 소모하여, 최종 위력 +1  
+[사용시] 자신의 [보존] 위력이 3 이상이면, 코인 위력 +1, 피해량 +20%  
+[합 패배] 자신의 최대 체력의 5%만큼 보호막을 얻고, 자신의 [보존] 횟수 4 증가 (턴당 1회)  
+Moneta 1: [적중시] 자신의 [보존] 횟수 6 증가  
+Moneta 2: [적중시] [진동] 3 부여
+
+#### Umiejętność 2 (×2): 스플리팅
+
+| Ulepszenie | Grzech | Typ  | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------ | ---- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | 우울   | 타격 |          3 |         +4 |      3 |           +3 |    1 |
+|          3 | 우울   | 타격 |          4 |         +4 |      3 |           +3 |    1 |
+
+*Od ulepszenia 1:* [사용시] 자신의 [보존] 횟수를 3 소모하여, 최종 위력 +1  
+Moneta 1: [적중시] 자신의 [보존] 횟수 8 증가  
+Moneta 2: [적중시] [진동] 2 부여  
+Moneta 2: [적중시] 자신의 [탄환 - 죄수]가 3 이상이면, [타격 취약] 1 부여 (턴당 1회)  
+Moneta 3: [탄환 - 죄수] 3 소모  
+Moneta 3: [적중시] [진동 폭발]. 대상의 [진동] 횟수 1 감소
+
+*Od ulepszenia 2:* [사용시] 자신의 [보존] 횟수를 3 소모하여, 최종 위력 +1  
+[사용시] 자신의 [보존] 위력이 3 이상이면, 코인 위력 +1, 피해량 +10%  
+Moneta 1: [적중시] 자신의 [보존] 횟수 8 증가  
+Moneta 2: [적중시] [진동] 2 부여  
+Moneta 2: [적중시] 자신의 [탄환 - 죄수]가 3 이상이면, [타격 취약] 1 부여 (턴당 1회)  
+Moneta 3: [탄환 - 죄수] 3 소모  
+Moneta 3: [적중시] [진동] 횟수 1 증가  
+Moneta 3: [적중시] [진동 폭발]. 대상의 [진동] 횟수 1 감소
+
+*Od ulepszenia 4:* [사용시] 대상의 [진동] 위력과 [무두질된 죄수]의 합이 6 이상이면, 코인 위력 +1  
+[사용시] 자신의 [보존] 횟수를 3 소모하여, 최종 위력 +1  
+[사용시] 자신의 [보존] 위력이 3 이상이면, 코인 위력 +1, 피해량 +20%  
+Moneta 1: [적중시] 자신의 [보존] 횟수 8 증가  
+Moneta 2: [적중시] [진동] 2 부여  
+Moneta 2: [적중시] 자신의 [탄환 - 죄수]가 3 이상이면, [타격 취약] 1 부여 (턴당 1회)  
+Moneta 3: [탄환 - 죄수] 3 소모  
+Moneta 3: [적중시] [진동] 횟수 2 증가  
+Moneta 3: [적중시] [진동 폭발]. 대상의 [진동] 횟수 1 감소
+
+#### Umiejętność 3 (×1): 원죄적 뇌유 텀블링
+
+| Ulepszenie | Grzech | Typ  | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------ | ---- | ---------: | ---------: | -----: | -----------: | ---: |
+|          3 | 나태   | 타격 |          5 |         +4 |      3 |           +4 |    1 |
+
+*Od ulepszenia 3:* [사용전] [탄환 - 죄수]가 6이면, [광역 난사], 공격 가중치 +2 (턴당 1회)  
+  
+[사용시] 메인 타겟의 [진동] 위력과 [무두질된 죄수]의 합이 6 이상이면, 코인 위력 +1  
+[사용시] 자신의 [보존] 횟수를 5 소모하여, 최종 위력 +2  
+[사용시] 자신의 [보존] 위력이 3 이상이면, 코인 위력 +1, 피해량 +10%  
+[사용시] 이 스킬 공격 가중치보다 낮은 공격 대상 1당, 피해량 +20% (집중 전투면, 부위로 판정)  
+Moneta 1: [적중시] 자신의 [보존] 횟수 4 증가  
+Moneta 2: [적중시] [진동] 4 부여  
+Moneta 3: [탄환 - 죄수] 6 소모  
+Moneta 3: 이 코인은 모든 공격 대상에게 적중함  
+Moneta 3: [적중시] [진동] 횟수 1 증가  
+Moneta 3: [적중시] [진동 폭발]. 대상의 [진동] 횟수 1 감소
+
+*Od ulepszenia 4:* [사용전] [탄환 - 죄수]가 6이면, [광역 난사], 공격 가중치 +2 (턴당 1회)  
+  
+[사용시] 메인 타겟의 [진동] 위력과 [무두질된 죄수]의 합 6당, 코인 위력 +1 (최대 2)  
+[사용시] 자신의 [보존] 횟수를 5 소모하여, 최종 위력 +2  
+[사용시] 자신의 [보존] 위력이 3 이상이면, 코인 위력 +1, 피해량 +20%  
+[사용시] 이 스킬 공격 가중치보다 낮은 공격 대상 1당, 피해량 +30% (집중 전투면, 부위로 판정)  
+Moneta 1: [적중시] 자신의 [보존] 횟수 4 증가  
+Moneta 2: [적중시] [진동] 4 부여  
+Moneta 3: [탄환 - 죄수] 6 소모  
+Moneta 3: 이 코인은 모든 공격 대상에게 적중함  
+Moneta 3: [적중시] [진동] 횟수 2 증가  
+Moneta 3: [적중시] [진동 폭발]. 대상의 [진동] 횟수 1 감소
+
+#### Umiejętność 4 (×0): 퍼니싱 버니싱 피니싱
+
+| Ulepszenie | Grzech | Typ  | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------ | ---- | ---------: | ---------: | -----: | -----------: | ---: |
+|          3 | 나태   | 타격 |         11 |        +14 |      1 |           +5 |    1 |
+|          4 | 나태   | 타격 |         12 |        +14 |      1 |           +5 |    1 |
+
+*Od ulepszenia 3:* [합 불가능]  
+[사용시] 대상의 [진동] 위력과 [무두질된 죄수]의 합 4당, 최종 위력 +1 (최대 2)  
+[사용시] 자신의 [보존] 횟수를 3 소모하여, 최종 위력 +2, 피해량 +20%  
+[사용시] 자신의 [보존] 위력이 3 이상이면, 최종 위력 +1, 피해량 +30%  
+  
+[공격 종료시] [규칙위반에의하는벌칙] 3 감소  
+Moneta 1: 피해량 +100%  
+Moneta 1: [적중시] 자신의 [보존] 횟수 4 증가  
+Moneta 1: [적중시] [진동] 2 부여  
+Moneta 1: [적중시] [진동 폭발]. 대상의 [진동] 횟수 1 감소  
+Moneta 1: [적중시] 이 코인 최종 피해량의 ([무두질된 죄수] x 4)%만큼 타격 피해 (최대 16%, 소수점 버림)
+
+*Od ulepszenia 4:* [합 불가능]  
+[사용시] 대상의 [진동] 위력과 [무두질된 죄수]의 합 4당, 최종 위력 +1 (최대 3)  
+[사용시] 자신의 [보존] 횟수를 3 소모하여, 최종 위력 +2, 피해량 +40%  
+[사용시] 자신의 [보존] 위력이 3 이상이면, 최종 위력 +2, 피해량 +60%  
+  
+[공격 종료시] [규칙위반에의하는벌칙] 3 감소  
+Moneta 1: 피해량 +120%  
+Moneta 1: [적중시] 자신의 [보존] 횟수 4 증가  
+Moneta 1: [적중시] [진동] 4 부여  
+Moneta 1: [적중시] [진동 폭발]. 대상의 [진동] 횟수 1 감소  
+Moneta 1: [적중시] 이 코인 최종 피해량의 ([무두질된 죄수] x 5)%만큼 타격 피해 (최대 20%, 소수점 버림)
+
+#### Obrona: 통제를위한통제
+
+| Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Neutral | obrona: blok |          2 |        +10 |      1 |           +2 |    1 |
+|          3 | Neutral | obrona: blok |          3 |        +10 |      1 |           +2 |    1 |
+|          4 | 나태    | obrona: blok |          3 |        +10 |      1 |           +2 |    1 |
+
+*Od ulepszenia 1:* [합 가능 가드]  
+  
+[전투 시작시] 자신의 [보존] 횟수 4 증가 (턴당 1회)  
+  
+[사용시] 대상의 [무두질된 죄수] 2당, 코인 위력 +1 (최대 3)  
+Moneta 1: [파괴 불가 코인]
+
+*Od ulepszenia 3:* [합 가능 가드]  
+  
+[전투 시작시] 자신의 [보존] 횟수 4 증가 (턴당 1회)  
+  
+[사용시] 대상의 [무두질된 죄수] 2당, 코인 위력 +1 (최대 3)  
+  
+[합 시작 시] [규칙위반에의하는벌칙] 1 얻음 (턴당 1회)  
+[합 승리시] 대상에게 [태너리 규칙 위반] 1 부여 (턴당 1회)  
+Moneta 1: [파괴 불가 코인]
+
+*Od ulepszenia 4:* [합 가능 가드]  
+  
+[전투 시작시] 자신의 [보존] 횟수 4 증가 (턴당 1회)  
+  
+[사용시] 자신의 [보존] 위력이 3 이상이면, 최종 위력 +1  
+[사용시] 대상의 [무두질된 죄수] 2당, 코인 위력 +1 (최대 3)  
+  
+[합 시작 시] [규칙위반에의하는벌칙] 1 얻음 (턴당 1회)  
+[합 승리시] 대상에게 [태너리 규칙 위반] 1 부여 (턴당 1회)  
+Moneta 1: [파괴 불가 코인]
+
+#### Pasywka bojowa: 원죄적 원피수급
+
+*od ulepszenia 1*
+
+상시 적용: [탄환 - 죄수] 6개 보유  
+  
+턴 종료 시 [탄환 - 죄수]가 6개 미만이면, [인력 충원]  
+  
+[탄환 - 죄수]를 소모하는 코인 시작 시 [탄환 - 죄수]가 부족하면, 자신의 최대 체력의 (부족한 수치 x 3)%만큼 체력 피해(보호막 피해 포함)를 받고, 부족한 수치만큼 [탄환 - 죄수] 얻음  
+- 이 효과로 흐트러짐 상태가 되거나 체력이 1 미만으로 감소하지 않음  
+  
+전투 중 누적으로 자신의 [보존] 횟수를 10 소모할 때마다 [보존] 위력 1 얻음
+
+#### Pasywka bojowa: 원죄적 원피수급
+
+*od ulepszenia 2*
+
+상시 적용: [탄환 - 죄수] 6개 보유  
+  
+턴 종료 시 [탄환 - 죄수]가 6개 미만이면, [인력 충원]  
+  
+[탄환 - 죄수]를 소모하는 코인 시작 시 [탄환 - 죄수]가 부족하면, 자신의 최대 체력의 (부족한 수치 x 3)%만큼 체력 피해(보호막 피해 포함)를 받고, 부족한 수치만큼 [탄환 - 죄수] 얻음  
+- 이 효과로 흐트러짐 상태가 되거나 체력이 1 미만으로 감소하지 않음  
+  
+전투 중 누적으로 자신의 [보존] 횟수를 10 소모할 때마다 [보존] 위력 1 얻음
+
+#### Pasywka bojowa: 속죄적 엠보싱
+
+*od ulepszenia 2; posiadane 5× 나태*
+
+자신의 [보존] 위력이 3 이상이면, 기본 공격 스킬 사용 시 마지막 코인이 [파괴 불가 코인]으로 변경됨  
+  
+[인력 충원]으로 얻은 [탄환 - 죄수] 1당, 자신의 체력을 최대 체력의 2%만큼 회복 (턴당 최대 10%)  
+- 이 효과로 체력을 초과해서 회복했으면, 초과된 수치만큼 다음 턴에 보호막 얻음
+
+#### Pasywka bojowa: 원죄적 원피수급
+
+*od ulepszenia 3*
+
+상시 적용: [탄환 - 죄수] 6개 보유  
+  
+턴 종료 시 [탄환 - 죄수]가 6개 미만이면, [인력 충원]  
+  
+[탄환 - 죄수]를 소모하는 코인 시작 시 [탄환 - 죄수]가 부족하면, 자신의 최대 체력의 (부족한 수치 x 3)%만큼 체력 피해(보호막 피해 포함)를 받고, 부족한 수치만큼 [탄환 - 죄수] 얻음  
+- 이 효과로 흐트러짐 상태가 되거나 체력이 1 미만으로 감소하지 않음  
+  
+전투 중 누적으로 자신의 [보존] 횟수를 10 소모할 때마다 [보존] 위력 1 얻음
+
+#### Pasywka bojowa: 태너리 규칙
+
+*od ulepszenia 3*
+
+턴 시작 시 [태너리 규칙 위반]이 3인 적이 없으면, 공격 스킬을 장착한 적 1명에게 아래 규칙 중 하나를 무작위로 부여함 (집중 전투면, 무작위 부위에 부여)  
+- [규칙: 르누아르 지정 금지]  
+- [규칙: 공격 스킬 지정 금지]  
+- [규칙: 수비 스킬 지정 금지]  
+  
+규칙은 자신이 가장 최근에 공격한 메인 타겟 적에게 우선 부여하고, 해당 적이 없거나 사망했으면, 본체 최대 체력이 가장 높은 적에게 우선 부여함 (대상 지정 불가능한 적은 제외)  
+  
+아래 조건 중 하나라도 만족 시 [규칙위반에의하는벌칙] 1 얻고, 자신의 [보존] 횟수 4 증가  
+- 자신이 부여한 규칙을 대상이 어겼을 경우  
+- 턴 시작 시 [태너리 규칙 위반]이 3인 적이 있는 경우  
+  
+자신의 [규칙위반에의하는벌칙]이 3 이상이면, 자신의 기본 공격 스킬 종료 시 ‘퍼니싱 버니싱 피니싱’으로 전장에 [태너리 규칙 위반]이 가장 많은 대상에게 일방 공격함 (턴당 1회, 집중 전투면, 부위로 판정)
+
+#### Pasywka bojowa: 속죄적 엠보싱
+
+*od ulepszenia 3; posiadane 5× 나태*
+
+자신의 [보존] 위력이 3 이상이면, 기본 공격 스킬 사용 시 마지막 코인이 [파괴 불가 코인]으로 변경됨  
+  
+[인력 충원]으로 얻은 [탄환 - 죄수] 1당, 자신의 체력을 최대 체력의 2%만큼 회복 (턴당 최대 10%)  
+- 이 효과로 체력을 초과해서 회복했으면, 초과된 수치만큼 다음 턴에 보호막 얻음
+
+#### Pasywka bojowa: 원죄적 원피수급
+
+*od ulepszenia 4*
+
+상시 적용: [탄환 - 죄수] 6개 보유  
+  
+턴 종료 시 [탄환 - 죄수]가 6개 미만이면, [인력 충원]  
+  
+[탄환 - 죄수]를 소모하는 코인 시작 시 [탄환 - 죄수]가 부족하면, 자신의 최대 체력의 (부족한 수치 x 3)%만큼 체력 피해(보호막 피해 포함)를 받고, 부족한 수치만큼 [탄환 - 죄수] 얻음  
+- 이 효과로 흐트러짐 상태가 되거나 체력이 1 미만으로 감소하지 않음  
+  
+전투 중 누적으로 자신의 [보존] 횟수를 10 소모할 때마다 [보존] 위력 1 얻음
+
+#### Pasywka bojowa: 태너리 규칙
+
+*od ulepszenia 4*
+
+턴 시작 시 [태너리 규칙 위반]이 3인 적이 없으면, 공격 스킬을 장착한 적 1명에게 아래 규칙 중 하나를 무작위로 부여함 (집중 전투면, 무작위 부위에 부여)  
+- [규칙: 르누아르 지정 금지]  
+- [규칙: 공격 스킬 지정 금지]  
+- [규칙: 수비 스킬 지정 금지]  
+  
+규칙은 자신이 가장 최근에 공격한 메인 타겟 적에게 우선 부여하고, 해당 적이 없거나 사망했으면, 본체 최대 체력이 가장 높은 적에게 우선 부여함 (대상 지정 불가능한 적은 제외)  
+  
+아래 조건 중 하나라도 만족 시 [규칙위반에의하는벌칙] 1 얻고, 자신의 [보존] 횟수 4 증가  
+- 자신이 부여한 규칙을 대상이 어겼을 경우  
+- 턴 시작 시 [태너리 규칙 위반]이 3인 적이 있는 경우  
+  
+자신의 [규칙위반에의하는벌칙]이 3 이상이면, 자신의 기본 공격 스킬 종료 시 ‘퍼니싱 버니싱 피니싱’으로 전장에 [태너리 규칙 위반]이 가장 많은 대상에게 일방 공격함 (턴당 1회, 집중 전투면, 부위로 판정)
+
+#### Pasywka bojowa: 속죄적 엠보싱
+
+*od ulepszenia 4; posiadane 5× 나태*
+
+자신의 [보존] 위력이 3 이상이면, 기본 공격 스킬 사용 시 마지막 코인이 [파괴 불가 코인]으로 변경됨  
+  
+[인력 충원]으로 얻은 [탄환 - 죄수] 1당, 자신의 체력을 최대 체력의 4%만큼 회복 (턴당 최대 20%)  
+- 이 효과로 체력을 초과해서 회복했으면, 초과된 수치만큼 다음 턴에 보호막 얻음
+
+#### Pasywka wsparcia: 규칙과 법칙의 차이
+
+*od ulepszenia 3; rezonans 3× 질투*
+
+전투 종료 시 [충전] 횟수가 가장 적은 아군 [충전 인격] 1명의 [충전] 횟수 1 증가 (해당 아군 인격이 시지프 소속이면, 대신 [충전] 횟수 2 증가)  
+- 위력이 고정된 특수 [충전]은 대상에서 제외
+
+#### Kwestie
+
+- **인격 획득:** 우산으로 햇빛을 가리는 것은 엄중히 제한되었을 터. 이는 양산의 소임이지, 우산의 소임이 아니오. 외로된노릇의자제요망.
+- **아침 인사:** 이상하구료. 본디 이곳에 굴러떨어지는 것들은 에스컬레이터를 사용치 아니하오. 그대는… 이상의 이방에서라도 온 것인가? 이상존재의공간적경향성파악.
+- **점심 인사:** 그저 채광 좋은 바닥에서 건조했을 뿐임에도, 참으로 이상적인 파티나가 되었구료. 처음 새어든 후로, 햇살은 영원히 비켜서는 수가 없었으니, 백화점이 보존되는 한… 가죽은 이상적일 것이오.
+- **저녁 인사:** 물음을 위해 걸음 한 것이라면 침묵을 지키고 돌아가시는 게 어떠한가. 안타까우나 영업이 끝난 뒤의 재촉은 규칙상 금지된 사안이오. 일회의경고누적.
+- **대화 1:** 생각이 생각을 잉태하는 것은, 햇살과 문답하여 이를 상호 이해한 자의 특권이오. 자연히 다수의 마네킹에겐 사유의 인과를 잇는 재간이 없소. 이는 무두질을 앞둔 죄수들 또한 동일하니, 샘솟는 물음은 내게 전하시게. 질문주체에대한파악청구.
+- **대화 2:** 순서에는 수순이 있고, 수순에는 순서가 있소. 더해, 순서를 그르친 자가 그르침의 수순을 밟는 것 또한 이 바닥에선 마땅한 절차가 아니던가. 그러니 아무리 우등한 고객이어도 내가 세운 계획에서. 규칙에서 벗어날 순 없소.
+- **대화 3:** 가죽은 보기보다 델리케이트한 소재이오. 조삼모사의가공내흔적. 무두질을 서두르면, 서두른 만큼 그 생명이 일찍 마모되고… 인고의 시간을 거쳐 무두질을 마치면, 뒤늦은 만큼 그 생명의 끝 또한 한없이 유예되지.
+- **동기화 후 대화 1:** 그대는 규칙과 법칙의 차이를 아시오? 규칙은 고객이 사각에 부과한 질서이나, 법칙은 사각이 고객에게 부과한 질서. 규칙을 어긴 유죄자는 통제할 수 있소. 허나 법칙을 어긴 유죄자… 붉은 신과 같은 자들은 통제할 수 없소. 그들은 어길 수 없는 것을 어겼기에.
+- **동기화 후 대화 2:** 추락한 가죽은 모두 내게 길들여진 것들이오. 헌데 왜 그것을 르루주의 신에게 어떠한 대가도 없이 바쳐야 하는가?  통속사고에의한결정. 나는 이제 욕망을 짓밟는 허망한 노역은 그만두겠소.
+- **방치:** 반추 중… 반추 실패… 반추 중… 반추 실패… 반추 중… 실패에의한새반추의시작…
+- **동기화 진행:** 세번하강하는지하의사각. 이는 모형으로 만들어진 사각의 모형으로 만들어진 사각이니, 그대는 필히 주인인 나의 통제에 따라야 할 것이오.
+- **인격 편성:** 보이는구료. 내 손아귀를 떠나 흩어진 황금의 가죽들이… 유실된퍼즐파편의최종합치.
+- **입장:** 질려버렸소. 내내 욕망을 감추는 것엔…
+- **전투 중 인격 선택:** 격전 중의 잡담은 금지라 일러두었소. 혹시 까무룩 잊은 것이오? 지성에대한미지수의의심.
+- **공격 시작:** 가속한작업의가속.
+- **적 흐트러질 시 대사:** 욕망에 골몰중이오.
+- **흐트러질 시 대사:** 뇌유의동요감지.
+- **적 처치:** 개인의사유이전.
+- **본인 사망:** 사각의 바닥에선… 죽음조차 층계를 오르는가…
+- **선택지 성공:** 공정 과정에 이상은 없었소. 이는 내내 이상적일 이 황금 가죽이 증명하오.
+- **선택지 실패:** 봉제 상태가 썩 좋지 않구료. 근심에의한폐기결정.
+- **전투 승리:** 길들여진 가죽들이 무수히 자취를 감추었소. 켜켜이 쌓아 올린 시대의 가죽마저 순환에 휘말려 시시각각 시각을 잃을 터… 당분간은 르누아르에게 받은 천을 한 땀씩 꿰매며, 오랜 기다림을 가져야겠구료. 생경한소재로의적응과정.
+- **EX CLEAR 전투 승리:** 마침내 규칙은 위배되지 않았는가. 흐음… 이들의 속죄는 가죽으로서 이루어질 것이니, 괜스레 주름지게 다루지 마시오. 일단락된통제의종결.
+- **전투 패배:** 르루주에 등을 돌리고 르누아르에 붙었음에도 한 번을 내게 걸음 하지 않더니… 붉은 신, 그대는 내가 끝내 규칙보다 욕망을 따르리란 것을 이미 알고 있었소…? 허어… 시작과 끝이 허방 빠져있는 함정이었구료… 멎어가는박동의… 생명활동정지…

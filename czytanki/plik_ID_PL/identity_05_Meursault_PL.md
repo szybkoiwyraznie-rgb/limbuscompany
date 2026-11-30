@@ -7,7 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endured).
+- **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
 ## Akta więźnia
@@ -40,19 +40,19 @@
 
 > Pierwsza Tożsamość Meursaulta
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 0                                                           |
-| Sezon                     | 0                                                           |
-| HP                        | 90 (+3,1 za poziom)                                         |
-| Szybkość (ulepszenia 1–4) | 1–2 / 1–2 / 2–3 / 2–3                                       |
-| Poziom obrony             | poziom +3                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×2 (Fatal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 50% / 20%                                                   |
-| Grzech wyróżniony         | Lenistwo                                                    |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                          |
-| Słowa kluczowe            | Wstrząs                                                     |
-| Data aktualizacji         | 20230227                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 0                                                              |
+| Sezon                     | 0                                                              |
+| HP                        | 90 (+3,1 za poziom)                                            |
+| Szybkość (ulepszenia 1–4) | 1–2 / 1–2 / 2–3 / 2–3                                          |
+| Poziom obrony             | poziom +3                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 50% / 20%                                                      |
+| Grzech wyróżniony         | Lenistwo                                                       |
+| Przynależność             | Limbus_Company, Limbus_Company_Lcb                             |
+| Słowa kluczowe            | Wstrząs                                                        |
+| Data aktualizacji         | 20230227                                                       |
 
 #### Umiejętność 1 (×3): Un, Deux
 
@@ -144,19 +144,19 @@ Na początku walki przy HP poniżej 50% zyskuje 1 Ochrony
 
 > Druga Tożsamość Meursaulta
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | 0                                                           |
-| HP                        | 82 (+2,82 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                       |
-| Poziom obrony             | poziom +1                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×2 (Fatal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                             |
-| Grzech wyróżniony         | Żądza                                                       |
-| Przynależność             | Liu                                                         |
-| Słowa kluczowe            | Podpalenie                                                  |
-| Data aktualizacji         | 20230227                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | 0                                                              |
+| HP                        | 82 (+2,82 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                          |
+| Poziom obrony             | poziom +1                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                                |
+| Grzech wyróżniony         | Żądza                                                          |
+| Przynależność             | Liu                                                            |
+| Słowa kluczowe            | Podpalenie                                                     |
+| Data aktualizacji         | 20230227                                                       |
 
 #### Umiejętność 1 (×3): Szturm od Frontu
 
@@ -258,19 +258,19 @@ Przy trafieniu nakłada 1 Podpalenia na losowego wroga. (maks. 4 razy)
 
 > Trzecia Tożsamość Meursaulta
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 0                                                           |
-| HP                        | 79 (+2,73 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                       |
-| Poziom obrony             | poziom +4                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×0,5 (Endured), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 60% / 30%                                                   |
-| Grzech wyróżniony         | Zawiść                                                      |
-| Przynależność             | W_Corp                                                      |
-| Słowa kluczowe            | Ładowanie, Rozdarcie                                        |
-| Data aktualizacji         | 20230227                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 0                                                              |
+| HP                        | 79 (+2,73 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                          |
+| Poziom obrony             | poziom +4                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 60% / 30%                                                      |
+| Grzech wyróżniony         | Zawiść                                                         |
+| Przynależność             | W_Corp                                                         |
+| Słowa kluczowe            | Ładowanie, Rozdarcie                                           |
+| Data aktualizacji         | 20230227                                                       |
 
 #### Umiejętność 1 (×3): Przecięcie
 
@@ -387,19 +387,19 @@ po przegranej w Starciu, zyskuje +1 Licznik Ładowania. (do 6 razy, liczone niez
 
 > Czwarta Tożsamość Meursaulta
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 1                                                           |
-| HP                        | 99 (+3,41 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–4 / 2–4 / 3–5 / 3–5                                       |
-| Poziom obrony             | poziom +5                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×0,5 (Endured), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 50%                                                         |
-| Grzech wyróżniony         | Gniew                                                       |
-| Przynależność             | N_Corp, N_Corp_Fnatic                                       |
-| Słowa kluczowe            | Krwawienie                                                  |
-| Data aktualizacji         | 20230309                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 1                                                              |
+| HP                        | 99 (+3,41 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 2–4 / 2–4 / 3–5 / 3–5                                          |
+| Poziom obrony             | poziom +5                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 50%                                                            |
+| Grzech wyróżniony         | Gniew                                                          |
+| Przynależność             | N_Corp, N_Corp_Fnatic                                          |
+| Słowa kluczowe            | Krwawienie                                                     |
+| Data aktualizacji         | 20230309                                                       |
 
 #### Umiejętność 1 (×3): Pchnięcie
 
@@ -504,19 +504,19 @@ Na początku walki przy HP poniżej 50% usuwa 1 negatywny efekt i zyskuje 1 Fana
 
 > Piąta Tożsamość Meursaulta
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | 2                                                           |
-| HP                        | 76 (+2,7 za poziom)                                         |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                       |
-| Poziom obrony             | poziom +0                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×2 (Fatal), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35%                                                   |
-| Grzech wyróżniony         | Posępność                                                   |
-| Przynależność             | Trouble_Shooter                                             |
-| Słowa kluczowe            | Wstrząs, Ładowanie                                          |
-| Data aktualizacji         | 20230601                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | 2                                                              |
+| HP                        | 76 (+2,7 za poziom)                                            |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                          |
+| Poziom obrony             | poziom +0                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 65% / 35%                                                      |
+| Grzech wyróżniony         | Posępność                                                      |
+| Przynależność             | Trouble_Shooter                                                |
+| Słowa kluczowe            | Wstrząs, Ładowanie                                             |
+| Data aktualizacji         | 20230601                                                       |
 
 #### Umiejętność 1 (×3): Powierzone Zlecenia
 
@@ -629,19 +629,19 @@ Gdy wydobywa się z Ogłuszenia, odzyskuje 5% Maks. HP.
 
 > Szósta Tożsamość Meursaulta
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 0                                                           |
-| HP                        | 95 (+3 za poziom)                                           |
-| Szybkość (ulepszenia 1–4) | 2–4 / 2–4 / 3–5 / 3–5                                       |
-| Poziom obrony             | poziom +5                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×2 (Fatal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 40%                                                         |
-| Grzech wyróżniony         | Zawiść                                                      |
-| Przynależność             | R_Corp                                                      |
-| Słowa kluczowe            | Ładowanie, Krwawienie                                       |
-| Data aktualizacji         | 20230713                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 0                                                              |
+| HP                        | 95 (+3 za poziom)                                              |
+| Szybkość (ulepszenia 1–4) | 2–4 / 2–4 / 3–5 / 3–5                                          |
+| Poziom obrony             | poziom +5                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 40%                                                            |
+| Grzech wyróżniony         | Zawiść                                                         |
+| Przynależność             | R_Corp                                                         |
+| Słowa kluczowe            | Ładowanie, Krwawienie                                          |
+| Data aktualizacji         | 20230713                                                       |
 
 #### Umiejętność 1 (×3): Cieżkie Walnięcie
 
@@ -755,7 +755,7 @@ Na koniec tury 1 Sojusznik z najwyższym Licznikiem Ładowania zyskuje Maks. Szy
 - **Wybór w walce:** Nie jest tu bezpiecznie.
 - **Rozpoczęcie ataku:** Haah!
 - **Przełamanie wroga:** Ich linie są przerwane.
-- **Przełamanie:** Hnnh...
+- **Przełamanie:** Hmm…
 - **Pokonanie wroga:** Potwierdzam ustanie aktywności biologicznej.
 - **Własna śmierć:** Ah... czy muszę powtórzyć proces selekcji...?
 - **Udana próba:** Wybranie mnie przynosi sukces.
@@ -768,19 +768,19 @@ Na koniec tury 1 Sojusznik z najwyższym Licznikiem Ładowania zyskuje Maks. Szy
 
 > Siódma Tożsamość Meursaulta
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | 3                                                           |
-| HP                        | 82 (+2,82 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                       |
-| Poziom obrony             | poziom +3                                                   |
-| Odporności                | Cięcie ×2 (Fatal), Kłucie ×1 (Normal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 55% / 20%                                                   |
-| Grzech wyróżniony         | Zawiść                                                      |
-| Przynależność             | Middle_Finger                                               |
-| Słowa kluczowe            | Krwawienie                                                  |
-| Data aktualizacji         | 20231123                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | 3                                                              |
+| HP                        | 82 (+2,82 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                          |
+| Poziom obrony             | poziom +3                                                      |
+| Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 55% / 20%                                                      |
+| Grzech wyróżniony         | Zawiść                                                         |
+| Przynależność             | Middle_Finger                                                  |
+| Słowa kluczowe            | Krwawienie                                                     |
+| Data aktualizacji         | 20231123                                                       |
 
 #### Umiejętność 1 (×3): Pamiętamy
 
@@ -901,19 +901,19 @@ Moneta 2: [Przy Trafieniu] Nakłada 1 Krwawienia
 
 > Ósma Tożsamość Meursaulta
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 3                                                           |
-| HP                        | 82 (+2,73 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                       |
-| Poziom obrony             | poziom +3                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×1 (Normal), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 80% / 20%                                                   |
-| Grzech wyróżniony         | Pycha                                                       |
-| Przynależność             | Blade_Lineage                                               |
-| Słowa kluczowe            | Oddech                                                      |
-| Data aktualizacji         | 20240222                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 3                                                              |
+| HP                        | 82 (+2,73 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                          |
+| Poziom obrony             | poziom +3                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 80% / 20%                                                      |
+| Grzech wyróżniony         | Pycha                                                          |
+| Przynależność             | Blade_Lineage                                                  |
+| Słowa kluczowe            | Oddech                                                         |
+| Data aktualizacji         | 20240222                                                       |
 
 #### Umiejętność 1 (×3): Dobycie Ostrza
 
@@ -1136,19 +1136,19 @@ Na początku walki 1 Sojusznik z największą liczbą [Oddech] zadaje +15% obra�
 
 > Dziewiąta Tożsamość Meursaulta
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | 4                                                           |
-| HP                        | 76 (+2,6 za poziom)                                         |
-| Szybkość (ulepszenia 1–4) | 3–6 / 4–6 / 4–7 / 4–7                                       |
-| Poziom obrony             | poziom +2                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×2 (Fatal), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35%                                                   |
-| Grzech wyróżniony         | Obżar.                                                      |
-| Przynależność             | Dead_Rabbits                                                |
-| Słowa kluczowe            | Rozdarcie                                                   |
-| Data aktualizacji         | 20240328                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | 4                                                              |
+| HP                        | 76 (+2,6 za poziom)                                            |
+| Szybkość (ulepszenia 1–4) | 3–6 / 4–6 / 4–7 / 4–7                                          |
+| Poziom obrony             | poziom +2                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 65% / 35%                                                      |
+| Grzech wyróżniony         | Obżar.                                                         |
+| Przynależność             | Dead_Rabbits                                                   |
+| Słowa kluczowe            | Rozdarcie                                                      |
+| Data aktualizacji         | 20240328                                                       |
 
 #### Umiejętność 1 (×3): Uderzenie Kijem
 
@@ -1268,19 +1268,19 @@ Gdy 1 Sojusznik z najwyższą Szybkością trafi wroga z 3+ [Rozdarcie], nakład
 
 > Dziesiąta Tożsamość Meursaulta
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 0                                                           |
-| HP                        | 82 (+2,82 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                       |
-| Poziom obrony             | poziom +2                                                   |
-| Odporności                | Cięcie ×2 (Fatal), Kłucie ×1 (Normal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 65% / 35%                                                   |
-| Grzech wyróżniony         | Obżar.                                                      |
-| Przynależność             | Dieci                                                       |
-| Słowa kluczowe            | Zatonięcie                                                  |
-| Data aktualizacji         | 20240711                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 0                                                              |
+| HP                        | 82 (+2,82 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                          |
+| Poziom obrony             | poziom +2                                                      |
+| Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 65% / 35%                                                      |
+| Grzech wyróżniony         | Obżar.                                                         |
+| Przynależność             | Dieci                                                          |
+| Słowa kluczowe            | Zatonięcie                                                     |
+| Data aktualizacji         | 20240711                                                       |
 
 #### Umiejętność 1 (×3): Sumienne Uczenie Się
 
@@ -1391,7 +1391,7 @@ Jeżeli ma [Zgłębiona Wiedza], wartość Tarczy mnoży się x 1.5
 - **Wybór w walce:** Questions must wait until this task is completed.
 - **Rozpoczęcie ataku:** Let this become knowledge as well.
 - **Przełamanie wroga:** To know is not eternal.
-- **Przełamanie:** Mm...
+- **Przełamanie:** Hm…
 - **Pokonanie wroga:** ... Thus, turn not from ignorance.
 - **Własna śmierć:** The moment of inevitability claims me... as well...
 - **Udana próba:** This was a correct choice. However, this has no bearing on the accuracy of my subsequent choices.
@@ -1404,19 +1404,19 @@ Jeżeli ma [Zgłębiona Wiedza], wartość Tarczy mnoży się x 1.5
 
 > Jedenasta Tożsamość Meursaulta
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 5                                                           |
-| HP                        | 69 (+2,39 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                       |
-| Poziom obrony             | poziom +2                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×0,5 (Endured), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35%                                                   |
-| Grzech wyróżniony         | Pycha                                                       |
-| Przynależność             | Cinq                                                        |
-| Słowa kluczowe            | Rozdarcie, Oddech                                           |
-| Data aktualizacji         | 20241010                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 5                                                              |
+| HP                        | 69 (+2,39 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                          |
+| Poziom obrony             | poziom +2                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 65% / 35%                                                      |
+| Grzech wyróżniony         | Pycha                                                          |
+| Przynależność             | Cinq                                                           |
+| Słowa kluczowe            | Rozdarcie, Oddech                                              |
+| Data aktualizacji         | 20241010                                                       |
 
 #### Umiejętność 1 (×3): Allez
 
@@ -1576,19 +1576,19 @@ Najszybszy sojusznik przy wygranej Starciu zyskuje w następnej turze 1 [Pośpie
 
 > Dwunasta Tożsamość Meursaulta
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 6                                                           |
-| HP                        | 82 (+2,82 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                       |
-| Poziom obrony             | poziom +2                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×0,5 (Endured), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 65%                                                         |
-| Grzech wyróżniony         | Lenistwo                                                    |
-| Przynależność             | Thumb_Finger                                                |
-| Słowa kluczowe            | Podpalenie, Wstrząs                                         |
-| Data aktualizacji         | 20250619                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 6                                                              |
+| HP                        | 82 (+2,82 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                          |
+| Poziom obrony             | poziom +2                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 65%                                                            |
+| Grzech wyróżniony         | Lenistwo                                                       |
+| Przynależność             | Thumb_Finger                                                   |
+| Słowa kluczowe            | Podpalenie, Wstrząs                                            |
+| Data aktualizacji         | 20250619                                                       |
 
 #### Umiejętność 1 (×3): Podwójne Cięcie - Wybuch [爆]
 
@@ -1855,19 +1855,19 @@ Gdy 1 Sojusznik z najwyższą Szybkością użyje Umiejętności zużywającej [
 
 > Trzynasta Tożsamość Meursaulta
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 6                                                           |
-| HP                        | 88 (+3,05 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 4–7 / 4–7                                       |
-| Poziom obrony             | poziom +2                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×1 (Normal), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 65%                                                         |
-| Grzech wyróżniony         | Gniew                                                       |
-| Przynależność             | La_Mancha_Land                                              |
-| Słowa kluczowe            | Krwawienie, Rozdarcie                                       |
-| Data aktualizacji         | 20251030                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 6                                                              |
+| HP                        | 88 (+3,05 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 4–7 / 4–7                                          |
+| Poziom obrony             | poziom +2                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 65%                                                            |
+| Grzech wyróżniony         | Gniew                                                          |
+| Przynależność             | La_Mancha_Land                                                 |
+| Słowa kluczowe            | Krwawienie, Rozdarcie                                          |
+| Data aktualizacji         | 20251030                                                       |
 
 #### Umiejętność 1 (×3): Dyrygent Marszu
 
@@ -2115,48 +2115,48 @@ W tej turze [Krwawa Uczta] tworzy się x 1.5 (2 razy na spotkanie; zaokrąglone 
 
 #### Kwestie
 
-- **Pozyskanie Persony:** A defeated kingdom has no place for a Prince... Thus, he must rise to the occasion and crown himself its monarch.
-- **Poranne pozdrowienie:** Dedicating your mornings to be in the King's audience is, indeed, a most commendable demonstration of fealty. I shall trust in your continued support in this effort to build our new Family.
-- **Południowe pozdrowienie:** Noon... passengers bound for P Corp. will be boarding soon. And when they do, this sanguine pressure, the responsibility to rebuild the Family will doubtless become unbearable. The responsibility bestowed upon me... as the new Third Kindred.
-- **Wieczorne pozdrowienie:** Night does not descend upon this kingdom. But... I know by instinct that now is the hour of the Parade. The corners of my lips are... twitching... I have to... smile.
-- **Rozmowa #1:** Maman... has expressed that the Parade has no end... All I have to do is... complete my role within this continuing procession.
-- **Rozmowa #2:** Bridle your hunger for the first month; create no more than a single Bloodbag a day, and let the humans fight amongst themselves. Only those who rise above the rest shall be permitted to join our Family.
-- **Rozmowa #3:** Enough. Create too many of us, and we risk the discovery of our furtive kingdom; thus, return and slumber. Sleep, until eons pass and the next procession is prepared...
-- **Rozmowa po Uptie #1:** Kneel before me and display propriety. Do not lower your head, for I wish to remember the countenance of those in my service.
-- **Rozmowa po Uptie #2:** Raise your heads high, march forth with gusto, and make the crowd smile. Let this procession demonstrate the elation of the joyful existence that awaits the kingdom's new subjects.
+- **Pozyskanie Tożsamości:** A defeated kingdom has no place for a Prince... Thus, he must rise to the occasion and crown himself its monarch.
+- **Poranne powitanie:** Dedicating your mornings to be in the King's audience is, indeed, a most commendable demonstration of fealty. I shall trust in your continued support in this effort to build our new Family.
+- **Popołudniowe powitanie:** Noon... passengers bound for P Corp. will be boarding soon. And when they do, this sanguine pressure, the responsibility to rebuild the Family will doubtless become unbearable. The responsibility bestowed upon me... as the new Third Kindred.
+- **Wieczorne powitanie:** Night does not descend upon this kingdom. But... I know by instinct that now is the hour of the Parade. The corners of my lips are... twitching... I have to... smile.
+- **Rozmowa 1:** Maman... has expressed that the Parade has no end... All I have to do is... complete my role within this continuing procession.
+- **Rozmowa 2:** Bridle your hunger for the first month; create no more than a single Bloodbag a day, and let the humans fight amongst themselves. Only those who rise above the rest shall be permitted to join our Family.
+- **Rozmowa 3:** Enough. Create too many of us, and we risk the discovery of our furtive kingdom; thus, return and slumber. Sleep, until eons pass and the next procession is prepared...
+- **Rozmowa po synchronizacji 1:** Kneel before me and display propriety. Do not lower your head, for I wish to remember the countenance of those in my service.
+- **Rozmowa po synchronizacji 2:** Raise your heads high, march forth with gusto, and make the crowd smile. Let this procession demonstrate the elation of the joyful existence that awaits the kingdom's new subjects.
 - **Bezczynność:** There are no meaningful differences between the role I was given at birth, and the role that was bestowed upon me as a Bloodfiend of the procession. I am only what is expected of me.
-- **Uptie:** The Parade commences. Open the palace gates and let the soldiers take the vanguard in this procession. This is the endlessly, eternally blessed Carnival... So, do enjoy yourselves.
-- **Wysłanie:** Time to open the gates, is it?
+- **Synchronizacja:** The Parade commences. Open the palace gates and let the soldiers take the vanguard in this procession. This is the endlessly, eternally blessed Carnival... So, do enjoy yourselves.
+- **Wybór do składu:** Time to open the gates, is it?
 - **Wejście na etap:** Witness the King's march.
-- **Podgląd w bitwie:** Are you enjoying the banquet?
+- **Wybór w walce:** Are you enjoying the banquet?
 - **Rozpoczęcie ataku:** The Parade and its Finale.
-- **Pochwianie wroga:** That's it. Kneel.
-- **Pochwianie:** ... Hah. Blood... more blood...!
-- **Zabójstwo wroga:** You... are too feeble to join the Family.
-- **Śmierć:** Thus, in the end... our royal Family too, marches to ruin...
-- **Test zdany:** With this, another obstacle to the Parade is removed.
-- **Test niezdany:** I've had my fill of failures, but... this too shall I endure.
-- **Okrzyk zwycięstwa:** That was an acceptable march for a dress rehearsal. Heed me, O Family of mine and its royal subjects—prepare the new Parade, for what comes next shall be even greater.
-- **Spełnienie dodatkowych warunków:** Do not cease this procession, not until we rise beyond this narrow kingdom, not until we return to that land of our ruin. Behold, as they gaze upon us in awe...
-- **Jęk przegranej:** ... Was that not enough blood...?! Nngh... Return to the shadows... we need only begin anew. It's... all the same, anyway.
+- **Przełamanie wroga:** That's it. Kneel.
+- **Przełamanie:** ... Hah. Blood... more blood...!
+- **Pokonanie wroga:** You... are too feeble to join the Family.
+- **Własna śmierć:** Thus, in the end... our royal Family too, marches to ruin...
+- **Udana próba:** With this, another obstacle to the Parade is removed.
+- **Nieudana próba:** I've had my fill of failures, but... this too shall I endure.
+- **Zwycięstwo:** That was an acceptable march for a dress rehearsal. Heed me, O Family of mine and its royal subjects—prepare the new Parade, for what comes next shall be even greater.
+- **Zwycięstwo EX CLEAR:** Do not cease this procession, not until we rise beyond this narrow kingdom, not until we return to that land of our ruin. Behold, as they gaze upon us in awe...
+- **Porażka:** ... Was that not enough blood...?! Nngh... Return to the shadows... we need only begin anew. It's... all the same, anyway.
 
 ### 000 Lobotomy E.G.O:: Hornet 【Zmodyfikowany】 — Meursault
 
 > Czternasta Tożsamość Meursaulta
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | wydarzenie 9108                                             |
-| HP                        | 72 (+2,52 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–8 / 4–8                                       |
-| Poziom obrony             | poziom +0                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×0,5 (Endured), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35%                                                   |
-| Grzech wyróżniony         | Żądza                                                       |
-| Przynależność             | L_Corp                                                      |
-| Słowa kluczowe            | Podpalenie, Krwawienie                                      |
-| Data aktualizacji         | 20260305                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | wydarzenie 9108                                                |
+| HP                        | 72 (+2,52 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–8 / 4–8                                          |
+| Poziom obrony             | poziom +0                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 65% / 35%                                                      |
+| Grzech wyróżniony         | Żądza                                                          |
+| Przynależność             | L_Corp                                                         |
+| Słowa kluczowe            | Podpalenie, Krwawienie                                         |
+| Data aktualizacji         | 20260305                                                       |
 
 #### Umiejętność 1 (×3): Strzał Ostrzegawczy
 
@@ -2370,48 +2370,48 @@ Stosuje poniższe efekty w tej turze (maks. 2 razy na spotkanie)
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Confirming Work Initiation Sequences... complete. Initiating 38th Insight Work on Subject T-04-50.
-- **Poranne pozdrowienie:** Yes. I arrived 15 minutes prior to the designated business hour. I am currently instructing all Clerical personnel to steer clear of conducting businesses in this hallway, as the manager always commands me to perform Managerial Work on Subject T-04-50 immediately after the commencement of work hours. This precaution will improve our efficiency in the days to come.
-- **Południowe pozdrowienie:** It was a creative stroke of genius to take advantage of the Welfare Team Clerical staff's lunch time. You only have so many Execution Bullets to spend, after all.
-- **Wieczorne pozdrowienie:** The Ordeal, which has been estimated to be today's greatest threat, has been managed without fatalities. Newly accommodated Abnormalities, too... can be managed without significant risk. Understood. I will let the rest of the team know that tonight's overtime will continue otherwise indefinitely barring an event of Qliphoth Meltdown.
-- **Rozmowa #1:** This Abnormality appears to have been realized as an amalgamation of an entire bee colony. Its Classification Code designation suggests that it has manifested from a trauma of some sort, but... hm. One must wonder, as objects it bears resemblance to were rather commonly observable.
-- **Rozmowa #2:** It is presumed that the original form of this E.G.O weapon is a rifle. However, upon cross-disciplinary analysis of Abnormalities assigned to the Welfare Team and the frequency of cooperation requests from other Teams... it can be determined that using this gear on its own will be insufficient. I have submitted a report detailing how certain transformations of the E.G.O weapon could result in a 162% efficiency boost—please review it at your leisure, Manager.
-- **Rozmowa #3:** ... It seems that you are uninterested in moving yourself, as you would much rather remain stationary in this containment unit and proliferate those who would work in your service.  Hm... I have provided more efficiency-oriented insights as that seemed to be what you were after... ... To your satisfaction, as expected. I will make good use of this hat.
-- **Rozmowa po Uptie #1:** Dusk of Amber suppression complete. Mm... Recording observations. As presumed, the entities' digestive system does not conform to the typical rules of anatomy. As per my firsthand observation, its intestines were reversed and in process of liquefaction; I identified a vulnerability in its interior walls, which was easily torn open using a scattershot fire, allowing for my escape. Its flavor... Orange.
-- **Rozmowa po Uptie #2:** Alerting all Welfare Team personnel. Promptly escape the department hallways and rendezvous at Central Command. Qliphoth Counter management has failed, resulting in unmitigated propagation of spores— Stop. Correction: All Agents, equip your combat gear and return. ... Worker Bee entities have hatched.
+- **Pozyskanie Tożsamości:** Confirming Work Initiation Sequences... complete. Initiating 38th Insight Work on Subject T-04-50.
+- **Poranne powitanie:** Yes. I arrived 15 minutes prior to the designated business hour. I am currently instructing all Clerical personnel to steer clear of conducting businesses in this hallway, as the manager always commands me to perform Managerial Work on Subject T-04-50 immediately after the commencement of work hours. This precaution will improve our efficiency in the days to come.
+- **Popołudniowe powitanie:** It was a creative stroke of genius to take advantage of the Welfare Team Clerical staff's lunch time. You only have so many Execution Bullets to spend, after all.
+- **Wieczorne powitanie:** The Ordeal, which has been estimated to be today's greatest threat, has been managed without fatalities. Newly accommodated Abnormalities, too... can be managed without significant risk. Understood. I will let the rest of the team know that tonight's overtime will continue otherwise indefinitely barring an event of Qliphoth Meltdown.
+- **Rozmowa 1:** This Abnormality appears to have been realized as an amalgamation of an entire bee colony. Its Classification Code designation suggests that it has manifested from a trauma of some sort, but... hm. One must wonder, as objects it bears resemblance to were rather commonly observable.
+- **Rozmowa 2:** It is presumed that the original form of this E.G.O weapon is a rifle. However, upon cross-disciplinary analysis of Abnormalities assigned to the Welfare Team and the frequency of cooperation requests from other Teams... it can be determined that using this gear on its own will be insufficient. I have submitted a report detailing how certain transformations of the E.G.O weapon could result in a 162% efficiency boost—please review it at your leisure, Manager.
+- **Rozmowa 3:** ... It seems that you are uninterested in moving yourself, as you would much rather remain stationary in this containment unit and proliferate those who would work in your service.  Hm... I have provided more efficiency-oriented insights as that seemed to be what you were after... ... To your satisfaction, as expected. I will make good use of this hat.
+- **Rozmowa po synchronizacji 1:** Dusk of Amber suppression complete. Mm... Recording observations. As presumed, the entities' digestive system does not conform to the typical rules of anatomy. As per my firsthand observation, its intestines were reversed and in process of liquefaction; I identified a vulnerability in its interior walls, which was easily torn open using a scattershot fire, allowing for my escape. Its flavor... Orange.
+- **Rozmowa po synchronizacji 2:** Alerting all Welfare Team personnel. Promptly escape the department hallways and rendezvous at Central Command. Qliphoth Counter management has failed, resulting in unmitigated propagation of spores— Stop. Correction: All Agents, equip your combat gear and return. ... Worker Bee entities have hatched.
 - **Bezczynność:** Mister Chesed discourages us from overtime and tells us to stay only for our designated hours and head home on time, but... As your will takes precedence, Manager, we will be clocking overtime hours tonight. Perhaps you have identified a certain opportunity... That may indeed be the case since you have even disregarded Mister Chesed's advice today.
-- **Uptie:** Ordeal "Food Chain" identified. Commencing suppression and the requested field experimentation. Agents mustn't take offensive maneuvers even should the Captain be swallowed by an Ordeal. That would be all.
-- **Wysłanie:** I am always ready for deployment.
+- **Synchronizacja:** Ordeal "Food Chain" identified. Commencing suppression and the requested field experimentation. Agents mustn't take offensive maneuvers even should the Captain be swallowed by an Ordeal. That would be all.
+- **Wybór do składu:** I am always ready for deployment.
 - **Wejście na etap:** Mobilizing to the suppression zone.
-- **Podgląd w bitwie:** My weapon was designed for the sole purpose of inflicting bodily harm. If you are in need of Sanity recuperation, please search for a different Agent.
+- **Wybór w walce:** My weapon was designed for the sole purpose of inflicting bodily harm. If you are in need of Sanity recuperation, please search for a different Agent.
 - **Rozpoczęcie ataku:** All that's needed is the will to hit bullseye.
-- **Pochwianie wroga:** Suppression target is exhibiting signs of fatigue.
-- **Pochwianie:** Agh... Requesting a shot of HP-N Bullet.
-- **Zabójstwo wroga:** Target neutralized. Moving on to the next suppression target...
-- **Śmierć:** ... I thought I would die by an Execution Bullet... or during Management... but... What a rare experience to cap it off...
-- **Test zdany:** I have become an expert in Insight Work.
-- **Test niezdany:** I am not a suitable candidate for this Work.
-- **Okrzyk zwycięstwa:** ... Trumpet alarm deactivated. The Welfare Team has suffered... two fatalities, Manager. While it is true that this loss of human resources may be detrimental to our productivity, employment via Ad Hoc recruitment will fill the vacancies without issue. It is fortunate that Abnormalities under the Welfare Team's care do not pose any significant risk— There seems to be some trouble involving Agent Ryōshū. If you'll excuse me.
-- **Spełnienie dodatkowych warunków:** That was, save for a few negligible casualties, a near-flawless suppression effort. We will now resume the overtime you have ordered— Hey, A.U.'s broken containment. Heh. It's your turn to get a move on, Team Captain... ... Manager. Next time, consider authorizing for Agent Ryōshū an assignment of weapons capable of bodily harm.
-- **Jęk przegranej:** Our attempt to control the subject's spore propagation has failed, Manager. 17... No, 21 Worker Bee entities have been identified at the present. Subject T-04-50-2 suppression feasibility at 0.3% with the remaining personnel. It has been an honor to be in your service, Manager.
+- **Przełamanie wroga:** Suppression target is exhibiting signs of fatigue.
+- **Przełamanie:** Agh... Requesting a shot of HP-N Bullet.
+- **Pokonanie wroga:** Target neutralized. Moving on to the next suppression target...
+- **Własna śmierć:** ... I thought I would die by an Execution Bullet... or during Management... but... What a rare experience to cap it off...
+- **Udana próba:** I have become an expert in Insight Work.
+- **Nieudana próba:** I am not a suitable candidate for this Work.
+- **Zwycięstwo:** ... Trumpet alarm deactivated. The Welfare Team has suffered... two fatalities, Manager. While it is true that this loss of human resources may be detrimental to our productivity, employment via Ad Hoc recruitment will fill the vacancies without issue. It is fortunate that Abnormalities under the Welfare Team's care do not pose any significant risk— There seems to be some trouble involving Agent Ryōshū. If you'll excuse me.
+- **Zwycięstwo EX CLEAR:** That was, save for a few negligible casualties, a near-flawless suppression effort. We will now resume the overtime you have ordered— Hey, A.U.'s broken containment. Heh. It's your turn to get a move on, Team Captain... ... Manager. Next time, consider authorizing for Agent Ryōshū an assignment of weapons capable of bodily harm.
+- **Porażka:** Our attempt to control the subject's spore propagation has failed, Manager. 17... No, 21 Worker Bee entities have been identified at the present. Subject T-04-50-2 suppression feasibility at 0.3% with the remaining personnel. It has been an honor to be in your service, Manager.
 
 ### 000 Ringu Fauwista Student — Meursault
 
 > Piętnasta Tożsamość Meursaulta
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 7                                                           |
-| HP                        | 69 (+2,39 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                       |
-| Poziom obrony             | poziom −1                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×2 (Fatal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 70% / 40%                                                   |
-| Grzech wyróżniony         | Posępność                                                   |
-| Przynależność             | Ring_Finger, Ring_Finger_Fauvism                            |
-| Słowa kluczowe            | Krwawienie, Zatonięcie                                      |
-| Data aktualizacji         | 20260416                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 7                                                              |
+| HP                        | 69 (+2,39 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                          |
+| Poziom obrony             | poziom −1                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 70% / 40%                                                      |
+| Grzech wyróżniony         | Posępność                                                      |
+| Przynależność             | Ring_Finger, Ring_Finger_Fauvism                               |
+| Słowa kluczowe            | Krwawienie, Zatonięcie                                         |
+| Data aktualizacji         | 20260416                                                       |
 
 #### Umiejętność 1 (×3): Surowy Szkic
 
@@ -2543,27 +2543,27 @@ Gdy 1 Sojusznik z najwyższą Szybkością trafia wroga, nakłada 1 [Spadek Pozi
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Prioritize the rawness of the medium over functionality, apply the bonding pigment in a way that accentuates the cadaveric spasms—Understood, Docent. The impressions highlighted in your feedback will all be addressed.
-- **Poranne pozdrowienie:** I was observing the... phlebotomization process. Material collected overnight necessitates this preliminary step before it can be conditioned in a more natural method. According to the lessons, the transitory span between dawn and sunrise is the most apt time to conduct this work, for the light takes on a razor-fine blue tone. That is why I make frequent use of it.
-- **Południowe pozdrowienie:** Observing our work process over a meal is generally not recommended to individuals unacquainted with our studio environment. To preserve the ingredients' raw purity, we refrain from processing them with antiseptics or deodorization chemicals, which means—ah. The restroom is outside.
-- **Wieczorne pozdrowienie:** Pardon me. I was engaged in a late-night session refining my work and did not expect to see you here at this hour. This is the assignment to be completed today—I am applying some final revisions so that the outcome may be more... consistent with the evaluation criteria. Mm. The evaluation "this looks fine" is appreciated. However, such a subjective assessment cannot serve as a standard for my work to continue.
-- **Rozmowa #1:** Subjectivity is not a matter of concern. The critical failing of my assignment was that it violated the traditional tenets of Fauvism. Any parts reinforced by materials taken from other animals will be removed and replaced with overlaid tendons from the primary ingredient.
-- **Rozmowa #2:** "Good demonstration of art theory and practice, but lacks punch." 21 of 37 critiques of my work contained this evaluation. I haven't yet received a failing grade, but it is difficult to score above B- in all assignments. This piece, too, was produced in perfect compliance with the required technique and review criteria—it is difficult to discern the reasoning behind this evaluation.
-- **Rozmowa #3:** Fauvism is often described as a time-honored movement. This suggests that its foundations have remained stable for many years—this continuity likely underlies its acclaim. Therefore, the natural conclusion is that the movement practiced by the one who had attempted to overlay one over the other without regard for their defining principles must be deemed substandard at best.
-- **Rozmowa po Uptie #1:** When selecting the medium, it is paramount that its habitat is sufficiently observed prior to procurement. Subjects of interest may include the following: how its hide and fur move in accordance with ambulation, how its eyes and maw gleam and drool when stalking the prey... And how its body relaxes in surrender when faced with an inescapable predator.
-- **Rozmowa po Uptie #2:** "There is no such thing as a bad dog." This is the impression I have gained over the course of working with, processing, and wearing countless iterations of the medium. It is said that a canine's forepaw is the most beautiful, and its fangs the most fierce—my work invites you to observe the broad, bold strokes in the former... and the impression of a determined, decisive leap in the latter. I present... "Man's Best Dog."
+- **Pozyskanie Tożsamości:** Prioritize the rawness of the medium over functionality, apply the bonding pigment in a way that accentuates the cadaveric spasms—Understood, Docent. The impressions highlighted in your feedback will all be addressed.
+- **Poranne powitanie:** I was observing the... phlebotomization process. Material collected overnight necessitates this preliminary step before it can be conditioned in a more natural method. According to the lessons, the transitory span between dawn and sunrise is the most apt time to conduct this work, for the light takes on a razor-fine blue tone. That is why I make frequent use of it.
+- **Popołudniowe powitanie:** Observing our work process over a meal is generally not recommended to individuals unacquainted with our studio environment. To preserve the ingredients' raw purity, we refrain from processing them with antiseptics or deodorization chemicals, which means—ah. The restroom is outside.
+- **Wieczorne powitanie:** Pardon me. I was engaged in a late-night session refining my work and did not expect to see you here at this hour. This is the assignment to be completed today—I am applying some final revisions so that the outcome may be more... consistent with the evaluation criteria. Mm. The evaluation "this looks fine" is appreciated. However, such a subjective assessment cannot serve as a standard for my work to continue.
+- **Rozmowa 1:** Subjectivity is not a matter of concern. The critical failing of my assignment was that it violated the traditional tenets of Fauvism. Any parts reinforced by materials taken from other animals will be removed and replaced with overlaid tendons from the primary ingredient.
+- **Rozmowa 2:** "Good demonstration of art theory and practice, but lacks punch." 21 of 37 critiques of my work contained this evaluation. I haven't yet received a failing grade, but it is difficult to score above B- in all assignments. This piece, too, was produced in perfect compliance with the required technique and review criteria—it is difficult to discern the reasoning behind this evaluation.
+- **Rozmowa 3:** Fauvism is often described as a time-honored movement. This suggests that its foundations have remained stable for many years—this continuity likely underlies its acclaim. Therefore, the natural conclusion is that the movement practiced by the one who had attempted to overlay one over the other without regard for their defining principles must be deemed substandard at best.
+- **Rozmowa po synchronizacji 1:** When selecting the medium, it is paramount that its habitat is sufficiently observed prior to procurement. Subjects of interest may include the following: how its hide and fur move in accordance with ambulation, how its eyes and maw gleam and drool when stalking the prey... And how its body relaxes in surrender when faced with an inescapable predator.
+- **Rozmowa po synchronizacji 2:** "There is no such thing as a bad dog." This is the impression I have gained over the course of working with, processing, and wearing countless iterations of the medium. It is said that a canine's forepaw is the most beautiful, and its fangs the most fierce—my work invites you to observe the broad, bold strokes in the former... and the impression of a determined, decisive leap in the latter. I present... "Man's Best Dog."
 - **Bezczynność:** Any absent parts of the medium must be patched. Needles for myofiber expansion-and-adhesion must also be refilled with their paint.
-- **Uptie:** Hm. Loose claws: addressed. The excitement of the subject about to grip the prey in its claws: ... clearly communicated. This particular iteration is now worthy of submission for evaluation. ... In that case, now would be the opportune time to collect new material for my next piece.
-- **Wysłanie:** I take it that we have a date for the trial exhibition.
+- **Synchronizacja:** Hm. Loose claws: addressed. The excitement of the subject about to grip the prey in its claws: ... clearly communicated. This particular iteration is now worthy of submission for evaluation. ... In that case, now would be the opportune time to collect new material for my next piece.
+- **Wybór do składu:** I take it that we have a date for the trial exhibition.
 - **Wejście na etap:** Requesting your most rigorous evaluation.
-- **Podgląd w bitwie:** Tugging a hound's leash before its prey is—!
+- **Wybór w walce:** Tugging a hound's leash before its prey is—!
 - **Rozpoczęcie ataku:** C'est sauvage!
-- **Pochwianie wroga:** Once the canine material has been mastered,
-- **Pochwianie:** Ngh, but the assignment—
-- **Zabójstwo wroga:** I would like to work *with* you for my next project.
-- **Śmierć:** The fetor of death... was myself as the artwork... all along.
-- **Test zdany:** Perhaps the tail is to be wagged at such an occasion.
-- **Test niezdany:** Apologies. This does not align with my subject matter.
-- **Okrzyk zwycięstwa:** A passing grade, but not a good one. All of the feedback has already been applied, but the issue persists: I cannot think of additional ideas to improve this assignment.
-- **Spełnienie dodatkowych warunków:** B+... That is indeed a step forward, however small it may be. I must conduct an analysis of this performance to identify the causes of this elevated scoring. ... Hm, I did briefly lose my reason and enter the proverbial "zone" mid-battle. It is a shame that I cannot fully recall the memories of that experience.
-- **Jęk przegranej:** C+... Ah, Docent. If I may... Could you provide additional elaboration on your evaluation of my— *sigh* Darling, lemme ask ya one thing—just *what* part of an art that so obediently conforms to the mold do ya think demonstrates the concept of *le Fauve*? If you would so graciously indicate the precise aspects your evaluation addresses, then I will better them by a quantifiable measure of— Ugh, forget it. If ya really, really don't get it, why don'tcha try rolling in the mud with zoo animals?
+- **Przełamanie wroga:** Once the canine material has been mastered,
+- **Przełamanie:** Ngh, but the assignment—
+- **Pokonanie wroga:** I would like to work *with* you for my next project.
+- **Własna śmierć:** The fetor of death... was myself as the artwork... all along.
+- **Udana próba:** Perhaps the tail is to be wagged at such an occasion.
+- **Nieudana próba:** Apologies. This does not align with my subject matter.
+- **Zwycięstwo:** A passing grade, but not a good one. All of the feedback has already been applied, but the issue persists: I cannot think of additional ideas to improve this assignment.
+- **Zwycięstwo EX CLEAR:** B+... That is indeed a step forward, however small it may be. I must conduct an analysis of this performance to identify the causes of this elevated scoring. ... Hm, I did briefly lose my reason and enter the proverbial "zone" mid-battle. It is a shame that I cannot fully recall the memories of that experience.
+- **Porażka:** C+... Ah, Docent. If I may... Could you provide additional elaboration on your evaluation of my— *sigh* Darling, lemme ask ya one thing—just *what* part of an art that so obediently conforms to the mold do ya think demonstrates the concept of *le Fauve*? If you would so graciously indicate the precise aspects your evaluation addresses, then I will better them by a quantifiable measure of— Ugh, forget it. If ya really, really don't get it, why don'tcha try rolling in the mud with zoo animals?

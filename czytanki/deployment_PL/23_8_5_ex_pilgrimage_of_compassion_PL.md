@@ -12,14 +12,14 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×12 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 55                                                                                                                                            |
-| HP                 | 16 (+1,12 za poziom)                                                                                                                          |
-| Szybkość           | 2–3                                                                                                                                           |
-| Sloty akcji        | start: 1/1/1/1 · maks. 1                                                                                                                      |
-| Progi oszołomienia | 60% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 55                                                                                                                                                   |
+| HP                 | 16 (+1,12 za poziom)                                                                                                                                 |
+| Szybkość           | 2–3                                                                                                                                                  |
+| Sloty akcji        | start: 1/1/1/1 · maks. 1                                                                                                                             |
+| Progi oszołomienia | 60% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Standardowy Wróg
 
@@ -48,14 +48,14 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×12 (poz. 48) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 55                                                                                                                                            |
-| HP                 | 20 (+1,2 za poziom)                                                                                                                           |
-| Szybkość           | 3–5                                                                                                                                           |
-| Sloty akcji        | start: 1/1/1/1 · maks. 1                                                                                                                      |
-| Progi oszołomienia | 60% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 55                                                                                                                                                   |
+| HP                 | 20 (+1,2 za poziom)                                                                                                                                  |
+| Szybkość           | 3–5                                                                                                                                                  |
+| Sloty akcji        | start: 1/1/1/1 · maks. 1                                                                                                                             |
+| Progi oszołomienia | 60% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Standardowy Wróg
 
@@ -79,14 +79,14 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×8 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 55                                                                                                                                            |
-| HP                 | 16 (+1,12 za poziom)                                                                                                                          |
-| Szybkość           | 2–3                                                                                                                                           |
-| Sloty akcji        | start: 1/1/1/1 · maks. 1                                                                                                                      |
-| Progi oszołomienia | 60% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 55                                                                                                                                                   |
+| HP                 | 16 (+1,12 za poziom)                                                                                                                                 |
+| Szybkość           | 2–3                                                                                                                                                  |
+| Sloty akcji        | start: 1/1/1/1 · maks. 1                                                                                                                             |
+| Progi oszołomienia | 60% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Standardowy Wróg
 
@@ -115,14 +115,14 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×11 (poz. 48) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 55                                                                                                                                            |
-| HP                 | 20 (+1,2 za poziom)                                                                                                                           |
-| Szybkość           | 3–5                                                                                                                                           |
-| Sloty akcji        | start: 1/1/1/1 · maks. 1                                                                                                                      |
-| Progi oszołomienia | 60% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 55                                                                                                                                                   |
+| HP                 | 20 (+1,2 za poziom)                                                                                                                                  |
+| Szybkość           | 3–5                                                                                                                                                  |
+| Sloty akcji        | start: 1/1/1/1 · maks. 1                                                                                                                             |
+| Progi oszołomienia | 60% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Standardowy Wróg
 
@@ -146,14 +146,14 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×8 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 55                                                                                                                                            |
-| HP                 | 16 (+1,12 za poziom)                                                                                                                          |
-| Szybkość           | 2–3                                                                                                                                           |
-| Sloty akcji        | start: 1/1/1/1 · maks. 1                                                                                                                      |
-| Progi oszołomienia | 60% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 55                                                                                                                                                   |
+| HP                 | 16 (+1,12 za poziom)                                                                                                                                 |
+| Szybkość           | 2–3                                                                                                                                                  |
+| Sloty akcji        | start: 1/1/1/1 · maks. 1                                                                                                                             |
+| Progi oszołomienia | 60% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Standardowy Wróg
 
@@ -178,14 +178,14 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×1 (poz. 57).*
 
-| Parametr           | Wartość                                                                                                                           |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 55                                                                                                                                |
-| HP                 | 40 (+5 za poziom)                                                                                                                 |
-| Szybkość           | 1–1                                                                                                                               |
-| Sloty akcji        | start: 1/1/1/1 · maks. 1                                                                                                          |
-| Progi oszołomienia | 60% / 0%                                                                                                                          |
-| Odporności         | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Gniew ×0,8; Żądza ×0,8; Posępność ×1,25; Zawiść ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                 |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 55                                                                                                                                      |
+| HP                 | 40 (+5 za poziom)                                                                                                                       |
+| Szybkość           | 1–1                                                                                                                                     |
+| Sloty akcji        | start: 1/1/1/1 · maks. 1                                                                                                                |
+| Progi oszołomienia | 60% / 0%                                                                                                                                |
+| Odporności         | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Gniew ×0,8; Żądza ×0,8; Posępność ×1,25; Zawiść ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Standardowy Wróg
 
@@ -235,7 +235,7 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 | Poziom      | 55                    |
 | HP          | 20 (+1,2 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -243,13 +243,13 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                             |
-| HP                 | 20 (+1,2 za poziom)                                                                                                                           |
-| Szybkość           | 3–5                                                                                                                                           |
-| Progi oszołomienia | 60% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 20 (+1,2 za poziom)                                                                                                                                  |
+| Szybkość           | 3–5                                                                                                                                                  |
+| Progi oszołomienia | 60% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -274,7 +274,7 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 | Poziom      | 55                    |
 | HP          | 16 (+1,12 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -282,13 +282,13 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                             |
-| HP                 | 16 (+1,12 za poziom)                                                                                                                          |
-| Szybkość           | 2–3                                                                                                                                           |
-| Progi oszołomienia | 60% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 16 (+1,12 za poziom)                                                                                                                                 |
+| Szybkość           | 2–3                                                                                                                                                  |
+| Progi oszołomienia | 60% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -313,7 +313,7 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 | Poziom      | 55                    |
 | HP          | 36 (+2,8 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -321,13 +321,13 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                             |
-| HP                 | 36 (+2,8 za poziom)                                                                                                                           |
-| Szybkość           | 2–3                                                                                                                                           |
-| Progi oszołomienia | 40% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 36 (+2,8 za poziom)                                                                                                                                  |
+| Szybkość           | 2–3                                                                                                                                                  |
+| Progi oszołomienia | 40% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -352,7 +352,7 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 | Poziom      | 55                    |
 | HP          | 18 (+1,6 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -360,13 +360,13 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                           |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                 |
-| HP                 | 18 (+1,6 za poziom)                                                                                                               |
-| Szybkość           | 1–2                                                                                                                               |
-| Progi oszołomienia | 40% / 0%                                                                                                                          |
-| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Gniew ×0,8; Żądza ×0,8; Posępność ×1,25; Zawiść ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                 |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                       |
+| HP                 | 18 (+1,6 za poziom)                                                                                                                     |
+| Szybkość           | 1–2                                                                                                                                     |
+| Progi oszołomienia | 40% / 0%                                                                                                                                |
+| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Gniew ×0,8; Żądza ×0,8; Posępność ×1,25; Zawiść ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -397,7 +397,7 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Panika                                         |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
 
@@ -407,13 +407,13 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                             |
-| HP                 | 67 (+2,29 za poziom)                                                                                                                          |
-| Szybkość           | 1–4                                                                                                                                           |
-| Progi oszołomienia | 60% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,1; Kłucie ×1,1; Obuch ×1,1; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 67 (+2,29 za poziom)                                                                                                                                 |
+| Szybkość           | 1–4                                                                                                                                                  |
+| Progi oszołomienia | 60% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,1; Kłucie ×1,1; Obuch ×1,1; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -450,7 +450,7 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Panika                                         |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
 
@@ -460,13 +460,13 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                             |
-| HP                 | 67 (+2,29 za poziom)                                                                                                                          |
-| Szybkość           | 1–4                                                                                                                                           |
-| Progi oszołomienia | 60% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,1; Kłucie ×1,1; Obuch ×1,1; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 67 (+2,29 za poziom)                                                                                                                                 |
+| Szybkość           | 1–4                                                                                                                                                  |
+| Progi oszołomienia | 60% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,1; Kłucie ×1,1; Obuch ×1,1; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -502,7 +502,7 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 | HP           | 247 (+6,81 za poziom)                          |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Zew Krewniaków                                 |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Koniec Tury: zużyj 3% PŻ, aby nałożyć po 1 [Wzrost Mocy Ataku] i [Wrażliwość] na wszystkich sojuszników
 **Efekt Paniki:** Koniec Tury: zużyj 5% PŻ i zyskaj 1 [Wrażliwość], aby nałożyć po 1 [Wzrost Mocy Ataku] i [Wrażliwość] na wszystkich sojuszników
@@ -513,13 +513,13 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                 |
-| ------------------ | ------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                       |
-| HP                 | 247 (+6,81 za poziom)                                                                                   |
-| Szybkość           | 2–5                                                                                                     |
-| Progi oszołomienia | 50%                                                                                                     |
-| Odporności         | Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                        |
+| ------------------ | -------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                              |
+| HP                 | 247 (+6,81 za poziom)                                                                                          |
+| Szybkość           | 2–5                                                                                                            |
+| Progi oszołomienia | 50%                                                                                                            |
+| Odporności         | Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -569,7 +569,7 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 | Poziom      | 55                    |
 | HP          | 20 (+1,2 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -577,13 +577,13 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                             |
-| HP                 | 20 (+1,2 za poziom)                                                                                                                           |
-| Szybkość           | 3–5                                                                                                                                           |
-| Progi oszołomienia | 60% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 20 (+1,2 za poziom)                                                                                                                                  |
+| Szybkość           | 3–5                                                                                                                                                  |
+| Progi oszołomienia | 60% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -608,7 +608,7 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 | Poziom      | 55                    |
 | HP          | 16 (+1,12 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -616,13 +616,13 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                             |
-| HP                 | 16 (+1,12 za poziom)                                                                                                                          |
-| Szybkość           | 2–3                                                                                                                                           |
-| Progi oszołomienia | 60% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 16 (+1,12 za poziom)                                                                                                                                 |
+| Szybkość           | 2–3                                                                                                                                                  |
+| Progi oszołomienia | 60% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -647,7 +647,7 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 | Poziom      | 55                    |
 | HP          | 40 (+5 za poziom)     |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Standardowy Wróg
 
@@ -655,13 +655,13 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                           |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                 |
-| HP                 | 40 (+5 za poziom)                                                                                                                 |
-| Szybkość           | 1–1                                                                                                                               |
-| Progi oszołomienia | 60% / 0%                                                                                                                          |
-| Odporności         | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Gniew ×0,8; Żądza ×0,8; Posępność ×1,25; Zawiść ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                 |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                       |
+| HP                 | 40 (+5 za poziom)                                                                                                                       |
+| Szybkość           | 1–1                                                                                                                                     |
+| Progi oszołomienia | 60% / 0%                                                                                                                                |
+| Odporności         | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Gniew ×0,8; Żądza ×0,8; Posępność ×1,25; Zawiść ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -692,7 +692,7 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 | Poziom      | 55                    |
 | HP          | 36 (+2,8 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -700,13 +700,13 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                             |
-| HP                 | 36 (+2,8 za poziom)                                                                                                                           |
-| Szybkość           | 2–3                                                                                                                                           |
-| Progi oszołomienia | 40% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 36 (+2,8 za poziom)                                                                                                                                  |
+| Szybkość           | 2–3                                                                                                                                                  |
+| Progi oszołomienia | 40% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -731,7 +731,7 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 | Poziom      | 55                    |
 | HP          | 18 (+1,6 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -739,13 +739,13 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                           |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                 |
-| HP                 | 18 (+1,6 za poziom)                                                                                                               |
-| Szybkość           | 1–2                                                                                                                               |
-| Progi oszołomienia | 40% / 0%                                                                                                                          |
-| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Gniew ×0,8; Żądza ×0,8; Posępność ×1,25; Zawiść ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                 |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                       |
+| HP                 | 18 (+1,6 za poziom)                                                                                                                     |
+| Szybkość           | 1–2                                                                                                                                     |
+| Progi oszołomienia | 40% / 0%                                                                                                                                |
+| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Gniew ×0,8; Żądza ×0,8; Posępność ×1,25; Zawiść ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -774,7 +774,7 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 | Poziom      | 55                    |
 | HP          | 20 (+1,2 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -782,13 +782,13 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                             |
-| HP                 | 20 (+1,2 za poziom)                                                                                                                           |
-| Szybkość           | 3–5                                                                                                                                           |
-| Progi oszołomienia | 60% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 20 (+1,2 za poziom)                                                                                                                                  |
+| Szybkość           | 3–5                                                                                                                                                  |
+| Progi oszołomienia | 60% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -813,7 +813,7 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 | Poziom      | 55                    |
 | HP          | 16 (+1,12 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -821,13 +821,13 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                             |
-| HP                 | 16 (+1,12 za poziom)                                                                                                                          |
-| Szybkość           | 2–3                                                                                                                                           |
-| Progi oszołomienia | 60% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 16 (+1,12 za poziom)                                                                                                                                 |
+| Szybkość           | 2–3                                                                                                                                                  |
+| Progi oszołomienia | 60% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -852,7 +852,7 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 | Poziom      | 55                    |
 | HP          | 40 (+5 za poziom)     |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Standardowy Wróg
 
@@ -860,13 +860,13 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                           |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                 |
-| HP                 | 40 (+5 za poziom)                                                                                                                 |
-| Szybkość           | 1–1                                                                                                                               |
-| Progi oszołomienia | 60% / 0%                                                                                                                          |
-| Odporności         | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Gniew ×0,8; Żądza ×0,8; Posępność ×1,25; Zawiść ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                 |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                       |
+| HP                 | 40 (+5 za poziom)                                                                                                                       |
+| Szybkość           | 1–1                                                                                                                                     |
+| Progi oszołomienia | 60% / 0%                                                                                                                                |
+| Odporności         | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Gniew ×0,8; Żądza ×0,8; Posępność ×1,25; Zawiść ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -897,7 +897,7 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 | Poziom      | 55                    |
 | HP          | 36 (+2,8 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -905,13 +905,13 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                             |
-| HP                 | 36 (+2,8 za poziom)                                                                                                                           |
-| Szybkość           | 2–3                                                                                                                                           |
-| Progi oszołomienia | 40% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 36 (+2,8 za poziom)                                                                                                                                  |
+| Szybkość           | 2–3                                                                                                                                                  |
+| Progi oszołomienia | 40% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -940,7 +940,7 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 | Poziom      | 55                    |
 | HP          | 20 (+1,2 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -948,13 +948,13 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                             |
-| HP                 | 20 (+1,2 za poziom)                                                                                                                           |
-| Szybkość           | 3–5                                                                                                                                           |
-| Progi oszołomienia | 60% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 20 (+1,2 za poziom)                                                                                                                                  |
+| Szybkość           | 3–5                                                                                                                                                  |
+| Progi oszołomienia | 60% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -979,7 +979,7 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 | Poziom      | 55                    |
 | HP          | 16 (+1,12 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -987,13 +987,13 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                             |
-| HP                 | 16 (+1,12 za poziom)                                                                                                                          |
-| Szybkość           | 2–3                                                                                                                                           |
-| Progi oszołomienia | 60% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 16 (+1,12 za poziom)                                                                                                                                 |
+| Szybkość           | 2–3                                                                                                                                                  |
+| Progi oszołomienia | 60% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1018,7 +1018,7 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 | Poziom      | 55                    |
 | HP          | 40 (+5 za poziom)     |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Standardowy Wróg
 
@@ -1026,13 +1026,13 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                           |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                 |
-| HP                 | 40 (+5 za poziom)                                                                                                                 |
-| Szybkość           | 1–1                                                                                                                               |
-| Progi oszołomienia | 60% / 0%                                                                                                                          |
-| Odporności         | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Gniew ×0,8; Żądza ×0,8; Posępność ×1,25; Zawiść ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                 |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                       |
+| HP                 | 40 (+5 za poziom)                                                                                                                       |
+| Szybkość           | 1–1                                                                                                                                     |
+| Progi oszołomienia | 60% / 0%                                                                                                                                |
+| Odporności         | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Gniew ×0,8; Żądza ×0,8; Posępność ×1,25; Zawiść ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1063,7 +1063,7 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 | Poziom      | 55                    |
 | HP          | 36 (+2,8 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1071,13 +1071,13 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                             |
-| HP                 | 36 (+2,8 za poziom)                                                                                                                           |
-| Szybkość           | 2–3                                                                                                                                           |
-| Progi oszołomienia | 40% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 36 (+2,8 za poziom)                                                                                                                                  |
+| Szybkość           | 2–3                                                                                                                                                  |
+| Progi oszołomienia | 40% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1102,7 +1102,7 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 | Poziom      | 55                    |
 | HP          | 18 (+1,6 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1110,13 +1110,13 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                           |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                 |
-| HP                 | 18 (+1,6 za poziom)                                                                                                               |
-| Szybkość           | 1–2                                                                                                                               |
-| Progi oszołomienia | 40% / 0%                                                                                                                          |
-| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Gniew ×0,8; Żądza ×0,8; Posępność ×1,25; Zawiść ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                 |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                       |
+| HP                 | 18 (+1,6 za poziom)                                                                                                                     |
+| Szybkość           | 1–2                                                                                                                                     |
+| Progi oszołomienia | 40% / 0%                                                                                                                                |
+| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Gniew ×0,8; Żądza ×0,8; Posępność ×1,25; Zawiść ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1147,7 +1147,7 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 | Sloty akcji  | start: 6 · maks. 6                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Świadomość Roju                                |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Wszystkie odporności zmieniają się na „Zwykła”
 **Efekt Paniki:** Wszystkie odporności zmieniają się na „Zwykła”
@@ -1159,13 +1159,13 @@ Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zy
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                                  |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                                                        |
-| HP                 | 157 (+4,32 za poziom)                                                                                                                                                    |
-| Szybkość           | 1–2                                                                                                                                                                      |
-| Progi oszołomienia | 50%                                                                                                                                                                      |
-| Odporności         | Cięcie ×0,5; Kłucie ×0,5; Obuch ×0,5; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Posępność ×0,8; Pycha ×0,8; Zawiść ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                        |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom             | —                                                                                                                                                                              |
+| HP                 | 157 (+4,32 za poziom)                                                                                                                                                          |
+| Szybkość           | 1–2                                                                                                                                                                            |
+| Progi oszołomienia | 50%                                                                                                                                                                            |
+| Odporności         | Cięcie ×0,5; Kłucie ×0,5; Obuch ×0,5; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Posępność ×0,8; Pycha ×0,8; Zawiść ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1236,7 +1236,7 @@ Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zy
 | Poziom      | 55                    |
 | HP          | 20 (+1,2 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1244,13 +1244,13 @@ Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zy
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                             |
-| HP                 | 20 (+1,2 za poziom)                                                                                                                           |
-| Szybkość           | 3–5                                                                                                                                           |
-| Progi oszołomienia | 60% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 20 (+1,2 za poziom)                                                                                                                                  |
+| Szybkość           | 3–5                                                                                                                                                  |
+| Progi oszołomienia | 60% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1275,7 +1275,7 @@ Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zy
 | Poziom      | 55                    |
 | HP          | 16 (+1,12 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1283,13 +1283,13 @@ Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zy
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                             |
-| HP                 | 16 (+1,12 za poziom)                                                                                                                          |
-| Szybkość           | 2–3                                                                                                                                           |
-| Progi oszołomienia | 60% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 16 (+1,12 za poziom)                                                                                                                                 |
+| Szybkość           | 2–3                                                                                                                                                  |
+| Progi oszołomienia | 60% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1314,7 +1314,7 @@ Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zy
 | Poziom      | 55                    |
 | HP          | 40 (+5 za poziom)     |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Standardowy Wróg
 
@@ -1322,13 +1322,13 @@ Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zy
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                           |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                 |
-| HP                 | 40 (+5 za poziom)                                                                                                                 |
-| Szybkość           | 1–1                                                                                                                               |
-| Progi oszołomienia | 60% / 0%                                                                                                                          |
-| Odporności         | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Gniew ×0,8; Żądza ×0,8; Posępność ×1,25; Zawiść ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                 |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                       |
+| HP                 | 40 (+5 za poziom)                                                                                                                       |
+| Szybkość           | 1–1                                                                                                                                     |
+| Progi oszołomienia | 60% / 0%                                                                                                                                |
+| Odporności         | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Gniew ×0,8; Żądza ×0,8; Posępność ×1,25; Zawiść ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1359,7 +1359,7 @@ Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zy
 | Poziom      | 55                    |
 | HP          | 36 (+2,8 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1367,13 +1367,13 @@ Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zy
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                             |
-| HP                 | 36 (+2,8 za poziom)                                                                                                                           |
-| Szybkość           | 2–3                                                                                                                                           |
-| Progi oszołomienia | 40% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 36 (+2,8 za poziom)                                                                                                                                  |
+| Szybkość           | 2–3                                                                                                                                                  |
+| Progi oszołomienia | 40% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1398,7 +1398,7 @@ Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zy
 | Poziom      | 55                    |
 | HP          | 18 (+1,6 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1406,13 +1406,13 @@ Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zy
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                           |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                 |
-| HP                 | 18 (+1,6 za poziom)                                                                                                               |
-| Szybkość           | 1–2                                                                                                                               |
-| Progi oszołomienia | 40% / 0%                                                                                                                          |
-| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Gniew ×0,8; Żądza ×0,8; Posępność ×1,25; Zawiść ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                 |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                       |
+| HP                 | 18 (+1,6 za poziom)                                                                                                                     |
+| Szybkość           | 1–2                                                                                                                                     |
+| Progi oszołomienia | 40% / 0%                                                                                                                                |
+| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Gniew ×0,8; Żądza ×0,8; Posępność ×1,25; Zawiść ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1439,7 +1439,7 @@ Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zy
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Panika                                         |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
 
@@ -1449,13 +1449,13 @@ Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zy
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                             |
-| HP                 | 67 (+2,29 za poziom)                                                                                                                          |
-| Szybkość           | 1–4                                                                                                                                           |
-| Progi oszołomienia | 60% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,1; Kłucie ×1,1; Obuch ×1,1; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 67 (+2,29 za poziom)                                                                                                                                 |
+| Szybkość           | 1–4                                                                                                                                                  |
+| Progi oszołomienia | 60% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,1; Kłucie ×1,1; Obuch ×1,1; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1492,7 +1492,7 @@ Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zy
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Panika                                         |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
 
@@ -1502,13 +1502,13 @@ Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zy
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                             |
-| HP                 | 67 (+2,29 za poziom)                                                                                                                          |
-| Szybkość           | 1–4                                                                                                                                           |
-| Progi oszołomienia | 60% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,1; Kłucie ×1,1; Obuch ×1,1; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 67 (+2,29 za poziom)                                                                                                                                 |
+| Szybkość           | 1–4                                                                                                                                                  |
+| Progi oszołomienia | 60% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,1; Kłucie ×1,1; Obuch ×1,1; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1544,7 +1544,7 @@ Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zy
 | HP           | 247 (+6,81 za poziom)                          |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Zew Krewniaków                                 |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Koniec Tury: zużyj 3% PŻ, aby nałożyć po 1 [Wzrost Mocy Ataku] i [Wrażliwość] na wszystkich sojuszników
 **Efekt Paniki:** Koniec Tury: zużyj 5% PŻ i zyskaj 1 [Wrażliwość], aby nałożyć po 1 [Wzrost Mocy Ataku] i [Wrażliwość] na wszystkich sojuszników
@@ -1555,13 +1555,13 @@ Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zy
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                 |
-| ------------------ | ------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                       |
-| HP                 | 247 (+6,81 za poziom)                                                                                   |
-| Szybkość           | 2–5                                                                                                     |
-| Progi oszołomienia | 50%                                                                                                     |
-| Odporności         | Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                        |
+| ------------------ | -------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                              |
+| HP                 | 247 (+6,81 za poziom)                                                                                          |
+| Szybkość           | 2–5                                                                                                            |
+| Progi oszołomienia | 50%                                                                                                            |
+| Odporności         | Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1618,14 +1618,14 @@ na koniec tury, jeżeli [Piętno Głębin] istnieje na tym etapie, nakłada 2 [W
 
 *Wystąpienia: ×12 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 55                                                                                                                                            |
-| HP                 | 16 (+1,12 za poziom)                                                                                                                          |
-| Szybkość           | 2–3                                                                                                                                           |
-| Sloty akcji        | start: 1/1/1/1 · maks. 1                                                                                                                      |
-| Progi oszołomienia | 60% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 55                                                                                                                                                   |
+| HP                 | 16 (+1,12 za poziom)                                                                                                                                 |
+| Szybkość           | 2–3                                                                                                                                                  |
+| Sloty akcji        | start: 1/1/1/1 · maks. 1                                                                                                                             |
+| Progi oszołomienia | 60% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Standardowy Wróg
 
@@ -1654,14 +1654,14 @@ na koniec tury, jeżeli [Piętno Głębin] istnieje na tym etapie, nakłada 2 [W
 
 *Wystąpienia: ×12 (poz. 48) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 55                                                                                                                                            |
-| HP                 | 20 (+1,2 za poziom)                                                                                                                           |
-| Szybkość           | 3–5                                                                                                                                           |
-| Sloty akcji        | start: 1/1/1/1 · maks. 1                                                                                                                      |
-| Progi oszołomienia | 60% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 55                                                                                                                                                   |
+| HP                 | 20 (+1,2 za poziom)                                                                                                                                  |
+| Szybkość           | 3–5                                                                                                                                                  |
+| Sloty akcji        | start: 1/1/1/1 · maks. 1                                                                                                                             |
+| Progi oszołomienia | 60% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Standardowy Wróg
 
@@ -1685,14 +1685,14 @@ na koniec tury, jeżeli [Piętno Głębin] istnieje na tym etapie, nakłada 2 [W
 
 *Wystąpienia: ×8 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 55                                                                                                                                            |
-| HP                 | 16 (+1,12 za poziom)                                                                                                                          |
-| Szybkość           | 2–3                                                                                                                                           |
-| Sloty akcji        | start: 1/1/1/1 · maks. 1                                                                                                                      |
-| Progi oszołomienia | 60% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 55                                                                                                                                                   |
+| HP                 | 16 (+1,12 za poziom)                                                                                                                                 |
+| Szybkość           | 2–3                                                                                                                                                  |
+| Sloty akcji        | start: 1/1/1/1 · maks. 1                                                                                                                             |
+| Progi oszołomienia | 60% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Standardowy Wróg
 
@@ -1721,14 +1721,14 @@ na koniec tury, jeżeli [Piętno Głębin] istnieje na tym etapie, nakłada 2 [W
 
 *Wystąpienia: ×11 (poz. 48) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 55                                                                                                                                            |
-| HP                 | 20 (+1,2 za poziom)                                                                                                                           |
-| Szybkość           | 3–5                                                                                                                                           |
-| Sloty akcji        | start: 1/1/1/1 · maks. 1                                                                                                                      |
-| Progi oszołomienia | 60% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 55                                                                                                                                                   |
+| HP                 | 20 (+1,2 za poziom)                                                                                                                                  |
+| Szybkość           | 3–5                                                                                                                                                  |
+| Sloty akcji        | start: 1/1/1/1 · maks. 1                                                                                                                             |
+| Progi oszołomienia | 60% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Standardowy Wróg
 
@@ -1752,14 +1752,14 @@ na koniec tury, jeżeli [Piętno Głębin] istnieje na tym etapie, nakłada 2 [W
 
 *Wystąpienia: ×8 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 55                                                                                                                                            |
-| HP                 | 16 (+1,12 za poziom)                                                                                                                          |
-| Szybkość           | 2–3                                                                                                                                           |
-| Sloty akcji        | start: 1/1/1/1 · maks. 1                                                                                                                      |
-| Progi oszołomienia | 60% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 55                                                                                                                                                   |
+| HP                 | 16 (+1,12 za poziom)                                                                                                                                 |
+| Szybkość           | 2–3                                                                                                                                                  |
+| Sloty akcji        | start: 1/1/1/1 · maks. 1                                                                                                                             |
+| Progi oszołomienia | 60% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Standardowy Wróg
 
@@ -1784,14 +1784,14 @@ na koniec tury, jeżeli [Piętno Głębin] istnieje na tym etapie, nakłada 2 [W
 
 *Wystąpienia: ×1 (poz. 57).*
 
-| Parametr           | Wartość                                                                                                                           |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 55                                                                                                                                |
-| HP                 | 64 (+8 za poziom)                                                                                                                 |
-| Szybkość           | 1–1                                                                                                                               |
-| Sloty akcji        | start: 1/1/1/1 · maks. 1                                                                                                          |
-| Progi oszołomienia | 60% / 0%                                                                                                                          |
-| Odporności         | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Gniew ×0,8; Żądza ×0,8; Posępność ×1,25; Zawiść ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                 |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 55                                                                                                                                      |
+| HP                 | 64 (+8 za poziom)                                                                                                                       |
+| Szybkość           | 1–1                                                                                                                                     |
+| Sloty akcji        | start: 1/1/1/1 · maks. 1                                                                                                                |
+| Progi oszołomienia | 60% / 0%                                                                                                                                |
+| Odporności         | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Gniew ×0,8; Żądza ×0,8; Posępność ×1,25; Zawiść ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Standardowy Wróg
 
@@ -1841,7 +1841,7 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 | Poziom      | 55                    |
 | HP          | 20 (+1,2 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1849,13 +1849,13 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                             |
-| HP                 | 20 (+1,2 za poziom)                                                                                                                           |
-| Szybkość           | 3–5                                                                                                                                           |
-| Progi oszołomienia | 60% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 20 (+1,2 za poziom)                                                                                                                                  |
+| Szybkość           | 3–5                                                                                                                                                  |
+| Progi oszołomienia | 60% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1880,7 +1880,7 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 | Poziom      | 55                    |
 | HP          | 16 (+1,12 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1888,13 +1888,13 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                             |
-| HP                 | 16 (+1,12 za poziom)                                                                                                                          |
-| Szybkość           | 2–3                                                                                                                                           |
-| Progi oszołomienia | 60% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 16 (+1,12 za poziom)                                                                                                                                 |
+| Szybkość           | 2–3                                                                                                                                                  |
+| Progi oszołomienia | 60% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1919,7 +1919,7 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 | Poziom      | 55                    |
 | HP          | 36 (+2,8 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1927,13 +1927,13 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                             |
-| HP                 | 36 (+2,8 za poziom)                                                                                                                           |
-| Szybkość           | 2–3                                                                                                                                           |
-| Progi oszołomienia | 40% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 36 (+2,8 za poziom)                                                                                                                                  |
+| Szybkość           | 2–3                                                                                                                                                  |
+| Progi oszołomienia | 40% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1958,7 +1958,7 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 | Poziom      | 55                    |
 | HP          | 18 (+1,6 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1966,13 +1966,13 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                           |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                 |
-| HP                 | 18 (+1,6 za poziom)                                                                                                               |
-| Szybkość           | 1–2                                                                                                                               |
-| Progi oszołomienia | 40% / 0%                                                                                                                          |
-| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Gniew ×0,8; Żądza ×0,8; Posępność ×1,25; Zawiść ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                 |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                       |
+| HP                 | 18 (+1,6 za poziom)                                                                                                                     |
+| Szybkość           | 1–2                                                                                                                                     |
+| Progi oszołomienia | 40% / 0%                                                                                                                                |
+| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Gniew ×0,8; Żądza ×0,8; Posępność ×1,25; Zawiść ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2003,7 +2003,7 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Panika                                         |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
 
@@ -2013,13 +2013,13 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                             |
-| HP                 | 67 (+2,29 za poziom)                                                                                                                          |
-| Szybkość           | 1–4                                                                                                                                           |
-| Progi oszołomienia | 60% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,1; Kłucie ×1,1; Obuch ×1,1; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 67 (+2,29 za poziom)                                                                                                                                 |
+| Szybkość           | 1–4                                                                                                                                                  |
+| Progi oszołomienia | 60% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,1; Kłucie ×1,1; Obuch ×1,1; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2056,7 +2056,7 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Panika                                         |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
 
@@ -2066,13 +2066,13 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                             |
-| HP                 | 67 (+2,29 za poziom)                                                                                                                          |
-| Szybkość           | 1–4                                                                                                                                           |
-| Progi oszołomienia | 60% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,1; Kłucie ×1,1; Obuch ×1,1; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 67 (+2,29 za poziom)                                                                                                                                 |
+| Szybkość           | 1–4                                                                                                                                                  |
+| Progi oszołomienia | 60% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,1; Kłucie ×1,1; Obuch ×1,1; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2108,7 +2108,7 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 | HP           | 247 (+8,51 za poziom)                          |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Zew Krewniaków                                 |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Koniec Tury: zużyj 3% PŻ, aby nałożyć po 1 [Wzrost Mocy Ataku] i [Wrażliwość] na wszystkich sojuszników
 **Efekt Paniki:** Koniec Tury: zużyj 5% PŻ i zyskaj 1 [Wrażliwość], aby nałożyć po 1 [Wzrost Mocy Ataku] i [Wrażliwość] na wszystkich sojuszników
@@ -2119,13 +2119,13 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                 |
-| ------------------ | ------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                       |
-| HP                 | 247 (+8,51 za poziom)                                                                                   |
-| Szybkość           | 2–5                                                                                                     |
-| Progi oszołomienia | 50%                                                                                                     |
-| Odporności         | Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                        |
+| ------------------ | -------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                              |
+| HP                 | 247 (+8,51 za poziom)                                                                                          |
+| Szybkość           | 2–5                                                                                                            |
+| Progi oszołomienia | 50%                                                                                                            |
+| Odporności         | Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2175,7 +2175,7 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 | Poziom      | 55                    |
 | HP          | 20 (+1,2 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2183,13 +2183,13 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                             |
-| HP                 | 20 (+1,2 za poziom)                                                                                                                           |
-| Szybkość           | 3–5                                                                                                                                           |
-| Progi oszołomienia | 60% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 20 (+1,2 za poziom)                                                                                                                                  |
+| Szybkość           | 3–5                                                                                                                                                  |
+| Progi oszołomienia | 60% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2214,7 +2214,7 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 | Poziom      | 55                    |
 | HP          | 16 (+1,12 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2222,13 +2222,13 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                             |
-| HP                 | 16 (+1,12 za poziom)                                                                                                                          |
-| Szybkość           | 2–3                                                                                                                                           |
-| Progi oszołomienia | 60% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 16 (+1,12 za poziom)                                                                                                                                 |
+| Szybkość           | 2–3                                                                                                                                                  |
+| Progi oszołomienia | 60% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2253,7 +2253,7 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 | Poziom      | 55                    |
 | HP          | 64 (+8 za poziom)     |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2261,13 +2261,13 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                           |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                 |
-| HP                 | 64 (+8 za poziom)                                                                                                                 |
-| Szybkość           | 1–1                                                                                                                               |
-| Progi oszołomienia | 60% / 0%                                                                                                                          |
-| Odporności         | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Gniew ×0,8; Żądza ×0,8; Posępność ×1,25; Zawiść ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                 |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                       |
+| HP                 | 64 (+8 za poziom)                                                                                                                       |
+| Szybkość           | 1–1                                                                                                                                     |
+| Progi oszołomienia | 60% / 0%                                                                                                                                |
+| Odporności         | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Gniew ×0,8; Żądza ×0,8; Posępność ×1,25; Zawiść ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2298,7 +2298,7 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 | Poziom      | 55                    |
 | HP          | 36 (+2,8 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2306,13 +2306,13 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                             |
-| HP                 | 36 (+2,8 za poziom)                                                                                                                           |
-| Szybkość           | 2–3                                                                                                                                           |
-| Progi oszołomienia | 40% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 36 (+2,8 za poziom)                                                                                                                                  |
+| Szybkość           | 2–3                                                                                                                                                  |
+| Progi oszołomienia | 40% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2337,7 +2337,7 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 | Poziom      | 55                    |
 | HP          | 18 (+1,6 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2345,13 +2345,13 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                           |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                 |
-| HP                 | 18 (+1,6 za poziom)                                                                                                               |
-| Szybkość           | 1–2                                                                                                                               |
-| Progi oszołomienia | 40% / 0%                                                                                                                          |
-| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Gniew ×0,8; Żądza ×0,8; Posępność ×1,25; Zawiść ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                 |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                       |
+| HP                 | 18 (+1,6 za poziom)                                                                                                                     |
+| Szybkość           | 1–2                                                                                                                                     |
+| Progi oszołomienia | 40% / 0%                                                                                                                                |
+| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Gniew ×0,8; Żądza ×0,8; Posępność ×1,25; Zawiść ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2380,7 +2380,7 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 | Poziom      | 55                    |
 | HP          | 20 (+1,2 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2388,13 +2388,13 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                             |
-| HP                 | 20 (+1,2 za poziom)                                                                                                                           |
-| Szybkość           | 3–5                                                                                                                                           |
-| Progi oszołomienia | 60% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 20 (+1,2 za poziom)                                                                                                                                  |
+| Szybkość           | 3–5                                                                                                                                                  |
+| Progi oszołomienia | 60% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2419,7 +2419,7 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 | Poziom      | 55                    |
 | HP          | 16 (+1,12 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2427,13 +2427,13 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                             |
-| HP                 | 16 (+1,12 za poziom)                                                                                                                          |
-| Szybkość           | 2–3                                                                                                                                           |
-| Progi oszołomienia | 60% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 16 (+1,12 za poziom)                                                                                                                                 |
+| Szybkość           | 2–3                                                                                                                                                  |
+| Progi oszołomienia | 60% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2458,7 +2458,7 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 | Poziom      | 55                    |
 | HP          | 64 (+8 za poziom)     |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2466,13 +2466,13 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                           |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                 |
-| HP                 | 64 (+8 za poziom)                                                                                                                 |
-| Szybkość           | 1–1                                                                                                                               |
-| Progi oszołomienia | 60% / 0%                                                                                                                          |
-| Odporności         | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Gniew ×0,8; Żądza ×0,8; Posępność ×1,25; Zawiść ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                 |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                       |
+| HP                 | 64 (+8 za poziom)                                                                                                                       |
+| Szybkość           | 1–1                                                                                                                                     |
+| Progi oszołomienia | 60% / 0%                                                                                                                                |
+| Odporności         | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Gniew ×0,8; Żądza ×0,8; Posępność ×1,25; Zawiść ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2503,7 +2503,7 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 | Poziom      | 55                    |
 | HP          | 36 (+2,8 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2511,13 +2511,13 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                             |
-| HP                 | 36 (+2,8 za poziom)                                                                                                                           |
-| Szybkość           | 2–3                                                                                                                                           |
-| Progi oszołomienia | 40% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 36 (+2,8 za poziom)                                                                                                                                  |
+| Szybkość           | 2–3                                                                                                                                                  |
+| Progi oszołomienia | 40% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2546,7 +2546,7 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 | Poziom      | 55                    |
 | HP          | 20 (+1,2 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2554,13 +2554,13 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                             |
-| HP                 | 20 (+1,2 za poziom)                                                                                                                           |
-| Szybkość           | 3–5                                                                                                                                           |
-| Progi oszołomienia | 60% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 20 (+1,2 za poziom)                                                                                                                                  |
+| Szybkość           | 3–5                                                                                                                                                  |
+| Progi oszołomienia | 60% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2585,7 +2585,7 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 | Poziom      | 55                    |
 | HP          | 16 (+1,12 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2593,13 +2593,13 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                             |
-| HP                 | 16 (+1,12 za poziom)                                                                                                                          |
-| Szybkość           | 2–3                                                                                                                                           |
-| Progi oszołomienia | 60% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 16 (+1,12 za poziom)                                                                                                                                 |
+| Szybkość           | 2–3                                                                                                                                                  |
+| Progi oszołomienia | 60% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2624,7 +2624,7 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 | Poziom      | 55                    |
 | HP          | 64 (+8 za poziom)     |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2632,13 +2632,13 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                           |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                 |
-| HP                 | 64 (+8 za poziom)                                                                                                                 |
-| Szybkość           | 1–1                                                                                                                               |
-| Progi oszołomienia | 60% / 0%                                                                                                                          |
-| Odporności         | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Gniew ×0,8; Żądza ×0,8; Posępność ×1,25; Zawiść ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                 |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                       |
+| HP                 | 64 (+8 za poziom)                                                                                                                       |
+| Szybkość           | 1–1                                                                                                                                     |
+| Progi oszołomienia | 60% / 0%                                                                                                                                |
+| Odporności         | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Gniew ×0,8; Żądza ×0,8; Posępność ×1,25; Zawiść ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2669,7 +2669,7 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 | Poziom      | 55                    |
 | HP          | 36 (+2,8 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2677,13 +2677,13 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                             |
-| HP                 | 36 (+2,8 za poziom)                                                                                                                           |
-| Szybkość           | 2–3                                                                                                                                           |
-| Progi oszołomienia | 40% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 36 (+2,8 za poziom)                                                                                                                                  |
+| Szybkość           | 2–3                                                                                                                                                  |
+| Progi oszołomienia | 40% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2708,7 +2708,7 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 | Poziom      | 55                    |
 | HP          | 18 (+1,6 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2716,13 +2716,13 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                           |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                 |
-| HP                 | 18 (+1,6 za poziom)                                                                                                               |
-| Szybkość           | 1–2                                                                                                                               |
-| Progi oszołomienia | 40% / 0%                                                                                                                          |
-| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Gniew ×0,8; Żądza ×0,8; Posępność ×1,25; Zawiść ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                 |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                       |
+| HP                 | 18 (+1,6 za poziom)                                                                                                                     |
+| Szybkość           | 1–2                                                                                                                                     |
+| Progi oszołomienia | 40% / 0%                                                                                                                                |
+| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Gniew ×0,8; Żądza ×0,8; Posępność ×1,25; Zawiść ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2753,7 +2753,7 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 | Sloty akcji  | start: 6 · maks. 6                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Świadomość Roju                                |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Wszystkie odporności zmieniają się na „Zwykła”
 **Efekt Paniki:** Wszystkie odporności zmieniają się na „Zwykła”
@@ -2765,13 +2765,13 @@ Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zy
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                                  |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                                                        |
-| HP                 | 203 (+9,12 za poziom)                                                                                                                                                    |
-| Szybkość           | 1–2                                                                                                                                                                      |
-| Progi oszołomienia | 50%                                                                                                                                                                      |
-| Odporności         | Cięcie ×0,5; Kłucie ×0,5; Obuch ×0,5; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Posępność ×0,8; Pycha ×0,8; Zawiść ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                        |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom             | —                                                                                                                                                                              |
+| HP                 | 203 (+9,12 za poziom)                                                                                                                                                          |
+| Szybkość           | 1–2                                                                                                                                                                            |
+| Progi oszołomienia | 50%                                                                                                                                                                            |
+| Odporności         | Cięcie ×0,5; Kłucie ×0,5; Obuch ×0,5; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Posępność ×0,8; Pycha ×0,8; Zawiść ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2842,7 +2842,7 @@ Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zy
 | Poziom      | 55                    |
 | HP          | 20 (+1,2 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2850,13 +2850,13 @@ Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zy
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                             |
-| HP                 | 20 (+1,2 za poziom)                                                                                                                           |
-| Szybkość           | 3–5                                                                                                                                           |
-| Progi oszołomienia | 60% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 20 (+1,2 za poziom)                                                                                                                                  |
+| Szybkość           | 3–5                                                                                                                                                  |
+| Progi oszołomienia | 60% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2881,7 +2881,7 @@ Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zy
 | Poziom      | 55                    |
 | HP          | 16 (+1,12 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2889,13 +2889,13 @@ Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zy
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                             |
-| HP                 | 16 (+1,12 za poziom)                                                                                                                          |
-| Szybkość           | 2–3                                                                                                                                           |
-| Progi oszołomienia | 60% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 16 (+1,12 za poziom)                                                                                                                                 |
+| Szybkość           | 2–3                                                                                                                                                  |
+| Progi oszołomienia | 60% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2920,7 +2920,7 @@ Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zy
 | Poziom      | 55                    |
 | HP          | 64 (+8 za poziom)     |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2928,13 +2928,13 @@ Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zy
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                           |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                 |
-| HP                 | 64 (+8 za poziom)                                                                                                                 |
-| Szybkość           | 1–1                                                                                                                               |
-| Progi oszołomienia | 60% / 0%                                                                                                                          |
-| Odporności         | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Gniew ×0,8; Żądza ×0,8; Posępność ×1,25; Zawiść ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                 |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                       |
+| HP                 | 64 (+8 za poziom)                                                                                                                       |
+| Szybkość           | 1–1                                                                                                                                     |
+| Progi oszołomienia | 60% / 0%                                                                                                                                |
+| Odporności         | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Gniew ×0,8; Żądza ×0,8; Posępność ×1,25; Zawiść ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2965,7 +2965,7 @@ Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zy
 | Poziom      | 55                    |
 | HP          | 36 (+2,8 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2973,13 +2973,13 @@ Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zy
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                             |
-| HP                 | 36 (+2,8 za poziom)                                                                                                                           |
-| Szybkość           | 2–3                                                                                                                                           |
-| Progi oszołomienia | 40% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 36 (+2,8 za poziom)                                                                                                                                  |
+| Szybkość           | 2–3                                                                                                                                                  |
+| Progi oszołomienia | 40% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -3004,7 +3004,7 @@ Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zy
 | Poziom      | 55                    |
 | HP          | 18 (+1,6 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -3012,13 +3012,13 @@ Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zy
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                           |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                 |
-| HP                 | 18 (+1,6 za poziom)                                                                                                               |
-| Szybkość           | 1–2                                                                                                                               |
-| Progi oszołomienia | 40% / 0%                                                                                                                          |
-| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Gniew ×0,8; Żądza ×0,8; Posępność ×1,25; Zawiść ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                 |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                       |
+| HP                 | 18 (+1,6 za poziom)                                                                                                                     |
+| Szybkość           | 1–2                                                                                                                                     |
+| Progi oszołomienia | 40% / 0%                                                                                                                                |
+| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Gniew ×0,8; Żądza ×0,8; Posępność ×1,25; Zawiść ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -3045,7 +3045,7 @@ Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zy
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Panika                                         |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
 
@@ -3055,13 +3055,13 @@ Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zy
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                             |
-| HP                 | 67 (+2,29 za poziom)                                                                                                                          |
-| Szybkość           | 1–4                                                                                                                                           |
-| Progi oszołomienia | 60% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,1; Kłucie ×1,1; Obuch ×1,1; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 67 (+2,29 za poziom)                                                                                                                                 |
+| Szybkość           | 1–4                                                                                                                                                  |
+| Progi oszołomienia | 60% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,1; Kłucie ×1,1; Obuch ×1,1; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -3098,7 +3098,7 @@ Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zy
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Panika                                         |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
 
@@ -3108,13 +3108,13 @@ Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zy
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                             |
-| HP                 | 67 (+2,29 za poziom)                                                                                                                          |
-| Szybkość           | 1–4                                                                                                                                           |
-| Progi oszołomienia | 60% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×1,1; Kłucie ×1,1; Obuch ×1,1; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 67 (+2,29 za poziom)                                                                                                                                 |
+| Szybkość           | 1–4                                                                                                                                                  |
+| Progi oszołomienia | 60% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×1,1; Kłucie ×1,1; Obuch ×1,1; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -3150,7 +3150,7 @@ Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zy
 | HP           | 247 (+8,51 za poziom)                          |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Zew Krewniaków                                 |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Koniec Tury: zużyj 3% PŻ, aby nałożyć po 1 [Wzrost Mocy Ataku] i [Wrażliwość] na wszystkich sojuszników
 **Efekt Paniki:** Koniec Tury: zużyj 5% PŻ i zyskaj 1 [Wrażliwość], aby nałożyć po 1 [Wzrost Mocy Ataku] i [Wrażliwość] na wszystkich sojuszników
@@ -3161,13 +3161,13 @@ Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zy
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                 |
-| ------------------ | ------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                       |
-| HP                 | 247 (+8,51 za poziom)                                                                                   |
-| Szybkość           | 2–5                                                                                                     |
-| Progi oszołomienia | 50%                                                                                                     |
-| Odporności         | Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Weak); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                        |
+| ------------------ | -------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                              |
+| HP                 | 247 (+8,51 za poziom)                                                                                          |
+| Szybkość           | 2–5                                                                                                            |
+| Progi oszołomienia | 50%                                                                                                            |
+| Odporności         | Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 

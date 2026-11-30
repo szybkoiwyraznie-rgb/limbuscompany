@@ -17,7 +17,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | —                     |
 | HP          | 783 (+27 za poziom)   |
 | Sloty akcji | start: 3 · maks. 4    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Wróg zwykły
 
@@ -25,13 +25,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                               |
-| ------------------ | ------------------------------------- |
-| Poziom             | —                                     |
-| HP                 | 783 (+27 za poziom)                   |
-| Szybkość           | 2–4                                   |
-| Progi oszołomienia | 90% / 10%                             |
-| Odporności         | Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                     |
+| ------------------ | ------------------------------------------- |
+| Poziom             | —                                           |
+| HP                 | 783 (+27 za poziom)                         |
+| Szybkość           | 2–4                                         |
+| Progi oszołomienia | 90% / 10%                                   |
+| Odporności         | Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* KoD Part
 
@@ -93,7 +93,7 @@ na koniec tury po pierwszym Oszołamieniu, jeżeli wszyscy Grzesznicy mają [Zim
 | Poziom      | —                     |
 | HP          | 42 (+1,45 za poziom)  |
 | Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Wróg zwykły
 
@@ -101,12 +101,12 @@ na koniec tury po pierwszym Oszołamieniu, jeżeli wszyscy Grzesznicy mają [Zim
 
 ##### Korpus
 
-| Parametr   | Wartość                                                                                                                                          |
-| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom     | —                                                                                                                                                |
-| HP         | 42 (+1,45 za poziom)                                                                                                                             |
-| Szybkość   | 1–3                                                                                                                                              |
-| Odporności | Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Posępność ×1,1; Pycha ×1,5 (Weak); Zawiść ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr   | Wartość                                                                                                                                                  |
+| ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                                                                                        |
+| HP         | 42 (+1,45 za poziom)                                                                                                                                     |
+| Szybkość   | 1–3                                                                                                                                                      |
+| Odporności | Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Posępność ×1,1; Pycha ×1,5 (Słaba); Zawiść ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* KoD Sword Part
 
@@ -161,7 +161,7 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 | Poziom      | —                     |
 | HP          | 783 (+27 za poziom)   |
 | Sloty akcji | start: 4 · maks. 4    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Wróg zwykły
 
@@ -169,13 +169,13 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 
 ##### Korpus
 
-| Parametr           | Wartość                               |
-| ------------------ | ------------------------------------- |
-| Poziom             | —                                     |
-| HP                 | 783 (+27 za poziom)                   |
-| Szybkość           | 2–4                                   |
-| Progi oszołomienia | 90% / 10%                             |
-| Odporności         | Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                     |
+| ------------------ | ------------------------------------------- |
+| Poziom             | —                                           |
+| HP                 | 783 (+27 za poziom)                         |
+| Szybkość           | 2–4                                         |
+| Progi oszołomienia | 90% / 10%                                   |
+| Odporności         | Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* KoD Part
 
@@ -237,7 +237,7 @@ na koniec tury po pierwszym Oszołamieniu, jeżeli wszyscy Grzesznicy mają [Zim
 | Poziom      | —                     |
 | HP          | 63 (+2,17 za poziom)  |
 | Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Wróg zwykły
 
@@ -245,12 +245,12 @@ na koniec tury po pierwszym Oszołamieniu, jeżeli wszyscy Grzesznicy mają [Zim
 
 ##### Korpus
 
-| Parametr   | Wartość                                                                                                                                                                              |
-| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom     | —                                                                                                                                                                                    |
-| HP         | 63 (+2,17 za poziom)                                                                                                                                                                 |
-| Szybkość   | 1–3                                                                                                                                                                                  |
-| Odporności | Cięcie ×0,1; Kłucie ×0,1; Obuch ×2; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Posępność ×1,1; Pycha ×1,5 (Weak); Zawiść ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr   | Wartość                                                                                                                                                                                      |
+| ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                                                                                                                            |
+| HP         | 63 (+2,17 za poziom)                                                                                                                                                                         |
+| Szybkość   | 1–3                                                                                                                                                                                          |
+| Odporności | Cięcie ×0,1; Kłucie ×0,1; Obuch ×2; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Posępność ×1,1; Pycha ×1,5 (Słaba); Zawiść ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* KoD Sword Part
 
@@ -286,7 +286,7 @@ na koniec tury po pierwszym Oszołamieniu, jeżeli wszyscy Grzesznicy mają [Zim
 
 **Pasywki:**
 
-- **Despair-piercing Sword** — jeżeli miecz z [Bezsilne Łzy] osiągnie 0 HP, wbija się w Rycerza Rozpaczy, po czym w następnej turze przenosi swoją odporność „Fatal" na 1 inny losowy Miecz
+- **Despair-piercing Sword** — jeżeli miecz z [Bezsilne Łzy] osiągnie 0 HP, wbija się w Rycerza Rozpaczy, po czym w następnej turze przenosi swoją odporność „Zabójcza" na 1 inny losowy Miecz
 - **Sword of a Forgotten Knight** — jeżeli trafi zniszczonym [Moneta Niezniszczalna], nie aktywuje efektu [Zatonięcie] celu
 - **The Sword Points Toward Those Who Could Not be Protected** — jeżeli jest wróg z [Inkantacja - Arcana Slave], priorytet: ta jednostka
 - **Respite** — HP tej jednostki nie spada poniżej 1, gdy nie ma [Bezsilne Łzy]
@@ -301,7 +301,7 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 | Poziom      | —                     |
 | HP          | 63 (+2,17 za poziom)  |
 | Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Wróg zwykły
 
@@ -309,12 +309,12 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 
 ##### Korpus
 
-| Parametr   | Wartość                                                                                                                                                                              |
-| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom     | —                                                                                                                                                                                    |
-| HP         | 63 (+2,17 za poziom)                                                                                                                                                                 |
-| Szybkość   | 1–3                                                                                                                                                                                  |
-| Odporności | Cięcie ×2; Kłucie ×0,1; Obuch ×0,1; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Posępność ×1,1; Pycha ×1,5 (Weak); Zawiść ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr   | Wartość                                                                                                                                                                                      |
+| ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                                                                                                                            |
+| HP         | 63 (+2,17 za poziom)                                                                                                                                                                         |
+| Szybkość   | 1–3                                                                                                                                                                                          |
+| Odporności | Cięcie ×2; Kłucie ×0,1; Obuch ×0,1; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Posępność ×1,1; Pycha ×1,5 (Słaba); Zawiść ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* KoD Sword Part
 
@@ -350,7 +350,7 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 
 **Pasywki:**
 
-- **Despair-piercing Sword** — jeżeli miecz z [Bezsilne Łzy] osiągnie 0 HP, wbija się w Rycerza Rozpaczy, po czym w następnej turze przenosi swoją odporność „Fatal" na 1 inny losowy Miecz
+- **Despair-piercing Sword** — jeżeli miecz z [Bezsilne Łzy] osiągnie 0 HP, wbija się w Rycerza Rozpaczy, po czym w następnej turze przenosi swoją odporność „Zabójcza" na 1 inny losowy Miecz
 - **Sword of a Forgotten Knight** — jeżeli trafi zniszczonym [Moneta Niezniszczalna], nie aktywuje efektu [Zatonięcie] celu
 - **The Sword Points Toward Those Who Could Not be Protected** — jeżeli jest wróg z [Inkantacja - Arcana Slave], priorytet: ta jednostka
 - **Respite** — HP tej jednostki nie spada poniżej 1, gdy nie ma [Bezsilne Łzy]
@@ -365,7 +365,7 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 | Poziom      | —                     |
 | HP          | 63 (+2,17 za poziom)  |
 | Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Wróg zwykły
 
@@ -373,12 +373,12 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 
 ##### Korpus
 
-| Parametr   | Wartość                                                                                                                                                                              |
-| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom     | —                                                                                                                                                                                    |
-| HP         | 63 (+2,17 za poziom)                                                                                                                                                                 |
-| Szybkość   | 1–3                                                                                                                                                                                  |
-| Odporności | Cięcie ×0,1; Kłucie ×2; Obuch ×0,1; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Posępność ×1,1; Pycha ×1,5 (Weak); Zawiść ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr   | Wartość                                                                                                                                                                                      |
+| ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                                                                                                                            |
+| HP         | 63 (+2,17 za poziom)                                                                                                                                                                         |
+| Szybkość   | 1–3                                                                                                                                                                                          |
+| Odporności | Cięcie ×0,1; Kłucie ×2; Obuch ×0,1; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Posępność ×1,1; Pycha ×1,5 (Słaba); Zawiść ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* KoD Sword Part
 
@@ -414,7 +414,7 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 
 **Pasywki:**
 
-- **Despair-piercing Sword** — jeżeli miecz z [Bezsilne Łzy] osiągnie 0 HP, wbija się w Rycerza Rozpaczy, po czym w następnej turze przenosi swoją odporność „Fatal" na 1 inny losowy Miecz
+- **Despair-piercing Sword** — jeżeli miecz z [Bezsilne Łzy] osiągnie 0 HP, wbija się w Rycerza Rozpaczy, po czym w następnej turze przenosi swoją odporność „Zabójcza" na 1 inny losowy Miecz
 - **Sword of a Forgotten Knight** — jeżeli trafi zniszczonym [Moneta Niezniszczalna], nie aktywuje efektu [Zatonięcie] celu
 - **The Sword Points Toward Those Who Could Not be Protected** — jeżeli jest wróg z [Inkantacja - Arcana Slave], priorytet: ta jednostka
 - **Respite** — HP tej jednostki nie spada poniżej 1, gdy nie ma [Bezsilne Łzy]
@@ -433,7 +433,7 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 | Poziom      | —                     |
 | HP          | 783 (+27 za poziom)   |
 | Sloty akcji | start: 3 · maks. 4    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Wróg zwykły
 
@@ -441,13 +441,13 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 
 ##### Korpus
 
-| Parametr           | Wartość                               |
-| ------------------ | ------------------------------------- |
-| Poziom             | —                                     |
-| HP                 | 783 (+27 za poziom)                   |
-| Szybkość           | 2–4                                   |
-| Progi oszołomienia | 90% / 10%                             |
-| Odporności         | Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                     |
+| ------------------ | ------------------------------------------- |
+| Poziom             | —                                           |
+| HP                 | 783 (+27 za poziom)                         |
+| Szybkość           | 2–4                                         |
+| Progi oszołomienia | 90% / 10%                                   |
+| Odporności         | Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* KoD Part
 
@@ -509,7 +509,7 @@ na koniec tury po pierwszym Oszołamieniu, jeżeli wszyscy Grzesznicy mają [Zim
 | Poziom      | —                     |
 | HP          | 42 (+1,45 za poziom)  |
 | Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Wróg zwykły
 
@@ -517,12 +517,12 @@ na koniec tury po pierwszym Oszołamieniu, jeżeli wszyscy Grzesznicy mają [Zim
 
 ##### Korpus
 
-| Parametr   | Wartość                                                                                                                                          |
-| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom     | —                                                                                                                                                |
-| HP         | 42 (+1,45 za poziom)                                                                                                                             |
-| Szybkość   | 1–3                                                                                                                                              |
-| Odporności | Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Posępność ×1,1; Pycha ×1,5 (Weak); Zawiść ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr   | Wartość                                                                                                                                                  |
+| ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                                                                                        |
+| HP         | 42 (+1,45 za poziom)                                                                                                                                     |
+| Szybkość   | 1–3                                                                                                                                                      |
+| Odporności | Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Posępność ×1,1; Pycha ×1,5 (Słaba); Zawiść ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* KoD Sword Part
 
@@ -577,7 +577,7 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 | Poziom      | —                     |
 | HP          | 783 (+27 za poziom)   |
 | Sloty akcji | start: 4 · maks. 4    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Wróg zwykły
 
@@ -585,13 +585,13 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 
 ##### Korpus
 
-| Parametr           | Wartość                               |
-| ------------------ | ------------------------------------- |
-| Poziom             | —                                     |
-| HP                 | 783 (+27 za poziom)                   |
-| Szybkość           | 2–4                                   |
-| Progi oszołomienia | 90% / 10%                             |
-| Odporności         | Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                     |
+| ------------------ | ------------------------------------------- |
+| Poziom             | —                                           |
+| HP                 | 783 (+27 za poziom)                         |
+| Szybkość           | 2–4                                         |
+| Progi oszołomienia | 90% / 10%                                   |
+| Odporności         | Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* KoD Part
 
@@ -653,7 +653,7 @@ na koniec tury po pierwszym Oszołamieniu, jeżeli wszyscy Grzesznicy mają [Zim
 | Poziom      | —                     |
 | HP          | 63 (+2,17 za poziom)  |
 | Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Wróg zwykły
 
@@ -661,12 +661,12 @@ na koniec tury po pierwszym Oszołamieniu, jeżeli wszyscy Grzesznicy mają [Zim
 
 ##### Korpus
 
-| Parametr   | Wartość                                                                                                                                                                              |
-| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom     | —                                                                                                                                                                                    |
-| HP         | 63 (+2,17 za poziom)                                                                                                                                                                 |
-| Szybkość   | 1–3                                                                                                                                                                                  |
-| Odporności | Cięcie ×0,1; Kłucie ×0,1; Obuch ×2; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Posępność ×1,1; Pycha ×1,5 (Weak); Zawiść ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr   | Wartość                                                                                                                                                                                      |
+| ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                                                                                                                            |
+| HP         | 63 (+2,17 za poziom)                                                                                                                                                                         |
+| Szybkość   | 1–3                                                                                                                                                                                          |
+| Odporności | Cięcie ×0,1; Kłucie ×0,1; Obuch ×2; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Posępność ×1,1; Pycha ×1,5 (Słaba); Zawiść ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* KoD Sword Part
 
@@ -702,7 +702,7 @@ na koniec tury po pierwszym Oszołamieniu, jeżeli wszyscy Grzesznicy mają [Zim
 
 **Pasywki:**
 
-- **Despair-piercing Sword** — jeżeli miecz z [Bezsilne Łzy] osiągnie 0 HP, wbija się w Rycerza Rozpaczy, po czym w następnej turze przenosi swoją odporność „Fatal" na 1 inny losowy Miecz
+- **Despair-piercing Sword** — jeżeli miecz z [Bezsilne Łzy] osiągnie 0 HP, wbija się w Rycerza Rozpaczy, po czym w następnej turze przenosi swoją odporność „Zabójcza" na 1 inny losowy Miecz
 - **Sword of a Forgotten Knight** — jeżeli trafi zniszczonym [Moneta Niezniszczalna], nie aktywuje efektu [Zatonięcie] celu
 - **The Sword Points Toward Those Who Could Not be Protected** — jeżeli jest wróg z [Inkantacja - Arcana Slave], priorytet: ta jednostka
 - **Respite** — HP tej jednostki nie spada poniżej 1, gdy nie ma [Bezsilne Łzy]
@@ -717,7 +717,7 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 | Poziom      | —                     |
 | HP          | 63 (+2,17 za poziom)  |
 | Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Wróg zwykły
 
@@ -725,12 +725,12 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 
 ##### Korpus
 
-| Parametr   | Wartość                                                                                                                                                                              |
-| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom     | —                                                                                                                                                                                    |
-| HP         | 63 (+2,17 za poziom)                                                                                                                                                                 |
-| Szybkość   | 1–3                                                                                                                                                                                  |
-| Odporności | Cięcie ×2; Kłucie ×0,1; Obuch ×0,1; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Posępność ×1,1; Pycha ×1,5 (Weak); Zawiść ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr   | Wartość                                                                                                                                                                                      |
+| ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                                                                                                                            |
+| HP         | 63 (+2,17 za poziom)                                                                                                                                                                         |
+| Szybkość   | 1–3                                                                                                                                                                                          |
+| Odporności | Cięcie ×2; Kłucie ×0,1; Obuch ×0,1; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Posępność ×1,1; Pycha ×1,5 (Słaba); Zawiść ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* KoD Sword Part
 
@@ -766,7 +766,7 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 
 **Pasywki:**
 
-- **Despair-piercing Sword** — jeżeli miecz z [Bezsilne Łzy] osiągnie 0 HP, wbija się w Rycerza Rozpaczy, po czym w następnej turze przenosi swoją odporność „Fatal" na 1 inny losowy Miecz
+- **Despair-piercing Sword** — jeżeli miecz z [Bezsilne Łzy] osiągnie 0 HP, wbija się w Rycerza Rozpaczy, po czym w następnej turze przenosi swoją odporność „Zabójcza" na 1 inny losowy Miecz
 - **Sword of a Forgotten Knight** — jeżeli trafi zniszczonym [Moneta Niezniszczalna], nie aktywuje efektu [Zatonięcie] celu
 - **The Sword Points Toward Those Who Could Not be Protected** — jeżeli jest wróg z [Inkantacja - Arcana Slave], priorytet: ta jednostka
 - **Respite** — HP tej jednostki nie spada poniżej 1, gdy nie ma [Bezsilne Łzy]
@@ -781,7 +781,7 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 | Poziom      | —                     |
 | HP          | 63 (+2,17 za poziom)  |
 | Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Wróg zwykły
 
@@ -789,12 +789,12 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 
 ##### Korpus
 
-| Parametr   | Wartość                                                                                                                                                                              |
-| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom     | —                                                                                                                                                                                    |
-| HP         | 63 (+2,17 za poziom)                                                                                                                                                                 |
-| Szybkość   | 1–3                                                                                                                                                                                  |
-| Odporności | Cięcie ×0,1; Kłucie ×2; Obuch ×0,1; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Posępność ×1,1; Pycha ×1,5 (Weak); Zawiść ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr   | Wartość                                                                                                                                                                                      |
+| ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                                                                                                                            |
+| HP         | 63 (+2,17 za poziom)                                                                                                                                                                         |
+| Szybkość   | 1–3                                                                                                                                                                                          |
+| Odporności | Cięcie ×0,1; Kłucie ×2; Obuch ×0,1; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Posępność ×1,1; Pycha ×1,5 (Słaba); Zawiść ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* KoD Sword Part
 
@@ -830,7 +830,7 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 
 **Pasywki:**
 
-- **Despair-piercing Sword** — jeżeli miecz z [Bezsilne Łzy] osiągnie 0 HP, wbija się w Rycerza Rozpaczy, po czym w następnej turze przenosi swoją odporność „Fatal" na 1 inny losowy Miecz
+- **Despair-piercing Sword** — jeżeli miecz z [Bezsilne Łzy] osiągnie 0 HP, wbija się w Rycerza Rozpaczy, po czym w następnej turze przenosi swoją odporność „Zabójcza" na 1 inny losowy Miecz
 - **Sword of a Forgotten Knight** — jeżeli trafi zniszczonym [Moneta Niezniszczalna], nie aktywuje efektu [Zatonięcie] celu
 - **The Sword Points Toward Those Who Could Not be Protected** — jeżeli jest wróg z [Inkantacja - Arcana Slave], priorytet: ta jednostka
 - **Respite** — HP tej jednostki nie spada poniżej 1, gdy nie ma [Bezsilne Łzy]

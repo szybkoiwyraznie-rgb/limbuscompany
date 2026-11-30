@@ -92,6 +92,16 @@
     "pliki": 68,
     "bajty": 2584054,
     "sha256": "bb72a5701b8702adf47bc16348286fae63748904ad304365779438fe67896b0c"
+   },
+   "storytheater-dantenote": {
+    "pliki": 1,
+    "bajty": 23298,
+    "sha256": "efafbb9a30217ab36fec00ec4985fac085b7f5a12d4cfe2b1f311b5402fa6bf3"
+   },
+   "storytheater-dantenote-detail": {
+    "pliki": 10,
+    "bajty": 24681,
+    "sha256": "3146571898dbc42702c4cf2c6c39ebb1706557a8a5cfa6c7ad611add0e05ee81"
    }
   }
  }

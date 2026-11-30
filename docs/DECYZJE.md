@@ -197,9 +197,10 @@ Polecenie właściciela (przeniesione z `szybkoiwyraznie-rgb/wherewindsmeet`):
     --wypelnij-pl`, `tools/audit_update.py --delta-out`) **pomijają wpisy
     `"origin": "ai"`**, zostawiając Tłumaczowi puste pola `PL:` (osobny pakiet
     kontrolny samych wpisów AI buduje flaga `--tylko-ai`).
-- **Bramka startowa:** po przygotowaniu technicznym i podziale na `87` paczek
-  (`paczki_ai/MANIFEST.json`, `docs/PLAN_TLUMACZENIA_AI.md`) agenty czekają na
-  wyraźny sygnał właściciela przed rozpoczęciem tłumaczenia.
+- **Bramka startowa (historyczna):** po podziale na `87` paczek agenty czekały
+  na sygnał właściciela; sygnał padł, paczki `P01`–`P87` są wykonane
+  (od E-016/E-017, 2026-11-27). Zakres rozszerzony poleceniami właściciela —
+  **D-13**.
 
 ### D-12 · 2026-11-25 · Wszystkie artefakty pracy w Gicie; poza Gitem tylko binaria gry
 
@@ -218,9 +219,43 @@ oba mechanizmy skasowały pliki pracy):
   i pipeline AI zapisują pośrednie artefakty wyłącznie pod ścieżkami w repo.
 - Surowe ZIP-y od właściciela nadal żyją w ignorowanym `google_drive/`.
 
+### D-13 · 2026-11-30 · Rozszerzony zakres AI (fala 4) i jedna procedura dla każdego przekładu AI
+
+Zapis poleceń właściciela wydanych w trakcie fali 4 (2026-11-27…11-30;
+dotąd tylko w `local/fala4/RESUME.md`) oraz napraw z audytu E-085:
+
+- **Zakres AI ponad D-11 (zatwierdzony przez właściciela):** kwestie
+  komentatorów (`BattleAnnouncerDlg/*`), piosenki (`BgmLyrics/*`), dymki
+  bojowe (`BattleSpeechBubbleDlg*`), dzienniki obserwacji
+  (`AbnormalityGuides*`), zdarzenia i dialogi Anomalii/Lochów (`AbEvents*`,
+  `AbDlg*`, `ActionEvents*`), kwestie E.G.O (`EGOVoiceDig/*`), lore Notatek
+  Dantego (`StoryTheaterDanteNote*`, `Story-*`), dialogi i narracja trybu RPG
+  Canto X (`RPGSystem/*`) oraz **kwestie Tożsamości (`PersonalityVoiceDlg/*`)
+  wydanych do premiery Canto V włącznie (2023-11-16, 76 Tożsamości)**.
+  Etykiety typów kwestii obejmują wszystkie Tożsamości.
+- **Zakaz (właściciel):** fabuły Canto V i dalszych **nie tłumaczy AI** — to
+  wyłącznie praca Tłumacza. `StoryData/*` pozostaje w 100% zarezerwowane
+  dla Tłumacza; narzędzia AI go nie eksportują.
+- **Otwarte (decyduje właściciel):** kwestie Tożsamości wydanych po Canto V
+  (`143` Tożsamości, `2 895` pozycji) — do decyzji zostają po angielsku.
+- **Pierwszeństwo Tłumacza bez zmian:** AI nigdy nie nadpisuje jego wpisów, a
+  terminologia i etykiety AI idą za kanonem Tłumacza (np. etykiety kwestii —
+  E-087).
+- **Jedna procedura:** każdy wpis AI powstaje wyłącznie jako zwrotka w
+  formacie pakietu (`zwrotki/ai/<ID>_<slug>`), zarejestrowana w
+  `zwrotki/REJESTR.json` i zaimportowana `tools/import_zwrotki.py --ai`
+  (przez `tools/rebuild_store.py`). Magazyn `tlumaczenie/` jest pochodną
+  rejestru; CI sprawdza zgodność bajt w bajt. Zapis z pominięciem importera
+  jest zabroniony — wpisy fali 4 i paczek `P51`–`P87` zapisane wcześniej
+  bezpośrednio zostały przeniesione do zwrotki rekonstrukcyjnej `R01`
+  (E-086), a skrypty zapisujące z `local/pipeline/` wycofane.
+- Prywatne identyfikatory plików Dysku nie trafiają do repozytorium (test
+  dokumentacji); wydania opisuje nazwa pliku, rozmiar i SHA-256.
+
 ## Otwarte (decyduje właściciel; agent przygotowuje opcje)
 
-Brak otwartych decyzji — wszystkie `O-01` … `O-07` zostały rozstrzygnięte.
+Wszystkie `O-01` … `O-07` rozstrzygnięte. Otwarta jest jedna sprawa
+zakresu z D-13: kwestie Tożsamości wydanych po Canto V (`O-08`).
 
 | Nr | Pytanie | Kiedy potrzebne | Uwagi |
 |---|---|---|---|
@@ -231,3 +266,4 @@ Brak otwartych decyzji — wszystkie `O-01` … `O-07` zostały rozstrzygnięte.
 | ~~O-05~~ | ~~Czy tłumacz czyta po koreańsku~~ | — | **zamknięte 2026-11-25: tak** → D-05 potwierdzona |
 | ~~O-06~~ | ~~Czy teksty gry mają być w repozytorium (publicznym)~~ | — | **zamknięte 2026-11-25: tak, jako JSON/MD; binaria nigdy** → D-06 |
 | ~~O-07~~ | ~~Czy wolno pracować na publicznych lustrach~~ | — | **zamknięte 2026-11-25: tak** → D-06 |
+| O-08 | Czy AI tłumaczy kwestie Tożsamości wydanych po Canto V (`143` Tożsamości, `2 895` pozycji)? | gdy właściciel zechce | do decyzji zostają po angielsku (D-13) |

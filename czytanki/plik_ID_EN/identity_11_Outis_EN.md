@@ -7,7 +7,7 @@
 - Teksty w wersji `en`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endured).
+- **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endure).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
 ## Akta więźnia
@@ -49,19 +49,19 @@
 
 > Outis’s 1st Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 0                                                          |
-| Sezon                     | 0                                                          |
-| HP                        | 60 (+2,07 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                      |
-| Poziom obrony             | poziom −4                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                            |
-| Grzech wyróżniony         | Sloth                                                      |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                         |
-| Słowa kluczowe            | Rupture                                                    |
-| Data aktualizacji         | 20230227                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 0                                                         |
+| Sezon                     | 0                                                         |
+| HP                        | 60 (+2,07 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
+| Poziom obrony             | poziom −4                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Grzech wyróżniony         | Sloth                                                     |
+| Przynależność             | Limbus_Company, Limbus_Company_Lcb                        |
+| Słowa kluczowe            | Rupture                                                   |
+| Data aktualizacji         | 20230227                                                  |
 
 #### Umiejętność 1 (×3): Pulled Blade
 
@@ -150,19 +150,19 @@ If target’s SP is below 0, deal +10% damage.
 
 > Outis’s 2nd Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 00                                                         |
-| Sezon                     | 0                                                          |
-| HP                        | 82 (+2,82 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                      |
-| Poziom obrony             | poziom +0                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                            |
-| Grzech wyróżniony         | Wrath                                                      |
-| Przynależność             | Blade_Lineage                                              |
-| Słowa kluczowe            | Poise                                                      |
-| Data aktualizacji         | 20230227                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 00                                                        |
+| Sezon                     | 0                                                         |
+| HP                        | 82 (+2,82 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                     |
+| Poziom obrony             | poziom +0                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                           |
+| Grzech wyróżniony         | Wrath                                                     |
+| Przynależność             | Blade_Lineage                                             |
+| Słowa kluczowe            | Poise                                                     |
+| Data aktualizacji         | 20230227                                                  |
 
 #### Umiejętność 1 (×3): Draw of the Sword
 
@@ -257,19 +257,19 @@ Deal +20% damage to targets below 25% HP.
 
 > Outis’s 3rd Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 00                                                         |
-| Sezon                     | 1                                                          |
-| HP                        | 76 (+2,6 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                      |
-| Poziom obrony             | poziom +2                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endured), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35%                                                  |
-| Grzech wyróżniony         | Sloth                                                      |
-| Przynależność             | G_Corp                                                     |
-| Słowa kluczowe            | Sinking                                                    |
-| Data aktualizacji         | 20230227                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 00                                                        |
+| Sezon                     | 1                                                         |
+| HP                        | 76 (+2,6 za poziom)                                       |
+| Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                     |
+| Poziom obrony             | poziom +2                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
+| Progi Oszołomienia (HP)   | 65% / 35%                                                 |
+| Grzech wyróżniony         | Sloth                                                     |
+| Przynależność             | G_Corp                                                    |
+| Słowa kluczowe            | Sinking                                                   |
+| Data aktualizacji         | 20230227                                                  |
 
 #### Umiejętność 1 (×3): Order
 
@@ -364,19 +364,19 @@ Next turn, apply 2 [Haste] to self and allies who are adjacent to this unit on t
 
 > Outis’s 4th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 0                                                          |
-| HP                        | 86 (+2,96 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 5–6 / 5–7 / 5–8 / 5–8                                      |
-| Poziom obrony             | poziom +3                                                  |
-| Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 60%                                                        |
-| Grzech wyróżniony         | Glut.                                                      |
-| Przynależność             | Seven                                                      |
-| Słowa kluczowe            | Rupture                                                    |
-| Data aktualizacji         | 20230406                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 0                                                         |
+| HP                        | 86 (+2,96 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 5–6 / 5–7 / 5–8 / 5–8                                     |
+| Poziom obrony             | poziom +3                                                 |
+| Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
+| Progi Oszołomienia (HP)   | 60%                                                       |
+| Grzech wyróżniony         | Glut.                                                     |
+| Przynależność             | Seven                                                     |
+| Słowa kluczowe            | Rupture                                                   |
+| Data aktualizacji         | 20230406                                                  |
 
 #### Umiejętność 1 (×3): Predictive Analysis
 
@@ -489,19 +489,19 @@ When attacking a target with a damage type the target is “Weak” or “Fatal�
 
 > Outis's 5th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 2                                                          |
-| HP                        | 68 (+2,39 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                      |
-| Poziom obrony             | poziom −3                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                            |
-| Grzech wyróżniony         | Sloth                                                      |
-| Przynależność             | Molar                                                      |
-| Słowa kluczowe            | Tremor                                                     |
-| Data aktualizacji         | 20231004                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 2                                                         |
+| HP                        | 68 (+2,39 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
+| Poziom obrony             | poziom −3                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                           |
+| Grzech wyróżniony         | Sloth                                                     |
+| Przynależność             | Molar                                                     |
+| Słowa kluczowe            | Tremor                                                    |
+| Data aktualizacji         | 20231004                                                  |
 
 #### Umiejętność 1 (×3): Wait Up!
 
@@ -623,19 +623,19 @@ Upon triggering Tremor Burst on an enemy, inflict 30% of Raised Stagger Threshol
 
 > Outis's 6th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 00                                                         |
-| Sezon                     | 0                                                          |
-| HP                        | 82 (+2,82 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                      |
-| Poziom obrony             | poziom +3                                                  |
-| Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endured), Blunt ×1 (Normal) |
-| Progi Stagger (HP)        | 50%                                                        |
-| Grzech wyróżniony         | Pride                                                      |
-| Przynależność             | Cinq                                                       |
-| Słowa kluczowe            | Poise                                                      |
-| Data aktualizacji         | 20231221                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 00                                                        |
+| Sezon                     | 0                                                         |
+| HP                        | 82 (+2,82 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                     |
+| Poziom obrony             | poziom +3                                                 |
+| Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
+| Progi Oszołomienia (HP)   | 50%                                                       |
+| Grzech wyróżniony         | Pride                                                     |
+| Przynależność             | Cinq                                                      |
+| Słowa kluczowe            | Poise                                                     |
+| Data aktualizacji         | 20231221                                                  |
 
 #### Umiejętność 1 (×3): Marche
 
@@ -768,19 +768,19 @@ If the said ally is a Cinq Association Fixer, the fastest ally deals +10% Pierce
 
 > Outis's 7th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | wydarzenie 9102                                            |
-| HP                        | 66 (+2,28 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                      |
-| Poziom obrony             | poziom −3                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endured), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                            |
-| Grzech wyróżniony         | Pride                                                      |
-| Przynależność             | L_Corp                                                     |
-| Słowa kluczowe            | Burn                                                       |
-| Data aktualizacji         | 20240111                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | wydarzenie 9102                                           |
+| HP                        | 66 (+2,28 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
+| Poziom obrony             | poziom −3                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Grzech wyróżniony         | Pride                                                     |
+| Przynależność             | L_Corp                                                    |
+| Słowa kluczowe            | Burn                                                      |
+| Data aktualizacji         | 20240111                                                  |
 
 #### Umiejętność 1 (×3): Ignition
 
@@ -915,19 +915,19 @@ If the E.G.O Skill consumes 7+ E.G.O resources, deal additional +5% damage
 
 > Outis's 8th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 4                                                          |
-| HP                        | 66 (+2,28 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                      |
-| Poziom obrony             | poziom −3                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                            |
-| Grzech wyróżniony         | Pride                                                      |
-| Przynależność             | Wuthering_Heights                                          |
-| Słowa kluczowe            | Sinking                                                    |
-| Data aktualizacji         | 20240328                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 4                                                         |
+| HP                        | 66 (+2,28 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
+| Poziom obrony             | poziom −3                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Grzech wyróżniony         | Pride                                                     |
+| Przynależność             | Wuthering_Heights                                         |
+| Słowa kluczowe            | Sinking                                                   |
+| Data aktualizacji         | 20240328                                                  |
 
 #### Umiejętność 1 (×3): Knocking
 
@@ -1043,19 +1043,19 @@ Clash Power +1 to 1 ally that has the most SP when Clashing against targets that
 
 > Outis's 9th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 00                                                         |
-| Sezon                     | 0                                                          |
-| HP                        | 69 (+2,26 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–5 / 3–6 / 3–6                                      |
-| Poziom obrony             | poziom −2                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endured), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                            |
-| Grzech wyróżniony         | Lust                                                       |
-| Przynależność             | Ring_Finger_Pointillism, Ring_Finger                       |
-| Słowa kluczowe            | Bleed                                                      |
-| Data aktualizacji         | 20240516                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 00                                                        |
+| Sezon                     | 0                                                         |
+| HP                        | 69 (+2,26 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–5 / 3–6 / 3–6                                     |
+| Poziom obrony             | poziom −2                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                           |
+| Grzech wyróżniony         | Lust                                                      |
+| Przynależność             | Ring_Finger_Pointillism, Ring_Finger                      |
+| Słowa kluczowe            | Bleed                                                     |
+| Data aktualizacji         | 20240516                                                  |
 
 #### Umiejętność 1 (×3): Dotting
 
@@ -1203,19 +1203,19 @@ Heal 1 additional SP for every type of negative effect on the target. (max 4. 3 
 
 > Outis’s 10th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 0                                                          |
-| HP                        | 70 (+2,32 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                      |
-| Poziom obrony             | poziom +0                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                            |
-| Grzech wyróżniony         | Pride                                                      |
-| Przynależność             | W_Corp                                                     |
-| Słowa kluczowe            | Charge, Rupture                                            |
-| Data aktualizacji         | 20240725                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 0                                                         |
+| HP                        | 70 (+2,32 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                     |
+| Poziom obrony             | poziom +0                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Grzech wyróżniony         | Pride                                                     |
+| Przynależność             | W_Corp                                                    |
+| Słowa kluczowe            | Charge, Rupture                                           |
+| Data aktualizacji         | 20240725                                                  |
 
 #### Umiejętność 1 (×3): Ripple
 
@@ -1350,19 +1350,19 @@ Turn End: Apply 1 [Clash Power Up] next turn to ([Charge]) W Corp. employees, in
 
 > Outis’s 11th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 5                                                          |
-| HP                        | 73 (+2,23 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 3–7 / 3–7                                      |
-| Poziom obrony             | poziom +0                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                            |
-| Grzech wyróżniony         | Glut.                                                      |
-| Przynależność             | La_Mancha_Land                                             |
-| Słowa kluczowe            | Bleed                                                      |
-| Data aktualizacji         | 20241017                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 5                                                         |
+| HP                        | 73 (+2,23 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 3–7 / 3–7                                     |
+| Poziom obrony             | poziom +0                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                           |
+| Grzech wyróżniony         | Glut.                                                     |
+| Przynależność             | La_Mancha_Land                                            |
+| Słowa kluczowe            | Bleed                                                     |
+| Data aktualizacji         | 20241017                                                  |
 
 #### Umiejętność 1 (×3): Sewing
 
@@ -1552,19 +1552,19 @@ On Hit, deal +0.5% damage for every [Bleed] on the target (max 10%)
 
 > Outis’s 12th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 5                                                          |
-| HP                        | 69 (+2,34 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                      |
-| Poziom obrony             | poziom −3                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                            |
-| Grzech wyróżniony         | Sloth                                                      |
-| Przynależność             | Black_Beast_Rabbit, H_Corp                                 |
-| Słowa kluczowe            | Rupture                                                    |
-| Data aktualizacji         | 20250320                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 5                                                         |
+| HP                        | 69 (+2,34 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                     |
+| Poziom obrony             | poziom −3                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Grzech wyróżniony         | Sloth                                                     |
+| Przynależność             | Black_Beast_Rabbit, H_Corp                                |
+| Słowa kluczowe            | Rupture                                                   |
+| Data aktualizacji         | 20250320                                                  |
 
 #### Umiejętność 1 (×3): Blinkstep
 
@@ -1701,19 +1701,19 @@ Gain 1 [Haste] next turn (once per turn)
 
 > Outis’s 13th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 6                                                          |
-| HP                        | 73 (+2,39 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 4–7 / 4–7                                      |
-| Poziom obrony             | poziom +2                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                            |
-| Grzech wyróżniony         | Pride                                                      |
-| Przynależność             | T_Corp                                                     |
-| Słowa kluczowe            | Tremor                                                     |
-| Data aktualizacji         | 20250731                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 6                                                         |
+| HP                        | 73 (+2,39 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 4–7 / 4–7                                     |
+| Poziom obrony             | poziom +2                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Grzech wyróżniony         | Pride                                                     |
+| Przynależność             | T_Corp                                                    |
+| Słowa kluczowe            | Tremor                                                    |
+| Data aktualizacji         | 20250731                                                  |
 
 #### Umiejętność 1 (×3): Prepare To Collect
 
@@ -1870,19 +1870,19 @@ If this unit has [Borrowed Time], its Skills gain Final Power +1
 
 > Outis’s 14th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 7                                                          |
-| HP                        | 73 (+2,85 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 4–7 / 4–7                                      |
-| Poziom obrony             | poziom +3                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 50%                                                        |
-| Grzech wyróżniony         | Pride                                                      |
-| Przynależność             | Limbus_Company, Limbus_Company_Lca                         |
-| Słowa kluczowe            | Tremor, Sinking                                            |
-| Data aktualizacji         | 20251231                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 7                                                         |
+| HP                        | 73 (+2,85 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 4–7 / 4–7                                     |
+| Poziom obrony             | poziom +3                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
+| Progi Oszołomienia (HP)   | 50%                                                       |
+| Grzech wyróżniony         | Pride                                                     |
+| Przynależność             | Limbus_Company, Limbus_Company_Lca                        |
+| Słowa kluczowe            | Tremor, Sinking                                           |
+| Data aktualizacji         | 20251231                                                  |
 
 #### Umiejętność 1 (×3): Khopesh Swordplay
 
@@ -2076,19 +2076,19 @@ Combat Start: apply 1 [Protection] next turn to 1 ally with the lowest HP percen
 
 > Outis's 15th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 7                                                          |
-| HP                        | 91 (+3,24 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                      |
-| Poziom obrony             | poziom +5                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 75%                                                        |
-| Grzech wyróżniony         | Lust                                                       |
-| Przynależność             | Spider_House, Middle_Finger                                |
-| Słowa kluczowe            | Burn, Bleed                                                |
-| Data aktualizacji         | 20260528                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 7                                                         |
+| HP                        | 91 (+3,24 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                     |
+| Poziom obrony             | poziom +5                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
+| Progi Oszołomienia (HP)   | 75%                                                       |
+| Grzech wyróżniony         | Lust                                                      |
+| Przynależność             | Spider_House, Middle_Finger                               |
+| Słowa kluczowe            | Burn, Bleed                                               |
+| Data aktualizacji         | 20260528                                                  |
 
 #### Umiejętność 1 (×3): Stomping
 
@@ -2634,19 +2634,19 @@ Combat Start: Apply 1 [Damage Up] and 1 [Protection] on allies that equipped Cou
 
 > Outis's 16th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | wydarzenie 9110                                            |
-| HP                        | 85 (+3,1 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–7 / 3–8 / 4–8 / 4–8                                      |
-| Poziom obrony             | poziom +3                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endured), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 55%                                                        |
-| Grzech wyróżniony         | Lust                                                       |
-| Przynależność             | Wedge                                                      |
-| Słowa kluczowe            | Tremor, Poise                                              |
-| Data aktualizacji         | 20261112                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | wydarzenie 9110                                           |
+| HP                        | 85 (+3,1 za poziom)                                       |
+| Szybkość (ulepszenia 1–4) | 3–7 / 3–8 / 4–8 / 4–8                                     |
+| Poziom obrony             | poziom +3                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
+| Progi Oszołomienia (HP)   | 55%                                                       |
+| Grzech wyróżniony         | Lust                                                      |
+| Przynależność             | Wedge                                                     |
+| Słowa kluczowe            | Tremor, Poise                                             |
+| Data aktualizacji         | 20261112                                                  |
 
 #### Umiejętność 1 (×3): High-speed Stabbing
 

@@ -7,7 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endured).
+- **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
 ## Akta więźnia
@@ -48,19 +48,19 @@
 
 > Pierwsza Tożsamość Sinclair
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 0                                                           |
-| Sezon                     | 0                                                           |
-| HP                        | 60 (+2,07 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                       |
-| Poziom obrony             | poziom −4                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×2 (Fatal), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                             |
-| Grzech wyróżniony         | Pycha                                                       |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                          |
-| Słowa kluczowe            | Rozdarcie                                                   |
-| Data aktualizacji         | 20230227                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 0                                                              |
+| Sezon                     | 0                                                              |
+| HP                        | 60 (+2,07 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                          |
+| Poziom obrony             | poziom −4                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Pycha                                                          |
+| Przynależność             | Limbus_Company, Limbus_Company_Lcb                             |
+| Słowa kluczowe            | Rozdarcie                                                      |
+| Data aktualizacji         | 20230227                                                       |
 
 #### Umiejętność 1 (×3): Cięcie w Dół
 
@@ -147,19 +147,19 @@ Jeżeli w tej turze ginie sojusznik, zyskuje 1 Wzrost Mocy Ataku w następnej tu
 
 > Druga Tożsamość Sinclair
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 0                                                           |
-| HP                        | 86 (+2,96 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                       |
-| Poziom obrony             | poziom +2                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×2 (Fatal), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 60% / 30%                                                   |
-| Grzech wyróżniony         | Obżar.                                                      |
-| Przynależność             | Blade_Lineage                                               |
-| Słowa kluczowe            | Oddech, Krwawienie                                          |
-| Data aktualizacji         | 20230227                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 0                                                              |
+| HP                        | 86 (+2,96 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                          |
+| Poziom obrony             | poziom +2                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 60% / 30%                                                      |
+| Grzech wyróżniony         | Obżar.                                                         |
+| Przynależność             | Blade_Lineage                                                  |
+| Słowa kluczowe            | Oddech, Krwawienie                                             |
+| Data aktualizacji         | 20230227                                                       |
 
 #### Umiejętność 1 (×3): Ciącie, potem Pchnięcie
 
@@ -274,19 +274,19 @@ za każdym razem, gdy sojusznik inny niż ta jednostka zyskuje Licznik Poise, ta
 
 > Trzecia Tożsamość Sinclair
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | 0                                                           |
-| HP                        | 88 (+3,05 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 1–3 / 2–3 / 2–4 / 2–4                                       |
-| Poziom obrony             | poziom +3                                                   |
-| Odporności                | Cięcie ×2 (Fatal), Kłucie ×1 (Normal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 55% / 20%                                                   |
-| Grzech wyróżniony         | Posępność                                                   |
-| Przynależność             | Zwei                                                        |
-| Słowa kluczowe            | Wstrząs                                                     |
-| Data aktualizacji         | 20230227                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | 0                                                              |
+| HP                        | 88 (+3,05 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 1–3 / 2–3 / 2–4 / 2–4                                          |
+| Poziom obrony             | poziom +3                                                      |
+| Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 55% / 20%                                                      |
+| Grzech wyróżniony         | Posępność                                                      |
+| Przynależność             | Zwei                                                           |
+| Słowa kluczowe            | Wstrząs                                                        |
+| Data aktualizacji         | 20230227                                                       |
 
 #### Umiejętność 1 (×3): Obuch
 
@@ -389,19 +389,19 @@ Na początku walki nakłada 2 Wzrost Mocy Obrony i 1 Ochrony na postacie przyleg
 
 > Czwarta Tożsamość Sinclair
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | 1                                                           |
-| HP                        | 95 (+3,26 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 1–2 / 1–2 / 2–3 / 2–3                                       |
-| Poziom obrony             | poziom +3                                                   |
-| Odporności                | Cięcie ×2 (Fatal), Kłucie ×1 (Normal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 50%                                                         |
-| Grzech wyróżniony         | Lenistwo                                                    |
-| Przynależność             | Mariachi                                                    |
-| Słowa kluczowe            | Oddech, Zatonięcie                                          |
-| Data aktualizacji         | 20230227                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | 1                                                              |
+| HP                        | 95 (+3,26 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 1–2 / 1–2 / 2–3 / 2–3                                          |
+| Poziom obrony             | poziom +3                                                      |
+| Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 50%                                                            |
+| Grzech wyróżniony         | Lenistwo                                                       |
+| Przynależność             | Mariachi                                                       |
+| Słowa kluczowe            | Oddech, Zatonięcie                                             |
+| Data aktualizacji         | 20230227                                                       |
 
 #### Umiejętność 1 (×3): Taniec
 
@@ -506,19 +506,19 @@ Po skutecznym uniku, z szansą (Rezonans Posępności x 5)%, Obniża Próg Oszo�
 
 > Piąta Tożsamość Sinclair
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 1                                                           |
-| HP                        | 79 (+2,73 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                       |
-| Poziom obrony             | poziom −4                                                   |
-| Odporności                | Cięcie ×2 (Fatal), Kłucie ×1 (Normal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 70% / 30%                                                   |
-| Grzech wyróżniony         | Gniew                                                       |
-| Przynależność             | N_Corp, N_Corp_Fnatic                                       |
-| Słowa kluczowe            | Krwawienie, Podpalenie                                      |
-| Data aktualizacji         | 20230504                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 1                                                              |
+| HP                        | 79 (+2,73 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                          |
+| Poziom obrony             | poziom −4                                                      |
+| Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 70% / 30%                                                      |
+| Grzech wyróżniony         | Gniew                                                          |
+| Przynależność             | N_Corp, N_Corp_Fnatic                                          |
+| Słowa kluczowe            | Krwawienie, Podpalenie                                         |
+| Data aktualizacji         | 20230504                                                       |
 
 #### Umiejętność 1 (×3): Przymuszony Wyrok
 
@@ -639,19 +639,19 @@ Jeżeli Poczytalność tego sojusznika jest poniżej 0, im niższa Poczytalnoś�
 
 > Szósta Tożsamość Sinclair
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | 2                                                           |
-| HP                        | 76 (+2,7 za poziom)                                         |
-| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                       |
-| Poziom obrony             | poziom +0                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×1 (Normal), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 30%                                                   |
-| Grzech wyróżniony         | Żądza                                                       |
-| Przynależność             | Atl                                                         |
-| Słowa kluczowe            | Rozdarcie                                                   |
-| Data aktualizacji         | 20230629                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | 2                                                              |
+| HP                        | 76 (+2,7 za poziom)                                            |
+| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                          |
+| Poziom obrony             | poziom +0                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 70% / 30%                                                      |
+| Grzech wyróżniony         | Żądza                                                          |
+| Przynależność             | Atl                                                            |
+| Słowa kluczowe            | Rozdarcie                                                      |
+| Data aktualizacji         | 20230629                                                       |
 
 #### Umiejętność 1 (×3): Uwydatnienie Rany
 
@@ -755,19 +755,19 @@ Przy trafieniu, jeżeli cel ma [Rozdarcie], zyskuje 1 Talizmanu
 
 > Siódma Tożsamość Sinclair
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | 2                                                           |
-| HP                        | 69 (+2,39 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                       |
-| Poziom obrony             | poziom −2                                                   |
-| Odporności                | Cięcie ×2 (Fatal), Kłucie ×0,5 (Endured), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                             |
-| Grzech wyróżniony         | Posępność                                                   |
-| Przynależność             | Molar                                                       |
-| Słowa kluczowe            | Wstrząs                                                     |
-| Data aktualizacji         | 20230727                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | 2                                                              |
+| HP                        | 69 (+2,39 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                          |
+| Poziom obrony             | poziom −2                                                      |
+| Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                                |
+| Grzech wyróżniony         | Posępność                                                      |
+| Przynależność             | Molar                                                          |
+| Słowa kluczowe            | Wstrząs                                                        |
+| Data aktualizacji         | 20230727                                                       |
 
 #### Umiejętność 1 (×3): Gwałtowny Szturm
 
@@ -860,7 +860,7 @@ Przy trafieniu awersem przy 10+ Licznika Wstrząsu, efekty monet nakładają o 1
 - **Wybór w walce:** Potrzebujesz czegoś naprawić?
 - **Rozpoczęcie ataku:** Stabilizuję moc... Już!
 - **Przełamanie wroga:** Dobra robota...!
-- **Przełamanie:** Ngh…
+- **Przełamanie:** Ugh…
 - **Pokonanie wroga:** Uff, tamten załatwiony.
 - **Własna śmierć:** Nie... Oni... czekają... na mnie.
 - **Udana próba:** To była właściwa odpowiedź!
@@ -873,19 +873,19 @@ Przy trafieniu awersem przy 10+ Licznika Wstrząsu, efekty monet nakładają o 1
 
 > Ósma Tożsamość Sinclair
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 0                                                           |
-| HP                        | 79 (+2,73 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                       |
-| Poziom obrony             | poziom +0                                                   |
-| Odporności                | Cięcie ×2 (Fatal), Kłucie ×0,5 (Endured), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35%                                                   |
-| Grzech wyróżniony         | Obżar.                                                      |
-| Przynależność             | Cinq                                                        |
-| Słowa kluczowe            | Oddech                                                      |
-| Data aktualizacji         | 20231221                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 0                                                              |
+| HP                        | 79 (+2,73 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                          |
+| Poziom obrony             | poziom +0                                                      |
+| Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 65% / 35%                                                      |
+| Grzech wyróżniony         | Obżar.                                                         |
+| Przynależność             | Cinq                                                           |
+| Słowa kluczowe            | Oddech                                                         |
+| Data aktualizacji         | 20231221                                                       |
 
 #### Umiejętność 1 (×3): Remise
 
@@ -1003,19 +1003,19 @@ Na początku walki, jeżeli Szybkość wszystkich sojuszników jest wyższa niż
 
 > Dziewiąta Tożsamość Sinclair
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | wydarzenie 9103                                             |
-| HP                        | 66 (+2,28 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                       |
-| Poziom obrony             | poziom +0                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×1 (Normal), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                             |
-| Grzech wyróżniony         | Posępność                                                   |
-| Przynależność             | Dawn                                                        |
-| Słowa kluczowe            | Podpalenie                                                  |
-| Data aktualizacji         | 20240502                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | wydarzenie 9103                                                |
+| HP                        | 66 (+2,28 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                          |
+| Poziom obrony             | poziom +0                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Posępność                                                      |
+| Przynależność             | Dawn                                                           |
+| Słowa kluczowe            | Podpalenie                                                     |
+| Data aktualizacji         | 20240502                                                       |
 
 #### Umiejętność 1 (×3): Gwałtowny Napór
 
@@ -1232,19 +1232,19 @@ Gdy Sojusznik przydzielony na 1. pozycji trafi awersem, nakłada 1 Licznika [Pod
 
 > Dziesiąta Tożsamość Sinclair
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | 5                                                           |
-| HP                        | 86 (+2,96 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 3–7 / 3–7                                       |
-| Poziom obrony             | poziom +4                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×2 (Fatal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 60%                                                         |
-| Grzech wyróżniony         | Żądza                                                       |
-| Przynależność             | Zwei                                                        |
-| Słowa kluczowe            | Wstrząs                                                     |
-| Data aktualizacji         | 20241010                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | 5                                                              |
+| HP                        | 86 (+2,96 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 3–7 / 3–7                                          |
+| Poziom obrony             | poziom +4                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 60%                                                            |
+| Grzech wyróżniony         | Żądza                                                          |
+| Przynależność             | Zwei                                                           |
+| Słowa kluczowe            | Wstrząs                                                        |
+| Data aktualizacji         | 20241010                                                       |
 
 #### Umiejętność 1 (×3): Powstrzymuję.
 
@@ -1378,19 +1378,19 @@ Na koniec tury nakłada 1 [Pośpiech] i 3 [Wzrost Poziomu Obrony] w następnej t
 
 > Jedenasta Tożsamość Sinclair
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 0                                                           |
-| HP                        | 73 (+2,39 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 3–7 / 3–7                                       |
-| Poziom obrony             | poziom −2                                                   |
-| Odporności                | Cięcie ×2 (Fatal), Kłucie ×1 (Normal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                             |
-| Grzech wyróżniony         | Obżar.                                                      |
-| Przynależność             | Devyat                                                      |
-| Słowa kluczowe            | Rozdarcie                                                   |
-| Data aktualizacji         | 20241128                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 0                                                              |
+| HP                        | 73 (+2,39 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 3–7 / 3–7                                          |
+| Poziom obrony             | poziom −2                                                      |
+| Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Obżar.                                                         |
+| Przynależność             | Devyat                                                         |
+| Słowa kluczowe            | Rozdarcie                                                      |
+| Data aktualizacji         | 20241128                                                       |
 
 #### Umiejętność 1 (×3): Kufer Kurierski - Młot Rozkładu
 
@@ -1557,8 +1557,8 @@ Gdy 1 Sojusznik z najwyższą Szybkością trafi wroga z [Rozdarcie], nakłada 1
 - **Przełamanie wroga:** Can you clear the way, please...?
 - **Przełamanie:** Nngh...
 - **Pokonanie wroga:** ... I said move!
-- **Śmierć #1:** Poludnitsa... help... *[Pathfinding failed. Courier absence detected. Poludnitsa, engaging Protection Mode.]*
-- **Śmierć #2:** N-no! Please, please give me another chance! I've never been late bef— *[Update. Delivery failed. The courier will be collected shortly. Thank you for your service. Poludnitsa, engaging Protection Mode.]*
+- **Własna śmierć 1:** Poludnitsa... help... *[Pathfinding failed. Courier absence detected. Poludnitsa, engaging Protection Mode.]*
+- **Własna śmierć 2:** N-no! Please, please give me another chance! I've never been late bef— *[Update. Delivery failed. The courier will be collected shortly. Thank you for your service. Poludnitsa, engaging Protection Mode.]*
 - **Udana próba:** ... I'm not running an errand like this for you again.
 - **Nieudana próba:** I-I'm busy, okay?
 - **Zwycięstwo:** AAAHHHHH! Your package has been delivered! I'm not late, am I? I'm on time for the delivery, right?
@@ -1569,19 +1569,19 @@ Gdy 1 Sojusznik z najwyższą Szybkością trafi wroga z [Rozdarcie], nakłada 1
 
 > Dwunasta Tożsamość Sinclair
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 0                                                           |
-| HP                        | 92 (+3,05 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                       |
-| Poziom obrony             | poziom +5                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×2 (Fatal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 50% / 20%                                                   |
-| Grzech wyróżniony         | Obżar.                                                      |
-| Przynależność             | Middle_Finger                                               |
-| Słowa kluczowe            | Krwawienie                                                  |
-| Data aktualizacji         | 20250403                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 0                                                              |
+| HP                        | 92 (+3,05 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                          |
+| Poziom obrony             | poziom +5                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 50% / 20%                                                      |
+| Grzech wyróżniony         | Obżar.                                                         |
+| Przynależność             | Middle_Finger                                                  |
+| Słowa kluczowe            | Krwawienie                                                     |
+| Data aktualizacji         | 20250403                                                       |
 
 #### Umiejętność 1 (×3): To ty?!
 
@@ -1754,19 +1754,19 @@ Na początku walki 1 Sojusznik z najniższym procentem obecnego HP zyskuje 2 [Wz
 
 > Trzynasta Tożsamość Sinclair
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 6                                                           |
-| HP                        | 79 (+2,96 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                       |
-| Poziom obrony             | poziom +0                                                   |
-| Odporności                | Cięcie ×2 (Fatal), Kłucie ×0,5 (Endured), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                             |
-| Grzech wyróżniony         | Gniew                                                       |
-| Przynależność             | Thumb_Finger                                                |
-| Słowa kluczowe            | Podpalenie, Wstrząs                                         |
-| Data aktualizacji         | 20250619                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 6                                                              |
+| HP                        | 79 (+2,96 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                          |
+| Poziom obrony             | poziom +0                                                      |
+| Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Gniew                                                          |
+| Przynależność             | Thumb_Finger                                                   |
+| Słowa kluczowe            | Podpalenie, Wstrząs                                            |
+| Data aktualizacji         | 20250619                                                       |
 
 #### Umiejętność 1 (×3): Zgodnie z Etykietą.
 
@@ -1969,19 +1969,19 @@ Gdy zakończy atak 1 Sojusznik przydzielony najwcześniej na pozycji wśród To�
 
 > Czternasta Tożsamość Sinclair
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 6                                                           |
-| HP                        | 75 (+2,5 za poziom)                                         |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                       |
-| Poziom obrony             | poziom −4                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×1 (Normal), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                             |
-| Grzech wyróżniony         | Żądza                                                       |
-| Przynależność             | Black_Beast_Chicken, H_Corp                                 |
-| Słowa kluczowe            | Rozdarcie, Podpalenie                                       |
-| Data aktualizacji         | 20250828                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 6                                                              |
+| HP                        | 75 (+2,5 za poziom)                                            |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                          |
+| Poziom obrony             | poziom −4                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                                |
+| Grzech wyróżniony         | Żądza                                                          |
+| Przynależność             | Black_Beast_Chicken, H_Corp                                    |
+| Słowa kluczowe            | Rozdarcie, Podpalenie                                          |
+| Data aktualizacji         | 20250828                                                       |
 
 #### Umiejętność 1 (×3): O, Zapach Płonącej Krwi...
 
@@ -2126,48 +2126,48 @@ Gdy Sojusznik z najwyższą Szybkością nakłada Moc [Podpalenie] albo [Rozdarc
 
 #### Kwestie
 
-- **Pozyskanie Persony:** The lord has finally permitted the roosters to crow. The time to exterminate the vermin infesting Hongyuan... has come.
-- **Poranne pozdrowienie:** It's so boring to just sit on a perch and doze off... I hope the new lord calls upon us roosters soon.
-- **Południowe pozdrowienie:** Lunch...? I've got to let off some of this steam first. If I'm not getting sent on a mission today, I'm gonna have to go beat up—I mean, spar with a fellow rooster.
-- **Wieczorne pozdrowienie:** Leave it to roosters to count the night(使鷄司夜). The sun's set, but if you don't mind the whole world finding out about the deed, why don't you leave it to us roosters instead of snakes or rabbits?
-- **Rozmowa #1:** From the moment we were infused with the You Boluses, the roosters are cursed with an endless hunger for battle. To find a field of war where blood rains and embers rise, to spread and thrash our wings there! ... And that became our only joy in life.
-- **Rozmowa #2:** Each one of the twelve branches of the Heishou inspire fear in people for different reasons, but most of the average citizenry that're not involved with Hongyuan's politics fear us roosters the most. That's because the sight of our branch walking down the main street in serried ranks usually implies that... an all-out war's about to break out somewhere.
-- **Rozmowa #3:** Once the mission begins, we'll jump and peck at every little thing, every brief passing shadow. So... keep your distance, huh? Unless you're one of us, I won't have the wherewithal to tell whether I'm ripping up an enemy or a friend.
-- **Rozmowa po Uptie #1:** You think jumping around all over the place makes me look clownish? I don't care. I don't care as long as I get to cut more of 'em down, as long as I get to enjoy the slaughter a little more... I cut, I cut, I cut, and I cut... that's all there is to it.
-- **Rozmowa po Uptie #2:** Xueyan(Bloodflame) Blade, ironically enough, doesn't have a long blade. Instead, there's a special H Corp. oil flowing inside—the kind of oil that sparks into flames from the friction of this weapon hitting blood.
+- **Pozyskanie Tożsamości:** The lord has finally permitted the roosters to crow. The time to exterminate the vermin infesting Hongyuan... has come.
+- **Poranne powitanie:** It's so boring to just sit on a perch and doze off... I hope the new lord calls upon us roosters soon.
+- **Popołudniowe powitanie:** Lunch...? I've got to let off some of this steam first. If I'm not getting sent on a mission today, I'm gonna have to go beat up—I mean, spar with a fellow rooster.
+- **Wieczorne powitanie:** Leave it to roosters to count the night(使鷄司夜). The sun's set, but if you don't mind the whole world finding out about the deed, why don't you leave it to us roosters instead of snakes or rabbits?
+- **Rozmowa 1:** From the moment we were infused with the You Boluses, the roosters are cursed with an endless hunger for battle. To find a field of war where blood rains and embers rise, to spread and thrash our wings there! ... And that became our only joy in life.
+- **Rozmowa 2:** Each one of the twelve branches of the Heishou inspire fear in people for different reasons, but most of the average citizenry that're not involved with Hongyuan's politics fear us roosters the most. That's because the sight of our branch walking down the main street in serried ranks usually implies that... an all-out war's about to break out somewhere.
+- **Rozmowa 3:** Once the mission begins, we'll jump and peck at every little thing, every brief passing shadow. So... keep your distance, huh? Unless you're one of us, I won't have the wherewithal to tell whether I'm ripping up an enemy or a friend.
+- **Rozmowa po synchronizacji 1:** You think jumping around all over the place makes me look clownish? I don't care. I don't care as long as I get to cut more of 'em down, as long as I get to enjoy the slaughter a little more... I cut, I cut, I cut, and I cut... that's all there is to it.
+- **Rozmowa po synchronizacji 2:** Xueyan(Bloodflame) Blade, ironically enough, doesn't have a long blade. Instead, there's a special H Corp. oil flowing inside—the kind of oil that sparks into flames from the friction of this weapon hitting blood.
 - **Bezczynność:** ... We're alert even in sleep, so rest easy.
-- **Uptie:** There's nothing unfair about the way you're going out. It's not bad luck or the lord's disfavor that killed you here today. It's your weakness.
-- **Wysłanie:** The lord has given us feed...
+- **Synchronizacja:** There's nothing unfair about the way you're going out. It's not bad luck or the lord's disfavor that killed you here today. It's your weakness.
+- **Wybór do składu:** The lord has given us feed...
 - **Wejście na etap:** From the perch to the battlefield.
-- **Podgląd w bitwie:** ... Stop gawking around like a chicken in a battlefield. A rooster with a particularly violent streak might just peck you to death.
+- **Wybór w walce:** ... Stop gawking around like a chicken in a battlefield. A rooster with a particularly violent streak might just peck you to death.
 - **Rozpoczęcie ataku:** Spread my wings, and bore them with my talons.
-- **Pochwianie wroga:** You're cornered. Nowhere to go.
-- **Pochwianie:** ... **spits**
-- **Zabójstwo wroga:** ... Dead. Where to next...
-- **Śmierć:** I wanted to see the sun rise... over this battlefield...
-- **Test zdany:** ... That ended even before I had the chance to heat up.
-- **Test niezdany:** I must've been too drunk on the heat of battle...
-- **Okrzyk zwycięstwa:** This isn't enough. This isn't enough to achieve my lord's goals. I gotta be wilder, hotter, and puff my feathers up.
-- **Spełnienie dodatkowych warunków:** A family has been reduced to ash(家門一消). Just give us roosters feed... and we'll make sure the sand circle's picked clean of any vermin. Now that you've seen how useful the roosters can be, my lord, command us to our next battlefield, so that we may spread our wings there.
-- **Jęk przegranej:** My talons may break... my wings may burn... and my flesh may tear, but... I need to fight... more...! More...! Nngh...
+- **Przełamanie wroga:** You're cornered. Nowhere to go.
+- **Przełamanie:** ... **spits**
+- **Pokonanie wroga:** ... Dead. Where to next...
+- **Własna śmierć:** I wanted to see the sun rise... over this battlefield...
+- **Udana próba:** ... That ended even before I had the chance to heat up.
+- **Nieudana próba:** I must've been too drunk on the heat of battle...
+- **Zwycięstwo:** This isn't enough. This isn't enough to achieve my lord's goals. I gotta be wilder, hotter, and puff my feathers up.
+- **Zwycięstwo EX CLEAR:** A family has been reduced to ash(家門一消). Just give us roosters feed... and we'll make sure the sand circle's picked clean of any vermin. Now that you've seen how useful the roosters can be, my lord, command us to our next battlefield, so that we may spread our wings there.
+- **Porażka:** My talons may break... my wings may burn... and my flesh may tear, but... I need to fight... more...! More...! Nngh...
 
 ### 000 Dom Pajęczyn: Uczeń Małego Palca — Sinclair
 
 > Piętnasta Tożsamość Sinclair
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 7                                                           |
-| HP                        | 66 (+2,28 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                       |
-| Poziom obrony             | poziom −2                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×2 (Fatal), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35%                                                   |
-| Grzech wyróżniony         | Posępność                                                   |
-| Przynależność             | Spider_House                                                |
-| Słowa kluczowe            | Oddech, Krwawienie                                          |
-| Data aktualizacji         | 20260205                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 7                                                              |
+| HP                        | 66 (+2,28 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                          |
+| Poziom obrony             | poziom −2                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 65% / 35%                                                      |
+| Grzech wyróżniony         | Posępność                                                      |
+| Przynależność             | Spider_House                                                   |
+| Słowa kluczowe            | Oddech, Krwawienie                                             |
+| Data aktualizacji         | 20260205                                                       |
 
 #### Umiejętność 1 (×3): Seria Ciosów [連擊]
 
@@ -2325,48 +2325,48 @@ Na koniec walki, przy Mocy [Oddech] 20+, zwiększa własny Licznik [Oddech] o 1
 
 #### Kwestie
 
-- **Pozyskanie Persony:** This lowly self of mine is yet to deserve the name of a Star. Until such a time arrives that I might inherit the title, I shall continue to be of service to my master and hone myself without end.
-- **Poranne pozdrowienie:** The day has dawned—I must pay my morning respects to master. Though I may find no welcome there, to hear my master groan so in constant torment, doomed to never know the reprieve of peaceful sleep, is... Yes, I must act as Ren (仁)—the Virtue of Humanity—dictates.
-- **Południowe pozdrowienie:** Once again, half the day has already slipped away. My humble self grows restless with such squandering of time, for it calls to mind the impending end of my existence. And yet... Whenever I witness the disorder and havoc those others raise, I find myself musing upon the merits of idleness.
-- **Wieczorne pozdrowienie:** As my master expects naught from my insignificant self... I must polish my blade through the dark of the night and persistently sharpen the form of my body so I may endure the dullness of todays and the emptiness of morrows.
-- **Rozmowa #1:** The child of the Thumb... appears to have been brutally manhandled by the Nursefather yet again. While it is indeed of great import to instruct one's apprentice with a stern hand, this lack of restraint hardly conforms to Li (禮)—the Virtue of Propriety. I see the child, though thrashed and beaten down into the dust, dutifully bring the Nursefather a fresh round of liquor...
-- **Rozmowa #2:** Keep silent for a moment, if you would. On a day such as this, with no duty calling my humble self beyond the House, there is a certain someone I must be wary of. Let us tread lightly here... Huh? You stayed put at the House of Spiders all day? Okay, then didya check out *The Cloudburst Blade* I told ya about? Hey, wait! Where are you going?!
-- **Rozmowa #3:** The depths of man's heart is indeed beyond fathoming. The hand that now pats the head of his apprentice—is it a gesture given out of sincere affection, or merely an act performed at the behest of the Prescript?
-- **Rozmowa po Uptie #1:** Though this blade of mine may impeccably mimic that of the one who came before me... they say the one true apprentice of the House had a prowess that my humble self cannot ever hope to match. What kind of warrior that one was, I have but my imagination to rely upon. And so my lowly self brandishes this blade in training, forever simulating, approaching the height to which I aspire.
-- **Rozmowa po Uptie #2:** The Nursefathers of the House of Spiders each receive a task of their own from the upper echelons of the Fingers, and their apprentices, in turn, either assist them with it or are given separate charges. Yet... they say the one who came before me used to complete all of those tasks single-handedly. To house within one's self the teachings and trials that embody each Nursefather's art of battle—the road toward such a realm seems unimaginably taxing.
+- **Pozyskanie Tożsamości:** This lowly self of mine is yet to deserve the name of a Star. Until such a time arrives that I might inherit the title, I shall continue to be of service to my master and hone myself without end.
+- **Poranne powitanie:** The day has dawned—I must pay my morning respects to master. Though I may find no welcome there, to hear my master groan so in constant torment, doomed to never know the reprieve of peaceful sleep, is... Yes, I must act as Ren (仁)—the Virtue of Humanity—dictates.
+- **Popołudniowe powitanie:** Once again, half the day has already slipped away. My humble self grows restless with such squandering of time, for it calls to mind the impending end of my existence. And yet... Whenever I witness the disorder and havoc those others raise, I find myself musing upon the merits of idleness.
+- **Wieczorne powitanie:** As my master expects naught from my insignificant self... I must polish my blade through the dark of the night and persistently sharpen the form of my body so I may endure the dullness of todays and the emptiness of morrows.
+- **Rozmowa 1:** The child of the Thumb... appears to have been brutally manhandled by the Nursefather yet again. While it is indeed of great import to instruct one's apprentice with a stern hand, this lack of restraint hardly conforms to Li (禮)—the Virtue of Propriety. I see the child, though thrashed and beaten down into the dust, dutifully bring the Nursefather a fresh round of liquor...
+- **Rozmowa 2:** Keep silent for a moment, if you would. On a day such as this, with no duty calling my humble self beyond the House, there is a certain someone I must be wary of. Let us tread lightly here... Huh? You stayed put at the House of Spiders all day? Okay, then didya check out *The Cloudburst Blade* I told ya about? Hey, wait! Where are you going?!
+- **Rozmowa 3:** The depths of man's heart is indeed beyond fathoming. The hand that now pats the head of his apprentice—is it a gesture given out of sincere affection, or merely an act performed at the behest of the Prescript?
+- **Rozmowa po synchronizacji 1:** Though this blade of mine may impeccably mimic that of the one who came before me... they say the one true apprentice of the House had a prowess that my humble self cannot ever hope to match. What kind of warrior that one was, I have but my imagination to rely upon. And so my lowly self brandishes this blade in training, forever simulating, approaching the height to which I aspire.
+- **Rozmowa po synchronizacji 2:** The Nursefathers of the House of Spiders each receive a task of their own from the upper echelons of the Fingers, and their apprentices, in turn, either assist them with it or are given separate charges. Yet... they say the one who came before me used to complete all of those tasks single-handedly. To house within one's self the teachings and trials that embody each Nursefather's art of battle—the road toward such a realm seems unimaginably taxing.
 - **Bezczynność:** I do not well understand these other Nursefathers... But at times, I find myself stricken... with envy. Whether it be affection or resentment, such attentiveness to one's apprentice evinces a degree of care.
-- **Uptie:** A rare assignment my master has bestowed upon me. I shall treasure this chance, so as not to cast shame upon the Moonlit Azure Blade (月下靑刀) my master has imparted unto me.
-- **Wysłanie:** A summons? Then I shall gladly answer it.
+- **Synchronizacja:** A rare assignment my master has bestowed upon me. I shall treasure this chance, so as not to cast shame upon the Moonlit Azure Blade (月下靑刀) my master has imparted unto me.
+- **Wybór do składu:** A summons? Then I shall gladly answer it.
 - **Wejście na etap:** ... At long last.
-- **Podgląd w bitwie:** A single straight stroke to fell them all...!
+- **Wybór w walce:** A single straight stroke to fell them all...!
 - **Rozpoczęcie ataku:** Permit me to demonstrate.
-- **Pochwianie wroga:** One mustn't submit so easily.
-- **Pochwianie:** Hngh...!
-- **Zabójstwo wroga:** Another step closer to that singular Way of the Blade.
-- **Śmierć:** A life so fleeting, a death meant to be... But this failure to inherit the name of a Star... is my woeful regret.
-- **Test zdany:** Such trifling matters does my master entrust me with...
-- **Test niezdany:** No outcome is without reason... This must be why I am yet unworthy of standing as one of The Pinky.
-- **Okrzyk zwycięstwa:** My endeavors were rather... wanting, but I shall not be dismayed. Though I may fail to inherit the name of a Star in this life, following in my master's footsteps shall sharpen and temper this insignificant self of mine.
-- **Spełnienie dodatkowych warunków:** How did you find the demonstration? My humble self is inclined to believe that I have gained something of value. Should I return bearing the heads of these fallen foes... Then perhaps, this time, my master might speak of the name Dihui Star... and how I am growing to deserve it.
-- **Jęk przegranej:** It seems my lowly self's usefulness... has run its course here. This sword of mine is still soft and dull—unable to safeguard the fragile, delicate master I serve, nor attain the uttermost height of the Way of the Blade. In the end, I have achieved nothing of worth...
+- **Przełamanie wroga:** One mustn't submit so easily.
+- **Przełamanie:** Hngh...!
+- **Pokonanie wroga:** Another step closer to that singular Way of the Blade.
+- **Własna śmierć:** A life so fleeting, a death meant to be... But this failure to inherit the name of a Star... is my woeful regret.
+- **Udana próba:** Such trifling matters does my master entrust me with...
+- **Nieudana próba:** No outcome is without reason... This must be why I am yet unworthy of standing as one of The Pinky.
+- **Zwycięstwo:** My endeavors were rather... wanting, but I shall not be dismayed. Though I may fail to inherit the name of a Star in this life, following in my master's footsteps shall sharpen and temper this insignificant self of mine.
+- **Zwycięstwo EX CLEAR:** How did you find the demonstration? My humble self is inclined to believe that I have gained something of value. Should I return bearing the heads of these fallen foes... Then perhaps, this time, my master might speak of the name Dihui Star... and how I am growing to deserve it.
+- **Porażka:** It seems my lowly self's usefulness... has run its course here. This sword of mine is still soft and dull—unable to safeguard the fragile, delicate master I serve, nor attain the uttermost height of the Way of the Blade. In the end, I have achieved nothing of worth...
 
 ### 000 Haute Couture:: Szkarłatny Bóg Le Rouge — Sinclair
 
 > Szesnasta Tożsamość Sinclair
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 8                                                           |
-| HP                        | 77 (+2,9 za poziom)                                         |
-| Szybkość (ulepszenia 1–4) | 3–6 / 4–6 / 4–7 / 4–7                                       |
-| Poziom obrony             | poziom +0                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×0,5 (Endured), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 55%                                                         |
-| Grzech wyróżniony         | Obżar.                                                      |
-| Przynależność             | Le_Rouge, Sisyphe                                           |
-| Słowa kluczowe            | Ładowanie, Krwawienie                                       |
-| Data aktualizacji         | 20261015                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 8                                                              |
+| HP                        | 77 (+2,9 za poziom)                                            |
+| Szybkość (ulepszenia 1–4) | 3–6 / 4–6 / 4–7 / 4–7                                          |
+| Poziom obrony             | poziom +0                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 55%                                                            |
+| Grzech wyróżniony         | Obżar.                                                         |
+| Przynależność             | Le_Rouge, Sisyphe                                              |
+| Słowa kluczowe            | Ładowanie, Krwawienie                                          |
+| Data aktualizacji         | 20261015                                                       |
 
 #### Umiejętność 1 (×3): La Pulsion
 
@@ -2909,54 +2909,54 @@ Na koniec ataku Umiejętnością ataku ten sojusznik odzyskuje 5% Maks. HP (min.
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Memories. Experiences. What could be the proof of "me," I wonder? I've made the climb again to find the answer no one's been able to give me.
-- **Poranne pozdrowienie:** A season begins again, and before long, it comes to an end. Then when one season ends, another begins. Season after season, the events within remain the same; but they are, in truth, trapped in a greater cycle: the cycle of the Voices—or, rather, the "Giants."
-- **Południowe pozdrowienie:** I thought the sunlight, the alien Voice... held the answer to my question. But... the sunlight gave me no answers, instead offering only encouragement... Maybe I don't yet have anything that I... truly desire...
-- **Wieczorne pozdrowienie:** Off-season... sale...? But why keep these piled here? I don't get it. If they don't sell, just eat them up. Start with the nearest dish, then move on to the next one until there's none left.
-- **Rozmowa #1:** Watching everything unfold exactly as I'd known it would is... such a scary feeling. So why does the Obsidian God keep trying to decide how everything must end? What worth could there be in a hollow cycle... that only spins in place...?
-- **Rozmowa #2:** ... The longer the adventure gets, the more I find words and expressions that I can't share with others. And even when I do, they don't seem to understand me. Maybe that's why I've begun talking to myself more and more frequently. At least the hunger subsides a little when I'm chewing on something.
-- **Rozmowa #3:** Why does everything have to end with death? Why can't we just start from the beginning again? I... don't get it. I don't like it. Why can't we just start over after we die? That way, we wouldn't ever have to hesitate before making a choice... That way, we could keep experiencing...
-- **Rozmowa po Uptie #1:** As I uncovered more and more of the unknown world, the cold retreated to an unseen corner of my mind; the hunger beneath my notice as the hollow of my heart filled. But now that I have learned all there is to be learned... I feel only the cold... and the loneliness.
-- **Rozmowa po Uptie #2:** This insatiable emptiness... this unquenchable thirst... Neither of these is mine, yet I cannot help but think they are. Every thread that comprises my being is... a wish of another, nailed into the sense of hunger. Then, this instinctive, unbearable voracity has to be... my nature, my fate to bear.
+- **Pozyskanie Tożsamości:** Memories. Experiences. What could be the proof of "me," I wonder? I've made the climb again to find the answer no one's been able to give me.
+- **Poranne powitanie:** A season begins again, and before long, it comes to an end. Then when one season ends, another begins. Season after season, the events within remain the same; but they are, in truth, trapped in a greater cycle: the cycle of the Voices—or, rather, the "Giants."
+- **Popołudniowe powitanie:** I thought the sunlight, the alien Voice... held the answer to my question. But... the sunlight gave me no answers, instead offering only encouragement... Maybe I don't yet have anything that I... truly desire...
+- **Wieczorne powitanie:** Off-season... sale...? But why keep these piled here? I don't get it. If they don't sell, just eat them up. Start with the nearest dish, then move on to the next one until there's none left.
+- **Rozmowa 1:** Watching everything unfold exactly as I'd known it would is... such a scary feeling. So why does the Obsidian God keep trying to decide how everything must end? What worth could there be in a hollow cycle... that only spins in place...?
+- **Rozmowa 2:** ... The longer the adventure gets, the more I find words and expressions that I can't share with others. And even when I do, they don't seem to understand me. Maybe that's why I've begun talking to myself more and more frequently. At least the hunger subsides a little when I'm chewing on something.
+- **Rozmowa 3:** Why does everything have to end with death? Why can't we just start from the beginning again? I... don't get it. I don't like it. Why can't we just start over after we die? That way, we wouldn't ever have to hesitate before making a choice... That way, we could keep experiencing...
+- **Rozmowa po synchronizacji 1:** As I uncovered more and more of the unknown world, the cold retreated to an unseen corner of my mind; the hunger beneath my notice as the hollow of my heart filled. But now that I have learned all there is to be learned... I feel only the cold... and the loneliness.
+- **Rozmowa po synchronizacji 2:** This insatiable emptiness... this unquenchable thirst... Neither of these is mine, yet I cannot help but think they are. Every thread that comprises my being is... a wish of another, nailed into the sense of hunger. Then, this instinctive, unbearable voracity has to be... my nature, my fate to bear.
 - **Bezczynność:** Undo only the silkiest threads... Grow tall and strong...
-- **Uptie:** At long last, the Buffet is served. We—I—shall devour this department store from foundation to apex, so that none among you shall ever scrape an empty plate again.
-- **Wysłanie:** I can't stop if I'm going to reach what I desire.
+- **Synchronizacja:** At long last, the Buffet is served. We—I—shall devour this department store from foundation to apex, so that none among you shall ever scrape an empty plate again.
+- **Wybór do składu:** I can't stop if I'm going to reach what I desire.
 - **Wejście na etap:** I don the virtues and ascend.
-- **Podgląd w bitwie 1:** ... Why did you call me?
-- **Podgląd w bitwie 2:** ... If you have questions to ask, raise your hand and wait. I will answer them one at a time.
+- **Wybór w walce 1:** ... Why did you call me?
+- **Wybór w walce 2:** ... If you have questions to ask, raise your hand and wait. I will answer them one at a time.
 - **Rozpoczęcie ataku 1:** I can't stop myself anymore.
 - **Rozpoczęcie ataku 2:** Wylewajcie się.
-- **Pochwianie wroga 1:** Move...
-- **Pochwianie wroga 2:** I drink when my throat burns with thirst.
-- **Pochwianie 1:** It hurts...
-- **Pochwianie 2:** It hurts...
-- **Po zabójstwie 1:** ... To the rock bottom you fall.
-- **Po zabójstwie 2:** I eat when I'm hungry, no more, no less.
-- **Śmierć #1:** Next time... I'll... climb higher...
-- **Śmierć #2:** ... I didn't want to... hurt anymore...
-- **Test zdany:** I just happened to know the answer ahead of time. It wasn't... a divine prophecy or anything.
-- **Test niezdany:** There is no better way to escape our fate.
-- **Okrzyk zwycięstwa:** I am a being woven from threads of fathomless hunger... This paltry "feast" cannot fill me. Bring me more. Scour for the Obsidian God's delicacies and present them before me—I should like to devour all that comes within my sight.
-- **Spełnienie dodatkowych warunków:** Mark my words, Obsidian God. At the end of this adventure... I *will* wrest free of my fate as you have gazed it.
-- **Jęk przegranej:** ... I am once again reduced to an experience. I am still nothing more than an experience that ravenously devours...
+- **Przełamanie wroga 1:** Move...
+- **Przełamanie wroga 2:** I drink when my throat burns with thirst.
+- **Przełamanie 1:** It hurts...
+- **Przełamanie 2:** It hurts...
+- **Pokonanie wroga 1:** ... To the rock bottom you fall.
+- **Pokonanie wroga 2:** I eat when I'm hungry, no more, no less.
+- **Własna śmierć 1:** Next time... I'll... climb higher...
+- **Własna śmierć 2:** ... I didn't want to... hurt anymore...
+- **Udana próba:** I just happened to know the answer ahead of time. It wasn't... a divine prophecy or anything.
+- **Nieudana próba:** There is no better way to escape our fate.
+- **Zwycięstwo:** I am a being woven from threads of fathomless hunger... This paltry "feast" cannot fill me. Bring me more. Scour for the Obsidian God's delicacies and present them before me—I should like to devour all that comes within my sight.
+- **Zwycięstwo EX CLEAR:** Mark my words, Obsidian God. At the end of this adventure... I *will* wrest free of my fate as you have gazed it.
+- **Porażka:** ... I am once again reduced to an experience. I am still nothing more than an experience that ravenously devours...
 
 ### 000 Biuro Klin Fikser — Sinclair
 
 > Siedemnasta Tożsamość Sinclair
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | wydarzenie 9110                                             |
-| HP                        | 72 (+2,52 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                       |
-| Poziom obrony             | poziom +0                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×0,5 (Endured), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 60% / 30%                                                   |
-| Grzech wyróżniony         | Obżar.                                                      |
-| Przynależność             | Wedge                                                       |
-| Słowa kluczowe            | Oddech, Wstrząs                                             |
-| Data aktualizacji         | 20261112                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | wydarzenie 9110                                                |
+| HP                        | 72 (+2,52 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                          |
+| Poziom obrony             | poziom +0                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 60% / 30%                                                      |
+| Grzech wyróżniony         | Obżar.                                                         |
+| Przynależność             | Wedge                                                          |
+| Słowa kluczowe            | Oddech, Wstrząs                                                |
+| Data aktualizacji         | 20261112                                                       |
 
 #### Umiejętność 1 (×3): Zderzenie
 
@@ -3241,27 +3241,27 @@ Na koniec tury nakłada 1 [Pośpiech] w następnej turze na 1 Tożsamość sojus
 
 #### Kwestie
 
-- **Pozyskanie Persony:** 'Twas my spear that skewered the foe's throat last! Surely that kill is mine to claim? That leaves thee with two, young Sinclair. Fair's fair. What kind of logic is that? We *both* ran that one through—so that's two and a half each. Seriously, how do you say that with a straight face?
-- **Poranne pozdrowienie:** Young Sinclair!! Come thee to the cupboard...! Prithee, fetch down the cereal...! Who saw fit to place it at such a lofty height?! ... I did. When I used to be able to reach it. Now I can't. W-well, that's... You know, if you'd actually bothered to read the fine print on the insurance, I wouldn't have been stuck like this...
-- **Południowe pozdrowienie:** "Tangsu*yuk*". "Yukgae*jang*"! "Jambon-beur*re*". Re... "Reblochon on potato gra*tin*"! Ugh... Tang... "Tangba*o*"...? O... "Omuri*ce*"! What sayest thou to that? Heh. "Smørre*brød*". Ehhhh?! "Ble"? "Bro"? What manner of food is that?! It's an open-faced sandwich. All right, then. Guess you're buying lunch today. *groan* Very well. I shall fetch some omurice... to go.
-- **Wieczorne pozdrowienie:** Nnngh...! *huff* *huff* Every evening... 'tis the same nightmare—those wretches tearing young Sinclair limb from limb, again and again... ...? Did you call me? Ah, n-nay! 'Tis nothing, nothing at all!
-- **Rozmowa #1:** ... Don Quixote, please tell me you haven't forgotten the upcoming insurance renewal. Hm?! N-nay, of course not...! ... And go over the add-ons. I swear, if you forget to get the clone body's growth shots covered again, I'm gonna... *sigh* 'Twas my fault, forsooth... Have I not admitted my guilt often enough...?
-- **Rozmowa #2:** Ugh... You know, you're getting *insufferable*. Nobody said you were wrong or anything. Verily, we ought to give him some space, young Sinclair... He hath yet to recover... No, enough is enough. All we said was we'll work together on this one job 'cause Fixers who think like you aren't a good fit for our Office, simple as that. And you had to be a miserable ass about it out of the blue! Could you please... never mind. Look, you little—stop frowning already, would you?
-- **Rozmowa #3:** A wedge, thou seest, is a weapon most divorced from cleaving and crushing. Behold the pinpoint-keen tip of this spear mine: dost thou see?! 'Tis a weapon of unparalleled efficiency! A strike most singular and focus most fine requireth little strength to execute. Such is the work befitting a "Wedge!" Consequently! Those who seek our Office with a quest in their bosom expect no brute strength, nay; 'tis swiftness and precision... founded upon the bedrock of shrewd and precise situational assessment! Heh heh, *that* is what our Office is!
-- **Rozmowa po Uptie #1:** Not exactly the kind of situation where we can afford to be polite. I'll get to skewering you right away. As a Fixer, I can scarce afford proper etiquette when lives stand at stake! Surely thou canst understand!
-- **Rozmowa po Uptie #2:** Our Office has particularly low tolerance for dickheads who like to dress themselves up as "selfless." Doubly so when the most selfish of them don't seem to realize that himself.
+- **Pozyskanie Tożsamości:** 'Twas my spear that skewered the foe's throat last! Surely that kill is mine to claim? That leaves thee with two, young Sinclair. Fair's fair. What kind of logic is that? We *both* ran that one through—so that's two and a half each. Seriously, how do you say that with a straight face?
+- **Poranne powitanie:** Young Sinclair!! Come thee to the cupboard...! Prithee, fetch down the cereal...! Who saw fit to place it at such a lofty height?! ... I did. When I used to be able to reach it. Now I can't. W-well, that's... You know, if you'd actually bothered to read the fine print on the insurance, I wouldn't have been stuck like this...
+- **Popołudniowe powitanie:** "Tangsu*yuk*". "Yukgae*jang*"! "Jambon-beur*re*". Re... "Reblochon on potato gra*tin*"! Ugh... Tang... "Tangba*o*"...? O... "Omuri*ce*"! What sayest thou to that? Heh. "Smørre*brød*". Ehhhh?! "Ble"? "Bro"? What manner of food is that?! It's an open-faced sandwich. All right, then. Guess you're buying lunch today. *groan* Very well. I shall fetch some omurice... to go.
+- **Wieczorne powitanie:** Nnngh...! *huff* *huff* Every evening... 'tis the same nightmare—those wretches tearing young Sinclair limb from limb, again and again... ...? Did you call me? Ah, n-nay! 'Tis nothing, nothing at all!
+- **Rozmowa 1:** ... Don Quixote, please tell me you haven't forgotten the upcoming insurance renewal. Hm?! N-nay, of course not...! ... And go over the add-ons. I swear, if you forget to get the clone body's growth shots covered again, I'm gonna... *sigh* 'Twas my fault, forsooth... Have I not admitted my guilt often enough...?
+- **Rozmowa 2:** Ugh... You know, you're getting *insufferable*. Nobody said you were wrong or anything. Verily, we ought to give him some space, young Sinclair... He hath yet to recover... No, enough is enough. All we said was we'll work together on this one job 'cause Fixers who think like you aren't a good fit for our Office, simple as that. And you had to be a miserable ass about it out of the blue! Could you please... never mind. Look, you little—stop frowning already, would you?
+- **Rozmowa 3:** A wedge, thou seest, is a weapon most divorced from cleaving and crushing. Behold the pinpoint-keen tip of this spear mine: dost thou see?! 'Tis a weapon of unparalleled efficiency! A strike most singular and focus most fine requireth little strength to execute. Such is the work befitting a "Wedge!" Consequently! Those who seek our Office with a quest in their bosom expect no brute strength, nay; 'tis swiftness and precision... founded upon the bedrock of shrewd and precise situational assessment! Heh heh, *that* is what our Office is!
+- **Rozmowa po synchronizacji 1:** Not exactly the kind of situation where we can afford to be polite. I'll get to skewering you right away. As a Fixer, I can scarce afford proper etiquette when lives stand at stake! Surely thou canst understand!
+- **Rozmowa po synchronizacji 2:** Our Office has particularly low tolerance for dickheads who like to dress themselves up as "selfless." Doubly so when the most selfish of them don't seem to realize that himself.
 - **Bezczynność:** ... How long is that punk going to leech on our Office? Prithee, practice patience! Thou recallest Lady Outis's reassurance, dost thou not? He shall depart anon following this contract's completion.
-- **Uptie:** Hey, don't glare at us now. We just poked you to make sure. Heh heh, I had heard that thou wert supposed to be "nice"—I expect naught else but the maximum generosity from thee!
-- **Wysłanie:** ... Are you trying to pick a fight with me?
+- **Synchronizacja:** Hey, don't glare at us now. We just poked you to make sure. Heh heh, I had heard that thou wert supposed to be "nice"—I expect naught else but the maximum generosity from thee!
+- **Wybór do składu:** ... Are you trying to pick a fight with me?
 - **Wejście na etap:** I'll skewer you all.
-- **Podgląd w bitwie:** ... Don Quixote told you to talk to me, didn't she? Tell her I don't have time for chit-chat either!
+- **Wybór w walce:** ... Don Quixote told you to talk to me, didn't she? Tell her I don't have time for chit-chat either!
 - **Rozpoczęcie ataku:** Skewer!
-- **Pochwianie wroga:** Let's make this quick.
-- **Pochwianie:** Tsk, no help at all...
-- **Zabójstwo wroga:** You guys always end up on a skewer, anyway.
-- **Śmierć:** What an... idiotic move...
-- **Test zdany:** ... All in a day's work.
-- **Test niezdany:** ... Heard you the first time! C'mon, this *has* to be right...
-- **Okrzyk zwycięstwa:** Phew... That be one quest behind us! What sayest thou, young Sinclair, to a moment's respite? We still have some headaches to deal with, but... Eh, it's whatever at this point, right?
-- **Spełnienie dodatkowych warunków:** They gave us some trouble, but— —verily, once accepted, no contract is beyond us! Yeah, this contract was also— —settled in the Wedgiest fashion! ARRRGH!!!!! Holy shit, can you stop cutting me off for one damn second?!
-- **Jęk przegranej:** Damn punk... I knew he'd hightail it the moment shit hit the fan... Alas... 'twas an expected outcome, was it not...? Tsk, don't talk...! You're gonna lose more blood than insurance's willing to cover...
+- **Przełamanie wroga:** Let's make this quick.
+- **Przełamanie:** Tsk, no help at all...
+- **Pokonanie wroga:** You guys always end up on a skewer, anyway.
+- **Własna śmierć:** What an... idiotic move...
+- **Udana próba:** ... All in a day's work.
+- **Nieudana próba:** ... Heard you the first time! C'mon, this *has* to be right...
+- **Zwycięstwo:** Phew... That be one quest behind us! What sayest thou, young Sinclair, to a moment's respite? We still have some headaches to deal with, but... Eh, it's whatever at this point, right?
+- **Zwycięstwo EX CLEAR:** They gave us some trouble, but— —verily, once accepted, no contract is beyond us! Yeah, this contract was also— —settled in the Wedgiest fashion! ARRRGH!!!!! Holy shit, can you stop cutting me off for one damn second?!
+- **Porażka:** Damn punk... I knew he'd hightail it the moment shit hit the fan... Alas... 'twas an expected outcome, was it not...? Tsk, don't talk...! You're gonna lose more blood than insurance's willing to cover...

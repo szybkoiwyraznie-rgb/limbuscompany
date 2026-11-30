@@ -7,7 +7,7 @@
 - Teksty w wersji `en`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endured).
+- **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endure).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
 ## Akta więźnia
@@ -23,24 +23,25 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                    |           Sezon | Grzech wyróżniony | Słowa kluczowe          |
-| -------: | --------------------------- | --------------: | ----------------- | ----------------------- |
-|        0 | LCB Sinner                  |               0 | Gloom             | Rupture                 |
-|       00 | Liu Assoc. South Section 6  |               0 | Wrath             | Burn                    |
-|      000 | G Corp. Manager Corporal    |               1 | Glut.             | Rupture                 |
-|       00 | R.B. Sous-chef              |               1 | Lust              | Bleed                   |
-|       00 | Rosespanner Workshop Fixer  |               2 | Glut.             | Charge, Tremor, Rupture |
-|      000 | Zwei Assoc. South Section 4 |               0 | Sloth             | —                       |
-|      000 | Twinhook Pirates First Mate |               3 | Lust              | Poise, Bleed            |
-|       00 | Kurokumo Clan Captain       |               3 | Lust              | Bleed                   |
-|      000 | Edgar Family Heir           |               4 | Gloom             | Sinking                 |
-|      000 | The Priest of La Manchaland |               5 | Gloom             | Bleed, Rupture          |
-|      000 | Firefist Office Survivor    |               5 | Lust              | Burn                    |
-|      000 | Heishou Pack - Si Branch    |               6 | Pride             | Rupture, Poise          |
-|      000 | Night Awls Capitano         | wydarzenie 9107 | Sloth             | Tremor, Bleed           |
-|      000 | Lobotomy E.G.O::Lamp        |               7 | Gloom             | Sinking, Burn           |
-|      000 | LCE E.G.O:: AEDD            |               7 | Envy              | Charge, Rupture         |
-|      000 | Dawn Office Rep             | wydarzenie 9109 | Wrath             | Burn, Tremor            |
+| Rzadkość | Identity                                |           Sezon | Grzech wyróżniony | Słowa kluczowe          |
+| -------: | --------------------------------------- | --------------: | ----------------- | ----------------------- |
+|        0 | LCB Sinner                              |               0 | Gloom             | Rupture                 |
+|       00 | Liu Assoc. South Section 6              |               0 | Wrath             | Burn                    |
+|      000 | G Corp. Manager Corporal                |               1 | Glut.             | Rupture                 |
+|       00 | R.B. Sous-chef                          |               1 | Lust              | Bleed                   |
+|       00 | Rosespanner Workshop Fixer              |               2 | Glut.             | Charge, Tremor, Rupture |
+|      000 | Zwei Assoc. South Section 4             |               0 | Sloth             | —                       |
+|      000 | Twinhook Pirates First Mate             |               3 | Lust              | Poise, Bleed            |
+|       00 | Kurokumo Clan Captain                   |               3 | Lust              | Bleed                   |
+|      000 | Edgar Family Heir                       |               4 | Gloom             | Sinking                 |
+|      000 | The Priest of La Manchaland             |               5 | Gloom             | Bleed, Rupture          |
+|      000 | Firefist Office Survivor                |               5 | Lust              | Burn                    |
+|      000 | Heishou Pack - Si Branch                |               6 | Pride             | Rupture, Poise          |
+|      000 | Night Awls Capitano                     | wydarzenie 9107 | Sloth             | Tremor, Bleed           |
+|      000 | Lobotomy E.G.O::Lamp                    |               7 | Gloom             | Sinking, Burn           |
+|      000 | LCE E.G.O:: AEDD                        |               7 | Envy              | Charge, Rupture         |
+|      000 | Dawn Office Rep                         | wydarzenie 9109 | Wrath             | Burn, Tremor            |
+|      000 | Haute Couture:: Le Rouge B2F Skein Nest |               8 | Glut.             | Bleed, Charge           |
 
 ## Profile
 
@@ -48,19 +49,19 @@
 
 > Gregor’s 1st Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 0                                                          |
-| Sezon                     | 0                                                          |
-| HP                        | 72 (+2,48 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                      |
-| Poziom obrony             | poziom +0                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endured), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 30%                                                  |
-| Grzech wyróżniony         | Gloom                                                      |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                         |
-| Słowa kluczowe            | Rupture                                                    |
-| Data aktualizacji         | 20230227                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 0                                                         |
+| Sezon                     | 0                                                         |
+| HP                        | 72 (+2,48 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                     |
+| Poziom obrony             | poziom +0                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
+| Progi Oszołomienia (HP)   | 70% / 30%                                                 |
+| Grzech wyróżniony         | Gloom                                                     |
+| Przynależność             | Limbus_Company, Limbus_Company_Lcb                        |
+| Słowa kluczowe            | Rupture                                                   |
+| Data aktualizacji         | 20230227                                                  |
 
 #### Umiejętność 1 (×3): Swipe
 
@@ -151,19 +152,19 @@ At the start of the combat phase, the ally with the least HP heals 5 HP.
 
 > Gregor’s 2nd Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 00                                                         |
-| Sezon                     | 0                                                          |
-| HP                        | 63 (+2,17 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                      |
-| Poziom obrony             | poziom −4                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                            |
-| Grzech wyróżniony         | Wrath                                                      |
-| Przynależność             | Liu                                                        |
-| Słowa kluczowe            | Burn                                                       |
-| Data aktualizacji         | 20230227                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 00                                                        |
+| Sezon                     | 0                                                         |
+| HP                        | 63 (+2,17 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
+| Poziom obrony             | poziom −4                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Grzech wyróżniony         | Wrath                                                     |
+| Przynależność             | Liu                                                       |
+| Słowa kluczowe            | Burn                                                      |
+| Data aktualizacji         | 20230227                                                  |
 
 #### Umiejętność 1 (×3): Single-point Stab
 
@@ -272,19 +273,19 @@ The 3rd and subsequent Coins of a skill inflict 1 Burn on hit.
 
 > Gregor’s 3rd Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 1                                                          |
-| HP                        | 66 (+2,28 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                      |
-| Poziom obrony             | poziom −2                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endured), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                            |
-| Grzech wyróżniony         | Glut.                                                      |
-| Przynależność             | G_Corp                                                     |
-| Słowa kluczowe            | Rupture                                                    |
-| Data aktualizacji         | 20230227                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 1                                                         |
+| HP                        | 66 (+2,28 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
+| Poziom obrony             | poziom −2                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Grzech wyróżniony         | Glut.                                                     |
+| Przynależność             | G_Corp                                                    |
+| Słowa kluczowe            | Rupture                                                   |
+| Data aktualizacji         | 20230227                                                  |
 
 #### Umiejętność 1 (×3): Hack
 
@@ -386,19 +387,19 @@ The ally with the least HP heals 5 HP after winning a clash.
 
 > Gregor’s 4th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 00                                                         |
-| Sezon                     | 1                                                          |
-| HP                        | 76 (+2,7 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                      |
-| Poziom obrony             | poziom +0                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Stagger (HP)        | 70% / 30%                                                  |
-| Grzech wyróżniony         | Lust                                                       |
-| Przynależność             | Backstreet_Cook                                            |
-| Słowa kluczowe            | Bleed                                                      |
-| Data aktualizacji         | 20230420                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 00                                                        |
+| Sezon                     | 1                                                         |
+| HP                        | 76 (+2,7 za poziom)                                       |
+| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                     |
+| Poziom obrony             | poziom +0                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
+| Progi Oszołomienia (HP)   | 70% / 30%                                                 |
+| Grzech wyróżniony         | Lust                                                      |
+| Przynależność             | Backstreet_Cook                                           |
+| Słowa kluczowe            | Bleed                                                     |
+| Data aktualizacji         | 20230420                                                  |
 
 #### Umiejętność 1 (×3): Keep It Fresh
 
@@ -499,19 +500,19 @@ Boost the healing of R.B. Chef de Cuisine Ryōshū’s Passive ‘Rustle Up’ b
 
 > Gregor’s 5th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 00                                                         |
-| Sezon                     | 2                                                          |
-| HP                        | 69 (+2,39 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                      |
-| Poziom obrony             | poziom −2                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                            |
-| Grzech wyróżniony         | Glut.                                                      |
-| Przynależność             | Trouble_Shooter                                            |
-| Słowa kluczowe            | Charge, Tremor, Rupture                                    |
-| Data aktualizacji         | 20230608                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 00                                                        |
+| Sezon                     | 2                                                         |
+| HP                        | 69 (+2,39 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
+| Poziom obrony             | poziom −2                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                           |
+| Grzech wyróżniony         | Glut.                                                     |
+| Przynależność             | Trouble_Shooter                                           |
+| Słowa kluczowe            | Charge, Tremor, Rupture                                   |
+| Data aktualizacji         | 20230608                                                  |
 
 #### Umiejętność 1 (×3): Rev Up
 
@@ -618,19 +619,19 @@ Inflict +1 Rupture to targets that have [Tremor]
 
 > Gregor’s 6th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 0                                                          |
-| HP                        | 90 (+3 za poziom)                                          |
-| Szybkość (ulepszenia 1–4) | 3–7 / 4–7 / 4–8 / 4–8                                      |
-| Poziom obrony             | poziom +5                                                  |
-| Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 50%                                                        |
-| Grzech wyróżniony         | Sloth                                                      |
-| Przynależność             | Zwei                                                       |
-| Słowa kluczowe            | —                                                          |
-| Data aktualizacji         | 20230810                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 0                                                         |
+| HP                        | 90 (+3 za poziom)                                         |
+| Szybkość (ulepszenia 1–4) | 3–7 / 4–7 / 4–8 / 4–8                                     |
+| Poziom obrony             | poziom +5                                                 |
+| Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
+| Progi Oszołomienia (HP)   | 50%                                                       |
+| Grzech wyróżniony         | Sloth                                                     |
+| Przynależność             | Zwei                                                      |
+| Słowa kluczowe            | —                                                         |
+| Data aktualizacji         | 20230810                                                  |
 
 #### Umiejętność 1 (×3): Standoff
 
@@ -747,19 +748,19 @@ If 1 ally with the highest Max HP is targeted by 2 or more attacks, gain 3 Defen
 
 > Gregor's 7th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 3                                                          |
-| HP                        | 66 (+2,28 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                      |
-| Poziom obrony             | poziom −3                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                            |
-| Grzech wyróżniony         | Lust                                                       |
-| Przynależność             | Dual_Hook_Pirate                                           |
-| Słowa kluczowe            | Poise, Bleed                                               |
-| Data aktualizacji         | 20231116                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 3                                                         |
+| HP                        | 66 (+2,28 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
+| Poziom obrony             | poziom −3                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Grzech wyróżniony         | Lust                                                      |
+| Przynależność             | Dual_Hook_Pirate                                          |
+| Słowa kluczowe            | Poise, Bleed                                              |
+| Data aktualizacji         | 20231116                                                  |
 
 #### Umiejętność 1 (×3): Negotiation Start
 
@@ -892,19 +893,19 @@ If 1 ally that has the most Poise defeats an enemy, gain 1 Pierce DMG Up next tu
 
 > Gregor's 8th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 00                                                         |
-| Sezon                     | 3                                                          |
-| HP                        | 76 (+2,6 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                      |
-| Poziom obrony             | poziom +1                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endured), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                            |
-| Grzech wyróżniony         | Lust                                                       |
-| Przynależność             | Black_Cloud                                                |
-| Słowa kluczowe            | Bleed                                                      |
-| Data aktualizacji         | 20240222                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 00                                                        |
+| Sezon                     | 3                                                         |
+| HP                        | 76 (+2,6 za poziom)                                       |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
+| Poziom obrony             | poziom +1                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                           |
+| Grzech wyróżniony         | Lust                                                      |
+| Przynależność             | Black_Cloud                                               |
+| Słowa kluczowe            | Bleed                                                     |
+| Data aktualizacji         | 20240222                                                  |
 
 #### Umiejętność 1 (×3): Lenticular Rend
 
@@ -1027,19 +1028,19 @@ When 1 ally with the slowest Speed hits an enemy that has 7+ [Bleed], inflict 1 
 
 > Gregor's 9th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 4                                                          |
-| HP                        | 66 (+2,28 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                      |
-| Poziom obrony             | poziom −4                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                            |
-| Grzech wyróżniony         | Gloom                                                      |
-| Przynależność             | Linton                                                     |
-| Słowa kluczowe            | Sinking                                                    |
-| Data aktualizacji         | 20240404                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 4                                                         |
+| HP                        | 66 (+2,28 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                     |
+| Poziom obrony             | poziom −4                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Grzech wyróżniony         | Gloom                                                     |
+| Przynależność             | Linton                                                    |
+| Słowa kluczowe            | Sinking                                                   |
+| Data aktualizacji         | 20240404                                                  |
 
 #### Umiejętność 1 (×3): Sabre Slash
 
@@ -1169,19 +1170,19 @@ Combat Start: 1 ally with the least SP loses 5 SP, then gains 1 [Gloom DMG Up]
 
 > Gregor’s 10th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 5                                                          |
-| HP                        | 108 (+3,41 za poziom)                                      |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                      |
-| Poziom obrony             | poziom +5                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 80%                                                        |
-| Grzech wyróżniony         | Gloom                                                      |
-| Przynależność             | La_Mancha_Land                                             |
-| Słowa kluczowe            | Bleed, Rupture                                             |
-| Data aktualizacji         | 20241031                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 5                                                         |
+| HP                        | 108 (+3,41 za poziom)                                     |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                     |
+| Poziom obrony             | poziom +5                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
+| Progi Oszołomienia (HP)   | 80%                                                       |
+| Grzech wyróżniony         | Gloom                                                     |
+| Przynależność             | La_Mancha_Land                                            |
+| Słowa kluczowe            | Bleed, Rupture                                            |
+| Data aktualizacji         | 20241031                                                  |
 
 #### Umiejętność 1 (×3): Sacrifice for the Family
 
@@ -1373,19 +1374,19 @@ In this Encounter, when this unit takes damage that brings their HP down to 0, n
 
 > Gregor’s 11th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 5                                                          |
-| HP                        | 82 (+2,95 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                      |
-| Poziom obrony             | poziom +3                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Stagger (HP)        | 70% / 0%                                                   |
-| Grzech wyróżniony         | Lust                                                       |
-| Przynależność             | Firepunch_Office                                           |
-| Słowa kluczowe            | Burn                                                       |
-| Data aktualizacji         | 20250306                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 5                                                         |
+| HP                        | 82 (+2,95 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                     |
+| Poziom obrony             | poziom +3                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
+| Progi Oszołomienia (HP)   | 70% / 0%                                                  |
+| Grzech wyróżniony         | Lust                                                      |
+| Przynależność             | Firepunch_Office                                          |
+| Słowa kluczowe            | Burn                                                      |
+| Data aktualizacji         | 20250306                                                  |
 
 #### Umiejętność 1 (×3): Flamethrow
 
@@ -1540,19 +1541,19 @@ At 1+ [District 12 Fuel] or [Overheated Fuel], if this unit Staggers or defeats 
 
 > Gregor’s 12th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 6                                                          |
-| HP                        | 69 (+2,39 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–7 / 3–7                                      |
-| Poziom obrony             | poziom +0                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                            |
-| Grzech wyróżniony         | Pride                                                      |
-| Przynależność             | Black_Beast_Snake, H_Corp                                  |
-| Słowa kluczowe            | Rupture, Poise                                             |
-| Data aktualizacji         | 20250515                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 6                                                         |
+| HP                        | 69 (+2,39 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–7 / 3–7                                     |
+| Poziom obrony             | poziom +0                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Grzech wyróżniony         | Pride                                                     |
+| Przynależność             | Black_Beast_Snake, H_Corp                                 |
+| Słowa kluczowe            | Rupture, Poise                                            |
+| Data aktualizacji         | 20250515                                                  |
 
 #### Umiejętność 1 (×3): Snake Fang
 
@@ -1699,19 +1700,19 @@ If this unit is killed in this Encounter: every turn, at Combat Start, apply 2 [
 
 > Gregor’s 13th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | wydarzenie 9107                                            |
-| HP                        | 69 (+2,39 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 1–4 / 2–5 / 3–6 / 3–6                                      |
-| Poziom obrony             | poziom −2                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endured), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                            |
-| Grzech wyróżniony         | Sloth                                                      |
-| Przynależność             | Nightstiletto                                              |
-| Słowa kluczowe            | Tremor, Bleed                                              |
-| Data aktualizacji         | 20251106                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | wydarzenie 9107                                           |
+| HP                        | 69 (+2,39 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 1–4 / 2–5 / 3–6 / 3–6                                     |
+| Poziom obrony             | poziom −2                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Grzech wyróżniony         | Sloth                                                     |
+| Przynależność             | Nightstiletto                                             |
+| Słowa kluczowe            | Tremor, Bleed                                             |
+| Data aktualizacji         | 20251106                                                  |
 
 #### Umiejętność 1 (×3): Gap Attack
 
@@ -1939,19 +1940,19 @@ After ally Attack using Base Attack Skills, if the enemy(Core) has 20%- HP, use 
 
 > Gregor’s 14th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 7                                                          |
-| HP                        | 86 (+3,14 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 1–6 / 1–5 / 1–4 / 1–4                                      |
-| Poziom obrony             | poziom +5                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endured), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 40%                                                        |
-| Grzech wyróżniony         | Gloom                                                      |
-| Przynależność             | Limbus_Company, Limbus_Company_Lce                         |
-| Słowa kluczowe            | Sinking, Burn                                              |
-| Data aktualizacji         | 20260205                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 7                                                         |
+| HP                        | 86 (+3,14 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 1–6 / 1–5 / 1–4 / 1–4                                     |
+| Poziom obrony             | poziom +5                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
+| Progi Oszołomienia (HP)   | 40%                                                       |
+| Grzech wyróżniony         | Gloom                                                     |
+| Przynależność             | Limbus_Company, Limbus_Company_Lce                        |
+| Słowa kluczowe            | Sinking, Burn                                             |
+| Data aktualizacji         | 20260205                                                  |
 
 #### Umiejętność 1 (×3): Intense Stare: Zero-Range
 
@@ -2191,19 +2192,19 @@ Turn End: Apply the following to the ally with the earliest Deployment order amo
 
 > Gregor's 15th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 7                                                          |
-| HP                        | 86 (+3,14 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 4–6 / 5–6 / 5–7 / 5–7                                      |
-| Poziom obrony             | poziom +3                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 60% / 30%                                                  |
-| Grzech wyróżniony         | Envy                                                       |
-| Przynależność             | Limbus_Company, Limbus_Company_Lce                         |
-| Słowa kluczowe            | Charge, Rupture                                            |
-| Data aktualizacji         | 20260319                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 7                                                         |
+| HP                        | 86 (+3,14 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 4–6 / 5–6 / 5–7 / 5–7                                     |
+| Poziom obrony             | poziom +3                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
+| Progi Oszołomienia (HP)   | 60% / 30%                                                 |
+| Grzech wyróżniony         | Envy                                                      |
+| Przynależność             | Limbus_Company, Limbus_Company_Lce                        |
+| Słowa kluczowe            | Charge, Rupture                                           |
+| Data aktualizacji         | 20260319                                                  |
 
 #### Umiejętność 1 (×3): Electric Release
 
@@ -2483,19 +2484,19 @@ Turn End: 3 allies with the earliest Deployment order each heal HP equal to (the
 
 > Gregor's 16th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | wydarzenie 9109                                            |
-| HP                        | 85 (+3,1 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                      |
-| Poziom obrony             | poziom +4                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 55%                                                        |
-| Grzech wyróżniony         | Wrath                                                      |
-| Przynależność             | Dawn                                                       |
-| Słowa kluczowe            | Burn, Tremor                                               |
-| Data aktualizacji         | 20260709                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | wydarzenie 9109                                           |
+| HP                        | 85 (+3,1 za poziom)                                       |
+| Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                     |
+| Poziom obrony             | poziom +4                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
+| Progi Oszołomienia (HP)   | 55%                                                       |
+| Grzech wyróżniony         | Wrath                                                     |
+| Przynależność             | Dawn                                                      |
+| Słowa kluczowe            | Burn, Tremor                                              |
+| Data aktualizacji         | 20260709                                                  |
 
 #### Umiejętność 1 (×3): Flash of Sunup
 
@@ -2829,3 +2830,273 @@ The ally who has the highest current HP inflicts 2 [Tremor] On Hit against enemi
 - **Victory Cry:** I pay much respect to your courage—takes a lot to keep on fighting, especially after those first few clashes must've taught you how outclassed you were. The wounds you've left on this little Office family have taught us a valuable lesson.
 - **Extra Conditions Fulfilled:** Must've been a bad day for these fellas or something... I wouldn't have hesitated to take on this contract had I known it would be this easy. Shall we secure the Books of other individuals while the opportunity permits? Sure, why not. Might as well make some extra cash while we're here. Ah, and do make sure to collect every last Zwei book. Those'll fetch a pretty penny.
 - **Defeat Wail:** I always knew... it would end this way. I've no attachment to life, but... I'm simply worried about the kid's future...
+
+### 000 Haute Couture:: Le Rouge B2F Skein Nest — Gregor
+
+> Gregor's 17th Identity
+
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 8                                                         |
+| HP                        | 80 (+3,2 za poziom)                                       |
+| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                     |
+| Poziom obrony             | poziom +3                                                 |
+| Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
+| Progi Oszołomienia (HP)   | 50% / 30%                                                 |
+| Grzech wyróżniony         | Glut.                                                     |
+| Przynależność             | Le_Rouge, Sisyphe                                         |
+| Słowa kluczowe            | Bleed, Charge                                             |
+| Data aktualizacji         | 20261126                                                  |
+
+#### Umiejętność 1 (×3): Pulsating Thread
+
+| Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Glut.  | Pierce |          2 |         +2 |      3 |           +3 |    1 |
+|          3 | Glut.  | Pierce |          2 |         +3 |      3 |           +3 |    1 |
+
+*Od ulepszenia 1:* [Combat Start] Heal 10% HP for the ally that has [Thread Tether] (once per turn)  
+[On Use] At fewer than 5 [Pulsation] Count, consume (2 x (5 - current [Pulsation] Count))% HP to raise [Pulsation] Count to 5  
+Moneta 1: [On Hit] Gain +2 [Pulsation] Count  
+Moneta 2: [On Hit] Gain +2 [Pulsation] Count  
+Moneta 3: [On Hit] Inflict 3 [Bleed]
+
+*Od ulepszenia 2:* [Combat Start] Heal 10% HP for the ally that has [Thread Tether] (once per turn)  
+[On Use] At fewer than 5 [Pulsation] Count, consume (2 x (5 - current [Pulsation] Count))% HP to raise [Pulsation] Count to 5  
+[On Use] If target has 6+ [Bleed] Potency, Coin Power +1  
+Moneta 1: [On Hit] Gain +2 [Pulsation] Count  
+Moneta 2: [On Hit] Gain +2 [Pulsation] Count  
+Moneta 3: [On Hit] Inflict 3 [Bleed]
+
+*Od ulepszenia 4:* [Combat Start] Heal 10% HP for the ally that has [Thread Tether] (once per turn)  
+[On Use] At fewer than 5 [Pulsation] Count, consume (2 x (5 - current [Pulsation] Count))% HP to raise [Pulsation] Count to 5  
+[On Use] Final Power +1 for every 2 [Pulsation] Potency on self (max 2)  
+[On Use] If target has 6+ [Bleed] Potency, Coin Power +1  
+Moneta 1: [On Hit] Gain +2 [Pulsation] Count  
+Moneta 2: [On Hit] Gain +2 [Pulsation] Count  
+Moneta 3: [On Hit] Inflict 3 [Bleed]
+
+#### Umiejętność 2 (×2): Yearning and Desire into a Single Strand
+
+| Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Lust   | Pierce |          4 |         +5 |      2 |           +4 |    1 |
+|          3 | Lust   | Pierce |          4 |         +6 |      2 |           +4 |    1 |
+
+*Od ulepszenia 1:* [Combat Start] Apply +4 [Charge] Count on allies that have [Thread Tether] (once per turn)  
+[Combat Start] Apply 1 [Offense Level Up] on all "Le Rouge" allied Identities or allied Identities that have equipped Lust Skills (including this unit; once per turn)  
+  
+[On Use] Consume 4 [Pulsation] Count to gain Final Power +1  
+Moneta 1: [On Hit] Gain +3 [Pulsation] Count  
+Moneta 1: [On Hit] Inflict +2 [Bleed] Count  
+Moneta 2: [On Hit] Gain +3 [Pulsation] Count  
+Moneta 2: [On Hit] Inflict 3 [Bleed]
+
+*Od ulepszenia 2:* [Combat Start] Apply +4 [Charge] Count on allies that have [Thread Tether] (once per turn)  
+[Combat Start] Apply 1 [Offense Level Up] on all "Le Rouge" allied Identities or allied Identities that have equipped Lust Skills (including this unit; once per turn)  
+  
+[On Use] Coin Power +1 for every 6 [Bleed] Potency on target (max 2)  
+[On Use] Consume 4 [Pulsation] Count to gain Final Power +1  
+Moneta 1: [On Hit] Gain +3 [Pulsation] Count  
+Moneta 1: [On Hit] Inflict +2 [Bleed] Count  
+Moneta 2: [On Hit] Gain +3 [Pulsation] Count  
+Moneta 2: [On Hit] Inflict 3 [Bleed]
+
+*Od ulepszenia 4:* [Combat Start] Apply +4 [Charge] Count on allies that have [Thread Tether] (once per turn)  
+[Combat Start] Apply 1 [Offense Level Up] on all "Le Rouge" allied Identities or allied Identities that have equipped Lust Skills (including this unit; once per turn)  
+  
+[On Use] Final Power +1 for every 2 [Pulsation] Potency on self (max 2)  
+[On Use] Coin Power +1 for every 6 [Bleed] Potency on target (max 2)  
+[On Use] Consume 4 [Pulsation] Count to gain Final Power +1  
+Moneta 1: [On Hit] Gain +3 [Pulsation] Count  
+Moneta 1: [On Hit] Inflict +2 [Bleed] Count  
+Moneta 2: [On Hit] Gain +3 [Pulsation] Count  
+Moneta 2: [On Hit] Inflict 3 [Bleed]
+
+#### Umiejętność 3 (×1): A Radiant Tangle of Thread
+
+| Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          3 | Lust   | Pierce |          4 |         +4 |      3 |           +5 |    1 |
+|          4 | Lust   | Pierce |          5 |         +4 |      3 |           +5 |    1 |
+
+*Od ulepszenia 3:* [Combat Start] Apply 2 [Offense Level Up] on self and the ally that has [Thread Tether]  
+[Combat Start] Apply 2 [Attack Power Up] and 3 [Stitched] on the ally that has [Thread Tether] (2 times per turn)  
+- If the said ally is "Le Rouge", apply 2 [Damage Up] additionally  
+  
+[On Use] At 2+ [Pulsation] Potency, Final Power +1  
+[On Use] If target has 6+ [Bleed] Potency, Coin Power +1  
+[On Use] Deal +30% damage for every [Bound in Crimson] on self  
+  
+[Attack End] Consume up to 15 [Pulsation] Count on self to apply +([Pulsation] Count consumed) [Charge] Count on the ally that has [Thread Tether]  
+- If target gained [Charge] Count beyond its max cap via this effect, heal (surplus Count)% HP on target  
+Moneta 1: [On Hit] Gain +8 [Pulsation] Count  
+Moneta 2: [On Hit] Inflict 1 [Defense Level Down]  
+Moneta 3: [On Hit] Inflict 3 [Bleed]
+
+*Od ulepszenia 4:* [Combat Start] Apply 2 [Offense Level Up] on self and the ally that has [Thread Tether]  
+[Combat Start] Apply 2 [Attack Power Up] and 3 [Stitched] on the ally that has [Thread Tether] (2 times per turn)  
+- If the said ally is "Le Rouge", apply 2 [Damage Up] additionally  
+  
+[On Use] Final Power +1 for every 2 [Pulsation] Potency on self (max 3)  
+[On Use] Coin Power +1 for every 6 [Bleed] Potency on target (max 2)  
+[On Use] Deal +30% damage for every [Bound in Crimson] on self  
+  
+[Attack End] Consume up to 15 [Pulsation] Count on self to apply +([Pulsation] Count consumed) [Charge] Count on the ally that has [Thread Tether]  
+- If target gained [Charge] Count beyond its max cap via this effect, heal (surplus Count)% HP on target  
+Moneta 1: [On Hit] Gain +8 [Pulsation] Count  
+Moneta 2: [On Hit] Inflict 1 [Defense Level Down]  
+Moneta 3: [On Hit] Inflict 3 [Bleed]
+
+#### Umiejętność 4 (×0): Tying Up Loose Ends
+
+| Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Envy   | Pierce |          4 |         +4 |      1 |           +0 |    1 |
+
+[Indiscriminate]  
+[Unclashable]  
+This Skill has the following properties:  
+- Does not trigger Defense Skills  
+- External effects cannot trigger this Skill to be Reused  
+- Its attack does not hit  
+  
+[Before Use] If target is an ally, change the Thread type on self  
+- [Ruby Thread of Desire] -> [Golden Thread of Yearning]  
+- [Golden Thread of Yearning] -> [Sapphire Thread of Comfort]  
+- [Sapphire Thread of Comfort] -> [Ruby Thread of Desire]  
+  
+[On Use] If this unit does not have Thread, gain [Ruby Thread of Desire]  
+  
+[Attack End] If target is an ally, apply [Thread Tether] on target and activate the following effects based on Thread on self  
+- [Ruby Thread of Desire]: Apply +6 [Charge] Count on target  
+- [Golden Thread of Yearning]: Apply 1 [Attack Power Up] and 1 [Damage Up] on target  
+- [Sapphire Thread of Comfort]: Heal 15% HP each on self and target
+
+#### Umiejętność 5 (×0): Draw Forth the Thread
+
+| Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Pride  | Pierce |          6 |         +2 |      2 |           +3 |    3 |
+
+[Unclashable]  
+  
+On Hit using this Skill, heal 8% HP on self (once per Coin)  
+  
+[On Use] Gain +3 [Pulsation] Count  
+Moneta 1: [On Hit] Inflict +2 [Bleed] Count  
+Moneta 2: [On Hit] Inflict 1 [Bleed]  
+Moneta 2: [On Hit] Consume 5 [Pulsation] Count to Reuse this Coin (once per Skill)
+
+#### Obrona: Where the Thread Entwines
+
+| Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Neutral | obrona: blok |          3 |        +10 |      1 |           +3 |    1 |
+|          4 | Lust    | obrona: blok |          3 |        +10 |      1 |           +3 |    1 |
+
+*Od ulepszenia 1:* [Clashable Guard]  
+[Duality]  
+If this Skill targeted an ally, this Skill becomes [Unclashable]  
+  
+[Combat Start] Gain 2 [Stitched] (once per turn)  
+[Combat Start] Gain +4 [Pulsation] Count (2 times per turn)  
+[Combat Start] If this Skill targeted an ally, use the "Tying Up Loose Ends" Skill on the targeted ally (once per turn)  
+Moneta 1: [Unbreakable Coin]
+
+*Od ulepszenia 4:* [Clashable Guard]  
+[Duality]  
+If this Skill targeted an ally, this Skill becomes [Unclashable]  
+  
+[Combat Start] Gain 2 [Stitched] (once per turn)  
+[Combat Start] Apply +2 [Charge] Count on all allied Identities that have equipped Lust Skills (including this unit; once per turn)  
+[Combat Start] Gain +4 [Pulsation] Count (2 times per turn)  
+[Combat Start] If this Skill targeted an ally, use the "Tying Up Loose Ends" Skill on the targeted ally (once per turn)  
+Moneta 1: [Unbreakable Coin]
+
+#### Pasywka bojowa: A new Voice... A new, *Crimson* Voice
+
+*od ulepszenia 1*
+
+Gain 1 [Pulsation] Potency for every 10 cumulative [Pulsation] Count this unit consumes in this Encounter  
+  
+If Haute Couture::The Crimson God of Le Rouge Sinclair is on the field, apply 1 [Golden Shroud]  
+  
+Turn Start: At max [Bound in Crimson], allied Haute Couture::The Crimson God of Le Rouge Sinclair Identity gains the following effects while under the [Noble Dignity] state (once per Encounter):  
+- Gain 1 [Crimson Cradle]  
+- [Pulsation] Count max cap +5  
+- Gain +5 [Pulsation] Count before using the "La Voracité" and "La Castration" Skills
+
+#### Pasywka bojowa: Skein in a Snarl
+
+*od ulepszenia 1*
+
+HP consumption effects from this unit's Base Skills do not Stagger or reduce this unit's HP below 1 (At 1 HP, Base Skill effects that consume HP will be activated for free)  
+  
+At Attack End of Lust Skill used against an enemy by the ally that has [Thread Tether], this unit uses the "Draw Forth the Thread" Skill against the main target of the said attack (once per turn)  
+- If the main target is already defeated, the "Draw Forth the Thread" Skill is used against a random enemy  
+- When using the "Draw Forth the Thread" Skill due to this effect, gain 1 [Bound in Crimson]
+
+#### Pasywka bojowa: A new Voice... A new, *Crimson* Voice
+
+*od ulepszenia 2*
+
+Gain 1 [Pulsation] Potency for every 10 cumulative [Pulsation] Count this unit consumes in this Encounter  
+  
+If Haute Couture::The Crimson God of Le Rouge Sinclair is on the field, apply 1 [Golden Shroud]  
+  
+Turn Start: At max [Bound in Crimson], allied Haute Couture::The Crimson God of Le Rouge Sinclair Identity gains the following effects while under the [Noble Dignity] state (once per Encounter):  
+- Gain 1 [Crimson Cradle]  
+- [Pulsation] Count max cap +5  
+- Gain +5 [Pulsation] Count before using the "La Voracité" and "La Castration" Skills
+
+#### Pasywka bojowa: Skein in a Snarl
+
+*od ulepszenia 2*
+
+HP consumption effects from this unit's Base Skills do not Stagger or reduce this unit's HP below 1 (At 1 HP, Base Skill effects that consume HP will be activated for free)  
+  
+At Attack End of Lust Skill used against an enemy by the ally that has [Thread Tether], this unit uses the "Draw Forth the Thread" Skill against the main target of the said attack (once per turn)  
+- If the main target is already defeated, the "Draw Forth the Thread" Skill is used against a random enemy  
+- When using the "Draw Forth the Thread" Skill due to this effect, gain 1 [Bound in Crimson]
+
+#### Pasywka bojowa: All right, suppose I'll get wheeling then, huh?
+
+*od ulepszenia 2; rezonans 3× Lust*
+
+Combat Start: Gain 1 [Stitched]  
+Combat Start: Gain +(Lust Reson.) [Pulsation] Count (max 7)
+
+#### Pasywka wsparcia: Darning
+
+*od ulepszenia 3; rezonans 4× Lust*
+
+Combat Start: Apply 1 [Stitched] on 1 ally that has the lowest current HP percentage
+
+#### Kwestie
+
+- **Identity Acquisition:** Here for some thread? All right, then tell me what you're here for—let's see what color your desires and longings have. If it's a shade I can admire, well... I might just let you have some.
+- **Morning Greeting:** The season's barely begun, and you're already making the most of it. With that much want to draw on, I'd say we can look forward to spinning some fine thread. So, come on... let me hear it, won't you? Lucky for you, I've got all the time in the world to listen.
+- **Afternoon Greeting:** Think I'll take a little weight off the wheel... *groan* With the Voice of Fate gone quiet, no sense wearing myself down, spinning without a break... Ah, join me for a bite? This new Voice—the *Crimson* Voice—has deigned to speak to us. And He says when the urge to consume comes calling, we're to let it have its way.
+- **Evening Greeting:** Waiting 'til the last minute, aren't you? Coming to me for thread now, when the next season's about to roll in... *puff* ... Oh, I see. So this yearning of yours isn't some passing whim that just frays away with the change of the season—sure, I like that. All right, suppose I'll get wheeling then, huh?
+- **Chatter #1:** Hmm... A radiant color, still steeped in sunlight. Back in the day, I'd have had a hard time letting thread like that go... But you know, things change. Nowadays, I find myself looking past the thread's beauty, instead admiring the hides I'll sew with it.
+- **Chatter #2:** ... Let's say you'll just be spinning your wheels if there's no dye to work with. Best you stop by the Dyehouse for a bit. You'll have to take a number and get in the queue for the popular stuff... Ah, though you could get through a fair bit quicker if you don't rub that fella in the Dyehouse the wrong way... *Could*. Hah, and if you're a smoker, make sure to let the cigarette wait its turn outside.
+- **Chatter #3:** I've got... well, *this* for an arm, you see. Hard to do anything that needs a delicate touch when one side of you's built like this. But... see this? Attach a doodad here, another thingamajig there—and as far as useful goes... *puff* it can pull its weight, I suppose. Look, I can run the needle through this part and thread it with the other... And there you go. Usually takes at least three people to pull that off.
+- **Post-Uptie Chat 1:** Get a good grip on that cocoon, wring it dry... and all kinds of desire will ooze and spill from it. Liquid desires that will draw out into a single fine thread... Twist it once, give it another turn... *puff* Hard not to reach for it when it's just there for the taking. Say, why don't we settle on a little deal? I take half for myself, and you buy the half that's left. Come on, it's a fair enough arrangement, isn't it? You get to leave with the thread you want instead of joining my spools yourself.
+- **Post-Uptie Chat 2:** All that time at the wheel, and every last thread went to patch and cover someone else's back—because that was what the Voice of Fate wanted. *puff* And I'm following wherever the Voice leads, same as ever. This time, the Crimson Voice says that the thread I spin's gonna warm my own back, and I live to obey His instructions. Oh, but that shouldn't mean I'm... feathering my own nest.
+- **Idle:** ... Getting bored? Why don't you light one up, then? My Skein Nest here's a smoking area.
+- **Uptying:** Right, our wants have crossed threads, eh? And there's only one way... to align them. One desire must be swallowed to make room for the other.
+- **Deployment:** So, got some thread you want spun?
+- **Stage Entry:** I like to work without hindrance. Guess I'll have to get rid of these myself.
+- **Viewed in Battle:** Hmm... Did you bring the dye you need?
+- **Commencing Attack:** Bygone things of eld. That's all they are.
+- **Enemy Stagger:** That's just the way it goes.
+- **Staggered:** The thread's all tangled up...!
+- **Enemy Killed:** My yearning was simply more honest than yours. No dressing it up.
+- **Death:** Couldn't find... a spool for it...
+- **Check Passed:** Well, I had nice material to spin from.
+- **Check Failed:** Thread spun under hindrance—that's what this is. You can't expect any beautiful colors.
+- **Victory Cry:** With this... every last strand's been drawn. A bit less radiant after that business with those things of eld, but give it some decent hide to hold it together, and it'll serve nicely enough. *puff* What was that? Well, can't argue with that. These days, fine thread's no longer the be-all end-all like it used to be for me.
+- **Extra Conditions Fulfilled:** Now that's... almost making me covet it in earnest. Spun clear as a gemstone, a vivid crimson with a shine to match. *puff* Have you got a spool for it? No? Th-that's, uh... fine. Make it into a nice and round tangle of yarn. Round, all right? That's the most stable shape.
+- **Defeat Wail:** No need to... make a big deal out of it. I suppose my yearning just didn't measure up. When one desire's greater, the other gets swallowed to make room. It's always been— ... Has it? My yearning... wasn't strong enough? Hundreds, *thousands* of seasons, each one layered into the next... and it still wasn't enough?!

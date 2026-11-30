@@ -7,7 +7,7 @@
 - Teksty w wersji `kr`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endured).
+- **Odporności**: mnożnik obrażeń danego typu (×2 = 취약, ×0,5 = 견딤).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
 ## Akta więźnia
@@ -47,19 +47,19 @@
 
 > 료슈의 첫번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 0                                                      |
-| Sezon                     | 0                                                      |
-| HP                        | 66 (+2,28 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                  |
-| Poziom obrony             | poziom −4                                              |
-| Odporności                | 참격 ×0,5 (Endured), 관통 ×1 (Normal), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                        |
-| Grzech wyróżniony         | 탐식                                                   |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                     |
-| Słowa kluczowe            | 호흡                                                   |
-| Data aktualizacji         | 20230227                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 0                                                |
+| Sezon                     | 0                                                |
+| HP                        | 66 (+2,28 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                            |
+| Poziom obrony             | poziom −4                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                  |
+| Grzech wyróżniony         | 탐식                                             |
+| Przynależność             | Limbus_Company, Limbus_Company_Lcb               |
+| Słowa kluczowe            | 호흡                                             |
+| Data aktualizacji         | 20230227                                         |
 
 #### Umiejętność 1 (×3): 칠하기
 
@@ -146,19 +146,19 @@ Moneta 2: [적중시] 다음 턴에 호흡 2 얻음
 
 > 료슈의 두번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 00                                                     |
-| Sezon                     | 0                                                      |
-| HP                        | 63 (+2,17 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                  |
-| Poziom obrony             | poziom −4                                              |
-| Odporności                | 참격 ×0,5 (Endured), 관통 ×1 (Normal), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                        |
-| Grzech wyróżniony         | 나태                                                   |
-| Przynależność             | Seven                                                  |
-| Słowa kluczowe            | 파열                                                   |
-| Data aktualizacji         | 20230227                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 00                                               |
+| Sezon                     | 0                                                |
+| HP                        | 63 (+2,17 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
+| Poziom obrony             | poziom −4                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                  |
+| Grzech wyróżniony         | 나태                                             |
+| Przynależność             | Seven                                            |
+| Słowa kluczowe            | 파열                                             |
+| Data aktualizacji         | 20230227                                         |
 
 #### Umiejętność 1 (×3): 슬래시
 
@@ -247,19 +247,19 @@ Moneta 1: [적중시] 다음 턴에 참격 취약 3 부여
 
 > 료슈의 세번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 0                                                      |
-| HP                        | 73 (+2,51 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                  |
-| Poziom obrony             | poziom +0                                              |
-| Odporności                | 참격 ×2 (Fatal), 관통 ×0,5 (Endured), 타격 ×1 (Normal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                        |
-| Grzech wyróżniony         | 탐식                                                   |
-| Przynależność             | Black_Cloud                                            |
-| Słowa kluczowe            | 출혈                                                   |
-| Data aktualizacji         | 20230227                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 0                                                |
+| HP                        | 73 (+2,51 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                            |
+| Poziom obrony             | poziom +0                                        |
+| Odporności                | 참격 ×2 (취약), 관통 ×0,5 (견딤), 타격 ×1 (보통) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                  |
+| Grzech wyróżniony         | 탐식                                             |
+| Przynależność             | Black_Cloud                                      |
+| Słowa kluczowe            | 출혈                                             |
+| Data aktualizacji         | 20230227                                         |
 
 #### Umiejętność 1 (×3): 발경
 
@@ -359,19 +359,19 @@ Moneta 2: [적중시] 공격 레벨 감소 5 부여
 
 > 료슈의 네번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 1                                                      |
-| HP                        | 70 (+2,4 za poziom)                                    |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                  |
-| Poziom obrony             | poziom −2                                              |
-| Odporności                | 참격 ×0,5 (Endured), 관통 ×2 (Fatal), 타격 ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                        |
-| Grzech wyróżniony         | 색욕                                                   |
-| Przynależność             | Backstreet_Cook                                        |
-| Słowa kluczowe            | 출혈                                                   |
-| Data aktualizacji         | 20230420                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 1                                                |
+| HP                        | 70 (+2,4 za poziom)                              |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                            |
+| Poziom obrony             | poziom −2                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                  |
+| Grzech wyróżniony         | 색욕                                             |
+| Przynależność             | Backstreet_Cook                                  |
+| Słowa kluczowe            | 출혈                                             |
+| Data aktualizacji         | 20230420                                         |
 
 #### Umiejętność 1 (×3): 요.준
 
@@ -473,19 +473,19 @@ Moneta 3: [앞면 적중시] 마지막 코인의 피해량 5% 증가
 
 > 료슈의 다섯번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 0                                                      |
-| HP                        | 66 (+2,28 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                  |
-| Poziom obrony             | poziom −4                                              |
-| Odporności                | 참격 ×0,5 (Endured), 관통 ×1 (Normal), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                        |
-| Grzech wyróżniony         | 오만                                                   |
-| Przynależność             | W_Corp                                                 |
-| Słowa kluczowe            | 충전                                                   |
-| Data aktualizacji         | 20230824                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 0                                                |
+| HP                        | 66 (+2,28 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                            |
+| Poziom obrony             | poziom −4                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                  |
+| Grzech wyróżniony         | 오만                                             |
+| Przynależność             | W_Corp                                           |
+| Słowa kluczowe            | 충전                                             |
+| Data aktualizacji         | 20230824                                         |
 
 #### Umiejętność 1 (×3): 에.순
 
@@ -620,19 +620,19 @@ Moneta 4: [적 처치 시] 스킬 사용시 충전 횟수를 15 소모했다면,
 
 > 료슈의 여섯번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 00                                                     |
-| Sezon                     | 3                                                      |
-| HP                        | 76 (+2,6 za poziom)                                    |
-| Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                                  |
-| Poziom obrony             | poziom +0                                              |
-| Odporności                | 참격 ×1 (Normal), 관통 ×0,5 (Endured), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35%                                              |
-| Grzech wyróżniony         | 색욕                                                   |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcc                     |
-| Słowa kluczowe            | 호흡, 진동, 파열                                       |
-| Data aktualizacji         | 20231116                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 00                                               |
+| Sezon                     | 3                                                |
+| HP                        | 76 (+2,6 za poziom)                              |
+| Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                            |
+| Poziom obrony             | poziom +0                                        |
+| Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
+| Progi Oszołomienia (HP)   | 65% / 35%                                        |
+| Grzech wyróżniony         | 색욕                                             |
+| Przynależność             | Limbus_Company, Limbus_Company_Lcc               |
+| Słowa kluczowe            | 호흡, 진동, 파열                                 |
+| Data aktualizacji         | 20231116                                         |
 
 #### Umiejętność 1 (×3): 밀치기
 
@@ -770,19 +770,19 @@ Moneta 3: [적중시] 진동 폭발
 
 > 료슈의 일곱번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 00                                                     |
-| Sezon                     | 0                                                      |
-| HP                        | 76 (+2,6 za poziom)                                    |
-| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                  |
-| Poziom obrony             | poziom −1                                              |
-| Odporności                | 참격 ×1 (Normal), 관통 ×2 (Fatal), 타격 ×0,5 (Endured) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                        |
-| Grzech wyróżniony         | 탐식                                                   |
-| Przynależność             | Liu                                                    |
-| Słowa kluczowe            | 화상                                                   |
-| Data aktualizacji         | 20240307                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 00                                               |
+| Sezon                     | 0                                                |
+| HP                        | 76 (+2,6 za poziom)                              |
+| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                            |
+| Poziom obrony             | poziom −1                                        |
+| Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                  |
+| Grzech wyróżniony         | 탐식                                             |
+| Przynależność             | Liu                                              |
+| Słowa kluczowe            | 화상                                             |
+| Data aktualizacji         | 20240307                                         |
 
 #### Umiejętność 1 (×3): 전면전
 
@@ -908,19 +908,19 @@ Moneta 4: [적중시] 대상의 [화상]이 10 이상이면, 피해량 +40%
 
 > 료슈의 여덟번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 4                                                      |
-| HP                        | 70 (+2,4 za poziom)                                    |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                  |
-| Poziom obrony             | poziom −2                                              |
-| Odporności                | 참격 ×1 (Normal), 관통 ×2 (Fatal), 타격 ×0,5 (Endured) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                        |
-| Grzech wyróżniony         | 오만                                                   |
-| Przynależność             | Linton                                                 |
-| Słowa kluczowe            | 호흡                                                   |
-| Data aktualizacji         | 20240418                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 4                                                |
+| HP                        | 70 (+2,4 za poziom)                              |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                            |
+| Poziom obrony             | poziom −2                                        |
+| Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                  |
+| Grzech wyróżniony         | 오만                                             |
+| Przynależność             | Linton                                           |
+| Słowa kluczowe            | 호흡                                             |
+| Data aktualizacji         | 20240418                                         |
 
 #### Umiejętność 1 (×3): 응접도 1식 사냥
 
@@ -1059,19 +1059,19 @@ Moneta 2: [적 처치 시] [버.표]가 있는 무작위 대상에게 스킬 1�
 
 > 료슈의 아홉번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 00                                                     |
-| Sezon                     | 4                                                      |
-| HP                        | 71 (+2,4 za poziom)                                    |
-| Szybkość (ulepszenia 1–4) | 4–6 / 4–6 / 4–7 / 4–7                                  |
-| Poziom obrony             | poziom +0                                              |
-| Odporności                | 참격 ×1 (Normal), 관통 ×0,5 (Endured), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                        |
-| Grzech wyróżniony         | 색욕                                                   |
-| Przynależność             | Yurodivy                                               |
-| Słowa kluczowe            | 진동                                                   |
-| Data aktualizacji         | 20240613                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 00                                               |
+| Sezon                     | 4                                                |
+| HP                        | 71 (+2,4 za poziom)                              |
+| Szybkość (ulepszenia 1–4) | 4–6 / 4–6 / 4–7 / 4–7                            |
+| Poziom obrony             | poziom +0                                        |
+| Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                  |
+| Grzech wyróżniony         | 색욕                                             |
+| Przynależność             | Yurodivy                                         |
+| Słowa kluczowe            | 진동                                             |
+| Data aktualizacji         | 20240613                                         |
 
 #### Umiejętność 1 (×3): 나사빠진 놈들
 
@@ -1191,19 +1191,19 @@ Moneta 3: [적중시] [진동 폭발]. 대상의 [진동] 횟수 1 감소
 
 > 료슈의 열번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | wydarzenie 9104                                        |
-| HP                        | 69 (+2,34 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                  |
-| Poziom obrony             | poziom +0                                              |
-| Odporności                | 참격 ×1 (Normal), 관통 ×2 (Fatal), 타격 ×0,5 (Endured) |
-| Progi Stagger (HP)        | 65% / 35%                                              |
-| Grzech wyróżniony         | 우울                                                   |
-| Przynależność             | L_Corp                                                 |
-| Słowa kluczowe            | 충전, 출혈                                             |
-| Data aktualizacji         | 20240905                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | wydarzenie 9104                                  |
+| HP                        | 69 (+2,34 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
+| Poziom obrony             | poziom +0                                        |
+| Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
+| Progi Oszołomienia (HP)   | 65% / 35%                                        |
+| Grzech wyróżniony         | 우울                                             |
+| Przynależność             | L_Corp                                           |
+| Słowa kluczowe            | 충전, 출혈                                       |
+| Data aktualizacji         | 20240905                                         |
 
 #### Umiejętność 1 (×3): 둘 다 닥쳐라
 
@@ -1419,19 +1419,19 @@ Moneta 2: [적중시] [참회] 2 얻음 (턴 당 1회)
 
 > 료슈의 열한번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 5                                                      |
-| HP                        | 69 (+2,34 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                  |
-| Poziom obrony             | poziom −2                                              |
-| Odporności                | 참격 ×0,5 (Endured), 관통 ×1 (Normal), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35%                                              |
-| Grzech wyróżniony         | 색욕                                                   |
-| Przynależność             | Black_Beast_Rabbit, H_Corp                             |
-| Słowa kluczowe            | 파열                                                   |
-| Data aktualizacji         | 20250320                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 5                                                |
+| HP                        | 69 (+2,34 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                            |
+| Poziom obrony             | poziom −2                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
+| Progi Oszołomienia (HP)   | 65% / 35%                                        |
+| Grzech wyróżniony         | 색욕                                             |
+| Przynależność             | Black_Beast_Rabbit, H_Corp                       |
+| Słowa kluczowe            | 파열                                             |
+| Data aktualizacji         | 20250320                                         |
 
 #### Umiejętność 1 (×3): 순보
 
@@ -1583,19 +1583,19 @@ Moneta 1: [적중시] [파열] 횟수 1 증가
 
 > 료슈의 열두번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 6                                                      |
-| HP                        | 69 (+2,39 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                  |
-| Poziom obrony             | poziom −2                                              |
-| Odporności                | 참격 ×1 (Normal), 관통 ×0,5 (Endured), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 50%                                                    |
-| Grzech wyróżniony         | 질투                                                   |
-| Przynależność             | N_Corp                                                 |
-| Słowa kluczowe            | 출혈, 진동                                             |
-| Data aktualizacji         | 20250911                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 6                                                |
+| HP                        | 69 (+2,39 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                            |
+| Poziom obrony             | poziom −2                                        |
+| Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
+| Progi Oszołomienia (HP)   | 50%                                              |
+| Grzech wyróżniony         | 질투                                             |
+| Przynależność             | N_Corp                                           |
+| Słowa kluczowe            | 출혈, 진동                                       |
+| Data aktualizacji         | 20250911                                         |
 
 #### Umiejętność 1 (×3): 경멸스러운 것
 
@@ -1906,19 +1906,19 @@ Moneta 2: [적중시] [출혈] 5 부여, [출혈] 횟수 2 증가
 
 > 료슈의 열세번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 6                                                      |
-| HP                        | 82 (+2,82 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–6 / 4–6 / 4–7 / 4–7                                  |
-| Poziom obrony             | poziom +2                                              |
-| Odporności                | 참격 ×2 (Fatal), 관통 ×0,5 (Endured), 타격 ×1 (Normal) |
-| Progi Stagger (HP)        | 30%                                                    |
-| Grzech wyróżniony         | 우울                                                   |
-| Przynależność             | H_Corp                                                 |
-| Słowa kluczowe            | 호흡, 파열                                             |
-| Data aktualizacji         | 20251204                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 6                                                |
+| HP                        | 82 (+2,82 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–6 / 4–6 / 4–7 / 4–7                            |
+| Poziom obrony             | poziom +2                                        |
+| Odporności                | 참격 ×2 (취약), 관통 ×0,5 (견딤), 타격 ×1 (보통) |
+| Progi Oszołomienia (HP)   | 30%                                              |
+| Grzech wyróżniony         | 우울                                             |
+| Przynależność             | H_Corp                                           |
+| Słowa kluczowe            | 호흡, 파열                                       |
+| Data aktualizacji         | 20251204                                         |
 
 #### Umiejętność 1 (×3): 어이, 물러서라
 
@@ -2089,19 +2089,19 @@ Moneta 1: [파괴 불가 코인]
 
 > 료슈의 열네번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | wydarzenie 9108                                        |
-| HP                        | 75 (+2,17 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                  |
-| Poziom obrony             | poziom +0                                              |
-| Odporności                | 참격 ×1 (Normal), 관통 ×0,5 (Endured), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35%                                              |
-| Grzech wyróżniony         | 나태                                                   |
-| Przynależność             | L_Corp                                                 |
-| Słowa kluczowe            | 침잠, 진동                                             |
-| Data aktualizacji         | 20260305                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | wydarzenie 9108                                  |
+| HP                        | 75 (+2,17 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
+| Poziom obrony             | poziom +0                                        |
+| Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
+| Progi Oszołomienia (HP)   | 65% / 35%                                        |
+| Grzech wyróżniony         | 나태                                             |
+| Przynależność             | L_Corp                                           |
+| Słowa kluczowe            | 침잠, 진동                                       |
+| Data aktualizacji         | 20260305                                         |
 
 #### Umiejętność 1 (×3): 탕. 탕.
 
@@ -2313,19 +2313,19 @@ Moneta 1: [적중시] 대상의 [침잠]만큼 우울 피해
 
 > 료슈의 열다섯번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 7                                                      |
-| HP                        | 66 (+3,03 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                  |
-| Poziom obrony             | poziom +2                                              |
-| Odporności                | 참격 ×0,5 (Endured), 관통 ×2 (Fatal), 타격 ×1 (Normal) |
-| Progi Stagger (HP)        | 40%                                                    |
-| Grzech wyróżniony         | 탐식                                                   |
-| Przynależność             | Little_Finger, Spider_House                            |
-| Słowa kluczowe            | 화상, 출혈, 호흡                                       |
-| Data aktualizacji         | 20260514                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 7                                                |
+| HP                        | 66 (+3,03 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
+| Poziom obrony             | poziom +2                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
+| Progi Oszołomienia (HP)   | 40%                                              |
+| Grzech wyróżniony         | 탐식                                             |
+| Przynależność             | Little_Finger, Spider_House                      |
+| Słowa kluczowe            | 화상, 출혈, 호흡                                 |
+| Data aktualizacji         | 20260514                                         |
 
 #### Umiejętność 1 (×3): 삼연[三連]
 
@@ -2718,19 +2718,19 @@ Moneta 2: [적중시] 대상의 [화상] 발동. 대상의 [화상] 횟수 1 감
 
 > 료슈의 열여섯번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 8                                                      |
-| HP                        | 73 (+3,21 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                  |
-| Poziom obrony             | poziom +2                                              |
-| Odporności                | 참격 ×0,5 (Endured), 관통 ×1 (Normal), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 60% / 30%                                              |
-| Grzech wyróżniony         | 나태                                                   |
-| Przynależność             | Le_Noir, Sisyphe                                       |
-| Słowa kluczowe            | 충전, 진동                                             |
-| Data aktualizacji         | 20260917                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 8                                                |
+| HP                        | 73 (+3,21 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
+| Poziom obrony             | poziom +2                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
+| Progi Oszołomienia (HP)   | 60% / 30%                                        |
+| Grzech wyróżniony         | 나태                                             |
+| Przynależność             | Le_Noir, Sisyphe                                 |
+| Słowa kluczowe            | 충전, 진동                                       |
+| Data aktualizacji         | 20260917                                         |
 
 #### Umiejętność 1 (×3): 불결하군
 

@@ -7,7 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endured).
+- **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
 ## Akta więźnia
@@ -47,19 +47,19 @@
 
 > Pierwsza Tożsamość Outis
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 0                                                           |
-| Sezon                     | 0                                                           |
-| HP                        | 60 (+2,07 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                       |
-| Poziom obrony             | poziom −4                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×1 (Normal), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                             |
-| Grzech wyróżniony         | Lenistwo                                                    |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                          |
-| Słowa kluczowe            | Rozdarcie                                                   |
-| Data aktualizacji         | 20230227                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 0                                                              |
+| Sezon                     | 0                                                              |
+| HP                        | 60 (+2,07 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                          |
+| Poziom obrony             | poziom −4                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Lenistwo                                                       |
+| Przynależność             | Limbus_Company, Limbus_Company_Lcb                             |
+| Słowa kluczowe            | Rozdarcie                                                      |
+| Data aktualizacji         | 20230227                                                       |
 
 #### Umiejętność 1 (×3): Wyjęty Ostrze
 
@@ -148,19 +148,19 @@ Gdy Poczytalność celu jest poniżej 0, zadaje +10% obrażeń
 
 > Druga Tożsamość Outis
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | 0                                                           |
-| HP                        | 82 (+2,82 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                       |
-| Poziom obrony             | poziom +0                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×2 (Fatal), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                             |
-| Grzech wyróżniony         | Gniew                                                       |
-| Przynależność             | Blade_Lineage                                               |
-| Słowa kluczowe            | Oddech                                                      |
-| Data aktualizacji         | 20230227                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | 0                                                              |
+| HP                        | 82 (+2,82 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                          |
+| Poziom obrony             | poziom +0                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                                |
+| Grzech wyróżniony         | Gniew                                                          |
+| Przynależność             | Blade_Lineage                                                  |
+| Słowa kluczowe            | Oddech                                                         |
+| Data aktualizacji         | 20230227                                                       |
 
 #### Umiejętność 1 (×3): Dobycie Ostrza
 
@@ -255,19 +255,19 @@ Zadaje +20% obrażeń celom z HP poniżej 25%
 
 > Trzecia Tożsamość Outis
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | 1                                                           |
-| HP                        | 76 (+2,6 za poziom)                                         |
-| Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                       |
-| Poziom obrony             | poziom +2                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×0,5 (Endured), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35%                                                   |
-| Grzech wyróżniony         | Lenistwo                                                    |
-| Przynależność             | G_Corp                                                      |
-| Słowa kluczowe            | Zatonięcie                                                  |
-| Data aktualizacji         | 20230227                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | 1                                                              |
+| HP                        | 76 (+2,6 za poziom)                                            |
+| Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                          |
+| Poziom obrony             | poziom +2                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 65% / 35%                                                      |
+| Grzech wyróżniony         | Lenistwo                                                       |
+| Przynależność             | G_Corp                                                         |
+| Słowa kluczowe            | Zatonięcie                                                     |
+| Data aktualizacji         | 20230227                                                       |
 
 #### Umiejętność 1 (×3): Rozkaz
 
@@ -362,19 +362,19 @@ W następnej turze nakłada 2 [Pośpiech] na siebie i Sojuszników przylegający
 
 > Czwarta Tożsamość Outis
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 0                                                           |
-| HP                        | 86 (+2,96 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 5–6 / 5–7 / 5–8 / 5–8                                       |
-| Poziom obrony             | poziom +3                                                   |
-| Odporności                | Cięcie ×2 (Fatal), Kłucie ×1 (Normal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 60%                                                         |
-| Grzech wyróżniony         | Obżar.                                                      |
-| Przynależność             | Seven                                                       |
-| Słowa kluczowe            | Rozdarcie                                                   |
-| Data aktualizacji         | 20230406                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 0                                                              |
+| HP                        | 86 (+2,96 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 5–6 / 5–7 / 5–8 / 5–8                                          |
+| Poziom obrony             | poziom +3                                                      |
+| Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 60%                                                            |
+| Grzech wyróżniony         | Obżar.                                                         |
+| Przynależność             | Seven                                                          |
+| Słowa kluczowe            | Rozdarcie                                                      |
+| Data aktualizacji         | 20230406                                                       |
 
 #### Umiejętność 1 (×3): Analiza Predykcyjna
 
@@ -487,19 +487,19 @@ Przy ataku słabą lub śmiertelną dla celu stroną zadaje +10% obrażeń
 
 > Piąta Tożsamość Outis
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 2                                                           |
-| HP                        | 68 (+2,39 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                       |
-| Poziom obrony             | poziom −3                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×2 (Fatal), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                             |
-| Grzech wyróżniony         | Lenistwo                                                    |
-| Przynależność             | Molar                                                       |
-| Słowa kluczowe            | Wstrząs                                                     |
-| Data aktualizacji         | 20231004                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 2                                                              |
+| HP                        | 68 (+2,39 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                          |
+| Poziom obrony             | poziom −3                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                                |
+| Grzech wyróżniony         | Lenistwo                                                       |
+| Przynależność             | Molar                                                          |
+| Słowa kluczowe            | Wstrząs                                                        |
+| Data aktualizacji         | 20231004                                                       |
 
 #### Umiejętność 1 (×3): Chwileczkę!
 
@@ -621,19 +621,19 @@ Przy wywołaniu Wybuchu Wstrząsu u wroga zadaje obrażenia Lenistwa równe 30% 
 
 > Szósta Tożsamość Outis
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | 0                                                           |
-| HP                        | 82 (+2,82 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                       |
-| Poziom obrony             | poziom +3                                                   |
-| Odporności                | Cięcie ×2 (Fatal), Kłucie ×0,5 (Endured), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 50%                                                         |
-| Grzech wyróżniony         | Pycha                                                       |
-| Przynależność             | Cinq                                                        |
-| Słowa kluczowe            | Oddech                                                      |
-| Data aktualizacji         | 20231221                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | 0                                                              |
+| HP                        | 82 (+2,82 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                          |
+| Poziom obrony             | poziom +3                                                      |
+| Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 50%                                                            |
+| Grzech wyróżniony         | Pycha                                                          |
+| Przynależność             | Cinq                                                           |
+| Słowa kluczowe            | Oddech                                                         |
+| Data aktualizacji         | 20231221                                                       |
 
 #### Umiejętność 1 (×3): Marche
 
@@ -753,7 +753,7 @@ Jeżeli ten sojusznik jest Fikserem Stowarzyszenia Cinq, zadaje +10% obrażeń P
 - **Wybór w walce:** ... I'm a bit preoccupied at the moment.
 - **Rozpoczęcie ataku:** A perfect distance.
 - **Przełamanie wroga:** Hmph, predictable.
-- **Przełamanie:** Agh...
+- **Przełamanie:** Ugh…
 - **Pokonanie wroga:** Ah, my victory.
 - **Własna śmierć:** Gah... what... a shame...
 - **Udana próba:** Hm, that was rather straightforward.
@@ -766,19 +766,19 @@ Jeżeli ten sojusznik jest Fikserem Stowarzyszenia Cinq, zadaje +10% obrażeń P
 
 > Siódma Tożsamość Outis
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | wydarzenie 9102                                             |
-| HP                        | 66 (+2,28 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                       |
-| Poziom obrony             | poziom −3                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×0,5 (Endured), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                             |
-| Grzech wyróżniony         | Pycha                                                       |
-| Przynależność             | L_Corp                                                      |
-| Słowa kluczowe            | Podpalenie                                                  |
-| Data aktualizacji         | 20240111                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | wydarzenie 9102                                                |
+| HP                        | 66 (+2,28 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                          |
+| Poziom obrony             | poziom −3                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Pycha                                                          |
+| Przynależność             | L_Corp                                                         |
+| Słowa kluczowe            | Podpalenie                                                     |
+| Data aktualizacji         | 20240111                                                       |
 
 #### Umiejętność 1 (×3): Zapłon
 
@@ -913,19 +913,19 @@ Jeżeli Umiejętność E.G.O zużywa 7+ zasobów E.G.O, zadaje dodatkowo +5% obr
 
 > Ósma Tożsamość Outis
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 4                                                           |
-| HP                        | 66 (+2,28 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                       |
-| Poziom obrony             | poziom −3                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×2 (Fatal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                             |
-| Grzech wyróżniony         | Pycha                                                       |
-| Przynależność             | Wuthering_Heights                                           |
-| Słowa kluczowe            | Zatonięcie                                                  |
-| Data aktualizacji         | 20240328                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 4                                                              |
+| HP                        | 66 (+2,28 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                          |
+| Poziom obrony             | poziom −3                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Pycha                                                          |
+| Przynależność             | Wuthering_Heights                                              |
+| Słowa kluczowe            | Zatonięcie                                                     |
+| Data aktualizacji         | 20240328                                                       |
 
 #### Umiejętność 1 (×3): Pukanie
 
@@ -1041,19 +1041,19 @@ Moneta 4: [Przy Trafieniu] Jeżeli cel ma [Echa Rezydencji], zadaje obrażenia P
 
 > Dziewiąta Tożsamość Outis
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | 0                                                           |
-| HP                        | 69 (+2,26 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–5 / 3–6 / 3–6                                       |
-| Poziom obrony             | poziom −2                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×0,5 (Endured), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                             |
-| Grzech wyróżniony         | Żądza                                                       |
-| Przynależność             | Ring_Finger_Pointillism, Ring_Finger                        |
-| Słowa kluczowe            | Krwawienie                                                  |
-| Data aktualizacji         | 20240516                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | 0                                                              |
+| HP                        | 69 (+2,26 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–5 / 3–6 / 3–6                                          |
+| Poziom obrony             | poziom −2                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                                |
+| Grzech wyróżniony         | Żądza                                                          |
+| Przynależność             | Ring_Finger_Pointillism, Ring_Finger                           |
+| Słowa kluczowe            | Krwawienie                                                     |
+| Data aktualizacji         | 20240516                                                       |
 
 #### Umiejętność 1 (×3): Punktowanie
 
@@ -1201,19 +1201,19 @@ Odzyskuje dodatkowo 1 za każdy rodzaj negatywnego efektu posiadanego przez cel.
 
 > Dziesiąta Tożsamość Outis
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 0                                                           |
-| HP                        | 70 (+2,32 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                       |
-| Poziom obrony             | poziom +0                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×2 (Fatal), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                             |
-| Grzech wyróżniony         | Pycha                                                       |
-| Przynależność             | W_Corp                                                      |
-| Słowa kluczowe            | Ładowanie, Rozdarcie                                        |
-| Data aktualizacji         | 20240725                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 0                                                              |
+| HP                        | 70 (+2,32 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                          |
+| Poziom obrony             | poziom +0                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Pycha                                                          |
+| Przynależność             | W_Corp                                                         |
+| Słowa kluczowe            | Ładowanie, Rozdarcie                                           |
+| Data aktualizacji         | 20240725                                                       |
 
 #### Umiejętność 1 (×3): Zmarszczka
 
@@ -1348,19 +1348,19 @@ Na koniec tury nakłada 1 [Wzrost Mocy Starcia] w następnej turze na ([Ładowan
 
 > Jedenasta Tożsamość Outis
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 5                                                           |
-| HP                        | 73 (+2,23 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 3–7 / 3–7                                       |
-| Poziom obrony             | poziom +0                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×1 (Normal), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                             |
-| Grzech wyróżniony         | Obżar.                                                      |
-| Przynależność             | La_Mancha_Land                                              |
-| Słowa kluczowe            | Krwawienie                                                  |
-| Data aktualizacji         | 20241017                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 5                                                              |
+| HP                        | 73 (+2,23 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 3–7 / 3–7                                          |
+| Poziom obrony             | poziom +0                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                                |
+| Grzech wyróżniony         | Obżar.                                                         |
+| Przynależność             | La_Mancha_Land                                                 |
+| Słowa kluczowe            | Krwawienie                                                     |
+| Data aktualizacji         | 20241017                                                       |
 
 #### Umiejętność 1 (×3): Szycie
 
@@ -1550,19 +1550,19 @@ Przy trafieniu zadaje +0.5% obrażeń za każde 1 [Krwawienie] celu (maks. 10%)
 
 > Dwunasta Tożsamość Outis
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 5                                                           |
-| HP                        | 69 (+2,34 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                       |
-| Poziom obrony             | poziom −3                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×1 (Normal), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                             |
-| Grzech wyróżniony         | Lenistwo                                                    |
-| Przynależność             | Black_Beast_Rabbit, H_Corp                                  |
-| Słowa kluczowe            | Rozdarcie                                                   |
-| Data aktualizacji         | 20250320                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 5                                                              |
+| HP                        | 69 (+2,34 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                          |
+| Poziom obrony             | poziom −3                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Lenistwo                                                       |
+| Przynależność             | Black_Beast_Rabbit, H_Corp                                     |
+| Słowa kluczowe            | Rozdarcie                                                      |
+| Data aktualizacji         | 20250320                                                       |
 
 #### Umiejętność 1 (×3): Szybki Krok
 
@@ -1679,7 +1679,7 @@ Zyskuje 1 [Pośpiech] w następnej turze (maks. 1 raz na turę)
 - **Rozmowa 3:** I have no interest in the other Heishou, for I already know all that I must know about them. You needn't inform me of which Pack you wield, or the individualities of whom you wield. Were you to regale me of them nonetheless, it shall be but the ephemeral play of shadows, to be forgotten soon since.
 - **Rozmowa po synchronizacji 1:** There is no more to be done here, my lord. The other hares are scouring the building in search of more to graze on. If you have no remaining commands, I will excuse myself... but I will remain vigilant of other lurking beasts.
 - **Rozmowa po synchronizacji 2:** The cover of darkness provides a great advantage to the beasts... Do you understand? Your life was forfeit the moment this hare locked its eyes upon you.
-- **Bezczynność:** …….
+- **Bezczynność:** …
 - **Synchronizacja:** Your foe has been eliminated. To where must I hop next?
 - **Wybór do składu:** I accept your command.
 - **Wejście na etap:** Through the dead of night.
@@ -1699,19 +1699,19 @@ Zyskuje 1 [Pośpiech] w następnej turze (maks. 1 raz na turę)
 
 > Trzynasta Tożsamość Outis
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 6                                                           |
-| HP                        | 73 (+2,39 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 4–7 / 4–7                                       |
-| Poziom obrony             | poziom +2                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×2 (Fatal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                             |
-| Grzech wyróżniony         | Pycha                                                       |
-| Przynależność             | T_Corp                                                      |
-| Słowa kluczowe            | Wstrząs                                                     |
-| Data aktualizacji         | 20250731                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 6                                                              |
+| HP                        | 73 (+2,39 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 4–7 / 4–7                                          |
+| Poziom obrony             | poziom +2                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Pycha                                                          |
+| Przynależność             | T_Corp                                                         |
+| Słowa kluczowe            | Wstrząs                                                        |
+| Data aktualizacji         | 20250731                                                       |
 
 #### Umiejętność 1 (×3): Przygotowanie do Zbierania
 
@@ -1868,19 +1868,19 @@ Jeżeli ma [Pożyczony Czas], jej Umiejętności zyskują Moc Końcowa +1
 
 > Czternasta Tożsamość Outis
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 7                                                           |
-| HP                        | 73 (+2,85 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 4–7 / 4–7                                       |
-| Poziom obrony             | poziom +3                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×1 (Normal), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 50%                                                         |
-| Grzech wyróżniony         | Pycha                                                       |
-| Przynależność             | Limbus_Company, Limbus_Company_Lca                          |
-| Słowa kluczowe            | Wstrząs, Zatonięcie                                         |
-| Data aktualizacji         | 20251231                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 7                                                              |
+| HP                        | 73 (+2,85 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 4–7 / 4–7                                          |
+| Poziom obrony             | poziom +3                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 50%                                                            |
+| Grzech wyróżniony         | Pycha                                                          |
+| Przynależność             | Limbus_Company, Limbus_Company_Lca                             |
+| Słowa kluczowe            | Wstrząs, Zatonięcie                                            |
+| Data aktualizacji         | 20251231                                                       |
 
 #### Umiejętność 1 (×3): Szermierka Khopesh
 
@@ -2045,48 +2045,48 @@ Na początku walki nakłada 1 [Ochrona] w następnej turze na 1 Sojusznika z naj
 
 #### Kwestie
 
-- **Pozyskanie Persony:** EM interceptor... faulty. Emergency shielding alloy... faulty. Rifle pressure regulator... hah. Faulty.
-- **Poranne pozdrowienie:** I received the report first thing in the morning. The Recon team walked right into the Spiders' web and was subsequently annihilated, I hear. We must begin preparations as soon as possible. Let's think... We need to lure those clever Spiders out of their den somehow.
-- **Południowe pozdrowienie:** Training complete. I've just received a report that the Chief Executive Director has sent us special gourmet meals packaged in a stasis preservation box. Those who insist on dining outside regardless, raise your hands now. ... Very well. I'll report today's tally of meal skippers as 0.
-- **Wieczorne pozdrowienie:** Feel free to remove your helmets when on standby at night, but remain fully geared and armed otherwise. You never know what kind of unscrupulous forces might try to destabilize our company during its period of expansion.
-- **Rozmowa #1:** Furusiyya refers to the series of combat training manuals containing various battlefield situations that may be encountered in the City, and the appropriate countermeasures for each of them. Commit every single letter of it to your memory—both muscle and brain—and it will be of great boon to our future operations. I, your team leader, has... heh, wasted no more than 3 days memorizing every piece of information in the entire series.
-- **Rozmowa #2:** I've done more than my share of commanding entire armies and reading the grand currents of war. So... I wished to move on from that. I'm more comfortable leading a small squad like this now, anyway. I won't be entitled to as much compensation, but... it also means that I'll have less to be responsible for.
-- **Rozmowa #3:** Should you have need of something for a mission, don't worry about the costs; simply compile a list of items and report—ahem. No, no need to report them. Just compile a list and leave it in my office. *sigh* I can't seem to shake the lingo from back then.
-- **Rozmowa po Uptie #1:** When members of Limbus Company encounter a problem that cannot be resolved independently, and if the nature of the "problem" is something that can be resolved through force—whether it be Sweepers, Fingers, or Taboo Hunters of Wings—we are called to *address* the issue.
-- **Rozmowa po Uptie #2:** Udjat Office approached me with a job during my itinerant years following the Smoke War, when I was unable to find a footing for myself. I had no reason to refuse their offer, especially when it came coupled with a massive salary and... the promise of aid when I eventually embark on my homeward journey.
+- **Pozyskanie Tożsamości:** EM interceptor... faulty. Emergency shielding alloy... faulty. Rifle pressure regulator... hah. Faulty.
+- **Poranne powitanie:** I received the report first thing in the morning. The Recon team walked right into the Spiders' web and was subsequently annihilated, I hear. We must begin preparations as soon as possible. Let's think... We need to lure those clever Spiders out of their den somehow.
+- **Popołudniowe powitanie:** Training complete. I've just received a report that the Chief Executive Director has sent us special gourmet meals packaged in a stasis preservation box. Those who insist on dining outside regardless, raise your hands now. ... Very well. I'll report today's tally of meal skippers as 0.
+- **Wieczorne powitanie:** Feel free to remove your helmets when on standby at night, but remain fully geared and armed otherwise. You never know what kind of unscrupulous forces might try to destabilize our company during its period of expansion.
+- **Rozmowa 1:** Furusiyya refers to the series of combat training manuals containing various battlefield situations that may be encountered in the City, and the appropriate countermeasures for each of them. Commit every single letter of it to your memory—both muscle and brain—and it will be of great boon to our future operations. I, your team leader, has... heh, wasted no more than 3 days memorizing every piece of information in the entire series.
+- **Rozmowa 2:** I've done more than my share of commanding entire armies and reading the grand currents of war. So... I wished to move on from that. I'm more comfortable leading a small squad like this now, anyway. I won't be entitled to as much compensation, but... it also means that I'll have less to be responsible for.
+- **Rozmowa 3:** Should you have need of something for a mission, don't worry about the costs; simply compile a list of items and report—ahem. No, no need to report them. Just compile a list and leave it in my office. *sigh* I can't seem to shake the lingo from back then.
+- **Rozmowa po synchronizacji 1:** When members of Limbus Company encounter a problem that cannot be resolved independently, and if the nature of the "problem" is something that can be resolved through force—whether it be Sweepers, Fingers, or Taboo Hunters of Wings—we are called to *address* the issue.
+- **Rozmowa po synchronizacji 2:** Udjat Office approached me with a job during my itinerant years following the Smoke War, when I was unable to find a footing for myself. I had no reason to refuse their offer, especially when it came coupled with a massive salary and... the promise of aid when I eventually embark on my homeward journey.
 - **Bezczynność:** ... Looks like we're having an unusually easy day today. Maybe I can— ... Tsk, never should've said anything.
-- **Uptie:** Udjat Khamsa, Sitta, maneuver to our left with me. Udjat Talata, Ashara, circumnavigate the building to its back entrance. Remaining units, hold this position. Maintain pressure at will on the target.
-- **Wysłanie:** *static* This is LCA Vanguard Team, Udjat. Radio check, over.
+- **Synchronizacja:** Udjat Khamsa, Sitta, maneuver to our left with me. Udjat Talata, Ashara, circumnavigate the building to its back entrance. Remaining units, hold this position. Maintain pressure at will on the target.
+- **Wybór do składu:** *static* This is LCA Vanguard Team, Udjat. Radio check, over.
 - **Wejście na etap:** Ready for assault, over.
-- **Podgląd w bitwie:** No need. I've already spotted a gap. The Eye of Udjat... never misses faults in allied defensive positions.
+- **Wybór w walce:** No need. I've already spotted a gap. The Eye of Udjat... never misses faults in allied defensive positions.
 - **Rozpoczęcie ataku:** Encircle the target.
-- **Pochwianie wroga:** As predicted...
-- **Pochwianie:** Dammit, this pattern...
-- **Zabójstwo wroga:** Enemy unit neutralized... Kill confirmed.
-- **Śmierć:** This is... *sigh* Disregard. All units, continue to... engage...
-- **Test zdany:** Position captured. Moving on to the next.
-- **Test niezdany:** Failed to capture position... But our objective remains the same.
-- **Okrzyk zwycięstwa:** The recon team suffered some losses... but the plan went off without a hitch. All clear. Commencing extraction. We'll leave the rest to the Clearance Department.
-- **Spełnienie dodatkowych warunków:** Once, a terrifying officer of a Finger and a Star of the City... Now, nothing but an embarrassing has-been. ... This is LCA Vanguard Team, Udjat. Objective completed. Will retrieve the target's remains for handover to the research department.
-- **Jęk przegranej:** But I checked every piece of equipment for failure... How did these—dammit! We can't handle these targets with faulty equipment! Alerting all Udjat stations! Obstacle insurmountable! Extract, extract now!
+- **Przełamanie wroga:** As predicted...
+- **Przełamanie:** Dammit, this pattern...
+- **Pokonanie wroga:** Enemy unit neutralized... Kill confirmed.
+- **Własna śmierć:** This is... *sigh* Disregard. All units, continue to... engage...
+- **Udana próba:** Position captured. Moving on to the next.
+- **Nieudana próba:** Failed to capture position... But our objective remains the same.
+- **Zwycięstwo:** The recon team suffered some losses... but the plan went off without a hitch. All clear. Commencing extraction. We'll leave the rest to the Clearance Department.
+- **Zwycięstwo EX CLEAR:** Once, a terrifying officer of a Finger and a Star of the City... Now, nothing but an embarrassing has-been. ... This is LCA Vanguard Team, Udjat. Objective completed. Will retrieve the target's remains for handover to the research department.
+- **Porażka:** But I checked every piece of equipment for failure... How did these—dammit! We can't handle these targets with faulty equipment! Alerting all Udjat stations! Obstacle insurmountable! Extract, extract now!
 
 ### 000 Dom Pajęczyn: Środkowa Niania-Ojciec — Outis
 
 > Piętnasta Tożsamość Outis
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 7                                                           |
-| HP                        | 91 (+3,24 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                       |
-| Poziom obrony             | poziom +5                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×2 (Fatal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 75%                                                         |
-| Grzech wyróżniony         | Żądza                                                       |
-| Przynależność             | Spider_House, Middle_Finger                                 |
-| Słowa kluczowe            | Podpalenie, Krwawienie                                      |
-| Data aktualizacji         | 20260528                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 7                                                              |
+| HP                        | 91 (+3,24 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                          |
+| Poziom obrony             | poziom +5                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 75%                                                            |
+| Grzech wyróżniony         | Żądza                                                          |
+| Przynależność             | Spider_House, Middle_Finger                                    |
+| Słowa kluczowe            | Podpalenie, Krwawienie                                         |
+| Data aktualizacji         | 20260528                                                       |
 
 #### Umiejętność 1 (×3): Deptanie
 
@@ -2603,48 +2603,48 @@ Na początku walki nakłada 1 [Wzrost Obrażeń] i 1 [Ochrona] na sojuszników w
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Kiddo, remember what Mama told you? You ever find anything you don't like, you can talk to me about it!
-- **Poranne pozdrowienie:** You free today, Princess? Wha? Watching Fixer clips...? Well, can't you tape 'em and watch 'em later? Hm... We'll be playing "Kriegsspiel" today. Can you set the board up with miniatures and maps for Mama, so we can get to it as soon as I return from executing Vengeance? Bwahahaha! That's my girl! Never says no to her Mama.
-- **Południowe pozdrowienie:** Frankly, I was dreading having to bother myself with homework after so long... But working on them with my princess isn't so bad. Should be able to wrap that up in a minute.  Hm... Got the Fixer mag and comic books Kiddo asked for, and some healthy fruits for my precious buddy—that should help chase the sickies away. Heh, I can already see her bouncing with joy.
-- **Wieczorne pozdrowienie:** ... Mama's still watching. Ah, you wanna watch a live Fixer broadcast? Hm. Sure thing, as soon as Mama's done with this one, you can watch whatever you want. It only runs for an extra hour, that good with you?
-- **Rozmowa #1:** Devious and craven? Guess she never once mentioned me, huh? Did you really expect the Middle to fight you one-on-one like the Cinq or something? Bwahahaha! Sucks to be you, 'cuz I'm all for these chaotic, all-out brawls!
-- **Rozmowa #2:** That one's a Ferrum Scrapus minifig. The legs have their own unique design, but yes, it still counts as part of the Iron Host series. ... Kiddo. We've been over this. Ferrum Meteoris may *look* like other Iron Host figs, and sure, people lump them in all the time, but they are absolutely, categorically *not* part of the series. *sigh* Put that one on the opposite shelf.
-- **Rozmowa #3:** The South? Aren't they practically choking on Vengeances too tricky to deal with? Some of them even seem weighty enough to be classified as Labors. ... That *incident* must've left that part of the family without anyone capable enough to undertake the Pilgrimage of Loyalty... Hah. A sorry state of affairs, but what can I do? Time for the Great Sister to personally step up for the family.
-- **Rozmowa po Uptie #1:** Hmm... they have no physical evidence, nor did I make any contradictions in my testimony. And yet... they continue to suspect me? Hah. What's a couple of pointed fingers when this sword of legends... is resting all snug and sweet in my hands?
-- **Rozmowa po Uptie #2:** A little sacrifice ain't a thing if it's for your own family. I've been standing by the family with my whole damn heart—my Brothers and Sisters, and even my little girl, shouldn't mind a bit of sacrifice when their turn comes, right? I mean... what is loyalty, if not that?
+- **Pozyskanie Tożsamości:** Kiddo, remember what Mama told you? You ever find anything you don't like, you can talk to me about it!
+- **Poranne powitanie:** You free today, Princess? Wha? Watching Fixer clips...? Well, can't you tape 'em and watch 'em later? Hm... We'll be playing "Kriegsspiel" today. Can you set the board up with miniatures and maps for Mama, so we can get to it as soon as I return from executing Vengeance? Bwahahaha! That's my girl! Never says no to her Mama.
+- **Popołudniowe powitanie:** Frankly, I was dreading having to bother myself with homework after so long... But working on them with my princess isn't so bad. Should be able to wrap that up in a minute.  Hm... Got the Fixer mag and comic books Kiddo asked for, and some healthy fruits for my precious buddy—that should help chase the sickies away. Heh, I can already see her bouncing with joy.
+- **Wieczorne powitanie:** ... Mama's still watching. Ah, you wanna watch a live Fixer broadcast? Hm. Sure thing, as soon as Mama's done with this one, you can watch whatever you want. It only runs for an extra hour, that good with you?
+- **Rozmowa 1:** Devious and craven? Guess she never once mentioned me, huh? Did you really expect the Middle to fight you one-on-one like the Cinq or something? Bwahahaha! Sucks to be you, 'cuz I'm all for these chaotic, all-out brawls!
+- **Rozmowa 2:** That one's a Ferrum Scrapus minifig. The legs have their own unique design, but yes, it still counts as part of the Iron Host series. ... Kiddo. We've been over this. Ferrum Meteoris may *look* like other Iron Host figs, and sure, people lump them in all the time, but they are absolutely, categorically *not* part of the series. *sigh* Put that one on the opposite shelf.
+- **Rozmowa 3:** The South? Aren't they practically choking on Vengeances too tricky to deal with? Some of them even seem weighty enough to be classified as Labors. ... That *incident* must've left that part of the family without anyone capable enough to undertake the Pilgrimage of Loyalty... Hah. A sorry state of affairs, but what can I do? Time for the Great Sister to personally step up for the family.
+- **Rozmowa po synchronizacji 1:** Hmm... they have no physical evidence, nor did I make any contradictions in my testimony. And yet... they continue to suspect me? Hah. What's a couple of pointed fingers when this sword of legends... is resting all snug and sweet in my hands?
+- **Rozmowa po synchronizacji 2:** A little sacrifice ain't a thing if it's for your own family. I've been standing by the family with my whole damn heart—my Brothers and Sisters, and even my little girl, shouldn't mind a bit of sacrifice when their turn comes, right? I mean... what is loyalty, if not that?
 - **Bezczynność:** One, two, three... Tsk. They must be mad to send this chump change to line my pockets. Don't they know I'm still their Great Sister? Should've packed it fat with at *least* ten fresh, crisp bills.
-- **Uptie:** ... Good girl!
-- **Wysłanie:** Let's see... According to the Special Clause on the House of Spiders...
+- **Synchronizacja:** ... Good girl!
+- **Wybór do składu:** Let's see... According to the Special Clause on the House of Spiders...
 - **Wejście na etap:** Goes without reading—of course it's complete and total extermination!
-- **Podgląd w bitwie:** That unsettling noise... Got a bad feeling about this. Don't let your guard down.
+- **Wybór w walce:** That unsettling noise... Got a bad feeling about this. Don't let your guard down.
 - **Rozpoczęcie ataku:** Welcome to the kill zone!
-- **Pochwianie wroga:** Alright, out of phases, or do you have more surprises up your sleeve?
-- **Pochwianie:** Haha! It's been so long. I'm actually kinda winded!
-- **Zabójstwo wroga:** Game over!
-- **Śmierć:** ... Won't let you... take my sword. Not ever...
-- **Test zdany:** Heh. Why work with your brains when you've got the brawn?
-- **Test niezdany:** This setback ain't a big deal in the City.
-- **Okrzyk zwycięstwa:** This is quickly spiraling down to a lackluster endgame. I wouldn't have bothered humoring you had I known your strategem was this pathetic. Let's wrap this up. It's getting boring.
-- **Spełnienie dodatkowych warunków:** Hahahaha! Having a good time, Kiddo? Mama's the best, huh?
-- **Jęk przegranej:** That's one cheap shot of a gimmick! Tsk. Got my hands full right now, so I'll make a note in the Book and come back to it. Don't think you've gotten away with this.
+- **Przełamanie wroga:** Alright, out of phases, or do you have more surprises up your sleeve?
+- **Przełamanie:** Haha! It's been so long. I'm actually kinda winded!
+- **Pokonanie wroga:** Game over!
+- **Własna śmierć:** ... Won't let you... take my sword. Not ever...
+- **Udana próba:** Heh. Why work with your brains when you've got the brawn?
+- **Nieudana próba:** This setback ain't a big deal in the City.
+- **Zwycięstwo:** This is quickly spiraling down to a lackluster endgame. I wouldn't have bothered humoring you had I known your strategem was this pathetic. Let's wrap this up. It's getting boring.
+- **Zwycięstwo EX CLEAR:** Hahahaha! Having a good time, Kiddo? Mama's the best, huh?
+- **Porażka:** That's one cheap shot of a gimmick! Tsk. Got my hands full right now, so I'll make a note in the Book and come back to it. Don't think you've gotten away with this.
 
 ### 000 Biuro Klina Rep — Outis
 
 > Szesnasta Tożsamość Outis
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | wydarzenie 9110                                             |
-| HP                        | 85 (+3,1 za poziom)                                         |
-| Szybkość (ulepszenia 1–4) | 3–7 / 3–8 / 4–8 / 4–8                                       |
-| Poziom obrony             | poziom +3                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×0,5 (Endured), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 55%                                                         |
-| Grzech wyróżniony         | Żądza                                                       |
-| Przynależność             | Wedge                                                       |
-| Słowa kluczowe            | Wstrząs, Oddech                                             |
-| Data aktualizacji         | 20261112                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | wydarzenie 9110                                                |
+| HP                        | 85 (+3,1 za poziom)                                            |
+| Szybkość (ulepszenia 1–4) | 3–7 / 3–8 / 4–8 / 4–8                                          |
+| Poziom obrony             | poziom +3                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 55%                                                            |
+| Grzech wyróżniony         | Żądza                                                          |
+| Przynależność             | Wedge                                                          |
+| Słowa kluczowe            | Wstrząs, Oddech                                                |
+| Data aktualizacji         | 20261112                                                       |
 
 #### Umiejętność 1 (×3): Szybkie Dzierżenie
 
@@ -2978,27 +2978,27 @@ Wszystkie Umiejętności Przebijające sojuszników zadają +5% obrażeń
 
 #### Kwestie
 
-- **Pozyskanie Persony:** That old friend left me with quite the troublesome little fellow...
-- **Poranne pozdrowienie:** Just as he said... You certainly are masterful at making a fine cup of ssanghwa-cha. ... Now, if only you could prove useful in any other capacity.
-- **Południowe pozdrowienie:** Life runs more smoothly when people lend one another a hand, does it not? It need not be some grand gesture. When you step out for lunch, bring something back for the colleague buried in work. Cooperation begins with learning to spare someone that much consideration.
-- **Wieczorne pozdrowienie:** Is it nightfall already...? Lately, I've been spending so much time clearing contracts in the gloom that the hour alone is enough to set my nerves on edge.
-- **Rozmowa #1:** Don Quixote. Sinclair. If you have the time to waste gawking at that greenhorn, I'm sure you can spare some for your equipment. You know the drill—check that the power comes on, make sure nothing catches when you swing your arms... You both know by now that the smallest inattention can cost lives on the battlefield.
-- **Rozmowa #2:** You want to storm the Library this instant and reclaim the books of your colleagues? I don't think so. It's a shame your judgment has yet to catch up to what promise you have in combat. Take a few deep breaths while the kids finish preparing. And remember this before we depart: as soon as I see your impatience starting to trip us up on the battlefield... you'll be the first one I stab dead.
-- **Rozmowa #3:** The Associations, the Wings, the Fingers...  For all their reach, they proved to be clueless about what to make of the Distortions. Even the phenomenon's supposed connection to the Library has nothing behind it but guesswork... Hmm... The Distortion Detective—I should have questioned that suspicious individual while I had the chance.
-- **Rozmowa po Uptie #1:** ... Don't flatter yourself—truly selfless people don't exist. Even self-sacrifice is ultimately a self-serving excuse. You seem utterly convinced that you're acting for the good of your Office... That foolish conviction will slowly eat away at your peers and lead them to damnation.
-- **Rozmowa po Uptie #2:** That was the first time I had ever seen the Circus in person. Their lair was mysterious and terrifyingly bleak, enough to make my skin crawl. The performance that followed could have passed for a festival in hell, for lack of a better word—their movements followed no specific pattern, and every prediction fell apart. I was forced to run afresh the numbers of possible outcomes at every turn.
+- **Pozyskanie Tożsamości:** That old friend left me with quite the troublesome little fellow...
+- **Poranne powitanie:** Just as he said... You certainly are masterful at making a fine cup of ssanghwa-cha. ... Now, if only you could prove useful in any other capacity.
+- **Popołudniowe powitanie:** Life runs more smoothly when people lend one another a hand, does it not? It need not be some grand gesture. When you step out for lunch, bring something back for the colleague buried in work. Cooperation begins with learning to spare someone that much consideration.
+- **Wieczorne powitanie:** Is it nightfall already...? Lately, I've been spending so much time clearing contracts in the gloom that the hour alone is enough to set my nerves on edge.
+- **Rozmowa 1:** Don Quixote. Sinclair. If you have the time to waste gawking at that greenhorn, I'm sure you can spare some for your equipment. You know the drill—check that the power comes on, make sure nothing catches when you swing your arms... You both know by now that the smallest inattention can cost lives on the battlefield.
+- **Rozmowa 2:** You want to storm the Library this instant and reclaim the books of your colleagues? I don't think so. It's a shame your judgment has yet to catch up to what promise you have in combat. Take a few deep breaths while the kids finish preparing. And remember this before we depart: as soon as I see your impatience starting to trip us up on the battlefield... you'll be the first one I stab dead.
+- **Rozmowa 3:** The Associations, the Wings, the Fingers...  For all their reach, they proved to be clueless about what to make of the Distortions. Even the phenomenon's supposed connection to the Library has nothing behind it but guesswork... Hmm... The Distortion Detective—I should have questioned that suspicious individual while I had the chance.
+- **Rozmowa po synchronizacji 1:** ... Don't flatter yourself—truly selfless people don't exist. Even self-sacrifice is ultimately a self-serving excuse. You seem utterly convinced that you're acting for the good of your Office... That foolish conviction will slowly eat away at your peers and lead them to damnation.
+- **Rozmowa po synchronizacji 2:** That was the first time I had ever seen the Circus in person. Their lair was mysterious and terrifyingly bleak, enough to make my skin crawl. The performance that followed could have passed for a festival in hell, for lack of a better word—their movements followed no specific pattern, and every prediction fell apart. I was forced to run afresh the numbers of possible outcomes at every turn.
 - **Bezczynność:** ... A welcome quiet spell, you say? Hah. A Fixer Office starved of work is nothing to be pleased about.
-- **Uptie:** Rather generous with your intel, aren't you? An unwise habit when facing a hunter of the City. There are no more possible scenarios left to calculate—just a swift, sure thrust to stab you through.
-- **Wysłanie:** Hey, kids. Preparations complete, I trust? Of course. Aye, 'tis all in order!
+- **Synchronizacja:** Rather generous with your intel, aren't you? An unwise habit when facing a hunter of the City. There are no more possible scenarios left to calculate—just a swift, sure thrust to stab you through.
+- **Wybór do składu:** Hey, kids. Preparations complete, I trust? Of course. Aye, 'tis all in order!
 - **Wejście na etap:** We can't afford to bother with courtesy when our very lives are at risk.
-- **Podgląd w bitwie:** As discussed, we will communicate by hand signals. Keep your distance and your focus on the enemies.
+- **Wybór w walce:** As discussed, we will communicate by hand signals. Keep your distance and your focus on the enemies.
 - **Rozpoczęcie ataku:** Engage for collision!
-- **Pochwianie wroga:** Still wet behind the ears.
-- **Pochwianie:** Tsk. I used to be sharper.
-- **Zabójstwo wroga:** This is the price of your uncertain actions.
-- **Śmierć:** ... Perhaps the years... have caught up with me, too...
-- **Test zdany:** Stabbed right through the heart of it.
-- **Test niezdany:** Did thinking it through never occur to you?
-- **Okrzyk zwycięstwa:** They've slipped away already... The 8 o'clock Circus is more trouble than I accounted for. Couldn't put an end to the case, but we've sized up the job pretty well. Let's settle the outstanding business another day.
-- **Spełnienie dodatkowych warunków:** It seems I haven't lost my edge after all—not one of them proved to be a proper match in the end. Heh... I may even have the better of that old friend of mine by now. Kids, wrap things up if you're done securing the books. We're heading back. You can scuffle all you like once we're back in the Office.
-- **Jęk przegranej:** ... The escape apparatus worked... Hah, can't believe I've gotten this soft... Guess age finally caught up with us... my old friend... and I both.
+- **Przełamanie wroga:** Still wet behind the ears.
+- **Przełamanie:** Tsk. I used to be sharper.
+- **Pokonanie wroga:** This is the price of your uncertain actions.
+- **Własna śmierć:** ... Perhaps the years... have caught up with me, too...
+- **Udana próba:** Stabbed right through the heart of it.
+- **Nieudana próba:** Did thinking it through never occur to you?
+- **Zwycięstwo:** They've slipped away already... The 8 o'clock Circus is more trouble than I accounted for. Couldn't put an end to the case, but we've sized up the job pretty well. Let's settle the outstanding business another day.
+- **Zwycięstwo EX CLEAR:** It seems I haven't lost my edge after all—not one of them proved to be a proper match in the end. Heh... I may even have the better of that old friend of mine by now. Kids, wrap things up if you're done securing the books. We're heading back. You can scuffle all you like once we're back in the Office.
+- **Porażka:** ... The escape apparatus worked... Hah, can't believe I've gotten this soft... Guess age finally caught up with us... my old friend... and I both.

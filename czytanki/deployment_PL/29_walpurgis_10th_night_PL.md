@@ -21,7 +21,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Sloty akcji  | start: 2 · maks. 2                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Biuro Świtu                                    |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Podpalenie] -5%
 Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
@@ -34,13 +34,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                            |
-| ------------------ | -------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                  |
-| HP                 | 80 (+4,2 za poziom)                                                                                |
-| Szybkość           | 2–5                                                                                                |
-| Progi oszołomienia | 70% / 45%                                                                                          |
-| Odporności         | Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                   |
+| ------------------ | --------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                         |
+| HP                 | 80 (+4,2 za poziom)                                                                                       |
+| Szybkość           | 2–5                                                                                                       |
+| Progi oszołomienia | 70% / 45%                                                                                                 |
+| Odporności         | Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -81,7 +81,7 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Sloty akcji  | start: 2 · maks. 2                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Biuro Świtu                                    |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Podpalenie] -5%
 Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
@@ -94,13 +94,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                             |
-| ------------------ | --------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                   |
-| HP                 | 80 (+6,2 za poziom)                                                                                 |
-| Szybkość           | 2–6                                                                                                 |
-| Progi oszołomienia | 60% / 40%                                                                                           |
-| Odporności         | Cięcie ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                    |
+| ------------------ | ---------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                          |
+| HP                 | 80 (+6,2 za poziom)                                                                                        |
+| Szybkość           | 2–6                                                                                                        |
+| Progi oszołomienia | 60% / 40%                                                                                                  |
+| Odporności         | Cięcie ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -159,7 +159,7 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Sloty akcji  | start: 2 · maks. 2                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Biuro Świtu                                    |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Podpalenie] -5%
 Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
@@ -172,13 +172,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                          |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                |
-| HP                 | 80 (+5,5 za poziom)                                                                                              |
-| Szybkość           | 2–5                                                                                                              |
-| Progi oszołomienia | 65% / 40%                                                                                                        |
-| Odporności         | Cięcie ×0,8; Kłucie ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                 |
+| ------------------ | ----------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                       |
+| HP                 | 80 (+5,5 za poziom)                                                                                                     |
+| Szybkość           | 2–5                                                                                                                     |
+| Progi oszołomienia | 65% / 40%                                                                                                               |
+| Odporności         | Cięcie ×0,8; Kłucie ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -231,7 +231,7 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Sloty akcji  | start: 2 · maks. 2                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Biuro Klina                                    |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Obrażenia krytyczne -5%
 Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
@@ -244,13 +244,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                             |
-| ------------------ | --------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                   |
-| HP                 | 80 (+6,2 za poziom)                                                                                 |
-| Szybkość           | 2–6                                                                                                 |
-| Progi oszołomienia | 60% / 40%                                                                                           |
-| Odporności         | Kłucie ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                    |
+| ------------------ | ---------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                          |
+| HP                 | 80 (+6,2 za poziom)                                                                                        |
+| Szybkość           | 2–6                                                                                                        |
+| Progi oszołomienia | 60% / 40%                                                                                                  |
+| Odporności         | Kłucie ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -303,7 +303,7 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Biuro Klina                                    |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Obrażenia krytyczne -5%
 Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
@@ -316,13 +316,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                         |
-| ------------------ | --------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                               |
-| HP                 | 80 (+5,5 za poziom)                                                                                             |
-| Szybkość           | 2–5                                                                                                             |
-| Progi oszołomienia | 65% / 40%                                                                                                       |
-| Odporności         | Cięcie ×1,2; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                      |
+| HP                 | 80 (+5,5 za poziom)                                                                                                    |
+| Szybkość           | 2–5                                                                                                                    |
+| Progi oszołomienia | 65% / 40%                                                                                                              |
+| Odporności         | Cięcie ×1,2; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -369,7 +369,7 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Biuro Klina                                    |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Obrażenia krytyczne -5%
 Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
@@ -382,13 +382,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                         |
-| ------------------ | --------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                               |
-| HP                 | 80 (+5,5 za poziom)                                                                                             |
-| Szybkość           | 2–5                                                                                                             |
-| Progi oszołomienia | 65% / 40%                                                                                                       |
-| Odporności         | Cięcie ×1,2; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                      |
+| HP                 | 80 (+5,5 za poziom)                                                                                                    |
+| Szybkość           | 2–5                                                                                                                    |
+| Progi oszołomienia | 65% / 40%                                                                                                              |
+| Odporności         | Cięcie ×1,2; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -435,7 +435,7 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Sloty akcji  | start: 2 · maks. 2                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Biuro Świtu                                    |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Podpalenie] -5%
 Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
@@ -448,13 +448,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                            |
-| ------------------ | -------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                  |
-| HP                 | 80 (+4,2 za poziom)                                                                                |
-| Szybkość           | 2–5                                                                                                |
-| Progi oszołomienia | 70% / 45%                                                                                          |
-| Odporności         | Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                   |
+| ------------------ | --------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                         |
+| HP                 | 80 (+4,2 za poziom)                                                                                       |
+| Szybkość           | 2–5                                                                                                       |
+| Progi oszołomienia | 70% / 45%                                                                                                 |
+| Odporności         | Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -501,7 +501,7 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Sloty akcji  | start: 6 · maks. 6                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Woskowe Skrzydło                               |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zyskaj 1 [Wrażliwość]
 Zadawane obrażenia wrogom z [Podpalenie] +10%
@@ -514,13 +514,13 @@ Zadawane obrażenia wrogom z [Podpalenie] +25%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                      |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                            |
-| HP                 | 1160 (+31 za poziom)                                                                                                         |
-| Szybkość           | 1–5                                                                                                                          |
-| Progi oszołomienia | 45%                                                                                                                          |
-| Odporności         | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                             |
+| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                   |
+| HP                 | 1160 (+31 za poziom)                                                                                                                |
+| Szybkość           | 1–5                                                                                                                                 |
+| Progi oszołomienia | 45%                                                                                                                                 |
+| Odporności         | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -573,7 +573,7 @@ Zadawane obrażenia wrogom z [Podpalenie] +25%
 | Sloty akcji  | start: 2 · maks. 2                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Biuro Świtu                                    |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Podpalenie] -5%
 Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
@@ -586,13 +586,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                            |
-| ------------------ | -------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                  |
-| HP                 | 80 (+4,2 za poziom)                                                                                |
-| Szybkość           | 2–5                                                                                                |
-| Progi oszołomienia | 70% / 45%                                                                                          |
-| Odporności         | Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                   |
+| ------------------ | --------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                         |
+| HP                 | 80 (+4,2 za poziom)                                                                                       |
+| Szybkość           | 2–5                                                                                                       |
+| Progi oszołomienia | 70% / 45%                                                                                                 |
+| Odporności         | Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -633,7 +633,7 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Sloty akcji  | start: 2 · maks. 2                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Biuro Świtu                                    |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Podpalenie] -5%
 Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
@@ -646,13 +646,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                             |
-| ------------------ | --------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                   |
-| HP                 | 80 (+6,2 za poziom)                                                                                 |
-| Szybkość           | 2–6                                                                                                 |
-| Progi oszołomienia | 60% / 40%                                                                                           |
-| Odporności         | Cięcie ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                    |
+| ------------------ | ---------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                          |
+| HP                 | 80 (+6,2 za poziom)                                                                                        |
+| Szybkość           | 2–6                                                                                                        |
+| Progi oszołomienia | 60% / 40%                                                                                                  |
+| Odporności         | Cięcie ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -711,7 +711,7 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Sloty akcji  | start: 2 · maks. 2                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Biuro Świtu                                    |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Podpalenie] -5%
 Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
@@ -724,13 +724,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                          |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                |
-| HP                 | 80 (+5,5 za poziom)                                                                                              |
-| Szybkość           | 2–5                                                                                                              |
-| Progi oszołomienia | 65% / 40%                                                                                                        |
-| Odporności         | Cięcie ×0,8; Kłucie ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                 |
+| ------------------ | ----------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                       |
+| HP                 | 80 (+5,5 za poziom)                                                                                                     |
+| Szybkość           | 2–5                                                                                                                     |
+| Progi oszołomienia | 65% / 40%                                                                                                               |
+| Odporności         | Cięcie ×0,8; Kłucie ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -783,7 +783,7 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Sloty akcji  | start: 2 · maks. 2                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Biuro Klina                                    |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Obrażenia krytyczne -5%
 Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
@@ -796,13 +796,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                             |
-| ------------------ | --------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                   |
-| HP                 | 80 (+6,2 za poziom)                                                                                 |
-| Szybkość           | 2–6                                                                                                 |
-| Progi oszołomienia | 60% / 40%                                                                                           |
-| Odporności         | Kłucie ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                    |
+| ------------------ | ---------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                          |
+| HP                 | 80 (+6,2 za poziom)                                                                                        |
+| Szybkość           | 2–6                                                                                                        |
+| Progi oszołomienia | 60% / 40%                                                                                                  |
+| Odporności         | Kłucie ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -855,7 +855,7 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Biuro Klina                                    |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Obrażenia krytyczne -5%
 Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
@@ -868,13 +868,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                         |
-| ------------------ | --------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                               |
-| HP                 | 80 (+5,5 za poziom)                                                                                             |
-| Szybkość           | 2–5                                                                                                             |
-| Progi oszołomienia | 65% / 40%                                                                                                       |
-| Odporności         | Cięcie ×1,2; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                      |
+| HP                 | 80 (+5,5 za poziom)                                                                                                    |
+| Szybkość           | 2–5                                                                                                                    |
+| Progi oszołomienia | 65% / 40%                                                                                                              |
+| Odporności         | Cięcie ×1,2; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -921,7 +921,7 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Biuro Klina                                    |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Obrażenia krytyczne -5%
 Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
@@ -934,13 +934,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                         |
-| ------------------ | --------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                               |
-| HP                 | 80 (+5,5 za poziom)                                                                                             |
-| Szybkość           | 2–5                                                                                                             |
-| Progi oszołomienia | 65% / 40%                                                                                                       |
-| Odporności         | Cięcie ×1,2; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                      |
+| HP                 | 80 (+5,5 za poziom)                                                                                                    |
+| Szybkość           | 2–5                                                                                                                    |
+| Progi oszołomienia | 65% / 40%                                                                                                              |
+| Odporności         | Cięcie ×1,2; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -987,7 +987,7 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Sloty akcji  | start: 2 · maks. 2                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Biuro Świtu                                    |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Podpalenie] -5%
 Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
@@ -1000,13 +1000,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                            |
-| ------------------ | -------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                  |
-| HP                 | 80 (+4,2 za poziom)                                                                                |
-| Szybkość           | 2–5                                                                                                |
-| Progi oszołomienia | 70% / 45%                                                                                          |
-| Odporności         | Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                   |
+| ------------------ | --------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                         |
+| HP                 | 80 (+4,2 za poziom)                                                                                       |
+| Szybkość           | 2–5                                                                                                       |
+| Progi oszołomienia | 70% / 45%                                                                                                 |
+| Odporności         | Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1053,7 +1053,7 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Sloty akcji  | start: 6 · maks. 6                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Woskowe Skrzydło                               |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zyskaj 1 [Wrażliwość]
 Zadawane obrażenia wrogom z [Podpalenie] +10%
@@ -1066,13 +1066,13 @@ Zadawane obrażenia wrogom z [Podpalenie] +25%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                      |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                            |
-| HP                 | 1160 (+31 za poziom)                                                                                                         |
-| Szybkość           | 1–5                                                                                                                          |
-| Progi oszołomienia | 45%                                                                                                                          |
-| Odporności         | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                             |
+| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                   |
+| HP                 | 1160 (+31 za poziom)                                                                                                                |
+| Szybkość           | 1–5                                                                                                                                 |
+| Progi oszołomienia | 45%                                                                                                                                 |
+| Odporności         | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1125,7 +1125,7 @@ Zadawane obrażenia wrogom z [Podpalenie] +25%
 | Sloty akcji  | start: 2 · maks. 2                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Biuro Świtu                                    |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Podpalenie] -5%
 Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
@@ -1138,13 +1138,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                            |
-| ------------------ | -------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                  |
-| HP                 | 80 (+4,2 za poziom)                                                                                |
-| Szybkość           | 2–5                                                                                                |
-| Progi oszołomienia | 70% / 45%                                                                                          |
-| Odporności         | Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                   |
+| ------------------ | --------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                         |
+| HP                 | 80 (+4,2 za poziom)                                                                                       |
+| Szybkość           | 2–5                                                                                                       |
+| Progi oszołomienia | 70% / 45%                                                                                                 |
+| Odporności         | Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1185,7 +1185,7 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Sloty akcji  | start: 2 · maks. 2                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Biuro Świtu                                    |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Podpalenie] -5%
 Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
@@ -1198,13 +1198,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                             |
-| ------------------ | --------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                   |
-| HP                 | 80 (+6,2 za poziom)                                                                                 |
-| Szybkość           | 2–6                                                                                                 |
-| Progi oszołomienia | 60% / 40%                                                                                           |
-| Odporności         | Cięcie ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                    |
+| ------------------ | ---------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                          |
+| HP                 | 80 (+6,2 za poziom)                                                                                        |
+| Szybkość           | 2–6                                                                                                        |
+| Progi oszołomienia | 60% / 40%                                                                                                  |
+| Odporności         | Cięcie ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1263,7 +1263,7 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Sloty akcji  | start: 2 · maks. 2                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Biuro Świtu                                    |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Podpalenie] -5%
 Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
@@ -1276,13 +1276,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                          |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                |
-| HP                 | 80 (+5,5 za poziom)                                                                                              |
-| Szybkość           | 2–5                                                                                                              |
-| Progi oszołomienia | 65% / 40%                                                                                                        |
-| Odporności         | Cięcie ×0,8; Kłucie ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                 |
+| ------------------ | ----------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                       |
+| HP                 | 80 (+5,5 za poziom)                                                                                                     |
+| Szybkość           | 2–5                                                                                                                     |
+| Progi oszołomienia | 65% / 40%                                                                                                               |
+| Odporności         | Cięcie ×0,8; Kłucie ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1335,7 +1335,7 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Sloty akcji  | start: 2 · maks. 2                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Biuro Klina                                    |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Obrażenia krytyczne -5%
 Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
@@ -1348,13 +1348,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                             |
-| ------------------ | --------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                   |
-| HP                 | 80 (+6,2 za poziom)                                                                                 |
-| Szybkość           | 2–6                                                                                                 |
-| Progi oszołomienia | 60% / 40%                                                                                           |
-| Odporności         | Kłucie ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                    |
+| ------------------ | ---------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                          |
+| HP                 | 80 (+6,2 za poziom)                                                                                        |
+| Szybkość           | 2–6                                                                                                        |
+| Progi oszołomienia | 60% / 40%                                                                                                  |
+| Odporności         | Kłucie ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1407,7 +1407,7 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Biuro Klina                                    |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Obrażenia krytyczne -5%
 Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
@@ -1420,13 +1420,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                         |
-| ------------------ | --------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                               |
-| HP                 | 80 (+5,5 za poziom)                                                                                             |
-| Szybkość           | 2–5                                                                                                             |
-| Progi oszołomienia | 65% / 40%                                                                                                       |
-| Odporności         | Cięcie ×1,2; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                      |
+| HP                 | 80 (+5,5 za poziom)                                                                                                    |
+| Szybkość           | 2–5                                                                                                                    |
+| Progi oszołomienia | 65% / 40%                                                                                                              |
+| Odporności         | Cięcie ×1,2; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1473,7 +1473,7 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Biuro Klina                                    |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Obrażenia krytyczne -5%
 Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
@@ -1486,13 +1486,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                         |
-| ------------------ | --------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                               |
-| HP                 | 80 (+5,5 za poziom)                                                                                             |
-| Szybkość           | 2–5                                                                                                             |
-| Progi oszołomienia | 65% / 40%                                                                                                       |
-| Odporności         | Cięcie ×1,2; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                      |
+| HP                 | 80 (+5,5 za poziom)                                                                                                    |
+| Szybkość           | 2–5                                                                                                                    |
+| Progi oszołomienia | 65% / 40%                                                                                                              |
+| Odporności         | Cięcie ×1,2; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1539,7 +1539,7 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Sloty akcji  | start: 2 · maks. 2                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Biuro Świtu                                    |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Podpalenie] -5%
 Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
@@ -1552,13 +1552,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                            |
-| ------------------ | -------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                  |
-| HP                 | 80 (+4,2 za poziom)                                                                                |
-| Szybkość           | 2–5                                                                                                |
-| Progi oszołomienia | 70% / 45%                                                                                          |
-| Odporności         | Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                   |
+| ------------------ | --------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                         |
+| HP                 | 80 (+4,2 za poziom)                                                                                       |
+| Szybkość           | 2–5                                                                                                       |
+| Progi oszołomienia | 70% / 45%                                                                                                 |
+| Odporności         | Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1605,7 +1605,7 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Sloty akcji  | start: 6 · maks. 6                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Woskowe Skrzydło                               |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zyskaj 1 [Wrażliwość]
 Zadawane obrażenia wrogom z [Podpalenie] +10%
@@ -1618,13 +1618,13 @@ Zadawane obrażenia wrogom z [Podpalenie] +25%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                      |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                            |
-| HP                 | 1160 (+31 za poziom)                                                                                                         |
-| Szybkość           | 1–5                                                                                                                          |
-| Progi oszołomienia | 45%                                                                                                                          |
-| Odporności         | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                             |
+| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                   |
+| HP                 | 1160 (+31 za poziom)                                                                                                                |
+| Szybkość           | 1–5                                                                                                                                 |
+| Progi oszołomienia | 45%                                                                                                                                 |
+| Odporności         | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1677,7 +1677,7 @@ Zadawane obrażenia wrogom z [Podpalenie] +25%
 | Sloty akcji  | start: 2 · maks. 2                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Biuro Świtu                                    |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Podpalenie] -5%
 Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
@@ -1690,13 +1690,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                            |
-| ------------------ | -------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                  |
-| HP                 | 80 (+4,2 za poziom)                                                                                |
-| Szybkość           | 2–5                                                                                                |
-| Progi oszołomienia | 70% / 45%                                                                                          |
-| Odporności         | Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                   |
+| ------------------ | --------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                         |
+| HP                 | 80 (+4,2 za poziom)                                                                                       |
+| Szybkość           | 2–5                                                                                                       |
+| Progi oszołomienia | 70% / 45%                                                                                                 |
+| Odporności         | Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1737,7 +1737,7 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Sloty akcji  | start: 2 · maks. 2                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Biuro Świtu                                    |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Podpalenie] -5%
 Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
@@ -1750,13 +1750,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                             |
-| ------------------ | --------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                   |
-| HP                 | 80 (+6,2 za poziom)                                                                                 |
-| Szybkość           | 2–6                                                                                                 |
-| Progi oszołomienia | 60% / 40%                                                                                           |
-| Odporności         | Cięcie ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                    |
+| ------------------ | ---------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                          |
+| HP                 | 80 (+6,2 za poziom)                                                                                        |
+| Szybkość           | 2–6                                                                                                        |
+| Progi oszołomienia | 60% / 40%                                                                                                  |
+| Odporności         | Cięcie ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1815,7 +1815,7 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Sloty akcji  | start: 2 · maks. 2                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Biuro Świtu                                    |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Podpalenie] -5%
 Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
@@ -1828,13 +1828,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                          |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                |
-| HP                 | 80 (+5,5 za poziom)                                                                                              |
-| Szybkość           | 2–5                                                                                                              |
-| Progi oszołomienia | 65% / 40%                                                                                                        |
-| Odporności         | Cięcie ×0,8; Kłucie ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                 |
+| ------------------ | ----------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                       |
+| HP                 | 80 (+5,5 za poziom)                                                                                                     |
+| Szybkość           | 2–5                                                                                                                     |
+| Progi oszołomienia | 65% / 40%                                                                                                               |
+| Odporności         | Cięcie ×0,8; Kłucie ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1887,7 +1887,7 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Sloty akcji  | start: 2 · maks. 2                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Biuro Klina                                    |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Obrażenia krytyczne -5%
 Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
@@ -1900,13 +1900,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                             |
-| ------------------ | --------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                   |
-| HP                 | 80 (+6,2 za poziom)                                                                                 |
-| Szybkość           | 2–6                                                                                                 |
-| Progi oszołomienia | 60% / 40%                                                                                           |
-| Odporności         | Kłucie ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                    |
+| ------------------ | ---------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                          |
+| HP                 | 80 (+6,2 za poziom)                                                                                        |
+| Szybkość           | 2–6                                                                                                        |
+| Progi oszołomienia | 60% / 40%                                                                                                  |
+| Odporności         | Kłucie ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1959,7 +1959,7 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Biuro Klina                                    |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Obrażenia krytyczne -5%
 Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
@@ -1972,13 +1972,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                         |
-| ------------------ | --------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                               |
-| HP                 | 80 (+5,5 za poziom)                                                                                             |
-| Szybkość           | 2–5                                                                                                             |
-| Progi oszołomienia | 65% / 40%                                                                                                       |
-| Odporności         | Cięcie ×1,2; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                      |
+| HP                 | 80 (+5,5 za poziom)                                                                                                    |
+| Szybkość           | 2–5                                                                                                                    |
+| Progi oszołomienia | 65% / 40%                                                                                                              |
+| Odporności         | Cięcie ×1,2; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2025,7 +2025,7 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Biuro Klina                                    |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Obrażenia krytyczne -5%
 Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
@@ -2038,13 +2038,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                         |
-| ------------------ | --------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                               |
-| HP                 | 80 (+5,5 za poziom)                                                                                             |
-| Szybkość           | 2–5                                                                                                             |
-| Progi oszołomienia | 65% / 40%                                                                                                       |
-| Odporności         | Cięcie ×1,2; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                      |
+| HP                 | 80 (+5,5 za poziom)                                                                                                    |
+| Szybkość           | 2–5                                                                                                                    |
+| Progi oszołomienia | 65% / 40%                                                                                                              |
+| Odporności         | Cięcie ×1,2; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2091,7 +2091,7 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Sloty akcji  | start: 2 · maks. 2                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Biuro Świtu                                    |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Podpalenie] -5%
 Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
@@ -2104,13 +2104,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                            |
-| ------------------ | -------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                  |
-| HP                 | 80 (+4,2 za poziom)                                                                                |
-| Szybkość           | 2–5                                                                                                |
-| Progi oszołomienia | 70% / 45%                                                                                          |
-| Odporności         | Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                   |
+| ------------------ | --------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                         |
+| HP                 | 80 (+4,2 za poziom)                                                                                       |
+| Szybkość           | 2–5                                                                                                       |
+| Progi oszołomienia | 70% / 45%                                                                                                 |
+| Odporności         | Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2157,7 +2157,7 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Sloty akcji  | start: 6 · maks. 6                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Woskowe Skrzydło                               |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zyskaj 1 [Wrażliwość]
 Zadawane obrażenia wrogom z [Podpalenie] +10%
@@ -2170,13 +2170,13 @@ Zadawane obrażenia wrogom z [Podpalenie] +25%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                      |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                            |
-| HP                 | 1160 (+31 za poziom)                                                                                                         |
-| Szybkość           | 1–5                                                                                                                          |
-| Progi oszołomienia | 45%                                                                                                                          |
-| Odporności         | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                             |
+| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                   |
+| HP                 | 1160 (+31 za poziom)                                                                                                                |
+| Szybkość           | 1–5                                                                                                                                 |
+| Progi oszołomienia | 45%                                                                                                                                 |
+| Odporności         | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 

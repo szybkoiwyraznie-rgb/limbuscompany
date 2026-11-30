@@ -11,7 +11,7 @@
       "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
     },
     "dataList[id=battle_clear_ex_10710_1].desc": {
-      "pl": "Spełnienie dodatkowych warunków",
+      "pl": "Zwycięstwo EX CLEAR",
       "kr_sha256": "1f31fef088d17c1a0f051c393c8d3c1e429c5c79f155b50a782d7b52e94b8e75",
       "en_sha256": "b7c517bed4f3b5ef6fbf706c53b4f855bcab4f51224a4a9bccd393108345bfcb",
       "origin": "ai"
@@ -32,43 +32,43 @@
       "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
     },
     "dataList[id=battle_enemy_break_10710_1].desc": {
-      "pl": "Oszołomienie wroga",
+      "pl": "Przełamanie wroga",
       "kr_sha256": "4781a6f9e1398e1d25ece64efa5171bef0e889a049249ea6a12df6a69afb2bc6",
       "en_sha256": "45ed44e30ce2d25072b09db86cf3fd9b39631e593519bc8998e684d69fa522b8",
       "origin": "ai"
     },
     "dataList[id=battle_kill_10710_1].desc": {
-      "pl": "Po zabójstwie 1",
+      "pl": "Pokonanie wroga 1",
       "kr_sha256": "3694a1a4b4faade13ee76c2aa44645c54903b1b0200552f6ff26e8be3efc083e",
       "en_sha256": "0b9a55e1f8ed3e5b267861b06bc4cca9889d2984d07fb5c2064d31df61c658ef",
       "origin": "ai"
     },
     "dataList[id=battle_kill_10710_2].desc": {
-      "pl": "Po zabójstwie 2",
+      "pl": "Pokonanie wroga 2",
       "kr_sha256": "77c89ffb3bfa1e52912326c0ce551d318d89c22dec4dbf5a61237f13276db054",
       "en_sha256": "ef769c0cec173b8ea17d17d12ba3a6d00581f30d02d1e1159cc177b7014fec91",
       "origin": "ai"
     },
     "dataList[id=battle_kill_10710_3].desc": {
-      "pl": "Po zabójstwie 3",
+      "pl": "Pokonanie wroga 3",
       "kr_sha256": "53216d682ba6e5d3a35b111094b89c3dea1f9dcde53d1f00050b503c12ddcb78",
       "en_sha256": "b59c7596f60776a28a2a820244237b5a42c405747663966b906e1c4a1f7aaf97",
       "origin": "ai"
     },
     "dataList[id=battle_select_10710_1].desc": {
-      "pl": "Podgląd w bitwie 1",
+      "pl": "Wybór w walce 1",
       "kr_sha256": "a5dd5e408559892e8eb804ea2ac27b363b59985bc7405fc2afb4bc5bb4efcfd8",
       "en_sha256": "6cc2a277cff8d5c29f227773858b3d564c2f1fd8e1a17aa463332e103f3b28e5",
       "origin": "ai"
     },
     "dataList[id=battle_select_10710_2].desc": {
-      "pl": "Podgląd w bitwie 2",
+      "pl": "Wybór w walce 2",
       "kr_sha256": "86d4eaf1708d98e8a7630399243c087827a9f7a985b3aca1ab7295a44d323f4f",
       "en_sha256": "f4764ddff3a7762681488ffd6650754484ee8c11d61e08e693321e892ea24150",
       "origin": "ai"
     },
     "dataList[id=battle_select_10710_3].desc": {
-      "pl": "Podgląd w bitwie 3",
+      "pl": "Wybór w walce 3",
       "kr_sha256": "c057a7a16b5c0eebf811ee712fb7e6a5a30e044b3ab5aa21a0bc1b7f8319046f",
       "en_sha256": "7163190755a6e16f69c376c0501ed16b78a65b344f96036b1eae3f86ec40cd5a",
       "origin": "ai"

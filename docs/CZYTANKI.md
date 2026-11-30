@@ -13,6 +13,8 @@ Decyzja o układzie: [DECYZJE.md](DECYZJE.md) D-07.
 | **Plik ID (Identity)** | `tools/build_profiles.py` | jeden plik na Grzesznika: akta, katalog Identity, profile z liczbami, umiejętnościami, pasywkami i kwestiami | **prototyp** — `czytanki/plik_ID_EN`, `czytanki/plik_ID_KR`, `czytanki/plik_ID_PL` (PL + fallback EN) |
 | **E.G.O** | `tools/build_ego.py` | jeden plik na Grzesznika: karty E.G.O (Przebudzenie/Erozja/warianty sezonowe, statystyki per Uptie, opisy monet), pasywki z wymaganiami, kwestie E.G.O | **prototyp** — `czytanki/plik_EGO_PL` (PL + fallback EN, 12 plików) |
 | **Historie Grzeszników (ID Stories)** | `tools/build_idstories.py` | jeden plik na Grzesznika: wszystkie Historie Tożsamości (`StoryData/P*`, Teatr Opowieści) jako dialog w układzie fabuły | **prototyp** — `czytanki/historie_ID_PL` (PL + fallback EN, 12 plików + spis) |
+| **Plik META** | `tools/build_meta.py` | elementy spoza głównych grup: Dary E.G.O, Notatki Dantego, piosenki, samouczki… (E-020) | `czytanki/plik_META_PL` (6 plików) |
+| **Deploymenty** | `tools/build_deployments.py` | przeciwnicy etapów: fale i karty jednostek (E-021) | `czytanki/deployment_PL` (32 pliki) |
 | **Miasto (lore)** | planowane | słowniczek pojęć: Skrzydła, Dystrykty, Palce… | planowane |
 
 Każda Czytanka ma wersję **EN** lub **KR** od razu, a później **PL** (z
@@ -292,34 +294,24 @@ powtarzają między etapami):
 
 ```sh
 python tools/story_index.py                       # index/ → wiedza/indeks_fabuly.json
-python tools/build_reading.py --lang en           # → czytanki/fabula_EN/
-python tools/build_reading.py --lang kr           # → czytanki/fabula_KR/
-python tools/build_profiles.py --lang en          # → czytanki/plik_ID_EN/
-python tools/build_profiles.py --lang kr          # → czytanki/plik_ID_KR/
-python tools/build_meta.py --lang en              # → czytanki/plik_META_EN/
-python tools/build_meta.py --lang kr              # → czytanki/plik_META_KR/
+python tools/build_czytanki.py --jezyki en kr     # → czytanki/{fabula,plik_ID}_{EN,KR}/
 ```
 
-Domyślnym wejściem jest `index/` ([INDEX_FORMAT.md](INDEX_FORMAT.md)); można
-podać inny katalog lub ZIP zbieracza jako argument.
+W Gicie są wersje EN/KR tylko fabuły i pliku ID; pozostałe serie istnieją
+wyłącznie po polsku. Wejściem EN/KR jest `index/` ([INDEX_FORMAT.md](INDEX_FORMAT.md)).
 
-Wersje PL buduje się ze snapshotu `Lang/Polski` (paczka produkcyjna,
-fallback EN wbudowany per wpis) podanego jako katalog z podkatalogami
-`pl/`, `en/`, `kr/`:
+Wszystkie serie PL (sześć: fabuła, plik ID, E.G.O, META, Historie
+Grzeszników, deploymenty) buduje **jedno polecenie** (E-088):
 
 ```sh
-# 1) rozpakuj paczkę produkcyjną do podkatalogu pl/ snapshotu:
-python tools/build_lang.py --unpack-to local/lang_pl_v3
-#    (LimbusCompany_Data/Lang/Polski → local/cz_snapshot/pl)
-# 2) uzupełnij brakujące tabele kopiami z index/localize/en (fallback EN),
-#    zachowując podkatalogi (np. EGOVoiceDig/);
-# 3) zbuduj wszystkie trzy serie PL:
-python tools/build_reading.py  local/cz_snapshot --lang pl   # → czytanki/fabula_PL/
-python tools/build_profiles.py index/static-data local/cz_snapshot --lang pl  # → czytanki/plik_ID_PL/
-python tools/build_ego.py      index/static-data local/cz_snapshot --lang pl  # → czytanki/plik_EGO_PL/
-python tools/build_meta.py     local/cz_snapshot --lang pl   # → czytanki/plik_META_PL/ + deployment_PL/
+python tools/build_czytanki.py                                        # 6 serii PL
+python tools/build_czytanki.py --zip dist/LCB_Czytanki_PL_<data>_vN.zip  # + archiwum do wydania
+python tools/build_czytanki.py --jezyki en kr                         # fabuła i plik ID EN/KR
 ```
 
-Snapshot (`local/cz_snapshot/`) i rozpakowana paczka
-(`local/lang_pl_v3/`) są w pełni regenerowalne i nie trafiają do Git
-(zignorowane w `.gitignore`).
+Narzędzie buduje paczkę `Lang/Polski` z repozytorium (`build_lang.py
+--unpack-to`, fallback EN wbudowany per wpis), składa z niej snapshot
+`build/czytanki/snapshot/{pl,en,kr}` (ignorowany, w pełni regenerowalny;
+`en`/`kr` = kopie `index/localize`) i uruchamia buildery serii zawsze z
+jawnymi argumentami (wywołanie buildera bez argumentów pisze serię EN).
+Dawny ręczny snapshot `local/cz_snapshot/` nie jest już potrzebny.

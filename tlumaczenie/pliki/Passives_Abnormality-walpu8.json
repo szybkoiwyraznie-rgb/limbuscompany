@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=136602].desc": {
-      "pl": "przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaby\" lub „Fatal\" (Odporność > 1), nakłada 1 [Binding] w następnej turze (1 raz na Umiejętność)",
+      "pl": "przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba\" lub „Zabójcza\" (Odporność > 1), nakłada 1 [Binding] w następnej turze (1 raz na Umiejętność)",
       "kr_sha256": "6853841c8fdacce54a2b3eebee025dd2dab82ae7ff4e89fce993334a2cfdc618",
       "en_sha256": "749559697e6dded24c440d52d8101445b108036320bbe6ef47517c08b5d6309c",
       "origin": "ai"

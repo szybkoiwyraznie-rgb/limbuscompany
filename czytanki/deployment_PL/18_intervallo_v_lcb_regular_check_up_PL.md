@@ -18,7 +18,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | HP           | — (+— za poziom)                               |
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 
 *Opis:* Korpus
@@ -31,7 +31,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---------- | --------------------- |
 | Poziom     | —                     |
 | HP         | — (+— za poziom)      |
-| Odporności | wszystkie ×1 (Normal) |
+| Odporności | wszystkie ×1 (Zwykła) |
 
 *Opis:* Część
 
@@ -49,7 +49,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | HP           | — (+— za poziom)                               |
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 
 *Opis:* Korpus
@@ -62,7 +62,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---------- | --------------------- |
 | Poziom     | —                     |
 | HP         | — (+— za poziom)      |
-| Odporności | wszystkie ×1 (Normal) |
+| Odporności | wszystkie ×1 (Zwykła) |
 
 *Opis:* Część
 
@@ -80,7 +80,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | HP           | — (+— za poziom)                               |
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 
 *Opis:* Korpus
@@ -93,7 +93,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---------- | --------------------- |
 | Poziom     | —                     |
 | HP         | — (+— za poziom)      |
-| Odporności | wszystkie ×1 (Normal) |
+| Odporności | wszystkie ×1 (Zwykła) |
 
 *Opis:* Część
 
@@ -111,7 +111,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | HP           | — (+— za poziom)                               |
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 
 *Opis:* Korpus
@@ -124,7 +124,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---------- | --------------------- |
 | Poziom     | —                     |
 | HP         | — (+— za poziom)      |
-| Odporności | wszystkie ×1 (Normal) |
+| Odporności | wszystkie ×1 (Zwykła) |
 
 *Opis:* Część
 
@@ -142,7 +142,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | HP           | — (+— za poziom)                               |
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 
 *Opis:* Korpus
@@ -155,7 +155,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---------- | --------------------- |
 | Poziom     | —                     |
 | HP         | — (+— za poziom)      |
-| Odporności | wszystkie ×1 (Normal) |
+| Odporności | wszystkie ×1 (Zwykła) |
 
 *Opis:* Część
 
@@ -173,7 +173,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | HP           | — (+— za poziom)                               |
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 
 *Opis:* Korpus
@@ -186,7 +186,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---------- | --------------------- |
 | Poziom     | —                     |
 | HP         | — (+— za poziom)      |
-| Odporności | wszystkie ×1 (Normal) |
+| Odporności | wszystkie ×1 (Zwykła) |
 
 *Opis:* Część
 
@@ -209,7 +209,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 5                     |
 | HP          | 33 (+0,79 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -217,13 +217,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                  |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                        |
-| HP                 | 33 (+0,79 za poziom)                                                                                                                     |
-| Szybkość           | 2–5                                                                                                                                      |
-| Progi oszołomienia | 60%                                                                                                                                      |
-| Odporności         | Obuch ×2; Gniew ×0,75 (Endured); Żądza ×2 (Fatal); Lenistwo ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 33 (+0,79 za poziom)                                                                                                                                 |
+| Szybkość           | 2–5                                                                                                                                                  |
+| Progi oszołomienia | 60%                                                                                                                                                  |
+| Odporności         | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Posępność ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -248,7 +248,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 5                     |
 | HP          | 75 (+2,6 za poziom)   |
 | Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -256,13 +256,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                       |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                             |
-| HP                 | 75 (+2,6 za poziom)                                                                                                           |
-| Szybkość           | 1–3                                                                                                                           |
-| Progi oszołomienia | 50% / 0%                                                                                                                      |
-| Odporności         | Obuch ×1,75; Gniew ×0,5 (Ineff.); Żądza ×1,75; Lenistwo ×0,5 (Ineff.); Posępność ×1,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                 |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                       |
+| HP                 | 75 (+2,6 za poziom)                                                                                                                     |
+| Szybkość           | 1–3                                                                                                                                     |
+| Progi oszołomienia | 50% / 0%                                                                                                                                |
+| Odporności         | Obuch ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Posępność ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -299,7 +299,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 5                     |
 | HP          | 33 (+0,79 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -307,13 +307,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                       |
-| HP                 | 33 (+0,79 za poziom)                                                                                                                    |
-| Szybkość           | 1–4                                                                                                                                     |
-| Progi oszołomienia | 50%                                                                                                                                     |
-| Odporności         | Cięcie ×2; Gniew ×2 (Fatal); Obżar. ×0,75 (Endured); Posępność ×0,75 (Endured); Pycha ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                             |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                   |
+| HP                 | 33 (+0,79 za poziom)                                                                                                                                |
+| Szybkość           | 1–4                                                                                                                                                 |
+| Progi oszołomienia | 50%                                                                                                                                                 |
+| Odporności         | Cięcie ×2; Gniew ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Posępność ×0,75 (Odporna); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -338,7 +338,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 10                    |
 | HP          | 33 (+0,67 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -346,13 +346,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                  |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                        |
-| HP                 | 33 (+0,67 za poziom)                                                                                                                     |
-| Szybkość           | 4–6                                                                                                                                      |
-| Progi oszołomienia | 60%                                                                                                                                      |
-| Odporności         | Kłucie ×2; Gniew ×0,75 (Endured); Obżar. ×2 (Fatal); Posępność ×0,75 (Endured); Zawiść ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 33 (+0,67 za poziom)                                                                                                                                 |
+| Szybkość           | 4–6                                                                                                                                                  |
+| Progi oszołomienia | 60%                                                                                                                                                  |
+| Odporności         | Kłucie ×2; Gniew ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Posępność ×0,75 (Odporna); Zawiść ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -377,7 +377,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 10                    |
 | HP          | 33 (+2,81 za poziom)  |
 | Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -385,13 +385,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                              |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                    |
-| HP                 | 33 (+2,81 za poziom)                                                                                                                 |
-| Szybkość           | 3–5                                                                                                                                  |
-| Progi oszołomienia | 40%                                                                                                                                  |
-| Odporności         | Obuch ×2; Gniew ×2 (Fatal); Żądza ×0,75 (Endured); Lenistwo ×2 (Fatal); Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                          |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom             | —                                                                                                                                                |
+| HP                 | 33 (+2,81 za poziom)                                                                                                                             |
+| Szybkość           | 3–5                                                                                                                                              |
+| Progi oszołomienia | 40%                                                                                                                                              |
+| Odporności         | Obuch ×2; Gniew ×2 (Zabójcza); Żądza ×0,75 (Odporna); Lenistwo ×2 (Zabójcza); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -416,7 +416,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 10                    |
 | HP          | 33 (+3,04 za poziom)  |
 | Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -424,13 +424,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                              |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                    |
-| HP                 | 33 (+3,04 za poziom)                                                                                                                 |
-| Szybkość           | 1–3                                                                                                                                  |
-| Progi oszołomienia | 50%                                                                                                                                  |
-| Odporności         | Cięcie ×2; Żądza ×0,75 (Endured); Obżar. ×0,75 (Endured); Pycha ×2 (Fatal); Zawiść ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                          |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom             | —                                                                                                                                                |
+| HP                 | 33 (+3,04 za poziom)                                                                                                                             |
+| Szybkość           | 1–3                                                                                                                                              |
+| Progi oszołomienia | 50%                                                                                                                                              |
+| Odporności         | Cięcie ×2; Żądza ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×2 (Zabójcza); Zawiść ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -459,7 +459,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 5                     |
 | HP          | 33 (+0,79 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -467,13 +467,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                  |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                        |
-| HP                 | 33 (+0,79 za poziom)                                                                                                                     |
-| Szybkość           | 2–5                                                                                                                                      |
-| Progi oszołomienia | 60%                                                                                                                                      |
-| Odporności         | Obuch ×2; Gniew ×0,75 (Endured); Żądza ×2 (Fatal); Lenistwo ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 33 (+0,79 za poziom)                                                                                                                                 |
+| Szybkość           | 2–5                                                                                                                                                  |
+| Progi oszołomienia | 60%                                                                                                                                                  |
+| Odporności         | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Posępność ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -498,7 +498,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 5                     |
 | HP          | 75 (+2,6 za poziom)   |
 | Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -506,13 +506,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                       |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                             |
-| HP                 | 75 (+2,6 za poziom)                                                                                                           |
-| Szybkość           | 1–3                                                                                                                           |
-| Progi oszołomienia | 50% / 0%                                                                                                                      |
-| Odporności         | Obuch ×1,75; Gniew ×0,5 (Ineff.); Żądza ×1,75; Lenistwo ×0,5 (Ineff.); Posępność ×1,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                 |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                       |
+| HP                 | 75 (+2,6 za poziom)                                                                                                                     |
+| Szybkość           | 1–3                                                                                                                                     |
+| Progi oszołomienia | 50% / 0%                                                                                                                                |
+| Odporności         | Obuch ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Posępność ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -549,7 +549,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 5                     |
 | HP          | 33 (+0,79 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -557,13 +557,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                       |
-| HP                 | 33 (+0,79 za poziom)                                                                                                                    |
-| Szybkość           | 1–4                                                                                                                                     |
-| Progi oszołomienia | 50%                                                                                                                                     |
-| Odporności         | Cięcie ×2; Gniew ×2 (Fatal); Obżar. ×0,75 (Endured); Posępność ×0,75 (Endured); Pycha ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                             |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                   |
+| HP                 | 33 (+0,79 za poziom)                                                                                                                                |
+| Szybkość           | 1–4                                                                                                                                                 |
+| Progi oszołomienia | 50%                                                                                                                                                 |
+| Odporności         | Cięcie ×2; Gniew ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Posępność ×0,75 (Odporna); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -594,7 +594,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 5                     |
 | HP          | 33 (+0,79 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -602,13 +602,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                  |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                        |
-| HP                 | 33 (+0,79 za poziom)                                                                                                                     |
-| Szybkość           | 2–5                                                                                                                                      |
-| Progi oszołomienia | 60%                                                                                                                                      |
-| Odporności         | Obuch ×2; Gniew ×0,75 (Endured); Żądza ×2 (Fatal); Lenistwo ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 33 (+0,79 za poziom)                                                                                                                                 |
+| Szybkość           | 2–5                                                                                                                                                  |
+| Progi oszołomienia | 60%                                                                                                                                                  |
+| Odporności         | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Posępność ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -633,7 +633,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 5                     |
 | HP          | 75 (+2,6 za poziom)   |
 | Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -641,13 +641,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                       |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                             |
-| HP                 | 75 (+2,6 za poziom)                                                                                                           |
-| Szybkość           | 1–3                                                                                                                           |
-| Progi oszołomienia | 50% / 0%                                                                                                                      |
-| Odporności         | Obuch ×1,75; Gniew ×0,5 (Ineff.); Żądza ×1,75; Lenistwo ×0,5 (Ineff.); Posępność ×1,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                 |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                       |
+| HP                 | 75 (+2,6 za poziom)                                                                                                                     |
+| Szybkość           | 1–3                                                                                                                                     |
+| Progi oszołomienia | 50% / 0%                                                                                                                                |
+| Odporności         | Obuch ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Posępność ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -684,19 +684,19 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 5                     |
 | HP          | 203 (+7,01 za poziom) |
 | Sloty akcji | start: 5 · maks. 5    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 **Części (anatomia):**
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                              |
-| HP                 | 66 (+2,27 za poziom)                                                                                                                           |
-| Szybkość           | 2–5                                                                                                                                            |
-| Progi oszołomienia | 60% / 0%                                                                                                                                       |
-| Odporności         | Cięcie ×0,5; Kłucie ×0,5; Obuch ×0,5; Gniew ×0,5 (Ineff.); Żądza ×1,5 (Weak); Lenistwo ×0,5 (Ineff.); Obżar. ×0,8; Posępność ×1,75; Pycha ×0,8 |
+| Parametr           | Wartość                                                                                                                                             |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                   |
+| HP                 | 66 (+2,27 za poziom)                                                                                                                                |
+| Szybkość           | 2–5                                                                                                                                                 |
+| Progi oszołomienia | 60% / 0%                                                                                                                                            |
+| Odporności         | Cięcie ×0,5; Kłucie ×0,5; Obuch ×0,5; Gniew ×0,5 (Nieskut.); Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×0,8; Posępność ×1,75; Pycha ×0,8 |
 
 *Opis:* Część
 
@@ -739,7 +739,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 5                     |
 | HP          | 33 (+0,79 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -747,13 +747,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                    |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                          |
-| HP                 | 33 (+0,79 za poziom)                                                                                                                       |
-| Szybkość           | 1–2                                                                                                                                        |
-| Progi oszołomienia | 30%                                                                                                                                        |
-| Odporności         | Obuch ×2; Lenistwo ×0,75 (Endured); Obżar. ×2 (Fatal); Posępność ×2 (Fatal); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom             | —                                                                                                                                                      |
+| HP                 | 33 (+0,79 za poziom)                                                                                                                                   |
+| Szybkość           | 1–2                                                                                                                                                    |
+| Progi oszołomienia | 30%                                                                                                                                                    |
+| Odporności         | Obuch ×2; Lenistwo ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Posępność ×2 (Zabójcza); Zawiść ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -778,19 +778,19 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 5                     |
 | HP          | 83 (+2,86 za poziom)  |
 | Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 **Części (anatomia):**
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                       |
-| HP                 | 83 (+2,86 za poziom)                                                                    |
-| Szybkość           | 1–2                                                                                     |
-| Progi oszołomienia | 30% / 0%                                                                                |
-| Odporności         | Obuch ×1,75; Lenistwo ×0,5 (Ineff.); Obżar. ×1,75; Posępność ×1,75; Pycha ×0,5 (Ineff.) |
+| Parametr           | Wartość                                                                                     |
+| ------------------ | ------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                           |
+| HP                 | 83 (+2,86 za poziom)                                                                        |
+| Szybkość           | 1–2                                                                                         |
+| Progi oszołomienia | 30% / 0%                                                                                    |
+| Odporności         | Obuch ×1,75; Lenistwo ×0,5 (Nieskut.); Obżar. ×1,75; Posępność ×1,75; Pycha ×0,5 (Nieskut.) |
 
 *Opis:* Część
 
@@ -827,7 +827,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 50                    |
 | HP          | 104 (+7,17 za poziom) |
 | Sloty akcji | start: 5 · maks. 5    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Korpus
 
@@ -841,7 +841,8 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | HP                 | 104 (+7,17 za poziom)                                                                                                                                                                 |
 | Szybkość           | 2–5                                                                                                                                                                                   |
 | Progi oszołomienia | 20%                                                                                                                                                                                   |
-| Odporności         | Cięcie ×0,5; Kłucie ×0,5; Obuch ×0,5; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,5 (Ineff.); Obżar. ×1,5 (Weak); Posępność ×1,75; Pycha ×0,5 (Ineff.); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Odporności         | Cięcie ×0,5; Kłucie ×0,5; Obuch ×0,5; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,5 (Nieskut.); Obżar. ×1,5 (Słaba); Posępność ×1,75; Pycha ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 |
+|                    |   (Zabójcza)                                                                                                                                                                          |
 
 *Opis:* Część
 
@@ -884,7 +885,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 5                     |
 | HP          | 33 (+0,79 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -892,13 +893,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                       |
-| HP                 | 33 (+0,79 za poziom)                                                                                                                    |
-| Szybkość           | 1–4                                                                                                                                     |
-| Progi oszołomienia | 50%                                                                                                                                     |
-| Odporności         | Cięcie ×2; Gniew ×2 (Fatal); Obżar. ×0,75 (Endured); Posępność ×0,75 (Endured); Pycha ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                             |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                   |
+| HP                 | 33 (+0,79 za poziom)                                                                                                                                |
+| Szybkość           | 1–4                                                                                                                                                 |
+| Progi oszołomienia | 50%                                                                                                                                                 |
+| Odporności         | Cięcie ×2; Gniew ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Posępność ×0,75 (Odporna); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -923,7 +924,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 10                    |
 | HP          | 33 (+0,67 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -931,13 +932,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                  |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                        |
-| HP                 | 33 (+0,67 za poziom)                                                                                                                     |
-| Szybkość           | 4–6                                                                                                                                      |
-| Progi oszołomienia | 60%                                                                                                                                      |
-| Odporności         | Kłucie ×2; Gniew ×0,75 (Endured); Obżar. ×2 (Fatal); Posępność ×0,75 (Endured); Zawiść ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 33 (+0,67 za poziom)                                                                                                                                 |
+| Szybkość           | 4–6                                                                                                                                                  |
+| Progi oszołomienia | 60%                                                                                                                                                  |
+| Odporności         | Kłucie ×2; Gniew ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Posępność ×0,75 (Odporna); Zawiść ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -962,19 +963,19 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 5                     |
 | HP          | 52 (+1,79 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 **Części (anatomia):**
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                               |
-| ------------------ | ------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                     |
-| HP                 | 52 (+1,79 za poziom)                                                                  |
-| Szybkość           | 1–4                                                                                   |
-| Progi oszołomienia | 60% / 0%                                                                              |
-| Odporności         | Cięcie ×1,75; Gniew ×1,75; Żądza ×1,75; Obżar. ×0,5 (Ineff.); Posępność ×0,5 (Ineff.) |
+| Parametr           | Wartość                                                                                   |
+| ------------------ | ----------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                         |
+| HP                 | 52 (+1,79 za poziom)                                                                      |
+| Szybkość           | 1–4                                                                                       |
+| Progi oszołomienia | 60% / 0%                                                                                  |
+| Odporności         | Cięcie ×1,75; Gniew ×1,75; Żądza ×1,75; Obżar. ×0,5 (Nieskut.); Posępność ×0,5 (Nieskut.) |
 
 *Opis:* Część
 
@@ -1011,7 +1012,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 5                     |
 | HP          | 69 (+2,36 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1019,13 +1020,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                       |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                             |
-| HP                 | 69 (+2,36 za poziom)                                                                                                          |
-| Szybkość           | 2–4                                                                                                                           |
-| Progi oszołomienia | 50% / 0%                                                                                                                      |
-| Odporności         | Kłucie ×1,75; Gniew ×0,5 (Ineff.); Obżar. ×1,75; Posępność ×0,5 (Ineff.); Zawiść ×1,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                 |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                       |
+| HP                 | 69 (+2,36 za poziom)                                                                                                                    |
+| Szybkość           | 2–4                                                                                                                                     |
+| Progi oszołomienia | 50% / 0%                                                                                                                                |
+| Odporności         | Kłucie ×1,75; Gniew ×0,5 (Nieskut.); Obżar. ×1,75; Posępność ×0,5 (Nieskut.); Zawiść ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1062,7 +1063,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 50                    |
 | HP          | 157 (+8,12 za poziom) |
 | Sloty akcji | start: 5 · maks. 5    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Korpus
 
@@ -1076,7 +1077,8 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | HP                 | 157 (+8,12 za poziom)                                                                                                                                                                  |
 | Szybkość           | 2–5                                                                                                                                                                                    |
 | Progi oszołomienia | 20%                                                                                                                                                                                    |
-| Odporności         | Cięcie ×0,5; Kłucie ×0,5; Obuch ×0,5; Gniew ×0,5 (Ineff.); Żądza ×0,8; Lenistwo ×0,8; Obżar. ×1,5 (Weak); Posępność ×0,5 (Ineff.); Zawiść ×1,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Odporności         | Cięcie ×0,5; Kłucie ×0,5; Obuch ×0,5; Gniew ×0,5 (Nieskut.); Żądza ×0,8; Lenistwo ×0,8; Obżar. ×1,5 (Słaba); Posępność ×0,5 (Nieskut.); Zawiść ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 |
+|                    |   (Zabójcza)                                                                                                                                                                           |
 
 *Opis:* Część
 
@@ -1118,7 +1120,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 10                    |
 | HP          | 33 (+2,81 za poziom)  |
 | Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1126,13 +1128,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                              |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                    |
-| HP                 | 33 (+2,81 za poziom)                                                                                                                 |
-| Szybkość           | 3–5                                                                                                                                  |
-| Progi oszołomienia | 40%                                                                                                                                  |
-| Odporności         | Obuch ×2; Gniew ×2 (Fatal); Żądza ×0,75 (Endured); Lenistwo ×2 (Fatal); Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                          |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom             | —                                                                                                                                                |
+| HP                 | 33 (+2,81 za poziom)                                                                                                                             |
+| Szybkość           | 3–5                                                                                                                                              |
+| Progi oszołomienia | 40%                                                                                                                                              |
+| Odporności         | Obuch ×2; Gniew ×2 (Zabójcza); Żądza ×0,75 (Odporna); Lenistwo ×2 (Zabójcza); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1157,7 +1159,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 10                    |
 | HP          | 33 (+3,04 za poziom)  |
 | Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1165,13 +1167,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                              |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                    |
-| HP                 | 33 (+3,04 za poziom)                                                                                                                 |
-| Szybkość           | 1–3                                                                                                                                  |
-| Progi oszołomienia | 50%                                                                                                                                  |
-| Odporności         | Cięcie ×2; Żądza ×0,75 (Endured); Obżar. ×0,75 (Endured); Pycha ×2 (Fatal); Zawiść ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                          |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom             | —                                                                                                                                                |
+| HP                 | 33 (+3,04 za poziom)                                                                                                                             |
+| Szybkość           | 1–3                                                                                                                                              |
+| Progi oszołomienia | 50%                                                                                                                                              |
+| Odporności         | Cięcie ×2; Żądza ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×2 (Zabójcza); Zawiść ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1196,7 +1198,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 5                     |
 | HP          | 52 (+3,59 za poziom)  |
 | Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* jednostka
 
@@ -1204,13 +1206,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                       |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                             |
-| HP                 | 52 (+3,59 za poziom)                                                                                                          |
-| Szybkość           | 1–5                                                                                                                           |
-| Progi oszołomienia | 50%                                                                                                                           |
-| Odporności         | Cięcie ×1,75; Żądza ×0,75 (Endured); Obżar. ×0,75 (Endured); Pycha ×1,75; Zawiść ×1,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                             |
+| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                   |
+| HP                 | 52 (+3,59 za poziom)                                                                                                                |
+| Szybkość           | 1–5                                                                                                                                 |
+| Progi oszołomienia | 50%                                                                                                                                 |
+| Odporności         | Cięcie ×1,75; Żądza ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,75; Zawiść ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1247,7 +1249,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 5                     |
 | HP          | 63 (+4,34 za poziom)  |
 | Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* jednostka
 
@@ -1255,13 +1257,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                       |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                             |
-| HP                 | 63 (+4,34 za poziom)                                                                                                          |
-| Szybkość           | 1–3                                                                                                                           |
-| Progi oszołomienia | 40%                                                                                                                           |
-| Odporności         | Obuch ×1,75; Gniew ×1,75; Żądza ×0,75 (Endured); Lenistwo ×1,75; Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                             |
+| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                   |
+| HP                 | 63 (+4,34 za poziom)                                                                                                                |
+| Szybkość           | 1–3                                                                                                                                 |
+| Progi oszołomienia | 40%                                                                                                                                 |
+| Odporności         | Obuch ×1,75; Gniew ×1,75; Żądza ×0,75 (Odporna); Lenistwo ×1,75; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1304,7 +1306,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | HP           | — (+— za poziom)                               |
 | Sloty akcji  | start: 3 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 
 *Opis:* Korpus
@@ -1317,7 +1319,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---------- | --------------------- |
 | Poziom     | —                     |
 | HP         | — (+— za poziom)      |
-| Odporności | wszystkie ×1 (Normal) |
+| Odporności | wszystkie ×1 (Zwykła) |
 
 *Opis:* Część
 
@@ -1339,7 +1341,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | HP           | — (+— za poziom)                               |
 | Sloty akcji  | start: 3 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 
 *Opis:* Korpus
@@ -1352,7 +1354,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---------- | --------------------- |
 | Poziom     | —                     |
 | HP         | — (+— za poziom)      |
-| Odporności | wszystkie ×1 (Normal) |
+| Odporności | wszystkie ×1 (Zwykła) |
 
 *Opis:* Część
 
@@ -1374,7 +1376,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | HP           | — (+— za poziom)                               |
 | Sloty akcji  | start: 3 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 
 *Opis:* Korpus
@@ -1387,7 +1389,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---------- | --------------------- |
 | Poziom     | —                     |
 | HP         | — (+— za poziom)      |
-| Odporności | wszystkie ×1 (Normal) |
+| Odporności | wszystkie ×1 (Zwykła) |
 
 *Opis:* Część
 
@@ -1409,7 +1411,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | HP           | — (+— za poziom)                               |
 | Sloty akcji  | start: 3 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 
 *Opis:* Korpus
@@ -1422,7 +1424,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---------- | --------------------- |
 | Poziom     | —                     |
 | HP         | — (+— za poziom)      |
-| Odporności | wszystkie ×1 (Normal) |
+| Odporności | wszystkie ×1 (Zwykła) |
 
 *Opis:* Część
 
@@ -1449,7 +1451,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Sloty akcji  | start: 1 · maks. 6                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Przebudzona Euforia Rzezi                      |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Co Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku]; skuteczność SP +2
 **Efekt Paniki:** Początek Tury: zyskaj 6 [Wzrost Poziomu Obrony] oraz 3 [Wzrost Poziomu Ataku] w następnej turze
@@ -1460,13 +1462,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                         |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                               |
-| HP                 | 383 (+26,43 za poziom)                                                                                                                          |
-| Szybkość           | 1–2                                                                                                                                             |
-| Progi oszołomienia | 85% / 50% / 0%                                                                                                                                  |
-| Odporności         | Kłucie ×1,2; Gniew ×1,2; Żądza ×1,5 (Weak); Lenistwo ×0,5 (Ineff.); Obżar. ×1,2; Posępność ×0,5 (Ineff.); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                    |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                          |
+| HP                 | 383 (+26,43 za poziom)                                                                                                                                     |
+| Szybkość           | 1–2                                                                                                                                                        |
+| Progi oszołomienia | 85% / 50% / 0%                                                                                                                                             |
+| Odporności         | Kłucie ×1,2; Gniew ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×1,2; Posępność ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1542,7 +1544,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | HP           | — (+— za poziom)                               |
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 
 *Opis:* Korpus
@@ -1555,7 +1557,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---------- | --------------------- |
 | Poziom     | —                     |
 | HP         | — (+— za poziom)      |
-| Odporności | wszystkie ×1 (Normal) |
+| Odporności | wszystkie ×1 (Zwykła) |
 
 *Opis:* Część
 
@@ -1573,7 +1575,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | HP           | — (+— za poziom)                               |
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 
 *Opis:* Korpus
@@ -1586,7 +1588,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---------- | --------------------- |
 | Poziom     | —                     |
 | HP         | — (+— za poziom)      |
-| Odporności | wszystkie ×1 (Normal) |
+| Odporności | wszystkie ×1 (Zwykła) |
 
 *Opis:* Część
 
@@ -1604,7 +1606,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | HP           | — (+— za poziom)                               |
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 
 *Opis:* Korpus
@@ -1617,7 +1619,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---------- | --------------------- |
 | Poziom     | —                     |
 | HP         | — (+— za poziom)      |
-| Odporności | wszystkie ×1 (Normal) |
+| Odporności | wszystkie ×1 (Zwykła) |
 
 *Opis:* Część
 
@@ -1635,7 +1637,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | HP           | — (+— za poziom)                               |
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 
 *Opis:* Korpus
@@ -1648,7 +1650,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---------- | --------------------- |
 | Poziom     | —                     |
 | HP         | — (+— za poziom)      |
-| Odporności | wszystkie ×1 (Normal) |
+| Odporności | wszystkie ×1 (Zwykła) |
 
 *Opis:* Część
 
@@ -1666,7 +1668,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | HP           | — (+— za poziom)                               |
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 
 *Opis:* Korpus
@@ -1679,7 +1681,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---------- | --------------------- |
 | Poziom     | —                     |
 | HP         | — (+— za poziom)      |
-| Odporności | wszystkie ×1 (Normal) |
+| Odporności | wszystkie ×1 (Zwykła) |
 
 *Opis:* Część
 
@@ -1697,7 +1699,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | HP           | — (+— za poziom)                               |
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 
 *Opis:* Korpus
@@ -1710,7 +1712,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---------- | --------------------- |
 | Poziom     | —                     |
 | HP         | — (+— za poziom)      |
-| Odporności | wszystkie ×1 (Normal) |
+| Odporności | wszystkie ×1 (Zwykła) |
 
 *Opis:* Część
 
@@ -1733,7 +1735,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 5                     |
 | HP          | 33 (+0,79 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1741,13 +1743,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                  |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                        |
-| HP                 | 33 (+0,79 za poziom)                                                                                                                     |
-| Szybkość           | 2–5                                                                                                                                      |
-| Progi oszołomienia | 60%                                                                                                                                      |
-| Odporności         | Obuch ×2; Gniew ×0,75 (Endured); Żądza ×2 (Fatal); Lenistwo ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 33 (+0,79 za poziom)                                                                                                                                 |
+| Szybkość           | 2–5                                                                                                                                                  |
+| Progi oszołomienia | 60%                                                                                                                                                  |
+| Odporności         | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Posępność ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1772,7 +1774,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 5                     |
 | HP          | 75 (+2,6 za poziom)   |
 | Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1780,13 +1782,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                       |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                             |
-| HP                 | 75 (+2,6 za poziom)                                                                                                           |
-| Szybkość           | 1–3                                                                                                                           |
-| Progi oszołomienia | 50% / 0%                                                                                                                      |
-| Odporności         | Obuch ×1,75; Gniew ×0,5 (Ineff.); Żądza ×1,75; Lenistwo ×0,5 (Ineff.); Posępność ×1,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                 |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                       |
+| HP                 | 75 (+2,6 za poziom)                                                                                                                     |
+| Szybkość           | 1–3                                                                                                                                     |
+| Progi oszołomienia | 50% / 0%                                                                                                                                |
+| Odporności         | Obuch ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Posępność ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1823,7 +1825,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 5                     |
 | HP          | 33 (+0,79 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1831,13 +1833,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                       |
-| HP                 | 33 (+0,79 za poziom)                                                                                                                    |
-| Szybkość           | 1–4                                                                                                                                     |
-| Progi oszołomienia | 50%                                                                                                                                     |
-| Odporności         | Cięcie ×2; Gniew ×2 (Fatal); Obżar. ×0,75 (Endured); Posępność ×0,75 (Endured); Pycha ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                             |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                   |
+| HP                 | 33 (+0,79 za poziom)                                                                                                                                |
+| Szybkość           | 1–4                                                                                                                                                 |
+| Progi oszołomienia | 50%                                                                                                                                                 |
+| Odporności         | Cięcie ×2; Gniew ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Posępność ×0,75 (Odporna); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1862,7 +1864,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 10                    |
 | HP          | 33 (+0,67 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1870,13 +1872,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                  |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                        |
-| HP                 | 33 (+0,67 za poziom)                                                                                                                     |
-| Szybkość           | 4–6                                                                                                                                      |
-| Progi oszołomienia | 60%                                                                                                                                      |
-| Odporności         | Kłucie ×2; Gniew ×0,75 (Endured); Obżar. ×2 (Fatal); Posępność ×0,75 (Endured); Zawiść ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 33 (+0,67 za poziom)                                                                                                                                 |
+| Szybkość           | 4–6                                                                                                                                                  |
+| Progi oszołomienia | 60%                                                                                                                                                  |
+| Odporności         | Kłucie ×2; Gniew ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Posępność ×0,75 (Odporna); Zawiść ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1901,7 +1903,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 10                    |
 | HP          | 33 (+2,81 za poziom)  |
 | Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1909,13 +1911,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                              |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                    |
-| HP                 | 33 (+2,81 za poziom)                                                                                                                 |
-| Szybkość           | 3–5                                                                                                                                  |
-| Progi oszołomienia | 40%                                                                                                                                  |
-| Odporności         | Obuch ×2; Gniew ×2 (Fatal); Żądza ×0,75 (Endured); Lenistwo ×2 (Fatal); Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                          |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom             | —                                                                                                                                                |
+| HP                 | 33 (+2,81 za poziom)                                                                                                                             |
+| Szybkość           | 3–5                                                                                                                                              |
+| Progi oszołomienia | 40%                                                                                                                                              |
+| Odporności         | Obuch ×2; Gniew ×2 (Zabójcza); Żądza ×0,75 (Odporna); Lenistwo ×2 (Zabójcza); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1940,7 +1942,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 10                    |
 | HP          | 33 (+3,04 za poziom)  |
 | Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1948,13 +1950,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                              |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                    |
-| HP                 | 33 (+3,04 za poziom)                                                                                                                 |
-| Szybkość           | 1–3                                                                                                                                  |
-| Progi oszołomienia | 50%                                                                                                                                  |
-| Odporności         | Cięcie ×2; Żądza ×0,75 (Endured); Obżar. ×0,75 (Endured); Pycha ×2 (Fatal); Zawiść ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                          |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom             | —                                                                                                                                                |
+| HP                 | 33 (+3,04 za poziom)                                                                                                                             |
+| Szybkość           | 1–3                                                                                                                                              |
+| Progi oszołomienia | 50%                                                                                                                                              |
+| Odporności         | Cięcie ×2; Żądza ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×2 (Zabójcza); Zawiść ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1983,7 +1985,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 5                     |
 | HP          | 33 (+0,79 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1991,13 +1993,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                  |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                        |
-| HP                 | 33 (+0,79 za poziom)                                                                                                                     |
-| Szybkość           | 2–5                                                                                                                                      |
-| Progi oszołomienia | 60%                                                                                                                                      |
-| Odporności         | Obuch ×2; Gniew ×0,75 (Endured); Żądza ×2 (Fatal); Lenistwo ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 33 (+0,79 za poziom)                                                                                                                                 |
+| Szybkość           | 2–5                                                                                                                                                  |
+| Progi oszołomienia | 60%                                                                                                                                                  |
+| Odporności         | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Posępność ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2022,7 +2024,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 5                     |
 | HP          | 75 (+2,6 za poziom)   |
 | Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2030,13 +2032,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                       |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                             |
-| HP                 | 75 (+2,6 za poziom)                                                                                                           |
-| Szybkość           | 1–3                                                                                                                           |
-| Progi oszołomienia | 50% / 0%                                                                                                                      |
-| Odporności         | Obuch ×1,75; Gniew ×0,5 (Ineff.); Żądza ×1,75; Lenistwo ×0,5 (Ineff.); Posępność ×1,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                 |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                       |
+| HP                 | 75 (+2,6 za poziom)                                                                                                                     |
+| Szybkość           | 1–3                                                                                                                                     |
+| Progi oszołomienia | 50% / 0%                                                                                                                                |
+| Odporności         | Obuch ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Posępność ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2073,7 +2075,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 5                     |
 | HP          | 33 (+0,79 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2081,13 +2083,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                       |
-| HP                 | 33 (+0,79 za poziom)                                                                                                                    |
-| Szybkość           | 1–4                                                                                                                                     |
-| Progi oszołomienia | 50%                                                                                                                                     |
-| Odporności         | Cięcie ×2; Gniew ×2 (Fatal); Obżar. ×0,75 (Endured); Posępność ×0,75 (Endured); Pycha ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                             |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                   |
+| HP                 | 33 (+0,79 za poziom)                                                                                                                                |
+| Szybkość           | 1–4                                                                                                                                                 |
+| Progi oszołomienia | 50%                                                                                                                                                 |
+| Odporności         | Cięcie ×2; Gniew ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Posępność ×0,75 (Odporna); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2118,7 +2120,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 5                     |
 | HP          | 33 (+0,79 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2126,13 +2128,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                  |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                        |
-| HP                 | 33 (+0,79 za poziom)                                                                                                                     |
-| Szybkość           | 2–5                                                                                                                                      |
-| Progi oszołomienia | 60%                                                                                                                                      |
-| Odporności         | Obuch ×2; Gniew ×0,75 (Endured); Żądza ×2 (Fatal); Lenistwo ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 33 (+0,79 za poziom)                                                                                                                                 |
+| Szybkość           | 2–5                                                                                                                                                  |
+| Progi oszołomienia | 60%                                                                                                                                                  |
+| Odporności         | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Posępność ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2157,7 +2159,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 5                     |
 | HP          | 75 (+2,6 za poziom)   |
 | Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2165,13 +2167,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                       |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                             |
-| HP                 | 75 (+2,6 za poziom)                                                                                                           |
-| Szybkość           | 1–3                                                                                                                           |
-| Progi oszołomienia | 50% / 0%                                                                                                                      |
-| Odporności         | Obuch ×1,75; Gniew ×0,5 (Ineff.); Żądza ×1,75; Lenistwo ×0,5 (Ineff.); Posępność ×1,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                 |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                       |
+| HP                 | 75 (+2,6 za poziom)                                                                                                                     |
+| Szybkość           | 1–3                                                                                                                                     |
+| Progi oszołomienia | 50% / 0%                                                                                                                                |
+| Odporności         | Obuch ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Posępność ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2208,19 +2210,19 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 5                     |
 | HP          | 203 (+7,01 za poziom) |
 | Sloty akcji | start: 5 · maks. 5    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 **Części (anatomia):**
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                              |
-| HP                 | 66 (+2,27 za poziom)                                                                                                                           |
-| Szybkość           | 2–5                                                                                                                                            |
-| Progi oszołomienia | 60% / 0%                                                                                                                                       |
-| Odporności         | Cięcie ×0,5; Kłucie ×0,5; Obuch ×0,5; Gniew ×0,5 (Ineff.); Żądza ×1,5 (Weak); Lenistwo ×0,5 (Ineff.); Obżar. ×0,8; Posępność ×1,75; Pycha ×0,8 |
+| Parametr           | Wartość                                                                                                                                             |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                   |
+| HP                 | 66 (+2,27 za poziom)                                                                                                                                |
+| Szybkość           | 2–5                                                                                                                                                 |
+| Progi oszołomienia | 60% / 0%                                                                                                                                            |
+| Odporności         | Cięcie ×0,5; Kłucie ×0,5; Obuch ×0,5; Gniew ×0,5 (Nieskut.); Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×0,8; Posępność ×1,75; Pycha ×0,8 |
 
 *Opis:* Część
 
@@ -2263,7 +2265,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 5                     |
 | HP          | 33 (+0,79 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2271,13 +2273,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                    |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                          |
-| HP                 | 33 (+0,79 za poziom)                                                                                                                       |
-| Szybkość           | 1–2                                                                                                                                        |
-| Progi oszołomienia | 30%                                                                                                                                        |
-| Odporności         | Obuch ×2; Lenistwo ×0,75 (Endured); Obżar. ×2 (Fatal); Posępność ×2 (Fatal); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom             | —                                                                                                                                                      |
+| HP                 | 33 (+0,79 za poziom)                                                                                                                                   |
+| Szybkość           | 1–2                                                                                                                                                    |
+| Progi oszołomienia | 30%                                                                                                                                                    |
+| Odporności         | Obuch ×2; Lenistwo ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Posępność ×2 (Zabójcza); Zawiść ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2302,19 +2304,19 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 5                     |
 | HP          | 83 (+2,86 za poziom)  |
 | Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 **Części (anatomia):**
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                       |
-| HP                 | 83 (+2,86 za poziom)                                                                    |
-| Szybkość           | 1–2                                                                                     |
-| Progi oszołomienia | 30% / 0%                                                                                |
-| Odporności         | Obuch ×1,75; Lenistwo ×0,5 (Ineff.); Obżar. ×1,75; Posępność ×1,75; Pycha ×0,5 (Ineff.) |
+| Parametr           | Wartość                                                                                     |
+| ------------------ | ------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                           |
+| HP                 | 83 (+2,86 za poziom)                                                                        |
+| Szybkość           | 1–2                                                                                         |
+| Progi oszołomienia | 30% / 0%                                                                                    |
+| Odporności         | Obuch ×1,75; Lenistwo ×0,5 (Nieskut.); Obżar. ×1,75; Posępność ×1,75; Pycha ×0,5 (Nieskut.) |
 
 *Opis:* Część
 
@@ -2351,7 +2353,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 50                    |
 | HP          | 104 (+7,17 za poziom) |
 | Sloty akcji | start: 5 · maks. 5    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Korpus
 
@@ -2365,7 +2367,8 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | HP                 | 104 (+7,17 za poziom)                                                                                                                                                                 |
 | Szybkość           | 2–5                                                                                                                                                                                   |
 | Progi oszołomienia | 20%                                                                                                                                                                                   |
-| Odporności         | Cięcie ×0,5; Kłucie ×0,5; Obuch ×0,5; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,5 (Ineff.); Obżar. ×1,5 (Weak); Posępność ×1,75; Pycha ×0,5 (Ineff.); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Odporności         | Cięcie ×0,5; Kłucie ×0,5; Obuch ×0,5; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,5 (Nieskut.); Obżar. ×1,5 (Słaba); Posępność ×1,75; Pycha ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 |
+|                    |   (Zabójcza)                                                                                                                                                                          |
 
 *Opis:* Część
 
@@ -2408,7 +2411,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 5                     |
 | HP          | 33 (+0,79 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2416,13 +2419,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                       |
-| HP                 | 33 (+0,79 za poziom)                                                                                                                    |
-| Szybkość           | 1–4                                                                                                                                     |
-| Progi oszołomienia | 50%                                                                                                                                     |
-| Odporności         | Cięcie ×2; Gniew ×2 (Fatal); Obżar. ×0,75 (Endured); Posępność ×0,75 (Endured); Pycha ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                             |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                   |
+| HP                 | 33 (+0,79 za poziom)                                                                                                                                |
+| Szybkość           | 1–4                                                                                                                                                 |
+| Progi oszołomienia | 50%                                                                                                                                                 |
+| Odporności         | Cięcie ×2; Gniew ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Posępność ×0,75 (Odporna); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2447,7 +2450,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 10                    |
 | HP          | 33 (+0,67 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2455,13 +2458,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                  |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                        |
-| HP                 | 33 (+0,67 za poziom)                                                                                                                     |
-| Szybkość           | 4–6                                                                                                                                      |
-| Progi oszołomienia | 60%                                                                                                                                      |
-| Odporności         | Kłucie ×2; Gniew ×0,75 (Endured); Obżar. ×2 (Fatal); Posępność ×0,75 (Endured); Zawiść ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                    |
+| HP                 | 33 (+0,67 za poziom)                                                                                                                                 |
+| Szybkość           | 4–6                                                                                                                                                  |
+| Progi oszołomienia | 60%                                                                                                                                                  |
+| Odporności         | Kłucie ×2; Gniew ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Posępność ×0,75 (Odporna); Zawiść ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2486,19 +2489,19 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 5                     |
 | HP          | 52 (+1,79 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 **Części (anatomia):**
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                               |
-| ------------------ | ------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                     |
-| HP                 | 52 (+1,79 za poziom)                                                                  |
-| Szybkość           | 1–4                                                                                   |
-| Progi oszołomienia | 60% / 0%                                                                              |
-| Odporności         | Cięcie ×1,75; Gniew ×1,75; Żądza ×1,75; Obżar. ×0,5 (Ineff.); Posępność ×0,5 (Ineff.) |
+| Parametr           | Wartość                                                                                   |
+| ------------------ | ----------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                         |
+| HP                 | 52 (+1,79 za poziom)                                                                      |
+| Szybkość           | 1–4                                                                                       |
+| Progi oszołomienia | 60% / 0%                                                                                  |
+| Odporności         | Cięcie ×1,75; Gniew ×1,75; Żądza ×1,75; Obżar. ×0,5 (Nieskut.); Posępność ×0,5 (Nieskut.) |
 
 *Opis:* Część
 
@@ -2535,7 +2538,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 5                     |
 | HP          | 69 (+2,36 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2543,13 +2546,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                       |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                             |
-| HP                 | 69 (+2,36 za poziom)                                                                                                          |
-| Szybkość           | 2–4                                                                                                                           |
-| Progi oszołomienia | 50% / 0%                                                                                                                      |
-| Odporności         | Kłucie ×1,75; Gniew ×0,5 (Ineff.); Obżar. ×1,75; Posępność ×0,5 (Ineff.); Zawiść ×1,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                 |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                       |
+| HP                 | 69 (+2,36 za poziom)                                                                                                                    |
+| Szybkość           | 2–4                                                                                                                                     |
+| Progi oszołomienia | 50% / 0%                                                                                                                                |
+| Odporności         | Kłucie ×1,75; Gniew ×0,5 (Nieskut.); Obżar. ×1,75; Posępność ×0,5 (Nieskut.); Zawiść ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2586,7 +2589,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 50                    |
 | HP          | 157 (+8,12 za poziom) |
 | Sloty akcji | start: 5 · maks. 5    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Korpus
 
@@ -2600,7 +2603,8 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | HP                 | 157 (+8,12 za poziom)                                                                                                                                                                  |
 | Szybkość           | 2–5                                                                                                                                                                                    |
 | Progi oszołomienia | 20%                                                                                                                                                                                    |
-| Odporności         | Cięcie ×0,5; Kłucie ×0,5; Obuch ×0,5; Gniew ×0,5 (Ineff.); Żądza ×0,8; Lenistwo ×0,8; Obżar. ×1,5 (Weak); Posępność ×0,5 (Ineff.); Zawiść ×1,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Odporności         | Cięcie ×0,5; Kłucie ×0,5; Obuch ×0,5; Gniew ×0,5 (Nieskut.); Żądza ×0,8; Lenistwo ×0,8; Obżar. ×1,5 (Słaba); Posępność ×0,5 (Nieskut.); Zawiść ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 |
+|                    |   (Zabójcza)                                                                                                                                                                           |
 
 *Opis:* Część
 
@@ -2642,7 +2646,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 10                    |
 | HP          | 33 (+2,81 za poziom)  |
 | Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2650,13 +2654,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                              |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                    |
-| HP                 | 33 (+2,81 za poziom)                                                                                                                 |
-| Szybkość           | 3–5                                                                                                                                  |
-| Progi oszołomienia | 40%                                                                                                                                  |
-| Odporności         | Obuch ×2; Gniew ×2 (Fatal); Żądza ×0,75 (Endured); Lenistwo ×2 (Fatal); Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                          |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom             | —                                                                                                                                                |
+| HP                 | 33 (+2,81 za poziom)                                                                                                                             |
+| Szybkość           | 3–5                                                                                                                                              |
+| Progi oszołomienia | 40%                                                                                                                                              |
+| Odporności         | Obuch ×2; Gniew ×2 (Zabójcza); Żądza ×0,75 (Odporna); Lenistwo ×2 (Zabójcza); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2681,7 +2685,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 10                    |
 | HP          | 33 (+3,04 za poziom)  |
 | Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2689,13 +2693,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                              |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                    |
-| HP                 | 33 (+3,04 za poziom)                                                                                                                 |
-| Szybkość           | 1–3                                                                                                                                  |
-| Progi oszołomienia | 50%                                                                                                                                  |
-| Odporności         | Cięcie ×2; Żądza ×0,75 (Endured); Obżar. ×0,75 (Endured); Pycha ×2 (Fatal); Zawiść ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                          |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom             | —                                                                                                                                                |
+| HP                 | 33 (+3,04 za poziom)                                                                                                                             |
+| Szybkość           | 1–3                                                                                                                                              |
+| Progi oszołomienia | 50%                                                                                                                                              |
+| Odporności         | Cięcie ×2; Żądza ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×2 (Zabójcza); Zawiść ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2720,7 +2724,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 5                     |
 | HP          | 52 (+3,59 za poziom)  |
 | Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* jednostka
 
@@ -2728,13 +2732,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                       |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                             |
-| HP                 | 52 (+3,59 za poziom)                                                                                                          |
-| Szybkość           | 1–5                                                                                                                           |
-| Progi oszołomienia | 50%                                                                                                                           |
-| Odporności         | Cięcie ×1,75; Żądza ×0,75 (Endured); Obżar. ×0,75 (Endured); Pycha ×1,75; Zawiść ×1,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                             |
+| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                   |
+| HP                 | 52 (+3,59 za poziom)                                                                                                                |
+| Szybkość           | 1–5                                                                                                                                 |
+| Progi oszołomienia | 50%                                                                                                                                 |
+| Odporności         | Cięcie ×1,75; Żądza ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,75; Zawiść ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2771,7 +2775,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 5                     |
 | HP          | 63 (+4,34 za poziom)  |
 | Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* jednostka
 
@@ -2779,13 +2783,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                       |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                             |
-| HP                 | 63 (+4,34 za poziom)                                                                                                          |
-| Szybkość           | 1–3                                                                                                                           |
-| Progi oszołomienia | 40%                                                                                                                           |
-| Odporności         | Obuch ×1,75; Gniew ×1,75; Żądza ×0,75 (Endured); Lenistwo ×1,75; Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                             |
+| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                   |
+| HP                 | 63 (+4,34 za poziom)                                                                                                                |
+| Szybkość           | 1–3                                                                                                                                 |
+| Progi oszołomienia | 40%                                                                                                                                 |
+| Odporności         | Obuch ×1,75; Gniew ×1,75; Żądza ×0,75 (Odporna); Lenistwo ×1,75; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2828,7 +2832,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | HP           | — (+— za poziom)                               |
 | Sloty akcji  | start: 3 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 
 *Opis:* Korpus
@@ -2841,7 +2845,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---------- | --------------------- |
 | Poziom     | —                     |
 | HP         | — (+— za poziom)      |
-| Odporności | wszystkie ×1 (Normal) |
+| Odporności | wszystkie ×1 (Zwykła) |
 
 *Opis:* Część
 
@@ -2863,7 +2867,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | HP           | — (+— za poziom)                               |
 | Sloty akcji  | start: 3 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 
 *Opis:* Korpus
@@ -2876,7 +2880,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---------- | --------------------- |
 | Poziom     | —                     |
 | HP         | — (+— za poziom)      |
-| Odporności | wszystkie ×1 (Normal) |
+| Odporności | wszystkie ×1 (Zwykła) |
 
 *Opis:* Część
 
@@ -2898,7 +2902,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | HP           | — (+— za poziom)                               |
 | Sloty akcji  | start: 3 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 
 *Opis:* Korpus
@@ -2911,7 +2915,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---------- | --------------------- |
 | Poziom     | —                     |
 | HP         | — (+— za poziom)      |
-| Odporności | wszystkie ×1 (Normal) |
+| Odporności | wszystkie ×1 (Zwykła) |
 
 *Opis:* Część
 
@@ -2933,7 +2937,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | HP           | — (+— za poziom)                               |
 | Sloty akcji  | start: 3 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 
 *Opis:* Korpus
@@ -2946,7 +2950,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---------- | --------------------- |
 | Poziom     | —                     |
 | HP         | — (+— za poziom)      |
-| Odporności | wszystkie ×1 (Normal) |
+| Odporności | wszystkie ×1 (Zwykła) |
 
 *Opis:* Część
 
@@ -2973,7 +2977,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Sloty akcji  | start: 1 · maks. 6                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Przebudzona Euforia Rzezi                      |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Co Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku]; skuteczność SP +2
 **Efekt Paniki:** Początek Tury: zyskaj 6 [Wzrost Poziomu Obrony] oraz 3 [Wzrost Poziomu Ataku] w następnej turze
@@ -2984,13 +2988,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                         |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                               |
-| HP                 | 383 (+26,43 za poziom)                                                                                                                          |
-| Szybkość           | 1–2                                                                                                                                             |
-| Progi oszołomienia | 50% / 0%                                                                                                                                        |
-| Odporności         | Kłucie ×1,2; Gniew ×1,2; Żądza ×1,5 (Weak); Lenistwo ×0,5 (Ineff.); Obżar. ×1,2; Posępność ×0,5 (Ineff.); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                    |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                          |
+| HP                 | 383 (+26,43 za poziom)                                                                                                                                     |
+| Szybkość           | 1–2                                                                                                                                                        |
+| Progi oszołomienia | 50% / 0%                                                                                                                                                   |
+| Odporności         | Kłucie ×1,2; Gniew ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×1,2; Posępność ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 

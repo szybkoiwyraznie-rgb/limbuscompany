@@ -7,7 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endured).
+- **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
 ## Akta więźnia
@@ -47,19 +47,19 @@
 
 > Pierwsza Tożsamość Faust
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 0                                                           |
-| Sezon                     | 0                                                           |
-| HP                        | 84 (+2,9 za poziom)                                         |
-| Szybkość (ulepszenia 1–4) | 1–3 / 2–3 / 2–4 / 2–4                                       |
-| Poziom obrony             | poziom +1                                                   |
-| Odporności                | Cięcie ×2 (Fatal), Kłucie ×0,5 (Endured), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 60% / 30% / 15%                                             |
-| Grzech wyróżniony         | Pycha                                                       |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                          |
-| Słowa kluczowe            | —                                                           |
-| Data aktualizacji         | 20230227                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 0                                                              |
+| Sezon                     | 0                                                              |
+| HP                        | 84 (+2,9 za poziom)                                            |
+| Szybkość (ulepszenia 1–4) | 1–3 / 2–3 / 2–4 / 2–4                                          |
+| Poziom obrony             | poziom +1                                                      |
+| Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 60% / 30% / 15%                                                |
+| Grzech wyróżniony         | Pycha                                                          |
+| Przynależność             | Limbus_Company, Limbus_Company_Lcb                             |
+| Słowa kluczowe            | —                                                              |
+| Data aktualizacji         | 20230227                                                       |
 
 #### Umiejętność 1 (×3): Cięcie w Dół
 
@@ -142,19 +142,19 @@ Zadaje +10% obrażeń celom z negatywnymi efektami
 
 > Druga Tożsamość Faust
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | 0                                                           |
-| HP                        | 88 (+3,05 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 1–3 / 2–3 / 2–4 / 2–4                                       |
-| Poziom obrony             | poziom +3                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×0,5 (Endured), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 60% / 30%                                                   |
-| Grzech wyróżniony         | Zawiść                                                      |
-| Przynależność             | W_Corp                                                      |
-| Słowa kluczowe            | Ładowanie                                                   |
-| Data aktualizacji         | 20230227                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | 0                                                              |
+| HP                        | 88 (+3,05 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 1–3 / 2–3 / 2–4 / 2–4                                          |
+| Poziom obrony             | poziom +3                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 60% / 30%                                                      |
+| Grzech wyróżniony         | Zawiść                                                         |
+| Przynależność             | W_Corp                                                         |
+| Słowa kluczowe            | Ładowanie                                                      |
+| Data aktualizacji         | 20230227                                                       |
 
 #### Umiejętność 1 (×3): Obieg Energii
 
@@ -256,19 +256,19 @@ po zakończeniu ataku, losowy sojusznik zyskuje +1 Licznik [Ładowanie]
 
 > Trzecia Tożsamość Faust
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | 1                                                           |
-| HP                        | 69 (+2,39 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                       |
-| Poziom obrony             | poziom −4                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×1 (Normal), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                             |
-| Grzech wyróżniony         | Żądza                                                       |
-| Przynależność             | L_Corp                                                      |
-| Słowa kluczowe            | Rozdarcie, Oddech                                           |
-| Data aktualizacji         | 20230227                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | 1                                                              |
+| HP                        | 69 (+2,39 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                          |
+| Poziom obrony             | poziom −4                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Żądza                                                          |
+| Przynależność             | L_Corp                                                         |
+| Słowa kluczowe            | Rozdarcie, Oddech                                              |
+| Data aktualizacji         | 20230227                                                       |
 
 #### Umiejętność 1 (×3): Samotne Uderzenie
 
@@ -365,19 +365,19 @@ Na początku następnej tury przy 4+ Liczniku Oddechu zyskuje 2 Pośpiechu
 
 > Czwarta Tożsamość Faust
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 1                                                           |
-| HP                        | 66 (+2,28 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                                       |
-| Poziom obrony             | poziom −1                                                   |
-| Odporności                | Cięcie ×2 (Fatal), Kłucie ×1 (Normal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                             |
-| Grzech wyróżniony         | Żądza                                                       |
-| Przynależność             | N_Corp, N_Corp_Fnatic                                       |
-| Słowa kluczowe            | Krwawienie                                                  |
-| Data aktualizacji         | 20230323                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 1                                                              |
+| HP                        | 66 (+2,28 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                                          |
+| Poziom obrony             | poziom −1                                                      |
+| Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Żądza                                                          |
+| Przynależność             | N_Corp, N_Corp_Fnatic                                          |
+| Słowa kluczowe            | Krwawienie                                                     |
+| Data aktualizacji         | 20230323                                                       |
 
 #### Umiejętność 1 (×3): Chichot
 
@@ -497,19 +497,19 @@ jeżeli sojusznik jest Fanatykiem Korp. N, nakłada 2 [Fanatyzm]
 
 > Piąta Tożsamość Faust
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | 0                                                           |
-| HP                        | 82 (+2,82 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                       |
-| Poziom obrony             | poziom +2                                                   |
-| Odporności                | Cięcie ×2 (Fatal), Kłucie ×1 (Normal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 55% / 20%                                                   |
-| Grzech wyróżniony         | Zawiść                                                      |
-| Przynależność             | Zwei                                                        |
-| Słowa kluczowe            | —                                                           |
-| Data aktualizacji         | 20230810                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | 0                                                              |
+| HP                        | 82 (+2,82 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                          |
+| Poziom obrony             | poziom +2                                                      |
+| Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 55% / 20%                                                      |
+| Grzech wyróżniony         | Zawiść                                                         |
+| Przynależność             | Zwei                                                           |
+| Słowa kluczowe            | —                                                              |
+| Data aktualizacji         | 20230810                                                       |
 
 #### Umiejętność 1 (×3): Patrol
 
@@ -616,7 +616,7 @@ Jeżeli jego HP jest poniżej 50%, nakłada dodatkowo 2 Wzrosty Poziomu Obrony
 - **Wybór w walce:** Czy inne terytoria wymagają mej uwagi?
 - **Rozpoczęcie ataku:** Przechodzę do ochrony.
 - **Przełamanie wroga:** Zostałeś unieruchomiony.
-- **Przełamanie:** Ngh...
+- **Przełamanie:** Ugh…
 - **Pokonanie wroga:** Wrogowie wyeliminowani.
 - **Własna śmierć:** Nie martw… się. Moi koledzy… będą… chronić…
 - **Udana próba:** Problem elementarny.
@@ -629,19 +629,19 @@ Jeżeli jego HP jest poniżej 50%, nakłada dodatkowo 2 Wzrosty Poziomu Obrony
 
 > Szósta Tożsamość Faust
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 0                                                           |
-| HP                        | 76 (+2,4 za poziom)                                         |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                       |
-| Poziom obrony             | poziom −2                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×0,5 (Endured), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                             |
-| Grzech wyróżniony         | Obżar.                                                      |
-| Przynależność             | Seven                                                       |
-| Słowa kluczowe            | Rozdarcie                                                   |
-| Data aktualizacji         | 20230907                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 0                                                              |
+| HP                        | 76 (+2,4 za poziom)                                            |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                          |
+| Poziom obrony             | poziom −2                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Obżar.                                                         |
+| Przynależność             | Seven                                                          |
+| Słowa kluczowe            | Rozdarcie                                                      |
+| Data aktualizacji         | 20230907                                                       |
 
 #### Umiejętność 1 (×3): Analiza Predykcyjna
 
@@ -744,7 +744,7 @@ Jeżeli sojusznik, który otrzymał ten efekt, jest Fikserem Stowarzyszenia Seve
 - **Wybór w walce:** Zanim herbata ostygnie.
 - **Rozpoczęcie ataku:** Nieskazitelnie.
 - **Przełamanie wroga:** Jak rozsypane listki herbaty.
-- **Przełamanie:** Ah…
+- **Przełamanie:** Ach…
 - **Pokonanie wroga:** Nie ma już informacji do zdobycia.
 - **Własna śmierć:** Haah... Ale... nie ma nikogo... kto by mnie zastąpił na następnej zmianie...
 - **Udana próba:** Owoc skrupulatnej obserwacji.
@@ -757,19 +757,19 @@ Jeżeli sojusznik, który otrzymał ten efekt, jest Fikserem Stowarzyszenia Seve
 
 > Siódma Tożsamość Faust
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | wydarzenie 9101                                             |
-| HP                        | 82 (+2,82 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–5 / 3–6 / 3–6                                       |
-| Poziom obrony             | poziom +1                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×2 (Fatal), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35%                                                   |
-| Grzech wyróżniony         | Gniew                                                       |
-| Przynależność             | L_Corp                                                      |
-| Słowa kluczowe            | Wstrząs                                                     |
-| Data aktualizacji         | 20231026                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | wydarzenie 9101                                                |
+| HP                        | 82 (+2,82 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–5 / 3–6 / 3–6                                          |
+| Poziom obrony             | poziom +1                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 65% / 35%                                                      |
+| Grzech wyróżniony         | Gniew                                                          |
+| Przynależność             | L_Corp                                                         |
+| Słowa kluczowe            | Wstrząs                                                        |
+| Data aktualizacji         | 20231026                                                       |
 
 #### Umiejętność 1 (×3): Ściskające Kajdany
 
@@ -909,19 +909,19 @@ Gdy 1 Sojusznik z najniższą Szybkością prowadzi Starcie, jeżeli jego cel ma
 
 > Ósma Tożsamość Faust
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 3                                                           |
-| HP                        | 76 (+2,5 za poziom)                                         |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                       |
-| Poziom obrony             | poziom −2                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×1 (Normal), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                             |
-| Grzech wyróżniony         | Pycha                                                       |
-| Przynależność             | Blade_Lineage                                               |
-| Słowa kluczowe            | Oddech, Krwawienie                                          |
-| Data aktualizacji         | 20240222                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 3                                                              |
+| HP                        | 76 (+2,5 za poziom)                                            |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                          |
+| Poziom obrony             | poziom −2                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                                |
+| Grzech wyróżniony         | Pycha                                                          |
+| Przynależność             | Blade_Lineage                                                  |
+| Słowa kluczowe            | Oddech, Krwawienie                                             |
+| Data aktualizacji         | 20240222                                                       |
 
 #### Umiejętność 1 (×3): Taniec Ostrza przy Księżycu
 
@@ -1046,19 +1046,19 @@ Gdy sojusznik z pierwszą kolejnością przydziału trafi krytycznie Umiejętno�
 
 > Dziewiąta Tożsamość Faust
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | 4                                                           |
-| HP                        | 76 (+2,7 za poziom)                                         |
-| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                       |
-| Poziom obrony             | poziom −1                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×2 (Fatal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                             |
-| Grzech wyróżniony         | Pycha                                                       |
-| Przynależność             | Wuthering_Heights                                           |
-| Słowa kluczowe            | Zatonięcie                                                  |
-| Data aktualizacji         | 20240404                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | 4                                                              |
+| HP                        | 76 (+2,7 za poziom)                                            |
+| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                          |
+| Poziom obrony             | poziom −1                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                                |
+| Grzech wyróżniony         | Pycha                                                          |
+| Przynależność             | Wuthering_Heights                                              |
+| Słowa kluczowe            | Zatonięcie                                                     |
+| Data aktualizacji         | 20240404                                                       |
 
 #### Umiejętność 1 (×3): Konfiskata
 
@@ -1172,19 +1172,19 @@ Gdy 1 Sojusznik z najniższą Poczytalnością trafi wroga z 5+ [Zatonięcie], o
 
 > Dziesiąta Tożsamość Faust
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 4                                                           |
-| HP                        | 66 (+2,28 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                       |
-| Poziom obrony             | poziom −1                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×2 (Fatal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                             |
-| Grzech wyróżniony         | Posępność                                                   |
-| Przynależność             | Multi_Crack                                                 |
-| Słowa kluczowe            | Ładowanie                                                   |
-| Data aktualizacji         | 20240808                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 4                                                              |
+| HP                        | 66 (+2,28 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                          |
+| Poziom obrony             | poziom −1                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Posępność                                                      |
+| Przynależność             | Multi_Crack                                                    |
+| Słowa kluczowe            | Ładowanie                                                      |
+| Data aktualizacji         | 20240808                                                       |
 
 #### Umiejętność 1 (×3): Aktywacja 40Y-3
 
@@ -1299,7 +1299,7 @@ Gdy 1 Sojusznik z najniższym Licznikiem [Ładowanie] zabije wroga, zyskuje 3 Li
 - **Wybór w walce:** Have you forgotten the plan?
 - **Rozpoczęcie ataku:** Attack range confirmed.
 - **Przełamanie wroga:** Efficiently...
-- **Przełamanie:** Uh...
+- **Przełamanie:** Eee…
 - **Pokonanie wroga:** ... dispatched.
 - **Własna śmierć:** I have... insurance...
 - **Udana próba:** As per Faust's calculations.
@@ -1312,19 +1312,19 @@ Gdy 1 Sojusznik z najniższym Licznikiem [Ładowanie] zabije wroga, zyskuje 3 Li
 
 > Jedenasta Tożsamość Faust
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 5                                                           |
-| HP                        | 66 (+2,28 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                       |
-| Poziom obrony             | poziom −1                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×2 (Fatal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 50% / 20%                                                   |
-| Grzech wyróżniony         | Gniew                                                       |
-| Przynależność             | Limbus_Company, Limbus_Company_Lce                          |
-| Słowa kluczowe            | Podpalenie                                                  |
-| Data aktualizacji         | 20250123                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 5                                                              |
+| HP                        | 66 (+2,28 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                          |
+| Poziom obrony             | poziom −1                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 50% / 20%                                                      |
+| Grzech wyróżniony         | Gniew                                                          |
+| Przynależność             | Limbus_Company, Limbus_Company_Lce                             |
+| Słowa kluczowe            | Podpalenie                                                     |
+| Data aktualizacji         | 20250123                                                       |
 
 #### Umiejętność 1 (×3): Zapłon
 
@@ -1527,19 +1527,19 @@ Gdy 1 Sojusznik z najniższą Poczytalnością nakłada [Podpalenie] efektem tra
 
 > Dwunasta Tożsamość Faust
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 6                                                           |
-| HP                        | 76 (+3,19 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 4–7 / 4–7                                       |
-| Poziom obrony             | poziom +3                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×1 (Normal), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 50%                                                         |
-| Grzech wyróżniony         | Obżar.                                                      |
-| Przynależność             | Black_Beast_Rabbit, H_Corp                                  |
-| Słowa kluczowe            | Rozdarcie                                                   |
-| Data aktualizacji         | 20250522                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 6                                                              |
+| HP                        | 76 (+3,19 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 4–7 / 4–7                                          |
+| Poziom obrony             | poziom +3                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 50%                                                            |
+| Grzech wyróżniony         | Obżar.                                                         |
+| Przynależność             | Black_Beast_Rabbit, H_Corp                                     |
+| Słowa kluczowe            | Rozdarcie                                                      |
+| Data aktualizacji         | 20250522                                                       |
 
 #### Umiejętność 1 (×3): Szybki Krok
 
@@ -1789,19 +1789,19 @@ Gdy sojusznik z najwyższą Szybkością zadaje obrażenia [Rozdarcie], zyskuje 
 
 > Trzynasta Tożsamość Faust
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 0                                                           |
-| HP                        | 60 (+2,82 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                       |
-| Poziom obrony             | poziom −1                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×0,5 (Endured), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 50% / 20%                                             |
-| Grzech wyróżniony         | Gniew                                                       |
-| Przynależność             | Shi                                                         |
-| Słowa kluczowe            | Krwawienie, Oddech                                          |
-| Data aktualizacji         | 20251009                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 0                                                              |
+| HP                        | 60 (+2,82 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                          |
+| Poziom obrony             | poziom −1                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 70% / 50% / 20%                                                |
+| Grzech wyróżniony         | Gniew                                                          |
+| Przynależność             | Shi                                                            |
+| Słowa kluczowe            | Krwawienie, Oddech                                             |
+| Data aktualizacji         | 20251009                                                       |
 
 #### Umiejętność 1 (×3): Rozcięcie
 
@@ -2018,11 +2018,11 @@ Na koniec tury nakłada w następnej turze 1 [Wzrost Obrażeń Przebicia] na soj
 - **Synchronizacja:** Nock the arrow, pull, loose—it punches through the target, felling it. It is simple, manual labor with very little chance of error.
 - **Wybór do składu:** Has the target been designated?
 - **Wejście na etap:** Uchiokoshi.
-- **Podgląd w bitwie 1:** Waiting for the right moment.
-- **Podgląd w bitwie 2:** ... Target locked.
+- **Wybór w walce 1:** Waiting for the right moment.
+- **Wybór w walce 2:** ... Target locked.
 - **Rozpoczęcie ataku:** Let the pelting rain bury you.
 - **Przełamanie wroga:** Clean shot through the lung.
-- **Przełamanie:** Mm...
+- **Przełamanie:** Hm…
 - **Pokonanie wroga:** Bullseye.
 - **Własna śmierć:** Again, fairness is simply a universal concept—even... for me.
 - **Udana próba:** Elementary work for an assassin.
@@ -2035,19 +2035,19 @@ Na koniec tury nakłada w następnej turze 1 [Wzrost Obrażeń Przebicia] na soj
 
 > Czternasta Tożsamość Faust
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 7                                                           |
-| HP                        | 57 (+2,69 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                       |
-| Poziom obrony             | poziom +1                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×2 (Fatal), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 60% / 30%                                                   |
-| Grzech wyróżniony         | Lenistwo                                                    |
-| Przynależność             | Index_Finger                                                |
-| Słowa kluczowe            | Oddech, Zatonięcie                                          |
-| Data aktualizacji         | 20251231                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 7                                                              |
+| HP                        | 57 (+2,69 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                          |
+| Poziom obrony             | poziom +1                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 60% / 30%                                                      |
+| Grzech wyróżniony         | Lenistwo                                                       |
+| Przynależność             | Index_Finger                                                   |
+| Słowa kluczowe            | Oddech, Zatonięcie                                             |
+| Data aktualizacji         | 20251231                                                       |
 
 #### Umiejętność 1 (×3): Niezawodnie, zgodnie z Nakazem
 
@@ -2220,48 +2220,48 @@ Na początku walki, jeżeli inni sojusznicy namierzyli ten sam slot wroga, co sk
 
 #### Kwestie
 
-- **Pozyskanie Persony:** You may brood over curiosities regarding the Will of the Prescript, yet inquiry bears no weight in its execution. What is absolute can only be obeyed.
-- **Poranne pozdrowienie:** I drink a liter of juice in the morning and warm up before I set out to escort the Proxies. This Prescript has no defined time limit—thus, I remain in perpetual execution of it.
-- **Południowe pozdrowienie:** ... The appointed time has lapsed. The Prescript's deadline was until noon. ... It's unfortunate, but you were the fifth person who smiled at me among all the people I encountered yesterday, so I must proceed by severing your left earlobe. Resistance is ill-advised. Such cases, with prevailing regularity, result in new Prescripts that dictate deeper and broader excision of the flesh.
-- **Wieczorne pozdrowienie:** "Split the nocturnal lights of the Backstreets thrice before 6 months pass." ... I have yet to determine the exact method of carrying out this Prescript. And so each night, I pace the neon-lit alleys in nocturnal contemplation.
-- **Rozmowa #1:** It is said that the Will of the Prescript and the Will of the City are one and the same. Whether this is true or not, the Prescript's intent is not to be fathomed—just as my following the Prescript does not require Faust's understanding. The true value of things lies solely in undertaking and fulfilling the Prescript.
-- **Rozmowa #2:** At times, the Prescript feels reminiscent of Faust. Through its Messengers, the Prescript busily wends its way through the City, as Faust once did in pursuit of curiosity. But such moments must now be set aside. Follow where the Prescript leads, and the Will of the City shall reveal itself in due course.
-- **Rozmowa #3:** Faust seems blind to the reality that the accumulation and interpretation of knowledge is ultimately futile within the City. Perhaps that nescience explains their attempts to seize my access rights... that failed at every turn. That, too, must be the Will of the Prescript.
-- **Rozmowa po Uptie #1:** The index finger points; as does the Prescript that indicates the path we must tread. That is what gives the Index its name. None of this is mere happenstance. Even should individuals unite in defiance of the Prescript, such resistance falls within the Will of the Prescript.
-- **Rozmowa po Uptie #2:** To be appointed a Proxy or a Messenger holds no particular appeal for Faust; such things are not for Faust to decide. Cutting these people down, receiving the Prescript, assuming any role within the Index—it is all the same.
+- **Pozyskanie Tożsamości:** You may brood over curiosities regarding the Will of the Prescript, yet inquiry bears no weight in its execution. What is absolute can only be obeyed.
+- **Poranne powitanie:** I drink a liter of juice in the morning and warm up before I set out to escort the Proxies. This Prescript has no defined time limit—thus, I remain in perpetual execution of it.
+- **Popołudniowe powitanie:** ... The appointed time has lapsed. The Prescript's deadline was until noon. ... It's unfortunate, but you were the fifth person who smiled at me among all the people I encountered yesterday, so I must proceed by severing your left earlobe. Resistance is ill-advised. Such cases, with prevailing regularity, result in new Prescripts that dictate deeper and broader excision of the flesh.
+- **Wieczorne powitanie:** "Split the nocturnal lights of the Backstreets thrice before 6 months pass." ... I have yet to determine the exact method of carrying out this Prescript. And so each night, I pace the neon-lit alleys in nocturnal contemplation.
+- **Rozmowa 1:** It is said that the Will of the Prescript and the Will of the City are one and the same. Whether this is true or not, the Prescript's intent is not to be fathomed—just as my following the Prescript does not require Faust's understanding. The true value of things lies solely in undertaking and fulfilling the Prescript.
+- **Rozmowa 2:** At times, the Prescript feels reminiscent of Faust. Through its Messengers, the Prescript busily wends its way through the City, as Faust once did in pursuit of curiosity. But such moments must now be set aside. Follow where the Prescript leads, and the Will of the City shall reveal itself in due course.
+- **Rozmowa 3:** Faust seems blind to the reality that the accumulation and interpretation of knowledge is ultimately futile within the City. Perhaps that nescience explains their attempts to seize my access rights... that failed at every turn. That, too, must be the Will of the Prescript.
+- **Rozmowa po synchronizacji 1:** The index finger points; as does the Prescript that indicates the path we must tread. That is what gives the Index its name. None of this is mere happenstance. Even should individuals unite in defiance of the Prescript, such resistance falls within the Will of the Prescript.
+- **Rozmowa po synchronizacji 2:** To be appointed a Proxy or a Messenger holds no particular appeal for Faust; such things are not for Faust to decide. Cutting these people down, receiving the Prescript, assuming any role within the Index—it is all the same.
 - **Bezczynność:** Hmm. Refraction of light through a polygonal mirror... This cannot be an appropriate interpretation of the Prescript to "split the lights."
-- **Uptie:** A new Prescript has arrived: "Behead seven dwellers of the Backstreets who resist when a blade touches their throat." The tally aligns—seven of you stand before me. I shall commence.
-- **Wysłanie:** The Prescript is received.
+- **Synchronizacja:** A new Prescript has arrived: "Behead seven dwellers of the Backstreets who resist when a blade touches their throat." The tally aligns—seven of you stand before me. I shall commence.
+- **Wybór do składu:** The Prescript is received.
 - **Wejście na etap:** To where the Prescript points.
-- **Podgląd w bitwie:** To converse is not a violation of the Prescript.
+- **Wybór w walce:** To converse is not a violation of the Prescript.
 - **Rozpoczęcie ataku:** As the Prescript commands—my blade strikes.
-- **Pochwianie wroga:** Please hold. You are to be cleaved five more times.
-- **Pochwianie:** Nngh...
-- **Zabójstwo wroga:** It is done.
-- **Śmierć:** Did the Prescript... point toward death...? If not... whose will... could this be...?
-- **Test zdany:** It is concluded.
-- **Test niezdany:** The Prescript has demanded this failure.
-- **Okrzyk zwycięstwa:** Those who have neglected to carry out the Prescript are being taken care of in order. The process is slightly delayed as I perform the following task: "Shear 663 strands of hair and enclose them in an envelope, to be deposited at Ticket Gate 3." There is no cause for concern.
-- **Spełnienie dodatkowych warunków:** The Prescript has been carried out. Its clarity made its execution simple and convenient. Though there were many who resisted, their defiance proved meaningless, as you have witnessed.
-- **Jęk przegranej:** ... I do not deem this a failure of the Prescript—it is I who have failed, and that, too, is part of the Prescript's design. I am but a speck that will fade from the City, and soon, another Proselyte or Proxy will arrive to take my place. Such must be the direction to which the Prescript points.
+- **Przełamanie wroga:** Please hold. You are to be cleaved five more times.
+- **Przełamanie:** Nngh...
+- **Pokonanie wroga:** It is done.
+- **Własna śmierć:** Did the Prescript... point toward death...? If not... whose will... could this be...?
+- **Udana próba:** It is concluded.
+- **Nieudana próba:** The Prescript has demanded this failure.
+- **Zwycięstwo:** Those who have neglected to carry out the Prescript are being taken care of in order. The process is slightly delayed as I perform the following task: "Shear 663 strands of hair and enclose them in an envelope, to be deposited at Ticket Gate 3." There is no cause for concern.
+- **Zwycięstwo EX CLEAR:** The Prescript has been carried out. Its clarity made its execution simple and convenient. Though there were many who resisted, their defiance proved meaningless, as you have witnessed.
+- **Porażka:** ... I do not deem this a failure of the Prescript—it is I who have failed, and that, too, is part of the Prescript's design. I am but a speck that will fade from the City, and soon, another Proselyte or Proxy will arrive to take my place. Such must be the direction to which the Prescript points.
 
 ### 000 Dom Pajęczyn: Uczeń Serdecznego — Faust
 
 > Piętnasta Tożsamość Faust
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 7                                                           |
-| HP                        | 92 (+3,19 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–4 / 3–5 / 3–6 / 3–6                                       |
-| Poziom obrony             | poziom +2                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×1 (Normal), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 50% / 30%                                                   |
-| Grzech wyróżniony         | Obżar.                                                      |
-| Przynależność             | Ring_Finger_Physical, Ring_Finger, Spider_House             |
-| Słowa kluczowe            | Krwawienie, Ładowanie                                       |
-| Data aktualizacji         | 20260402                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 7                                                              |
+| HP                        | 92 (+3,19 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–4 / 3–5 / 3–6 / 3–6                                          |
+| Poziom obrony             | poziom +2                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 50% / 30%                                                      |
+| Grzech wyróżniony         | Obżar.                                                         |
+| Przynależność             | Ring_Finger_Physical, Ring_Finger, Spider_House                |
+| Słowa kluczowe            | Krwawienie, Ładowanie                                          |
+| Data aktualizacji         | 20260402                                                       |
 
 #### Umiejętność 1 (×3): Ubój - Żebra
 
@@ -2612,48 +2612,48 @@ Gdy w tej turze sojusznik z wyposażoną Umiejętnością obrony zostanie trafio
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Have you woken up, Fascia? Faust has been waiting—there is a new friend Faust wants to introduce to Fascia. How is it? Such a splendid piece of corpus our new friend has, yes?
-- **Poranne pozdrowienie:** Fascia is a sleepyhead. Please refrain from visiting Faust in the early hours.
-- **Południowe pozdrowienie:** The critique session has been canceled—now there is some time left. How would you propose we spend this leisure in a more creative manner, Fascia? Hmm... Yes. *chuckle* Faust is in agreement.
-- **Wieczorne pozdrowienie:** When sunlight fades and luminous intensity attenuates, new ideas, untethered from prior renderings, begin to articulate themselves. It is a time when bright-red organs desaturate into earthen brown, and their three-dimensionality, released from chiaroscuro, returns to a state of unmediated neutrality... Ah, of course...! The assignment was never about amending the work, but light itself!
-- **Rozmowa #1:** A pleasure. Would you be willing to spend some time getting to know each other? Surely it won't be too hard to become friends—even for those who aren't geniuses like Faust. It's as simple as sharing the things we love, our hobbies, our dreams... yes, such things should be enough. Ah, but preferably, something that excludes Fixer stories and the Prescripts. There has been an overload of such tales lately.
-- **Rozmowa #2:** If it's not too much trouble, could you gift a piece of your brain to Faust? Friends are supposed to exchange gifts, aren't they? Faust wishes to give Fascia a fresh taste of an unfamiliar brain, you see. She's already had a few slices of Faust's own, and carving away more would risk losing Faust... Please, your generosity would be most welcome.
-- **Rozmowa #3:** Aesthetics concerns itself entirely with the visible, yet this self-evident familiarity often invites neglect that overlooks the inherent significance of what is seen. It is because of this that Faust forged this panoply. Not merely to provide a veil behind which the bashful Fascia might reside, but also to stage a dual aesthetic: the weighted inertia of the armored body against the beautiful liberation of the repressed flesh upon shedding the encasement. The thrill of the gap that arises when the unseen becomes seen... does it resonate with you?
-- **Rozmowa po Uptie #1:** Now then, shall we deepen our friendship one step further? Let us examine the artistry of anatomization together as you critique the assembly that forms my body. A candid, impartial assessment would be most welcome—Faust is eager to identify areas for further refinement.
-- **Rozmowa po Uptie #2:** Let the cadence of your heartbeat surge, Fascia. As your blood quickens, so too will hunger. Today is a day that calls for a feast. Please eat up—there is no need to hold yourself back. Grow corpulent with each piece of corpus consumed. Such excess will elevate you into a more beautiful composition.
+- **Pozyskanie Tożsamości:** Have you woken up, Fascia? Faust has been waiting—there is a new friend Faust wants to introduce to Fascia. How is it? Such a splendid piece of corpus our new friend has, yes?
+- **Poranne powitanie:** Fascia is a sleepyhead. Please refrain from visiting Faust in the early hours.
+- **Popołudniowe powitanie:** The critique session has been canceled—now there is some time left. How would you propose we spend this leisure in a more creative manner, Fascia? Hmm... Yes. *chuckle* Faust is in agreement.
+- **Wieczorne powitanie:** When sunlight fades and luminous intensity attenuates, new ideas, untethered from prior renderings, begin to articulate themselves. It is a time when bright-red organs desaturate into earthen brown, and their three-dimensionality, released from chiaroscuro, returns to a state of unmediated neutrality... Ah, of course...! The assignment was never about amending the work, but light itself!
+- **Rozmowa 1:** A pleasure. Would you be willing to spend some time getting to know each other? Surely it won't be too hard to become friends—even for those who aren't geniuses like Faust. It's as simple as sharing the things we love, our hobbies, our dreams... yes, such things should be enough. Ah, but preferably, something that excludes Fixer stories and the Prescripts. There has been an overload of such tales lately.
+- **Rozmowa 2:** If it's not too much trouble, could you gift a piece of your brain to Faust? Friends are supposed to exchange gifts, aren't they? Faust wishes to give Fascia a fresh taste of an unfamiliar brain, you see. She's already had a few slices of Faust's own, and carving away more would risk losing Faust... Please, your generosity would be most welcome.
+- **Rozmowa 3:** Aesthetics concerns itself entirely with the visible, yet this self-evident familiarity often invites neglect that overlooks the inherent significance of what is seen. It is because of this that Faust forged this panoply. Not merely to provide a veil behind which the bashful Fascia might reside, but also to stage a dual aesthetic: the weighted inertia of the armored body against the beautiful liberation of the repressed flesh upon shedding the encasement. The thrill of the gap that arises when the unseen becomes seen... does it resonate with you?
+- **Rozmowa po synchronizacji 1:** Now then, shall we deepen our friendship one step further? Let us examine the artistry of anatomization together as you critique the assembly that forms my body. A candid, impartial assessment would be most welcome—Faust is eager to identify areas for further refinement.
+- **Rozmowa po synchronizacji 2:** Let the cadence of your heartbeat surge, Fascia. As your blood quickens, so too will hunger. Today is a day that calls for a feast. Please eat up—there is no need to hold yourself back. Grow corpulent with each piece of corpus consumed. Such excess will elevate you into a more beautiful composition.
 - **Bezczynność:** ... Fascia needs rest. Perhaps Faust does, too.
-- **Uptie:** Focus your ears and listen. Listen to Fascia's heartbeat... this pulsating sound of life!
-- **Wysłanie:** This quivering... Are you excited too, Fascia?
+- **Synchronizacja:** Focus your ears and listen. Listen to Fascia's heartbeat... this pulsating sound of life!
+- **Wybór do składu:** This quivering... Are you excited too, Fascia?
 - **Wejście na etap:** A critique salon! Exhilarating prospect.
-- **Podgląd w bitwie:** Please observe from a distance—it's for viewing only.
+- **Wybór w walce:** Please observe from a distance—it's for viewing only.
 - **Rozpoczęcie ataku:** A spark of inspiration.
-- **Pochwianie wroga:** These blood vessels are sufficiently thick. Not bad at all.
-- **Pochwianie:** Are you afraid, Fascia?
-- **Zabójstwo wroga:** Only now have we become friends.
-- **Śmierć:** Fa... scia...
-- **Test zdany:** Che bello. Exquisite.
-- **Test niezdany:** Non è bello. Devoid of beauty.
-- **Okrzyk zwycięstwa:** The artwork is only a borderline pass at best; however, the critique salon this time around yielded neither improvement nor insight for further refinement. Fascia is anxious to reach completion... Perhaps it will be more fruitful to return and work on practice pieces among embalmed corpora.
-- **Spełnienie dodatkowych warunków:** At long last, Faust has completed the masterpiece that even the Maestro will have no choice but to approve. *chuckle* Oh, Fascia also agrees with Faust.
-- **Jęk przegranej:** Faust only wished to be friends with you... Is this where the curtains are drawn upon Faust's art? Ah... Sorry, Fascia... Faust was in too much of a hurry...
+- **Przełamanie wroga:** These blood vessels are sufficiently thick. Not bad at all.
+- **Przełamanie:** Are you afraid, Fascia?
+- **Pokonanie wroga:** Only now have we become friends.
+- **Własna śmierć:** Fa... scia...
+- **Udana próba:** Che bello. Exquisite.
+- **Nieudana próba:** Non è bello. Devoid of beauty.
+- **Zwycięstwo:** The artwork is only a borderline pass at best; however, the critique salon this time around yielded neither improvement nor insight for further refinement. Fascia is anxious to reach completion... Perhaps it will be more fruitful to return and work on practice pieces among embalmed corpora.
+- **Zwycięstwo EX CLEAR:** At long last, Faust has completed the masterpiece that even the Maestro will have no choice but to approve. *chuckle* Oh, Fascia also agrees with Faust.
+- **Porażka:** Faust only wished to be friends with you... Is this where the curtains are drawn upon Faust's art? Ah... Sorry, Fascia... Faust was in too much of a hurry...
 
 ### 000 Biuro Świtu Fikser — Faust
 
 > Szesnasta Tożsamość Faust
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | wydarzenie 9109                                             |
-| HP                        | 66 (+2,88 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                       |
-| Poziom obrony             | poziom +0                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×2 (Fatal), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 55% / 25%                                                   |
-| Grzech wyróżniony         | Pycha                                                       |
-| Przynależność             | Dawn                                                        |
-| Słowa kluczowe            | Podpalenie, Wstrząs                                         |
-| Data aktualizacji         | 20260709                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | wydarzenie 9109                                                |
+| HP                        | 66 (+2,88 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                          |
+| Poziom obrony             | poziom +0                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 55% / 25%                                                      |
+| Grzech wyróżniony         | Pycha                                                          |
+| Przynależność             | Dawn                                                           |
+| Słowa kluczowe            | Podpalenie, Wstrząs                                            |
+| Data aktualizacji         | 20260709                                                       |
 
 #### Umiejętność 1 (×3): Błysk Świtu
 
@@ -2989,27 +2989,27 @@ ta Tożsamość zyskuje 3 [Wzrost Poziomu Ataku] i 3 [Wzrost Poziomu Obrony]
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Black needles. Symbols of an irregular, atypical pattern. Faust has surmised correctly. The architect of this incident... appears to have been that individual.
-- **Poranne pozdrowienie:** Warm tea in the early morning is, from a medical perspective, recommended for the regulation of circadian rhythm and the stimulation of gastrointestinal tract reflexes.... *cough* However, may I recommend broadening your options to other forms of beverages, Herr Gregor? ... If you are opposed to the idea, then please consider giving the room some much-needed ventilation, at the very least.
-- **Południowe pozdrowienie:** A surprise explosion of such nature in the very center of downtown at high noon... This incident hardly seems to reflect the ordinary reality of urban violence. Balloons, swollen far past their elastic tension would allow, popped synchronically and without warning—except, they were actually people swelling up and scattering thousands of needles in every direction. If the phenomenon is to be put into words... perhaps that would be the closest approximation.
-- **Wieczorne pozdrowienie:** You haven't clocked out yet, Herr Gregor? Not yet... You staying to clear some backlog, too? No. Though Faust has concluded all assigned tasks, she will not be calling it a day just yet—please feel free to share any remaining workload with Faust. Thanks, really... But what's got you sticking around this late when you don't have to? There is something... I would personally like to investigate. Lemme guess... Brainstem Focus Resonator, is it? You're trying to trace where it came from. ... Correct.
-- **Rozmowa #1:** It strains the realm of believability... But this observation leads one to conjecture that "magic"—or what could crudely be described as such, at least—does exist... No, Faust would rather dignify the hypothesis that it involves something of Outskirts origin that has not yet been cataloged by Faust... for lack of a better explanation. Perhaps this matter calls Faust to confer with the other Fausts.
-- **Rozmowa #2:** While it is undeniably problematic that embedded needles can dissolve the structural body of buildings... More hazardous would be the chain reaction they cause: civilians and passersby explode simply by being struck by those needles.
-- **Rozmowa #3:** Entrusting this sort of rote drudgery to Faust is no less than a tremendous waste of her operational capacity. Sinclair, you certainly possess a remarkable ability in brewing ssanghwa-cha, but I trust that you did not register as a Fixer to be this Office's resident Grade 5 Tea-brewer. Please take over this task instead. You sure you're not just shirking your duties and offloading your work on him? ... Please stop with the absurd jokes, Herr Gregor. It does not contribute in any shape or form to Sinclair's progress as a Fixer.
-- **Rozmowa po Uptie #1:** Yesterday's Promise... Faust knows that you are the mastermind behind not only the Thousand Needles, but also the series of incidents that have occurred throughout the City of late. All that's left is to gather a threadable clue on the rumored "contract" of which you are the point of origin...
-- **Rozmowa po Uptie #2:** If Faust is to arrive at the truth she seeks... Settling this Office's monthly rent should be the priority. With our Office located in a Nest, the rent payable is astronomical... But Herr Gregor said that resolving this contract on the "Library" will keep us afloat for at least 3 months. Let us deal with these Librarians first and slowly pace the investigation into the true nature of the demon.
+- **Pozyskanie Tożsamości:** Black needles. Symbols of an irregular, atypical pattern. Faust has surmised correctly. The architect of this incident... appears to have been that individual.
+- **Poranne powitanie:** Warm tea in the early morning is, from a medical perspective, recommended for the regulation of circadian rhythm and the stimulation of gastrointestinal tract reflexes.... *cough* However, may I recommend broadening your options to other forms of beverages, Herr Gregor? ... If you are opposed to the idea, then please consider giving the room some much-needed ventilation, at the very least.
+- **Popołudniowe powitanie:** A surprise explosion of such nature in the very center of downtown at high noon... This incident hardly seems to reflect the ordinary reality of urban violence. Balloons, swollen far past their elastic tension would allow, popped synchronically and without warning—except, they were actually people swelling up and scattering thousands of needles in every direction. If the phenomenon is to be put into words... perhaps that would be the closest approximation.
+- **Wieczorne powitanie:** You haven't clocked out yet, Herr Gregor? Not yet... You staying to clear some backlog, too? No. Though Faust has concluded all assigned tasks, she will not be calling it a day just yet—please feel free to share any remaining workload with Faust. Thanks, really... But what's got you sticking around this late when you don't have to? There is something... I would personally like to investigate. Lemme guess... Brainstem Focus Resonator, is it? You're trying to trace where it came from. ... Correct.
+- **Rozmowa 1:** It strains the realm of believability... But this observation leads one to conjecture that "magic"—or what could crudely be described as such, at least—does exist... No, Faust would rather dignify the hypothesis that it involves something of Outskirts origin that has not yet been cataloged by Faust... for lack of a better explanation. Perhaps this matter calls Faust to confer with the other Fausts.
+- **Rozmowa 2:** While it is undeniably problematic that embedded needles can dissolve the structural body of buildings... More hazardous would be the chain reaction they cause: civilians and passersby explode simply by being struck by those needles.
+- **Rozmowa 3:** Entrusting this sort of rote drudgery to Faust is no less than a tremendous waste of her operational capacity. Sinclair, you certainly possess a remarkable ability in brewing ssanghwa-cha, but I trust that you did not register as a Fixer to be this Office's resident Grade 5 Tea-brewer. Please take over this task instead. You sure you're not just shirking your duties and offloading your work on him? ... Please stop with the absurd jokes, Herr Gregor. It does not contribute in any shape or form to Sinclair's progress as a Fixer.
+- **Rozmowa po synchronizacji 1:** Yesterday's Promise... Faust knows that you are the mastermind behind not only the Thousand Needles, but also the series of incidents that have occurred throughout the City of late. All that's left is to gather a threadable clue on the rumored "contract" of which you are the point of origin...
+- **Rozmowa po synchronizacji 2:** If Faust is to arrive at the truth she seeks... Settling this Office's monthly rent should be the priority. With our Office located in a Nest, the rent payable is astronomical... But Herr Gregor said that resolving this contract on the "Library" will keep us afloat for at least 3 months. Let us deal with these Librarians first and slowly pace the investigation into the true nature of the demon.
 - **Bezczynność:** There is sufficient time to spare. I will finalize our expense calculations in the meantime. Sinclair? Milk tea for me, please.
-- **Uptie:** Let us cut the conversation short, shall we? Herr Gregor, Sinclair... Let us proceed at once.
-- **Wysłanie:** Has this request been assigned exclusively to our Office?
+- **Synchronizacja:** Let us cut the conversation short, shall we? Herr Gregor, Sinclair... Let us proceed at once.
+- **Wybór do składu:** Has this request been assigned exclusively to our Office?
 - **Wejście na etap:** Faust shall launch a preemptive strike before the opponents begin their offensive.
-- **Podgląd w bitwie:** This place offers many hazards. There is no need to overdo it—please stay behind and focus on providing support.
+- **Wybór w walce:** This place offers many hazards. There is no need to overdo it—please stay behind and focus on providing support.
 - **Rozpoczęcie ataku:** Ejecting blades.
-- **Pochwianie wroga:** Not a bad attempt.
-- **Pochwianie:** Hngh...
-- **Zabójstwo wroga:** Suffice it to say that you could not capitalize on your skills.
-- **Śmierć:** The fault lies... in Faust's—no, my ineptitude...
-- **Test zdany:** At times, it feels as though Faust is the only working member who sustains this Office.
-- **Test niezdany:** Every responsibility has been mine thus far. I would like to entrust this one to you.
-- **Okrzyk zwycięstwa:** This should have been a trivial enough request... for an Office of our level to handle. *sigh* In any case, we did manage to accomplish at least some part of the objective. Limited satisfaction would be permissible.
-- **Spełnienie dodatkowych warunków:** This ended smoothly, without overstrenuous complications initially anticipated... An outcome that may be attributed to your competence that Faust had possibly underestimated. Let us utilize this opportunity and retrieve the Book of Zwei Association per the request.
-- **Jęk przegranej:** The house party... will have to be canceled, Herr Gregor. Sinclair... I wonder if he has made his escape unharmed...
+- **Przełamanie wroga:** Not a bad attempt.
+- **Przełamanie:** Hngh...
+- **Pokonanie wroga:** Suffice it to say that you could not capitalize on your skills.
+- **Własna śmierć:** The fault lies... in Faust's—no, my ineptitude...
+- **Udana próba:** At times, it feels as though Faust is the only working member who sustains this Office.
+- **Nieudana próba:** Every responsibility has been mine thus far. I would like to entrust this one to you.
+- **Zwycięstwo:** This should have been a trivial enough request... for an Office of our level to handle. *sigh* In any case, we did manage to accomplish at least some part of the objective. Limited satisfaction would be permissible.
+- **Zwycięstwo EX CLEAR:** This ended smoothly, without overstrenuous complications initially anticipated... An outcome that may be attributed to your competence that Faust had possibly underestimated. Let us utilize this opportunity and retrieve the Book of Zwei Association per the request.
+- **Porażka:** The house party... will have to be canceled, Herr Gregor. Sinclair... I wonder if he has made his escape unharmed...

@@ -12,16 +12,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×6 (poz. 60) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                           |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 60                                                                                                                                |
-| HP                 | 81 (+2,79 za poziom)                                                                                                              |
-| Szybkość           | 2–4                                                                                                                               |
-| Sloty akcji        | start: 1 · maks. 3                                                                                                                |
-| Progi oszołomienia | 60% / 0%                                                                                                                          |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                    |
-| Typ paniki         | Gasnące Natchnienie                                                                                                               |
-| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Endured); Posępność ×1,25; Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                 |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 60                                                                                                                                      |
+| HP                 | 81 (+2,79 za poziom)                                                                                                                    |
+| Szybkość           | 2–4                                                                                                                                     |
+| Sloty akcji        | start: 1 · maks. 3                                                                                                                      |
+| Progi oszołomienia | 60% / 0%                                                                                                                                |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                          |
+| Typ paniki         | Gasnące Natchnienie                                                                                                                     |
+| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -67,16 +67,16 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 *Wystąpienia: ×4 (poz. 60) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                           |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 60                                                                                                                                |
-| HP                 | 64 (+2,21 za poziom)                                                                                                              |
-| Szybkość           | 2–4                                                                                                                               |
-| Sloty akcji        | start: 1 · maks. 3                                                                                                                |
-| Progi oszołomienia | 70% / 0%                                                                                                                          |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                    |
-| Typ paniki         | Gasnące Natchnienie                                                                                                               |
-| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Endured); Posępność ×1,25; Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                 |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 60                                                                                                                                      |
+| HP                 | 64 (+2,21 za poziom)                                                                                                                    |
+| Szybkość           | 2–4                                                                                                                                     |
+| Sloty akcji        | start: 1 · maks. 3                                                                                                                      |
+| Progi oszołomienia | 70% / 0%                                                                                                                                |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                          |
+| Typ paniki         | Gasnące Natchnienie                                                                                                                     |
+| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -127,16 +127,16 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 *Wystąpienia: ×6 (poz. 60) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                           |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 60                                                                                                                                |
-| HP                 | 81 (+2,79 za poziom)                                                                                                              |
-| Szybkość           | 2–4                                                                                                                               |
-| Sloty akcji        | start: 1 · maks. 3                                                                                                                |
-| Progi oszołomienia | 60% / 0%                                                                                                                          |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                    |
-| Typ paniki         | Gasnące Natchnienie                                                                                                               |
-| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Endured); Posępność ×1,25; Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                 |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 60                                                                                                                                      |
+| HP                 | 81 (+2,79 za poziom)                                                                                                                    |
+| Szybkość           | 2–4                                                                                                                                     |
+| Sloty akcji        | start: 1 · maks. 3                                                                                                                      |
+| Progi oszołomienia | 60% / 0%                                                                                                                                |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                          |
+| Typ paniki         | Gasnące Natchnienie                                                                                                                     |
+| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -182,16 +182,16 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 *Wystąpienia: ×6 (poz. 60) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                           |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 60                                                                                                                                |
-| HP                 | 64 (+2,21 za poziom)                                                                                                              |
-| Szybkość           | 2–4                                                                                                                               |
-| Sloty akcji        | start: 1 · maks. 3                                                                                                                |
-| Progi oszołomienia | 70% / 0%                                                                                                                          |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                    |
-| Typ paniki         | Gasnące Natchnienie                                                                                                               |
-| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Endured); Posępność ×1,25; Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                 |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 60                                                                                                                                      |
+| HP                 | 64 (+2,21 za poziom)                                                                                                                    |
+| Szybkość           | 2–4                                                                                                                                     |
+| Sloty akcji        | start: 1 · maks. 3                                                                                                                      |
+| Progi oszołomienia | 70% / 0%                                                                                                                                |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                          |
+| Typ paniki         | Gasnące Natchnienie                                                                                                                     |
+| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -242,16 +242,16 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 *Wystąpienia: ×4 (poz. 60) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                           |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 60                                                                                                                                |
-| HP                 | 81 (+2,79 za poziom)                                                                                                              |
-| Szybkość           | 2–4                                                                                                                               |
-| Sloty akcji        | start: 1 · maks. 3                                                                                                                |
-| Progi oszołomienia | 60% / 0%                                                                                                                          |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                    |
-| Typ paniki         | Gasnące Natchnienie                                                                                                               |
-| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Endured); Posępność ×1,25; Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                 |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 60                                                                                                                                      |
+| HP                 | 81 (+2,79 za poziom)                                                                                                                    |
+| Szybkość           | 2–4                                                                                                                                     |
+| Sloty akcji        | start: 1 · maks. 3                                                                                                                      |
+| Progi oszołomienia | 60% / 0%                                                                                                                                |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                          |
+| Typ paniki         | Gasnące Natchnienie                                                                                                                     |
+| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -297,16 +297,16 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 *Wystąpienia: ×2 (poz. 60) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                           |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 60                                                                                                                                |
-| HP                 | 81 (+2,79 za poziom)                                                                                                              |
-| Szybkość           | 2–4                                                                                                                               |
-| Sloty akcji        | start: 1 · maks. 3                                                                                                                |
-| Progi oszołomienia | 60% / 0%                                                                                                                          |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                    |
-| Typ paniki         | Gasnące Natchnienie                                                                                                               |
-| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Endured); Posępność ×1,25; Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                 |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 60                                                                                                                                      |
+| HP                 | 81 (+2,79 za poziom)                                                                                                                    |
+| Szybkość           | 2–4                                                                                                                                     |
+| Sloty akcji        | start: 1 · maks. 3                                                                                                                      |
+| Progi oszołomienia | 60% / 0%                                                                                                                                |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                          |
+| Typ paniki         | Gasnące Natchnienie                                                                                                                     |
+| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -352,16 +352,16 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 *Wystąpienia: ×4 (poz. 60) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                           |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 60                                                                                                                                |
-| HP                 | 64 (+2,21 za poziom)                                                                                                              |
-| Szybkość           | 2–4                                                                                                                               |
-| Sloty akcji        | start: 1 · maks. 3                                                                                                                |
-| Progi oszołomienia | 70% / 0%                                                                                                                          |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                    |
-| Typ paniki         | Gasnące Natchnienie                                                                                                               |
-| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Endured); Posępność ×1,25; Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                 |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 60                                                                                                                                      |
+| HP                 | 64 (+2,21 za poziom)                                                                                                                    |
+| Szybkość           | 2–4                                                                                                                                     |
+| Sloty akcji        | start: 1 · maks. 3                                                                                                                      |
+| Progi oszołomienia | 70% / 0%                                                                                                                                |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                          |
+| Typ paniki         | Gasnące Natchnienie                                                                                                                     |
+| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -408,16 +408,16 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 *Wystąpienia: ×2 (poz. 60) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                           |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 60                                                                                                                                |
-| HP                 | 64 (+2,21 za poziom)                                                                                                              |
-| Szybkość           | 2–4                                                                                                                               |
-| Sloty akcji        | start: 1 · maks. 3                                                                                                                |
-| Progi oszołomienia | 70% / 0%                                                                                                                          |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                    |
-| Typ paniki         | Gasnące Natchnienie                                                                                                               |
-| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Endured); Posępność ×1,25; Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                 |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 60                                                                                                                                      |
+| HP                 | 64 (+2,21 za poziom)                                                                                                                    |
+| Szybkość           | 2–4                                                                                                                                     |
+| Sloty akcji        | start: 1 · maks. 3                                                                                                                      |
+| Progi oszołomienia | 70% / 0%                                                                                                                                |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                          |
+| Typ paniki         | Gasnące Natchnienie                                                                                                                     |
+| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -468,16 +468,16 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 *Wystąpienia: ×2 (poz. 60) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                           |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 60                                                                                                                                |
-| HP                 | 81 (+2,79 za poziom)                                                                                                              |
-| Szybkość           | 2–4                                                                                                                               |
-| Sloty akcji        | start: 1 · maks. 3                                                                                                                |
-| Progi oszołomienia | 60% / 0%                                                                                                                          |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                    |
-| Typ paniki         | Gasnące Natchnienie                                                                                                               |
-| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Endured); Posępność ×1,25; Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                 |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 60                                                                                                                                      |
+| HP                 | 81 (+2,79 za poziom)                                                                                                                    |
+| Szybkość           | 2–4                                                                                                                                     |
+| Sloty akcji        | start: 1 · maks. 3                                                                                                                      |
+| Progi oszołomienia | 60% / 0%                                                                                                                                |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                          |
+| Typ paniki         | Gasnące Natchnienie                                                                                                                     |
+| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -523,16 +523,16 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 *Wystąpienia: ×4 (poz. 60) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                           |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 60                                                                                                                                |
-| HP                 | 81 (+2,79 za poziom)                                                                                                              |
-| Szybkość           | 2–4                                                                                                                               |
-| Sloty akcji        | start: 1 · maks. 3                                                                                                                |
-| Progi oszołomienia | 60% / 0%                                                                                                                          |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                    |
-| Typ paniki         | Gasnące Natchnienie                                                                                                               |
-| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Endured); Posępność ×1,25; Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                 |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 60                                                                                                                                      |
+| HP                 | 81 (+2,79 za poziom)                                                                                                                    |
+| Szybkość           | 2–4                                                                                                                                     |
+| Sloty akcji        | start: 1 · maks. 3                                                                                                                      |
+| Progi oszołomienia | 60% / 0%                                                                                                                                |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                          |
+| Typ paniki         | Gasnące Natchnienie                                                                                                                     |
+| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -578,16 +578,16 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 *Wystąpienia: ×2 (poz. 60) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                           |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 60                                                                                                                                |
-| HP                 | 64 (+2,21 za poziom)                                                                                                              |
-| Szybkość           | 2–4                                                                                                                               |
-| Sloty akcji        | start: 1 · maks. 3                                                                                                                |
-| Progi oszołomienia | 70% / 0%                                                                                                                          |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                    |
-| Typ paniki         | Gasnące Natchnienie                                                                                                               |
-| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Endured); Posępność ×1,25; Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                 |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 60                                                                                                                                      |
+| HP                 | 64 (+2,21 za poziom)                                                                                                                    |
+| Szybkość           | 2–4                                                                                                                                     |
+| Sloty akcji        | start: 1 · maks. 3                                                                                                                      |
+| Progi oszołomienia | 70% / 0%                                                                                                                                |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                          |
+| Typ paniki         | Gasnące Natchnienie                                                                                                                     |
+| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -634,16 +634,16 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 *Wystąpienia: ×4 (poz. 60) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                           |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 60                                                                                                                                |
-| HP                 | 64 (+2,21 za poziom)                                                                                                              |
-| Szybkość           | 2–4                                                                                                                               |
-| Sloty akcji        | start: 1 · maks. 3                                                                                                                |
-| Progi oszołomienia | 70% / 0%                                                                                                                          |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                    |
-| Typ paniki         | Gasnące Natchnienie                                                                                                               |
-| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Endured); Posępność ×1,25; Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                 |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 60                                                                                                                                      |
+| HP                 | 64 (+2,21 za poziom)                                                                                                                    |
+| Szybkość           | 2–4                                                                                                                                     |
+| Sloty akcji        | start: 1 · maks. 3                                                                                                                      |
+| Progi oszołomienia | 70% / 0%                                                                                                                                |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                          |
+| Typ paniki         | Gasnące Natchnienie                                                                                                                     |
+| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -701,7 +701,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 | Sloty akcji  | start: 1 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Ryzyko Złamania Nakazu                         |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia celowi [Cel Nakazu - Wskazujący] +20%
 Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskazujący] +10%
@@ -714,13 +714,13 @@ Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskazujący] +20%
 
 ##### Tułów
 
-| Parametr           | Wartość                                                           |
-| ------------------ | ----------------------------------------------------------------- |
-| Poziom             | —                                                                 |
-| HP                 | 70 (+2,41 za poziom)                                              |
-| Szybkość           | 3–5                                                               |
-| Progi oszołomienia | 50% / 0%                                                          |
-| Odporności         | Cięcie ×0,75; Kłucie ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                 |
+| ------------------ | ----------------------------------------------------------------------- |
+| Poziom             | —                                                                       |
+| HP                 | 70 (+2,41 za poziom)                                                    |
+| Szybkość           | 3–5                                                                     |
+| Progi oszołomienia | 50% / 0%                                                                |
+| Odporności         | Cięcie ×0,75; Kłucie ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -771,7 +771,7 @@ przy trafieniu celu z [Cel Nakazu - Wskazujący], zyskuje 1 [Oddech] i nakłada 
 | Sloty akcji  | start: 1 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Ryzyko Złamania Nakazu                         |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia celowi [Cel Nakazu - Wskazujący] +20%
 Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskazujący] +10%
@@ -784,13 +784,13 @@ Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskazujący] +20%
 
 ##### Tułów
 
-| Parametr           | Wartość                                                           |
-| ------------------ | ----------------------------------------------------------------- |
-| Poziom             | —                                                                 |
-| HP                 | 70 (+2,41 za poziom)                                              |
-| Szybkość           | 3–5                                                               |
-| Progi oszołomienia | 50% / 0%                                                          |
-| Odporności         | Cięcie ×0,75; Kłucie ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                 |
+| ------------------ | ----------------------------------------------------------------------- |
+| Poziom             | —                                                                       |
+| HP                 | 70 (+2,41 za poziom)                                                    |
+| Szybkość           | 3–5                                                                     |
+| Progi oszołomienia | 50% / 0%                                                                |
+| Odporności         | Cięcie ×0,75; Kłucie ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -845,7 +845,7 @@ przy trafieniu celu z [Cel Nakazu - Wskazujący], zyskuje 1 [Oddech] i nakłada 
 | Sloty akcji  | start: 1 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Ryzyko Złamania Nakazu                         |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia celowi [Cel Nakazu - Wskazujący] +20%
 Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskazujący] +10%
@@ -858,13 +858,13 @@ Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskazujący] +20%
 
 ##### Tułów
 
-| Parametr           | Wartość                                                           |
-| ------------------ | ----------------------------------------------------------------- |
-| Poziom             | —                                                                 |
-| HP                 | 70 (+2,41 za poziom)                                              |
-| Szybkość           | 3–5                                                               |
-| Progi oszołomienia | 50% / 0%                                                          |
-| Odporności         | Cięcie ×0,75; Kłucie ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                 |
+| ------------------ | ----------------------------------------------------------------------- |
+| Poziom             | —                                                                       |
+| HP                 | 70 (+2,41 za poziom)                                                    |
+| Szybkość           | 3–5                                                                     |
+| Progi oszołomienia | 50% / 0%                                                                |
+| Odporności         | Cięcie ×0,75; Kłucie ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -915,7 +915,7 @@ przy trafieniu celu z [Cel Nakazu - Wskazujący], zyskuje 1 [Oddech] i nakłada 
 | Sloty akcji  | start: 1 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Ryzyko Złamania Nakazu                         |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia celowi [Cel Nakazu - Wskazujący] +20%
 Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskazujący] +10%
@@ -928,13 +928,13 @@ Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskazujący] +20%
 
 ##### Tułów
 
-| Parametr           | Wartość                                                           |
-| ------------------ | ----------------------------------------------------------------- |
-| Poziom             | —                                                                 |
-| HP                 | 70 (+2,41 za poziom)                                              |
-| Szybkość           | 3–5                                                               |
-| Progi oszołomienia | 50% / 0%                                                          |
-| Odporności         | Cięcie ×0,75; Kłucie ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                 |
+| ------------------ | ----------------------------------------------------------------------- |
+| Poziom             | —                                                                       |
+| HP                 | 70 (+2,41 za poziom)                                                    |
+| Szybkość           | 3–5                                                                     |
+| Progi oszołomienia | 50% / 0%                                                                |
+| Odporności         | Cięcie ×0,75; Kłucie ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -989,7 +989,7 @@ przy trafieniu celu z [Cel Nakazu - Wskazujący], zyskuje 1 [Oddech] i nakłada 
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Gasnące Natchnienie                            |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -1002,13 +1002,13 @@ przy trafieniu celu z [Cel Nakazu - Wskazujący], zyskuje 1 [Oddech] i nakłada 
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                           |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                 |
-| HP                 | 81 (+2,79 za poziom)                                                                                                              |
-| Szybkość           | 2–4                                                                                                                               |
-| Progi oszołomienia | 60% / 0%                                                                                                                          |
-| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Endured); Posępność ×1,25; Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                 |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                       |
+| HP                 | 81 (+2,79 za poziom)                                                                                                                    |
+| Szybkość           | 2–4                                                                                                                                     |
+| Progi oszołomienia | 60% / 0%                                                                                                                                |
+| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1057,7 +1057,7 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Gasnące Natchnienie                            |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -1070,13 +1070,13 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                           |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                 |
-| HP                 | 81 (+2,79 za poziom)                                                                                                              |
-| Szybkość           | 2–4                                                                                                                               |
-| Progi oszołomienia | 60% / 0%                                                                                                                          |
-| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Endured); Posępność ×1,25; Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                 |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                       |
+| HP                 | 81 (+2,79 za poziom)                                                                                                                    |
+| Szybkość           | 2–4                                                                                                                                     |
+| Progi oszołomienia | 60% / 0%                                                                                                                                |
+| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1125,7 +1125,7 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Gasnące Natchnienie                            |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -1138,13 +1138,13 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                           |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                 |
-| HP                 | 64 (+2,21 za poziom)                                                                                                              |
-| Szybkość           | 2–4                                                                                                                               |
-| Progi oszołomienia | 70% / 0%                                                                                                                          |
-| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Endured); Posępność ×1,25; Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                 |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                       |
+| HP                 | 64 (+2,21 za poziom)                                                                                                                    |
+| Szybkość           | 2–4                                                                                                                                     |
+| Progi oszołomienia | 70% / 0%                                                                                                                                |
+| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1194,7 +1194,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Gasnące Natchnienie                            |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -1207,13 +1207,13 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                           |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                 |
-| HP                 | 64 (+2,21 za poziom)                                                                                                              |
-| Szybkość           | 2–4                                                                                                                               |
-| Progi oszołomienia | 70% / 0%                                                                                                                          |
-| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Endured); Posępność ×1,25; Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                 |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                       |
+| HP                 | 64 (+2,21 za poziom)                                                                                                                    |
+| Szybkość           | 2–4                                                                                                                                     |
+| Progi oszołomienia | 70% / 0%                                                                                                                                |
+| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1263,7 +1263,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 | Sloty akcji  | start: 3 · maks. 7                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Coloriage Impulsif                             |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** - Zadawane obrażenia +2,5% za każdy rodzaj efektu negatywnego na atakowanym celu (maks. 15%)
 - Zyskaj 1 [Wrażliwość]
@@ -1276,13 +1276,13 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                            |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                  |
-| HP                 | 480 (+29,81 za poziom)                                                                                             |
-| Szybkość           | 2–4                                                                                                                |
-| Progi oszołomienia | 75% / 0%                                                                                                           |
-| Odporności         | Żądza ×1,2; Lenistwo ×0,75 (Endured); Posępność ×1,2; Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                  |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------ |
+| Poziom             | —                                                                                                                        |
+| HP                 | 480 (+29,81 za poziom)                                                                                                   |
+| Szybkość           | 2–4                                                                                                                      |
+| Progi oszołomienia | 75% / 0%                                                                                                                 |
+| Odporności         | Żądza ×1,2; Lenistwo ×0,75 (Odporna); Posępność ×1,2; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 

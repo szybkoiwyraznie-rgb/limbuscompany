@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_dungeon_ab_destroypart_1].content": {
-      "pl": "Gdy PŻ części Anomalii spadną do 0, następuje „Zniszczenie części”.\nWszystkie odporności fizyczne zniszczonej części zmieniają się na Podatność (Fatal).\nZależnie od części jej zniszczenie może zablokować niektóre umiejętności lub usunąć pasywki.\nNiektóre Anomalie po utracie części wpadają w szał albo regenerują zniszczoną część.",
+      "pl": "Gdy PŻ części Anomalii spadną do 0, następuje „Zniszczenie części”.\nWszystkie odporności fizyczne zniszczonej części zmieniają się na „Zabójczą”.\nZależnie od części jej zniszczenie może zablokować niektóre umiejętności lub usunąć pasywki.\nNiektóre Anomalie po utracie części wpadają w szał albo regenerują zniszczoną część.",
       "kr_sha256": "864c51f344ffe9df99b70d2d1e59615aff86e23ae7276c512bde55ab472fab23",
       "en_sha256": "6e5fb88eb6c2e88cb13bb5d701dbe7ce7b5185e1fdd8c632132357b7b10f1555",
       "origin": "ai"

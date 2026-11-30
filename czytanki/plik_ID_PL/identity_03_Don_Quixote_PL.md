@@ -7,7 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endured).
+- **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
 ## Akta więźnia
@@ -47,19 +47,19 @@
 
 > Pierwsza Tożsamość Don Quixote
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 0                                                           |
-| Sezon                     | 0                                                           |
-| HP                        | 66 (+2,28 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                       |
-| Poziom obrony             | poziom −2                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×0,5 (Endured), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                             |
-| Grzech wyróżniony         | Żądza                                                       |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                          |
-| Słowa kluczowe            | Krwawienie                                                  |
-| Data aktualizacji         | 20230227                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 0                                                              |
+| Sezon                     | 0                                                              |
+| HP                        | 66 (+2,28 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                          |
+| Poziom obrony             | poziom −2                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Żądza                                                          |
+| Przynależność             | Limbus_Company, Limbus_Company_Lcb                             |
+| Słowa kluczowe            | Krwawienie                                                     |
+| Data aktualizacji         | 20230227                                                       |
 
 #### Umiejętność 1 (×3): Pchnięcie
 
@@ -148,19 +148,19 @@ Po wygranym Starciu zadaje +10% obrażeń tą Umiejętnością
 
 > Druga Tożsamość Don Quixote
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 0                                                           |
-| HP                        | 73 (+2,51 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                       |
-| Poziom obrony             | poziom −1                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×0,5 (Endured), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                             |
-| Grzech wyróżniony         | Lenistwo                                                    |
-| Przynależność             | W_Corp                                                      |
-| Słowa kluczowe            | Ładowanie, Rozdarcie                                        |
-| Data aktualizacji         | 20230227                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 0                                                              |
+| HP                        | 73 (+2,51 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                          |
+| Poziom obrony             | poziom −1                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Lenistwo                                                       |
+| Przynależność             | W_Corp                                                         |
+| Słowa kluczowe            | Ładowanie, Rozdarcie                                           |
+| Data aktualizacji         | 20230227                                                       |
 
 #### Umiejętność 1 (×3): Przecięcie
 
@@ -256,19 +256,19 @@ Na początku walki zwiększa w tej turze Licznik Ładowania o (Rezonans Posępno
 
 > Trzecia Tożsamość Don Quixote
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | 0                                                           |
-| HP                        | 69 (+2,39 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                       |
-| Poziom obrony             | poziom −4                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×2 (Fatal), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 80% / 60%                                                   |
-| Grzech wyróżniony         | Gniew                                                       |
-| Przynależność             | Shi                                                         |
-| Słowa kluczowe            | Oddech                                                      |
-| Data aktualizacji         | 20230227                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | 0                                                              |
+| HP                        | 69 (+2,39 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                          |
+| Poziom obrony             | poziom −4                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 80% / 60%                                                      |
+| Grzech wyróżniony         | Gniew                                                          |
+| Przynależność             | Shi                                                            |
+| Słowa kluczowe            | Oddech                                                         |
+| Data aktualizacji         | 20230227                                                       |
 
 #### Umiejętność 1 (×3): Wyrównanie Oddechu
 
@@ -363,19 +363,19 @@ Zyskuje w następnej turze [Pośpiech] w liczbie (Rezonans Gniewu / 3)
 
 > Czwarta Tożsamość Don Quixote
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | 1                                                           |
-| HP                        | 82 (+2,82 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                       |
-| Poziom obrony             | poziom +1                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×1 (Normal), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35%                                                   |
-| Grzech wyróżniony         | Gniew                                                       |
-| Przynależność             | N_Corp, N_Corp_Fnatic                                       |
-| Słowa kluczowe            | Wstrząs, Krwawienie                                         |
-| Data aktualizacji         | 20230504                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | 1                                                              |
+| HP                        | 82 (+2,82 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                          |
+| Poziom obrony             | poziom +1                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 65% / 35%                                                      |
+| Grzech wyróżniony         | Gniew                                                          |
+| Przynależność             | N_Corp, N_Corp_Fnatic                                          |
+| Słowa kluczowe            | Wstrząs, Krwawienie                                            |
+| Data aktualizacji         | 20230504                                                       |
 
 #### Umiejętność 1 (×3): Słuszne Oczyszczenie
 
@@ -483,19 +483,19 @@ Sojusznik z najniższą Poczytalnością wśród posiadających Fanatyzm zadaje 
 
 > Piąta Tożsamość Don Quixote
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 0                                                           |
-| HP                        | 72 (+2,28 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                       |
-| Poziom obrony             | poziom −2                                                   |
-| Odporności                | Cięcie ×2 (Fatal), Kłucie ×0,5 (Endured), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                             |
-| Grzech wyróżniony         | Pycha                                                       |
-| Przynależność             | Cinq                                                        |
-| Słowa kluczowe            | —                                                           |
-| Data aktualizacji         | 20230720                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 0                                                              |
+| HP                        | 72 (+2,28 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                          |
+| Poziom obrony             | poziom −2                                                      |
+| Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Pycha                                                          |
+| Przynależność             | Cinq                                                           |
+| Słowa kluczowe            | —                                                              |
+| Data aktualizacji         | 20230720                                                       |
 
 #### Umiejętność 1 (×3): Remise
 
@@ -601,19 +601,19 @@ Jeżeli Szybkość wszystkich sojuszników przewyższa Szybkość wszystkich wro
 
 > Szósta Tożsamość Don Quixote
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 3                                                           |
-| HP                        | 86 (+2,96 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                       |
-| Poziom obrony             | poziom +5                                                   |
-| Odporności                | Cięcie ×2 (Fatal), Kłucie ×1 (Normal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 50% / 20%                                                   |
-| Grzech wyróżniony         | Zawiść                                                      |
-| Przynależność             | Middle_Finger                                               |
-| Słowa kluczowe            | Krwawienie                                                  |
-| Data aktualizacji         | 20231123                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 3                                                              |
+| HP                        | 86 (+2,96 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                          |
+| Poziom obrony             | poziom +5                                                      |
+| Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 50% / 20%                                                      |
+| Grzech wyróżniony         | Zawiść                                                         |
+| Przynależność             | Middle_Finger                                                  |
+| Słowa kluczowe            | Krwawienie                                                     |
+| Data aktualizacji         | 20231123                                                       |
 
 #### Umiejętność 1 (×3): Przegląd Księgi
 
@@ -766,19 +766,19 @@ Moneta 4: [Koniec Ataku] Jeżeli cel ginie, 1 Sojusznik z najniższą Poczytalno
 
 > Siódma Tożsamość Don Quixote
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | wydarzenie 9102                                             |
-| HP                        | 82 (+2,82 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                       |
-| Poziom obrony             | poziom +4                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×0,5 (Endured), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 50% / 20%                                                   |
-| Grzech wyróżniony         | Zawiść                                                      |
-| Przynależność             | L_Corp                                                      |
-| Słowa kluczowe            | Rozdarcie                                                   |
-| Data aktualizacji         | 20240111                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | wydarzenie 9102                                                |
+| HP                        | 82 (+2,82 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                          |
+| Poziom obrony             | poziom +4                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 50% / 20%                                                      |
+| Grzech wyróżniony         | Zawiść                                                         |
+| Przynależność             | L_Corp                                                         |
+| Słowa kluczowe            | Rozdarcie                                                      |
+| Data aktualizacji         | 20240111                                                       |
 
 #### Umiejętność 1 (×3): Przekąsię Cię!
 
@@ -908,19 +908,19 @@ Odzyskuje 6 HP za każde trafienie wroga, który w fazie rozkazów namierzył t�
 
 > Ósma Tożsamość Don Quixote
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | 3                                                           |
-| HP                        | 73 (+2,4 za poziom)                                         |
-| Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                       |
-| Poziom obrony             | poziom −2                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×1 (Normal), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                             |
-| Grzech wyróżniony         | Lenistwo                                                    |
-| Przynależność             | Blade_Lineage                                               |
-| Słowa kluczowe            | Oddech                                                      |
-| Data aktualizacji         | 20240222                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | 3                                                              |
+| HP                        | 73 (+2,4 za poziom)                                            |
+| Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                          |
+| Poziom obrony             | poziom −2                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Lenistwo                                                       |
+| Przynależność             | Blade_Lineage                                                  |
+| Słowa kluczowe            | Oddech                                                         |
+| Data aktualizacji         | 20240222                                                       |
 
 #### Umiejętność 1 (×3): Dobycie Ostrza
 
@@ -1046,19 +1046,19 @@ Sojusznik z najmniejszym [Oddech] zyskuje o 1 więcej Mocy [Oddech], gdy sam zys
 
 > Dziewiąta Tożsamość Don Quixote
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 0                                                           |
-| HP                        | 95 (+3,26 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 4–7 / 4–7                                       |
-| Poziom obrony             | poziom +4                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×2 (Fatal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 50%                                                         |
-| Grzech wyróżniony         | Obżar.                                                      |
-| Przynależność             | T_Corp                                                      |
-| Słowa kluczowe            | Wstrząs                                                     |
-| Data aktualizacji         | 20240627                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 0                                                              |
+| HP                        | 95 (+3,26 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 4–7 / 4–7                                          |
+| Poziom obrony             | poziom +4                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 50%                                                            |
+| Grzech wyróżniony         | Obżar.                                                         |
+| Przynależność             | T_Corp                                                         |
+| Słowa kluczowe            | Wstrząs                                                        |
+| Data aktualizacji         | 20240627                                                       |
 
 #### Umiejętność 1 (×3): Przygotujmy Się do Poboru
 
@@ -1189,19 +1189,19 @@ Gdy 1 Sojusznik z najniższą Szybkością otrzymuje obrażenia od wrogów z [Ws
 
 > Dziesiąta Tożsamość Don Quixote
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 5                                                           |
-| HP                        | 63 (+2,17 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–7 / 4–7                                       |
-| Poziom obrony             | poziom +0                                                   |
-| Odporności                | Cięcie ×2 (Fatal), Kłucie ×0,5 (Endured), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 40% / 20%                                             |
-| Grzech wyróżniony         | Gniew                                                       |
-| Przynależność             | La_Mancha_Land                                              |
-| Słowa kluczowe            | Krwawienie                                                  |
-| Data aktualizacji         | 20241212                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 5                                                              |
+| HP                        | 63 (+2,17 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–7 / 4–7                                          |
+| Poziom obrony             | poziom +0                                                      |
+| Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 65% / 40% / 20%                                                |
+| Grzech wyróżniony         | Gniew                                                          |
+| Przynależność             | La_Mancha_Land                                                 |
+| Słowa kluczowe            | Krwawienie                                                     |
+| Data aktualizacji         | 20241212                                                       |
 
 #### Umiejętność 1 (×3): Dość Tolerowania
 
@@ -1540,19 +1540,19 @@ Na początku walki 1 Sojusznik z najmniejszym HP zyskuje 1 [Wzrost Obrażeń] za
 
 > Jedenasta Tożsamość Don Quixote
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | —                                                           |
-| HP                        | 82 (+2,82 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–5 / 3–7 / 4–7 / 4–7                                       |
-| Poziom obrony             | poziom +2                                                   |
-| Odporności                | Cięcie ×2 (Fatal), Kłucie ×0,5 (Endured), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                             |
-| Grzech wyróżniony         | Obżar.                                                      |
-| Przynależność             | Cinq                                                        |
-| Słowa kluczowe            | Oddech, Podpalenie                                          |
-| Data aktualizacji         | 20250306                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | —                                                              |
+| HP                        | 82 (+2,82 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 2–5 / 3–7 / 4–7 / 4–7                                          |
+| Poziom obrony             | poziom +2                                                      |
+| Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Obżar.                                                         |
+| Przynależność             | Cinq                                                           |
+| Słowa kluczowe            | Oddech, Podpalenie                                             |
+| Data aktualizacji         | 20250306                                                       |
 
 #### Umiejętność 1 (×3): Jin
 
@@ -1719,19 +1719,19 @@ Zadaje +(Moc [Podpalenie] celu)% obrażeń przy trafieniu krytycznym (maks. 15%)
 
 > Dwunasta Tożsamość Don Quixote
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | wydarzenie 9106                                             |
-| HP                        | 69 (+2,39 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                       |
-| Poziom obrony             | poziom +2                                                   |
-| Odporności                | Cięcie ×2 (Fatal), Kłucie ×0,5 (Endured), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 70% / 40% / 15%                                             |
-| Grzech wyróżniony         | Zawiść                                                      |
-| Przynależność             | L_Corp                                                      |
-| Słowa kluczowe            | Ładowanie, Rozdarcie, Zatonięcie                            |
-| Data aktualizacji         | 20250717                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | wydarzenie 9106                                                |
+| HP                        | 69 (+2,39 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                          |
+| Poziom obrony             | poziom +2                                                      |
+| Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 15%                                                |
+| Grzech wyróżniony         | Zawiść                                                         |
+| Przynależność             | L_Corp                                                         |
+| Słowa kluczowe            | Ładowanie, Rozdarcie, Zatonięcie                               |
+| Data aktualizacji         | 20250717                                                       |
 
 #### Umiejętność 1 (×3): Rozkazem Kierownika Wsassp, stawiam się!
 
@@ -2014,19 +2014,19 @@ Gdy 1 Sojusznik z najmniejszym Licznikiem [Ładowanie] wśród zyskujących Licz
 - **Bezczynność:** Hmm... no warnings today, I must wonder... hup! Perish the thought... Nay, nay! I have definitely not harbored thoughts of boredom induced by the lack of eventful action, nay!!
 - **Synchronizacja:** Hark, one and all! Cease thy panicking, for I am here! Cast upon me any task thou seest fit: Abnormality containment breach suppression, containment unit management, insane employee suppression, anything shall do! Prithee, do summon me, as I shall doubtless be of assistance!
 - **Wybór do składu:** Prithee, leave it in my care!
-- **Wejście na etap:** In the name of Love and Justice~ Here cometh Magical Maiden!
-- **Podgląd w bitwie 1:** Gasp! Doth aught requireth mine assistance?
-- **Podgląd w bitwie 2:** Get out of my head...
+- **Wejście na etap:** In the name of Love and Justice~ Here comes Magical Girl!
+- **Wybór w walce 1:** Gasp! Doth aught requireth mine assistance?
+- **Wybór w walce 2:** Wyjdź mi z głowy...
 - **Rozpoczęcie ataku 1:** 'Tis evident this foe shall pose a challenge... allow me!
 - **Rozpoczęcie ataku 2:** If I am to be of any use...
-- **Pochwianie wroga 1:** Heh heh, 'tis light work!
-- **Pochwianie wroga 2:** Arcana scum...
-- **Pochwianie 1:** Ngh, this cannot be...
-- **Pochwianie 2:** Is it time to pay the price...?
-- **Po zabójstwie 1:** Behold, for evil hath been cleansed thus!
-- **Po zabójstwie 2:** Ha ha... now peace shall reign, and...?
-- **Śmierć #1:** I... swore I would... protect thee all... to the bitter...
-- **Śmierć #2:** I failed to protect them... just like she failed...
+- **Przełamanie wroga 1:** Heh heh, 'tis light work!
+- **Przełamanie wroga 2:** Arcana scum...
+- **Przełamanie 1:** Ngh, this cannot be...
+- **Przełamanie 2:** Is it time to pay the price...?
+- **Pokonanie wroga 1:** Behold, for evil hath been cleansed thus!
+- **Pokonanie wroga 2:** Ha ha... now peace shall reign, and...?
+- **Własna śmierć 1:** I... swore I would... protect thee all... to the bitter...
+- **Własna śmierć 2:** I failed to protect them... just like she failed...
 - **Udana próba:** Hm! Handily managed! Prithee, count on mine assistance next time as well!
 - **Nieudana próba:** ... I failed. Hast thou no need of me any longer?
 - **Zwycięstwo:** Heh heh, justice, served! Now... I must forthwith make haste and return to her to regale her with the haaaaai-lights of this suppression!
@@ -2037,19 +2037,19 @@ Gdy 1 Sojusznik z najmniejszym Licznikiem [Ładowanie] wśród zyskujących Licz
 
 > Trzynasta Tożsamość Don Quixote
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 6                                                           |
-| HP                        | 82 (+2,82 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–5 / 3–7 / 4–7 / 4–7                                       |
-| Poziom obrony             | poziom +3                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×2 (Fatal), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35%                                                   |
-| Grzech wyróżniony         | Żądza                                                       |
-| Przynależność             | Black_Beast_Sheep, H_Corp                                   |
-| Słowa kluczowe            | Rozdarcie, Zatonięcie                                       |
-| Data aktualizacji         | 20251120                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 6                                                              |
+| HP                        | 82 (+2,82 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 2–5 / 3–7 / 4–7 / 4–7                                          |
+| Poziom obrony             | poziom +3                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 65% / 35%                                                      |
+| Grzech wyróżniony         | Żądza                                                          |
+| Przynależność             | Black_Beast_Sheep, H_Corp                                      |
+| Słowa kluczowe            | Rozdarcie, Zatonięcie                                          |
+| Data aktualizacji         | 20251120                                                       |
 
 #### Umiejętność 1 (×3): Przełom
 
@@ -2212,48 +2212,48 @@ Sojusznik z najwyższą Szybkością: przy trafieniu podstawową Umiejętności�
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Ye jest, surely... how can ye speak of heat...? By my troth, *groan* I could perish of cold this very moment... Achoo!
-- **Poranne pozdrowienie:** Knowest thou this, perchance...? Cold as the dark of night may be... *shiver* 'tis this very moment when the first light breaketh, that the chill is the fiercest... I had hoped 'twould have warmed by now, but alas! *groan*
-- **Południowe pozdrowienie:** Wherefore doth every shop about sell naught but cold food? ... Aah! That scent, could it be...?! Even in this season and weather, a whale-bread merchant maketh trade! C-c-coin, coin... Ho, friend... Hast thou any coin to spare, perchance?
-- **Wieczorne pozdrowienie:** Nngh... the night air chilleth to the bone... At times such as this, naught beats curling beneath a toasty blanket and drifting to slumber... Ahh... must I head out...? V-very well... I shall prepare... But this blanket hath been warmed to such perfection... Prithee, just 5 minutes more... might we tarry but so long?
-- **Rozmowa #1:** Hearken to me. In days of yore, I, too, traversed lands afar and wide. I beheld sights unseen... and faced beasts most fearsome... Nngh! Ever since the Wei Bolus hath wrought these horns upon me, oft do I find my mind in a haze—how had I ever the mettle for such feats?
-- **Rozmowa #2:** Our worth lieth in shattering all that blocketh the path ahead, *sigh* but alas, who among us could perform such frightful toil with a sound mind? When our lord hath need of us, he draweth the leash tight. Then, forsooth, a fretful disquiet taketh hold, as though some unseen burden driveth us onward... and naught doth seem too fearsome anymore.
-- **Rozmowa #3:** ... Eep?! A-apologies... Whenever my mind wandereth, I am seized with the urge to ram whatever standeth nigh... Pray, I have a favor to ask of thee. Couldst thou fetch me a sack stuffed with straw? Th-this habit of mine... Once I begin, 'tis nigh impossible to cease... I would fain not ram thee, lest thy shinbone be broken. P-prithee, make speed!
-- **Rozmowa po Uptie #1:** A chill... creepeth up my back... Haste ye...! We must break through their ranks and press onward! Come! Forth, Battering Ram Horns(衝破角)!
-- **Rozmowa po Uptie #2:** Haah... Mine eyes oft grow dim amidst the heat of battle. Be warned and thrash not thus before me, lest I, peradventure, fail to resist the urge to ram thee!
+- **Pozyskanie Tożsamości:** Ye jest, surely... how can ye speak of heat...? By my troth, *groan* I could perish of cold this very moment... Achoo!
+- **Poranne powitanie:** Knowest thou this, perchance...? Cold as the dark of night may be... *shiver* 'tis this very moment when the first light breaketh, that the chill is the fiercest... I had hoped 'twould have warmed by now, but alas! *groan*
+- **Popołudniowe powitanie:** Wherefore doth every shop about sell naught but cold food? ... Aah! That scent, could it be...?! Even in this season and weather, a whale-bread merchant maketh trade! C-c-coin, coin... Ho, friend... Hast thou any coin to spare, perchance?
+- **Wieczorne powitanie:** Nngh... the night air chilleth to the bone... At times such as this, naught beats curling beneath a toasty blanket and drifting to slumber... Ahh... must I head out...? V-very well... I shall prepare... But this blanket hath been warmed to such perfection... Prithee, just 5 minutes more... might we tarry but so long?
+- **Rozmowa 1:** Hearken to me. In days of yore, I, too, traversed lands afar and wide. I beheld sights unseen... and faced beasts most fearsome... Nngh! Ever since the Wei Bolus hath wrought these horns upon me, oft do I find my mind in a haze—how had I ever the mettle for such feats?
+- **Rozmowa 2:** Our worth lieth in shattering all that blocketh the path ahead, *sigh* but alas, who among us could perform such frightful toil with a sound mind? When our lord hath need of us, he draweth the leash tight. Then, forsooth, a fretful disquiet taketh hold, as though some unseen burden driveth us onward... and naught doth seem too fearsome anymore.
+- **Rozmowa 3:** ... Eep?! A-apologies... Whenever my mind wandereth, I am seized with the urge to ram whatever standeth nigh... Pray, I have a favor to ask of thee. Couldst thou fetch me a sack stuffed with straw? Th-this habit of mine... Once I begin, 'tis nigh impossible to cease... I would fain not ram thee, lest thy shinbone be broken. P-prithee, make speed!
+- **Rozmowa po synchronizacji 1:** A chill... creepeth up my back... Haste ye...! We must break through their ranks and press onward! Come! Forth, Battering Ram Horns(衝破角)!
+- **Rozmowa po synchronizacji 2:** Haah... Mine eyes oft grow dim amidst the heat of battle. Be warned and thrash not thus before me, lest I, peradventure, fail to resist the urge to ram thee!
 - **Bezczynność:** Ho, ye... Whither have ye gone to...? Nngh... To be alone, devoid of company, doth trouble me... Rocinante...? Prithee, spin now a tale most wondrous that mine heart may find solace...
-- **Uptie:** Turn back not, I say! There, forward ye charge! The pack of sheep shall break and shatter all that standeth before ye!
-- **Wysłanie:** Hmm, time for the Wei to join the fray... *groan* 'tis cold...
+- **Synchronizacja:** Turn back not, I say! There, forward ye charge! The pack of sheep shall break and shatter all that standeth before ye!
+- **Wybór do składu:** Hmm, time for the Wei to join the fray... *groan* 'tis cold...
 - **Wejście na etap:** Whew... Let us go forth!
-- **Podgląd w bitwie:** Charge!!
+- **Wybór w walce:** Charge!!
 - **Rozpoczęcie ataku:** Topple them ere the battle is afoot!
-- **Pochwianie wroga:** Doth not thy brainpan rattle from within?
-- **Pochwianie:** Hrrk...!
-- **Zabójstwo wroga:** Down they crumble!
-- **Śmierć:** Gah?! Aah... Is... is this... mine end?
-- **Test zdany:** Oh... W-was that... a success, perchance?
-- **Test niezdany:** Eeek?! F-f-forgive me...!
-- **Okrzyk zwycięstwa:** *pant* *pant* Is it safe to halt here? A-are there yet more upon my heels...? Whew, my shoulders ache grievously... Let's see... Lo! It seemeth I have swept past these wretches!
-- **Spełnienie dodatkowych warunków:** Hark, fellow herd of mine! Tarry not in your tracks, lest the jaws of our enemies close on us! Put your trust in your mighty horns, and charge forth!
-- **Jęk przegranej:** Say... My sight is yet to return. Are those bodies piled yonder the dead of our foes, or...? Ah, I see. 'Tis... a grievous and terrible thing, forsooth...
+- **Przełamanie wroga:** Doth not thy brainpan rattle from within?
+- **Przełamanie:** Khh…
+- **Pokonanie wroga:** Down they crumble!
+- **Własna śmierć:** Gah?! Aah... Is... is this... mine end?
+- **Udana próba:** Oh... W-was that... a success, perchance?
+- **Nieudana próba:** Eeek?! F-f-forgive me...!
+- **Zwycięstwo:** *pant* *pant* Is it safe to halt here? A-are there yet more upon my heels...? Whew, my shoulders ache grievously... Let's see... Lo! It seemeth I have swept past these wretches!
+- **Zwycięstwo EX CLEAR:** Hark, fellow herd of mine! Tarry not in your tracks, lest the jaws of our enemies close on us! Put your trust in your mighty horns, and charge forth!
+- **Porażka:** Say... My sight is yet to return. Are those bodies piled yonder the dead of our foes, or...? Ah, I see. 'Tis... a grievous and terrible thing, forsooth...
 
 ### 000 Pełnomocnik Wskazującego - Rozkwitła E.G.O:: Pełnomocnictwo — Don Quixote
 
 > Czternasta Tożsamość Don Quixote
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 7                                                           |
-| HP                        | 76 (+2,39 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                       |
-| Poziom obrony             | poziom +2                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×2 (Fatal), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35%                                                   |
-| Grzech wyróżniony         | Żądza                                                       |
-| Przynależność             | Index_Finger, Spider_House                                  |
-| Słowa kluczowe            | Oddech, Zatonięcie                                          |
-| Data aktualizacji         | 20260108                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 7                                                              |
+| HP                        | 76 (+2,39 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                          |
+| Poziom obrony             | poziom +2                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 65% / 35%                                                      |
+| Grzech wyróżniony         | Żądza                                                          |
+| Przynależność             | Index_Finger, Spider_House                                     |
+| Słowa kluczowe            | Oddech, Zatonięcie                                             |
+| Data aktualizacji         | 20260108                                                       |
 
 #### Umiejętność 1 (×3): Rozbicie Czaszki
 
@@ -2586,48 +2586,48 @@ Na początku walki odzyskuje 15 Poczytalności sojusznika z najniższą Poczytal
 
 #### Kwestie
 
-- **Pozyskanie Persony:** "Those whose eyes have met, and those whose eyes have not." "72 minutes." "Kill." 'Tis thou. Flee thee not, for the P-Prescript pointeth to thee.
-- **Poranne pozdrowienie:** The Great Magicked Beeper and Rocinante both make for excellent partners of mine, yet... they grant me no aid in matters of styling my h-hair... It ruffleth and ruffleth with greater intensity every morn, culminating in th-this... hairstyle.
-- **Południowe pozdrowienie:** The hour of hunger is nigh. I... Should I be granted an opportunity to dine out, I-I would like nothing more than to sup upon a dish of f-fresh shrimp and garlic. Pray tell, what is it that thou cravest— ... Hm. Hmhm... P-perchance, hast thou entertained the thought of partaking in some chocolate today?
-- **Wieczorne pozdrowienie:** Art thou home, Master? Hm... he must have departed to fulfill a Prescript in mine absence. I ill wish to be alone in m-master's room, for it is bare of aught save white and black... Yet I presume a visit to a n-neighboring room shan't be met with any welcome... Mmmh... What must be done...?
-- **Rozmowa #1:** There once was a time when I would fall into a puddle of d-dejection, for I was granted no sword, as hath been bestowed upon others. O-of course, now I have become enlightened as to why I was not granted a sword. B-behold! 'Tis not the wieldiest weapon indeed, yet this E.G.O... is the o-one and only *sword* of mine, chosen by the Prescript itself.
-- **Rozmowa #2:** Hm... Hmmm... "Encounter five." "Unjust ones." "Blunt trauma." R-Rocinante, art thou prepared? Lord Magicked Beeper hath bestowed upon us a most wonderful Prescript... 'Tis high time we galloped on!
-- **Rozmowa #3:** I-I am quite fond of those who are kind! Though compatriots of mine at the House of Spiders are hardly souls of gentle disposition... Nngh... Upon my return, they shall bully me again, that it was mine inattentiveness that hath left me astray. M-master... I have begun to miss my kind master.
-- **Rozmowa po Uptie #1:** ... One requireth more than blind faith in the P-Prescripts to attain a-an unbreakable conviction... on the definitions of good and evil. My master hath spoken that I-I am someone of considerable talent. Talent in regarding Prescripts not only as absolute commands, but as my destiny... as a part of my ego.
-- **Rozmowa po Uptie #2:** "Vast are the shadows overall, and petty shadows are aground bewildered." ... Ah, 'tis not the Prescript revealed by the Great Magicked Beeper, but words my master did utter whilst gazing upon mine own E.G.O! ... I did ponder them for 3 and 70 hours, yet mine understanding remaineth vexed... Wherefore are the words of my master harder to f-fathom than the Prescripts themselves?
+- **Pozyskanie Tożsamości:** "Those whose eyes have met, and those whose eyes have not." "72 minutes." "Kill." 'Tis thou. Flee thee not, for the P-Prescript pointeth to thee.
+- **Poranne powitanie:** The Great Magicked Beeper and Rocinante both make for excellent partners of mine, yet... they grant me no aid in matters of styling my h-hair... It ruffleth and ruffleth with greater intensity every morn, culminating in th-this... hairstyle.
+- **Popołudniowe powitanie:** The hour of hunger is nigh. I... Should I be granted an opportunity to dine out, I-I would like nothing more than to sup upon a dish of f-fresh shrimp and garlic. Pray tell, what is it that thou cravest— ... Hm. Hmhm... P-perchance, hast thou entertained the thought of partaking in some chocolate today?
+- **Wieczorne powitanie:** Art thou home, Master? Hm... he must have departed to fulfill a Prescript in mine absence. I ill wish to be alone in m-master's room, for it is bare of aught save white and black... Yet I presume a visit to a n-neighboring room shan't be met with any welcome... Mmmh... What must be done...?
+- **Rozmowa 1:** There once was a time when I would fall into a puddle of d-dejection, for I was granted no sword, as hath been bestowed upon others. O-of course, now I have become enlightened as to why I was not granted a sword. B-behold! 'Tis not the wieldiest weapon indeed, yet this E.G.O... is the o-one and only *sword* of mine, chosen by the Prescript itself.
+- **Rozmowa 2:** Hm... Hmmm... "Encounter five." "Unjust ones." "Blunt trauma." R-Rocinante, art thou prepared? Lord Magicked Beeper hath bestowed upon us a most wonderful Prescript... 'Tis high time we galloped on!
+- **Rozmowa 3:** I-I am quite fond of those who are kind! Though compatriots of mine at the House of Spiders are hardly souls of gentle disposition... Nngh... Upon my return, they shall bully me again, that it was mine inattentiveness that hath left me astray. M-master... I have begun to miss my kind master.
+- **Rozmowa po synchronizacji 1:** ... One requireth more than blind faith in the P-Prescripts to attain a-an unbreakable conviction... on the definitions of good and evil. My master hath spoken that I-I am someone of considerable talent. Talent in regarding Prescripts not only as absolute commands, but as my destiny... as a part of my ego.
+- **Rozmowa po synchronizacji 2:** "Vast are the shadows overall, and petty shadows are aground bewildered." ... Ah, 'tis not the Prescript revealed by the Great Magicked Beeper, but words my master did utter whilst gazing upon mine own E.G.O! ... I did ponder them for 3 and 70 hours, yet mine understanding remaineth vexed... Wherefore are the words of my master harder to f-fathom than the Prescripts themselves?
 - **Bezczynność:** ... Ah. Verily, when worry doth seize me, m-my mind oft strayeth thus into deep contemplation.
-- **Uptie:** Th-they who wander hither without a spiral in their hearts... shall risk the dire displeasure of my master. Yea, nor would the Great Magicked Beeper, nor Rocinante, shall take kindly to such souls. Wouldst thou not agree?
-- **Wysłanie:** ... 'Tis here.
+- **Synchronizacja:** Th-they who wander hither without a spiral in their hearts... shall risk the dire displeasure of my master. Yea, nor would the Great Magicked Beeper, nor Rocinante, shall take kindly to such souls. Wouldst thou not agree?
+- **Wybór do składu:** ... 'Tis here.
 - **Wejście na etap:** ... And once more, the Will of the Prescript doth align with mine own.
-- **Podgląd w bitwie:** Prithee, hold awhile. Prescripts delivered by the Great Magicked Beeper are, in sooth, o-obscure to decipher...
+- **Wybór w walce:** Prithee, hold awhile. Prescripts delivered by the Great Magicked Beeper are, in sooth, o-obscure to decipher...
 - **Rozpoczęcie ataku:** Render it unforeseeable.
-- **Pochwianie wroga:** Thou art shaken.
-- **Pochwianie:** Guuh... Th-that paineth me sore...
-- **Zabójstwo wroga:** 'Tis a fate long prescribed.
-- **Śmierć:** ... Prithee... t-tell him... I have... done my utmost...
-- **Test zdany:** Seest thou? Verily, the Prescript is absolute!
-- **Test niezdany:** 'Twas but the Will of the Prescript, whispered by the Great Magicked Beeper.
-- **Okrzyk zwycięstwa:** O-once again, I have fulfilled the Will of the Prescript to perfection this day. P-prithee, though I b-blush to ask this of thee, couldst thou perchance deliver to my master the news of mine earnest toil? ... The magick of the Great Beeper is not spent... y-yet wherefore doth it withhold its reply...?
-- **Spełnienie dodatkowych warunków:** If... if, peradventure, I but surmount this next trial... I may then avouch myself the f-family of my master. Sh-should this come to pass... I shall know neither cold nor loneliness more...
-- **Jęk przegranej:** ... I did desire... to hear more of my master's words... and the Prescript of the Great Beeper...
+- **Przełamanie wroga:** Thou art shaken.
+- **Przełamanie:** Guuh... Th-that paineth me sore...
+- **Pokonanie wroga:** 'Tis a fate long prescribed.
+- **Własna śmierć:** ... Prithee... t-tell him... I have... done my utmost...
+- **Udana próba:** Seest thou? Verily, the Prescript is absolute!
+- **Nieudana próba:** 'Twas but the Will of the Prescript, whispered by the Great Magicked Beeper.
+- **Zwycięstwo:** O-once again, I have fulfilled the Will of the Prescript to perfection this day. P-prithee, though I b-blush to ask this of thee, couldst thou perchance deliver to my master the news of mine earnest toil? ... The magick of the Great Beeper is not spent... y-yet wherefore doth it withhold its reply...?
+- **Zwycięstwo EX CLEAR:** If... if, peradventure, I but surmount this next trial... I may then avouch myself the f-family of my master. Sh-should this come to pass... I shall know neither cold nor loneliness more...
+- **Porażka:** ... I did desire... to hear more of my master's words... and the Prescript of the Great Beeper...
 
 ### 000 Haute Couture:: Le Noir Menadżerka Marki — Don Quixote
 
 > Piętnasta Tożsamość Don Quixote
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 8                                                           |
-| HP                        | 88 (+3,05 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                       |
-| Poziom obrony             | poziom +4                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×2 (Fatal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 40%                                                         |
-| Grzech wyróżniony         | Pycha                                                       |
-| Przynależność             | Le_Noir, Sisyphe                                            |
-| Słowa kluczowe            | Ładowanie, Wstrząs                                          |
-| Data aktualizacji         | 20261001                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 8                                                              |
+| HP                        | 88 (+3,05 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                          |
+| Poziom obrony             | poziom +4                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 40%                                                            |
+| Grzech wyróżniony         | Pycha                                                          |
+| Przynależność             | Le_Noir, Sisyphe                                               |
+| Słowa kluczowe            | Ładowanie, Wstrząs                                             |
+| Data aktualizacji         | 20261001                                                       |
 
 #### Umiejętność 1 (×3): Niech Wbije się Gwóźdź
 
@@ -2966,48 +2966,48 @@ Na początku walki za każdego 1 Sojusznika [Osobowość Ładowania] na polu wsz
 
 #### Kwestie
 
-- **Pozyskanie Persony:** And thus saith the Lord: "Unto Le Noir be contentment, and unto the Brand Manager be tribulation and hammer." With this sacred duty in mine hand, I call thee to answer: art thou an adherent of the rules, or... a fomenter of anarchy?
-- **Poranne pozdrowienie:** Lo, a new season is upon us again. Once more shall we march forth in justice and valor. Lord, give me strength to gallop on through the trials in unfaltering adamance. Let Le Noir be laid upon the pedestal of fashion, which the hundreds of millions of customers at the Grand Magasin may worship and adore.
-- **Południowe pozdrowienie:** As sunlight groweth intense, those abominable Néants press upon mine eyes... Though selfsame may their ultimate purpose be to the Rouges' endeavor... I would be loath to squander my vigilance on idlers who do naught but bask under the light in torpid indolence.
-- **Wieczorne pozdrowienie:** Thus cometh the season's end. Brutal were the toils, and in our march, the many lames of the armor bestowed upon thee have been weathered and spent. The Alterationist must be quite occupied at the moment... But pray, bestill thy heart, dearest Rocinante, for when today's labors end, we shall pay a visit to the fourth floor.
-- **Rozmowa #1:** Our reputation hath taken a downward trend following our surrender of the Luxury Hall to the Rouges... In seasons such as these, stratagem of premiumization and artificial scarcity have always proved to prevail. ... To preserve the value and worth of our brand, I hereby issue a general recall. First, let us commence by recalling products sold to Le Kaki.
-- **Rozmowa #2:** Though we have lost our stronghold on the second floor, prithee, do not lose heart! 'Tis not solely the Luxury Hall wherein the glory of Le Noir lies. I am the Brand Manager—'tis my responsibility to embrace even the Noirs who are ignoble, and assist them to raise their prestige to a level befitting that of Le Noir's name. Do what thou canst to help.
-- **Rozmowa #3:** Thy warm consolation I receive with gratitude... yet my heart hath already sworn fealty unto a Voice, and I shan't fain abandon my loyalty. ... Though unaware may the Obsidian God be... of my devotion.
-- **Rozmowa po Uptie #1:** 'Tis no fancy of mine that the noble Voice showeth strange indifference to the sport of the "false god"... Is the breaking of order, too, but compliant threads of destiny as written...? Or does He see fit to assay my worth? *sigh* I must comb these snarls from mine own thoughts.
-- **Rozmowa po Uptie #2:** I had thought I settled this matter beneath silence's cloak, outside even the Floor Managers' peering eyes... So how have the wretched Rouges intercepted the Golden Skein meant for the Alterationist's hands? If none of us Noirs have tattled this tale, then... Could it be—as preposterous a thought it is to entertain—that the false god hath stolen a glimpse of the prophecy?
+- **Pozyskanie Tożsamości:** And thus saith the Lord: "Unto Le Noir be contentment, and unto the Brand Manager be tribulation and hammer." With this sacred duty in mine hand, I call thee to answer: art thou an adherent of the rules, or... a fomenter of anarchy?
+- **Poranne powitanie:** Lo, a new season is upon us again. Once more shall we march forth in justice and valor. Lord, give me strength to gallop on through the trials in unfaltering adamance. Let Le Noir be laid upon the pedestal of fashion, which the hundreds of millions of customers at the Grand Magasin may worship and adore.
+- **Popołudniowe powitanie:** As sunlight groweth intense, those abominable Néants press upon mine eyes... Though selfsame may their ultimate purpose be to the Rouges' endeavor... I would be loath to squander my vigilance on idlers who do naught but bask under the light in torpid indolence.
+- **Wieczorne powitanie:** Thus cometh the season's end. Brutal were the toils, and in our march, the many lames of the armor bestowed upon thee have been weathered and spent. The Alterationist must be quite occupied at the moment... But pray, bestill thy heart, dearest Rocinante, for when today's labors end, we shall pay a visit to the fourth floor.
+- **Rozmowa 1:** Our reputation hath taken a downward trend following our surrender of the Luxury Hall to the Rouges... In seasons such as these, stratagem of premiumization and artificial scarcity have always proved to prevail. ... To preserve the value and worth of our brand, I hereby issue a general recall. First, let us commence by recalling products sold to Le Kaki.
+- **Rozmowa 2:** Though we have lost our stronghold on the second floor, prithee, do not lose heart! 'Tis not solely the Luxury Hall wherein the glory of Le Noir lies. I am the Brand Manager—'tis my responsibility to embrace even the Noirs who are ignoble, and assist them to raise their prestige to a level befitting that of Le Noir's name. Do what thou canst to help.
+- **Rozmowa 3:** Thy warm consolation I receive with gratitude... yet my heart hath already sworn fealty unto a Voice, and I shan't fain abandon my loyalty. ... Though unaware may the Obsidian God be... of my devotion.
+- **Rozmowa po synchronizacji 1:** 'Tis no fancy of mine that the noble Voice showeth strange indifference to the sport of the "false god"... Is the breaking of order, too, but compliant threads of destiny as written...? Or does He see fit to assay my worth? *sigh* I must comb these snarls from mine own thoughts.
+- **Rozmowa po synchronizacji 2:** I had thought I settled this matter beneath silence's cloak, outside even the Floor Managers' peering eyes... So how have the wretched Rouges intercepted the Golden Skein meant for the Alterationist's hands? If none of us Noirs have tattled this tale, then... Could it be—as preposterous a thought it is to entertain—that the false god hath stolen a glimpse of the prophecy?
 - **Bezczynność:** ... Silence hath befallen the shop. O Voice... whither have You gone? We of the Noir await Your coming.
-- **Uptie:** The prophecy shall have its due—the dream of the Rouges will be consumed by stains of evil. I angle these nails mine upon thy dream of avarice and gluttony... and bring this hammer down with all my might.
-- **Wysłanie:** A hammer once gripped must be brought down—that is simply the natural law.
+- **Synchronizacja:** The prophecy shall have its due—the dream of the Rouges will be consumed by stains of evil. I angle these nails mine upon thy dream of avarice and gluttony... and bring this hammer down with all my might.
+- **Wybór do składu:** A hammer once gripped must be brought down—that is simply the natural law.
 - **Wejście na etap:** Thou shalt make way in anticipation of my coming. Do this, and thy justice shan't fall to doubt.
-- **Podgląd w bitwie:** Shh. Witness thou in silence, for the Obsidian God shall bestow upon us a blessing of His Voice anon.
+- **Wybór w walce:** Shh. Witness thou in silence, for the Obsidian God shall bestow upon us a blessing of His Voice anon.
 - **Rozpoczęcie ataku:** I shall be the vanguard, so that thou mayest find safety behind me.
-- **Pochwianie wroga:** Witness thou in silence.
-- **Pochwianie:** ... Profane.
-- **Zabójstwo wroga:** God's vengeance is swift and final.
-- **Śmierć:** I too... shall be... eternally preserved...
-- **Test zdany:** There can be no hesitation nor failure, for the Obsidian God watcheth over us.
-- **Test niezdany:** Despair ye not in the face of misfortune; 'tis but a portent of imminent providence.
-- **Okrzyk zwycięstwa:** Though many have fallen to the ground, forsooth... Thou needst not concern thyself, for every moment of our suffering is etched into and remembered by Grand Magasin Sisyphe itself. The fallen Noirs, too, are fabric and pillar... who shall with us together weave eternity.
-- **Spełnienie dodatkowych warunków:** ... An orderly conclusion, drawn exactly as foretold by fate. Verily, the Obsidian God's wisdom is vast.
-- **Jęk przegranej:** I... have followed the path of unerring order... and never veered off course... Even when... the price of that devotion... was to be my life...
+- **Przełamanie wroga:** Witness thou in silence.
+- **Przełamanie:** ... Profane.
+- **Pokonanie wroga:** God's vengeance is swift and final.
+- **Własna śmierć:** I too... shall be... eternally preserved...
+- **Udana próba:** There can be no hesitation nor failure, for the Obsidian God watcheth over us.
+- **Nieudana próba:** Despair ye not in the face of misfortune; 'tis but a portent of imminent providence.
+- **Zwycięstwo:** Though many have fallen to the ground, forsooth... Thou needst not concern thyself, for every moment of our suffering is etched into and remembered by Grand Magasin Sisyphe itself. The fallen Noirs, too, are fabric and pillar... who shall with us together weave eternity.
+- **Zwycięstwo EX CLEAR:** ... An orderly conclusion, drawn exactly as foretold by fate. Verily, the Obsidian God's wisdom is vast.
+- **Porażka:** I... have followed the path of unerring order... and never veered off course... Even when... the price of that devotion... was to be my life...
 
 ### 000 Biuro Klin Fikser — Don Quixote
 
 > Szesnasta Tożsamość Don Quixote
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | wydarzenie 9110                                             |
-| HP                        | 72 (+2,52 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                       |
-| Poziom obrony             | poziom +0                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×0,5 (Endured), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 60% / 30%                                                   |
-| Grzech wyróżniony         | Lenistwo                                                    |
-| Przynależność             | Wedge                                                       |
-| Słowa kluczowe            | Oddech, Wstrząs                                             |
-| Data aktualizacji         | 20261112                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | wydarzenie 9110                                                |
+| HP                        | 72 (+2,52 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                          |
+| Poziom obrony             | poziom +0                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 60% / 30%                                                      |
+| Grzech wyróżniony         | Lenistwo                                                       |
+| Przynależność             | Wedge                                                          |
+| Słowa kluczowe            | Oddech, Wstrząs                                                |
+| Data aktualizacji         | 20261112                                                       |
 
 #### Umiejętność 1 (×3): Zderzenie
 
@@ -3300,27 +3300,27 @@ Gdy 1 Sojusznik z najwyższą Szybkością użyje Umiejętności do Starcia, nak
 
 #### Kwestie
 
-- **Pozyskanie Persony:** 'Twas my spear that skewered the foe's throat last! Surely that kill is mine to claim? That leaves thee with two, young Sinclair. Fair's fair. What kind of logic is that? We *both* ran that one through—so that's two and a half each. Seriously, how do you say that with a straight face?
-- **Poranne pozdrowienie:** Young Sinclair!! Come thee to the cupboard...! Prithee, fetch down the cereal...! Who saw fit to place it at such a lofty height?! ... I did. When I used to be able to reach it. Now I can't. W-well, that's... You know, if you'd actually bothered to read the fine print on the insurance, I wouldn't have been stuck like this...
-- **Południowe pozdrowienie:** "Tangsu*yuk*". "Yukgae*jang*"! "Jambon-beur*re*". Re... "Reblochon on potato gra*tin*"! Ugh... Tang... "Tangba*o*"...? O... "Omuri*ce*"! What sayest thou to that? Heh. "Smørre*brød*". Ehhhh?! "Ble"? "Bro"? What manner of food is that?! It's an open-faced sandwich. All right, then. Guess you're buying lunch today. *groan* Very well. I shall fetch some omurice... to go.
-- **Wieczorne pozdrowienie:** Nnngh...! *huff* *huff* Every evening... 'tis the same nightmare—those wretches tearing young Sinclair limb from limb, again and again... ...? Did you call me? Ah, n-nay! 'Tis nothing, nothing at all!
-- **Rozmowa #1:** ... Don Quixote, please tell me you haven't forgotten the upcoming insurance renewal. Hm?! N-nay, of course not...! ... And go over the add-ons. I swear, if you forget to get the clone body's growth shots covered again, I'm gonna... *sigh* 'Twas my fault, forsooth... Have I not admitted my guilt often enough...?
-- **Rozmowa #2:** Ugh... You know, you're getting *insufferable*. Nobody said you were wrong or anything. Verily, we ought to give him some space, young Sinclair... He hath yet to recover... No, enough is enough. All we said was we'll work together on this one job 'cause Fixers who think like you aren't a good fit for our Office, simple as that. And you had to be a miserable ass about it out of the blue! Could you please... never mind. Look, you little—stop frowning already, would you?
-- **Rozmowa #3:** A wedge, thou seest, is a weapon most divorced from cleaving and crushing. Behold the pinpoint-keen tip of this spear mine: dost thou see?! 'Tis a weapon of unparalleled efficiency! A strike most singular and focus most fine requireth little strength to execute. Such is the work befitting a "Wedge!" Consequently! Those who seek our Office with a quest in their bosom expect no brute strength, nay; 'tis swiftness and precision... founded upon the bedrock of shrewd and precise situational assessment! Heh heh, *that* is what our Office is!
-- **Rozmowa po Uptie #1:** Not exactly the kind of situation where we can afford to be polite. I'll get to skewering you right away. As a Fixer, I can scarce afford proper etiquette when lives stand at stake! Surely thou canst understand!
-- **Rozmowa po Uptie #2:** Our Office has particularly low tolerance for dickheads who like to dress themselves up as "selfless." Doubly so when the most selfish of them don't seem to realize that himself.
+- **Pozyskanie Tożsamości:** 'Twas my spear that skewered the foe's throat last! Surely that kill is mine to claim? That leaves thee with two, young Sinclair. Fair's fair. What kind of logic is that? We *both* ran that one through—so that's two and a half each. Seriously, how do you say that with a straight face?
+- **Poranne powitanie:** Young Sinclair!! Come thee to the cupboard...! Prithee, fetch down the cereal...! Who saw fit to place it at such a lofty height?! ... I did. When I used to be able to reach it. Now I can't. W-well, that's... You know, if you'd actually bothered to read the fine print on the insurance, I wouldn't have been stuck like this...
+- **Popołudniowe powitanie:** "Tangsu*yuk*". "Yukgae*jang*"! "Jambon-beur*re*". Re... "Reblochon on potato gra*tin*"! Ugh... Tang... "Tangba*o*"...? O... "Omuri*ce*"! What sayest thou to that? Heh. "Smørre*brød*". Ehhhh?! "Ble"? "Bro"? What manner of food is that?! It's an open-faced sandwich. All right, then. Guess you're buying lunch today. *groan* Very well. I shall fetch some omurice... to go.
+- **Wieczorne powitanie:** Nnngh...! *huff* *huff* Every evening... 'tis the same nightmare—those wretches tearing young Sinclair limb from limb, again and again... ...? Did you call me? Ah, n-nay! 'Tis nothing, nothing at all!
+- **Rozmowa 1:** ... Don Quixote, please tell me you haven't forgotten the upcoming insurance renewal. Hm?! N-nay, of course not...! ... And go over the add-ons. I swear, if you forget to get the clone body's growth shots covered again, I'm gonna... *sigh* 'Twas my fault, forsooth... Have I not admitted my guilt often enough...?
+- **Rozmowa 2:** Ugh... You know, you're getting *insufferable*. Nobody said you were wrong or anything. Verily, we ought to give him some space, young Sinclair... He hath yet to recover... No, enough is enough. All we said was we'll work together on this one job 'cause Fixers who think like you aren't a good fit for our Office, simple as that. And you had to be a miserable ass about it out of the blue! Could you please... never mind. Look, you little—stop frowning already, would you?
+- **Rozmowa 3:** A wedge, thou seest, is a weapon most divorced from cleaving and crushing. Behold the pinpoint-keen tip of this spear mine: dost thou see?! 'Tis a weapon of unparalleled efficiency! A strike most singular and focus most fine requireth little strength to execute. Such is the work befitting a "Wedge!" Consequently! Those who seek our Office with a quest in their bosom expect no brute strength, nay; 'tis swiftness and precision... founded upon the bedrock of shrewd and precise situational assessment! Heh heh, *that* is what our Office is!
+- **Rozmowa po synchronizacji 1:** Not exactly the kind of situation where we can afford to be polite. I'll get to skewering you right away. As a Fixer, I can scarce afford proper etiquette when lives stand at stake! Surely thou canst understand!
+- **Rozmowa po synchronizacji 2:** Our Office has particularly low tolerance for dickheads who like to dress themselves up as "selfless." Doubly so when the most selfish of them don't seem to realize that himself.
 - **Bezczynność:** ... How long is that punk going to leech on our Office? Prithee, practice patience! Thou recallest Lady Outis's reassurance, dost thou not? He shall depart anon following this contract's completion.
-- **Uptie:** Hey, don't glare at us now. We just poked you to make sure. Heh heh, I had heard that thou wert supposed to be "nice"—I expect naught else but the maximum generosity from thee!
-- **Wysłanie:** Prithee, young Sinclair! Stay clear of position mine!
+- **Synchronizacja:** Hey, don't glare at us now. We just poked you to make sure. Heh heh, I had heard that thou wert supposed to be "nice"—I expect naught else but the maximum generosity from thee!
+- **Wybór do składu:** Prithee, young Sinclair! Stay clear of position mine!
 - **Wejście na etap:** Otworzę drogę!
-- **Podgląd w bitwie:** I must invest my focus entirely upon this battlefield before us! If it's urgent, take it to young Sinclair!
+- **Wybór w walce:** I must invest my focus entirely upon this battlefield before us! If it's urgent, take it to young Sinclair!
 - **Rozpoczęcie ataku:** Skewer!
-- **Pochwianie wroga:** Thou'rt like a book opened!
-- **Pochwianie:** Guh... 'Tis wearing me down.
-- **Zabójstwo wroga:** Hoh! 'Twas quite easily read!
-- **Śmierć:** Such... a grave mistake...
-- **Test zdany:** Hoyday! Perchance thou hast forgotten someone to credit for thine success? I daresay the first half was made possible only thanks to my—!!
-- **Test niezdany:** Have I not warned thee, that thine approach was misguid—
-- **Okrzyk zwycięstwa:** Phew... That be one quest behind us! What sayest thou, young Sinclair, to a moment's respite? We still have some headaches to deal with, but... Eh, it's whatever at this point, right?
-- **Spełnienie dodatkowych warunków:** They gave us some trouble, but— —verily, once accepted, no contract is beyond us! Yeah, this contract was also— —settled in the Wedgiest fashion! ARRRGH!!!!! Holy shit, can you stop cutting me off for one damn second?!
-- **Jęk przegranej:** Damn punk... I knew he'd hightail it the moment shit hit the fan... Alas... 'twas an expected outcome, was it not...? Tsk, don't talk...! You're gonna lose more blood than insurance's willing to cover...
+- **Przełamanie wroga:** Thou'rt like a book opened!
+- **Przełamanie:** Guh... 'Tis wearing me down.
+- **Pokonanie wroga:** Hoh! 'Twas quite easily read!
+- **Własna śmierć:** Such... a grave mistake...
+- **Udana próba:** Hoyday! Perchance thou hast forgotten someone to credit for thine success? I daresay the first half was made possible only thanks to my—!!
+- **Nieudana próba:** Have I not warned thee, that thine approach was misguid—
+- **Zwycięstwo:** Phew... That be one quest behind us! What sayest thou, young Sinclair, to a moment's respite? We still have some headaches to deal with, but... Eh, it's whatever at this point, right?
+- **Zwycięstwo EX CLEAR:** They gave us some trouble, but— —verily, once accepted, no contract is beyond us! Yeah, this contract was also— —settled in the Wedgiest fashion! ARRRGH!!!!! Holy shit, can you stop cutting me off for one damn second?!
+- **Porażka:** Damn punk... I knew he'd hightail it the moment shit hit the fan... Alas... 'twas an expected outcome, was it not...? Tsk, don't talk...! You're gonna lose more blood than insurance's willing to cover...

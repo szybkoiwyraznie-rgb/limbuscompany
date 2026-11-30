@@ -15,3 +15,7 @@
 # Teksty gry (JSON) w index/ zachowują dokładnie bajty z gry (BOM, końce linii).
 index/localize/** -text
 index/static-data/** -text
+
+# Czytanki: dwie spacje na końcu wiersza to markdownowe twarde łamanie
+# (zatwierdzony układ, docs/CZYTANKI.md) — `git diff --check` ich nie zgłasza.
+czytanki/**/*.md whitespace=-blank-at-eol

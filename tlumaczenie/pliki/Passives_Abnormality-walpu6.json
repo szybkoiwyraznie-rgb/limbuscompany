@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=122405].desc": {
-      "pl": "jeżeli miecz z [HelplessTear] osiągnie 0 HP, wbija się w Rycerza Rozpaczy[TabExplain], po czym w następnej turze przenosi swoją odporność „Fatal\" na 1 inny losowy Miecz",
+      "pl": "jeżeli miecz z [HelplessTear] osiągnie 0 HP, wbija się w Rycerza Rozpaczy[TabExplain], po czym w następnej turze przenosi swoją odporność „Zabójcza\" na 1 inny losowy Miecz",
       "kr_sha256": "1b3208d3ec99145fabc063206c3dd019c896efaf831e9306591624b639e65236",
       "en_sha256": "e4fb8b6cb61077a06fc1f74dacf1492acbc7c03e2b95031ed02f3f9406d9649f",
       "origin": "ai"

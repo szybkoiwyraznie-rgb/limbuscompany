@@ -33,7 +33,7 @@ Dla każdego etapu: fale przeciwników i pełne karty jednostek (statystyki, opi
 | `13_intervallo_iv_timekilling_time_PL.md`           | Intervallo IV: Czas zabijania czasu                              |    16 |              35 |
 | `14_intervallo_iv_murder_on_the_warp_express_PL.md` | Intervallo IV: Morderstwo w Warp Expressie                       |    18 |             101 |
 | `15_walpurgis_4th_night_PL.md`                      | 4. Noc Walpurgii                                                 |     4 |              18 |
-| `16_canto_vii_PL.md`                                | Canto VII: Koniec Snu                                            |    32 |             134 |
+| `16_canto_vii_PL.md`                                | Canto VII: Koniec Snu                                            |    32 |             128 |
 | `17_walpurgis_5th_night_PL.md`                      | 5. Noc Walpurgii                                                 |     4 |              15 |
 | `18_intervallo_v_lcb_regular_check_up_PL.md`        | Intervallo V: Okresowe badania LCB                               |    18 |              70 |
 | `19_intervallo_v_nocturnal_sweeping_PL.md`          | Intervallo V: Nocne zamiatanie                                   |     7 |              19 |
@@ -47,6 +47,6 @@ Dla każdego etapu: fale przeciwników i pełne karty jednostek (statystyki, opi
 | `27_intervallo_vii_mnestic_experience_PL.md`        | Intervallo VII: Pamięć doświadczeń                               |     8 |              20 |
 | `28_canto_x_PL.md`                                  | Canto X: Obserwowany                                             |    56 |             119 |
 | `29_walpurgis_10th_night_PL.md`                     | 10. Noc Walpurgii                                                |     4 |              32 |
-| `30_inne_wydarzenia_PL.md`                          | Inne wydarzenia i pozostałe części                               |    48 |             250 |
+| `30_inne_wydarzenia_PL.md`                          | Inne wydarzenia i pozostałe części                               |    62 |             284 |
 | `31_zestaw_wspolny_PL.md`                           | Zestaw wspólny (`enemy.json`) — jednostki bez przypisanego etapu |     0 |              58 |
 

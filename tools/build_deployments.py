@@ -34,6 +34,10 @@ from tools.localize import Snapshot
 from tools.md_table_align import align_markdown_tables
 from tools.static_data import StaticData, load_lenient
 
+# Sin-affinity multiplier → (ResistText id, EN fallback); labels come from the reading language.
+RESIST_NOTES = {2.0: ("resist_weak", "Fatal"), 1.5: ("resist_vulnerable", "Weak"), 0.75: ("resist_endure", "Endured"),
+                0.5: ("resist_resist", "Ineff."), 0.25: ("resist_resist", "Ineff."), 0.0: ("resist_immune", "Immune")}
+
 ROOT = Path(__file__).resolve().parent.parent
 GAME = "Limbus Company"
 
@@ -416,6 +420,7 @@ class Renderer:
         self.lang = lang
         self.sins = {k: one_line(to_markdown(v.get("name"))) for k, v in texts.by_id("AttributeText").items()}
         ui = {k: one_line(to_markdown(v.get("content"))) for k, v in texts.by_id("BattleUIText").items()}
+        self.resist_names = {k: one_line(to_markdown(v.get("content"))) for k, v in texts.by_id("ResistText").items()}
         self.attacks = {code: ui.get(key) or code.title() for code, key in
                         (("SLASH", "slash"), ("PENETRATE", "penetrate"), ("HIT", "hit"))}
 
@@ -438,10 +443,10 @@ class Renderer:
             value = entry.get("value")
             if value != 1:
                 label = self.sin(entry.get("type"))
-                note = {2.0: "Fatal", 1.5: "Weak", 0.75: "Endured", 0.5: "Ineff.", 0.25: "Ineff.",
-                        0.0: "Immune"}.get(float(value), "")
+                key, fallback = RESIST_NOTES.get(float(value), ("", ""))
+                note = self.resist_names.get(key) or fallback
                 parts.append(f"{label} ×{number(value)}" + (f" ({note})" if note else ""))
-        return "; ".join(parts) or "wszystkie ×1 (Normal)"
+        return "; ".join(parts) or f"wszystkie ×1 ({self.resist_names.get('resist_normal') or 'Normal'})"
 
     def stats_table(self, row: dict, panic_name: str | None = None) -> list[str]:
         hp = row.get("hp", {}) or {}
@@ -858,8 +863,8 @@ def main(argv: list[str] | None = None) -> int:
     from tools.md_table_align import align_markdown_tables
 
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    parser.add_argument("snapshot", type=Path, nargs="?", default=ROOT / "local" / "cz_snapshot",
-                        help="Localize snapshot: katalog z <lang>/ (default local/cz_snapshot)")
+    parser.add_argument("snapshot", type=Path, nargs="?", default=ROOT / "build" / "czytanki" / "snapshot",
+                        help="Localize snapshot: katalog z <lang>/ (domyślnie build/czytanki/snapshot z tools/build_czytanki.py)")
     parser.add_argument("--lang", default="pl")
     parser.add_argument("--out", type=Path, help="default: czytanki/deployment_<LANG>")
     args = parser.parse_args(argv)

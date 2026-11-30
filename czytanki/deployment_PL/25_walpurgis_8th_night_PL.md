@@ -17,7 +17,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | 60                    |
 | HP          | 42 (+1,01 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Dawn Ordeal - Swarm Movement Prep 1
 
@@ -25,13 +25,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                      |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                            |
-| HP                 | 42 (+1,15 za poziom)                                                                                                                         |
-| Szybkość           | 2–4                                                                                                                                          |
-| Progi oszołomienia | 60% / 20%                                                                                                                                    |
-| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Fatal); Żądza ×1,2; Obżar. ×0,8; Posępność ×2 (Fatal); Pycha ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                  |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                        |
+| HP                 | 42 (+1,15 za poziom)                                                                                                                                     |
+| Szybkość           | 2–4                                                                                                                                                      |
+| Progi oszołomienia | 60% / 20%                                                                                                                                                |
+| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Posępność ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Korpus BongBong [Orange]
 
@@ -66,7 +66,7 @@ na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętno
 (jeżeli jednostka jest Oszołamiona, dochodzi do siebie z Oszołamienia przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
-- **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaby" lub „Fatal" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
+- **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
 - **The Secret of Taste** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
 #### BongBong [Orange]
@@ -78,7 +78,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 | Poziom      | 60                    |
 | HP          | 42 (+1,01 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Dawn Ordeal - Swarm Movement Prep 2
 
@@ -86,13 +86,13 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                      |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                            |
-| HP                 | 42 (+1,15 za poziom)                                                                                                                         |
-| Szybkość           | 2–4                                                                                                                                          |
-| Progi oszołomienia | 60% / 20%                                                                                                                                    |
-| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Fatal); Żądza ×1,2; Obżar. ×0,8; Posępność ×2 (Fatal); Pycha ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                  |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                        |
+| HP                 | 42 (+1,15 za poziom)                                                                                                                                     |
+| Szybkość           | 2–4                                                                                                                                                      |
+| Progi oszołomienia | 60% / 20%                                                                                                                                                |
+| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Posępność ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Korpus BongBong [Orange]
 
@@ -127,7 +127,7 @@ na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętno
 (jeżeli jednostka jest Oszołamiona, dochodzi do siebie z Oszołamienia przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
-- **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaby" lub „Fatal" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
+- **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
 - **The Secret of Taste** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
 #### BongBong [Orange]
@@ -139,7 +139,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 | Poziom      | 60                    |
 | HP          | 42 (+1,01 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Dawn Ordeal - Swarm Movement Prep 3
 
@@ -147,13 +147,13 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                      |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                            |
-| HP                 | 42 (+1,15 za poziom)                                                                                                                         |
-| Szybkość           | 2–4                                                                                                                                          |
-| Progi oszołomienia | 60% / 20%                                                                                                                                    |
-| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Fatal); Żądza ×1,2; Obżar. ×0,8; Posępność ×2 (Fatal); Pycha ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                  |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                        |
+| HP                 | 42 (+1,15 za poziom)                                                                                                                                     |
+| Szybkość           | 2–4                                                                                                                                                      |
+| Progi oszołomienia | 60% / 20%                                                                                                                                                |
+| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Posępność ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Korpus BongBong [Orange]
 
@@ -188,7 +188,7 @@ na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętno
 (jeżeli jednostka jest Oszołamiona, dochodzi do siebie z Oszołamienia przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
-- **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaby" lub „Fatal" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
+- **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
 - **The Secret of Taste** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
 #### BunBun [Juicy Squeezer - Orange]
@@ -200,7 +200,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 | Poziom      | 60                     |
 | HP          | 409 (+28,18 za poziom) |
 | Sloty akcji | start: 2 · maks. 2     |
-| Odporności  | wszystkie ×1 (Normal)  |
+| Odporności  | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Ordeal of Dusk
 
@@ -208,13 +208,13 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                          |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                |
-| HP                 | 438 (+30,2 za poziom)                                                                                                                                            |
-| Szybkość           | 1–3                                                                                                                                                              |
-| Progi oszołomienia | 70% / 40% / 0%                                                                                                                                                   |
-| Odporności         | Cięcie ×0,75; Kłucie ×1,25; Obuch ×0,5; Gniew ×2 (Fatal); Obżar. ×0,5 (Ineff.); Posępność ×2 (Fatal); Pycha ×0,5 (Ineff.); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                          |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                                                |
+| HP                 | 438 (+30,2 za poziom)                                                                                                                                                            |
+| Szybkość           | 1–3                                                                                                                                                                              |
+| Progi oszołomienia | 70% / 40% / 0%                                                                                                                                                                   |
+| Odporności         | Cięcie ×0,75; Kłucie ×1,25; Obuch ×0,5; Gniew ×2 (Zabójcza); Obżar. ×0,5 (Nieskut.); Posępność ×2 (Zabójcza); Pycha ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Korpus BunBun [Juicy Squeezer - Orange]
 
@@ -270,7 +270,7 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 | Poziom      | 60                    |
 | HP          | 42 (+1,43 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Dawn Ordeal - Swarm Movement Prep 1
 
@@ -278,13 +278,13 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                      |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                            |
-| HP                 | 42 (+1,86 za poziom)                                                                                                                         |
-| Szybkość           | 2–4                                                                                                                                          |
-| Progi oszołomienia | 60% / 20%                                                                                                                                    |
-| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Fatal); Żądza ×1,2; Obżar. ×0,8; Posępność ×2 (Fatal); Pycha ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                  |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                        |
+| HP                 | 42 (+1,86 za poziom)                                                                                                                                     |
+| Szybkość           | 2–4                                                                                                                                                      |
+| Progi oszołomienia | 60% / 20%                                                                                                                                                |
+| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Posępność ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Korpus BongBong [Orange]
 
@@ -319,7 +319,7 @@ na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętno
 (jeżeli jednostka jest Oszołamiona, dochodzi do siebie z Oszołamienia przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
-- **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaby" lub „Fatal" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
+- **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
 - **The Secret of Taste** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
 #### BongBong [Orange]
@@ -331,7 +331,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 | Poziom      | 60                    |
 | HP          | 42 (+1,43 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Dawn Ordeal - Swarm Movement Prep 2
 
@@ -339,13 +339,13 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                      |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                            |
-| HP                 | 42 (+1,86 za poziom)                                                                                                                         |
-| Szybkość           | 2–4                                                                                                                                          |
-| Progi oszołomienia | 60% / 20%                                                                                                                                    |
-| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Fatal); Żądza ×1,2; Obżar. ×0,8; Posępność ×2 (Fatal); Pycha ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                  |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                        |
+| HP                 | 42 (+1,86 za poziom)                                                                                                                                     |
+| Szybkość           | 2–4                                                                                                                                                      |
+| Progi oszołomienia | 60% / 20%                                                                                                                                                |
+| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Posępność ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Korpus BongBong [Orange]
 
@@ -380,7 +380,7 @@ na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętno
 (jeżeli jednostka jest Oszołamiona, dochodzi do siebie z Oszołamienia przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
-- **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaby" lub „Fatal" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
+- **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
 - **The Secret of Taste** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
 #### BongBong [Orange]
@@ -392,7 +392,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 | Poziom      | 60                    |
 | HP          | 42 (+1,43 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Dawn Ordeal - Swarm Movement Prep 3
 
@@ -400,13 +400,13 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                      |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                            |
-| HP                 | 42 (+1,86 za poziom)                                                                                                                         |
-| Szybkość           | 2–4                                                                                                                                          |
-| Progi oszołomienia | 60% / 20%                                                                                                                                    |
-| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Fatal); Żądza ×1,2; Obżar. ×0,8; Posępność ×2 (Fatal); Pycha ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                  |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                        |
+| HP                 | 42 (+1,86 za poziom)                                                                                                                                     |
+| Szybkość           | 2–4                                                                                                                                                      |
+| Progi oszołomienia | 60% / 20%                                                                                                                                                |
+| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Posępność ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Korpus BongBong [Orange]
 
@@ -441,7 +441,7 @@ na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętno
 (jeżeli jednostka jest Oszołamiona, dochodzi do siebie z Oszołamienia przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
-- **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaby" lub „Fatal" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
+- **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
 - **The Secret of Taste** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
 #### BunBun [Juicy Squeezer - Orange]
@@ -453,7 +453,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 | Poziom      | 60                    |
 | HP          | 438 (+30,2 za poziom) |
 | Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Ordeal of Dusk
 
@@ -461,13 +461,13 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                             |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                   |
-| HP                 | 438 (+30,2 za poziom)                                                                                                                                               |
-| Szybkość           | 1–3                                                                                                                                                                 |
-| Progi oszołomienia | 70% / 40% / 0%                                                                                                                                                      |
-| Odporności         | Cięcie ×0,75; Kłucie ×1,5; Obuch ×0,5; Gniew ×2 (Fatal); Obżar. ×0,75 (Endured); Posępność ×2 (Fatal); Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                         |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                                               |
+| HP                 | 438 (+30,2 za poziom)                                                                                                                                                           |
+| Szybkość           | 1–3                                                                                                                                                                             |
+| Progi oszołomienia | 70% / 40% / 0%                                                                                                                                                                  |
+| Odporności         | Cięcie ×0,75; Kłucie ×1,5; Obuch ×0,5; Gniew ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Posępność ×2 (Zabójcza); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Korpus BunBun [Juicy Squeezer - Orange]
 
@@ -523,7 +523,7 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 | Poziom      | 60                    |
 | HP          | 42 (+1,01 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Dawn Ordeal - Swarm Movement Prep 1
 
@@ -531,13 +531,13 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                      |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                            |
-| HP                 | 42 (+1,15 za poziom)                                                                                                                         |
-| Szybkość           | 2–4                                                                                                                                          |
-| Progi oszołomienia | 60% / 20%                                                                                                                                    |
-| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Fatal); Żądza ×1,2; Obżar. ×0,8; Posępność ×2 (Fatal); Pycha ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                  |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                        |
+| HP                 | 42 (+1,15 za poziom)                                                                                                                                     |
+| Szybkość           | 2–4                                                                                                                                                      |
+| Progi oszołomienia | 60% / 20%                                                                                                                                                |
+| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Posępność ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Korpus BongBong [Orange]
 
@@ -572,7 +572,7 @@ na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętno
 (jeżeli jednostka jest Oszołamiona, dochodzi do siebie z Oszołamienia przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
-- **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaby" lub „Fatal" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
+- **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
 - **The Secret of Taste** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
 #### BongBong [Orange]
@@ -584,7 +584,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 | Poziom      | 60                    |
 | HP          | 42 (+1,01 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Dawn Ordeal - Swarm Movement Prep 2
 
@@ -592,13 +592,13 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                      |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                            |
-| HP                 | 42 (+1,15 za poziom)                                                                                                                         |
-| Szybkość           | 2–4                                                                                                                                          |
-| Progi oszołomienia | 60% / 20%                                                                                                                                    |
-| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Fatal); Żądza ×1,2; Obżar. ×0,8; Posępność ×2 (Fatal); Pycha ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                  |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                        |
+| HP                 | 42 (+1,15 za poziom)                                                                                                                                     |
+| Szybkość           | 2–4                                                                                                                                                      |
+| Progi oszołomienia | 60% / 20%                                                                                                                                                |
+| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Posępność ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Korpus BongBong [Orange]
 
@@ -633,7 +633,7 @@ na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętno
 (jeżeli jednostka jest Oszołamiona, dochodzi do siebie z Oszołamienia przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
-- **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaby" lub „Fatal" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
+- **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
 - **The Secret of Taste** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
 #### BongBong [Orange]
@@ -645,7 +645,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 | Poziom      | 60                    |
 | HP          | 42 (+1,01 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Dawn Ordeal - Swarm Movement Prep 3
 
@@ -653,13 +653,13 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                      |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                            |
-| HP                 | 42 (+1,15 za poziom)                                                                                                                         |
-| Szybkość           | 2–4                                                                                                                                          |
-| Progi oszołomienia | 60% / 20%                                                                                                                                    |
-| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Fatal); Żądza ×1,2; Obżar. ×0,8; Posępność ×2 (Fatal); Pycha ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                  |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                        |
+| HP                 | 42 (+1,15 za poziom)                                                                                                                                     |
+| Szybkość           | 2–4                                                                                                                                                      |
+| Progi oszołomienia | 60% / 20%                                                                                                                                                |
+| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Posępność ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Korpus BongBong [Orange]
 
@@ -694,7 +694,7 @@ na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętno
 (jeżeli jednostka jest Oszołamiona, dochodzi do siebie z Oszołamienia przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
-- **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaby" lub „Fatal" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
+- **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
 - **The Secret of Taste** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
 #### BunBun [Juicy Squeezer - Orange]
@@ -706,7 +706,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 | Poziom      | 60                     |
 | HP          | 409 (+28,18 za poziom) |
 | Sloty akcji | start: 2 · maks. 2     |
-| Odporności  | wszystkie ×1 (Normal)  |
+| Odporności  | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Ordeal of Dusk
 
@@ -714,13 +714,13 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                          |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                |
-| HP                 | 438 (+30,2 za poziom)                                                                                                                                            |
-| Szybkość           | 1–3                                                                                                                                                              |
-| Progi oszołomienia | 70% / 40% / 0%                                                                                                                                                   |
-| Odporności         | Cięcie ×0,75; Kłucie ×1,25; Obuch ×0,5; Gniew ×2 (Fatal); Obżar. ×0,5 (Ineff.); Posępność ×2 (Fatal); Pycha ×0,5 (Ineff.); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                          |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                                                |
+| HP                 | 438 (+30,2 za poziom)                                                                                                                                                            |
+| Szybkość           | 1–3                                                                                                                                                                              |
+| Progi oszołomienia | 70% / 40% / 0%                                                                                                                                                                   |
+| Odporności         | Cięcie ×0,75; Kłucie ×1,25; Obuch ×0,5; Gniew ×2 (Zabójcza); Obżar. ×0,5 (Nieskut.); Posępność ×2 (Zabójcza); Pycha ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Korpus BunBun [Juicy Squeezer - Orange]
 
@@ -776,7 +776,7 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 | Poziom      | 60                    |
 | HP          | 42 (+1,43 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Dawn Ordeal - Swarm Movement Prep 1
 
@@ -784,13 +784,13 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                      |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                            |
-| HP                 | 42 (+1,86 za poziom)                                                                                                                         |
-| Szybkość           | 2–4                                                                                                                                          |
-| Progi oszołomienia | 60% / 20%                                                                                                                                    |
-| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Fatal); Żądza ×1,2; Obżar. ×0,8; Posępność ×2 (Fatal); Pycha ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                  |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                        |
+| HP                 | 42 (+1,86 za poziom)                                                                                                                                     |
+| Szybkość           | 2–4                                                                                                                                                      |
+| Progi oszołomienia | 60% / 20%                                                                                                                                                |
+| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Posępność ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Korpus BongBong [Orange]
 
@@ -825,7 +825,7 @@ na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętno
 (jeżeli jednostka jest Oszołamiona, dochodzi do siebie z Oszołamienia przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
-- **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaby" lub „Fatal" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
+- **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
 - **The Secret of Taste** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
 #### BongBong [Orange]
@@ -837,7 +837,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 | Poziom      | 60                    |
 | HP          | 42 (+1,43 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Dawn Ordeal - Swarm Movement Prep 2
 
@@ -845,13 +845,13 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                      |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                            |
-| HP                 | 42 (+1,86 za poziom)                                                                                                                         |
-| Szybkość           | 2–4                                                                                                                                          |
-| Progi oszołomienia | 60% / 20%                                                                                                                                    |
-| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Fatal); Żądza ×1,2; Obżar. ×0,8; Posępność ×2 (Fatal); Pycha ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                  |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                        |
+| HP                 | 42 (+1,86 za poziom)                                                                                                                                     |
+| Szybkość           | 2–4                                                                                                                                                      |
+| Progi oszołomienia | 60% / 20%                                                                                                                                                |
+| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Posępność ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Korpus BongBong [Orange]
 
@@ -886,7 +886,7 @@ na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętno
 (jeżeli jednostka jest Oszołamiona, dochodzi do siebie z Oszołamienia przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
-- **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaby" lub „Fatal" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
+- **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
 - **The Secret of Taste** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
 #### BongBong [Orange]
@@ -898,7 +898,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 | Poziom      | 60                    |
 | HP          | 42 (+1,43 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Dawn Ordeal - Swarm Movement Prep 3
 
@@ -906,13 +906,13 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                      |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                            |
-| HP                 | 42 (+1,86 za poziom)                                                                                                                         |
-| Szybkość           | 2–4                                                                                                                                          |
-| Progi oszołomienia | 60% / 20%                                                                                                                                    |
-| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Fatal); Żądza ×1,2; Obżar. ×0,8; Posępność ×2 (Fatal); Pycha ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                  |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                        |
+| HP                 | 42 (+1,86 za poziom)                                                                                                                                     |
+| Szybkość           | 2–4                                                                                                                                                      |
+| Progi oszołomienia | 60% / 20%                                                                                                                                                |
+| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Posępność ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Korpus BongBong [Orange]
 
@@ -947,7 +947,7 @@ na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętno
 (jeżeli jednostka jest Oszołamiona, dochodzi do siebie z Oszołamienia przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
-- **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaby" lub „Fatal" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
+- **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
 - **The Secret of Taste** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
 #### BunBun [Juicy Squeezer - Orange]
@@ -959,7 +959,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 | Poziom      | 60                    |
 | HP          | 438 (+30,2 za poziom) |
 | Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Ordeal of Dusk
 
@@ -967,13 +967,13 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                             |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                   |
-| HP                 | 438 (+30,2 za poziom)                                                                                                                                               |
-| Szybkość           | 1–3                                                                                                                                                                 |
-| Progi oszołomienia | 70% / 40% / 0%                                                                                                                                                      |
-| Odporności         | Cięcie ×0,75; Kłucie ×1,5; Obuch ×0,5; Gniew ×2 (Fatal); Obżar. ×0,75 (Endured); Posępność ×2 (Fatal); Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                         |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                                               |
+| HP                 | 438 (+30,2 za poziom)                                                                                                                                                           |
+| Szybkość           | 1–3                                                                                                                                                                             |
+| Progi oszołomienia | 70% / 40% / 0%                                                                                                                                                                  |
+| Odporności         | Cięcie ×0,75; Kłucie ×1,5; Obuch ×0,5; Gniew ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Posępność ×2 (Zabójcza); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Korpus BunBun [Juicy Squeezer - Orange]
 

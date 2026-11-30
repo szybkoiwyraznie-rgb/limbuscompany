@@ -64,6 +64,22 @@ class ImportDataTests(unittest.TestCase):
             self.assertEqual(manifest["localize"]["zrodlo"], "synthetic")
             self.assertEqual(manifest["static_data"]["tabele"]["personality"]["pliki"], 1)
 
+    def test_repository_index_matches_manifest(self):
+        """Every table/language in index/ came through import_data (hash in MANIFEST)."""
+        index = Path(import_data.DEFAULT_OUT)
+        manifest = json.loads((index / "MANIFEST.json").read_text(encoding="utf-8"))
+        tables = manifest["static_data"]["tabele"]
+        on_disk = sorted(p.name for p in (index / "static-data").iterdir() if p.is_dir())
+        self.assertEqual(on_disk, sorted(tables))
+        self.assertEqual(set(import_data.STATIC_TABLES), set(tables))
+        for name, info in tables.items():
+            files = sorted((index / "static-data" / name).rglob("*.json"))
+            self.assertEqual(len(files), info["pliki"], name)
+            self.assertEqual(sum(f.stat().st_size for f in files), info["bajty"], name)
+        for lang, info in manifest["localize"]["jezyki"].items():
+            files = [f for f in (index / "localize" / lang).rglob("*.json")]
+            self.assertEqual(len(files), info["pliki"], lang)
+
 
 if __name__ == "__main__":
     unittest.main()

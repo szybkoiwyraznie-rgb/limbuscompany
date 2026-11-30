@@ -7,7 +7,7 @@
 - Teksty w wersji `kr`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endured).
+- **Odporności**: mnożnik obrażeń danego typu (×2 = 취약, ×0,5 = 견딤).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
 ## Akta więźnia
@@ -47,19 +47,19 @@
 
 > 파우스트의 첫번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 0                                                      |
-| Sezon                     | 0                                                      |
-| HP                        | 84 (+2,9 za poziom)                                    |
-| Szybkość (ulepszenia 1–4) | 1–3 / 2–3 / 2–4 / 2–4                                  |
-| Poziom obrony             | poziom +1                                              |
-| Odporności                | 참격 ×2 (Fatal), 관통 ×0,5 (Endured), 타격 ×1 (Normal) |
-| Progi Stagger (HP)        | 60% / 30% / 15%                                        |
-| Grzech wyróżniony         | 오만                                                   |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                     |
-| Słowa kluczowe            | —                                                      |
-| Data aktualizacji         | 20230227                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 0                                                |
+| Sezon                     | 0                                                |
+| HP                        | 84 (+2,9 za poziom)                              |
+| Szybkość (ulepszenia 1–4) | 1–3 / 2–3 / 2–4 / 2–4                            |
+| Poziom obrony             | poziom +1                                        |
+| Odporności                | 참격 ×2 (취약), 관통 ×0,5 (견딤), 타격 ×1 (보통) |
+| Progi Oszołomienia (HP)   | 60% / 30% / 15%                                  |
+| Grzech wyróżniony         | 오만                                             |
+| Przynależność             | Limbus_Company, Limbus_Company_Lcb               |
+| Słowa kluczowe            | —                                                |
+| Data aktualizacji         | 20230227                                         |
 
 #### Umiejętność 1 (×3): 내려베기
 
@@ -142,19 +142,19 @@ Moneta 2: [적중시] 다음 턴에 공격 위력 감소 1 부여
 
 > 파우스트의 두번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 00                                                     |
-| Sezon                     | 0                                                      |
-| HP                        | 88 (+3,05 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 1–3 / 2–3 / 2–4 / 2–4                                  |
-| Poziom obrony             | poziom +3                                              |
-| Odporności                | 참격 ×1 (Normal), 관통 ×0,5 (Endured), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 60% / 30%                                              |
-| Grzech wyróżniony         | 질투                                                   |
-| Przynależność             | W_Corp                                                 |
-| Słowa kluczowe            | 충전                                                   |
-| Data aktualizacji         | 20230227                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 00                                               |
+| Sezon                     | 0                                                |
+| HP                        | 88 (+3,05 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 1–3 / 2–3 / 2–4 / 2–4                            |
+| Poziom obrony             | poziom +3                                        |
+| Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
+| Progi Oszołomienia (HP)   | 60% / 30%                                        |
+| Grzech wyróżniony         | 질투                                             |
+| Przynależność             | W_Corp                                           |
+| Słowa kluczowe            | 충전                                             |
+| Data aktualizacji         | 20230227                                         |
 
 #### Umiejętność 1 (×3): 에너지 순환
 
@@ -256,19 +256,19 @@ Moneta 3: [적중시] 충전 횟수를 5 소모하여 다음 턴에 공격 위�
 
 > 파우스트의 세번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 00                                                     |
-| Sezon                     | 1                                                      |
-| HP                        | 69 (+2,39 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                  |
-| Poziom obrony             | poziom −4                                              |
-| Odporności                | 참격 ×0,5 (Endured), 관통 ×1 (Normal), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                        |
-| Grzech wyróżniony         | 색욕                                                   |
-| Przynależność             | L_Corp                                                 |
-| Słowa kluczowe            | 파열, 호흡                                             |
-| Data aktualizacji         | 20230227                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 00                                               |
+| Sezon                     | 1                                                |
+| HP                        | 69 (+2,39 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                            |
+| Poziom obrony             | poziom −4                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                  |
+| Grzech wyróżniony         | 색욕                                             |
+| Przynależność             | L_Corp                                           |
+| Słowa kluczowe            | 파열, 호흡                                       |
+| Data aktualizacji         | 20230227                                         |
 
 #### Umiejętność 1 (×3): 단격
 
@@ -365,19 +365,19 @@ Moneta 2: [앞면 적중시] 파열 5 부여
 
 > 파우스트의 네번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 1                                                      |
-| HP                        | 66 (+2,28 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                                  |
-| Poziom obrony             | poziom −1                                              |
-| Odporności                | 참격 ×2 (Fatal), 관통 ×1 (Normal), 타격 ×0,5 (Endured) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                        |
-| Grzech wyróżniony         | 색욕                                                   |
-| Przynależność             | N_Corp, N_Corp_Fnatic                                  |
-| Słowa kluczowe            | 출혈                                                   |
-| Data aktualizacji         | 20230323                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 1                                                |
+| HP                        | 66 (+2,28 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                            |
+| Poziom obrony             | poziom −1                                        |
+| Odporności                | 참격 ×2 (취약), 관통 ×1 (보통), 타격 ×0,5 (견딤) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                  |
+| Grzech wyróżniony         | 색욕                                             |
+| Przynależność             | N_Corp, N_Corp_Fnatic                            |
+| Słowa kluczowe            | 출혈                                             |
+| Data aktualizacji         | 20230323                                         |
 
 #### Umiejętność 1 (×3): 광소
 
@@ -497,19 +497,19 @@ Moneta 3: 대상에게 못이 5 이상 있으면, 피해량 +70%
 
 > 파우스트의 다섯번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 00                                                     |
-| Sezon                     | 0                                                      |
-| HP                        | 82 (+2,82 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                  |
-| Poziom obrony             | poziom +2                                              |
-| Odporności                | 참격 ×2 (Fatal), 관통 ×1 (Normal), 타격 ×0,5 (Endured) |
-| Progi Stagger (HP)        | 55% / 20%                                              |
-| Grzech wyróżniony         | 질투                                                   |
-| Przynależność             | Zwei                                                   |
-| Słowa kluczowe            | —                                                      |
-| Data aktualizacji         | 20230810                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 00                                               |
+| Sezon                     | 0                                                |
+| HP                        | 82 (+2,82 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                            |
+| Poziom obrony             | poziom +2                                        |
+| Odporności                | 참격 ×2 (취약), 관통 ×1 (보통), 타격 ×0,5 (견딤) |
+| Progi Oszołomienia (HP)   | 55% / 20%                                        |
+| Grzech wyróżniony         | 질투                                             |
+| Przynależność             | Zwei                                             |
+| Słowa kluczowe            | —                                                |
+| Data aktualizacji         | 20230810                                         |
 
 #### Umiejętność 1 (×3): 순찰
 
@@ -629,19 +629,19 @@ Moneta 2: 대상이 츠바이 협회 해결사면, 신속 1, 방어 레벨 증�
 
 > 파우스트의 여섯번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 0                                                      |
-| HP                        | 76 (+2,4 za poziom)                                    |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                  |
-| Poziom obrony             | poziom −2                                              |
-| Odporności                | 참격 ×1 (Normal), 관통 ×0,5 (Endured), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                        |
-| Grzech wyróżniony         | 탐식                                                   |
-| Przynależność             | Seven                                                  |
-| Słowa kluczowe            | 파열                                                   |
-| Data aktualizacji         | 20230907                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 0                                                |
+| HP                        | 76 (+2,4 za poziom)                              |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                            |
+| Poziom obrony             | poziom −2                                        |
+| Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                  |
+| Grzech wyróżniony         | 탐식                                             |
+| Przynależność             | Seven                                            |
+| Słowa kluczowe            | 파열                                             |
+| Data aktualizacji         | 20230907                                         |
 
 #### Umiejętność 1 (×3): 예측 분석
 
@@ -757,19 +757,19 @@ Moneta 3: [공격 종료시] 대상이 흐트러짐 상태가 되거나 사망�
 
 > 파우스트의 일곱번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | wydarzenie 9101                                        |
-| HP                        | 82 (+2,82 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–5 / 3–6 / 3–6                                  |
-| Poziom obrony             | poziom +1                                              |
-| Odporności                | 참격 ×0,5 (Endured), 관통 ×2 (Fatal), 타격 ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35%                                              |
-| Grzech wyróżniony         | 분노                                                   |
-| Przynależność             | L_Corp                                                 |
-| Słowa kluczowe            | 진동                                                   |
-| Data aktualizacji         | 20231026                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | wydarzenie 9101                                  |
+| HP                        | 82 (+2,82 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–5 / 3–6 / 3–6                            |
+| Poziom obrony             | poziom +1                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
+| Progi Oszołomienia (HP)   | 65% / 35%                                        |
+| Grzech wyróżniony         | 분노                                             |
+| Przynależność             | L_Corp                                           |
+| Słowa kluczowe            | 진동                                             |
+| Data aktualizacji         | 20231026                                         |
 
 #### Umiejętność 1 (×3): 조여오는 구속구
 
@@ -909,19 +909,19 @@ Moneta 3: [적중시] 진동 폭발
 
 > 파우스트의 여덟번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 3                                                      |
-| HP                        | 76 (+2,5 za poziom)                                    |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                  |
-| Poziom obrony             | poziom −2                                              |
-| Odporności                | 참격 ×0,5 (Endured), 관통 ×1 (Normal), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                        |
-| Grzech wyróżniony         | 오만                                                   |
-| Przynależność             | Blade_Lineage                                          |
-| Słowa kluczowe            | 호흡, 출혈                                             |
-| Data aktualizacji         | 20240222                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 3                                                |
+| HP                        | 76 (+2,5 za poziom)                              |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                            |
+| Poziom obrony             | poziom −2                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                  |
+| Grzech wyróżniony         | 오만                                             |
+| Przynależność             | Blade_Lineage                                    |
+| Słowa kluczowe            | 호흡, 출혈                                       |
+| Data aktualizacji         | 20240222                                         |
 
 #### Umiejętność 1 (×3): 월하검무
 
@@ -1046,19 +1046,19 @@ Moneta 2: [크리티컬 적중 시] 대상의 [홍매화]가 10이면, 참격 �
 
 > 파우스트의 아홉번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 00                                                     |
-| Sezon                     | 4                                                      |
-| HP                        | 76 (+2,7 za poziom)                                    |
-| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                  |
-| Poziom obrony             | poziom −1                                              |
-| Odporności                | 참격 ×1 (Normal), 관통 ×2 (Fatal), 타격 ×0,5 (Endured) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                        |
-| Grzech wyróżniony         | 오만                                                   |
-| Przynależność             | Wuthering_Heights                                      |
-| Słowa kluczowe            | 침잠                                                   |
-| Data aktualizacji         | 20240404                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 00                                               |
+| Sezon                     | 4                                                |
+| HP                        | 76 (+2,7 za poziom)                              |
+| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                            |
+| Poziom obrony             | poziom −1                                        |
+| Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                  |
+| Grzech wyróżniony         | 오만                                             |
+| Przynależność             | Wuthering_Heights                                |
+| Słowa kluczowe            | 침잠                                             |
+| Data aktualizacji         | 20240404                                         |
 
 #### Umiejętność 1 (×3): 압수
 
@@ -1172,19 +1172,19 @@ Moneta 4: [적중시] 대상에게 [저택의 메아리]가 있으면, [침잠] 
 
 > 파우스트의 열번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 4                                                      |
-| HP                        | 66 (+2,28 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                  |
-| Poziom obrony             | poziom −1                                              |
-| Odporności                | 참격 ×1 (Normal), 관통 ×2 (Fatal), 타격 ×0,5 (Endured) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                        |
-| Grzech wyróżniony         | 우울                                                   |
-| Przynależność             | Multi_Crack                                            |
-| Słowa kluczowe            | 충전                                                   |
-| Data aktualizacji         | 20240808                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 4                                                |
+| HP                        | 66 (+2,28 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
+| Poziom obrony             | poziom −1                                        |
+| Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                  |
+| Grzech wyróżniony         | 우울                                             |
+| Przynależność             | Multi_Crack                                      |
+| Słowa kluczowe            | 충전                                             |
+| Data aktualizacji         | 20240808                                         |
 
 #### Umiejętność 1 (×3): 40Y-3 가동
 
@@ -1312,19 +1312,19 @@ Moneta 4: [적중시] 다음 턴에 질투 취약 1 부여
 
 > 파우스트의 열한번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 5                                                      |
-| HP                        | 66 (+2,28 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                  |
-| Poziom obrony             | poziom −1                                              |
-| Odporności                | 참격 ×1 (Normal), 관통 ×2 (Fatal), 타격 ×0,5 (Endured) |
-| Progi Stagger (HP)        | 50% / 20%                                              |
-| Grzech wyróżniony         | 분노                                                   |
-| Przynależność             | Limbus_Company, Limbus_Company_Lce                     |
-| Słowa kluczowe            | 화상                                                   |
-| Data aktualizacji         | 20250123                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 5                                                |
+| HP                        | 66 (+2,28 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
+| Poziom obrony             | poziom −1                                        |
+| Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
+| Progi Oszołomienia (HP)   | 50% / 20%                                        |
+| Grzech wyróżniony         | 분노                                             |
+| Przynależność             | Limbus_Company, Limbus_Company_Lce               |
+| Słowa kluczowe            | 화상                                             |
+| Data aktualizacji         | 20250123                                         |
 
 #### Umiejętność 1 (×3): 착화
 
@@ -1527,19 +1527,19 @@ Moneta 3: [적중시] 자신의 잃은 체력 20% 당, 피해량 +10% (최대 30
 
 > 파우스트의 열두번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 6                                                      |
-| HP                        | 76 (+3,19 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 4–7 / 4–7                                  |
-| Poziom obrony             | poziom +3                                              |
-| Odporności                | 참격 ×0,5 (Endured), 관통 ×1 (Normal), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 50%                                                    |
-| Grzech wyróżniony         | 탐식                                                   |
-| Przynależność             | Black_Beast_Rabbit, H_Corp                             |
-| Słowa kluczowe            | 파열                                                   |
-| Data aktualizacji         | 20250522                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 6                                                |
+| HP                        | 76 (+3,19 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 4–7 / 4–7                            |
+| Poziom obrony             | poziom +3                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
+| Progi Oszołomienia (HP)   | 50%                                              |
+| Grzech wyróżniony         | 탐식                                             |
+| Przynależność             | Black_Beast_Rabbit, H_Corp                       |
+| Słowa kluczowe            | 파열                                             |
+| Data aktualizacji         | 20250522                                         |
 
 #### Umiejętność 1 (×3): 순보
 
@@ -1789,19 +1789,19 @@ Moneta 1: [파괴 불가 코인]
 
 > 파우스트의 열세번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 0                                                      |
-| HP                        | 60 (+2,82 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                  |
-| Poziom obrony             | poziom −1                                              |
-| Odporności                | 참격 ×1 (Normal), 관통 ×0,5 (Endured), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 50% / 20%                                        |
-| Grzech wyróżniony         | 분노                                                   |
-| Przynależność             | Shi                                                    |
-| Słowa kluczowe            | 출혈, 호흡                                             |
-| Data aktualizacji         | 20251009                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 0                                                |
+| HP                        | 60 (+2,82 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
+| Poziom obrony             | poziom −1                                        |
+| Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
+| Progi Oszołomienia (HP)   | 70% / 50% / 20%                                  |
+| Grzech wyróżniony         | 분노                                             |
+| Przynależność             | Shi                                              |
+| Słowa kluczowe            | 출혈, 호흡                                       |
+| Data aktualizacji         | 20251009                                         |
 
 #### Umiejętność 1 (×3): 베어내기
 
@@ -2035,19 +2035,19 @@ Moneta 1: [크리티컬 적 처치 시] 자신의 [호흡] 횟수 4 증가
 
 > 파우스트의 열네번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 7                                                      |
-| HP                        | 57 (+2,69 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                  |
-| Poziom obrony             | poziom +1                                              |
-| Odporności                | 참격 ×0,5 (Endured), 관통 ×2 (Fatal), 타격 ×1 (Normal) |
-| Progi Stagger (HP)        | 60% / 30%                                              |
-| Grzech wyróżniony         | 나태                                                   |
-| Przynależność             | Index_Finger                                           |
-| Słowa kluczowe            | 호흡, 침잠                                             |
-| Data aktualizacji         | 20251231                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 7                                                |
+| HP                        | 57 (+2,69 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
+| Poziom obrony             | poziom +1                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
+| Progi Oszołomienia (HP)   | 60% / 30%                                        |
+| Grzech wyróżniony         | 나태                                             |
+| Przynależność             | Index_Finger                                     |
+| Słowa kluczowe            | 호흡, 침잠                                       |
+| Data aktualizacji         | 20251231                                         |
 
 #### Umiejętność 1 (×3): 지령에 따라, 확실하게
 
@@ -2256,19 +2256,19 @@ Moneta 3: [적중시] [침잠] 1 부여
 
 > 파우스트의 열다섯번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 7                                                      |
-| HP                        | 92 (+3,19 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–4 / 3–5 / 3–6 / 3–6                                  |
-| Poziom obrony             | poziom +2                                              |
-| Odporności                | 참격 ×0,5 (Endured), 관통 ×1 (Normal), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 50% / 30%                                              |
-| Grzech wyróżniony         | 탐식                                                   |
-| Przynależność             | Ring_Finger_Physical, Ring_Finger, Spider_House        |
-| Słowa kluczowe            | 출혈, 충전                                             |
-| Data aktualizacji         | 20260402                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 7                                                |
+| HP                        | 92 (+3,19 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–4 / 3–5 / 3–6 / 3–6                            |
+| Poziom obrony             | poziom +2                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
+| Progi Oszołomienia (HP)   | 50% / 30%                                        |
+| Grzech wyróżniony         | 탐식                                             |
+| Przynależność             | Ring_Finger_Physical, Ring_Finger, Spider_House  |
+| Słowa kluczowe            | 출혈, 충전                                       |
+| Data aktualizacji         | 20260402                                         |
 
 #### Umiejętność 1 (×3): 도축 - 갈비뼈
 
@@ -2648,19 +2648,19 @@ Moneta 2: [적중시] [출혈] 2 부여
 
 > 파우스트의 열여섯번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | wydarzenie 9109                                        |
-| HP                        | 66 (+2,88 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                  |
-| Poziom obrony             | poziom +0                                              |
-| Odporności                | 참격 ×0,5 (Endured), 관통 ×2 (Fatal), 타격 ×1 (Normal) |
-| Progi Stagger (HP)        | 55% / 25%                                              |
-| Grzech wyróżniony         | 오만                                                   |
-| Przynależność             | Dawn                                                   |
-| Słowa kluczowe            | 화상, 진동                                             |
-| Data aktualizacji         | 20260709                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | wydarzenie 9109                                  |
+| HP                        | 66 (+2,88 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                            |
+| Poziom obrony             | poziom +0                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
+| Progi Oszołomienia (HP)   | 55% / 25%                                        |
+| Grzech wyróżniony         | 오만                                             |
+| Przynależność             | Dawn                                             |
+| Słowa kluczowe            | 화상, 진동                                       |
+| Data aktualizacji         | 20260709                                         |
 
 #### Umiejętność 1 (×3): 여명의 섬광
 

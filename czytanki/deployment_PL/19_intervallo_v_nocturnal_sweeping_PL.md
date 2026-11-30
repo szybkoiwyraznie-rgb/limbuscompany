@@ -12,15 +12,15 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×2 (poz. 55).*
 
-| Parametr           | Wartość                                                       |
-| ------------------ | ------------------------------------------------------------- |
-| Poziom             | 1                                                             |
-| HP                 | 76 (+2,62 za poziom)                                          |
-| Szybkość           | 1–3                                                           |
-| Progi oszołomienia | 70% / 25%                                                     |
-| Poczytalność       | Niskie Morale przy SP -15 · Panika przy SP -20                |
-| Typ paniki         | Wzburzenie                                                    |
-| Odporności         | Cięcie ×2; Kłucie ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                             |
+| ------------------ | ------------------------------------------------------------------- |
+| Poziom             | 1                                                                   |
+| HP                 | 76 (+2,62 za poziom)                                                |
+| Szybkość           | 1–3                                                                 |
+| Progi oszołomienia | 70% / 25%                                                           |
+| Poczytalność       | Niskie Morale przy SP -15 · Panika przy SP -20                      |
+| Typ paniki         | Wzburzenie                                                          |
+| Odporności         | Cięcie ×2; Kłucie ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -57,15 +57,15 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×3 (poz. 55).*
 
-| Parametr           | Wartość                                                       |
-| ------------------ | ------------------------------------------------------------- |
-| Poziom             | 1                                                             |
-| HP                 | 76 (+2,62 za poziom)                                          |
-| Szybkość           | 1–3                                                           |
-| Progi oszołomienia | 70% / 25%                                                     |
-| Poczytalność       | Niskie Morale przy SP -15 · Panika przy SP -20                |
-| Typ paniki         | Wzburzenie                                                    |
-| Odporności         | Cięcie ×2; Kłucie ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                             |
+| ------------------ | ------------------------------------------------------------------- |
+| Poziom             | 1                                                                   |
+| HP                 | 76 (+2,62 za poziom)                                                |
+| Szybkość           | 1–3                                                                 |
+| Progi oszołomienia | 70% / 25%                                                           |
+| Poczytalność       | Niskie Morale przy SP -15 · Panika przy SP -20                      |
+| Typ paniki         | Wzburzenie                                                          |
+| Odporności         | Cięcie ×2; Kłucie ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -106,15 +106,15 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×6 (poz. 53) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                      |
-| ------------------ | ------------------------------------------------------------ |
-| Poziom             | 1                                                            |
-| HP                 | 76 (+2,62 za poziom)                                         |
-| Szybkość           | 1–3                                                          |
-| Progi oszołomienia | 50% / 10%                                                    |
-| Poczytalność       | Niskie Morale przy SP -15 · Panika przy SP -20               |
-| Typ paniki         | Wzburzenie                                                   |
-| Odporności         | Cięcie ×2; Obuch ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                            |
+| ------------------ | ------------------------------------------------------------------ |
+| Poziom             | 1                                                                  |
+| HP                 | 76 (+2,62 za poziom)                                               |
+| Szybkość           | 1–3                                                                |
+| Progi oszołomienia | 50% / 10%                                                          |
+| Poczytalność       | Niskie Morale przy SP -15 · Panika przy SP -20                     |
+| Typ paniki         | Wzburzenie                                                         |
+| Odporności         | Cięcie ×2; Obuch ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -149,15 +149,15 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×4 (poz. 53) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                      |
-| ------------------ | ------------------------------------------------------------ |
-| Poziom             | 1                                                            |
-| HP                 | 76 (+2,62 za poziom)                                         |
-| Szybkość           | 1–3                                                          |
-| Progi oszołomienia | 50% / 10%                                                    |
-| Poczytalność       | Niskie Morale przy SP -15 · Panika przy SP -20               |
-| Typ paniki         | Wzburzenie                                                   |
-| Odporności         | Cięcie ×2; Obuch ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                            |
+| ------------------ | ------------------------------------------------------------------ |
+| Poziom             | 1                                                                  |
+| HP                 | 76 (+2,62 za poziom)                                               |
+| Szybkość           | 1–3                                                                |
+| Progi oszołomienia | 50% / 10%                                                          |
+| Poczytalność       | Niskie Morale przy SP -15 · Panika przy SP -20                     |
+| Typ paniki         | Wzburzenie                                                         |
+| Odporności         | Cięcie ×2; Obuch ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -196,15 +196,15 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×6 (poz. 53) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                      |
-| ------------------ | ------------------------------------------------------------ |
-| Poziom             | 1                                                            |
-| HP                 | 76 (+2,62 za poziom)                                         |
-| Szybkość           | 1–3                                                          |
-| Progi oszołomienia | 50% / 10%                                                    |
-| Poczytalność       | Niskie Morale przy SP -15 · Panika przy SP -20               |
-| Typ paniki         | Wzburzenie                                                   |
-| Odporności         | Cięcie ×2; Obuch ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                            |
+| ------------------ | ------------------------------------------------------------------ |
+| Poziom             | 1                                                                  |
+| HP                 | 76 (+2,62 za poziom)                                               |
+| Szybkość           | 1–3                                                                |
+| Progi oszołomienia | 50% / 10%                                                          |
+| Poczytalność       | Niskie Morale przy SP -15 · Panika przy SP -20                     |
+| Typ paniki         | Wzburzenie                                                         |
+| Odporności         | Cięcie ×2; Obuch ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -239,15 +239,15 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×4 (poz. 53) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                      |
-| ------------------ | ------------------------------------------------------------ |
-| Poziom             | 1                                                            |
-| HP                 | 76 (+2,62 za poziom)                                         |
-| Szybkość           | 1–3                                                          |
-| Progi oszołomienia | 50% / 10%                                                    |
-| Poczytalność       | Niskie Morale przy SP -15 · Panika przy SP -20               |
-| Typ paniki         | Wzburzenie                                                   |
-| Odporności         | Cięcie ×2; Obuch ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                            |
+| ------------------ | ------------------------------------------------------------------ |
+| Poziom             | 1                                                                  |
+| HP                 | 76 (+2,62 za poziom)                                               |
+| Szybkość           | 1–3                                                                |
+| Progi oszołomienia | 50% / 10%                                                          |
+| Poczytalność       | Niskie Morale przy SP -15 · Panika przy SP -20                     |
+| Typ paniki         | Wzburzenie                                                         |
+| Odporności         | Cięcie ×2; Obuch ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -286,15 +286,15 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×3 (poz. 60).*
 
-| Parametr           | Wartość                                                          |
-| ------------------ | ---------------------------------------------------------------- |
-| Poziom             | 1                                                                |
-| HP                 | 75 (+2,59 za poziom)                                             |
-| Szybkość           | 3–5                                                              |
-| Progi oszołomienia | 70% / 25%                                                        |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                   |
-| Typ paniki         | Podstęp                                                          |
-| Odporności         | Cięcie ×1,25; Obuch ×0,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                |
+| ------------------ | ---------------------------------------------------------------------- |
+| Poziom             | 1                                                                      |
+| HP                 | 75 (+2,59 za poziom)                                                   |
+| Szybkość           | 3–5                                                                    |
+| Progi oszołomienia | 70% / 25%                                                              |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki         | Podstęp                                                                |
+| Odporności         | Cięcie ×1,25; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +10%
 **Efekt Paniki:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +20%; jeśli Szybkość jest wyższa od celu: otrzymywane obrażenia -20%
@@ -331,15 +331,15 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×2 (poz. 60).*
 
-| Parametr           | Wartość                                                          |
-| ------------------ | ---------------------------------------------------------------- |
-| Poziom             | 1                                                                |
-| HP                 | 75 (+2,59 za poziom)                                             |
-| Szybkość           | 3–5                                                              |
-| Progi oszołomienia | 70% / 25%                                                        |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                   |
-| Typ paniki         | Podstęp                                                          |
-| Odporności         | Cięcie ×1,25; Obuch ×0,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                |
+| ------------------ | ---------------------------------------------------------------------- |
+| Poziom             | 1                                                                      |
+| HP                 | 75 (+2,59 za poziom)                                                   |
+| Szybkość           | 3–5                                                                    |
+| Progi oszołomienia | 70% / 25%                                                              |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki         | Podstęp                                                                |
+| Odporności         | Cięcie ×1,25; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +10%
 **Efekt Paniki:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +20%; jeśli Szybkość jest wyższa od celu: otrzymywane obrażenia -20%
@@ -380,15 +380,15 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×2 (poz. 60).*
 
-| Parametr           | Wartość                                                          |
-| ------------------ | ---------------------------------------------------------------- |
-| Poziom             | 1                                                                |
-| HP                 | 75 (+2,59 za poziom)                                             |
-| Szybkość           | 3–5                                                              |
-| Progi oszołomienia | 70% / 25%                                                        |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                   |
-| Typ paniki         | Podstęp                                                          |
-| Odporności         | Cięcie ×1,25; Obuch ×0,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                |
+| ------------------ | ---------------------------------------------------------------------- |
+| Poziom             | 1                                                                      |
+| HP                 | 75 (+2,59 za poziom)                                                   |
+| Szybkość           | 3–5                                                                    |
+| Progi oszołomienia | 70% / 25%                                                              |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki         | Podstęp                                                                |
+| Odporności         | Cięcie ×1,25; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +10%
 **Efekt Paniki:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +20%; jeśli Szybkość jest wyższa od celu: otrzymywane obrażenia -20%
@@ -425,15 +425,15 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×3 (poz. 60).*
 
-| Parametr           | Wartość                                                          |
-| ------------------ | ---------------------------------------------------------------- |
-| Poziom             | 1                                                                |
-| HP                 | 75 (+2,59 za poziom)                                             |
-| Szybkość           | 3–5                                                              |
-| Progi oszołomienia | 70% / 25%                                                        |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                   |
-| Typ paniki         | Podstęp                                                          |
-| Odporności         | Cięcie ×1,25; Obuch ×0,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                |
+| ------------------ | ---------------------------------------------------------------------- |
+| Poziom             | 1                                                                      |
+| HP                 | 75 (+2,59 za poziom)                                                   |
+| Szybkość           | 3–5                                                                    |
+| Progi oszołomienia | 70% / 25%                                                              |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki         | Podstęp                                                                |
+| Odporności         | Cięcie ×1,25; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +10%
 **Efekt Paniki:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +20%; jeśli Szybkość jest wyższa od celu: otrzymywane obrażenia -20%
@@ -483,7 +483,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Sloty akcji  | start: 5 · maks. 5                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Podstęp                                        |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +10%
 **Efekt Paniki:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +20%; jeśli Szybkość jest wyższa od celu: otrzymywane obrażenia -20%
@@ -550,7 +550,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Sloty akcji  | start: 3 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -10 · Panika przy SP -35 |
 | Typ paniki   | Wzburzenie                                     |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -617,7 +617,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | HP           | 74 (+2,54 za poziom)                           |
 | Poczytalność | Niskie Morale przy SP -10 · Panika przy SP -35 |
 | Typ paniki   | Wzburzenie                                     |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -684,7 +684,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | HP           | 732 (+50,51 za poziom)                         |
 | Poczytalność | Niskie Morale przy SP -10 · Panika przy SP -35 |
 | Typ paniki   | Odwet                                          |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Mocy Ataku i 3 Spadek Poziomu Obrony oraz zyskaj Wzrost Obrażeń zależnie od obrażeń otrzymanych w poprzedniej turze
 (1 Wzrost Obrażeń za każde 3% Maks. PŻ)
@@ -784,7 +784,7 @@ otrzymuje o 20% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozd
 | HP           | 100 (+3,45 za poziom)                          |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Wzburzenie                                     |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -847,16 +847,16 @@ otrzymuje o 20% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozd
 
 *Wystąpienia: ×10 (poz. 60) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                          |
-| ------------------ | ---------------------------------------------------------------- |
-| Poziom             | 1                                                                |
-| HP                 | 80 (+0,19 za poziom)                                             |
-| Szybkość           | 2–6                                                              |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                           |
-| Progi oszołomienia | 25%                                                              |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                   |
-| Typ paniki         | Noc w Zaułkach                                                   |
-| Odporności         | Kłucie ×1,5; Obżar. ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                |
+| ------------------ | ---------------------------------------------------------------------- |
+| Poziom             | 1                                                                      |
+| HP                 | 80 (+0,19 za poziom)                                                   |
+| Szybkość           | 2–6                                                                    |
+| Sloty akcji        | start: 1/2/2 · maks. 2                                                 |
+| Progi oszołomienia | 25%                                                                    |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki         | Noc w Zaułkach                                                         |
+| Odporności         | Kłucie ×1,5; Obżar. ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku], 1 [Wzrost Leczenia HP] i 1 [Wrażliwość]
 **Efekt Paniki:** Początek Tury: zyskaj 2 [Wzrost Mocy Ataku], 2 [Wzrost Leczenia HP] i 1 [Wrażliwość]
@@ -896,16 +896,16 @@ wszystkie jednostki biorące udział w tej walce nie mogą się wycofać
 
 *Wystąpienia: ×10 (poz. 60) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                          |
-| ------------------ | ---------------------------------------------------------------- |
-| Poziom             | 1                                                                |
-| HP                 | 100 (+0,21 za poziom)                                            |
-| Szybkość           | 2–6                                                              |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                           |
-| Progi oszołomienia | 25%                                                              |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                   |
-| Typ paniki         | Noc w Zaułkach                                                   |
-| Odporności         | Kłucie ×1,5; Obżar. ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                |
+| ------------------ | ---------------------------------------------------------------------- |
+| Poziom             | 1                                                                      |
+| HP                 | 100 (+0,21 za poziom)                                                  |
+| Szybkość           | 2–6                                                                    |
+| Sloty akcji        | start: 1/2/2 · maks. 2                                                 |
+| Progi oszołomienia | 25%                                                                    |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki         | Noc w Zaułkach                                                         |
+| Odporności         | Kłucie ×1,5; Obżar. ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku], 1 [Wzrost Leczenia HP] i 1 [Wrażliwość]
 **Efekt Paniki:** Początek Tury: zyskaj 2 [Wzrost Mocy Ataku], 2 [Wzrost Leczenia HP] i 1 [Wrażliwość]
@@ -951,16 +951,16 @@ wszystkie jednostki biorące udział w tej walce nie mogą się wycofać
 
 *Wystąpienia: ×10 (poz. 60) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                          |
-| ------------------ | ---------------------------------------------------------------- |
-| Poziom             | 1                                                                |
-| HP                 | 100 (+0,21 za poziom)                                            |
-| Szybkość           | 2–6                                                              |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                           |
-| Progi oszołomienia | 25%                                                              |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                   |
-| Typ paniki         | Noc w Zaułkach                                                   |
-| Odporności         | Kłucie ×1,5; Obżar. ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                |
+| ------------------ | ---------------------------------------------------------------------- |
+| Poziom             | 1                                                                      |
+| HP                 | 100 (+0,21 za poziom)                                                  |
+| Szybkość           | 2–6                                                                    |
+| Sloty akcji        | start: 1/2/2 · maks. 2                                                 |
+| Progi oszołomienia | 25%                                                                    |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki         | Noc w Zaułkach                                                         |
+| Odporności         | Kłucie ×1,5; Obżar. ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku], 1 [Wzrost Leczenia HP] i 1 [Wrażliwość]
 **Efekt Paniki:** Początek Tury: zyskaj 2 [Wzrost Mocy Ataku], 2 [Wzrost Leczenia HP] i 1 [Wrażliwość]
@@ -1006,16 +1006,16 @@ wszystkie jednostki biorące udział w tej walce nie mogą się wycofać
 
 *Wystąpienia: ×10 (poz. 60) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                          |
-| ------------------ | ---------------------------------------------------------------- |
-| Poziom             | 1                                                                |
-| HP                 | 80 (+0,19 za poziom)                                             |
-| Szybkość           | 2–6                                                              |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                           |
-| Progi oszołomienia | 25%                                                              |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                   |
-| Typ paniki         | Noc w Zaułkach                                                   |
-| Odporności         | Kłucie ×1,5; Obżar. ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                |
+| ------------------ | ---------------------------------------------------------------------- |
+| Poziom             | 1                                                                      |
+| HP                 | 80 (+0,19 za poziom)                                                   |
+| Szybkość           | 2–6                                                                    |
+| Sloty akcji        | start: 1/2/2 · maks. 2                                                 |
+| Progi oszołomienia | 25%                                                                    |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki         | Noc w Zaułkach                                                         |
+| Odporności         | Kłucie ×1,5; Obżar. ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku], 1 [Wzrost Leczenia HP] i 1 [Wrażliwość]
 **Efekt Paniki:** Początek Tury: zyskaj 2 [Wzrost Mocy Ataku], 2 [Wzrost Leczenia HP] i 1 [Wrażliwość]

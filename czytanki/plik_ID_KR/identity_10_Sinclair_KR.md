@@ -7,7 +7,7 @@
 - Teksty w wersji `kr`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endured).
+- **Odporności**: mnożnik obrażeń danego typu (×2 = 취약, ×0,5 = 견딤).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
 ## Akta więźnia
@@ -48,19 +48,19 @@
 
 > 싱클레어의 첫번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 0                                                      |
-| Sezon                     | 0                                                      |
-| HP                        | 60 (+2,07 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                  |
-| Poziom obrony             | poziom −4                                              |
-| Odporności                | 참격 ×0,5 (Endured), 관통 ×2 (Fatal), 타격 ×1 (Normal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                        |
-| Grzech wyróżniony         | 오만                                                   |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                     |
-| Słowa kluczowe            | 파열                                                   |
-| Data aktualizacji         | 20230227                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 0                                                |
+| Sezon                     | 0                                                |
+| HP                        | 60 (+2,07 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
+| Poziom obrony             | poziom −4                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                  |
+| Grzech wyróżniony         | 오만                                             |
+| Przynależność             | Limbus_Company, Limbus_Company_Lcb               |
+| Słowa kluczowe            | 파열                                             |
+| Data aktualizacji         | 20230227                                         |
 
 #### Umiejętność 1 (×3): 내려베기
 
@@ -147,19 +147,19 @@ Moneta 3: [앞면 적중시] 파열 1 부여
 
 > 싱클레어의 두번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 0                                                      |
-| HP                        | 86 (+2,96 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                  |
-| Poziom obrony             | poziom +2                                              |
-| Odporności                | 참격 ×0,5 (Endured), 관통 ×2 (Fatal), 타격 ×1 (Normal) |
-| Progi Stagger (HP)        | 60% / 30%                                              |
-| Grzech wyróżniony         | 탐식                                                   |
-| Przynależność             | Blade_Lineage                                          |
-| Słowa kluczowe            | 호흡, 출혈                                             |
-| Data aktualizacji         | 20230227                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 0                                                |
+| HP                        | 86 (+2,96 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                            |
+| Poziom obrony             | poziom +2                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
+| Progi Oszołomienia (HP)   | 60% / 30%                                        |
+| Grzech wyróżniony         | 탐식                                             |
+| Przynależność             | Blade_Lineage                                    |
+| Słowa kluczowe            | 호흡, 출혈                                       |
+| Data aktualizacji         | 20230227                                         |
 
 #### Umiejętność 1 (×3): 참관
 
@@ -274,19 +274,19 @@ Moneta 1: [적중시] 출혈 3 부여
 
 > 싱클레어의 세번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 00                                                     |
-| Sezon                     | 0                                                      |
-| HP                        | 88 (+3,05 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 1–3 / 2–3 / 2–4 / 2–4                                  |
-| Poziom obrony             | poziom +3                                              |
-| Odporności                | 참격 ×2 (Fatal), 관통 ×1 (Normal), 타격 ×0,5 (Endured) |
-| Progi Stagger (HP)        | 55% / 20%                                              |
-| Grzech wyróżniony         | 우울                                                   |
-| Przynależność             | Zwei                                                   |
-| Słowa kluczowe            | 진동                                                   |
-| Data aktualizacji         | 20230227                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 00                                               |
+| Sezon                     | 0                                                |
+| HP                        | 88 (+3,05 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 1–3 / 2–3 / 2–4 / 2–4                            |
+| Poziom obrony             | poziom +3                                        |
+| Odporności                | 참격 ×2 (취약), 관통 ×1 (보통), 타격 ×0,5 (견딤) |
+| Progi Oszołomienia (HP)   | 55% / 20%                                        |
+| Grzech wyróżniony         | 우울                                             |
+| Przynależność             | Zwei                                             |
+| Słowa kluczowe            | 진동                                             |
+| Data aktualizacji         | 20230227                                         |
 
 #### Umiejętność 1 (×3): 타격
 
@@ -389,19 +389,19 @@ Moneta 1: [적중시] 타격 취약 2 부여
 
 > 싱클레어의 네번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 00                                                     |
-| Sezon                     | 1                                                      |
-| HP                        | 95 (+3,26 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 1–2 / 1–2 / 2–3 / 2–3                                  |
-| Poziom obrony             | poziom +3                                              |
-| Odporności                | 참격 ×2 (Fatal), 관통 ×1 (Normal), 타격 ×0,5 (Endured) |
-| Progi Stagger (HP)        | 50%                                                    |
-| Grzech wyróżniony         | 나태                                                   |
-| Przynależność             | Mariachi                                               |
-| Słowa kluczowe            | 호흡, 침잠                                             |
-| Data aktualizacji         | 20230227                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 00                                               |
+| Sezon                     | 1                                                |
+| HP                        | 95 (+3,26 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 1–2 / 1–2 / 2–3 / 2–3                            |
+| Poziom obrony             | poziom +3                                        |
+| Odporności                | 참격 ×2 (취약), 관통 ×1 (보통), 타격 ×0,5 (견딤) |
+| Progi Oszołomienia (HP)   | 50%                                              |
+| Grzech wyróżniony         | 나태                                             |
+| Przynależność             | Mariachi                                         |
+| Słowa kluczowe            | 호흡, 침잠                                       |
+| Data aktualizacji         | 20230227                                         |
 
 #### Umiejętność 1 (×3): 춤사위
 
@@ -506,19 +506,19 @@ Moneta 1: [적중시] 피해량의 50%만큼 흐트러짐 회복
 
 > 싱클레어의 다섯번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 1                                                      |
-| HP                        | 79 (+2,73 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                  |
-| Poziom obrony             | poziom −4                                              |
-| Odporności                | 참격 ×2 (Fatal), 관통 ×1 (Normal), 타격 ×0,5 (Endured) |
-| Progi Stagger (HP)        | 70% / 30%                                              |
-| Grzech wyróżniony         | 분노                                                   |
-| Przynależność             | N_Corp, N_Corp_Fnatic                                  |
-| Słowa kluczowe            | 출혈, 화상                                             |
-| Data aktualizacji         | 20230504                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 1                                                |
+| HP                        | 79 (+2,73 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                            |
+| Poziom obrony             | poziom −4                                        |
+| Odporności                | 참격 ×2 (취약), 관통 ×1 (보통), 타격 ×0,5 (견딤) |
+| Progi Oszołomienia (HP)   | 70% / 30%                                        |
+| Grzech wyróżniony         | 분노                                             |
+| Przynależność             | N_Corp, N_Corp_Fnatic                            |
+| Słowa kluczowe            | 출혈, 화상                                       |
+| Data aktualizacji         | 20230504                                         |
 
 #### Umiejętność 1 (×3): 내몰린 심판
 
@@ -639,19 +639,19 @@ Moneta 3: [적 처치 시] 다음 턴에 타격 위력 증가 1을 얻음
 
 > 싱클레어의 여섯번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 00                                                     |
-| Sezon                     | 2                                                      |
-| HP                        | 76 (+2,7 za poziom)                                    |
-| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                  |
-| Poziom obrony             | poziom +0                                              |
-| Odporności                | 참격 ×0,5 (Endured), 관통 ×1 (Normal), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 30%                                              |
-| Grzech wyróżniony         | 색욕                                                   |
-| Przynależność             | Atl                                                    |
-| Słowa kluczowe            | 파열                                                   |
-| Data aktualizacji         | 20230629                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 00                                               |
+| Sezon                     | 2                                                |
+| HP                        | 76 (+2,7 za poziom)                              |
+| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                            |
+| Poziom obrony             | poziom +0                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
+| Progi Oszołomienia (HP)   | 70% / 30%                                        |
+| Grzech wyróżniony         | 색욕                                             |
+| Przynależność             | Atl                                              |
+| Słowa kluczowe            | 파열                                             |
+| Data aktualizacji         | 20230629                                         |
 
 #### Umiejętność 1 (×3): 상처 부각
 
@@ -755,19 +755,19 @@ Moneta 2: [적중시] 대상에게 [부적]이 있으면 파열 횟수 3 증가
 
 > 싱클레어의 일곱번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 00                                                     |
-| Sezon                     | 2                                                      |
-| HP                        | 69 (+2,39 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                  |
-| Poziom obrony             | poziom −2                                              |
-| Odporności                | 참격 ×2 (Fatal), 관통 ×0,5 (Endured), 타격 ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                        |
-| Grzech wyróżniony         | 우울                                                   |
-| Przynależność             | Molar                                                  |
-| Słowa kluczowe            | 진동                                                   |
-| Data aktualizacji         | 20230727                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 00                                               |
+| Sezon                     | 2                                                |
+| HP                        | 69 (+2,39 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                            |
+| Poziom obrony             | poziom −2                                        |
+| Odporności                | 참격 ×2 (취약), 관통 ×0,5 (견딤), 타격 ×1 (보통) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                  |
+| Grzech wyróżniony         | 우울                                             |
+| Przynależność             | Molar                                            |
+| Słowa kluczowe            | 진동                                             |
+| Data aktualizacji         | 20230727                                         |
 
 #### Umiejętność 1 (×3): 맹습
 
@@ -873,19 +873,19 @@ Moneta 1: [적중시] 자신의 진동 횟수가 10 이상이면, 진동 횟수�
 
 > 싱클레어의 여덟번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 0                                                      |
-| HP                        | 79 (+2,73 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                  |
-| Poziom obrony             | poziom +0                                              |
-| Odporności                | 참격 ×2 (Fatal), 관통 ×0,5 (Endured), 타격 ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35%                                              |
-| Grzech wyróżniony         | 탐식                                                   |
-| Przynależność             | Cinq                                                   |
-| Słowa kluczowe            | 호흡                                                   |
-| Data aktualizacji         | 20231221                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 0                                                |
+| HP                        | 79 (+2,73 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                            |
+| Poziom obrony             | poziom +0                                        |
+| Odporności                | 참격 ×2 (취약), 관통 ×0,5 (견딤), 타격 ×1 (보통) |
+| Progi Oszołomienia (HP)   | 65% / 35%                                        |
+| Grzech wyróżniony         | 탐식                                             |
+| Przynależność             | Cinq                                             |
+| Słowa kluczowe            | 호흡                                             |
+| Data aktualizacji         | 20231221                                         |
 
 #### Umiejętność 1 (×3): 르미즈
 
@@ -1003,19 +1003,19 @@ Moneta 3: 크리티컬 피해량 +50%
 
 > 싱클레어의 아홉번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | wydarzenie 9103                                        |
-| HP                        | 66 (+2,28 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                  |
-| Poziom obrony             | poziom +0                                              |
-| Odporności                | 참격 ×0,5 (Endured), 관통 ×1 (Normal), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                        |
-| Grzech wyróżniony         | 우울                                                   |
-| Przynależność             | Dawn                                                   |
-| Słowa kluczowe            | 화상                                                   |
-| Data aktualizacji         | 20240502                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | wydarzenie 9103                                  |
+| HP                        | 66 (+2,28 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
+| Poziom obrony             | poziom +0                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                  |
+| Grzech wyróżniony         | 우울                                             |
+| Przynależność             | Dawn                                             |
+| Słowa kluczowe            | 화상                                             |
+| Data aktualizacji         | 20240502                                         |
 
 #### Umiejętność 1 (×3): 맹렬한 돌진
 
@@ -1232,19 +1232,19 @@ Moneta 1: [적 처치 시] 처치한 대상의 [화상] 위력을 무작위 적�
 
 > 싱클레어의 열번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 00                                                     |
-| Sezon                     | 5                                                      |
-| HP                        | 86 (+2,96 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 3–7 / 3–7                                  |
-| Poziom obrony             | poziom +4                                              |
-| Odporności                | 참격 ×1 (Normal), 관통 ×2 (Fatal), 타격 ×0,5 (Endured) |
-| Progi Stagger (HP)        | 60%                                                    |
-| Grzech wyróżniony         | 색욕                                                   |
-| Przynależność             | Zwei                                                   |
-| Słowa kluczowe            | 진동                                                   |
-| Data aktualizacji         | 20241010                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 00                                               |
+| Sezon                     | 5                                                |
+| HP                        | 86 (+2,96 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 3–7 / 3–7                            |
+| Poziom obrony             | poziom +4                                        |
+| Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
+| Progi Oszołomienia (HP)   | 60%                                              |
+| Grzech wyróżniony         | 색욕                                             |
+| Przynależność             | Zwei                                             |
+| Słowa kluczowe            | 진동                                             |
+| Data aktualizacji         | 20241010                                         |
 
 #### Umiejętność 1 (×3): 제압합니다.
 
@@ -1378,19 +1378,19 @@ Moneta 1: [파괴 불가 코인]
 
 > 싱클레어의 열한번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 0                                                      |
-| HP                        | 73 (+2,39 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 3–7 / 3–7                                  |
-| Poziom obrony             | poziom −2                                              |
-| Odporności                | 참격 ×2 (Fatal), 관통 ×1 (Normal), 타격 ×0,5 (Endured) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                        |
-| Grzech wyróżniony         | 탐식                                                   |
-| Przynależność             | Devyat                                                 |
-| Słowa kluczowe            | 파열                                                   |
-| Data aktualizacji         | 20241128                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 0                                                |
+| HP                        | 73 (+2,39 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 3–7 / 3–7                            |
+| Poziom obrony             | poziom −2                                        |
+| Odporności                | 참격 ×2 (취약), 관통 ×1 (보통), 타격 ×0,5 (견딤) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                  |
+| Grzech wyróżniony         | 탐식                                             |
+| Przynależność             | Devyat                                           |
+| Słowa kluczowe            | 파열                                             |
+| Data aktualizacji         | 20241128                                         |
 
 #### Umiejętność 1 (×3): 딜리버리 캐리어 - 붕괴 망치
 
@@ -1569,19 +1569,19 @@ Moneta 3: [적중시] 이 스킬의 마지막 코인 위력이 증가하는 효�
 
 > 싱클레어의 열두번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 0                                                      |
-| HP                        | 92 (+3,05 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                  |
-| Poziom obrony             | poziom +5                                              |
-| Odporności                | 참격 ×1 (Normal), 관통 ×2 (Fatal), 타격 ×0,5 (Endured) |
-| Progi Stagger (HP)        | 50% / 20%                                              |
-| Grzech wyróżniony         | 탐식                                                   |
-| Przynależność             | Middle_Finger                                          |
-| Słowa kluczowe            | 출혈                                                   |
-| Data aktualizacji         | 20250403                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 0                                                |
+| HP                        | 92 (+3,05 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                            |
+| Poziom obrony             | poziom +5                                        |
+| Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
+| Progi Oszołomienia (HP)   | 50% / 20%                                        |
+| Grzech wyróżniony         | 탐식                                             |
+| Przynależność             | Middle_Finger                                    |
+| Słowa kluczowe            | 출혈                                             |
+| Data aktualizacji         | 20250403                                         |
 
 #### Umiejętność 1 (×3): 네 놈이냐!
 
@@ -1754,19 +1754,19 @@ Moneta 2: [적중시] [출혈] 1 부여
 
 > 싱클레어의 열세번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 6                                                      |
-| HP                        | 79 (+2,96 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                  |
-| Poziom obrony             | poziom +0                                              |
-| Odporności                | 참격 ×2 (Fatal), 관통 ×0,5 (Endured), 타격 ×1 (Normal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                        |
-| Grzech wyróżniony         | 분노                                                   |
-| Przynależność             | Thumb_Finger                                           |
-| Słowa kluczowe            | 화상, 진동                                             |
-| Data aktualizacji         | 20250619                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 6                                                |
+| HP                        | 79 (+2,96 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                            |
+| Poziom obrony             | poziom +0                                        |
+| Odporności                | 참격 ×2 (취약), 관통 ×0,5 (견딤), 타격 ×1 (보통) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                  |
+| Grzech wyróżniony         | 분노                                             |
+| Przynależność             | Thumb_Finger                                     |
+| Słowa kluczowe            | 화상, 진동                                       |
+| Data aktualizacji         | 20250619                                         |
 
 #### Umiejętność 1 (×3): 예에 따라서.
 
@@ -1969,19 +1969,19 @@ Moneta 3: [적중시] 이 스킬에서 [작열 추진탄]을 3개 소모했으�
 
 > 싱클레어의 열네번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 6                                                      |
-| HP                        | 75 (+2,5 za poziom)                                    |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                  |
-| Poziom obrony             | poziom −4                                              |
-| Odporności                | 참격 ×0,5 (Endured), 관통 ×1 (Normal), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                        |
-| Grzech wyróżniony         | 색욕                                                   |
-| Przynależność             | Black_Beast_Chicken, H_Corp                            |
-| Słowa kluczowe            | 파열, 화상                                             |
-| Data aktualizacji         | 20250828                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 6                                                |
+| HP                        | 75 (+2,5 za poziom)                              |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                            |
+| Poziom obrony             | poziom −4                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                  |
+| Grzech wyróżniony         | 색욕                                             |
+| Przynależność             | Black_Beast_Chicken, H_Corp                      |
+| Słowa kluczowe            | 파열, 화상                                       |
+| Data aktualizacji         | 20250828                                         |
 
 #### Umiejętność 1 (×3): 타오르는 피 냄새에…
 
@@ -2155,19 +2155,19 @@ Moneta 2: [적중시] [화상] 1 부여
 
 > 싱클레어의 열다섯번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 7                                                      |
-| HP                        | 66 (+2,28 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                  |
-| Poziom obrony             | poziom −2                                              |
-| Odporności                | 참격 ×0,5 (Endured), 관통 ×2 (Fatal), 타격 ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35%                                              |
-| Grzech wyróżniony         | 우울                                                   |
-| Przynależność             | Spider_House                                           |
-| Słowa kluczowe            | 호흡, 출혈                                             |
-| Data aktualizacji         | 20260205                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 7                                                |
+| HP                        | 66 (+2,28 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                            |
+| Poziom obrony             | poziom −2                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
+| Progi Oszołomienia (HP)   | 65% / 35%                                        |
+| Grzech wyróżniony         | 우울                                             |
+| Przynależność             | Spider_House                                     |
+| Słowa kluczowe            | 호흡, 출혈                                       |
+| Data aktualizacji         | 20260205                                         |
 
 #### Umiejętność 1 (×3): 연격[連擊]
 
@@ -2354,19 +2354,19 @@ Moneta 1: [파괴 불가 코인]
 
 > 싱클레어의 열여섯번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 8                                                      |
-| HP                        | 77 (+2,9 za poziom)                                    |
-| Szybkość (ulepszenia 1–4) | 3–6 / 4–6 / 4–7 / 4–7                                  |
-| Poziom obrony             | poziom +0                                              |
-| Odporności                | 참격 ×1 (Normal), 관통 ×0,5 (Endured), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 55%                                                    |
-| Grzech wyróżniony         | 탐식                                                   |
-| Przynależność             | Le_Rouge, Sisyphe                                      |
-| Słowa kluczowe            | 충전, 출혈                                             |
-| Data aktualizacji         | 20261015                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 8                                                |
+| HP                        | 77 (+2,9 za poziom)                              |
+| Szybkość (ulepszenia 1–4) | 3–6 / 4–6 / 4–7 / 4–7                            |
+| Poziom obrony             | poziom +0                                        |
+| Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
+| Progi Oszołomienia (HP)   | 55%                                              |
+| Grzech wyróżniony         | 탐식                                             |
+| Przynależność             | Le_Rouge, Sisyphe                                |
+| Słowa kluczowe            | 충전, 출혈                                       |
+| Data aktualizacji         | 20261015                                         |
 
 #### Umiejętność 1 (×3): 라 퓔시옹(la pulsion)
 
@@ -2949,19 +2949,19 @@ Moneta 2: [적중시] 자신이 [폭주] 상태이면, [라브젝트(l'abject)] 
 
 > 싱클레어의 열일곱번째 인격
 
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | wydarzenie 9110                                        |
-| HP                        | 72 (+2,52 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                  |
-| Poziom obrony             | poziom +0                                              |
-| Odporności                | 참격 ×1 (Normal), 관통 ×0,5 (Endured), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 60% / 30%                                              |
-| Grzech wyróżniony         | 탐식                                                   |
-| Przynależność             | Wedge                                                  |
-| Słowa kluczowe            | 호흡, 진동                                             |
-| Data aktualizacji         | 20261112                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | wydarzenie 9110                                  |
+| HP                        | 72 (+2,52 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                            |
+| Poziom obrony             | poziom +0                                        |
+| Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
+| Progi Oszołomienia (HP)   | 60% / 30%                                        |
+| Grzech wyróżniony         | 탐식                                             |
+| Przynależność             | Wedge                                            |
+| Słowa kluczowe            | 호흡, 진동                                       |
+| Data aktualizacji         | 20261112                                         |
 
 #### Umiejętność 1 (×3): 격돌
 

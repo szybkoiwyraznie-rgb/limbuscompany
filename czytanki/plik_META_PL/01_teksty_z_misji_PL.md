@@ -612,7 +612,7 @@ W miarę trwania walki rośnie również liczba slotów wrogów.
 ### Zniszczenie części
 
 Gdy PŻ części Anomalii spadną do 0, następuje „Zniszczenie części”.  
-Wszystkie odporności fizyczne zniszczonej części zmieniają się na Podatność (Fatal).  
+Wszystkie odporności fizyczne zniszczonej części zmieniają się na „Zabójczą”.  
 Zależnie od części jej zniszczenie może zablokować niektóre umiejętności lub usunąć pasywki.  
 Niektóre Anomalie po utracie części wpadają w szał albo regenerują zniszczoną część.
 

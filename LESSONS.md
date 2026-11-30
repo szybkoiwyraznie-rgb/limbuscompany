@@ -140,3 +140,15 @@ Nowe lekcje z tego projektu dopisuj na końcu, z datą i odnośnikiem do wpisu w
     1:1; redo takich decyzji: PRIORYTET-1 i P84-REDO w `SLOWNIK_TERMINOW.md`.
     Kanony rodzin bierz z `local/krmap.json` i już przetłumaczonych plików,
     zamiast wymyślać na nowo; niespójne warianty notuj w SŁOWNIKU do ujednolicenia.
+
+32. **Jedna droga zapisu do magazynu — inaczej nikt go nie odtworzy.** (LCB,
+    2026-11-30, E-086.) Fala 4 zapisywała `tlumaczenie/` doraźnymi skryptami
+    `local/pipeline/*_apply.py`: 60 687 wpisów AI bez żadnej zwrotki, `null` w
+    manifeście, dosłowne `\n` zamiast łamań w 2 828 tekstach, dwie tabele
+    StaticData spoza manifestu. Każdy przekład (AI i Tłumacza) wchodzi tylko
+    jako zwrotka w `zwrotki/` + wpis w `REJESTR.json` przez
+    `tools/import_zwrotki.py`; magazyn to pochodna, którą CI odtwarza bajt w
+    bajt (`rebuild_store.py --check`). Poprawka = nowa zwrotka korygująca
+    (`Knn`), nie edycja plików. Tak samo `index/`: tylko `import_data.py`.
+    Gdy dwa źródła mówią o tym samym (etykiety kwestii AI vs Tłumacza), kanon
+    Tłumacza wygrywa także w tekstach, których Tłumacz jeszcze nie dotknął.

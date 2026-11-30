@@ -7,7 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endured).
+- **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
 ## Akta więźnia
@@ -47,19 +47,19 @@
 
 > Pierwsza Tożsamość Ishmael
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 0                                                           |
-| Sezon                     | 0                                                           |
-| HP                        | 78 (+2,69 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 5–6 / 5–7 / 5–8 / 5–8                                       |
-| Poziom obrony             | poziom +0                                                   |
-| Odporności                | Cięcie ×2 (Fatal), Kłucie ×1 (Normal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 60% / 30%                                                   |
-| Grzech wyróżniony         | Gniew                                                       |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                          |
-| Słowa kluczowe            | Wstrząs                                                     |
-| Data aktualizacji         | 20230227                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 0                                                              |
+| Sezon                     | 0                                                              |
+| HP                        | 78 (+2,69 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 5–6 / 5–7 / 5–8 / 5–8                                          |
+| Poziom obrony             | poziom +0                                                      |
+| Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 60% / 30%                                                      |
+| Grzech wyróżniony         | Gniew                                                          |
+| Przynależność             | Limbus_Company, Limbus_Company_Lcb                             |
+| Słowa kluczowe            | Wstrząs                                                        |
+| Data aktualizacji         | 20230227                                                       |
 
 #### Umiejętność 1 (×3): Hak
 
@@ -146,19 +146,19 @@ Sojusznik z najniższym HP poniżej 50% Maks. HP zyskuje Moc Starcia +1 w starci
 
 > Druga Tożsamość Ishmael
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 0                                                           |
-| HP                        | 79 (+2,69 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                       |
-| Poziom obrony             | poziom +3                                                   |
-| Odporności                | Cięcie ×2 (Fatal), Kłucie ×1 (Normal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 70% / 30%                                                   |
-| Grzech wyróżniony         | Posępność                                                   |
-| Przynależność             | R_Corp                                                      |
-| Słowa kluczowe            | Ładowanie, Zatonięcie                                       |
-| Data aktualizacji         | 20230227                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 0                                                              |
+| HP                        | 79 (+2,69 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                          |
+| Poziom obrony             | poziom +3                                                      |
+| Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 70% / 30%                                                      |
+| Grzech wyróżniony         | Posępność                                                      |
+| Przynależność             | R_Corp                                                         |
+| Słowa kluczowe            | Ładowanie, Zatonięcie                                          |
+| Data aktualizacji         | 20230227                                                       |
 
 #### Umiejętność 1 (×3): Cios w Umysł
 
@@ -287,19 +287,19 @@ jeżeli jednostka nie zada obrażeń w tej turze, traci 15 Poczytalności na kon
 
 > Trzecia Tożsamość Ishmael
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | 0                                                           |
-| HP                        | 82 (+2,82 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                       |
-| Poziom obrony             | poziom +1                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×2 (Fatal), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 80% / 60%                                                   |
-| Grzech wyróżniony         | Zawiść                                                      |
-| Przynależność             | Shi                                                         |
-| Słowa kluczowe            | Oddech                                                      |
-| Data aktualizacji         | 20230227                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | 0                                                              |
+| HP                        | 82 (+2,82 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                          |
+| Poziom obrony             | poziom +1                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 80% / 60%                                                      |
+| Grzech wyróżniony         | Zawiść                                                         |
+| Przynależność             | Shi                                                            |
+| Słowa kluczowe            | Oddech                                                         |
+| Data aktualizacji         | 20230227                                                       |
 
 #### Umiejętność 1 (×3): Latający Miecz
 
@@ -401,19 +401,19 @@ Przy HP poniżej 50% zyskuje o 1 więcej Oddechu z efektów Umiejętności
 
 > Czwarta Tożsamość Ishmael
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | 1                                                           |
-| HP                        | 82 (+2,82 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 1–5 / 1–5 / 2–6 / 2–6                                       |
-| Poziom obrony             | poziom +3                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×2 (Fatal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 55% / 20%                                                   |
-| Grzech wyróżniony         | Obżar.                                                      |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcc                          |
-| Słowa kluczowe            | Wstrząs, Rozdarcie                                          |
-| Data aktualizacji         | 20230227                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | 1                                                              |
+| HP                        | 82 (+2,82 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 1–5 / 1–5 / 2–6 / 2–6                                          |
+| Poziom obrony             | poziom +3                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 55% / 20%                                                      |
+| Grzech wyróżniony         | Obżar.                                                         |
+| Przynależność             | Limbus_Company, Limbus_Company_Lcc                             |
+| Słowa kluczowe            | Wstrząs, Rozdarcie                                             |
+| Data aktualizacji         | 20230227                                                       |
 
 #### Umiejętność 1 (×3): Odepchnięcie
 
@@ -525,19 +525,19 @@ Po wygranej w starciu każde trafienie nakłada 1 Wstrząsu
 
 > Piąta Tożsamość Ishmael
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | 2                                                           |
-| HP                        | 90 (+3,1 za poziom)                                         |
-| Szybkość (ulepszenia 1–4) | 1–6 / 2–6 / 2–7 / 2–7                                       |
-| Poziom obrony             | poziom +5                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×2 (Fatal), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 50% / 20%                                                   |
-| Grzech wyróżniony         | Obżar.                                                      |
-| Przynależność             | Atl                                                         |
-| Słowa kluczowe            | Wstrząs, Rozdarcie                                          |
-| Data aktualizacji         | 20230615                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | 2                                                              |
+| HP                        | 90 (+3,1 za poziom)                                            |
+| Szybkość (ulepszenia 1–4) | 1–6 / 2–6 / 2–7 / 2–7                                          |
+| Poziom obrony             | poziom +5                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 50% / 20%                                                      |
+| Grzech wyróżniony         | Obżar.                                                         |
+| Przynależność             | Atl                                                            |
+| Słowa kluczowe            | Wstrząs, Rozdarcie                                             |
+| Data aktualizacji         | 20230615                                                       |
 
 #### Umiejętność 1 (×3): Ciężkie...!
 
@@ -646,19 +646,19 @@ Gdy 1 Sojusznik z najwyższą Szybkością wywołuje [Wybuch Wstrząsu], nakład
 
 > Szósta Tożsamość Ishmael
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 0                                                           |
-| HP                        | 79 (+2,73 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                       |
-| Poziom obrony             | poziom +0                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×2 (Fatal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                             |
-| Grzech wyróżniony         | Żądza                                                       |
-| Przynależność             | Liu                                                         |
-| Słowa kluczowe            | Podpalenie                                                  |
-| Data aktualizacji         | 20230706                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 0                                                              |
+| HP                        | 79 (+2,73 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                          |
+| Poziom obrony             | poziom +0                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                                |
+| Grzech wyróżniony         | Żądza                                                          |
+| Przynależność             | Liu                                                            |
+| Słowa kluczowe            | Podpalenie                                                     |
+| Data aktualizacji         | 20230706                                                       |
 
 #### Umiejętność 1 (×3): Czerwony Kopniak
 
@@ -755,9 +755,9 @@ Zadaje +10% obrażeń Uderzenia za każde 3 Licznika Podpalenia celu (maks. 30%)
 - **Wybór w walce:** Trzymaj dystans. Nabawisz się kontuzji.
 - **Rozpoczęcie ataku:** Zakończę to za moment.
 - **Przełamanie wroga:** To jeden...
-- **Przełamanie:** Kgh...
+- **Przełamanie:** Kh…
 - **Pokonanie wroga:** W rynnę!
-- **Śmierć:** Agh... Przydałaby się... naprawdę... miska makaronu... z wołowiną.
+- **Własna śmierć:** Agh... Przydałaby się... naprawdę... miska makaronu... z wołowiną.
 - **Udana próba:** To nie jest żadnym kłopotem.
 - **Nieudana próba:** Cz... Porażka.
 - **Zwycięstwo:** To... nie było aż tak złe, nie sądzisz?
@@ -768,19 +768,19 @@ Zadaje +10% obrażeń Uderzenia za każde 3 Licznika Podpalenia celu (maks. 30%)
 
 > Siódma Tożsamość Ishmael
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 2                                                           |
-| HP                        | 70 (+2,4 za poziom)                                         |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                       |
-| Poziom obrony             | poziom −2                                                   |
-| Odporności                | Cięcie ×2 (Fatal), Kłucie ×0,5 (Endured), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                             |
-| Grzech wyróżniony         | Lenistwo                                                    |
-| Przynależność             | Molar                                                       |
-| Słowa kluczowe            | Zatonięcie, Wstrząs                                         |
-| Data aktualizacji         | 20230727                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 2                                                              |
+| HP                        | 70 (+2,4 za poziom)                                            |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                          |
+| Poziom obrony             | poziom −2                                                      |
+| Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                                |
+| Grzech wyróżniony         | Lenistwo                                                       |
+| Przynależność             | Molar                                                          |
+| Słowa kluczowe            | Zatonięcie, Wstrząs                                            |
+| Data aktualizacji         | 20230727                                                       |
 
 #### Umiejętność 1 (×3): Gotów do Miażdżenia
 
@@ -881,12 +881,12 @@ Gdy Sojusznik z najniższym Maks. HP trafi awersem i efektem monety nakłada Lic
 - **Bezczynność:** Uff... tak tu gorąco...
 - **Wybór do składu:** Chwytajcie swoje narzędzia, wszyscy.
 - **Wejście na etap:** Gotowa do nurkowania.
-- **Wybór w walce:** Co tam?
+- **Wybór w walce:** O co chodzi?
 - **Rozpoczęcie ataku:** Harponuję cię i rozłupię.
 - **Przełamanie wroga:** No i jak? Boli, jestem pewna.
 - **Przełamanie:** Au...
 - **Pokonanie wroga:** Zgnieciona.
-- **Śmierć:** Ah... Haa... Czy to... koniec?
+- **Własna śmierć:** Ah... Haa... Czy to... koniec?
 - **Udana próba:** Świetnie, udało się!
 - **Nieudana próba:** Ech, nie jestem co do tego pewna...
 - **Zwycięstwo:** No chodź, wracajmy do domu, umyć się i odpocząć.
@@ -897,19 +897,19 @@ Gdy Sojusznik z najniższym Maks. HP trafi awersem i efektem monety nakłada Lic
 
 > Ósma Tożsamość Ishmael
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 3                                                           |
-| HP                        | 68 (+2,3 za poziom)                                         |
-| Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                                       |
-| Poziom obrony             | poziom −3                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×0,5 (Endured), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                             |
-| Grzech wyróżniony         | Pycha                                                       |
-| Przynależność             | Pequod_Crew                                                 |
-| Słowa kluczowe            | Krwawienie, Podpalenie, Oddech                              |
-| Data aktualizacji         | 20240208                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 3                                                              |
+| HP                        | 68 (+2,3 za poziom)                                            |
+| Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                                          |
+| Poziom obrony             | poziom −3                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Pycha                                                          |
+| Przynależność             | Pequod_Crew                                                    |
+| Słowa kluczowe            | Krwawienie, Podpalenie, Oddech                                 |
+| Data aktualizacji         | 20240208                                                       |
 
 #### Umiejętność 1 (×3): Do mnie!
 
@@ -1052,7 +1052,7 @@ Gdy 1 Sojusznik z najwyższą Poczytalnością zabił cel swoim atakiem, zyskuje
 - **Przełamanie wroga:** Our foes cower! This is our opportunity to turn the tide!
 - **Przełamanie:** Hngh...! Hold your stations! The foe has its eyes on me—use this opportunity to strike them!
 - **Pokonanie wroga:** Good! Do not stop until we have slaughtered every last one of them! We shall seek no respite until it is done!
-- **Śmierć:** I-I am Captain Ishmael! I will not fall... here...!
+- **Własna śmierć:** I-I am Captain Ishmael! I will not fall... here...!
 - **Udana próba:** Of course. Has my compass ever led you astray?
 - **Nieudana próba:** Dammit... The fault lies with you, Manager!
 - **Zwycięstwo:** Hail not at this mediocre outcome! Set your sights beyond this puerile victory; our Whale is greater, more evil than this!
@@ -1063,19 +1063,19 @@ Gdy 1 Sojusznik z najwyższą Poczytalnością zabił cel swoim atakiem, zyskuje
 
 > Dziewiąta Tożsamość Ishmael
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | 4                                                           |
-| HP                        | 73 (+2,51 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                       |
-| Poziom obrony             | poziom −1                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×2 (Fatal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                             |
-| Grzech wyróżniony         | Pycha                                                       |
-| Przynależność             | Linton                                                      |
-| Słowa kluczowe            | Oddech, Zatonięcie                                          |
-| Data aktualizacji         | 20240418                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | 4                                                              |
+| HP                        | 73 (+2,51 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                          |
+| Poziom obrony             | poziom −1                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                                |
+| Grzech wyróżniony         | Pycha                                                          |
+| Przynależność             | Linton                                                         |
+| Słowa kluczowe            | Oddech, Zatonięcie                                             |
+| Data aktualizacji         | 20240418                                                       |
 
 #### Umiejętność 1 (×3): Odbicie Zamiataniem
 
@@ -1191,7 +1191,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością atakuje cel z [Zatonięcie], zadaje +
 - **Przełamanie wroga:** Even the old, crusty dirt...
 - **Przełamanie:** Hah...!
 - **Pokonanie wroga:** ... Gets dusted in the end.
-- **Śmierć:** Apolo...gies... Master. I failed... my mission...
+- **Własna śmierć:** Apolo...gies... Master. I failed... my mission...
 - **Udana próba:** But of course. I am a competent Butler.
 - **Nieudana próba:** T-this is... my apologies.
 - **Zwycięstwo:** We made a bit of a ruckus, but we put them all in the bin. Though I'm not sure if this will be to Lady Ryōshū's satisfaction.
@@ -1202,19 +1202,19 @@ Gdy 1 Sojusznik z najwyższą Szybkością atakuje cel z [Zatonięcie], zadaje +
 
 > Dziesiąta Tożsamość Ishmael
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 0                                                           |
-| HP                        | 93 (+3,21 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                       |
-| Poziom obrony             | poziom +5                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×2 (Fatal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 55%                                                         |
-| Grzech wyróżniony         | Pycha                                                       |
-| Przynależność             | Zwei                                                        |
-| Słowa kluczowe            | Wstrząs                                                     |
-| Data aktualizacji         | 20241003                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 0                                                              |
+| HP                        | 93 (+3,21 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                          |
+| Poziom obrony             | poziom +5                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 55%                                                            |
+| Grzech wyróżniony         | Pycha                                                          |
+| Przynależność             | Zwei                                                           |
+| Słowa kluczowe            | Wstrząs                                                        |
+| Data aktualizacji         | 20241003                                                       |
 
 #### Umiejętność 1 (×3): Szermierka Wielkim Mieczem Rycerzy Zwei
 
@@ -1368,7 +1368,7 @@ Na początku walki nakłada 2 [Wzrost Poziomu Obrony] na Tożsamość, której H
 - **Przełamanie wroga:** Should've contracted the Zwei...
 - **Przełamanie:** Wh— huh...?
 - **Pokonanie wroga:** ... or your head wouldn't have been crushed by my greatsword.
-- **Śmierć:** Dammit, they got us... We need to call for reinforcements...
+- **Własna śmierć:** Dammit, they got us... We need to call for reinforcements...
 - **Udana próba:** Ahem, ahem. I'd say our performance might just warrant a bonus for going above and beyond.
 - **Nieudana próba:** Not my client anyway.
 - **Zwycięstwo:** We had some collateral damage... I guess it'll get deducted from the performance review. Hey, at least we managed to protect our client.
@@ -1379,19 +1379,19 @@ Na początku walki nakłada 2 [Wzrost Poziomu Obrony] na Tożsamość, której H
 
 > Jedenasta Tożsamość Ishmael
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 5                                                           |
-| HP                        | 93 (+2,28 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–4 / 3–5 / 4–6 / 4–6                                       |
-| Poziom obrony             | poziom +3                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×1 (Normal), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                             |
-| Grzech wyróżniony         | Zawiść                                                      |
-| Przynależność             | Black_Cloud                                                 |
-| Słowa kluczowe            | Krwawienie                                                  |
-| Data aktualizacji         | 20250206                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 5                                                              |
+| HP                        | 93 (+2,28 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–4 / 3–5 / 4–6 / 4–6                                          |
+| Poziom obrony             | poziom +3                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Zawiść                                                         |
+| Przynależność             | Black_Cloud                                                    |
+| Słowa kluczowe            | Krwawienie                                                     |
+| Data aktualizacji         | 20250206                                                       |
 
 #### Umiejętność 1 (×3): Posprzątanie
 
@@ -1541,9 +1541,9 @@ Na początku walki nakłada 1 [Czarna Chmura] na Tożsamości Klanu Kurokumo prz
 - **Wybór w walce:** Anything left to say?
 - **Rozpoczęcie ataku:** Here I go.
 - **Przełamanie wroga:** My, didn't you know? You've been cut.
-- **Przełamanie:** Ngh...
+- **Przełamanie:** Ugh…
 - **Pokonanie wroga:** How are you keeping up with me this well...?
-- **Śmierć:** ... Kuh. So this... is where the thirty-fourth Captain falls...
+- **Własna śmierć:** ... Kuh. So this... is where the thirty-fourth Captain falls...
 - **Udana próba:** Hah. Are you running short on people to do these chores?
 - **Nieudana próba:** ... These cleanups are underlings' jobs anyway.
 - **Zwycięstwo:** Let's go, Heathcliff. Clean up this mess, will you? And cut off their heads—about three would do. We'll need something to report back, after all.
@@ -1554,19 +1554,19 @@ Na początku walki nakłada 1 [Czarna Chmura] na Tożsamości Klanu Kurokumo prz
 
 > Dwunasta Tożsamość Ishmael
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 6                                                           |
-| HP                        | 70 (+2,28 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                       |
-| Poziom obrony             | poziom +0                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×2 (Fatal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 70% / 40% / 15%                                             |
-| Grzech wyróżniony         | Posępność                                                   |
-| Przynależność             | Family_Ga, H_Corp                                           |
-| Słowa kluczowe            | Rozdarcie, Oddech                                           |
-| Data aktualizacji         | 20250605                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 6                                                              |
+| HP                        | 70 (+2,28 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                          |
+| Poziom obrony             | poziom +0                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 15%                                                |
+| Grzech wyróżniony         | Posępność                                                      |
+| Przynależność             | Family_Ga, H_Corp                                              |
+| Słowa kluczowe            | Rozdarcie, Oddech                                              |
+| Data aktualizacji         | 20250605                                                       |
 
 #### Umiejętność 1 (×3): Szkarłatny Cios
 
@@ -1764,7 +1764,7 @@ Na początku walki Tożsamość z HP równym 50% Maks. HP lub niższym, która u
 - **Przełamanie wroga:** Hmph. You're open!
 - **Przełamanie:** Agh! What the hell—
 - **Pokonanie wroga:** Nice try.
-- **Śmierć:** What a... short-lived spring this is...
+- **Własna śmierć:** What a... short-lived spring this is...
 - **Udana próba:** This is easier than pulling something from my pocket.
 - **Nieudana próba:** ... Wait, let me try that again. Come on, I said let me try that again!
 - **Zwycięstwo:** I wouldn't have participated in the Family Hierarch Evaluation if I was someone who'd let this little victory get to my head. Well... why don't you help me out a little more? I'll double, triple, quintuple your rewards should I become the next Hierarch.
@@ -1775,19 +1775,19 @@ Na początku walki Tożsamość z HP równym 50% Maks. HP lub niższym, która u
 
 > Trzynasta Tożsamość Ishmael
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | wydarzenie 9107                                             |
-| HP                        | 88 (+2,28 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–6 / 2–6 / 3–7 / 3–8                                       |
-| Poziom obrony             | poziom +0                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×1 (Normal), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35%                                                   |
-| Grzech wyróżniony         | Gniew                                                       |
-| Przynależność             | Jeong_Office, Oufi_Coop                                     |
-| Słowa kluczowe            | Wstrząs, Zatonięcie                                         |
-| Data aktualizacji         | 20251106                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | wydarzenie 9107                                                |
+| HP                        | 88 (+2,28 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 2–6 / 2–6 / 3–7 / 3–8                                          |
+| Poziom obrony             | poziom +0                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 65% / 35%                                                      |
+| Grzech wyróżniony         | Gniew                                                          |
+| Przynależność             | Jeong_Office, Oufi_Coop                                        |
+| Słowa kluczowe            | Wstrząs, Zatonięcie                                            |
+| Data aktualizacji         | 20251106                                                       |
 
 #### Umiejętność 1 (×3): Tsuru-giri [鶴斬り]
 
@@ -1999,7 +1999,7 @@ Na początku walki, gdy 1 Sojusznik z najniższą Poczytalnością trafi awersem
 - **Przełamanie wroga:** Let's go! Koi-koi!
 - **Przełamanie:** What a shitty hand...
 - **Pokonanie wroga:** Hmph. You went all-in, didn't you?
-- **Śmierć:** Never thought I'd be cornered like this...
+- **Własna śmierć:** Never thought I'd be cornered like this...
 - **Udana próba:** Hmm. Jangttaeng.
 - **Nieudana próba:** ... Mangtong? Shit, that's the worst possible hand...
 - **Zwycięstwo:** Couldn't you have just enjoyed the game without losing your cool? Seriously, you only have yourself to blame for this mess... *sigh* These notes will be processed as per the game rules observed by our party. I should've raised the observer's cut for unclaimed cash in the contract... If only I'd known.
@@ -2010,19 +2010,19 @@ Na początku walki, gdy 1 Sojusznik z najniższą Poczytalnością trafi awersem
 
 > Czternasta Tożsamość Ishmael
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 7                                                           |
-| HP                        | 92 (+3,05 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 4–7 / 4–7                                       |
-| Poziom obrony             | poziom +4                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×2 (Fatal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 50% / 30%                                                   |
-| Grzech wyróżniony         | Żądza                                                       |
-| Przynależność             | Middle_Finger, Spider_House                                 |
-| Słowa kluczowe            | Krwawienie, Podpalenie                                      |
-| Data aktualizacji         | 20260122                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 7                                                              |
+| HP                        | 92 (+3,05 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 4–7 / 4–7                                          |
+| Poziom obrony             | poziom +4                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 50% / 30%                                                      |
+| Grzech wyróżniony         | Żądza                                                          |
+| Przynależność             | Middle_Finger, Spider_House                                    |
+| Słowa kluczowe            | Krwawienie, Podpalenie                                         |
+| Data aktualizacji         | 20260122                                                       |
 
 #### Umiejętność 1 (×3): Totalny Sznyt
 
@@ -2178,48 +2178,48 @@ Przy Pełnym Rezonansie Zazdrości, podstawowe Umiejętności Tożsamości przyd
 
 #### Kwestie
 
-- **Pozyskanie Persony:** *sigh* C'mon, Mama! I thought I asked you to knock before barging into my room! I mean, it's not like I hate you coming in or anything, just... I was just flipping through some *Fixers Monthly* pages. ... Wanna come read with me and see who our next kill's gonna be, if you're not busy?
-- **Poranne pozdrowienie:** Bruh, this show was rad as hell. I binged the whole season overnight. I think I'm gonna crash in a bit 'til... *yawn* mama gets home. Gee, 24-episode marathon really takes a lot outta ya.
-- **Południowe pozdrowienie:** Go out to eat? Eugh, no thankee. I've got all the food I need in my room. Got nachos, cup noodles... Oh, and bop-tarts, every flavor. Just ignore the trash pile—shove it aside and take a seat.
-- **Wieczorne pozdrowienie:** Mama's gotta carry out the Vengeances solo unlike the other bigger Brothers and Sisters, so she always gets home late. What do I do when I'm alone...? Well, same stuff as always. Watch a Fixer livestream, read some comic books, and... if I see some cool tech, well... Guess I'll try to replicate it?
-- **Rozmowa #1:** Oh yeah, Fixers are peak radical. Duking it out with a badass Fixer, beating the crap outta each other 'till I pop their head off—nothing tops that, right? There's a buncha other stuff ya gotta consider too, like their fighting styles or gear. Like, are they with an Association, the Wings, or running a private Office? Also gotta consider which Workshop they're partnered with, whether they rely on techy stuff or pure physical grind, and wheth—oh c'mon, don't dip halfway through! You asked, didn'tcha?
-- **Rozmowa #2:** Aw man... I've been tryna sell it to everyone, but apparently they're all too busy to read it. One of 'em's training all day, one of 'em's got "places to be," one of 'em's busy with "art,"... Hah, how come no one's interested in peak fiction? Hey, what about you? What? "Verily, the concept of Fixers of Justice is a self-contradictory logical fallacy"? Bro, who gives a shit if it doesn't make sense? It's a comic book!
-- **Rozmowa #3:** Strongest Fixer in the City? You mean, excluding the Red Mist's god-tier era? Maaaybe the Indigo Elder, I'd say... Oh, but not Siegfried. Real talk, Athos or the Jade Qilin, sure, but does Siegfried even belong in this convo? Hmm... Siegfried, huh. The clips make him look kinda OP, but... I'm not sold that he's actually in that league.
-- **Rozmowa po Uptie #1:** My Brothers and Sisters in The Middle are super chill with me... until they check the Book, and their vibes do a total 180. Like there's some invisible wall between them and me. It's probably 'cuz I'm not one of their Sisters yet, even though I'm mama's daughter, so... yeah. Whatever. I'm good. Mama's all I need. Besides, I'll belong in The Middle with them someday.
-- **Rozmowa po Uptie #2:** Duels are cool, sure, but full-on brawls are so much more peak. Like, just look at the Fixer Associations—I mean, come on, Liu farms way more aura than Cinq ever could, no contest. Someday, once I've mastered everything mama teaches me... Maybe I'll get to jump the Liu Association with my Brothers and Sisters in the Middle fam!
-- **Uptie:** Nahh, he folded way too quick. Was tryna see every single move he'd flexed about in interviews and video streams—dude looked exactly like that protagonist from *City Fighter 3* and all... Ugh, I really should've gotten an autograph before I kicked his ass into the afterlife.
+- **Pozyskanie Tożsamości:** *sigh* C'mon, Mama! I thought I asked you to knock before barging into my room! I mean, it's not like I hate you coming in or anything, just... I was just flipping through some *Fixers Monthly* pages. ... Wanna come read with me and see who our next kill's gonna be, if you're not busy?
+- **Poranne powitanie:** Bruh, this show was rad as hell. I binged the whole season overnight. I think I'm gonna crash in a bit 'til... *yawn* mama gets home. Gee, 24-episode marathon really takes a lot outta ya.
+- **Popołudniowe powitanie:** Go out to eat? Eugh, no thankee. I've got all the food I need in my room. Got nachos, cup noodles... Oh, and bop-tarts, every flavor. Just ignore the trash pile—shove it aside and take a seat.
+- **Wieczorne powitanie:** Mama's gotta carry out the Vengeances solo unlike the other bigger Brothers and Sisters, so she always gets home late. What do I do when I'm alone...? Well, same stuff as always. Watch a Fixer livestream, read some comic books, and... if I see some cool tech, well... Guess I'll try to replicate it?
+- **Rozmowa 1:** Oh yeah, Fixers are peak radical. Duking it out with a badass Fixer, beating the crap outta each other 'till I pop their head off—nothing tops that, right? There's a buncha other stuff ya gotta consider too, like their fighting styles or gear. Like, are they with an Association, the Wings, or running a private Office? Also gotta consider which Workshop they're partnered with, whether they rely on techy stuff or pure physical grind, and wheth—oh c'mon, don't dip halfway through! You asked, didn'tcha?
+- **Rozmowa 2:** Aw man... I've been tryna sell it to everyone, but apparently they're all too busy to read it. One of 'em's training all day, one of 'em's got "places to be," one of 'em's busy with "art,"... Hah, how come no one's interested in peak fiction? Hey, what about you? What? "Verily, the concept of Fixers of Justice is a self-contradictory logical fallacy"? Bro, who gives a shit if it doesn't make sense? It's a comic book!
+- **Rozmowa 3:** Strongest Fixer in the City? You mean, excluding the Red Mist's god-tier era? Maaaybe the Indigo Elder, I'd say... Oh, but not Siegfried. Real talk, Athos or the Jade Qilin, sure, but does Siegfried even belong in this convo? Hmm... Siegfried, huh. The clips make him look kinda OP, but... I'm not sold that he's actually in that league.
+- **Rozmowa po synchronizacji 1:** My Brothers and Sisters in The Middle are super chill with me... until they check the Book, and their vibes do a total 180. Like there's some invisible wall between them and me. It's probably 'cuz I'm not one of their Sisters yet, even though I'm mama's daughter, so... yeah. Whatever. I'm good. Mama's all I need. Besides, I'll belong in The Middle with them someday.
+- **Rozmowa po synchronizacji 2:** Duels are cool, sure, but full-on brawls are so much more peak. Like, just look at the Fixer Associations—I mean, come on, Liu farms way more aura than Cinq ever could, no contest. Someday, once I've mastered everything mama teaches me... Maybe I'll get to jump the Liu Association with my Brothers and Sisters in the Middle fam!
+- **Synchronizacja:** Nahh, he folded way too quick. Was tryna see every single move he'd flexed about in interviews and video streams—dude looked exactly like that protagonist from *City Fighter 3* and all... Ugh, I really should've gotten an autograph before I kicked his ass into the afterlife.
 - **Bezczynność:** Leaping across rooftops of the City~ To protect its peace and safety~
-- **Wysłanie:** Yep, saw this coming a mile away. Was chilling in wait mode for this.
+- **Wybór do składu:** Yep, saw this coming a mile away. Was chilling in wait mode for this.
 - **Wejście na etap:** Five... Four... Threetwoone! Here I go!
-- **Podgląd w bitwie:** Didya see that move just now? That detail, man, that was just insane... Is this the way to move? Or—nah, like *this*?
+- **Wybór w walce:** Didya see that move just now? That detail, man, that was just insane... Is this the way to move? Or—nah, like *this*?
 - **Rozpoczęcie ataku:** This is gonna be so dope!
-- **Pochwianie wroga:** Teehee. You malding, bro? Whatchagonna do about it?
-- **Pochwianie:** Argh!
-- **Zabójstwo wroga:** Hah! In your dreams, dumbass~
-- **Śmierć:** Ma... ma...
-- **Test zdany:** Hey, I'm my mama's daughter. 'Course I can handle this.
-- **Test niezdany:** This totally worked in the comic books... Why's it not working?
-- **Okrzyk zwycięstwa:** Ugh... you guys are so lame. I was tryna get home before mama finished work, and now I'm late 'cuz you sad losers kept running away. Looks like I'll only get to watch as far as that Dieci Fixers special episode today in that interview series...
-- **Spełnienie dodatkowych warunków:** Hello, Mister and Miss Fixerinos, don't feel too bad about getting folded. It's not that you guys were weak or unprepared, I'm just that rad, mmkay? Phew... Well, that takes care of the last of the "Up-and-Coming Fixer Offices" featured in *Fixers Monthly*.
-- **Jęk przegranej:** Huh...? Huhhh...!? But mama said... this strat should work for all enemy types... Why...?
+- **Przełamanie wroga:** Teehee. You malding, bro? Whatchagonna do about it?
+- **Przełamanie:** Argh!
+- **Pokonanie wroga:** Hah! In your dreams, dumbass~
+- **Własna śmierć:** Ma... ma...
+- **Udana próba:** Hey, I'm my mama's daughter. 'Course I can handle this.
+- **Nieudana próba:** This totally worked in the comic books... Why's it not working?
+- **Zwycięstwo:** Ugh... you guys are so lame. I was tryna get home before mama finished work, and now I'm late 'cuz you sad losers kept running away. Looks like I'll only get to watch as far as that Dieci Fixers special episode today in that interview series...
+- **Zwycięstwo EX CLEAR:** Hello, Mister and Miss Fixerinos, don't feel too bad about getting folded. It's not that you guys were weak or unprepared, I'm just that rad, mmkay? Phew... Well, that takes care of the last of the "Up-and-Coming Fixer Offices" featured in *Fixers Monthly*.
+- **Porażka:** Huh...? Huhhh...!? But mama said... this strat should work for all enemy types... Why...?
 
 ### 000 LCD Zespół Śledczy OSIR — Ishmael
 
 > Piętnasta Tożsamość Ishmael
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 7                                                           |
-| HP                        | 85 (+2,96 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                       |
-| Poziom obrony             | poziom +3                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×1 (Normal), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 40%                                                         |
-| Grzech wyróżniony         | Gniew                                                       |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcd, Blade_Lineage           |
-| Słowa kluczowe            | Krwawienie, Oddech                                          |
-| Data aktualizacji         | 20260611                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 7                                                              |
+| HP                        | 85 (+2,96 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                          |
+| Poziom obrony             | poziom +3                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 40%                                                            |
+| Grzech wyróżniony         | Gniew                                                          |
+| Przynależność             | Limbus_Company, Limbus_Company_Lcd, Blade_Lineage              |
+| Słowa kluczowe            | Krwawienie, Oddech                                             |
+| Data aktualizacji         | 20260611                                                       |
 
 #### Umiejętność 1 (×3): Sztuka Rozdzierania
 
@@ -2516,48 +2516,48 @@ Na koniec Umiejętności zyskuje 1 [Warsztat Mook - Ye [銳] II Dobycie Ostrza] 
 
 #### Kwestie
 
-- **Pozyskanie Persony:** "A mass outbreak of Distortion shares a common"... uh, common... Tsk. I know I read this part in the manual. Common... Ah... It's gone—I can't remember.
-- **Poranne pozdrowienie:** ... I still can't get used to waking at an hour this late, after idling in bed through the early hours of the day. Back during my life in the Blade Lineage, I would rise before daybreak and set out as my feet would carry me. Here in the LCD, though, one of my seniors seems averse to the idea of getting to work so early in the morning—so I make sure to report in right on the dot.
-- **Południowe pozdrowienie:** I know well enough that excess food dulls the body, so I always try to watch what I'm eating... But it seems rather inappropriate to refuse every sweet treat my seniors offer me. ... Besides, I've never had the chance to taste anything so sweet and scrumptious back home. That's another reason that it's not easy for me to say "No, thank you."
-- **Wieczorne pozdrowienie:** Oh... No, I'm done with work. I was simply committing what I'd learned today to memory—learning something new tends to keep me awake at night. The way of a Salsu, who carves out the path forward by the force of one's blade, is nothing like this company's directive... I suspect the forthcoming lessons won't be easy to digest for me.
-- **Rozmowa #1:** My mentor's mind... is yet to regain its former tranquility. I've much to discuss with him regarding the Blade Lineage and S Corp., but he doesn't seem eager to broach the subject, so I have no choice but to wait indefinitely for his recovery. Until then, I'll do what I must, remaining by his side to offer him what assistance I can. As for what comes after... that's another mystery.
-- **Rozmowa #2:** Resting in warm quarters surrounded by kind and caring seniors... It's a frightening amazement how fast complacency sets in. I'd thought my resolve to return to S Corp. was unshakable, but even that rock-ribbed determination seems to falter as I spend more days in comfort. In times like this, I must remind myself... not to forget. To try all the harder to hold onto the purpose I carried in my heart when I left S Corp.
-- **Rozmowa #3:** Those who sought only the liberty to brandish their swords with abandon have deserted us, while those who shared with us the commitment to someday return to S Corp. had their lives cut short by none other than the sword of their very own mentor. Only I alone... remain unashamed to use the name "Blade Lineage."
-- **Rozmowa po Uptie #1:** These prosthetic arms the Phenomena Deciphering Team provided me were already more than what I could have asked for, and now they've even gifted me such a fine sword... I never thought I'd be shown such generosity when I'm already relying on their hospitality. I intend to make myself useful and earn everything they've given me—and more. I refuse to be the sort of person who takes kindness for granted.
-- **Rozmowa po Uptie #2:** My battle prowess falls short of that of my seniors, nor am I as perceptive or intelligent as the Lady Team Leader. I draw the arc of my blade along the trajectory of my life, I cut down what must be felled, and spill the lifeblood of that which must be killed—human and Distortion alike. For no other reason than that this is how a Salsu must carry herself.
-- **Uptie:** The winds may wear me down, and the rains may weather me hollow, but the edge of my blade shall never dull. Therefore, I will take up my burden as I am bidden to carry myself. *exhale* LCD On-site Investigative Reasoning Team Ishmael—now commencing Distortion capture as directed.
+- **Pozyskanie Tożsamości:** "A mass outbreak of Distortion shares a common"... uh, common... Tsk. I know I read this part in the manual. Common... Ah... It's gone—I can't remember.
+- **Poranne powitanie:** ... I still can't get used to waking at an hour this late, after idling in bed through the early hours of the day. Back during my life in the Blade Lineage, I would rise before daybreak and set out as my feet would carry me. Here in the LCD, though, one of my seniors seems averse to the idea of getting to work so early in the morning—so I make sure to report in right on the dot.
+- **Popołudniowe powitanie:** I know well enough that excess food dulls the body, so I always try to watch what I'm eating... But it seems rather inappropriate to refuse every sweet treat my seniors offer me. ... Besides, I've never had the chance to taste anything so sweet and scrumptious back home. That's another reason that it's not easy for me to say "No, thank you."
+- **Wieczorne powitanie:** Oh... No, I'm done with work. I was simply committing what I'd learned today to memory—learning something new tends to keep me awake at night. The way of a Salsu, who carves out the path forward by the force of one's blade, is nothing like this company's directive... I suspect the forthcoming lessons won't be easy to digest for me.
+- **Rozmowa 1:** My mentor's mind... is yet to regain its former tranquility. I've much to discuss with him regarding the Blade Lineage and S Corp., but he doesn't seem eager to broach the subject, so I have no choice but to wait indefinitely for his recovery. Until then, I'll do what I must, remaining by his side to offer him what assistance I can. As for what comes after... that's another mystery.
+- **Rozmowa 2:** Resting in warm quarters surrounded by kind and caring seniors... It's a frightening amazement how fast complacency sets in. I'd thought my resolve to return to S Corp. was unshakable, but even that rock-ribbed determination seems to falter as I spend more days in comfort. In times like this, I must remind myself... not to forget. To try all the harder to hold onto the purpose I carried in my heart when I left S Corp.
+- **Rozmowa 3:** Those who sought only the liberty to brandish their swords with abandon have deserted us, while those who shared with us the commitment to someday return to S Corp. had their lives cut short by none other than the sword of their very own mentor. Only I alone... remain unashamed to use the name "Blade Lineage."
+- **Rozmowa po synchronizacji 1:** These prosthetic arms the Phenomena Deciphering Team provided me were already more than what I could have asked for, and now they've even gifted me such a fine sword... I never thought I'd be shown such generosity when I'm already relying on their hospitality. I intend to make myself useful and earn everything they've given me—and more. I refuse to be the sort of person who takes kindness for granted.
+- **Rozmowa po synchronizacji 2:** My battle prowess falls short of that of my seniors, nor am I as perceptive or intelligent as the Lady Team Leader. I draw the arc of my blade along the trajectory of my life, I cut down what must be felled, and spill the lifeblood of that which must be killed—human and Distortion alike. For no other reason than that this is how a Salsu must carry herself.
+- **Synchronizacja:** The winds may wear me down, and the rains may weather me hollow, but the edge of my blade shall never dull. Therefore, I will take up my burden as I am bidden to carry myself. *exhale* LCD On-site Investigative Reasoning Team Ishmael—now commencing Distortion capture as directed.
 - **Bezczynność:** Would you mind keeping a little distance when you speak? I was told that pacing about distractedly and crowding around the monitor in confusion are strictly forbidden.
-- **Wysłanie:** ... We're leaving already? Oh, but I haven't finished perusing the manual—Ah, coming!
+- **Wybór do składu:** ... We're leaving already? Oh, but I haven't finished perusing the manual—Ah, coming!
 - **Wejście na etap:** *exhale* Light the lantern and open the path ahead.
-- **Podgląd w bitwie:** ... Step back, please. You are inviting undue danger by coming close.
+- **Wybór w walce:** ... Step back, please. You are inviting undue danger by coming close.
 - **Rozpoczęcie ataku:** Draw the sword... and fell!
-- **Pochwianie wroga:** When a foe's points of liberty are all chained...
-- **Pochwianie:** This may be the time to fall back...
-- **Zabójstwo wroga:** Trap the stones and capture them all!
-- **Śmierć:** Straight and true... was my blade. That alone... is enough.
-- **Test zdany:** It's all thanks to your teachings, seniors.
-- **Test niezdany:** I still have much to learn...
-- **Okrzyk zwycięstwa:** Suppression complete. This should fulfill the terms of the contract, but now we will never know how that soul Distorted into such a form.
-- **Spełnienie dodatkowych warunków:** ... They're coming back. Back from the Distorted form to that of a human. The way of a Salsu would never have achieved this outcome. I finally understand what I must learn here in the OSIR Team before I depart for S Corp.
-- **Jęk przegranej:** Our stones on the board are driven to fatal positions, cornered on every side. We ought to devise a proper strategem to counter this... Oh. A Letter of Explanation and Apology? Oh, no, I'll write it, but it's just that... I... I've never had to write one before... Um, all right. I'll submit it at once if you give me the format.
+- **Przełamanie wroga:** When a foe's points of liberty are all chained...
+- **Przełamanie:** This may be the time to fall back...
+- **Pokonanie wroga:** Trap the stones and capture them all!
+- **Własna śmierć:** Straight and true... was my blade. That alone... is enough.
+- **Udana próba:** It's all thanks to your teachings, seniors.
+- **Nieudana próba:** I still have much to learn...
+- **Zwycięstwo:** Suppression complete. This should fulfill the terms of the contract, but now we will never know how that soul Distorted into such a form.
+- **Zwycięstwo EX CLEAR:** ... They're coming back. Back from the Distorted form to that of a human. The way of a Salsu would never have achieved this outcome. I finally understand what I must learn here in the OSIR Team before I depart for S Corp.
+- **Porażka:** Our stones on the board are driven to fatal positions, cornered on every side. We ought to devise a proper strategem to counter this... Oh. A Letter of Explanation and Apology? Oh, no, I'll write it, but it's just that... I... I've never had to write one before... Um, all right. I'll submit it at once if you give me the format.
 
 ### 000 Haute Couture:: Butik Le Rouge — Ishmael
 
 > Szesnasta Tożsamość Ishmael
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 8                                                           |
-| HP                        | 85 (+2,28 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–5 / 4–6 / 4–6                                       |
-| Poziom obrony             | poziom +0                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×0,5 (Endured), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 50%                                                         |
-| Grzech wyróżniony         | Gniew                                                       |
-| Przynależność             | Le_Rouge, Sisyphe                                           |
-| Słowa kluczowe            | Krwawienie, Ładowanie                                       |
-| Data aktualizacji         | 20260917                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 8                                                              |
+| HP                        | 85 (+2,28 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–5 / 4–6 / 4–6                                          |
+| Poziom obrony             | poziom +0                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 50%                                                            |
+| Grzech wyróżniony         | Gniew                                                          |
+| Przynależność             | Le_Rouge, Sisyphe                                              |
+| Słowa kluczowe            | Krwawienie, Ładowanie                                          |
+| Data aktualizacji         | 20260917                                                       |
 
 #### Umiejętność 1 (×3): Ahh... Nie słyszysz tego, prawda?
 
@@ -2756,27 +2756,27 @@ Przy Pełnym Rezonansie Żądzy otrzymują w tej turze -10% obrażeń od Umieję
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Have you found an outfit to your liking? *chuckle* Go ahead and see how it feels to the touch. They say you can't appreciate the true value of Rouge fashion until you've laid your fingertips on the material.
-- **Poranne pozdrowienie:** The Noir side has been enjoying rather warm sunshine as of late. Maybe this is the season to scrape and rip out the Golden Hide those miserable hoarders are keeping to themselves.
-- **Południowe pozdrowienie:** We use most of the flesh and hide taken from our customers for clothing. But every now and then... I like to sample some myself. Sometimes, the only way to get a better feel for the material... is to personally experience the sensation of having them ground between your teeth... and land on your tongue.
-- **Wieczorne pozdrowienie:** When I take a quick stroll during the off seasons, I often see pieces of the Golden Hide scattered throughout the department store—in the cracks on the walls, lodged inside mannequins... Clothes fashioned from the Golden Hide tend to be the trailblazers of each trend, often becoming so influential that they characterize the whole season.
-- **Rozmowa #1:** There's a limit to how many eyeballs you can rake in with simplistic metrics like high sales volume. The lower floors can scramble to clear out their stock before the season ends and call it a day, but up here... we ask the questions that really matter: *who* buys our product, and *how* do they buy it? Those stupid Noirs on the other side of the floor don't seem to get that, so I have that over them.
-- **Rozmowa #2:** Dear customer, surely you don't think this dress is overpriced? As it should be obvious to discerning eyes like yours, apparel of my design contains a more generous proportion of the Golden Hide. They're in an entirely different class from the clothes downstairs, which only include paltry dregs just so they can mark up their items with false advertising.
-- **Rozmowa #3:** It's not that I don't sympathize with those madmen who wander my shop and their plights. The Voice that the sunshine whispered into my ears was... so warm... and kind... I felt as though it could embrace every last one of my pains.
-- **Rozmowa po Uptie #1:** Though that Voice was my faith, it was never my god. I prayed and prayed, but it only returned the same canned phrases, stretched thin by endless repetition. But our new God, the cherished one... never leaves our prayers unanswered—and never fails to return questions.
-- **Rozmowa po Uptie #2:** When I first heard the Voice whispering in my ears... when the cherished one so graciously accepted the handkerchief I made... I felt like I was about to burst with joy. I have faith that the cherished one will lead us, the flock, in our grief... And eventually bring us Rouges to tear off every last bit of the Golden Hide in the Grand Magasin, so that we would be comforted under its cozy blanket.
-- **Uptie:** Yearn...! Consume...! The Golden Hide is wasted in the hoarding hands of the Noirs—tear them out of the walls! Every last scrap!
+- **Pozyskanie Tożsamości:** Have you found an outfit to your liking? *chuckle* Go ahead and see how it feels to the touch. They say you can't appreciate the true value of Rouge fashion until you've laid your fingertips on the material.
+- **Poranne powitanie:** The Noir side has been enjoying rather warm sunshine as of late. Maybe this is the season to scrape and rip out the Golden Hide those miserable hoarders are keeping to themselves.
+- **Popołudniowe powitanie:** We use most of the flesh and hide taken from our customers for clothing. But every now and then... I like to sample some myself. Sometimes, the only way to get a better feel for the material... is to personally experience the sensation of having them ground between your teeth... and land on your tongue.
+- **Wieczorne powitanie:** When I take a quick stroll during the off seasons, I often see pieces of the Golden Hide scattered throughout the department store—in the cracks on the walls, lodged inside mannequins... Clothes fashioned from the Golden Hide tend to be the trailblazers of each trend, often becoming so influential that they characterize the whole season.
+- **Rozmowa 1:** There's a limit to how many eyeballs you can rake in with simplistic metrics like high sales volume. The lower floors can scramble to clear out their stock before the season ends and call it a day, but up here... we ask the questions that really matter: *who* buys our product, and *how* do they buy it? Those stupid Noirs on the other side of the floor don't seem to get that, so I have that over them.
+- **Rozmowa 2:** Dear customer, surely you don't think this dress is overpriced? As it should be obvious to discerning eyes like yours, apparel of my design contains a more generous proportion of the Golden Hide. They're in an entirely different class from the clothes downstairs, which only include paltry dregs just so they can mark up their items with false advertising.
+- **Rozmowa 3:** It's not that I don't sympathize with those madmen who wander my shop and their plights. The Voice that the sunshine whispered into my ears was... so warm... and kind... I felt as though it could embrace every last one of my pains.
+- **Rozmowa po synchronizacji 1:** Though that Voice was my faith, it was never my god. I prayed and prayed, but it only returned the same canned phrases, stretched thin by endless repetition. But our new God, the cherished one... never leaves our prayers unanswered—and never fails to return questions.
+- **Rozmowa po synchronizacji 2:** When I first heard the Voice whispering in my ears... when the cherished one so graciously accepted the handkerchief I made... I felt like I was about to burst with joy. I have faith that the cherished one will lead us, the flock, in our grief... And eventually bring us Rouges to tear off every last bit of the Golden Hide in the Grand Magasin, so that we would be comforted under its cozy blanket.
+- **Synchronizacja:** Yearn...! Consume...! The Golden Hide is wasted in the hoarding hands of the Noirs—tear them out of the walls! Every last scrap!
 - **Bezczynność:** Don... Desire... The Voice may have faded, but I can't seem to forget it.
-- **Wysłanie:** By my own hand, I will fell anything that dares stand in the cherished one's path.
+- **Wybór do składu:** By my own hand, I will fell anything that dares stand in the cherished one's path.
 - **Wejście na etap:** If this be my calling...!
-- **Podgląd w bitwie:** Hm... Most places'll turn you away if you show up in that getup. Why don't you stop by my shop sometime?
+- **Wybór w walce:** Hm... Most places'll turn you away if you show up in that getup. Why don't you stop by my shop sometime?
 - **Rozpoczęcie ataku:** Whisper your Voice to me again!
-- **Pochwianie wroga:** Stupid...
-- **Pochwianie:** Nailed down... once again...
-- **Zabójstwo wroga:** And... to the exit you go!
-- **Śmierć:** Ah... I collapse to the ground again...
-- **Test zdany:** The cherished one's awakening at the Cradle has enabled this success.
-- **Test niezdany:** ... My faith isn't so weak as to be shaken by this setback.
-- **Okrzyk zwycięstwa:** Le Rouge... has surpassed Le Noir in sales for this season. But this is not nearly enough to satisfy the cherished one. This campaign will never end, not until we've torn away every last piece of the Noirs' Golden Hide and claimed it for ourselves...
-- **Spełnienie dodatkowych warunków:** It took many Seasons, but thanks to the cherished one's blessing, the Noirs on this floor will finally be shown to the exit. All right, then. It's high time for a renovation—let's do away with this sad, depressingly Noir interior and replace it all with the flamboyant, Rouge beauty. We'll have even more customers clamoring for the fashion only Le Rouge can offer!
-- **Jęk przegranej:** Arrgh... The Voice, I—the Voice is gone...! Why have you abandoned me?! No, no, no...! I have to... I have to recite the mantra once again. Remember the Voice... remember the Words...!
+- **Przełamanie wroga:** Stupid...
+- **Przełamanie:** Nailed down... once again...
+- **Pokonanie wroga:** And... to the exit you go!
+- **Własna śmierć:** Ah... I collapse to the ground again...
+- **Udana próba:** The cherished one's awakening at the Cradle has enabled this success.
+- **Nieudana próba:** ... My faith isn't so weak as to be shaken by this setback.
+- **Zwycięstwo:** Le Rouge... has surpassed Le Noir in sales for this season. But this is not nearly enough to satisfy the cherished one. This campaign will never end, not until we've torn away every last piece of the Noirs' Golden Hide and claimed it for ourselves...
+- **Zwycięstwo EX CLEAR:** It took many Seasons, but thanks to the cherished one's blessing, the Noirs on this floor will finally be shown to the exit. All right, then. It's high time for a renovation—let's do away with this sad, depressingly Noir interior and replace it all with the flamboyant, Rouge beauty. We'll have even more customers clamoring for the fashion only Le Rouge can offer!
+- **Porażka:** Arrgh... The Voice, I—the Voice is gone...! Why have you abandoned me?! No, no, no...! I have to... I have to recite the mantra once again. Remember the Voice... remember the Words...!

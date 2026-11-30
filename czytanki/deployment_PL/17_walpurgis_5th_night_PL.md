@@ -12,16 +12,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×14 (poz. 40, 43, 44, 45, 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                          |
-| ------------------ | ------------------------------------------------ |
-| Poziom             | 3                                                |
-| HP                 | 20 (+0,64 za poziom)                             |
-| Szybkość           | 1–4                                              |
-| Sloty akcji        | start: 1/1/1/1 · maks. 1                         |
-| Progi oszołomienia | 70% / 0%                                         |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45   |
-| Typ paniki         | Kościół                                          |
-| Odporności         | Kłucie ×2; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                |
+| ------------------ | ------------------------------------------------------ |
+| Poziom             | 3                                                      |
+| HP                 | 20 (+0,64 za poziom)                                   |
+| Szybkość           | 1–4                                                    |
+| Sloty akcji        | start: 1/1/1/1 · maks. 1                               |
+| Progi oszołomienia | 70% / 0%                                               |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45         |
+| Typ paniki         | Kościół                                                |
+| Odporności         | Kłucie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Zyskując [Dym] lub Licznik [Dym] w walce, zyskaj dodatkowo +1.
 Początek Tury: zyskaj 3 [Wrażliwość], 2 [Wzrost Obrażeń] i 1 [Wzrost Mocy Obrony]
@@ -66,16 +66,16 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 *Wystąpienia: ×12 (poz. 40, 43, 45, 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                          |
-| ------------------ | ------------------------------------------------ |
-| Poziom             | 3                                                |
-| HP                 | 20 (+0,64 za poziom)                             |
-| Szybkość           | 2–4                                              |
-| Sloty akcji        | start: 1/1/1/1 · maks. 1                         |
-| Progi oszołomienia | 70% / 0%                                         |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45   |
-| Typ paniki         | Kościół                                          |
-| Odporności         | Kłucie ×2; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                |
+| ------------------ | ------------------------------------------------------ |
+| Poziom             | 3                                                      |
+| HP                 | 20 (+0,64 za poziom)                                   |
+| Szybkość           | 2–4                                                    |
+| Sloty akcji        | start: 1/1/1/1 · maks. 1                               |
+| Progi oszołomienia | 70% / 0%                                               |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45         |
+| Typ paniki         | Kościół                                                |
+| Odporności         | Kłucie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Zyskując [Dym] lub Licznik [Dym] w walce, zyskaj dodatkowo +1.
 Początek Tury: zyskaj 3 [Wrażliwość], 2 [Wzrost Obrażeń] i 1 [Wzrost Mocy Obrony]
@@ -120,16 +120,16 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 *Wystąpienia: ×4 (poz. 41, 45, 46, 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                          |
-| ------------------ | ------------------------------------------------ |
-| Poziom             | 3                                                |
-| HP                 | 54 (+1,86 za poziom)                             |
-| Szybkość           | 1–3                                              |
-| Sloty akcji        | start: 1/1/1/1 · maks. 1                         |
-| Progi oszołomienia | 40% / -20%                                       |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45   |
-| Typ paniki         | Kościół                                          |
-| Odporności         | Kłucie ×2; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                |
+| ------------------ | ------------------------------------------------------ |
+| Poziom             | 3                                                      |
+| HP                 | 54 (+1,86 za poziom)                                   |
+| Szybkość           | 1–3                                                    |
+| Sloty akcji        | start: 1/1/1/1 · maks. 1                               |
+| Progi oszołomienia | 40% / -20%                                             |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45         |
+| Typ paniki         | Kościół                                                |
+| Odporności         | Kłucie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Zyskując [Dym] lub Licznik [Dym] w walce, zyskaj dodatkowo +1.
 Początek Tury: zyskaj 3 [Wrażliwość], 2 [Wzrost Obrażeń] i 1 [Wzrost Mocy Obrony]
@@ -184,16 +184,16 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 *Wystąpienia: ×37 (poz. 40, 41, 42, 43, 44, 46, 47, 48, 49) · też jako wsparcie.*
 
-| Parametr           | Wartość                                          |
-| ------------------ | ------------------------------------------------ |
-| Poziom             | 3                                                |
-| HP                 | 20 (+0,64 za poziom)                             |
-| Szybkość           | 1–4                                              |
-| Sloty akcji        | start: 1/1/1/1 · maks. 1                         |
-| Progi oszołomienia | 70% / 0%                                         |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45   |
-| Typ paniki         | Kościół                                          |
-| Odporności         | Kłucie ×2; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                |
+| ------------------ | ------------------------------------------------------ |
+| Poziom             | 3                                                      |
+| HP                 | 20 (+0,64 za poziom)                                   |
+| Szybkość           | 1–4                                                    |
+| Sloty akcji        | start: 1/1/1/1 · maks. 1                               |
+| Progi oszołomienia | 70% / 0%                                               |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45         |
+| Typ paniki         | Kościół                                                |
+| Odporności         | Kłucie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Zyskując [Dym] lub Licznik [Dym] w walce, zyskaj dodatkowo +1.
 Początek Tury: zyskaj 3 [Wrażliwość], 2 [Wzrost Obrażeń] i 1 [Wzrost Mocy Obrony]
@@ -238,16 +238,16 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 *Wystąpienia: ×24 (poz. 40, 41, 42, 43, 44, 46, 47, 48) · też jako wsparcie.*
 
-| Parametr           | Wartość                                          |
-| ------------------ | ------------------------------------------------ |
-| Poziom             | 3                                                |
-| HP                 | 20 (+0,64 za poziom)                             |
-| Szybkość           | 2–4                                              |
-| Sloty akcji        | start: 1/1/1/1 · maks. 1                         |
-| Progi oszołomienia | 70% / 0%                                         |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45   |
-| Typ paniki         | Kościół                                          |
-| Odporności         | Kłucie ×2; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                |
+| ------------------ | ------------------------------------------------------ |
+| Poziom             | 3                                                      |
+| HP                 | 20 (+0,64 za poziom)                                   |
+| Szybkość           | 2–4                                                    |
+| Sloty akcji        | start: 1/1/1/1 · maks. 1                               |
+| Progi oszołomienia | 70% / 0%                                               |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45         |
+| Typ paniki         | Kościół                                                |
+| Odporności         | Kłucie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Zyskując [Dym] lub Licznik [Dym] w walce, zyskaj dodatkowo +1.
 Początek Tury: zyskaj 3 [Wrażliwość], 2 [Wzrost Obrażeń] i 1 [Wzrost Mocy Obrony]
@@ -292,16 +292,16 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 *Wystąpienia: ×16 (poz. 40, 41, 42, 44, 45, 47, 48, 49, 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                          |
-| ------------------ | ------------------------------------------------ |
-| Poziom             | 3                                                |
-| HP                 | 54 (+1,86 za poziom)                             |
-| Szybkość           | 1–3                                              |
-| Sloty akcji        | start: 1/1/1/1 · maks. 1                         |
-| Progi oszołomienia | 40% / -20%                                       |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45   |
-| Typ paniki         | Kościół                                          |
-| Odporności         | Kłucie ×2; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                |
+| ------------------ | ------------------------------------------------------ |
+| Poziom             | 3                                                      |
+| HP                 | 54 (+1,86 za poziom)                                   |
+| Szybkość           | 1–3                                                    |
+| Sloty akcji        | start: 1/1/1/1 · maks. 1                               |
+| Progi oszołomienia | 40% / -20%                                             |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45         |
+| Typ paniki         | Kościół                                                |
+| Odporności         | Kłucie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Zyskując [Dym] lub Licznik [Dym] w walce, zyskaj dodatkowo +1.
 Początek Tury: zyskaj 3 [Wrażliwość], 2 [Wzrost Obrażeń] i 1 [Wzrost Mocy Obrony]
@@ -356,16 +356,16 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 *Wystąpienia: ×14 (poz. 40, 43, 44, 45, 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                          |
-| ------------------ | ------------------------------------------------ |
-| Poziom             | 3                                                |
-| HP                 | 20 (+0,64 za poziom)                             |
-| Szybkość           | 1–4                                              |
-| Sloty akcji        | start: 1/1/1/1 · maks. 1                         |
-| Progi oszołomienia | 70% / 0%                                         |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45   |
-| Typ paniki         | Kościół                                          |
-| Odporności         | Kłucie ×2; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                |
+| ------------------ | ------------------------------------------------------ |
+| Poziom             | 3                                                      |
+| HP                 | 20 (+0,64 za poziom)                                   |
+| Szybkość           | 1–4                                                    |
+| Sloty akcji        | start: 1/1/1/1 · maks. 1                               |
+| Progi oszołomienia | 70% / 0%                                               |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45         |
+| Typ paniki         | Kościół                                                |
+| Odporności         | Kłucie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Zyskując [Dym] lub Licznik [Dym] w walce, zyskaj dodatkowo +1.
 Początek Tury: zyskaj 3 [Wrażliwość], 2 [Wzrost Obrażeń] i 1 [Wzrost Mocy Obrony]
@@ -410,16 +410,16 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 *Wystąpienia: ×12 (poz. 40, 43, 45, 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                          |
-| ------------------ | ------------------------------------------------ |
-| Poziom             | 3                                                |
-| HP                 | 20 (+0,64 za poziom)                             |
-| Szybkość           | 2–4                                              |
-| Sloty akcji        | start: 1/1/1/1 · maks. 1                         |
-| Progi oszołomienia | 70% / 0%                                         |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45   |
-| Typ paniki         | Kościół                                          |
-| Odporności         | Kłucie ×2; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                |
+| ------------------ | ------------------------------------------------------ |
+| Poziom             | 3                                                      |
+| HP                 | 20 (+0,64 za poziom)                                   |
+| Szybkość           | 2–4                                                    |
+| Sloty akcji        | start: 1/1/1/1 · maks. 1                               |
+| Progi oszołomienia | 70% / 0%                                               |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45         |
+| Typ paniki         | Kościół                                                |
+| Odporności         | Kłucie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Zyskując [Dym] lub Licznik [Dym] w walce, zyskaj dodatkowo +1.
 Początek Tury: zyskaj 3 [Wrażliwość], 2 [Wzrost Obrażeń] i 1 [Wzrost Mocy Obrony]
@@ -464,16 +464,16 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 *Wystąpienia: ×4 (poz. 41, 45, 46, 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                          |
-| ------------------ | ------------------------------------------------ |
-| Poziom             | 3                                                |
-| HP                 | 54 (+1,86 za poziom)                             |
-| Szybkość           | 1–3                                              |
-| Sloty akcji        | start: 1/1/1/1 · maks. 1                         |
-| Progi oszołomienia | 40% / -20%                                       |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45   |
-| Typ paniki         | Kościół                                          |
-| Odporności         | Kłucie ×2; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                |
+| ------------------ | ------------------------------------------------------ |
+| Poziom             | 3                                                      |
+| HP                 | 54 (+1,86 za poziom)                                   |
+| Szybkość           | 1–3                                                    |
+| Sloty akcji        | start: 1/1/1/1 · maks. 1                               |
+| Progi oszołomienia | 40% / -20%                                             |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45         |
+| Typ paniki         | Kościół                                                |
+| Odporności         | Kłucie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Zyskując [Dym] lub Licznik [Dym] w walce, zyskaj dodatkowo +1.
 Początek Tury: zyskaj 3 [Wrażliwość], 2 [Wzrost Obrażeń] i 1 [Wzrost Mocy Obrony]
@@ -528,16 +528,16 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 *Wystąpienia: ×37 (poz. 40, 41, 42, 43, 44, 46, 47, 48, 49) · też jako wsparcie.*
 
-| Parametr           | Wartość                                          |
-| ------------------ | ------------------------------------------------ |
-| Poziom             | 3                                                |
-| HP                 | 20 (+0,64 za poziom)                             |
-| Szybkość           | 1–4                                              |
-| Sloty akcji        | start: 1/1/1/1 · maks. 1                         |
-| Progi oszołomienia | 70% / 0%                                         |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45   |
-| Typ paniki         | Kościół                                          |
-| Odporności         | Kłucie ×2; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                |
+| ------------------ | ------------------------------------------------------ |
+| Poziom             | 3                                                      |
+| HP                 | 20 (+0,64 za poziom)                                   |
+| Szybkość           | 1–4                                                    |
+| Sloty akcji        | start: 1/1/1/1 · maks. 1                               |
+| Progi oszołomienia | 70% / 0%                                               |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45         |
+| Typ paniki         | Kościół                                                |
+| Odporności         | Kłucie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Zyskując [Dym] lub Licznik [Dym] w walce, zyskaj dodatkowo +1.
 Początek Tury: zyskaj 3 [Wrażliwość], 2 [Wzrost Obrażeń] i 1 [Wzrost Mocy Obrony]
@@ -582,16 +582,16 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 *Wystąpienia: ×24 (poz. 40, 41, 42, 43, 44, 46, 47, 48) · też jako wsparcie.*
 
-| Parametr           | Wartość                                          |
-| ------------------ | ------------------------------------------------ |
-| Poziom             | 3                                                |
-| HP                 | 20 (+0,64 za poziom)                             |
-| Szybkość           | 2–4                                              |
-| Sloty akcji        | start: 1/1/1/1 · maks. 1                         |
-| Progi oszołomienia | 70% / 0%                                         |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45   |
-| Typ paniki         | Kościół                                          |
-| Odporności         | Kłucie ×2; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                |
+| ------------------ | ------------------------------------------------------ |
+| Poziom             | 3                                                      |
+| HP                 | 20 (+0,64 za poziom)                                   |
+| Szybkość           | 2–4                                                    |
+| Sloty akcji        | start: 1/1/1/1 · maks. 1                               |
+| Progi oszołomienia | 70% / 0%                                               |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45         |
+| Typ paniki         | Kościół                                                |
+| Odporności         | Kłucie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Zyskując [Dym] lub Licznik [Dym] w walce, zyskaj dodatkowo +1.
 Początek Tury: zyskaj 3 [Wrażliwość], 2 [Wzrost Obrażeń] i 1 [Wzrost Mocy Obrony]
@@ -636,16 +636,16 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 *Wystąpienia: ×16 (poz. 40, 41, 42, 44, 45, 47, 48, 49, 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                          |
-| ------------------ | ------------------------------------------------ |
-| Poziom             | 3                                                |
-| HP                 | 54 (+1,86 za poziom)                             |
-| Szybkość           | 1–3                                              |
-| Sloty akcji        | start: 1/1/1/1 · maks. 1                         |
-| Progi oszołomienia | 40% / -20%                                       |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45   |
-| Typ paniki         | Kościół                                          |
-| Odporności         | Kłucie ×2; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                |
+| ------------------ | ------------------------------------------------------ |
+| Poziom             | 3                                                      |
+| HP                 | 54 (+1,86 za poziom)                                   |
+| Szybkość           | 1–3                                                    |
+| Sloty akcji        | start: 1/1/1/1 · maks. 1                               |
+| Progi oszołomienia | 40% / -20%                                             |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45         |
+| Typ paniki         | Kościół                                                |
+| Odporności         | Kłucie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Zyskując [Dym] lub Licznik [Dym] w walce, zyskaj dodatkowo +1.
 Początek Tury: zyskaj 3 [Wrażliwość], 2 [Wzrost Obrażeń] i 1 [Wzrost Mocy Obrony]
@@ -698,16 +698,16 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr           | Wartość                                          |
-| ------------------ | ------------------------------------------------ |
-| Poziom             | 3                                                |
-| HP                 | 40 (+1,33 za poziom)                             |
-| Szybkość           | 1–4                                              |
-| Sloty akcji        | start: 1/1/1/1 · maks. 1                         |
-| Progi oszołomienia | 70% / 0%                                         |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45   |
-| Typ paniki         | Kościół                                          |
-| Odporności         | Kłucie ×2; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                |
+| ------------------ | ------------------------------------------------------ |
+| Poziom             | 3                                                      |
+| HP                 | 40 (+1,33 za poziom)                                   |
+| Szybkość           | 1–4                                                    |
+| Sloty akcji        | start: 1/1/1/1 · maks. 1                               |
+| Progi oszołomienia | 70% / 0%                                               |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45         |
+| Typ paniki         | Kościół                                                |
+| Odporności         | Kłucie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Zyskując [Dym] lub Licznik [Dym] w walce, zyskaj dodatkowo +1.
 Początek Tury: zyskaj 3 [Wrażliwość], 2 [Wzrost Obrażeń] i 1 [Wzrost Mocy Obrony]
@@ -752,16 +752,16 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr           | Wartość                                          |
-| ------------------ | ------------------------------------------------ |
-| Poziom             | 3                                                |
-| HP                 | 40 (+1,33 za poziom)                             |
-| Szybkość           | 2–4                                              |
-| Sloty akcji        | start: 1/1/1/1 · maks. 1                         |
-| Progi oszołomienia | 70% / 0%                                         |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45   |
-| Typ paniki         | Kościół                                          |
-| Odporności         | Kłucie ×2; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                |
+| ------------------ | ------------------------------------------------------ |
+| Poziom             | 3                                                      |
+| HP                 | 40 (+1,33 za poziom)                                   |
+| Szybkość           | 2–4                                                    |
+| Sloty akcji        | start: 1/1/1/1 · maks. 1                               |
+| Progi oszołomienia | 70% / 0%                                               |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45         |
+| Typ paniki         | Kościół                                                |
+| Odporności         | Kłucie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Zyskując [Dym] lub Licznik [Dym] w walce, zyskaj dodatkowo +1.
 Początek Tury: zyskaj 3 [Wrażliwość], 2 [Wzrost Obrażeń] i 1 [Wzrost Mocy Obrony]
@@ -806,16 +806,16 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr           | Wartość                                          |
-| ------------------ | ------------------------------------------------ |
-| Poziom             | 3                                                |
-| HP                 | 90 (+3,1 za poziom)                              |
-| Szybkość           | 1–3                                              |
-| Sloty akcji        | start: 1/1/1/1 · maks. 1                         |
-| Progi oszołomienia | 40% / -20%                                       |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45   |
-| Typ paniki         | Kościół                                          |
-| Odporności         | Kłucie ×2; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                |
+| ------------------ | ------------------------------------------------------ |
+| Poziom             | 3                                                      |
+| HP                 | 90 (+3,1 za poziom)                                    |
+| Szybkość           | 1–3                                                    |
+| Sloty akcji        | start: 1/1/1/1 · maks. 1                               |
+| Progi oszołomienia | 40% / -20%                                             |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45         |
+| Typ paniki         | Kościół                                                |
+| Odporności         | Kłucie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Zyskując [Dym] lub Licznik [Dym] w walce, zyskaj dodatkowo +1.
 Początek Tury: zyskaj 3 [Wrażliwość], 2 [Wzrost Obrażeń] i 1 [Wzrost Mocy Obrony]

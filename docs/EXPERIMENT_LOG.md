@@ -617,9 +617,9 @@ liczbami, ograniczenia. Bez tekstów gry i prywatnych ścieżek. Najnowsze na do
   Snapshot `local/cz_snapshot/` i `local/lang_pl_v3/` regenerowalne,
   zignorowane w `.gitignore` (test polityki zaktualizowany razem, 65/65).
 - **Dostawa na Dysk Google (folder kanału):** paczka produkcyjna
-  `LCB_PL_Polski_26917622_v3.zip` (`1C8LtGyPaKaJ_BdK5bJ7CkAGZWDmrJtGt`,
+  `LCB_PL_Polski_26917622_v3.zip` (`<ID Dysku>`,
   `7 574 690` B) oraz Czytanki PL `LCB_Czytanki_PL_2026-11-27.zip`
-  (`1RVUhsYgyv2Hs6hwqliS8JwAZOXzusKzs`, `2 115 411` B, 61 plików MD:
+  (`<ID Dysku>`, `2 115 411` B, 61 plików MD:
   fabula_PL + plik_ID_PL + plik_EGO_PL).
 
 ### E-018 · 2026-11-27 · Formatowanie Czytanek: tabele wyrównane w pionie (konwencja mtgcrawler) i usunięcie technicznych znaczników scen (uwagi właściciela)
@@ -653,8 +653,8 @@ prawostronnie przez `---:` — a nie jako gołe wiersze `|---|---|`;
   tożsamościowa (159/159). Testy: 69/69 (nowe 4 w
   `tests/test_md_table_align.py`, port z mtgcrawler + idempotencja).
 - **Dostawa:** paczka `LCB_Czytanki_PL_2026-11-27.zip` odświeżona na
-  Dysku Google (`1Fz9csdM4jhg1TAOIUNastxaP_yKAqrdh`, `2 125 507` B,
-  61 plików MD; wcześniejsza wersja `1RVUhsYgyv2Hs6hwqliS8JwAZOXzusKzs`
+  Dysku Google (`<ID Dysku>`, `2 125 507` B,
+  61 plików MD; wcześniejsza wersja `<ID Dysku>`
   z E-017 przeniesiona do kosza).
 
 ### E-019 · 2026-11-27 · Integracja trzeciej zwrotki tłumacza (`LC_PL3.zip`) — akta Grzeszników (#1–#12)
@@ -715,13 +715,13 @@ prawostronnie przez `---:` — a nie jako gołe wiersze `|---|---|`;
   `34,16%`** przetłumaczonych liści (v3: 32,32%) — Tłumacz
   (LC_PL1+LC_PL2+LC_PL3) + AI (P01–P68), `0` znaczników diagnostycznych.
 - **Dostawa na Dysk Google (folder kanału):** paczka
-  `LCB_PL_Polski_26917622_v4.zip` (`1oAwOD_r6cKf-GjXx7Fh5mbdbgUqPPABr`,
+  `LCB_PL_Polski_26917622_v4.zip` (`<ID Dysku>`,
   `7 581 096` B) oraz Czytanki `LCB_Czytanki_PL_2026-11-27_v2.zip`
-  (`1-6eX0Uy6U_tGT4C8vHAknZyRjshifjaC`, `2 205 379` B, `65` plików MD;
+  (`<ID Dysku>`, `2 205 379` B, `65` plików MD;
   SHA-256 `463a0a4740d2db86aa3240d73fc99f22f81795999acb15b3e8e781cc03daae10`).
   Poprzednie wersje przeniesione do kosza: paczka v3
-  (`1C8LtGyPaKaJ_BdK5bJ7CkAGZWDmrJtGt`) i Czytanki z E-018
-  (`1Fz9csdM4jhg1TAOIUNastxaP_yKAqrdh`).
+  (`<ID Dysku>`) i Czytanki z E-018
+  (`<ID Dysku>`).
 
 ## E-021 · 2026-11-28 · Patch v5, deploymenty misji i piosenki w Czytankach (fakt z pomiaru)
 
@@ -760,13 +760,13 @@ prawostronnie przez `---:` — a nie jako gołe wiersze `|---|---|`;
   `2 422` plików JSON (`1 420` zmodyfikowanych), **`85 391 / 193 309` =
   `44,17%`** przetłumaczonych liści (v4: 34,16%), `0` znaczników diagnostycznych.
 - **Dostawa na Dysk Google (folder kanału):** paczka
-  `LCB_PL_Polski_26917622_v5.zip` (`1y6cvYlnA_peim__XTGh28R-KSs-qUEkn`) i
+  `LCB_PL_Polski_26917622_v5.zip` (`<ID Dysku>`) i
   Czytanki `LCB_Czytanki_PL_2026-11-28_v3.zip`
-  (`1AcF5S8ttUPWih0qSZx6L1497Iu9d2FbV`, `2 444 164` B, SHA-256
+  (`<ID Dysku>`, `2 444 164` B, SHA-256
   `b1dd9e6a8feec01ac53acd73da010ca695f81d23ac77af07eb4d99ce7e9a106f`).
   Poprzednie wersje przeniesione do kosza (odzyskiwalne): paczka v4
-  (`1oAwOD_r6cKf-GjXx7Fh5mbdbgUqPPABr`) i Czytanki v2
-  (`1-6eX0Uy6U_tGT4C8vHAknZyRjshifjaC`).
+  (`<ID Dysku>`) i Czytanki v2
+  (`<ID Dysku>`).
 - **Testy:** `76/76` po importach i przebudowach. `docs/CZYTANKI.md`
   (seria META: 7 plików + opisy 05/06) i `docs/STATUS.md` (odnośnik do v5)
   zaktualizowane.
@@ -856,9 +856,9 @@ oraz jawne „Pasywki: brak”.
   `967ab6add18a789e7645787d2d9baeaebce3d30b270d0e7ac640137894385deb`
   (v5 = ta sama struktura + 5 rekordów katalogowych zipa).
 - **Dostawa na Dysk Google:** patch
-  `LCB_PL_Polski_26917622_v6.zip` (`1smLctKdFP8syKzun6GwoAS4uTMtxNy3M`) i
+  `LCB_PL_Polski_26917622_v6.zip` (`<ID Dysku>`) i
   Czytanki `LCB_Czytanki_PL_2026-11-28_v6.zip`
-  (`1vqSu5vMg55zd993gfpaYHYy0mMnMTQND`); poprzednie wersje (patch v5,
+  (`<ID Dysku>`); poprzednie wersje (patch v5,
   Czytanki v5) przeniesione do kosza (odzyskiwalne).
 - **Testy:** `76/76` po przebudowach. `docs/CZYTANKI.md` (opis kart) i
   `docs/STATUS.md` (odnośnik do v6) zaktualizowane.
@@ -883,7 +883,7 @@ Reakcja na dwie uwagi właściciela do serii `deployment_PL`:
 - **Czytanki v7:** `dist/LCB_Czytanki_PL_2026-11-28_v7.zip` = 99 plików MD,
   2 562 532 B, SHA-256
   `cc183faf658974f7618f5827c57d09899f2f9aef99cd3d5527ea0228576b1500`;
-  Drive `1oLAqhxvgNFKv0ExCjkxMZLbTu_X96awU`; v6 w koszu. Patch v6 bez zmian.
+  Drive `<ID Dysku>`; v6 w koszu. Patch v6 bez zmian.
 - **Testy:** `76/76`. `docs/CZYTANKI.md` (opis kart) i `docs/STATUS.md`
   zaktualizowane.
 
@@ -897,7 +897,7 @@ potwierdza **0 nagłówków bez poprzedzającej pustej linii**.
 - **Czytanki v8:** `dist/LCB_Czytanki_PL_2026-11-28_v8.zip` = 99 plików MD,
   2 562 510 B, SHA-256
   `76d758f1aa0d71bf371796b86ab22b6b63e4c7db22a7f7b19ad8a6f0fd0bacb8`;
-  Drive `1inkiQ5DS5_cd3Ej2a4JyLclcpdyA3ITX`; v7 w koszu. Patch v6 bez zmian.
+  Drive `<ID Dysku>`; v7 w koszu. Patch v6 bez zmian.
 - **Testy:** `76/76`.
 
 ## E-025 · 2026-11-28 · Fale czysto fabularnych etapów i przesunięte misje rozdz. 1 (zgłoszenie z gry) — Czytanki v9
@@ -943,7 +943,7 @@ kolizjach z story.
 - **Czytanki v9:** `dist/LCB_Czytanki_PL_2026-11-28_v9.zip` = 99 plików MD,
   2 532 807 B, SHA-256
   `2f198dc2c7a7743b044abc1ba2c47625d1d73355f9d95f0d728038eaee06ea25`;
-  Drive `1ZdqbWMCSPpIK6eUhSpTcWXDRhsvC9r0R`; v8 w koszu. Patch v6 bez zmian.
+  Drive `<ID Dysku>`; v8 w koszu. Patch v6 bez zmian.
 - **Testy:** `76/76`. `docs/CZYTANKI.md` i `docs/STATUS.md` zaktualizowane.
 
 ## E-026 · 2026-11-28 · Format „Notatek Dantego": tytuły wpisów, numery i daty zapisków (zgłoszenie właściciela) — Czytanki v10
@@ -977,7 +977,7 @@ kategorii = sekwencja 1..K, każda kategoria ma hasło w słowniku PL.
 - **Czytanki v10:** `dist/LCB_Czytanki_PL_2026-11-28_v10.zip` = 99 plików MD,
   2 535 896 B, SHA-256
   `c2adc62b19782393df66d48a7973c8f6df863355f351c397c38bdc4c337255aa`;
-  Drive `1zKaj-GkRTzrL_lI8AYHVl4eucpzNGu1B`; v9 w koszu. Patch v6 bez zmian.
+  Drive `<ID Dysku>`; v9 w koszu. Patch v6 bez zmian.
 - **Testy:** `76/76`.
 
 ## E-027 · 2026-11-28 · Tłumaczenie 133 brakujących Notatek Dantego (PL==EN) — patch v7 + Czytanki v11
@@ -1019,13 +1019,13 @@ Kurokumo, Monolit, Wędrowiec, Starzec Indygo, Podatek Czasowy, Peccatula
 - **Patch v7:** `dist/LCB_PL_Polski_26917622.zip` = 7 614 185 B, SHA-256
   `368989c678bb5bfbfd44e266a5797ba2284bd26e165a73120ac3f3ccef93f463`;
   2422 JSON (zmodyfikowanych 1429), 85 525/193 309 liści, 0 znaczników
-  diagnostycznych; Drive `15e9BykkCfuRDFpPQCrcSdR2eXabQrRMd`; v6 w koszu;
+  diagnostycznych; Drive `<ID Dysku>`; v6 w koszu;
 - **Czytanki v11:** rebuild `build_meta.py` → `02_notatki_dantego_PL.md`
   ma 99 haseł / 176 zapisków PL (było 43);
   `dist/LCB_Czytanki_PL_2026-11-28_v11.zip` = 99 plików MD, 2 571 855 B,
   SHA-256
   `a31381b047a85921b454ab3e80eb4928bd0ce923c8584536fe4e4a191496dbdf`;
-  Drive `1t_scwmtrrBfE4QG6WdJBGFoH9RCSzXZo`; v10 w koszu.
+  Drive `<ID Dysku>`; v10 w koszu.
 - **Testy:** `76/76`.
 
 **Propozycje terminów bez precedensu (do decyzji właściciela — nie
@@ -1057,10 +1057,42 @@ Wataha, Zakład Korekcyjny Traum Otchłani, Kamienie Księżycowe, Zespół
 Autobusu, bronie rozstrzygające) — bez zmian. **Patch v8:**
 7 614 182 B, SHA-256
 `c8744a472373cb599de9e89ff57a5fa1b4df9e18ef91e7e50bf7fb201e37eeba`;
-Drive `1MwKTmqAXlVt5wkMsok6BlZ92OP7pdcvE`; v7 w koszu. **Czytanki
+Drive `<ID Dysku>`; v7 w koszu. **Czytanki
 v12:** 99 plików MD, 2 571 864 B, SHA-256
 `59622a0f541fa212dbecd71140b2edbeab3b2224147aed88d997ef9df0547324`;
-Drive `1_hR7QKViW0vzBv4OychJgLUsClpBkHX5`; v11 w koszu. Testy `76/76`.
+Drive `<ID Dysku>`; v11 w koszu. Testy `76/76`.
+
+## E-028…E-036 · 2026-11-28…29 · Fala 4: odzywki Tożsamości, limbo, „Kierownik”, komentatorzy, piosenki, start RPGSystem, LC_PL4 (wpis odtworzony w E-086)
+
+Wpisy tego zakresu nie trafiły do dziennika w PR #3; odtworzono je z
+`local/fala4/RESUME.md` (skróty commitów odnoszą się do gałęzi PR #3,
+dostępnej jako `refs/pull/3/head`). Wszystkie wpisy AI z tego okresu były
+zapisywane skryptami `local/pipeline/*` z pominięciem importera — od E-086
+są w magazynie wyłącznie przez zwrotkę `R01`.
+
+- **E-028** — numer nieprzydzielony w żadnym źródle (luka w numeracji).
+  W tym czasie: PRIORYTET-1 nazwy przeciwników/umiejętności (1 568 liści,
+  32 pliki `Enemies*`/`Skills_Enemy*`) i P84-REDO (310 liści, zasada nazw —
+  lekcja 31).
+- **E-029** — odzywki Tożsamości (polecenie właściciela „aż do Canto V”):
+  76 Tożsamości wydanych do 2023-11-16, 7 partii, 1 789 kwestii; etykiety
+  typów kwestii dla wszystkich Tożsamości (6 540 liści). Tożsamości po
+  Canto V zostają po angielsku (D-13, `O-08`).
+- **E-030** — audyt „limbo” (przekłady w paczkach bez zapisu w magazynie):
+  RPGSystem 138 / Announcer 63 / BgmLyrics 5 → dopisane (3 212 liści).
+- **E-031** — Dante = „Kierownik” (kanon Prologu Tłumacza): 211 wpisów AI
+  „Zarządc-” → „Kierownik-”.
+- **E-032 / E-032b** — komentatorzy walki: 1 917/1 917 (parts_50…69).
+- **E-033** — piosenki `BgmLyrics`: 501/501 (parts_70…79) + `BgmLyrics_Pv`.
+- **E-034** — start RPGSystem: parts_81…85 (seq 12526–13230). Uwaga:
+  wcześniejsze opisy „E-034…E-079/E-083 = parts_81…130” były skrótem
+  myślowym — numery E-035…E-038 dotyczą innych prac (niżej i E-037/E-038);
+  kolejne partie RPGSystem mają własne wpisy E-039…E-084.
+- **E-035** — integracja zwrotki Tłumacza `LC_PL4` (13 plików widoków:
+  1 681 przetłumaczonych, 3 263 odziedziczonych, 4 944 adresów,
+  `replaced_ai` 4 775, 0 błędów).
+- **E-036** — zapis paczek fali 4: Announcer + BgmLyrics (2 753 liści) i
+  RPGSystem częściowo (4 114 liści).
 
 ## E-037 · 2026-11-29 · Nowa seria Czytanek: Historie Grzeszników (ID Stories) + rebuild 5 serii PL (patch v15, LC_PL4) — Czytanki v17
 
@@ -1093,14 +1125,14 @@ notatki_dantego` + `05_piosenki` (E-036); `fabula_PL`, `plik_EGO_PL`,
 **Czytanki v17:** `dist/LCB_Czytanki_PL_2026-11-29_v17.zip` = **112
 plików MD** (99 + 13 historii_ID), 3 029 517 B, SHA-256
 `f3a3fa6aed37f12d00f4cb3e6c2e115bcdf3c0bb24e3cddf8c262c2fc4213891`;
-Drive `10K-Xp3kVbjT0974kknkRpW2BtLxWlSDs`; v16 w koszu.
+Drive `<ID Dysku>`; v16 w koszu.
 
 **Patch v15:** `dist/LCB_PL_Polski_26917622.zip` = 7 679 188 B, SHA-256
 `f82c7d13100d06db60be4d33af6f02637fe1102367e7de48a225dd6aeef85146`;
 2424 JSON (1884 zmodyfikowanych), **107 777/193 309 liści**, 0 znaczników
 diagnostycznych — zawiera E-035 (LC_PL4: karty tożsamości + notatki
 Dantego) i E-036 (Announcer + BgmLyrics + RPGSystem 12526–13230);
-Drive `1QjWjeRAb3ImSqmZkTqHP8Q3sjC816J_f`; v14 w koszu. Testy `76/76`.
+Drive `<ID Dysku>`; v14 w koszu. Testy `76/76`.
 
 ## E-038 · 2026-11-29 · Dymki bitewne: ASCII cudzysłowy → polskie „…” (zgłoszenie z gry) — patch v16
 
@@ -1121,8 +1153,8 @@ w parach (46/46). Kwestie `.dlg` PV/EGOVoiceDig i etykiety — czyste (0).
 **Patch v16:** `dist/LCB_PL_Polski_26917622.zip` = 7 679 199 B, SHA-256
 `a20a153d4e9de909f1dc9a96c37758952688f0fa6247db486c1685a01b743ebe`;
 2422 JSON (1884 zm.), 107 777/193 309 liści, 0 znaczników
-diagnostycznych; Drive `1z7V2Y9Ee9AldV46_9HjgKj5KFyLvIzhg`; v15
-`1QjWjeRAb3ImSqmZkTqHP8Q3sjC816J_f` w koszu. Czytanki bez zmian (v17).
+diagnostycznych; Drive `<ID Dysku>`; v15
+`<ID Dysku>` w koszu. Czytanki bez zmian (v17).
 Testy `76/76`.
 
 Nota techniczna: store PL trzyma łamanie wiersza jako literal `\n`
@@ -1139,7 +1171,7 @@ Naprawiony przy okazji efekt uboczny czyszczenia (BAT18-06: zjedzona
 spacja po `</i>`). **Patch v17:** 7 679 066 B, SHA-256
 `169438814192cff64d107d6dc7b776b528779fbeb06ffd0e5cb0745ef5a37410`;
 107 777/193 309 liści, 0 diagnostyki; Drive
-`1IIcvLUFOATdCAKIqWCZxw4mbWSNQ7F8r`; v16 w koszu. Testy `76/76`.
+`<ID Dysku>`; v16 w koszu. Testy `76/76`.
 
 ## E-039 · 2026-11-29 · Wznowienie fali 4: RPGSystem parts_86 (13231–13370) — patch v18
 
@@ -1166,7 +1198,7 @@ wyświetlany — triage, nie blokuje). MANIFEST: **100 729/193 309**
 **Patch v18:** 7 678 908 B, SHA-256
 `4308c31b7da86d8714a7399ebdf6f97c98ca85571561131f20fe4a40618f94a3`;
 2422 JSON (1884 zm.), 107 989/193 309 liści, 0 diagnostyki; Drive
-`1rwaUlVo2jWOB1MurGh8ha2hmdqSrO_Is`; v17 w koszu. RPGSystem stan:
+`<ID Dysku>`; v17 w koszu. RPGSystem stan:
 **684+137=821/6742**; missing 5921 od seq 13371 (rpg_work_g.txt do
 wygenerowania).
 
@@ -1211,7 +1243,7 @@ Siedem chunków w jednej turze (957 seq, ~136–138 każdy; każdy: dump
 **Patch v19:** 7 679 977 B, SHA-256
 `fb82f973830d767b0a86c3628b98e0729bfffaf5d1dbd605cb8d0b14b083e170`;
 2422 JSON (1887 zm.), **109 063/193 309 liści**, 0 diagnostyki;
-Drive `1I2kgkIDjkNxfhyMDNtP7pYSsmDXq60dL`; v18 w koszu.
+Drive `<ID Dysku>`; v18 w koszu.
 
 RPGSystem: **1778/6742** (missing 4964, od 14351; zrzut
 `rpg_work_n.txt` gotowy). Sandbox zrestartowany między turami —
@@ -1258,7 +1290,7 @@ recovery fetch+reset, zrzut `rpg_work_n.txt` regenerowany):
 **Patch v20:** 7 683 049 B, SHA-256
 `13eeea4310b5470c392d351cbc789ac2bb94ecd7e5094265b0108ae9389cbd7f`;
 2422 JSON (1887 zm.), **109 896/193 309 liści**, 0 diagnostyki;
-Drive `1XD5IM39QTL0PkJLcmScRkew8Zk7QjT0h`; v19 w koszu.
+Drive `<ID Dysku>`; v19 w koszu.
 
 RPGSystem: **2469/6742** (missing 4273, od 15051; zrzut
 `rpg_work_s.txt` gotowy). `rpg_reuse.py` → en2pl **2404**
@@ -1303,7 +1335,7 @@ Pięć chunków w jednej turze (681 seq, 130–140 każdy; 4/3/0/0/0 dup):
 **Patch v21:** 7 685 770 B, SHA-256
 `9f2c222b0d6a85632c068c7d6dd21e6af86535c3525c221fab8b6925ad346ac3`;
 2422 JSON (1887 zm.), **110 760/193 309 liści**, 0 diagnostyki;
-Drive `1cN1jxzT1cjvZTB7X7g2WQaW_NUJ2bOUE`; v20 w koszu.
+Drive `<ID Dysku>`; v20 w koszu.
 
 RPGSystem: **3150/6742** (missing 3592, od 15751; zrzut
 `rpg_work_x.txt` gotowy). `rpg_reuse.py` range rozszerzony do
@@ -1341,7 +1373,7 @@ Sześć chunków w jednej turze (840 seq, 140/134/139/138/140/138; dup
 
 **Patch v22:** 7 687 162 B, SHA-256 `1f83fbbf…`; 2422 JSON (1887
 zm.), **111 216/193 309 liści**, 0 diagnostyki; Drive
-`1gp8ewWFFQM2GrCt4zepWApL2ECqIWOXn`; v21 w koszu.
+`<ID Dysku>`; v21 w koszu.
 
 - **parts_108** (16311–16450, 140): Carmen=słońce (żeńska; głos
   #E1B643 nad kokonem dziecka), Jeanne i Złota Gałąź (wymiana matki
@@ -1356,7 +1388,7 @@ zm.), **111 216/193 309 liści**, 0 diagnostyki; Drive
 **Patch v23:** 7 687 086 B, SHA-256
 `204a9d4c09574e4243af6ff34ec9404bd4910797595f5c4d02e38a0cfe90d246`;
 2422 JSON (1887 zm.), **111 697/193 309 liści**, 0 diagnostyki;
-Drive `15IUx8zxxulTiw859SZkrlPATWLPqsY29`; v22 w koszu.
+Drive `<ID Dysku>`; v22 w koszu.
 
 RPGSystem: **3839/6742** (missing 2903, od 16591; zrzut
 `rpg_work_ad.txt` do wygenerowania). en2pl **3077** STALE — range
@@ -1389,7 +1421,7 @@ Cztery chunki w jednej turze (548 seq, 138/137/138/135; dup 0/1/0/0):
 **Patch v24:** 7 689 648 B, SHA-256
 `5c1f8d99fc2a3649dbbbbbe40805d4ba3e59b306ba0b55eb5560c29538a5ca7b`;
 2422 JSON (1887 zm.), **112 323/193 309 liści**, 0 diagnostyki;
-Drive `17VVxNwv6UH7VOWqvCRdSDpFl5ylhtrJ0`; v23 w koszu.
+Drive `<ID Dysku>`; v23 w koszu.
 
 RPGSystem: **4527/6742** (missing 2215, od 17151; zrzut
 `rpg_work_ah.txt` do wygenerowania). en2pl **3892** (range (81,110)).
@@ -1424,7 +1456,7 @@ Trzy chunki w jednej turze (416 seq, 138/138/140; dup 1/0/1):
 **Patch v25:** 7 690 868 B, SHA-256
 `a423226351fbd7e9428e95e264c29c353a653d336860b81ad7bee70102605867`;
 2422 JSON (1887 zm.), **112 857/193 309 liści**, 0 diagnostyki;
-Drive `1JkO58T3_7sx8lHZlP7ATt6hjuUzgIZzH`; v24 w koszu.
+Drive `<ID Dysku>`; v24 w koszu.
 
 RPGSystem: **4805/6742** (missing 1937, od 17571; zrzut
 `rpg_work_ak.txt` do wygenerowania). Nowy kanon: Rozmyślania Zdobyczy
@@ -1457,7 +1489,7 @@ Trzy chunki w jednej turze (413 seq, 139/138/136; dup 0/1/1):
 **Patch v26:** 7 690 798 B, SHA-256
 `cff084b4728bd8cc2e3b396f2a67acf319e43a0458bbc185c7c5d64bb90ae410`;
 2422 JSON (1887 zm.), **113 296/193 309 liści**, 0 diagnostyki;
-Drive `1zX8w7Zifr3FwtFe7qOaOPUGgv2fdQYcm`; v25 w koszu.
+Drive `<ID Dysku>`; v25 w koszu.
 
 RPGSystem: **5079/6742** (missing 1663, od 17991; zrzut
 `rpg_work_an.txt` do wygenerowania). Nowy kanon: Fragment Mapy (Map
@@ -1467,7 +1499,7 @@ Fragment), Hala Odzieży Codziennej (Casualwear Hall), Hala Jedzenia
 EN 1:1, Camemblack Scabbardfish EN 1:1, Zupa Chef (Soup Chef),
 Cieniowe (the Shadowed), „robaczy-robaczy” (buggy-buggy).
 
-## E-073…E-079 · 2026-12-01 · Fala 4 ciąg dalszy: RPGSystem parts_120…126 (17991–18970) — patch v27
+## E-073…E-079 · 2026-11-30 (pierwotnie błędnie 2026-12-01) · Fala 4 ciąg dalszy: RPGSystem parts_120…126 (17991–18970) — patch v27
 
 Siedem chunków w jednej turze (915 seq, 134/139/140/136/138/133/135; dup
 0/0/0/0/0/0/1):
@@ -1514,7 +1546,7 @@ Siedem chunków w jednej turze (915 seq, 134/139/140/136/138/133/135; dup
 **Patch v27:** 7 694 109 B, SHA-256
 `51bd54d07b00fcb5aacad1a950397fa28421bdb0f4e67f22bfcab131c343b484`;
 2422 JSON (1887 zm.), **114 349/193 309 liści**, 0 diagnostyki;
-Drive `1-qyASzdpwiHebT2L70HGAGOlfixsMz-H`; v26 w koszu.
+Drive `<ID Dysku>`; v26 w koszu.
 
 RPGSystem: **5765/6742** (missing 977, od 18971; zrzut
 `rpg_work_au.txt` do wygenerowania). Nowy kanon: Garbarz (Tanner),
@@ -1525,7 +1557,7 @@ wyrzutu, Certyfikat Autentyczności, Prestiżowy Tier, skórownicy,
 Izba Cięcia, garbarnia, Cichy Deathmatch, „kłutki-kłucie”, „Zakres”
 — język systemowy B3 CAPS→PL CAPS.
 
-## E-080…E-084 · 2026-12-01 · Fala 4 finał: RPGSystem parts_127…130 KOMPLETNY (18971–19405) + resztki PV/StoryTheater — patch v28
+## E-080…E-084 · 2026-11-30 (pierwotnie błędnie 2026-12-01) · Fala 4 finał: RPGSystem parts_127…130 KOMPLETNY (18971–19405) + resztki PV/StoryTheater — patch v28
 
 Cztery chunki + sprzątanie w jednej turze; sandbox restart ×1 (recovery
 fetch+reset --hard origin skuteczna):
@@ -1576,7 +1608,7 @@ parts_129).
 **Patch v28:** 7 695 807 B, SHA-256
 `3607a0bef899c4d08ee07c8277de065ed7e3b0a4708bb72b0d71b3e7c1da77ff`;
 2424 JSON (1892 zm.), **114 977/193 311 liści = 59,48%**, 0 diagnostyki;
-Drive `1vf7BIr2ExkV57nQvyAR0OCyCG06momtO`; v27 w koszu.
+Drive `<ID Dysku>`; v27 w koszu.
 
 ## E-085 · 2026-11-30 · Audyt PR #3 i dokumentacji (stan po scaleniu `3f937e4`)
 
@@ -1590,7 +1622,7 @@ magazynu z rejestrem zwrotek, przegląd dokumentów wobec `D-01`…`D-12`.
 w bajt (`3607a0be…`, 7 695 807 B, 114 977/193 311 liści); 5 z 6 serii Czytanek
 PL odtwarza się bez różnic; Hangul w PL tylko w 3 uprawnionych wpisach.
 
-**Uchybienia (naprawiane w E-086…E-089):**
+**Uchybienia (naprawione w E-086…E-089):**
 1. ~28 465 wpisów AI w rodzinach, które `D-11` rezerwuje dla Tłumacza (fala 4 —
    polecenia właściciela zapisane wyłącznie w `local/fala4/RESUME.md`), bez
    decyzji w `DECYZJE.md` i bez korekty `AGENTS.md`/`PLAN_TLUMACZENIA_AI.md`.
@@ -1606,3 +1638,121 @@ PL odtwarza się bez różnic; Hangul w PL tylko w 3 uprawnionych wpisach.
 6. `czytanki/plik_ID_PL/` nieaktualny wobec magazynu (12 plików).
 7. Opis PR #3 kończy się na E-014; `local/fala4/scope.json` = 97% limitu pliku;
    Czytanki PL bez jednego polecenia budującego z repozytorium.
+
+## E-086 · 2026-11-30 · Magazyn: StaticData do najnowszej wersji i jedna procedura AI (rejestr zwrotek, `R01`)
+
+- **StaticData:** `tools/import_data.py --static-data` z lustra OpenLethe
+  `281f0bf9` (2026-11-27, „update resources”) zamiast `8f24cba5` (dane
+  2026-11-12). Sprawdzenie buildu: wszystkie 52 pliki `Localize/en`
+  zmienione w tym commicie są identyczne (JSON) z naszym `index/localize/en`
+  = **ten sam build Steam `26917622`** — StaticData i Localize są wreszcie z
+  jednego buildu. Zmiany: 20 plików (m.in. `personality`, `skill`,
+  `passive`, `battle-story`, `storytheater-personality`): tabele dla
+  Tożsamości `10117` (Yi Sang) i `11217` (Gregor) z łatki 2026-11-26.
+  `story_index.py`: obie historie przypisane z danych zamiast reguły nazw.
+  Tabele `storytheater-dantenote` i `…-detail` dograno w E-026 z pominięciem
+  importera (brak w `MANIFEST.json`) — są teraz w `STATIC_TABLES` (17 tabel,
+  1 348 plików), a test pilnuje zgodności `index/` z manifestem.
+  Nowszego buildu gry niż `26917622` brak (Dysk: brak nowszego `LCB_DANE_*`;
+  lustro TW `story-data` 2026-11-26 = ten sam dzień).
+- **Rejestr zwrotek:** `zwrotki/REJESTR.json` (kolejność: `P01-P50` AI,
+  `LC_PL1`…`LC_PL4` Tłumacz, `R01`, `K01` AI) + `tools/rebuild_store.py`
+  (`--write` odtwarza `tlumaczenie/` kanonicznym importerem, `--check`
+  porównuje bajt w bajt; krok CI na Ubuntu i Windows; importer zapisuje LF
+  niezależnie od systemu).
+- **Odtworzenie:** sama sekwencja `P01`–`P50` + `LC_PL1`–`4` daje 11 934
+  wpisy Tłumacza (100% zgodne z magazynem) i 35 096 wpisów AI; **60 687
+  wpisów AI nie miało żadnej zwrotki** (P51–P87, fala 4), 19 kolejnych
+  różniło się od swoich zwrotek (korekta E-031 „Kierownik”).
+- **`R01`** = `tools/export_zwrotka_ai.py --tryb ai --bazowy <odtworzenie>`
+  na stanie `3f937e4`: 42 pliki w formacie widoków, **39 889 elementów /
+  60 704 adresy**; import przez `--ai`: 0 błędów, 0 ostrzeżeń (wszystkie
+  bramki: adresy, źródło, tokeny, Hangul).
+- **Normalizacja przez importer (jedyne różnice treści wobec v28):**
+  2 828 wpisów AI miało dosłowne `\n` (dwa znaki) zamiast łamania wiersza
+  (EN/KR i wszystkie wpisy z importera mają prawdziwe łamania — notatka
+  „literal `\n`” z RESUME była obejściem skryptów fali 4) → prawdziwe
+  łamania; 9 wpisów bez spacji na brzegach; 2 puste wpisy dla nieużywanych
+  tekstów KR `[미사용]` (`rpg-loc-dialogue-theater-b/c.json`, brak EN) nie są
+  przekładem i odpadły — paczka ma 2 422 zamiast 2 424 plików.
+  `tlumaczenie/MANIFEST.json` ma znów build, źródło i SHA-256 Localize
+  (wcześniej `null` — zapis spoza importera).
+- **Wycofane:** skrypty zapisujące magazyn z pominięciem importera
+  (`local/pipeline/fala4_apply.py`, `…_kierownik_apply.py`,
+  `…_names_apply.py`, `…_p84_apply.py`, `…_pv_apply.py`,
+  `skills_batch_apply.py`, `tr_dante/dante_notes_apply.py`) i pochodny
+  `local/fala4/scope.json` (10,1 MB = 97% limitu pliku); `local/README.md`
+  opisuje katalog jako archiwum. Decyzja: **D-13**.
+
+## E-087 · 2026-11-30 · Etykiety kwestii AI według kanonu Tłumacza (`K01`)
+
+Fala 4 nadała etykietom typów kwestii (`PersonalityVoiceDlg/*.desc`) własne
+nazwy, sprzeczne z etykietami Tłumacza z `LC_PL1`–`4` dla **tego samego KR**
+(np. `인격 획득`: AI „Zdobyto Tożsamość” vs Tłumacz „Pozyskanie Tożsamości”;
+`인격 편성`: „Wtrącenie” vs „Wybór do składu”; `흐트러질 시 대사`:
+„Pochwianie” vs „Przełamanie”; „Rozmowa #1” vs „Rozmowa 1”; „Rozmowa po
+Synchronizacji #1” vs „Rozmowa po synchronizacji 1”). Korekta procedurą
+D-13: eksport `--tryb ai --pliki '*Voice*'`, zamiana `PL:` na etykietę
+Tłumacza o identycznym KR (warianty numerowane = etykieta + numer;
+`본인 사망 시` → „Własna śmierć”), zwrotka **`K01`: 1 066 elementów** w 73
+plikach. Etykiety E.G.O (`EGOVoiceDig`) bez odpowiednika u Tłumacza — bez
+zmian. Plik ID PL ma teraz jednolite etykiety (0 × „Uptie”, „Wysłanie”,
+„Pozyskanie Persony”).
+
+## E-088 · 2026-11-30 · Czytanki jednym poleceniem i Czytanki v18
+
+- `tools/build_czytanki.py`: buduje paczkę z repozytorium, snapshot w
+  ignorowanym `build/czytanki/` (koniec z ręcznym `local/cz_snapshot`),
+  uruchamia 6 builderów PL z jawnymi argumentami; `--jezyki en kr` dla
+  fabuły i pliku ID EN/KR; `--zip` pakuje serie PL deterministycznie.
+  `build_deployments.py` domyślnie czyta ten snapshot.
+- **Angielskie etykiety w Czytankach PL:** `build_profiles.py` i
+  `build_deployments.py` brały etykiety odporności z listy EN („Fatal”,
+  „Endured”, „Normal”), a plik ID miał wiersz „Progi Stagger”. Etykiety
+  pochodzą teraz z `ResistText` gry w języku Czytanki (PL: Zabójcza / Słaba /
+  Zwykła / Odporna / Nieskut. / Niewrażl.; EN bez zmian poza „Endure” jak w
+  grze), wiersz = „Progi Oszołomienia (HP)” (słownik: 흐트러짐 = Oszołomienie).
+  5 tekstów AI z „Fatal” w treści poprawiła zwrotka **`K02`** (7 adresów,
+  procedura D-13). W seriach PL 0 × „Fatal/Endured/Stagger” (poza
+  nieprzetłumaczoną fabułą Canto IV — zakres Tłumacza).
+- Zmiany treści: `plik_ID_PL` (12 plików — był nieaktualny wobec magazynu,
+  audyt E-085; plus `K01` i nowe Tożsamości `10117`/`11217`), `plik_ID_EN/KR`
+  (nowe Tożsamości w 2 plikach, etykiety odporności we wszystkich 12),
+  `deployment_PL` (31 plików: etykiety odporności, nowe StaticData),
+  `plik_META_PL` (spis, `K02`). `fabula_PL`, `plik_EGO_PL`, `historie_ID_PL` bez
+  zmian.
+- **Czytanki v18:** `dist/LCB_Czytanki_PL_2026-11-30_v18.zip` = **112 plików
+  MD** (6 serii), 3 047 459 B, SHA-256
+  `fc69e5551cd2a5acb984a34eab16ddcd7af1a27592cc7f7669111e22dbb6382e`.
+
+## E-089 · 2026-11-30 · Patch v29 i dokumentacja po audycie
+
+- **Patch v29:** `dist/LCB_PL_Polski_26917622.zip` = 7 692 003 B, SHA-256
+  `b27447b98fe70f1479ffc6bff333d634341523a9023d06a8a0f9c571938c3fe6`;
+  2 422 JSON (1 890 zmodyfikowanych), **114 975 / 193 309 liści = 59,48%**,
+  0 znaczników diagnostycznych. Porównanie liść po liściu z v28 (odbudowanym
+  z `3f937e4` bajt w bajt): 2 840 zmian łamań/spacji (E-086), 1 066 etykiet
+  (E-087), 7 adresów `K02`, 2 nieużywane pliki KR mniej; nic więcej.
+- **Magazyn:** 11 934 wpisy Tłumacza, 95 781 AI, 1 552 pliki; zgodny z
+  rejestrem `P01-P50` → `LC_PL1`–`4` → `R01` → `K01` → `K02`
+  (`rebuild_store.py --check`).
+- **Znana luka (następna paczka AI, nie korekta):** ok. 7 100 wpisów AI ma PL
+  identyczne z EN; większość to nazwy własne i kody zgodne ze słownikiem, ale
+  nazwy pasywek przeciwników i Anomalii (`Passives_Enemy` 308,
+  `Passives_Abnormality*` ~1 060, np. „Injured Augmentation” = 부상당한 강화
+  육체) zostały 1:1 po angielsku wbrew lekcji 31 — 646 takich nazw widać w
+  deploymentach PL. Do przełożenia jako paczka `B01` (D-13,
+  `export_zwrotka_ai.py --tryb ai --pliki 'Passives_*'`).
+- **Dokumentacja:** D-13 i `O-08` w `DECYZJE.md` (zakres fali 4, zakaz fabuły
+  Canto V+, otwarte odzywki po Canto V), D-11 bez nieaktualnej bramki;
+  `AGENTS.md`, `PLAN_TLUMACZENIA_AI.md` (sekcja „Jedna procedura”),
+  `WORKFLOW.md` (pełna tabela narzędzi + procedura), `ENVIRONMENT.md`
+  (katalogi zgodne z D-12, kontrola `rebuild_store`), `CZYTANKI.md` (6 serii,
+  jedno polecenie), `README.md`, `STATUS.md` od nowa; wpis E-028…E-036
+  odtworzony; daty „2026-12-01” → 2026-11-30; 44 identyfikatory Dysku
+  usunięte z dokumentów (pozostają w historii Git sprzed tego PR).
+- **Testy:** 84/84 (nowe: `tests/test_store_registry.py` — eksport/import,
+  normalizacja `\n`, kolejność i priorytet Tłumacza w rejestrze, wykrycie
+  zapisu z pominięciem importera, walidacja rejestru; dokumentacja: każde
+  `tools/*.py` w tabeli WORKFLOW, brak identyfikatorów Dysku; `index/`
+  zgodny z manifestem). Lekcja 32 w `LESSONS.md`.

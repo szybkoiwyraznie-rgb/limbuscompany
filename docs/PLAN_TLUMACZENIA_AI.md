@@ -2,7 +2,7 @@
 
 Dokument opisuje architekturę techniczną oraz podział materiału na paczki robocze przygotowane dla agentów Arena zgodnie z decyzją **`D-11`** (wzorowaną na repozytorium `wherewindsmeet`).
 
-> **Bramka startowa:** Repozytorium, narzędzia i podział na 87 paczek są gotowe technicznie. Agenty **nie rozpoczynają tłumaczenia** do momentu wyraźnego sygnału właściciela projektu.
+> **Stan (2026-11-30):** sygnał startowy padł; paczki `P01`–`P87` są wykonane, a fala 4 (zakres zatwierdzony przez właściciela ponad D-11) zakończona — zakres, zakaz fabuły Canto V+ i otwarta decyzja `O-08` są w **[D-13](DECYZJE.md)**. W magazynie: `P01`–`P50` jako oryginalne zwrotki, `P51`–`P87` i fala 4 w zwrotce rekonstrukcyjnej `R01`, korekta etykiet `K01` (E-086, E-087). **Każda nowa praca AI idzie jedną procedurą — sekcja 4.**
 
 ---
 
@@ -70,13 +70,30 @@ Dokument opisuje architekturę techniczną oraz podział materiału na paczki ro
 3. **Przekład zgodnie z `paczki_ai/SLOWNIK_TERMINOW.md` i zapis gotowej zwrotki w `zwrotki/ai/`:**
    - Każda paczka ma unikalną ścieżkę docelową `zwrotki/ai/PXX_<slug>.md` zapisaną w `paczki_ai/MANIFEST.json`.
    - Jeżeli kilka agentów Arena pracuje równolegle na osobnych gałęziach/sesjach, każdy zapisuje wyłącznie własne pliki `zwrotki/ai/PXX_*.md` — brak kolizji nazw plików.
-4. **Walidacja tokenów i atomowy import do `tlumaczenie/` z oznaczeniem `"origin": "ai"`:**
+4. **Rejestr i import (wszystkie bramki, `"origin": "ai"`):** dopisz zwrotkę do `zwrotki/REJESTR.json`, potem
    ```bash
-   python3 tools/import_zwrotki.py --ai zwrotki/ai/P01_1a_fundament_bojowy_cz01.md
+   python3 tools/rebuild_store.py --write && python3 tools/rebuild_store.py --check
    ```
-   (lub zbiorczo po scaleniu wielu zwrotek: `python3 tools/import_zwrotki.py --ai zwrotki/ai/`).
+   (bezpośrednie `import_zwrotki.py --ai` bez wpisu w rejestrze kończy się błędem `--check` w CI).
 5. **Zbudowanie grywalnej paczki językowej / pakietów dla Tłumacza:**
    - Grywalna paczka `Lang/Polski/` (Tłumacz + AI): `python3 tools/build_lang.py`
    - Paczka wyłącznie z przekładu Tłumacza (bez AI): `python3 tools/build_lang.py --no-ai`
    - Pełny pakiet roboczy dla Tłumacza (wpisy AI są automatycznie pomijane, pola `PL:` pozostają puste): `python3 tools/build_package.py --wypelnij-pl --version <N>`
    - Pakiet weryfikacyjny wyłącznie z wpisami AI: `python3 tools/build_package.py --tylko-ai --version <N>`
+
+---
+
+## 4. Jedna procedura dla każdego przekładu AI (`D-13`)
+
+| Sytuacja | Plik roboczy | Zwrotka | Do magazynu |
+|---|---|---|---|
+| nowa paczka w zakresie D-11 | `prepare_ai_batches.py --render Pnn` | `zwrotki/ai/Pnn_<slug>.md` | wpis w `REJESTR.json` → `rebuild_store.py --write` |
+| nowa praca w zakresie D-13 (np. po decyzji `O-08`) | `export_zwrotka_ai.py --tryb puste --id Bnn --pliki '<wzorzec>'` | `zwrotki/ai/Bnn_<slug>/` | jw. |
+| korekta istniejących wpisów AI (terminologia, kanon Tłumacza) | `export_zwrotka_ai.py --tryb ai --id Knn --pliki '<wzorzec>'` → zmienione tylko `PL:`, tylko zmienione elementy | `zwrotki/ai/Knn_<slug>/` | jw. |
+| zwrotka Tłumacza | — | `zwrotki/tlumacz/LC_PLn/` (`"pochodzenie": "tlumacz"`) | jw. |
+
+Zasady: tylko linie `PL:` są edytowane; `StoryData/` nie jest eksportowane;
+wpisy Tłumacza nie są eksportowane i nie dają się nadpisać; przed pracą
+sprawdź kanon Tłumacza dla tych samych tekstów KR; pomocnicze
+`ai_batch_dump.py` / `validate_batch.py` służą tylko do wypełniania pliku
+roboczego. Żadne skrypty nie zapisują `tlumaczenie/` bezpośrednio.

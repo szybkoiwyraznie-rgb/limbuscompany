@@ -17,9 +17,10 @@
  4. przekazuje pakiet ────────────────────────────────────────────────▶  5. wypełnia PL:
                                                                             zwraca pliki .md
  6. wrzuca zwrotkę na Dysk  ◀────────────────────────────────────────────
-                                    7. import (bramki), raport braków
+                                    7. zwrotka → zwrotki/ + REJESTR.json
+                                       rebuild_store --write (bramki)
                                        build_lang → dist/LCB_PL_*.zip
-                                       Czytanki EN/PL
+                                       build_czytanki → czytanki/
  8. instaluje Lang/, testuje w grze,
     zgłasza wynik / zrzuty           9. wpis w EXPERIMENT_LOG, STATUS,
                                        poprawki techniczne
@@ -60,16 +61,52 @@ tabeli.
 | Zestaw zbieracza | `tools/build_collector_kit.py` (+ `collector/`) | gotowe, testy Linux + Windows CI |
 | Kontrola ZIP-a od właściciela | `tools/validate_collector_return.py` | gotowe, testy syntetyczne |
 | Rozpoznanie korpusu | `tools/inspect_localize.py` (czyta `tools/localize.py`) | gotowe, testy syntetyczne |
-| Teksty gry → `index/` | `tools/import_data.py` | gotowe, zaimportowany aktualny build Steam `26917622` ([INDEX_FORMAT.md](INDEX_FORMAT.md)) |
+| Teksty gry → `index/` | `tools/import_data.py` | gotowe; Localize = build Steam `26917622` (zbieracz), StaticData = OpenLethe `281f0bf9` (ten sam build, E-086) ([INDEX_FORMAT.md](INDEX_FORMAT.md)) |
 | Audyt różnic buildów | `tools/audit_update.py` | gotowe, sprawdzone na żywej aktualizacji `26652290` → `26917622` (`--old-rev`, `--delta-scope {files,items}`, pakiet przyrostowy E-013) |
 | Indeks fabuły (kolejność scen z danych gry) | `tools/story_index.py` (+ `tools/static_data.py`) → `wiedza/indeks_fabuly.json` | gotowe, testy syntetyczne; uruchamiane po nowym rozdziale lub historii Identity |
 | Pakiet dla Tłumacza | `tools/build_package.py` (+ `tools/package_views.py`) | gotowe (`sceny.zip` + `widoki.zip` = 100% tekstów gry; `--wypelnij-pl` wpisuje przekład Tłumacza z pominięciem AI, `--tylko-ai` buduje pakiet weryfikacyjny — [PAKIET_TLUMACZA.md](PAKIET_TLUMACZA.md)) |
-| Plan i paczki `AI-tymczasowe` (UI/meta) | `tools/prepare_ai_batches.py` → `paczki_ai/MANIFEST.json`, `local/paczki_ai/` | gotowe (`87` paczek `P01`–`P87` w 3 falach, `47 304` slotów UI/meta — [PLAN_TLUMACZENIA_AI.md](PLAN_TLUMACZENIA_AI.md)) |
-| Import zwrotki | `tools/import_zwrotki.py` → `tlumaczenie/` | gotowe, pełny priorytet Tłumacza nad `--ai` (`"origin": "ai"`) + zgodność ze starszym pakietem (`--allow-older-package`) |
+| Plan i paczki `AI-tymczasowe` w zakresie D-11 (UI/meta) | `tools/prepare_ai_batches.py` → `paczki_ai/MANIFEST.json`, `local/paczki_ai/` | gotowe (`P01`–`P87`, 3 fale — [PLAN_TLUMACZENIA_AI.md](PLAN_TLUMACZENIA_AI.md)); nowe paczki tylko tym narzędziem albo `export_zwrotka_ai.py` |
+| Plik roboczy / zwrotka AI w zakresie zatwierdzonym przez właściciela (D-13) i korekty AI | `tools/export_zwrotka_ai.py` (`--tryb puste` / `--tryb ai`, `--bazowy`) → `zwrotki/ai/<ID>_<slug>/` | gotowe, testy syntetyczne; nigdy `StoryData/`, nigdy wpisy Tłumacza |
+| Pomocnicze do wypełniania paczek AI (zrzut, wstawianie `PL:`, mapa KR→PL, walidacja tokenów/limitów/Hangul) | `tools/ai_batch_dump.py`, `tools/validate_batch.py` | gotowe; wynik zawsze wraca jako plik `.md` w `zwrotki/ai/` |
+| Import zwrotki | `tools/import_zwrotki.py` → `tlumaczenie/` | gotowe, **jedyna droga zapisu do magazynu**; pełny priorytet Tłumacza nad `--ai` (`"origin": "ai"`) + zgodność ze starszym pakietem (`--allow-older-package`) |
+| Rejestr zwrotek i odtworzenie magazynu | `tools/rebuild_store.py` + `zwrotki/REJESTR.json` | gotowe, `--check` w CI (magazyn = rejestr bajt w bajt), `--write` po dodaniu zwrotki |
 | Paczka `Lang/` | `tools/build_lang.py` → `dist/LCB_PL_*.zip` | gotowe, **potwierdzone w grze (`v.1.119.1`, E-012)**; domyślnie Tłumacz + AI, opcjonalnie `--no-ai` ([LANG_FORMAT.md](LANG_FORMAT.md)) |
 | Kolejność fabuły (heurystyka storylogs, kontrola indeksu) | `tools/story_order.py` → `wiedza/kolejnosc_fabuly.json` | gotowe, testy syntetyczne |
+| **Wszystkie Czytanki jednym poleceniem** | `tools/build_czytanki.py` (`--jezyki en kr pl`, `--zip`) | gotowe (E-088): PL z paczki zbudowanej z repozytorium, snapshot w ignorowanym `build/` |
 | Czytanki fabularne | `tools/build_reading.py` (+ `tools/lcb_text.py`) → `czytanki/fabula_*` | gotowe, układ zaakceptowany i zamrożony (O-04, [CZYTANKI.md](CZYTANKI.md)) |
-| Plik ID (profile Identity) | `tools/build_profiles.py` → `czytanki/plik_ID_*` | gotowe, układ zaakceptowany i zamrożony (O-04, [CZYTANKI.md](CZYTANKI.md)) |
+| Plik ID (profile Identity) | `tools/build_profiles.py` → `czytanki/plik_ID_*` | gotowe, układ zamrożony |
+| Plik E.G.O | `tools/build_ego.py` → `czytanki/plik_EGO_PL` | gotowe, układ zamrożony |
+| Plik META (+ seria deploymentów) | `tools/build_meta.py` → `czytanki/plik_META_PL` | gotowe, układ zamrożony (E-020) |
+| Historie Grzeszników (ID Stories) | `tools/build_idstories.py` → `czytanki/historie_ID_PL` | gotowe, układ zamrożony (E-037) |
+| Deploymenty (przeciwnicy etapów) | `tools/build_deployments.py` → `czytanki/deployment_PL` | gotowe, układ zamrożony (E-021) |
+| Wyrównanie tabel Markdown w Czytankach | `tools/md_table_align.py` | gotowe (E-018), wołane przez buildery |
+| Kontrole przed commitem | `tools/check_repository.py`, `tools/run_tests.py` | gotowe, w CI |
+
+### Jedna procedura dla każdego przekładu AI (D-13)
+
+Magazyn `tlumaczenie/` jest **pochodną** zwrotek zapisanych w
+`zwrotki/REJESTR.json`. Nie ma innej drogi zapisu: ręczna edycja JSON-ów,
+skrypty w `local/` i `TranslationStore.set_leaf` poza importerem są
+zabronione, a `rebuild_store.py --check` w CI wykrywa każdy taki zapis.
+
+1. **Zakres:** D-11 (UI/meta) albo zakres jawnie zatwierdzony przez
+   właściciela w D-13. Fabuła (`StoryData/`) nigdy; fabuła Canto V+ nigdy.
+2. **Plik roboczy:** `prepare_ai_batches.py` (D-11) albo
+   `export_zwrotka_ai.py --tryb puste --id Bnn --pliki '<wzorzec>'`
+   do `zwrotki/ai/Bnn_<slug>/`.
+3. **Przekład:** agent wpisuje wyłącznie linie `PL:` (kanon Tłumacza ma
+   pierwszeństwo — przed pracą sprawdź jego wybory dla tych samych KR).
+4. **Korekta istniejących wpisów AI:** `export_zwrotka_ai.py --tryb ai
+   --pliki …` → zmień `PL:` → zostaw tylko zmienione elementy → nowa zwrotka
+   `Knn_<slug>/`.
+5. **Rejestr:** dopisz pozycję do `zwrotki/REJESTR.json` (`"pochodzenie": "ai"`).
+6. **Magazyn:** `python tools/rebuild_store.py --write` (wszystkie bramki
+   importera; błąd = nic nie zapisano), potem `--check`.
+7. **Wydanie:** `build_lang.py`, `build_czytanki.py`, wpis w
+   [EXPERIMENT_LOG.md](EXPERIMENT_LOG.md), [STATUS.md](STATUS.md).
+
+Zwrotki Tłumacza przechodzą tę samą drogę (`zwrotki/tlumacz/LC_PLn/`,
+`"pochodzenie": "tlumacz"`, `"starszy_pakiet": true` po aktualizacji gry).
 
 ## Bramki między etapami
 
@@ -79,13 +116,14 @@ tabeli.
 | Rozpoznanie | ZIP → raport inspekcji, [FORMAT_LOCALIZE.md](FORMAT_LOCALIZE.md) | pola tekstowe i tokeny opisane faktami z liczbami |
 | Wyciąg | ZIP → `index/` | 100% plików `en` sparsowane, manifest, test spójności |
 | Pakiet | `index/` → pakiet | kontekst scen, mówcy, tokeny, manifest |
-| Zwrotka | pakiet + PL → `tlumaczenie/` | niezmienione EN, tokeny, atomowy zapis, raport |
+| Zwrotka | pakiet + PL → `zwrotki/…` + `REJESTR.json` → `tlumaczenie/` | niezmienione EN, tokeny, atomowy zapis, raport; magazyn = rejestr (`rebuild_store.py --check`) |
 | Paczka | `index/` + `tlumaczenie/` → `Lang/` | JSON-y parsują się, struktura = źródło, raport pokrycia |
 | Gra | paczka → test właściciela | zgłoszenie z gry, wpis w dzienniku |
 | Aktualizacja | stary + nowy `index/` → pakiet uzupełniający | nowe/zmienione/usunięte policzone, nic cicho nie przepada |
 
 ## CI
 
-`.github/workflows/ci.yml`: kontrola indeksu i testy, Ubuntu i Windows ×
+`.github/workflows/ci.yml`: kontrola indeksu, testy i zgodność magazynu z
+rejestrem zwrotek (`rebuild_store.py --check`), Ubuntu i Windows ×
 Python 3.11/3.12, dla PR do `main`, push na `main`/`arena/**` i ręcznie.
 Uprawnienia tylko `contents: read`; CI **nie publikuje** wydań.

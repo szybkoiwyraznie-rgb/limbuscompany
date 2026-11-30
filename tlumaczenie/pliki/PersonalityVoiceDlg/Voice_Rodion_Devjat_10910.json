@@ -17,19 +17,19 @@
       "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
     },
     "dataList[id=battle_clear_ex_10910_1].desc": {
-      "pl": "Spełnienie dodatkowych warunków",
+      "pl": "Zwycięstwo EX CLEAR",
       "kr_sha256": "1f31fef088d17c1a0f051c393c8d3c1e429c5c79f155b50a782d7b52e94b8e75",
       "en_sha256": "b7c517bed4f3b5ef6fbf706c53b4f855bcab4f51224a4a9bccd393108345bfcb",
       "origin": "ai"
     },
     "dataList[id=battle_dead_10910_1].desc": {
-      "pl": "Śmierć #1",
+      "pl": "Własna śmierć 1",
       "kr_sha256": "900b084d943932394ffb40a197a4097e2ec6cb7b6ac8a2f12caa5ea4c461295d",
       "en_sha256": "83ba77aefcfa73a4cb707d9a49eb80a8374d63b04dd30855ce50b0fb4c7ca95d",
       "origin": "ai"
     },
     "dataList[id=battle_dead_10910_2].desc": {
-      "pl": "Śmierć #2",
+      "pl": "Własna śmierć 2",
       "kr_sha256": "b6e4612c3acabe3902104b898b56671d7c88616ab241de895d146a199c351c46",
       "en_sha256": "55b105956d7b94a2321f042c7c1e2b8fa0b2715140f58614f97f4d5f19e65542",
       "origin": "ai"
@@ -75,13 +75,13 @@
       "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302"
     },
     "dataList[id=formation_10910_1].desc": {
-      "pl": "Wysłanie 1",
+      "pl": "Wybór do składu 1",
       "kr_sha256": "59c698e49666d79b818678d8e5ba7b984162813a3256465a1cbf28a83da39cc9",
       "en_sha256": "7d8413f2a214aaab4d03bf5c0aa853237d67529119b0ab57df8772d12961ef34",
       "origin": "ai"
     },
     "dataList[id=formation_10910_2].desc": {
-      "pl": "Wysłanie 2",
+      "pl": "Wybór do składu 2",
       "kr_sha256": "665c0fe650ca5e51a435e6d93da6937bd5ce52e37c1b9491ef569880c8c85afa",
       "en_sha256": "f9edbc100e75d6c6b7094bbe03e6192275c84e8f855a0675e9997ef7b313f7a6",
       "origin": "ai"

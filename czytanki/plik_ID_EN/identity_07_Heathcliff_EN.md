@@ -7,7 +7,7 @@
 - Teksty w wersji `en`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endured).
+- **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endure).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
 ## Akta więźnia
@@ -48,19 +48,19 @@
 
 > Heathcliff’s 1st Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 0                                                          |
-| Sezon                     | 0                                                          |
-| HP                        | 78 (+2,69 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                      |
-| Poziom obrony             | poziom +0                                                  |
-| Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                            |
-| Grzech wyróżniony         | Envy                                                       |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                         |
-| Słowa kluczowe            | Tremor                                                     |
-| Data aktualizacji         | 20230227                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 0                                                         |
+| Sezon                     | 0                                                         |
+| HP                        | 78 (+2,69 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                     |
+| Poziom obrony             | poziom +0                                                 |
+| Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                           |
+| Grzech wyróżniony         | Envy                                                      |
+| Przynależność             | Limbus_Company, Limbus_Company_Lcb                        |
+| Słowa kluczowe            | Tremor                                                    |
+| Data aktualizacji         | 20230227                                                  |
 
 #### Umiejętność 1 (×3): Bat Bash
 
@@ -144,19 +144,19 @@ Deal +10% damage to targets that have higher Max HP.
 
 > Heathcliff’s 2nd Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 00                                                         |
-| Sezon                     | 0                                                          |
-| HP                        | 82 (+2,82 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                      |
-| Poziom obrony             | poziom +1                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Stagger (HP)        | 80% / 60%                                                  |
-| Grzech wyróżniony         | Lust                                                       |
-| Przynależność             | Shi                                                        |
-| Słowa kluczowe            | Poise                                                      |
-| Data aktualizacji         | 20230227                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 00                                                        |
+| Sezon                     | 0                                                         |
+| HP                        | 82 (+2,82 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                     |
+| Poziom obrony             | poziom +1                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
+| Progi Oszołomienia (HP)   | 80% / 60%                                                 |
+| Grzech wyróżniony         | Lust                                                      |
+| Przynależność             | Shi                                                       |
+| Słowa kluczowe            | Poise                                                     |
+| Data aktualizacji         | 20230227                                                  |
 
 #### Umiejętność 1 (×3): Extreme Edge
 
@@ -253,19 +253,19 @@ After taking damage from attacks this turn, deal +10% damage.
 
 > Heathcliff’s 3rd Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 0                                                          |
-| HP                        | 66 (+2,28 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                      |
-| Poziom obrony             | poziom −4                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endured), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                            |
-| Grzech wyróżniony         | Wrath                                                      |
-| Przynależność             | R_Corp                                                     |
-| Słowa kluczowe            | Charge, Bleed, Rupture                                     |
-| Data aktualizacji         | 20230227                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 0                                                         |
+| HP                        | 66 (+2,28 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
+| Poziom obrony             | poziom −4                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Grzech wyróżniony         | Wrath                                                     |
+| Przynależność             | R_Corp                                                    |
+| Słowa kluczowe            | Charge, Bleed, Rupture                                    |
+| Data aktualizacji         | 20230227                                                  |
 
 #### Umiejętność 1 (×3): Graze the Grass
 
@@ -380,19 +380,19 @@ Always Activate: At the start of the stage, gain +3 Ammo.
 
 > Heathcliff’s 4th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 00                                                         |
-| Sezon                     | 1                                                          |
-| HP                        | 76 (+2,6 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                      |
-| Poziom obrony             | poziom +1                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                            |
-| Grzech wyróżniony         | Wrath                                                      |
-| Przynależność             | N_Corp, N_Corp_Fnatic                                      |
-| Słowa kluczowe            | Bleed                                                      |
-| Data aktualizacji         | 20230323                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 00                                                        |
+| Sezon                     | 1                                                         |
+| HP                        | 76 (+2,6 za poziom)                                       |
+| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                     |
+| Poziom obrony             | poziom +1                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                           |
+| Grzech wyróżniony         | Wrath                                                     |
+| Przynależność             | N_Corp, N_Corp_Fnatic                                     |
+| Słowa kluczowe            | Bleed                                                     |
+| Data aktualizacji         | 20230323                                                  |
 
 #### Umiejętność 1 (×3): Gawky Nailing
 
@@ -493,19 +493,19 @@ If 4 or more surviving units in the team, including this unit, are 'N Corp. Fana
 
 > Heathcliff’s 5th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 2                                                          |
-| HP                        | 86 (+2,96 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 2–4 / 2–5 / 3–5 / 3–5                                      |
-| Poziom obrony             | poziom +2                                                  |
-| Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 55% / 20%                                                  |
-| Grzech wyróżniony         | Envy                                                       |
-| Przynależność             | Atl                                                        |
-| Słowa kluczowe            | Sinking, Rupture                                           |
-| Data aktualizacji         | 20230608                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 2                                                         |
+| HP                        | 86 (+2,96 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 2–4 / 2–5 / 3–5 / 3–5                                     |
+| Poziom obrony             | poziom +2                                                 |
+| Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
+| Progi Oszołomienia (HP)   | 55% / 20%                                                 |
+| Grzech wyróżniony         | Envy                                                      |
+| Przynależność             | Atl                                                       |
+| Słowa kluczowe            | Sinking, Rupture                                          |
+| Data aktualizacji         | 20230608                                                  |
 
 #### Umiejętność 1 (×3): Umbrella Thwack
 
@@ -624,19 +624,19 @@ When hit, gain 1 Blunt DMG Up next turn. (3 per turn)
 
 > Heathcliff’s 6th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 00                                                         |
-| Sezon                     | 0                                                          |
-| HP                        | 76 (+2,7 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                      |
-| Poziom obrony             | poziom −1                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endured), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                            |
-| Grzech wyróżniony         | Glut.                                                      |
-| Przynależność             | Seven                                                      |
-| Słowa kluczowe            | Rupture                                                    |
-| Data aktualizacji         | 20230907                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 00                                                        |
+| Sezon                     | 0                                                         |
+| HP                        | 76 (+2,7 za poziom)                                       |
+| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                     |
+| Poziom obrony             | poziom −1                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                           |
+| Grzech wyróżniony         | Glut.                                                     |
+| Przynależność             | Seven                                                     |
+| Słowa kluczowe            | Rupture                                                   |
+| Data aktualizacji         | 20230907                                                  |
 
 #### Umiejętność 1 (×3): Intuition
 
@@ -758,19 +758,19 @@ If the ally is a Seven Association Fixer, additional +1 more Rupture
 
 > Heathcliff's 7th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 3                                                          |
-| HP                        | 99 (+3,41 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                      |
-| Poziom obrony             | poziom +5                                                  |
-| Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endured), Blunt ×1 (Normal) |
-| Progi Stagger (HP)        | 80%                                                        |
-| Grzech wyróżniony         | Envy                                                       |
-| Przynależność             | Pequod_Crew                                                |
-| Słowa kluczowe            | Poise, Bleed                                               |
-| Data aktualizacji         | 20231207                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 3                                                         |
+| HP                        | 99 (+3,41 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
+| Poziom obrony             | poziom +5                                                 |
+| Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
+| Progi Oszołomienia (HP)   | 80%                                                       |
+| Grzech wyróżniony         | Envy                                                      |
+| Przynależność             | Pequod_Crew                                               |
+| Słowa kluczowe            | Poise, Bleed                                              |
+| Data aktualizacji         | 20231207                                                  |
 
 #### Umiejętność 1 (×3): Stalk Prey
 
@@ -908,19 +908,19 @@ Deal more damage the less HP this unit has.
 
 > Heathcliff's 8th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | —                                                          |
-| HP                        | 79 (+2,73 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                      |
-| Poziom obrony             | poziom −2                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35%                                                  |
-| Grzech wyróżniony         | Envy                                                       |
-| Przynależność             | Oufi                                                       |
-| Słowa kluczowe            | Tremor                                                     |
-| Data aktualizacji         | 20240321                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | —                                                         |
+| HP                        | 79 (+2,73 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
+| Poziom obrony             | poziom −2                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
+| Progi Oszołomienia (HP)   | 65% / 35%                                                 |
+| Grzech wyróżniony         | Envy                                                      |
+| Przynależność             | Oufi                                                      |
+| Słowa kluczowe            | Tremor                                                    |
+| Data aktualizacji         | 20240321                                                  |
 
 #### Umiejętność 1 (×3): Execution Advised
 
@@ -1032,19 +1032,19 @@ To 1 ally with the fastest Speed: Clash Power +1 to Skills that apply [Tremor] P
 
 > Heathcliff's 9th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 00                                                         |
-| Sezon                     | 4                                                          |
-| HP                        | 71 (+2,55 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                      |
-| Poziom obrony             | poziom −1                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                            |
-| Grzech wyróżniony         | Envy                                                       |
-| Przynależność             | Multi_Crack                                                |
-| Słowa kluczowe            | Charge                                                     |
-| Data aktualizacji         | 20240808                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 00                                                        |
+| Sezon                     | 4                                                         |
+| HP                        | 71 (+2,55 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                     |
+| Poziom obrony             | poziom −1                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                           |
+| Grzech wyróżniony         | Envy                                                      |
+| Przynależność             | Multi_Crack                                               |
+| Słowa kluczowe            | Charge                                                    |
+| Data aktualizacji         | 20240808                                                  |
 
 #### Umiejętność 1 (×3): 40S-2 Activation
 
@@ -1171,19 +1171,19 @@ Turn End: At 3+ [Charge], gain 1 additional [Haste] and 1 [Clash Power Up] next 
 
 > Heathcliff’s 10th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 4                                                          |
-| HP                        | 73 (+2,51 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–8 / 3–8                                      |
-| Poziom obrony             | poziom −2                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35% / 20%                                            |
-| Grzech wyróżniony         | Envy                                                       |
-| Przynależność             | Wild_Hunt, Wuthering_Heights                               |
-| Słowa kluczowe            | Sinking                                                    |
-| Data aktualizacji         | 20240822                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 4                                                         |
+| HP                        | 73 (+2,51 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–8 / 3–8                                     |
+| Poziom obrony             | poziom −2                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 20%                                           |
+| Grzech wyróżniony         | Envy                                                      |
+| Przynależność             | Wild_Hunt, Wuthering_Heights                              |
+| Słowa kluczowe            | Sinking                                                   |
+| Data aktualizacji         | 20240822                                                  |
 
 #### Umiejętność 1 (×3): Beheading
 
@@ -1475,19 +1475,19 @@ For targets that are Non-SP Units, the said ally inflicts +1 more [Sinking] Pote
 
 > Heathcliff’s 11th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | wydarzenie 9105                                            |
-| HP                        | 70 (+2,3 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 3–8 / 3–8                                      |
-| Poziom obrony             | poziom −1                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endured), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                            |
-| Grzech wyróżniony         | Gloom                                                      |
-| Przynależność             | Full_Stop                                                  |
-| Słowa kluczowe            | Poise                                                      |
-| Data aktualizacji         | 20250109                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | wydarzenie 9105                                           |
+| HP                        | 70 (+2,3 za poziom)                                       |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 3–8 / 3–8                                     |
+| Poziom obrony             | poziom −1                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                           |
+| Grzech wyróżniony         | Gloom                                                     |
+| Przynależność             | Full_Stop                                                 |
+| Słowa kluczowe            | Poise                                                     |
+| Data aktualizacji         | 20250109                                                  |
 
 #### Umiejętność 1 (×3): Return Fire
 
@@ -1734,19 +1734,19 @@ Turn End: If this unit did not use any Attack Skills (including E.G.O Skills, ex
 
 > Heathcliff’s 12th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 5                                                          |
-| HP                        | 70 (+3,19 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                      |
-| Poziom obrony             | poziom +3                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 60% / 30%                                                  |
-| Grzech wyróżniony         | Wrath                                                      |
-| Przynależność             | Black_Cloud                                                |
-| Słowa kluczowe            | Bleed                                                      |
-| Data aktualizacji         | 20250206                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 5                                                         |
+| HP                        | 70 (+3,19 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                     |
+| Poziom obrony             | poziom +3                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
+| Progi Oszołomienia (HP)   | 60% / 30%                                                 |
+| Grzech wyróżniony         | Wrath                                                     |
+| Przynależność             | Black_Cloud                                               |
+| Słowa kluczowe            | Bleed                                                     |
+| Data aktualizacji         | 20250206                                                  |
 
 #### Umiejętność 1 (×3): Lenticular Rend
 
@@ -1950,19 +1950,19 @@ If the enemy killed another ally, or if the said ally's HP is at less than 25% a
 
 > Heathcliff’s 13th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 6                                                          |
-| HP                        | 99 (+3,41 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                      |
-| Poziom obrony             | poziom +3                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 50%                                                        |
-| Grzech wyróżniony         | Glut.                                                      |
-| Przynależność             | W_Corp                                                     |
-| Słowa kluczowe            | Charge, Rupture                                            |
-| Data aktualizacji         | 20251023                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 6                                                         |
+| HP                        | 99 (+3,41 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                     |
+| Poziom obrony             | poziom +3                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
+| Progi Oszołomienia (HP)   | 50%                                                       |
+| Grzech wyróżniony         | Glut.                                                     |
+| Przynależność             | W_Corp                                                    |
+| Słowa kluczowe            | Charge, Rupture                                           |
+| Data aktualizacji         | 20251023                                                  |
 
 #### Umiejętność 1 (×3): Congestion Cleanup
 
@@ -2115,19 +2115,19 @@ Moneta 1: [Unbreakable Coin]
 
 > Heathcliff’s 14th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 6                                                          |
-| HP                        | 92 (+2,51 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                      |
-| Poziom obrony             | poziom −1                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 70%                                                        |
-| Grzech wyróżniony         | Wrath                                                      |
-| Przynależność             | H_Corp, Black_Beast_Chicken                                |
-| Słowa kluczowe            | Rupture, Burn                                              |
-| Data aktualizacji         | 20251120                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 6                                                         |
+| HP                        | 92 (+2,51 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                     |
+| Poziom obrony             | poziom −1                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
+| Progi Oszołomienia (HP)   | 70%                                                       |
+| Grzech wyróżniony         | Wrath                                                     |
+| Przynależność             | H_Corp, Black_Beast_Chicken                               |
+| Słowa kluczowe            | Rupture, Burn                                             |
+| Data aktualizacji         | 20251120                                                  |
 
 #### Umiejętność 1 (×3): Peck 'em
 
@@ -2369,19 +2369,19 @@ Turn End: if an ally with the lowest current HP percentage has less than 50% HP,
 
 > Heathcliff’s 15th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 7                                                          |
-| HP                        | 90 (+3,2 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                      |
-| Poziom obrony             | poziom +5                                                  |
-| Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 50%                                                        |
-| Grzech wyróżniony         | Envy                                                       |
-| Przynależność             | Middle_Finger                                              |
-| Słowa kluczowe            | Bleed, Burn                                                |
-| Data aktualizacji         | 20260430                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 7                                                         |
+| HP                        | 90 (+3,2 za poziom)                                       |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                     |
+| Poziom obrony             | poziom +5                                                 |
+| Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
+| Progi Oszołomienia (HP)   | 50%                                                       |
+| Grzech wyróżniony         | Envy                                                      |
+| Przynależność             | Middle_Finger                                             |
+| Słowa kluczowe            | Bleed, Burn                                               |
+| Data aktualizacji         | 20260430                                                  |
 
 #### Umiejętność 1 (×3): Kicking
 
@@ -2641,19 +2641,19 @@ If any of The Middle-faction allies are killed during combat this turn, all The 
 
 > Heathcliff’s 16th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 7                                                          |
-| HP                        | 83 (+2,95 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                      |
-| Poziom obrony             | poziom +2                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 55% / 20%                                                  |
-| Grzech wyróżniony         | Wrath                                                      |
-| Przynależność             | Thumb_Finger, Spider_House                                 |
-| Słowa kluczowe            | Tremor, Burn                                               |
-| Data aktualizacji         | 20260625                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 7                                                         |
+| HP                        | 83 (+2,95 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                     |
+| Poziom obrony             | poziom +2                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
+| Progi Oszołomienia (HP)   | 55% / 20%                                                 |
+| Grzech wyróżniony         | Wrath                                                     |
+| Przynależność             | Thumb_Finger, Spider_House                                |
+| Słowa kluczowe            | Tremor, Burn                                              |
+| Data aktualizacji         | 20260625                                                  |
 
 #### Umiejętność 1 (×3): La Spada di Palermo
 
@@ -2923,19 +2923,19 @@ Take -3% damage for every ([Maturing Textbook] on self + [The Duel Escalates] on
 
 > Heathcliff's 17th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 8                                                          |
-| HP                        | 72 (+3,2 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                      |
-| Poziom obrony             | poziom +0                                                  |
-| Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endured), Blunt ×1 (Normal) |
-| Progi Stagger (HP)        | 50% / 30%                                                  |
-| Grzech wyróżniony         | Lust                                                       |
-| Przynależność             | Le_Rouge, Sisyphe                                          |
-| Słowa kluczowe            | Bleed, Charge                                              |
-| Data aktualizacji         | 20261029                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 8                                                         |
+| HP                        | 72 (+3,2 za poziom)                                       |
+| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                     |
+| Poziom obrony             | poziom +0                                                 |
+| Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
+| Progi Oszołomienia (HP)   | 50% / 30%                                                 |
+| Grzech wyróżniony         | Lust                                                      |
+| Przynależność             | Le_Rouge, Sisyphe                                         |
+| Słowa kluczowe            | Bleed, Charge                                             |
+| Data aktualizacji         | 20261029                                                  |
 
 #### Umiejętność 1 (×3): Bla Bla Warp Bla, Yap Yap Weft Yap
 

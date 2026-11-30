@@ -7,7 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endured).
+- **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
 ## Akta więźnia
@@ -39,6 +39,7 @@
 |      000 | Adept Watahy Heishou - Gałąź Wu          |               6 | Lenistwo          | Rozdarcie, Wstrząs   |
 |      000 | Dom Pajęczyn: Ojciec Wskazującego        |               7 | Obżar.            | Zatonięcie, Oddech   |
 |      000 | LCE E.G.O:: Rozpruwacz Wymiarów          |               7 | Pycha             | Ładowanie, Rozdarcie |
+|      000 | Haute Couture:: Le Noir B3F Suszarnia    |               8 | Obżar.            | Ładowanie, Wstrząs   |
 
 ## Profile
 
@@ -46,19 +47,19 @@
 
 > Pierwsza Tożsamość Yi Sanga
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 0                                                           |
-| Sezon                     | 0                                                           |
-| HP                        | 72 (+2,48 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                       |
-| Poziom obrony             | poziom −2                                                   |
-| Odporności                | Cięcie ×2 (Fatal), Kłucie ×0,5 (Endured), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                             |
-| Grzech wyróżniony         | Posępność                                                   |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                          |
-| Słowa kluczowe            | Zatonięcie                                                  |
-| Data aktualizacji         | 20230227                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 0                                                              |
+| Sezon                     | 0                                                              |
+| HP                        | 72 (+2,48 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                          |
+| Poziom obrony             | poziom −2                                                      |
+| Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                                |
+| Grzech wyróżniony         | Posępność                                                      |
+| Przynależność             | Limbus_Company, Limbus_Company_Lcb                             |
+| Słowa kluczowe            | Zatonięcie                                                     |
+| Data aktualizacji         | 20230227                                                       |
 
 #### Umiejętność 1 (×3): Odbicie
 
@@ -147,19 +148,19 @@ Sojusznik z najniższą Poczytalnością: jeżeli w tej turze stracił Poczytaln
 
 > Druga Tożsamość Yi Sanga
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | 0                                                           |
-| HP                        | 82 (+2,82 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 5–6 / 5–7 / 5–8 / 5–8                                       |
-| Poziom obrony             | poziom +2                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×0,5 (Endured), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 60% / 30%                                                   |
-| Grzech wyróżniony         | Posępność                                                   |
-| Przynależność             | Seven                                                       |
-| Słowa kluczowe            | Rozdarcie                                                   |
-| Data aktualizacji         | 20230227                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | 0                                                              |
+| HP                        | 82 (+2,82 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 5–6 / 5–7 / 5–8 / 5–8                                          |
+| Poziom obrony             | poziom +2                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 60% / 30%                                                      |
+| Grzech wyróżniony         | Posępność                                                      |
+| Przynależność             | Seven                                                          |
+| Słowa kluczowe            | Rozdarcie                                                      |
+| Data aktualizacji         | 20230227                                                       |
 
 #### Umiejętność 1 (×3): Flèche
 
@@ -256,19 +257,19 @@ Podczas Starcia Moc Starcia celu -2
 
 > Trzecia Tożsamość Yi Sanga
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 0                                                           |
-| HP                        | 66 (+2,28 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                       |
-| Poziom obrony             | poziom −4                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×2 (Fatal), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                             |
-| Grzech wyróżniony         | Pycha                                                       |
-| Przynależność             | Blade_Lineage                                               |
-| Słowa kluczowe            | Oddech                                                      |
-| Data aktualizacji         | 20230227                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 0                                                              |
+| HP                        | 66 (+2,28 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                          |
+| Poziom obrony             | poziom −4                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Pycha                                                          |
+| Przynależność             | Blade_Lineage                                                  |
+| Słowa kluczowe            | Oddech                                                         |
+| Data aktualizacji         | 20230227                                                       |
 
 #### Umiejętność 1 (×3): Postawa Uderzeniowa
 
@@ -372,19 +373,19 @@ Moc Monet +1 za każde 5 Liczników [Oddech] (maks. 3)
 
 > Czwarta Tożsamość Yi Sanga
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 2                                                           |
-| HP                        | 66 (+2,28 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                       |
-| Poziom obrony             | poziom −4                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×0,5 (Endured), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                             |
-| Grzech wyróżniony         | Lenistwo                                                    |
-| Przynależność             | Atl                                                         |
-| Słowa kluczowe            | Wstrząs, Zatonięcie                                         |
-| Data aktualizacji         | 20230615                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 2                                                              |
+| HP                        | 66 (+2,28 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                          |
+| Poziom obrony             | poziom −4                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Lenistwo                                                       |
+| Przynależność             | Atl                                                            |
+| Słowa kluczowe            | Wstrząs, Zatonięcie                                            |
+| Data aktualizacji         | 20230615                                                       |
 
 #### Umiejętność 1 (×3): Kiełkujący Pąk
 
@@ -489,7 +490,7 @@ Przy atakowaniu 2 lub więcej celów naraz zadaje +30% obrażeń
 - **Przełamanie wroga:** Iż i oni rozkwitnęli.
 - **Przełamanie:** Ahh… Droga.
 - **Pokonanie wroga:** Już nikogo nie będą trapić.
-- **Śmierć:** Gdy… nadejdzie ten moment… i ja przyjdzie mi zwiędnąć…
+- **Własna śmierć:** Gdy… nadejdzie ten moment… i ja przyjdzie mi zwiędnąć…
 - **Udana próba:** Dziękuję za ukazanie mi takiej chwili.
 - **Nieudana próba:** …Przykryjmy tę chwilę ziemią, co?
 - **Zwycięstwo:** Pąk się uniósł. Trud wydał owoc.
@@ -500,19 +501,19 @@ Przy atakowaniu 2 lub więcej celów naraz zadaje +30% obrażeń
 
 > Piąta Tożsamość Yi Sanga
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | 2                                                           |
-| HP                        | 73 (+2,51 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–6 / 4–6 / 4–7 / 4–7                                       |
-| Poziom obrony             | poziom −2                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×2 (Fatal), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                             |
-| Grzech wyróżniony         | Lenistwo                                                    |
-| Przynależność             | Molar                                                       |
-| Słowa kluczowe            | Wstrząs                                                     |
-| Data aktualizacji         | 20230920                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | 2                                                              |
+| HP                        | 73 (+2,51 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–6 / 4–6 / 4–7 / 4–7                                          |
+| Poziom obrony             | poziom −2                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Lenistwo                                                       |
+| Przynależność             | Molar                                                          |
+| Słowa kluczowe            | Wstrząs                                                        |
+| Data aktualizacji         | 20230920                                                       |
 
 #### Umiejętność 1 (×3): Zachowaj Spokój
 
@@ -617,7 +618,7 @@ Przy wywołaniu Wybuchu Wstrząsu na wrogu nakłada 1 [Spadek Poziomu Obrony] za
 - **Przełamanie wroga:** To sposobność.
 - **Przełamanie:** Ach…
 - **Pokonanie wroga:** Nie było się czym martwić.
-- **Śmierć:** …Tyleż i oczekiwałem po sobie.
+- **Własna śmierć:** …Tyleż i oczekiwałem po sobie.
 - **Udana próba:** Zdaje się, że moja gra przyniosła owoc.
 - **Nieudana próba:** …Źle oszacowałem ryzyka tej gry.
 - **Zwycięstwo:** …Kontrakt zrealizowany. Zbierzmy się, nim dalsze kłopoty nas znajdą.
@@ -628,19 +629,19 @@ Przy wywołaniu Wybuchu Wstrząsu na wrogu nakłada 1 [Spadek Poziomu Obrony] za
 
 > Szósta Tożsamość Yi Sanga
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 0                                                           |
-| HP                        | 79 (+2,73 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                       |
-| Poziom obrony             | poziom −2                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×0,5 (Endured), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35%                                                   |
-| Grzech wyróżniony         | Zawiść                                                      |
-| Przynależność             | W_Corp                                                      |
-| Słowa kluczowe            | Ładowanie, Rozdarcie                                        |
-| Data aktualizacji         | 20231109                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 0                                                              |
+| HP                        | 79 (+2,73 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                          |
+| Poziom obrony             | poziom −2                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 65% / 35%                                                      |
+| Grzech wyróżniony         | Zawiść                                                         |
+| Przynależność             | W_Corp                                                         |
+| Słowa kluczowe            | Ładowanie, Rozdarcie                                           |
+| Data aktualizacji         | 20231109                                                       |
 
 #### Umiejętność 1 (×3): Nacięcie Wymiaru
 
@@ -757,9 +758,9 @@ Moneta 3: [Przy Zabiciu] Zyskuje 5 Bariery Ładunku
 - **Wybór w walce:** Czy jest coś jeszcze?
 - **Rozpoczęcie ataku:** …
 - **Przełamanie wroga:** Teraz…
-- **Przełamanie:** Ah…
+- **Przełamanie:** Ach…
 - **Pokonanie wroga:** Możesz odpocząć.
-- **Śmierć:** Czyż uwolniłem się w końcu… z jarzma?
+- **Własna śmierć:** Czyż uwolniłem się w końcu… z jarzma?
 - **Udana próba:** Zostało to załatwione.
 - **Nieudana próba:** …Nie dało się tego załatwić.
 - **Zwycięstwo:** To sprzątanie jest ukończone. Pozwól sobie drzemnąć do następnego zlecenia.
@@ -770,19 +771,19 @@ Moneta 3: [Przy Zabiciu] Zyskuje 5 Bariery Ładunku
 
 > Siódma Tożsamość Yi Sanga
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | 3                                                           |
-| HP                        | 69 (+2,39 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 4–7 / 4–7                                       |
-| Poziom obrony             | poziom −3                                                   |
-| Odporności                | Cięcie ×2 (Fatal), Kłucie ×0,5 (Endured), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                             |
-| Grzech wyróżniony         | Pycha                                                       |
-| Przynależność             | Pequod_Crew                                                 |
-| Słowa kluczowe            | Krwawienie, Oddech                                          |
-| Data aktualizacji         | 20231207                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | 3                                                              |
+| HP                        | 69 (+2,39 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 4–7 / 4–7                                          |
+| Poziom obrony             | poziom −3                                                      |
+| Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                                |
+| Grzech wyróżniony         | Pycha                                                          |
+| Przynależność             | Pequod_Crew                                                    |
+| Słowa kluczowe            | Krwawienie, Oddech                                             |
+| Data aktualizacji         | 20231207                                                       |
 
 #### Umiejętność 1 (×3): Przebicie na Wylot
 
@@ -882,7 +883,7 @@ Przy trafieniu krytycznym 1 sojusznik z najwyższym [Oddech] nadaje o 2 więcej 
 - **Przełamanie wroga:** Hm! They appear to be quite spent.
 - **Przełamanie:** Haah...
 - **Pokonanie wroga:** Tsk. There is no oil to be gleaned from this fellow.
-- **Śmierć:** Ha ha ha... Thus does my... voyage... end...
+- **Własna śmierć:** Ha ha ha... Thus does my... voyage... end...
 - **Udana próba:** This was a trivial endeavor. Even a third mate should have little trouble accomplishing this task.
 - **Nieudana próba:** Ahem... I have very seldom set my foot outside the ship... Do understand.
 - **Zwycięstwo:** The end of this voyage rises upon the horizon. Let us persevere but for a little longer!
@@ -893,19 +894,19 @@ Przy trafieniu krytycznym 1 sojusznik z najwyższym [Oddech] nadaje o 2 więcej 
 
 > Ósma Tożsamość Yi Sanga
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | 0                                                           |
-| HP                        | 82 (+2,82 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                       |
-| Poziom obrony             | poziom +3                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×2 (Fatal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 60% / 30%                                                   |
-| Grzech wyróżniony         | Obżar.                                                      |
-| Przynależność             | Dieci                                                       |
-| Słowa kluczowe            | Zatonięcie                                                  |
-| Data aktualizacji         | 20240125                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | 0                                                              |
+| HP                        | 82 (+2,82 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                          |
+| Poziom obrony             | poziom +3                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 60% / 30%                                                      |
+| Grzech wyróżniony         | Obżar.                                                         |
+| Przynależność             | Dieci                                                          |
+| Słowa kluczowe            | Zatonięcie                                                     |
+| Data aktualizacji         | 20240125                                                       |
 
 #### Umiejętność 1 (×3): Wydatkowanie Wiedzy
 
@@ -1025,9 +1026,9 @@ Gdy 1 sojusznik z najwyższą Szybkością odrzuca Umiejętność, zyskuje Tarcz
 - **Wybór w walce:** Is there aught you would like to ask?
 - **Rozpoczęcie ataku:** Pain paves the road to understanding!
 - **Przełamanie wroga:** The path to enlightenment is an excruciating one.
-- **Przełamanie:** Ahm...
+- **Przełamanie:** Ekhm…
 - **Pokonanie wroga:** Let us finish this.
-- **Śmierć:** I must have forgotten... the knowledge that would have been my salvation from death...
+- **Własna śmierć:** I must have forgotten... the knowledge that would have been my salvation from death...
 - **Udana próba:** As I have read in my books.
 - **Nieudana próba:** Hm... I must review my materials.
 - **Zwycięstwo:** We were victorious. Yet... these new gaps in my knowledge are rather vexing. I must return and review my materials.
@@ -1038,19 +1039,19 @@ Gdy 1 sojusznik z najwyższą Szybkością odrzuca Umiejętność, zyskuje Tarcz
 
 > Dziewiąta Tożsamość Yi Sanga
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 0                                                           |
-| HP                        | 70 (+2,4 za poziom)                                         |
-| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                       |
-| Poziom obrony             | poziom −2                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×0,5 (Endured), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                             |
-| Grzech wyróżniony         | Żądza                                                       |
-| Przynależność             | Ring_Finger_Pointillism, Ring_Finger                        |
-| Słowa kluczowe            | Krwawienie                                                  |
-| Data aktualizacji         | 20240516                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 0                                                              |
+| HP                        | 70 (+2,4 za poziom)                                            |
+| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                          |
+| Poziom obrony             | poziom −2                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                                |
+| Grzech wyróżniony         | Żądza                                                          |
+| Przynależność             | Ring_Finger_Pointillism, Ring_Finger                           |
+| Słowa kluczowe            | Krwawienie                                                     |
+| Data aktualizacji         | 20240516                                                       |
 
 #### Umiejętność 1 (×3): Przemalowanie
 
@@ -1196,7 +1197,7 @@ Jeżeli cel ma [Krwawienie], odzyskuje dodatkowe 3 Poczytalności.
 - **Przełamanie wroga:** Mm, this piece is off-balance.
 - **Przełamanie:** Kngh...
 - **Pokonanie wroga:** Finally... it is complete.
-- **Śmierć:** To perish in the process of artistic creation... Truly, there is no... death... more ideal...
+- **Własna śmierć:** To perish in the process of artistic creation... Truly, there is no... death... more ideal...
 - **Udana próba:** That is a passing grade.
 - **Nieudana próba:** Mm... that may be a failing grade.
 - **Zwycięstwo:** It is... passable. Though I very much wish that I had more opportunity to wield this brush...
@@ -1207,19 +1208,19 @@ Jeżeli cel ma [Krwawienie], odzyskuje dodatkowe 3 Poczytalności.
 
 > Dziesiąta Tożsamość Yi Sanga
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | wydarzenie 9104                                             |
-| HP                        | 66 (+2,28 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                       |
-| Poziom obrony             | poziom +2                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×0,5 (Endured), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 60% / 30% / 15%                                             |
-| Grzech wyróżniony         | Posępność                                                   |
-| Przynależność             | L_Corp                                                      |
-| Słowa kluczowe            | Zatonięcie                                                  |
-| Data aktualizacji         | 20240905                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | wydarzenie 9104                                                |
+| HP                        | 66 (+2,28 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                          |
+| Poziom obrony             | poziom +2                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 60% / 30% / 15%                                                |
+| Grzech wyróżniony         | Posępność                                                      |
+| Przynależność             | L_Corp                                                         |
+| Słowa kluczowe            | Zatonięcie                                                     |
+| Data aktualizacji         | 20240905                                                       |
 
 #### Umiejętność 1 (×3): Uczta dla Odchodzących
 
@@ -1437,9 +1438,9 @@ Gdy sojusznik trafi Umiejętnością, zużywa 2 [Zatonięcie] celu, by nałoży�
 - **Wybór w walce:** Idle chatter is ill-advised in mourning.
 - **Rozpoczęcie ataku:** Please, step forth.
 - **Przełamanie wroga:** Go into the night without worry.
-- **Przełamanie:** Mm...
+- **Przełamanie:** Hm…
 - **Pokonanie wroga:** For your remembrance shall be mine as you sleep.
-- **Śmierć:** Could the small wings... of a butterfly have... fluttered away from this... place...?
+- **Własna śmierć:** Could the small wings... of a butterfly have... fluttered away from this... place...?
 - **Udana próba:** Repression work yielded a more preferable result.
 - **Nieudana próba:** Attachment work was quite... the incongruent choice.
 - **Zwycięstwo:** A willing flower, for those who slumber. May they bloom the butterflies within.
@@ -1450,19 +1451,19 @@ Gdy sojusznik trafi Umiejętnością, zużywa 2 [Zatonięcie] celu, by nałoży�
 
 > Jedenasta Tożsamość Yi Sanga
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | 5                                                           |
-| HP                        | 73 (+2,51 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                       |
-| Poziom obrony             | poziom +0                                                   |
-| Odporności                | Cięcie ×2 (Fatal), Kłucie ×1 (Normal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 50%                                                         |
-| Grzech wyróżniony         | Obżar.                                                      |
-| Przynależność             | Limbus_Company, Limbus_Company_Lce                          |
-| Słowa kluczowe            | Rozdarcie                                                   |
-| Data aktualizacji         | 20250123                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | 5                                                              |
+| HP                        | 73 (+2,51 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                          |
+| Poziom obrony             | poziom +0                                                      |
+| Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 50%                                                            |
+| Grzech wyróżniony         | Obżar.                                                         |
+| Przynależność             | Limbus_Company, Limbus_Company_Lce                             |
+| Słowa kluczowe            | Rozdarcie                                                      |
+| Data aktualizacji         | 20250123                                                       |
 
 #### Umiejętność 1 (×3): Choć trzeba zaznaczyć, że ekwipunek E.G.O jest standaryzowany,
 
@@ -1605,9 +1606,9 @@ Po śmierci 1 sojusznika z najniższym obecnym HP zyskuje po 2 zasobów E.G.O dl
 - **Wybór w walce:** … It would be deeply appreciated if the exclusion category were not to be necessitated here…
 - **Rozpoczęcie ataku:** Subject suppressed.
 - **Przełamanie wroga:** Hm. Thus I leave a recording of this weakness.
-- **Przełamanie:** Ngh...
+- **Przełamanie:** Ugh…
 - **Pokonanie wroga:** Stłumienie kompletne.
-- **Śmierć:** Haah... yet... there is so much of the unknown... in this world... to be learned...
+- **Własna śmierć:** Haah... yet... there is so much of the unknown... in this world... to be learned...
 - **Udana próba:** A clear, crisp vision of a solution appeared before me.
 - **Nieudana próba:** Perchance this issue may be set aside as a long-term research goal...?
 - **Zwycięstwo:** Thus completed is the suppression. Yet this effort has caused us quite the delay... We are not availed much time until the deadline for this report. ... Ah, ha ha. Perhaps I must cast another lure to my fellow colleagues.
@@ -1618,19 +1619,19 @@ Po śmierci 1 sojusznika z najniższym obecnym HP zyskuje po 2 zasobów E.G.O dl
 
 > Dwunasta Tożsamość Yi Sanga
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 0                                                           |
-| HP                        | 66 (+2,73 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                       |
-| Poziom obrony             | poziom +2                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×1 (Normal), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                             |
-| Grzech wyróżniony         | Lenistwo                                                    |
-| Przynależność             | Liu                                                         |
-| Słowa kluczowe            | Podpalenie                                                  |
-| Data aktualizacji         | 20250220                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 0                                                              |
+| HP                        | 66 (+2,73 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                          |
+| Poziom obrony             | poziom +2                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                                |
+| Grzech wyróżniony         | Lenistwo                                                       |
+| Przynależność             | Liu                                                            |
+| Słowa kluczowe            | Podpalenie                                                     |
+| Data aktualizacji         | 20250220                                                       |
 
 #### Umiejętność 1 (×3): Cios Płomienia
 
@@ -1771,9 +1772,9 @@ Na koniec tury 1 sojusznik z najniższą Poczytalnością (poza tą jednostką o
 - **Wybór w walce:** Ah, be wary of the embers.
 - **Rozpoczęcie ataku:** Flamestrike sword.
 - **Przełamanie wroga:** Cremation...
-- **Przełamanie:** Mm...
+- **Przełamanie:** Hm…
 - **Pokonanie wroga:** ... like a blossom.
-- **Śmierć:** What a shame it is... that I... must depart this world... with the void of knowledge... so vast...
+- **Własna śmierć:** What a shame it is... that I... must depart this world... with the void of knowledge... so vast...
 - **Udana próba:** Thus reignited was the spark of resolution to this riddle.
 - **Nieudana próba:** Mm. This task must not have been of any critical significance...
 - **Zwycięstwo:** A manageable task, handled in the most practicable fashion. Yet, it is regrettable that it did not allow for much chance to spark new flames.
@@ -1784,19 +1785,19 @@ Na koniec tury 1 sojusznik z najniższą Poczytalnością (poza tą jednostką o
 
 > Trzynasta Tożsamość Yi Sanga
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 6                                                           |
-| HP                        | 66 (+2,28 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                       |
-| Poziom obrony             | poziom +2                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×1 (Normal), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 30% / 15%                                             |
-| Grzech wyróżniony         | Gniew                                                       |
-| Przynależność             | N_Corp                                                      |
-| Słowa kluczowe            | Krwawienie, Oddech                                          |
-| Data aktualizacji         | 20250703                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 6                                                              |
+| HP                        | 66 (+2,28 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                          |
+| Poziom obrony             | poziom +2                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 70% / 30% / 15%                                                |
+| Grzech wyróżniony         | Gniew                                                          |
+| Przynależność             | N_Corp                                                         |
+| Słowa kluczowe            | Krwawienie, Oddech                                             |
+| Data aktualizacji         | 20250703                                                       |
 
 #### Umiejętność 1 (×3): Dostrzeżenie Słabości
 
@@ -1883,7 +1884,7 @@ Moneta 2: [Trafienie Krytyczne] Zyskuje 2 [Naderwane Wspomnienie]
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 1: Ta moneta zadaje obrażenia tylko głównemu celowi  
 Moneta 1: Jeżeli głównym celem jest sojusznik, aktywują się następujące efekty:  
-- Odporność głównego celu na Kłucie staje się Fatal dla tego ataku  
+- Odporność głównego celu na Kłucie staje się Zabójcza dla tego ataku  
 Moneta 1: - Zadaje +5% obrażeń za każde [Naderwane Wspomnienie] na tej jednostce (maks. 35%)  
 Moneta 1: - +2% obrażeń Krytycznych za każdy [Oddech] na tej jednostce (maks. 40%)  
 Moneta 2: [Moneta Niezniszczalna]  
@@ -1910,7 +1911,7 @@ Moneta 2: - Jeżeli pierwsza moneta zabiła sojusznika, zamiast tego nakłada 3 
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 1: Ta moneta zadaje obrażenia tylko głównemu celowi  
 Moneta 1: Jeżeli głównym celem jest sojusznik, aktywują się następujące efekty:  
-- Odporność głównego celu na Kłucie staje się Fatal dla tego ataku  
+- Odporność głównego celu na Kłucie staje się Zabójcza dla tego ataku  
 Moneta 1: - Zadaje +7% obrażeń za każde [Naderwane Wspomnienie] na tej jednostce (maks. 49%)  
 Moneta 1: - +3% obrażeń Krytycznych za każdy [Oddech] na tej jednostce (maks. 60%)  
 Moneta 2: [Moneta Niezniszczalna]  
@@ -1991,7 +1992,7 @@ Gdy sojusznik z najniższą Szybkością zaatakował sojusznika, na koniec ataku
 - **Przełamanie wroga:** Become a porous thing—
 - **Przełamanie:** ... Oh.
 - **Pokonanie wroga:** Thus, you sink into a bottomless slumber.
-- **Śmierć:** The heart that wished to die... has finally found a knife.
+- **Własna śmierć:** The heart that wished to die... has finally found a knife.
 - **Udana próba:** Behold, for it has transpired exactly as I had planned.
 - **Nieudana próba:** ... In my defense, this is not my area of expertise.
 - **Zwycięstwo:** Hm, the desired purpose has been accomplished; this will suffice. Our return journey should be quite comfortable, given the reduced population of our team. Wouldn't you agree?
@@ -2002,19 +2003,19 @@ Gdy sojusznik z najniższą Szybkością zaatakował sojusznika, na koniec ataku
 
 > Czternasta Tożsamość Yi Sanga
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 6                                                           |
-| HP                        | 66 (+3,41 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                       |
-| Poziom obrony             | poziom +5                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×2 (Fatal), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 60% / 30%                                                   |
-| Grzech wyróżniony         | Lenistwo                                                    |
-| Przynależność             | Family_Ga, Black_Beast_Horse, H_Corp                        |
-| Słowa kluczowe            | Rozdarcie, Wstrząs                                          |
-| Data aktualizacji         | 20250828                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 6                                                              |
+| HP                        | 66 (+3,41 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                          |
+| Poziom obrony             | poziom +5                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 60% / 30%                                                      |
+| Grzech wyróżniony         | Lenistwo                                                       |
+| Przynależność             | Family_Ga, Black_Beast_Horse, H_Corp                           |
+| Słowa kluczowe            | Rozdarcie, Wstrząs                                             |
+| Data aktualizacji         | 20250828                                                       |
 
 #### Umiejętność 1 (×3): Ścieć i Zdepcz
 
@@ -2262,48 +2263,48 @@ Nakłada następujący efekt na 1 sojusznika z najwyższym Maks. HP
 
 #### Kwestie
 
-- **Pozyskanie Persony:** His Majesty's Hongyuan converges with your vision for Hongyuan at its culmination, young Miss. I intend to realize your dream that has failed to bloom, though his path be riddled with bloodshed. Thus, young Miss... please... never forgive this wretched guard of yours.
-- **Poranne pozdrowienie:** Dawn breaks, and beyond the scarlet gates of Nuanxiangwu does the light shimmer. I can hardly avert my eyes from it every morn, for its radiance is too much like the young Miss.
-- **Południowe pozdrowienie:** Now is the time when young Miss would give me a repression Bolus to suppress the powers of a Heishou. Not once did I ingest it since I returned as an Adept following the loss of my master... yet something arrests my suspiration, as though to suggest a congestion of my trachea.
-- **Wieczorne pozdrowienie:** Silent are the nights of Daguanyuan under His Majesty's rule. Welcome do I the peace, yet the oddity of such a muted world troubles my heart deeply.
-- **Rozmowa #1:** My resentment for Lord Hong Lu simmers still. Yet... neither myself nor young Miss knew of the horrid truth that revealed itself as the Xianhuang Worm. Though he deigned not to inform us of that in advance, what blame can I impart on a man who was once an enemy of ours?
-- **Rozmowa #2:** I ruminate and ruminate upon the fragments of the incident to learn of what I could have done that the young Miss might have lived. A fruitless effort, indeed. Regrets and fleeing to the past cannot bring back the dead. Even still... this contemplation refuses to die.
-- **Rozmowa #3:** I am not... *wearing* armor. The Wu Bolus has mutated my flesh... an exoskeleton of some kind has grown over me like a layer of barding.
-- **Rozmowa po Uptie #1:** Well-known are the mighty bovine horns; yet, in protracted battles on open plains, one must learn to put their faith in steeds. Give us enough distance to gallop on, and the acceleration of our hoofbeats shall change the very outcome of war.
-- **Rozmowa po Uptie #2:** Thus, the flame of war burns in Hongyuan. To let slip the lessons of the rotten and the festering, to forget the kindness of his ideality, is what has started the fire. His Majesty promises Hongyuan's rectification, yet... hard do I find to harbor trust in one bereft of faith in humanity, one who sees naught but evil in the nature of men.
+- **Pozyskanie Tożsamości:** His Majesty's Hongyuan converges with your vision for Hongyuan at its culmination, young Miss. I intend to realize your dream that has failed to bloom, though his path be riddled with bloodshed. Thus, young Miss... please... never forgive this wretched guard of yours.
+- **Poranne powitanie:** Dawn breaks, and beyond the scarlet gates of Nuanxiangwu does the light shimmer. I can hardly avert my eyes from it every morn, for its radiance is too much like the young Miss.
+- **Popołudniowe powitanie:** Now is the time when young Miss would give me a repression Bolus to suppress the powers of a Heishou. Not once did I ingest it since I returned as an Adept following the loss of my master... yet something arrests my suspiration, as though to suggest a congestion of my trachea.
+- **Wieczorne powitanie:** Silent are the nights of Daguanyuan under His Majesty's rule. Welcome do I the peace, yet the oddity of such a muted world troubles my heart deeply.
+- **Rozmowa 1:** My resentment for Lord Hong Lu simmers still. Yet... neither myself nor young Miss knew of the horrid truth that revealed itself as the Xianhuang Worm. Though he deigned not to inform us of that in advance, what blame can I impart on a man who was once an enemy of ours?
+- **Rozmowa 2:** I ruminate and ruminate upon the fragments of the incident to learn of what I could have done that the young Miss might have lived. A fruitless effort, indeed. Regrets and fleeing to the past cannot bring back the dead. Even still... this contemplation refuses to die.
+- **Rozmowa 3:** I am not... *wearing* armor. The Wu Bolus has mutated my flesh... an exoskeleton of some kind has grown over me like a layer of barding.
+- **Rozmowa po synchronizacji 1:** Well-known are the mighty bovine horns; yet, in protracted battles on open plains, one must learn to put their faith in steeds. Give us enough distance to gallop on, and the acceleration of our hoofbeats shall change the very outcome of war.
+- **Rozmowa po synchronizacji 2:** Thus, the flame of war burns in Hongyuan. To let slip the lessons of the rotten and the festering, to forget the kindness of his ideality, is what has started the fire. His Majesty promises Hongyuan's rectification, yet... hard do I find to harbor trust in one bereft of faith in humanity, one who sees naught but evil in the nature of men.
 - **Bezczynność:** ... If today is to be respite in its entirety, I will remain in Nuanxiangwu. Come thither, if you have any need of me.
-- **Uptie:** Ride, beating of hooves. Rise, grains of sand. Ring, cries of war. Rest, for your flight shall meet a dead end. Thus I felled the rogue rebel as His Majesty has commanded—then, Hongyuan, march on... without fear.
-- **Wysłanie:** Adept of Wu, Heishou Yi Sang. That is all.
+- **Synchronizacja:** Ride, beating of hooves. Rise, grains of sand. Ring, cries of war. Rest, for your flight shall meet a dead end. Thus I felled the rogue rebel as His Majesty has commanded—then, Hongyuan, march on... without fear.
+- **Wybór do składu:** Adept of Wu, Heishou Yi Sang. That is all.
 - **Wejście na etap:** Ichargethroughtheparabolicstraightline.
-- **Podgląd w bitwie:** Let us return to the task at hand(閑話休題). Obsess not over the individual; avert your focus toward the battlefield.
+- **Wybór w walce:** Let us return to the task at hand(閑話休題). Obsess not over the individual; avert your focus toward the battlefield.
 - **Rozpoczęcie ataku:** A single cavalry carries the might of a thousand men...! (一騎當千)
-- **Pochwianie wroga:** Open wide with the heart unburdened...
-- **Pochwianie:** ... Twisted.
-- **Zabójstwo wroga:** ... and let the gale guide your trampling.
-- **Śmierć:** Swift were my hooves... They brought me to you before my time, young Miss...
-- **Test zdany:** The steed marches forth.
-- **Test niezdany:** ... I simply did not wish to trot. That is all.
-- **Okrzyk zwycięstwa:** Cometh the victorious news, yet the elation is not for steeds; calibrate your happiness. For we shall be deployed to another battlefield ere long.
-- **Spełnienie dodatkowych warunków:** One of many cycles is now broken. The Hongyuan you had dreamed of, young Miss... a land where its inhabitants may thrive without fear is a step nearer to fruition. So, upon the day of our reunion, do exercise generosity and hold a banquet for me. I gallop on endlessly through bloodsplattered fields for that singular goal.
-- **Jęk przegranej:** ... The efforts have failed to bear fruit. It will take far too many years to reach the young Miss's ideal. I shall hold until His Majesty makes the next move. There lies too much fear in my heart to gallop on alone.
+- **Przełamanie wroga:** Open wide with the heart unburdened...
+- **Przełamanie:** ... Twisted.
+- **Pokonanie wroga:** ... and let the gale guide your trampling.
+- **Własna śmierć:** Swift were my hooves... They brought me to you before my time, young Miss...
+- **Udana próba:** The steed marches forth.
+- **Nieudana próba:** ... I simply did not wish to trot. That is all.
+- **Zwycięstwo:** Cometh the victorious news, yet the elation is not for steeds; calibrate your happiness. For we shall be deployed to another battlefield ere long.
+- **Zwycięstwo EX CLEAR:** One of many cycles is now broken. The Hongyuan you had dreamed of, young Miss... a land where its inhabitants may thrive without fear is a step nearer to fruition. So, upon the day of our reunion, do exercise generosity and hold a banquet for me. I gallop on endlessly through bloodsplattered fields for that singular goal.
+- **Porażka:** ... The efforts have failed to bear fruit. It will take far too many years to reach the young Miss's ideal. I shall hold until His Majesty makes the next move. There lies too much fear in my heart to gallop on alone.
 
 ### 000 Dom Pajęczyn: Ojciec Wskazującego — Yi Sang
 
 > Piętnasta Tożsamość Yi Sanga
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 7                                                           |
-| HP                        | 66 (+3,03 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                       |
-| Poziom obrony             | poziom +2                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×2 (Fatal), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 65%                                                         |
-| Grzech wyróżniony         | Obżar.                                                      |
-| Przynależność             | Index_Finger, Spider_House                                  |
-| Słowa kluczowe            | Zatonięcie, Oddech                                          |
-| Data aktualizacji         | 20260219                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 7                                                              |
+| HP                        | 66 (+3,03 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                          |
+| Poziom obrony             | poziom +2                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 65%                                                            |
+| Grzech wyróżniony         | Obżar.                                                         |
+| Przynależność             | Index_Finger, Spider_House                                     |
+| Słowa kluczowe            | Zatonięcie, Oddech                                             |
+| Data aktualizacji         | 20260219                                                       |
 
 #### Umiejętność 1 (×3): „Owiń Trzysta Trzydzieści Razy Wstęgami Zamarzniętej Krwi”
 
@@ -2678,48 +2679,48 @@ Umiejętności bazowe Cięcia, Kłucia i Obuchu użyte po raz pierwszy w tej tur
 
 #### Kwestie
 
-- **Pozyskanie Persony:** A life wherein one is granted not choices to make, but instead, choices made... **beep** Hah. Would that my darling daughter, too, could have felt the mirth that colors such a life.
-- **Poranne pozdrowienie:** When the dawn's cold exhale begins, my predilection compels me to reach for a volume and trace its paper paths. I plant bookmarks between pages that I might read their passages to my darling daughter once she comes home. The lone ribbon marker fastened on the spine—that, I let rest as our roadblock to the tale's end.
-- **Południowe pozdrowienie:** Were mirrors to resemble the pages of a book, I would need but turn a single page to find the season that I had once resisted. Yet my visage, seared and scorched, permits me not a day of reprieve from pain—oh, how it aches even under the gentlest sun. No... perhaps it is better thus, for I may peer into the reflection cast upon that page and retrace the faint footprints of daughter of mine and me.
-- **Wieczorne pozdrowienie:** What circumstance could have bidden you to come here at so profound an hour of night, Don...? **beep** Hmm... Ah. I see. You were seeking to stroll beneath the night sky alongside your Nursefather.
-- **Rozmowa #1:** This place... is a nest woven for Spiders. Thus, by the geometry of inevitability... **beep** it is only natural that the prey will flock here into its invisible webs to nourish it. Here in this den, Spiders need not depart to hunt, nor endure the days unfed. What reason do I have... to ascertain whether I am in any need to leave behind a life so convenient?
-- **Rozmowa #2:** That child, you see... Hm. She was possessed of a most extraordinary remarkability. Her aptitude, her ability to sense the currents of time stood apart above all. Upon returning from her "homework," she observed us removing a spiral-impaled Saru from the Time Vault—and I spied a most curious glint in her gaze. And indeed, the glint was the spark of wit, the realization that she may slink in and out of the Time Vault in the narrow interstices of the Nursefathers' vigilance. You would concede that such shrewdness is nothing short of a testament to her brilliance. Alas, to her detriment... a child's brilliant wit is still that of a mere "child."
-- **Rozmowa #3:** This life of mine... may be likened to a spiral in motion. Ever pressing toward its conclusion, yet ever slowing its pace—and thus condemned to never meet its endpoint. So it is with my darling daughter. A grinding machine, an incinerator... or a spiderweb within a pit—for the creation of these things have I placed both my daughter and this life of mine on the spiral. Observed from afar, the cavalcade and entanglement of us are no different in form from the very spiral we stand upon... a veritable proof of the metaphor's veracity. **beep** There. You heard it too, I trust—how this "mirth" declines the ending.
-- **Rozmowa po Uptie #1:** This time, it would appear to be... **beep** a bastard sword. Mm, and following thereafter... **beep** a scythe. Today, as ever, the Prescript demonstrates... a most noble taste in its choice of weaponry.
-- **Rozmowa po Uptie #2:** By day as by night, this City... shows itself only as a pale blur, as though the rain has washed its silhouette white. And so I am spared the need for an umbrella; nor would a parasol serve me come the sunshine of fine weather. I have only to wield that which the Prescript has graced me and brandish it... Even if the world as my sight beholds it should be ever drowned in white, I shall not be troubled.
+- **Pozyskanie Tożsamości:** A life wherein one is granted not choices to make, but instead, choices made... **beep** Hah. Would that my darling daughter, too, could have felt the mirth that colors such a life.
+- **Poranne powitanie:** When the dawn's cold exhale begins, my predilection compels me to reach for a volume and trace its paper paths. I plant bookmarks between pages that I might read their passages to my darling daughter once she comes home. The lone ribbon marker fastened on the spine—that, I let rest as our roadblock to the tale's end.
+- **Popołudniowe powitanie:** Were mirrors to resemble the pages of a book, I would need but turn a single page to find the season that I had once resisted. Yet my visage, seared and scorched, permits me not a day of reprieve from pain—oh, how it aches even under the gentlest sun. No... perhaps it is better thus, for I may peer into the reflection cast upon that page and retrace the faint footprints of daughter of mine and me.
+- **Wieczorne powitanie:** What circumstance could have bidden you to come here at so profound an hour of night, Don...? **beep** Hmm... Ah. I see. You were seeking to stroll beneath the night sky alongside your Nursefather.
+- **Rozmowa 1:** This place... is a nest woven for Spiders. Thus, by the geometry of inevitability... **beep** it is only natural that the prey will flock here into its invisible webs to nourish it. Here in this den, Spiders need not depart to hunt, nor endure the days unfed. What reason do I have... to ascertain whether I am in any need to leave behind a life so convenient?
+- **Rozmowa 2:** That child, you see... Hm. She was possessed of a most extraordinary remarkability. Her aptitude, her ability to sense the currents of time stood apart above all. Upon returning from her "homework," she observed us removing a spiral-impaled Saru from the Time Vault—and I spied a most curious glint in her gaze. And indeed, the glint was the spark of wit, the realization that she may slink in and out of the Time Vault in the narrow interstices of the Nursefathers' vigilance. You would concede that such shrewdness is nothing short of a testament to her brilliance. Alas, to her detriment... a child's brilliant wit is still that of a mere "child."
+- **Rozmowa 3:** This life of mine... may be likened to a spiral in motion. Ever pressing toward its conclusion, yet ever slowing its pace—and thus condemned to never meet its endpoint. So it is with my darling daughter. A grinding machine, an incinerator... or a spiderweb within a pit—for the creation of these things have I placed both my daughter and this life of mine on the spiral. Observed from afar, the cavalcade and entanglement of us are no different in form from the very spiral we stand upon... a veritable proof of the metaphor's veracity. **beep** There. You heard it too, I trust—how this "mirth" declines the ending.
+- **Rozmowa po synchronizacji 1:** This time, it would appear to be... **beep** a bastard sword. Mm, and following thereafter... **beep** a scythe. Today, as ever, the Prescript demonstrates... a most noble taste in its choice of weaponry.
+- **Rozmowa po synchronizacji 2:** By day as by night, this City... shows itself only as a pale blur, as though the rain has washed its silhouette white. And so I am spared the need for an umbrella; nor would a parasol serve me come the sunshine of fine weather. I have only to wield that which the Prescript has graced me and brandish it... Even if the world as my sight beholds it should be ever drowned in white, I shall not be troubled.
 - **Bezczynność:** ... Flying off into the distance, the butterfly answered thus: "Let despair take hold at long last, and close your heart to the beautiful sky above until it ceases to stir any feelings. That is the only way... to be truly free of the web."
-- **Uptie:** **beep** "Lance the heart and hang upside-down." **beep** "Peck away with a sword and gnaw." **beep** ... There is no cause for you to harbor resentment. Your death... must itself have been ordained by the Prescript's pleasure.
-- **Wysłanie:** **beep** I have confirmed the target. Let us get started.
+- **Synchronizacja:** **beep** "Lance the heart and hang upside-down." **beep** "Peck away with a sword and gnaw." **beep** ... There is no cause for you to harbor resentment. Your death... must itself have been ordained by the Prescript's pleasure.
+- **Wybór do składu:** **beep** I have confirmed the target. Let us get started.
 - **Wejście na etap:** **beep** ... Thus it is decided, the storybook for today's reading.
-- **Podgląd w bitwie:** It would seem... that I am "frozen" still.
+- **Wybór w walce:** It would seem... that I am "frozen" still.
 - **Rozpoczęcie ataku:** How far, I wonder, are you resolved to go?
-- **Pochwianie wroga:** That glimmer of sorrow in your eyes... makes quite a fine sight.
-- **Pochwianie:** Haha.
-- **Zabójstwo wroga:** Because a brief sting... paid a visit to my heart.
-- **Śmierć:** ... How... lonely.
-- **Test zdany:** **beep** There was nothing particularly worthy of note.
-- **Test niezdany:** **beep** It simply came to pass. That is all there is to it.
-- **Okrzyk zwycięstwa:** Though the execution may have fallen short of brushing the hem of flawlessness... it is enough so long as this Prescript is brought to fulfillment. There is yet another singular Prescript, for which I am waiting still... and must escort to its terminus.
-- **Spełnienie dodatkowych warunków:** Immaculate in its completion, so it would seem. However... **beep** that which I await yet remains suspended, lingering beyond any promise of arrival. Does this inertia then bid me to persist as "nothing" still?
-- **Jęk przegranej:** There come moments wherein I find myself longing to be tagged unfrozen; alas, my darling daughter appears to have mislaid the memory to do so. **beep** Hah... how draining this is. Yet I persist, for the device is yet to quiet, and respite from the engenderment of this spiraling motion is a luxury well without my reach.
+- **Przełamanie wroga:** That glimmer of sorrow in your eyes... makes quite a fine sight.
+- **Przełamanie:** Haha.
+- **Pokonanie wroga:** Because a brief sting... paid a visit to my heart.
+- **Własna śmierć:** ... How... lonely.
+- **Udana próba:** **beep** There was nothing particularly worthy of note.
+- **Nieudana próba:** **beep** It simply came to pass. That is all there is to it.
+- **Zwycięstwo:** Though the execution may have fallen short of brushing the hem of flawlessness... it is enough so long as this Prescript is brought to fulfillment. There is yet another singular Prescript, for which I am waiting still... and must escort to its terminus.
+- **Zwycięstwo EX CLEAR:** Immaculate in its completion, so it would seem. However... **beep** that which I await yet remains suspended, lingering beyond any promise of arrival. Does this inertia then bid me to persist as "nothing" still?
+- **Porażka:** There come moments wherein I find myself longing to be tagged unfrozen; alas, my darling daughter appears to have mislaid the memory to do so. **beep** Hah... how draining this is. Yet I persist, for the device is yet to quiet, and respite from the engenderment of this spiraling motion is a luxury well without my reach.
 
 ### 000 LCE E.G.O:: Rozpruwacz Wymiarów — Yi Sang
 
 > Szesnasta Tożsamość Yi Sanga
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 7                                                           |
-| HP                        | 60 (+3,03 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                       |
-| Poziom obrony             | poziom −2                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×1 (Normal), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                             |
-| Grzech wyróżniony         | Pycha                                                       |
-| Przynależność             | Limbus_Company, Limbus_Company_Lce                          |
-| Słowa kluczowe            | Ładowanie, Rozdarcie                                        |
-| Data aktualizacji         | 20260805                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 7                                                              |
+| HP                        | 60 (+3,03 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                          |
+| Poziom obrony             | poziom −2                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Pycha                                                          |
+| Przynależność             | Limbus_Company, Limbus_Company_Lce                             |
+| Słowa kluczowe            | Ładowanie, Rozdarcie                                           |
+| Data aktualizacji         | 20260805                                                       |
 
 #### Umiejętność 1 (×3): Cięcie Wymiaru
 
@@ -2893,27 +2894,349 @@ Gdy 1 sojusznik z najwyższą Szybkością użyje Umiejętności zyskującej lub
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Ah... your generosity is most appreciated—my taste buds shall find much delight in this morsel. ... Should I convey unto you that I have shamelessly reconsidered my attendance for this "team dinner" I had so abashedly refused, might you... tolerate my presence thither?
-- **Poranne pozdrowienie:** Apologies, but would you accept a slight delay to our morning arrangements? Here lies an experiment in eager waiting for my attention—a quadridaily experiment consisting of quadruplicity of quadruplicate traversal through quadruple dimensions, its outputs to be extrapolated and recorded. Oh, it shan't take overlong. I am merely concerned that the bloodied effluvium of the crimson dimension may not be the most... ideal whiff afore a meal.
-- **Południowe pozdrowienie:** Oft do I lunch at the company cafeteria. Though its selection of side dishes doubtless has room for diversification, the frequent catering of sweet fermented dairy is a choice I find most pleasing. Ah, however, I would be remiss not to impart this dietary counsel: one mustn't consume more than five servings of it in a single sitting. ... For the subsequent experience following my ingestion has... unfortunately taught me the consequences of such gluttony...
-- **Wieczorne pozdrowienie:** Perhaps... it may be wise of you to keep your distance. Ah, uhm... Pray, do not mistake this caution for reservation or aversion to your person... Though I wish not to impose such distance betwixt us, the long hours I have spent imbrued in the elements of the green dimension necessitate that I undergo additional dimensional decontamination procedures. I shall see to the end-of-day office cleaning—hie you home, hmm...?
-- **Rozmowa #1:** Have you, perchance... a predilection for the sweetness of fermented dairy beverages? Worry you not, I have apportioned aplenty for my own enjoyment; ever since my dear fel—um... colleagues witnessed me claiming two extra portions for myself, they have been ceding their own for my consumption. Though I have never been particularly inclined to drinking such sweetness... I can conceive of no reason to refuse such offers of caring kindness.
-- **Rozmowa #2:** Mm. To explicate in plainer language, the rending occurs following the attainment of the maximum space refraction rate, which is achieved by harnessing the energy accumulated on the blade. The space appears torn apart rather than cleanly cut, hence its colloquial reference as "ripped space." Subsequent to the discovery of this principle, I submitted multiple petitions for the widespread adoption of the more correct denomination "Four-dimensional Refraction Time Series Severance," yet for reasons unknown, the upper management has refused to grant approval.
-- **Rozmowa #3:** There is a subject of contemplation upon which I reflect on days I must pass through dimensions. I would say I am changing and transforming with every passing moment. Might one say that the "I" who had entered the rift and the "I" who exited the rift are one and the same? If the myriad splits of seconds that bleed through the cracks are again split endlessly for my head to be placed without the rift, my waist betwixt rifts, and my legs within the rift... which among them could be named as "I"...? Hmm. A subject for a mirthful debate, isn't it?
-- **Rozmowa po Uptie #1:** Wherefore does that one defer flight only to relive the present at every turn? Would that I had been lost within that space forevermore. Nay, all of this is pointless. Never again shall my past, surrounded by the attentive ears of fellowship, return.
-- **Rozmowa po Uptie #2:** This alley is open on all sides, and from every angle, the colors are enchanting... Whithersoever my feet take me is my destination, and no one remains to welcome and receive me. And so... it is now time to take the gentle plunge into the quadricolor reflections.
+- **Pozyskanie Tożsamości:** Ah... your generosity is most appreciated—my taste buds shall find much delight in this morsel. ... Should I convey unto you that I have shamelessly reconsidered my attendance for this "team dinner" I had so abashedly refused, might you... tolerate my presence thither?
+- **Poranne powitanie:** Apologies, but would you accept a slight delay to our morning arrangements? Here lies an experiment in eager waiting for my attention—a quadridaily experiment consisting of quadruplicity of quadruplicate traversal through quadruple dimensions, its outputs to be extrapolated and recorded. Oh, it shan't take overlong. I am merely concerned that the bloodied effluvium of the crimson dimension may not be the most... ideal whiff afore a meal.
+- **Popołudniowe powitanie:** Oft do I lunch at the company cafeteria. Though its selection of side dishes doubtless has room for diversification, the frequent catering of sweet fermented dairy is a choice I find most pleasing. Ah, however, I would be remiss not to impart this dietary counsel: one mustn't consume more than five servings of it in a single sitting. ... For the subsequent experience following my ingestion has... unfortunately taught me the consequences of such gluttony...
+- **Wieczorne powitanie:** Perhaps... it may be wise of you to keep your distance. Ah, uhm... Pray, do not mistake this caution for reservation or aversion to your person... Though I wish not to impose such distance betwixt us, the long hours I have spent imbrued in the elements of the green dimension necessitate that I undergo additional dimensional decontamination procedures. I shall see to the end-of-day office cleaning—hie you home, hmm...?
+- **Rozmowa 1:** Have you, perchance... a predilection for the sweetness of fermented dairy beverages? Worry you not, I have apportioned aplenty for my own enjoyment; ever since my dear fel—um... colleagues witnessed me claiming two extra portions for myself, they have been ceding their own for my consumption. Though I have never been particularly inclined to drinking such sweetness... I can conceive of no reason to refuse such offers of caring kindness.
+- **Rozmowa 2:** Mm. To explicate in plainer language, the rending occurs following the attainment of the maximum space refraction rate, which is achieved by harnessing the energy accumulated on the blade. The space appears torn apart rather than cleanly cut, hence its colloquial reference as "ripped space." Subsequent to the discovery of this principle, I submitted multiple petitions for the widespread adoption of the more correct denomination "Four-dimensional Refraction Time Series Severance," yet for reasons unknown, the upper management has refused to grant approval.
+- **Rozmowa 3:** There is a subject of contemplation upon which I reflect on days I must pass through dimensions. I would say I am changing and transforming with every passing moment. Might one say that the "I" who had entered the rift and the "I" who exited the rift are one and the same? If the myriad splits of seconds that bleed through the cracks are again split endlessly for my head to be placed without the rift, my waist betwixt rifts, and my legs within the rift... which among them could be named as "I"...? Hmm. A subject for a mirthful debate, isn't it?
+- **Rozmowa po synchronizacji 1:** Wherefore does that one defer flight only to relive the present at every turn? Would that I had been lost within that space forevermore. Nay, all of this is pointless. Never again shall my past, surrounded by the attentive ears of fellowship, return.
+- **Rozmowa po synchronizacji 2:** This alley is open on all sides, and from every angle, the colors are enchanting... Whithersoever my feet take me is my destination, and no one remains to welcome and receive me. And so... it is now time to take the gentle plunge into the quadricolor reflections.
 - **Bezczynność:** Today's me-nu... Ah. Stir-fried eggplant and a dish of seaweed stems. Though I find this an agreeable fare, my colleagues will for sure shake their heads and insist on eating elsewhere. Hmm... As for the dessert... Melon?! Mel... on it shall be! Forgive me, but this is a matter of great import. I am determined to have one even if I must do so alone...
-- **Uptie:** I have delved into a multitude of dimensions to return, and yet...
-- **Wysłanie:** ... Is the route of return within means?
+- **Synchronizacja:** I have delved into a multitude of dimensions to return, and yet...
+- **Wybór do składu:** ... Is the route of return within means?
 - **Wejście na etap:** Pave the pathway of a name... toward a place at which arrival is impossible.
-- **Podgląd w bitwie:** Long is the path to be traversed.
+- **Wybór w walce:** Long is the path to be traversed.
 - **Rozpoczęcie ataku:** The destination has been determined.
-- **Pochwianie wroga:** Thwarting all attempts at memorizing you.
-- **Pochwianie:** Ngh...
-- **Zabójstwo wroga:** Another name consigned to oblivion.
-- **Śmierć:** So this is the conclusion... whither all lines converge.
-- **Test zdany:** A waystation along the anticipated route.
-- **Test niezdany:** Hmm...? I had not expected the path to lead to this place...
-- **Okrzyk zwycięstwa:** Though the wandering was overlong, I have at last reached the destination. Yet naught but this abject quiet welcomes my arrival... I have no certainty that this truly is the terminus I was bound for. Perhaps... I am indeed lost...
-- **Spełnienie dodatkowych warunków:** I have neither become lost nor been delayed. A great relief... *sigh* a relief indeed.
-- **Jęk przegranej:** As a matter of fact, the alley is a dead end.
+- **Przełamanie wroga:** Thwarting all attempts at memorizing you.
+- **Przełamanie:** Ugh…
+- **Pokonanie wroga:** Another name consigned to oblivion.
+- **Własna śmierć:** So this is the conclusion... whither all lines converge.
+- **Udana próba:** A waystation along the anticipated route.
+- **Nieudana próba:** Hmm...? I had not expected the path to lead to this place...
+- **Zwycięstwo:** Though the wandering was overlong, I have at last reached the destination. Yet naught but this abject quiet welcomes my arrival... I have no certainty that this truly is the terminus I was bound for. Perhaps... I am indeed lost...
+- **Zwycięstwo EX CLEAR:** I have neither become lost nor been delayed. A great relief... *sigh* a relief indeed.
+- **Porażka:** As a matter of fact, the alley is a dead end.
+
+### 000 Haute Couture:: Le Noir B3F Suszarnia — Yi Sang
+
+> Siedemnasta Tożsamość Yi Sanga
+
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 8                                                              |
+| HP                        | 82 (+2,82 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 3–7 / 3–7                                          |
+| Poziom obrony             | poziom +2                                                      |
+| Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 60% / 30%                                                      |
+| Grzech wyróżniony         | Obżar.                                                         |
+| Przynależność             | Le_Noir, Sisyphe                                               |
+| Słowa kluczowe            | Ładowanie, Wstrząs                                             |
+| Data aktualizacji         | 20261126                                                       |
+
+#### Umiejętność 1 (×3): Zdzieranie Skóry
+
+| Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Obżar. | Obuch |          2 |         +4 |      2 |           +2 |    1 |
+|          3 | Obżar. | Obuch |          3 |         +4 |      2 |           +2 |    1 |
+
+*Od ulepszenia 1:* [Przy Użyciu] Zużywa 3 Licznika [Zachowanie], by zyskać Moc Końcową +1  
+[Przegrane Starcie] Zyskuje Tarczę równą 5% Maks. HP tej jednostki i +4 Licznika [Zachowanie] (raz na turę)  
+Moneta 1: [Przy Trafieniu] Zyskuje +6 Licznika [Zachowanie]  
+Moneta 2: [Przy Trafieniu] Nakłada 1 [Wstrząs]
+
+*Od ulepszenia 2:* [Przy Użyciu] Zużywa 3 Licznika [Zachowanie], by zyskać Moc Końcową +1  
+[Przy Użyciu] Przy 3+ Mocy [Zachowanie] Moc Monet +1 i zadaje +10% obrażeń  
+[Przegrane Starcie] Zyskuje Tarczę równą 5% Maks. HP tej jednostki i +4 Licznika [Zachowanie] (raz na turę)  
+Moneta 1: [Przy Trafieniu] Zyskuje +6 Licznika [Zachowanie]  
+Moneta 2: [Przy Trafieniu] Nakłada 2 [Wstrząs]
+
+*Od ulepszenia 4:* [Przy Użyciu] Moc Końcowa +1 za każde 4 sumy Mocy [Wstrząs] i [Wygarbowany Więzień] celu (maks. 3)  
+[Przy Użyciu] Zużywa 3 Licznika [Zachowanie], by zyskać Moc Końcową +1  
+[Przy Użyciu] Przy 3+ Mocy [Zachowanie] Moc Monet +1 i zadaje +20% obrażeń  
+[Przegrane Starcie] Zyskuje Tarczę równą 5% Maks. HP tej jednostki i +4 Licznika [Zachowanie] (raz na turę)  
+Moneta 1: [Przy Trafieniu] Zyskuje +6 Licznika [Zachowanie]  
+Moneta 2: [Przy Trafieniu] Nakłada 3 [Wstrząs]
+
+#### Umiejętność 2 (×2): Splitting
+
+| Ulepszenie | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | --------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Posępność | Obuch |          3 |         +4 |      3 |           +3 |    1 |
+|          3 | Posępność | Obuch |          4 |         +4 |      3 |           +3 |    1 |
+
+*Od ulepszenia 1:* [Przy Użyciu] Zużywa 3 Licznika [Zachowanie], by zyskać Moc Końcową +1  
+Moneta 1: [Przy Trafieniu] Zyskuje +8 Licznika [Zachowanie]  
+Moneta 2: [Przy Trafieniu] Nakłada 2 [Wstrząs]  
+Moneta 2: [Przy Trafieniu] Przy 3+ [Pocisk - Więzień] nakłada 1 [Wrażliwość na Uderzenie] (raz na turę)  
+Moneta 3: Zużywa 3 [Pocisk - Więzień]  
+Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1
+
+*Od ulepszenia 2:* [Przy Użyciu] Zużywa 3 Licznika [Zachowanie], by zyskać Moc Końcową +1  
+[Przy Użyciu] Przy 3+ Mocy [Zachowanie] Moc Monet +1 i zadaje +10% obrażeń  
+Moneta 1: [Przy Trafieniu] Zyskuje +8 Licznika [Zachowanie]  
+Moneta 2: [Przy Trafieniu] Nakłada 2 [Wstrząs]  
+Moneta 2: [Przy Trafieniu] Przy 3+ [Pocisk - Więzień] nakłada 1 [Wrażliwość na Uderzenie] (raz na turę)  
+Moneta 3: Zużywa 3 [Pocisk - Więzień]  
+Moneta 3: [Przy Trafieniu] Nakłada +1 Licznika [Wstrząs]  
+Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1
+
+*Od ulepszenia 4:* [Przy Użyciu] Jeżeli suma Mocy [Wstrząs] i [Wygarbowany Więzień] celu wynosi 6 lub więcej, Moc Monet +1  
+[Przy Użyciu] Zużywa 3 Licznika [Zachowanie], by zyskać Moc Końcową +1  
+[Przy Użyciu] Przy 3+ Mocy [Zachowanie] Moc Monet +1 i zadaje +20% obrażeń  
+Moneta 1: [Przy Trafieniu] Zyskuje +8 Licznika [Zachowanie]  
+Moneta 2: [Przy Trafieniu] Nakłada 2 [Wstrząs]  
+Moneta 2: [Przy Trafieniu] Przy 3+ [Pocisk - Więzień] nakłada 1 [Wrażliwość na Uderzenie] (raz na turę)  
+Moneta 3: Zużywa 3 [Pocisk - Więzień]  
+Moneta 3: [Przy Trafieniu] Nakłada +2 Licznika [Wstrząs]  
+Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1
+
+#### Umiejętność 3 (×1): Tumbling Skór w Tłuszczu Mózgu: W Stylu Grzechu Pierworodnego
+
+| Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          3 | Lenistwo | Obuch |          5 |         +4 |      3 |           +4 |    1 |
+
+*Od ulepszenia 3:* [Przed Użyciem] Przy 6 [Pocisk - Więzień] aktywuje jako [Ostrzał Bez Celowania] i zyskuje +2 wagi ataku (raz na turę)  
+  
+[Przy Użyciu] Jeżeli suma Mocy [Wstrząs] i [Wygarbowany Więzień] głównego celu wynosi 6 lub więcej, Moc Monet +1  
+[Przy Użyciu] Zużywa 5 Licznika [Zachowanie], by zyskać Moc Końcową +2  
+[Przy Użyciu] Przy 3+ Mocy [Zachowanie] Moc Monet +1 i zadaje +10% obrażeń  
+[Przy Użyciu] Zadaje +20% obrażeń za każdego celu ataku poniżej wagi ataku tej Umiejętności (w walkach skupionych rozliczane na części)  
+Moneta 1: [Przy Trafieniu] Zyskuje +4 Licznika [Zachowanie]  
+Moneta 2: [Przy Trafieniu] Nakłada 4 [Wstrząs]  
+Moneta 3: Zużywa 6 [Pocisk - Więzień]  
+Moneta 3: Ta moneta trafia wszystkie cele ataku  
+Moneta 3: [Przy Trafieniu] Nakłada +1 Licznika [Wstrząs]  
+Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1
+
+*Od ulepszenia 4:* [Przed Użyciem] Przy 6 [Pocisk - Więzień] aktywuje jako [Ostrzał Bez Celowania] i zyskuje +2 wagi ataku (raz na turę)  
+  
+[Przy Użyciu] Moc Monet +1 za każde 6 sumy Mocy [Wstrząs] i [Wygarbowany Więzień] głównego celu (maks. 2)  
+[Przy Użyciu] Zużywa 5 Licznika [Zachowanie], by zyskać Moc Końcową +2  
+[Przy Użyciu] Przy 3+ Mocy [Zachowanie] Moc Monet +1 i zadaje +20% obrażeń  
+[Przy Użyciu] Zadaje +30% obrażeń za każdego celu ataku poniżej wagi ataku tej Umiejętności (w walkach skupionych rozliczane na części)  
+Moneta 1: [Przy Trafieniu] Zyskuje +4 Licznika [Zachowanie]  
+Moneta 2: [Przy Trafieniu] Nakłada 4 [Wstrząs]  
+Moneta 3: Zużywa 6 [Pocisk - Więzień]  
+Moneta 3: Ta moneta trafia wszystkie cele ataku  
+Moneta 3: [Przy Trafieniu] Nakłada +2 Licznika [Wstrząs]  
+Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1
+
+#### Umiejętność 4 (×0): Punishing Burnishing Finishing
+
+| Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          3 | Lenistwo | Obuch |         11 |        +14 |      1 |           +5 |    1 |
+|          4 | Lenistwo | Obuch |         12 |        +14 |      1 |           +5 |    1 |
+
+*Od ulepszenia 3:* [Niestarciowy]  
+[Przy Użyciu] Moc Końcowa +1 za każde 4 sumy Mocy [Wstrząs] i [Wygarbowany Więzień] celu (maks. 2)  
+[Przy Użyciu] Zużywa 3 Licznika [Zachowanie], by zyskać Moc Końcową +2 i zadawać +20% obrażeń  
+[Przy Użyciu] Przy 3+ Mocy [Zachowanie] Moc Końcowa +1 i zadaje +30% obrażeń  
+  
+[Koniec Ataku] Traci 3 [Kara za Naruszenie Zasad]  
+Moneta 1: Zadaje +100% obrażeń  
+Moneta 1: [Przy Trafieniu] Zyskuje +4 Licznika [Zachowanie]  
+Moneta 1: [Przy Trafieniu] Nakłada 2 [Wstrząs]  
+Moneta 1: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1  
+Moneta 1: [Przy Trafieniu] Zadaje obrażenia Obuchem równe ([Wygarbowany Więzień] × 4)% ostatecznych obrażeń tej monety (maks. 16%; zaokrąglone w dół)
+
+*Od ulepszenia 4:* [Niestarciowy]  
+[Przy Użyciu] Moc Końcowa +1 za każde 4 sumy Mocy [Wstrząs] i [Wygarbowany Więzień] celu (maks. 3)  
+[Przy Użyciu] Zużywa 3 Licznika [Zachowanie], by zyskać Moc Końcową +2 i zadawać +40% obrażeń  
+[Przy Użyciu] Przy 3+ Mocy [Zachowanie] Moc Końcowa +2 i zadaje +60% obrażeń  
+  
+[Koniec Ataku] Traci 3 [Kara za Naruszenie Zasad]  
+Moneta 1: Zadaje +120% obrażeń  
+Moneta 1: [Przy Trafieniu] Zyskuje +4 Licznika [Zachowanie]  
+Moneta 1: [Przy Trafieniu] Nakłada 4 [Wstrząs]  
+Moneta 1: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1  
+Moneta 1: [Przy Trafieniu] Zadaje obrażenia Obuchem równe ([Wygarbowany Więzień] × 5)% ostatecznych obrażeń tej monety (maks. 20%; zaokrąglone w dół)
+
+#### Obrona: KONTROLADLAKONTROLI
+
+| Ulepszenie | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Neutral  | obrona: blok |          2 |        +10 |      1 |           +2 |    1 |
+|          3 | Neutral  | obrona: blok |          3 |        +10 |      1 |           +2 |    1 |
+|          4 | Lenistwo | obrona: blok |          3 |        +10 |      1 |           +2 |    1 |
+
+*Od ulepszenia 1:* [Blok Zdatny do Starcia]  
+  
+[Początek Walki] Zyskuje +4 Licznika [Zachowanie] (raz na turę)  
+  
+[Przy Użyciu] Moc Monet +1 za każde 2 [Wygarbowany Więzień] celu (maks. 3)  
+Moneta 1: [Moneta Niezniszczalna]
+
+*Od ulepszenia 3:* [Blok Zdatny do Starcia]  
+  
+[Początek Walki] Zyskuje +4 Licznika [Zachowanie] (raz na turę)  
+  
+[Przy Użyciu] Moc Monet +1 za każde 2 [Wygarbowany Więzień] celu (maks. 3)  
+  
+[Początek Starcia] Zyskuje 1 [Kara za Naruszenie Zasad] (raz na turę)  
+[Wygrane Starcie] Nakłada 1 [Naruszenie Zasad Garbarni] na cel (raz na turę)  
+Moneta 1: [Moneta Niezniszczalna]
+
+*Od ulepszenia 4:* [Blok Zdatny do Starcia]  
+  
+[Początek Walki] Zyskuje +4 Licznika [Zachowanie] (raz na turę)  
+  
+[Przy Użyciu] Przy 3+ Mocy [Zachowanie] Moc Końcowa +1  
+[Przy Użyciu] Moc Monet +1 za każde 2 [Wygarbowany Więzień] celu (maks. 3)  
+  
+[Początek Starcia] Zyskuje 1 [Kara za Naruszenie Zasad] (raz na turę)  
+[Wygrane Starcie] Nakłada 1 [Naruszenie Zasad Garbarni] na cel (raz na turę)  
+Moneta 1: [Moneta Niezniszczalna]
+
+#### Pasywka bojowa: Zbiór Surowej Skóry: W Stylu Grzechu Pierworodnego
+
+*od ulepszenia 1*
+
+Zawsze aktywne: Rozpoczyna spotkania z 6 [Pocisk - Więzień]  
+  
+Na koniec tury przy mniej niż 6 [Pocisk - Więzień] wykonuje [Uzupełnienie Personelu]  
+  
+Na początku monety zużywającej [Pocisk - Więzień], jeżeli brakuje [Pocisk - Więzień], otrzymuje (brakująca wartość × 3)% obrażeń HP (wliczając obrażenia Tarczy) i zyskuje brakującą ilość [Pocisk - Więzień]  
+- Ten efekt nie powoduje Oszołomienia ani nie obniża HP poniżej 1  
+  
+Zyskuje 1 Mocy [Zachowanie] za każde skumulowane zużycie 10 Licznika [Zachowanie] w tym spotkaniu
+
+#### Pasywka bojowa: Zbiór Surowej Skóry: W Stylu Grzechu Pierworodnego
+
+*od ulepszenia 2*
+
+Zawsze aktywne: Rozpoczyna spotkania z 6 [Pocisk - Więzień]  
+  
+Na koniec tury przy mniej niż 6 [Pocisk - Więzień] wykonuje [Uzupełnienie Personelu]  
+  
+Na początku monety zużywającej [Pocisk - Więzień], jeżeli brakuje [Pocisk - Więzień], otrzymuje (brakująca wartość × 3)% obrażeń HP (wliczając obrażenia Tarczy) i zyskuje brakującą ilość [Pocisk - Więzień]  
+- Ten efekt nie powoduje Oszołomienia ani nie obniża HP poniżej 1  
+  
+Zyskuje 1 Mocy [Zachowanie] za każde skumulowane zużycie 10 Licznika [Zachowanie] w tym spotkaniu
+
+#### Pasywka bojowa: Zadośćuczyniące Tłoczenie
+
+*od ulepszenia 2; posiadane 5× Lenistwo*
+
+Przy 3+ Mocy [Zachowanie] ostatnia moneta Umiejętności bazowego ataku zamienia się w [Moneta Niezniszczalna] przy użyciu  
+  
+Za każdy [Pocisk - Więzień] zdobyty przez [Uzupełnienie Personelu] odzyskuje 2% HP tej jednostki (maks. 10% na turę)  
+- Jeżeli ten efekt odzyskał HP ponad Maks., nadwyżkę zyskuje jako Tarczę w następnej turze
+
+#### Pasywka bojowa: Zbiór Surowej Skóry: W Stylu Grzechu Pierworodnego
+
+*od ulepszenia 3*
+
+Zawsze aktywne: Rozpoczyna spotkania z 6 [Pocisk - Więzień]  
+  
+Na koniec tury przy mniej niż 6 [Pocisk - Więzień] wykonuje [Uzupełnienie Personelu]  
+  
+Na początku monety zużywającej [Pocisk - Więzień], jeżeli brakuje [Pocisk - Więzień], otrzymuje (brakująca wartość × 3)% obrażeń HP (wliczając obrażenia Tarczy) i zyskuje brakującą ilość [Pocisk - Więzień]  
+- Ten efekt nie powoduje Oszołomienia ani nie obniża HP poniżej 1  
+  
+Zyskuje 1 Mocy [Zachowanie] za każde skumulowane zużycie 10 Licznika [Zachowanie] w tym spotkaniu
+
+#### Pasywka bojowa: Zasady Tannery
+
+*od ulepszenia 3*
+
+Na początku tury, jeżeli żaden wróg nie ma 3 [Naruszenie Zasad Garbarni], nakłada losowo jedną z poniższych zasad na 1 wroga z wyposażoną Umiejętnością ataku (w walkach skupionych: na losową część)  
+- [Zasada: Zakaz Namierzania Le Noir]  
+- [Zasada: Zakaz Namierzania Umiejętności Ataku]  
+- [Zasada: Zakaz Namierzania Umiejętności Obrony]  
+  
+Zasada jest nakładana priorytetowo na wroga, którego ta jednostka najpóźniej zaatakowała jako główny cel; jeżeli takiego wroga brak lub zginął, priorytetowo na wroga z najwyższym Maks. HP Rdzenia (poza wrogami niemożliwymi do wskazania)  
+  
+Przy spełnieniu któregokolwiek z warunków zyskuje 1 [Kara za Naruszenie Zasad] i +4 Licznika [Zachowanie]  
+- Gdy cel naruszy zasadę nałożoną przez tę jednostkę  
+- Gdy na początku tury istnieje wróg z 3 [Naruszenie Zasad Garbarni]  
+  
+Przy 3+ [Kara za Naruszenie Zasad] na koniec Umiejętności bazowego ataku wykonuje „Punishing Burnishing Finishing” jako Atak bez oporu na celu z największym [Naruszenie Zasad Garbarni] na polu (raz na turę; w walkach skupionych na części)
+
+#### Pasywka bojowa: Zadośćuczyniące Tłoczenie
+
+*od ulepszenia 3; posiadane 5× Lenistwo*
+
+Przy 3+ Mocy [Zachowanie] ostatnia moneta Umiejętności bazowego ataku zamienia się w [Moneta Niezniszczalna] przy użyciu  
+  
+Za każdy [Pocisk - Więzień] zdobyty przez [Uzupełnienie Personelu] odzyskuje 2% HP tej jednostki (maks. 10% na turę)  
+- Jeżeli ten efekt odzyskał HP ponad Maks., nadwyżkę zyskuje jako Tarczę w następnej turze
+
+#### Pasywka bojowa: Zbiór Surowej Skóry: W Stylu Grzechu Pierworodnego
+
+*od ulepszenia 4*
+
+Zawsze aktywne: Rozpoczyna spotkania z 6 [Pocisk - Więzień]  
+  
+Na koniec tury przy mniej niż 6 [Pocisk - Więzień] wykonuje [Uzupełnienie Personelu]  
+  
+Na początku monety zużywającej [Pocisk - Więzień], jeżeli brakuje [Pocisk - Więzień], otrzymuje (brakująca wartość × 3)% obrażeń HP (wliczając obrażenia Tarczy) i zyskuje brakującą ilość [Pocisk - Więzień]  
+- Ten efekt nie powoduje Oszołomienia ani nie obniża HP poniżej 1  
+  
+Zyskuje 1 Mocy [Zachowanie] za każde skumulowane zużycie 10 Licznika [Zachowanie] w tym spotkaniu
+
+#### Pasywka bojowa: Zasady Tannery
+
+*od ulepszenia 4*
+
+Na początku tury, jeżeli żaden wróg nie ma 3 [Naruszenie Zasad Garbarni], nakłada losowo jedną z poniższych zasad na 1 wroga z wyposażoną Umiejętnością ataku (w walkach skupionych: na losową część)  
+- [Zasada: Zakaz Namierzania Le Noir]  
+- [Zasada: Zakaz Namierzania Umiejętności Ataku]  
+- [Zasada: Zakaz Namierzania Umiejętności Obrony]  
+  
+Zasada jest nakładana priorytetowo na wroga, którego ta jednostka najpóźniej zaatakowała jako główny cel; jeżeli takiego wroga brak lub zginął, priorytetowo na wroga z najwyższym Maks. HP Rdzenia (poza wrogami niemożliwymi do wskazania)  
+  
+Przy spełnieniu któregokolwiek z warunków zyskuje 1 [Kara za Naruszenie Zasad] i +4 Licznika [Zachowanie]  
+- Gdy cel naruszy zasadę nałożoną przez tę jednostkę  
+- Gdy na początku tury istnieje wróg z 3 [Naruszenie Zasad Garbarni]  
+  
+Przy 3+ [Kara za Naruszenie Zasad] na koniec Umiejętności bazowego ataku wykonuje „Punishing Burnishing Finishing” jako Atak bez oporu na celu z największym [Naruszenie Zasad Garbarni] na polu (raz na turę; w walkach skupionych na części)
+
+#### Pasywka bojowa: Zadośćuczyniące Tłoczenie
+
+*od ulepszenia 4; posiadane 5× Lenistwo*
+
+Przy 3+ Mocy [Zachowanie] ostatnia moneta Umiejętności bazowego ataku zamienia się w [Moneta Niezniszczalna] przy użyciu  
+  
+Za każdy [Pocisk - Więzień] zdobyty przez [Uzupełnienie Personelu] odzyskuje 4% HP tej jednostki (maks. 20% na turę)  
+- Jeżeli ten efekt odzyskał HP ponad Maks., nadwyżkę zyskuje jako Tarczę w następnej turze
+
+#### Pasywka wsparcia: Różnica Między Zasadą a Prawem
+
+*od ulepszenia 3; rezonans 3× Zawiść*
+
+Na koniec walki 1 sojusznik [Osobowość Ładowania] z najmniejszym Licznikiem [Ładowanie] zyskuje +1 Licznika [Ładowanie] (jeżeli Tożsamość sojusznika należy do Sisyphe, zamiast tego zyskuje +2 Licznika [Ładowanie])  
+- Nie wchodzi w interakcje z unikalnym [Ładowanie] o stałej Mocy
+
+#### Kwestie
+
+- **Pozyskanie Tożsamości:** Forbidden are we to take refuge from the sun 'neath the membrane of an umbrella, lest one mistake the duties of the rainshade for those of a sunshade. INSTRUCTINGREFRAINMENTFROMINDEPENDENTTOILS.
+- **Poranne powitanie:** In comes a being so odd and anomalous, for those who tumble down to this place do not avail themselves of the escalator. Could it be that whence you came, too, is a land of stranger oddities? CONDUCTINGSPATIALSHADOWTRACEANALYSISOFTHEODDITYENTITY.
+- **Popołudniowe powitanie:** Taking in this ideal leather, one wonders: how did this beauty tinged in sundry hues of sun-dried patina come to be, for so idle a process it seems when the leather lounges lazily upon the pinch of a well-lit patch? Alas, never once did the sunshine submit to elusiveness since its first infiltration; thus the hide shall know no departure from the ideal, for as long as the Grand Magasin remains under preservation.
+- **Wieczorne powitanie:** If you have come before me bearing queries, I urge you to wear only silence upon your lips and return to whence you came. Though it be a tragedy to leave curiosity unanswered, such insistence on communicating past business hours shall be subject to proscription. FIRSTSTRIKERECORDED.
+- **Rozmowa 1:** To have a mind whose thoughts beget thoughts begetting thoughts is the privilege afforded only to those whose dialogues with the sunshine have reached mutual understanding; the natural flow of reality is that a great majority of Mannequins lack such talent by which the causal line tethers thought and thought into reasoned contemplation. The prisoners who are lined up for tanning, too, are of the same lot; thus I encourage you—redirect that fount of curiosity to me. SUBMITTINGREQUESTFORQUERYSUBJECTIDENTIFICATION.
+- **Rozmowa 2:** There are orders to sequences as there are sequences to orders; then, would not the sequent consequence be that those who have wronged the order become wronged themselves? Consequently, no matter the prestige of a customer, they are forbidden to deviate from the rules of my design, my outline.
+- **Rozmowa 3:** The material we call leather, contrary to its appearance, must be treated quite delicately. EVIDENCEOFTREATMENTPROCESSCONSISTENTWITHTHEWISDOMOFTHREEINTHEFORENOONFIRST,THENFOURINTHEAFTERNOONNEXT. The life that has undergone tanning in a hurry will meet an end that is just as hurried, and the life that has endured tannage of perseverant suffering shall find that its end lies far beyond the horizon, if it exists at all.
+- **Rozmowa po synchronizacji 1:** Are you aware of the distinctions that exist betwixt a rule and a law? Rules are an order bestowed upon the square by customers, and conversely, laws are an order commanded upon the customers by the square. The sinners who have disobeyed the rules can be subject to oversight, indeed... Alas, the sinners who have violated the laws, like the Crimson God, are uncontrollable and beyond such plain measures. For they have violated the inviolable.
+- **Rozmowa po synchronizacji 2:** Every hide that has fallen here has since become leather, having learned to yield to my hand. Why, then, must I relinquish them to the God of Le Rouge without yield in return? DECISIONDRAWNBYCONCEPTIONOFCONVENTION. I shall today abandon this futile labor that tramples upon desires mine.
+- **Bezczynność:** Ruminating... Failed to ruminate... Ruminating... Failed to ruminate... Ruminating... FAILURE-TRIGGEREDNEWRUMINATIONINSTANCE...
+- **Synchronizacja:** THRICEDESCENDEDSUBTERRANEANTETRAGON. We are within a square made from the model of a square made as a model; thus, you are subject to oversight and control mine.
+- **Wybór do składu:** Captured in my vision are the hides of Gold, once within my grasp and now gone in scattering departure... COMPLETELYCONCLUSIVECONJUNCTIONOFMISPLACEDPUZZLEPIECES.
+- **Wejście na etap:** To conceal desire, and conceal it still... I have grown weary of it.
+- **Wybór w walce:** I recall making it known that idle chatter amidst battle is prohibited. Has that warning slipped through the haze of your mind? POSSIBLEMISCALCULATIONOFTHEQUERYMAKER'SINTELLIGENCEUNKNOWN.
+- **Rozpoczęcie ataku:** ACCELERATINGACCELERATEDASSIGNMENT.
+- **Przełamanie wroga:** Desire has completely occupied my interest.
+- **Przełamanie:** BRAINFATCONTENTAGITATIONDETECTED.
+- **Pokonanie wroga:** INDIVIDUALCONTEMPLATIONCONVEYANCE.
+- **Własna śmierć:** Down here at the square nadir... Death itself is but an ascent through the staircase...
+- **Udana próba:** Naught was at odds with the processing process. Witness the end product as proof: this Golden Hide of eternal ideality.
+- **Nieudana próba:** The needlework leaves much to be desired. DIAGNOSTICDISTURBANCEDERIVESDECISIONTODISCARD.
+- **Zwycięstwo:** Innumerable broken-in leathers have gone astray from my ranks. The cycle subsumes even the aged layers of leathers of ages, each revolution taking away the perspectives that time once instilled... For a little while, it seems I must endure an overlong wait and patch their absence with Le Noir fabric. ACCLIMATIZATIONWITHUNFAMILIARMATERIAL.
+- **Zwycięstwo EX CLEAR:** Thus it has come to an end with nary a rule violated. Hm... Treat them with gentleness, for their penance shall take the form of leathers; I would not have them wrinkled. OVERSIGHTCONTROLCONCLUSIVELYCOMPLETED.
+- **Porażka:** Though I have turned my back on Le Rouge in favor of Le Noir, you have not once graced me... Have you always known, Crimson God, that I would eventually turn from the rules and submit to desire? Ah, a gaping maw of treachery, then—its incipience and terminus both hollow pits inviting descent unawares to the hapless... CEASINGLIFEACTIVITY... OFHALTINGPULSATIONS...

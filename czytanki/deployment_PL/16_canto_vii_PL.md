@@ -12,16 +12,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×6 (poz. 40) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                       |
-| ------------------ | ------------------------------------------------------------- |
-| Poziom             | 3                                                             |
-| HP                 | 68 (+2,34 za poziom)                                          |
-| Szybkość           | 2–5                                                           |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                      |
-| Progi oszołomienia | 70% / 30% / 0%                                                |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                |
-| Typ paniki         | Wzburzenie                                                    |
-| Odporności         | Kłucie ×2; Obuch ×0,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                             |
+| ------------------ | ------------------------------------------------------------------- |
+| Poziom             | 3                                                                   |
+| HP                 | 68 (+2,34 za poziom)                                                |
+| Szybkość           | 2–5                                                                 |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                            |
+| Progi oszołomienia | 70% / 30% / 0%                                                      |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                      |
+| Typ paniki         | Wzburzenie                                                          |
+| Odporności         | Kłucie ×2; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -64,16 +64,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×3 (poz. 40) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                       |
-| ------------------ | ------------------------------------------------------------- |
-| Poziom             | 3                                                             |
-| HP                 | 74 (+2,55 za poziom)                                          |
-| Szybkość           | 2–6                                                           |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                      |
-| Progi oszołomienia | 70% / 30% / 0%                                                |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                |
-| Typ paniki         | Wzburzenie                                                    |
-| Odporności         | Kłucie ×2; Obuch ×0,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                             |
+| ------------------ | ------------------------------------------------------------------- |
+| Poziom             | 3                                                                   |
+| HP                 | 74 (+2,55 za poziom)                                                |
+| Szybkość           | 2–6                                                                 |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                            |
+| Progi oszołomienia | 70% / 30% / 0%                                                      |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                      |
+| Typ paniki         | Wzburzenie                                                          |
+| Odporności         | Kłucie ×2; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -120,16 +120,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×6 (poz. 40) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                       |
-| ------------------ | ------------------------------------------------------------- |
-| Poziom             | 3                                                             |
-| HP                 | 68 (+2,34 za poziom)                                          |
-| Szybkość           | 2–5                                                           |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                      |
-| Progi oszołomienia | 70% / 30% / 0%                                                |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                |
-| Typ paniki         | Wzburzenie                                                    |
-| Odporności         | Kłucie ×2; Obuch ×0,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                             |
+| ------------------ | ------------------------------------------------------------------- |
+| Poziom             | 3                                                                   |
+| HP                 | 68 (+2,34 za poziom)                                                |
+| Szybkość           | 2–5                                                                 |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                            |
+| Progi oszołomienia | 70% / 30% / 0%                                                      |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                      |
+| Typ paniki         | Wzburzenie                                                          |
+| Odporności         | Kłucie ×2; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -172,16 +172,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×3 (poz. 40) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                       |
-| ------------------ | ------------------------------------------------------------- |
-| Poziom             | 3                                                             |
-| HP                 | 74 (+2,55 za poziom)                                          |
-| Szybkość           | 2–6                                                           |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                      |
-| Progi oszołomienia | 70% / 30% / 0%                                                |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                |
-| Typ paniki         | Wzburzenie                                                    |
-| Odporności         | Kłucie ×2; Obuch ×0,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                             |
+| ------------------ | ------------------------------------------------------------------- |
+| Poziom             | 3                                                                   |
+| HP                 | 74 (+2,55 za poziom)                                                |
+| Szybkość           | 2–6                                                                 |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                            |
+| Progi oszołomienia | 70% / 30% / 0%                                                      |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                      |
+| Typ paniki         | Wzburzenie                                                          |
+| Odporności         | Kłucie ×2; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -235,7 +235,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Sloty akcji  | start: 1 · maks. 4                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Specjalista Pojedynków                         |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku]. Przegrane Starcie: zyskaj 1 [Spadek Poziomu Obrony] (maks. 3 na turę). Min. Szybkość -1
 **Efekt Paniki:** Początek Tury: zyskaj 4 [Wzrost Poziomu Ataku]. Przegrane Starcie: zyskaj 2 [Spadek Poziomu Obrony] (maks. 6 na turę). Min. Szybkość -1
@@ -246,13 +246,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                         |
-| ------------------ | --------------------------------------------------------------- |
-| Poziom             | —                                                               |
-| HP                 | 52 (+3,59 za poziom)                                            |
-| Szybkość           | 4–7                                                             |
-| Progi oszołomienia | 60% / 30%                                                       |
-| Odporności         | Cięcie ×1,5; Kłucie ×0,5; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                               |
+| ------------------ | --------------------------------------------------------------------- |
+| Poziom             | —                                                                     |
+| HP                 | 52 (+3,59 za poziom)                                                  |
+| Szybkość           | 4–7                                                                   |
+| Progi oszołomienia | 60% / 30%                                                             |
+| Odporności         | Cięcie ×1,5; Kłucie ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -300,16 +300,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×6 (poz. 41) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                          |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                                |
-| HP                 | 65 (+2,24 za poziom)                                                                                                                                             |
-| Szybkość           | 1–4                                                                                                                                                              |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                         |
-| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                   |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                   |
-| Typ paniki         | Żądza Krwi                                                                                                                                                       |
-| Odporności         | Cięcie ×0,8; Gniew ×0,75 (Endured); Żądza ×2 (Fatal); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                     |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                           |
+| HP                 | 65 (+2,24 za poziom)                                                                                                                                                        |
+| Szybkość           | 1–4                                                                                                                                                                         |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                    |
+| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                              |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                              |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                  |
+| Odporności         | Cięcie ×0,8; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -355,16 +355,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Wystąpienia: ×2 (poz. 41) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                          |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                                |
-| HP                 | 65 (+2,24 za poziom)                                                                                                                                             |
-| Szybkość           | 1–4                                                                                                                                                              |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                         |
-| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                   |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                   |
-| Typ paniki         | Żądza Krwi                                                                                                                                                       |
-| Odporności         | Cięcie ×0,8; Gniew ×0,75 (Endured); Żądza ×2 (Fatal); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                     |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                           |
+| HP                 | 65 (+2,24 za poziom)                                                                                                                                                        |
+| Szybkość           | 1–4                                                                                                                                                                         |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                    |
+| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                              |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                              |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                  |
+| Odporności         | Cięcie ×0,8; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -414,16 +414,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Wystąpienia: ×4 (poz. 42) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                          |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                                |
-| HP                 | 65 (+2,24 za poziom)                                                                                                                                             |
-| Szybkość           | 1–4                                                                                                                                                              |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                         |
-| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                   |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                   |
-| Typ paniki         | Żądza Krwi                                                                                                                                                       |
-| Odporności         | Cięcie ×0,8; Gniew ×0,75 (Endured); Żądza ×2 (Fatal); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                     |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                           |
+| HP                 | 65 (+2,24 za poziom)                                                                                                                                                        |
+| Szybkość           | 1–4                                                                                                                                                                         |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                    |
+| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                              |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                              |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                  |
+| Odporności         | Cięcie ×0,8; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -469,16 +469,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Wystąpienia: ×3 (poz. 42) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                          |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                                |
-| HP                 | 65 (+2,24 za poziom)                                                                                                                                             |
-| Szybkość           | 1–4                                                                                                                                                              |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                         |
-| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                   |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                   |
-| Typ paniki         | Żądza Krwi                                                                                                                                                       |
-| Odporności         | Cięcie ×0,8; Gniew ×0,75 (Endured); Żądza ×2 (Fatal); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                     |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                           |
+| HP                 | 65 (+2,24 za poziom)                                                                                                                                                        |
+| Szybkość           | 1–4                                                                                                                                                                         |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                    |
+| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                              |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                              |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                  |
+| Odporności         | Cięcie ×0,8; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -524,16 +524,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Wystąpienia: ×1 (poz. 60) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                         |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                               |
-| HP                 | 68 (+2,34 za poziom)                                                                                                                                            |
-| Szybkość           | 2–5                                                                                                                                                             |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                        |
-| Progi oszołomienia | 60% / 20% / -10%                                                                                                                                                |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                  |
-| Typ paniki         | Żądza Krwi                                                                                                                                                      |
-| Odporności         | Cięcie ×0,8; Gniew ×0,5 (Ineff.); Żądza ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                    |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                          |
+| HP                 | 68 (+2,34 za poziom)                                                                                                                                                       |
+| Szybkość           | 2–5                                                                                                                                                                        |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                   |
+| Progi oszołomienia | 60% / 20% / -10%                                                                                                                                                           |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                             |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                 |
+| Odporności         | Cięcie ×0,8; Gniew ×0,5 (Nieskut.); Żądza ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -591,16 +591,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia: ×3 (poz. 43) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                          |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                                |
-| HP                 | 65 (+2,24 za poziom)                                                                                                                                             |
-| Szybkość           | 1–4                                                                                                                                                              |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                         |
-| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                   |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                   |
-| Typ paniki         | Żądza Krwi                                                                                                                                                       |
-| Odporności         | Cięcie ×0,8; Gniew ×0,75 (Endured); Żądza ×2 (Fatal); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                     |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                           |
+| HP                 | 65 (+2,24 za poziom)                                                                                                                                                        |
+| Szybkość           | 1–4                                                                                                                                                                         |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                    |
+| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                              |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                              |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                  |
+| Odporności         | Cięcie ×0,8; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -646,16 +646,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Wystąpienia: ×2 (poz. 43) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                          |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                                |
-| HP                 | 65 (+2,24 za poziom)                                                                                                                                             |
-| Szybkość           | 1–4                                                                                                                                                              |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                         |
-| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                   |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                   |
-| Typ paniki         | Żądza Krwi                                                                                                                                                       |
-| Odporności         | Cięcie ×0,8; Gniew ×0,75 (Endured); Żądza ×2 (Fatal); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                     |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                           |
+| HP                 | 65 (+2,24 za poziom)                                                                                                                                                        |
+| Szybkość           | 1–4                                                                                                                                                                         |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                    |
+| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                              |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                              |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                  |
+| Odporności         | Cięcie ×0,8; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -701,16 +701,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Wystąpienia: ×3 (poz. 60) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                         |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                               |
-| HP                 | 68 (+2,34 za poziom)                                                                                                                                            |
-| Szybkość           | 2–5                                                                                                                                                             |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                        |
-| Progi oszołomienia | 60% / 20% / -10%                                                                                                                                                |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                  |
-| Typ paniki         | Żądza Krwi                                                                                                                                                      |
-| Odporności         | Cięcie ×0,8; Gniew ×0,5 (Ineff.); Żądza ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                    |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                          |
+| HP                 | 68 (+2,34 za poziom)                                                                                                                                                       |
+| Szybkość           | 2–5                                                                                                                                                                        |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                   |
+| Progi oszołomienia | 60% / 20% / -10%                                                                                                                                                           |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                             |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                 |
+| Odporności         | Cięcie ×0,8; Gniew ×0,5 (Nieskut.); Żądza ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -764,16 +764,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia: ×1 (poz. 60) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                         |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                               |
-| HP                 | 74 (+2,55 za poziom)                                                                                                                                            |
-| Szybkość           | 4–6                                                                                                                                                             |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                        |
-| Progi oszołomienia | 60% / 20% / -10%                                                                                                                                                |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                  |
-| Typ paniki         | Żądza Krwi                                                                                                                                                      |
-| Odporności         | Cięcie ×0,8; Gniew ×0,5 (Ineff.); Żądza ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                    |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                          |
+| HP                 | 74 (+2,55 za poziom)                                                                                                                                                       |
+| Szybkość           | 4–6                                                                                                                                                                        |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                   |
+| Progi oszołomienia | 60% / 20% / -10%                                                                                                                                                           |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                             |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                 |
+| Odporności         | Cięcie ×0,8; Gniew ×0,5 (Nieskut.); Żądza ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -831,16 +831,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia: ×1 (poz. 44).*
 
-| Parametr           | Wartość                                                                                                                                                          |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                                |
-| HP                 | 65 (+2,24 za poziom)                                                                                                                                             |
-| Szybkość           | 1–4                                                                                                                                                              |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                         |
-| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                   |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                   |
-| Typ paniki         | Żądza Krwi                                                                                                                                                       |
-| Odporności         | Cięcie ×0,8; Gniew ×0,75 (Endured); Żądza ×2 (Fatal); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                     |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                           |
+| HP                 | 65 (+2,24 za poziom)                                                                                                                                                        |
+| Szybkość           | 1–4                                                                                                                                                                         |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                    |
+| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                              |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                              |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                  |
+| Odporności         | Cięcie ×0,8; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -886,16 +886,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Wystąpienia: ×4 (poz. 44) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                          |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                                |
-| HP                 | 65 (+2,24 za poziom)                                                                                                                                             |
-| Szybkość           | 1–4                                                                                                                                                              |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                         |
-| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                   |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                   |
-| Typ paniki         | Żądza Krwi                                                                                                                                                       |
-| Odporności         | Cięcie ×0,8; Gniew ×0,75 (Endured); Żądza ×2 (Fatal); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                     |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                           |
+| HP                 | 65 (+2,24 za poziom)                                                                                                                                                        |
+| Szybkość           | 1–4                                                                                                                                                                         |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                    |
+| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                              |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                              |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                  |
+| Odporności         | Cięcie ×0,8; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -941,16 +941,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Wystąpienia: ×2 (poz. 60) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                         |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                               |
-| HP                 | 74 (+2,55 za poziom)                                                                                                                                            |
-| Szybkość           | 4–6                                                                                                                                                             |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                        |
-| Progi oszołomienia | 60% / 20% / -10%                                                                                                                                                |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                  |
-| Typ paniki         | Żądza Krwi                                                                                                                                                      |
-| Odporności         | Cięcie ×0,8; Gniew ×0,5 (Ineff.); Żądza ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                    |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                          |
+| HP                 | 74 (+2,55 za poziom)                                                                                                                                                       |
+| Szybkość           | 4–6                                                                                                                                                                        |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                   |
+| Progi oszołomienia | 60% / 20% / -10%                                                                                                                                                           |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                             |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                 |
+| Odporności         | Cięcie ×0,8; Gniew ×0,5 (Nieskut.); Żądza ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -1004,16 +1004,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia: ×2 (poz. 60) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                         |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                               |
-| HP                 | 68 (+2,34 za poziom)                                                                                                                                            |
-| Szybkość           | 2–5                                                                                                                                                             |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                        |
-| Progi oszołomienia | 60% / 20% / -10%                                                                                                                                                |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                  |
-| Typ paniki         | Żądza Krwi                                                                                                                                                      |
-| Odporności         | Cięcie ×0,8; Gniew ×0,5 (Ineff.); Żądza ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                    |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                          |
+| HP                 | 68 (+2,34 za poziom)                                                                                                                                                       |
+| Szybkość           | 2–5                                                                                                                                                                        |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                   |
+| Progi oszołomienia | 60% / 20% / -10%                                                                                                                                                           |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                             |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                 |
+| Odporności         | Cięcie ×0,8; Gniew ×0,5 (Nieskut.); Żądza ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -1071,16 +1071,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia: ×4 (poz. 45) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                          |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                                |
-| HP                 | 65 (+2,24 za poziom)                                                                                                                                             |
-| Szybkość           | 1–4                                                                                                                                                              |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                         |
-| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                   |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                   |
-| Typ paniki         | Żądza Krwi                                                                                                                                                       |
-| Odporności         | Cięcie ×0,8; Gniew ×0,75 (Endured); Żądza ×2 (Fatal); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                     |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                           |
+| HP                 | 65 (+2,24 za poziom)                                                                                                                                                        |
+| Szybkość           | 1–4                                                                                                                                                                         |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                    |
+| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                              |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                              |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                  |
+| Odporności         | Cięcie ×0,8; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -1126,16 +1126,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Wystąpienia: ×4 (poz. 45) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                          |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                                |
-| HP                 | 65 (+2,24 za poziom)                                                                                                                                             |
-| Szybkość           | 1–4                                                                                                                                                              |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                         |
-| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                   |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                   |
-| Typ paniki         | Żądza Krwi                                                                                                                                                       |
-| Odporności         | Cięcie ×0,8; Gniew ×0,75 (Endured); Żądza ×2 (Fatal); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                     |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                           |
+| HP                 | 65 (+2,24 za poziom)                                                                                                                                                        |
+| Szybkość           | 1–4                                                                                                                                                                         |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                    |
+| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                              |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                              |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                  |
+| Odporności         | Cięcie ×0,8; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -1181,16 +1181,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Wystąpienia: ×4 (poz. 60) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                         |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                               |
-| HP                 | 68 (+2,34 za poziom)                                                                                                                                            |
-| Szybkość           | 2–5                                                                                                                                                             |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                        |
-| Progi oszołomienia | 60% / 20% / -10%                                                                                                                                                |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                  |
-| Typ paniki         | Żądza Krwi                                                                                                                                                      |
-| Odporności         | Cięcie ×0,8; Gniew ×0,5 (Ineff.); Żądza ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                    |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                          |
+| HP                 | 68 (+2,34 za poziom)                                                                                                                                                       |
+| Szybkość           | 2–5                                                                                                                                                                        |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                   |
+| Progi oszołomienia | 60% / 20% / -10%                                                                                                                                                           |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                             |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                 |
+| Odporności         | Cięcie ×0,8; Gniew ×0,5 (Nieskut.); Żądza ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -1244,16 +1244,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia: ×2 (poz. 60) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                         |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                               |
-| HP                 | 74 (+2,55 za poziom)                                                                                                                                            |
-| Szybkość           | 4–6                                                                                                                                                             |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                        |
-| Progi oszołomienia | 60% / 20% / -10%                                                                                                                                                |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                  |
-| Typ paniki         | Żądza Krwi                                                                                                                                                      |
-| Odporności         | Cięcie ×0,8; Gniew ×0,5 (Ineff.); Żądza ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                    |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                          |
+| HP                 | 74 (+2,55 za poziom)                                                                                                                                                       |
+| Szybkość           | 4–6                                                                                                                                                                        |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                   |
+| Progi oszołomienia | 60% / 20% / -10%                                                                                                                                                           |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                             |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                 |
+| Odporności         | Cięcie ×0,8; Gniew ×0,5 (Nieskut.); Żądza ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -1311,16 +1311,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia: ×4 (poz. 46) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                          |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                                |
-| HP                 | 65 (+2,24 za poziom)                                                                                                                                             |
-| Szybkość           | 1–4                                                                                                                                                              |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                         |
-| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                   |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                   |
-| Typ paniki         | Żądza Krwi                                                                                                                                                       |
-| Odporności         | Cięcie ×0,8; Gniew ×0,75 (Endured); Żądza ×2 (Fatal); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                     |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                           |
+| HP                 | 65 (+2,24 za poziom)                                                                                                                                                        |
+| Szybkość           | 1–4                                                                                                                                                                         |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                    |
+| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                              |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                              |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                  |
+| Odporności         | Cięcie ×0,8; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -1366,16 +1366,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Wystąpienia: ×3 (poz. 46) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                          |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                                |
-| HP                 | 65 (+2,24 za poziom)                                                                                                                                             |
-| Szybkość           | 1–4                                                                                                                                                              |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                         |
-| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                   |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                   |
-| Typ paniki         | Żądza Krwi                                                                                                                                                       |
-| Odporności         | Cięcie ×0,8; Gniew ×0,75 (Endured); Żądza ×2 (Fatal); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                     |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                           |
+| HP                 | 65 (+2,24 za poziom)                                                                                                                                                        |
+| Szybkość           | 1–4                                                                                                                                                                         |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                    |
+| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                              |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                              |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                  |
+| Odporności         | Cięcie ×0,8; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -1421,16 +1421,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Wystąpienia: ×5 (poz. 60) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                         |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                               |
-| HP                 | 68 (+2,34 za poziom)                                                                                                                                            |
-| Szybkość           | 2–5                                                                                                                                                             |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                        |
-| Progi oszołomienia | 60% / 20% / -10%                                                                                                                                                |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                  |
-| Typ paniki         | Żądza Krwi                                                                                                                                                      |
-| Odporności         | Cięcie ×0,8; Gniew ×0,5 (Ineff.); Żądza ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                    |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                          |
+| HP                 | 68 (+2,34 za poziom)                                                                                                                                                       |
+| Szybkość           | 2–5                                                                                                                                                                        |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                   |
+| Progi oszołomienia | 60% / 20% / -10%                                                                                                                                                           |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                             |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                 |
+| Odporności         | Cięcie ×0,8; Gniew ×0,5 (Nieskut.); Żądza ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -1484,16 +1484,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia: ×1 (poz. 60) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                         |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                               |
-| HP                 | 74 (+2,55 za poziom)                                                                                                                                            |
-| Szybkość           | 4–6                                                                                                                                                             |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                        |
-| Progi oszołomienia | 60% / 20% / -10%                                                                                                                                                |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                  |
-| Typ paniki         | Żądza Krwi                                                                                                                                                      |
-| Odporności         | Cięcie ×0,8; Gniew ×0,5 (Ineff.); Żądza ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                    |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                          |
+| HP                 | 74 (+2,55 za poziom)                                                                                                                                                       |
+| Szybkość           | 4–6                                                                                                                                                                        |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                   |
+| Progi oszołomienia | 60% / 20% / -10%                                                                                                                                                           |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                             |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                 |
+| Odporności         | Cięcie ×0,8; Gniew ×0,5 (Nieskut.); Żądza ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -1551,16 +1551,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia: ×4 (poz. 47) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                          |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                                |
-| HP                 | 65 (+2,24 za poziom)                                                                                                                                             |
-| Szybkość           | 1–4                                                                                                                                                              |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                         |
-| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                   |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                   |
-| Typ paniki         | Żądza Krwi                                                                                                                                                       |
-| Odporności         | Cięcie ×0,8; Gniew ×0,75 (Endured); Żądza ×2 (Fatal); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                     |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                           |
+| HP                 | 65 (+2,24 za poziom)                                                                                                                                                        |
+| Szybkość           | 1–4                                                                                                                                                                         |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                    |
+| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                              |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                              |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                  |
+| Odporności         | Cięcie ×0,8; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -1606,16 +1606,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Wystąpienia: ×5 (poz. 60) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                         |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                               |
-| HP                 | 68 (+2,34 za poziom)                                                                                                                                            |
-| Szybkość           | 2–5                                                                                                                                                             |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                        |
-| Progi oszołomienia | 60% / 20% / -10%                                                                                                                                                |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                  |
-| Typ paniki         | Żądza Krwi                                                                                                                                                      |
-| Odporności         | Cięcie ×0,8; Gniew ×0,5 (Ineff.); Żądza ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                    |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                          |
+| HP                 | 68 (+2,34 za poziom)                                                                                                                                                       |
+| Szybkość           | 2–5                                                                                                                                                                        |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                   |
+| Progi oszołomienia | 60% / 20% / -10%                                                                                                                                                           |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                             |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                 |
+| Odporności         | Cięcie ×0,8; Gniew ×0,5 (Nieskut.); Żądza ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -1669,16 +1669,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia: ×5 (poz. 60) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                         |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                               |
-| HP                 | 74 (+2,55 za poziom)                                                                                                                                            |
-| Szybkość           | 4–6                                                                                                                                                             |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                        |
-| Progi oszołomienia | 60% / 20% / -10%                                                                                                                                                |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                  |
-| Typ paniki         | Żądza Krwi                                                                                                                                                      |
-| Odporności         | Cięcie ×0,8; Gniew ×0,5 (Ineff.); Żądza ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                    |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                          |
+| HP                 | 74 (+2,55 za poziom)                                                                                                                                                       |
+| Szybkość           | 4–6                                                                                                                                                                        |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                   |
+| Progi oszołomienia | 60% / 20% / -10%                                                                                                                                                           |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                             |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                 |
+| Odporności         | Cięcie ×0,8; Gniew ×0,5 (Nieskut.); Żądza ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -1732,16 +1732,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia: ×2 (poz. 47) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                          |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                                |
-| HP                 | 65 (+2,24 za poziom)                                                                                                                                             |
-| Szybkość           | 1–4                                                                                                                                                              |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                         |
-| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                   |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                   |
-| Typ paniki         | Żądza Krwi                                                                                                                                                       |
-| Odporności         | Cięcie ×0,8; Gniew ×0,75 (Endured); Żądza ×2 (Fatal); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                     |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                           |
+| HP                 | 65 (+2,24 za poziom)                                                                                                                                                        |
+| Szybkość           | 1–4                                                                                                                                                                         |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                    |
+| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                              |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                              |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                  |
+| Odporności         | Cięcie ×0,8; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -1798,7 +1798,7 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 | Sloty akcji  | start: 6 · maks. 6                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Głód                                           |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Spętanie] i 2 [Wzrost Mocy Ataku]. Koniec Tury: otrzymaj 5 obrażeń SP
 **Efekt Paniki:** Początek Tury: zyskaj 2 [Spętanie] i 4 [Wzrost Mocy Ataku].
@@ -1809,13 +1809,13 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                                |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                      |
-| HP                 | 319 (+30 za poziom)                                                                                                                                                    |
-| Szybkość           | 2–4                                                                                                                                                                    |
-| Progi oszołomienia | 60% / 30% / -30%                                                                                                                                                       |
-| Odporności         | Cięcie ×0,8; Gniew ×0,5 (Ineff.); Żądza ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,25; Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                          |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                                                |
+| HP                 | 319 (+30 za poziom)                                                                                                                                                              |
+| Szybkość           | 2–4                                                                                                                                                                              |
+| Progi oszołomienia | 60% / 30% / -30%                                                                                                                                                                 |
+| Odporności         | Cięcie ×0,8; Gniew ×0,5 (Nieskut.); Żądza ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,25; Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1889,15 +1889,15 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia: ×12 (poz. 44) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                         |
-| ------------------ | --------------------------------------------------------------- |
-| Poziom             | 2                                                               |
-| HP                 | 43 (+1,48 za poziom)                                            |
-| Szybkość           | 1–4                                                             |
-| Sloty akcji        | start: 1/2/2 · maks. 3                                          |
-| Progi oszołomienia | 70% / 30% / 0%                                                  |
-| Typ paniki         | Żądza Krwi                                                      |
-| Odporności         | Cięcie ×1,5; Kłucie ×1,5; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                               |
+| ------------------ | --------------------------------------------------------------------- |
+| Poziom             | 2                                                                     |
+| HP                 | 43 (+1,48 za poziom)                                                  |
+| Szybkość           | 1–4                                                                   |
+| Sloty akcji        | start: 1/2/2 · maks. 3                                                |
+| Progi oszołomienia | 70% / 30% / 0%                                                        |
+| Typ paniki         | Żądza Krwi                                                            |
+| Odporności         | Cięcie ×1,5; Kłucie ×1,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* jednostka
 
@@ -1927,15 +1927,15 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia: ×1 (poz. 46).*
 
-| Parametr           | Wartość                                                         |
-| ------------------ | --------------------------------------------------------------- |
-| Poziom             | 2                                                               |
-| HP                 | 246 (+8,48 za poziom)                                           |
-| Szybkość           | 1–2                                                             |
-| Sloty akcji        | start: 5/5/5 · maks. 5                                          |
-| Progi oszołomienia | 40% / 0%                                                        |
-| Typ paniki         | Żądza Krwi                                                      |
-| Odporności         | Cięcie ×1,5; Kłucie ×1,5; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                               |
+| ------------------ | --------------------------------------------------------------------- |
+| Poziom             | 2                                                                     |
+| HP                 | 246 (+8,48 za poziom)                                                 |
+| Szybkość           | 1–2                                                                   |
+| Sloty akcji        | start: 5/5/5 · maks. 5                                                |
+| Progi oszołomienia | 40% / 0%                                                              |
+| Typ paniki         | Żądza Krwi                                                            |
+| Odporności         | Cięcie ×1,5; Kłucie ×1,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* jednostka
 
@@ -1985,16 +1985,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia: ×6 (poz. 44) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                          |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                                |
-| HP                 | 93 (+3,21 za poziom)                                                                                                                                             |
-| Szybkość           | 1–3                                                                                                                                                              |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                         |
-| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                   |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                   |
-| Typ paniki         | Żądza Krwi                                                                                                                                                       |
-| Odporności         | Obuch ×0,8; Żądza ×2 (Fatal); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,5 (Weak); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                     |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                           |
+| HP                 | 93 (+3,21 za poziom)                                                                                                                                                        |
+| Szybkość           | 1–3                                                                                                                                                                         |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                    |
+| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                              |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                              |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                  |
+| Odporności         | Obuch ×0,8; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,5 (Słaba); Zawiść ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -2033,16 +2033,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Wystąpienia: ×2 (poz. 44) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                          |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                                |
-| HP                 | 93 (+3,21 za poziom)                                                                                                                                             |
-| Szybkość           | 1–3                                                                                                                                                              |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                         |
-| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                   |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                   |
-| Typ paniki         | Żądza Krwi                                                                                                                                                       |
-| Odporności         | Obuch ×0,8; Żądza ×2 (Fatal); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,5 (Weak); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                     |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                           |
+| HP                 | 93 (+3,21 za poziom)                                                                                                                                                        |
+| Szybkość           | 1–3                                                                                                                                                                         |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                    |
+| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                              |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                              |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                  |
+| Odporności         | Obuch ×0,8; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,5 (Słaba); Zawiść ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -2081,16 +2081,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Wystąpienia: ×1 (poz. 60) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                         |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                               |
-| HP                 | 74 (+2,55 za poziom)                                                                                                                                            |
-| Szybkość           | 2–6                                                                                                                                                             |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                        |
-| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                  |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                  |
-| Typ paniki         | Żądza Krwi                                                                                                                                                      |
-| Odporności         | Obuch ×0,8; Żądza ×1,5 (Weak); Lenistwo ×0,5 (Ineff.); Obżar. ×1,5 (Weak); Posępność ×1,5 (Weak); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                    |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                          |
+| HP                 | 74 (+2,55 za poziom)                                                                                                                                                       |
+| Szybkość           | 2–6                                                                                                                                                                        |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                   |
+| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                             |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                             |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                 |
+| Odporności         | Obuch ×0,8; Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×1,5 (Słaba); Posępność ×1,5 (Słaba); Zawiść ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -2141,16 +2141,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia: ×3 (poz. 45).*
 
-| Parametr           | Wartość                                                                                                                                                          |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                                |
-| HP                 | 93 (+3,21 za poziom)                                                                                                                                             |
-| Szybkość           | 1–3                                                                                                                                                              |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                         |
-| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                   |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                   |
-| Typ paniki         | Żądza Krwi                                                                                                                                                       |
-| Odporności         | Obuch ×0,8; Żądza ×2 (Fatal); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,5 (Weak); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                     |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                           |
+| HP                 | 93 (+3,21 za poziom)                                                                                                                                                        |
+| Szybkość           | 1–3                                                                                                                                                                         |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                    |
+| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                              |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                              |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                  |
+| Odporności         | Obuch ×0,8; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,5 (Słaba); Zawiść ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -2189,16 +2189,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Wystąpienia: ×2 (poz. 45) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                          |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                                |
-| HP                 | 93 (+3,21 za poziom)                                                                                                                                             |
-| Szybkość           | 1–3                                                                                                                                                              |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                         |
-| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                   |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                   |
-| Typ paniki         | Żądza Krwi                                                                                                                                                       |
-| Odporności         | Obuch ×0,8; Żądza ×2 (Fatal); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,5 (Weak); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                     |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                           |
+| HP                 | 93 (+3,21 za poziom)                                                                                                                                                        |
+| Szybkość           | 1–3                                                                                                                                                                         |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                    |
+| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                              |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                              |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                  |
+| Odporności         | Obuch ×0,8; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,5 (Słaba); Zawiść ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -2237,16 +2237,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Wystąpienia: ×2 (poz. 60) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                         |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                               |
-| HP                 | 74 (+2,55 za poziom)                                                                                                                                            |
-| Szybkość           | 2–6                                                                                                                                                             |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                        |
-| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                  |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                  |
-| Typ paniki         | Żądza Krwi                                                                                                                                                      |
-| Odporności         | Obuch ×0,8; Żądza ×1,5 (Weak); Lenistwo ×0,5 (Ineff.); Obżar. ×1,5 (Weak); Posępność ×1,5 (Weak); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                    |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                          |
+| HP                 | 74 (+2,55 za poziom)                                                                                                                                                       |
+| Szybkość           | 2–6                                                                                                                                                                        |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                   |
+| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                             |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                             |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                 |
+| Odporności         | Obuch ×0,8; Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×1,5 (Słaba); Posępność ×1,5 (Słaba); Zawiść ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -2293,16 +2293,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia: ×2 (poz. 60) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                         |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                               |
-| HP                 | 74 (+2,55 za poziom)                                                                                                                                            |
-| Szybkość           | 2–6                                                                                                                                                             |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                        |
-| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                  |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                  |
-| Typ paniki         | Żądza Krwi                                                                                                                                                      |
-| Odporności         | Obuch ×0,8; Żądza ×1,5 (Weak); Lenistwo ×0,5 (Ineff.); Obżar. ×1,5 (Weak); Posępność ×1,5 (Weak); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                    |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                          |
+| HP                 | 74 (+2,55 za poziom)                                                                                                                                                       |
+| Szybkość           | 2–6                                                                                                                                                                        |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                   |
+| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                             |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                             |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                 |
+| Odporności         | Obuch ×0,8; Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×1,5 (Słaba); Posępność ×1,5 (Słaba); Zawiść ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -2353,16 +2353,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia: ×2 (poz. 46).*
 
-| Parametr           | Wartość                                                                                                                                                          |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                                |
-| HP                 | 93 (+3,21 za poziom)                                                                                                                                             |
-| Szybkość           | 1–3                                                                                                                                                              |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                         |
-| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                   |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                   |
-| Typ paniki         | Żądza Krwi                                                                                                                                                       |
-| Odporności         | Obuch ×0,8; Żądza ×2 (Fatal); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,5 (Weak); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                     |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                           |
+| HP                 | 93 (+3,21 za poziom)                                                                                                                                                        |
+| Szybkość           | 1–3                                                                                                                                                                         |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                    |
+| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                              |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                              |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                  |
+| Odporności         | Obuch ×0,8; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,5 (Słaba); Zawiść ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -2401,16 +2401,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Wystąpienia: ×3 (poz. 46) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                          |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                                |
-| HP                 | 93 (+3,21 za poziom)                                                                                                                                             |
-| Szybkość           | 1–3                                                                                                                                                              |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                         |
-| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                   |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                   |
-| Typ paniki         | Żądza Krwi                                                                                                                                                       |
-| Odporności         | Obuch ×0,8; Żądza ×2 (Fatal); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,5 (Weak); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                     |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                           |
+| HP                 | 93 (+3,21 za poziom)                                                                                                                                                        |
+| Szybkość           | 1–3                                                                                                                                                                         |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                    |
+| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                              |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                              |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                  |
+| Odporności         | Obuch ×0,8; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,5 (Słaba); Zawiść ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -2449,16 +2449,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Wystąpienia: ×2 (poz. 60) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                         |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                               |
-| HP                 | 74 (+2,55 za poziom)                                                                                                                                            |
-| Szybkość           | 2–6                                                                                                                                                             |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                        |
-| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                  |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                  |
-| Typ paniki         | Żądza Krwi                                                                                                                                                      |
-| Odporności         | Obuch ×0,8; Żądza ×1,5 (Weak); Lenistwo ×0,5 (Ineff.); Obżar. ×1,5 (Weak); Posępność ×1,5 (Weak); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                    |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                          |
+| HP                 | 74 (+2,55 za poziom)                                                                                                                                                       |
+| Szybkość           | 2–6                                                                                                                                                                        |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                   |
+| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                             |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                             |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                 |
+| Odporności         | Obuch ×0,8; Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×1,5 (Słaba); Posępność ×1,5 (Słaba); Zawiść ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -2505,16 +2505,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia: ×2 (poz. 60) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                         |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                               |
-| HP                 | 74 (+2,55 za poziom)                                                                                                                                            |
-| Szybkość           | 2–6                                                                                                                                                             |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                        |
-| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                  |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                  |
-| Typ paniki         | Żądza Krwi                                                                                                                                                      |
-| Odporności         | Obuch ×0,8; Żądza ×1,5 (Weak); Lenistwo ×0,5 (Ineff.); Obżar. ×1,5 (Weak); Posępność ×1,5 (Weak); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                    |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                          |
+| HP                 | 74 (+2,55 za poziom)                                                                                                                                                       |
+| Szybkość           | 2–6                                                                                                                                                                        |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                   |
+| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                             |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                             |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                 |
+| Odporności         | Obuch ×0,8; Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×1,5 (Słaba); Posępność ×1,5 (Słaba); Zawiść ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -2565,16 +2565,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia: ×1 (poz. 47).*
 
-| Parametr           | Wartość                                                                                                                                                          |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                                |
-| HP                 | 93 (+3,21 za poziom)                                                                                                                                             |
-| Szybkość           | 1–3                                                                                                                                                              |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                         |
-| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                   |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                   |
-| Typ paniki         | Żądza Krwi                                                                                                                                                       |
-| Odporności         | Obuch ×0,8; Żądza ×2 (Fatal); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,5 (Weak); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                     |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                           |
+| HP                 | 93 (+3,21 za poziom)                                                                                                                                                        |
+| Szybkość           | 1–3                                                                                                                                                                         |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                    |
+| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                              |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                              |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                  |
+| Odporności         | Obuch ×0,8; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,5 (Słaba); Zawiść ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -2613,16 +2613,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Wystąpienia: ×3 (poz. 47) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                          |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                                |
-| HP                 | 93 (+3,21 za poziom)                                                                                                                                             |
-| Szybkość           | 1–3                                                                                                                                                              |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                         |
-| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                   |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                   |
-| Typ paniki         | Żądza Krwi                                                                                                                                                       |
-| Odporności         | Obuch ×0,8; Żądza ×2 (Fatal); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,5 (Weak); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                     |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                           |
+| HP                 | 93 (+3,21 za poziom)                                                                                                                                                        |
+| Szybkość           | 1–3                                                                                                                                                                         |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                    |
+| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                              |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                              |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                  |
+| Odporności         | Obuch ×0,8; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,5 (Słaba); Zawiść ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -2661,16 +2661,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Wystąpienia: ×2 (poz. 60) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                         |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                               |
-| HP                 | 74 (+2,55 za poziom)                                                                                                                                            |
-| Szybkość           | 2–6                                                                                                                                                             |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                        |
-| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                  |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                  |
-| Typ paniki         | Żądza Krwi                                                                                                                                                      |
-| Odporności         | Obuch ×0,8; Żądza ×1,5 (Weak); Lenistwo ×0,5 (Ineff.); Obżar. ×1,5 (Weak); Posępność ×1,5 (Weak); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                    |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                          |
+| HP                 | 74 (+2,55 za poziom)                                                                                                                                                       |
+| Szybkość           | 2–6                                                                                                                                                                        |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                   |
+| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                             |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                             |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                 |
+| Odporności         | Obuch ×0,8; Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×1,5 (Słaba); Posępność ×1,5 (Słaba); Zawiść ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -2717,16 +2717,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia: ×5 (poz. 60) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                         |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                               |
-| HP                 | 74 (+2,55 za poziom)                                                                                                                                            |
-| Szybkość           | 2–6                                                                                                                                                             |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                        |
-| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                  |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                  |
-| Typ paniki         | Żądza Krwi                                                                                                                                                      |
-| Odporności         | Obuch ×0,8; Żądza ×1,5 (Weak); Lenistwo ×0,5 (Ineff.); Obżar. ×1,5 (Weak); Posępność ×1,5 (Weak); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                    |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                          |
+| HP                 | 74 (+2,55 za poziom)                                                                                                                                                       |
+| Szybkość           | 2–6                                                                                                                                                                        |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                   |
+| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                             |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                             |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                 |
+| Odporności         | Obuch ×0,8; Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×1,5 (Słaba); Posępność ×1,5 (Słaba); Zawiść ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -2784,7 +2784,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 | Sloty akcji  | start: 1 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | ???                                            |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Paniki:** Niemożliwe do zaobserwowania
 
@@ -2794,13 +2794,13 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 ##### Korpus
 
-| Parametr           | Wartość                               |
-| ------------------ | ------------------------------------- |
-| Poziom             | —                                     |
-| HP                 | 626 (+43,17 za poziom)                |
-| Szybkość           | 2–5                                   |
-| Progi oszołomienia | 0%                                    |
-| Odporności         | Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                     |
+| ------------------ | ------------------------------------------- |
+| Poziom             | —                                           |
+| HP                 | 626 (+43,17 za poziom)                      |
+| Szybkość           | 2–5                                         |
+| Progi oszołomienia | 0%                                          |
+| Odporności         | Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2866,16 +2866,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia: ×4 (poz. 46) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                                 |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                                       |
-| HP                 | 72 (+2,48 za poziom)                                                                                                                                                    |
-| Szybkość           | 1–3                                                                                                                                                                     |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                |
-| Progi oszołomienia | 70% / 35% / 0%                                                                                                                                                          |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                          |
-| Typ paniki         | Żądza Krwi                                                                                                                                                              |
-| Odporności         | Kłucie ×0,8; Gniew ×1,25; Żądza ×2 (Fatal); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,25; Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                           |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                                 |
+| HP                 | 72 (+2,48 za poziom)                                                                                                                                                              |
+| Szybkość           | 1–3                                                                                                                                                                               |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                          |
+| Progi oszołomienia | 70% / 35% / 0%                                                                                                                                                                    |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                    |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                        |
+| Odporności         | Kłucie ×0,8; Gniew ×1,25; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -2920,16 +2920,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Wystąpienia: ×4 (poz. 46) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                                 |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                                       |
-| HP                 | 69 (+2,499 za poziom)                                                                                                                                                   |
-| Szybkość           | 2–3                                                                                                                                                                     |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                |
-| Progi oszołomienia | 70% / 35% / 0%                                                                                                                                                          |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                          |
-| Typ paniki         | Żądza Krwi                                                                                                                                                              |
-| Odporności         | Kłucie ×0,8; Gniew ×1,25; Żądza ×2 (Fatal); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,25; Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                           |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                                 |
+| HP                 | 69 (+2,499 za poziom)                                                                                                                                                             |
+| Szybkość           | 2–3                                                                                                                                                                               |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                          |
+| Progi oszołomienia | 70% / 35% / 0%                                                                                                                                                                    |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                    |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                        |
+| Odporności         | Kłucie ×0,8; Gniew ×1,25; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -2974,16 +2974,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Wystąpienia: ×1 (poz. 63).*
 
-| Parametr           | Wartość                                                                                                                                                                |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                                      |
-| HP                 | 72 (+2,598 za poziom)                                                                                                                                                  |
-| Szybkość           | 2–4                                                                                                                                                                    |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                               |
-| Progi oszołomienia | 65% / 30% / 0%                                                                                                                                                         |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                         |
-| Typ paniki         | Żądza Krwi                                                                                                                                                             |
-| Odporności         | Kłucie ×0,8; Gniew ×1,25; Żądza ×1,5 (Weak); Lenistwo ×0,5 (Ineff.); Obżar. ×1,5 (Weak); Posępność ×1,25; Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                          |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                                |
+| HP                 | 72 (+2,598 za poziom)                                                                                                                                                            |
+| Szybkość           | 2–4                                                                                                                                                                              |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                         |
+| Progi oszołomienia | 65% / 30% / 0%                                                                                                                                                                   |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                   |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                       |
+| Odporności         | Kłucie ×0,8; Gniew ×1,25; Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×1,5 (Słaba); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -3037,16 +3037,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia: ×1 (poz. 63).*
 
-| Parametr           | Wartość                                                                                                                                                                |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                                      |
-| HP                 | 69 (+2,531 za poziom)                                                                                                                                                  |
-| Szybkość           | 2–5                                                                                                                                                                    |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                               |
-| Progi oszołomienia | 65% / 30% / 0%                                                                                                                                                         |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                         |
-| Typ paniki         | Żądza Krwi                                                                                                                                                             |
-| Odporności         | Kłucie ×0,8; Gniew ×1,25; Żądza ×1,5 (Weak); Lenistwo ×0,5 (Ineff.); Obżar. ×1,5 (Weak); Posępność ×1,25; Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                          |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                                |
+| HP                 | 69 (+2,531 za poziom)                                                                                                                                                            |
+| Szybkość           | 2–5                                                                                                                                                                              |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                         |
+| Progi oszołomienia | 65% / 30% / 0%                                                                                                                                                                   |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                   |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                       |
+| Odporności         | Kłucie ×0,8; Gniew ×1,25; Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×1,5 (Słaba); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -3104,16 +3104,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia: ×4 (poz. 47) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                                 |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                                       |
-| HP                 | 72 (+2,48 za poziom)                                                                                                                                                    |
-| Szybkość           | 1–3                                                                                                                                                                     |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                |
-| Progi oszołomienia | 70% / 35% / 0%                                                                                                                                                          |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                          |
-| Typ paniki         | Żądza Krwi                                                                                                                                                              |
-| Odporności         | Kłucie ×0,8; Gniew ×1,25; Żądza ×2 (Fatal); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,25; Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                           |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                                 |
+| HP                 | 72 (+2,48 za poziom)                                                                                                                                                              |
+| Szybkość           | 1–3                                                                                                                                                                               |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                          |
+| Progi oszołomienia | 70% / 35% / 0%                                                                                                                                                                    |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                    |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                        |
+| Odporności         | Kłucie ×0,8; Gniew ×1,25; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -3158,16 +3158,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Wystąpienia: ×4 (poz. 47) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                                 |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                                       |
-| HP                 | 69 (+2,499 za poziom)                                                                                                                                                   |
-| Szybkość           | 2–3                                                                                                                                                                     |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                |
-| Progi oszołomienia | 70% / 35% / 0%                                                                                                                                                          |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                          |
-| Typ paniki         | Żądza Krwi                                                                                                                                                              |
-| Odporności         | Kłucie ×0,8; Gniew ×1,25; Żądza ×2 (Fatal); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,25; Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                           |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                                 |
+| HP                 | 69 (+2,499 za poziom)                                                                                                                                                             |
+| Szybkość           | 2–3                                                                                                                                                                               |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                          |
+| Progi oszołomienia | 70% / 35% / 0%                                                                                                                                                                    |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                    |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                        |
+| Odporności         | Kłucie ×0,8; Gniew ×1,25; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -3212,16 +3212,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Wystąpienia: ×2 (poz. 63) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                                |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                                      |
-| HP                 | 72 (+2,598 za poziom)                                                                                                                                                  |
-| Szybkość           | 2–4                                                                                                                                                                    |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                               |
-| Progi oszołomienia | 65% / 30% / 0%                                                                                                                                                         |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                         |
-| Typ paniki         | Żądza Krwi                                                                                                                                                             |
-| Odporności         | Kłucie ×0,8; Gniew ×1,25; Żądza ×1,5 (Weak); Lenistwo ×0,5 (Ineff.); Obżar. ×1,5 (Weak); Posępność ×1,25; Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                          |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                                |
+| HP                 | 72 (+2,598 za poziom)                                                                                                                                                            |
+| Szybkość           | 2–4                                                                                                                                                                              |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                         |
+| Progi oszołomienia | 65% / 30% / 0%                                                                                                                                                                   |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                   |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                       |
+| Odporności         | Kłucie ×0,8; Gniew ×1,25; Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×1,5 (Słaba); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -3275,16 +3275,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia: ×2 (poz. 63) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                                |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                                      |
-| HP                 | 69 (+2,531 za poziom)                                                                                                                                                  |
-| Szybkość           | 2–5                                                                                                                                                                    |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                               |
-| Progi oszołomienia | 65% / 30% / 0%                                                                                                                                                         |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                         |
-| Typ paniki         | Żądza Krwi                                                                                                                                                             |
-| Odporności         | Kłucie ×0,8; Gniew ×1,25; Żądza ×1,5 (Weak); Lenistwo ×0,5 (Ineff.); Obżar. ×1,5 (Weak); Posępność ×1,25; Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                          |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                                |
+| HP                 | 69 (+2,531 za poziom)                                                                                                                                                            |
+| Szybkość           | 2–5                                                                                                                                                                              |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                         |
+| Progi oszołomienia | 65% / 30% / 0%                                                                                                                                                                   |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                   |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                       |
+| Odporności         | Kłucie ×0,8; Gniew ×1,25; Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×1,5 (Słaba); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -3342,16 +3342,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia: ×3 (poz. 48) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                                 |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                                       |
-| HP                 | 72 (+2,48 za poziom)                                                                                                                                                    |
-| Szybkość           | 1–3                                                                                                                                                                     |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                |
-| Progi oszołomienia | 70% / 35% / 0%                                                                                                                                                          |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                          |
-| Typ paniki         | Żądza Krwi                                                                                                                                                              |
-| Odporności         | Kłucie ×0,8; Gniew ×1,25; Żądza ×2 (Fatal); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,25; Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                           |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                                 |
+| HP                 | 72 (+2,48 za poziom)                                                                                                                                                              |
+| Szybkość           | 1–3                                                                                                                                                                               |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                          |
+| Progi oszołomienia | 70% / 35% / 0%                                                                                                                                                                    |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                    |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                        |
+| Odporności         | Kłucie ×0,8; Gniew ×1,25; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -3396,16 +3396,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Wystąpienia: ×4 (poz. 48) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                                 |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                                       |
-| HP                 | 69 (+2,499 za poziom)                                                                                                                                                   |
-| Szybkość           | 2–3                                                                                                                                                                     |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                |
-| Progi oszołomienia | 70% / 35% / 0%                                                                                                                                                          |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                          |
-| Typ paniki         | Żądza Krwi                                                                                                                                                              |
-| Odporności         | Kłucie ×0,8; Gniew ×1,25; Żądza ×2 (Fatal); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,25; Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                           |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                                 |
+| HP                 | 69 (+2,499 za poziom)                                                                                                                                                             |
+| Szybkość           | 2–3                                                                                                                                                                               |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                          |
+| Progi oszołomienia | 70% / 35% / 0%                                                                                                                                                                    |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                    |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                        |
+| Odporności         | Kłucie ×0,8; Gniew ×1,25; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -3450,16 +3450,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Wystąpienia: ×3 (poz. 63) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                                |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                                      |
-| HP                 | 72 (+2,598 za poziom)                                                                                                                                                  |
-| Szybkość           | 2–4                                                                                                                                                                    |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                               |
-| Progi oszołomienia | 65% / 30% / 0%                                                                                                                                                         |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                         |
-| Typ paniki         | Żądza Krwi                                                                                                                                                             |
-| Odporności         | Kłucie ×0,8; Gniew ×1,25; Żądza ×1,5 (Weak); Lenistwo ×0,5 (Ineff.); Obżar. ×1,5 (Weak); Posępność ×1,25; Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                          |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                                |
+| HP                 | 72 (+2,598 za poziom)                                                                                                                                                            |
+| Szybkość           | 2–4                                                                                                                                                                              |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                         |
+| Progi oszołomienia | 65% / 30% / 0%                                                                                                                                                                   |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                   |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                       |
+| Odporności         | Kłucie ×0,8; Gniew ×1,25; Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×1,5 (Słaba); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -3513,16 +3513,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia: ×4 (poz. 63) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                                |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                                      |
-| HP                 | 69 (+2,531 za poziom)                                                                                                                                                  |
-| Szybkość           | 2–5                                                                                                                                                                    |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                               |
-| Progi oszołomienia | 65% / 30% / 0%                                                                                                                                                         |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                         |
-| Typ paniki         | Żądza Krwi                                                                                                                                                             |
-| Odporności         | Kłucie ×0,8; Gniew ×1,25; Żądza ×1,5 (Weak); Lenistwo ×0,5 (Ineff.); Obżar. ×1,5 (Weak); Posępność ×1,25; Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                          |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                                |
+| HP                 | 69 (+2,531 za poziom)                                                                                                                                                            |
+| Szybkość           | 2–5                                                                                                                                                                              |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                         |
+| Progi oszołomienia | 65% / 30% / 0%                                                                                                                                                                   |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                   |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                       |
+| Odporności         | Kłucie ×0,8; Gniew ×1,25; Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×1,5 (Słaba); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -3580,16 +3580,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia: ×3 (poz. 49) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                                 |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                                       |
-| HP                 | 72 (+2,48 za poziom)                                                                                                                                                    |
-| Szybkość           | 1–3                                                                                                                                                                     |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                |
-| Progi oszołomienia | 70% / 35% / 0%                                                                                                                                                          |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                          |
-| Typ paniki         | Żądza Krwi                                                                                                                                                              |
-| Odporności         | Kłucie ×0,8; Gniew ×1,25; Żądza ×2 (Fatal); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,25; Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                           |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                                 |
+| HP                 | 72 (+2,48 za poziom)                                                                                                                                                              |
+| Szybkość           | 1–3                                                                                                                                                                               |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                          |
+| Progi oszołomienia | 70% / 35% / 0%                                                                                                                                                                    |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                    |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                        |
+| Odporności         | Kłucie ×0,8; Gniew ×1,25; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -3634,16 +3634,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Wystąpienia: ×3 (poz. 49) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                                 |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                                       |
-| HP                 | 69 (+2,499 za poziom)                                                                                                                                                   |
-| Szybkość           | 2–3                                                                                                                                                                     |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                |
-| Progi oszołomienia | 70% / 35% / 0%                                                                                                                                                          |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                          |
-| Typ paniki         | Żądza Krwi                                                                                                                                                              |
-| Odporności         | Kłucie ×0,8; Gniew ×1,25; Żądza ×2 (Fatal); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,25; Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                           |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                                 |
+| HP                 | 69 (+2,499 za poziom)                                                                                                                                                             |
+| Szybkość           | 2–3                                                                                                                                                                               |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                          |
+| Progi oszołomienia | 70% / 35% / 0%                                                                                                                                                                    |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                    |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                        |
+| Odporności         | Kłucie ×0,8; Gniew ×1,25; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -3688,16 +3688,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Wystąpienia: ×5 (poz. 63) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                                |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                                      |
-| HP                 | 72 (+2,598 za poziom)                                                                                                                                                  |
-| Szybkość           | 2–4                                                                                                                                                                    |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                               |
-| Progi oszołomienia | 65% / 30% / 0%                                                                                                                                                         |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                         |
-| Typ paniki         | Żądza Krwi                                                                                                                                                             |
-| Odporności         | Kłucie ×0,8; Gniew ×1,25; Żądza ×1,5 (Weak); Lenistwo ×0,5 (Ineff.); Obżar. ×1,5 (Weak); Posępność ×1,25; Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                          |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                                |
+| HP                 | 72 (+2,598 za poziom)                                                                                                                                                            |
+| Szybkość           | 2–4                                                                                                                                                                              |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                         |
+| Progi oszołomienia | 65% / 30% / 0%                                                                                                                                                                   |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                   |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                       |
+| Odporności         | Kłucie ×0,8; Gniew ×1,25; Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×1,5 (Słaba); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -3751,16 +3751,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia: ×5 (poz. 63) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                                |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                                      |
-| HP                 | 69 (+2,531 za poziom)                                                                                                                                                  |
-| Szybkość           | 2–5                                                                                                                                                                    |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                               |
-| Progi oszołomienia | 65% / 30% / 0%                                                                                                                                                         |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                         |
-| Typ paniki         | Żądza Krwi                                                                                                                                                             |
-| Odporności         | Kłucie ×0,8; Gniew ×1,25; Żądza ×1,5 (Weak); Lenistwo ×0,5 (Ineff.); Obżar. ×1,5 (Weak); Posępność ×1,25; Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                          |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                                |
+| HP                 | 69 (+2,531 za poziom)                                                                                                                                                            |
+| Szybkość           | 2–5                                                                                                                                                                              |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                         |
+| Progi oszołomienia | 65% / 30% / 0%                                                                                                                                                                   |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                   |
+| Typ paniki         | Żądza Krwi                                                                                                                                                                       |
+| Odporności         | Kłucie ×0,8; Gniew ×1,25; Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×1,5 (Słaba); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -3825,7 +3825,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 | Sloty akcji  | start: 4 · maks. 4                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Jarzmienie Nicości                             |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku] i 3 [Spadek Poziomu Obrony]. Koniec Tury: trać 5 SP.
 **Efekt Paniki:** Początek Tury: zyskaj 2 [Wzrost Mocy Ataku] i 6 [Spadek Poziomu Obrony]. Koniec Tury: odzyskaj 10 SP.
@@ -3836,13 +3836,13 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                    |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                          |
-| HP                 | 427 (+27,27 za poziom)                                                                                                                                     |
-| Szybkość           | 2–4                                                                                                                                                        |
-| Progi oszołomienia | 50% / 0% / -30%                                                                                                                                            |
-| Odporności         | Kłucie ×0,8; Żądza ×1,5 (Weak); Lenistwo ×0,5 (Ineff.); Obżar. ×1,25; Posępność ×0,75 (Endured); Zawiść ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                              |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                                    |
+| HP                 | 427 (+27,27 za poziom)                                                                                                                                               |
+| Szybkość           | 2–4                                                                                                                                                                  |
+| Progi oszołomienia | 50% / 0% / -30%                                                                                                                                                      |
+| Odporności         | Kłucie ×0,8; Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×1,25; Posępność ×0,75 (Odporna); Zawiść ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -3923,7 +3923,7 @@ w turze po Oszołamieniu przywołuje 2 Kindred Bloodfiends
 | HP           | 69 (+2,531 za poziom)                          |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Żądza Krwi                                     |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -3934,13 +3934,13 @@ w turze po Oszołamieniu przywołuje 2 Kindred Bloodfiends
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                                |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                      |
-| HP                 | 69 (+2,531 za poziom)                                                                                                                                                  |
-| Szybkość           | 2–5                                                                                                                                                                    |
-| Progi oszołomienia | 65% / 30% / 0%                                                                                                                                                         |
-| Odporności         | Kłucie ×0,8; Gniew ×1,25; Żądza ×1,5 (Weak); Lenistwo ×0,5 (Ineff.); Obżar. ×1,5 (Weak); Posępność ×1,25; Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                          |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                                                |
+| HP                 | 69 (+2,531 za poziom)                                                                                                                                                            |
+| Szybkość           | 2–5                                                                                                                                                                              |
+| Progi oszołomienia | 65% / 30% / 0%                                                                                                                                                                   |
+| Odporności         | Kłucie ×0,8; Gniew ×1,25; Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×1,5 (Słaba); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -3994,7 +3994,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 | HP           | 50 (+2,752 za poziom)                          |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Żądza Krwi                                     |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -4005,13 +4005,13 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                             |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                   |
-| HP                 | 50 (+2,752 za poziom)                                                                                                               |
-| Szybkość           | 1–2                                                                                                                                 |
-| Progi oszołomienia | 70% / 35% / 0%                                                                                                                      |
-| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×1,25; Żądza ×1,2; Lenistwo ×0,75 (Endured); Posępność ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                   |
+| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                         |
+| HP                 | 50 (+2,752 za poziom)                                                                                                                     |
+| Szybkość           | 1–2                                                                                                                                       |
+| Progi oszołomienia | 70% / 35% / 0%                                                                                                                            |
+| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×1,25; Żądza ×1,2; Lenistwo ×0,75 (Odporna); Posępność ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -4054,7 +4054,7 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 | HP           | 72 (+2,48 za poziom)                           |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Żądza Krwi                                     |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -4065,13 +4065,13 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                                 |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                       |
-| HP                 | 72 (+2,48 za poziom)                                                                                                                                                    |
-| Szybkość           | 1–3                                                                                                                                                                     |
-| Progi oszołomienia | 70% / 35% / 0%                                                                                                                                                          |
-| Odporności         | Kłucie ×0,8; Gniew ×1,25; Żądza ×2 (Fatal); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,25; Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                           |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                                                 |
+| HP                 | 72 (+2,48 za poziom)                                                                                                                                                              |
+| Szybkość           | 1–3                                                                                                                                                                               |
+| Progi oszołomienia | 70% / 35% / 0%                                                                                                                                                                    |
+| Odporności         | Kłucie ×0,8; Gniew ×1,25; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -4117,7 +4117,7 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 | HP           | 45 (+2,7125 za poziom)                         |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Żądza Krwi                                     |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -4128,13 +4128,13 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                             |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                   |
-| HP                 | 45 (+2,7125 za poziom)                                                                                                              |
-| Szybkość           | 1–2                                                                                                                                 |
-| Progi oszołomienia | 70% / 35% / 0%                                                                                                                      |
-| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×1,25; Żądza ×1,2; Lenistwo ×0,75 (Endured); Posępność ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                   |
+| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                         |
+| HP                 | 45 (+2,7125 za poziom)                                                                                                                    |
+| Szybkość           | 1–2                                                                                                                                       |
+| Progi oszołomienia | 70% / 35% / 0%                                                                                                                            |
+| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×1,25; Żądza ×1,2; Lenistwo ×0,75 (Odporna); Posępność ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -4177,7 +4177,7 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 | HP           | 69 (+2,499 za poziom)                          |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Żądza Krwi                                     |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -4188,13 +4188,13 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                                 |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                       |
-| HP                 | 69 (+2,499 za poziom)                                                                                                                                                   |
-| Szybkość           | 2–3                                                                                                                                                                     |
-| Progi oszołomienia | 70% / 35% / 0%                                                                                                                                                          |
-| Odporności         | Kłucie ×0,8; Gniew ×1,25; Żądza ×2 (Fatal); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,25; Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                           |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                                                 |
+| HP                 | 69 (+2,499 za poziom)                                                                                                                                                             |
+| Szybkość           | 2–3                                                                                                                                                                               |
+| Progi oszołomienia | 70% / 35% / 0%                                                                                                                                                                    |
+| Odporności         | Kłucie ×0,8; Gniew ×1,25; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -4240,7 +4240,7 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 | HP           | 72 (+2,598 za poziom)                          |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Żądza Krwi                                     |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -4251,13 +4251,13 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                                |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                      |
-| HP                 | 72 (+2,598 za poziom)                                                                                                                                                  |
-| Szybkość           | 2–4                                                                                                                                                                    |
-| Progi oszołomienia | 65% / 30% / 0%                                                                                                                                                         |
-| Odporności         | Kłucie ×0,8; Gniew ×1,25; Żądza ×1,5 (Weak); Lenistwo ×0,5 (Ineff.); Obżar. ×1,5 (Weak); Posępność ×1,25; Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                          |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                                                |
+| HP                 | 72 (+2,598 za poziom)                                                                                                                                                            |
+| Szybkość           | 2–4                                                                                                                                                                              |
+| Progi oszołomienia | 65% / 30% / 0%                                                                                                                                                                   |
+| Odporności         | Kłucie ×0,8; Gniew ×1,25; Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×1,5 (Słaba); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -4312,7 +4312,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 | Poziom      | 30                     |
 | HP          | 388 (+18,74 za poziom) |
 | Sloty akcji | start: 3 · maks. 5     |
-| Odporności  | wszystkie ×1 (Normal)  |
+| Odporności  | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
 
@@ -4326,8 +4326,8 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 | HP                 | 188 (+10,58 za poziom)                                                                                                                                                                         |
 | Szybkość           | 1–4                                                                                                                                                                                            |
 | Progi oszołomienia | 50% / 0%                                                                                                                                                                                       |
-| Odporności         | Gniew ×2 (Fatal); Żądza ×0,5 (Ineff.); Lenistwo ×0,75 (Endured); Obżar. ×0,75 (Endured); Posępność ×0,75 (Endured); Pycha ×0,75 (Endured); Zawiść ×0,5 (Ineff.); Szaleń. ×2 (Fatal); Trwoga ×2 |
-|                    |   (Fatal)                                                                                                                                                                                      |
+| Odporności         | Gniew ×2 (Zabójcza); Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Posępność ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zawiść ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); |
+|                    |   Trwoga ×2 (Zabójcza)                                                                                                                                                                         |
 
 *Opis:* Część
 
@@ -4339,8 +4339,8 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 | HP                 | 80 (+4,53 za poziom)                                                                                                                                                                           |
 | Szybkość           | 1–4                                                                                                                                                                                            |
 | Progi oszołomienia | 70% / 30%                                                                                                                                                                                      |
-| Odporności         | Gniew ×2 (Fatal); Żądza ×0,5 (Ineff.); Lenistwo ×0,75 (Endured); Obżar. ×0,75 (Endured); Posępność ×0,75 (Endured); Pycha ×0,75 (Endured); Zawiść ×0,5 (Ineff.); Szaleń. ×2 (Fatal); Trwoga ×2 |
-|                    |   (Fatal)                                                                                                                                                                                      |
+| Odporności         | Gniew ×2 (Zabójcza); Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Posępność ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zawiść ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); |
+|                    |   Trwoga ×2 (Zabójcza)                                                                                                                                                                         |
 
 *Opis:* Część
 
@@ -4383,7 +4383,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 | Poziom      | 10                     |
 | HP          | 391 (+18,85 za poziom) |
 | Sloty akcji | start: 1 · maks. 4     |
-| Odporności  | wszystkie ×1 (Normal)  |
+| Odporności  | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
 
@@ -4397,8 +4397,8 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 | HP                 | 219 (+12,33 za poziom)                                                                                                                                                                         |
 | Szybkość           | 2–4                                                                                                                                                                                            |
 | Progi oszołomienia | 55%                                                                                                                                                                                            |
-| Odporności         | Gniew ×0,5 (Ineff.); Żądza ×2 (Fatal); Lenistwo ×0,5 (Ineff.); Obżar. ×0,75 (Endured); Posępność ×0,75 (Endured); Pycha ×0,75 (Endured); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 |
-|                    |   (Fatal)                                                                                                                                                                                      |
+| Odporności         | Gniew ×0,5 (Nieskut.); Żądza ×2 (Zabójcza); Lenistwo ×0,5 (Nieskut.); Obżar. ×0,75 (Odporna); Posępność ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zawiść ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); |
+|                    |   Trwoga ×2 (Zabójcza)                                                                                                                                                                         |
 
 *Opis:* Część
 
@@ -4410,8 +4410,8 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 | HP                 | 94 (+5,29 za poziom)                                                                                                                                                                           |
 | Szybkość           | 2–4                                                                                                                                                                                            |
 | Progi oszołomienia | 30%                                                                                                                                                                                            |
-| Odporności         | Gniew ×0,5 (Ineff.); Żądza ×2 (Fatal); Lenistwo ×0,5 (Ineff.); Obżar. ×0,75 (Endured); Posępność ×0,75 (Endured); Pycha ×0,75 (Endured); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 |
-|                    |   (Fatal)                                                                                                                                                                                      |
+| Odporności         | Gniew ×0,5 (Nieskut.); Żądza ×2 (Zabójcza); Lenistwo ×0,5 (Nieskut.); Obżar. ×0,75 (Odporna); Posępność ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zawiść ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); |
+|                    |   Trwoga ×2 (Zabójcza)                                                                                                                                                                         |
 
 *Opis:* Część
 
@@ -4465,7 +4465,7 @@ nowo przywołane Stare Parasole mają o 30% więcej HP. co turę używa 'Cries S
 | Poziom      | 30                    |
 | HP          | 23 (+0,97 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -4479,8 +4479,8 @@ nowo przywołane Stare Parasole mają o 30% więcej HP. co turę używa 'Cries S
 | HP                 | 18 (+0,87 za poziom)                                                                                                                                                                           |
 | Szybkość           | 1–1                                                                                                                                                                                            |
 | Progi oszołomienia | 50%                                                                                                                                                                                            |
-| Odporności         | Gniew ×0,5 (Ineff.); Żądza ×2 (Fatal); Lenistwo ×0,5 (Ineff.); Obżar. ×0,75 (Endured); Posępność ×0,75 (Endured); Pycha ×0,75 (Endured); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 |
-|                    |   (Fatal)                                                                                                                                                                                      |
+| Odporności         | Gniew ×0,5 (Nieskut.); Żądza ×2 (Zabójcza); Lenistwo ×0,5 (Nieskut.); Obżar. ×0,75 (Odporna); Posępność ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zawiść ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); |
+|                    |   Trwoga ×2 (Zabójcza)                                                                                                                                                                         |
 
 *Opis:* Część
 
@@ -4504,7 +4504,7 @@ wszystkie Części Drifting Fox otrzymują 2 Spętania i 1 Odłamki Parasola.
 | Poziom      | 10                     |
 | HP          | 350 (+20,54 za poziom) |
 | Sloty akcji | start: 4 · maks. 4     |
-| Odporności  | wszystkie ×1 (Normal)  |
+| Odporności  | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
 
@@ -4518,8 +4518,8 @@ wszystkie Części Drifting Fox otrzymują 2 Spętania i 1 Odłamki Parasola.
 | HP                 | 175 (+11,98 za poziom)                                                                                                                                                                         |
 | Szybkość           | 2–4                                                                                                                                                                                            |
 | Progi oszołomienia | 35% / 0%                                                                                                                                                                                       |
-| Odporności         | Gniew ×0,75 (Endured); Żądza ×0,5 (Ineff.); Lenistwo ×2 (Fatal); Obżar. ×0,5 (Ineff.); Posępność ×0,75 (Endured); Pycha ×0,75 (Endured); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 |
-|                    |   (Fatal)                                                                                                                                                                                      |
+| Odporności         | Gniew ×0,75 (Odporna); Żądza ×0,5 (Nieskut.); Lenistwo ×2 (Zabójcza); Obżar. ×0,5 (Nieskut.); Posępność ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zawiść ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); |
+|                    |   Trwoga ×2 (Zabójcza)                                                                                                                                                                         |
 
 *Opis:* Część
 
@@ -4531,8 +4531,8 @@ wszystkie Części Drifting Fox otrzymują 2 Spętania i 1 Odłamki Parasola.
 | HP                 | 75 (+5,14 za poziom)                                                                                                                                                                           |
 | Szybkość           | 2–4                                                                                                                                                                                            |
 | Progi oszołomienia | 0%                                                                                                                                                                                             |
-| Odporności         | Gniew ×0,75 (Endured); Żądza ×0,5 (Ineff.); Lenistwo ×2 (Fatal); Obżar. ×0,5 (Ineff.); Posępność ×0,75 (Endured); Pycha ×0,75 (Endured); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 |
-|                    |   (Fatal)                                                                                                                                                                                      |
+| Odporności         | Gniew ×0,75 (Odporna); Żądza ×0,5 (Nieskut.); Lenistwo ×2 (Zabójcza); Obżar. ×0,5 (Nieskut.); Posępność ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zawiść ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); |
+|                    |   Trwoga ×2 (Zabójcza)                                                                                                                                                                         |
 
 *Opis:* Część
 
@@ -4593,7 +4593,7 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 | Poziom      | 30                    |
 | HP          | 1 (+0,03 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -4601,12 +4601,13 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 ##### Beczka Wina
 
-| Parametr   | Wartość                                                                                                                                                                                                |
-| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom     | —                                                                                                                                                                                                      |
-| HP         | 1 (+0,03 za poziom)                                                                                                                                                                                    |
-| Szybkość   | 1–1                                                                                                                                                                                                    |
-| Odporności | Gniew ×0,75 (Endured); Żądza ×0,5 (Ineff.); Lenistwo ×2 (Fatal); Obżar. ×0,5 (Ineff.); Posępność ×0,75 (Endured); Pycha ×0,75 (Endured); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr   | Wartość                                                                                                                                                                                               |
+| ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                                                                                                                                     |
+| HP         | 1 (+0,03 za poziom)                                                                                                                                                                                   |
+| Szybkość   | 1–1                                                                                                                                                                                                   |
+| Odporności | Gniew ×0,75 (Odporna); Żądza ×0,5 (Nieskut.); Lenistwo ×2 (Zabójcza); Obżar. ×0,5 (Nieskut.); Posępność ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zawiść ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga |
+|            |   ×2 (Zabójcza)                                                                                                                                                                                       |
 
 *Opis:* Część
 
@@ -4625,7 +4626,7 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 | Poziom      | 10                     |
 | HP          | 394 (+17,67 za poziom) |
 | Sloty akcji | start: 4 · maks. 4     |
-| Odporności  | wszystkie ×1 (Normal)  |
+| Odporności  | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
 
@@ -4633,34 +4634,37 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 ##### Korpus
 
-| Parametr   | Wartość                                                                                                                                                                                                |
-| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom     | —                                                                                                                                                                                                      |
-| HP         | 175 (+9,16 za poziom)                                                                                                                                                                                  |
-| Szybkość   | 3–4                                                                                                                                                                                                    |
-| Odporności | Gniew ×0,75 (Endured); Żądza ×0,75 (Endured); Lenistwo ×0,5 (Ineff.); Obżar. ×2 (Fatal); Posępność ×0,5 (Ineff.); Pycha ×0,75 (Endured); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr   | Wartość                                                                                                                                                                                               |
+| ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                                                                                                                                     |
+| HP         | 175 (+9,16 za poziom)                                                                                                                                                                                 |
+| Szybkość   | 3–4                                                                                                                                                                                                   |
+| Odporności | Gniew ×0,75 (Odporna); Żądza ×0,75 (Odporna); Lenistwo ×0,5 (Nieskut.); Obżar. ×2 (Zabójcza); Posępność ×0,5 (Nieskut.); Pycha ×0,75 (Odporna); Zawiść ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga |
+|            |   ×2 (Zabójcza)                                                                                                                                                                                       |
 
 *Opis:* Część
 
 ##### Lewe Ramię
 
-| Parametr   | Wartość                                                                                                                                                                                                |
-| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom     | —                                                                                                                                                                                                      |
-| HP         | 75 (+3,93 za poziom)                                                                                                                                                                                   |
-| Szybkość   | 3–4                                                                                                                                                                                                    |
-| Odporności | Gniew ×0,75 (Endured); Żądza ×0,75 (Endured); Lenistwo ×0,5 (Ineff.); Obżar. ×2 (Fatal); Posępność ×0,5 (Ineff.); Pycha ×0,75 (Endured); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr   | Wartość                                                                                                                                                                                               |
+| ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                                                                                                                                     |
+| HP         | 75 (+3,93 za poziom)                                                                                                                                                                                  |
+| Szybkość   | 3–4                                                                                                                                                                                                   |
+| Odporności | Gniew ×0,75 (Odporna); Żądza ×0,75 (Odporna); Lenistwo ×0,5 (Nieskut.); Obżar. ×2 (Zabójcza); Posępność ×0,5 (Nieskut.); Pycha ×0,75 (Odporna); Zawiść ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga |
+|            |   ×2 (Zabójcza)                                                                                                                                                                                       |
 
 *Opis:* Część
 
 ##### Głowa
 
-| Parametr   | Wartość                                                                                                                                                                                                |
-| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom     | —                                                                                                                                                                                                      |
-| HP         | 50 (+2,62 za poziom)                                                                                                                                                                                   |
-| Szybkość   | 3–4                                                                                                                                                                                                    |
-| Odporności | Gniew ×0,75 (Endured); Żądza ×0,75 (Endured); Lenistwo ×0,5 (Ineff.); Obżar. ×2 (Fatal); Posępność ×0,5 (Ineff.); Pycha ×0,75 (Endured); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr   | Wartość                                                                                                                                                                                               |
+| ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                                                                                                                                     |
+| HP         | 50 (+2,62 za poziom)                                                                                                                                                                                  |
+| Szybkość   | 3–4                                                                                                                                                                                                   |
+| Odporności | Gniew ×0,75 (Odporna); Żądza ×0,75 (Odporna); Lenistwo ×0,5 (Nieskut.); Obżar. ×2 (Zabójcza); Posępność ×0,5 (Nieskut.); Pycha ×0,75 (Odporna); Zawiść ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga |
+|            |   ×2 (Zabójcza)                                                                                                                                                                                       |
 
 *Opis:* Część
 
@@ -4708,7 +4712,7 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 | Poziom      | 10                    |
 | HP          | 87 (+3,61 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -4716,12 +4720,13 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 ##### Korpus
 
-| Parametr   | Wartość                                                                                                                                                                                                |
-| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom     | —                                                                                                                                                                                                      |
-| HP         | 45 (+2,15 za poziom)                                                                                                                                                                                   |
-| Szybkość   | 1–1                                                                                                                                                                                                    |
-| Odporności | Gniew ×0,75 (Endured); Żądza ×0,75 (Endured); Lenistwo ×0,5 (Ineff.); Obżar. ×2 (Fatal); Posępność ×0,5 (Ineff.); Pycha ×0,75 (Endured); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr   | Wartość                                                                                                                                                                                               |
+| ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                                                                                                                                     |
+| HP         | 45 (+2,15 za poziom)                                                                                                                                                                                  |
+| Szybkość   | 1–1                                                                                                                                                                                                   |
+| Odporności | Gniew ×0,75 (Odporna); Żądza ×0,75 (Odporna); Lenistwo ×0,5 (Nieskut.); Obżar. ×2 (Zabójcza); Posępność ×0,5 (Nieskut.); Pycha ×0,75 (Odporna); Zawiść ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga |
+|            |   ×2 (Zabójcza)                                                                                                                                                                                       |
 
 *Opis:* Część
 
@@ -4742,7 +4747,7 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 | Poziom      | 30                     |
 | HP          | 257 (+19,48 za poziom) |
 | Sloty akcji | start: 4 · maks. 4     |
-| Odporności  | wszystkie ×1 (Normal)  |
+| Odporności  | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
 
@@ -4756,8 +4761,8 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 | HP                 | 269 (+20,43 za poziom)                                                                                                                                                                         |
 | Szybkość           | 1–4                                                                                                                                                                                            |
 | Progi oszołomienia | 25% / 0%                                                                                                                                                                                       |
-| Odporności         | Gniew ×0,75 (Endured); Żądza ×0,75 (Endured); Lenistwo ×0,75 (Endured); Obżar. ×0,5 (Ineff.); Posępność ×2 (Fatal); Pycha ×0,5 (Ineff.); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 |
-|                    |   (Fatal)                                                                                                                                                                                      |
+| Odporności         | Gniew ×0,75 (Odporna); Żądza ×0,75 (Odporna); Lenistwo ×0,75 (Odporna); Obżar. ×0,5 (Nieskut.); Posępność ×2 (Zabójcza); Pycha ×0,5 (Nieskut.); Zawiść ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); |
+|                    |   Trwoga ×2 (Zabójcza)                                                                                                                                                                         |
 
 *Opis:* Część
 
@@ -4810,7 +4815,7 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 | Poziom      | 30                     |
 | HP          | 304 (+18,49 za poziom) |
 | Sloty akcji | start: 1 · maks. 1     |
-| Odporności  | wszystkie ×1 (Normal)  |
+| Odporności  | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
 
@@ -4818,12 +4823,13 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 ##### Korpus
 
-| Parametr   | Wartość                                                                                                                                                                                                |
-| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom     | —                                                                                                                                                                                                      |
-| HP         | 251 (+14,72 za poziom)                                                                                                                                                                                 |
-| Szybkość   | 1–5                                                                                                                                                                                                    |
-| Odporności | Gniew ×0,75 (Endured); Żądza ×0,75 (Endured); Lenistwo ×0,75 (Endured); Obżar. ×0,75 (Endured); Posępność ×0,5 (Ineff.); Pycha ×2 (Fatal); Zawiść ×0,5 (Ineff.); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr   | Wartość                                                                                                                                                                                               |
+| ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                                                                                                                                     |
+| HP         | 251 (+14,72 za poziom)                                                                                                                                                                                |
+| Szybkość   | 1–5                                                                                                                                                                                                   |
+| Odporności | Gniew ×0,75 (Odporna); Żądza ×0,75 (Odporna); Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Posępność ×0,5 (Nieskut.); Pycha ×2 (Zabójcza); Zawiść ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga |
+|            |   ×2 (Zabójcza)                                                                                                                                                                                       |
 
 *Opis:* Część
 
@@ -4894,7 +4900,7 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 | Poziom      | 30                    |
 | HP          | 56 (+3,57 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -4908,8 +4914,8 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 | HP                 | 45 (+2,62 za poziom)                                                                                                                                                                           |
 | Szybkość           | 1–5                                                                                                                                                                                            |
 | Progi oszołomienia | 70% / 30%                                                                                                                                                                                      |
-| Odporności         | Gniew ×0,75 (Endured); Żądza ×0,75 (Endured); Lenistwo ×0,75 (Endured); Obżar. ×0,75 (Endured); Posępność ×0,5 (Ineff.); Pycha ×2 (Fatal); Zawiść ×0,5 (Ineff.); Szaleń. ×2 (Fatal); Trwoga ×2 |
-|                    |   (Fatal)                                                                                                                                                                                      |
+| Odporności         | Gniew ×0,75 (Odporna); Żądza ×0,75 (Odporna); Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Posępność ×0,5 (Nieskut.); Pycha ×2 (Zabójcza); Zawiść ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); |
+|                    |   Trwoga ×2 (Zabójcza)                                                                                                                                                                         |
 
 *Opis:* Part
 
@@ -4931,7 +4937,7 @@ później, do końca walki, traci Umiejętności wykorzystujące ramiona.
 | Poziom      | 40                     |
 | HP          | 321 (+15,44 za poziom) |
 | Sloty akcji | start: 1 · maks. 1     |
-| Odporności  | wszystkie ×1 (Normal)  |
+| Odporności  | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
 
@@ -4939,12 +4945,13 @@ później, do końca walki, traci Umiejętności wykorzystujące ramiona.
 
 ##### Korpus
 
-| Parametr   | Wartość                                                                                                                                                                                                |
-| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom     | —                                                                                                                                                                                                      |
-| HP         | 184 (+12,68 za poziom)                                                                                                                                                                                 |
-| Szybkość   | 1–4                                                                                                                                                                                                    |
-| Odporności | Gniew ×0,5 (Ineff.); Żądza ×0,75 (Endured); Lenistwo ×0,75 (Endured); Obżar. ×0,75 (Endured); Posępność ×0,75 (Endured); Pycha ×0,5 (Ineff.); Zawiść ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr   | Wartość                                                                                                                                                                                               |
+| ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                                                                                                                                     |
+| HP         | 184 (+12,68 za poziom)                                                                                                                                                                                |
+| Szybkość   | 1–4                                                                                                                                                                                                   |
+| Odporności | Gniew ×0,5 (Nieskut.); Żądza ×0,75 (Odporna); Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Posępność ×0,75 (Odporna); Pycha ×0,5 (Nieskut.); Zawiść ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga |
+|            |   ×2 (Zabójcza)                                                                                                                                                                                       |
 
 *Opis:* Część
 
@@ -4956,8 +4963,8 @@ później, do końca walki, traci Umiejętności wykorzystujące ramiona.
 | HP                 | 52 (+3,57 za poziom)                                                                                                                                                                           |
 | Szybkość           | 1–4                                                                                                                                                                                            |
 | Progi oszołomienia | 40%                                                                                                                                                                                            |
-| Odporności         | Gniew ×0,5 (Ineff.); Żądza ×0,75 (Endured); Lenistwo ×0,75 (Endured); Obżar. ×0,75 (Endured); Posępność ×0,75 (Endured); Pycha ×0,5 (Ineff.); Zawiść ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 |
-|                    |   (Fatal)                                                                                                                                                                                      |
+| Odporności         | Gniew ×0,5 (Nieskut.); Żądza ×0,75 (Odporna); Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Posępność ×0,75 (Odporna); Pycha ×0,5 (Nieskut.); Zawiść ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); |
+|                    |   Trwoga ×2 (Zabójcza)                                                                                                                                                                         |
 
 *Opis:* Part
 
@@ -4969,8 +4976,8 @@ później, do końca walki, traci Umiejętności wykorzystujące ramiona.
 | HP                 | 81 (+3,57 za poziom)                                                                                                                                                                           |
 | Szybkość           | 1–4                                                                                                                                                                                            |
 | Progi oszołomienia | 50%                                                                                                                                                                                            |
-| Odporności         | Gniew ×0,5 (Ineff.); Żądza ×0,75 (Endured); Lenistwo ×0,75 (Endured); Obżar. ×0,75 (Endured); Posępność ×0,75 (Endured); Pycha ×0,5 (Ineff.); Zawiść ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 |
-|                    |   (Fatal)                                                                                                                                                                                      |
+| Odporności         | Gniew ×0,5 (Nieskut.); Żądza ×0,75 (Odporna); Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Posępność ×0,75 (Odporna); Pycha ×0,5 (Nieskut.); Zawiść ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); |
+|                    |   Trwoga ×2 (Zabójcza)                                                                                                                                                                         |
 
 *Opis:* Part
 
@@ -5014,16 +5021,16 @@ później, do końca walki, traci Umiejętności wykorzystujące ramiona.
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr           | Wartość                                                                                                                             |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                   |
-| HP                 | 50 (+2,752 za poziom)                                                                                                               |
-| Szybkość           | 1–2                                                                                                                                 |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                            |
-| Progi oszołomienia | 70% / 35% / 0%                                                                                                                      |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                      |
-| Typ paniki         | Wzburzenie                                                                                                                          |
-| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×1,25; Żądza ×1,2; Lenistwo ×0,75 (Endured); Posępność ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                   |
+| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                         |
+| HP                 | 50 (+2,752 za poziom)                                                                                                                     |
+| Szybkość           | 1–2                                                                                                                                       |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                  |
+| Progi oszołomienia | 70% / 35% / 0%                                                                                                                            |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                            |
+| Typ paniki         | Wzburzenie                                                                                                                                |
+| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×1,25; Żądza ×1,2; Lenistwo ×0,75 (Odporna); Posępność ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -5066,16 +5073,16 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr           | Wartość                                                                                                                             |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                   |
-| HP                 | 45 (+2,7125 za poziom)                                                                                                              |
-| Szybkość           | 1–2                                                                                                                                 |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                            |
-| Progi oszołomienia | 70% / 35% / 0%                                                                                                                      |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                      |
-| Typ paniki         | Wzburzenie                                                                                                                          |
-| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×1,25; Żądza ×1,2; Lenistwo ×0,75 (Endured); Posępność ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                   |
+| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                         |
+| HP                 | 45 (+2,7125 za poziom)                                                                                                                    |
+| Szybkość           | 1–2                                                                                                                                       |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                  |
+| Progi oszołomienia | 70% / 35% / 0%                                                                                                                            |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                            |
+| Typ paniki         | Wzburzenie                                                                                                                                |
+| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×1,25; Żądza ×1,2; Lenistwo ×0,75 (Odporna); Posępność ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -5114,130 +5121,20 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
 - **Anti-Bloodfiend Hammer** — przy użyciu Umiejętności, jeżeli cel ma 10+ [Rozdarcie], zamiast nakładać [Rozdarcie] zadaje +30% obrażeń
 
-#### Well-dressed Bloodbag
-
-*Wystąpienia: ×0 (poz. —).*
-
-| Parametr           | Wartość                                                                    |
-| ------------------ | -------------------------------------------------------------------------- |
-| Poziom             | 1                                                                          |
-| HP                 | 56 (+1,93 za poziom)                                                       |
-| Szybkość           | 1–4                                                                        |
-| Sloty akcji        | start: 1/2/2/2 · maks. 2                                                   |
-| Progi oszołomienia | 70% / 30% / 0%                                                             |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                             |
-| Typ paniki         | Żądza Krwi                                                                 |
-| Odporności         | Cięcie ×2; Kłucie ×0,75; Obuch ×0,5; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
-**Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
-
-*Opis:* jednostka
-
-##### Umiejętność: Hardblood Stab
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Hardblood Cleave
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Hardblood Powercleave
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          8 |         +7 |      2 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          2 |         +9 |      1 |    1 |
-
-**Pasywki:**
-
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
-Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Blood-tinged Scissorblades** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
-zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
-jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
-
-#### Embellished Bloodbag
-
-*Wystąpienia: ×0 (poz. —).*
-
-| Parametr           | Wartość                                                                    |
-| ------------------ | -------------------------------------------------------------------------- |
-| Poziom             | 1                                                                          |
-| HP                 | 56 (+1,93 za poziom)                                                       |
-| Szybkość           | 1–4                                                                        |
-| Sloty akcji        | start: 1/2/2/2 · maks. 2                                                   |
-| Progi oszołomienia | 70% / 30% / 0%                                                             |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                             |
-| Typ paniki         | Żądza Krwi                                                                 |
-| Odporności         | Cięcie ×2; Kłucie ×0,75; Obuch ×0,5; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
-**Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
-
-*Opis:* jednostka
-
-##### Umiejętność: Hardblood Wedge
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Hardblood Chop
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Hardblood Powerchop
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |         10 |         +5 |      2 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          4 |         +5 |      1 |    1 |
-
-**Pasywki:**
-
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
-Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Blood-tinged Scissorblades** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
-zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
-jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
-
 #### Insane Fashionista Bloodfiend
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr           | Wartość                                                                   |
-| ------------------ | ------------------------------------------------------------------------- |
-| Poziom             | 1                                                                         |
-| HP                 | 63 (+2,17 za poziom)                                                      |
-| Szybkość           | 2–5                                                                       |
-| Sloty akcji        | start: 1/2/2/2 · maks. 2                                                  |
-| Progi oszołomienia | 60% / 20% / -10%                                                          |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                            |
-| Typ paniki         | Żądza Krwi                                                                |
-| Odporności         | Cięcie ×2; Kłucie ×0,5; Obuch ×0,5; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                         |
+| ------------------ | ------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                               |
+| HP                 | 63 (+2,17 za poziom)                                                            |
+| Szybkość           | 2–5                                                                             |
+| Sloty akcji        | start: 1/2/2/2 · maks. 2                                                        |
+| Progi oszołomienia | 60% / 20% / -10%                                                                |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                  |
+| Typ paniki         | Żądza Krwi                                                                      |
+| Odporności         | Cięcie ×2; Kłucie ×0,5; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -5291,16 +5188,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr           | Wartość                                                                   |
-| ------------------ | ------------------------------------------------------------------------- |
-| Poziom             | 1                                                                         |
-| HP                 | 69 (+2,38 za poziom)                                                      |
-| Szybkość           | 4–6                                                                       |
-| Sloty akcji        | start: 1/2/2/2 · maks. 2                                                  |
-| Progi oszołomienia | 60% / 20% / -10%                                                          |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                            |
-| Typ paniki         | Żądza Krwi                                                                |
-| Odporności         | Cięcie ×2; Kłucie ×0,5; Obuch ×0,5; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                         |
+| ------------------ | ------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                               |
+| HP                 | 69 (+2,38 za poziom)                                                            |
+| Szybkość           | 4–6                                                                             |
+| Sloty akcji        | start: 1/2/2/2 · maks. 2                                                        |
+| Progi oszołomienia | 60% / 20% / -10%                                                                |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                  |
+| Typ paniki         | Żądza Krwi                                                                      |
+| Odporności         | Cięcie ×2; Kłucie ×0,5; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -5350,128 +5247,20 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 - **Blood-tinged Scissorblades** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
 - **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Bloodbag of the Painful Parade
-
-*Wystąpienia: ×0 (poz. —).*
-
-| Parametr           | Wartość                                                                    |
-| ------------------ | -------------------------------------------------------------------------- |
-| Poziom             | 1                                                                          |
-| HP                 | 72 (+2,48 za poziom)                                                       |
-| Szybkość           | 1–3                                                                        |
-| Sloty akcji        | start: 1/2/2/2 · maks. 2                                                   |
-| Progi oszołomienia | 70% / 35% / 0%                                                             |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                             |
-| Typ paniki         | Żądza Krwi                                                                 |
-| Odporności         | Cięcie ×0,5; Kłucie ×2; Obuch ×0,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
-**Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
-
-*Opis:* jednostka
-
-##### Umiejętność: Hardblood Downward Cut
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Hardblood Carve
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Cięcie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Unik
-
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | obrona: unik |          2 |         +7 |      1 |    1 |
-
-**Pasywki:**
-
-- **Festive Sounds** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
-
-Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
-Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
-
-Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — priorytet: cele z [Krwawienie]
-Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
-zyskuje 1 [Skrzepnięta Krew] i 2 [Kwitnące Ciernie] za każdym razem, gdy traci 20% HP.
-jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
-
-#### Bloodbag of the Rear Parade
-
-*Wystąpienia: ×0 (poz. —).*
-
-| Parametr           | Wartość                                                                    |
-| ------------------ | -------------------------------------------------------------------------- |
-| Poziom             | 1                                                                          |
-| HP                 | 69 (+2,499 za poziom)                                                      |
-| Szybkość           | 2–3                                                                        |
-| Sloty akcji        | start: 1/2/2/2 · maks. 2                                                   |
-| Progi oszołomienia | 70% / 35% / 0%                                                             |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                             |
-| Typ paniki         | Żądza Krwi                                                                 |
-| Odporności         | Cięcie ×0,5; Kłucie ×2; Obuch ×0,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
-**Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
-
-*Opis:* jednostka
-
-##### Umiejętność: Hardblood Lash
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Hardblood Wild Jag
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Cięcie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Unik
-
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | obrona: unik |          2 |         +7 |      1 |    1 |
-
-**Pasywki:**
-
-- **Festive Sounds** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
-
-Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
-Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
-
-Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — priorytet: cele z [Krwawienie]
-Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
-zyskuje 1 [Skrzepnięta Krew] i 2 [Kwitnące Ciernie] za każdym razem, gdy traci 20% HP.
-jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
-
 #### Bloodfiend of the Happy Parade
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr           | Wartość                                                                   |
-| ------------------ | ------------------------------------------------------------------------- |
-| Poziom             | 1                                                                         |
-| HP                 | 72 (+2,598 za poziom)                                                     |
-| Szybkość           | 2–4                                                                       |
-| Sloty akcji        | start: 1/2/2/2 · maks. 2                                                  |
-| Progi oszołomienia | 65% / 30% / 0%                                                            |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                            |
-| Typ paniki         | Żądza Krwi                                                                |
-| Odporności         | Cięcie ×0,5; Kłucie ×2; Obuch ×0,5; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                         |
+| ------------------ | ------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                               |
+| HP                 | 72 (+2,598 za poziom)                                                           |
+| Szybkość           | 2–4                                                                             |
+| Sloty akcji        | start: 1/2/2/2 · maks. 2                                                        |
+| Progi oszołomienia | 65% / 30% / 0%                                                                  |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                  |
+| Typ paniki         | Żądza Krwi                                                                      |
+| Odporności         | Cięcie ×0,5; Kłucie ×2; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -5525,16 +5314,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr           | Wartość                                                                   |
-| ------------------ | ------------------------------------------------------------------------- |
-| Poziom             | 1                                                                         |
-| HP                 | 69 (+2,531 za poziom)                                                     |
-| Szybkość           | 2–5                                                                       |
-| Sloty akcji        | start: 1/2/2/2 · maks. 2                                                  |
-| Progi oszołomienia | 65% / 30% / 0%                                                            |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                            |
-| Typ paniki         | Żądza Krwi                                                                |
-| Odporności         | Cięcie ×0,5; Kłucie ×2; Obuch ×0,5; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                         |
+| ------------------ | ------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                               |
+| HP                 | 69 (+2,531 za poziom)                                                           |
+| Szybkość           | 2–5                                                                             |
+| Sloty akcji        | start: 1/2/2/2 · maks. 2                                                        |
+| Progi oszołomienia | 65% / 30% / 0%                                                                  |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                  |
+| Typ paniki         | Żądza Krwi                                                                      |
+| Odporności         | Cięcie ×0,5; Kłucie ×2; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -5584,116 +5373,20 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 - **Starved and Withered** — Początek walki: zyskuje [Zwiędnięcie]
 - **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Eerie Bloodbag
-
-*Wystąpienia: ×0 (poz. —).*
-
-| Parametr           | Wartość                                                                    |
-| ------------------ | -------------------------------------------------------------------------- |
-| Poziom             | 1                                                                          |
-| HP                 | 80 (+2,76 za poziom)                                                       |
-| Szybkość           | 1–3                                                                        |
-| Sloty akcji        | start: 1/2/2/2 · maks. 2                                                   |
-| Progi oszołomienia | 70% / 30% / 0%                                                             |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                             |
-| Typ paniki         | Żądza Krwi                                                                 |
-| Odporności         | Cięcie ×0,75; Kłucie ×0,5; Obuch ×2; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
-**Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
-
-*Opis:* jednostka
-
-##### Umiejętność: Hardblood Thrash
-
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Hardblood Lash
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          3 |         +3 |      3 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | obrona: kontra |          6 |         +6 |      1 |    1 |
-
-**Pasywki:**
-
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
-Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
-zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
-jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
-
-#### Sinister Bloodbag
-
-*Wystąpienia: ×0 (poz. —).*
-
-| Parametr           | Wartość                                                                    |
-| ------------------ | -------------------------------------------------------------------------- |
-| Poziom             | 1                                                                          |
-| HP                 | 80 (+2,76 za poziom)                                                       |
-| Szybkość           | 1–3                                                                        |
-| Sloty akcji        | start: 1/2/2/2 · maks. 2                                                   |
-| Progi oszołomienia | 70% / 30% / 0%                                                             |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                             |
-| Typ paniki         | Żądza Krwi                                                                 |
-| Odporności         | Cięcie ×0,75; Kłucie ×0,5; Obuch ×2; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
-**Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
-
-*Opis:* jednostka
-
-##### Umiejętność: Hardblood Thrash
-
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Hardblood Lash
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          3 |         +3 |      3 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | obrona: kontra |          6 |         +6 |      1 |    1 |
-
-**Pasywki:**
-
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
-Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
-zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
-jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
-
 #### "Ghost" Bloodfiend of Failed Penitence
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr           | Wartość                                                                   |
-| ------------------ | ------------------------------------------------------------------------- |
-| Poziom             | 1                                                                         |
-| HP                 | 69 (+2,38 za poziom)                                                      |
-| Szybkość           | 2–6                                                                       |
-| Sloty akcji        | start: 1/2/2/2 · maks. 2                                                  |
-| Progi oszołomienia | 70% / 30% / 0%                                                            |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                            |
-| Typ paniki         | Żądza Krwi                                                                |
-| Odporności         | Cięcie ×0,5; Kłucie ×0,5; Obuch ×2; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                         |
+| ------------------ | ------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                               |
+| HP                 | 69 (+2,38 za poziom)                                                            |
+| Szybkość           | 2–6                                                                             |
+| Sloty akcji        | start: 1/2/2/2 · maks. 2                                                        |
+| Progi oszołomienia | 70% / 30% / 0%                                                                  |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                  |
+| Typ paniki         | Żądza Krwi                                                                      |
+| Odporności         | Cięcie ×0,5; Kłucie ×0,5; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -5740,16 +5433,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr           | Wartość                                                      |
-| ------------------ | ------------------------------------------------------------ |
-| Poziom             | 1                                                            |
-| HP                 | 74 (+2,55 za poziom)                                         |
-| Szybkość           | 2–6                                                          |
-| Sloty akcji        | start: 1/2/2/2 · maks. 2                                     |
-| Progi oszołomienia | 70% / 30% / 0%                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45               |
-| Typ paniki         | Żądza Krwi                                                   |
-| Odporności         | Kłucie ×0,5; Obuch ×2; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                            |
+| ------------------ | ------------------------------------------------------------------ |
+| Poziom             | 1                                                                  |
+| HP                 | 74 (+2,55 za poziom)                                               |
+| Szybkość           | 2–6                                                                |
+| Sloty akcji        | start: 1/2/2/2 · maks. 2                                           |
+| Progi oszołomienia | 70% / 30% / 0%                                                     |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                     |
+| Typ paniki         | Żądza Krwi                                                         |
+| Odporności         | Kłucie ×0,5; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -5800,16 +5493,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr           | Wartość                                                                                                                                                                  |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | 1                                                                                                                                                                        |
-| HP                 | 65 (+2,24 za poziom)                                                                                                                                                     |
-| Szybkość           | 1–4                                                                                                                                                                      |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                 |
-| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                           |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                           |
-| Typ paniki         | Wzburzenie Krwi                                                                                                                                                          |
-| Odporności         | Cięcie ×0,75; Obuch ×1,5; Żądza ×2 (Fatal); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,25; Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                            |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                                  |
+| HP                 | 65 (+2,24 za poziom)                                                                                                                                                               |
+| Szybkość           | 1–4                                                                                                                                                                                |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                           |
+| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                                     |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                     |
+| Typ paniki         | Wzburzenie Krwi                                                                                                                                                                    |
+| Odporności         | Cięcie ×0,75; Obuch ×1,5; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,25; Zawiść ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Przeciw celom bez [Krwawienie]: Moc Starcia -1; Przy Trafieniu: ulecz PŻ równe Sile [Krwawienie] na celu
 **Efekt Paniki:** Przeciw celom z [Krwawienie]: Moc Starcia +2; przeciw celom bez [Krwawienie]: Moc Starcia -2; Przy Trafieniu: ulecz PŻ równe Sile [Krwawienie] na celu
@@ -5865,16 +5558,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr           | Wartość                                                                                                                                                               |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                                     |
-| HP                 | 68 (+2,34 za poziom)                                                                                                                                                  |
-| Szybkość           | 2–5                                                                                                                                                                   |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                              |
-| Progi oszołomienia | 60% / 20% / -10%                                                                                                                                                      |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                        |
-| Typ paniki         | Wzburzenie Krwi                                                                                                                                                       |
-| Odporności         | Cięcie ×0,5; Obuch ×1,5; Żądza ×2 (Fatal); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,25; Zawiść ×0,5 (Ineff.); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                           |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                                 |
+| HP                 | 68 (+2,34 za poziom)                                                                                                                                                              |
+| Szybkość           | 2–5                                                                                                                                                                               |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                          |
+| Progi oszołomienia | 60% / 20% / -10%                                                                                                                                                                  |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                    |
+| Typ paniki         | Wzburzenie Krwi                                                                                                                                                                   |
+| Odporności         | Cięcie ×0,5; Obuch ×1,5; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,25; Zawiść ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Przeciw celom bez [Krwawienie]: Moc Starcia -1; Przy Trafieniu: ulecz PŻ równe Sile [Krwawienie] na celu
 **Efekt Paniki:** Przeciw celom z [Krwawienie]: Moc Starcia +2; przeciw celom bez [Krwawienie]: Moc Starcia -2; Przy Trafieniu: ulecz PŻ równe Sile [Krwawienie] na celu
@@ -5939,16 +5632,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr           | Wartość                                                                                                                                                               |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                                     |
-| HP                 | 74 (+2,55 za poziom)                                                                                                                                                  |
-| Szybkość           | 2–6                                                                                                                                                                   |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                              |
-| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                        |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                        |
-| Typ paniki         | Wzburzenie Krwi                                                                                                                                                       |
-| Odporności         | Cięcie ×0,5; Obuch ×1,5; Żądza ×2 (Fatal); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,25; Zawiść ×0,5 (Ineff.); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                           |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                                 |
+| HP                 | 74 (+2,55 za poziom)                                                                                                                                                              |
+| Szybkość           | 2–6                                                                                                                                                                               |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                          |
+| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                                    |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                    |
+| Typ paniki         | Wzburzenie Krwi                                                                                                                                                                   |
+| Odporności         | Cięcie ×0,5; Obuch ×1,5; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,25; Zawiść ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Przeciw celom bez [Krwawienie]: Moc Starcia -1; Przy Trafieniu: ulecz PŻ równe Sile [Krwawienie] na celu
 **Efekt Paniki:** Przeciw celom z [Krwawienie]: Moc Starcia +2; przeciw celom bez [Krwawienie]: Moc Starcia -2; Przy Trafieniu: ulecz PŻ równe Sile [Krwawienie] na celu
@@ -6006,16 +5699,17 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr           | Wartość                                                                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                                                                                       |
-| HP                 | 102 (+3,52 za poziom)                                                                                                                                                                   |
-| Szybkość           | 2–6                                                                                                                                                                                     |
-| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                                |
-| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                                          |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                          |
-| Typ paniki         | Wzburzenie Krwi                                                                                                                                                                         |
-| Odporności         | Cięcie ×0,5; Obuch ×1,5; Żądza ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,25; Posępność ×1,25; Pycha ×0,75 (Endured); Zawiść ×0,5 (Ineff.); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                               |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 1                                                                                                                                                                                     |
+| HP                 | 102 (+3,52 za poziom)                                                                                                                                                                 |
+| Szybkość           | 2–6                                                                                                                                                                                   |
+| Sloty akcji        | start: 1/2/2/3 · maks. 3                                                                                                                                                              |
+| Progi oszołomienia | 70% / 30% / 0%                                                                                                                                                                        |
+| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                        |
+| Typ paniki         | Wzburzenie Krwi                                                                                                                                                                       |
+| Odporności         | Cięcie ×0,5; Obuch ×1,5; Żądza ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,25; Posępność ×1,25; Pycha ×0,75 (Odporna); Zawiść ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 |
+|                    |   (Zabójcza)                                                                                                                                                                          |
 
 **Efekt Niskiego Morale:** Przeciw celom bez [Krwawienie]: Moc Starcia -1; Przy Trafieniu: ulecz PŻ równe Sile [Krwawienie] na celu
 **Efekt Paniki:** Przeciw celom z [Krwawienie]: Moc Starcia +2; przeciw celom bez [Krwawienie]: Moc Starcia -2; Przy Trafieniu: ulecz PŻ równe Sile [Krwawienie] na celu
@@ -6094,7 +5788,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 | Poziom      | 10                    |
 | HP          | 33 (+2,81 za poziom)  |
 | Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -6102,13 +5796,13 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                              |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                    |
-| HP                 | 33 (+2,81 za poziom)                                                                                                                 |
-| Szybkość           | 3–5                                                                                                                                  |
-| Progi oszołomienia | 40%                                                                                                                                  |
-| Odporności         | Obuch ×2; Gniew ×2 (Fatal); Żądza ×0,75 (Endured); Lenistwo ×2 (Fatal); Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                          |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom             | —                                                                                                                                                |
+| HP                 | 33 (+2,81 za poziom)                                                                                                                             |
+| Szybkość           | 3–5                                                                                                                                              |
+| Progi oszołomienia | 40%                                                                                                                                              |
+| Odporności         | Obuch ×2; Gniew ×2 (Zabójcza); Żądza ×0,75 (Odporna); Lenistwo ×2 (Zabójcza); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -6133,7 +5827,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 | Poziom      | 10                    |
 | HP          | 33 (+3,04 za poziom)  |
 | Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -6141,13 +5835,13 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                              |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                    |
-| HP                 | 33 (+3,04 za poziom)                                                                                                                 |
-| Szybkość           | 1–3                                                                                                                                  |
-| Progi oszołomienia | 50%                                                                                                                                  |
-| Odporności         | Cięcie ×2; Żądza ×0,75 (Endured); Obżar. ×0,75 (Endured); Pycha ×2 (Fatal); Zawiść ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                          |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom             | —                                                                                                                                                |
+| HP                 | 33 (+3,04 za poziom)                                                                                                                             |
+| Szybkość           | 1–3                                                                                                                                              |
+| Progi oszołomienia | 50%                                                                                                                                              |
+| Odporności         | Cięcie ×2; Żądza ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×2 (Zabójcza); Zawiść ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -6172,7 +5866,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 | Poziom      | 5                     |
 | HP          | 52 (+3,59 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* jednostka
 
@@ -6180,13 +5874,13 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                       |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                             |
-| HP                 | 52 (+3,59 za poziom)                                                                                                          |
-| Szybkość           | 1–5                                                                                                                           |
-| Progi oszołomienia | 50%                                                                                                                           |
-| Odporności         | Cięcie ×1,75; Żądza ×0,75 (Endured); Obżar. ×0,75 (Endured); Pycha ×1,75; Zawiść ×1,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                             |
+| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                   |
+| HP                 | 52 (+3,59 za poziom)                                                                                                                |
+| Szybkość           | 1–5                                                                                                                                 |
+| Progi oszołomienia | 50%                                                                                                                                 |
+| Odporności         | Cięcie ×1,75; Żądza ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,75; Zawiść ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -6223,7 +5917,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 | Poziom      | 5                     |
 | HP          | 63 (+4,34 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* jednostka
 
@@ -6231,13 +5925,13 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                       |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                             |
-| HP                 | 63 (+4,34 za poziom)                                                                                                          |
-| Szybkość           | 1–3                                                                                                                           |
-| Progi oszołomienia | 40%                                                                                                                           |
-| Odporności         | Obuch ×1,75; Gniew ×1,75; Żądza ×0,75 (Endured); Lenistwo ×1,75; Pycha ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                             |
+| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                   |
+| HP                 | 63 (+4,34 za poziom)                                                                                                                |
+| Szybkość           | 1–3                                                                                                                                 |
+| Progi oszołomienia | 40%                                                                                                                                 |
+| Odporności         | Obuch ×1,75; Gniew ×1,75; Żądza ×0,75 (Odporna); Lenistwo ×1,75; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -6278,7 +5972,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 | Poziom      | —                      |
 | HP          | 417 (+28,76 za poziom) |
 | Sloty akcji | start: 1 · maks. 1     |
-| Odporności  | wszystkie ×1 (Normal)  |
+| Odporności  | wszystkie ×1 (Zwykła)  |
 
 *Opis:* jednostka
 
@@ -6286,13 +5980,13 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                           |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                 |
-| HP                 | 417 (+28,76 za poziom)                                                                                                                            |
-| Szybkość           | 2–5                                                                                                                                               |
-| Progi oszołomienia | 40%                                                                                                                                               |
-| Odporności         | Kłucie ×1,25; Obuch ×0,8; Gniew ×1,2; Posępność ×0,75 (Endured); Pycha ×0,75 (Endured); Zawiść ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                  |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                        |
+| HP                 | 417 (+28,76 za poziom)                                                                                                                                   |
+| Szybkość           | 2–5                                                                                                                                                      |
+| Progi oszołomienia | 40%                                                                                                                                                      |
+| Odporności         | Kłucie ×1,25; Obuch ×0,8; Gniew ×1,2; Posępność ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zawiść ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -6351,7 +6045,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 | Poziom      | —                      |
 | HP          | 416 (+43,05 za poziom) |
 | Sloty akcji | start: 6 · maks. 6     |
-| Odporności  | wszystkie ×1 (Normal)  |
+| Odporności  | wszystkie ×1 (Zwykła)  |
 
 *Opis:* jednostka
 
@@ -6359,13 +6053,13 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                         |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                               |
-| HP                 | 416 (+43,05 za poziom)                                                                                                                                          |
-| Szybkość           | 1–3                                                                                                                                                             |
-| Progi oszołomienia | 45% / 25%                                                                                                                                                       |
-| Odporności         | Cięcie ×1,5; Kłucie ×0,8; Gniew ×1,5 (Weak); Żądza ×1,25; Lenistwo ×0,75 (Endured); Posępność ×0,5 (Ineff.); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                  |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom             | —                                                                                                                                                                        |
+| HP                 | 416 (+43,05 za poziom)                                                                                                                                                   |
+| Szybkość           | 1–3                                                                                                                                                                      |
+| Progi oszołomienia | 45% / 25%                                                                                                                                                                |
+| Odporności         | Cięcie ×1,5; Kłucie ×0,8; Gniew ×1,5 (Słaba); Żądza ×1,25; Lenistwo ×0,75 (Odporna); Posępność ×0,5 (Nieskut.); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -6428,7 +6122,7 @@ z każdą upływającą turą zyskuje po 2 [Wzrost Poziomu Ataku] i [Spadek Pozi
 | Poziom      | 30                    |
 | HP          | 10 (+0,3 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* jednostka
 
@@ -6436,13 +6130,13 @@ z każdą upływającą turą zyskuje po 2 [Wzrost Poziomu Ataku] i [Spadek Pozi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                               |
-| ------------------ | --------------------------------------------------------------------- |
-| Poziom             | —                                                                     |
-| HP                 | 10 (+0,3 za poziom)                                                   |
-| Szybkość           | 4–7                                                                   |
-| Progi oszołomienia | 80%                                                                   |
-| Odporności         | Cięcie ×2; Kłucie ×2; Obuch ×2; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                     |
+| ------------------ | --------------------------------------------------------------------------- |
+| Poziom             | —                                                                           |
+| HP                 | 10 (+0,3 za poziom)                                                         |
+| Szybkość           | 4–7                                                                         |
+| Progi oszołomienia | 80%                                                                         |
+| Odporności         | Cięcie ×2; Kłucie ×2; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -6471,7 +6165,7 @@ z każdą upływającą turą zyskuje po 2 [Wzrost Poziomu Ataku] i [Spadek Pozi
 | Sloty akcji  | start: 4 · maks. 6                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Wzburzenie Krwi                                |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Przeciw celom bez [Krwawienie]: Moc Starcia -1; Przy Trafieniu: ulecz PŻ równe Sile [Krwawienie] na celu
 **Efekt Paniki:** Przeciw celom z [Krwawienie]: Moc Starcia +2; przeciw celom bez [Krwawienie]: Moc Starcia -2; Przy Trafieniu: ulecz PŻ równe Sile [Krwawienie] na celu
@@ -6482,13 +6176,13 @@ z każdą upływającą turą zyskuje po 2 [Wzrost Poziomu Ataku] i [Spadek Pozi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                    |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                          |
-| HP                 | 83 (+5,72 za poziom)                                                                                                                                       |
-| Szybkość           | 3–5                                                                                                                                                        |
-| Progi oszołomienia | 20%                                                                                                                                                        |
-| Odporności         | Cięcie ×1,5; Kłucie ×0,5; Gniew ×1,2; Żądza ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,2; Pycha ×0,5 (Ineff.); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                             |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                                   |
+| HP                 | 83 (+5,72 za poziom)                                                                                                                                                |
+| Szybkość           | 3–5                                                                                                                                                                 |
+| Progi oszołomienia | 20%                                                                                                                                                                 |
+| Odporności         | Cięcie ×1,5; Kłucie ×0,5; Gniew ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,2; Pycha ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -6539,7 +6233,7 @@ z każdą upływającą turą zyskuje po 2 [Wzrost Poziomu Ataku] i [Spadek Pozi
 | Sloty akcji  | start: 2 · maks. 6                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Wzburzenie Krwi                                |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Przeciw celom bez [Krwawienie]: Moc Starcia -1; Przy Trafieniu: ulecz PŻ równe Sile [Krwawienie] na celu
 **Efekt Paniki:** Przeciw celom z [Krwawienie]: Moc Starcia +2; przeciw celom bez [Krwawienie]: Moc Starcia -2; Przy Trafieniu: ulecz PŻ równe Sile [Krwawienie] na celu
@@ -6550,13 +6244,13 @@ z każdą upływającą turą zyskuje po 2 [Wzrost Poziomu Ataku] i [Spadek Pozi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                         |
-| HP                 | 63 (+4,34 za poziom)                                                                                                                                      |
-| Szybkość           | 1–4                                                                                                                                                       |
-| Progi oszołomienia | 40%                                                                                                                                                       |
-| Odporności         | Kłucie ×1,5; Obuch ×0,5; Gniew ×1,2; Żądza ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,2; Pycha ×0,5 (Ineff.); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                            |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom             | —                                                                                                                                                                  |
+| HP                 | 63 (+4,34 za poziom)                                                                                                                                               |
+| Szybkość           | 1–4                                                                                                                                                                |
+| Progi oszołomienia | 40%                                                                                                                                                                |
+| Odporności         | Kłucie ×1,5; Obuch ×0,5; Gniew ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,2; Pycha ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -6599,7 +6293,7 @@ z każdą upływającą turą zyskuje po 2 [Wzrost Poziomu Ataku] i [Spadek Pozi
 | Sloty akcji  | start: 3 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Wyrzuty Sumienia                               |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Koniec Tury: zyskaj 1 [Wrażliwość] i 1 [Słabsze Leczenie Poczytalności] w następnej turze
 **Efekt Paniki:** Koniec Tury: zyskaj 2 [Wrażliwość] i 2 [Słabsze Leczenie Poczytalności] w następnej turze.
@@ -6610,13 +6304,13 @@ z każdą upływającą turą zyskuje po 2 [Wzrost Poziomu Ataku] i [Spadek Pozi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                         |
-| HP                 | 261 (+18 za poziom)                                                                                                                                       |
-| Szybkość           | 1–3                                                                                                                                                       |
-| Progi oszołomienia | 50%                                                                                                                                                       |
-| Odporności         | Obuch ×0,8; Żądza ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,25; Posępność ×1,5 (Weak); Zawiść ×0,5 (Ineff.); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                             |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                                   |
+| HP                 | 261 (+18 za poziom)                                                                                                                                                 |
+| Szybkość           | 1–3                                                                                                                                                                 |
+| Progi oszołomienia | 50%                                                                                                                                                                 |
+| Odporności         | Obuch ×0,8; Żądza ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,25; Posępność ×1,5 (Słaba); Zawiść ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -6685,7 +6379,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 | Sloty akcji  | start: 2 · maks. 2                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Głód                                           |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Spętanie] i 2 [Wzrost Mocy Ataku]. Koniec Tury: otrzymaj 5 obrażeń SP
 **Efekt Paniki:** Początek Tury: zyskaj 2 [Spętanie] i 4 [Wzrost Mocy Ataku].
@@ -6696,13 +6390,13 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                                |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                      |
-| HP                 | 157 (+8,44 za poziom)                                                                                                                                                  |
-| Szybkość           | 2–4                                                                                                                                                                    |
-| Progi oszołomienia | 60% / 30% / -30%                                                                                                                                                       |
-| Odporności         | Cięcie ×0,8; Gniew ×0,5 (Ineff.); Żądza ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×1,25; Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                                          |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                                                |
+| HP                 | 157 (+8,44 za poziom)                                                                                                                                                            |
+| Szybkość           | 2–4                                                                                                                                                                              |
+| Progi oszołomienia | 60% / 30% / -30%                                                                                                                                                                 |
+| Odporności         | Cięcie ×0,8; Gniew ×0,5 (Nieskut.); Żądza ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×1,25; Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -6767,7 +6461,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 | Sloty akcji  | start: 3 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Jarzmienie Nicości                             |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku] i 3 [Spadek Poziomu Obrony]. Koniec Tury: trać 5 SP.
 **Efekt Paniki:** Początek Tury: zyskaj 2 [Wzrost Mocy Ataku] i 6 [Spadek Poziomu Obrony]. Koniec Tury: odzyskaj 10 SP.
@@ -6778,13 +6472,13 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                    |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                          |
-| HP                 | 209 (+14,59 za poziom)                                                                                                                                     |
-| Szybkość           | 4–6                                                                                                                                                        |
-| Progi oszołomienia | 60% / 20% / -20%                                                                                                                                           |
-| Odporności         | Kłucie ×0,8; Żądza ×1,5 (Weak); Lenistwo ×0,5 (Ineff.); Obżar. ×1,25; Posępność ×0,75 (Endured); Zawiść ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                              |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                                    |
+| HP                 | 209 (+14,59 za poziom)                                                                                                                                               |
+| Szybkość           | 4–6                                                                                                                                                                  |
+| Progi oszołomienia | 60% / 20% / -20%                                                                                                                                                     |
+| Odporności         | Kłucie ×0,8; Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×1,25; Posępność ×0,75 (Odporna); Zawiść ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -6863,7 +6557,7 @@ po zmianie wzorca:
 | Sloty akcji  | start: 1 · maks. 6                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Przebudzona Euforia Rzezi                      |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Co Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku]; skuteczność SP +2
 **Efekt Paniki:** Początek Tury: zyskaj 6 [Wzrost Poziomu Obrony] oraz 3 [Wzrost Poziomu Ataku] w następnej turze
@@ -6874,13 +6568,13 @@ po zmianie wzorca:
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                         |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                               |
-| HP                 | 383 (+26,43 za poziom)                                                                                                                          |
-| Szybkość           | 1–2                                                                                                                                             |
-| Progi oszołomienia | 85% / 70% / 50% / 0%                                                                                                                            |
-| Odporności         | Kłucie ×1,2; Gniew ×1,2; Żądza ×1,5 (Weak); Lenistwo ×0,5 (Ineff.); Obżar. ×1,2; Posępność ×0,5 (Ineff.); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                    |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                          |
+| HP                 | 383 (+26,43 za poziom)                                                                                                                                     |
+| Szybkość           | 1–2                                                                                                                                                        |
+| Progi oszołomienia | 85% / 70% / 50% / 0%                                                                                                                                       |
+| Odporności         | Kłucie ×1,2; Gniew ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×1,2; Posępność ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -6970,7 +6664,7 @@ Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększ
 | Poziom      | —                     |
 | HP          | 651 (+44,9 za poziom) |
 | Sloty akcji | start: 7 · maks. 7    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Boss
 
@@ -6978,12 +6672,12 @@ Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększ
 
 ##### The Wheel of La Manchaland
 
-| Parametr   | Wartość                                                                                   |
-| ---------- | ----------------------------------------------------------------------------------------- |
-| Poziom     | —                                                                                         |
-| HP         | 651 (+44,9 za poziom)                                                                     |
-| Szybkość   | 1–3                                                                                       |
-| Odporności | Gniew ×1,2; Żądza ×1,2; Lenistwo ×0,7; Zawiść ×1,2; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr   | Wartość                                                                                         |
+| ---------- | ----------------------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                               |
+| HP         | 651 (+44,9 za poziom)                                                                           |
+| Szybkość   | 1–3                                                                                             |
+| Odporności | Gniew ×1,2; Żądza ×1,2; Lenistwo ×0,7; Zawiść ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Boss
 
@@ -7016,7 +6710,7 @@ Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększ
 | Poziom      | —                     |
 | HP          | 23 (+1 za poziom)     |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* jednostka
 
@@ -7024,12 +6718,12 @@ Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększ
 
 ##### Gondola
 
-| Parametr   | Wartość                                                                                   |
-| ---------- | ----------------------------------------------------------------------------------------- |
-| Poziom     | —                                                                                         |
-| HP         | 23 (+1 za poziom)                                                                         |
-| Szybkość   | 1–3                                                                                       |
-| Odporności | Gniew ×1,2; Żądza ×1,2; Lenistwo ×0,7; Zawiść ×1,2; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr   | Wartość                                                                                         |
+| ---------- | ----------------------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                               |
+| HP         | 23 (+1 za poziom)                                                                               |
+| Szybkość   | 1–3                                                                                             |
+| Odporności | Gniew ×1,2; Żądza ×1,2; Lenistwo ×0,7; Zawiść ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* jednostka
 
@@ -7058,7 +6752,7 @@ Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększ
 | Poziom      | —                     |
 | HP          | 23 (+1 za poziom)     |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* jednostka
 
@@ -7066,12 +6760,12 @@ Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększ
 
 ##### Gondola
 
-| Parametr   | Wartość                                                                                   |
-| ---------- | ----------------------------------------------------------------------------------------- |
-| Poziom     | —                                                                                         |
-| HP         | 23 (+1 za poziom)                                                                         |
-| Szybkość   | 1–3                                                                                       |
-| Odporności | Gniew ×1,2; Żądza ×1,2; Lenistwo ×0,7; Zawiść ×1,2; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr   | Wartość                                                                                         |
+| ---------- | ----------------------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                               |
+| HP         | 23 (+1 za poziom)                                                                               |
+| Szybkość   | 1–3                                                                                             |
+| Odporności | Gniew ×1,2; Żądza ×1,2; Lenistwo ×0,7; Zawiść ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* jednostka
 
@@ -7100,7 +6794,7 @@ Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększ
 | Poziom      | —                     |
 | HP          | 23 (+1 za poziom)     |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* jednostka
 
@@ -7108,12 +6802,12 @@ Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększ
 
 ##### Gondola
 
-| Parametr   | Wartość                                                                                   |
-| ---------- | ----------------------------------------------------------------------------------------- |
-| Poziom     | —                                                                                         |
-| HP         | 23 (+1 za poziom)                                                                         |
-| Szybkość   | 1–3                                                                                       |
-| Odporności | Gniew ×1,2; Żądza ×1,2; Lenistwo ×0,7; Zawiść ×1,2; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr   | Wartość                                                                                         |
+| ---------- | ----------------------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                               |
+| HP         | 23 (+1 za poziom)                                                                               |
+| Szybkość   | 1–3                                                                                             |
+| Odporności | Gniew ×1,2; Żądza ×1,2; Lenistwo ×0,7; Zawiść ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* jednostka
 
@@ -7142,7 +6836,7 @@ Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększ
 | Poziom      | —                     |
 | HP          | 23 (+1 za poziom)     |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* jednostka
 
@@ -7150,12 +6844,12 @@ Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększ
 
 ##### Gondola
 
-| Parametr   | Wartość                                                                                   |
-| ---------- | ----------------------------------------------------------------------------------------- |
-| Poziom     | —                                                                                         |
-| HP         | 23 (+1 za poziom)                                                                         |
-| Szybkość   | 1–3                                                                                       |
-| Odporności | Gniew ×1,2; Żądza ×1,2; Lenistwo ×0,7; Zawiść ×1,2; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr   | Wartość                                                                                         |
+| ---------- | ----------------------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                               |
+| HP         | 23 (+1 za poziom)                                                                               |
+| Szybkość   | 1–3                                                                                             |
+| Odporności | Gniew ×1,2; Żądza ×1,2; Lenistwo ×0,7; Zawiść ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* jednostka
 
@@ -7184,7 +6878,7 @@ Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększ
 | Poziom      | —                     |
 | HP          | 23 (+1 za poziom)     |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* jednostka
 
@@ -7192,12 +6886,12 @@ Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększ
 
 ##### Gondola
 
-| Parametr   | Wartość                                                                                   |
-| ---------- | ----------------------------------------------------------------------------------------- |
-| Poziom     | —                                                                                         |
-| HP         | 23 (+1 za poziom)                                                                         |
-| Szybkość   | 1–3                                                                                       |
-| Odporności | Gniew ×1,2; Żądza ×1,2; Lenistwo ×0,7; Zawiść ×1,2; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr   | Wartość                                                                                         |
+| ---------- | ----------------------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                               |
+| HP         | 23 (+1 za poziom)                                                                               |
+| Szybkość   | 1–3                                                                                             |
+| Odporności | Gniew ×1,2; Żądza ×1,2; Lenistwo ×0,7; Zawiść ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* jednostka
 
@@ -7226,7 +6920,7 @@ Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększ
 | Poziom      | —                     |
 | HP          | 23 (+1 za poziom)     |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* jednostka
 
@@ -7234,12 +6928,12 @@ Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększ
 
 ##### Gondola
 
-| Parametr   | Wartość                                                                                   |
-| ---------- | ----------------------------------------------------------------------------------------- |
-| Poziom     | —                                                                                         |
-| HP         | 23 (+1 za poziom)                                                                         |
-| Szybkość   | 1–3                                                                                       |
-| Odporności | Gniew ×1,2; Żądza ×1,2; Lenistwo ×0,7; Zawiść ×1,2; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr   | Wartość                                                                                         |
+| ---------- | ----------------------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                               |
+| HP         | 23 (+1 za poziom)                                                                               |
+| Szybkość   | 1–3                                                                                             |
+| Odporności | Gniew ×1,2; Żądza ×1,2; Lenistwo ×0,7; Zawiść ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* jednostka
 
@@ -7268,7 +6962,7 @@ Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększ
 | Poziom      | —                     |
 | HP          | 23 (+1 za poziom)     |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* jednostka
 
@@ -7276,12 +6970,12 @@ Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększ
 
 ##### Gondola
 
-| Parametr   | Wartość                                                                                   |
-| ---------- | ----------------------------------------------------------------------------------------- |
-| Poziom     | —                                                                                         |
-| HP         | 23 (+1 za poziom)                                                                         |
-| Szybkość   | 1–3                                                                                       |
-| Odporności | Gniew ×1,2; Żądza ×1,2; Lenistwo ×0,7; Zawiść ×1,2; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr   | Wartość                                                                                         |
+| ---------- | ----------------------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                               |
+| HP         | 23 (+1 za poziom)                                                                               |
+| Szybkość   | 1–3                                                                                             |
+| Odporności | Gniew ×1,2; Żądza ×1,2; Lenistwo ×0,7; Zawiść ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* jednostka
 
@@ -7311,7 +7005,7 @@ Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększ
 | HP           | 65 (+2,24 za poziom)                           |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Żądza Krwi                                     |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -7322,13 +7016,13 @@ Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększ
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                   |
-| ------------------ | ----------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                         |
-| HP                 | 65 (+2,24 za poziom)                                                                      |
-| Szybkość           | 1–4                                                                                       |
-| Progi oszołomienia | 30% / 0%                                                                                  |
-| Odporności         | Gniew ×1,2; Żądza ×1,2; Lenistwo ×0,7; Zawiść ×1,2; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                         |
+| ------------------ | ----------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                               |
+| HP                 | 65 (+2,24 za poziom)                                                                            |
+| Szybkość           | 1–4                                                                                             |
+| Progi oszołomienia | 30% / 0%                                                                                        |
+| Odporności         | Gniew ×1,2; Żądza ×1,2; Lenistwo ×0,7; Zawiść ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -7378,7 +7072,7 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 | HP           | 68 (+2,34 za poziom)                           |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Żądza Krwi                                     |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -7389,13 +7083,13 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                   |
-| ------------------ | ----------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                         |
-| HP                 | 68 (+2,34 za poziom)                                                                      |
-| Szybkość           | 1–4                                                                                       |
-| Progi oszołomienia | 30% / 0%                                                                                  |
-| Odporności         | Gniew ×1,2; Żądza ×1,2; Lenistwo ×0,7; Zawiść ×1,2; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                         |
+| ------------------ | ----------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                               |
+| HP                 | 68 (+2,34 za poziom)                                                                            |
+| Szybkość           | 1–4                                                                                             |
+| Progi oszołomienia | 30% / 0%                                                                                        |
+| Odporności         | Gniew ×1,2; Żądza ×1,2; Lenistwo ×0,7; Zawiść ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -7451,7 +7145,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 | HP           | 93 (+3,21 za poziom)                           |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Żądza Krwi                                     |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -7462,13 +7156,13 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                   |
-| ------------------ | ----------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                         |
-| HP                 | 93 (+3,21 za poziom)                                                                      |
-| Szybkość           | 1–4                                                                                       |
-| Progi oszołomienia | 30% / 0%                                                                                  |
-| Odporności         | Gniew ×1,2; Żądza ×1,2; Lenistwo ×0,7; Zawiść ×1,2; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                         |
+| ------------------ | ----------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                               |
+| HP                 | 93 (+3,21 za poziom)                                                                            |
+| Szybkość           | 1–4                                                                                             |
+| Progi oszołomienia | 30% / 0%                                                                                        |
+| Odporności         | Gniew ×1,2; Żądza ×1,2; Lenistwo ×0,7; Zawiść ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -7517,7 +7211,7 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 | HP           | 74 (+2,55 za poziom)                           |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Żądza Krwi                                     |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -7528,13 +7222,13 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                   |
-| ------------------ | ----------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                         |
-| HP                 | 74 (+2,55 za poziom)                                                                      |
-| Szybkość           | 1–4                                                                                       |
-| Progi oszołomienia | 30% / 0%                                                                                  |
-| Odporności         | Gniew ×1,2; Żądza ×1,2; Lenistwo ×0,7; Zawiść ×1,2; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                         |
+| ------------------ | ----------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                               |
+| HP                 | 74 (+2,55 za poziom)                                                                            |
+| Szybkość           | 1–4                                                                                             |
+| Progi oszołomienia | 30% / 0%                                                                                        |
+| Odporności         | Gniew ×1,2; Żądza ×1,2; Lenistwo ×0,7; Zawiść ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -7588,7 +7282,7 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 | HP           | 69 (+2,499 za poziom)                          |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Żądza Krwi                                     |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -7599,13 +7293,13 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                   |
-| ------------------ | ----------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                         |
-| HP                 | 69 (+2,499 za poziom)                                                                     |
-| Szybkość           | 1–4                                                                                       |
-| Progi oszołomienia | 30% / 0%                                                                                  |
-| Odporności         | Gniew ×1,2; Żądza ×1,2; Lenistwo ×0,7; Zawiść ×1,2; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                         |
+| ------------------ | ----------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                               |
+| HP                 | 69 (+2,499 za poziom)                                                                           |
+| Szybkość           | 1–4                                                                                             |
+| Progi oszołomienia | 30% / 0%                                                                                        |
+| Odporności         | Gniew ×1,2; Żądza ×1,2; Lenistwo ×0,7; Zawiść ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -7660,7 +7354,7 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 | HP           | 75 (+2,9758 za poziom)                         |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Żądza Krwi                                     |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -7671,13 +7365,13 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                   |
-| ------------------ | ----------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                         |
-| HP                 | 75 (+2,9758 za poziom)                                                                    |
-| Szybkość           | 1–4                                                                                       |
-| Progi oszołomienia | 30% / 0%                                                                                  |
-| Odporności         | Gniew ×1,2; Żądza ×1,2; Lenistwo ×0,7; Zawiść ×1,2; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                         |
+| ------------------ | ----------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                               |
+| HP                 | 75 (+2,9758 za poziom)                                                                          |
+| Szybkość           | 1–4                                                                                             |
+| Progi oszołomienia | 30% / 0%                                                                                        |
+| Odporności         | Gniew ×1,2; Żądza ×1,2; Lenistwo ×0,7; Zawiść ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -7741,7 +7435,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 | Sloty akcji  | start: 6 · maks. 6                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Brzemię Odpowiedzialności                      |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** - Zyskaj 2 [Wzrost Mocy Ataku] i 1 [Wrażliwość]; Maks. Szybkość +2
 - Skuteczność leczenia PŻ +30%
@@ -7756,13 +7450,13 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                           |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                 |
-| HP                 | 626 (+37,78 za poziom)                                                                                                                            |
-| Szybkość           | 2–4                                                                                                                                               |
-| Progi oszołomienia | 73% / 30% / 0%                                                                                                                                    |
-| Odporności         | Kłucie ×1,2; Gniew ×1,2; Żądza ×1,5 (Weak); Lenistwo ×0,5 (Ineff.); Obżar. ×1,2; Posępność ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                    |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                          |
+| HP                 | 626 (+37,78 za poziom)                                                                                                                                     |
+| Szybkość           | 2–4                                                                                                                                                        |
+| Progi oszołomienia | 73% / 30% / 0%                                                                                                                                             |
+| Odporności         | Kłucie ×1,2; Gniew ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×1,2; Posępność ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -7867,7 +7561,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 | Poziom      | —                     |
 | HP          | 93 (+1,6 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* jednostka
 
@@ -7875,13 +7569,13 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 ##### Dreamshard
 
-| Parametr           | Wartość                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                       |
-| HP                 | 93 (+1,6 za poziom)                                                                     |
-| Szybkość           | 2–5                                                                                     |
-| Progi oszołomienia | 60% / 30% / 0%                                                                          |
-| Odporności         | Obuch ×1,2; Żądza ×1,2; Obżar. ×1,2; Zawiść ×1,2; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                       |
+| ------------------ | --------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                             |
+| HP                 | 93 (+1,6 za poziom)                                                                           |
+| Szybkość           | 2–5                                                                                           |
+| Progi oszołomienia | 60% / 30% / 0%                                                                                |
+| Odporności         | Obuch ×1,2; Żądza ×1,2; Obżar. ×1,2; Zawiść ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* jednostka
 
@@ -7908,7 +7602,7 @@ przy pokonaniu przez Grzesznika tworzy Memories of the Dreaming Adventure
 | Poziom      | —                     |
 | HP          | 93 (+1,6 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* jednostka
 
@@ -7916,13 +7610,13 @@ przy pokonaniu przez Grzesznika tworzy Memories of the Dreaming Adventure
 
 ##### Hardblood Fragment
 
-| Parametr           | Wartość                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                       |
-| HP                 | 58 (+1,12 za poziom)                                                                    |
-| Szybkość           | 2–5                                                                                     |
-| Progi oszołomienia | 50% / 0%                                                                                |
-| Odporności         | Obuch ×1,2; Żądza ×1,2; Obżar. ×1,2; Zawiść ×1,2; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                       |
+| ------------------ | --------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                             |
+| HP                 | 58 (+1,12 za poziom)                                                                          |
+| Szybkość           | 2–5                                                                                           |
+| Progi oszołomienia | 50% / 0%                                                                                      |
+| Odporności         | Obuch ×1,2; Żądza ×1,2; Obżar. ×1,2; Zawiść ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* jednostka
 
@@ -7947,7 +7641,7 @@ następnie sojusznik przebit przez tę jednostkę otrzymuje stałe obrażenia r�
 | Poziom      | —                     |
 | HP          | 300 (+1 za poziom)    |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* jednostka
 
@@ -7955,12 +7649,12 @@ następnie sojusznik przebit przez tę jednostkę otrzymuje stałe obrażenia r�
 
 ##### Memories of the Adventure
 
-| Parametr   | Wartość                                                                                 |
-| ---------- | --------------------------------------------------------------------------------------- |
-| Poziom     | —                                                                                       |
-| HP         | 300 (+1 za poziom)                                                                      |
-| Szybkość   | 2–5                                                                                     |
-| Odporności | Obuch ×1,2; Żądza ×1,2; Obżar. ×1,2; Zawiść ×1,2; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr   | Wartość                                                                                       |
+| ---------- | --------------------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                             |
+| HP         | 300 (+1 za poziom)                                                                            |
+| Szybkość   | 2–5                                                                                           |
+| Odporności | Obuch ×1,2; Żądza ×1,2; Obżar. ×1,2; Zawiść ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* jednostka
 
@@ -7989,19 +7683,19 @@ nakłada specjalny efekt na Grzesznika Don Quixote
 | Poziom      | 5                     |
 | HP          | 203 (+7,01 za poziom) |
 | Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 **Części (anatomia):**
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                              |
-| HP                 | 66 (+2,27 za poziom)                                                                                                                           |
-| Szybkość           | 2–5                                                                                                                                            |
-| Progi oszołomienia | 60% / 0%                                                                                                                                       |
-| Odporności         | Cięcie ×0,5; Kłucie ×0,5; Obuch ×0,5; Gniew ×0,5 (Ineff.); Żądza ×1,5 (Weak); Lenistwo ×0,5 (Ineff.); Obżar. ×0,8; Posępność ×1,75; Pycha ×0,8 |
+| Parametr           | Wartość                                                                                                                                             |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                   |
+| HP                 | 66 (+2,27 za poziom)                                                                                                                                |
+| Szybkość           | 2–5                                                                                                                                                 |
+| Progi oszołomienia | 60% / 0%                                                                                                                                            |
+| Odporności         | Cięcie ×0,5; Kłucie ×0,5; Obuch ×0,5; Gniew ×0,5 (Nieskut.); Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×0,8; Posępność ×1,75; Pycha ×0,8 |
 
 *Opis:* Część
 
@@ -8042,19 +7736,19 @@ nakłada specjalny efekt na Grzesznika Don Quixote
 | Poziom      | 5                     |
 | HP          | 237 (+9,82 za poziom) |
 | Sloty akcji | start: 6 · maks. 6    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 **Części (anatomia):**
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                              |
-| HP                 | 163 (+5,61 za poziom)                                                                                                                          |
-| Szybkość           | 2–5                                                                                                                                            |
-| Progi oszołomienia | 60% / 0%                                                                                                                                       |
-| Odporności         | Cięcie ×0,5; Kłucie ×0,5; Obuch ×0,5; Gniew ×0,5 (Ineff.); Żądza ×1,5 (Weak); Lenistwo ×0,5 (Ineff.); Obżar. ×0,8; Posępność ×1,75; Pycha ×0,8 |
+| Parametr           | Wartość                                                                                                                                             |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                   |
+| HP                 | 163 (+5,61 za poziom)                                                                                                                               |
+| Szybkość           | 2–5                                                                                                                                                 |
+| Progi oszołomienia | 60% / 0%                                                                                                                                            |
+| Odporności         | Cięcie ×0,5; Kłucie ×0,5; Obuch ×0,5; Gniew ×0,5 (Nieskut.); Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×0,8; Posępność ×1,75; Pycha ×0,8 |
 
 *Opis:* Część
 

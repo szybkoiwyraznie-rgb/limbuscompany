@@ -2359,7 +2359,7 @@
       "origin": "ai"
     },
     "dataList[id=1011303].levelList[level=3].coinlist[#0].coindescs[#2].desc": {
-      "pl": "Jeżeli głównym celem jest sojusznik, aktywują się następujące efekty:\n- Odporność głównego celu na Kłucie staje się Fatal dla tego ataku",
+      "pl": "Jeżeli głównym celem jest sojusznik, aktywują się następujące efekty:\n- Odporność głównego celu na Kłucie staje się Zabójcza dla tego ataku",
       "kr_sha256": "790072c4552df335e4d98612114d0942b0508862c043359ce4e8f46719d5d68a",
       "en_sha256": "0f268fcbc1e61149fa5306e3fd7a43767a8c5688db8b5a1e6bb1c54966b1a208",
       "origin": "ai"
@@ -2467,7 +2467,7 @@
       "origin": "ai"
     },
     "dataList[id=1011303].levelList[level=4].coinlist[#0].coindescs[#2].desc": {
-      "pl": "Jeżeli głównym celem jest sojusznik, aktywują się następujące efekty:\n- Odporność głównego celu na Kłucie staje się Fatal dla tego ataku",
+      "pl": "Jeżeli głównym celem jest sojusznik, aktywują się następujące efekty:\n- Odporność głównego celu na Kłucie staje się Zabójcza dla tego ataku",
       "kr_sha256": "790072c4552df335e4d98612114d0942b0508862c043359ce4e8f46719d5d68a",
       "en_sha256": "0f268fcbc1e61149fa5306e3fd7a43767a8c5688db8b5a1e6bb1c54966b1a208",
       "origin": "ai"

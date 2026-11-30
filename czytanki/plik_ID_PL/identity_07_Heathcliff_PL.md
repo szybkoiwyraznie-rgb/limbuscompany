@@ -7,7 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endured).
+- **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
 ## Akta więźnia
@@ -48,19 +48,19 @@
 
 > Pierwsza Tożsamość Heathcliffa
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 0                                                           |
-| Sezon                     | 0                                                           |
-| HP                        | 78 (+2,69 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                       |
-| Poziom obrony             | poziom +0                                                   |
-| Odporności                | Cięcie ×2 (Fatal), Kłucie ×1 (Normal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                             |
-| Grzech wyróżniony         | Zawiść                                                      |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                          |
-| Słowa kluczowe            | Wstrząs                                                     |
-| Data aktualizacji         | 20230227                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 0                                                              |
+| Sezon                     | 0                                                              |
+| HP                        | 78 (+2,69 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                          |
+| Poziom obrony             | poziom +0                                                      |
+| Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                                |
+| Grzech wyróżniony         | Zawiść                                                         |
+| Przynależność             | Limbus_Company, Limbus_Company_Lcb                             |
+| Słowa kluczowe            | Wstrząs                                                        |
+| Data aktualizacji         | 20230227                                                       |
 
 #### Umiejętność 1 (×3): Uderzenie Kijem
 
@@ -144,19 +144,19 @@ Jeżeli cel ma wyższe Maks. HP niż ta jednostka, zadaje +10% obrażeń
 
 > Druga Tożsamość Heathcliffa
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | 0                                                           |
-| HP                        | 82 (+2,82 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                       |
-| Poziom obrony             | poziom +1                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×2 (Fatal), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 80% / 60%                                                   |
-| Grzech wyróżniony         | Żądza                                                       |
-| Przynależność             | Shi                                                         |
-| Słowa kluczowe            | Oddech                                                      |
-| Data aktualizacji         | 20230227                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | 0                                                              |
+| HP                        | 82 (+2,82 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                          |
+| Poziom obrony             | poziom +1                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 80% / 60%                                                      |
+| Grzech wyróżniony         | Żądza                                                          |
+| Przynależność             | Shi                                                            |
+| Słowa kluczowe            | Oddech                                                         |
+| Data aktualizacji         | 20230227                                                       |
 
 #### Umiejętność 1 (×3): Skrajne Ostrze
 
@@ -253,19 +253,19 @@ Gdy w tej turze otrzyma obrażenia od ataku, zadaje +10% obrażeń.
 
 > Trzecia Tożsamość Heathcliffa
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 0                                                           |
-| HP                        | 66 (+2,28 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                       |
-| Poziom obrony             | poziom −4                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×0,5 (Endured), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                             |
-| Grzech wyróżniony         | Gniew                                                       |
-| Przynależność             | R_Corp                                                      |
-| Słowa kluczowe            | Ładowanie, Krwawienie, Rozdarcie                            |
-| Data aktualizacji         | 20230227                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 0                                                              |
+| HP                        | 66 (+2,28 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                          |
+| Poziom obrony             | poziom −4                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Gniew                                                          |
+| Przynależność             | R_Corp                                                         |
+| Słowa kluczowe            | Ładowanie, Krwawienie, Rozdarcie                               |
+| Data aktualizacji         | 20230227                                                       |
 
 #### Umiejętność 1 (×3): Pasz się Trawą
 
@@ -380,19 +380,19 @@ Zawsze aktywne: na początku etapu, zyskuje +3 Amunicji.
 
 > Czwarta Tożsamość Heathcliffa
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | 1                                                           |
-| HP                        | 76 (+2,6 za poziom)                                         |
-| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                       |
-| Poziom obrony             | poziom +1                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×1 (Normal), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                             |
-| Grzech wyróżniony         | Gniew                                                       |
-| Przynależność             | N_Corp, N_Corp_Fnatic                                       |
-| Słowa kluczowe            | Krwawienie                                                  |
-| Data aktualizacji         | 20230323                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | 1                                                              |
+| HP                        | 76 (+2,6 za poziom)                                            |
+| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                          |
+| Poziom obrony             | poziom +1                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                                |
+| Grzech wyróżniony         | Gniew                                                          |
+| Przynależność             | N_Corp, N_Corp_Fnatic                                          |
+| Słowa kluczowe            | Krwawienie                                                     |
+| Data aktualizacji         | 20230323                                                       |
 
 #### Umiejętność 1 (×3): Niezdarny Gwoździk
 
@@ -493,19 +493,19 @@ jeżeli w drużynie, włącznie z tą jednostką, przetrwa 4 lub więcej Fanatyk
 
 > Piąta Tożsamość Heathcliffa
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 2                                                           |
-| HP                        | 86 (+2,96 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–4 / 2–5 / 3–5 / 3–5                                       |
-| Poziom obrony             | poziom +2                                                   |
-| Odporności                | Cięcie ×2 (Fatal), Kłucie ×1 (Normal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 55% / 20%                                                   |
-| Grzech wyróżniony         | Zawiść                                                      |
-| Przynależność             | Atl                                                         |
-| Słowa kluczowe            | Zatonięcie, Rozdarcie                                       |
-| Data aktualizacji         | 20230608                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 2                                                              |
+| HP                        | 86 (+2,96 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 2–4 / 2–5 / 3–5 / 3–5                                          |
+| Poziom obrony             | poziom +2                                                      |
+| Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 55% / 20%                                                      |
+| Grzech wyróżniony         | Zawiść                                                         |
+| Przynależność             | Atl                                                            |
+| Słowa kluczowe            | Zatonięcie, Rozdarcie                                          |
+| Data aktualizacji         | 20230608                                                       |
 
 #### Umiejętność 1 (×3): Ciach Parasolem
 
@@ -624,19 +624,19 @@ Przy trafieniu zyskuje 1 Wzrostu Obrażeń Uderzenia w następnej turze (maks. 3
 
 > Szósta Tożsamość Heathcliffa
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | 0                                                           |
-| HP                        | 76 (+2,7 za poziom)                                         |
-| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                       |
-| Poziom obrony             | poziom −1                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×0,5 (Endured), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                             |
-| Grzech wyróżniony         | Obżar.                                                      |
-| Przynależność             | Seven                                                       |
-| Słowa kluczowe            | Rozdarcie                                                   |
-| Data aktualizacji         | 20230907                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | 0                                                              |
+| HP                        | 76 (+2,7 za poziom)                                            |
+| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                          |
+| Poziom obrony             | poziom −1                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                                |
+| Grzech wyróżniony         | Obżar.                                                         |
+| Przynależność             | Seven                                                          |
+| Słowa kluczowe            | Rozdarcie                                                      |
+| Data aktualizacji         | 20230907                                                       |
 
 #### Umiejętność 1 (×3): Intuicja
 
@@ -758,19 +758,19 @@ Jeżeli takim sojusznikiem jest Fikser Stowarzyszenia Seven, powyższy efekt nak
 
 > Siódma Tożsamość Heathcliffa
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 3                                                           |
-| HP                        | 99 (+3,41 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                       |
-| Poziom obrony             | poziom +5                                                   |
-| Odporności                | Cięcie ×2 (Fatal), Kłucie ×0,5 (Endured), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 80%                                                         |
-| Grzech wyróżniony         | Zawiść                                                      |
-| Przynależność             | Pequod_Crew                                                 |
-| Słowa kluczowe            | Oddech, Krwawienie                                          |
-| Data aktualizacji         | 20231207                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 3                                                              |
+| HP                        | 99 (+3,41 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                          |
+| Poziom obrony             | poziom +5                                                      |
+| Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 80%                                                            |
+| Grzech wyróżniony         | Zawiść                                                         |
+| Przynależność             | Pequod_Crew                                                    |
+| Słowa kluczowe            | Oddech, Krwawienie                                             |
+| Data aktualizacji         | 20231207                                                       |
 
 #### Umiejętność 1 (×3): Tropienie Zdobyczy
 
@@ -908,19 +908,19 @@ Zadaje więcej obrażeń w zależności od brakującego HP.
 
 > Ósma Tożsamość Heathcliffa
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | —                                                           |
-| HP                        | 79 (+2,73 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                       |
-| Poziom obrony             | poziom −2                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×2 (Fatal), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35%                                                   |
-| Grzech wyróżniony         | Zawiść                                                      |
-| Przynależność             | Oufi                                                        |
-| Słowa kluczowe            | Wstrząs                                                     |
-| Data aktualizacji         | 20240321                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | —                                                              |
+| HP                        | 79 (+2,73 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                          |
+| Poziom obrony             | poziom −2                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 65% / 35%                                                      |
+| Grzech wyróżniony         | Zawiść                                                         |
+| Przynależność             | Oufi                                                           |
+| Słowa kluczowe            | Wstrząs                                                        |
+| Data aktualizacji         | 20240321                                                       |
 
 #### Umiejętność 1 (×3): Zalecana Egzekucja
 
@@ -1032,19 +1032,19 @@ Gdy przekształca [Wstrząs] w [Wstrząs - Rozpad] efektami własnych Umiejętno
 
 > Dziewiąta Tożsamość Heathcliffa
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | 4                                                           |
-| HP                        | 71 (+2,55 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                       |
-| Poziom obrony             | poziom −1                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×2 (Fatal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                             |
-| Grzech wyróżniony         | Zawiść                                                      |
-| Przynależność             | Multi_Crack                                                 |
-| Słowa kluczowe            | Ładowanie                                                   |
-| Data aktualizacji         | 20240808                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | 4                                                              |
+| HP                        | 71 (+2,55 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                          |
+| Poziom obrony             | poziom −1                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                                |
+| Grzech wyróżniony         | Zawiść                                                         |
+| Przynależność             | Multi_Crack                                                    |
+| Słowa kluczowe            | Ładowanie                                                      |
+| Data aktualizacji         | 20240808                                                       |
 
 #### Umiejętność 1 (×3): Aktywacja 40S-2
 
@@ -1171,19 +1171,19 @@ Licznik [Ładowanie] Sojusznika przydzielonego na 1. pozycji +5
 
 > Dziesiąta Tożsamość Heathcliffa
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 4                                                           |
-| HP                        | 73 (+2,51 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–8 / 3–8                                       |
-| Poziom obrony             | poziom −2                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×1 (Normal), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35% / 20%                                             |
-| Grzech wyróżniony         | Zawiść                                                      |
-| Przynależność             | Wild_Hunt, Wuthering_Heights                                |
-| Słowa kluczowe            | Zatonięcie                                                  |
-| Data aktualizacji         | 20240822                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 4                                                              |
+| HP                        | 73 (+2,51 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–8 / 3–8                                          |
+| Poziom obrony             | poziom −2                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 20%                                                |
+| Grzech wyróżniony         | Zawiść                                                         |
+| Przynależność             | Wild_Hunt, Wuthering_Heights                                   |
+| Słowa kluczowe            | Zatonięcie                                                     |
+| Data aktualizacji         | 20240822                                                       |
 
 #### Umiejętność 1 (×3): Ścięcie
 
@@ -1451,39 +1451,39 @@ Dla celów bez Poczytalności ten sojusznik nakłada o 1 więcej Mocy i Licznika
 - **Synchronizacja:** The dawn of the promised banquet, the day of the hunt rises. I can feel it even at the tip of my hair... that the destruction of Wuthering Heights is nigh.
 - **Wybór do składu:** This howling noise... must be the tempest. Catherine, she weeps...
 - **Wejście na etap:** O Wild Hunt...
-- **Podgląd w bitwie 1:** (Mad Laughter)
-- **Podgląd w bitwie 2:** (Mad Laughter)
-- **Podgląd w bitwie 3:** (Mad Laughter)
+- **Wybór w walce 1:** (Mad Laughter)
+- **Wybór w walce 2:** (Mad Laughter)
+- **Wybór w walce 3:** (Mad Laughter)
 - **Rozpoczęcie ataku:** ... Prepare for your execution...!
-- **Pochwianie wroga:** In the tempest...
+- **Przełamanie wroga:** In the tempest...
 - **Przełamanie:** Again! Again and again, until the storm sleeps!
-- **Po zabójstwie 1:** ... You shall slumber in burial.
-- **Po zabójstwie 2:** ... You shall scream.
-- **Po zabójstwie 3:** ... You shall be torn apart.
+- **Pokonanie wroga 1:** ... You shall slumber in burial.
+- **Pokonanie wroga 2:** ... You shall scream.
+- **Pokonanie wroga 3:** ... You shall be torn apart.
 - **Własna śmierć:** Even in death... I... shall...
 - **Udana próba:** For the hunt...
 - **Nieudana próba:** The hunt has failed... no matter. This pain will only hone my claws.
 - **Zwycięstwo:** No, it is yet incomplete. My Wild Hunt, march forth! Until my cry of love reaches Catherine...!
-- **Spełnienie dodatkowych warunków:** It is done! I will no longer tremble in the wuthering storm, no longer suffer Catherine's dream to suffocate me in grief, nevermore! I have...! I... I ended it... didn't I?
+- **Zwycięstwo EX CLEAR:** It is done! I will no longer tremble in the wuthering storm, no longer suffer Catherine's dream to suffocate me in grief, nevermore! I have...! I... I ended it... didn't I?
 - **Porażka:** What a sorry mess this is... no matter. I will return. I will return again and again until the day I crush Wuthering Heights between my teeth.
 
 ### 000 Biuro Kropka Fikser — Heathcliff
 
 > Jedenasta Tożsamość Heathcliffa
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | wydarzenie 9105                                             |
-| HP                        | 70 (+2,3 za poziom)                                         |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 3–8 / 3–8                                       |
-| Poziom obrony             | poziom −1                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×0,5 (Endured), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                             |
-| Grzech wyróżniony         | Posępność                                                   |
-| Przynależność             | Full_Stop                                                   |
-| Słowa kluczowe            | Oddech                                                      |
-| Data aktualizacji         | 20250109                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | wydarzenie 9105                                                |
+| HP                        | 70 (+2,3 za poziom)                                            |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 3–8 / 3–8                                          |
+| Poziom obrony             | poziom −1                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                                |
+| Grzech wyróżniony         | Posępność                                                      |
+| Przynależność             | Full_Stop                                                      |
+| Słowa kluczowe            | Oddech                                                         |
+| Data aktualizacji         | 20250109                                                       |
 
 #### Umiejętność 1 (×3): Odpowiedź Ogniowa
 
@@ -1730,19 +1730,19 @@ Gdy 1 Sojusznik z najmniejszą liczbą [Amunicja] używa Umiejętności zużywaj
 
 > Dwunasta Tożsamość Heathcliffa
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 5                                                           |
-| HP                        | 70 (+3,19 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                       |
-| Poziom obrony             | poziom +3                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×1 (Normal), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 60% / 30%                                                   |
-| Grzech wyróżniony         | Gniew                                                       |
-| Przynależność             | Black_Cloud                                                 |
-| Słowa kluczowe            | Krwawienie                                                  |
-| Data aktualizacji         | 20250206                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 5                                                              |
+| HP                        | 70 (+3,19 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                          |
+| Poziom obrony             | poziom +3                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 60% / 30%                                                      |
+| Grzech wyróżniony         | Gniew                                                          |
+| Przynależność             | Black_Cloud                                                    |
+| Słowa kluczowe            | Krwawienie                                                     |
+| Data aktualizacji         | 20250206                                                       |
 
 #### Umiejętność 1 (×3): Cięcie Chmur
 
@@ -1946,19 +1946,19 @@ Jeżeli wróg zabił innego sojusznika albo HP zaatakowanego sojusznika jest pon
 
 > Trzynasta Tożsamość Heathcliffa
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 6                                                           |
-| HP                        | 99 (+3,41 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                       |
-| Poziom obrony             | poziom +3                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×2 (Fatal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 50%                                                         |
-| Grzech wyróżniony         | Obżar.                                                      |
-| Przynależność             | W_Corp                                                      |
-| Słowa kluczowe            | Ładowanie, Rozdarcie                                        |
-| Data aktualizacji         | 20251023                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 6                                                              |
+| HP                        | 99 (+3,41 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                          |
+| Poziom obrony             | poziom +3                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 50%                                                            |
+| Grzech wyróżniony         | Obżar.                                                         |
+| Przynależność             | W_Corp                                                         |
+| Słowa kluczowe            | Ładowanie, Rozdarcie                                           |
+| Data aktualizacji         | 20251023                                                       |
 
 #### Umiejętność 1 (×3): Oczyszczanie Tłoku
 
@@ -2082,48 +2082,48 @@ Moneta 1: [Moneta Niezniszczalna]
 
 #### Kwestie
 
-- **Pozyskanie Persony:** And the new lads're all dead... Yeah, had a feelin' soon as I clocked the monitorin' pad. Out of that Congested compartment, you lot—here comes L4 Cleanup Agent.
-- **Poranne pozdrowienie:** District 23's all bluewashed, sure, but it's still got more colour in it than where I used to live. The only colours I ever saw back then were the pricey clobber I wasn't even allowed to wear... and the flowers out in the garden.
-- **Południowe pozdrowienie:** Sometimes, you get these twisted sods comin' all the way to District 23 just to sniff about the Streets of Flavour, but don't be hangin' round there just 'cause it's near HQ. I'm from the Backstreets myself, but just thinkin' about that place... Tch, turns my bloody stomach. Keep your head on straight and don't even glance that way.
-- **Wieczorne pozdrowienie:** So what if there's less cleanup to do? Still heaps left to sort out. See? I'm not even done yet and I've already missed the last train home.
-- **Rozmowa #1:** They should be slashin' the price on First Class, not just chuckin' out Economy Class Discount Vouchers. There's not a soul up 'ere that thinks First Class is worth the brass. That's why all them sods who belong in First Class are fakin' who they are just to squeeze into Economy.
-- **Rozmowa #2:** Got myself a place in the Nest and thought I'd finally made a bit of brass... And for what? Every time I finish a job, I'm covered in all this... filth... degrading. Still, if I'd ended up in some cushy job where all you use is your head, I'd never have made it this far, yeah?
-- **Rozmowa #3:** Oww! Can't you take it off a bit gentler? Argh—bloody hell! I said it hurts! Whew... Are you done? Every time this armour comes off, it just about bloody kills me.
-- **Rozmowa po Uptie #1:** You want to know why I've got to fire lasers from the elbow? Heard it was some sort of power output booster at first... Somethin' about bidirectional currents and miniaturisation, all that techy stuff. So yeah, can't just shoot 'em out the front. Bit of a faff, but usable. But, eh... gotta say—looks pretty cool too, dunnit?
-- **Rozmowa po Uptie #2:** It's all there in the manual. Normal stuff like folks offin' themselves gets filed under "Unobstructed." Anything agents below Level 3 can't handle's marked "Delayed." "Congested" means it's beyond what W Corp. standard-issue gears can handle, or rare enemy types have emerged. If the threat's Grade 1 Fixer-level, it's classified as "Cancelled." Don't bother memorisin' the next page—"Derailed" means it's the kind of soddin' mess us Cleanup Agents can't fix.
+- **Pozyskanie Tożsamości:** And the new lads're all dead... Yeah, had a feelin' soon as I clocked the monitorin' pad. Out of that Congested compartment, you lot—here comes L4 Cleanup Agent.
+- **Poranne powitanie:** District 23's all bluewashed, sure, but it's still got more colour in it than where I used to live. The only colours I ever saw back then were the pricey clobber I wasn't even allowed to wear... and the flowers out in the garden.
+- **Popołudniowe powitanie:** Sometimes, you get these twisted sods comin' all the way to District 23 just to sniff about the Streets of Flavour, but don't be hangin' round there just 'cause it's near HQ. I'm from the Backstreets myself, but just thinkin' about that place... Tch, turns my bloody stomach. Keep your head on straight and don't even glance that way.
+- **Wieczorne powitanie:** So what if there's less cleanup to do? Still heaps left to sort out. See? I'm not even done yet and I've already missed the last train home.
+- **Rozmowa 1:** They should be slashin' the price on First Class, not just chuckin' out Economy Class Discount Vouchers. There's not a soul up 'ere that thinks First Class is worth the brass. That's why all them sods who belong in First Class are fakin' who they are just to squeeze into Economy.
+- **Rozmowa 2:** Got myself a place in the Nest and thought I'd finally made a bit of brass... And for what? Every time I finish a job, I'm covered in all this... filth... degrading. Still, if I'd ended up in some cushy job where all you use is your head, I'd never have made it this far, yeah?
+- **Rozmowa 3:** Oww! Can't you take it off a bit gentler? Argh—bloody hell! I said it hurts! Whew... Are you done? Every time this armour comes off, it just about bloody kills me.
+- **Rozmowa po synchronizacji 1:** You want to know why I've got to fire lasers from the elbow? Heard it was some sort of power output booster at first... Somethin' about bidirectional currents and miniaturisation, all that techy stuff. So yeah, can't just shoot 'em out the front. Bit of a faff, but usable. But, eh... gotta say—looks pretty cool too, dunnit?
+- **Rozmowa po synchronizacji 2:** It's all there in the manual. Normal stuff like folks offin' themselves gets filed under "Unobstructed." Anything agents below Level 3 can't handle's marked "Delayed." "Congested" means it's beyond what W Corp. standard-issue gears can handle, or rare enemy types have emerged. If the threat's Grade 1 Fixer-level, it's classified as "Cancelled." Don't bother memorisin' the next page—"Derailed" means it's the kind of soddin' mess us Cleanup Agents can't fix.
 - **Bezczynność:** The weather was clear... Work ended late... Don't ever take the WARP Train—once I'm home, I should write a lett... Oi! How long've you been standin' there?
-- **Uptie:** Back off to the other compartment... This bastard's a stowaway.
-- **Wysłanie:** Congestion Cleaning Armour. Estimated time until deployment: 1 minute...
+- **Synchronizacja:** Back off to the other compartment... This bastard's a stowaway.
+- **Wybór do składu:** Congestion Cleaning Armour. Estimated time until deployment: 1 minute...
 - **Wejście na etap:** Assessing train status.
-- **Podgląd w bitwie:** Leave the cleanup to the newbies. I'm off to the Congested compartment.
+- **Wybór w walce:** Leave the cleanup to the newbies. I'm off to the Congested compartment.
 - **Rozpoczęcie ataku:** Confirming armour activation.
-- **Pochwianie wroga:** Now sit there nice and quiet...
-- **Pochwianie:** Gah...
-- **Zabójstwo wroga:** ... Train's done operatin', that's what!
-- **Śmierć:** ... So this is the last stop.
-- **Test zdany:** There we are. Had my fill of this shite ages ago when I first joined.
-- **Test niezdany:** Oi, I did it just like the manual said, all right?
-- **Okrzyk zwycięstwa:** Whew... Short-circuited, huh. Too many overcharges would do that, I s'pose... This thing's not movin'. Oi, drag me out of here if you're done cleanin' up.
-- **Spełnienie dodatkowych warunków:** ... Cleanup's done. Some of the bits splattered pretty far, so it's goin' to be a pain to tidy up... but just deal with it. I don't get called in for bastards I can go easy on.
-- **Jęk przegranej:** Darn it, this isn't the sort of issue that Cleanup Agents can deal with... Ngh! R Corp. or Fixer Association—just reach out to whoever you can! At this rate, everyone here's goin' to be...
+- **Przełamanie wroga:** Now sit there nice and quiet...
+- **Przełamanie:** Gah...
+- **Pokonanie wroga:** ... Train's done operatin', that's what!
+- **Własna śmierć:** ... So this is the last stop.
+- **Udana próba:** There we are. Had my fill of this shite ages ago when I first joined.
+- **Nieudana próba:** Oi, I did it just like the manual said, all right?
+- **Zwycięstwo:** Whew... Short-circuited, huh. Too many overcharges would do that, I s'pose... This thing's not movin'. Oi, drag me out of here if you're done cleanin' up.
+- **Zwycięstwo EX CLEAR:** ... Cleanup's done. Some of the bits splattered pretty far, so it's goin' to be a pain to tidy up... but just deal with it. I don't get called in for bastards I can go easy on.
+- **Porażka:** Darn it, this isn't the sort of issue that Cleanup Agents can deal with... Ngh! R Corp. or Fixer Association—just reach out to whoever you can! At this rate, everyone here's goin' to be...
 
 ### 000 Wataha Heishou - Gałąź You, Adept — Heathcliff
 
 > Czternasta Tożsamość Heathcliffa
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 6                                                           |
-| HP                        | 92 (+2,51 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                       |
-| Poziom obrony             | poziom −1                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×1 (Normal), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 70%                                                         |
-| Grzech wyróżniony         | Gniew                                                       |
-| Przynależność             | H_Corp, Black_Beast_Chicken                                 |
-| Słowa kluczowe            | Rozdarcie, Podpalenie                                       |
-| Data aktualizacji         | 20251120                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 6                                                              |
+| HP                        | 92 (+2,51 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                          |
+| Poziom obrony             | poziom −1                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 70%                                                            |
+| Grzech wyróżniony         | Gniew                                                          |
+| Przynależność             | H_Corp, Black_Beast_Chicken                                    |
+| Słowa kluczowe            | Rozdarcie, Podpalenie                                          |
+| Data aktualizacji         | 20251120                                                       |
 
 #### Umiejętność 1 (×3): Dziobanie
 
@@ -2336,48 +2336,48 @@ Na koniec tury, jeżeli Sojusznik z najniższym procentem obecnego HP ma mniej n
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Yesss...! Finally! Listen up, gamefowls! Get your talons out! We'll be fightin' the night away tonight, 'till there's no more feed left on the sand circle...!
-- **Poranne pozdrowienie:** Go ahead, kill us, break our necks one after another... But believe me, no matter how much you struggle, you'll be dead as shite when we're through with you. I promise you, that's as sure as the break of dawn every morning.
-- **Południowe pozdrowienie:** Right-o. Next up is between... you, and you there. Only the winner of the spar gets to lunch; same rule as always. ... Ah, and like last time, the last one standin' gets to go a round with me. C'mon, I've got to indulge a little too, don't I? Don't fret, you'll get your feed even if you lose against me.
-- **Wieczorne pozdrowienie:** ... Mmh. Oi, alright? Can't help but crave a kip when it gets dark like this. Need to get some blood pumpin' in my brain, thrash my wings with abandon... It ain't right to leave an Adept like myself sittin' on his arse, waiting around all day... This shite really narks me, mate...
-- **Rozmowa #1:** I reminisce about some things from time to time. What drove me to become a Heishou? And why the You branch, of all things...? You know, questions like those. Somethin' must've driven me to pursue merit, to become a man of quality... Well, I 'spose lordin' over the chickens is a kind of success too, when you really get down to it.
-- **Rozmowa #2:** We ain't complicated. Let us out of our cages, make a nice sand circle for us to go absolutely bonkers over... and we'll fight until someone drops. There ain't anything special about bein' an Adept, either—I just happened to be the best gamefowl out of 'em all. And survived.
-- **Rozmowa #3:** You Bolus has this side effect of turnin' people into battle-crazed lunatics. It affects some of us more than it does others, making 'em berserk out without an explicit order to do so. But those bloody geezers don't even try to upgrade the Bolus. See what I'm on about? To them, we're fodder; they're just happy throwin' us to the grinder and refilling our numbers when the deed's done. "Might as well keep this shite broken if it'll break soon after fixin' it anyway" kinda attitude, know what I mean?
-- **Rozmowa po Uptie #1:** Ah... and here I thought I'd manage to keep it cool all day today. Bloody rabbits—I'll take your intrusion into the sand circle as the invitation to make coney skewers out of all of you!
-- **Rozmowa po Uptie #2:** 2 down... 6 down...! Huh... is that it? Bollocks, and here I thought I'd get to really thrash my wings and peck some vermin today. Nngh... oi, you lot. Get out of my sight and take your fight elsewhere. Piss me off and I'll peck you, too.
+- **Pozyskanie Tożsamości:** Yesss...! Finally! Listen up, gamefowls! Get your talons out! We'll be fightin' the night away tonight, 'till there's no more feed left on the sand circle...!
+- **Poranne powitanie:** Go ahead, kill us, break our necks one after another... But believe me, no matter how much you struggle, you'll be dead as shite when we're through with you. I promise you, that's as sure as the break of dawn every morning.
+- **Popołudniowe powitanie:** Right-o. Next up is between... you, and you there. Only the winner of the spar gets to lunch; same rule as always. ... Ah, and like last time, the last one standin' gets to go a round with me. C'mon, I've got to indulge a little too, don't I? Don't fret, you'll get your feed even if you lose against me.
+- **Wieczorne powitanie:** ... Mmh. Oi, alright? Can't help but crave a kip when it gets dark like this. Need to get some blood pumpin' in my brain, thrash my wings with abandon... It ain't right to leave an Adept like myself sittin' on his arse, waiting around all day... This shite really narks me, mate...
+- **Rozmowa 1:** I reminisce about some things from time to time. What drove me to become a Heishou? And why the You branch, of all things...? You know, questions like those. Somethin' must've driven me to pursue merit, to become a man of quality... Well, I 'spose lordin' over the chickens is a kind of success too, when you really get down to it.
+- **Rozmowa 2:** We ain't complicated. Let us out of our cages, make a nice sand circle for us to go absolutely bonkers over... and we'll fight until someone drops. There ain't anything special about bein' an Adept, either—I just happened to be the best gamefowl out of 'em all. And survived.
+- **Rozmowa 3:** You Bolus has this side effect of turnin' people into battle-crazed lunatics. It affects some of us more than it does others, making 'em berserk out without an explicit order to do so. But those bloody geezers don't even try to upgrade the Bolus. See what I'm on about? To them, we're fodder; they're just happy throwin' us to the grinder and refilling our numbers when the deed's done. "Might as well keep this shite broken if it'll break soon after fixin' it anyway" kinda attitude, know what I mean?
+- **Rozmowa po synchronizacji 1:** Ah... and here I thought I'd manage to keep it cool all day today. Bloody rabbits—I'll take your intrusion into the sand circle as the invitation to make coney skewers out of all of you!
+- **Rozmowa po synchronizacji 2:** 2 down... 6 down...! Huh... is that it? Bollocks, and here I thought I'd get to really thrash my wings and peck some vermin today. Nngh... oi, you lot. Get out of my sight and take your fight elsewhere. Piss me off and I'll peck you, too.
 - **Bezczynność:** *yawn* ... Oi, keep your heads nice and empty when we've got nothin' going on. It's that thinkin' that makes us want to brawl... yeah?
-- **Uptie:** Learn to appreciate our silence in the morning, yeah? Roosters crow only when the lord holding our leash commands us to.
-- **Wysłanie:** Whassit...? Oh, a calling from our lord?
+- **Synchronizacja:** Learn to appreciate our silence in the morning, yeah? Roosters crow only when the lord holding our leash commands us to.
+- **Wybór do składu:** Whassit...? Oh, a calling from our lord?
 - **Wejście na etap:** Hah... Let's fill up!
-- **Podgląd w bitwie:** Sod off or die.
+- **Wybór w walce:** Sod off or die.
 - **Rozpoczęcie ataku:** Talons out!
-- **Pochwianie wroga:** Wha, you're down already? That's a bit bland, innit?
-- **Pochwianie:** Keheh, yes! I like that!
-- **Zabójstwo wroga:** Pecked 'em to death! Next! NEXT!
-- **Śmierć:** Hah... I totally lost control, didn't I...? Well... I was always going to end up a carcass... anyway.
-- **Test zdany:** Listen... I did this for you instead of indulgin' my fighting urges. Remember, that, yeah?
-- **Test niezdany:** Get this shite out of my face! I ain't wastin' time on a battlefield...
-- **Okrzyk zwycięstwa:** Is that it?! Where are the rest? Where?! I ain't stopping 'till— *inhales* ... Fine... Keep it down. I've got to keep this down... or I won't get to fight another day.
-- **Spełnienie dodatkowych warunków:** Ah, tsk... why'd you have to loiter about in my vicinity? That's how you get yourself killed, faffin' around a You Heishou with nothing left to kill. Hah, what's that? You lot haven't had your fill just yet, either...? Fine! Come and get me!
-- **Jęk przegranej:** My lord! A retreat order, now? I-I was just about to jump into the fray now that the rest of those useless chicks were dead! Are you bloody serious?! Ugh... fuck this. It ain't like I can disobey an order...
+- **Przełamanie wroga:** Wha, you're down already? That's a bit bland, innit?
+- **Przełamanie:** Keheh, yes! I like that!
+- **Pokonanie wroga:** Pecked 'em to death! Next! NEXT!
+- **Własna śmierć:** Hah... I totally lost control, didn't I...? Well... I was always going to end up a carcass... anyway.
+- **Udana próba:** Listen... I did this for you instead of indulgin' my fighting urges. Remember, that, yeah?
+- **Nieudana próba:** Get this shite out of my face! I ain't wastin' time on a battlefield...
+- **Zwycięstwo:** Is that it?! Where are the rest? Where?! I ain't stopping 'till— *inhales* ... Fine... Keep it down. I've got to keep this down... or I won't get to fight another day.
+- **Zwycięstwo EX CLEAR:** Ah, tsk... why'd you have to loiter about in my vicinity? That's how you get yourself killed, faffin' around a You Heishou with nothing left to kill. Hah, what's that? You lot haven't had your fill just yet, either...? Fine! Come and get me!
+- **Porażka:** My lord! A retreat order, now? I-I was just about to jump into the fray now that the rest of those useless chicks were dead! Are you bloody serious?! Ugh... fuck this. It ain't like I can disobey an order...
 
 ### 000 Środkowego Starszy Brat — Heathcliff
 
 > Piętnasta Tożsamość Heathcliffa
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 7                                                           |
-| HP                        | 90 (+3,2 za poziom)                                         |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                       |
-| Poziom obrony             | poziom +5                                                   |
-| Odporności                | Cięcie ×2 (Fatal), Kłucie ×1 (Normal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 50%                                                         |
-| Grzech wyróżniony         | Zawiść                                                      |
-| Przynależność             | Middle_Finger                                               |
-| Słowa kluczowe            | Krwawienie, Podpalenie                                      |
-| Data aktualizacji         | 20260430                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 7                                                              |
+| HP                        | 90 (+3,2 za poziom)                                            |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                          |
+| Poziom obrony             | poziom +5                                                      |
+| Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 50%                                                            |
+| Grzech wyróżniony         | Zawiść                                                         |
+| Przynależność             | Middle_Finger                                                  |
+| Słowa kluczowe            | Krwawienie, Podpalenie                                         |
+| Data aktualizacji         | 20260430                                                       |
 
 #### Umiejętność 1 (×3): Kopniak
 
@@ -2608,48 +2608,48 @@ Gdy Tożsamość sojusznika frakcji Środkowego ginie podczas walki, wszystkie T
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Hup! *sigh* Every bleedin' joint's stiff somethin' awful today... Wha? Your back givin' out, footstool? Ain't that rich? Well, then why'd you go narkin' us if you knew what was comin', eh?
-- **Poranne pozdrowienie:** Got business breathing down my neck this mornin', lads, so don't wait up and sort yourselves somethin' decent for breakfast 'fore you get movin', yeah? Here, my card's yours—dish out a warm welcome for our fresh little siblings—the blonde lass and that big slab o' muscle. Oi, Sinclair, I'm leavin' the reins to you. You've knocked about the East a fair bit, ain't that right? I'm countin' on ya to look after 'em.
-- **Południowe pozdrowienie:** Ain't much of an early riser, eh? What kinda businessman opens their store at noon? I've been waitin' for your tardy arse all morning... Hah... You wanna know why I'm here? You're behind on this month's protection fee, mate. C'mon, don't get yourself written up in the Book for a few coins, yeah?
-- **Wieczorne pozdrowienie:** Hm... a roast duck spot, eh? Sounds good. Make sure to order a hefty truckload, I'll be right there 'soon as I'm done here. Y'know the texture I fancy, yeah? The luscious, melt-in-the-mouth ones. Hmm... Right, then. Which hair salon 'round these parts got hands steady enough to recreate the subtleties of my hairdo?
-- **Rozmowa #1:** Got that, lads? It's "Moelleux," not "Modèles"—though they're right next to each other. Now don't go crashin' into Modèles and cause a scene askin' for haircuts in an art academy, yeah? I'll pay for the whole lot, so just walk into Moelleux, ask to get your hair done, and get a loyalty coupon stamped for me. You lot better become regulars there once we're back South, yeah?
-- **Rozmowa #2:** Oh yeah, give your Great Bro my thanks again. Be sure to tell the guv he can expect a private dinin' experience at that flattop grill he liked, 'cuz I'll be renting the place out whole if he visits us in the south again. They say a little help between family ain't a thing, but that help don't come cheap, does it? 'Course I'll pay 'im back in kind.
-- **Rozmowa #3:** See the difference? "Luscious" and "luxuriant" hair might sound like they're both describin' the same thing, but that ain't true. Get it through your head: a thick slather o' gel ain't gonna cut it if you're chasin' that "Luxuriant hair." And don't get me started on "bristly" and "bushy". I'll grant a bit of mercy for "bushy"—maybe I'll lop off an arm and call it even—but if some fool turns my hair bristly, I... *sigh* I even went to the elder Brothers, askin' if I could stretch the book to include "execution."
-- **Rozmowa po Uptie #1:** ... Ah, found you. Thought you were off the hook, did you, coupon thief? You've got some nerve, making me trek all the way to the eastern part of the City just to deal with you... That's bloody disrespectful, innit? Every time I run my fingers through my hair, I feel it slidin' into the world of the bristly, strand by strand, day by day... Don't reckon you'll mind if I add a dozen more lines next to your name in the Book, will ya?!
-- **Rozmowa po Uptie #2:** Title 8, Section 20... Row A... Line 6. The thief and all of their affiliates—complete and total extermination, effective immediately. Compounded with leggin' it from the punishment, *and* ropin' in that crusty old fisherman... Cost me an arm, y'know. Oi, tell me somethin'. How many times d'you reckon I'll have to kill you to cross out every single Vengeance listed under your names, assumin' you can come back?
+- **Pozyskanie Tożsamości:** Hup! *sigh* Every bleedin' joint's stiff somethin' awful today... Wha? Your back givin' out, footstool? Ain't that rich? Well, then why'd you go narkin' us if you knew what was comin', eh?
+- **Poranne powitanie:** Got business breathing down my neck this mornin', lads, so don't wait up and sort yourselves somethin' decent for breakfast 'fore you get movin', yeah? Here, my card's yours—dish out a warm welcome for our fresh little siblings—the blonde lass and that big slab o' muscle. Oi, Sinclair, I'm leavin' the reins to you. You've knocked about the East a fair bit, ain't that right? I'm countin' on ya to look after 'em.
+- **Popołudniowe powitanie:** Ain't much of an early riser, eh? What kinda businessman opens their store at noon? I've been waitin' for your tardy arse all morning... Hah... You wanna know why I'm here? You're behind on this month's protection fee, mate. C'mon, don't get yourself written up in the Book for a few coins, yeah?
+- **Wieczorne powitanie:** Hm... a roast duck spot, eh? Sounds good. Make sure to order a hefty truckload, I'll be right there 'soon as I'm done here. Y'know the texture I fancy, yeah? The luscious, melt-in-the-mouth ones. Hmm... Right, then. Which hair salon 'round these parts got hands steady enough to recreate the subtleties of my hairdo?
+- **Rozmowa 1:** Got that, lads? It's "Moelleux," not "Modèles"—though they're right next to each other. Now don't go crashin' into Modèles and cause a scene askin' for haircuts in an art academy, yeah? I'll pay for the whole lot, so just walk into Moelleux, ask to get your hair done, and get a loyalty coupon stamped for me. You lot better become regulars there once we're back South, yeah?
+- **Rozmowa 2:** Oh yeah, give your Great Bro my thanks again. Be sure to tell the guv he can expect a private dinin' experience at that flattop grill he liked, 'cuz I'll be renting the place out whole if he visits us in the south again. They say a little help between family ain't a thing, but that help don't come cheap, does it? 'Course I'll pay 'im back in kind.
+- **Rozmowa 3:** See the difference? "Luscious" and "luxuriant" hair might sound like they're both describin' the same thing, but that ain't true. Get it through your head: a thick slather o' gel ain't gonna cut it if you're chasin' that "Luxuriant hair." And don't get me started on "bristly" and "bushy". I'll grant a bit of mercy for "bushy"—maybe I'll lop off an arm and call it even—but if some fool turns my hair bristly, I... *sigh* I even went to the elder Brothers, askin' if I could stretch the book to include "execution."
+- **Rozmowa po synchronizacji 1:** ... Ah, found you. Thought you were off the hook, did you, coupon thief? You've got some nerve, making me trek all the way to the eastern part of the City just to deal with you... That's bloody disrespectful, innit? Every time I run my fingers through my hair, I feel it slidin' into the world of the bristly, strand by strand, day by day... Don't reckon you'll mind if I add a dozen more lines next to your name in the Book, will ya?!
+- **Rozmowa po synchronizacji 2:** Title 8, Section 20... Row A... Line 6. The thief and all of their affiliates—complete and total extermination, effective immediately. Compounded with leggin' it from the punishment, *and* ropin' in that crusty old fisherman... Cost me an arm, y'know. Oi, tell me somethin'. How many times d'you reckon I'll have to kill you to cross out every single Vengeance listed under your names, assumin' you can come back?
 - **Bezczynność:** ... Oi, footstool, quit the shakin', will ya? This right here's a holy and sacred ritual of me fixin' up my hair proper. One strand outta place, and I'm gonna crack your skull open like an egg, got it?
-- **Uptie:** Memories are important, so remember this before you cough up the last breath you ain't keeping. Name's Heathcliff, a Big Brother of the Middle... the name of the one what's gonna exterminate the whole bloody lot o' you bastards!
-- **Wysłanie:** Yeah? ... Found 'em, eh?
+- **Synchronizacja:** Memories are important, so remember this before you cough up the last breath you ain't keeping. Name's Heathcliff, a Big Brother of the Middle... the name of the one what's gonna exterminate the whole bloody lot o' you bastards!
+- **Wybór do składu:** Yeah? ... Found 'em, eh?
 - **Wejście na etap:** Right then. Carryin' out the Vengeance, sharpish.
-- **Podgląd w bitwie:** Hmm... What d'you reckon? Looks more luscious now, don't it?
+- **Wybór w walce:** Hmm... What d'you reckon? Looks more luscious now, don't it?
 - **Rozpoczęcie ataku:** Get ready, here comes Big Bro!
-- **Pochwianie wroga:** Out cold, are we? All right—one line crossed off the Book.
-- **Pochwianie:** Tch... *spit*
-- **Zabójstwo wroga:** Oi, get up! You've still got 11 deaths left in you!
-- **Śmierć:** Gah... even if I drop... Great Brother's Vengeance'll find you...!
-- **Test zdany:** Oh? Well, look at that. Not bad. Here, you earned a "good-job" kitty sticker for your Book.
-- **Test niezdany:** ... You takin' the piss outta me? You should've brought somethin' that actually bloody works!
-- **Okrzyk zwycięstwa:** That ain't near enough to make it even... Oh? Look at that—still a whole list left to scratch out. Brilliant. Run along then, ya wankers. Scurry off and lick your wounds, 'cuz by the time I return, there'll be enough pain to go around for the whole gang.
-- **Spełnienie dodatkowych warunków:** Finally...! Finally back in my hands where you belong, my lovely little special hair coupons! After tryin' and failin' to recreate that style on my own for so long... it's so bloody lovely to see you! Reckon now I can stretch out and get some decent shut-eye in the world of the luscious. Pack it up, lads! We're callin' it! Drinks are on your Big Bro tonight—keep 'em coming!
-- **Jęk przegranej:** ... Cut the music. *fume* Hah... Breathe, me... Fine, they got us this time. But this ain't the end of it—still got pages full o' Vengeances to settle with that lot. 'Least we'll get to go after those tossers again and again 'till we're satisfied. Let's make it a proper game next time, yeah?
+- **Przełamanie wroga:** Out cold, are we? All right—one line crossed off the Book.
+- **Przełamanie:** Tch... *spit*
+- **Pokonanie wroga:** Oi, get up! You've still got 11 deaths left in you!
+- **Własna śmierć:** Gah... even if I drop... Great Brother's Vengeance'll find you...!
+- **Udana próba:** Oh? Well, look at that. Not bad. Here, you earned a "good-job" kitty sticker for your Book.
+- **Nieudana próba:** ... You takin' the piss outta me? You should've brought somethin' that actually bloody works!
+- **Zwycięstwo:** That ain't near enough to make it even... Oh? Look at that—still a whole list left to scratch out. Brilliant. Run along then, ya wankers. Scurry off and lick your wounds, 'cuz by the time I return, there'll be enough pain to go around for the whole gang.
+- **Zwycięstwo EX CLEAR:** Finally...! Finally back in my hands where you belong, my lovely little special hair coupons! After tryin' and failin' to recreate that style on my own for so long... it's so bloody lovely to see you! Reckon now I can stretch out and get some decent shut-eye in the world of the luscious. Pack it up, lads! We're callin' it! Drinks are on your Big Bro tonight—keep 'em coming!
+- **Porażka:** ... Cut the music. *fume* Hah... Breathe, me... Fine, they got us this time. But this ain't the end of it—still got pages full o' Vengeances to settle with that lot. 'Least we'll get to go after those tossers again and again 'till we're satisfied. Let's make it a proper game next time, yeah?
 
 ### 000 Dom Pajęczyn: Uczeń Kciuka — Heathcliff
 
 > Szesnasta Tożsamość Heathcliffa
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 7                                                           |
-| HP                        | 83 (+2,95 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                       |
-| Poziom obrony             | poziom +2                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×1 (Normal), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 55% / 20%                                                   |
-| Grzech wyróżniony         | Gniew                                                       |
-| Przynależność             | Thumb_Finger, Spider_House                                  |
-| Słowa kluczowe            | Wstrząs, Podpalenie                                         |
-| Data aktualizacji         | 20260625                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 7                                                              |
+| HP                        | 83 (+2,95 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                          |
+| Poziom obrony             | poziom +2                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 55% / 20%                                                      |
+| Grzech wyróżniony         | Gniew                                                          |
+| Przynależność             | Thumb_Finger, Spider_House                                     |
+| Słowa kluczowe            | Wstrząs, Podpalenie                                            |
+| Data aktualizacji         | 20260625                                                       |
 
 #### Umiejętność 1 (×3): La Spada di Palermo
 
@@ -2888,48 +2888,48 @@ Gdy 1 Sojusznik z najwyższą Szybkością wygrywa starcie podstawową Umiejętn
 
 #### Kwestie
 
-- **Pozyskanie Persony:** ... But she took me in and put a roof over my head. Fed me. Taught me this... bloody incredible swordfighting style—the sort a lowly vagrant like me would never have had the chance to learn. I know that. Shite, I know that, but... is this how the rest of my life's gonna go?
-- **Poranne pozdrowienie:** She's takin' a proper kip in there, ain't she? Well... Don't see her gettin' up for another 4 hours—downin' bottles of firewater'll do that. Got to clean it all up sharpish and I might have some time to whip up a bacon sandwich for her hangover... *sigh* What the hell am I doing? She's already thrashed me for a "bad" sandwich last time... No need to fuck myself over for nothin'.
-- **Południowe pozdrowienie:** Where'd she go? Pretty sure now's about time she said she'd begin my training session... Is she on an assignment from the esteemed central division? ... Nah, I ain't supposed to think. Guess it's standby time 'til she returns, as I'm told...
-- **Wieczorne pozdrowienie:** Oh bollocks, the sun's setting already...? I 'spose Master'll beat me like a dog for coming home late... *sigh*
-- **Rozmowa #1:** It don't matter even if I'm just a pale imitation. Gettin' stronger ain't what I'm trainin' my Palermitan Style for, anyway. If Master tells me to bark, I bark. She tells me to bite, I bite and don't let go 'til she says so... That's what I am. A hunting dog's all I need to be.
-- **Rozmowa #2:** Master's always on me about "Ticket," about how she's always been a better student than I am... But the techniques that Ticket lady's teachin' Sinclair—that ain't Master's Palermitan Style at all. What the hell is goin' on? ... Well, not for me to pick it apart, is it? I only need to copy that runaway Yoshihide's style. Right, just do as I'm told... *exactly* as I'm told.
-- **Rozmowa #3:** I've acquired the name of the company Yoshihide's collaborating with and the list of Fixer Offices on their payroll. But if I may—something's off, Master. The intel's too detailed for the cost I've paid to acquire them. Could it be that they leaked this intel on purpose, intending us to learn of this— Yeah? So what? They obviously weren't being careful, lucky us! Ya gotta quit whining about that "gut-feeling" and all that crap. Keep your damn head down, keep trainin' like I told ya. Understood, Master.
-- **Rozmowa po Uptie #1:** Among the apprentices... Ishmael's bit the dust, Sinclair's turned his coat, and only... Miss Don Quixote and Faust remain. If I'm ever gettin' away from here, or killin' her.... now's the best time. No, not yet. Might have a better shot at it after we fight off the assault. Yeah, she'll be proper done in by then. For now, focus on helping Master...
-- **Rozmowa po Uptie #2:** The thrashings, the humiliation, the scorn... I could endure 'em all. I just had to weather 'em like I always did an' let 'em pass over me. Despite all that, I decided to kill my master because... because I finally realized something. That her abuse was... here to stay.
+- **Pozyskanie Tożsamości:** ... But she took me in and put a roof over my head. Fed me. Taught me this... bloody incredible swordfighting style—the sort a lowly vagrant like me would never have had the chance to learn. I know that. Shite, I know that, but... is this how the rest of my life's gonna go?
+- **Poranne powitanie:** She's takin' a proper kip in there, ain't she? Well... Don't see her gettin' up for another 4 hours—downin' bottles of firewater'll do that. Got to clean it all up sharpish and I might have some time to whip up a bacon sandwich for her hangover... *sigh* What the hell am I doing? She's already thrashed me for a "bad" sandwich last time... No need to fuck myself over for nothin'.
+- **Popołudniowe powitanie:** Where'd she go? Pretty sure now's about time she said she'd begin my training session... Is she on an assignment from the esteemed central division? ... Nah, I ain't supposed to think. Guess it's standby time 'til she returns, as I'm told...
+- **Wieczorne powitanie:** Oh bollocks, the sun's setting already...? I 'spose Master'll beat me like a dog for coming home late... *sigh*
+- **Rozmowa 1:** It don't matter even if I'm just a pale imitation. Gettin' stronger ain't what I'm trainin' my Palermitan Style for, anyway. If Master tells me to bark, I bark. She tells me to bite, I bite and don't let go 'til she says so... That's what I am. A hunting dog's all I need to be.
+- **Rozmowa 2:** Master's always on me about "Ticket," about how she's always been a better student than I am... But the techniques that Ticket lady's teachin' Sinclair—that ain't Master's Palermitan Style at all. What the hell is goin' on? ... Well, not for me to pick it apart, is it? I only need to copy that runaway Yoshihide's style. Right, just do as I'm told... *exactly* as I'm told.
+- **Rozmowa 3:** I've acquired the name of the company Yoshihide's collaborating with and the list of Fixer Offices on their payroll. But if I may—something's off, Master. The intel's too detailed for the cost I've paid to acquire them. Could it be that they leaked this intel on purpose, intending us to learn of this— Yeah? So what? They obviously weren't being careful, lucky us! Ya gotta quit whining about that "gut-feeling" and all that crap. Keep your damn head down, keep trainin' like I told ya. Understood, Master.
+- **Rozmowa po synchronizacji 1:** Among the apprentices... Ishmael's bit the dust, Sinclair's turned his coat, and only... Miss Don Quixote and Faust remain. If I'm ever gettin' away from here, or killin' her.... now's the best time. No, not yet. Might have a better shot at it after we fight off the assault. Yeah, she'll be proper done in by then. For now, focus on helping Master...
+- **Rozmowa po synchronizacji 2:** The thrashings, the humiliation, the scorn... I could endure 'em all. I just had to weather 'em like I always did an' let 'em pass over me. Despite all that, I decided to kill my master because... because I finally realized something. That her abuse was... here to stay.
 - **Bezczynność:** Maybe I can kill her now. Maybe this is my chance.
-- **Uptie:** W pojedynku jeden na jeden moja palermitańska szkoła daje przewagę.
-- **Wysłanie:** As the propriety of honorable combat dictates... One daft prick at a time.
+- **Synchronizacja:** W pojedynku jeden na jeden moja palermitańska szkoła daje przewagę.
+- **Wybór do składu:** As the propriety of honorable combat dictates... One daft prick at a time.
 - **Wejście na etap:** I swear, as soon as this battle's over, I'll...
-- **Podgląd w bitwie:** *When faced with a superior opponent, lock and redirect the force of their attack... When outnumbered, lower the stance and...*
+- **Wybór w walce:** *When faced with a superior opponent, lock and redirect the force of their attack... When outnumbered, lower the stance and...*
 - **Rozpoczęcie ataku:** Observe the arcs of my blade and let them jog your memories.
-- **Pochwianie wroga:** Right, got to stick to my role.
-- **Pochwianie:** *exhale*
-- **Zabójstwo wroga:** And recreate what's come before.
-- **Śmierć:** All because... I wasn't... completed yet...
-- **Test zdany:** It is done, as you have commanded me.
-- **Test niezdany:** ... My sincerest apologies, Master.
-- **Okrzyk zwycięstwa:** *exhale* What'd I tell you? Other styles ain't keepin' up with how fast the Palermitan style accelerates in a duel. I've repeated each stance a thousand—and if that wasn't enough, ten thousand—times over. I won't lose... not to *you*.
-- **Spełnienie dodatkowych warunków:** ... Traitors like me don't deserve to be called human, do they? No, 'course not. What am I if not a thankless, ungrateful monster who stabbed his savior in the back? But you wouldn't resent me for this, would you, Master? Because you were a horrible person who deserved to die.
-- **Jęk przegranej:** Should've at least taken a stab at it 'fore I bit the dust like this...
+- **Przełamanie wroga:** Right, got to stick to my role.
+- **Przełamanie:** Fuu…
+- **Pokonanie wroga:** And recreate what's come before.
+- **Własna śmierć:** All because... I wasn't... completed yet...
+- **Udana próba:** It is done, as you have commanded me.
+- **Nieudana próba:** ... My sincerest apologies, Master.
+- **Zwycięstwo:** *exhale* What'd I tell you? Other styles ain't keepin' up with how fast the Palermitan style accelerates in a duel. I've repeated each stance a thousand—and if that wasn't enough, ten thousand—times over. I won't lose... not to *you*.
+- **Zwycięstwo EX CLEAR:** ... Traitors like me don't deserve to be called human, do they? No, 'course not. What am I if not a thankless, ungrateful monster who stabbed his savior in the back? But you wouldn't resent me for this, would you, Master? Because you were a horrible person who deserved to die.
+- **Porażka:** Should've at least taken a stab at it 'fore I bit the dust like this...
 
 ### 000 Haute Couture:: Le Rouge Król Obszywek — Heathcliff
 
 > Siedemnasta Tożsamość Heathcliffa
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 8                                                           |
-| HP                        | 72 (+3,2 za poziom)                                         |
-| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                       |
-| Poziom obrony             | poziom +0                                                   |
-| Odporności                | Cięcie ×2 (Fatal), Kłucie ×0,5 (Endured), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 50% / 30%                                                   |
-| Grzech wyróżniony         | Żądza                                                       |
-| Przynależność             | Le_Rouge, Sisyphe                                           |
-| Słowa kluczowe            | Krwawienie, Ładowanie                                       |
-| Data aktualizacji         | 20261029                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 8                                                              |
+| HP                        | 72 (+3,2 za poziom)                                            |
+| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                          |
+| Poziom obrony             | poziom +0                                                      |
+| Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 50% / 30%                                                      |
+| Grzech wyróżniony         | Żądza                                                          |
+| Przynależność             | Le_Rouge, Sisyphe                                              |
+| Słowa kluczowe            | Krwawienie, Ładowanie                                          |
+| Data aktualizacji         | 20261029                                                       |
 
 #### Umiejętność 1 (×3): Bla Bla Osnowa, Ja Ja Wątek
 
@@ -3140,27 +3140,27 @@ Gdy 1 Sojusznik z najwyższą Szybkością trafia podstawową Umiejętnością a
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Ohh, is that right, mate...? No soul in machine stitching, eh...? Right, I'll give you your bloody handmade! HANDMADE! BESPOKE! HAND-SEWN!!
-- **Poranne pozdrowienie:** New season... I'm stitchin' up whatever I fancy, whatever I can get my hands on. Just like the Voice said... never had to put up with all that shite quietly in the first place...
-- **Południowe pozdrowienie:** ... Oi, hear that blubberin'? Sounds proper desperate, ain't it? And... a bit sweet, too...! *snicker* I'm starvin'... Gonna get my teeth into that... chew it right up!
-- **Wieczorne pozdrowienie:** Looms... heh. Loopwheels. Sewing machines... heh, heheh... 43200G... No, no, bugger that! Shift the lot! It's "handmade" they're after, innit? "HANDMADE"... Khh... Why do they keep bangin' on about "handmade" when what they're *actually* after are bleedin' machines... EH?!
-- **Rozmowa #1:** Look... if you know sod all about somethin', you keep your gob shut, don't you? But there's always some smart-arsed git, innit? Knows a fingernail's worth, reckons he's got the whole bleedin' hand sussed. ... And, oh, can't those buggers stop gabbin'... No! Gabbin' ain't even the problem! Why do they come out with nothin' but shite... and act like every bleedin' word's some big truth...?!
-- **Rozmowa #2:** That's how they did it dozens of seasons back... Hang on. Them lot used to kick up a stink 'cause their clobber shrank in the wash. Had to be pre-shrunk, they said. Now they're after the stuff that ain't been treated? Can't they make up their mind?
-- **Rozmowa #3:** Selvedge... and rigid denim... ain't the same thing...
-- **Rozmowa po Uptie #1:** I sewed it by hand, just like you bloody asked!! What?! The stitches are too even, so a machine must've done it?! Get back here, you c$#%! I'll show you 18 premium stitches! Shit-ten and bugger-eight, straight into your skin! WITH THIS NEEDLE!!!
-- **Rozmowa po Uptie #2:** "Proper leather's got to show its teacore, hasn't it?!" "Chrome-tanned and full aniline, 'course it is?!" "Wouldn't touch it if it ain't full-grain?!" Oh, now that I've converted to Le Rouge, bloody leather's fair game to b**** and m*** over too, that it...?!
+- **Pozyskanie Tożsamości:** Ohh, is that right, mate...? No soul in machine stitching, eh...? Right, I'll give you your bloody handmade! HANDMADE! BESPOKE! HAND-SEWN!!
+- **Poranne powitanie:** New season... I'm stitchin' up whatever I fancy, whatever I can get my hands on. Just like the Voice said... never had to put up with all that shite quietly in the first place...
+- **Popołudniowe powitanie:** ... Oi, hear that blubberin'? Sounds proper desperate, ain't it? And... a bit sweet, too...! *snicker* I'm starvin'... Gonna get my teeth into that... chew it right up!
+- **Wieczorne powitanie:** Looms... heh. Loopwheels. Sewing machines... heh, heheh... 43200G... No, no, bugger that! Shift the lot! It's "handmade" they're after, innit? "HANDMADE"... Khh... Why do they keep bangin' on about "handmade" when what they're *actually* after are bleedin' machines... EH?!
+- **Rozmowa 1:** Look... if you know sod all about somethin', you keep your gob shut, don't you? But there's always some smart-arsed git, innit? Knows a fingernail's worth, reckons he's got the whole bleedin' hand sussed. ... And, oh, can't those buggers stop gabbin'... No! Gabbin' ain't even the problem! Why do they come out with nothin' but shite... and act like every bleedin' word's some big truth...?!
+- **Rozmowa 2:** That's how they did it dozens of seasons back... Hang on. Them lot used to kick up a stink 'cause their clobber shrank in the wash. Had to be pre-shrunk, they said. Now they're after the stuff that ain't been treated? Can't they make up their mind?
+- **Rozmowa 3:** Selvedge... and rigid denim... ain't the same thing...
+- **Rozmowa po synchronizacji 1:** I sewed it by hand, just like you bloody asked!! What?! The stitches are too even, so a machine must've done it?! Get back here, you c$#%! I'll show you 18 premium stitches! Shit-ten and bugger-eight, straight into your skin! WITH THIS NEEDLE!!!
+- **Rozmowa po synchronizacji 2:** "Proper leather's got to show its teacore, hasn't it?!" "Chrome-tanned and full aniline, 'course it is?!" "Wouldn't touch it if it ain't full-grain?!" Oh, now that I've converted to Le Rouge, bloody leather's fair game to b**** and m*** over too, that it...?!
 - **Bezczynność:** Stitch per inch... stitch per inch... stitch per inch, stitch per inch, stitch per inch, stitch per inch, stitch per inch, stitch per inch, stitch per inch!
-- **Uptie:** Pick stitch too obvious, you say?! I'll pick-stitch your bum!!!
-- **Wysłanie:** What now?! Another mardy sod with a complaint?! Give it here!
+- **Synchronizacja:** Pick stitch too obvious, you say?! I'll pick-stitch your bum!!!
+- **Wybór do składu:** What now?! Another mardy sod with a complaint?! Give it here!
 - **Wejście na etap:** Difficult customers in black... I KILL!
-- **Podgląd w bitwie:** That racket's doin' my head in... What're you gonna start blatherin' about now?!
+- **Wybór w walce:** That racket's doin' my head in... What're you gonna start blatherin' about now?!
 - **Rozpoczęcie ataku:** A spirited cry...!
-- **Pochwianie wroga:** You ain't even got a clue about what you're yappin'...
-- **Pochwianie:** Ahh... You really mean it...?
-- **Zabójstwo wroga:** Don't you give me lip about my work!
-- **Śmierć:** It's... the wrong way round...?! Now you're just... tryin' to piss me off, aren't you...
-- **Test zdany:** Not a single complaint? Pull the other one! It's got bells on!
-- **Test niezdany:** H-heheheh! Oh, give over! Stop talkin' out your arse!!!
-- **Okrzyk zwycięstwa:** More... more...! That ain't... near enough...!! Those bastards... the whole bleedin' lot...!
-- **Spełnienie dodatkowych warunków:** Even? Neat as a pin! Stitched your traps right shut! Heh, heheheh...! Still reckon that's a machine job, you cheeky sods?!
-- **Jęk przegranej:** One bite... If I could just get my teeth in... one bleedin' bite...!!! Again... again...!
+- **Przełamanie wroga:** You ain't even got a clue about what you're yappin'...
+- **Przełamanie:** Ahh... You really mean it...?
+- **Pokonanie wroga:** Don't you give me lip about my work!
+- **Własna śmierć:** It's... the wrong way round...?! Now you're just... tryin' to piss me off, aren't you...
+- **Udana próba:** Not a single complaint? Pull the other one! It's got bells on!
+- **Nieudana próba:** H-heheheh! Oh, give over! Stop talkin' out your arse!!!
+- **Zwycięstwo:** More... more...! That ain't... near enough...!! Those bastards... the whole bleedin' lot...!
+- **Zwycięstwo EX CLEAR:** Even? Neat as a pin! Stitched your traps right shut! Heh, heheheh...! Still reckon that's a machine job, you cheeky sods?!
+- **Porażka:** One bite... If I could just get my teeth in... one bleedin' bite...!!! Again... again...!

@@ -7,7 +7,7 @@
 - Teksty w wersji `en`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endured).
+- **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endure).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
 ## Akta więźnia
@@ -47,19 +47,19 @@
 
 > Don Quixote’s 1st Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 0                                                          |
-| Sezon                     | 0                                                          |
-| HP                        | 66 (+2,28 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                      |
-| Poziom obrony             | poziom −2                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endured), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                            |
-| Grzech wyróżniony         | Lust                                                       |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                         |
-| Słowa kluczowe            | Bleed                                                      |
-| Data aktualizacji         | 20230227                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 0                                                         |
+| Sezon                     | 0                                                         |
+| HP                        | 66 (+2,28 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
+| Poziom obrony             | poziom −2                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Grzech wyróżniony         | Lust                                                      |
+| Przynależność             | Limbus_Company, Limbus_Company_Lcb                        |
+| Słowa kluczowe            | Bleed                                                     |
+| Data aktualizacji         | 20230227                                                  |
 
 #### Umiejętność 1 (×3): Joust
 
@@ -148,19 +148,19 @@ Skills deal +10% damage in a won clash.
 
 > Don Quixote’s 2nd Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 0                                                          |
-| HP                        | 73 (+2,51 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                      |
-| Poziom obrony             | poziom −1                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endured), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                            |
-| Grzech wyróżniony         | Sloth                                                      |
-| Przynależność             | W_Corp                                                     |
-| Słowa kluczowe            | Charge, Rupture                                            |
-| Data aktualizacji         | 20230227                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 0                                                         |
+| HP                        | 73 (+2,51 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
+| Poziom obrony             | poziom −1                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Grzech wyróżniony         | Sloth                                                     |
+| Przynależność             | W_Corp                                                    |
+| Słowa kluczowe            | Charge, Rupture                                           |
+| Data aktualizacji         | 20230227                                                  |
 
 #### Umiejętność 1 (×3): Rip
 
@@ -256,19 +256,19 @@ At the start of the combat phase, gain Charge Count by (Gloom Reson. / 3).
 
 > Don Quixote’s 3rd Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 00                                                         |
-| Sezon                     | 0                                                          |
-| HP                        | 69 (+2,39 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                      |
-| Poziom obrony             | poziom −4                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Stagger (HP)        | 80% / 60%                                                  |
-| Grzech wyróżniony         | Wrath                                                      |
-| Przynależność             | Shi                                                        |
-| Słowa kluczowe            | Poise                                                      |
-| Data aktualizacji         | 20230227                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 00                                                        |
+| Sezon                     | 0                                                         |
+| HP                        | 69 (+2,39 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
+| Poziom obrony             | poziom −4                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
+| Progi Oszołomienia (HP)   | 80% / 60%                                                 |
+| Grzech wyróżniony         | Wrath                                                     |
+| Przynależność             | Shi                                                       |
+| Słowa kluczowe            | Poise                                                     |
+| Data aktualizacji         | 20230227                                                  |
 
 #### Umiejętność 1 (×3): Catch Breath
 
@@ -363,19 +363,19 @@ Gain [Haste] by (Wrath Reson. / 3) next turn.
 
 > Don Quixote’s 4th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 00                                                         |
-| Sezon                     | 1                                                          |
-| HP                        | 82 (+2,82 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                      |
-| Poziom obrony             | poziom +1                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35%                                                  |
-| Grzech wyróżniony         | Wrath                                                      |
-| Przynależność             | N_Corp, N_Corp_Fnatic                                      |
-| Słowa kluczowe            | Tremor, Bleed                                              |
-| Data aktualizacji         | 20230504                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 00                                                        |
+| Sezon                     | 1                                                         |
+| HP                        | 82 (+2,82 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                     |
+| Poziom obrony             | poziom +1                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
+| Progi Oszołomienia (HP)   | 65% / 35%                                                 |
+| Grzech wyróżniony         | Wrath                                                     |
+| Przynależność             | N_Corp, N_Corp_Fnatic                                     |
+| Słowa kluczowe            | Tremor, Bleed                                             |
+| Data aktualizacji         | 20230504                                                  |
 
 #### Umiejętność 1 (×3): Rightful Purge
 
@@ -483,19 +483,19 @@ If this unit is Fanatic, inflict +1 Nails.
 
 > Don Quixote’s 5th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 0                                                          |
-| HP                        | 72 (+2,28 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                      |
-| Poziom obrony             | poziom −2                                                  |
-| Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endured), Blunt ×1 (Normal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                            |
-| Grzech wyróżniony         | Pride                                                      |
-| Przynależność             | Cinq                                                       |
-| Słowa kluczowe            | —                                                          |
-| Data aktualizacji         | 20230720                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 0                                                         |
+| HP                        | 72 (+2,28 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                     |
+| Poziom obrony             | poziom −2                                                 |
+| Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Grzech wyróżniony         | Pride                                                     |
+| Przynależność             | Cinq                                                      |
+| Słowa kluczowe            | —                                                         |
+| Data aktualizacji         | 20230720                                                  |
 
 #### Umiejętność 1 (×3): Remise
 
@@ -601,19 +601,19 @@ If the Speed of all allies is faster than the Speed of all enemies, the fastest 
 
 > Don Quixote’s 6th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 3                                                          |
-| HP                        | 86 (+2,96 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                      |
-| Poziom obrony             | poziom +5                                                  |
-| Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 50% / 20%                                                  |
-| Grzech wyróżniony         | Envy                                                       |
-| Przynależność             | Middle_Finger                                              |
-| Słowa kluczowe            | Bleed                                                      |
-| Data aktualizacji         | 20231123                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 3                                                         |
+| HP                        | 86 (+2,96 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
+| Poziom obrony             | poziom +5                                                 |
+| Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
+| Progi Oszołomienia (HP)   | 50% / 20%                                                 |
+| Grzech wyróżniony         | Envy                                                      |
+| Przynależność             | Middle_Finger                                             |
+| Słowa kluczowe            | Bleed                                                     |
+| Data aktualizacji         | 20231123                                                  |
 
 #### Umiejętność 1 (×3): Checking the Book
 
@@ -766,19 +766,19 @@ Moneta 4: [Attack End] If target is defeated, 1 ally with the least SP heals 6 S
 
 > Don Quixote’s 7th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 00                                                         |
-| Sezon                     | wydarzenie 9102                                            |
-| HP                        | 82 (+2,82 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                      |
-| Poziom obrony             | poziom +4                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endured), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 50% / 20%                                                  |
-| Grzech wyróżniony         | Envy                                                       |
-| Przynależność             | L_Corp                                                     |
-| Słowa kluczowe            | Rupture                                                    |
-| Data aktualizacji         | 20240111                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 00                                                        |
+| Sezon                     | wydarzenie 9102                                           |
+| HP                        | 82 (+2,82 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
+| Poziom obrony             | poziom +4                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
+| Progi Oszołomienia (HP)   | 50% / 20%                                                 |
+| Grzech wyróżniony         | Envy                                                      |
+| Przynależność             | L_Corp                                                    |
+| Słowa kluczowe            | Rupture                                                   |
+| Data aktualizacji         | 20240111                                                  |
 
 #### Umiejętność 1 (×3): I Shall Nibble Thee!
 
@@ -908,19 +908,19 @@ The ally with the highest [Aggro] Skill Slot heals 4 HP every time they hit an e
 
 > Don Quixote’s 8th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 00                                                         |
-| Sezon                     | 3                                                          |
-| HP                        | 73 (+2,4 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                      |
-| Poziom obrony             | poziom −2                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                            |
-| Grzech wyróżniony         | Sloth                                                      |
-| Przynależność             | Blade_Lineage                                              |
-| Słowa kluczowe            | Poise                                                      |
-| Data aktualizacji         | 20240222                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 00                                                        |
+| Sezon                     | 3                                                         |
+| HP                        | 73 (+2,4 za poziom)                                       |
+| Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                     |
+| Poziom obrony             | poziom −2                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Grzech wyróżniony         | Sloth                                                     |
+| Przynależność             | Blade_Lineage                                             |
+| Słowa kluczowe            | Poise                                                     |
+| Data aktualizacji         | 20240222                                                  |
 
 #### Umiejętność 1 (×3): Draw of the Sword
 
@@ -1046,19 +1046,19 @@ When this unit gains [Poise] Potency using its own Skill or Coin effects: Give 1
 
 > Don Quixote’s 9th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 0                                                          |
-| HP                        | 95 (+3,26 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 4–7 / 4–7                                      |
-| Poziom obrony             | poziom +4                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 50%                                                        |
-| Grzech wyróżniony         | Glut.                                                      |
-| Przynależność             | T_Corp                                                     |
-| Słowa kluczowe            | Tremor                                                     |
-| Data aktualizacji         | 20240627                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 0                                                         |
+| HP                        | 95 (+3,26 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 4–7 / 4–7                                     |
+| Poziom obrony             | poziom +4                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
+| Progi Oszołomienia (HP)   | 50%                                                       |
+| Grzech wyróżniony         | Glut.                                                     |
+| Przynależność             | T_Corp                                                    |
+| Słowa kluczowe            | Tremor                                                    |
+| Data aktualizacji         | 20240627                                                  |
 
 #### Umiejętność 1 (×3): Let Us Prepare To Collect
 
@@ -1187,19 +1187,19 @@ When 1 ally with the slowest Speed takes damage from enemies that have [Tremor],
 
 > Don Quixote’s 10th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 5                                                          |
-| HP                        | 63 (+2,17 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–7 / 4–7                                      |
-| Poziom obrony             | poziom +0                                                  |
-| Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endured), Blunt ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 40% / 20%                                            |
-| Grzech wyróżniony         | Wrath                                                      |
-| Przynależność             | La_Mancha_Land                                             |
-| Słowa kluczowe            | Bleed                                                      |
-| Data aktualizacji         | 20241212                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 5                                                         |
+| HP                        | 63 (+2,17 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–7 / 4–7                                     |
+| Poziom obrony             | poziom +0                                                 |
+| Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
+| Progi Oszołomienia (HP)   | 65% / 40% / 20%                                           |
+| Grzech wyróżniony         | Wrath                                                     |
+| Przynależność             | La_Mancha_Land                                            |
+| Słowa kluczowe            | Bleed                                                     |
+| Data aktualizacji         | 20241212                                                  |
 
 #### Umiejętność 1 (×3): Enough is Enough
 
@@ -1538,19 +1538,19 @@ Combat Start: 1 ally with the least HP gains 1 [Damage Up] for every 20% missing
 
 > Don Quixote's 11th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | —                                                          |
-| HP                        | 82 (+2,82 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 2–5 / 3–7 / 4–7 / 4–7                                      |
-| Poziom obrony             | poziom +2                                                  |
-| Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endured), Blunt ×1 (Normal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                            |
-| Grzech wyróżniony         | Glut.                                                      |
-| Przynależność             | Cinq                                                       |
-| Słowa kluczowe            | Poise, Burn                                                |
-| Data aktualizacji         | 20250306                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | —                                                         |
+| HP                        | 82 (+2,82 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 2–5 / 3–7 / 4–7 / 4–7                                     |
+| Poziom obrony             | poziom +2                                                 |
+| Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Grzech wyróżniony         | Glut.                                                     |
+| Przynależność             | Cinq                                                      |
+| Słowa kluczowe            | Poise, Burn                                               |
+| Data aktualizacji         | 20250306                                                  |
 
 #### Umiejętność 1 (×3): Fa Jin
 
@@ -1717,19 +1717,19 @@ Deal +([Burn] Potency on the target)% damage on Critical Hit (max 15%)
 
 > Don Quixote's 12th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | wydarzenie 9106                                            |
-| HP                        | 69 (+2,39 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                      |
-| Poziom obrony             | poziom +2                                                  |
-| Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endured), Blunt ×1 (Normal) |
-| Progi Stagger (HP)        | 70% / 40% / 15%                                            |
-| Grzech wyróżniony         | Envy                                                       |
-| Przynależność             | L_Corp                                                     |
-| Słowa kluczowe            | Charge, Rupture, Sinking                                   |
-| Data aktualizacji         | 20250717                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | wydarzenie 9106                                           |
+| HP                        | 69 (+2,39 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                     |
+| Poziom obrony             | poziom +2                                                 |
+| Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 15%                                           |
+| Grzech wyróżniony         | Envy                                                      |
+| Przynależność             | L_Corp                                                    |
+| Słowa kluczowe            | Charge, Rupture, Sinking                                  |
+| Data aktualizacji         | 20250717                                                  |
 
 #### Umiejętność 1 (×3): By Manager Esquire's Orders, I Am Here!
 
@@ -2035,19 +2035,19 @@ If, among allies that gain [Charge] Count using their Base Attack Skills, 1 ally
 
 > Don Quixote's 13th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 6                                                          |
-| HP                        | 82 (+2,82 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 2–5 / 3–7 / 4–7 / 4–7                                      |
-| Poziom obrony             | poziom +3                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35%                                                  |
-| Grzech wyróżniony         | Lust                                                       |
-| Przynależność             | Black_Beast_Sheep, H_Corp                                  |
-| Słowa kluczowe            | Rupture, Sinking                                           |
-| Data aktualizacji         | 20251120                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 6                                                         |
+| HP                        | 82 (+2,82 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 2–5 / 3–7 / 4–7 / 4–7                                     |
+| Poziom obrony             | poziom +3                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
+| Progi Oszołomienia (HP)   | 65% / 35%                                                 |
+| Grzech wyróżniony         | Lust                                                      |
+| Przynależność             | Black_Beast_Sheep, H_Corp                                 |
+| Słowa kluczowe            | Rupture, Sinking                                          |
+| Data aktualizacji         | 20251120                                                  |
 
 #### Umiejętność 1 (×3): Breakthrough
 
@@ -2239,19 +2239,19 @@ Ally with the fastest Speed: On Hit using a Base Attack Skill against enemies th
 
 > Don Quixote's 14th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 7                                                          |
-| HP                        | 76 (+2,39 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                      |
-| Poziom obrony             | poziom +2                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35%                                                  |
-| Grzech wyróżniony         | Lust                                                       |
-| Przynależność             | Index_Finger, Spider_House                                 |
-| Słowa kluczowe            | Poise, Sinking                                             |
-| Data aktualizacji         | 20260108                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 7                                                         |
+| HP                        | 76 (+2,39 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
+| Poziom obrony             | poziom +2                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
+| Progi Oszołomienia (HP)   | 65% / 35%                                                 |
+| Grzech wyróżniony         | Lust                                                      |
+| Przynależność             | Index_Finger, Spider_House                                |
+| Słowa kluczowe            | Poise, Sinking                                            |
+| Data aktualizacji         | 20260108                                                  |
 
 #### Umiejętność 1 (×3): Skull Crushing
 
@@ -2609,19 +2609,19 @@ Combat Start: Heal 15 SP for the ally that has the lowest SP
 
 > Don Quixote’s 15th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 8                                                          |
-| HP                        | 88 (+3,05 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                      |
-| Poziom obrony             | poziom +4                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 40%                                                        |
-| Grzech wyróżniony         | Pride                                                      |
-| Przynależność             | Le_Noir, Sisyphe                                           |
-| Słowa kluczowe            | Charge, Tremor                                             |
-| Data aktualizacji         | 20261001                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 8                                                         |
+| HP                        | 88 (+3,05 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                     |
+| Poziom obrony             | poziom +4                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
+| Progi Oszołomienia (HP)   | 40%                                                       |
+| Grzech wyróżniony         | Pride                                                     |
+| Przynależność             | Le_Noir, Sisyphe                                          |
+| Słowa kluczowe            | Charge, Tremor                                            |
+| Data aktualizacji         | 20261001                                                  |
 
 #### Umiejętność 1 (×3): Cometh the Nail
 
@@ -2989,19 +2989,19 @@ All allied [Charge ID]s take -2% damage this turn for every allied [Charge ID] o
 
 > Don Quixote’s 16th Identity
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | wydarzenie 9110                                            |
-| HP                        | 72 (+2,52 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                      |
-| Poziom obrony             | poziom +0                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endured), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 60% / 30%                                                  |
-| Grzech wyróżniony         | Sloth                                                      |
-| Przynależność             | Wedge                                                      |
-| Słowa kluczowe            | Poise, Tremor                                              |
-| Data aktualizacji         | 20261112                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | wydarzenie 9110                                           |
+| HP                        | 72 (+2,52 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
+| Poziom obrony             | poziom +0                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
+| Progi Oszołomienia (HP)   | 60% / 30%                                                 |
+| Grzech wyróżniony         | Sloth                                                     |
+| Przynależność             | Wedge                                                     |
+| Słowa kluczowe            | Poise, Tremor                                             |
+| Data aktualizacji         | 20261112                                                  |
 
 #### Umiejętność 1 (×3): Collision
 

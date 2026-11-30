@@ -49,18 +49,23 @@ zmienione kwestie w ich naturalnym miejscu. Żaden plik nie przekracza 5 MB
 `sha256` katalogu to SHA-256 z kolejnych `ścieżka\0sha256(pliku)` w porządku
 alfabetycznym — jedna liczba mówi, czy zawartość się zmieniła.
 
-## Stan obecny (2026-11-25)
+## Stan obecny (2026-11-30, E-086)
 
 | Część | Źródło | Pliki | Bajty |
 |---|---|---|---|
-| `localize/kr` | zbieracz właściciela `LCB_DANE_20261125_190908_2e6403.zip` (build Steam **`26652290`**, E-007) | 2449 | 25 222 309 |
-| `localize/en` | jw. (build Steam **`26652290`**) | 2406 | 26 225 485 |
-| `static-data/` (12 tabel) | lustro `LEAGUE-OF-NINE/OpenLethe` @ `8f24cba5` (dane 2026-11-12; build nieznany, brak pliku licencji) | 1153 | 21 620 590 |
+| `localize/kr` | zbieracz właściciela `LCB_DANE_20261126_094359_ef145d.zip` (build Steam **`26917622`**, E-012) | 2464 | 24 886 012 |
+| `localize/en` | jw. (build Steam **`26917622`**) | 2421 | 25 781 011 |
+| `static-data/` (17 tabel) | lustro `LEAGUE-OF-NINE/OpenLethe` @ `281f0bf9` (2026-11-27; jego `Localize/en` = build **`26917622`** bajt w bajt; brak pliku licencji) | 1348 | 33 846 488 |
 
-Pliki `localize/{kr,en}` pochodzą już bezpośrednio z instalacji Steam
-właściciela (build `26652290`, oryginalne CRLF + BOM). `INWENTARZ.jsonl` ze
-zbieracza potwierdził, że `StaticData` nie występuje w katalogu Steam jako
-luźne pliki JSON, więc tabele struktury pozostają z lustra OpenLethe.
+Pliki `localize/{kr,en}` pochodzą bezpośrednio z instalacji Steam
+właściciela (oryginalne CRLF + BOM). `INWENTARZ.jsonl` ze zbieracza
+potwierdził, że `StaticData` nie występuje w katalogu Steam jako luźne pliki
+JSON, więc tabele struktury pochodzą z lustra OpenLethe — od E-086 z commitu
+tego samego buildu co Localize. Lista tabel to `STATIC_TABLES` w
+`tools/import_data.py`; test `test_repository_index_matches_manifest`
+pilnuje, by każda tabela w `index/static-data/` miała wpis (pliki, bajty,
+SHA-256) w `MANIFEST.json` — nic nie trafia do `index/` z pominięciem
+`import_data.py`.
 
 ## Odświeżenie
 

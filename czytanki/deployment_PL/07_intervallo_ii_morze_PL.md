@@ -12,15 +12,15 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×2 (poz. 35) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 2                                                                                                                                                         |
-| HP                 | 49 (+1,45 za poziom)                                                                                                                                      |
-| Szybkość           | 1–4                                                                                                                                                       |
-| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                                    |
-| Progi oszołomienia | 35% / 0%                                                                                                                                                  |
-| Typ paniki         | Przytłoczenie                                                                                                                                             |
-| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,5 (Weak); Obżar. ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                             |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 2                                                                                                                                                                   |
+| HP                 | 49 (+1,45 za poziom)                                                                                                                                                |
+| Szybkość           | 1–4                                                                                                                                                                 |
+| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                                              |
+| Progi oszołomienia | 35% / 0%                                                                                                                                                            |
+| Typ paniki         | Przytłoczenie                                                                                                                                                       |
+| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Posępność ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Zwykły Wróg
 
@@ -64,15 +64,15 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 *Wystąpienia: ×2 (poz. 35) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 2                                                                                                                                                         |
-| HP                 | 49 (+1,45 za poziom)                                                                                                                                      |
-| Szybkość           | 1–4                                                                                                                                                       |
-| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                                    |
-| Progi oszołomienia | 35% / 0%                                                                                                                                                  |
-| Typ paniki         | Przytłoczenie                                                                                                                                             |
-| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,5 (Weak); Obżar. ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                             |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 2                                                                                                                                                                   |
+| HP                 | 49 (+1,45 za poziom)                                                                                                                                                |
+| Szybkość           | 1–4                                                                                                                                                                 |
+| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                                              |
+| Progi oszołomienia | 35% / 0%                                                                                                                                                            |
+| Typ paniki         | Przytłoczenie                                                                                                                                                       |
+| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Posępność ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Zwykły Wróg
 
@@ -116,15 +116,15 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 *Wystąpienia: ×2 (poz. 35) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 2                                                                                                                                                         |
-| HP                 | 49 (+1,45 za poziom)                                                                                                                                      |
-| Szybkość           | 1–4                                                                                                                                                       |
-| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                                    |
-| Progi oszołomienia | 35% / 0%                                                                                                                                                  |
-| Typ paniki         | Przytłoczenie                                                                                                                                             |
-| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,5 (Weak); Obżar. ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                             |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 2                                                                                                                                                                   |
+| HP                 | 49 (+1,45 za poziom)                                                                                                                                                |
+| Szybkość           | 1–4                                                                                                                                                                 |
+| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                                              |
+| Progi oszołomienia | 35% / 0%                                                                                                                                                            |
+| Typ paniki         | Przytłoczenie                                                                                                                                                       |
+| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Posępność ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Zwykły Wróg
 
@@ -172,15 +172,15 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 *Wystąpienia: ×4 (poz. 35) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 2                                                                                                                                                         |
-| HP                 | 49 (+1,45 za poziom)                                                                                                                                      |
-| Szybkość           | 1–4                                                                                                                                                       |
-| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                                    |
-| Progi oszołomienia | 35% / 0%                                                                                                                                                  |
-| Typ paniki         | Przytłoczenie                                                                                                                                             |
-| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,5 (Weak); Obżar. ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                             |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 2                                                                                                                                                                   |
+| HP                 | 49 (+1,45 za poziom)                                                                                                                                                |
+| Szybkość           | 1–4                                                                                                                                                                 |
+| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                                              |
+| Progi oszołomienia | 35% / 0%                                                                                                                                                            |
+| Typ paniki         | Przytłoczenie                                                                                                                                                       |
+| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Posępność ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Zwykły Wróg
 
@@ -224,15 +224,15 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 *Wystąpienia: ×3 (poz. 35) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 2                                                                                                                                                         |
-| HP                 | 49 (+1,45 za poziom)                                                                                                                                      |
-| Szybkość           | 1–4                                                                                                                                                       |
-| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                                    |
-| Progi oszołomienia | 35% / 0%                                                                                                                                                  |
-| Typ paniki         | Przytłoczenie                                                                                                                                             |
-| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,5 (Weak); Obżar. ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                             |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 2                                                                                                                                                                   |
+| HP                 | 49 (+1,45 za poziom)                                                                                                                                                |
+| Szybkość           | 1–4                                                                                                                                                                 |
+| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                                              |
+| Progi oszołomienia | 35% / 0%                                                                                                                                                            |
+| Typ paniki         | Przytłoczenie                                                                                                                                                       |
+| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Posępność ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Zwykły Wróg
 
@@ -280,15 +280,15 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 *Wystąpienia: ×2 (poz. 35).*
 
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 2                                                                                                                                                         |
-| HP                 | 49 (+1,45 za poziom)                                                                                                                                      |
-| Szybkość           | 1–4                                                                                                                                                       |
-| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                                    |
-| Progi oszołomienia | 35% / 0%                                                                                                                                                  |
-| Typ paniki         | Przytłoczenie                                                                                                                                             |
-| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,5 (Weak); Obżar. ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                             |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 2                                                                                                                                                                   |
+| HP                 | 49 (+1,45 za poziom)                                                                                                                                                |
+| Szybkość           | 1–4                                                                                                                                                                 |
+| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                                              |
+| Progi oszołomienia | 35% / 0%                                                                                                                                                            |
+| Typ paniki         | Przytłoczenie                                                                                                                                                       |
+| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Posępność ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Zwykły Wróg
 
@@ -332,15 +332,15 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 *Wystąpienia: ×4 (poz. 35) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 2                                                                                                                                                         |
-| HP                 | 49 (+1,45 za poziom)                                                                                                                                      |
-| Szybkość           | 1–4                                                                                                                                                       |
-| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                                    |
-| Progi oszołomienia | 35% / 0%                                                                                                                                                  |
-| Typ paniki         | Przytłoczenie                                                                                                                                             |
-| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,5 (Weak); Obżar. ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                             |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 2                                                                                                                                                                   |
+| HP                 | 49 (+1,45 za poziom)                                                                                                                                                |
+| Szybkość           | 1–4                                                                                                                                                                 |
+| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                                              |
+| Progi oszołomienia | 35% / 0%                                                                                                                                                            |
+| Typ paniki         | Przytłoczenie                                                                                                                                                       |
+| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Posępność ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Zwykły Wróg
 
@@ -384,15 +384,15 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 *Wystąpienia: ×1 (poz. 35) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                            |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 2                                                                                                                                                  |
-| HP                 | 137 (+3,23 za poziom)                                                                                                                              |
-| Szybkość           | 2–4                                                                                                                                                |
-| Sloty akcji        | start: 2/2/2 · maks. 3                                                                                                                             |
-| Progi oszołomienia | 35% / 0%                                                                                                                                           |
-| Typ paniki         | Przytłoczenie                                                                                                                                      |
-| Odporności         | Cięcie ×0,5; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,2; Obżar. ×0,75 (Endured); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                   |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 2                                                                                                                                                         |
+| HP                 | 137 (+3,23 za poziom)                                                                                                                                     |
+| Szybkość           | 2–4                                                                                                                                                       |
+| Sloty akcji        | start: 2/2/2 · maks. 3                                                                                                                                    |
+| Progi oszołomienia | 35% / 0%                                                                                                                                                  |
+| Typ paniki         | Przytłoczenie                                                                                                                                             |
+| Odporności         | Cięcie ×0,5; Kłucie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,2; Obżar. ×0,75 (Odporna); Posępność ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Zwykły Wróg
 
@@ -440,15 +440,15 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 *Wystąpienia: ×4 (poz. 35) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 2                                                                                                                                                         |
-| HP                 | 49 (+1,45 za poziom)                                                                                                                                      |
-| Szybkość           | 1–4                                                                                                                                                       |
-| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                                    |
-| Progi oszołomienia | 35% / 0%                                                                                                                                                  |
-| Typ paniki         | Przytłoczenie                                                                                                                                             |
-| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,5 (Weak); Obżar. ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                             |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 2                                                                                                                                                                   |
+| HP                 | 49 (+1,45 za poziom)                                                                                                                                                |
+| Szybkość           | 1–4                                                                                                                                                                 |
+| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                                              |
+| Progi oszołomienia | 35% / 0%                                                                                                                                                            |
+| Typ paniki         | Przytłoczenie                                                                                                                                                       |
+| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Posępność ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Zwykły Wróg
 
@@ -492,15 +492,15 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 *Wystąpienia: ×3 (poz. 35) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 2                                                                                                                                                         |
-| HP                 | 49 (+1,45 za poziom)                                                                                                                                      |
-| Szybkość           | 1–4                                                                                                                                                       |
-| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                                    |
-| Progi oszołomienia | 35% / 0%                                                                                                                                                  |
-| Typ paniki         | Przytłoczenie                                                                                                                                             |
-| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,5 (Weak); Obżar. ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                             |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 2                                                                                                                                                                   |
+| HP                 | 49 (+1,45 za poziom)                                                                                                                                                |
+| Szybkość           | 1–4                                                                                                                                                                 |
+| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                                              |
+| Progi oszołomienia | 35% / 0%                                                                                                                                                            |
+| Typ paniki         | Przytłoczenie                                                                                                                                                       |
+| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Posępność ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Zwykły Wróg
 
@@ -548,15 +548,15 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 *Wystąpienia: ×4 (poz. 35) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 2                                                                                                                                                         |
-| HP                 | 49 (+1,45 za poziom)                                                                                                                                      |
-| Szybkość           | 1–4                                                                                                                                                       |
-| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                                    |
-| Progi oszołomienia | 35% / 0%                                                                                                                                                  |
-| Typ paniki         | Przytłoczenie                                                                                                                                             |
-| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,5 (Weak); Obżar. ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                             |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 2                                                                                                                                                                   |
+| HP                 | 49 (+1,45 za poziom)                                                                                                                                                |
+| Szybkość           | 1–4                                                                                                                                                                 |
+| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                                              |
+| Progi oszołomienia | 35% / 0%                                                                                                                                                            |
+| Typ paniki         | Przytłoczenie                                                                                                                                                       |
+| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Posępność ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Zwykły Wróg
 
@@ -600,15 +600,15 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 *Wystąpienia: ×4 (poz. 35) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 2                                                                                                                                                         |
-| HP                 | 49 (+1,45 za poziom)                                                                                                                                      |
-| Szybkość           | 1–4                                                                                                                                                       |
-| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                                    |
-| Progi oszołomienia | 35% / 0%                                                                                                                                                  |
-| Typ paniki         | Przytłoczenie                                                                                                                                             |
-| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,5 (Weak); Obżar. ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                             |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 2                                                                                                                                                                   |
+| HP                 | 49 (+1,45 za poziom)                                                                                                                                                |
+| Szybkość           | 1–4                                                                                                                                                                 |
+| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                                              |
+| Progi oszołomienia | 35% / 0%                                                                                                                                                            |
+| Typ paniki         | Przytłoczenie                                                                                                                                                       |
+| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Posępność ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Zwykły Wróg
 
@@ -656,15 +656,15 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 *Wystąpienia: ×4 (poz. 35) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 2                                                                                                                                                         |
-| HP                 | 49 (+1,45 za poziom)                                                                                                                                      |
-| Szybkość           | 1–4                                                                                                                                                       |
-| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                                    |
-| Progi oszołomienia | 35% / 0%                                                                                                                                                  |
-| Typ paniki         | Przytłoczenie                                                                                                                                             |
-| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,5 (Weak); Obżar. ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                             |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 2                                                                                                                                                                   |
+| HP                 | 49 (+1,45 za poziom)                                                                                                                                                |
+| Szybkość           | 1–4                                                                                                                                                                 |
+| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                                              |
+| Progi oszołomienia | 35% / 0%                                                                                                                                                            |
+| Typ paniki         | Przytłoczenie                                                                                                                                                       |
+| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Posępność ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Zwykły Wróg
 
@@ -708,15 +708,15 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 *Wystąpienia: ×2 (poz. 35).*
 
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 2                                                                                                                                                         |
-| HP                 | 49 (+1,45 za poziom)                                                                                                                                      |
-| Szybkość           | 1–4                                                                                                                                                       |
-| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                                    |
-| Progi oszołomienia | 35% / 0%                                                                                                                                                  |
-| Typ paniki         | Przytłoczenie                                                                                                                                             |
-| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,5 (Weak); Obżar. ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                             |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 2                                                                                                                                                                   |
+| HP                 | 49 (+1,45 za poziom)                                                                                                                                                |
+| Szybkość           | 1–4                                                                                                                                                                 |
+| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                                              |
+| Progi oszołomienia | 35% / 0%                                                                                                                                                            |
+| Typ paniki         | Przytłoczenie                                                                                                                                                       |
+| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Posępność ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Zwykły Wróg
 
@@ -760,15 +760,15 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 *Wystąpienia: ×1 (poz. 35) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                            |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 2                                                                                                                                                  |
-| HP                 | 137 (+3,23 za poziom)                                                                                                                              |
-| Szybkość           | 2–4                                                                                                                                                |
-| Sloty akcji        | start: 2/2/2 · maks. 3                                                                                                                             |
-| Progi oszołomienia | 35% / 0%                                                                                                                                           |
-| Typ paniki         | Przytłoczenie                                                                                                                                      |
-| Odporności         | Cięcie ×0,5; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,2; Obżar. ×0,75 (Endured); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                   |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | 2                                                                                                                                                         |
+| HP                 | 137 (+3,23 za poziom)                                                                                                                                     |
+| Szybkość           | 2–4                                                                                                                                                       |
+| Sloty akcji        | start: 2/2/2 · maks. 3                                                                                                                                    |
+| Progi oszołomienia | 35% / 0%                                                                                                                                                  |
+| Typ paniki         | Przytłoczenie                                                                                                                                             |
+| Odporności         | Cięcie ×0,5; Kłucie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,2; Obżar. ×0,75 (Odporna); Posępność ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Zwykły Wróg
 
@@ -830,7 +830,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 | Poziom      | 5                     |
 | HP          | 120 (+2,15 za poziom) |
 | Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -838,13 +838,13 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                            |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                  |
-| HP                 | 120 (+2,15 za poziom)                                                                                                                              |
-| Szybkość           | 2–4                                                                                                                                                |
-| Progi oszołomienia | 40% / 15% / 0%                                                                                                                                     |
-| Odporności         | Cięcie ×0,5; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,2; Obżar. ×0,75 (Endured); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                   |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                         |
+| HP                 | 120 (+2,15 za poziom)                                                                                                                                     |
+| Szybkość           | 2–4                                                                                                                                                       |
+| Progi oszołomienia | 40% / 15% / 0%                                                                                                                                            |
+| Odporności         | Cięcie ×0,5; Kłucie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,2; Obżar. ×0,75 (Odporna); Posępność ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -893,7 +893,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 | Poziom      | 5                     |
 | HP          | 40 (+1 za poziom)     |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -901,13 +901,13 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                         |
-| HP                 | 40 (+1 za poziom)                                                                                                                                         |
-| Szybkość           | 1–4                                                                                                                                                       |
-| Progi oszołomienia | 45% / 20% / 0%                                                                                                                                            |
-| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,5 (Weak); Obżar. ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                             |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                                   |
+| HP                 | 40 (+1 za poziom)                                                                                                                                                   |
+| Szybkość           | 1–4                                                                                                                                                                 |
+| Progi oszołomienia | 45% / 20% / 0%                                                                                                                                                      |
+| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Posępność ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -956,7 +956,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 | Poziom      | 5                     |
 | HP          | 40 (+1 za poziom)     |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -964,13 +964,13 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                         |
-| HP                 | 40 (+1 za poziom)                                                                                                                                         |
-| Szybkość           | 1–4                                                                                                                                                       |
-| Progi oszołomienia | 45% / 20% / 0%                                                                                                                                            |
-| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,5 (Weak); Obżar. ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                             |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                                   |
+| HP                 | 40 (+1 za poziom)                                                                                                                                                   |
+| Szybkość           | 1–4                                                                                                                                                                 |
+| Progi oszołomienia | 45% / 20% / 0%                                                                                                                                                      |
+| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Posępność ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1019,7 +1019,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 | Poziom      | 5                     |
 | HP          | 120 (+2,15 za poziom) |
 | Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1027,13 +1027,13 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                             |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                   |
-| HP                 | 120 (+2,15 za poziom)                                                                                                                               |
-| Szybkość           | 2–4                                                                                                                                                 |
-| Progi oszołomienia | 40% / 15% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,2; Obżar. ×0,75 (Endured); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                    |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                          |
+| HP                 | 120 (+2,15 za poziom)                                                                                                                                      |
+| Szybkość           | 2–4                                                                                                                                                        |
+| Progi oszołomienia | 40% / 15% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,2; Obżar. ×0,75 (Odporna); Posępność ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1089,7 +1089,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 | Poziom      | 5                     |
 | HP          | 40 (+1 za poziom)     |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1097,13 +1097,13 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                         |
-| HP                 | 40 (+1 za poziom)                                                                                                                                         |
-| Szybkość           | 1–4                                                                                                                                                       |
-| Progi oszołomienia | 45% / 20% / 0%                                                                                                                                            |
-| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,5 (Weak); Obżar. ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                             |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                                   |
+| HP                 | 40 (+1 za poziom)                                                                                                                                                   |
+| Szybkość           | 1–4                                                                                                                                                                 |
+| Progi oszołomienia | 45% / 20% / 0%                                                                                                                                                      |
+| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Posępność ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1152,7 +1152,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 | Poziom      | 5                     |
 | HP          | 220 (+9,5 za poziom)  |
 | Sloty akcji | start: 5 · maks. 5    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1160,25 +1160,25 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 ##### Głowa
 
-| Parametr           | Wartość                                                                                                                                   |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                         |
-| HP                 | 178 (+5,12 za poziom)                                                                                                                     |
-| Szybkość           | 2–4                                                                                                                                       |
-| Progi oszołomienia | 20% / 0%                                                                                                                                  |
-| Odporności         | Cięcie ×0,5; Kłucie ×2; Żądza ×0,5 (Ineff.); Lenistwo ×1,2; Obżar. ×0,75 (Endured); Posępność ×1,2; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                           |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                 |
+| HP                 | 178 (+5,12 za poziom)                                                                                                                             |
+| Szybkość           | 2–4                                                                                                                                               |
+| Progi oszołomienia | 20% / 0%                                                                                                                                          |
+| Odporności         | Cięcie ×0,5; Kłucie ×2; Żądza ×0,5 (Nieskut.); Lenistwo ×1,2; Obżar. ×0,75 (Odporna); Posępność ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Muszla
 
-| Parametr           | Wartość                                                                                                                         |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                               |
-| HP                 | 51 (+1,46 za poziom)                                                                                                            |
-| Szybkość           | 2–4                                                                                                                             |
-| Progi oszołomienia | 60% / 30% / 0%                                                                                                                  |
-| Odporności         | Cięcie ×0,5; Obuch ×2; Żądza ×0,5 (Ineff.); Obżar. ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                    |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom             | —                                                                                                                                          |
+| HP                 | 51 (+1,46 za poziom)                                                                                                                       |
+| Szybkość           | 2–4                                                                                                                                        |
+| Progi oszołomienia | 60% / 30% / 0%                                                                                                                             |
+| Odporności         | Cięcie ×0,5; Obuch ×2; Żądza ×0,5 (Nieskut.); Obżar. ×0,75 (Odporna); Posępność ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1247,7 +1247,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 | Poziom      | 5                     |
 | HP          | 120 (+2,15 za poziom) |
 | Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1255,13 +1255,13 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                            |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                  |
-| HP                 | 120 (+2,15 za poziom)                                                                                                                              |
-| Szybkość           | 2–4                                                                                                                                                |
-| Progi oszołomienia | 40% / 15% / 0%                                                                                                                                     |
-| Odporności         | Cięcie ×0,5; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,2; Obżar. ×0,75 (Endured); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                   |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                         |
+| HP                 | 120 (+2,15 za poziom)                                                                                                                                     |
+| Szybkość           | 2–4                                                                                                                                                       |
+| Progi oszołomienia | 40% / 15% / 0%                                                                                                                                            |
+| Odporności         | Cięcie ×0,5; Kłucie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,2; Obżar. ×0,75 (Odporna); Posępność ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1310,7 +1310,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 | Poziom      | 5                     |
 | HP          | 40 (+1 za poziom)     |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1318,13 +1318,13 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                         |
-| HP                 | 40 (+1 za poziom)                                                                                                                                         |
-| Szybkość           | 1–4                                                                                                                                                       |
-| Progi oszołomienia | 45% / 20% / 0%                                                                                                                                            |
-| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,5 (Weak); Obżar. ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                             |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                                   |
+| HP                 | 40 (+1 za poziom)                                                                                                                                                   |
+| Szybkość           | 1–4                                                                                                                                                                 |
+| Progi oszołomienia | 45% / 20% / 0%                                                                                                                                                      |
+| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Posępność ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1373,7 +1373,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 | Poziom      | 5                     |
 | HP          | 40 (+1 za poziom)     |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1381,13 +1381,13 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                         |
-| HP                 | 40 (+1 za poziom)                                                                                                                                         |
-| Szybkość           | 1–4                                                                                                                                                       |
-| Progi oszołomienia | 45% / 20% / 0%                                                                                                                                            |
-| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,5 (Weak); Obżar. ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                             |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                                   |
+| HP                 | 40 (+1 za poziom)                                                                                                                                                   |
+| Szybkość           | 1–4                                                                                                                                                                 |
+| Progi oszołomienia | 45% / 20% / 0%                                                                                                                                                      |
+| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Posępność ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1436,7 +1436,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 | Poziom      | 5                     |
 | HP          | 120 (+2,15 za poziom) |
 | Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1444,13 +1444,13 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                             |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                   |
-| HP                 | 120 (+2,15 za poziom)                                                                                                                               |
-| Szybkość           | 2–4                                                                                                                                                 |
-| Progi oszołomienia | 40% / 15% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,2; Obżar. ×0,75 (Endured); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                    |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                          |
+| HP                 | 120 (+2,15 za poziom)                                                                                                                                      |
+| Szybkość           | 2–4                                                                                                                                                        |
+| Progi oszołomienia | 40% / 15% / 0%                                                                                                                                             |
+| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,2; Obżar. ×0,75 (Odporna); Posępność ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1506,7 +1506,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 | Poziom      | 5                     |
 | HP          | 40 (+1 za poziom)     |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1514,13 +1514,13 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                         |
-| HP                 | 40 (+1 za poziom)                                                                                                                                         |
-| Szybkość           | 1–4                                                                                                                                                       |
-| Progi oszołomienia | 45% / 20% / 0%                                                                                                                                            |
-| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,5 (Weak); Obżar. ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                                             |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                                   |
+| HP                 | 40 (+1 za poziom)                                                                                                                                                   |
+| Szybkość           | 1–4                                                                                                                                                                 |
+| Progi oszołomienia | 45% / 20% / 0%                                                                                                                                                      |
+| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Posępność ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1569,7 +1569,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 | Poziom      | 5                     |
 | HP          | 220 (+9,5 za poziom)  |
 | Sloty akcji | start: 5 · maks. 5    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1577,25 +1577,25 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 ##### Głowa
 
-| Parametr           | Wartość                                                                                                                                   |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                         |
-| HP                 | 178 (+5,12 za poziom)                                                                                                                     |
-| Szybkość           | 2–4                                                                                                                                       |
-| Progi oszołomienia | 20% / 0%                                                                                                                                  |
-| Odporności         | Cięcie ×0,5; Kłucie ×2; Żądza ×0,5 (Ineff.); Lenistwo ×1,2; Obżar. ×0,75 (Endured); Posępność ×1,2; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                           |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                                 |
+| HP                 | 178 (+5,12 za poziom)                                                                                                                             |
+| Szybkość           | 2–4                                                                                                                                               |
+| Progi oszołomienia | 20% / 0%                                                                                                                                          |
+| Odporności         | Cięcie ×0,5; Kłucie ×2; Żądza ×0,5 (Nieskut.); Lenistwo ×1,2; Obżar. ×0,75 (Odporna); Posępność ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Muszla
 
-| Parametr           | Wartość                                                                                                                         |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                               |
-| HP                 | 51 (+1,46 za poziom)                                                                                                            |
-| Szybkość           | 2–4                                                                                                                             |
-| Progi oszołomienia | 60% / 30% / 0%                                                                                                                  |
-| Odporności         | Cięcie ×0,5; Obuch ×2; Żądza ×0,5 (Ineff.); Obżar. ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                                    |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom             | —                                                                                                                                          |
+| HP                 | 51 (+1,46 za poziom)                                                                                                                       |
+| Szybkość           | 2–4                                                                                                                                        |
+| Progi oszołomienia | 60% / 30% / 0%                                                                                                                             |
+| Odporności         | Cięcie ×0,5; Obuch ×2; Żądza ×0,5 (Nieskut.); Obżar. ×0,75 (Odporna); Posępność ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 

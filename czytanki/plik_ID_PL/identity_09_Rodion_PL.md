@@ -7,7 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endured).
+- **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
 ## Akta więźnia
@@ -47,19 +47,19 @@
 
 > Pierwsza Tożsamość Rodion
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 0                                                           |
-| Sezon                     | 0                                                           |
-| HP                        | 78 (+2,69 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                       |
-| Poziom obrony             | poziom +0                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×2 (Fatal), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                             |
-| Grzech wyróżniony         | Obżar.                                                      |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                          |
-| Słowa kluczowe            | Krwawienie                                                  |
-| Data aktualizacji         | 20230227                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 0                                                              |
+| Sezon                     | 0                                                              |
+| HP                        | 78 (+2,69 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                          |
+| Poziom obrony             | poziom +0                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                                |
+| Grzech wyróżniony         | Obżar.                                                         |
+| Przynależność             | Limbus_Company, Limbus_Company_Lcb                             |
+| Słowa kluczowe            | Krwawienie                                                     |
+| Data aktualizacji         | 20230227                                                       |
 
 #### Umiejętność 1 (×3): Ściągnięcie
 
@@ -154,19 +154,19 @@ Przy trafieniu 50% szansy na nałożenie 1 Krwawienia.
 
 > Druga Tożsamość Rodion
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 0                                                           |
-| HP                        | 86 (+2,96 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                       |
-| Poziom obrony             | poziom +2                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×1 (Normal), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 60% / 30%                                                   |
-| Grzech wyróżniony         | Posępność                                                   |
-| Przynależność             | Black_Cloud                                                 |
-| Słowa kluczowe            | Krwawienie, Oddech                                          |
-| Data aktualizacji         | 20230227                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 0                                                              |
+| HP                        | 86 (+2,96 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                          |
+| Poziom obrony             | poziom +2                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 60% / 30%                                                      |
+| Grzech wyróżniony         | Posępność                                                      |
+| Przynależność             | Black_Cloud                                                    |
+| Słowa kluczowe            | Krwawienie, Oddech                                             |
+| Data aktualizacji         | 20230227                                                       |
 
 #### Umiejętność 1 (×3): Naostrzone Ostrze
 
@@ -289,19 +289,19 @@ Przy 5+ [Oddech] Kontra używa Umiejętności 3
 
 > Trzecia Tożsamość Rodion
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | 1                                                           |
-| HP                        | 63 (+2,17 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                       |
-| Poziom obrony             | poziom −4                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×2 (Fatal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                             |
-| Grzech wyróżniony         | Pycha                                                       |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcc                          |
-| Słowa kluczowe            | —                                                           |
-| Data aktualizacji         | 20230227                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | 1                                                              |
+| HP                        | 63 (+2,17 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                          |
+| Poziom obrony             | poziom −4                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Pycha                                                          |
+| Przynależność             | Limbus_Company, Limbus_Company_Lcc                             |
+| Słowa kluczowe            | —                                                              |
+| Data aktualizacji         | 20230227                                                       |
 
 #### Umiejętność 1 (×3): Obuch
 
@@ -398,19 +398,19 @@ Zadaje +10% obrażeń wrogom, którzy w tej turze użyli Umiejętności obrony.
 
 > Czwarta Tożsamość Rodion
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | 1                                                           |
-| HP                        | 69 (+2,39 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–6 / 2–7 / 3–7 / 3–7                                       |
-| Poziom obrony             | poziom +0                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×1 (Normal), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                             |
-| Grzech wyróżniony         | Pycha                                                       |
-| Przynależność             | N_Corp, N_Corp_Fnatic                                       |
-| Słowa kluczowe            | Krwawienie                                                  |
-| Data aktualizacji         | 20230309                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | 1                                                              |
+| HP                        | 69 (+2,39 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 2–6 / 2–7 / 3–7 / 3–7                                          |
+| Poziom obrony             | poziom +0                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Pycha                                                          |
+| Przynależność             | N_Corp, N_Corp_Fnatic                                          |
+| Słowa kluczowe            | Krwawienie                                                     |
+| Data aktualizacji         | 20230309                                                       |
 
 #### Umiejętność 1 (×3): Oddane Gwoźdźienie
 
@@ -510,19 +510,19 @@ Gdy wróg ginie, Sojusznik z najwyższą Poczytalnością zyskuje w następnej t
 
 > Piąta Tożsamość Rodion
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 2                                                           |
-| HP                        | 73 (+2,51 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                       |
-| Poziom obrony             | poziom −1                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×2 (Fatal), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                             |
-| Grzech wyróżniony         | Pycha                                                       |
-| Przynależność             | Trouble_Shooter                                             |
-| Słowa kluczowe            | Wstrząs, Ładowanie                                          |
-| Data aktualizacji         | 20230601                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 2                                                              |
+| HP                        | 73 (+2,51 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                          |
+| Poziom obrony             | poziom −1                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                                |
+| Grzech wyróżniony         | Pycha                                                          |
+| Przynależność             | Trouble_Shooter                                                |
+| Słowa kluczowe            | Wstrząs, Ładowanie                                             |
+| Data aktualizacji         | 20230601                                                       |
 
 #### Umiejętność 1 (×3): Rozkręcanie
 
@@ -640,19 +640,19 @@ Gdy 1 Sojusznik z najniższą Szybkością wywołuje [Wybuch Wstrząsu], zwięks
 
 > Szósta Tożsamość Rodion
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | 0                                                           |
-| HP                        | 88 (+3,05 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 1–3 / 2–3 / 2–4 / 2–4                                       |
-| Poziom obrony             | poziom +3                                                   |
-| Odporności                | Cięcie ×2 (Fatal), Kłucie ×1 (Normal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 55% / 20%                                                   |
-| Grzech wyróżniony         | Gniew                                                       |
-| Przynależność             | Zwei                                                        |
-| Słowa kluczowe            | Oddech                                                      |
-| Data aktualizacji         | 20230713                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | 0                                                              |
+| HP                        | 88 (+3,05 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 1–3 / 2–3 / 2–4 / 2–4                                          |
+| Poziom obrony             | poziom +3                                                      |
+| Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 55% / 20%                                                      |
+| Grzech wyróżniony         | Gniew                                                          |
+| Przynależność             | Zwei                                                           |
+| Słowa kluczowe            | Oddech                                                         |
+| Data aktualizacji         | 20230713                                                       |
 
 #### Umiejętność 1 (×3): Uważne Powstrzymywanie
 
@@ -754,19 +754,19 @@ Na początku walki Sojusznik z najniższym procentem HP zyskuje 1 Tarczy za każ
 
 > Siódma Tożsamość Rodion
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 0                                                           |
-| HP                        | 88 (+3,1 za poziom)                                         |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                       |
-| Poziom obrony             | poziom +5                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×2 (Fatal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 50%                                                         |
-| Grzech wyróżniony         | Gniew                                                       |
-| Przynależność             | Dieci                                                       |
-| Słowa kluczowe            | Zatonięcie                                                  |
-| Data aktualizacji         | 20230921                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 0                                                              |
+| HP                        | 88 (+3,1 za poziom)                                            |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                          |
+| Poziom obrony             | poziom +5                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 50%                                                            |
+| Grzech wyróżniony         | Gniew                                                          |
+| Przynależność             | Dieci                                                          |
+| Słowa kluczowe            | Zatonięcie                                                     |
+| Data aktualizacji         | 20230921                                                       |
 
 #### Umiejętność 1 (×3): Rozświetlę Twoją Pustkę
 
@@ -887,19 +887,19 @@ Na koniec tury przy 3 [Zgłębiona Wiedza] usuwa 1 negatywny efekt nałożony na
 
 > Ósma Tożsamość Rodion
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 0                                                           |
-| HP                        | 79 (+2,74 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–6 / 2–7 / 3–7 / 3–7                                       |
-| Poziom obrony             | poziom +0                                                   |
-| Odporności                | Cięcie ×2 (Fatal), Kłucie ×0,5 (Endured), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                             |
-| Grzech wyróżniony         | Lenistwo                                                    |
-| Przynależność             | Liu                                                         |
-| Słowa kluczowe            | Podpalenie                                                  |
-| Data aktualizacji         | 20240307                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 0                                                              |
+| HP                        | 79 (+2,74 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 2–6 / 2–7 / 3–7 / 3–7                                          |
+| Poziom obrony             | poziom +0                                                      |
+| Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                                |
+| Grzech wyróżniony         | Lenistwo                                                       |
+| Przynależność             | Liu                                                            |
+| Słowa kluczowe            | Podpalenie                                                     |
+| Data aktualizacji         | 20240307                                                       |
 
 #### Umiejętność 1 (×3): Ogniste Pięści
 
@@ -1026,19 +1026,19 @@ Na początku walki, jeżeli wszyscy wrogowie mają 6+ Mocy [Podpalenie], nakład
 
 > Dziewiąta Tożsamość Rodion
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | 0                                                           |
-| HP                        | 86 (+2,96 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 4–7 / 4–7                                       |
-| Poziom obrony             | poziom −1                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×2 (Fatal), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                             |
-| Grzech wyróżniony         | Zawiść                                                      |
-| Przynależność             | T_Corp                                                      |
-| Słowa kluczowe            | Wstrząs                                                     |
-| Data aktualizacji         | 20240627                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | 0                                                              |
+| HP                        | 86 (+2,96 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 4–7 / 4–7                                          |
+| Poziom obrony             | poziom −1                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                                |
+| Grzech wyróżniony         | Zawiść                                                         |
+| Przynależność             | T_Corp                                                         |
+| Słowa kluczowe            | Wstrząs                                                        |
+| Data aktualizacji         | 20240627                                                       |
 
 #### Umiejętność 1 (×3): Przygotowanie do Zbierania
 
@@ -1158,7 +1158,7 @@ Przy otrzymaniu obrażeń od wrogów posiadających [Zawieszenie Czasu] otrzymuj
 - **Wybór w walce:** Can ya speak a bit faster? You're literally wasting my time.
 - **Rozpoczęcie ataku:** This won't take long.
 - **Przełamanie wroga:** If you lack both the capability and the will to make your payments...
-- **Przełamanie:** Ugh...
+- **Przełamanie:** Ugh…
 - **Pokonanie wroga:** ... then I have no choice but to completely drain your time.
 - **Własna śmierć:** Ha... ha... so this is how... how it ends...?
 - **Udana próba:** Haah... As long as I've got time, this is a piece of cake.
@@ -1171,19 +1171,19 @@ Przy otrzymaniu obrażeń od wrogów posiadających [Zawieszenie Czasu] otrzymuj
 
 > Dziesiąta Tożsamość Rodion
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 0                                                           |
-| HP                        | 81 (+2,88 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                       |
-| Poziom obrony             | poziom +2                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×0,5 (Endured), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 60% / 30%                                                   |
-| Grzech wyróżniony         | Żądza                                                       |
-| Przynależność             | Devyat                                                      |
-| Słowa kluczowe            | Rozdarcie                                                   |
-| Data aktualizacji         | 20240919                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 0                                                              |
+| HP                        | 81 (+2,88 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                          |
+| Poziom obrony             | poziom +2                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 60% / 30%                                                      |
+| Grzech wyróżniony         | Żądza                                                          |
+| Przynależność             | Devyat                                                         |
+| Słowa kluczowe            | Rozdarcie                                                      |
+| Data aktualizacji         | 20240919                                                       |
 
 #### Umiejętność 1 (×3): Kufer Kurierski - Nóż Rozkładu
 
@@ -1340,39 +1340,39 @@ Przy Odwrócie nakłada 1 [Wzrost Mocy Starcia] w następnej turze na 2 sojuszni
 - **Rozmowa po synchronizacji 2:** Nngh, so heavy... I heard the guys down south carry around a slimmer suitcase, so what's up with us in the north getting saddled with something so bulky? I feel like I'm going to dislocate my shoulder swingin' this thing around.
 - **Bezczynność:** Hmm... I think I hid a pack of beef jerky somewhere in there... *[Unauthorized lock release outside of delivery coordinates detected]* Crap, how do I wipe that data?! *[Unauthorized behavior detected]*
 - **Synchronizacja:** Courier Trunk activation level 1... Alright, let's take care of this before it gets to 3!
-- **Wysłanie 1:** Looks like a job... Let's go, Polu. *[Activating]*
-- **Wysłanie 2:** Welp, this Poludnitsa is kinda boring, but at least she's competent~
+- **Wybór do składu 1:** Looks like a job... Let's go, Polu. *[Activating]*
+- **Wybór do składu 2:** Welp, this Poludnitsa is kinda boring, but at least she's competent~
 - **Wejście na etap:** Guys, we're gonna be late! Run!
 - **Wybór w walce:** Talk later, hmm? Can't be late for delivery.
 - **Rozpoczęcie ataku:** Get outta my way, c'mon!
 - **Przełamanie wroga:** Stop wasting my time...
-- **Przełamanie:** Ngh...
+- **Przełamanie:** Ugh…
 - **Pokonanie wroga:** ... and get outta my way!
-- **Śmierć #1:** Ah... I'll be... just another trunk recovery mission, huh...
-- **Śmierć #2:** N-no, stop! I'll get moving right now, oka— *[Trunk Activated]*
+- **Własna śmierć 1:** Ah... I'll be... just another trunk recovery mission, huh...
+- **Własna śmierć 2:** N-no, stop! I'll get moving right now, oka— *[Trunk Activated]*
 - **Udana próba:** Done. Happy now? Jeez, it's not like I'm rolling in time...
 - **Nieudana próba:** Ah... I'm not so good at these. Ugh, what a waste of my time...
 - **Zwycięstwo:** That took way longer than I expected, but... eh, better than getting devoured by the delivery box. Alrighty, let's get back on the road!
-- **Spełnienie dodatkowych warunków:** Mm~ we've got plenty of time to spare. I think we can rest up here for a meal? Guys, time to chow down!
+- **Zwycięstwo EX CLEAR:** Mm~ we've got plenty of time to spare. I think we can rest up here for a meal? Guys, time to chow down!
 - **Porażka:** ... W-we gotta try this fight again now. C'mon, let's go at 'em right now. I might be late for delivery, for real... T-then...
 
 ### 000 La Manchaland Księżniczka — Rodion
 
 > Jedenasta Tożsamość Rodion
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 5                                                           |
-| HP                        | 79 (+2,73 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 4–7 / 4–7                                       |
-| Poziom obrony             | poziom +3                                                   |
-| Odporności                | Cięcie ×2 (Fatal), Kłucie ×0,5 (Endured), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 70% / 30%                                                   |
-| Grzech wyróżniony         | Pycha                                                       |
-| Przynależność             | La_Mancha_Land                                              |
-| Słowa kluczowe            | Krwawienie, Rozdarcie                                       |
-| Data aktualizacji         | 20241114                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 5                                                              |
+| HP                        | 79 (+2,73 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 4–7 / 4–7                                          |
+| Poziom obrony             | poziom +3                                                      |
+| Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 70% / 30%                                                      |
+| Grzech wyróżniony         | Pycha                                                          |
+| Przynależność             | La_Mancha_Land                                                 |
+| Słowa kluczowe            | Krwawienie, Rozdarcie                                          |
+| Data aktualizacji         | 20241114                                                       |
 
 #### Umiejętność 1 (×3): Odejdź...
 
@@ -1593,19 +1593,19 @@ Na koniec tury zmniejsza Moc [Krwawienie] do 6 u 1 Sojusznika z najwyższą Moc�
 
 > Dwunasta Tożsamość Rodion
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 6                                                           |
-| HP                        | 69 (+2,39 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–7 / 3–7                                       |
-| Poziom obrony             | poziom +0                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×1 (Normal), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                             |
-| Grzech wyróżniony         | Pycha                                                       |
-| Przynależność             | Black_Beast_Snake, H_Corp                                   |
-| Słowa kluczowe            | Rozdarcie, Oddech                                           |
-| Data aktualizacji         | 20250515                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 6                                                              |
+| HP                        | 69 (+2,39 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–7 / 3–7                                          |
+| Poziom obrony             | poziom +0                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Pycha                                                          |
+| Przynależność             | Black_Beast_Snake, H_Corp                                      |
+| Słowa kluczowe            | Rozdarcie, Oddech                                              |
+| Data aktualizacji         | 20250515                                                       |
 
 #### Umiejętność 1 (×3): Błysk Węża
 
@@ -1734,7 +1734,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością zada wrogowi obrażenia [Rozdarcie], 
 - **Wybór w walce:** Didya call, m'lord? Feel free to summon me for anything ya need.
 - **Rozpoczęcie ataku:** Let's sink our fangs into that thing.
 - **Przełamanie wroga:** My, did I catch ya off guard?
-- **Przełamanie:** Ngh...
+- **Przełamanie:** Ugh…
 - **Pokonanie wroga:** So sloppy.
 - **Własna śmierć:** What... was the point...? All that time... I wasted... for the lord...
 - **Udana próba:** See? I'm better at this than the other snakes.
@@ -1747,19 +1747,19 @@ Gdy 1 Sojusznik z najwyższą Szybkością zada wrogowi obrażenia [Rozdarcie], 
 
 > Trzynasta Tożsamość Rodion
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | wydarzenie 9106                                             |
-| HP                        | 90 (+3,14 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                       |
-| Poziom obrony             | poziom +5                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×0,5 (Endured), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 50%                                                         |
-| Grzech wyróżniony         | Posępność                                                   |
-| Przynależność             | L_Corp                                                      |
-| Słowa kluczowe            | Ładowanie, Zatonięcie                                       |
-| Data aktualizacji         | 20250717                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | wydarzenie 9106                                                |
+| HP                        | 90 (+3,14 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                          |
+| Poziom obrony             | poziom +5                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 50%                                                            |
+| Grzech wyróżniony         | Posępność                                                      |
+| Przynależność             | L_Corp                                                         |
+| Słowa kluczowe            | Ładowanie, Zatonięcie                                          |
+| Data aktualizacji         | 20250717                                                       |
 
 #### Umiejętność 1 (×3): Sanktuarium Rycerza
 
@@ -2111,48 +2111,48 @@ Przy Poczytalności -30 lub niższej zamiast tego Monet Minus zyskują Moc Końc
 
 #### Kwestie
 
-- **Pozyskanie Persony:** All I had left was the hollow, weathered pride that I was the first one to manage you, and... you'd rather choose that kid...?
-- **Poranne pozdrowienie:** Oh... is it time already? Sorry, I was studying WAW Abnormality management all night, didn't even know it was morning. ... I'll tag in in a minute.
-- **Południowe pozdrowienie:** Welfare team doesn't have any lunch rules. You don't need to ask for my permission to eat, okay? Just go. I'll... just get a sandwich. I've got a lot on my mind and very little appetite.
-- **Wieczorne pozdrowienie:** I look down? Nah, it's gotta be the E.G.O gear... Or, maybe it's just the night getting me all sentimental. Yeah... you know how it is.
-- **Rozmowa #1:** Who's on O-01-73? Um... it's someone else on my team. So they should know better than I do, right? It's just... it's been a while since I managed that Abnormality.
-- **Rozmowa #2:** So about knights. Aren't they kind of depressing? Spending life upholding the laws of God and the pursuit of valor and justice... until one day, this feeling of doubt starts creeping in. What if everything I ever did... didn't actually protect or uphold anything? Then why… why do I even exist?
-- **Rozmowa #3:** I get this idea from time to time. That I got this E.G.O gear not because someone actually acknowledged my skill or anything... but just because I happened to survive long enough. I did everything right. Emotional state analysis, cognitive theory application... everything. If none of that was enough to get her to choose me, then...
-- **Rozmowa po Uptie #1:** Yeah... the kid's dead. It probably wasn't your fault. But here you are, wailing with all the despair the world has to offer in your bosom. ... I'm the one who originally managed you, so... I guess you're mine to deal with. Come on... let's go back, O-01-73.
-- **Rozmowa po Uptie #2:** All those swords sharpened with your tears... dozens of them... they're hurting everyone. So you don't care if everyone dies, as long as it's not that kid you chose? And you call yourself... a knight? Knights never cry, you said so yourself.
+- **Pozyskanie Tożsamości:** All I had left was the hollow, weathered pride that I was the first one to manage you, and... you'd rather choose that kid...?
+- **Poranne powitanie:** Oh... is it time already? Sorry, I was studying WAW Abnormality management all night, didn't even know it was morning. ... I'll tag in in a minute.
+- **Popołudniowe powitanie:** Welfare team doesn't have any lunch rules. You don't need to ask for my permission to eat, okay? Just go. I'll... just get a sandwich. I've got a lot on my mind and very little appetite.
+- **Wieczorne powitanie:** I look down? Nah, it's gotta be the E.G.O gear... Or, maybe it's just the night getting me all sentimental. Yeah... you know how it is.
+- **Rozmowa 1:** Who's on O-01-73? Um... it's someone else on my team. So they should know better than I do, right? It's just... it's been a while since I managed that Abnormality.
+- **Rozmowa 2:** So about knights. Aren't they kind of depressing? Spending life upholding the laws of God and the pursuit of valor and justice... until one day, this feeling of doubt starts creeping in. What if everything I ever did... didn't actually protect or uphold anything? Then why… why do I even exist?
+- **Rozmowa 3:** I get this idea from time to time. That I got this E.G.O gear not because someone actually acknowledged my skill or anything... but just because I happened to survive long enough. I did everything right. Emotional state analysis, cognitive theory application... everything. If none of that was enough to get her to choose me, then...
+- **Rozmowa po synchronizacji 1:** Yeah... the kid's dead. It probably wasn't your fault. But here you are, wailing with all the despair the world has to offer in your bosom. ... I'm the one who originally managed you, so... I guess you're mine to deal with. Come on... let's go back, O-01-73.
+- **Rozmowa po synchronizacji 2:** All those swords sharpened with your tears... dozens of them... they're hurting everyone. So you don't care if everyone dies, as long as it's not that kid you chose? And you call yourself... a knight? Knights never cry, you said so yourself.
 - **Bezczynność:** ... Mm? O-oh, it's nothing. It's just a thing that happens sometimes. Feeling low over nothing...
-- **Uptie:** I'm going to fight back with those tears and the constellations we extracted from you. It doesn't matter if I was your chosen one or not—I have to carry out the manager's orders.
-- **Wysłanie:** You need the Welfare Team's help, right?
+- **Synchronizacja:** I'm going to fight back with those tears and the constellations we extracted from you. It doesn't matter if I was your chosen one or not—I have to carry out the manager's orders.
+- **Wybór do składu:** You need the Welfare Team's help, right?
 - **Wejście na etap:** E.G.O Corrosion rate... acceptable. ... Probably.
-- **Podgląd w bitwie:** Um... can we talk later? I'm feeling a bit low.
+- **Wybór w walce:** Um... can we talk later? I'm feeling a bit low.
 - **Rozpoczęcie ataku:** Keen... and precise.
-- **Pochwianie wroga:** ... Even you must've had someone who cared about you.
-- **Pochwianie:** I swore to protect, but...
-- **Zabójstwo wroga:** ... I have a lot to protect, too.
-- **Śmierć:** Please... don't wake me up... I... wanna rest.
-- **Test zdany:** See? Trust me... and there'll never be betrayal from me.
-- **Test niezdany:** Oh... I shouldn't even have tried. Every time I do, it's...
-- **Okrzyk zwycięstwa:** Nice. Let's clean this place up and go support another hallway that needs our help. Can... somebody else handle the report, please? I just want to rest a little. Ha ha.
-- **Spełnienie dodatkowych warunków:** ... Even I've gotten a lot better than before, I think. Speaking of which, that Abnormality... the kid she blessed is gone, right? ... I wonder if they'll let me manage her again?
-- **Jęk przegranej:** I always screw everything up... and in the end, I'll fail to protect anything. Just... just end me, please... So I can't hold a blade ever again.
+- **Przełamanie wroga:** ... Even you must've had someone who cared about you.
+- **Przełamanie:** I swore to protect, but...
+- **Pokonanie wroga:** ... I have a lot to protect, too.
+- **Własna śmierć:** Please... don't wake me up... I... wanna rest.
+- **Udana próba:** See? Trust me... and there'll never be betrayal from me.
+- **Nieudana próba:** Oh... I shouldn't even have tried. Every time I do, it's...
+- **Zwycięstwo:** Nice. Let's clean this place up and go support another hallway that needs our help. Can... somebody else handle the report, please? I just want to rest a little. Ha ha.
+- **Zwycięstwo EX CLEAR:** ... Even I've gotten a lot better than before, I think. Speaking of which, that Abnormality... the kid she blessed is gone, right? ... I wonder if they'll let me manage her again?
+- **Porażka:** I always screw everything up... and in the end, I'll fail to protect anything. Just... just end me, please... So I can't hold a blade ever again.
 
 ### 000 R Corp. 4 Pack Zespół Reniferów — Rodion
 
 > Czternasta Tożsamość Rodion
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 0                                                           |
-| HP                        | 86 (+2,4 za poziom)                                         |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                       |
-| Poziom obrony             | poziom +1                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×2 (Fatal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 70% / 35%                                                   |
-| Grzech wyróżniony         | Posępność                                                   |
-| Przynależność             | R_Corp                                                      |
-| Słowa kluczowe            | Ładowanie, Zatonięcie                                       |
-| Data aktualizacji         | 20251218                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 0                                                              |
+| HP                        | 86 (+2,4 za poziom)                                            |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                          |
+| Poziom obrony             | poziom +1                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 70% / 35%                                                      |
+| Grzech wyróżniony         | Posępność                                                      |
+| Przynależność             | R_Corp                                                         |
+| Słowa kluczowe            | Ładowanie, Zatonięcie                                          |
+| Data aktualizacji         | 20251218                                                       |
 
 #### Umiejętność 1 (×3): Energetyczne Uderzenie - „Taka cena za wysłanie nas na zmiany świąteczne!”
 
@@ -2283,48 +2283,48 @@ Przy HP poniżej 35% podstawowe Umiejętności ataku zyskują Moc Końcowa +1
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Uh... Hang on a sec. I just have to top the tree, and... whew, it's done! Isn't it pretty? ... Huh?! We're setting off *now*?
-- **Poranne pozdrowienie:** Days like this, you've gotta be an early reindeer~ We were supposed to go to sleep *after* hanging up the Christmas balls, but with all the sorties and drills... There wasn't even a second to spare. Hey, Ishy, you can start from there and hang the lights~
-- **Południowe pozdrowienie:** Brace your antlers, 'cause we're having the biggest damn turkey for lunch~ Whew, it's the latest gene-jazzed deluxe bird from K Corp., and it costs a whole paycheck~ Man, good thing I wasn't the one who lost that round of rock-paper-scissors. Heheh.
-- **Wieczorne pozdrowienie:** Ugh... Not this again... the turkey I put in the oven is gonna get cold... and now I'll have to peel off all the decos, too...
-- **Rozmowa #1:** Sure, the antlers are killing me, but I'm not gonna take those painkillers 'cause today's the day I uncork that bottle! Believe me~ a nice glass of wine always works better than some stupid pill, okay?
-- **Rozmowa #2:** It's 'cause we look all grumpy, that's why the other packs don't wanna team up with us~ Maybe we can use this chance to cozy up to the others and score a nice friendly dinner too...! ... Oh, so it's not 'cause we're always so sour? They're just scared the mind whip'll zap them...?
-- **Rozmowa #3:** Mmgh, wish they'd let us ditch these battle suits and chill for a bit... This company's no joke with the rules. Well... guess orange and red capes sorta match the holiday mood, huh~
-- **Rozmowa po Uptie #1:** Hah~ What. A shit. Show. Why's this stupid bulb flickering now? It's pissing me off! Agh, ngh! How'd these wires get this tangled?! *sigh* Whatever, we gotta go! Mobilize!
-- **Rozmowa po Uptie #2:** Ha ha ha. Isn't that convenient? A quick shower with blood, and I don't even need to go out looking for a costume! And with this dangling from my head, we won't even need a tree! And would you look at that! My helmet's all red and glowy! I'm pretty much a holiday reindeer! Ha ha ha...
+- **Pozyskanie Tożsamości:** Uh... Hang on a sec. I just have to top the tree, and... whew, it's done! Isn't it pretty? ... Huh?! We're setting off *now*?
+- **Poranne powitanie:** Days like this, you've gotta be an early reindeer~ We were supposed to go to sleep *after* hanging up the Christmas balls, but with all the sorties and drills... There wasn't even a second to spare. Hey, Ishy, you can start from there and hang the lights~
+- **Popołudniowe powitanie:** Brace your antlers, 'cause we're having the biggest damn turkey for lunch~ Whew, it's the latest gene-jazzed deluxe bird from K Corp., and it costs a whole paycheck~ Man, good thing I wasn't the one who lost that round of rock-paper-scissors. Heheh.
+- **Wieczorne powitanie:** Ugh... Not this again... the turkey I put in the oven is gonna get cold... and now I'll have to peel off all the decos, too...
+- **Rozmowa 1:** Sure, the antlers are killing me, but I'm not gonna take those painkillers 'cause today's the day I uncork that bottle! Believe me~ a nice glass of wine always works better than some stupid pill, okay?
+- **Rozmowa 2:** It's 'cause we look all grumpy, that's why the other packs don't wanna team up with us~ Maybe we can use this chance to cozy up to the others and score a nice friendly dinner too...! ... Oh, so it's not 'cause we're always so sour? They're just scared the mind whip'll zap them...?
+- **Rozmowa 3:** Mmgh, wish they'd let us ditch these battle suits and chill for a bit... This company's no joke with the rules. Well... guess orange and red capes sorta match the holiday mood, huh~
+- **Rozmowa po synchronizacji 1:** Hah~ What. A shit. Show. Why's this stupid bulb flickering now? It's pissing me off! Agh, ngh! How'd these wires get this tangled?! *sigh* Whatever, we gotta go! Mobilize!
+- **Rozmowa po synchronizacji 2:** Ha ha ha. Isn't that convenient? A quick shower with blood, and I don't even need to go out looking for a costume! And with this dangling from my head, we won't even need a tree! And would you look at that! My helmet's all red and glowy! I'm pretty much a holiday reindeer! Ha ha ha...
 - **Bezczynność:** Better not cry, better not cry~ Hah...
-- **Uptie:** ... Yeah, Merry Christmas to us all. Let there be blessings or whatever to all the poor souls working the holy night away.
-- **Wysłanie:** Condensed electromagnetic wave focus, charged and ready. Ngh.
+- **Synchronizacja:** ... Yeah, Merry Christmas to us all. Let there be blessings or whatever to all the poor souls working the holy night away.
+- **Wybór do składu:** Condensed electromagnetic wave focus, charged and ready. Ngh.
 - **Wejście na etap:** So it's gonna be cold turkey... for dinner, I mean.
-- **Podgląd w bitwie:** ... Ha ha. Would ya look at that. Everybody's twinkle-twinkle.
+- **Wybór w walce:** ... Ha ha. Would ya look at that. Everybody's twinkle-twinkle.
 - **Rozpoczęcie ataku:** Why's it gotta be today...? Why's it gotta be just the 4th Pack Reindeer, why's it gotta be *just* me and my roomies for this mission, huh...?
-- **Pochwianie wroga:** Hah, I'll zap you in all the pretty colors. It's the Christmas special.
-- **Pochwianie:** Ngh, nngh...
-- **Zabójstwo wroga:** Good kids on the nice list woulda gone easy on you... agh. Too bad we're on the naughty list, huh?
-- **Śmierć:** This... is the worst... I'll be one... morbid Christmas tree...
-- **Test zdany:** Bingo! Here's a present for you!
-- **Test niezdany:** Bzzt! ...Ugh. Yeah, today's not our day, huh?
-- **Okrzyk zwycięstwa:** 3... 2... 1... And with that, Christmas is officially yesterday... Mission accomplished... and our team's down to 2.
-- **Spełnienie dodatkowych warunków:** Ooh...? Hey, we wrapped that up ahead of schedule! Y-you guys aren't all tuckered out, right? Let's head back for the Christmas feast! We just gotta reheat 'em a little, y'know...! C'mon, move your butts! We still got, like, 3 hours' til Christmas ends!
-- **Jęk przegranej:** Agh... nngh... my antlers... my head... they hurt so much... They're all gone... it's so... silent... Everyone's dead... even the guys... on my team... Was I the one who...? Ah... ahh...! Arrrgggh!!!
+- **Przełamanie wroga:** Hah, I'll zap you in all the pretty colors. It's the Christmas special.
+- **Przełamanie:** Ngh, nngh...
+- **Pokonanie wroga:** Good kids on the nice list woulda gone easy on you... agh. Too bad we're on the naughty list, huh?
+- **Własna śmierć:** This... is the worst... I'll be one... morbid Christmas tree...
+- **Udana próba:** Bingo! Here's a present for you!
+- **Nieudana próba:** Bzzt! ...Ugh. Yeah, today's not our day, huh?
+- **Zwycięstwo:** 3... 2... 1... And with that, Christmas is officially yesterday... Mission accomplished... and our team's down to 2.
+- **Zwycięstwo EX CLEAR:** Ooh...? Hey, we wrapped that up ahead of schedule! Y-you guys aren't all tuckered out, right? Let's head back for the Christmas feast! We just gotta reheat 'em a little, y'know...! C'mon, move your butts! We still got, like, 3 hours' til Christmas ends!
+- **Porażka:** Agh... nngh... my antlers... my head... they hurt so much... They're all gone... it's so... silent... Everyone's dead... even the guys... on my team... Was I the one who...? Ah... ahh...! Arrrgggh!!!
 
 ### 000 Dom Ringu Fowizmu Docent — Rodion
 
 > Piętnasta Tożsamość Rodion
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 7                                                           |
-| HP                        | 71 (+2,6 za poziom)                                         |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                       |
-| Poziom obrony             | poziom +0                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×2 (Fatal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 60% / 30%                                                   |
-| Grzech wyróżniony         | Obżar.                                                      |
-| Przynależność             | Ring_Finger, Ring_Finger_Fauvism                            |
-| Słowa kluczowe            | Krwawienie, Zatonięcie                                      |
-| Data aktualizacji         | 20260416                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 7                                                              |
+| HP                        | 71 (+2,6 za poziom)                                            |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                          |
+| Poziom obrony             | poziom +0                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 60% / 30%                                                      |
+| Grzech wyróżniony         | Obżar.                                                         |
+| Przynależność             | Ring_Finger, Ring_Finger_Fauvism                               |
+| Słowa kluczowe            | Krwawienie, Zatonięcie                                         |
+| Data aktualizacji         | 20260416                                                       |
 
 #### Umiejętność 1 (×3): Gwałtowne Przemalowanie
 
@@ -2575,48 +2575,48 @@ Nakłada poniższe efekty na Tożsamość przydzieloną najwcześniej na pozycji
 
 #### Kwestie
 
-- **Pozyskanie Persony:** I distinctly remember you people calling my work "unrefined," "savage"... So why are ya having trouble looking away now? Look at you—it's like you're in love.
-- **Poranne pozdrowienie:** Ugh~ My body says a hard "no" to starting the day with books~ But hey, what can I do about it? Newbies these days are coming in with real sharp elbows. Slack off and skip studying, and before ya know it, these Students'll be eating you for breakfast.
-- **Południowe pozdrowienie:** That ceratotaurus from before—the one we de-horned and de-hooved for that project—it's still there, right? Can you get me a few tongues from what's left? Heard something interesting when I visited District 23's gallery last time. Apparently, ceratotaurus tongues are great for sandwich fillings. Thought I'd try making one for myself!
-- **Wieczorne pozdrowienie:** Ever heard a wolf howl in the middle of the night? That low, heavy hum, brushing against every nerve fiber like fog creeping under your skin... *chuckle* The moment I heard it, I knew. That was it—I knew exactly the perfect beast I wanted to reshape and paint over.
-- **Rozmowa #1:** Ta-da! Whaddaya think? "Artwork: Dead Lake". With the Great Lake's patchwork texture as my inspiration, I took the hides of different Whales from the lake and stitched them together. Call it my signature piece! Hehe... It might even be good enough for a VIP auction, who knows? Or maybe even a pedestal of its own at the Biennale...
-- **Rozmowa #2:** The moment I saw that monster of a bear, I realized this arm had to be mine. Check it out: the springy tension in the muscle fibers, the coarse, stiff fur, and these unbreakable claws! I thought it'd be a bold, creative attempt to stitch and mesh this part with another creature that had a slightly different twist. The result? Jackpot, of course!
-- **Rozmowa #3:** Hmm... yeah, no. Turn this in as is, and the best I can give you is a D+. Art's supposed to be ferocious, vicious—enough to seize attention with just a single glimpse. Still too basic to do that? Then at least try something that drags the spectators in by the collar—give them an impression of a lifetime. That's what Fauvism's all about, you know this! If you'd rather create some half-hearted nonsense like this, go join another school.
-- **Rozmowa po Uptie #1:** I've got no use for sham spectators who panic and rinse their brains clean because they can't stomach the tableau. If you've already breathed in the sight, then let it dig a scar in your sensibilities for life. That raw, visceral affect—that's the only fauve touch laypeople like you can add to art, isn't it?
-- **Rozmowa po Uptie #2:** I never gave much of a hoot about art 'cuz I thought it was a pauper's passion. Then one day... yup, I caught a whiff. There it was, drowned out under all that musky stink of beasts... the amazing perfume of cash.
+- **Pozyskanie Tożsamości:** I distinctly remember you people calling my work "unrefined," "savage"... So why are ya having trouble looking away now? Look at you—it's like you're in love.
+- **Poranne powitanie:** Ugh~ My body says a hard "no" to starting the day with books~ But hey, what can I do about it? Newbies these days are coming in with real sharp elbows. Slack off and skip studying, and before ya know it, these Students'll be eating you for breakfast.
+- **Popołudniowe powitanie:** That ceratotaurus from before—the one we de-horned and de-hooved for that project—it's still there, right? Can you get me a few tongues from what's left? Heard something interesting when I visited District 23's gallery last time. Apparently, ceratotaurus tongues are great for sandwich fillings. Thought I'd try making one for myself!
+- **Wieczorne powitanie:** Ever heard a wolf howl in the middle of the night? That low, heavy hum, brushing against every nerve fiber like fog creeping under your skin... *chuckle* The moment I heard it, I knew. That was it—I knew exactly the perfect beast I wanted to reshape and paint over.
+- **Rozmowa 1:** Ta-da! Whaddaya think? "Artwork: Dead Lake". With the Great Lake's patchwork texture as my inspiration, I took the hides of different Whales from the lake and stitched them together. Call it my signature piece! Hehe... It might even be good enough for a VIP auction, who knows? Or maybe even a pedestal of its own at the Biennale...
+- **Rozmowa 2:** The moment I saw that monster of a bear, I realized this arm had to be mine. Check it out: the springy tension in the muscle fibers, the coarse, stiff fur, and these unbreakable claws! I thought it'd be a bold, creative attempt to stitch and mesh this part with another creature that had a slightly different twist. The result? Jackpot, of course!
+- **Rozmowa 3:** Hmm... yeah, no. Turn this in as is, and the best I can give you is a D+. Art's supposed to be ferocious, vicious—enough to seize attention with just a single glimpse. Still too basic to do that? Then at least try something that drags the spectators in by the collar—give them an impression of a lifetime. That's what Fauvism's all about, you know this! If you'd rather create some half-hearted nonsense like this, go join another school.
+- **Rozmowa po synchronizacji 1:** I've got no use for sham spectators who panic and rinse their brains clean because they can't stomach the tableau. If you've already breathed in the sight, then let it dig a scar in your sensibilities for life. That raw, visceral affect—that's the only fauve touch laypeople like you can add to art, isn't it?
+- **Rozmowa po synchronizacji 2:** I never gave much of a hoot about art 'cuz I thought it was a pauper's passion. Then one day... yup, I caught a whiff. There it was, drowned out under all that musky stink of beasts... the amazing perfume of cash.
 - **Bezczynność:** Hello? So it was you staring? Almost thought you were one of those blue-helmet pests sneaking around the Corridor uninvited.
-- **Uptie:** Hear that? That's the feral melody of bones, all taken from different creatures, finally locking together. There—just a few tendons tugged, and it all clicks right into place, clean and snug... Hey, wait up. Are ya not even gonna pretend to hear me out before making a break for it? Well, if you don't wanna... Guess I'll just have to carve it into your bones instead. That tends to leave an unforgettable *impression*.
-- **Wysłanie:** Back for another look? Knew you'd pine for my work.
+- **Synchronizacja:** Hear that? That's the feral melody of bones, all taken from different creatures, finally locking together. There—just a few tendons tugged, and it all clicks right into place, clean and snug... Hey, wait up. Are ya not even gonna pretend to hear me out before making a break for it? Well, if you don't wanna... Guess I'll just have to carve it into your bones instead. That tends to leave an unforgettable *impression*.
+- **Wybór do składu:** Back for another look? Knew you'd pine for my work.
 - **Wejście na etap:** Let's tear open some flesh and get more red into the mix.
-- **Podgląd w bitwie:** Careful. You're undressing the artwork with your eyes.
+- **Wybór w walce:** Careful. You're undressing the artwork with your eyes.
 - **Rozpoczęcie ataku:** Paletą barw, jakiej nie zobaczysz nigdzie indziej.
-- **Pochwianie wroga:** What's wrong? Did my claws get under your skin?
-- **Pochwianie:** Hmm. This material's got more bite than it looks.
-- **Zabójstwo wroga:** Adieu.
-- **Śmierć:** Hah... Wasn't planning... on marking up my stuff... with a posthumous premium this soon.
-- **Test zdany:** *chuckle* See that? Just a little touch from me and the tableau pops out with an extra kick~
-- **Test niezdany:** Needs a rougher touch for this part... Eeep! It broke!
-- **Okrzyk zwycięstwa:** Oh, wow! That's a way bigger haul than I expected. This technique... yeah, it looks useful—I'll keep that. I'll take this one too, it's got some potential as a weapon. Heh, that makes the cut. Time to head back! Just ditch the rest of these mediocre pieces.
-- **Spełnienie dodatkowych warunków:** Rough, jagged arc... and scars like threads ripped loose from a seam. Hang on, does that mean the House of Spiders actually did it? Okay, this isn't the time to be loitering here... The Maestro needs to hear this. Somewhere in this Corridor... there's a magnum opus that every Finger'll be drooling to get their hands on.
-- **Jęk przegranej:** Merde! This doesn't make any sense! I know Corporism's washed-up, but how could a Maestro's gallery be filled with mass-produced trash...? Going back empty-handed's kinda lame, though... Ah! I should probably pick up some usable tools at least. Mediocre ones too, if we can attach some kinda story to tug at the heartstrings.
+- **Przełamanie wroga:** What's wrong? Did my claws get under your skin?
+- **Przełamanie:** Hmm. This material's got more bite than it looks.
+- **Pokonanie wroga:** Adieu.
+- **Własna śmierć:** Hah... Wasn't planning... on marking up my stuff... with a posthumous premium this soon.
+- **Udana próba:** *chuckle* See that? Just a little touch from me and the tableau pops out with an extra kick~
+- **Nieudana próba:** Needs a rougher touch for this part... Eeep! It broke!
+- **Zwycięstwo:** Oh, wow! That's a way bigger haul than I expected. This technique... yeah, it looks useful—I'll keep that. I'll take this one too, it's got some potential as a weapon. Heh, that makes the cut. Time to head back! Just ditch the rest of these mediocre pieces.
+- **Zwycięstwo EX CLEAR:** Rough, jagged arc... and scars like threads ripped loose from a seam. Hang on, does that mean the House of Spiders actually did it? Okay, this isn't the time to be loitering here... The Maestro needs to hear this. Somewhere in this Corridor... there's a magnum opus that every Finger'll be drooling to get their hands on.
+- **Porażka:** Merde! This doesn't make any sense! I know Corporism's washed-up, but how could a Maestro's gallery be filled with mass-produced trash...? Going back empty-handed's kinda lame, though... Ah! I should probably pick up some usable tools at least. Mediocre ones too, if we can attach some kinda story to tug at the heartstrings.
 
 ### 000 Dom Pajęczyn: Abi Kciuka — Rodion
 
 > Szesnasta Tożsamość Rodion
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 7                                                           |
-| HP                        | 66 (+3,03 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                                       |
-| Poziom obrony             | poziom +0                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×1 (Normal), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 60%                                                         |
-| Grzech wyróżniony         | Lenistwo                                                    |
-| Przynależność             | Thumb_Finger, Spider_House, Sevenfamilies_Canceled          |
-| Słowa kluczowe            | Podpalenie, Wstrząs                                         |
-| Data aktualizacji         | 20260625                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 7                                                              |
+| HP                        | 66 (+3,03 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                                          |
+| Poziom obrony             | poziom +0                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 60%                                                            |
+| Grzech wyróżniony         | Lenistwo                                                       |
+| Przynależność             | Thumb_Finger, Spider_House, Sevenfamilies_Canceled             |
+| Słowa kluczowe            | Podpalenie, Wstrząs                                            |
+| Data aktualizacji         | 20260625                                                       |
 
 #### Umiejętność 1 (×3): Colpi di Taglio
 
@@ -3034,48 +3034,48 @@ Gdy 1 Sojusznik z najwyższą Szybkością wywołuje [Wybuch Wstrząsu] na wrogu
 
 #### Kwestie
 
-- **Pozyskanie Persony:** ... I've already waited way past what anyone oughta put up with. And right when I thought I was finally getting my ass outta this goddamn cold, what happens? My Ticket turns into blank scrap paper, all because of that mongrel brat! Ha... Haha... Gimme a fucking break.
-- **Poranne pozdrowienie:** Nngh... My fucking head's killin' me... A few bottles of vodka and I feel like I'm gonna puke my fuckin' guts out. *cough* Hey, Heathcliff! Get me some hair of the dog, stat!
-- **Południowe pozdrowienie:** Heathcliff! Ya half-assin' that drill I gave ya—Well, shit. You're actually doing it right. That's it~ Keep it up. It's pointless to question and think. Just do *exactly* as I taught ya. I gotta swing by Central for a bit. Table better be squeaky clean by the time I'm back, ya hear me? And go grab yourself something to eat in the meantime.
-- **Wieczorne pozdrowienie:** ... Fuck me, already showin' bottom? *exhale* Heathcliff, get your ass over to the shelf and get me anothe—The hell? Where the fuck did that little mutt crawl off to? Hey, Heathcliff!! You called for me, Master? Whaddaya think, dipshit?! Ya heard a ghost screamin' your name or something?! My sincerest apologies. Tsk. Tighten the fuck up! Next time I call, you'll wanna show up right that second, or I'll... Capisce? Yes, ma'am.
-- **Rozmowa #1:** Frickin' hell... After all that I went through teaching Ticket, I gotta start over from baby steps with her little brat?! This is bullshit!  *puff* That Consigliere bitch from Central hasn't said jack shit yet... And that brick-headed nutjob Yi Sang says there's no problem, either... Tsk. Fine. Guess I should get started, then.
-- **Rozmowa #2:** Yoshihide's severed more than a few things on the run, hasn't she? The price she paid's just too damn huge for her to give up that Relic—the Tiansha Star's Blade. ... Tsk. Well, havin' at least one Textbook prepped for her ain't a bad call. For all I know, she might've picked up some fuck-knows-what swordfighting style while she was gone—or got her education all messed up with nobody around to beat the proper stance into her.
-- **Rozmowa #3:** Once this shitshow is over, I'm gonna get that central Consigliere bitch to give me something for the trouble. Every last rotten bit of bullshit I'm eatin' out here better be worth a damn. First, I'll get myself reinstated, and get those bastards to cough up some cash to fix my half-crippled Ticket... And hell, Textbook can already hold his own sorry ass pretty well—might as well slap a Capo title on him... Yup, not a bad picture.
-- **Rozmowa po Uptie #1:** Yoshihide, all I gotta do is see that you're completed, and I can get it all back... My rank, tossed down the shitter... All those years wasted rotting in this filthy cesspool... And my Ticket, busted and dragging herself around like some half-dead corpse! I'll fix it all! It'll all be worth it in the end!
-- **Rozmowa po Uptie #2:** Whacked a few Nursefathers? Thinkin' you're hot shit now, are ya? ... Too bad, I'm not them. I'm not one of those washed-up morons! Ha... Haha! I'm *Rodion*. Rodion, the War Hero of Famiglia Bognatelli! I'm the motherfucker who lopped that ugly head off the Lord of Flies and lived to raise a glass to it! You? You're just some piece-of-shit brat—that pencil neck'll be hella lot easier to chop off!
+- **Pozyskanie Tożsamości:** ... I've already waited way past what anyone oughta put up with. And right when I thought I was finally getting my ass outta this goddamn cold, what happens? My Ticket turns into blank scrap paper, all because of that mongrel brat! Ha... Haha... Gimme a fucking break.
+- **Poranne powitanie:** Nngh... My fucking head's killin' me... A few bottles of vodka and I feel like I'm gonna puke my fuckin' guts out. *cough* Hey, Heathcliff! Get me some hair of the dog, stat!
+- **Popołudniowe powitanie:** Heathcliff! Ya half-assin' that drill I gave ya—Well, shit. You're actually doing it right. That's it~ Keep it up. It's pointless to question and think. Just do *exactly* as I taught ya. I gotta swing by Central for a bit. Table better be squeaky clean by the time I'm back, ya hear me? And go grab yourself something to eat in the meantime.
+- **Wieczorne powitanie:** ... Fuck me, already showin' bottom? *exhale* Heathcliff, get your ass over to the shelf and get me anothe—The hell? Where the fuck did that little mutt crawl off to? Hey, Heathcliff!! You called for me, Master? Whaddaya think, dipshit?! Ya heard a ghost screamin' your name or something?! My sincerest apologies. Tsk. Tighten the fuck up! Next time I call, you'll wanna show up right that second, or I'll... Capisce? Yes, ma'am.
+- **Rozmowa 1:** Frickin' hell... After all that I went through teaching Ticket, I gotta start over from baby steps with her little brat?! This is bullshit!  *puff* That Consigliere bitch from Central hasn't said jack shit yet... And that brick-headed nutjob Yi Sang says there's no problem, either... Tsk. Fine. Guess I should get started, then.
+- **Rozmowa 2:** Yoshihide's severed more than a few things on the run, hasn't she? The price she paid's just too damn huge for her to give up that Relic—the Tiansha Star's Blade. ... Tsk. Well, havin' at least one Textbook prepped for her ain't a bad call. For all I know, she might've picked up some fuck-knows-what swordfighting style while she was gone—or got her education all messed up with nobody around to beat the proper stance into her.
+- **Rozmowa 3:** Once this shitshow is over, I'm gonna get that central Consigliere bitch to give me something for the trouble. Every last rotten bit of bullshit I'm eatin' out here better be worth a damn. First, I'll get myself reinstated, and get those bastards to cough up some cash to fix my half-crippled Ticket... And hell, Textbook can already hold his own sorry ass pretty well—might as well slap a Capo title on him... Yup, not a bad picture.
+- **Rozmowa po synchronizacji 1:** Yoshihide, all I gotta do is see that you're completed, and I can get it all back... My rank, tossed down the shitter... All those years wasted rotting in this filthy cesspool... And my Ticket, busted and dragging herself around like some half-dead corpse! I'll fix it all! It'll all be worth it in the end!
+- **Rozmowa po synchronizacji 2:** Whacked a few Nursefathers? Thinkin' you're hot shit now, are ya? ... Too bad, I'm not them. I'm not one of those washed-up morons! Ha... Haha! I'm *Rodion*. Rodion, the War Hero of Famiglia Bognatelli! I'm the motherfucker who lopped that ugly head off the Lord of Flies and lived to raise a glass to it! You? You're just some piece-of-shit brat—that pencil neck'll be hella lot easier to chop off!
 - **Bezczynność:** ... Tsk. Great. Not a single damn idiot left to call over for a drink... Bunch of weak-ass pushovers. Got chewed up by those disgusting bugs and died like trash.
-- **Uptie:** Haha... Do you even have any idea who you forgot... what you threw away to get this far? From the first day her baby hands held a sword, all the way to the day she brought you here, I... You got any idea how I honed that Ticket of mine, day after day...? Ungrateful little bitch, how dare you forget my Ticket!
-- **Wysłanie:** Sonuvabitch... Think I'm some fuckin' pushover? C'mon, bring it on. Should've brought a Color Fixer if ya wanted the slightest bit of chance to survive this, you miserable cocksuckers...
+- **Synchronizacja:** Haha... Do you even have any idea who you forgot... what you threw away to get this far? From the first day her baby hands held a sword, all the way to the day she brought you here, I... You got any idea how I honed that Ticket of mine, day after day...? Ungrateful little bitch, how dare you forget my Ticket!
+- **Wybór do składu:** Sonuvabitch... Think I'm some fuckin' pushover? C'mon, bring it on. Should've brought a Color Fixer if ya wanted the slightest bit of chance to survive this, you miserable cocksuckers...
 - **Wejście na etap:** Keep those eyes wide open and watch.
-- **Podgląd w bitwie:** Fall back—you're gettin' in the way. Tsk. I just can't with greenhorns who haven't had a taste of the War...
+- **Wybór w walce:** Fall back—you're gettin' in the way. Tsk. I just can't with greenhorns who haven't had a taste of the War...
 - **Rozpoczęcie ataku:** Feelin' confident? Then parry this, asshole.
-- **Pochwianie wroga:** Ya know, you're one tap away from bitin' it.
-- **Pochwianie:** You've gotta be fucking kidding me...
-- **Zabójstwo wroga:** Hah! Next!
-- **Śmierć:** ... I... How could I... lose...? What... the fu...
-- **Test zdany:** *scoff* *This* is what you needed me for? Get Textbook to run your errands next time.
-- **Test niezdany:** Fuck if I know... Do I have to bother knowing shit like this...?
-- **Okrzyk zwycięstwa:** ... So *this* is the "Blade" the Fingers were clamorin' for? All this time, we busted our asses just for some fuckin' landfill? Hah, what a sick joke... And it doesn't even have a punchline. Hey, Heathcliff—on your feet, don't be a bitch! I'm callin' up Central. Ya go check which of the poor motherfuckers bought the farm.
-- **Spełnienie dodatkowych warunków:** ... What, surprised? Told ya, didn't I? I don't lose duels. Never have, never will.
-- **Jęk przegranej:** You... you little...! Heathcliff... You... You dare betray me, after everything...? Gah...
+- **Przełamanie wroga:** Ya know, you're one tap away from bitin' it.
+- **Przełamanie:** You've gotta be fucking kidding me...
+- **Pokonanie wroga:** Hah! Next!
+- **Własna śmierć:** ... I... How could I... lose...? What... the fu...
+- **Udana próba:** *scoff* *This* is what you needed me for? Get Textbook to run your errands next time.
+- **Nieudana próba:** Fuck if I know... Do I have to bother knowing shit like this...?
+- **Zwycięstwo:** ... So *this* is the "Blade" the Fingers were clamorin' for? All this time, we busted our asses just for some fuckin' landfill? Hah, what a sick joke... And it doesn't even have a punchline. Hey, Heathcliff—on your feet, don't be a bitch! I'm callin' up Central. Ya go check which of the poor motherfuckers bought the farm.
+- **Zwycięstwo EX CLEAR:** ... What, surprised? Told ya, didn't I? I don't lose duels. Never have, never will.
+- **Porażka:** You... you little...! Heathcliff... You... You dare betray me, after everything...? Gah...
 
 ### 000 Haute Couture:: Pracownia Przeróbek — Rodion
 
 > Siedemnasta Tożsamość Rodion
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 8                                                           |
-| HP                        | 72 (+3,03 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–6 / 4–6 / 4–7 / 4–7                                       |
-| Poziom obrony             | poziom +3                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×2 (Fatal), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 70% / 30%                                                   |
-| Grzech wyróżniony         | Pycha                                                       |
-| Przynależność             | Sisyphe                                                     |
-| Słowa kluczowe            | Ładowanie, Wstrząs                                          |
-| Data aktualizacji         | 20260924                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 8                                                              |
+| HP                        | 72 (+3,03 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 2–6 / 4–6 / 4–7 / 4–7                                          |
+| Poziom obrony             | poziom +3                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 70% / 30%                                                      |
+| Grzech wyróżniony         | Pycha                                                          |
+| Przynależność             | Sisyphe                                                        |
+| Słowa kluczowe            | Ładowanie, Wstrząs                                             |
+| Data aktualizacji         | 20260924                                                       |
 
 #### Umiejętność 1 (×3): Retouche
 
@@ -3277,27 +3277,27 @@ Przy 2+/3+/5+ Mocy [Bezwładność Dryfu] podstawowe Umiejętności zyskują Moc
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Shoulder seams hanging a touch too low... hems of the arm a span too short. And that loose thread sticking out of your collar would look much cleaner snipped away. Fuhu~ Lots of work to be done, this customer. So, which part would you like to have altered first?
-- **Poranne pozdrowienie:** Oh, the light's finally reaching the front door—Two-piece must've cleared out. And that means... every Noir customer who's been waiting forever for me to open is about to rush this place at once. ... The Noirs are not so fond of strangers. Buy what you need and be on your way while you still can.
-- **Południowe pozdrowienie:** The sun feels especially gentle at this hour. It warms my hair and shoulders so, so cozily that I can hardly keep my eyes open... If I'm not careful, I may doze off and forget that anyone ever came into the shop.
-- **Wieczorne pozdrowienie:** This season's bookings are already closed. I can still patch a tear or stitch up something simple, but... if you're after quality fabric, you'll have to settle in for a wait. There isn't much left here besides second-rate thread, and no amount of skill can coax fabrics of elegance and style out of that.
-- **Rozmowa #1:** As you can see, this place you've stumbled into is quite unlike the other stores. This isn't a place of exhibition, nor is it a place for finalized pieces. This is where I sell the fabrics I've been sitting here patching up in silence. Want something sturdy with fray-resistant fabric? Or if that doesn't suit your taste, I could find you a lighter checked fabric waiting to be given shape.
-- **Rozmowa #2:** Some threads have knotted themselves past the point of untangling. Others are packed so densely that there isn't room to slip the shears through. This department store is littered with loose ends and lint that nobody has bothered to trim. Every time I spot one, I feel the urge to take my scissors to it... Whatever that loose end happens to be.
-- **Rozmowa #3:** The light leaking from the Golden Resin has been drawing more worshipers these days. Did they need more than what the stern Voice of Le Noir could give them...? Then again, nothing feels quite as warm or comforting as sunlight when you're freezing your fingers off.
-- **Rozmowa po Uptie #1:** Oh, I've heard all about those red ones. *chuckle* The thread they've stitched their innards with is so conspicuously crimson that their intentions are showing through the exterior... and it can't be more obvious. Sooner or later, they'll visit to see me snipped away—they covet my Golden Fabric, and I'd be a fool not to notice how they fear all the garments my scissors may create.
-- **Rozmowa po Uptie #2:** The fabric that goes into every article of clothing within the Grand Magasin, be it desired or abhorred, begins with a single thread. Procure the thread, and we need only a nail to complete the rest. And my scissorblades, of course.
+- **Pozyskanie Tożsamości:** Shoulder seams hanging a touch too low... hems of the arm a span too short. And that loose thread sticking out of your collar would look much cleaner snipped away. Fuhu~ Lots of work to be done, this customer. So, which part would you like to have altered first?
+- **Poranne powitanie:** Oh, the light's finally reaching the front door—Two-piece must've cleared out. And that means... every Noir customer who's been waiting forever for me to open is about to rush this place at once. ... The Noirs are not so fond of strangers. Buy what you need and be on your way while you still can.
+- **Popołudniowe powitanie:** The sun feels especially gentle at this hour. It warms my hair and shoulders so, so cozily that I can hardly keep my eyes open... If I'm not careful, I may doze off and forget that anyone ever came into the shop.
+- **Wieczorne powitanie:** This season's bookings are already closed. I can still patch a tear or stitch up something simple, but... if you're after quality fabric, you'll have to settle in for a wait. There isn't much left here besides second-rate thread, and no amount of skill can coax fabrics of elegance and style out of that.
+- **Rozmowa 1:** As you can see, this place you've stumbled into is quite unlike the other stores. This isn't a place of exhibition, nor is it a place for finalized pieces. This is where I sell the fabrics I've been sitting here patching up in silence. Want something sturdy with fray-resistant fabric? Or if that doesn't suit your taste, I could find you a lighter checked fabric waiting to be given shape.
+- **Rozmowa 2:** Some threads have knotted themselves past the point of untangling. Others are packed so densely that there isn't room to slip the shears through. This department store is littered with loose ends and lint that nobody has bothered to trim. Every time I spot one, I feel the urge to take my scissors to it... Whatever that loose end happens to be.
+- **Rozmowa 3:** The light leaking from the Golden Resin has been drawing more worshipers these days. Did they need more than what the stern Voice of Le Noir could give them...? Then again, nothing feels quite as warm or comforting as sunlight when you're freezing your fingers off.
+- **Rozmowa po synchronizacji 1:** Oh, I've heard all about those red ones. *chuckle* The thread they've stitched their innards with is so conspicuously crimson that their intentions are showing through the exterior... and it can't be more obvious. Sooner or later, they'll visit to see me snipped away—they covet my Golden Fabric, and I'd be a fool not to notice how they fear all the garments my scissors may create.
+- **Rozmowa po synchronizacji 2:** The fabric that goes into every article of clothing within the Grand Magasin, be it desired or abhorred, begins with a single thread. Procure the thread, and we need only a nail to complete the rest. And my scissorblades, of course.
 - **Bezczynność:** ... There, done and done. I put in a careful whipstitch. The edge won't unravel again for a good long while.
-- **Uptie:** Torn or burnt—bring the imperfect to me, and by my fingers they will be made whole. Even the unborn... and those drifting into sleep.
-- **Wysłanie:** I can see the desire to go *snip-snip!* in your eyes. Why don't you tell me what you'd like to put the scissors to?
+- **Synchronizacja:** Torn or burnt—bring the imperfect to me, and by my fingers they will be made whole. Even the unborn... and those drifting into sleep.
+- **Wybór do składu:** I can see the desire to go *snip-snip!* in your eyes. Why don't you tell me what you'd like to put the scissors to?
 - **Wejście na etap:** Are you prepared to be snipped away?
-- **Podgląd w bitwie:** ... Which patch of fabric should I lay over that one to make the stitching easier?
+- **Wybór w walce:** ... Which patch of fabric should I lay over that one to make the stitching easier?
 - **Rozpoczęcie ataku:** From thread to needle.
-- **Pochwianie wroga:** Cut away along the grain...
-- **Pochwianie:** ... Life hanging by a thread.
-- **Zabójstwo wroga:** ... to finish the seam.
-- **Śmierć:** So it's all coming apart now... every last thread...
-- **Test zdany:** Told you, didn't I? Once I've properly folded a piece of fabric, it doesn't fray so easily.
-- **Test niezdany:** Looks like the fit was wrong. I'll have to make a few alterations.
-- **Okrzyk zwycięstwa:** You went quietly without much fuss. I suppose you really were prepared to be snipped away, hmm? As for the pieces you've left behind... Hmm, sure. I'll stitch them together nice and neat. The Noirs ought to love this.
-- **Spełnienie dodatkowych warunków:** The fabric's been cut to a flattering shape, and the needle's all threaded... Now all that's left is to stitch it in place, overcast the edges, and conceal the finish with a blind stitch. Come find me again if you ever need anything else altered. But next time... I'll be charging more eyeballs, okay?
-- **Jęk przegranej:** ... You're pretty good. Now that you've snipped me away, you've denied the Noirs any possibility of procuring my fabrics again. Those eyes of yours have beheld such a fierce pulse... So I'm sure... you'll make good use of whatever remains of me.
+- **Przełamanie wroga:** Cut away along the grain...
+- **Przełamanie:** ... Life hanging by a thread.
+- **Pokonanie wroga:** ... to finish the seam.
+- **Własna śmierć:** So it's all coming apart now... every last thread...
+- **Udana próba:** Told you, didn't I? Once I've properly folded a piece of fabric, it doesn't fray so easily.
+- **Nieudana próba:** Looks like the fit was wrong. I'll have to make a few alterations.
+- **Zwycięstwo:** You went quietly without much fuss. I suppose you really were prepared to be snipped away, hmm? As for the pieces you've left behind... Hmm, sure. I'll stitch them together nice and neat. The Noirs ought to love this.
+- **Zwycięstwo EX CLEAR:** The fabric's been cut to a flattering shape, and the needle's all threaded... Now all that's left is to stitch it in place, overcast the edges, and conceal the finish with a blind stitch. Come find me again if you ever need anything else altered. But next time... I'll be charging more eyeballs, okay?
+- **Porażka:** ... You're pretty good. Now that you've snipped me away, you've denied the Noirs any possibility of procuring my fabrics again. Those eyes of yours have beheld such a fierce pulse... So I'm sure... you'll make good use of whatever remains of me.

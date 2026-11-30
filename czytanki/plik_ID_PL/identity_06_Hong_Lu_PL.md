@@ -7,7 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endured).
+- **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
 ## Akta więźnia
@@ -47,19 +47,19 @@
 
 > Pierwsza Tożsamość Hong Lu
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 0                                                           |
-| Sezon                     | 0                                                           |
-| HP                        | 66 (+2,28 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                       |
-| Poziom obrony             | poziom −2                                                   |
-| Odporności                | Cięcie ×2 (Fatal), Kłucie ×1 (Normal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                             |
-| Grzech wyróżniony         | Pycha                                                       |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                          |
-| Słowa kluczowe            | Zatonięcie, Rozdarcie                                       |
-| Data aktualizacji         | 20230227                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 0                                                              |
+| Sezon                     | 0                                                              |
+| HP                        | 66 (+2,28 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                          |
+| Poziom obrony             | poziom −2                                                      |
+| Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Pycha                                                          |
+| Przynależność             | Limbus_Company, Limbus_Company_Lcb                             |
+| Słowa kluczowe            | Zatonięcie, Rozdarcie                                          |
+| Data aktualizacji         | 20230227                                                       |
 
 #### Umiejętność 1 (×3): Cięcie w Dół
 
@@ -153,19 +153,19 @@ Na początku walki 1 Sojusznik z najniższą Poczytalnością odzyskuje 6 Poczyt
 
 > Druga Tożsamość Hong Lu
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | 0                                                           |
-| HP                        | 76 (+2,6 za poziom)                                         |
-| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                       |
-| Poziom obrony             | poziom +1                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×1 (Normal), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                             |
-| Grzech wyróżniony         | Żądza                                                       |
-| Przynależność             | Black_Cloud                                                 |
-| Słowa kluczowe            | Krwawienie                                                  |
-| Data aktualizacji         | 20230227                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | 0                                                              |
+| HP                        | 76 (+2,6 za poziom)                                            |
+| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                          |
+| Poziom obrony             | poziom +1                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                                |
+| Grzech wyróżniony         | Żądza                                                          |
+| Przynależność             | Black_Cloud                                                    |
+| Słowa kluczowe            | Krwawienie                                                     |
+| Data aktualizacji         | 20230227                                                       |
 
 #### Umiejętność 1 (×3): Rozcięcie
 
@@ -261,19 +261,19 @@ Ostatnia moneta ostatniej Umiejętności w łańcuchu łączonej Winy nakłada 3
 
 > Trzecia Tożsamość Hong Lu
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 1                                                           |
-| HP                        | 76 (+2,6 za poziom)                                         |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                       |
-| Poziom obrony             | poziom +2                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×1 (Normal), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                             |
-| Grzech wyróżniony         | Zawiść                                                      |
-| Przynależność             | Kong_Kong                                                   |
-| Słowa kluczowe            | Krwawienie                                                  |
-| Data aktualizacji         | 20230227                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 1                                                              |
+| HP                        | 76 (+2,6 za poziom)                                            |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                          |
+| Poziom obrony             | poziom +2                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Zawiść                                                         |
+| Przynależność             | Kong_Kong                                                      |
+| Słowa kluczowe            | Krwawienie                                                     |
+| Data aktualizacji         | 20230227                                                       |
 
 #### Umiejętność 1 (×3): Nacięcie Gardła
 
@@ -378,19 +378,19 @@ Odzyskuje na początku następnej tury Poczytalność równą (Rezonans Obżarst
 
 > Czwarta Tożsamość Hong Lu
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | 0                                                           |
-| HP                        | 76 (+2,6 za poziom)                                         |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                       |
-| Poziom obrony             | poziom +1                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×2 (Fatal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 70% / 30%                                                   |
-| Grzech wyróżniony         | Posępność                                                   |
-| Przynależność             | Liu                                                         |
-| Słowa kluczowe            | Podpalenie                                                  |
-| Data aktualizacji         | 20230406                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | 0                                                              |
+| HP                        | 76 (+2,6 za poziom)                                            |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                          |
+| Poziom obrony             | poziom +1                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 70% / 30%                                                      |
+| Grzech wyróżniony         | Posępność                                                      |
+| Przynależność             | Liu                                                            |
+| Słowa kluczowe            | Podpalenie                                                     |
+| Data aktualizacji         | 20230406                                                       |
 
 #### Umiejętność 1 (×3): Rozgrzewka
 
@@ -486,19 +486,19 @@ Przy 30+ Poczytalności podstawowe Umiejętności ataku nakładają o 1 więcej 
 
 > Piąta Tożsamość Hong Lu
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 2                                                           |
-| HP                        | 99 (+3,41 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 1–5 / 2–5 / 2–6 / 2–6                                       |
-| Poziom obrony             | poziom +5                                                   |
-| Odporności                | Cięcie ×2 (Fatal), Kłucie ×0,5 (Endured), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 50%                                                         |
-| Grzech wyróżniony         | Obżar.                                                      |
-| Przynależność             | K_Corp                                                      |
-| Słowa kluczowe            | Rozdarcie                                                   |
-| Data aktualizacji         | 20230629                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 2                                                              |
+| HP                        | 99 (+3,41 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 1–5 / 2–5 / 2–6 / 2–6                                          |
+| Poziom obrony             | poziom +5                                                      |
+| Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 50%                                                            |
+| Grzech wyróżniony         | Obżar.                                                         |
+| Przynależność             | K_Corp                                                         |
+| Słowa kluczowe            | Rozdarcie                                                      |
+| Data aktualizacji         | 20230629                                                       |
 
 #### Umiejętność 1 (×3): Zatrzymaj Napastnika
 
@@ -608,19 +608,19 @@ Na początku walki daje 2 Ampułki Korp. K 1 Sojusznikowi z najniższym procente
 
 > Szósta Tożsamość Hong Lu
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | 0                                                           |
-| HP                        | 82 (+2,82 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                       |
-| Poziom obrony             | poziom +2                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×1 (Normal), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 55% / 20%                                                   |
-| Grzech wyróżniony         | Pycha                                                       |
-| Przynależność             | W_Corp                                                      |
-| Słowa kluczowe            | Rozdarcie, Ładowanie                                        |
-| Data aktualizacji         | 20230824                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | 0                                                              |
+| HP                        | 82 (+2,82 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                          |
+| Poziom obrony             | poziom +2                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 55% / 20%                                                      |
+| Grzech wyróżniony         | Pycha                                                          |
+| Przynależność             | W_Corp                                                         |
+| Słowa kluczowe            | Rozdarcie, Ładowanie                                           |
+| Data aktualizacji         | 20230824                                                       |
 
 #### Umiejętność 1 (×3): Obieg Energii
 
@@ -738,19 +738,19 @@ Sojusznik z najniższą Szybkością zyskuje 2 Pośpiechu w następnej turze, je
 
 > Siódma Tożsamość Hong Lu
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | wydarzenie 9101                                             |
-| HP                        | 69 (+2,36 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–6 / 2–7 / 3–7 / 3–7                                       |
-| Poziom obrony             | poziom −3                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×0,5 (Endured), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                             |
-| Grzech wyróżniony         | Żądza                                                       |
-| Przynależność             | Hook_Office                                                 |
-| Słowa kluczowe            | Krwawienie                                                  |
-| Data aktualizacji         | 20231026                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | wydarzenie 9101                                                |
+| HP                        | 69 (+2,36 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 2–6 / 2–7 / 3–7 / 3–7                                          |
+| Poziom obrony             | poziom −3                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Żądza                                                          |
+| Przynależność             | Hook_Office                                                    |
+| Słowa kluczowe            | Krwawienie                                                     |
+| Data aktualizacji         | 20231026                                                       |
 
 #### Umiejętność 1 (×3): Pościg
 
@@ -865,19 +865,19 @@ Gdy 1 Sojusznik z najwyższą Szybkością pokonuje wroga z Krwawieniem, zyskuje
 
 > Ósma Tożsamość Hong Lu
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 0                                                           |
-| HP                        | 79 (+2,51 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–6 / 2–7 / 3–7 / 3–7                                       |
-| Poziom obrony             | poziom −1                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×2 (Fatal), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 70% / 30%                                                   |
-| Grzech wyróżniony         | Lenistwo                                                    |
-| Przynależność             | Dieci                                                       |
-| Słowa kluczowe            | Zatonięcie                                                  |
-| Data aktualizacji         | 20240125                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 0                                                              |
+| HP                        | 79 (+2,51 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 2–6 / 2–7 / 3–7 / 3–7                                          |
+| Poziom obrony             | poziom −1                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 70% / 30%                                                      |
+| Grzech wyróżniony         | Lenistwo                                                       |
+| Przynależność             | Dieci                                                          |
+| Słowa kluczowe            | Zatonięcie                                                     |
+| Data aktualizacji         | 20240125                                                       |
 
 #### Umiejętność 1 (×3): Wydatkowanie Wiedzy
 
@@ -994,19 +994,19 @@ Gdy 1 Sojusznik z najniższą Poczytalnością Ogłusza albo pokonuje cel na kon
 
 > Dziewiąta Tożsamość Hong Lu
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 4                                                           |
-| HP                        | 70 (+2,4 za poziom)                                         |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 3–7 / 3–7                                       |
-| Poziom obrony             | poziom +0                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×0,5 (Endured), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                             |
-| Grzech wyróżniony         | Posępność                                                   |
-| Przynależność             | Yurodivy                                                    |
-| Słowa kluczowe            | Wstrząs                                                     |
-| Data aktualizacji         | 20240613                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 4                                                              |
+| HP                        | 70 (+2,4 za poziom)                                            |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 3–7 / 3–7                                          |
+| Poziom obrony             | poziom +0                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Posępność                                                      |
+| Przynależność             | Yurodivy                                                       |
+| Słowa kluczowe            | Wstrząs                                                        |
+| Data aktualizacji         | 20240613                                                       |
 
 #### Umiejętność 1 (×3): Początek Dedukcji
 
@@ -1130,19 +1130,19 @@ Gdy Tożsamość przydzielona na 1. pozycji wywołuje [Wybuch Wstrząsu] efektam
 
 > Dziesiąta Tożsamość Hong Lu
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 00                                                          |
-| Sezon                     | 5                                                           |
-| HP                        | 73 (+2,51 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                       |
-| Poziom obrony             | poziom +0                                                   |
-| Odporności                | Cięcie ×2 (Fatal), Kłucie ×0,5 (Endured), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                             |
-| Grzech wyróżniony         | Obżar.                                                      |
-| Przynależność             | Fang_Hunt                                                   |
-| Słowa kluczowe            | Rozdarcie                                                   |
-| Data aktualizacji         | 20241017                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 00                                                             |
+| Sezon                     | 5                                                              |
+| HP                        | 73 (+2,51 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                          |
+| Poziom obrony             | poziom +0                                                      |
+| Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Obżar.                                                         |
+| Przynależność             | Fang_Hunt                                                      |
+| Słowa kluczowe            | Rozdarcie                                                      |
+| Data aktualizacji         | 20241017                                                       |
 
 #### Umiejętność 1 (×3): Rozbicie
 
@@ -1268,19 +1268,19 @@ Gdy 1 Sojusznik z najwyższą Szybkością trafia wroga z [Rozdarcie], nakłada 
 
 > Jedenasta Tożsamość Hong Lu
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | wydarzenie 9105                                             |
-| HP                        | 70 (+2,4 za poziom)                                         |
-| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                       |
-| Poziom obrony             | poziom +0                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×0,5 (Endured), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 30%                                                   |
-| Grzech wyróżniony         | Lenistwo                                                    |
-| Przynależność             | Full_Stop                                                   |
-| Słowa kluczowe            | Oddech                                                      |
-| Data aktualizacji         | 20250109                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | wydarzenie 9105                                                |
+| HP                        | 70 (+2,4 za poziom)                                            |
+| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                          |
+| Poziom obrony             | poziom +0                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 70% / 30%                                                      |
+| Grzech wyróżniony         | Lenistwo                                                       |
+| Przynależność             | Full_Stop                                                      |
+| Słowa kluczowe            | Oddech                                                         |
+| Data aktualizacji         | 20250109                                                       |
 
 #### Umiejętność 1 (×3): Oddaj Strzał
 
@@ -1553,7 +1553,7 @@ Tożsamość sojusznika z największą liczbą [Amunicja] zadaje +10% obrażeń 
 - **Wybór w walce:** Nervous? Take a deep, deep breath—it'll help.
 - **Rozpoczęcie ataku:** Target in sight. One O'clock.
 - **Przełamanie wroga:** You don't really know what you're doing, do you~?
-- **Przełamanie:** Ugh...!
+- **Przełamanie:** Ugh…
 - **Pokonanie wroga:** Next target.
 - **Własna śmierć:** Looks like I was the one who was made light of…
 - **Udana próba:** Everything can be made manageable with a plan.
@@ -1566,19 +1566,19 @@ Tożsamość sojusznika z największą liczbą [Amunicja] zadaje +10% obrażeń 
 
 > Dwunasta Tożsamość Hong Lu
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 0                                                           |
-| HP                        | 65 (+2,39 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                       |
-| Poziom obrony             | poziom −1                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×2 (Fatal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                             |
-| Grzech wyróżniony         | Obżar.                                                      |
-| Przynależność             | R_Corp                                                      |
-| Słowa kluczowe            | Ładowanie, Zatonięcie                                       |
-| Data aktualizacji         | 20250430                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 0                                                              |
+| HP                        | 65 (+2,39 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                          |
+| Poziom obrony             | poziom −1                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Obżar.                                                         |
+| Przynależność             | R_Corp                                                         |
+| Słowa kluczowe            | Ładowanie, Zatonięcie                                          |
+| Data aktualizacji         | 20250430                                                       |
 
 #### Umiejętność 1 (×3): Energetyczne Uderzenie
 
@@ -1748,19 +1748,19 @@ Gdy 1 Sojusznik z najwyższym [Ładowanie] użyje podstawowej Umiejętności ata
 
 > Trzynasta Tożsamość Hong Lu
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 6                                                           |
-| HP                        | 60 (+2,2 za poziom)                                         |
-| Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                       |
-| Poziom obrony             | poziom −2                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×1 (Normal), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35%                                                   |
-| Grzech wyróżniony         | Posępność                                                   |
-| Przynależność             | H_Corp, Family_Ga_Canceled                                  |
-| Słowa kluczowe            | Rozdarcie, Oddech                                           |
-| Data aktualizacji         | 20250814                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 6                                                              |
+| HP                        | 60 (+2,2 za poziom)                                            |
+| Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                          |
+| Poziom obrony             | poziom −2                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 65% / 35%                                                      |
+| Grzech wyróżniony         | Posępność                                                      |
+| Przynależność             | H_Corp, Family_Ga_Canceled                                     |
+| Słowa kluczowe            | Rozdarcie, Oddech                                              |
+| Data aktualizacji         | 20250814                                                       |
 
 #### Umiejętność 1 (×3): Pragnę Otworzyć Drogę
 
@@ -1995,48 +1995,48 @@ Tożsamość z najniższym procentem obecnego HP zadaje +(rodzaje Obrzędów Śm
 
 #### Kwestie
 
-- **Pozyskanie Persony:** So this is what Daguanyuan looks like from the zenith of Hongyuan, huh? Fuhu, then I suppose... ... I have need of this pretense no longer.
-- **Poranne pozdrowienie:** It was too long. Every morning, I'd go greet my grandmother, pay my respects to those desiccated elders with a false, insouciant smile and... hah. Entertain them. But no more.
-- **Południowe pozdrowienie:** All that has ever brought me happiness and joy... I buried them beyond the veil of oblivion, beside the horrid memories of that day. Why exhume it now, when I will find only a hollow grave there—an empty chasm, like my rotting, festering left eye socket?
-- **Wieczorne pozdrowienie:** Have I not commanded that you do not disturb me at night, when this lingering pain haunts my eye? Leave. Hongyuan has already seen too much death for me to execute you for this failing. The bodies I felled could form a mountain to reach the iron sky.
-- **Rozmowa #1:** The seat of Daguanyuan's Hierarch, beholden to the cretins they revered as elders, is no more. I will wrest the banners of the four great houses that once manipulated Hongyuan to their whims and cast them in the dirt. Henceforth... I shall be the sole, absolute lord of Hongyuan.
-- **Rozmowa #2:** You're that curious about these bandages...? Heh, okay. They weren't always this red, you know? These used to be just bandages. But... this hollow where the eye used to be never stops weeping this black, putrid blood, and try as I might... I could never stanch it. So they're always... drenched in this shade of red.
-- **Rozmowa #3:** Ah... with you in my hands, the twelve branches of the Heishou are now mine. Why did you resist, hm? You've cost me the precious Heishou... I shall visit the Heishou-Xianren tomorrow myself. I can't seem to have any real 'dialogue' with you Adepts.
-- **Rozmowa po Uptie #1:** On the day ruin came to the Kong Family, I plucked this abominable jade out of my eye, tainting this once jade-hued cloth red. The hollow where the precious jade of the Jia family once lay wept bloody tears like... crimson dewdrops(紅露 - Hóng Lù). Thus, Hong Lu it is.
-- **Rozmowa po Uptie #2:** The four great houses are no more—you are now nothing more than insignificant nobodies, to disappear amongst the teeming masses, for the Lord of Hongyuan rules alone. Thus, choose now: fall, swathed in the banners of your families, or prosper, beneath Hongyuan's will.
+- **Pozyskanie Tożsamości:** So this is what Daguanyuan looks like from the zenith of Hongyuan, huh? Fuhu, then I suppose... ... I have need of this pretense no longer.
+- **Poranne powitanie:** It was too long. Every morning, I'd go greet my grandmother, pay my respects to those desiccated elders with a false, insouciant smile and... hah. Entertain them. But no more.
+- **Popołudniowe powitanie:** All that has ever brought me happiness and joy... I buried them beyond the veil of oblivion, beside the horrid memories of that day. Why exhume it now, when I will find only a hollow grave there—an empty chasm, like my rotting, festering left eye socket?
+- **Wieczorne powitanie:** Have I not commanded that you do not disturb me at night, when this lingering pain haunts my eye? Leave. Hongyuan has already seen too much death for me to execute you for this failing. The bodies I felled could form a mountain to reach the iron sky.
+- **Rozmowa 1:** The seat of Daguanyuan's Hierarch, beholden to the cretins they revered as elders, is no more. I will wrest the banners of the four great houses that once manipulated Hongyuan to their whims and cast them in the dirt. Henceforth... I shall be the sole, absolute lord of Hongyuan.
+- **Rozmowa 2:** You're that curious about these bandages...? Heh, okay. They weren't always this red, you know? These used to be just bandages. But... this hollow where the eye used to be never stops weeping this black, putrid blood, and try as I might... I could never stanch it. So they're always... drenched in this shade of red.
+- **Rozmowa 3:** Ah... with you in my hands, the twelve branches of the Heishou are now mine. Why did you resist, hm? You've cost me the precious Heishou... I shall visit the Heishou-Xianren tomorrow myself. I can't seem to have any real 'dialogue' with you Adepts.
+- **Rozmowa po synchronizacji 1:** On the day ruin came to the Kong Family, I plucked this abominable jade out of my eye, tainting this once jade-hued cloth red. The hollow where the precious jade of the Jia family once lay wept bloody tears like... crimson dewdrops(紅露 - Hóng Lù). Thus, Hong Lu it is.
+- **Rozmowa po synchronizacji 2:** The four great houses are no more—you are now nothing more than insignificant nobodies, to disappear amongst the teeming masses, for the Lord of Hongyuan rules alone. Thus, choose now: fall, swathed in the banners of your families, or prosper, beneath Hongyuan's will.
 - **Bezczynność:** ... Did you expect shadows to hide you from my sight? Hmmh... I grow tired of this.
-- **Uptie:** Adepts of each Branch shall heed me: your Lord finds this present circumstance... utterly vexing. Educate them. Teach them what conclusion awaits those who dare wield the blade of rebellion to recalcitrate against their Lord.
-- **Wysłanie:** The Lord of Hongyuan marches to war.
+- **Synchronizacja:** Adepts of each Branch shall heed me: your Lord finds this present circumstance... utterly vexing. Educate them. Teach them what conclusion awaits those who dare wield the blade of rebellion to recalcitrate against their Lord.
+- **Wybór do składu:** The Lord of Hongyuan marches to war.
 - **Wejście na etap:** Heed my command, twelve beasts(十二獸)—assemble.
-- **Podgląd w bitwie:** I rule with blood.
+- **Wybór w walce:** I rule with blood.
 - **Rozpoczęcie ataku:** Unleash the beasts.
-- **Pochwianie wroga:** To let oneself be shaken by this siltcurrent...
-- **Pochwianie:** ... Such insolence.
-- **Zabójstwo wroga:** Never shall the green within you wake.
-- **Śmierć:** Reflecting back on the road that’s led me here, this is… but another path that I must take…
-- **Test zdany:** I will not pretend ignorance before understanding.
-- **Test niezdany:** Pretense of understanding may not have been a wise decision.
-- **Okrzyk zwycięstwa:** Withdraw now, Heishou of mine. The infestation from Daguanyuan shall reign no more. I hold you in odium, you hateful vermin whose sole pursuit in life is to cling to it; die, and become manure for Hongyuan's growth.
-- **Spełnienie dodatkowych warunków:** Yet another line is drawn: the stroke opens a path anew, blood as its ink... but with time, Hongyuan shall learn how I, Hong Lu, have reshaped this land's destiny.
-- **Jęk przegranej:** When has the first attempt ever perfected anything? Never, not once since I departed Daguanyuan. I need only bleed and struggle until it is over. ... I have more than enough venom to see it through, after all.
+- **Przełamanie wroga:** To let oneself be shaken by this siltcurrent...
+- **Przełamanie:** ... Such insolence.
+- **Pokonanie wroga:** Never shall the green within you wake.
+- **Własna śmierć:** Reflecting back on the road that’s led me here, this is… but another path that I must take…
+- **Udana próba:** I will not pretend ignorance before understanding.
+- **Nieudana próba:** Pretense of understanding may not have been a wise decision.
+- **Zwycięstwo:** Withdraw now, Heishou of mine. The infestation from Daguanyuan shall reign no more. I hold you in odium, you hateful vermin whose sole pursuit in life is to cling to it; die, and become manure for Hongyuan's growth.
+- **Zwycięstwo EX CLEAR:** Yet another line is drawn: the stroke opens a path anew, blood as its ink... but with time, Hongyuan shall learn how I, Hong Lu, have reshaped this land's destiny.
+- **Porażka:** When has the first attempt ever perfected anything? Never, not once since I departed Daguanyuan. I need only bleed and struggle until it is over. ... I have more than enough venom to see it through, after all.
 
 ### 000 Dom Pajęczyn: Ringu Abi — Hong Lu
 
 > Czternasta Tożsamość Hong Lu
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 7                                                           |
-| HP                        | 66 (+3,03 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                                       |
-| Poziom obrony             | poziom +2                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×1 (Normal), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 50%                                                         |
-| Grzech wyróżniony         | Pycha                                                       |
-| Przynależność             | Ring_Finger_Physical, Ring_Finger, Spider_House             |
-| Słowa kluczowe            | Krwawienie, Ładowanie                                       |
-| Data aktualizacji         | 20260402                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 7                                                              |
+| HP                        | 66 (+3,03 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                                          |
+| Poziom obrony             | poziom +2                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 50%                                                            |
+| Grzech wyróżniony         | Pycha                                                          |
+| Przynależność             | Ring_Finger_Physical, Ring_Finger, Spider_House                |
+| Słowa kluczowe            | Krwawienie, Ładowanie                                          |
+| Data aktualizacji         | 20260402                                                       |
 
 #### Umiejętność 1 (×3): Anatomizacja
 
@@ -2422,48 +2422,48 @@ Na koniec tury nakłada w następnej turze 2 [Spadek Poziomu Ataku] i zwiększa 
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Let us explore together—the pulsations of your remaining life.
-- **Poranne pozdrowienie:** Those who lead an artist's life ought to cultivate the habit of rising early. Generous morning hours provide ample time for exhibition preparation and last-minute touch-ups.
-- **Południowe pozdrowienie:** I'm sorry, Faust—we'll have to postpone our scheduled critique from today to tomorrow. A fellow Maestro has sought my counsel on gallery management, so I will be visiting theirs for a spell. I entrust my gallery to your hands in my absence. This shouldn't need mentioning, but please make sure not to let Rodion, that drunkard, take a single step into my gallery.
-- **Wieczorne pozdrowienie:** In the small hours of the night, and the subsequent hours in anticipation of dawn's incipience... the incessant whispers of inspiration find me like divine revelation. For us artists, that is the proverbial "golden hour." The aorta pulses like the rivers that flow in the City's elsewheres, while the capillaries' stems and extremities spread like a sheet of star-studded firmament. Oh... How fascinating, that such macroscopic gaze can be drawn from such minusculus! Yet, once the enchanted hours pass... I am confronted by the realization that my creation is middling at best.
-- **Rozmowa #1:** I venture to say my corner of the Corridors is hardly ever graced by visitors. Still, with such a large audience peering through my jade eye as my witness, I must remain vigilant in keeping my exhibits well-cared for.
-- **Rozmowa #2:** "Each pulsation of the venous blue, currents to where the bloodroot red withdrew." A line from a poem of mine, visualizing the contrast between veins and arteries. I don't enjoy it as much as I do sculpture of the corpus, but I do find composing poetry an enjoyable pastime. I often write a short verse when I come across a piece of art I enjoy.
-- **Rozmowa #3:** I had once tried, despite my insufficient knowledge, to "pick my brain." It was a failed attempt to adjust the volume of my brain by carving and trimming it. Had I known the sheer difficulty of molding one's own brain when limited to relying only on the tactile senses of the hands... Well, I wouldn't have had to cover a part of my corpus with this headpiece.
-- **Rozmowa po Uptie #1:** I have no misgivings about learning what is alien to me. I will study and layer without hesitation the Fauvists' brutality, the Cubists' cold-bloodedness, the Pointillists' compulsion, the Suprematists' pure-bloodedness, and eventually... Well, who knows? Perhaps inspiration will find me once more and conceive a new masterpiece that will leave its mark in history.
-- **Rozmowa po Uptie #2:** In this gallery, we stand atop the strata of my techniques and inspirations. Every piece in this exhibition is a result of a painstaking process that involves the deconstruction of reflexive neural pathways, which is then followed by the restructuring thereof—the foundation of which lies in the contraction and elongation of myofibers. That is why even the slightest tug of this string of sinew... results in such a wonderful cross-disciplinary "collaboration."
+- **Pozyskanie Tożsamości:** Let us explore together—the pulsations of your remaining life.
+- **Poranne powitanie:** Those who lead an artist's life ought to cultivate the habit of rising early. Generous morning hours provide ample time for exhibition preparation and last-minute touch-ups.
+- **Popołudniowe powitanie:** I'm sorry, Faust—we'll have to postpone our scheduled critique from today to tomorrow. A fellow Maestro has sought my counsel on gallery management, so I will be visiting theirs for a spell. I entrust my gallery to your hands in my absence. This shouldn't need mentioning, but please make sure not to let Rodion, that drunkard, take a single step into my gallery.
+- **Wieczorne powitanie:** In the small hours of the night, and the subsequent hours in anticipation of dawn's incipience... the incessant whispers of inspiration find me like divine revelation. For us artists, that is the proverbial "golden hour." The aorta pulses like the rivers that flow in the City's elsewheres, while the capillaries' stems and extremities spread like a sheet of star-studded firmament. Oh... How fascinating, that such macroscopic gaze can be drawn from such minusculus! Yet, once the enchanted hours pass... I am confronted by the realization that my creation is middling at best.
+- **Rozmowa 1:** I venture to say my corner of the Corridors is hardly ever graced by visitors. Still, with such a large audience peering through my jade eye as my witness, I must remain vigilant in keeping my exhibits well-cared for.
+- **Rozmowa 2:** "Each pulsation of the venous blue, currents to where the bloodroot red withdrew." A line from a poem of mine, visualizing the contrast between veins and arteries. I don't enjoy it as much as I do sculpture of the corpus, but I do find composing poetry an enjoyable pastime. I often write a short verse when I come across a piece of art I enjoy.
+- **Rozmowa 3:** I had once tried, despite my insufficient knowledge, to "pick my brain." It was a failed attempt to adjust the volume of my brain by carving and trimming it. Had I known the sheer difficulty of molding one's own brain when limited to relying only on the tactile senses of the hands... Well, I wouldn't have had to cover a part of my corpus with this headpiece.
+- **Rozmowa po synchronizacji 1:** I have no misgivings about learning what is alien to me. I will study and layer without hesitation the Fauvists' brutality, the Cubists' cold-bloodedness, the Pointillists' compulsion, the Suprematists' pure-bloodedness, and eventually... Well, who knows? Perhaps inspiration will find me once more and conceive a new masterpiece that will leave its mark in history.
+- **Rozmowa po synchronizacji 2:** In this gallery, we stand atop the strata of my techniques and inspirations. Every piece in this exhibition is a result of a painstaking process that involves the deconstruction of reflexive neural pathways, which is then followed by the restructuring thereof—the foundation of which lies in the contraction and elongation of myofibers. That is why even the slightest tug of this string of sinew... results in such a wonderful cross-disciplinary "collaboration."
 - **Bezczynność:** What do you see... in this piece? I am curious to hear your impressions.
-- **Uptie:** Allow me to play the curator for our guests—from kitsch to avant-garde, delving deep into each trend of art movement.
-- **Wysłanie:** Preparations for the exhibition have covered all corners.
+- **Synchronizacja:** Allow me to play the curator for our guests—from kitsch to avant-garde, delving deep into each trend of art movement.
+- **Wybór do składu:** Preparations for the exhibition have covered all corners.
 - **Wejście na etap:** There's no rush. Andante, andante.
-- **Podgląd w bitwie:** Shh. Please be silent while viewing an exhibition.
+- **Wybór w walce:** Shh. Please be silent while viewing an exhibition.
 - **Rozpoczęcie ataku:** Please, do share your impressions!
-- **Pochwianie wroga:** Have you any last words to impart to the world...?
-- **Pochwianie:** Perhaps my... eye for sublimity was lacking...
-- **Zabójstwo wroga:** Ah... What a wonderful cry of death.
-- **Śmierć:** It's you... My undertaker...
-- **Test zdany:** What a beautiful hue it has. A piece worthy of its own pedestal.
-- **Test niezdany:** Rejected. Presenting this failure at an exhibition would be nothing short of an embarrassment.
-- **Okrzyk zwycięstwa:** It is indeed a shame that certain imperfections marred this exhibition, but... I am relieved that at least one of the audience has found it to be acceptable. Perhaps I need pursue a fresher approach—which makes the recent influx of "raw" materials quite opportune.
-- **Spełnienie dodatkowych warunków:** Each loop of the triple-coiled ring on a Maestro's fourth finger represents an art piece that established the Maestro's claim to the title. Though it may be true that my more recent output has not been as resonant with the wider audience as my past oeuvre used to be...  ... they hardly pale before my rings in my eyes. Fuhu.
-- **Jęk przegranej:** ... I have but one final request. How did my gallery appear... reflected in your eyes? Do you know... what was wanting...? Why could I not recreate... the magnum opus from so long ago...?
+- **Przełamanie wroga:** Have you any last words to impart to the world...?
+- **Przełamanie:** Perhaps my... eye for sublimity was lacking...
+- **Pokonanie wroga:** Ah... What a wonderful cry of death.
+- **Własna śmierć:** It's you... My undertaker...
+- **Udana próba:** What a beautiful hue it has. A piece worthy of its own pedestal.
+- **Nieudana próba:** Rejected. Presenting this failure at an exhibition would be nothing short of an embarrassment.
+- **Zwycięstwo:** It is indeed a shame that certain imperfections marred this exhibition, but... I am relieved that at least one of the audience has found it to be acceptable. Perhaps I need pursue a fresher approach—which makes the recent influx of "raw" materials quite opportune.
+- **Zwycięstwo EX CLEAR:** Each loop of the triple-coiled ring on a Maestro's fourth finger represents an art piece that established the Maestro's claim to the title. Though it may be true that my more recent output has not been as resonant with the wider audience as my past oeuvre used to be...  ... they hardly pale before my rings in my eyes. Fuhu.
+- **Porażka:** ... I have but one final request. How did my gallery appear... reflected in your eyes? Do you know... what was wanting...? Why could I not recreate... the magnum opus from so long ago...?
 
 ### 000 Łowca S Corp. Ch'unokkun — Hong Lu
 
 > Piętnasta Tożsamość Hong Lu
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 7                                                           |
-| HP                        | 84 (+2,9 za poziom)                                         |
-| Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                       |
-| Poziom obrony             | poziom +2                                                   |
-| Odporności                | Cięcie ×0,5 (Endured), Kłucie ×2 (Fatal), Obuch ×1 (Normal) |
-| Progi Stagger (HP)        | 55% / 20%                                                   |
-| Grzech wyróżniony         | Obżar.                                                      |
-| Przynależność             | S_Corp                                                      |
-| Słowa kluczowe            | Krwawienie, Oddech                                          |
-| Data aktualizacji         | 20260611                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 7                                                              |
+| HP                        | 84 (+2,9 za poziom)                                            |
+| Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                          |
+| Poziom obrony             | poziom +2                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
+| Progi Oszołomienia (HP)   | 55% / 20%                                                      |
+| Grzech wyróżniony         | Obżar.                                                         |
+| Przynależność             | S_Corp                                                         |
+| Słowa kluczowe            | Krwawienie, Oddech                                             |
+| Data aktualizacji         | 20260611                                                       |
 
 #### Umiejętność 1 (×3): Naciąganie Wiązadeł Ohra
 
@@ -2621,48 +2621,48 @@ Gdy 1 Sojusznik przydzielony najwcześniej na pozycji atakuje wroga z [Spętanie
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Hehe, haven't I warned you already? Jump as it might, a flea can't escape the hand closing over it~
-- **Poranne pozdrowienie:** I still have a whole list of runaway Nobis to catch... Mmh. Ah, I can't do this anymore. I'm too sleepy after hunting them all night. Why don't we resume the hunt around... *yawn* ... around noon?
-- **Południowe pozdrowienie:** I don't know... We still have some time before we have to leave. How about we stop by a jumak for a quick meal? We'll be running ourselves ragged till sundown once we head out, best we do that on a full belly~ Excuse me, good ma'am~! Two bowls of hot gukbap over here, please~
-- **Wieczorne pozdrowienie:** Look how the moon hangs so bright in the sky, its light leaving no corner covered by shadows in these alleyways. Hide if you want~ run if you must~ But I'll still find you and drag you back.
-- **Rozmowa #1:** "When bone cleaves to flesh as flesh to bone, tears of blood shall flood the streets." Quite an apt turn of phrase, isn't it? With the Court Circles of Sal and Ppyeo colluding, poor Pi's always bleeding like a stuck pig~ That makes it a good hunting season for us Ch'unokkuns. You run away, we catch you, you run away again, we catch you again... Why, I suppose we have you to thank for fattening our bottom line!
-- **Rozmowa #2:** Did you hear? The word on the street is that some scientists in the "Pi (Blood)" faction have been slipping away one after another to T Corp. Fuhu, I wonder why they're so intent on leaving when life'll be just as grueling there as it is here? "Anywhere's better than here," they must've told themselves... Few hopes are more hollow than that, wouldn't you agree?
-- **Rozmowa #3:** If you want to find work as a Ch'unokkun, this Scouring Hunterband is a must-have. Just draw it down over your eyes, and you can see clear as day even at night. You can even get directions along the road, too... and, with the proper authorization, you get to take a little peek at the S Corp. residents' identifications, too~
-- **Rozmowa po Uptie #1:** I understand—it's a bit of a hassle to move around after having your flesh and tendons ripped out with a sawblade... but for the tenth time, I'm not going to kill you. I would've used the other side of the blade to chop your head clean off if I wanted to~ But, hmm~ I'm not about to grant you such an easy way out. So why don't we hurry along nice and easy, hm?
-- **Rozmowa po Uptie #2:** I don't know which Court Circle you were a part of, but if they felt it was necessary to Brand you, you must've been a big deal! They don't burn Brands into just anyone for committing a crime, after all. Either you're indispensable to S Corp., or committed high treason, or perhaps... Hm, maybe you're an excellent Mugwan whose strength had to be pressed down and kept in check?
+- **Pozyskanie Tożsamości:** Hehe, haven't I warned you already? Jump as it might, a flea can't escape the hand closing over it~
+- **Poranne powitanie:** I still have a whole list of runaway Nobis to catch... Mmh. Ah, I can't do this anymore. I'm too sleepy after hunting them all night. Why don't we resume the hunt around... *yawn* ... around noon?
+- **Popołudniowe powitanie:** I don't know... We still have some time before we have to leave. How about we stop by a jumak for a quick meal? We'll be running ourselves ragged till sundown once we head out, best we do that on a full belly~ Excuse me, good ma'am~! Two bowls of hot gukbap over here, please~
+- **Wieczorne powitanie:** Look how the moon hangs so bright in the sky, its light leaving no corner covered by shadows in these alleyways. Hide if you want~ run if you must~ But I'll still find you and drag you back.
+- **Rozmowa 1:** "When bone cleaves to flesh as flesh to bone, tears of blood shall flood the streets." Quite an apt turn of phrase, isn't it? With the Court Circles of Sal and Ppyeo colluding, poor Pi's always bleeding like a stuck pig~ That makes it a good hunting season for us Ch'unokkuns. You run away, we catch you, you run away again, we catch you again... Why, I suppose we have you to thank for fattening our bottom line!
+- **Rozmowa 2:** Did you hear? The word on the street is that some scientists in the "Pi (Blood)" faction have been slipping away one after another to T Corp. Fuhu, I wonder why they're so intent on leaving when life'll be just as grueling there as it is here? "Anywhere's better than here," they must've told themselves... Few hopes are more hollow than that, wouldn't you agree?
+- **Rozmowa 3:** If you want to find work as a Ch'unokkun, this Scouring Hunterband is a must-have. Just draw it down over your eyes, and you can see clear as day even at night. You can even get directions along the road, too... and, with the proper authorization, you get to take a little peek at the S Corp. residents' identifications, too~
+- **Rozmowa po synchronizacji 1:** I understand—it's a bit of a hassle to move around after having your flesh and tendons ripped out with a sawblade... but for the tenth time, I'm not going to kill you. I would've used the other side of the blade to chop your head clean off if I wanted to~ But, hmm~ I'm not about to grant you such an easy way out. So why don't we hurry along nice and easy, hm?
+- **Rozmowa po synchronizacji 2:** I don't know which Court Circle you were a part of, but if they felt it was necessary to Brand you, you must've been a big deal! They don't burn Brands into just anyone for committing a crime, after all. Either you're indispensable to S Corp., or committed high treason, or perhaps... Hm, maybe you're an excellent Mugwan whose strength had to be pressed down and kept in check?
 - **Bezczynność:** ... You weren't thinking of running away, were you?
-- **Uptie:** All right, be a nice Nobi and come on out, so I can tie you up like the convict that you are! Let's not keep my Scarlet Bonds waiting, okay?
-- **Wysłanie:** If you've called for me... Aha. A runaway Nobi to hunt, yes?
+- **Synchronizacja:** All right, be a nice Nobi and come on out, so I can tie you up like the convict that you are! Let's not keep my Scarlet Bonds waiting, okay?
+- **Wybór do składu:** If you've called for me... Aha. A runaway Nobi to hunt, yes?
 - **Wejście na etap:** Time to hunt down the goods for their masters~
-- **Podgląd w bitwie:** Oops. Careful, please! I almost mistook you for a Nobi and tied you up on the spot~
+- **Wybór w walce:** Oops. Careful, please! I almost mistook you for a Nobi and tied you up on the spot~
 - **Rozpoczęcie ataku:** Round them up by the ropeful!
-- **Pochwianie wroga:** If you so dread being taken back...
-- **Pochwianie:** Khh...
-- **Zabójstwo wroga:** ... Let me bring back your head, at least!
-- **Śmierć:** ... To think that the hunter... would be hunted instead... Gah...!
-- **Test zdany:** You're bound to pick up all sorts of useful little tricks when you chase people for a living~
-- **Test niezdany:** Well... It's fine! This wasn't a Nobi hunt anyway.
-- **Okrzyk zwycięstwa:** A few managed to wriggle loose, yes... But there's no shortage of Nobis to chase and catch, is there? There are foolish commonfolk scaling the walls to flee into the other Districts even as we speak. Let's not get too high or low over this one chase. We'll cast the Bonds better next time!
-- **Spełnienie dodatkowych warunków:** We've rounded up the last of the Nobi on the wanted writ... Picked up a few Branded ones, too, so that's a bonus... Haha, perhaps we should treat ourselves to a modest little feast of meat and wine?
-- **Jęk przegranej:** Oh, my... There they go, scattering like beans again. Hmm... We can't afford to waste too much time in a District controlled by another Wing. Shall we withdraw before the venture turns sour? As for the Nobis who have escaped here... Well, other Ch'unokkuns should come hunting for them if they're slaves worth their rope.
+- **Przełamanie wroga:** If you so dread being taken back...
+- **Przełamanie:** Ugh…
+- **Pokonanie wroga:** ... Let me bring back your head, at least!
+- **Własna śmierć:** ... To think that the hunter... would be hunted instead... Gah...!
+- **Udana próba:** You're bound to pick up all sorts of useful little tricks when you chase people for a living~
+- **Nieudana próba:** Well... It's fine! This wasn't a Nobi hunt anyway.
+- **Zwycięstwo:** A few managed to wriggle loose, yes... But there's no shortage of Nobis to chase and catch, is there? There are foolish commonfolk scaling the walls to flee into the other Districts even as we speak. Let's not get too high or low over this one chase. We'll cast the Bonds better next time!
+- **Zwycięstwo EX CLEAR:** We've rounded up the last of the Nobi on the wanted writ... Picked up a few Branded ones, too, so that's a bonus... Haha, perhaps we should treat ourselves to a modest little feast of meat and wine?
+- **Porażka:** Oh, my... There they go, scattering like beans again. Hmm... We can't afford to waste too much time in a District controlled by another Wing. Shall we withdraw before the venture turns sour? As for the Nobis who have escaped here... Well, other Ch'unokkuns should come hunting for them if they're slaves worth their rope.
 
 ### 000 Stowarzyszenie Cinq Sekcja Wschodnia 3 — Hong Lu
 
 > Szesnasta Tożsamość Hong Lu
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 0                                                           |
-| HP                        | 82 (+2,82 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                       |
-| Poziom obrony             | poziom +2                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×0,5 (Endured), Obuch ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                             |
-| Grzech wyróżniony         | Posępność                                                   |
-| Przynależność             | Cinq                                                        |
-| Słowa kluczowe            | Oddech, Podpalenie                                          |
-| Data aktualizacji         | 20260820                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 0                                                              |
+| HP                        | 82 (+2,82 za poziom)                                           |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                          |
+| Poziom obrony             | poziom +2                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
+| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Posępność                                                      |
+| Przynależność             | Cinq                                                           |
+| Słowa kluczowe            | Oddech, Podpalenie                                             |
+| Data aktualizacji         | 20260820                                                       |
 
 #### Umiejętność 1 (×3): Fa Jin
 
@@ -2840,48 +2840,48 @@ Gdy Sojusznik z najwyższą Szybkością wygrywa starcie z wrogiem mającym [Pod
 
 #### Kwestie
 
-- **Pozyskanie Persony:** Whoops, just squeezing through~ Oh, please don't let me interrupt you—I'm not here to stand in as proxy for anyone's duel. A bowl of biangbiang noodles over here, please!
-- **Poranne pozdrowienie:** I do enjoy how lively this place becomes in the morning. The noise makes everything feel so full of life! Though, mm~ most of that bustle does seem to come from furniture shattering and people being thrown about. Still... If you admire them from a distance, the sounds blur together into a certain rustic charm.
-- **Południowe pozdrowienie:** Mm~ So this is the must-try dish my colleague kept raving about. Can't wait to see whether it can live up to such a glowing recommendation as "If you *still* haven't tried it by the time I ask you again, we're going to have to settle this with a duel!"
-- **Wieczorne pozdrowienie:** The Virescent Pyrojade is useful for much more than simply melting things, you know. Here, come closer. It'll warm you right up in this brisk air after sundown.
-- **Rozmowa #1:** Hmm... I suppose so? But it's a bit of a chicken-and-egg problem, isn't it? Do people choose these parts for brawls because our branch is nearby, or did we build the branch here because we saw the business opportunity ripe for the picking? Whichever is the case, believe me, scarcely a day passes here without a fight breaking out at one of the nearby kezhans. Not that we mind, of course~ It only means more commissions for us.
-- **Rozmowa #2:** Excuse me, I noticed you were actively avoiding eye contact with me, and I was wondering if—Oh, I remember now! You were my opponent in that last duel! How are your wounds? You don't have to avoid me—that was just work, you know? No hard feelings at all. Ah, would you like some hot xiaolongbao to warm you up? My treat! Thanks to you, I've made quite a bit of coin. It's the least I can do!
-- **Rozmowa #3:** There's a certain elegance to duels as a concept, don't you think? It is, in essence, a simple, no-holds-barred contest of martial arts meant to hurt each other... But we start it off with a polite bow, shake hands once we're done, and everything goes back to the way they used to be with no lingering ill will. What about Level 3 Duels, you ask? Well, those don't get called all that often anyway.
-- **Rozmowa po Uptie #1:** Please choose whichever weapon you prefer! I recommend going with something you're most familiar with. Ah, don't worry if you don't see your weapon of choice—just let us know what it is, and our Association will have one brought over in no time. Just be aware that requesting a weapon you think is impossible to procure is not a way out of the duel. Whichever type of weapon you choose, we'll be sure to get it for you.
-- **Rozmowa po Uptie #2:** Fuhu, there's no need to get so heated about losing a Level 2 Duel. Nowhere in its rules does it say that it has to be a fight to the death, does it? So why not just yield and make this easy for the both of us, and... ... By the way, there's nothing stopping you from electing me as your revenge duel proxy right away—how's that for a plan? I'll even throw in a 50% discount on the contract fee, hehe.
+- **Pozyskanie Tożsamości:** Whoops, just squeezing through~ Oh, please don't let me interrupt you—I'm not here to stand in as proxy for anyone's duel. A bowl of biangbiang noodles over here, please!
+- **Poranne powitanie:** I do enjoy how lively this place becomes in the morning. The noise makes everything feel so full of life! Though, mm~ most of that bustle does seem to come from furniture shattering and people being thrown about. Still... If you admire them from a distance, the sounds blur together into a certain rustic charm.
+- **Popołudniowe powitanie:** Mm~ So this is the must-try dish my colleague kept raving about. Can't wait to see whether it can live up to such a glowing recommendation as "If you *still* haven't tried it by the time I ask you again, we're going to have to settle this with a duel!"
+- **Wieczorne powitanie:** The Virescent Pyrojade is useful for much more than simply melting things, you know. Here, come closer. It'll warm you right up in this brisk air after sundown.
+- **Rozmowa 1:** Hmm... I suppose so? But it's a bit of a chicken-and-egg problem, isn't it? Do people choose these parts for brawls because our branch is nearby, or did we build the branch here because we saw the business opportunity ripe for the picking? Whichever is the case, believe me, scarcely a day passes here without a fight breaking out at one of the nearby kezhans. Not that we mind, of course~ It only means more commissions for us.
+- **Rozmowa 2:** Excuse me, I noticed you were actively avoiding eye contact with me, and I was wondering if—Oh, I remember now! You were my opponent in that last duel! How are your wounds? You don't have to avoid me—that was just work, you know? No hard feelings at all. Ah, would you like some hot xiaolongbao to warm you up? My treat! Thanks to you, I've made quite a bit of coin. It's the least I can do!
+- **Rozmowa 3:** There's a certain elegance to duels as a concept, don't you think? It is, in essence, a simple, no-holds-barred contest of martial arts meant to hurt each other... But we start it off with a polite bow, shake hands once we're done, and everything goes back to the way they used to be with no lingering ill will. What about Level 3 Duels, you ask? Well, those don't get called all that often anyway.
+- **Rozmowa po synchronizacji 1:** Please choose whichever weapon you prefer! I recommend going with something you're most familiar with. Ah, don't worry if you don't see your weapon of choice—just let us know what it is, and our Association will have one brought over in no time. Just be aware that requesting a weapon you think is impossible to procure is not a way out of the duel. Whichever type of weapon you choose, we'll be sure to get it for you.
+- **Rozmowa po synchronizacji 2:** Fuhu, there's no need to get so heated about losing a Level 2 Duel. Nowhere in its rules does it say that it has to be a fight to the death, does it? So why not just yield and make this easy for the both of us, and... ... By the way, there's nothing stopping you from electing me as your revenge duel proxy right away—how's that for a plan? I'll even throw in a 50% discount on the contract fee, hehe.
 - **Bezczynność:** Whoa, you *do* know that tossing that thing at me means a declaration of duel, don't you? Ahaha, just kidding.
-- **Uptie:** Okay. Now, the Cinq will be taking over this duel. Hm... Why don't you yield? You might want to decide soon, because you're *this* close to catching fire, from the collar up.
-- **Wysłanie:** Why, of course. You can count on me~
+- **Synchronizacja:** Okay. Now, the Cinq will be taking over this duel. Hm... Why don't you yield? You might want to decide soon, because you're *this* close to catching fire, from the collar up.
+- **Wybór do składu:** Why, of course. You can count on me~
 - **Wejście na etap:** Cinq Association East Section 3—Hong Lu.
-- **Podgląd w bitwie:** Oh, sorry. We're prohibited from overbooking commissions~
+- **Wybór w walce:** Oh, sorry. We're prohibited from overbooking commissions~
 - **Rozpoczęcie ataku:** I do hope you'll teach me a thing or two in this bout.
-- **Pochwianie wroga:** How about it? I think it's better you yield now...
-- **Pochwianie:** Aha~
-- **Zabójstwo wroga:** Oh... and after I went to the trouble of warning you.
-- **Śmierć:** "A true master seldom makes their arrival known," they say... How very true... that is...
-- **Test zdany:** There we are. It's open~
-- **Test niezdany:** Oh dear... I might've accidentally welded it shut...
-- **Okrzyk zwycięstwa:** Next time, please go through the official commissioning process if you wanna hire me as your proxy duelist. I prefer having a chance to look into my prospective opponents before a fight, you see... I didn't know how much restraint was needed today, and the opponents all perished before I could even persuade them to yield...
-- **Spełnienie dodatkowych warunków:** Done and done, resolved exactly as you requested! Here's your bill... Huh? You don't seem pleased... Is something the matter? Let's see... Rush fee, active duel intervention fee, off-duty commission fee... Yes, every surcharge has been billed appropriately, at a reasonable cap, too. There's nothing extra!
-- **Jęk przegranej:** I'm sorry. I hadn't imagined the request could fail... Yes, of course. I'll cover the failure compensation in full. It's just that... I simply can't understand what a person of such skill is doing in a place like this... Oh, I... never mind what I said!
+- **Przełamanie wroga:** How about it? I think it's better you yield now...
+- **Przełamanie:** Aha~
+- **Pokonanie wroga:** Oh... and after I went to the trouble of warning you.
+- **Własna śmierć:** "A true master seldom makes their arrival known," they say... How very true... that is...
+- **Udana próba:** There we are. It's open~
+- **Nieudana próba:** Oh dear... I might've accidentally welded it shut...
+- **Zwycięstwo:** Next time, please go through the official commissioning process if you wanna hire me as your proxy duelist. I prefer having a chance to look into my prospective opponents before a fight, you see... I didn't know how much restraint was needed today, and the opponents all perished before I could even persuade them to yield...
+- **Zwycięstwo EX CLEAR:** Done and done, resolved exactly as you requested! Here's your bill... Huh? You don't seem pleased... Is something the matter? Let's see... Rush fee, active duel intervention fee, off-duty commission fee... Yes, every surcharge has been billed appropriately, at a reasonable cap, too. There's nothing extra!
+- **Porażka:** I'm sorry. I hadn't imagined the request could fail... Yes, of course. I'll cover the failure compensation in full. It's just that... I simply can't understand what a person of such skill is doing in a place like this... Oh, I... never mind what I said!
 
 ### 000 Haute Couture:: Le Noir Studio Nadawczy na 3. Piętrze — Hong Lu
 
 > Siedemnasta Tożsamość Hong Lu
 
-| Parametr                  | Wartość bazowa                                              |
-| ------------------------- | ----------------------------------------------------------- |
-| Rzadkość                  | 000                                                         |
-| Sezon                     | 8                                                           |
-| HP                        | 95 (+3,4 za poziom)                                         |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                       |
-| Poziom obrony             | poziom +4                                                   |
-| Odporności                | Cięcie ×1 (Normal), Kłucie ×2 (Fatal), Obuch ×0,5 (Endured) |
-| Progi Stagger (HP)        | 45%                                                         |
-| Grzech wyróżniony         | Posępność                                                   |
-| Przynależność             | Le_Noir, Sisyphe                                            |
-| Słowa kluczowe            | Ładowanie, Wstrząs                                          |
-| Data aktualizacji         | 20261029                                                    |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | 8                                                              |
+| HP                        | 95 (+3,4 za poziom)                                            |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                          |
+| Poziom obrony             | poziom +4                                                      |
+| Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
+| Progi Oszołomienia (HP)   | 45%                                                            |
+| Grzech wyróżniony         | Posępność                                                      |
+| Przynależność             | Le_Noir, Sisyphe                                               |
+| Słowa kluczowe            | Ładowanie, Wstrząs                                             |
+| Data aktualizacji         | 20261029                                                       |
 
 #### Umiejętność 1 (×3): Prosimy, Posłuchajcie Mnie
 
@@ -3087,27 +3087,27 @@ Tożsamość, która jako pierwsza użyje w turze Umiejętności wyłącznie dla
 
 #### Kwestie
 
-- **Pozyskanie Persony:** *Desire. And to the meaassuuuurrrreeee...* Hm... A shame the tape's stretched so thin. That's too bad, it was one of my favorites. Well, not that I'll ever need to broadcast this derelict Voice again.
-- **Poranne pozdrowienie:** Doesn't this tape look especially shiny and plump? That's because it hasn't had much work to do—the Voice that announces the opening time and keeps the customers up to date on the latest fashions is always so punctual, you see. At this rate, I'm almost worried it'll forget how to let its voice out.
-- **Południowe pozdrowienie:** First, we let the tapes bask under the sunshine for just the right amount of time—not too long, not too brief—then tuck them away safely in the shade. A little sunlight exposure really spruces up the recorded Voice's vividness. Ah, in case you're curious what happens when a tape gets overexposed... It starts speaking the Voice it wants to, instead of the Voice it's supposed to. I've always got to keep a close eye on them during this process!
-- **Wieczorne pozdrowienie:** Shh. Would you mind? ... Huh, that message is the same as the one He always bestows on us at the end of each season. Not so much as a syllable out of place—the cadence, the inflections, the pauses and brief inhales between each word are completely identical. He sure does work in mysterious ways, but I wonder just how much of this is by His design.
-- **Rozmowa #1:** I like to have a little chat with the sunshine whenever I begin to wonder if anyone's listening to my broadcasts at all. No one else in this department store listens to me quite as closely as she does, you see.
-- **Rozmowa #2:** "Though thou canst sate thyself, thou shalt not. Though thou canst indulge, thou shalt..." Do you know what comes next? ... If you've been paying attention to the broadcasts, you should be able to guess it... You've been listening, *right?*
-- **Rozmowa #3:** Back when the previous Crimson God's Voice still echoed through the halls, I'd play nursery rhymes for the children in the Lost Child Center, or classical pieces that suit the Luxury Hall's highbrow atmosphere. Why don't I play them anymore? Well, because no one wants to hear that kind of music anymore. All the lovely tunes are dead and piled up over there now.
-- **Rozmowa po Uptie #1:** It seems that nobody cares about the worn-out Voice anymore. I'm going to need the newborn false god's Voice, as expected. Hmm... There's that one who isn't bound by affiliation or trends... Perhaps he could get me a recording of the false god's Voice.
-- **Rozmowa po Uptie #2:** There are two ways to put the crimson ones under a spell. One's to let them hear the Voice, stopping just short of the full sentence. The other is... fuhu...
+- **Pozyskanie Tożsamości:** *Desire. And to the meaassuuuurrrreeee...* Hm... A shame the tape's stretched so thin. That's too bad, it was one of my favorites. Well, not that I'll ever need to broadcast this derelict Voice again.
+- **Poranne powitanie:** Doesn't this tape look especially shiny and plump? That's because it hasn't had much work to do—the Voice that announces the opening time and keeps the customers up to date on the latest fashions is always so punctual, you see. At this rate, I'm almost worried it'll forget how to let its voice out.
+- **Popołudniowe powitanie:** First, we let the tapes bask under the sunshine for just the right amount of time—not too long, not too brief—then tuck them away safely in the shade. A little sunlight exposure really spruces up the recorded Voice's vividness. Ah, in case you're curious what happens when a tape gets overexposed... It starts speaking the Voice it wants to, instead of the Voice it's supposed to. I've always got to keep a close eye on them during this process!
+- **Wieczorne powitanie:** Shh. Would you mind? ... Huh, that message is the same as the one He always bestows on us at the end of each season. Not so much as a syllable out of place—the cadence, the inflections, the pauses and brief inhales between each word are completely identical. He sure does work in mysterious ways, but I wonder just how much of this is by His design.
+- **Rozmowa 1:** I like to have a little chat with the sunshine whenever I begin to wonder if anyone's listening to my broadcasts at all. No one else in this department store listens to me quite as closely as she does, you see.
+- **Rozmowa 2:** "Though thou canst sate thyself, thou shalt not. Though thou canst indulge, thou shalt..." Do you know what comes next? ... If you've been paying attention to the broadcasts, you should be able to guess it... You've been listening, *right?*
+- **Rozmowa 3:** Back when the previous Crimson God's Voice still echoed through the halls, I'd play nursery rhymes for the children in the Lost Child Center, or classical pieces that suit the Luxury Hall's highbrow atmosphere. Why don't I play them anymore? Well, because no one wants to hear that kind of music anymore. All the lovely tunes are dead and piled up over there now.
+- **Rozmowa po synchronizacji 1:** It seems that nobody cares about the worn-out Voice anymore. I'm going to need the newborn false god's Voice, as expected. Hmm... There's that one who isn't bound by affiliation or trends... Perhaps he could get me a recording of the false god's Voice.
+- **Rozmowa po synchronizacji 2:** There are two ways to put the crimson ones under a spell. One's to let them hear the Voice, stopping just short of the full sentence. The other is... fuhu...
 - **Bezczynność:** Ah, I'm still fiddling with the modulation—would you mind waiting a bit?
-- **Uptie:** That false Voice has led you astray—I'm afraid I'll have to tuck you under a blanket and give those profaned ears a good cleansing wash.
-- **Wysłanie:** Follow a wandering voice for long enough, and you're bound to lose your way.
+- **Synchronizacja:** That false Voice has led you astray—I'm afraid I'll have to tuck you under a blanket and give those profaned ears a good cleansing wash.
+- **Wybór do składu:** Follow a wandering voice for long enough, and you're bound to lose your way.
 - **Wejście na etap:** Desire. Then... the more shall your self become.
-- **Podgląd w bitwie:** Shh. Keep your voice down, please. You'll alarm the red ones otherwise.
+- **Wybór w walce:** Shh. Keep your voice down, please. You'll alarm the red ones otherwise.
 - **Rozpoczęcie ataku:** Are you ready to lend your ears?
-- **Pochwianie wroga:** You should listen, you know?
-- **Pochwianie:** ... The tinny ringing...
-- **Zabójstwo wroga:** A little quiet, please.
-- **Śmierć:** The narration... ends here...
-- **Test zdany:** Fuhu, it's easy-peasy as long as you cared to listen~
-- **Test niezdany:** Oh dear... some background noise crept in.
-- **Okrzyk zwycięstwa:** Shame, it's not as good as it could've been—the tape's all worn out. But it should be good enough for the Brand Manager. I should take this opportunity to grease up my blanket and make some new recordings.
-- **Spełnienie dodatkowych warunków:** Thus spake the Obsidian God: The profane shall fall, the Golden Resin untouched; Sisyphe shall be eternally preserved.
-- **Jęk przegranej:** A blanketed imitation of a Voice could never have replaced the real thing...
+- **Przełamanie wroga:** Posłuchacie, prawda?
+- **Przełamanie:** ... The tinny ringing...
+- **Pokonanie wroga:** A little quiet, please.
+- **Własna śmierć:** The narration... ends here...
+- **Udana próba:** Fuhu, it's easy-peasy as long as you cared to listen~
+- **Nieudana próba:** Oh dear... some background noise crept in.
+- **Zwycięstwo:** Shame, it's not as good as it could've been—the tape's all worn out. But it should be good enough for the Brand Manager. I should take this opportunity to grease up my blanket and make some new recordings.
+- **Zwycięstwo EX CLEAR:** Thus spake the Obsidian God: The profane shall fall, the Golden Resin untouched; Sisyphe shall be eternally preserved.
+- **Porażka:** A blanketed imitation of a Voice could never have replaced the real thing...

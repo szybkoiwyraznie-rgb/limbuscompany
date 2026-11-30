@@ -19,7 +19,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Sloty akcji  | start: 1 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Pomieszane Wspomnienia                         |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1~3 [Wzrost Poziomu Ataku] i 1~3 [Spadek Poziomu Obrony]
 **Efekt Paniki:** Początek Tury: zyskaj 1~5 [Wzrost Poziomu Ataku] i 1~5 [Spadek Poziomu Obrony]
@@ -30,13 +30,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                         |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                               |
-| HP                 | 56 (+2,88 za poziom)                                                                                                            |
-| Szybkość           | 2–4                                                                                                                             |
-| Progi oszołomienia | 60% / 0%                                                                                                                        |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Endured); Obżar. ×0,75 (Endured); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                               |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                     |
+| HP                 | 56 (+2,88 za poziom)                                                                                                                  |
+| Szybkość           | 2–4                                                                                                                                   |
+| Progi oszołomienia | 60% / 0%                                                                                                                              |
+| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -85,7 +85,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Sloty akcji  | start: 1 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Pomieszane Wspomnienia                         |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1~3 [Wzrost Poziomu Ataku] i 1~3 [Spadek Poziomu Obrony]
 **Efekt Paniki:** Początek Tury: zyskaj 1~5 [Wzrost Poziomu Ataku] i 1~5 [Spadek Poziomu Obrony]
@@ -96,13 +96,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                         |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                               |
-| HP                 | 56 (+2,88 za poziom)                                                                                                            |
-| Szybkość           | 2–4                                                                                                                             |
-| Progi oszołomienia | 40% / 0%                                                                                                                        |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Endured); Obżar. ×0,75 (Endured); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                               |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                     |
+| HP                 | 56 (+2,88 za poziom)                                                                                                                  |
+| Szybkość           | 2–4                                                                                                                                   |
+| Progi oszołomienia | 40% / 0%                                                                                                                              |
+| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -155,7 +155,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Sloty akcji  | start: 1 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Pomieszane Wspomnienia                         |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1~3 [Wzrost Poziomu Ataku] i 1~3 [Spadek Poziomu Obrony]
 **Efekt Paniki:** Początek Tury: zyskaj 1~5 [Wzrost Poziomu Ataku] i 1~5 [Spadek Poziomu Obrony]
@@ -166,13 +166,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                         |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                               |
-| HP                 | 56 (+2,88 za poziom)                                                                                                            |
-| Szybkość           | 2–4                                                                                                                             |
-| Progi oszołomienia | 60% / 0%                                                                                                                        |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Endured); Obżar. ×0,75 (Endured); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                               |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                     |
+| HP                 | 56 (+2,88 za poziom)                                                                                                                  |
+| Szybkość           | 2–4                                                                                                                                   |
+| Progi oszołomienia | 60% / 0%                                                                                                                              |
+| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -221,7 +221,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Sloty akcji  | start: 1 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Pomieszane Wspomnienia                         |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1~3 [Wzrost Poziomu Ataku] i 1~3 [Spadek Poziomu Obrony]
 **Efekt Paniki:** Początek Tury: zyskaj 1~5 [Wzrost Poziomu Ataku] i 1~5 [Spadek Poziomu Obrony]
@@ -232,13 +232,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                         |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                               |
-| HP                 | 56 (+2,88 za poziom)                                                                                                            |
-| Szybkość           | 2–4                                                                                                                             |
-| Progi oszołomienia | 40% / 0%                                                                                                                        |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Endured); Obżar. ×0,75 (Endured); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                               |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                     |
+| HP                 | 56 (+2,88 za poziom)                                                                                                                  |
+| Szybkość           | 2–4                                                                                                                                   |
+| Progi oszołomienia | 40% / 0%                                                                                                                              |
+| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -291,7 +291,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Sloty akcji  | start: 1 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Pomieszane Wspomnienia                         |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1~3 [Wzrost Poziomu Ataku] i 1~3 [Spadek Poziomu Obrony]
 **Efekt Paniki:** Początek Tury: zyskaj 1~5 [Wzrost Poziomu Ataku] i 1~5 [Spadek Poziomu Obrony]
@@ -302,13 +302,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                         |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                               |
-| HP                 | 56 (+2,88 za poziom)                                                                                                            |
-| Szybkość           | 2–4                                                                                                                             |
-| Progi oszołomienia | 60% / 0%                                                                                                                        |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Endured); Obżar. ×0,75 (Endured); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                               |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                     |
+| HP                 | 56 (+2,88 za poziom)                                                                                                                  |
+| Szybkość           | 2–4                                                                                                                                   |
+| Progi oszołomienia | 60% / 0%                                                                                                                              |
+| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -357,7 +357,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Sloty akcji  | start: 1 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Pomieszane Wspomnienia                         |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1~3 [Wzrost Poziomu Ataku] i 1~3 [Spadek Poziomu Obrony]
 **Efekt Paniki:** Początek Tury: zyskaj 1~5 [Wzrost Poziomu Ataku] i 1~5 [Spadek Poziomu Obrony]
@@ -368,13 +368,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                         |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                               |
-| HP                 | 56 (+2,88 za poziom)                                                                                                            |
-| Szybkość           | 2–4                                                                                                                             |
-| Progi oszołomienia | 40% / 0%                                                                                                                        |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Endured); Obżar. ×0,75 (Endured); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                               |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                     |
+| HP                 | 56 (+2,88 za poziom)                                                                                                                  |
+| Szybkość           | 2–4                                                                                                                                   |
+| Progi oszołomienia | 40% / 0%                                                                                                                              |
+| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -427,7 +427,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Sloty akcji  | start: 1 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Pomieszane Wspomnienia                         |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1~3 [Wzrost Poziomu Ataku] i 1~3 [Spadek Poziomu Obrony]
 **Efekt Paniki:** Początek Tury: zyskaj 1~5 [Wzrost Poziomu Ataku] i 1~5 [Spadek Poziomu Obrony]
@@ -438,13 +438,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                         |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                               |
-| HP                 | 56 (+2,88 za poziom)                                                                                                            |
-| Szybkość           | 2–4                                                                                                                             |
-| Progi oszołomienia | 60% / 0%                                                                                                                        |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Endured); Obżar. ×0,75 (Endured); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                               |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                     |
+| HP                 | 56 (+2,88 za poziom)                                                                                                                  |
+| Szybkość           | 2–4                                                                                                                                   |
+| Progi oszołomienia | 60% / 0%                                                                                                                              |
+| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -493,7 +493,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Sloty akcji  | start: 1 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Pomieszane Wspomnienia                         |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1~3 [Wzrost Poziomu Ataku] i 1~3 [Spadek Poziomu Obrony]
 **Efekt Paniki:** Początek Tury: zyskaj 1~5 [Wzrost Poziomu Ataku] i 1~5 [Spadek Poziomu Obrony]
@@ -504,13 +504,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                         |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                               |
-| HP                 | 56 (+2,88 za poziom)                                                                                                            |
-| Szybkość           | 2–4                                                                                                                             |
-| Progi oszołomienia | 40% / 0%                                                                                                                        |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Endured); Obżar. ×0,75 (Endured); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                               |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                     |
+| HP                 | 56 (+2,88 za poziom)                                                                                                                  |
+| Szybkość           | 2–4                                                                                                                                   |
+| Progi oszołomienia | 40% / 0%                                                                                                                              |
+| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -563,7 +563,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Sloty akcji  | start: 1 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Obsesja Wywiadowcza                            |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** - W Starciu z celami mającymi [Zbieranie Informacji]: Moc Bazowa +1 i zadawane obrażenia +10%
 - Początek Tury: zyskaj 1 [Wrażliwość]
@@ -576,13 +576,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                         |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                               |
-| HP                 | 56 (+2,88 za poziom)                                                                                                            |
-| Szybkość           | 2–4                                                                                                                             |
-| Progi oszołomienia | 60% / 0%                                                                                                                        |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Endured); Obżar. ×0,75 (Endured); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                               |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                     |
+| HP                 | 56 (+2,88 za poziom)                                                                                                                  |
+| Szybkość           | 2–4                                                                                                                                   |
+| Progi oszołomienia | 60% / 0%                                                                                                                              |
+| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -625,7 +625,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Sloty akcji  | start: 1 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Obsesja Wywiadowcza                            |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** - W Starciu z celami mającymi [Zbieranie Informacji]: Moc Bazowa +1 i zadawane obrażenia +10%
 - Początek Tury: zyskaj 1 [Wrażliwość]
@@ -638,13 +638,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                         |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                               |
-| HP                 | 56 (+2,88 za poziom)                                                                                                            |
-| Szybkość           | 2–4                                                                                                                             |
-| Progi oszołomienia | 40% / 0%                                                                                                                        |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Endured); Obżar. ×0,75 (Endured); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                               |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                     |
+| HP                 | 56 (+2,88 za poziom)                                                                                                                  |
+| Szybkość           | 2–4                                                                                                                                   |
+| Progi oszołomienia | 40% / 0%                                                                                                                              |
+| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -691,7 +691,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Sloty akcji  | start: 1 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Obsesja Wywiadowcza                            |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** - W Starciu z celami mającymi [Zbieranie Informacji]: Moc Bazowa +1 i zadawane obrażenia +10%
 - Początek Tury: zyskaj 1 [Wrażliwość]
@@ -704,13 +704,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                         |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                               |
-| HP                 | 56 (+2,88 za poziom)                                                                                                            |
-| Szybkość           | 2–4                                                                                                                             |
-| Progi oszołomienia | 60% / 0%                                                                                                                        |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Endured); Obżar. ×0,75 (Endured); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                               |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                     |
+| HP                 | 56 (+2,88 za poziom)                                                                                                                  |
+| Szybkość           | 2–4                                                                                                                                   |
+| Progi oszołomienia | 60% / 0%                                                                                                                              |
+| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -753,7 +753,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Sloty akcji  | start: 1 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Obsesja Wywiadowcza                            |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** - W Starciu z celami mającymi [Zbieranie Informacji]: Moc Bazowa +1 i zadawane obrażenia +10%
 - Początek Tury: zyskaj 1 [Wrażliwość]
@@ -766,13 +766,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                         |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                               |
-| HP                 | 56 (+2,88 za poziom)                                                                                                            |
-| Szybkość           | 2–4                                                                                                                             |
-| Progi oszołomienia | 40% / 0%                                                                                                                        |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Endured); Obżar. ×0,75 (Endured); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                               |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                     |
+| HP                 | 56 (+2,88 za poziom)                                                                                                                  |
+| Szybkość           | 2–4                                                                                                                                   |
+| Progi oszołomienia | 40% / 0%                                                                                                                              |
+| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -819,7 +819,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Sloty akcji  | start: 6 · maks. 6                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Wywołane Wspomnienia                           |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zyskaj 1 [Wrażliwość], zadawane obrażenia +10%, obrażenia krytyczne +15%
 **Efekt Paniki:** Zyskaj 2 [Wrażliwość], zadawane obrażenia +10%, obrażenia krytyczne +30% oraz **podwój efekty nakładane przez Monety umiejętności „Łuk Ojczyzny [Sal] - Spuszczenie Strzały”**
@@ -830,13 +830,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                           |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                 |
-| HP                 | 720 (+82 za poziom)                                                                                               |
-| Szybkość           | 2–3                                                                                                               |
-| Progi oszołomienia | 20%                                                                                                               |
-| Odporności         | Gniew ×1,25; Lenistwo ×0,75 (Endured); Obżar. ×0,75 (Endured); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                 |
+| ------------------ | ----------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                       |
+| HP                 | 720 (+82 za poziom)                                                                                                     |
+| Szybkość           | 2–3                                                                                                                     |
+| Progi oszołomienia | 20%                                                                                                                     |
+| Odporności         | Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -951,7 +951,7 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 | Sloty akcji  | start: 1 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Pomieszane Wspomnienia                         |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1~3 [Wzrost Poziomu Ataku] i 1~3 [Spadek Poziomu Obrony]
 **Efekt Paniki:** Początek Tury: zyskaj 1~5 [Wzrost Poziomu Ataku] i 1~5 [Spadek Poziomu Obrony]
@@ -962,13 +962,13 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                         |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                               |
-| HP                 | 56 (+2,88 za poziom)                                                                                                            |
-| Szybkość           | 2–4                                                                                                                             |
-| Progi oszołomienia | 60% / 0%                                                                                                                        |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Endured); Obżar. ×0,75 (Endured); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                               |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                     |
+| HP                 | 56 (+2,88 za poziom)                                                                                                                  |
+| Szybkość           | 2–4                                                                                                                                   |
+| Progi oszołomienia | 60% / 0%                                                                                                                              |
+| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1018,7 +1018,7 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 | Sloty akcji  | start: 1 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Pomieszane Wspomnienia                         |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1~3 [Wzrost Poziomu Ataku] i 1~3 [Spadek Poziomu Obrony]
 **Efekt Paniki:** Początek Tury: zyskaj 1~5 [Wzrost Poziomu Ataku] i 1~5 [Spadek Poziomu Obrony]
@@ -1029,13 +1029,13 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                         |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                               |
-| HP                 | 56 (+2,88 za poziom)                                                                                                            |
-| Szybkość           | 2–4                                                                                                                             |
-| Progi oszołomienia | 40% / 0%                                                                                                                        |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Endured); Obżar. ×0,75 (Endured); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                               |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                     |
+| HP                 | 56 (+2,88 za poziom)                                                                                                                  |
+| Szybkość           | 2–4                                                                                                                                   |
+| Progi oszołomienia | 40% / 0%                                                                                                                              |
+| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1082,18 +1082,18 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 | ---------- | --------------------- |
 | Poziom     | 60                    |
 | HP         | 150 (+5 za poziom)    |
-| Odporności | wszystkie ×1 (Normal) |
+| Odporności | wszystkie ×1 (Zwykła) |
 
 **Części (anatomia):**
 
 ##### Korpus
 
-| Parametr   | Wartość                                                         |
-| ---------- | --------------------------------------------------------------- |
-| Poziom     | —                                                               |
-| HP         | 150 (+5 za poziom)                                              |
-| Szybkość   | 1–1                                                             |
-| Odporności | Gniew ×1,25; Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr   | Wartość                                                               |
+| ---------- | --------------------------------------------------------------------- |
+| Poziom     | —                                                                     |
+| HP         | 150 (+5 za poziom)                                                    |
+| Szybkość   | 1–1                                                                   |
+| Odporności | Gniew ×1,25; Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1116,7 +1116,7 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 | Sloty akcji  | start: 1 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Obsesja Wywiadowcza                            |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** - W Starciu z celami mającymi [Zbieranie Informacji]: Moc Bazowa +1 i zadawane obrażenia +10%
 - Początek Tury: zyskaj 1 [Wrażliwość]
@@ -1129,13 +1129,13 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                         |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                               |
-| HP                 | 56 (+2,88 za poziom)                                                                                                            |
-| Szybkość           | 2–4                                                                                                                             |
-| Progi oszołomienia | 60% / 0%                                                                                                                        |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Endured); Obżar. ×0,75 (Endured); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                               |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                     |
+| HP                 | 56 (+2,88 za poziom)                                                                                                                  |
+| Szybkość           | 2–4                                                                                                                                   |
+| Progi oszołomienia | 60% / 0%                                                                                                                              |
+| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1179,7 +1179,7 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 | Sloty akcji  | start: 1 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Obsesja Wywiadowcza                            |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** - W Starciu z celami mającymi [Zbieranie Informacji]: Moc Bazowa +1 i zadawane obrażenia +10%
 - Początek Tury: zyskaj 1 [Wrażliwość]
@@ -1192,13 +1192,13 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                         |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                               |
-| HP                 | 56 (+2,88 za poziom)                                                                                                            |
-| Szybkość           | 2–4                                                                                                                             |
-| Progi oszołomienia | 40% / 0%                                                                                                                        |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Endured); Obżar. ×0,75 (Endured); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                               |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                     |
+| HP                 | 56 (+2,88 za poziom)                                                                                                                  |
+| Szybkość           | 2–4                                                                                                                                   |
+| Progi oszołomienia | 40% / 0%                                                                                                                              |
+| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1246,7 +1246,7 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 | Sloty akcji  | start: 1 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Pomieszane Wspomnienia                         |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1~3 [Wzrost Poziomu Ataku] i 1~3 [Spadek Poziomu Obrony]
 **Efekt Paniki:** Początek Tury: zyskaj 1~5 [Wzrost Poziomu Ataku] i 1~5 [Spadek Poziomu Obrony]
@@ -1257,13 +1257,13 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                         |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                               |
-| HP                 | 56 (+2,88 za poziom)                                                                                                            |
-| Szybkość           | 2–4                                                                                                                             |
-| Progi oszołomienia | 60% / 0%                                                                                                                        |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Endured); Obżar. ×0,75 (Endured); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                               |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                     |
+| HP                 | 56 (+2,88 za poziom)                                                                                                                  |
+| Szybkość           | 2–4                                                                                                                                   |
+| Progi oszołomienia | 60% / 0%                                                                                                                              |
+| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1312,7 +1312,7 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 | Sloty akcji  | start: 1 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Pomieszane Wspomnienia                         |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1~3 [Wzrost Poziomu Ataku] i 1~3 [Spadek Poziomu Obrony]
 **Efekt Paniki:** Początek Tury: zyskaj 1~5 [Wzrost Poziomu Ataku] i 1~5 [Spadek Poziomu Obrony]
@@ -1323,13 +1323,13 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                         |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                               |
-| HP                 | 56 (+2,88 za poziom)                                                                                                            |
-| Szybkość           | 2–4                                                                                                                             |
-| Progi oszołomienia | 40% / 0%                                                                                                                        |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Endured); Obżar. ×0,75 (Endured); Pycha ×1,25; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr           | Wartość                                                                                                                               |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom             | —                                                                                                                                     |
+| HP                 | 56 (+2,88 za poziom)                                                                                                                  |
+| Szybkość           | 2–4                                                                                                                                   |
+| Progi oszołomienia | 40% / 0%                                                                                                                              |
+| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 

@@ -631,6 +631,7 @@ class TranslationStore:
                 out_path.write_text(
                     json.dumps({"entries": ordered}, ensure_ascii=False, indent=2) + "\n",
                     encoding="utf-8",
+                    newline="\n",
                 )
 
             slowniki_payload = {
@@ -648,12 +649,14 @@ class TranslationStore:
             (staging / "slowniki.json").write_text(
                 json.dumps(slowniki_payload, ensure_ascii=False, indent=2) + "\n",
                 encoding="utf-8",
+                newline="\n",
             )
             if self.story_repeats:
                 ordered_repeats = {k: self.story_repeats[k] for k in sorted(self.story_repeats)}
                 (staging / "powtorzenia.json").write_text(
                     json.dumps(ordered_repeats, ensure_ascii=False, indent=2) + "\n",
                     encoding="utf-8",
+                    newline="\n",
                 )
 
             buildid, zrodlo, kr_sha, en_sha = parse_index_manifest(index_manifest)
@@ -685,6 +688,7 @@ class TranslationStore:
             (staging / "MANIFEST.json").write_text(
                 json.dumps(manifest, ensure_ascii=False, indent=2) + "\n",
                 encoding="utf-8",
+                newline="\n",
             )
 
             if self.root.exists():
