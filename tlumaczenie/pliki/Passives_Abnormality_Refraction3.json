@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=857301].desc": {
-      "pl": "na początku tury, jeżeli Zielony Śluz wynosi 0, przechodzi w Oszołamienie. gdy Część-Perła jest Oszołamiona, wszystkie Odporności na Atrybuty Części-Perły maleją o 0.5.\ngdy dochodzi do siebie z Oszołamienia, zyskuje 10 Zielonego Śluzu.",
+      "pl": "na początku tury, jeżeli Zielony Śluz wynosi 0, przechodzi w Przełamanie. gdy Część-Perła jest Przełamana, wszystkie Odporności na Atrybuty Części-Perły maleją o 0.5.\ngdy dochodzi do siebie z Przełamania, zyskuje 10 Zielonego Śluzu.",
       "kr_sha256": "bbd2960d85743e27640239c86f02f79e06446a159451a288b53317b47f3e3b06",
       "en_sha256": "4dbf766b515a5128874093540541001ea1f53312c2bb473a4fc82dd71462d369",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=857801].desc": {
-      "pl": "na koniec tury przywraca wrogów z Oszołamienia i nakłada im (Poziom Oszołamienia x 8) [Laceration] oraz 2 [Reduction] w następnej turze.",
+      "pl": "na koniec tury przywraca wrogów z Przełamania i nakłada im (Poziom Przełamania x 8) [Laceration] oraz 2 [Reduction] w następnej turze.",
       "kr_sha256": "d4cf7736a6ebb872b8e4bcbdfb96e6cfd197db3874e4b823d759565033d17efb",
       "en_sha256": "024d4aa549c52fdbd045352d7604316eadb8a336b7a06d86de78fad51edc924e",
       "origin": "ai"
@@ -181,7 +181,7 @@
       "origin": "ai"
     },
     "dataList[id=858502].desc": {
-      "pl": "gdy HP Core spadnie poniżej 30% Maks. HP, usuwa [MRcAmBa] i [MRcAmBc] wszystkim Osobowościom; następnie nakłada [MRcAmBd] na wszystkie Osobowości.",
+      "pl": "gdy HP Core spadnie poniżej 30% Maks. HP, usuwa [MRcAmBa] i [MRcAmBc] wszystkim Tożsamościom; następnie nakłada [MRcAmBd] na wszystkie Tożsamości.",
       "kr_sha256": "6d70cdae1289c903ddec9a566132acc6d7a9c81f9ced96aba9c41e79973c4897",
       "en_sha256": "a13fccc1904434b53010cc33decc2a5712f0bae0b16bc0886ff608d31bfaa186",
       "origin": "ai"
@@ -265,7 +265,7 @@
       "origin": "ai"
     },
     "dataList[id=860402].desc": {
-      "pl": "na koniec tury, jeżeli ta jednostka stała się Uchwytem, mając <noparse>Contempt</noparse>, usuwa <noparse>Contempt</noparse> wszystkim Osobowościom, gdy Uchwyt zostaje zniszczony przez Osobowość.",
+      "pl": "na koniec tury, jeżeli ta jednostka stała się Uchwytem, mając <noparse>Contempt</noparse>, usuwa <noparse>Contempt</noparse> wszystkim Tożsamościom, gdy Uchwyt zostaje zniszczony przez Tożsamość.",
       "kr_sha256": "2f1602e4ba889053e8c7e27dc1c6247ddd55234e10d4dff15afd004b4c206bf9",
       "en_sha256": "faf15e19051261786ef53e94f474d615ebedbde349927d872977722a88d07c4a",
       "origin": "ai"

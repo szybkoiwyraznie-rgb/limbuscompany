@@ -12,30 +12,30 @@
 
 ## Katalog E.G.O
 
-| Karta                      | Podtytuł                          |
-| -------------------------- | --------------------------------- |
-| Worek z Zwłok              | Podstawowe E.G.O Heathcliffa      |
-| Telepole                   | Wyłączny Sprzęt E.G.O Heathcliffa |
-| AEDD                       | Wyłączny Sprzęt E.G.O Heathcliffa |
-| Ya Śūnyatā Tad Rūpam       | Wyłączny Sprzęt E.G.O Heathcliffa |
-| Holiday                    | Wyłączny Sprzęt E.G.O Heathcliffa |
-| Niewola                    | Wyłączny Sprzęt E.G.O Heathcliffa |
-| Mroczny Pocisk             | Wyłączny Sprzęt E.G.O Heathcliffa |
-| Niesymetryczna Bezwładność | Wyłączny Sprzęt E.G.O Heathcliffa |
-| Zgłoszenie Zamieszkowania  | Wyłączny Sprzęt E.G.O Heathcliffa |
+| Karta                   | Podtytuł                          |
+| ----------------------- | --------------------------------- |
+| Worek na Zwłoki         | Podstawowe E.G.O Heathcliffa      |
+| Słup Telegraficzny      | Wyłączny Sprzęt E.G.O Heathcliffa |
+| AEDD                    | Wyłączny Sprzęt E.G.O Heathcliffa |
+| Ya Śūnyatā Tad Rūpam    | Wyłączny Sprzęt E.G.O Heathcliffa |
+| Holiday                 | Wyłączny Sprzęt E.G.O Heathcliffa |
+| Więzy                   | Wyłączny Sprzęt E.G.O Heathcliffa |
+| Złowieszcza Kula        | Wyłączny Sprzęt E.G.O Heathcliffa |
+| Przechylona Bezwładność | Wyłączny Sprzęt E.G.O Heathcliffa |
+| Zameldowanie            | Wyłączny Sprzęt E.G.O Heathcliffa |
 
 ## Karty
 
-### Worek z Zwłok
+### Worek na Zwłoki
 
 *Podstawowe E.G.O Heathcliffa*
 
-#### Przebudzenie: Worek z Zwłok
+#### Przebudzenie: Worek na Zwłoki
 
-| Ulepszenie | Grzech | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | --- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Hit |         13 |         +9 |      1 |           +3 |    1 |
-|          3 | Zawiść | Hit |         15 |         +9 |      1 |           +3 |    1 |
+| Ulepszenie | Grzech   | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Hit |         13 |         +9 |      1 |           +3 |    1 |
+|          3 | Zazdrość | Hit |         15 |         +9 |      1 |           +3 |    1 |
 
 *Od ulepszenia 1:* Moneta 1: [Trafienie Awersem] następnej tury zyskuje 1 [Wzrost Mocy Ataku]  
 Moneta 1: [Trafienie Awersem] Zyskuje 2 Pośpiechu w następnej turze
@@ -47,34 +47,34 @@ Moneta 1: [Przy Trafieniu] Zyskuje w następnej turze 3 Pośpiechu
 Moneta 1: [Przy Trafieniu] Zyskuje w następnej turze 3 Pośpiechu  
 Moneta 1: [Przy Zabiciu] następnej tury zyskuje 2 [Wzrost Mocy Ataku]
 
-### Telepole
+### Słup Telegraficzny
 
 *Wyłączny Sprzęt E.G.O Heathcliffa*
 
-#### Przebudzenie: Telepole
+#### Przebudzenie: Słup Telegraficzny
 
-| Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Penetrate |         29 |        −12 |      1 |           +3 |    3 |
-|          3 | Zawiść | Penetrate |         33 |        −12 |      1 |           +3 |    3 |
+| Ulepszenie | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Penetrate |         29 |        −12 |      1 |           +3 |    3 |
+|          3 | Zazdrość | Penetrate |         33 |        −12 |      1 |           +3 |    3 |
 
 *Od ulepszenia 1:* zużywa 5 Licznika [Ładowanie], by zyskać +3 Mocy Umiejętności  
 Moneta 1: [Trafienie Rewersem] zyskuje +3 Licznika [Ładowanie]
 
-*Od ulepszenia 3:* [Przy Użyciu] zyskuje Licznika [Ładowanie] równe Rezonansowi Zawiści  
+*Od ulepszenia 3:* [Przy Użyciu] zyskuje Licznika [Ładowanie] równe Rezonansowi Zazdrości  
 zużywa 5 Licznika [Ładowanie], by zyskać +3 Mocy Umiejętności  
 Moneta 1: [Trafienie Rewersem] zyskuje +5 Licznika [Ładowanie]
 
-*Od ulepszenia 4:* [Przy Użyciu] zyskuje Licznik [Ładowanie] równy Rezonansowi Zawiści  
+*Od ulepszenia 4:* [Przy Użyciu] zyskuje Licznik [Ładowanie] równy Rezonansowi Zazdrości  
 za każde 5 zużytych Licznika [Ładowanie] +3 Mocy Umiejętności (maks. 12)  
 Moneta 1: [Trafienie Rewersem] zyskuje +5 Licznika [Ładowanie]
 
-#### Erozja: Telepole
+#### Erozja: Słup Telegraficzny
 
-| Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Penetrate |         35 |        −21 |      1 |           +3 |    3 |
-|          3 | Zawiść | Penetrate |         39 |        −21 |      1 |           +3 |    3 |
+| Ulepszenie | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Penetrate |         35 |        −21 |      1 |           +3 |    3 |
+|          3 | Zazdrość | Penetrate |         39 |        −21 |      1 |           +3 |    3 |
 
 *Od ulepszenia 1:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
@@ -83,13 +83,13 @@ Moneta 1: [Trafienie Awersem] następnej tury zyskuje 3 [Wrażliwość]
 
 *Od ulepszenia 3:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
-[Przy Użyciu] zyskuje Licznika [Ładowanie] równe Rezonansowi Zawiści  
+[Przy Użyciu] zyskuje Licznika [Ładowanie] równe Rezonansowi Zazdrości  
 zużywa wszystkie Liczniki [Ładowanie], by zyskać +10 Mocy Umiejętności  
 Moneta 1: [Trafienie Awersem] następnej tury zyskuje 3 [Wrażliwość]
 
 *Od ulepszenia 4:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
-[Przy Użyciu] zyskuje Licznika [Ładowanie] równe Rezonansowi Zawiści  
+[Przy Użyciu] zyskuje Licznika [Ładowanie] równe Rezonansowi Zazdrości  
 zużywa wszystkie Liczniki [Ładowanie], by zyskać +15 Mocy Umiejętności  
 Moneta 1: [Trafienie Awersem] następnej tury zyskuje 3 [Wrażliwość]
 
@@ -99,11 +99,11 @@ Moneta 1: [Trafienie Awersem] następnej tury zyskuje 3 [Wrażliwość]
 
 #### Przebudzenie: AEDD
 
-| Ulepszenie | Grzech    | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Hit |         19 |         +7 |      1 |           +0 |    1 |
-|          3 | Posępność | Hit |         22 |         +7 |      1 |           +0 |    1 |
-|          4 | Posępność | Hit |         22 |         +7 |      1 |           +0 |    3 |
+| Ulepszenie | Grzech        | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Hit |         19 |         +7 |      1 |           +0 |    1 |
+|          3 | Przygnębienie | Hit |         22 |         +7 |      1 |           +0 |    1 |
+|          4 | Przygnębienie | Hit |         22 |         +7 |      1 |           +0 |    3 |
 
 *Od ulepszenia 1:* [Przed Atakiem] zyskuje +1 Licznika [Ładowanie] za każde 10% brakującego HP (maks. 5)  
 zyskuje 2 [Pośpiech] następnej tury  
@@ -111,34 +111,34 @@ Moneta 1: [Przy Trafieniu] Nakłada 3 Paraliżu
 
 *Od ulepszenia 3:* [Przed Atakiem] zyskuje +1 Licznika [Ładowanie] za każde 10% brakującego HP (maks. 7)  
 zyskuje 2 [Pośpiech] następnej tury  
-Moneta 1: [Przy Trafieniu] nakłada 3 [Paraliż] i 1 Kruchości Posępności
+Moneta 1: [Przy Trafieniu] nakłada 3 [Paraliż] i 1 Kruchości Przygnębienia
 
 #### Erozja: AEDD
 
-| Ulepszenie | Grzech    | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Hit |         26 |         −7 |      1 |           +2 |    1 |
-|          3 | Posępność | Hit |         29 |         −7 |      1 |           +2 |    1 |
+| Ulepszenie | Grzech        | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Hit |         26 |         −7 |      1 |           +2 |    1 |
+|          3 | Przygnębienie | Hit |         29 |         −7 |      1 |           +2 |    1 |
 
 *Od ulepszenia 1:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
 [Przed Atakiem] zyskuje +1 Licznika [Ładowanie] za każde 10% brakującego HP (maks. 5)  
 zyskuje 2 [Pośpiech] następnej tury  
-Moneta 1: [Przy Trafieniu] zużywa wszystkie Liczniki [Ładowanie], zadając dodatkowe obrażenia Posępności równe (zużyty Licznik [Ładowanie] x 1,5)% zadanych obrażeń (maks. 30%)  
+Moneta 1: [Przy Trafieniu] zużywa wszystkie Liczniki [Ładowanie], zadając dodatkowe obrażenia Przygnębienia równe (zużyty Licznik [Ładowanie] x 1,5)% zadanych obrażeń (maks. 30%)  
 Moneta 1: [Trafienie Rewersem] na koniec ataku zużywa 10% Maks. HP, zyskując +7 Licznika [Ładowanie]
 
 *Od ulepszenia 3:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
 [Przed Atakiem] zyskuje +1 Licznika [Ładowanie] za każde 10% brakującego HP (maks. 7)  
 zyskuje 2 [Pośpiech] następnej tury  
-Moneta 1: [Przy Trafieniu] zużywa wszystkie Liczniki [Ładowanie], zadając dodatkowe obrażenia Posępności równe (zużyty Licznik [Ładowanie] x 2,5)% zadanych obrażeń (maks. 50%)  
+Moneta 1: [Przy Trafieniu] zużywa wszystkie Liczniki [Ładowanie], zadając dodatkowe obrażenia Przygnębienia równe (zużyty Licznik [Ładowanie] x 2,5)% zadanych obrażeń (maks. 50%)  
 Moneta 1: [Trafienie Rewersem] na koniec ataku zużywa 10% Maks. HP, zyskując +10 Licznika [Ładowanie]
 
 *Od ulepszenia 4:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
 [Przed Atakiem] zyskuje +1 Licznika [Ładowanie] za każde 10% brakującego HP (maks. 7)  
 zyskuje 2 [Pośpiech] następnej tury  
-Moneta 1: [Przy Trafieniu] zużywa wszystkie Liczniki [Ładowanie], zadając dodatkowe obrażenia Posępności równe (zużyty Licznik [Ładowanie] x 2,5)% zadanych obrażeń (maks. 50%)  
+Moneta 1: [Przy Trafieniu] zużywa wszystkie Liczniki [Ładowanie], zadając dodatkowe obrażenia Przygnębienia równe (zużyty Licznik [Ładowanie] x 2,5)% zadanych obrażeń (maks. 50%)  
 Moneta 1: [Koniec Ataku] zużywa wszystkie Liczniki [Ładowanie]  
 Moneta 1: [Koniec Ataku Rewersem] zużywa 10% Maks. HP, zyskując +10 Licznika [Ładowanie]
 
@@ -236,16 +236,16 @@ jeżeli SP głównego celu ataku wynosi 15+, Waga Ataku +1
 [Przed Atakiem] zadaje celowi 10 obrażeń SP  
 Moneta 1: [Przy Trafieniu] następnej tury nakłada po 1 Siły losowo wybranego z efektów: Podpalenie, Krwawienie, Wstrząs, Rozdarcie lub Zatonięcie (2 + (Absolutnego Rezonansu Obżarstwa)) razy. (maks. 7 razy)
 
-### Niewola
+### Więzy
 
 *Wyłączny Sprzęt E.G.O Heathcliffa*
 
-#### Przebudzenie: Niewola
+#### Przebudzenie: Więzy
 
-| Ulepszenie | Grzech    | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Hit |         18 |        +12 |      1 |           +0 |    5 |
-|          4 | Posępność | Hit |         18 |        +15 |      1 |           +0 |    7 |
+| Ulepszenie | Grzech        | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Hit |         18 |        +12 |      1 |           +0 |    5 |
+|          4 | Przygnębienie | Hit |         18 |        +15 |      1 |           +0 |    7 |
 
 *Od ulepszenia 1:* [Koniec Ataku] przez 3 tury traci 10 SP na koniec tury  
 [Koniec Ataku] następnej tury zyskuje 20 [Spętanie], 1 [Przed Królem] i 1 [Wzrost Mocy Ataku]  
@@ -267,18 +267,18 @@ Moneta 1: [Przy Trafieniu] Nakłada 4 [Zatonięcie]
 Moneta 1: [Przy Trafieniu] Nakłada 4 [Wstrząs]  
 Moneta 1: [Przy Trafieniu] wyzwala [Wybuch Wstrząsu]
 
-#### Erozja: Niewola
+#### Erozja: Więzy
 
-| Ulepszenie | Grzech    | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Hit |         32 |        −14 |      1 |           +0 |    5 |
-|          4 | Posępność | Hit |         35 |        −15 |      1 |           +0 |    7 |
+| Ulepszenie | Grzech        | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Hit |         32 |        −14 |      1 |           +0 |    5 |
+|          4 | Przygnębienie | Hit |         35 |        −15 |      1 |           +0 |    7 |
 
 *Od ulepszenia 1:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
 [Koniec Ataku] następnej tury zyskuje 20 [Spętanie], 1 [Przed Królem] i 2 [Wzrost Mocy Ataku]  
 [Koniec Ataku] następnej tury nakłada 20 [Spętanie] i 3 [Wzrost Mocy Ataku] na 2 innych sojuszników według kolejności depozyzu  
-- liczba objętych sojuszników rośnie o (wyższego z Rezonansów Posępności lub Pychy - 2) (maks. 2 sojuszników)  
+- liczba objętych sojuszników rośnie o (wyższego z Rezonansów Przygnębienia lub Pychy - 2) (maks. 2 sojuszników)  
 Moneta 1: [Przy Trafieniu] nakłada 3 [Spętanie] następnej tury  
 Moneta 1: [Przy Trafieniu] Nakłada 4 [Zatonięcie]  
 Moneta 1: [Przy Trafieniu] Nakłada 4 [Wstrząs]  
@@ -287,8 +287,8 @@ Moneta 1: [Przy Trafieniu] wyzwala [Wybuch Wstrząsu]
 *Od ulepszenia 3:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
 [Koniec Ataku] następnej tury zyskuje 20 [Spętanie], 1 [Przed Królem] i 2 [Wzrost Mocy Ataku]  
-[Koniec Ataku] następnej tury nakłada 20 [Spętanie], 3 [Wzrost Mocy Ataku] i 1 [Wzrost Obrażeń Posępności] na 2 innych sojuszników według kolejności depozyzu  
-- liczba objętych sojuszników rośnie o (wyższego z Rezonansów Posępności lub Pychy - 2) (maks. 3 sojuszników)  
+[Koniec Ataku] następnej tury nakłada 20 [Spętanie], 3 [Wzrost Mocy Ataku] i 1 [Wzrost Obrażeń Przygnębienia] na 2 innych sojuszników według kolejności depozyzu  
+- liczba objętych sojuszników rośnie o (wyższego z Rezonansów Przygnębienia lub Pychy - 2) (maks. 3 sojuszników)  
 Moneta 1: [Przy Trafieniu] nakłada 3 [Spętanie] następnej tury  
 Moneta 1: [Przy Trafieniu] Nakłada 4 [Zatonięcie]  
 Moneta 1: [Przy Trafieniu] Nakłada 4 [Wstrząs]  
@@ -297,18 +297,18 @@ Moneta 1: [Przy Trafieniu] wyzwala [Wybuch Wstrząsu]
 *Od ulepszenia 4:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
 [Koniec Ataku] następnej tury zyskuje 20 [Spętanie], 1 [Przed Królem] i 3 [Wzrost Mocy Ataku]  
-[Koniec Ataku] następnej tury nakłada 20 [Spętanie], 3 [Wzrost Mocy Ataku] i 2 [Wzrost Obrażeń Posępności] na 2 innych sojuszników według kolejności depozyzu  
-- liczba objętych sojuszników rośnie o (wyższego z Rezonansów Posępności lub Pychy - 2) (maks. 4 sojuszników)  
+[Koniec Ataku] następnej tury nakłada 20 [Spętanie], 3 [Wzrost Mocy Ataku] i 2 [Wzrost Obrażeń Przygnębienia] na 2 innych sojuszników według kolejności depozyzu  
+- liczba objętych sojuszników rośnie o (wyższego z Rezonansów Przygnębienia lub Pychy - 2) (maks. 4 sojuszników)  
 Moneta 1: [Przy Trafieniu] nakłada 3 [Spętanie] następnej tury  
 Moneta 1: [Przy Trafieniu] Nakłada 4 [Zatonięcie]  
 Moneta 1: [Przy Trafieniu] Nakłada 4 [Wstrząs]  
 Moneta 1: [Przy Trafieniu] wyzwala [Wybuch Wstrząsu]
 
-### Mroczny Pocisk
+### Złowieszcza Kula
 
 *Wyłączny Sprzęt E.G.O Heathcliffa*
 
-#### Przebudzenie: Mroczny Pocisk
+#### Przebudzenie: Złowieszcza Kula
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -342,7 +342,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 5 [Krwawienie]
 Moneta 2: [Trafienie Krytyczne] nakłada 3 [Zatonięcie]  
 Moneta 2: [Zabójstwo Krytyczne] jeżeli ta jednostka ma efekt [Amunicja], zyskuje 1 [Amunicja] (3 razy na walkę)
 
-#### Erozja: Mroczny Pocisk
+#### Erozja: Złowieszcza Kula
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -384,11 +384,11 @@ Atakuje losowy cel
 [Koniec Ataku] zużywa wszystkie [Naderwane Wspomnienie]  
 Moneta 1: [Przy Trafieniu] nakłada 3 [Krwawienie] i 3 [Zatonięcie]
 
-### Niesymetryczna Bezwładność
+### Przechylona Bezwładność
 
 *Wyłączny Sprzęt E.G.O Heathcliffa*
 
-#### Przebudzenie: Niesymetryczna Bezwładność
+#### Przebudzenie: Przechylona Bezwładność
 
 | Ulepszenie | Grzech   | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -421,7 +421,7 @@ Moneta 2: [Przy Trafieniu] wyzwala [Wybuch Wstrząsu]. zmniejsza Licznik [Wstrz�
 - przy wyzwoleniu Wstrząsu nakłada 1 [Wrażliwość na Lenistwo] w tej turze  
 - jeżeli najwyższy Rezonans był Rezonansem Nieczułości 3+, nakłada 1 [Wrażliwość na Lenistwo] także następnej tury
 
-#### Erozja: Niesymetryczna Bezwładność
+#### Erozja: Przechylona Bezwładność
 
 | Ulepszenie | Grzech   | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -463,18 +463,18 @@ Moneta 2: [Przy Trafieniu] wyzwala [Wybuch Wstrząsu]. zmniejsza Licznik [Wstrz�
 - przy wyzwoleniu Wstrząsu nakłada 2 [Wrażliwość na Lenistwo] w tej turze  
 - jeżeli najwyższy Rezonans był Rezonansem Nieczułości 3+, nakłada 2 [Wrażliwość na Lenistwo] także następnej tury
 
-### Zgłoszenie Zamieszkowania
+### Zameldowanie
 
 *Wyłączny Sprzęt E.G.O Heathcliffa*
 
-#### Przebudzenie: Zgłoszenie Zamieszkowania
+#### Przebudzenie: Zameldowanie
 
-| Ulepszenie | Grzech | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | --- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Hit |          4 |         +3 |      3 |           +3 |    3 |
+| Ulepszenie | Grzech   | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Hit |          4 |         +3 |      3 |           +3 |    3 |
 
 *Od ulepszenia 1:* [Przed Atakiem] zyskuje (najwyższy Rezonans + 1) Licznika [Ładowanie] (maks. 7)  
-- przy Rezonansie Zawiści 4+ zamiast tego zyskuje +7 Licznika [Ładowanie]  
+- przy Rezonansie Zazdrości 4+ zamiast tego zyskuje +7 Licznika [Ładowanie]  
 [Przed Atakiem] zużywa wszystkie Liczniki [Ładowanie] tej jednostki. zadaje +2% obrażeń za każde 1 zużyty Licznik [Ładowanie] (maks. 30%)  
 Moneta 1: [Przy Trafieniu] Nakłada 1 [Podpalenie]  
 Moneta 2: [Przy Trafieniu] Nakłada 1 [Podpalenie]  
@@ -483,7 +483,7 @@ Moneta 3: [Przy Trafieniu] nakłada 2 [Mikrochip Rejestracji Mieszkańców]
 Moneta 3: [Przy Trafieniu] zyskuje +1~2 Licznika [Ładowanie]
 
 *Od ulepszenia 3:* [Przed Atakiem] zyskuje (najwyższy Rezonans + 1) Licznika [Ładowanie] (maks. 7)  
-- przy Rezonansie Zawiści 4+ zamiast tego zyskuje +7 Licznika [Ładowanie]  
+- przy Rezonansie Zazdrości 4+ zamiast tego zyskuje +7 Licznika [Ładowanie]  
 [Przed Atakiem] zużywa wszystkie Liczniki [Ładowanie] tej jednostki. zadaje +3% obrażeń za każde 1 zużyty Licznik [Ładowanie] (maks. 45%)  
 - przy zużyciu 5+ Licznika [Ładowanie] Moc Bazowa +1  
 Moneta 1: [Przy Trafieniu] Nakłada 1 [Podpalenie]  
@@ -494,7 +494,7 @@ Moneta 3: [Przy Trafieniu] zyskuje +1~2 Licznika [Ładowanie]
 
 *Od ulepszenia 4:* Moc Monety +1 za każde 6 [Podpalenie] głównego celu (maks. 3)  
 [Przed Atakiem] zyskuje (najwyższy Rezonans + 1) Licznika [Ładowanie] (maks. 7)  
-- przy Rezonansie Zawiści 4+ zamiast tego zyskuje +7 Licznika [Ładowanie]  
+- przy Rezonansie Zazdrości 4+ zamiast tego zyskuje +7 Licznika [Ładowanie]  
 [Przed Atakiem] zużywa wszystkie Liczniki [Ładowanie] tej jednostki. zadaje +3% obrażeń za każde 1 zużyty Licznik [Ładowanie] (maks. 45%)  
 - przy zużyciu 5+ Licznika [Ładowanie] Moc Bazowa +1  
 Moneta 1: [Przy Trafieniu] Nakłada 2 [Podpalenie]  
@@ -503,18 +503,18 @@ Moneta 3: [Przy Trafieniu] Nakłada w następnej turze 1 [Spętanie]
 Moneta 3: [Przy Trafieniu] nakłada 2 [Mikrochip Rejestracji Mieszkańców]  
 Moneta 3: [Przy Trafieniu] zyskuje +1~3 Licznika [Ładowanie]
 
-#### Erozja: Zgłoszenie Zamieszkowania
+#### Erozja: Zameldowanie
 
-| Ulepszenie | Grzech | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | --- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Hit |          5 |         +3 |      3 |           +3 |    3 |
+| Ulepszenie | Grzech   | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Hit |          5 |         +3 |      3 |           +3 |    3 |
 
 *Od ulepszenia 1:* [Bez Rozróżnienia]  
 Priorytet ataku: cele z najwyższym HP  
 [Przed Atakiem] przy Liczniku [Ładowanie] niższym niż 10 otrzymuje obrażenia równe 10% Maks. HP i zyskuje +10 Licznika [Ładowanie]  
-(ten efekt nie powoduje śmierci ani Oszołomienia)  
+(ten efekt nie powoduje śmierci ani Przełamania)  
 [Przed Atakiem] zyskuje (najwyższy Rezonans + 1) Licznika [Ładowanie] (maks. 8)  
-- przy Rezonansie Zawiści 5+ zamiast tego zyskuje +8 Licznika [Ładowanie]  
+- przy Rezonansie Zazdrości 5+ zamiast tego zyskuje +8 Licznika [Ładowanie]  
 [Przed Atakiem] zużywa wszystkie Liczniki [Ładowanie] tej jednostki. zadaje +3% obrażeń za każde 1 zużyty Licznik [Ładowanie] (maks. 50%)  
 Moneta 1: [Przy Trafieniu] Nakłada 1 [Podpalenie]  
 Moneta 2: [Przy Trafieniu] Nakłada 1 [Podpalenie]  
@@ -527,9 +527,9 @@ Moneta 3: [Przy Zabiciu] zyskuje +2 Licznika [Ładowanie]
 *Od ulepszenia 3:* [Bez Rozróżnienia]  
 Priorytet ataku: cele z najwyższym HP  
 [Przed Atakiem] przy Liczniku [Ładowanie] niższym niż 10 otrzymuje obrażenia równe 10% Maks. HP i zyskuje +10 Licznika [Ładowanie]  
-(ten efekt nie powoduje śmierci ani Oszołomienia)  
+(ten efekt nie powoduje śmierci ani Przełamania)  
 [Przed Atakiem] zyskuje (najwyższy Rezonans + 2) Licznika [Ładowanie] (maks. 8)  
-- przy Rezonansie Zawiści 5+ zamiast tego zyskuje +8 Licznika [Ładowanie]  
+- przy Rezonansie Zazdrości 5+ zamiast tego zyskuje +8 Licznika [Ładowanie]  
 [Przed Atakiem] zużywa wszystkie Liczniki [Ładowanie] tej jednostki. zadaje +3% obrażeń za każde 1 zużyty Licznik [Ładowanie] (maks. 55%)  
 Moneta 1: [Przy Trafieniu] Nakłada 1 [Podpalenie]  
 Moneta 2: [Przy Trafieniu] Nakłada 1 [Podpalenie]  
@@ -543,9 +543,9 @@ Moneta 3: [Przy Zabiciu] zyskuje +2 Licznika [Ładowanie]
 Priorytet ataku: cele z najwyższym HP  
 Moc Monety +1 za każde 6 [Podpalenie] głównego celu (maks. 3)  
 [Przed Atakiem] przy Liczniku [Ładowanie] niższym niż 10 otrzymuje obrażenia równe 10% Maks. HP i zyskuje +10 Licznika [Ładowanie]  
-(ten efekt nie powoduje śmierci ani Oszołomienia)  
+(ten efekt nie powoduje śmierci ani Przełamania)  
 [Przed Atakiem] zyskuje (najwyższy Rezonans + 3) Licznika [Ładowanie] (maks. 10)  
-- przy Rezonansie Zawiści 5+ zamiast tego zyskuje +10 Licznika [Ładowanie]  
+- przy Rezonansie Zazdrości 5+ zamiast tego zyskuje +10 Licznika [Ładowanie]  
 [Przed Atakiem] zużywa wszystkie Liczniki [Ładowanie] tej jednostki. zadaje +3% obrażeń za każde 1 zużyty Licznik [Ładowanie] (maks. 60%)  
 Moneta 1: [Przy Trafieniu] Nakłada 2 [Podpalenie]  
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Podpalenie]  

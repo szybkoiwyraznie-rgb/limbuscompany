@@ -403,7 +403,7 @@
       "origin": "ai"
     },
     "dataList[id=118309].levelList[level=1].desc": {
-      "pl": "priorytet: cel z najwcześniejszą kolejnością rozmieszczenia\nMoc Monety -2 za każdy [Teaching] celu\n[DefeatDuel] nie Oszołamia tym atakiem. zyskuje 24 [DefenseDown] na tę walkę\n[DefeatDuel] zadaje o 50% mniej obrażeń",
+      "pl": "priorytet: cel z najwcześniejszą kolejnością rozmieszczenia\nMoc Monety -2 za każdy [Teaching] celu\n[DefeatDuel] nie Przełamuje tym atakiem. zyskuje 24 [DefenseDown] na tę walkę\n[DefeatDuel] zadaje o 50% mniej obrażeń",
       "kr_sha256": "1b7726b02d033dee91f584fb6873f563866f84d16661722a978489feff3ffa1c",
       "en_sha256": "72d0fe431574947c47a26feedf7d30a341f471cdf7cecd2df8862f95c58f64aa",
       "origin": "ai"
@@ -421,7 +421,7 @@
       "origin": "ai"
     },
     "dataList[id=118310].levelList[level=1].desc": {
-      "pl": "[CantDuel]\n[CantChangeTarget]\nta Umiejętność atakuje jednostki inne niż Identyfikacja z najwcześniejszą kolejnością rozmieszczenia\nw następnej turze oszołamia za pomocą Watahy Heishou - Gałęzi Mao wszystkie Identyfikacje poza Identyfikacją z najwcześniejszą kolejnością rozmieszczenia, a sama dochodzi do siebie z Oszołamienia\n[EndSkill] kończy turę",
+      "pl": "[CantDuel]\n[CantChangeTarget]\nta Umiejętność atakuje jednostki inne niż Identyfikacja z najwcześniejszą kolejnością rozmieszczenia\nw następnej turze przełamuje za pomocą Watahy Heishou - Gałęzi Mao wszystkie Identyfikacje poza Identyfikacją z najwcześniejszą kolejnością rozmieszczenia, a sama dochodzi do siebie z Przełamania\n[EndSkill] kończy turę",
       "kr_sha256": "aa514c210e6e35c579779e8a2daa2a46cbfa9d832489ba15b93498ba10327545",
       "en_sha256": "1b6ec51ea37af025dbc9879338e3801dea6ab282816dca2720732c3cab6f9f2c",
       "origin": "ai"
@@ -439,7 +439,7 @@
       "origin": "ai"
     },
     "dataList[id=118701].levelList[level=1].desc": {
-      "pl": "[CantChangeTarget]\npriorytet: cel z najwcześniejszą kolejnością rozmieszczenia\njeżeli Umiejętność celuje w cel z najwcześniejszą kolejnością rozmieszczenia, zadaje 0 obrażeń\n[EndSkill] jeżeli Umiejętność celuje w jednostkę z najwcześniejszą kolejnością rozmieszczenia, Oszołamia ją, a w następnej turze zamienia ją w [ExpensiveJade]; następnie kończy turę",
+      "pl": "[CantChangeTarget]\npriorytet: cel z najwcześniejszą kolejnością rozmieszczenia\njeżeli Umiejętność celuje w cel z najwcześniejszą kolejnością rozmieszczenia, zadaje 0 obrażeń\n[EndSkill] jeżeli Umiejętność celuje w jednostkę z najwcześniejszą kolejnością rozmieszczenia, Przełamuje ją, a w następnej turze zamienia ją w [ExpensiveJade]; następnie kończy turę",
       "kr_sha256": "9692fa43c9adab93ec4c6cdeb461748e49dc05bdb963879a94c2d8f4673ab187",
       "en_sha256": "25fc9dc934bf34121b16e9becefeee860bbfd62a698b11964ae0eb1d4e5fb618",
       "origin": "ai"
@@ -517,7 +517,7 @@
       "origin": "ai"
     },
     "dataList[id=118707].levelList[level=1].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] zadaje 10 obrażeń SP i podnosi Próg Oszołomienia celu o 50% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] zadaje 10 obrażeń SP i podnosi Próg Przełamania celu o 50% zadanych obrażeń",
       "kr_sha256": "6fd7734f507812c3cf08f081ae113313ad47e5d4b436cbaf51a174d1a32744c3",
       "en_sha256": "fed679db6b176bc5a8507ed1723d0f2ffcb64227b9e3a8ded7cf4beb25d30fba",
       "origin": "ai"
@@ -817,7 +817,7 @@
       "origin": "ai"
     },
     "dataList[id=124007].levelList[level=1].desc": {
-      "pl": "nie przechodzi w Oszołamienie przed użyciem tej Umiejętności.\n[WhenUse] zużywa do 100 [BloodDinner]: zyskuje 1 [RegainedStrength] i przywraca 15 SP za każde 10 zużytego [BloodDinner]\n[WhenUse] Moc Starcia +1 za każde 30 Liczników [BloodDinner_Accumulation] jednostki (maks. 15)\n[DefeatDuel] zadaje o 50% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu.\n[EndSkill] w tej i następnej turze zyskuje [AttackDown] i [DefenseDown] równe Mocy Starcia zyskanej tą Umiejętnością. (maks. 15)\n[DefeatDuel] zadaje o 80% mniej końcowych obrażeń",
+      "pl": "nie przechodzi w Przełamanie przed użyciem tej Umiejętności.\n[WhenUse] zużywa do 100 [BloodDinner]: zyskuje 1 [RegainedStrength] i przywraca 15 SP za każde 10 zużytego [BloodDinner]\n[WhenUse] Moc Starcia +1 za każde 30 Liczników [BloodDinner_Accumulation] jednostki (maks. 15)\n[DefeatDuel] zadaje o 50% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu.\n[EndSkill] w tej i następnej turze zyskuje [AttackDown] i [DefenseDown] równe Mocy Starcia zyskanej tą Umiejętnością. (maks. 15)\n[DefeatDuel] zadaje o 80% mniej końcowych obrażeń",
       "kr_sha256": "8b892310d84a2811225f7329a633a5de72f23244c2fb747eabe3e1bd964c9dc2",
       "en_sha256": "18c7b483f7cb2143afffda08206afb3551b5f13b7cbea87d3d5fe3b49bc7f0cb",
       "origin": "ai"
@@ -913,7 +913,7 @@
       "origin": "ai"
     },
     "dataList[id=124011].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] cel wpada w Oszołamienie, a w następnej turze w stan [Penetration]",
+      "pl": "[OnSucceedAttack] cel wpada w Przełamanie, a w następnej turze w stan [Penetration]",
       "kr_sha256": "31af3861c428406bb0a6a143a78438d44147db4857a51fdc7e638e10b213ccff",
       "en_sha256": "2a1c035b6fa06e87f0e9e6f2236d63dd27fb094582399b32d4714685b69c60f3",
       "origin": "ai"
@@ -949,7 +949,7 @@
       "origin": "ai"
     },
     "dataList[id=124012].levelList[level=1].desc": {
-      "pl": "nie przechodzi w Oszołamienie przed użyciem tej Umiejętności.\nzadaje więcej obrażeń równe wartości [BloodDinner_Common_Accumulation]. (maks. 300%)\n[WhenUse] przywraca 30 SP\n[WhenUse] Moc Starcia +1 za każde 10 [RegainedStrength]\n[EndSkill] zużywa całe [RegainedStrength]. zyskuje 5 [Vulnerable] w tej i następnej turze. zyskuje 2 [Binding] w następnej turze.\n[DefeatDuel] zadaje o 80% mniej końcowych obrażeń",
+      "pl": "nie przechodzi w Przełamanie przed użyciem tej Umiejętności.\nzadaje więcej obrażeń równe wartości [BloodDinner_Common_Accumulation]. (maks. 300%)\n[WhenUse] przywraca 30 SP\n[WhenUse] Moc Starcia +1 za każde 10 [RegainedStrength]\n[EndSkill] zużywa całe [RegainedStrength]. zyskuje 5 [Vulnerable] w tej i następnej turze. zyskuje 2 [Binding] w następnej turze.\n[DefeatDuel] zadaje o 80% mniej końcowych obrażeń",
       "kr_sha256": "bf81a9b1d52794619c2ee0f71fd3845f87ed89c0890dafe50f8c16509546ad7f",
       "en_sha256": "715d1876dfb7c18ebbeeb002b1dc2c22ee0e35d8e42b2ee3693c78aa266b6275",
       "origin": "ai"
@@ -1093,7 +1093,7 @@
       "origin": "ai"
     },
     "dataList[id=124106].levelList[level=1].desc": {
-      "pl": "priorytet: cele z [Prey]\nmoże stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości; ta jednostka nie przechodzi w Oszołamienie przed użyciem tej Umiejętności\n[WhenUse] zużywa wszystkie Liczniki [BattleSense] jednostki. jeżeli zużyto...\n- ...10+ Liczników, Waga Ataku +1 za każde 10 zużytych Liczników (maks. 2)\n- ...25 Liczników, Moc Końcowa +1 za każde 4 łącznie ([Combustion] + [Vibration]) głównego celu (maks. 5)\n[DefeatDuel] zadaje o 80% mniej obrażeń; obrażenia tej Umiejętności nie mogą Oszołomić celu; ta Umiejętność nakłada o połowę mniejszą Siłę i Licznik [Combustion] oraz Siłę i Licznik [Vibration] (poza wartościami zwiększanymi przez inne efekty)\n[EndSkill] [FullReload] (1 raz na turę)\n- jeżeli jednostka ma [BulletPropellantSpecial], zamiast tego [ReloadKeepAmmo] (1 raz na turę)\n[DefeatDuel] zadaje o 50% mniej końcowych obrażeń\n[EndSkill] kończy tę turę",
+      "pl": "priorytet: cele z [Prey]\nmoże stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości; ta jednostka nie przechodzi w Przełamanie przed użyciem tej Umiejętności\n[WhenUse] zużywa wszystkie Liczniki [BattleSense] jednostki. jeżeli zużyto...\n- ...10+ Liczników, Waga Ataku +1 za każde 10 zużytych Liczników (maks. 2)\n- ...25 Liczników, Moc Końcowa +1 za każde 4 łącznie ([Combustion] + [Vibration]) głównego celu (maks. 5)\n[DefeatDuel] zadaje o 80% mniej obrażeń; obrażenia tej Umiejętności nie mogą Przełamać celu; ta Umiejętność nakłada o połowę mniejszą Siłę i Licznik [Combustion] oraz Siłę i Licznik [Vibration] (poza wartościami zwiększanymi przez inne efekty)\n[EndSkill] [FullReload] (1 raz na turę)\n- jeżeli jednostka ma [BulletPropellantSpecial], zamiast tego [ReloadKeepAmmo] (1 raz na turę)\n[DefeatDuel] zadaje o 50% mniej końcowych obrażeń\n[EndSkill] kończy tę turę",
       "kr_sha256": "2e323aaaaf4a7ef462fad52f3413a6a6e947b61eca8d1d73bb07371619fbfc30",
       "en_sha256": "307cc4a31032256f44be18eac3a9e8207c76d7030cefcc547afd5d359e85e0a6",
       "origin": "ai"
@@ -1213,7 +1213,7 @@
       "origin": "ai"
     },
     "dataList[id=124107].levelList[level=1].desc": {
-      "pl": "priorytet: cele z [Prey]\nmoże stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości; ta jednostka nie przechodzi w Oszołamienie przed użyciem tej Umiejętności\n[WhenUse] zużywa wszystkie Liczniki [BattleSense] jednostki. jeżeli zużyto...\n- ...10+ Liczników, Waga Ataku +1 za każde 10 zużytych Liczników (maks. 4)\n- ...25+ Liczników, Moc Końcowa +1 za każde 4 łącznie ([Combustion] + [Vibration]) głównego celu (maks. 6)\n- ...50 Liczników, Moc Monety +1 i zadaje +50% obrażeń\n[DefeatDuel] zadaje o 80% mniej obrażeń; obrażenia tej Umiejętności nie mogą Oszołomić celu; ta Umiejętność nakłada o połowę mniejszą Siłę i Licznik [Combustion] oraz Siłę i Licznik [Vibration] (poza wartościami zwiększanymi przez inne efekty)\n[EndSkill] [FullReload] (1 raz na turę)\n- jeżeli jednostka ma [BulletPropellantSpecial], zamiast tego [ReloadKeepAmmo] (1 raz na turę)\n[DefeatDuel] zadaje o 50% mniej końcowych obrażeń\n[EndSkill] kończy tę turę",
+      "pl": "priorytet: cele z [Prey]\nmoże stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości; ta jednostka nie przechodzi w Przełamanie przed użyciem tej Umiejętności\n[WhenUse] zużywa wszystkie Liczniki [BattleSense] jednostki. jeżeli zużyto...\n- ...10+ Liczników, Waga Ataku +1 za każde 10 zużytych Liczników (maks. 4)\n- ...25+ Liczników, Moc Końcowa +1 za każde 4 łącznie ([Combustion] + [Vibration]) głównego celu (maks. 6)\n- ...50 Liczników, Moc Monety +1 i zadaje +50% obrażeń\n[DefeatDuel] zadaje o 80% mniej obrażeń; obrażenia tej Umiejętności nie mogą Przełamać celu; ta Umiejętność nakłada o połowę mniejszą Siłę i Licznik [Combustion] oraz Siłę i Licznik [Vibration] (poza wartościami zwiększanymi przez inne efekty)\n[EndSkill] [FullReload] (1 raz na turę)\n- jeżeli jednostka ma [BulletPropellantSpecial], zamiast tego [ReloadKeepAmmo] (1 raz na turę)\n[DefeatDuel] zadaje o 50% mniej końcowych obrażeń\n[EndSkill] kończy tę turę",
       "kr_sha256": "95f94ea75837db4dffd28742812bdd5a42ebc42dc7cbc0668b018de77b6e8705",
       "en_sha256": "8068fabf6fe418bb684c5ab26ff32c5a74743368cdb148b006b7296552009919",
       "origin": "ai"
@@ -1399,7 +1399,7 @@
       "origin": "ai"
     },
     "dataList[id=124208].levelList[level=1].name": {
-      "pl": "Zabawa się Skończyła",
+      "pl": "Dość tych zabaw",
       "kr_sha256": "0516751cf716cf2ed8134682f8c114f09536db9eb44b1a2260905925aec7089b",
       "en_sha256": "82fa1baecd5e96f36a044b6ec9ad37457693b34fad5d6ec91a86b0711d1e1acc",
       "origin": "ai"
@@ -1435,7 +1435,7 @@
       "origin": "ai"
     },
     "dataList[id=124301].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[WinDuelAttack] jeżeli cel ma [GiveMeCandy], cel wpada w Oszołamienie w następnej turze.",
+      "pl": "[WinDuelAttack] jeżeli cel ma [GiveMeCandy], cel wpada w Przełamanie w następnej turze.",
       "kr_sha256": "afec276f69c03ac9f39b378d83a71b3fd4856a10b793d6f3e55c14eb8ba4ad2a",
       "en_sha256": "38c4f38286005a7c13fe0953c0255a8a32aad3fc77df3364e26b9a58b1482cbe",
       "origin": "ai"

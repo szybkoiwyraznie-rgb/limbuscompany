@@ -16,27 +16,27 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                          |           Sezon | Grzech wyróżniony | Słowa kluczowe         |
-| -------: | ------------------------------------------------- | --------------: | ----------------- | ---------------------- |
-|        0 | LCB Grzesznik                                     |               0 | Lenistwo          | Wstrząs                |
-|       00 | Południowe Stowarzyszenie Liu Sekcja 6            |               0 | Żądza             | Podpalenie             |
-|      000 | W Corp. L2 Agentka Oczyszczania                   |               0 | Zawiść            | Ładowanie, Rozdarcie   |
-|      000 | N Corp. Wielki Młot                               |               1 | Gniew             | Krwawienie             |
-|       00 | Warsztat Różanego Klucza Fikser                   |               2 | Posępność         | Wstrząs, Ładowanie     |
-|      000 | R Corp. 4 Pack Oddział Nosorożców                 |               0 | Zawiść            | Ładowanie, Krwawienie  |
-|       00 | Środkowego Młodszy Brat                           |               3 | Zawiść            | Krwawienie             |
-|      000 | Ród Ostrza Mentor                                 |               3 | Pycha             | Oddech                 |
-|       00 | Martwe Króliki Szef                               |               4 | Obżar.            | Rozdarcie              |
-|      000 | Południowe Stowarzyszenie Dieci Dyrektor Sekcji 4 |               0 | Obżar.            | Zatonięcie             |
-|      000 | Zachodnie Stowarzyszenie Cinq Sekcja 3            |               5 | Pycha             | Rozdarcie, Oddech      |
-|      000 | Kciuk ze Wschodu Capo IIII                        |               6 | Lenistwo          | Podpalenie, Wstrząs    |
-|      000 | Książę La Manchalandu                             |               6 | Gniew             | Krwawienie, Rozdarcie  |
-|      000 | Lobotomy E.G.O:: Hornet 【Zmodyfikowany】         | wydarzenie 9108 | Żądza             | Podpalenie, Krwawienie |
-|      000 | Ringu Fauwista Student                            |               7 | Posępność         | Krwawienie, Zatonięcie |
+| Rzadkość | Identity                                           |           Sezon | Grzech wyróżniony | Słowa kluczowe         |
+| -------: | -------------------------------------------------- | --------------: | ----------------- | ---------------------- |
+|        0 | Grzesznik LCB                                      |               0 | Lenistwo          | Wstrząs                |
+|       00 | Południowa Sekcja 6 Stowarzyszenia Liu             |               0 | Żądza             | Podpalenie             |
+|      000 | Agent porządkowy 2. poziomu W Corp.                |               0 | Zazdrość          | Ładowanie, Rozdarcie   |
+|      000 | Wielki Młot N Corp.                                |               1 | Gniew             | Krwawienie             |
+|       00 | Fikser Warsztatu Różany Klucz                      |               2 | Przygnębienie     | Wstrząs, Ładowanie     |
+|      000 | Zespół Nosorożców 4. Stada R Corp.                 |               0 | Zazdrość          | Ładowanie, Krwawienie  |
+|       00 | Młodszy Brat Środkowego Palca                      |               3 | Zazdrość          | Krwawienie             |
+|      000 | Przywódca Rodu Ostrza                              |               3 | Pycha             | Oddech                 |
+|       00 | Szef Dead Rabbits                                  |               4 | Obżar.            | Rozdarcie              |
+|      000 | Dyrektor Południowej Sekcji 4 Stowarzyszenia Dieci |               0 | Obżar.            | Zatonięcie             |
+|      000 | Zachodnia Sekcja 3 Stowarzyszenia Cinq             |               5 | Pycha             | Rozdarcie, Oddech      |
+|      000 | Capo IIII Wschodniego Kciuka                       |               6 | Lenistwo          | Podpalenie, Wstrząs    |
+|      000 | Książę La Manchalandu                              |               6 | Gniew             | Krwawienie, Rozdarcie  |
+|      000 | Lobotomy E.G.O:: Szerszeń [Modyfikacja]            | wydarzenie 9108 | Żądza             | Podpalenie, Krwawienie |
+|      000 | Student fowizmu Serdecznego Palca                  |               7 | Przygnębienie     | Krwawienie, Zatonięcie |
 
 ## Profile
 
-### 0 LCB Grzesznik — Meursault
+### 0 Grzesznik LCB — Meursault
 
 > Pierwsza Tożsamość Meursaulta
 
@@ -48,7 +48,7 @@
 | Szybkość (ulepszenia 1–4) | 1–2 / 1–2 / 2–3 / 2–3                                          |
 | Poziom obrony             | poziom +3                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
-| Progi Oszołomienia (HP)   | 50% / 20%                                                      |
+| Progi Przełamania (HP)    | 50% / 20%                                                      |
 | Grzech wyróżniony         | Lenistwo                                                       |
 | Przynależność             | Limbus_Company, Limbus_Company_Lcb                             |
 | Słowa kluczowe            | Wstrząs                                                        |
@@ -83,10 +83,10 @@ Moneta 1: [Przy Trafieniu] Wybuch Wstrząsu
 
 #### Umiejętność 3 (×1): Przerzutnia
 
-| Ulepszenie | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          3 | Posępność | Obuch |          4 |         +1 |      4 |           −3 |    1 |
-|          4 | Posępność | Obuch |          4 |         +2 |      4 |           −3 |    1 |
+| Ulepszenie | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          3 | Przygnębienie | Obuch |          4 |         +1 |      4 |           −3 |    1 |
+|          4 | Przygnębienie | Obuch |          4 |         +2 |      4 |           −3 |    1 |
 
 *Od ulepszenia 3:* [Przy Użyciu] Zyskuje w następnej turze 3 Ochrony  
 Moneta 4: [Trafienie Awersem] Nakłada +2 Licznika Wstrząsu
@@ -140,7 +140,7 @@ Na początku walki przy HP poniżej 50% zyskuje 1 Ochrony
 - **Zwycięstwo EX CLEAR:** Pochwała za wykonanie należytej pracy jest zbędna.
 - **Porażka:** Proszę ponownie przemyśleć strategię.
 
-### 00 Południowe Stowarzyszenie Liu Sekcja 6 — Meursault
+### 00 Południowa Sekcja 6 Stowarzyszenia Liu — Meursault
 
 > Druga Tożsamość Meursaulta
 
@@ -152,7 +152,7 @@ Na początku walki przy HP poniżej 50% zyskuje 1 Ochrony
 | Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                          |
 | Poziom obrony             | poziom +1                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                                |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                                |
 | Grzech wyróżniony         | Żądza                                                          |
 | Przynależność             | Liu                                                            |
 | Słowa kluczowe            | Podpalenie                                                     |
@@ -254,7 +254,7 @@ Przy trafieniu nakłada 1 Podpalenia na losowego wroga. (maks. 4 razy)
 - **Zwycięstwo EX CLEAR:** Tak, ten płomień również mnie zadowolił.
 - **Porażka:** Nic się nie stało. Problem został zidentyfikowany.
 
-### 000 W Corp. L2 Agentka Oczyszczania — Meursault
+### 000 Agent porządkowy 2. poziomu W Corp. — Meursault
 
 > Trzecia Tożsamość Meursaulta
 
@@ -266,18 +266,18 @@ Przy trafieniu nakłada 1 Podpalenia na losowego wroga. (maks. 4 razy)
 | Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                          |
 | Poziom obrony             | poziom +4                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 60% / 30%                                                      |
-| Grzech wyróżniony         | Zawiść                                                         |
+| Progi Przełamania (HP)    | 60% / 30%                                                      |
+| Grzech wyróżniony         | Zazdrość                                                       |
 | Przynależność             | W_Corp                                                         |
 | Słowa kluczowe            | Ładowanie, Rozdarcie                                           |
 | Data aktualizacji         | 20230227                                                       |
 
 #### Umiejętność 1 (×3): Przecięcie
 
-| Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Cięcie |          4 |         +6 |      1 |           +0 |    1 |
-|          3 | Zawiść | Cięcie |          5 |         +6 |      1 |           +0 |    1 |
+| Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Cięcie |          4 |         +6 |      1 |           +0 |    1 |
+|          3 | Zazdrość | Cięcie |          5 |         +6 |      1 |           +0 |    1 |
 
 *Od ulepszenia 1:* [Przy Użyciu] Zyskuje 1 Ochrony przed Cięciem
 
@@ -290,10 +290,10 @@ Moneta 1: [Przy Trafieniu] Zwiększa własny Licznik Ładowania o 3
 
 #### Umiejętność 2 (×2): Obieg Energii
 
-| Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Cięcie |          4 |         +2 |      3 |           +0 |    1 |
-|          3 | Posępność | Cięcie |          5 |         +2 |      3 |           +0 |    1 |
+| Ulepszenie | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Cięcie |          4 |         +2 |      3 |           +0 |    1 |
+|          3 | Przygnębienie | Cięcie |          5 |         +2 |      3 |           +0 |    1 |
 
 *Od ulepszenia 1:* Moneta 1: [Trafienie Awersem] Nakłada 1 Rozdarcia  
 Moneta 2: [Trafienie Awersem] Nakłada 1 Rozdarcia  
@@ -330,29 +330,29 @@ Moneta 4: [Przy Trafieniu] Zużywa 2 Licznika Ładowania, aby nakładać 2 Spadk
 
 #### Obrona: Garda
 
-| Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Neutral | obrona: blok |         12 |         +3 |      1 |           +5 |    1 |
-|          4 | Zawiść  | obrona: blok |         12 |         +5 |      1 |           +5 |    1 |
+| Ulepszenie | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Neutral  | obrona: blok |         12 |         +3 |      1 |           +5 |    1 |
+|          4 | Zazdrość | obrona: blok |         12 |         +5 |      1 |           +5 |    1 |
 
 *Od ulepszenia 4:* [Początek Walki] Zwiększa własny Licznik Ładowania o 2
 
 #### Pasywka bojowa: Wytrwałość
 
-*od ulepszenia 2; posiadane 3× Zawiść*
+*od ulepszenia 2; posiadane 3× Zazdrość*
 
 Przy trafieniu zyskuje +1 Licznika Ładowania. (maks. 6 razy)
 
 #### Pasywka bojowa: Enduring Spirit
 
-*od ulepszenia 4; posiadane 3× Zawiść*
+*od ulepszenia 4; posiadane 3× Zazdrość*
 
 przy trafieniu, zyskuje +1 Licznik Ładowania. (do 6 razy)  
 po przegranej w Starciu, zyskuje +1 Licznik Ładowania. (do 6 razy, liczone niezależnie od otrzymanych trafień)
 
 #### Pasywka wsparcia: Milczenie
 
-*od ulepszenia 3; posiadane 4× Zawiść*
+*od ulepszenia 3; posiadane 4× Zazdrość*
 
 1 Sojusznik z najniższą Szybkością nakłada o 1 więcej Rozdarcia.
 
@@ -383,7 +383,7 @@ po przegranej w Starciu, zyskuje +1 Licznik Ładowania. (do 6 razy, liczone niez
 - **Zwycięstwo EX CLEAR:** Wszyscy zostali pocięci na odpowiednie kawałki.
 - **Porażka:** To jedynie etap przyzwyczajania się.
 
-### 000 N Corp. Wielki Młot — Meursault
+### 000 Wielki Młot N Corp. — Meursault
 
 > Czwarta Tożsamość Meursaulta
 
@@ -395,7 +395,7 @@ po przegranej w Starciu, zyskuje +1 Licznik Ładowania. (do 6 razy, liczone niez
 | Szybkość (ulepszenia 1–4) | 2–4 / 2–4 / 3–5 / 3–5                                          |
 | Poziom obrony             | poziom +5                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 50%                                                            |
+| Progi Przełamania (HP)    | 50%                                                            |
 | Grzech wyróżniony         | Gniew                                                          |
 | Przynależność             | N_Corp, N_Corp_Fnatic                                          |
 | Słowa kluczowe            | Krwawienie                                                     |
@@ -408,16 +408,16 @@ po przegranej w Starciu, zyskuje +1 Licznik Ładowania. (do 6 razy, liczone niez
 |          1 | Lenistwo | Kłucie |          4 |         +1 |      2 |           +0 |    1 |
 |          3 | Lenistwo | Kłucie |          5 |         +1 |      2 |           +0 |    1 |
 
-*Od ulepszenia 1:* Moneta 1: [Przy Trafieniu] Odzyskuje Ogłuszenie równe 30% zadanych obrażeń  
-Moneta 2: [Przy Trafieniu] Odzyskuje Ogłuszenie równe 30% zadanych obrażeń
+*Od ulepszenia 1:* Moneta 1: [Przy Trafieniu] Odzyskuje Przełamanie równe 30% zadanych obrażeń  
+Moneta 2: [Przy Trafieniu] Odzyskuje Przełamanie równe 30% zadanych obrażeń
 
-*Od ulepszenia 2:* Moneta 1: [Przy Trafieniu] Odzyskuje Ogłuszenie równe 60% zadanych obrażeń  
-Moneta 2: [Przy Trafieniu] Odzyskuje Ogłuszenie równe 60% zadanych obrażeń
+*Od ulepszenia 2:* Moneta 1: [Przy Trafieniu] Odzyskuje Przełamanie równe 60% zadanych obrażeń  
+Moneta 2: [Przy Trafieniu] Odzyskuje Przełamanie równe 60% zadanych obrażeń
 
 *Od ulepszenia 4:* [Przy Użyciu] Prowokacja tego slotu Umiejętności +4 w następnej turze  
 Przy HP poniżej 50% Moc Monet +2  
-Moneta 1: [Przy Trafieniu] Odzyskuje Ogłuszenie równe 60% zadanych obrażeń  
-Moneta 2: [Przy Trafieniu] Odzyskuje Ogłuszenie równe 60% zadanych obrażeń
+Moneta 1: [Przy Trafieniu] Odzyskuje Przełamanie równe 60% zadanych obrażeń  
+Moneta 2: [Przy Trafieniu] Odzyskuje Przełamanie równe 60% zadanych obrażeń
 
 #### Umiejętność 2 (×2): Zostajesz Oczyszczony z Grzechu
 
@@ -500,7 +500,7 @@ Na początku walki przy HP poniżej 50% usuwa 1 negatywny efekt i zyskuje 1 Fana
 - **Zwycięstwo EX CLEAR:** Złożę Dzierżącej w ofierze doskonałe zwycięstwo.
 - **Porażka:** Wszystko… to wina mojej słabości…
 
-### 00 Warsztat Różanego Klucza Fikser — Meursault
+### 00 Fikser Warsztatu Różany Klucz — Meursault
 
 > Piąta Tożsamość Meursaulta
 
@@ -512,18 +512,18 @@ Na początku walki przy HP poniżej 50% usuwa 1 negatywny efekt i zyskuje 1 Fana
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                          |
 | Poziom obrony             | poziom +0                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
-| Progi Oszołomienia (HP)   | 65% / 35%                                                      |
-| Grzech wyróżniony         | Posępność                                                      |
+| Progi Przełamania (HP)    | 65% / 35%                                                      |
+| Grzech wyróżniony         | Przygnębienie                                                  |
 | Przynależność             | Trouble_Shooter                                                |
 | Słowa kluczowe            | Wstrząs, Ładowanie                                             |
 | Data aktualizacji         | 20230601                                                       |
 
 #### Umiejętność 1 (×3): Powierzone Zlecenia
 
-| Ulepszenie | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Obuch |          3 |         +6 |      1 |           +1 |    1 |
-|          3 | Posępność | Obuch |          4 |         +6 |      1 |           +1 |    1 |
+| Ulepszenie | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Obuch |          3 |         +6 |      1 |           +1 |    1 |
+|          3 | Przygnębienie | Obuch |          4 |         +6 |      1 |           +1 |    1 |
 
 *Od ulepszenia 1:* Moneta 1: [Przy Trafieniu] Nakłada 2 [Wstrząs]
 
@@ -566,7 +566,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 2 [Wstrząs]
 Moneta 3: [Trafienie Awersem] Zwiększa własny Licznik Ładowania o 2  
 Moneta 3: [Przy Trafieniu] Nakłada 3 [Wstrząs]  
 Moneta 4: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]  
-Przy wywołaniu [Wybuch Wstrząsu] zmniejsza Licznik [Wstrząs] o 3, po czym zużywa całe Ładowanie, dodatkowo podnosząc Próg Oszołomienia o (zużyte Ładowanie x 5)% (maks. 50%)
+Przy wywołaniu [Wybuch Wstrząsu] zmniejsza Licznik [Wstrząs] o 3, po czym zużywa całe Ładowanie, dodatkowo podnosząc Próg Przełamania o (zużyte Ładowanie x 5)% (maks. 50%)
 
 *Od ulepszenia 4:* Jeżeli cel ma 10+ Licznika [Wstrząs], Moc Monet +1  
 Moneta 1: [Trafienie Awersem] Zwiększa własny Licznik Ładowania o 1  
@@ -576,7 +576,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 2 [Wstrząs]
 Moneta 3: [Trafienie Awersem] Zwiększa własny Licznik Ładowania o 2  
 Moneta 3: [Przy Trafieniu] Nakłada 3 [Wstrząs]  
 Moneta 4: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]  
-Przy wywołaniu [Wybuch Wstrząsu] zmniejsza Licznik [Wstrząs] o 3, po czym zużywa całe Ładowanie, dodatkowo podnosząc Próg Oszołomienia o (zużyte Ładowanie x 5)% (maks. 50%)
+Przy wywołaniu [Wybuch Wstrząsu] zmniejsza Licznik [Wstrząs] o 3, po czym zużywa całe Ładowanie, dodatkowo podnosząc Próg Przełamania o (zużyte Ładowanie x 5)% (maks. 50%)
 
 #### Obrona: Garda
 
@@ -587,14 +587,14 @@ Przy wywołaniu [Wybuch Wstrząsu] zmniejsza Licznik [Wstrząs] o 3, po czym zu�
 
 #### Pasywka bojowa: Przewlekłe Zmęczenie
 
-*od ulepszenia 2; posiadane 5× Posępność*
+*od ulepszenia 2; posiadane 5× Przygnębienie*
 
 Przy 5+ [Wstrząs] celu jego Moc Starcia -1  
-Gdy wydobywa się z Ogłuszenia, odzyskuje 5% Maks. HP.
+Gdy wydobywa się z Przełamania, odzyskuje 5% Maks. HP.
 
 #### Pasywka wsparcia: Zwolnienie z Woli Zarządu
 
-*od ulepszenia 3; rezonans 3× Posępność*
+*od ulepszenia 3; rezonans 3× Przygnębienie*
 
 1 Sojusznik z najwyższą Szybkością obniża Moc Starcia przeciwników z [Wstrząs] o 1
 
@@ -625,7 +625,7 @@ Gdy wydobywa się z Ogłuszenia, odzyskuje 5% Maks. HP.
 - **Zwycięstwo EX CLEAR:** Zlecenie ukończone. …Mówisz, że dziś mogę wrócić do domu. Entendu. Ouf…
 - **Porażka:** Sprawy… się skomplikowały.
 
-### 000 R Corp. 4 Pack Oddział Nosorożców — Meursault
+### 000 Zespół Nosorożców 4. Stada R Corp. — Meursault
 
 > Szósta Tożsamość Meursaulta
 
@@ -637,18 +637,18 @@ Gdy wydobywa się z Ogłuszenia, odzyskuje 5% Maks. HP.
 | Szybkość (ulepszenia 1–4) | 2–4 / 2–4 / 3–5 / 3–5                                          |
 | Poziom obrony             | poziom +5                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
-| Progi Oszołomienia (HP)   | 40%                                                            |
-| Grzech wyróżniony         | Zawiść                                                         |
+| Progi Przełamania (HP)    | 40%                                                            |
+| Grzech wyróżniony         | Zazdrość                                                       |
 | Przynależność             | R_Corp                                                         |
 | Słowa kluczowe            | Ładowanie, Krwawienie                                          |
 | Data aktualizacji         | 20230713                                                       |
 
 #### Umiejętność 1 (×3): Cieżkie Walnięcie
 
-| Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Obuch |          4 |         +6 |      1 |           +0 |    1 |
-|          3 | Zawiść | Obuch |          5 |         +6 |      1 |           +0 |    1 |
+| Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Obuch |          4 |         +6 |      1 |           +0 |    1 |
+|          3 | Zazdrość | Obuch |          5 |         +6 |      1 |           +0 |    1 |
 
 *Od ulepszenia 1:* Przy 10+ Liczniku Ładowania Moc Końcowa +1  
 Moneta 1: [Trafienie Awersem] Zwiększa Licznik Ładowania o 2
@@ -664,10 +664,10 @@ Moneta 1: [Przy Trafieniu] Zwiększa Licznik Ładowania o 2
 
 #### Umiejętność 2 (×2): Rozwalenie
 
-| Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Cięcie |          4 |         +3 |      3 |           +0 |    1 |
-|          3 | Posępność | Cięcie |          5 |         +3 |      3 |           +0 |    1 |
+| Ulepszenie | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Cięcie |          4 |         +3 |      3 |           +0 |    1 |
+|          3 | Przygnębienie | Cięcie |          5 |         +3 |      3 |           +0 |    1 |
 
 *Od ulepszenia 1:* Moneta 1: [Przy Trafieniu] Zwiększa Licznik Ładowania o 4  
 Moneta 2: [Trafienie Awersem] Zwiększa Licznik Krwawienia o 1  
@@ -709,10 +709,10 @@ Moneta 2: [Przy Trafieniu] Zużywa 3 Licznika Ładowania; Zwiększa Licznik Krwa
 
 #### Obrona: Indukcja Bioelektryczności
 
-| Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Neutral | obrona: blok |         12 |         +5 |      1 |           +5 |    1 |
-|          4 | Zawiść  | obrona: blok |         15 |         +5 |      1 |           +5 |    1 |
+| Ulepszenie | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Neutral  | obrona: blok |         12 |         +5 |      1 |           +5 |    1 |
+|          4 | Zazdrość | obrona: blok |         15 |         +5 |      1 |           +5 |    1 |
 
 *Od ulepszenia 1:* [Przy Użyciu] Przy trafieniu w posiadaniu Tarczy zyskuje +1 Licznika Ładowania (maks. 10 na turę)
 
@@ -720,20 +720,20 @@ Moneta 2: [Przy Trafieniu] Zużywa 3 Licznika Ładowania; Zwiększa Licznik Krwa
 
 #### Pasywka bojowa: Aktywuj Nadciśnienie Kostiumu rrR-#4
 
-*od ulepszenia 2; posiadane 5× Zawiść*
+*od ulepszenia 2; posiadane 5× Zazdrość*
 
 Na koniec tury Maks. Szybkość +2 (maks. 6) w następnej turze za każde 5 Licznika Ładowania.
 
 #### Pasywka bojowa: Activate rrR-#4 Suit Pressurization
 
-*od ulepszenia 4; posiadane 5× Zawiść*
+*od ulepszenia 4; posiadane 5× Zazdrość*
 
 na koniec tury, za każde 5 Liczników Ładowania, Maks. Szybkość +2 w następnej turze. (maks. 6)  
 na początku tury, przy 5+ Licznikach Ładowania, zyskuje 3 Aggro na najbardziej wysuniętym na prawo slocie tej jednostki.
 
 #### Pasywka wsparcia: Trening Manewrowy
 
-*od ulepszenia 3; posiadane 5× Zawiść*
+*od ulepszenia 3; posiadane 5× Zazdrość*
 
 Na koniec tury 1 Sojusznik z najwyższym Licznikiem Ładowania zyskuje Maks. Szybkość +1 (maks. 3) w następnej turze za każde 5 Licznika Ładowania
 
@@ -764,7 +764,7 @@ Na koniec tury 1 Sojusznik z najwyższym Licznikiem Ładowania zyskuje Maks. Szy
 - **Zwycięstwo EX CLEAR:** Skazitelny rezultat. Wynik możliwy dzięki surowemu procesowi selekcji Wylęgarni.
 - **Porażka:** Brakowało mi... doświadczenia bojowego... Będę odesłany do Wylęgarni, tedy...
 
-### 00 Środkowego Młodszy Brat — Meursault
+### 00 Młodszy Brat Środkowego Palca — Meursault
 
 > Siódma Tożsamość Meursaulta
 
@@ -776,8 +776,8 @@ Na koniec tury 1 Sojusznik z najwyższym Licznikiem Ładowania zyskuje Maks. Szy
 | Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                          |
 | Poziom obrony             | poziom +3                                                      |
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
-| Progi Oszołomienia (HP)   | 55% / 20%                                                      |
-| Grzech wyróżniony         | Zawiść                                                         |
+| Progi Przełamania (HP)    | 55% / 20%                                                      |
+| Grzech wyróżniony         | Zazdrość                                                       |
 | Przynależność             | Middle_Finger                                                  |
 | Słowa kluczowe            | Krwawienie                                                     |
 | Data aktualizacji         | 20231123                                                       |
@@ -800,12 +800,12 @@ Moneta 2: [Przy Trafieniu] Nakłada 1 Krwawienia
 Moneta 1: [Przy Trafieniu] Nakłada 1 Krwawienia  
 Moneta 2: [Przy Trafieniu] Nakłada 1 Krwawienia
 
-#### Umiejętność 2 (×2): Łańcuch Wierności
+#### Umiejętność 2 (×2): Łańcuch lojalności
 
-| Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Obuch |          3 |         +5 |      2 |           +1 |    1 |
-|          3 | Zawiść | Obuch |          4 |         +5 |      2 |           +1 |    1 |
+| Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Obuch |          3 |         +5 |      2 |           +1 |    1 |
+|          3 | Zazdrość | Obuch |          4 |         +5 |      2 |           +1 |    1 |
 
 *Od ulepszenia 1:* [Początek Walki] Nakłada 1 Wzrostu Mocy Zazdrości na 2 sojuszników sąsiadujących z tą jednostką w Panelu Sterowania.  
 Moneta 1: [Trafienie Awersem] Nakłada 1 Krwawienia  
@@ -837,9 +837,9 @@ Moneta 3: [Przy Trafieniu] Jeżeli cel jest Cel Odwetu, nakłada w następnej tu
 
 #### Obrona: Wielokrotna Zemsta
 
-| Ulepszenie | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | obrona: kontra |          4 |         +4 |      2 |           +3 |    1 |
+| Ulepszenie | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | obrona: kontra |          4 |         +4 |      2 |           +3 |    1 |
 
 *Od ulepszenia 1:* Moneta 1: [Trafienie Awersem] Nakłada 1 Krwawienia  
 Moneta 2: [Trafienie Awersem] Nakłada 1 Krwawienia
@@ -850,7 +850,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 1 Krwawienia
 
 #### Pasywka bojowa: Braterstwo
 
-*od ulepszenia 2; posiadane 3× Zawiść*
+*od ulepszenia 2; posiadane 3× Zazdrość*
 
 - Na koniec tury nakłada Cel Odwetu na wroga, który w tej turze zadał sojusznikom najwięcej obrażeń Umiejętnościami.  
 - Przy ataku, gdy głównym celem ataku jest Cel Odwetu, Moc Końcowa +1  
@@ -858,7 +858,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 1 Krwawienia
 
 #### Pasywka bojowa: Braterstwo
 
-*od ulepszenia 4; posiadane 3× Zawiść*
+*od ulepszenia 4; posiadane 3× Zazdrość*
 
 - Na koniec tury nakłada Cel Odwetu na wroga, który w tej turze zadał sojusznikom najwięcej obrażeń Umiejętnościami.  
 - Przy ataku, gdy głównym celem ataku jest Cel Odwetu, Moc Końcowa +1  
@@ -866,7 +866,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 1 Krwawienia
 
 #### Pasywka wsparcia: Jedna Rodzina
 
-*od ulepszenia 3; posiadane 3× Zawiść*
+*od ulepszenia 3; posiadane 3× Zazdrość*
 
 1 Sojusznik z najniższą Poczytalnością odzyskuje na koniec tury 10 Poczyt., jeżeli przeżywa ktoś z tej samej frakcji
 
@@ -897,7 +897,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 1 Krwawienia
 - **Zwycięstwo EX CLEAR:** Conditions as written on the Book of Vengeance have been fulfilled. This is what happens when one lays their hands upon a member of our family. Do not forget that.
 - **Porażka:** It is all right. Their crimes are now written in the Book of Vengeance... The Middle remembers. The family will now come to claim their vengeance.
 
-### 000 Ród Ostrza Mentor — Meursault
+### 000 Przywódca Rodu Ostrza — Meursault
 
 > Ósma Tożsamość Meursaulta
 
@@ -909,7 +909,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 1 Krwawienia
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                          |
 | Poziom obrony             | poziom +3                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 80% / 20%                                                      |
+| Progi Przełamania (HP)    | 80% / 20%                                                      |
 | Grzech wyróżniony         | Pycha                                                          |
 | Przynależność             | Blade_Lineage                                                  |
 | Słowa kluczowe            | Oddech                                                         |
@@ -982,7 +982,7 @@ Moneta 3: +60% obrażeń przy trafieniu krytycznym
 |          3 | Gniew  | Cięcie |         20 |         −8 |      1 |           +0 |    1 |
 
 *Od ulepszenia 3:* [Przy Użyciu] Prowokacja tego slotu +3 w następnej turze  
-[Przy Użyciu] Do końca działania tej Umiejętności nie może zostać Ogłuszona przez obrażenia  
+[Przy Użyciu] Do końca działania tej Umiejętności nie może zostać Przełamana przez obrażenia  
 [Wygrane Starcie] Zyskuje 5 [Oddech]  
 [Przegrane Starcie] Po otrzymaniu trafienia używa Umiejętności „Łamanie Kości”  
 [Przy Krytyku] Zadaje +2% obrażeń przy trafieniu krytycznym za każde 1 Mocy Oddechu (maks. 50%)  
@@ -990,7 +990,7 @@ Moneta 3: +60% obrażeń przy trafieniu krytycznym
 Zadaje +0.5% obrażeń za każde 1% brakującego HP (maks. 25%)
 
 *Od ulepszenia 4:* [Przy Użyciu] Prowokacja tego slotu +3 w następnej turze  
-[Przy Użyciu] Do końca działania tej Umiejętności nie może zostać Ogłuszona przez obrażenia  
+[Przy Użyciu] Do końca działania tej Umiejętności nie może zostać Przełamana przez obrażenia  
 [Wygrane Starcie] Zyskuje 5 [Oddech]  
 [Przegrane Starcie] Po otrzymaniu trafienia używa Umiejętności „Łamanie Kości”  
 [Przy Krytyku] Zadaje +3% obrażeń przy trafieniu krytycznym za każde 1 Mocy Oddechu (maks. 75%)  
@@ -999,9 +999,9 @@ Zadaje +0.5% obrażeń za każde 1% brakującego HP (maks. 25%)
 
 #### Obrona: Obalenie
 
-| Ulepszenie | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | obrona: kontra |          8 |        +10 |      1 |           +5 |    1 |
+| Ulepszenie | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | obrona: kontra |          8 |        +10 |      1 |           +5 |    1 |
 
 *Od ulepszenia 1:* [Przy Użyciu] Zyskuje w następnej turze 1 Wzrostu Mocy Cięcia (maks. 1 raz)  
 Moneta 1: [Przy Trafieniu] Zyskuje 2 [Oddech]
@@ -1018,7 +1018,7 @@ Moneta 1: [Przy Trafieniu] Zyskuje 2 [Oddech]
 |          4 | Pycha  | obrona: kontra |          4 |         +4 |      4 |           +5 |    1 |
 
 *Od ulepszenia 1:* [Przed Atakiem] Przy 10+ [Oddech] Waga ataku +1  
-[Przy Użyciu] Do końca działania tej Umiejętności nie może zostać Ogłuszona przez obrażenia  
+[Przy Użyciu] Do końca działania tej Umiejętności nie może zostać Przełamana przez obrażenia  
 [Przy Użyciu] Zadaje +2% obrażeń przy trafieniu krytycznym za każde 1 Mocy Oddechu (maks. 50%)  
 +20% obrażeń przy trafieniu krytycznym  
 Zadaje +0.5% obrażeń za każde 1% własnego brakującego HP (maks. 25%)  
@@ -1026,7 +1026,7 @@ Moneta 4: [Przy Trafieniu] Nakłada 3 Krwawienia
 Moneta 4: [Przy Trafieniu] Nakłada w następnej turze 5 Paraliżu
 
 *Od ulepszenia 4:* [Przed Atakiem] Waga ataku +1 za każde 7 [Oddech] (maks. 2)  
-[Przy Użyciu] Do końca działania tej Umiejętności nie może zostać Ogłuszona przez obrażenia  
+[Przy Użyciu] Do końca działania tej Umiejętności nie może zostać Przełamana przez obrażenia  
 [Przy Użyciu] Zadaje +2% obrażeń przy trafieniu krytycznym za każde 1 Mocy Oddechu (maks. 50%)  
 +30% obrażeń przy trafieniu krytycznym  
 Zadaje +0.5% obrażeń za każde 1% własnego brakującego HP (maks. 25%)  
@@ -1132,7 +1132,7 @@ Na początku walki 1 Sojusznik z największą liczbą [Oddech] zadaje +15% obra�
 - **Zwycięstwo EX CLEAR:** My stratagem worked, and the tide of this battle was in our favor. Let this tide continue until we find us a new home.
 - **Porażka:** I must have made a losing move. Thus I yield my flesh to another scar.
 
-### 00 Martwe Króliki Szef — Meursault
+### 00 Szef Dead Rabbits — Meursault
 
 > Dziewiąta Tożsamość Meursaulta
 
@@ -1144,7 +1144,7 @@ Na początku walki 1 Sojusznik z największą liczbą [Oddech] zadaje +15% obra�
 | Szybkość (ulepszenia 1–4) | 3–6 / 4–6 / 4–7 / 4–7                                          |
 | Poziom obrony             | poziom +2                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
-| Progi Oszołomienia (HP)   | 65% / 35%                                                      |
+| Progi Przełamania (HP)    | 65% / 35%                                                      |
 | Grzech wyróżniony         | Obżar.                                                         |
 | Przynależność             | Dead_Rabbits                                                   |
 | Słowa kluczowe            | Rozdarcie                                                      |
@@ -1264,7 +1264,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością trafi wroga z 3+ [Rozdarcie], nakład
 - **Zwycięstwo EX CLEAR:** Hm... well fought. I quite like our new recruit as well. I suppose we can start accepting more applicants that come our way.
 - **Porażka:** Sometimes we end up losing time. ... This is fine. As long as there is some time remaining in our watch... we will be all right.
 
-### 000 Południowe Stowarzyszenie Dieci Dyrektor Sekcji 4 — Meursault
+### 000 Dyrektor Południowej Sekcji 4 Stowarzyszenia Dieci — Meursault
 
 > Dziesiąta Tożsamość Meursaulta
 
@@ -1276,7 +1276,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością trafi wroga z 3+ [Rozdarcie], nakład
 | Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                          |
 | Poziom obrony             | poziom +2                                                      |
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
-| Progi Oszołomienia (HP)   | 65% / 35%                                                      |
+| Progi Przełamania (HP)    | 65% / 35%                                                      |
 | Grzech wyróżniony         | Obżar.                                                         |
 | Przynależność             | Dieci                                                          |
 | Słowa kluczowe            | Zatonięcie                                                     |
@@ -1330,10 +1330,10 @@ Moneta 2: [Przy Trafieniu] Nakłada [Zatonięcie] równy ([Zgłębiona Wiedza] x
 
 #### Umiejętność 3 (×1): Wypalenie Wiedzy
 
-| Ulepszenie | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          3 | Posępność | Obuch |          4 |         +4 |      3 |           +3 |    1 |
-|          4 | Posępność | Obuch |          5 |         +4 |      3 |           +3 |    1 |
+| Ulepszenie | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          3 | Przygnębienie | Obuch |          4 |         +4 |      3 |           +3 |    1 |
+|          4 | Przygnębienie | Obuch |          5 |         +4 |      3 |           +3 |    1 |
 
 *Od ulepszenia 3:* Zadaje +3% obrażeń za każde 1 [Zgłębiona Wiedza] (maks. 18%)  
 [Przy Użyciu] Jeżeli cel ma 6+ [Zatonięcie], Moc Monet +1  
@@ -1349,10 +1349,10 @@ Moneta 3: [Przy Trafieniu] Nakłada [Zatonięcie] Mocy i Licznika łącznie rów
 
 #### Obrona: Obsesyjne Badanie
 
-| Ulepszenie | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Neutral   | obrona: blok |         12 |         +5 |      1 |           +4 |    1 |
-|          4 | Posępność | obrona: blok |         15 |         +5 |      1 |           +4 |    1 |
+| Ulepszenie | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Neutral       | obrona: blok |         12 |         +5 |      1 |           +4 |    1 |
+|          4 | Przygnębienie | obrona: blok |         15 |         +5 |      1 |           +4 |    1 |
 
 *Od ulepszenia 1:* [Przy Użyciu] [Odrzut] 1 Umiejętność najwyższego poziomu ze wszystkich slotów Umiejętności tej jednostki
 
@@ -1361,14 +1361,14 @@ Moneta 3: [Przy Trafieniu] Nakłada [Zatonięcie] Mocy i Licznika łącznie rów
 
 #### Pasywka bojowa: Sala Samodzielnej Nauki
 
-*od ulepszenia 2; rezonans 2× Posępność*
+*od ulepszenia 2; rezonans 2× Przygnębienie*
 
 Za każdym razem, gdy inny sojusznik odrzuca Umiejętność, nakłada 1 [Biegłość Wiedzy] jemu i sobie (1 raz na Umiejętność, 3 razy na turę)  
 Na koniec tury zyskuje w następnej turze Wzrost Obrażeń Kłucia i Obuchowych równy liczbie innych sojuszników, którzy odrzucili Umiejętności (maks. 3)
 
 #### Pasywka wsparcia: Pilna Nauka
 
-*od ulepszenia 3; posiadane 5× Posępność*
+*od ulepszenia 3; posiadane 5× Przygnębienie*
 
 Gdy 1 Sojusznik z najwyższym Maks. HP odrzuca Umiejętność, zyskuje Tarczę równą (5 x poziom odrzuconej Umiejętności)% Maks. HP (1 raz na turę)  
 Jeżeli ma [Zgłębiona Wiedza], wartość Tarczy mnoży się x 1.5
@@ -1400,7 +1400,7 @@ Jeżeli ma [Zgłębiona Wiedza], wartość Tarczy mnoży się x 1.5
 - **Zwycięstwo EX CLEAR:** I merely review all that I have learned and forgotten from this battle. Once ready, I will continue to complete the Dieci Association's tasks.
 - **Porażka:** We will gain new knowledge as a consequence of this defeat. Hone it to forge our next victory.
 
-### 000 Zachodnie Stowarzyszenie Cinq Sekcja 3 — Meursault
+### 000 Zachodnia Sekcja 3 Stowarzyszenia Cinq — Meursault
 
 > Jedenasta Tożsamość Meursaulta
 
@@ -1412,7 +1412,7 @@ Jeżeli ma [Zgłębiona Wiedza], wartość Tarczy mnoży się x 1.5
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                          |
 | Poziom obrony             | poziom +2                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 65% / 35%                                                      |
+| Progi Przełamania (HP)    | 65% / 35%                                                      |
 | Grzech wyróżniony         | Pycha                                                          |
 | Przynależność             | Cinq                                                           |
 | Słowa kluczowe            | Rozdarcie, Oddech                                              |
@@ -1472,10 +1472,10 @@ Moneta 3: [Przy Trafieniu] Przy 7+ Szybkości zwiększa Licznik [Rozdarcie] celu
 
 #### Umiejętność 3 (×1): Salut
 
-| Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          3 | Posępność | Kłucie |          5 |         +3 |      3 |           +3 |    1 |
-|          4 | Posępność | Kłucie |          5 |         +4 |      3 |           +3 |    1 |
+| Ulepszenie | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          3 | Przygnębienie | Kłucie |          5 |         +3 |      3 |           +3 |    1 |
+|          4 | Przygnębienie | Kłucie |          5 |         +4 |      3 |           +3 |    1 |
 
 *Od ulepszenia 3:* Jeżeli Szybkość tej jednostki jest większa od celu o 2 lub więcej, Moc Monet +1  
 [Przy Użyciu] Jeżeli cel ma 15+ [Rozdarcie] Mocy i 3+ Licznika [Rozdarcie], ta Umiejętność nie zużywa Licznika [Rozdarcie] przy trafieniu  
@@ -1499,10 +1499,10 @@ Moneta 3: [Koniec Ataku] Jeżeli ta moneta pokonała cel albo zniszczyła częś
 
 #### Obrona: Défensive
 
-| Ulepszenie | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Neutral   | obrona: unik |          4 |        +10 |      1 |           +2 |    1 |
-|          4 | Posępność | obrona: unik |          4 |        +10 |      1 |           +2 |    1 |
+| Ulepszenie | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Neutral       | obrona: unik |          4 |        +10 |      1 |           +2 |    1 |
+|          4 | Przygnębienie | obrona: unik |          4 |        +10 |      1 |           +2 |    1 |
 
 *Od ulepszenia 4:* [Przy Użyciu] Jeżeli Szybkość tej jednostki jest większa od celu o 3 lub więcej, Moc Monet +2
 
@@ -1572,7 +1572,7 @@ Najszybszy sojusznik przy wygranej Starciu zyskuje w następnej turze 1 [Pośpie
 - **Zwycięstwo EX CLEAR:** An overwhelming victory. I believe that my skills with the blade have grown much since my previous attempt. This will surely result in increased viewership.
 - **Porażka:** Such defeat was not an expected outcome. However, as the reason for this defeat may be reviewed and analyzed, it can be said that this skirmish has yielded a net positive result.
 
-### 000 Kciuk ze Wschodu Capo IIII — Meursault
+### 000 Capo IIII Wschodniego Kciuka — Meursault
 
 > Dwunasta Tożsamość Meursaulta
 
@@ -1584,7 +1584,7 @@ Najszybszy sojusznik przy wygranej Starciu zyskuje w następnej turze 1 [Pośpie
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                          |
 | Poziom obrony             | poziom +2                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 65%                                                            |
+| Progi Przełamania (HP)    | 65%                                                            |
 | Grzech wyróżniony         | Lenistwo                                                       |
 | Przynależność             | Thumb_Finger                                                   |
 | Słowa kluczowe            | Podpalenie, Wstrząs                                            |
@@ -1733,7 +1733,7 @@ Przy 0 [Pocisk Tygrysiego Znaku] lub [Dziki Pocisk Tygrysiego Znaku] Moc Starcia
 Moneta 1: [Przy Trafieniu] Nakłada 1 [Wstrząs] (2 razy na turę)  
 Moneta 2: [Przy Trafieniu] Zwiększa Licznik [Wstrząs] o 1 (2 razy na turę)
 
-#### Pasywka bojowa: Chachihu [揷翅虎]
+#### Pasywka bojowa: Chachihu
 
 *od ulepszenia 1*
 
@@ -1741,8 +1741,8 @@ Zawsze aktywne: rozpoczyna spotkania z 12 [Pocisk Tygrysiego Znaku]
   
 Podczas rzutu monetą zużywającą [Pocisk Tygrysiego Znaku] lub [Dziki Pocisk Tygrysiego Znaku]: w braku tego „specjalnego amunicji” ataki nie zostają anulowane, lecz efekty przy trafieniu tej monety — „nakłada [Podpalenie]”, „zwiększa Licznik [Podpalenie]” — nie uruchamiają się  
   
-Jeżeli ta jednostka wyposażyła Umiejętności obrony po raz pierwszy w tym spotkaniu, zużyła całe [Pocisk Tygrysiego Znaku] albo jest Ogłuszona: na koniec tej tury przeładowuje 8 [Dziki Pocisk Tygrysiego Znaku] i zyskuje 1 [Gwiazda Tianhui [天退星]] (1 raz na spotkanie)  
-- Jeżeli efekt uruchomił się w stanie Oszołomienia, wydobywa się z Oszołomienia (z wyłączeniem wymuszonego Oszołomienia)  
+Jeżeli ta jednostka wyposażyła Umiejętności obrony po raz pierwszy w tym spotkaniu, zużyła całe [Pocisk Tygrysiego Znaku] albo jest Przełamana: na koniec tej tury przeładowuje 8 [Dziki Pocisk Tygrysiego Znaku] i zyskuje 1 [Gwiazda Tianhui [天退星]] (1 raz na spotkanie)  
+- Jeżeli efekt uruchomił się w stanie Przełamania, wydobywa się z Przełamania (z wyłączeniem wymuszonego Przełamania)  
 - Jeżeli pozostało jej jakiekolwiek [Pocisk Tygrysiego Znaku], usuwa je wszystkie  
 - Przy 8+ (suma zużytego [Pocisk Tygrysiego Znaku] i [Dziki Pocisk Tygrysiego Znaku]) zmienia [Gwiazda Tianhui [天退星]] w [Shin (心) - Gwiazda Tiantui [天退星]]  
   
@@ -1750,7 +1750,7 @@ Gdy ta jednostka użyje podstawowej Umiejętności ataku zużywającej ostatni p
 - Waga ataku +2 przed atakiem  
 - Zyskuje 1 [Przegrzanie] w następnej turze
 
-#### Pasywka bojowa: Chachihu [揷翅虎]
+#### Pasywka bojowa: Chachihu
 
 *od ulepszenia 2*
 
@@ -1758,8 +1758,8 @@ Zawsze aktywne: rozpoczyna spotkania z 12 [Pocisk Tygrysiego Znaku]
   
 Podczas rzutu monetą zużywającą [Pocisk Tygrysiego Znaku] lub [Dziki Pocisk Tygrysiego Znaku]: w braku tego „specjalnego amunicji” ataki nie zostają anulowane, lecz efekty przy trafieniu tej monety — „nakłada [Podpalenie]”, „zwiększa Licznik [Podpalenie]” — nie uruchamiają się  
   
-Jeżeli ta jednostka wyposażyła Umiejętności obrony po raz pierwszy w tym spotkaniu, zużyła całe [Pocisk Tygrysiego Znaku] albo jest Ogłuszona: na koniec tej tury przeładowuje 8 [Dziki Pocisk Tygrysiego Znaku] i zyskuje 1 [Gwiazda Tianhui [天退星]] (1 raz na spotkanie)  
-- Jeżeli efekt uruchomił się w stanie Oszołomienia, wydobywa się z Oszołomienia (z wyłączeniem wymuszonego Oszołomienia)  
+Jeżeli ta jednostka wyposażyła Umiejętności obrony po raz pierwszy w tym spotkaniu, zużyła całe [Pocisk Tygrysiego Znaku] albo jest Przełamana: na koniec tej tury przeładowuje 8 [Dziki Pocisk Tygrysiego Znaku] i zyskuje 1 [Gwiazda Tianhui [天退星]] (1 raz na spotkanie)  
+- Jeżeli efekt uruchomił się w stanie Przełamania, wydobywa się z Przełamania (z wyłączeniem wymuszonego Przełamania)  
 - Jeżeli pozostało jej jakiekolwiek [Pocisk Tygrysiego Znaku], usuwa je wszystkie  
 - Przy 8+ (suma zużytego [Pocisk Tygrysiego Znaku] i [Dziki Pocisk Tygrysiego Znaku]) zmienia [Gwiazda Tianhui [天退星]] w [Shin (心) - Gwiazda Tiantui [天退星]]  
   
@@ -1767,7 +1767,7 @@ Gdy ta jednostka użyje podstawowej Umiejętności ataku zużywającej ostatni p
 - Waga ataku +2 przed atakiem  
 - Zyskuje 1 [Przegrzanie] w następnej turze
 
-#### Pasywka bojowa: Ostrze Gwiazdy Tiantui [天退星刀]
+#### Pasywka bojowa: Ostrze Gwiazdy Tiantui
 
 *od ulepszenia 2; posiadane 3× Lenistwo*
 
@@ -1780,7 +1780,7 @@ W posiadaniu [Dziki Pocisk Tygrysiego Znaku]:
 - Przy 0 [Dziki Pocisk Tygrysiego Znaku] wszystkie monety podstawowych Umiejętności ataku tej jednostki zużywające „specjalne amunicji” zmieniają się w [Moneta Niezniszczalna]  
 - Monety Umiejętności zużywające [Dziki Pocisk Tygrysiego Znaku] zyskują +2 Mocy (aktywne tylko, dopóki moneta ma pociski do zużycia)
 
-#### Pasywka bojowa: Chachihu [揷翅虎]
+#### Pasywka bojowa: Chachihu
 
 *od ulepszenia 4*
 
@@ -1788,8 +1788,8 @@ Zawsze aktywne: rozpoczyna spotkania z 12 [Pocisk Tygrysiego Znaku]
   
 Podczas rzutu monetą zużywającą [Pocisk Tygrysiego Znaku] lub [Dziki Pocisk Tygrysiego Znaku]: w braku tego „specjalnego amunicji” ataki nie zostają anulowane, lecz efekty przy trafieniu tej monety — „nakłada [Podpalenie]”, „zwiększa Licznik [Podpalenie]” — nie uruchamiają się  
   
-Jeżeli ta jednostka wyposażyła Umiejętności obrony po raz pierwszy w tym spotkaniu, zużyła całe [Pocisk Tygrysiego Znaku] albo jest Ogłuszona: na koniec tej tury przeładowuje 8 [Dziki Pocisk Tygrysiego Znaku] i zyskuje 1 [Gwiazda Tianhui [天退星]] (1 raz na spotkanie)  
-- Jeżeli efekt uruchomił się w stanie Oszołomienia, wydobywa się z Oszołomienia (z wyłączeniem wymuszonego Oszołomienia)  
+Jeżeli ta jednostka wyposażyła Umiejętności obrony po raz pierwszy w tym spotkaniu, zużyła całe [Pocisk Tygrysiego Znaku] albo jest Przełamana: na koniec tej tury przeładowuje 8 [Dziki Pocisk Tygrysiego Znaku] i zyskuje 1 [Gwiazda Tianhui [天退星]] (1 raz na spotkanie)  
+- Jeżeli efekt uruchomił się w stanie Przełamania, wydobywa się z Przełamania (z wyłączeniem wymuszonego Przełamania)  
 - Jeżeli pozostało jej jakiekolwiek [Pocisk Tygrysiego Znaku], usuwa je wszystkie  
 - Przy 8+ (suma zużytego [Pocisk Tygrysiego Znaku] i [Dziki Pocisk Tygrysiego Znaku]) zmienia [Gwiazda Tianhui [天退星]] w [Shin (心) - Gwiazda Tiantui [天退星]]  
   
@@ -1797,7 +1797,7 @@ Gdy ta jednostka użyje podstawowej Umiejętności ataku zużywającej ostatni p
 - Waga ataku +2 przed atakiem  
 - Zyskuje 1 [Przegrzanie] w następnej turze
 
-#### Pasywka bojowa: Ostrze Gwiazdy Tiantui [天退星刀]
+#### Pasywka bojowa: Ostrze Gwiazdy Tiantui
 
 *od ulepszenia 4; posiadane 3× Lenistwo*
 
@@ -1863,7 +1863,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością użyje Umiejętności zużywającej [
 | Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 4–7 / 4–7                                          |
 | Poziom obrony             | poziom +2                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 65%                                                            |
+| Progi Przełamania (HP)    | 65%                                                            |
 | Grzech wyróżniony         | Gniew                                                          |
 | Przynależność             | La_Mancha_Land                                                 |
 | Słowa kluczowe            | Krwawienie, Rozdarcie                                          |
@@ -1871,10 +1871,10 @@ Gdy 1 Sojusznik z najwyższą Szybkością użyje Umiejętności zużywającej [
 
 #### Umiejętność 1 (×3): Dyrygent Marszu
 
-| Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Cięcie |          2 |         +2 |      3 |           +2 |    1 |
-|          3 | Zawiść | Cięcie |          2 |         +3 |      3 |           +2 |    1 |
+| Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Cięcie |          2 |         +2 |      3 |           +2 |    1 |
+|          3 | Zazdrość | Cięcie |          2 |         +3 |      3 |           +2 |    1 |
 
 *Od ulepszenia 1:* [Przy Użyciu] Na sobie i 1 Sojuszniku z najniższym Maks. HP zużywa do 10 [Krwawa Uczta], nakładając 1 [Pancerz Skondensowanej Krwi] za każde 5 zużytego [Krwawa Uczta] (1 raz na turę; wyłączając sojuszników z maks. stosem)  
 - Namierza najpierw sojuszników z frakcji \<La Manchaland> i \<Krwiożerca>(Wyższy Pokrewny)  
@@ -1997,7 +1997,7 @@ Moneta 3: [Trafienie bez Pęknięcia] Nakłada 2 [Krwawienie]
 Moneta 3: [Trafienie bez Pęknięcia] Nakłada 1 [Rozdarcie]  
 Moneta 4: [Moneta Niezniszczalna]  
 Moneta 4: [Przy Trafieniu] Nakłada 2 [Parada La Mancha]  
-Moneta 4: [Trafienie bez Pęknięcia] Jeżeli obrażenia tej Umiejętności Ogłuszyły cel, zniszczyły część ciała albo go pokonały, zyskuje w nast. turze 1 [Pancerz Skondensowanej Krwi] za taki cel (maks. 3)
+Moneta 4: [Trafienie bez Pęknięcia] Jeżeli obrażenia tej Umiejętności Przełamały cel, zniszczyły część ciała albo go pokonały, zyskuje w nast. turze 1 [Pancerz Skondensowanej Krwi] za taki cel (maks. 3)
 
 *Od ulepszenia 4:* Przy trafieniu tą Umiejętnością odzyskuje HP równe 50% zadanych obrażeń HP (maks. 100 na Umiejętność)  
 [Przy Użyciu] Moc Starcia +2 za każde 3 [Krwawienie] głównego celu (maks. 8)  
@@ -2015,7 +2015,7 @@ Moneta 3: [Trafienie bez Pęknięcia] Nakłada 1 [Rozdarcie]
 Moneta 4: [Moneta Niezniszczalna]  
 Moneta 4: [Przy Trafieniu] Nakłada 2 [Parada La Mancha]  
 Moneta 4: - Przy 2+ [Skupienie na Odgrywaniu] nakłada dodatkowo 2 [Parada La Mancha] na 1 z celów (1 raz na turę)  
-Moneta 4: [Trafienie bez Pęknięcia] Jeżeli obrażenia tej Umiejętności Ogłuszyły cel, zniszczyły część ciała albo go pokonały, zyskuje w nast. turze 1 [Pancerz Skondensowanej Krwi] za taki cel (maks. 3)
+Moneta 4: [Trafienie bez Pęknięcia] Jeżeli obrażenia tej Umiejętności Przełamały cel, zniszczyły część ciała albo go pokonały, zyskuje w nast. turze 1 [Pancerz Skondensowanej Krwi] za taki cel (maks. 3)
 
 #### Obrona: Krzepnięcie Krwi
 
@@ -2047,7 +2047,7 @@ Gdy ta jednostka wchodzi na pole, śpiąca krew przesiąkająca pole bitwy wynur
 
 Na początku tury stosuje poniższe efekty na Tożsamościach La Manchaland z maksymalnym stosem [Pancerz Skondensowanej Krwi]  
 · Zyskuje 1 [Skupienie na Odgrywaniu]  
-· W stanie Oszołomienia od obrażeń wydobywa się z Oszołomienia, po czym zużywa całe własne [Pancerz Skondensowanej Krwi] (1 raz na spotkanie per Tożsamość; z wyłączeniem wymuszonego Oszołomienia)  
+· W stanie Przełamania od obrażeń wydobywa się z Przełamania, po czym zużywa całe własne [Pancerz Skondensowanej Krwi] (1 raz na spotkanie per Tożsamość; z wyłączeniem wymuszonego Przełamania)  
   
 Jeżeli na polu znajduje się Rodion, Księżniczka La Manchalandu, ona i Meursault, Książę La Manchalandu zadają +15% obrażeń Umiejętnością 3 (łącznie z Umiejętnościami Wzmocnionymi)
 
@@ -2064,7 +2064,7 @@ Gdy ta jednostka wchodzi na pole, śpiąca krew przesiąkająca pole bitwy wynur
 
 Na początku tury stosuje poniższe efekty na Tożsamościach La Manchaland z maksymalnym stosem [Pancerz Skondensowanej Krwi]  
 · Zyskuje 1 [Skupienie na Odgrywaniu]  
-· W stanie Oszołomienia od obrażeń wydobywa się z Oszołomienia, po czym zużywa całe własne [Pancerz Skondensowanej Krwi] (1 raz na spotkanie per Tożsamość; z wyłączeniem wymuszonego Oszołomienia)  
+· W stanie Przełamania od obrażeń wydobywa się z Przełamania, po czym zużywa całe własne [Pancerz Skondensowanej Krwi] (1 raz na spotkanie per Tożsamość; z wyłączeniem wymuszonego Przełamania)  
   
 Jeżeli na polu znajduje się Rodion, Księżniczka La Manchalandu, ona i Meursault, Książę La Manchalandu zadają +15% obrażeń Umiejętnością 3 (łącznie z Umiejętnościami Wzmocnionymi)
 
@@ -2091,7 +2091,7 @@ Gdy ta jednostka wchodzi na pole, śpiąca krew przesiąkająca pole bitwy wynur
 
 Na początku tury stosuje poniższe efekty na Tożsamościach La Manchaland z maksymalnym stosem [Pancerz Skondensowanej Krwi]  
 · Zyskuje 1 [Skupienie na Odgrywaniu]  
-· W stanie Oszołomienia od obrażeń wydobywa się z Oszołomienia, po czym zużywa całe własne [Pancerz Skondensowanej Krwi] (1 raz na spotkanie per Tożsamość; z wyłączeniem wymuszonego Oszołomienia)  
+· W stanie Przełamania od obrażeń wydobywa się z Przełamania, po czym zużywa całe własne [Pancerz Skondensowanej Krwi] (1 raz na spotkanie per Tożsamość; z wyłączeniem wymuszonego Przełamania)  
   
 Jeżeli na polu znajduje się Rodion, Księżniczka La Manchalandu, ona i Meursault, Książę La Manchalandu zadają +15% obrażeń Umiejętnością 3 (łącznie z Umiejętnościami Wzmocnionymi)
 
@@ -2140,7 +2140,7 @@ W tej turze [Krwawa Uczta] tworzy się x 1.5 (2 razy na spotkanie; zaokrąglone 
 - **Zwycięstwo EX CLEAR:** Do not cease this procession, not until we rise beyond this narrow kingdom, not until we return to that land of our ruin. Behold, as they gaze upon us in awe...
 - **Porażka:** ... Was that not enough blood...?! Nngh... Return to the shadows... we need only begin anew. It's... all the same, anyway.
 
-### 000 Lobotomy E.G.O:: Hornet 【Zmodyfikowany】 — Meursault
+### 000 Lobotomy E.G.O:: Szerszeń [Modyfikacja] — Meursault
 
 > Czternasta Tożsamość Meursaulta
 
@@ -2152,7 +2152,7 @@ W tej turze [Krwawa Uczta] tworzy się x 1.5 (2 razy na spotkanie; zaokrąglone 
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–8 / 4–8                                          |
 | Poziom obrony             | poziom +0                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 65% / 35%                                                      |
+| Progi Przełamania (HP)    | 65% / 35%                                                      |
 | Grzech wyróżniony         | Żądza                                                          |
 | Przynależność             | L_Corp                                                         |
 | Słowa kluczowe            | Podpalenie, Krwawienie                                         |
@@ -2395,7 +2395,7 @@ Stosuje poniższe efekty w tej turze (maks. 2 razy na spotkanie)
 - **Zwycięstwo EX CLEAR:** That was, save for a few negligible casualties, a near-flawless suppression effort. We will now resume the overtime you have ordered— Hey, A.U.'s broken containment. Heh. It's your turn to get a move on, Team Captain... ... Manager. Next time, consider authorizing for Agent Ryōshū an assignment of weapons capable of bodily harm.
 - **Porażka:** Our attempt to control the subject's spore propagation has failed, Manager. 17... No, 21 Worker Bee entities have been identified at the present. Subject T-04-50-2 suppression feasibility at 0.3% with the remaining personnel. It has been an honor to be in your service, Manager.
 
-### 000 Ringu Fauwista Student — Meursault
+### 000 Student fowizmu Serdecznego Palca — Meursault
 
 > Piętnasta Tożsamość Meursaulta
 
@@ -2407,8 +2407,8 @@ Stosuje poniższe efekty w tej turze (maks. 2 razy na spotkanie)
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                          |
 | Poziom obrony             | poziom −1                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
-| Progi Oszołomienia (HP)   | 70% / 40%                                                      |
-| Grzech wyróżniony         | Posępność                                                      |
+| Progi Przełamania (HP)    | 70% / 40%                                                      |
+| Grzech wyróżniony         | Przygnębienie                                                  |
 | Przynależność             | Ring_Finger, Ring_Finger_Fauvism                               |
 | Słowa kluczowe            | Krwawienie, Zatonięcie                                         |
 | Data aktualizacji         | 20260416                                                       |

@@ -24,26 +24,26 @@
 
 | Rzadkość | Identity                                 |           Sezon | Grzech wyróżniony | Słowa kluczowe                 |
 | -------: | ---------------------------------------- | --------------: | ----------------- | ------------------------------ |
-|        0 | LCB Grzesznik                            |               0 | Obżar.            | Oddech                         |
-|       00 | Południowe Stowarzyszenie Seven Sekcja 6 |               0 | Lenistwo          | Rozdarcie                      |
-|      000 | Klan Kurokumo Wakashu                    |               0 | Obżar.            | Krwawienie                     |
-|      000 | R. B. Szef Kuchni                        |               1 | Żądza             | Krwawienie                     |
-|      000 | W Corp. L3 Agentka Oczyszczania          |               0 | Pycha             | Ładowanie                      |
-|       00 | LCCB Zastępca Kierownika                 |               3 | Żądza             | Oddech, Wstrząs, Rozdarcie     |
-|       00 | Południowe Stowarzyszenie Liu Sekcja 4   |               0 | Obżar.            | Podpalenie                     |
-|      000 | Rodzina Edgar Główna Kamerdynerka        |               4 | Pycha             | Oddech                         |
-|       00 | Dystrykt 20 Jurodiwyj                    |               4 | Żądza             | Wstrząs                        |
-|      000 | Lobotomy E.G.O:: Czerwone Oczy i Pokuta  | wydarzenie 9104 | Posępność         | Ładowanie, Krwawienie          |
+|        0 | Grzesznik LCB                            |               0 | Obżar.            | Oddech                         |
+|       00 | Południowa Sekcja 6 Stowarzyszenia Seven |               0 | Lenistwo          | Rozdarcie                      |
+|      000 | Wakashu Klanu Kurokumo                   |               0 | Obżar.            | Krwawienie                     |
+|      000 | Szef kuchni R.P.M.                       |               1 | Żądza             | Krwawienie                     |
+|      000 | Agent porządkowy 3. poziomu W Corp.      |               0 | Pycha             | Ładowanie                      |
+|       00 | Zastępca kierownika LCCB                 |               3 | Żądza             | Oddech, Wstrząs, Rozdarcie     |
+|       00 | Południowa Sekcja 4 Stowarzyszenia Liu   |               0 | Obżar.            | Podpalenie                     |
+|      000 | Główny kamerdyner Rodu Edgarów           |               4 | Pycha             | Oddech                         |
+|       00 | Jurodiwy z Dystryktu 20                  |               4 | Żądza             | Wstrząs                        |
+|      000 | Lobotomy E.G.O:: Czerwone Oczy i Skrucha | wydarzenie 9104 | Przygnębienie     | Ładowanie, Krwawienie          |
 |      000 | Wataha Heishou - Gałąź Mao               |               5 | Żądza             | Rozdarcie                      |
-|      000 | E.G.O N Corp.:: Pogarda, Groza           |               6 | Zawiść            | Krwawienie, Wstrząs            |
-|      000 | Wędrowne Ostrze Hongyuan                 |               6 | Posępność         | Oddech, Rozdarcie              |
-|      000 | Lobotomy E.G.O:: Nikła Woń i Samotność   | wydarzenie 9108 | Lenistwo          | Zatonięcie, Wstrząs            |
-|      000 | Ostrze Domu Pajęczyn                     |               7 | Obżar.            | Podpalenie, Krwawienie, Oddech |
-|      000 | Haute Couture:: Le Noir Galeria Obuwia   |               8 | Lenistwo          | Ładowanie, Wstrząs             |
+|      000 | N Corp. E.G.O:: Pogarda, Bojaźń          |               6 | Zazdrość          | Krwawienie, Wstrząs            |
+|      000 | Wędrowny szermierz z Hongyuan            |               6 | Przygnębienie     | Oddech, Rozdarcie              |
+|      000 | Lobotomy E.G.O:: Ulotna Woń i Samotność  | wydarzenie 9108 | Lenistwo          | Zatonięcie, Wstrząs            |
+|      000 | Ostrze Domu Pająków                      |               7 | Obżar.            | Podpalenie, Krwawienie, Oddech |
+|      000 | Haute Couture:: Dział obuwia Le Noir     |               8 | Lenistwo          | Ładowanie, Wstrząs             |
 
 ## Profile
 
-### 0 LCB Grzesznik — Ryōshū
+### 0 Grzesznik LCB — Ryōshū
 
 > Pierwsza Tożsamość Ryōshū
 
@@ -55,7 +55,7 @@
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                          |
 | Poziom obrony             | poziom −4                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Obżar.                                                         |
 | Przynależność             | Limbus_Company, Limbus_Company_Lcb                             |
 | Słowa kluczowe            | Oddech                                                         |
@@ -112,7 +112,7 @@ Moneta 2: [Przy Trafieniu] Zyskuje w następnej turze 2 [Oddech]
 
 Zadaje i otrzymuje +25% obrażeń.
 
-#### Pasywka wsparcia: Najście
+#### Pasywka wsparcia: Popychanie
 
 *od ulepszenia 3; rezonans 3× Obżar.*
 
@@ -142,7 +142,7 @@ Zadaje i otrzymuje +25% obrażeń.
 - **Zwycięstwo EX CLEAR:** Kto się podnieca czymś takim, nie jest artystą.
 - **Porażka:** S.N.Ż.D. Sztuka nie wyszła, ale życie jest długie.
 
-### 00 Południowe Stowarzyszenie Seven Sekcja 6 — Ryōshū
+### 00 Południowa Sekcja 6 Stowarzyszenia Seven — Ryōshū
 
 > Druga Tożsamość Ryōshū
 
@@ -154,7 +154,7 @@ Zadaje i otrzymuje +25% obrażeń.
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                          |
 | Poziom obrony             | poziom −4                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Lenistwo                                                       |
 | Przynależność             | Seven                                                          |
 | Słowa kluczowe            | Rozdarcie                                                      |
@@ -243,7 +243,7 @@ Zadaje +10% obrażeń Cięcia w tej turze.
 - **Zwycięstwo EX CLEAR:** No, oto właśnie… S.S.S. Szermierka, szczyt sztuki.
 - **Porażka:** To dzieło… chyba było nieudane.
 
-### 000 Klan Kurokumo Wakashu — Ryōshū
+### 000 Wakashu Klanu Kurokumo — Ryōshū
 
 > Trzecia Tożsamość Ryōshū
 
@@ -255,7 +255,7 @@ Zadaje +10% obrażeń Cięcia w tej turze.
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                          |
 | Poziom obrony             | poziom +0                                                      |
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Obżar.                                                         |
 | Przynależność             | Black_Cloud                                                    |
 | Słowa kluczowe            | Krwawienie                                                     |
@@ -275,7 +275,7 @@ Zadaje +10% obrażeń Cięcia w tej turze.
 *Od ulepszenia 4:* Jeżeli cel ma 2+ Licznika Krwawienia, zadaje +20% obrażeń  
 Moneta 1: [Przy Trafieniu] Nakłada 3 Paraliżu
 
-#### Umiejętność 2 (×2): Posprzątanie
+#### Umiejętność 2 (×2): Sprzątanie
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -316,7 +316,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 5 Spadku Poziomu Ataku
 |          1 | Neutral | obrona: blok |         10 |         +4 |      1 |           +0 |    1 |
 |          4 | Żądza   | obrona: blok |         10 |         +6 |      1 |           +0 |    1 |
 
-#### Pasywka bojowa: Klinga Czarnego Obłoku
+#### Pasywka bojowa: Kokuuntō
 
 *od ulepszenia 2; rezonans 3× Żądza*
 
@@ -355,7 +355,7 @@ Zadaje +10% obrażeń celom z [Krwawienie]
 - **Zwycięstwo EX CLEAR:** Krwi chyba widziałam do syta.
 - **Porażka:** Sama skończyłabym to już dawno.
 
-### 000 R. B. Szef Kuchni — Ryōshū
+### 000 Szef kuchni R.P.M. — Ryōshū
 
 > Czwarta Tożsamość Ryōshū
 
@@ -367,7 +367,7 @@ Zadaje +10% obrażeń celom z [Krwawienie]
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                          |
 | Poziom obrony             | poziom −2                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                                |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                                |
 | Grzech wyróżniony         | Żądza                                                          |
 | Przynależność             | Backstreet_Cook                                                |
 | Słowa kluczowe            | Krwawienie                                                     |
@@ -391,10 +391,10 @@ Moneta 2: [Przy Trafieniu] Zyskuje 2 Pragnienia
 
 #### Umiejętność 2 (×2): I. H.
 
-| Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Kłucie |          2 |         +5 |      3 |           +3 |    1 |
-|          3 | Zawiść | Kłucie |          3 |         +5 |      3 |           +3 |    1 |
+| Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Kłucie |          2 |         +5 |      3 |           +3 |    1 |
+|          3 | Zazdrość | Kłucie |          3 |         +5 |      3 |           +3 |    1 |
 
 *Od ulepszenia 1:* Moneta 1: [Przy Trafieniu] Nakłada w następnej turze 1 Spętania  
 Moneta 2: [Trafienie Awersem] Nakłada 1 Krwawienia  
@@ -469,7 +469,7 @@ Gdy wróg ginie, 1 Sojusznik z najmniejszym HP odzyskuje 15 HP. (1 raz na turę.
 - **Zwycięstwo EX CLEAR:** Z takim zapasem… nie muszę się martwić, że wcześnie zabraknie.
 - **Porażka:** Tch… Nic to. Składniki zawsze można znaleźć.
 
-### 000 W Corp. L3 Agentka Oczyszczania — Ryōshū
+### 000 Agent porządkowy 3. poziomu W Corp. — Ryōshū
 
 > Piąta Tożsamość Ryōshū
 
@@ -481,7 +481,7 @@ Gdy wróg ginie, 1 Sojusznik z najmniejszym HP odzyskuje 15 HP. (1 raz na turę.
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                          |
 | Poziom obrony             | poziom −4                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Pycha                                                          |
 | Przynależność             | W_Corp                                                         |
 | Słowa kluczowe            | Ładowanie                                                      |
@@ -532,9 +532,9 @@ Moneta 3: [Przy Zabiciu] Zyskuje w następnej turze 3 Pośpiechu
 
 #### Umiejętność 3 (×1): D. D. E. D. R.
 
-| Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          3 | Zawiść | Cięcie |          3 |         +2 |      4 |           +5 |    1 |
+| Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          3 | Zazdrość | Cięcie |          3 |         +2 |      4 |           +5 |    1 |
 
 *Od ulepszenia 3:* [Przy Użyciu] Przy 7–14 Licznikach Ładowania  
 zużywa całe posiadane Ładowanie,  
@@ -616,7 +616,7 @@ gdy sojusznik z najniższym Maks. HP pokona wroga, zyskuje on +3 Liczniki Ładow
 - **Zwycięstwo EX CLEAR:** To była niemała wystawa. Może powinnam podziękować im za tak urzekającą kolekcję sztuk?
 - **Porażka:** Ohydne. ...Nie. Zakładam, że degradacja do L2 dałaby mi więcej pracy w terenie.
 
-### 00 LCCB Zastępca Kierownika — Ryōshū
+### 00 Zastępca kierownika LCCB — Ryōshū
 
 > Szósta Tożsamość Ryōshū
 
@@ -628,7 +628,7 @@ gdy sojusznik z najniższym Maks. HP pokona wroga, zyskuje on +3 Liczniki Ładow
 | Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                                          |
 | Poziom obrony             | poziom +0                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 65% / 35%                                                      |
+| Progi Przełamania (HP)    | 65% / 35%                                                      |
 | Grzech wyróżniony         | Żądza                                                          |
 | Przynależność             | Limbus_Company, Limbus_Company_Lcc                             |
 | Słowa kluczowe            | Oddech, Wstrząs, Rozdarcie                                     |
@@ -766,7 +766,7 @@ Gdy 1 Sojusznik z najmniejszym [Amunicja] zużyje ostatnią amunicję monetą, n
 - **Zwycięstwo EX CLEAR:** Powrót do bazy ze zmiennymi współrzędnymi. To zdaje się był cel naszej misji. Hmph, od teraz lepiej mnie dobrze traktuj.
 - **Porażka:** Misja nieudana. Całkowite unicestwienie, i po co? Nic. Cz, jestem pewna, że wyniosłe i możne LCCA zaopiekuje się resztą.
 
-### 00 Południowe Stowarzyszenie Liu Sekcja 4 — Ryōshū
+### 00 Południowa Sekcja 4 Stowarzyszenia Liu — Ryōshū
 
 > Siódma Tożsamość Ryōshū
 
@@ -778,7 +778,7 @@ Gdy 1 Sojusznik z najmniejszym [Amunicja] zużyje ostatnią amunicję monetą, n
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                          |
 | Poziom obrony             | poziom −1                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                                |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                                |
 | Grzech wyróżniony         | Obżar.                                                         |
 | Przynależność             | Liu                                                            |
 | Słowa kluczowe            | Podpalenie                                                     |
@@ -904,7 +904,7 @@ Gdy 1 Sojusznik z najniższą Szybkością pokonuje wroga z [Podpalenie], nakła
 - **Zwycięstwo EX CLEAR:** They couldn't even measure up to training dummies... This victory was so overwhelming that it was practically dull. I'm going back to training.
 - **Porażka:** We... lost...? N.W. No way we lost to these fleshy dummies. My training routine cannot possibly be wrong...!
 
-### 000 Rodzina Edgar Główna Kamerdynerka — Ryōshū
+### 000 Główny kamerdyner Rodu Edgarów — Ryōshū
 
 > Ósma Tożsamość Ryōshū
 
@@ -916,7 +916,7 @@ Gdy 1 Sojusznik z najniższą Szybkością pokonuje wroga z [Podpalenie], nakła
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                          |
 | Poziom obrony             | poziom −2                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Pycha                                                          |
 | Przynależność             | Linton                                                         |
 | Słowa kluczowe            | Oddech                                                         |
@@ -974,8 +974,8 @@ Moneta 2: [Przy Trafieniu] Nakłada 2 [Oznaczenie Kamerdynera]
 [Przy Użyciu] Zwiększa własny Licznik [Oddech] o 7  
 Moneta 1: [Przy Trafieniu] Zyskuje 5 [Oddech]  
 Moneta 1: [Przy Trafieniu] Nakłada w następnej turze 1 [Spętanie]  
-Moneta 1: [Przy Trafieniu] podniesienie Progu Oszołomienia o 20% zadanych obrażeń  
-Moneta 2: [Przy Trafieniu] Jeżeli cel jest Ogłuszony, zadaje +20% obrażeń przy trafieniu krytycznym  
+Moneta 1: [Przy Trafieniu] podniesienie Progu Przełamania o 20% zadanych obrażeń  
+Moneta 2: [Przy Trafieniu] Jeżeli cel jest Przełamany, zadaje +20% obrażeń przy trafieniu krytycznym  
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Oznaczenie Kamerdynera]
 
 *Od ulepszenia 4:* Jeżeli cel ma [Oznaczenie Kamerdynera], Moc Starcia +1  
@@ -983,9 +983,9 @@ Jeżeli Szybkość tej jednostki jest większa niż celu, Moc Monet +1 za każde
 [Przy Użyciu] Zwiększa własny Licznik [Oddech] o 7  
 Moneta 1: [Przy Trafieniu] Zyskuje 5 [Oddech]  
 Moneta 1: [Przy Trafieniu] Nakłada w następnej turze 1 [Spętanie]  
-Moneta 1: [Przy Trafieniu] podniesienie Progu Oszołomienia o 30% zadanych obrażeń  
+Moneta 1: [Przy Trafieniu] podniesienie Progu Przełamania o 30% zadanych obrażeń  
 Moneta 1: [Trafienie Krytyczne] Nakłada 1 [Oznaczenie Kamerdynera]  
-Moneta 2: [Przy Trafieniu] Jeżeli cel jest Ogłuszony, zadaje +40% obrażeń przy trafieniu krytycznym  
+Moneta 2: [Przy Trafieniu] Jeżeli cel jest Przełamany, zadaje +40% obrażeń przy trafieniu krytycznym  
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Oznaczenie Kamerdynera]  
 Moneta 2: [Przy Zabiciu] Używa Umiejętności ponownie na 1 losowym celu z [Oznaczenie Kamerdynera]  
 (Nie uruchamia się przy ponownym użyciu. Nie uruchamia się, gdy nie ma celów z [Oznaczenie Kamerdynera])
@@ -1055,7 +1055,7 @@ Gdy 1 Sojusznik przydzielony najpóźniej wygrywa Starcie, zwiększa Licznik [Od
 - **Zwycięstwo EX CLEAR:** That was a successful combat reception. Your moves weren't half bad... Now let us return to other 'housekeeping' work.
 - **Porażka:** This hunt was a failure... There is so much that must be addressed. Not only the Butlers, but also... that fool of a Master. They'll need some re-education.
 
-### 00 Dystrykt 20 Jurodiwyj — Ryōshū
+### 00 Jurodiwy z Dystryktu 20 — Ryōshū
 
 > Dziewiąta Tożsamość Ryōshū
 
@@ -1067,7 +1067,7 @@ Gdy 1 Sojusznik przydzielony najpóźniej wygrywa Starcie, zwiększa Licznik [Od
 | Szybkość (ulepszenia 1–4) | 4–6 / 4–6 / 4–7 / 4–7                                          |
 | Poziom obrony             | poziom +0                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Żądza                                                          |
 | Przynależność             | Yurodivy                                                       |
 | Słowa kluczowe            | Wstrząs                                                        |
@@ -1150,8 +1150,8 @@ Moneta 3: [Przy Trafieniu] [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu
 
 *od ulepszenia 2; rezonans 3× Lenistwo*
 
-- Gdy inny sojusznik Ogłuszy wroga atakiem, używa Umiejętności 1 na Ogłuszonym wrogu. (1 raz na turę)  
-- Jeżeli Ogłuszono kilku wrogów naraz, namierza wroga z najmniejszym HP (w przypadku Abnormalności: najpierw trzon o najmniejszym HP, potem część ciała).  
+- Gdy inny sojusznik Przełamie wroga atakiem, używa Umiejętności 1 na Przełamanym wrogu. (1 raz na turę)  
+- Jeżeli Przełamano kilku wrogów naraz, namierza wroga z najmniejszym HP (w przypadku Anomalii: najpierw trzon o najmniejszym HP, potem część ciała).  
 - Używając Umiejętności 1 z tym efektem, ta jednostka zyskuje o 1 więcej Licznika [Wstrząs] z efektów monet, a ostatnia moneta przy trafieniu wywołuje [Wybuch Wstrząsu]
 
 #### Pasywka wsparcia: The A. I.
@@ -1187,7 +1187,7 @@ Sojusznik przydzielony na 1. pozycji zyskuje o 1 więcej Licznika [Wstrząs] z e
 - **Zwycięstwo EX CLEAR:** Perfection. Now that I've given it some thought, I see the aesthetics in using such a janky invention to crush the janky brains of those who reign over us.
 - **Porażka:** So this D.O.N.T.E. didn't go as planned, did it? No deconstruction of normalcy, no one's terrified... Well, no matter. I can always make more time as long as I'm breathing.
 
-### 000 Lobotomy E.G.O:: Czerwone Oczy i Pokuta — Ryōshū
+### 000 Lobotomy E.G.O:: Czerwone Oczy i Skrucha — Ryōshū
 
 > Dziesiąta Tożsamość Ryōshū
 
@@ -1199,61 +1199,61 @@ Sojusznik przydzielony na 1. pozycji zyskuje o 1 więcej Licznika [Wstrząs] z e
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                          |
 | Poziom obrony             | poziom +0                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
-| Progi Oszołomienia (HP)   | 65% / 35%                                                      |
-| Grzech wyróżniony         | Posępność                                                      |
+| Progi Przełamania (HP)    | 65% / 35%                                                      |
+| Grzech wyróżniony         | Przygnębienie                                                  |
 | Przynależność             | L_Corp                                                         |
 | Słowa kluczowe            | Ładowanie, Krwawienie                                          |
 | Data aktualizacji         | 20240905                                                       |
 
 #### Umiejętność 1 (×3): Oboje, Cisza
 
-| Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Obuch |          3 |         +4 |      2 |           +1 |    1 |
-|          3 | Zawiść | Obuch |          4 |         +4 |      2 |           +1 |    1 |
+| Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Obuch |          3 |         +4 |      2 |           +1 |    1 |
+|          3 | Zazdrość | Obuch |          4 |         +4 |      2 |           +1 |    1 |
 
 *Od ulepszenia 1:* Moneta 1: [Przy Trafieniu] Zyskuje 3 [Skrucha]  
-Moneta 2: [Przy Trafieniu] Zyskuje 2 [Czerwone Oko]
+Moneta 2: [Przy Trafieniu] Zyskuje 2 [Czerwone Oczy]
 
-*Od ulepszenia 2:* Przy 7+ [Czerwone Oko] Moc Monet +1  
+*Od ulepszenia 2:* Przy 7+ [Czerwone Oczy] Moc Monet +1  
 Przy 7+ [Skrucha] Moc Starcia +1  
 Moneta 1: [Przy Trafieniu] Zyskuje 3 [Skrucha]  
-Moneta 2: [Przy Trafieniu] Zyskuje 2 [Czerwone Oko]  
+Moneta 2: [Przy Trafieniu] Zyskuje 2 [Czerwone Oczy]  
 Moneta 2: [Przy Trafieniu] Nakłada 1 [Krwawienie]
 
-*Od ulepszenia 4:* Przy 7+ [Czerwone Oko] Moc Monet +1  
+*Od ulepszenia 4:* Przy 7+ [Czerwone Oczy] Moc Monet +1  
 Przy 7+ [Skrucha] Moc Starcia +2  
 Moneta 1: [Przy Trafieniu] Zyskuje 3 [Skrucha]  
 [Trafienie Awersem] Zyskuje 1 [Skrucha]  
-Moneta 2: [Przy Trafieniu] Zyskuje 2 [Czerwone Oko]  
+Moneta 2: [Przy Trafieniu] Zyskuje 2 [Czerwone Oczy]  
 Moneta 2: [Przy Trafieniu] Nakłada 1 [Krwawienie]
 
 #### Umiejętność 2 (×2): S. H. / S. F.
 
-| Ulepszenie | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Obuch |          3 |         +4 |      3 |           +2 |    1 |
-|          3 | Posępność | Obuch |          4 |         +4 |      3 |           +2 |    1 |
+| Ulepszenie | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Obuch |          3 |         +4 |      3 |           +2 |    1 |
+|          3 | Przygnębienie | Obuch |          4 |         +4 |      3 |           +2 |    1 |
 
-*Od ulepszenia 1:* Jeżeli suma [Czerwone Oko] i [Skrucha] wynosi 20 lub więcej, Moc Monet +1  
+*Od ulepszenia 1:* Jeżeli suma [Czerwone Oczy] i [Skrucha] wynosi 20 lub więcej, Moc Monet +1  
 Moneta 1: [Przy Trafieniu] Zyskuje 4 [Skrucha]  
-Moneta 2: [Przy Trafieniu] Zyskuje 3 [Czerwone Oko]  
+Moneta 2: [Przy Trafieniu] Zyskuje 3 [Czerwone Oczy]  
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Krwawienie]
 
-*Od ulepszenia 2:* Jeżeli suma [Czerwone Oko] i [Skrucha] wynosi 20 lub więcej, Moc Monet +1  
+*Od ulepszenia 2:* Jeżeli suma [Czerwone Oczy] i [Skrucha] wynosi 20 lub więcej, Moc Monet +1  
 Jeżeli cel ma 6+ [Krwawienie], Moc Monet +1  
 Moneta 1: [Przy Trafieniu] Zyskuje 4 [Skrucha]  
-Moneta 2: [Przy Trafieniu] Zyskuje 3 [Czerwone Oko]  
+Moneta 2: [Przy Trafieniu] Zyskuje 3 [Czerwone Oczy]  
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
-Moneta 3: [Przy Trafieniu] Zyskuje [Czerwone Oko] równy ([Krwawienie] celu/3) (maks. 2)
+Moneta 3: [Przy Trafieniu] Zyskuje [Czerwone Oczy] równy ([Krwawienie] celu/3) (maks. 2)
 
-*Od ulepszenia 4:* Jeżeli suma [Czerwone Oko] i [Skrucha] wynosi 15 lub więcej, Moc Monet +1  
+*Od ulepszenia 4:* Jeżeli suma [Czerwone Oczy] i [Skrucha] wynosi 15 lub więcej, Moc Monet +1  
 Jeżeli cel ma 6+ [Krwawienie], Moc Monet +1  
 Moneta 1: [Przy Trafieniu] Zyskuje 4 [Skrucha]  
-Moneta 2: [Przy Trafieniu] Zyskuje 3 [Czerwone Oko]  
+Moneta 2: [Przy Trafieniu] Zyskuje 3 [Czerwone Oczy]  
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
-Moneta 3: [Przy Trafieniu] Zyskuje [Czerwone Oko] równy ([Krwawienie] celu/2) (maks. 3)  
-Moneta 3: [Trafienie Awersem] Przy 7+ [Czerwone Oko] zyskuje w następnej turze 1 [Pośpiech] (2 razy na turę)
+Moneta 3: [Przy Trafieniu] Zyskuje [Czerwone Oczy] równy ([Krwawienie] celu/2) (maks. 3)  
+Moneta 3: [Trafienie Awersem] Przy 7+ [Czerwone Oczy] zyskuje w następnej turze 1 [Pośpiech] (2 razy na turę)
 
 #### Umiejętność 3 (×1): Rozwalanie Głów
 
@@ -1262,21 +1262,21 @@ Moneta 3: [Trafienie Awersem] Przy 7+ [Czerwone Oko] zyskuje w następnej turze 
 |          3 | Żądza  | Obuch |          5 |         +3 |      3 |           +3 |    1 |
 |          4 | Żądza  | Obuch |          5 |         +4 |      3 |           +3 |    1 |
 
-*Od ulepszenia 3:* [Przed Użyciem] Jeżeli [Czerwone Oko] i [Skrucha] mają po 15 lub więcej, uruchamia „Poważne Rozwalanie Głów”  
+*Od ulepszenia 3:* [Przed Użyciem] Jeżeli [Czerwone Oczy] i [Skrucha] mają po 15 lub więcej, uruchamia „Poważne Rozwalanie Głów”  
 Jeżeli Szybkość tej jednostki jest większa od celu o 3 lub więcej, Moc Monet +1  
 [Przy Użyciu] Przy pełnej Poczytalności Moc Monet +1  
 - [Koniec Ataku] Jeżeli ten efekt się uruchomił, traci 15 Poczytalności  
-Moneta 1: [Przy Trafieniu] Zyskuje 7 [Czerwone Oko]  
+Moneta 1: [Przy Trafieniu] Zyskuje 7 [Czerwone Oczy]  
 Moneta 1: [Przy Trafieniu] Zyskuje 7 [Skrucha]  
 Moneta 1: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
 Moneta 3: [Przy Trafieniu] Odzyskuje HP sobie i 1 Sojusznikowi z najniższym procentem HP równe ([Skrucha]/3)% Maks. HP każdej z jednostek  
 Moneta 3: [Przy Trafieniu] Odzyskuje Poczytalność sobie i 1 sojusznikowi z najniższą Poczyt.  równą ([Skrucha] - 10) (min 0)
 
-*Od ulepszenia 4:* [Przed Użyciem] Jeżeli [Czerwone Oko] i [Skrucha] mają po 15 lub więcej, uruchamia „Poważne Rozwalanie Głów”  
+*Od ulepszenia 4:* [Przed Użyciem] Jeżeli [Czerwone Oczy] i [Skrucha] mają po 15 lub więcej, uruchamia „Poważne Rozwalanie Głów”  
 Jeżeli Szybkość tej jednostki jest większa niż celu, Moc Monet +1  
 [Przy Użyciu] Przy pełnej Poczytalności Moc Starcia +2 i Moc Monet +1  
 - [Koniec Ataku] Jeżeli ten efekt się uruchomił, traci 15 Poczytalności  
-Moneta 1: [Przy Trafieniu] Zyskuje 7 [Czerwone Oko]  
+Moneta 1: [Przy Trafieniu] Zyskuje 7 [Czerwone Oczy]  
 Moneta 1: [Przy Trafieniu] Zyskuje 7 [Skrucha]  
 Moneta 1: [Przy Trafieniu] Nakłada 3 [Krwawienie]  
 Moneta 2: [Trafienie Awersem] Zyskuje 2 [Skrucha]  
@@ -1290,24 +1290,24 @@ Moneta 3: [Przy Trafieniu] Odzyskuje Poczytalność sobie i 1 sojusznikowi z naj
 |          3 | Żądza  | Obuch |          5 |         +3 |      3 |           +5 |    1 |
 |          4 | Żądza  | Obuch |          5 |         +4 |      3 |           +5 |    1 |
 
-*Od ulepszenia 3:* [Przy Użyciu] Zużywa całe posiadane [Czerwone Oko] i [Skrucha]  
-- Moc Monet +1 za każde 5 zużytego [Czerwone Oko] (maks. 4)  
+*Od ulepszenia 3:* [Przy Użyciu] Zużywa całe posiadane [Czerwone Oczy] i [Skrucha]  
+- Moc Monet +1 za każde 5 zużytego [Czerwone Oczy] (maks. 4)  
 - Moc Bazowa +1 za każde 5 zużytego [Skrucha] (maks. 4)  
 [Koniec Ataku] Traci 15 Poczytalności i zyskuje w następnej turze [Ostały się Tylko Popioły]  
-Moneta 1: [Przy Trafieniu] Nakłada [Krwawienie] równy (zużyte [Czerwone Oko] - 15) (maks. 5)  
-Moneta 3: Zadaje +2.5% obrażeń za każdy 1 zużytego [Czerwone Oko] i [Skrucha] (maks. 100%)  
+Moneta 1: [Przy Trafieniu] Nakłada [Krwawienie] równy (zużyte [Czerwone Oczy] - 15) (maks. 5)  
+Moneta 3: Zadaje +2.5% obrażeń za każdy 1 zużytego [Czerwone Oczy] i [Skrucha] (maks. 100%)  
 Moneta 3: [Przy Trafieniu] Odzyskuje HP sobie i 1 Sojusznikowi z najniższym procentem HP równe (zużyte [Skrucha]/2)% Maks. HP każdej z jednostek  
 - Odzysk obejmuje o 1 sojusznika więcej za każde 2 najwyższego Rezonansu (maks. o 2)  
 Moneta 3: [Przy Trafieniu] Odzyskuje Poczytalność sobie i 1 sojusznikowi z najniższą Poczyt.  równą (zużyte [Skrucha] - 10)  
 - Odzysk obejmuje o 1 sojusznika więcej za każde 2 najwyższego Rezonansu (maks. o 2)  
 Moneta 3: [Przy Trafieniu] Nakłada w następnej turze 3 [Spętanie] i 2 [Spadek Mocy Ataku] (1 raz na turę)
 
-*Od ulepszenia 4:* [Przy Użyciu] Zużywa całe posiadane [Czerwone Oko] i [Skrucha]  
-- Moc Monet +1 za każde 5 zużytego [Czerwone Oko] (maks. 4)  
+*Od ulepszenia 4:* [Przy Użyciu] Zużywa całe posiadane [Czerwone Oczy] i [Skrucha]  
+- Moc Monet +1 za każde 5 zużytego [Czerwone Oczy] (maks. 4)  
 - Moc Bazowa +1 za każde 5 zużytego [Skrucha] (maks. 4)  
 [Koniec Ataku] Traci 15 Poczytalności i zyskuje w następnej turze [Ostały się Tylko Popioły]  
-Moneta 1: [Przy Trafieniu] Nakłada [Krwawienie] równy (zużyte [Czerwone Oko] - 15) (maks. 5)  
-Moneta 3: Zadaje +4% obrażeń za każdy 1 zużytego [Czerwone Oko] i [Skrucha] (maks. 160%)  
+Moneta 1: [Przy Trafieniu] Nakłada [Krwawienie] równy (zużyte [Czerwone Oczy] - 15) (maks. 5)  
+Moneta 3: Zadaje +4% obrażeń za każdy 1 zużytego [Czerwone Oczy] i [Skrucha] (maks. 160%)  
 Moneta 3: [Przy Trafieniu] Odzyskuje HP sobie i 1 Sojusznikowi z najniższym procentem HP równe (zużyte [Skrucha])% Maks. HP każdej z jednostek  
 - Odzysk obejmuje o 1 sojusznika więcej za każde 2 najwyższego Rezonansu (maks. o 2)  
 Moneta 3: [Przy Trafieniu] Odzyskuje Poczytalność sobie i 1 sojusznikowi z najniższą Poczyt.  równą (zużyte [Skrucha] - 5)  
@@ -1321,11 +1321,11 @@ Moneta 3: [Przy Trafieniu] Nakłada w następnej turze 3 [Spętanie] i 2 [Spadek
 |          1 | Żądza  | obrona: kontra |          4 |         +3 |      2 |           +1 |    1 |
 |          4 | Żądza  | obrona: kontra |          5 |         +4 |      2 |           +1 |    1 |
 
-*Od ulepszenia 1:* Moneta 1: [Przy Trafieniu] Zyskuje 2 [Czerwone Oko] (1 raz na turę)  
+*Od ulepszenia 1:* Moneta 1: [Przy Trafieniu] Zyskuje 2 [Czerwone Oczy] (1 raz na turę)  
 Moneta 2: [Przy Trafieniu] Zyskuje 2 [Skrucha] (1 raz na turę)
 
-*Od ulepszenia 4:* Moneta 1: [Przy Trafieniu] Zyskuje 2 [Czerwone Oko] (1 raz na turę)  
-- Poniżej 7 [Czerwone Oko] zyskuje dodatkowo 1 [Czerwone Oko]  
+*Od ulepszenia 4:* Moneta 1: [Przy Trafieniu] Zyskuje 2 [Czerwone Oczy] (1 raz na turę)  
+- Poniżej 7 [Czerwone Oczy] zyskuje dodatkowo 1 [Czerwone Oczy]  
 Moneta 2: [Przy Trafieniu] Zyskuje 2 [Skrucha] (1 raz na turę)  
 - Poniżej 7 [Skrucha] zyskuje dodatkowo 1 [Skrucha]
 
@@ -1333,23 +1333,23 @@ Moneta 2: [Przy Trafieniu] Zyskuje 2 [Skrucha] (1 raz na turę)
 
 *od ulepszenia 1*
 
-Zyskując Licznik [Ładowanie], zamiast tego zyskuje [Czerwone Oko] lub [Skrucha]  
-- [Czerwone Oko] i [Skrucha] nie podlegają wpływowi Mocy [Ładowanie]
+Zyskując Licznik [Ładowanie], zamiast tego zyskuje [Czerwone Oczy] lub [Skrucha]  
+- [Czerwone Oczy] i [Skrucha] nie podlegają wpływowi Mocy [Ładowanie]
 
 #### Pasywka bojowa: Asymilacja E.G.O
 
 *od ulepszenia 2*
 
-Zyskując Licznik [Ładowanie], zamiast tego zyskuje [Czerwone Oko] lub [Skrucha]  
-- [Czerwone Oko] i [Skrucha] nie podlegają wpływowi Mocy [Ładowanie]
+Zyskując Licznik [Ładowanie], zamiast tego zyskuje [Czerwone Oczy] lub [Skrucha]  
+- [Czerwone Oczy] i [Skrucha] nie podlegają wpływowi Mocy [Ładowanie]
 
 #### Pasywka bojowa: Pajęcza Łeba / Koścista Łeba
 
-*od ulepszenia 2; posiadane 3× Żądza, posiadane 3× Posępność*
+*od ulepszenia 2; posiadane 3× Żądza, posiadane 3× Przygnębienie*
 
-Przy trafieniu wroga monetą zyskującą [Czerwone Oko]  
-- zadaje +([Czerwone Oko]/2)% obrażeń  
-- jeżeli cel ma [Krwawienie], zyskuje 1 [Czerwone Oko] (maks. 3 na turę)  
+Przy trafieniu wroga monetą zyskującą [Czerwone Oczy]  
+- zadaje +([Czerwone Oczy]/2)% obrażeń  
+- jeżeli cel ma [Krwawienie], zyskuje 1 [Czerwone Oczy] (maks. 3 na turę)  
   
 Przy trafieniu wroga monetą zyskującą [Skrucha]  
 - zadaje +([Skrucha]/2)% obrażeń  
@@ -1359,17 +1359,17 @@ Przy trafieniu wroga monetą zyskującą [Skrucha]
 
 *od ulepszenia 4*
 
-Zyskując Licznik [Ładowanie], zamiast tego zyskuje [Czerwone Oko] lub [Skrucha]  
-- [Czerwone Oko] i [Skrucha] nie podlegają wpływowi Mocy [Ładowanie]
+Zyskując Licznik [Ładowanie], zamiast tego zyskuje [Czerwone Oczy] lub [Skrucha]  
+- [Czerwone Oczy] i [Skrucha] nie podlegają wpływowi Mocy [Ładowanie]
 
 #### Pasywka bojowa: Pajęcza Łeba / Koścista Łeba
 
-*od ulepszenia 4; posiadane 3× Żądza, posiadane 3× Posępność*
+*od ulepszenia 4; posiadane 3× Żądza, posiadane 3× Przygnębienie*
 
-Przy trafieniu wroga monetą zyskującą [Czerwone Oko]  
-- zadaje +([Czerwone Oko]/2)% obrażeń  
-- jeżeli Szybkość tej jednostki jest większa od celu o 3 lub więcej, zadaje dodatkowo +([Czerwone Oko]/2)% obrażeń  
-- jeżeli cel ma [Krwawienie], zyskuje 1 [Czerwone Oko] (maks. 3 na turę)  
+Przy trafieniu wroga monetą zyskującą [Czerwone Oczy]  
+- zadaje +([Czerwone Oczy]/2)% obrażeń  
+- jeżeli Szybkość tej jednostki jest większa od celu o 3 lub więcej, zadaje dodatkowo +([Czerwone Oczy]/2)% obrażeń  
+- jeżeli cel ma [Krwawienie], zyskuje 1 [Czerwone Oczy] (maks. 3 na turę)  
   
 Przy trafieniu wroga monetą zyskującą [Skrucha]  
 - zadaje +([Skrucha]/2)% obrażeń  
@@ -1380,7 +1380,7 @@ Przy trafieniu przez wroga zyskuje 1 [Skrucha] (maks. 3)
 
 #### Pasywka wsparcia: Jedz i Śpij
 
-*od ulepszenia 3; rezonans 3× Zawiść*
+*od ulepszenia 3; rezonans 3× Zazdrość*
 
 Na początku walki:  
 - 1 Sojusznik z najniższym procentem HP odzyskuje 3 HP  
@@ -1427,7 +1427,7 @@ Na początku walki:
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                          |
 | Poziom obrony             | poziom −2                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 65% / 35%                                                      |
+| Progi Przełamania (HP)    | 65% / 35%                                                      |
 | Grzech wyróżniony         | Żądza                                                          |
 | Przynależność             | Black_Beast_Rabbit, H_Corp                                     |
 | Słowa kluczowe            | Rozdarcie                                                      |
@@ -1579,7 +1579,7 @@ Na koniec tury 1 Sojusznik z najwyższą Szybkością zyskuje w następnej turze
 - **Zwycięstwo EX CLEAR:** Nice... Just look at how vibrant this place has become. Hope the next prey gives a good show, too.
 - **Porażka:** The hunter becomes the hunted... I don't hate a good paradox, but it is... unpleasant.
 
-### 000 E.G.O N Corp.:: Pogarda, Groza — Ryōshū
+### 000 N Corp. E.G.O:: Pogarda, Bojaźń — Ryōshū
 
 > Dwunasta Tożsamość Ryōshū
 
@@ -1591,18 +1591,18 @@ Na koniec tury 1 Sojusznik z najwyższą Szybkością zyskuje w następnej turze
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                          |
 | Poziom obrony             | poziom −2                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 50%                                                            |
-| Grzech wyróżniony         | Zawiść                                                         |
+| Progi Przełamania (HP)    | 50%                                                            |
+| Grzech wyróżniony         | Zazdrość                                                       |
 | Przynależność             | N_Corp                                                         |
 | Słowa kluczowe            | Krwawienie, Wstrząs                                            |
 | Data aktualizacji         | 20250911                                                       |
 
 #### Umiejętność 1 (×3): Rzecz Pełna Pogardy
 
-| Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Kłucie |          2 |         +4 |      2 |           +2 |    1 |
-|          3 | Zawiść | Kłucie |          3 |         +4 |      2 |           +2 |    1 |
+| Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Kłucie |          2 |         +4 |      2 |           +2 |    1 |
+|          3 | Zazdrość | Kłucie |          3 |         +4 |      2 |           +2 |    1 |
 
 *Od ulepszenia 1:* [Przy Użyciu] Jeżeli cel ma [Spojrzenie] lub [Pogarda], Moc Starcia +1  
 Moneta 2: [Przy Trafieniu] Nakłada 1 [Spojrzenie]
@@ -1786,7 +1786,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 5 [Krwawienie] i zwiększa Licznik [Krwawien
 
 *od ulepszenia 1*
 
-Po Ogłuszeniu zyskuje 4 [Ochrona] i zyskuje [Pogarda Spojrzenia] w następnej turze (1 raz na spotkanie)  
+Po Przełamaniu zyskuje 4 [Ochrona] i zyskuje [Pogarda Spojrzenia] w następnej turze (1 raz na spotkanie)  
   
 Po śmierci stosuje na 3 wrogach z największą liczbą [Spojrzenie] lub [Pogarda] (w walce skupionej: częściach ciała) poniższe efekty:  
 - Nakłada w następnej turze 2 [Spętanie]  
@@ -1805,7 +1805,7 @@ Na początku walki Umiejętność „Korekta Celowania Ogniem” E.G.O N Corp.::
 
 *od ulepszenia 2*
 
-Po Ogłuszeniu zyskuje 4 [Ochrona] i zyskuje [Pogarda Spojrzenia] w następnej turze (1 raz na spotkanie)  
+Po Przełamaniu zyskuje 4 [Ochrona] i zyskuje [Pogarda Spojrzenia] w następnej turze (1 raz na spotkanie)  
   
 Po śmierci stosuje na 3 wrogach z największą liczbą [Spojrzenie] lub [Pogarda] (w walce skupionej: częściach ciała) poniższe efekty:  
 - Nakłada w następnej turze 2 [Spętanie]  
@@ -1836,7 +1836,7 @@ Jeżeli ta jednostka zużyła podstawowymi Umiejętnościami ataku [Spojrzenie] 
 
 *od ulepszenia 4*
 
-Po Ogłuszeniu zyskuje 4 [Ochrona] i zyskuje [Pogarda Spojrzenia] w następnej turze (1 raz na spotkanie)  
+Po Przełamaniu zyskuje 4 [Ochrona] i zyskuje [Pogarda Spojrzenia] w następnej turze (1 raz na spotkanie)  
   
 Po śmierci stosuje na 3 wrogach z największą liczbą [Spojrzenie] lub [Pogarda] (w walce skupionej: częściach ciała) poniższe efekty:  
 - Nakłada w następnej turze 2 [Spętanie]  
@@ -1900,7 +1900,7 @@ Gdy 1 Sojusznik przydzielony najwcześniej zostaje trafiona przez wroga, nakład
 - **Zwycięstwo EX CLEAR:** Be awed. Or be awestruck. This is the difference between the ordinary and the extraordinary. ... Hah. I shouldn't find satisfaction from being a part of a mere Wing. ... But I'll endure a little longer, to see what those experiments end up becoming.
 - **Porażka:** Pathetic... Didn't think I'd ever turn tail like a disgusting coward. I can... almost feel the irritating gaze coming from behind me. Tsk, dammit...
 
-### 000 Wędrowne Ostrze Hongyuan — Ryōshū
+### 000 Wędrowny szermierz z Hongyuan — Ryōshū
 
 > Trzynasta Tożsamość Ryōshū
 
@@ -1912,19 +1912,19 @@ Gdy 1 Sojusznik przydzielony najwcześniej zostaje trafiona przez wroga, nakład
 | Szybkość (ulepszenia 1–4) | 3–6 / 4–6 / 4–7 / 4–7                                          |
 | Poziom obrony             | poziom +2                                                      |
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
-| Progi Oszołomienia (HP)   | 30%                                                            |
-| Grzech wyróżniony         | Posępność                                                      |
+| Progi Przełamania (HP)    | 30%                                                            |
+| Grzech wyróżniony         | Przygnębienie                                                  |
 | Przynależność             | H_Corp                                                         |
 | Słowa kluczowe            | Oddech, Rozdarcie                                              |
 | Data aktualizacji         | 20251204                                                       |
 
 #### Umiejętność 1 (×3): Hej, Odstąp
 
-| Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Kłucie |          5 |         +6 |      1 |           +1 |    1 |
-|          3 | Posępność | Kłucie |          6 |         +6 |      1 |           +1 |    1 |
-|          4 | Posępność | Kłucie |          6 |         +7 |      1 |           +1 |    1 |
+| Ulepszenie | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Kłucie |          5 |         +6 |      1 |           +1 |    1 |
+|          3 | Przygnębienie | Kłucie |          6 |         +6 |      1 |           +1 |    1 |
+|          4 | Przygnębienie | Kłucie |          6 |         +7 |      1 |           +1 |    1 |
 
 *Od ulepszenia 1:* [Przy Użyciu] Zwiększa własny Licznik [Oddech] o 1  
 [Atak Jednostronny] Zwiększa Licznik [Rozdarcie] celu o 1  
@@ -2083,7 +2083,7 @@ Na początku walki 1 Sojusznik przydzielony najwcześniej zyskuje 1 Tarczy za ka
 - **Zwycięstwo EX CLEAR:** Keep me in your employ. I might look like a crackpot among Hongyuan's many blades, but soon you'll see I'm leagues above even the Heishou. And by the time you realize that... the objective will have been accomplished—yours and mine.
 - **Porażka:** Looks like... my spear's lost its bite. Makes sense I failed him that day too... Hah. Be seeing you soon, my foolish lord.
 
-### 000 Lobotomy E.G.O:: Nikła Woń i Samotność — Ryōshū
+### 000 Lobotomy E.G.O:: Ulotna Woń i Samotność — Ryōshū
 
 > Czternasta Tożsamość Ryōshū
 
@@ -2095,7 +2095,7 @@ Na początku walki 1 Sojusznik przydzielony najwcześniej zyskuje 1 Tarczy za ka
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                          |
 | Poziom obrony             | poziom +0                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 65% / 35%                                                      |
+| Progi Przełamania (HP)    | 65% / 35%                                                      |
 | Grzech wyróżniony         | Lenistwo                                                       |
 | Przynależność             | L_Corp                                                         |
 | Słowa kluczowe            | Zatonięcie, Wstrząs                                            |
@@ -2128,10 +2128,10 @@ Moneta 2: [Przy Trafieniu] Nakłada 3 [Wstrząs]
 
 #### Umiejętność 2 (×2): Rozkwitający Subtelny Aromat w Pustce
 
-| Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Kłucie |          3 |         +4 |      3 |           +2 |    1 |
-|          3 | Zawiść | Kłucie |          4 |         +4 |      3 |           +2 |    1 |
+| Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Kłucie |          3 |         +4 |      3 |           +2 |    1 |
+|          3 | Zazdrość | Kłucie |          4 |         +4 |      3 |           +2 |    1 |
 
 *Od ulepszenia 1:* Moneta 1: Zużywa 1 [Pocisk - Samotność]  
 Moneta 1: [Przy Trafieniu] Nakłada +2 Licznika [Zatonięcie]  
@@ -2159,9 +2159,9 @@ Moneta 3: [Przy Trafieniu] Nakłada +2 Licznika [Wstrząs]
 
 #### Umiejętność 3 (×1): Pełen Rozkwit
 
-| Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          3 | Posępność | Kłucie |          5 |         +4 |      3 |           +3 |    1 |
+| Ulepszenie | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          3 | Przygnębienie | Kłucie |          5 |         +4 |      3 |           +3 |    1 |
 
 *Od ulepszenia 3:* [Przy Użyciu] Jeżeli cel ma 6+ (suma [Wstrząs] i [Zatonięcie]), Moc Monet +1  
 Moneta 1: [Przy Trafieniu] Nakłada 1 [Pogłos]  
@@ -2181,7 +2181,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 4 [Zatonięcie]
 Moneta 3: [Przy Trafieniu] Nakłada 2 [Pogłos]  
 Moneta 3: [Przy Trafieniu] Nakłada 2 [Wstrząs]  
 Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1  
-Moneta 3: [Przy Trafieniu] Zadaje obrażenia Posępności równe [Zatonięcie] celu
+Moneta 3: [Przy Trafieniu] Zadaje obrażenia Przygnębienia równe [Zatonięcie] celu
 
 #### Umiejętność 4 (×0): Historie, Które Nie Ustają
 
@@ -2201,9 +2201,9 @@ Moneta 3: [Przy Trafieniu] Nakłada w następnej turze 2 [Samotność]
 
 #### Umiejętność 5 (×0): Wspaniałomyślny Koniec
 
-| Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          3 | Posępność | Kłucie |         12 |         +7 |      1 |           +5 |    3 |
+| Ulepszenie | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          3 | Przygnębienie | Kłucie |         12 |         +7 |      1 |           +5 |    3 |
 
 [Niestarciowy]  
 Zewnętrzne efekty nie mogą ponownie uruchomić tej Umiejętności  
@@ -2215,14 +2215,14 @@ Moneta 1: [Przy Trafieniu] Nakłada 5 [Pogłos]
 Moneta 1: [Przy Trafieniu] Nakłada 3 [Zatonięcie]  
 Moneta 1: [Przy Trafieniu] Nakłada 3 [Wstrząs]  
 Moneta 1: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1  
-Moneta 1: [Przy Trafieniu] Zadaje obrażenia Posępności równe [Zatonięcie] celu
+Moneta 1: [Przy Trafieniu] Zadaje obrażenia Przygnębienia równe [Zatonięcie] celu
 
 #### Obrona: A. A. T.
 
-| Ulepszenie | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Neutral   | obrona: unik |          4 |        +10 |      1 |           +3 |    1 |
-|          4 | Posępność | obrona: unik |          4 |        +10 |      1 |           +3 |    1 |
+| Ulepszenie | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Neutral       | obrona: unik |          4 |        +10 |      1 |           +3 |    1 |
+|          4 | Przygnębienie | obrona: unik |          4 |        +10 |      1 |           +3 |    1 |
 
 *Od ulepszenia 1:* [Koniec Tury] Zyskuje 10 [Płatki] (1 raz na turę)  
 [Koniec Tury] Zyskuje w następnej turze 2 [Wrażliwość] i 2 [Wzrost Mocy Ataku] (1 raz na turę)
@@ -2236,13 +2236,13 @@ Moneta 1: [Przy Trafieniu] Zadaje obrażenia Posępności równe [Zatonięcie] c
 
 Zawsze aktywne: rozpoczyna spotkania z 6 [Pocisk - Samotność]  
   
-Przy 1+ [Pocisk - Samotność], jeżeli na koniec ataku tej jednostki lub sojusznika wróg ma Poczytalność poniżej -40 albo jest Ogłuszony, używa „Kabum. Kabum.” jako ataku nieopartego (1 raz na turę)  
+Przy 1+ [Pocisk - Samotność], jeżeli na koniec ataku tej jednostki lub sojusznika wróg ma Poczytalność poniżej -40 albo jest Przełamany, używa „Kabum. Kabum.” jako ataku nieopartego (1 raz na turę)  
   
 Na koniec ataku przy 0 [Pocisk - Samotność] używa „Historie, Które Nie Ustają” jako ataku nieopartego na celu i zużywa 10 Poczytalności, aby [Przeładowanie]
 
 #### Pasywka bojowa: Nieześwieżający Kwiat
 
-*od ulepszenia 1; posiadane 1× Lenistwo, posiadane 2× Posępność*
+*od ulepszenia 1; posiadane 1× Lenistwo, posiadane 2× Przygnębienie*
 
 Gdy wróg otrzymuje obrażenia [Zatonięcie], zyskuje 1 [Płatki]  
 Zyskuje [Płatki] równy nakładanym [Pogłos] za każdym razem, gdy wrogowie zyskują [Pogłos]  
@@ -2254,13 +2254,13 @@ Gdy wywołany zostaje [Wybuch Wstrząsu], zyskuje 2 [Płatki]
 
 Zawsze aktywne: rozpoczyna spotkania z 6 [Pocisk - Samotność]  
   
-Przy 1+ [Pocisk - Samotność], jeżeli na koniec ataku tej jednostki lub sojusznika wróg ma Poczytalność poniżej -40 albo jest Ogłuszony, używa „Kabum. Kabum.” jako ataku nieopartego (1 raz na turę)  
+Przy 1+ [Pocisk - Samotność], jeżeli na koniec ataku tej jednostki lub sojusznika wróg ma Poczytalność poniżej -40 albo jest Przełamany, używa „Kabum. Kabum.” jako ataku nieopartego (1 raz na turę)  
   
 Na koniec ataku przy 0 [Pocisk - Samotność] używa „Historie, Które Nie Ustają” jako ataku nieopartego na celu i zużywa 10 Poczytalności, aby [Przeładowanie]
 
 #### Pasywka bojowa: Nieześwieżający Kwiat
 
-*od ulepszenia 3; posiadane 1× Lenistwo, posiadane 2× Posępność*
+*od ulepszenia 3; posiadane 1× Lenistwo, posiadane 2× Przygnębienie*
 
 Gdy wróg otrzymuje obrażenia [Zatonięcie], zyskuje 1 [Płatki]  
 Zyskuje [Płatki] równy nakładanym [Pogłos] za każdym razem, gdy wrogowie zyskują [Pogłos]  
@@ -2268,7 +2268,7 @@ Gdy wywołany zostaje [Wybuch Wstrząsu], zyskuje 2 [Płatki]
   
 Na koniec Umiejętności ataku przy 30+ [Płatki] uruchamia „Wspaniałomyślny Koniec” na celu z najwyższym Stosem [Pogłos]  
   
-Zadaje +([Pogłos] celu)% obrażeń Ogłuszonym celom  
+Zadaje +([Pogłos] celu)% obrażeń Przełamanym celom  
   
 Jeżeli ta jednostka straciła w tej turze 10%+ HP, odzyskuje 3% HP i 10 Poczytalności (1 raz na turę)
 
@@ -2305,7 +2305,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością trafia wroga Umiejętnością nakład
 - **Zwycięstwo EX CLEAR:** Thought I'd get to admire some decent artistry for once, but I've already filled the E.Q. ... No accidents to prevent, no aftermath to clean up. Tsk. Let's go back.
 - **Porażka:** Heh. So this is the day I finally get to see that Dusk Ordeal... with my own eyes. ... This unpleasant feeling... It's starting again. Time is being rewound once more...
 
-### 000 Ostrze Domu Pajęczyn — Ryōshū
+### 000 Ostrze Domu Pająków — Ryōshū
 
 > Piętnasta Tożsamość Ryōshū
 
@@ -2317,7 +2317,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością trafia wroga Umiejętnością nakład
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                          |
 | Poziom obrony             | poziom +2                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
-| Progi Oszołomienia (HP)   | 40%                                                            |
+| Progi Przełamania (HP)    | 40%                                                            |
 | Grzech wyróżniony         | Obżar.                                                         |
 | Przynależność             | Little_Finger, Spider_House                                    |
 | Słowa kluczowe            | Podpalenie, Krwawienie, Oddech                                 |
@@ -2502,7 +2502,7 @@ Moneta 2: [Trafienie Krytyczne] Uruchamia [Krwawienie] celu. Cel traci 1 Licznik
 Ta Umiejętność nie uruchamia Umiejętności obrony celu  
 [Przy Użyciu] Zyskuje 5 [Oddech]  
 [Przy Użyciu] Zyskuje [Serce (心) - Gwiazda Dihui [地慧星]]  
-[Koniec Ataku] Usuwa pierwszy Próg Oszołomienia tej jednostki (1 raz na spotkanie)  
+[Koniec Ataku] Usuwa pierwszy Próg Przełamania tej jednostki (1 raz na spotkanie)  
 Moneta 1: [Przy Trafieniu] Nakłada 5 [Podpalenie]  
 Moneta 1: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
 Moneta 2: [Przy Trafieniu] Uruchamia [Podpalenie] celu. Cel traci 1 Licznika [Podpalenie]
@@ -2516,13 +2516,13 @@ Moneta 2: [Przy Trafieniu] Uruchamia [Podpalenie] celu. Cel traci 1 Licznika [Po
 
 *Od ulepszenia 1:* [Początek Walki] Namierza 1 sojuszniczą Tożsamość Domu Pajęczyn przydzieloną najpóźniej (2 razy na turę)  
 - Przy 1+ [Zerwanie Więzi [絕緣]] namierza 1 dodatkowego sojusznika  
-- Na koniec wszystkich Umiejętności wyposażonych przez cel w tej turze, albo gdy cel jest Ogłuszony albo nie ma więcej Umiejętności do użycia, używa „Zabicie Niebios - Tiansha” na celu jako ataku nieopartego (1 raz na Tożsamość)  
+- Na koniec wszystkich Umiejętności wyposażonych przez cel w tej turze, albo gdy cel jest Przełamany albo nie ma więcej Umiejętności do użycia, używa „Zabicie Niebios - Tiansha” na celu jako ataku nieopartego (1 raz na Tożsamość)  
 - Namierza Wyroczni Mały Palec Ucznia Sinclaira Domu Pajęczyn jako ostatniego  
 [Początek Walki] Zwiększa własny Licznik [Oddech] o 3 (1 raz na turę)
 
 *Od ulepszenia 4:* [Początek Walki] Namierza 1 sojuszniczą Tożsamość Domu Pajęczyn przydzieloną najpóźniej (2 razy na turę)  
 - Przy 1+ [Zerwanie Więzi [絕緣]] namierza 1 dodatkowego sojusznika  
-- Na koniec wszystkich Umiejętności wyposażonych przez cel w tej turze, albo gdy cel jest Ogłuszony albo nie ma więcej Umiejętności do użycia, używa „Zabicie Niebios - Tiansha” na celu jako ataku nieopartego (1 raz na Tożsamość)  
+- Na koniec wszystkich Umiejętności wyposażonych przez cel w tej turze, albo gdy cel jest Przełamany albo nie ma więcej Umiejętności do użycia, używa „Zabicie Niebios - Tiansha” na celu jako ataku nieopartego (1 raz na Tożsamość)  
 - Namierza Wyroczni Mały Palec Ucznia Sinclaira Domu Pajęczyn jako ostatniego  
 [Początek Walki] Zwiększa własny Licznik [Oddech] o 3 (1 raz na turę)  
 [Udany Unik] Zyskuje 1 [Oddech] (3 razy na turę)
@@ -2543,7 +2543,7 @@ Gdy sojusznicza Tożsamość Domu Pajęczyn ginie, stosuje poniższe efekty:
 - Zyskuje 1 [Splot]  
 - Na czas tego spotkania zyskuje dodatkowe efekty zależnie od tego, która Tożsamość Domu Pajęczyn została pokonana  
  · Wyroczni Abi Yi Sang Domu Pajęczyn: przy użyciu podstawowej Umiejętności ataku ostatnia moneta zmienia się w [Moneta Niezniszczalna]. Zadaje +10% obrażeń monetami [Moneta Niezniszczalna] podstawowych Umiejętności ataku  
- · Pełnomocnik Wskazującego - Rozkwita E.G.O::Pełnomocnictwo Don Quixote: przy użyciu podstawowej Umiejętności ataku zyskuje 2 [Oddech]. Przy trafieniu krytycznym podstawowymi Umiejętnościami ataku nakłada 1 [Zatonięcie]  
+ · Pełnomocnik Wskaziciela - Rozkwita E.G.O::Pełnomocnictwo Don Quixote: przy użyciu podstawowej Umiejętności ataku zyskuje 2 [Oddech]. Przy trafieniu krytycznym podstawowymi Umiejętnościami ataku nakłada 1 [Zatonięcie]  
  · Środkowego Uczeń Ishmael Domu Pajęczyn: Poziom obrony +2. Nakłada o 1 więcej Mocy [Podpalenie] podstawowymi Umiejętnościami  
  · Ringu Abi Hong Lu Domu Pajęczyn: zyskuje [Melodia Drgającego Ciała]  
  · Ringu Uczeń Faust Domu Pajęczyn: na początku każdej tury zyskuje Tarczę równą 10% HP  
@@ -2584,7 +2584,7 @@ Gdy sojusznicza Tożsamość Domu Pajęczyn ginie, stosuje poniższe efekty:
 - Zyskuje 1 [Splot]  
 - Na czas tego spotkania zyskuje dodatkowe efekty zależnie od tego, która Tożsamość Domu Pajęczyn została pokonana  
  · Wyroczni Abi Yi Sang Domu Pajęczyn: przy użyciu podstawowej Umiejętności ataku ostatnia moneta zmienia się w [Moneta Niezniszczalna]. Zadaje +10% obrażeń monetami [Moneta Niezniszczalna] podstawowych Umiejętności ataku  
- · Pełnomocnik Wskazującego - Rozkwita E.G.O::Pełnomocnictwo Don Quixote: przy użyciu podstawowej Umiejętności ataku zyskuje 2 [Oddech]. Przy trafieniu krytycznym podstawowymi Umiejętnościami ataku nakłada 1 [Zatonięcie]  
+ · Pełnomocnik Wskaziciela - Rozkwita E.G.O::Pełnomocnictwo Don Quixote: przy użyciu podstawowej Umiejętności ataku zyskuje 2 [Oddech]. Przy trafieniu krytycznym podstawowymi Umiejętnościami ataku nakłada 1 [Zatonięcie]  
  · Środkowego Uczeń Ishmael Domu Pajęczyn: Poziom obrony +2. Nakłada o 1 więcej Mocy [Podpalenie] podstawowymi Umiejętnościami  
  · Ringu Abi Hong Lu Domu Pajęczyn: zyskuje [Melodia Drgającego Ciała]  
  · Ringu Uczeń Faust Domu Pajęczyn: na początku każdej tury zyskuje Tarczę równą 10% HP  
@@ -2634,7 +2634,7 @@ Gdy sojusznicza Tożsamość Domu Pajęczyn ginie, stosuje poniższe efekty:
 - Zyskuje 1 [Splot]  
 - Na czas tego spotkania zyskuje dodatkowe efekty zależnie od tego, która Tożsamość Domu Pajęczyn została pokonana  
  · Wyroczni Abi Yi Sang Domu Pajęczyn: przy użyciu podstawowej Umiejętności ataku ostatnia moneta zmienia się w [Moneta Niezniszczalna]. Zadaje +10% obrażeń monetami [Moneta Niezniszczalna] podstawowych Umiejętności ataku  
- · Pełnomocnik Wskazującego - Rozkwita E.G.O::Pełnomocnictwo Don Quixote: przy użyciu podstawowej Umiejętności ataku zyskuje 2 [Oddech]. Przy trafieniu krytycznym podstawowymi Umiejętnościami ataku nakłada 1 [Zatonięcie]  
+ · Pełnomocnik Wskaziciela - Rozkwita E.G.O::Pełnomocnictwo Don Quixote: przy użyciu podstawowej Umiejętności ataku zyskuje 2 [Oddech]. Przy trafieniu krytycznym podstawowymi Umiejętnościami ataku nakłada 1 [Zatonięcie]  
  · Środkowego Uczeń Ishmael Domu Pajęczyn: Poziom obrony +2. Nakłada o 1 więcej Mocy [Podpalenie] podstawowymi Umiejętnościami  
  · Ringu Abi Hong Lu Domu Pajęczyn: zyskuje [Melodia Drgającego Ciała]  
  · Ringu Uczeń Faust Domu Pajęczyn: na początku każdej tury zyskuje Tarczę równą 10% HP  
@@ -2710,7 +2710,7 @@ Gdy 1 Sojusznik przydzielony najwcześniej użyje podstawowej Umiejętności, zy
 - **Zwycięstwo EX CLEAR:** …
 - **Porażka:** It's... not... over yet. Soon... soon, I'll become the bottomless well *just* like you wished in your deepest desires—the abyss where everything and anything can be ground beyond the veil of oblivion. And when I do, you'll be the first in line to be cast into me, all of you in the House of Spiders... Yes, you, the rejects of your own homes... Your own families want nothing more than to forget about you... Haha... Hahaha...
 
-### 000 Haute Couture:: Le Noir Galeria Obuwia — Ryōshū
+### 000 Haute Couture:: Dział obuwia Le Noir — Ryōshū
 
 > Szesnasta Tożsamość Ryōshū
 
@@ -2722,7 +2722,7 @@ Gdy 1 Sojusznik przydzielony najwcześniej użyje podstawowej Umiejętności, zy
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                          |
 | Poziom obrony             | poziom +2                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 60% / 30%                                                      |
+| Progi Przełamania (HP)    | 60% / 30%                                                      |
 | Grzech wyróżniony         | Lenistwo                                                       |
 | Przynależność             | Le_Noir, Sisyphe                                               |
 | Słowa kluczowe            | Ładowanie, Wstrząs                                             |
@@ -2730,10 +2730,10 @@ Gdy 1 Sojusznik przydzielony najwcześniej użyje podstawowej Umiejętności, zy
 
 #### Umiejętność 1 (×3): Obrzydliwa Ty.
 
-| Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Obuch |          3 |         +3 |      2 |           +2 |    1 |
-|          3 | Zawiść | Obuch |          3 |         +4 |      2 |           +2 |    1 |
+| Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Obuch |          3 |         +3 |      2 |           +2 |    1 |
+|          3 | Zazdrość | Obuch |          3 |         +4 |      2 |           +2 |    1 |
 
 *Od ulepszenia 1:* [Początek Walki] Przy 3+ Mocy [Zachowanie] i 12+ Liczniku [Zachowanie] zużywa 6 Licznika [Zachowanie], aby zyskać Tarczę równą 5% Maks. HP (2 razy na turę)  
 [Przy Użyciu] Poniżej 10 Licznika [Zachowanie] zwiększa własny Licznik [Zachowanie] o 1  
@@ -2964,10 +2964,10 @@ Przy użyciu podstawowej Umiejętności ataku,
 
 #### Pasywka bojowa: Deprawiacja
 
-*od ulepszenia 2; posiadane 1× Lenistwo, posiadane 1× Pycha, posiadane 2× Zawiść*
+*od ulepszenia 2; posiadane 1× Lenistwo, posiadane 1× Pycha, posiadane 2× Zazdrość*
 
-Gdy wywołuje [Wybuch Wstrząsu] na wrogu, podniesienie Progu Oszołomienia +15%  
-- Przy 12+ Liczniku [Zachowanie] zamiast tego zużywa 1 Licznika [Zachowanie] przy wywołaniu [Wybuch Wstrząsu], aby podnieść Próg Oszołomienia o +30% (efekt stosowany per cel)  
+Gdy wywołuje [Wybuch Wstrząsu] na wrogu, podniesienie Progu Przełamania +15%  
+- Przy 12+ Liczniku [Zachowanie] zamiast tego zużywa 1 Licznika [Zachowanie] przy wywołaniu [Wybuch Wstrząsu], aby podnieść Próg Przełamania o +30% (efekt stosowany per cel)  
   
 Gdy zostaje trafiona, jeżeli ma Tarczę, nakłada 2 Mocy [Wstrząs] na atakującego wroga (2 razy na turę per wróg)
 
@@ -3000,10 +3000,10 @@ Przy użyciu podstawowej Umiejętności ataku,
 
 #### Pasywka bojowa: Deprawiacja
 
-*od ulepszenia 3; posiadane 1× Lenistwo, posiadane 1× Pycha, posiadane 2× Zawiść*
+*od ulepszenia 3; posiadane 1× Lenistwo, posiadane 1× Pycha, posiadane 2× Zazdrość*
 
-Gdy wywołuje [Wybuch Wstrząsu] na wrogu, podniesienie Progu Oszołomienia +15%  
-- Przy 12+ Liczniku [Zachowanie] zamiast tego zużywa 1 Licznika [Zachowanie] przy wywołaniu [Wybuch Wstrząsu], aby podnieść Próg Oszołomienia o +30% (efekt stosowany per cel)  
+Gdy wywołuje [Wybuch Wstrząsu] na wrogu, podniesienie Progu Przełamania +15%  
+- Przy 12+ Liczniku [Zachowanie] zamiast tego zużywa 1 Licznika [Zachowanie] przy wywołaniu [Wybuch Wstrząsu], aby podnieść Próg Przełamania o +30% (efekt stosowany per cel)  
   
 Gdy zostaje trafiona, jeżeli ma Tarczę, nakłada 2 Mocy [Wstrząs] na atakującego wroga (2 razy na turę per wróg)
 
@@ -3011,7 +3011,7 @@ Gdy zostaje trafiona, jeżeli ma Tarczę, nakłada 2 Mocy [Wstrząs] na atakują
 
 *od ulepszenia 3; posiadane 6× Lenistwo*
 
-Wśród sojuszników z [Ładowanie] lub Specjalnym [Ładowanie] 1 Sojusznik przydzielony najwcześniej zwiększa podniesienie Progu Oszołomienia przez [Wybuch Wstrząsu] wywoływane podstawowymi Umiejętnościami o +12.5%
+Wśród sojuszników z [Ładowanie] lub Specjalnym [Ładowanie] 1 Sojusznik przydzielony najwcześniej zwiększa podniesienie Progu Przełamania przez [Wybuch Wstrząsu] wywoływane podstawowymi Umiejętnościami o +12.5%
 
 #### Kwestie
 

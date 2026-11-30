@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=1070702].levelList[level=1].name": {
-      "pl": "Zaczepiony Harpun",
+      "pl": "Wbity Harpun",
       "kr_sha256": "58a396963b0d0e985537105c9815a31f6a4f53cce1fbd7e0ffa9551baadca001",
       "en_sha256": "afc9096ca15d879ea11e7e681e91dd9a1090920a05798381235216b7929a0d79",
       "origin": "ai"
@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=1070702].levelList[level=2].name": {
-      "pl": "Zaczepiony Harpun",
+      "pl": "Wbity Harpun",
       "kr_sha256": "58a396963b0d0e985537105c9815a31f6a4f53cce1fbd7e0ffa9551baadca001",
       "en_sha256": "afc9096ca15d879ea11e7e681e91dd9a1090920a05798381235216b7929a0d79",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=1070702].levelList[level=4].name": {
-      "pl": "Zaczepiony Harpun",
+      "pl": "Wbity Harpun",
       "kr_sha256": "58a396963b0d0e985537105c9815a31f6a4f53cce1fbd7e0ffa9551baadca001",
       "en_sha256": "afc9096ca15d879ea11e7e681e91dd9a1090920a05798381235216b7929a0d79",
       "origin": "ai"
@@ -943,13 +943,13 @@
       "origin": "ai"
     },
     "dataList[id=1071005].levelList[level=3].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Podnosi Próg Oszołomienia celu o 20% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] Podnosi Próg Przełamania celu o 20% zadanych obrażeń",
       "kr_sha256": "9ebd8fb69a0b6cc18f2b578ea0fa59f825eaba93ccaf7de9b3fe70f20d549aab",
       "en_sha256": "7a92066556e9c83b40afc9920e31aad03c621aef01c4339b7449365fb71b7be7",
       "origin": "ai"
     },
     "dataList[id=1071005].levelList[level=3].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zadaje obrażenia atrybutu Posępności równe wartości [Sinking] celu (maks. 15)",
+      "pl": "[OnSucceedAttack] Zadaje obrażenia atrybutu Przygnębienia równe wartości [Sinking] celu (maks. 15)",
       "kr_sha256": "5f0c7c822a782710d44a03b305117c84e1bfc5a2ff1a0ef3d3e89fa2f94c905e",
       "en_sha256": "a8f066538724ae204e5eff3331cab1a02c60fcaa7e5a76ccfd9f85116ae40de7",
       "origin": "ai"
@@ -985,13 +985,13 @@
       "origin": "ai"
     },
     "dataList[id=1071005].levelList[level=4].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Podnosi Próg Oszołomienia celu o <style=\"highlight\">30</style>% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] Podnosi Próg Przełamania celu o <style=\"highlight\">30</style>% zadanych obrażeń",
       "kr_sha256": "7484f1bde028f247a8a5c6d465115295e5c97c31cdfa929f7beae479b1843a28",
       "en_sha256": "b1cacb8425a1063a8062e55bf17a27d72fd08707bdf79c8677085612d8e44801",
       "origin": "ai"
     },
     "dataList[id=1071005].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zadaje obrażenia atrybutu Posępności równe wartości [Sinking] celu (maks. <style=\"highlight\">30</style>)",
+      "pl": "[OnSucceedAttack] Zadaje obrażenia atrybutu Przygnębienia równe wartości [Sinking] celu (maks. <style=\"highlight\">30</style>)",
       "kr_sha256": "19449d8411f9c39aae00937e88d0a66472e167fe989c59054a5f6383481b88dc",
       "en_sha256": "784f70fb79b62a2a6eb67a7b496a51b62a84fa6da5ddee2b73c18c8fc3eee86e",
       "origin": "ai"
@@ -1027,13 +1027,13 @@
       "origin": "ai"
     },
     "dataList[id=1071006].levelList[level=3].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Podnosi Próg Oszołomienia celu o 20% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] Podnosi Próg Przełamania celu o 20% zadanych obrażeń",
       "kr_sha256": "9ebd8fb69a0b6cc18f2b578ea0fa59f825eaba93ccaf7de9b3fe70f20d549aab",
       "en_sha256": "7a92066556e9c83b40afc9920e31aad03c621aef01c4339b7449365fb71b7be7",
       "origin": "ai"
     },
     "dataList[id=1071006].levelList[level=3].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zadaje obrażenia atrybutu Posępności równe wartości [Sinking] celu (maks. 15)",
+      "pl": "[OnSucceedAttack] Zadaje obrażenia atrybutu Przygnębienia równe wartości [Sinking] celu (maks. 15)",
       "kr_sha256": "5f0c7c822a782710d44a03b305117c84e1bfc5a2ff1a0ef3d3e89fa2f94c905e",
       "en_sha256": "a8f066538724ae204e5eff3331cab1a02c60fcaa7e5a76ccfd9f85116ae40de7",
       "origin": "ai"
@@ -1069,13 +1069,13 @@
       "origin": "ai"
     },
     "dataList[id=1071006].levelList[level=4].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Podnosi Próg Oszołomienia celu o <style=\"highlight\">30</style>% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] Podnosi Próg Przełamania celu o <style=\"highlight\">30</style>% zadanych obrażeń",
       "kr_sha256": "7484f1bde028f247a8a5c6d465115295e5c97c31cdfa929f7beae479b1843a28",
       "en_sha256": "b1cacb8425a1063a8062e55bf17a27d72fd08707bdf79c8677085612d8e44801",
       "origin": "ai"
     },
     "dataList[id=1071006].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zadaje obrażenia atrybutu Posępności równe wartości [Sinking] celu (maks. <style=\"highlight\">30</style>)",
+      "pl": "[OnSucceedAttack] Zadaje obrażenia atrybutu Przygnębienia równe wartości [Sinking] celu (maks. <style=\"highlight\">30</style>)",
       "kr_sha256": "19449d8411f9c39aae00937e88d0a66472e167fe989c59054a5f6383481b88dc",
       "en_sha256": "784f70fb79b62a2a6eb67a7b496a51b62a84fa6da5ddee2b73c18c8fc3eee86e",
       "origin": "ai"
@@ -2143,7 +2143,7 @@
       "origin": "ai"
     },
     "dataList[id=1071304].levelList[level=1].desc": {
-      "pl": "[CanDuelGuard]\n[StartBattle] Przy mniej niż 15 Licznika [Charge] uruchamia poniższe efekty:\n- Zyskuje [WOverCharge] w następnej turze (maks. 1 na turę)\n- Na koniec tury usuwa pierwszy Próg Oszołomienia tej jednostki (1 raz na spotkanie)",
+      "pl": "[CanDuelGuard]\n[StartBattle] Przy mniej niż 15 Licznika [Charge] uruchamia poniższe efekty:\n- Zyskuje [WOverCharge] w następnej turze (maks. 1 na turę)\n- Na koniec tury usuwa pierwszy Próg Przełamania tej jednostki (1 raz na spotkanie)",
       "kr_sha256": "b8992faee81803908f1bbd0091c83fd2ed1d4aa76116b08431af35024efecbb2",
       "en_sha256": "72ee91b74817f68c71476300b0972f3c721f1be8b71b91ff520e8dd85ccb61f7",
       "origin": "ai"
@@ -2161,7 +2161,7 @@
       "origin": "ai"
     },
     "dataList[id=1071304].levelList[level=4].desc": {
-      "pl": "[CanDuelGuard]\n[StartBattle] Przy mniej niż 15 Licznika [Charge] uruchamia poniższe efekty:\n- Zyskuje [WOverCharge] w następnej turze (maks. 1 na turę)\n- Na koniec tury usuwa pierwszy Próg Oszołomienia tej jednostki (1 raz na spotkanie)\n<style=\"highlight\">- Na koniec tury dodaje 1 „Rozcięcie Przestrzeni - CCA Overdrive” do listy Umiejętności na następną turę (1 raz na turę)</style>",
+      "pl": "[CanDuelGuard]\n[StartBattle] Przy mniej niż 15 Licznika [Charge] uruchamia poniższe efekty:\n- Zyskuje [WOverCharge] w następnej turze (maks. 1 na turę)\n- Na koniec tury usuwa pierwszy Próg Przełamania tej jednostki (1 raz na spotkanie)\n<style=\"highlight\">- Na koniec tury dodaje 1 „Rozcięcie Przestrzeni - CCA Overdrive” do listy Umiejętności na następną turę (1 raz na turę)</style>",
       "kr_sha256": "709bf15c36d99e041a544c9ae812ae4fdefd2984d03dc20b23699ae4a414b663",
       "en_sha256": "bc7babab7f7453da17e7ce3e3a93f9ceb1b5aa642a308937ade62c9d63385711",
       "origin": "ai"
@@ -2713,7 +2713,7 @@
       "origin": "ai"
     },
     "dataList[id=1071501].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
-      "pl": "<style=\"highlight\">[OnSucceedAttack] Obniża Próg Oszołomienia o 5</style>",
+      "pl": "<style=\"highlight\">[OnSucceedAttack] Obniża Próg Przełamania o 5</style>",
       "kr_sha256": "c234911e0e7babafa28171fc7a664af82efdc007473851d0d30d647f1780eebb",
       "en_sha256": "03a6211b3d5795df216b32f3c82c2425cabe53ca15736834ff20c67e78622281",
       "origin": "ai"
@@ -2755,7 +2755,7 @@
       "origin": "ai"
     },
     "dataList[id=1071501].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Obniża Próg Oszołomienia o 5<style=\"highlight\"></style>",
+      "pl": "[OnSucceedAttack] Obniża Próg Przełamania o 5<style=\"highlight\"></style>",
       "kr_sha256": "14f8494ad5e179187b2928ce1b38a7288b81abf8d9172f04ec80e48c921dbbb6",
       "en_sha256": "73a674e32af199c264827d187891f6ca3e8dcc976786c8956b99425ec5a1df78",
       "origin": "ai"
@@ -3049,7 +3049,7 @@
       "origin": "ai"
     },
     "dataList[id=1071505].levelList[level=4].coinlist[#0].coindescs[#1].desc": {
-      "pl": "Jeżeli cel jest Ogłuszony, zadaje +20% obrażeń",
+      "pl": "Jeżeli cel jest Przełamany, zadaje +20% obrażeń",
       "kr_sha256": "ce12e5f4c421c04b1c731f7b0dc61df40bbcf3ce421e40f3eed27bf180262914",
       "en_sha256": "7bf2974637826cde5632557893cae59f8ce3f293c34f3380bbcbe20f5a623db5",
       "origin": "ai"

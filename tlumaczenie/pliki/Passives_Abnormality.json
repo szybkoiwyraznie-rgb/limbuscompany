@@ -541,7 +541,7 @@
       "origin": "ai"
     },
     "dataList[id=803101].desc": {
-      "pl": "odporność na Gniew wzrasta.\nodporność na Posępność maleje.",
+      "pl": "odporność na Gniew wzrasta.\nodporność na Przygnębienie maleje.",
       "kr_sha256": "02841e43c406c35beb830a944627af26912efc6f6be958b0e69d868d7dba3177",
       "en_sha256": "fc2530fea774c83ea959508afcac4ec469254257678687830de950b55dce01e0",
       "origin": "ai"
@@ -559,7 +559,7 @@
       "origin": "ai"
     },
     "dataList[id=803102].name": {
-      "pl": "Fluid Sac",
+      "pl": "Wodny Pęcherz",
       "kr_sha256": "9483c804aa854dfda95aae7da80c2eaa8ebc564a30b9a991cafd25605cbb6d70",
       "en_sha256": "24e873fb91cd8b65080f1cf8a87cd74c3ef06ee68fe8107813d60d94d1e4213b",
       "origin": "ai"
@@ -601,7 +601,7 @@
       "origin": "ai"
     },
     "dataList[id=803203].desc": {
-      "pl": "gdy Słup Telekomunikacyjny zostaje oszołomiony lub zniszczony, Błyskawice spadają do 0. w tej turze wszystkie umiejętności ataku Alleyway Watchdog zostają anulowane.",
+      "pl": "gdy Słup Telekomunikacyjny zostaje przełamany lub zniszczony, Błyskawice spadają do 0. w tej turze wszystkie umiejętności ataku Alleyway Watchdog zostają anulowane.",
       "kr_sha256": "cff8d0301710bb74d54437d519c13f80861c40b93533a7553de38b2d151a7d80",
       "en_sha256": "0a19ed6c311117e5f5729286b456c2cca7f7227c6a9032b9ba420628d68a9314",
       "origin": "ai"
@@ -709,7 +709,7 @@
       "origin": "ai"
     },
     "dataList[id=804102].desc": {
-      "pl": "na koniec tury, jeżeli jednostka ma 3+ Nierozwiązanego Smutku, a głowa jest zniszczona, w następnej turze przechodzi w stan Oszołamienia.",
+      "pl": "na koniec tury, jeżeli jednostka ma 3+ Nierozwiązanego Smutku, a głowa jest zniszczona, w następnej turze przechodzi w stan Przełamania.",
       "kr_sha256": "02bdf771513ad837b7daab46f6ff4c31c20c4099ec67ae5470f44e6661c55117",
       "en_sha256": "55a1897c9c53315fe4de5193e13ed77b3fea8abc16011738581612b7181f90e1",
       "origin": "ai"
@@ -721,7 +721,7 @@
       "origin": "ai"
     },
     "dataList[id=804103].desc": {
-      "pl": "gdy głowa przechodzi w stan Oszołamienia, wszystkie Części przechodzą w stan Oszołamienia w następnej turze.",
+      "pl": "gdy głowa przechodzi w stan Przełamania, wszystkie Części przechodzą w stan Przełamania w następnej turze.",
       "kr_sha256": "921c34912a491444d859a13af9a6cdd949109940d4e9d393a5fcb3a9672a5e35",
       "en_sha256": "58585967d64c62e6e23ba146700575908af497794343aff94ec844379107e1ee",
       "origin": "ai"
@@ -733,7 +733,7 @@
       "origin": "ai"
     },
     "dataList[id=804104].desc": {
-      "pl": "gdy głowa zostaje zniszczona, wszystkie Części przechodzą w stan Oszołamienia w następnej turze. później, przez resztę walki wszystkie Części mają 3 Spadek Mocy Ataku.",
+      "pl": "gdy głowa zostaje zniszczona, wszystkie Części przechodzą w stan Przełamania w następnej turze. później, przez resztę walki wszystkie Części mają 3 Spadek Mocy Ataku.",
       "kr_sha256": "8dcb0770d5f0b1822dca8f35f7e30abbebea2d6696170c1d67617a702493dda5",
       "en_sha256": "3f60e601ee7a096907d6d52df5b12e0f6527526afdfe3c37e2302e2f08574855",
       "origin": "ai"
@@ -769,7 +769,7 @@
       "origin": "ai"
     },
     "dataList[id=804303].desc": {
-      "pl": "w Panice przechodzi w stan Oszołamienia",
+      "pl": "w Panice przechodzi w stan Przełamania",
       "kr_sha256": "8e837e305a75df9517d59d141927a749a82998a2cb06ce5d50bdc4f070cd8cc3",
       "en_sha256": "9b813bf97e4f3656112c2f08a0a3759f3f2504a4088d05dc588f50b8367fb27f",
       "origin": "ai"
@@ -829,7 +829,7 @@
       "origin": "ai"
     },
     "dataList[id=804403].desc": {
-      "pl": "gdy HP spadnie poniżej 50%, używa specjalnej Umiejętności wskazującej 1 jednostkę, a przez następne 2 tury staje się odporna na Oszołomienie i Panikę.\njeżeli Yi Sang ma 'Dueling', Dongbaek zyskuje 1 Wzrost Mocy Ataku.\njeżeli Yi Sang wygra pojedynek, wszyscy sojusznicy zyskują 3 Wzrost Obrażeń w następnej turze.\njeżeli Dongbaek wygra pojedynek, w pełni przywraca Poczytalność.",
+      "pl": "gdy HP spadnie poniżej 50%, używa specjalnej Umiejętności wskazującej 1 jednostkę, a przez następne 2 tury staje się odporna na Przełamanie i Panikę.\njeżeli Yi Sang ma 'Dueling', Dongbaek zyskuje 1 Wzrost Mocy Ataku.\njeżeli Yi Sang wygra pojedynek, wszyscy sojusznicy zyskują 3 Wzrost Obrażeń w następnej turze.\njeżeli Dongbaek wygra pojedynek, w pełni przywraca Poczytalność.",
       "kr_sha256": "99f306bd639917d9cd32ffb2e3116a762bcc12b53c5bf3777bc77c9a0404066b",
       "en_sha256": "70279a6b680c9eab84a03175f4a1c576ce8b0a7c09f3fd8a00744401edbaa6ae",
       "origin": "ai"
@@ -889,7 +889,7 @@
       "origin": "ai"
     },
     "dataList[id=804504].desc": {
-      "pl": "po użyciu 'Coil Up', jeżeli Tarcza została zużyta, zużywa Samoładowanie.\nwszystkie Części przechodzą w stan Oszołamienia w następnej turze.",
+      "pl": "po użyciu 'Coil Up', jeżeli Tarcza została zużyta, zużywa Samoładowanie.\nwszystkie Części przechodzą w stan Przełamania w następnej turze.",
       "kr_sha256": "84b4e19d03b6afe1c55540933a2a8d687f69124764106f6efb8e7098cef3a2f4",
       "en_sha256": "a2cbf3955c7184aac549d550c4054df5a91046e22468c45aa1f5d821dda15962",
       "origin": "ai"
@@ -961,7 +961,7 @@
       "origin": "ai"
     },
     "dataList[id=804801].desc": {
-      "pl": "jeżeli 'I'll Have This!' trafi wroga z 5+ Pijackim Nastrojem, przechodzi w stan Oszołamienia.",
+      "pl": "jeżeli 'I'll Have This!' trafi wroga z 5+ Pijackim Nastrojem, przechodzi w stan Przełamania.",
       "kr_sha256": "85bd4808668f23eff68afad55d03487c076a88fa90a795fdd4a34d834cb4bc5e",
       "en_sha256": "f2d793d18bf153e62fc4ec8d7178581c53c712f7417d4d14089a9db8477e2254",
       "origin": "ai"
@@ -1069,7 +1069,7 @@
       "origin": "ai"
     },
     "dataList[id=805006].desc": {
-      "pl": "powracając z Oszołamienia, zyskuje 1 Wzrost Mocy Ataku",
+      "pl": "powracając z Przełamania, zyskuje 1 Wzrost Mocy Ataku",
       "kr_sha256": "bb57714cedb3e24823499c58d721cc40b0f3f0f0b72d92afb5836f62ad920b52",
       "en_sha256": "6eae3203afa8a10fefbc2795afffe5dadab74470b30a4848fb08fdc8c12ad8ca",
       "origin": "ai"
@@ -1081,7 +1081,7 @@
       "origin": "ai"
     },
     "dataList[id=805007].desc": {
-      "pl": "po 3-krotnym użyciu Umiejętności 'Please Be My Nutrient', w następnej turze przechodzi w stan Oszołamienia",
+      "pl": "po 3-krotnym użyciu Umiejętności 'Please Be My Nutrient', w następnej turze przechodzi w stan Przełamania",
       "kr_sha256": "49fb264f354dc46575810cda69f3834f984b256cf17d0d9fce45174972fc9638",
       "en_sha256": "5efcc42bc3b04ec44bf8e6a0cc15b3d287a0454176d107a7ed100400cf1bcf01",
       "origin": "ai"
@@ -1417,7 +1417,7 @@
       "origin": "ai"
     },
     "dataList[id=826501].desc": {
-      "pl": "na koniec tury: jeżeli sojusznik z [PreparedMeat] jest Oszołomiony, zabija tego sojusznika.",
+      "pl": "na koniec tury: jeżeli sojusznik z [PreparedMeat] jest Przełamany, zabija tego sojusznika.",
       "kr_sha256": "6519da020de50b91204f9a5ae6561ec4e15320c58a4edf37a8007fea2063d2fd",
       "en_sha256": "cb145ad23dbd56ab5c5979f63e65a8e68876acb7a746e8e02c922edbc625145f",
       "origin": "ai"

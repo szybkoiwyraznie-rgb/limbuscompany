@@ -12,27 +12,27 @@
 
 ## Katalog E.G.O
 
-| Karta                    | Podtytuł                    |
-| ------------------------ | --------------------------- |
-| Emiter Reprezentacji     | Podstawowe E.G.O Faust      |
-| Sakiewka Wody            | Wyłączny Sprzęt E.G.O Faust |
-| Gwóźdź Klątwy            | Wyłączny Sprzęt E.G.O Faust |
-| Telepole                 | Wyłączny Sprzęt E.G.O Faust |
-| 9:2                      | Wyłączny Sprzęt E.G.O Faust |
-| Wieczne Trwanie          | Wyłączny Sprzęt E.G.O Faust |
-| Lasso                    | Wyłączny Sprzęt E.G.O Faust |
-| Torakalgia               | Wyłączny Sprzęt E.G.O Faust |
-| Rozkaz : Roztopienie     | Wyłączny Sprzęt E.G.O Faust |
-| Gwiazda Żarzącego Kwiatu | Wyłączny Sprzęt E.G.O Faust |
-| Dziura                   | Wyłączny Sprzęt E.G.O Faust |
+| Karta                      | Podtytuł                    |
+| -------------------------- | --------------------------- |
+| Emiter Wyobrażeń           | Podstawowe E.G.O Faust      |
+| Wodny Pęcherz              | Wyłączny Sprzęt E.G.O Faust |
+| Gwóźdź Klątwy              | Wyłączny Sprzęt E.G.O Faust |
+| Słup Telegraficzny         | Wyłączny Sprzęt E.G.O Faust |
+| 9:2                        | Wyłączny Sprzęt E.G.O Faust |
+| Wieczność                  | Wyłączny Sprzęt E.G.O Faust |
+| Pętla                      | Wyłączny Sprzęt E.G.O Faust |
+| Ból w Piersi               | Wyłączny Sprzęt E.G.O Faust |
+| Rozkaz: Stopienie          | Wyłączny Sprzęt E.G.O Faust |
+| Gwiazda Płomiennego Kwiatu | Wyłączny Sprzęt E.G.O Faust |
+| Dziura                     | Wyłączny Sprzęt E.G.O Faust |
 
 ## Karty
 
-### Emiter Reprezentacji
+### Emiter Wyobrażeń
 
 *Podstawowe E.G.O Faust*
 
-#### Przebudzenie: Emiter Reprezentacji
+#### Przebudzenie: Emiter Wyobrażeń
 
 | Ulepszenie | Grzech | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -45,16 +45,16 @@
 
 *Od ulepszenia 4:* Moneta 1: [Koniec Ataku] odzyskuje 12 SP dla 4 sojuszników z najniższym SP
 
-### Sakiewka Wody
+### Wodny Pęcherz
 
 *Wyłączny Sprzęt E.G.O Faust*
 
-#### Przebudzenie: Sakiewka Wody
+#### Przebudzenie: Wodny Pęcherz
 
-| Ulepszenie | Grzech    | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Hit |         14 |         +8 |      1 |           −1 |    5 |
-|          3 | Posępność | Hit |         16 |         +8 |      1 |           −1 |    5 |
+| Ulepszenie | Grzech        | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Hit |         14 |         +8 |      1 |           −1 |    5 |
+|          3 | Przygnębienie | Hit |         16 |         +8 |      1 |           −1 |    5 |
 
 *Od ulepszenia 1:* Moneta 1: [Koniec Ataku] wszyscy sojusznicy odzyskują 10 SP  
 Moneta 1: [Koniec Ataku] leczy wszystkich sojuszników o 10% Maks. HP
@@ -66,12 +66,12 @@ Moneta 1: [Koniec Ataku] leczy wszystkich sojuszników o 15% Maks. HP
 Moneta 1: [Koniec Ataku] leczy wszystkich sojuszników o 15% Maks. HP  
 Moneta 1: [Koniec Ataku Awersem] wszyscy sojusznicy odzyskują 10 SP
 
-#### Erozja: Sakiewka Wody
+#### Erozja: Wodny Pęcherz
 
-| Ulepszenie | Grzech    | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Hit |         27 |        −14 |      1 |           −1 |    5 |
-|          3 | Posępność | Hit |         29 |        −14 |      1 |           −1 |    5 |
+| Ulepszenie | Grzech        | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Hit |         27 |        −14 |      1 |           −1 |    5 |
+|          3 | Przygnębienie | Hit |         29 |        −14 |      1 |           −1 |    5 |
 
 *Od ulepszenia 1:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
@@ -95,10 +95,10 @@ Moneta 1: [Przy Trafieniu] nakłada 2 [Spadek Mocy Ataku] następnej tury
 
 #### Przebudzenie: Gwóźdź Klątwy
 
-| Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Penetrate |         14 |        +10 |      1 |           +0 |    1 |
-|          3 | Zawiść | Penetrate |         16 |        +10 |      1 |           +0 |    1 |
+| Ulepszenie | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Penetrate |         14 |        +10 |      1 |           +0 |    1 |
+|          3 | Zazdrość | Penetrate |         16 |        +10 |      1 |           +0 |    1 |
 
 *Od ulepszenia 1:* Moneta 1: [Przy Trafieniu] nakłada 1 Wrażliwości na Kłucie  
 Moneta 1: [Przy Trafieniu] nakłada 1 [Wrażliwość na Zazdrość]
@@ -115,10 +115,10 @@ Moneta 1: [Przy Trafieniu] jeżeli cel ma [Klątwa], zadaje +50% obrażeń
 
 #### Erozja: Gwóźdź Klątwy
 
-| Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Penetrate |         18 |         +4 |      1 |           +0 |    1 |
-|          3 | Zawiść | Penetrate |         20 |         +4 |      1 |           +0 |    1 |
+| Ulepszenie | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Penetrate |         18 |         +4 |      1 |           +0 |    1 |
+|          3 | Zazdrość | Penetrate |         20 |         +4 |      1 |           +0 |    1 |
 
 *Od ulepszenia 1:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
@@ -139,36 +139,36 @@ Moneta 1: [Przy Trafieniu] nakłada 3 [Klątwa]
 Moneta 1: [Przy Trafieniu] Nakłada 3 Gwoździ  
 Moneta 1: [Przy Trafieniu] jeżeli cel ma [Klątwa], zadaje +50% obrażeń
 
-### Telepole
+### Słup Telegraficzny
 
 *Wyłączny Sprzęt E.G.O Faust*
 
-#### Przebudzenie: Telepole
+#### Przebudzenie: Słup Telegraficzny
 
-| Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Penetrate |         20 |         +6 |      1 |           +2 |    1 |
-|          3 | Zawiść | Penetrate |         22 |         +6 |      1 |           +2 |    1 |
-|          4 | Zawiść | Penetrate |         22 |         +6 |      1 |           +2 |    3 |
+| Ulepszenie | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Penetrate |         20 |         +6 |      1 |           +2 |    1 |
+|          3 | Zazdrość | Penetrate |         22 |         +6 |      1 |           +2 |    1 |
+|          4 | Zazdrość | Penetrate |         22 |         +6 |      1 |           +2 |    3 |
 
 *Od ulepszenia 1:* Moneta 1: [Przy Trafieniu] Nakłada 3 Paraliżu  
 Moneta 1: [Przy Trafieniu] zyskuje +5 Licznika [Ładowanie]
 
 *Od ulepszenia 3:* Moneta 1: [Przy Trafieniu] Nakłada 3 Paraliżu  
 Moneta 1: [Przy Trafieniu] zyskuje +7 Licznika [Ładowanie]  
-Moneta 1: [Trafienie Awersem] następnej tury nakłada na 2 losowych sojuszników 1 Wzrostu Mocy Zawiści i 1 Pośpiechu
+Moneta 1: [Trafienie Awersem] następnej tury nakłada na 2 losowych sojuszników 1 Wzrostu Mocy Zazdrości i 1 Pośpiechu
 
 *Od ulepszenia 4:* Moneta 1: [Przy Trafieniu] Nakłada 3 Paraliżu  
 Moneta 1: [Koniec Ataku] zyskuje +7 Licznika [Ładowanie]  
-Moneta 1: [Koniec Ataku Awersem] następnej tury nakłada na 2 losowych sojuszników 1 Wzrostu Mocy Zawiści i 1 Pośpiechu, a ta jednostka zyskuje +3 Licznika [Ładowanie]
+Moneta 1: [Koniec Ataku Awersem] następnej tury nakłada na 2 losowych sojuszników 1 Wzrostu Mocy Zazdrości i 1 Pośpiechu, a ta jednostka zyskuje +3 Licznika [Ładowanie]
 
-#### Erozja: Telepole
+#### Erozja: Słup Telegraficzny
 
-| Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Penetrate |         22 |        +10 |      1 |           +2 |    1 |
-|          3 | Zawiść | Penetrate |         24 |        +10 |      1 |           +2 |    1 |
-|          4 | Zawiść | Penetrate |         24 |        +10 |      1 |           +2 |    3 |
+| Ulepszenie | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Penetrate |         22 |        +10 |      1 |           +2 |    1 |
+|          3 | Zazdrość | Penetrate |         24 |        +10 |      1 |           +2 |    1 |
+|          4 | Zazdrość | Penetrate |         24 |        +10 |      1 |           +2 |    3 |
 
 *Od ulepszenia 1:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
@@ -259,11 +259,11 @@ Moneta 1: [Przy Trafieniu] nakłada 5 [Spadek Poziomu Obrony]
 Moneta 1: [Przy Trafieniu] zamienia 2 [Podpalenie] celu na 1 [Spadek Poziomu Obrony] (maks. 5; ten efekt nie obniża Siły [Podpalenie] celu poniżej 1)  
 - jeżeli cel ma mniej niż 10 Siły [Podpalenie], ta jednostka może użyć nadmiaru własnej Siły [Podpalenie] ponad 30 do powyższego efektu
 
-### Wieczne Trwanie
+### Wieczność
 
 *Wyłączny Sprzęt E.G.O Faust*
 
-#### Przebudzenie: Wieczne Trwanie
+#### Przebudzenie: Wieczność
 
 | Ulepszenie | Grzech   | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -302,7 +302,7 @@ Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstr
 Moneta 4: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1  
 Moneta 4: [Przy Trafieniu] następnej tury zmniejsza o połowę Maksymalną Prędkość celu
 
-#### Erozja: Wieczne Trwanie
+#### Erozja: Wieczność
 
 | Ulepszenie | Grzech   | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -341,11 +341,11 @@ Moneta 1: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstr
 Moneta 1: [Przy Trafieniu] [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1  
 Moneta 1: [Przy Trafieniu] następnej tury zmniejsza o połowę Maksymalną Prędkość celu
 
-### Lasso
+### Pętla
 
 *Wyłączny Sprzęt E.G.O Faust*
 
-#### Przebudzenie: Lasso
+#### Przebudzenie: Pętla
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -374,7 +374,7 @@ Moneta 1: [Przy Trafieniu] Nakłada +2 Licznika [Rozdarcie]
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Rozdarcie]  
 Moneta 3: [Przy Trafieniu] Nakłada 2 [Rozdarcie]
 
-#### Erozja: Lasso
+#### Erozja: Pętla
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -386,7 +386,7 @@ Atakuje losowy cel
 +1 do Mocy Monety za każde 7 [Rozdarcie] celu (maks. 2)  
 Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Rozdarcie]  
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Rozdarcie]  
-Moneta 3: [Przy Trafieniu] nakłada 1 [Lasso]
+Moneta 3: [Przy Trafieniu] nakłada 1 [Pętla]
 
 *Od ulepszenia 3:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
@@ -395,7 +395,7 @@ jeżeli suma Prędkości tej jednostki i celu wynosi 6+, +1 do Mocy Monety
 [Przed Atakiem] następnej tury zyskuje 2 [Pośpiech]  
 Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Rozdarcie]  
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Rozdarcie]  
-Moneta 3: [Przy Trafieniu] nakłada 1 [Lasso]  
+Moneta 3: [Przy Trafieniu] nakłada 1 [Pętla]  
 Moneta 3: [Przy Trafieniu] zadaje +2% obrażeń za każdy 1 [Rozdarcie] celu (maks. 30%)
 
 *Od ulepszenia 4:* [Bez Rozróżnienia]  
@@ -403,17 +403,17 @@ Atakuje losowy cel
 jeżeli suma Prędkości tej jednostki i celu wynosi 6+, +1 do Mocy Monety  
 +1 do Mocy Monety za każde 7 [Rozdarcie] celu (maks. 2)  
 [Przed Atakiem] następnej tury zyskuje 2 [Pośpiech]  
-[Koniec Ataku] jeżeli cel zostaje Oszołomiony lub pokonany, następnej tury zyskuje 1 [Wzrost Mocy Obżarstwa]  
+[Koniec Ataku] jeżeli cel zostaje Przełamany lub pokonany, następnej tury zyskuje 1 [Wzrost Mocy Obżarstwa]  
 Moneta 1: [Przy Trafieniu] Nakłada +2 Licznika [Rozdarcie]  
 Moneta 2: [Przy Trafieniu] Nakłada 4 [Rozdarcie]  
-Moneta 3: [Przy Trafieniu] nakłada 2 [Lasso]  
+Moneta 3: [Przy Trafieniu] nakłada 2 [Pętla]  
 Moneta 3: [Przy Trafieniu] zadaje +2% obrażeń za każdy 1 [Rozdarcie] celu (maks. 60%)
 
-### Torakalgia
+### Ból w Piersi
 
 *Wyłączny Sprzęt E.G.O Faust*
 
-#### Przebudzenie: Torakalgia
+#### Przebudzenie: Ból w Piersi
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -433,7 +433,7 @@ Moneta 2: +(Siła [Oddech] + Licznik [Oddech])% obrażeń krytycznych (maks. 20%
 Moneta 1: [Przy Trafieniu] Zyskuje +1 Licznika [Oddech]  
 Moneta 2: +(Siła [Oddech] + Licznik [Oddech])% obrażeń krytycznych (maks. 40%)
 
-#### Erozja: Torakalgia
+#### Erozja: Ból w Piersi
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -443,14 +443,14 @@ Moneta 2: +(Siła [Oddech] + Licznik [Oddech])% obrażeń krytycznych (maks. 40%
 *Od ulepszenia 1:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
 [Przed Atakiem] przy Sile [Oddech] poniżej 20 zyskuje Siłę [Oddech] do 20 i traci HP równe (zyskana Siła [Oddech] x 2)% Maks. HP  
-- ten efekt nie powoduje Oszołomienia ani śmierci  
+- ten efekt nie powoduje Przełamania ani śmierci  
 [Przed Atakiem] nakłada wszystkim sojusznikom Siłę [Oddech] równą (najwyższemu Rezonansowi) (maks. 4)  
 - przy Rezonansie Pychy 3+ zwiększa o 1 Licznika [Oddech] jednostkom objętym i nakłada na nie 1 [Przyspieszony Wydech] oraz 1 [Wzrost Obrażeń Pychy] następnej tury
 
 *Od ulepszenia 3:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
 [Przed Atakiem] przy Sile [Oddech] poniżej 20 zyskuje Siłę [Oddech] do 20 i traci HP równe (zyskana Siła [Oddech] x 2)% Maks. HP  
-- ten efekt nie powoduje Oszołomienia ani śmierci  
+- ten efekt nie powoduje Przełamania ani śmierci  
 [Przed Atakiem] nakłada wszystkim sojusznikom Siłę [Oddech] równą (najwyższemu Rezonansowi) (maks. 6)  
 - przy Rezonansie Pychy 3+ zwiększa o 1 Licznika [Oddech] jednostkom objętym i nakłada na nie 1 [Przyspieszony Wydech] oraz 1 [Wzrost Obrażeń Pychy] następnej tury  
 Moneta 1: [Przy Trafieniu] Zwiększa własny Licznik [Oddech] o 1  
@@ -459,17 +459,17 @@ Moneta 2: +(Siła [Oddech] + Licznik [Oddech])% obrażeń krytycznych (maks. 20%
 *Od ulepszenia 4:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
 [Przed Atakiem] przy Sile [Oddech] poniżej 20 zyskuje Siłę [Oddech] do 20 i traci HP równe (zyskana Siła [Oddech] x 2)% Maks. HP  
-- ten efekt nie powoduje Oszołomienia ani śmierci  
+- ten efekt nie powoduje Przełamania ani śmierci  
 [Przed Atakiem] nakłada wszystkim sojusznikom Siłę [Oddech] równą (najwyższemu Rezonansowi) (maks. 6)  
 - przy Rezonansie Pychy 3+ zwiększa o 1 Licznika [Oddech] jednostkom objętym i nakłada na nie 1 [Przyspieszony Wydech] oraz 1 [Wzrost Obrażeń Pychy] następnej tury  
 Moneta 1: [Przy Trafieniu] Zyskuje +1 Licznika [Oddech]  
 Moneta 2: +(Siła [Oddech] + Licznik [Oddech])% obrażeń krytycznych (maks. 40%)
 
-### Rozkaz : Roztopienie
+### Rozkaz: Stopienie
 
 *Wyłączny Sprzęt E.G.O Faust*
 
-#### Przebudzenie: Rozkaz : Roztopienie
+#### Przebudzenie: Rozkaz: Stopienie
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -505,7 +505,7 @@ Moneta 1: [Przy Trafieniu] Nakłada 2 [Podpalenie]
 Moneta 1: [Przy Trafieniu] Nakłada 3 [Rozdarcie]  
 Moneta 1: [Przy Trafieniu] Nakłada 3 [Podpalenie]
 
-#### Erozja: Rozkaz : Roztopienie
+#### Erozja: Rozkaz: Stopienie
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -516,7 +516,7 @@ Moneta 1: [Przy Trafieniu] Nakłada 3 [Podpalenie]
 Atakuje losowy cel  
 [Przed Atakiem] przy 4+ najwyższego Rezonansu zyskuje +1 Wagi Ataku  
 [Koniec Ataku] zyskuje 4 [Utwardzona Błona]  
-[Koniec Ataku] jeżeli obrażenia tej Umiejętności nie Oszołomiły ani nie zabiły żadnego celu, otrzymuje obrażenia HP równe 20% Maks. HP tej jednostki i zyskuje Tarczę równą otrzymanym obrażeniom HP z tego efektu  
+[Koniec Ataku] jeżeli obrażenia tej Umiejętności nie Przełamały ani nie zabiły żadnego celu, otrzymuje obrażenia HP równe 20% Maks. HP tej jednostki i zyskuje Tarczę równą otrzymanym obrażeniom HP z tego efektu  
 - te obrażenia nie zabijają tej jednostki. Na koniec tury Licznik [Utwardzona Błona] zostaje zmaksymalizowany, a następnej tury zyskuje 2 [Wzrost Obrażeń] (1 raz na turę)  
 Moneta 1: [Przy Trafieniu] Nakłada 1 [Rozdarcie]  
 Moneta 3: [Moneta Niezniszczalna]  
@@ -528,7 +528,7 @@ Atakuje losowy cel
 jeżeli cel główny ma 6+ (Siła [Rozdarcie] + Licznik [Rozdarcie]), +1 do Mocy Bazowej  
 [Przed Atakiem] przy 3+ najwyższego Rezonansu zyskuje +1 Wagi Ataku  
 [Koniec Ataku] zyskuje 7 [Utwardzona Błona]  
-[Koniec Ataku] jeżeli obrażenia tej Umiejętności nie Oszołomiły ani nie zabiły żadnego celu, otrzymuje obrażenia HP równe 20% Maks. HP tej jednostki i zyskuje Tarczę równą otrzymanym obrażeniom HP z tego efektu  
+[Koniec Ataku] jeżeli obrażenia tej Umiejętności nie Przełamały ani nie zabiły żadnego celu, otrzymuje obrażenia HP równe 20% Maks. HP tej jednostki i zyskuje Tarczę równą otrzymanym obrażeniom HP z tego efektu  
 - te obrażenia nie zabijają tej jednostki. Na koniec tury Licznik [Utwardzona Błona] zostaje zmaksymalizowany, a następnej tury zyskuje 2 [Wzrost Obrażeń] (1 raz na turę)  
 Moneta 1: [Przy Trafieniu] Nakłada 1 [Rozdarcie]  
 Moneta 3: [Moneta Niezniszczalna]  
@@ -541,21 +541,21 @@ Atakuje losowy cel
 +1 do Mocy Bazowej za każde 6 (Siła [Rozdarcie] + Licznik [Rozdarcie]) na celu głównym (maks. 2)  
 [Przed Atakiem] zyskuje +1 Wagi Ataku za każde 3 najwyższego Rezonansu (maks. 2)  
 [Koniec Ataku] zyskuje 10 [Utwardzona Błona]  
-[Koniec Ataku] jeżeli obrażenia tej Umiejętności nie Oszołomiły ani nie zabiły żadnego celu, otrzymuje obrażenia HP równe 20% Maks. HP tej jednostki i zyskuje Tarczę równą (otrzymanym obrażeniom HP z tego efektu x 2)  
+[Koniec Ataku] jeżeli obrażenia tej Umiejętności nie Przełamały ani nie zabiły żadnego celu, otrzymuje obrażenia HP równe 20% Maks. HP tej jednostki i zyskuje Tarczę równą (otrzymanym obrażeniom HP z tego efektu x 2)  
 - te obrażenia nie zabijają tej jednostki. Na koniec tury Licznik [Utwardzona Błona] zostaje zmaksymalizowany, a następnej tury zyskuje 2 [Wzrost Obrażeń] (1 raz na turę)  
 Moneta 1: [Przy Trafieniu] Nakłada 1 [Rozdarcie]  
 Moneta 2: [Przy Trafieniu] Nakłada 1 [Rozdarcie]  
 Moneta 3: [Moneta Niezniszczalna]  
 Moneta 3: [Przy Trafieniu] Zwiększa Licznik [Rozdarcie] celu o 2  
 Moneta 4: [Moneta Niezniszczalna]  
-Moneta 4: [Początek Monety] jeżeli obrażenia tej Umiejętności nie Oszołomiły ani nie zabiły żadnego celu, zadaje +30% obrażeń  
+Moneta 4: [Początek Monety] jeżeli obrażenia tej Umiejętności nie Przełamały ani nie zabiły żadnego celu, zadaje +30% obrażeń  
 Moneta 4: [Przy Trafieniu] Nakłada 3 [Podpalenie]
 
-### Gwiazda Żarzącego Kwiatu
+### Gwiazda Płomiennego Kwiatu
 
 *Wyłączny Sprzęt E.G.O Faust*
 
-#### Przebudzenie: Gwiazda Żarzącego Kwiatu
+#### Przebudzenie: Gwiazda Płomiennego Kwiatu
 
 | Ulepszenie | Grzech | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -584,7 +584,7 @@ Moneta 1: [Przy Trafieniu] nakłada [Podpalenie] równe (Rezonans Gniewu / 2) (m
 Moneta 2: [Przy Trafieniu] nakłada Licznik [Podpalenie] równy (Rezonans Gniewu / 3) (maks. 2, zaokrąglone w dół)  
 Moneta 2: [Koniec Ataku Tej Monety] przy 15+ własnego [Podpalenie] nakłada 1 [Żar] na wszystkie cele ataku (1 raz na turę; w walkach skupionych liczone per Część)
 
-#### Erozja: Gwiazda Żarzącego Kwiatu
+#### Erozja: Gwiazda Płomiennego Kwiatu
 
 | Ulepszenie | Grzech | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -629,7 +629,7 @@ Moneta 3: [Koniec Ataku Tej Monety] losowo nakłada 6 [Żar] między cele ataku 
 
 *Wyłączny Sprzęt E.G.O Faust*
 
-#### Przebudzenie: Le Trou
+#### Przebudzenie: Dziura (le trou)
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -637,7 +637,7 @@ Moneta 3: [Koniec Ataku Tej Monety] losowo nakłada 6 [Żar] między cele ataku 
 |          3 | Pycha  | Penetrate |          6 |         +5 |      1 |           +0 |    1 |
 
 *Od ulepszenia 1:* [Niestarciowy]  
-Przy pierwszym użyciu w walce zużywa o 5 mniej SP oraz o 2 mniej zasobów E.G.O: Posępności, Pychy i Zawiści  
+Przy pierwszym użyciu w walce zużywa o 5 mniej SP oraz o 2 mniej zasobów E.G.O: Przygnębienia, Pychy i Zazdrości  
 przy 1+ [Popielaty Pocisk] uruchamia się zamiast tego jako „Boucher un trou”  
 Ta Umiejętność nie trafia wroga, nie wyzwala Umiejętności Obrony, a efekty zewnętrzne nie mogą wyzwolić jej ponownego użycia  
 [Koniec Ataku] zyskuje 5 [Popielaty Pocisk]  
@@ -647,7 +647,7 @@ Ta Umiejętność nie trafia wroga, nie wyzwala Umiejętności Obrony, a efekty 
 [Koniec Ataku] zyskuje 4 [Czarne Skrzydła]
 
 *Od ulepszenia 3:* [Niestarciowy]  
-Przy pierwszym użyciu w walce zużywa o 5 mniej SP oraz o 2 mniej zasobów E.G.O: Posępności, Pychy i Zawiści  
+Przy pierwszym użyciu w walce zużywa o 5 mniej SP oraz o 2 mniej zasobów E.G.O: Przygnębienia, Pychy i Zazdrości  
 przy 1+ [Popielaty Pocisk] uruchamia się zamiast tego jako „Boucher un trou”  
 Ta Umiejętność nie trafia wroga, nie wyzwala Umiejętności Obrony, a efekty zewnętrzne nie mogą wyzwolić jej ponownego użycia  
 [Koniec Ataku] zyskuje 5 [Popielaty Pocisk]  
@@ -657,7 +657,7 @@ Ta Umiejętność nie trafia wroga, nie wyzwala Umiejętności Obrony, a efekty 
 [Koniec Ataku] zyskuje 4 [Czarne Skrzydła]
 
 *Od ulepszenia 4:* [Niestarciowy]  
-Przy pierwszym użyciu w walce zużywa o 5 mniej SP oraz o 2 mniej zasobów E.G.O: Posępności, Pychy i Zawiści  
+Przy pierwszym użyciu w walce zużywa o 5 mniej SP oraz o 2 mniej zasobów E.G.O: Przygnębienia, Pychy i Zazdrości  
 przy 1+ [Popielaty Pocisk] uruchamia się zamiast tego jako „Boucher un trou”  
 Ta Umiejętność nie trafia wroga, nie wyzwala Umiejętności Obrony, a efekty zewnętrzne nie mogą wyzwolić jej ponownego użycia  
 [Koniec Ataku] zyskuje 5 [Popielaty Pocisk]  
@@ -666,7 +666,7 @@ Ta Umiejętność nie trafia wroga, nie wyzwala Umiejętności Obrony, a efekty 
 [Koniec Ataku] zyskuje +5 Licznika [Ładowanie]  
 [Koniec Ataku] zyskuje 4 [Czarne Skrzydła]
 
-#### Wariant: Boucher un trou
+#### Wariant: Załatać (boucher un trou)
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |

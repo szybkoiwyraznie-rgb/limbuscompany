@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=149503].desc": {
-      "pl": "Na początku etapu albo na początku tury, w której ta jednostka doszła do siebie po Oszołamieniu, zyskuje 30 [FinishedFabric]\n\nstosuje efekt [PanicChangeLock]\nKoniec tury: jeżeli ta jednostka jest w Panice, jej SP wynosi 30\n\nPoczątek tury:\n- <color=#ff6000><mark=#ff000040><b><u>zyskuje Tarczę równą (Stosy [FinishedFabric])% HP</u></b></mark></color> (maks. 30%)\n- przywraca SP równe Stosom [FinishedFabric]",
+      "pl": "Na początku etapu albo na początku tury, w której ta jednostka doszła do siebie po Przełamaniu, zyskuje 30 [FinishedFabric]\n\nstosuje efekt [PanicChangeLock]\nKoniec tury: jeżeli ta jednostka jest w Panice, jej SP wynosi 30\n\nPoczątek tury:\n- <color=#ff6000><mark=#ff000040><b><u>zyskuje Tarczę równą (Stosy [FinishedFabric])% HP</u></b></mark></color> (maks. 30%)\n- przywraca SP równe Stosom [FinishedFabric]",
       "kr_sha256": "9b809c8bf93e4c11263dc094bab6a01af70c1a009d091d663bf5449696cb7e46",
       "en_sha256": "e41be6528cb80b9de2b0c16093db18371ddc769f2d8059c9657fe5adee244690",
       "origin": "ai"
@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=149504].desc": {
-      "pl": "za każde trafienie Annette the Alterationist przez Grzesznika <color=#ff6000><mark=#ff000040><b><u>podnosi Próg Oszołomienia o wartość 0.8% HP</u></b></mark></color>\n\n<color=#ff6000><mark=#ff000040><b><u>gdy przechodzi w Oszołamienie, traci całą Tarczę, wszystkie [FinishedFabric] i [LargeTailoringShears], a następnie zyskuje 3 [Vulnerable]</u></b></mark></color>\n\nPoczątek tury: przy HP 60% lub mniej:\n- zyskuje 1 [ResultEnhancement] i 1 [SlashDamageUp] za każde 20% utraconego HP (maks. 3 każde)\n- ostatnia Moneta „Trimming” i druga Moneta „Cutting” zamieniają się w [SuperCoin]",
+      "pl": "za każde trafienie Annette the Alterationist przez Grzesznika <color=#ff6000><mark=#ff000040><b><u>podnosi Próg Przełamania o wartość 0.8% HP</u></b></mark></color>\n\n<color=#ff6000><mark=#ff000040><b><u>gdy przechodzi w Przełamanie, traci całą Tarczę, wszystkie [FinishedFabric] i [LargeTailoringShears], a następnie zyskuje 3 [Vulnerable]</u></b></mark></color>\n\nPoczątek tury: przy HP 60% lub mniej:\n- zyskuje 1 [ResultEnhancement] i 1 [SlashDamageUp] za każde 20% utraconego HP (maks. 3 każde)\n- ostatnia Moneta „Trimming” i druga Moneta „Cutting” zamieniają się w [SuperCoin]",
       "kr_sha256": "fab01288fea73cef7c0aa5c1e0ae185b327f7beef04c17086292d54767091be6",
       "en_sha256": "43241373a9e749b2f5e05f968a30117872e60350c8ff8a45b577f5834644779b",
       "origin": "ai"
@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[id=150102].desc": {
-      "pl": "Początek walki: zyskuje 1 [AlriunePetal]\n\njeżeli ta jednostka przechodzi w Oszołamienie:\n- zyskuje 2 [Vulnerable] w następnej turze\n- przywraca 20 SP Grzesznikom i jednostkom wsparcia\n- Początek tury, w której doszła do siebie po Oszołamieniu: resetuje [AlriunePetal] do 1\n\nPoczątek tury: jeżeli żaden wróg nie ma [FlowerLaurelWreath], <color=#ff6000><mark color=#ff000040><b><u>zakłada Umiejętność „Fragrant Laurel Wreath”</u></b></mark></color>\n- jeżeli w tej turze założono „Bearing the hope to return to dust...”, zakłada ją w następnej turze\n\n<color=#ff6000><mark color=#ff000040><b><u>otrzymuje -50% obrażeń z Umiejętności wrogów nieposiadających [FlowerLaurelWreath]</u></b></mark></color>\n<color=#ff6000><mark color=#ff000040><b><u>otrzymuje +150% obrażeń od wrogów mających [FlowerLaurelWreath]</u></b></mark></color>",
+      "pl": "Początek walki: zyskuje 1 [AlriunePetal]\n\njeżeli ta jednostka przechodzi w Przełamanie:\n- zyskuje 2 [Vulnerable] w następnej turze\n- przywraca 20 SP Grzesznikom i jednostkom wsparcia\n- Początek tury, w której doszła do siebie po Przełamaniu: resetuje [AlriunePetal] do 1\n\nPoczątek tury: jeżeli żaden wróg nie ma [FlowerLaurelWreath], <color=#ff6000><mark color=#ff000040><b><u>zakłada Umiejętność „Fragrant Laurel Wreath”</u></b></mark></color>\n- jeżeli w tej turze założono „Bearing the hope to return to dust...”, zakłada ją w następnej turze\n\n<color=#ff6000><mark color=#ff000040><b><u>otrzymuje -50% obrażeń z Umiejętności wrogów nieposiadających [FlowerLaurelWreath]</u></b></mark></color>\n<color=#ff6000><mark color=#ff000040><b><u>otrzymuje +150% obrażeń od wrogów mających [FlowerLaurelWreath]</u></b></mark></color>",
       "kr_sha256": "87fc266ffddbaa063d18965e71b6a7e0061941499eeb6d7c2103f0c7fcb11637",
       "en_sha256": "2ea5afe6546e641ca11682c5739c732bf3dc9633cbeb4e158d96625807628c3d",
       "origin": "ai"
@@ -253,7 +253,7 @@
       "origin": "ai"
     },
     "dataList[id=150103].desc": {
-      "pl": "zadaje 20 obrażeń SP oszołamionym wrogom\n\nPoczątek tury: <color=#ff6000><mark color=#ff000040><b><u>jeżeli istnieje cel w Panice lub w Korozji, używa „... It shall go back to the grave with all that desires to live” na tym celu</u></b></mark></color> (maks. 2 razy na turę, używa na celach od najwolniejszych, z wyłączeniem jednostek wsparcia)\n\njeżeli ta Umiejętność pokonała cel, w następnej turze powstaje 1 One Who Emerged from the Earth\n- efekt nie uruchamia się, jeżeli na polu są 4 One Who Emerged from the Earth",
+      "pl": "zadaje 20 obrażeń SP przełamanym wrogom\n\nPoczątek tury: <color=#ff6000><mark color=#ff000040><b><u>jeżeli istnieje cel w Panice lub w Korozji, używa „... It shall go back to the grave with all that desires to live” na tym celu</u></b></mark></color> (maks. 2 razy na turę, używa na celach od najwolniejszych, z wyłączeniem jednostek wsparcia)\n\njeżeli ta Umiejętność pokonała cel, w następnej turze powstaje 1 One Who Emerged from the Earth\n- efekt nie uruchamia się, jeżeli na polu są 4 One Who Emerged from the Earth",
       "kr_sha256": "3b17a938332c55951deadbb5d0d15569e6ad41fa5df90589090a1588199099de",
       "en_sha256": "ac0e675ef659ade4c0299efffda4c1accb0a3ab6ba70dfd4bee4e0f2845bb27e",
       "origin": "ai"
@@ -271,7 +271,7 @@
       "origin": "ai"
     },
     "dataList[id=150201].desc": {
-      "pl": "ta jednostka nie otrzymuje obrażeń od [Combustion] i [Laceration]\n\n<color=#ff6000><mark color=#ff000040><b><u>podniesienie Progu Oszołomienia przez [Vibration] zwiększa się o 100%</u></b></mark></color>\n\n<color=#ff6000><mark color=#ff000040><b><u>ta jednostka zostaje pokonana, gdy przechodzi w Oszołamienie</u></b></mark></color>",
+      "pl": "ta jednostka nie otrzymuje obrażeń od [Combustion] i [Laceration]\n\n<color=#ff6000><mark color=#ff000040><b><u>podniesienie Progu Przełamania przez [Vibration] zwiększa się o 100%</u></b></mark></color>\n\n<color=#ff6000><mark color=#ff000040><b><u>ta jednostka zostaje pokonana, gdy przechodzi w Przełamanie</u></b></mark></color>",
       "kr_sha256": "46acc2cbe3c90efcbccc3f74bbcf9e6010fd42105eb1635c1e86c195adf5d160",
       "en_sha256": "32be00f2c6ded8e13d8fb0a61b5c56df5dee33a7aaf7de1ed3c458799cdad497",
       "origin": "ai"
@@ -325,7 +325,7 @@
       "origin": "ai"
     },
     "dataList[id=150303].desc": {
-      "pl": "gdy <color=#ff6000><mark color=#ff000040><b><u>Część przechodzi w Oszołamienie</u></b></mark></color>, <color=#ff6000><mark color=#ff000040><b><u>usuwa po 1 Próg Oszołomienia z innych Części i kończy turę</u></b></mark></color>, a następnie wszystkie Części zyskują [HideBlackYarn] w następnej turze\n\n<color=#ff6000><mark color=#ff000040><b><u>jeżeli [HideBlackYarn] wygasło przez trafienie</u></b></mark></color>,\n- zyskuje 10 [SickBlackYarn]\n- jeżeli zyskane [SickBlackYarn] przekroczyło maksimum, zyskuje w tej i w następnej turze 3 Kruchości\n\njeżeli [HideBlackYarn] wygasło na koniec tury,\n- zyskuje (7 - pozostała Siła) [SickBlackYarn]\n- zyskuje 1 [AngryBlackYarn] w następnej turze",
+      "pl": "gdy <color=#ff6000><mark color=#ff000040><b><u>Część przechodzi w Przełamanie</u></b></mark></color>, <color=#ff6000><mark color=#ff000040><b><u>usuwa po 1 Próg Przełamania z innych Części i kończy turę</u></b></mark></color>, a następnie wszystkie Części zyskują [HideBlackYarn] w następnej turze\n\n<color=#ff6000><mark color=#ff000040><b><u>jeżeli [HideBlackYarn] wygasło przez trafienie</u></b></mark></color>,\n- zyskuje 10 [SickBlackYarn]\n- jeżeli zyskane [SickBlackYarn] przekroczyło maksimum, zyskuje w tej i w następnej turze 3 Kruchości\n\njeżeli [HideBlackYarn] wygasło na koniec tury,\n- zyskuje (7 - pozostała Siła) [SickBlackYarn]\n- zyskuje 1 [AngryBlackYarn] w następnej turze",
       "kr_sha256": "b1e26c9aed60f09c74de7388a937abb8828694cb302ba6676684d9a597cd5926",
       "en_sha256": "687dad67857a4e5d6c2dba854d381954723443ccb7428b28973ef6346541c8b5",
       "origin": "ai"
@@ -343,7 +343,7 @@
       "origin": "ai"
     },
     "dataList[id=150304].desc": {
-      "pl": "otrzymuje -50% obrażeń HP i SP od [Combustion], [Laceration], [Vibration], [Burst] i [Sinking]; podniesienie Progu Oszołomienia przez [Vibration] zmniejsza się o 50%\n\ntyp Paniki tej jednostki nie ulega zmianie\nKoniec tury: jeżeli ta jednostka jest w Panice, jej SP wynosi 0",
+      "pl": "otrzymuje -50% obrażeń HP i SP od [Combustion], [Laceration], [Vibration], [Burst] i [Sinking]; podniesienie Progu Przełamania przez [Vibration] zmniejsza się o 50%\n\ntyp Paniki tej jednostki nie ulega zmianie\nKoniec tury: jeżeli ta jednostka jest w Panice, jej SP wynosi 0",
       "kr_sha256": "3e51fdc378af7c669d1d6e847b4b18a20b2e128939ef8365ba18aad89e442531",
       "en_sha256": "b81526185c081b1bc7cffafb01117e2bb2a394be61ba097438a32c2516a31a75",
       "origin": "ai"
@@ -361,7 +361,7 @@
       "origin": "ai"
     },
     "dataList[id=150401].desc": {
-      "pl": "Przy pierwszym pojawieniu się w walce zyskuje 5 [NoirBindArmor]\n\nPoczątek tury: zyskuje Tarczę równą (Stosy [NoirBindArmor])% Maks. HP tej jednostki\n\ngdy staje się Oszołamiona, traci wszystkie [NoirBindArmor]\nPoczątek tury: gdy ta jednostka dochodzi do siebie po Oszołamieniu, zyskuje 5 [NoirBindArmor]",
+      "pl": "Przy pierwszym pojawieniu się w walce zyskuje 5 [NoirBindArmor]\n\nPoczątek tury: zyskuje Tarczę równą (Stosy [NoirBindArmor])% Maks. HP tej jednostki\n\ngdy staje się Przełamana, traci wszystkie [NoirBindArmor]\nPoczątek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [NoirBindArmor]",
       "kr_sha256": "2383751d3c3573534f0355f763ed318818944e7695bf748b795260f2b0162260",
       "en_sha256": "f524385e49312ac079e9474f509619444c0e977c9c60937bd188665fbb3e4f39",
       "origin": "ai"
@@ -433,7 +433,7 @@
       "origin": "ai"
     },
     "dataList[id=150501].desc": {
-      "pl": "Przy pierwszym pojawieniu się w walce zyskuje 5 [NoirBindArmor]\n\nPoczątek tury: zyskuje Tarczę równą (Stosy [NoirBindArmor])% Maks. HP tej jednostki\n\ngdy staje się Oszołamiona, traci wszystkie [NoirBindArmor]\nPoczątek tury: gdy ta jednostka dochodzi do siebie po Oszołamieniu, zyskuje 5 [NoirBindArmor]",
+      "pl": "Przy pierwszym pojawieniu się w walce zyskuje 5 [NoirBindArmor]\n\nPoczątek tury: zyskuje Tarczę równą (Stosy [NoirBindArmor])% Maks. HP tej jednostki\n\ngdy staje się Przełamana, traci wszystkie [NoirBindArmor]\nPoczątek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [NoirBindArmor]",
       "kr_sha256": "2383751d3c3573534f0355f763ed318818944e7695bf748b795260f2b0162260",
       "en_sha256": "f524385e49312ac079e9474f509619444c0e977c9c60937bd188665fbb3e4f39",
       "origin": "ai"
@@ -595,7 +595,7 @@
       "origin": "ai"
     },
     "dataList[id=151003].desc": {
-      "pl": "„Cry of the Cocoon” słychać w turach będących wielokrotnością 3\nod wejścia do Fazy 2 „Cry of the Cocoon” słychać w każdej turze\n\nw turze, w której słychać „Cry of the Cocoon”, ta jednostka jest odporna na stan unieruchomienia\n\njeżeli HP tej jednostki spadnie poniżej jej Progu Oszołomienia, zyskuje w następnej turze 2 [Vulnerable]",
+      "pl": "„Cry of the Cocoon” słychać w turach będących wielokrotnością 3\nod wejścia do Fazy 2 „Cry of the Cocoon” słychać w każdej turze\n\nw turze, w której słychać „Cry of the Cocoon”, ta jednostka jest odporna na stan unieruchomienia\n\njeżeli HP tej jednostki spadnie poniżej jej Progu Przełamania, zyskuje w następnej turze 2 [Vulnerable]",
       "kr_sha256": "f083c510a46253b7f9de93dcca334425b340129e98493b34db6683f43db94491",
       "en_sha256": "7f82e89d6ca8865127f29fbe78dfb900e5cb6053d75c3887698602df36d506fc",
       "origin": "ai"
@@ -673,7 +673,7 @@
       "origin": "ai"
     },
     "dataList[id=151902].desc": {
-      "pl": "zadaje +40% obrażeń celom oszołamionym lub unieruchomionym",
+      "pl": "zadaje +40% obrażeń celom przełamanym lub unieruchomionym",
       "kr_sha256": "6d27a2f2c4447896e00d70fb595065a6ce92b85256155ddd45ac08f353edbbbe",
       "en_sha256": "c772cfde8377083eaae5e79f59c36193ff20d0f121038d9a8a7e3fb48e999b0e",
       "origin": "ai"

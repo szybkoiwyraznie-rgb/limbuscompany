@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=Crack].desc": {
-      "pl": "W stanie Oszołomienia, przy sumie Mocy i Licznika Wstrząsu wynoszącej 20 lub więcej, Poziom Oszołomienia rośnie o 1\nTen efekt nie może przekroczyć maksymalnego Poziomu Oszołomienia",
+      "pl": "W stanie Przełamania, przy sumie Mocy i Licznika Wstrząsu wynoszącej 20 lub więcej, Poziom Przełamania rośnie o 1\nTen efekt nie może przekroczyć maksymalnego Poziomu Przełamania",
       "kr_sha256": "8afed584c28e07bab44cbc7ccd2f4cbc44f2ce028f7c1417933c3924fc4df14b",
       "en_sha256": "5d4f2fc118b59db8c71d6c047956ee6ae5cebed905dd8f3c7e2de606794a2379",
       "origin": "ai"
@@ -379,7 +379,7 @@
       "origin": "ai"
     },
     "dataList[id=MRR509P].desc": {
-      "pl": "Zadaje +{0}% obrażeń zniszczonym lub oszołomionym częściom",
+      "pl": "Zadaje +{0}% obrażeń zniszczonym lub przełamanym częściom",
       "kr_sha256": "dcfdfd45b6c7257ca82396ab0feb01e30e6441c6a6e34b3fb462ef23a2a66844",
       "en_sha256": "1552f218da47b8a929a333ad0ae11ddc417683ed9884d28d04befaf6fe0c91a3",
       "origin": "ai"
@@ -439,7 +439,7 @@
       "origin": "ai"
     },
     "dataList[id=MRR521].desc": {
-      "pl": "Usuwa pierwszy Próg Oszołomienia",
+      "pl": "Usuwa pierwszy Próg Przełamania",
       "kr_sha256": "fd0166afdf0b707f4d44f7a8befbd0edaa5525b5774715311e858c643697382b",
       "en_sha256": "4b12860926f237367be79fda19fdda88480089d0b6a744aae1da6345113ff216",
       "origin": "ai"
@@ -637,7 +637,7 @@
       "origin": "ai"
     },
     "dataList[id=RemoveFirstBreakSection].desc": {
-      "pl": "Usuwa pierwszy Próg Oszołomienia",
+      "pl": "Usuwa pierwszy Próg Przełamania",
       "kr_sha256": "bc8d74bb4e02636b5701c4688665f195311cffc3fb083e83e5bb27ee7b208983",
       "en_sha256": "91e5f5d3557c0b9415e36219e1103fc548a45799906552c98f1d341ff119c4d8",
       "origin": "ai"
@@ -697,7 +697,7 @@
       "origin": "ai"
     },
     "dataList[id=SpiderHouse10115].desc": {
-      "pl": "Dom Pajęczyn: Ojciec Wskazującego Yi Sang\n- Przy użyciu Umiejętności ataku bazowej zamienia ostatnią monetę w Niezniszczalną Monetę. Niezniszczalne Monety Umiejętności ataku bazowej zadają +10% obrażeń",
+      "pl": "Dom Pajęczyn: Ojciec Wskaziciela Yi Sang\n- Przy użyciu Umiejętności ataku bazowej zamienia ostatnią monetę w Niezniszczalną Monetę. Niezniszczalne Monety Umiejętności ataku bazowej zadają +10% obrażeń",
       "kr_sha256": "a3dda90c8aa203b0a186fcb1ba6a2617059d586d220d8d4212c8172355f66095",
       "en_sha256": "98facce3f01cd2ef193189afaa49e729e7442033b8d84b57fa7573f2ad82750e",
       "origin": "ai"
@@ -709,7 +709,7 @@
       "origin": "ai"
     },
     "dataList[id=SpiderHouse10314].desc": {
-      "pl": "Pełnomocnik Wskazującego - Rozkwitłe E.G.O::Pełnomocnictwo Don Quixote\n- Przy użyciu Umiejętności ataku bazowej zyskuje 2 Oddechu; przy trafieniu krytycznym nadaje 1 Zatonięcia",
+      "pl": "Pełnomocnik Wskaziciela - Rozkwitłe E.G.O::Pełnomocnictwo Don Quixote\n- Przy użyciu Umiejętności ataku bazowej zyskuje 2 Oddechu; przy trafieniu krytycznym nadaje 1 Zatonięcia",
       "kr_sha256": "9ffedae76272aef05d906de9d9368214e3700b4906f3f54b5b2ad0bdecbd6436",
       "en_sha256": "a8cd1e58d686e6cdcf88e346054490593e1228273d4c24ec6e9f1a6b0a4d8cc4",
       "origin": "ai"
@@ -841,7 +841,7 @@
       "origin": "ai"
     },
     "dataList[id=Vibration].desc": {
-      "pl": "Przez {1} tur przy trafieniu atakami wywołującymi Wyładowanie Wstrząsu Próg Oszołomienia rośnie o {0}",
+      "pl": "Przez {1} tur przy trafieniu atakami wywołującymi Wyładowanie Wstrząsu Próg Przełamania rośnie o {0}",
       "kr_sha256": "3c29307eb37321483e399173031aa7a2bdff7551e9d706a18de9aa1793921bab",
       "en_sha256": "02f3e2f972453bc5fb44e58f9adb1a00e10868ece3d2eadfc115d155a9f9460c",
       "origin": "ai"

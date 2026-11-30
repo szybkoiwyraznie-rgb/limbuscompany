@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=FellBulletGroggy].desc": {
-      "pl": "- Nie można go usunąć\n- Jeśli na koniec tury osiąga 0, w następnej turze popada w stan Oszołomienia\n- Przy użyciu Umiejętności 'Wystrzał Wskazanego Celu', jeśli cel nie posiada Napiętnowania, maleje o 1\n- Jeśli Umiejętność 'Wystrzał Wskazanego Celu' przegra Starcie, maleje o 1\n- Jeśli sojusznik wskazany jako cel przed użyciem Umiejętności 'Wystrzał Wskazanego Celu' zginie, maleje o 1",
+      "pl": "- Nie można go usunąć\n- Jeśli na koniec tury osiąga 0, w następnej turze popada w stan Przełamania\n- Przy użyciu Umiejętności 'Wystrzał Wskazanego Celu', jeśli cel nie posiada Napiętnowania, maleje o 1\n- Jeśli Umiejętność 'Wystrzał Wskazanego Celu' przegra Starcie, maleje o 1\n- Jeśli sojusznik wskazany jako cel przed użyciem Umiejętności 'Wystrzał Wskazanego Celu' zginie, maleje o 1",
       "kr_sha256": "ad11d2049e505913e4a0d97011d225cdcf9f1e5937cb88d8b315bda2d6ccd88f",
       "en_sha256": "74ad5decea334c8be568988ec2ee497834d8d51da6d302dfcf0135e07ae77f1b",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=MRR509].desc": {
-      "pl": "Zadaje +30% obrażeń częściom zniszczonym lub w stanie Oszołomienia",
+      "pl": "Zadaje +30% obrażeń częściom zniszczonym lub w stanie Przełamania",
       "kr_sha256": "d14ece0fef5049b1d22f9dcf635461c1514447205b54c74e63fd1b62dff894f6",
       "en_sha256": "d4ebe68b1f433ecd4dc94a98615b08e7c9c3aa578069f2cab88ccdfc07bf29da",
       "origin": "ai"
@@ -229,7 +229,7 @@
       "origin": "ai"
     },
     "dataList[id=MRR519].desc": {
-      "pl": "(Umiejętności zużywające Pociski zyskują Moc Starcia +2 i zadają +(60/liczba monet)% obrażeń. Przy 0 Pocisków na początek następnej tury zyskuje 2 Pociski (raz na walkę dla każdej Tożsamości)\nOdporność na Posępność ostatecznego bossa 3. odcinka zmienia się na słabość (x1.5)",
+      "pl": "(Umiejętności zużywające Pociski zyskują Moc Starcia +2 i zadają +(60/liczba monet)% obrażeń. Przy 0 Pocisków na początek następnej tury zyskuje 2 Pociski (raz na walkę dla każdej Tożsamości)\nOdporność na Przygnębienie ostatecznego bossa 3. odcinka zmienia się na słabość (x1.5)",
       "kr_sha256": "83143369293a1e1ef83fa6cc55222e79153644e5045da821b78513639812afdc",
       "en_sha256": "008a95b3eb679e3ad592e938aa2751b8025afb790f61ccd3e9f46a15e9b92c96",
       "origin": "ai"
@@ -247,7 +247,7 @@
       "origin": "ai"
     },
     "dataList[id=MRR521].desc": {
-      "pl": "Maks. HP wszystkich sojuszników +25%; usuwa pierwszy Próg Oszołomienia",
+      "pl": "Maks. HP wszystkich sojuszników +25%; usuwa pierwszy Próg Przełamania",
       "kr_sha256": "71f32f2dce26a8a13d9000b31586564c75a9c918124ff178e453d4a02feb2964",
       "en_sha256": "a630933bf6fb6ec15db72b6536e1e4bb7679a4131d6b6ba603d9e1b94e91994b",
       "origin": "ai"
@@ -685,13 +685,13 @@
       "origin": "ai"
     },
     "dataList[id=MRR562].desc": {
-      "pl": "Umiejętności atrybutu Posępności zadają +30% obrażeń\nOdporność na Posępność ostatecznego bossa 3. odcinka zmienia się na słabość (x1.25)",
+      "pl": "Umiejętności atrybutu Przygnębienia zadają +30% obrażeń\nOdporność na Przygnębienie ostatecznego bossa 3. odcinka zmienia się na słabość (x1.25)",
       "kr_sha256": "5ce68fd08c9d55e911a385b8d3c5e1c168fb5b1ecd02f46f6175362822397221",
       "en_sha256": "87c8659e34fe48264dceab09e7ea9a9d81a2042779f203f9ebd3f63eb1cdafb8",
       "origin": "ai"
     },
     "dataList[id=MRR562].name": {
-      "pl": "Załamana Posępność",
+      "pl": "Załamana Przygnębienie",
       "kr_sha256": "6aa6a32bad4d0ced50a1b8eb2a6de56a84443022e8ddc13e6a83c23fabe22639",
       "en_sha256": "cf5ef371506ec6e7240b5df738f770164b7ff0420ac398eb40dc26c27329bdab",
       "origin": "ai"

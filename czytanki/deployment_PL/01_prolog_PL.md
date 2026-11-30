@@ -12,16 +12,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×1 (poz. 1).*
 
-| Parametr           | Wartość                                        |
-| ------------------ | ---------------------------------------------- |
-| Poziom             | 40                                             |
-| HP                 | 999 (+0,19 za poziom)                          |
-| Szybkość           | 2–2                                            |
-| Sloty akcji        | start: 5/5/5 · maks. 5                         |
-| Progi oszołomienia | 40%                                            |
-| Poczytalność       | Niskie Morale przy SP -10 · Panika przy SP -45 |
-| Typ paniki         | Przytłoczenie                                  |
-| Odporności         | Cięcie ×0; Kłucie ×0; Obuch ×0                 |
+| Parametr          | Wartość                                        |
+| ----------------- | ---------------------------------------------- |
+| Poziom            | 40                                             |
+| HP                | 999 (+0,19 za poziom)                          |
+| Szybkość          | 2–2                                            |
+| Sloty akcji       | start: 5/5/5 · maks. 5                         |
+| Progi przełamania | 40%                                            |
+| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45 |
+| Typ paniki        | Przytłoczenie                                  |
+| Odporności        | Cięcie ×0; Kłucie ×0; Obuch ×0                 |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
@@ -48,16 +48,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×1 (poz. 1).*
 
-| Parametr           | Wartość                                        |
-| ------------------ | ---------------------------------------------- |
-| Poziom             | 42                                             |
-| HP                 | 999 (+0,19 za poziom)                          |
-| Szybkość           | 5–5                                            |
-| Sloty akcji        | start: 3/3/3 · maks. 3                         |
-| Progi oszołomienia | 45%                                            |
-| Poczytalność       | Niskie Morale przy SP -10 · Panika przy SP -45 |
-| Typ paniki         | Przytłoczenie                                  |
-| Odporności         | Cięcie ×0; Kłucie ×0; Obuch ×0                 |
+| Parametr          | Wartość                                        |
+| ----------------- | ---------------------------------------------- |
+| Poziom            | 42                                             |
+| HP                | 999 (+0,19 za poziom)                          |
+| Szybkość          | 5–5                                            |
+| Sloty akcji       | start: 3/3/3 · maks. 3                         |
+| Progi przełamania | 45%                                            |
+| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45 |
+| Typ paniki        | Przytłoczenie                                  |
+| Odporności        | Cięcie ×0; Kłucie ×0; Obuch ×0                 |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
@@ -84,16 +84,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×1 (poz. 1).*
 
-| Parametr           | Wartość                                        |
-| ------------------ | ---------------------------------------------- |
-| Poziom             | 45                                             |
-| HP                 | 999 (+0,19 za poziom)                          |
-| Szybkość           | 6–10                                           |
-| Sloty akcji        | start: 3/3/3 · maks. 3                         |
-| Progi oszołomienia | 6%                                             |
-| Poczytalność       | Niskie Morale przy SP -10 · Panika przy SP -45 |
-| Typ paniki         | Przytłoczenie                                  |
-| Odporności         | Cięcie ×0; Kłucie ×0; Obuch ×0                 |
+| Parametr          | Wartość                                        |
+| ----------------- | ---------------------------------------------- |
+| Poziom            | 45                                             |
+| HP                | 999 (+0,19 za poziom)                          |
+| Szybkość          | 6–10                                           |
+| Sloty akcji       | start: 3/3/3 · maks. 3                         |
+| Progi przełamania | 6%                                             |
+| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45 |
+| Typ paniki        | Przytłoczenie                                  |
+| Odporności        | Cięcie ×0; Kłucie ×0; Obuch ×0                 |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
@@ -124,16 +124,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×1 (poz. 1).*
 
-| Parametr           | Wartość                                        |
-| ------------------ | ---------------------------------------------- |
-| Poziom             | 1                                              |
-| HP                 | 48 (+2 za poziom)                              |
-| Szybkość           | 5–5                                            |
-| Sloty akcji        | start: 1/2 · maks. 2                           |
-| Progi oszołomienia | 35%                                            |
-| Poczytalność       | Niskie Morale przy SP -10 · Panika przy SP -45 |
-| Typ paniki         | Przytłoczenie                                  |
-| Odporności         | Cięcie ×2                                      |
+| Parametr          | Wartość                                        |
+| ----------------- | ---------------------------------------------- |
+| Poziom            | 1                                              |
+| HP                | 48 (+2 za poziom)                              |
+| Szybkość          | 5–5                                            |
+| Sloty akcji       | start: 1/2 · maks. 2                           |
+| Progi przełamania | 35%                                            |
+| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45 |
+| Typ paniki        | Przytłoczenie                                  |
+| Odporności        | Cięcie ×2                                      |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
@@ -148,16 +148,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×2 (poz. 1).*
 
-| Parametr           | Wartość                                        |
-| ------------------ | ---------------------------------------------- |
-| Poziom             | 1                                              |
-| HP                 | 48 (+2 za poziom)                              |
-| Szybkość           | 4–4                                            |
-| Sloty akcji        | start: 1/2 · maks. 2                           |
-| Progi oszołomienia | 35%                                            |
-| Poczytalność       | Niskie Morale przy SP -10 · Panika przy SP -45 |
-| Typ paniki         | Przytłoczenie                                  |
-| Odporności         | Cięcie ×2                                      |
+| Parametr          | Wartość                                        |
+| ----------------- | ---------------------------------------------- |
+| Poziom            | 1                                              |
+| HP                | 48 (+2 za poziom)                              |
+| Szybkość          | 4–4                                            |
+| Sloty akcji       | start: 1/2 · maks. 2                           |
+| Progi przełamania | 35%                                            |
+| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45 |
+| Typ paniki        | Przytłoczenie                                  |
+| Odporności        | Cięcie ×2                                      |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
@@ -172,16 +172,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×2 (poz. 1).*
 
-| Parametr           | Wartość                                        |
-| ------------------ | ---------------------------------------------- |
-| Poziom             | 1                                              |
-| HP                 | 48 (+2 za poziom)                              |
-| Szybkość           | 1–1                                            |
-| Sloty akcji        | start: 1/2 · maks. 2                           |
-| Progi oszołomienia | 35%                                            |
-| Poczytalność       | Niskie Morale przy SP -10 · Panika przy SP -45 |
-| Typ paniki         | Przytłoczenie                                  |
-| Odporności         | Cięcie ×2                                      |
+| Parametr          | Wartość                                        |
+| ----------------- | ---------------------------------------------- |
+| Poziom            | 1                                              |
+| HP                | 48 (+2 za poziom)                              |
+| Szybkość          | 1–1                                            |
+| Sloty akcji       | start: 1/2 · maks. 2                           |
+| Progi przełamania | 35%                                            |
+| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45 |
+| Typ paniki        | Przytłoczenie                                  |
+| Odporności        | Cięcie ×2                                      |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
@@ -200,16 +200,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×1 (poz. 1).*
 
-| Parametr           | Wartość                                        |
-| ------------------ | ---------------------------------------------- |
-| Poziom             | 1                                              |
-| HP                 | 48 (+2 za poziom)                              |
-| Szybkość           | 5–5                                            |
-| Sloty akcji        | start: 1/2 · maks. 2                           |
-| Progi oszołomienia | 35%                                            |
-| Poczytalność       | Niskie Morale przy SP -10 · Panika przy SP -45 |
-| Typ paniki         | Przytłoczenie                                  |
-| Odporności         | Cięcie ×2                                      |
+| Parametr          | Wartość                                        |
+| ----------------- | ---------------------------------------------- |
+| Poziom            | 1                                              |
+| HP                | 48 (+2 za poziom)                              |
+| Szybkość          | 5–5                                            |
+| Sloty akcji       | start: 1/2 · maks. 2                           |
+| Progi przełamania | 35%                                            |
+| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45 |
+| Typ paniki        | Przytłoczenie                                  |
+| Odporności        | Cięcie ×2                                      |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
@@ -224,16 +224,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×2 (poz. 1).*
 
-| Parametr           | Wartość                                        |
-| ------------------ | ---------------------------------------------- |
-| Poziom             | 1                                              |
-| HP                 | 48 (+2 za poziom)                              |
-| Szybkość           | 4–4                                            |
-| Sloty akcji        | start: 1/2 · maks. 2                           |
-| Progi oszołomienia | 35%                                            |
-| Poczytalność       | Niskie Morale przy SP -10 · Panika przy SP -45 |
-| Typ paniki         | Przytłoczenie                                  |
-| Odporności         | Cięcie ×2                                      |
+| Parametr          | Wartość                                        |
+| ----------------- | ---------------------------------------------- |
+| Poziom            | 1                                              |
+| HP                | 48 (+2 za poziom)                              |
+| Szybkość          | 4–4                                            |
+| Sloty akcji       | start: 1/2 · maks. 2                           |
+| Progi przełamania | 35%                                            |
+| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45 |
+| Typ paniki        | Przytłoczenie                                  |
+| Odporności        | Cięcie ×2                                      |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
@@ -248,16 +248,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×1 (poz. 1).*
 
-| Parametr           | Wartość                                        |
-| ------------------ | ---------------------------------------------- |
-| Poziom             | 1                                              |
-| HP                 | 48 (+2 za poziom)                              |
-| Szybkość           | 2–2                                            |
-| Sloty akcji        | start: 1/2 · maks. 2                           |
-| Progi oszołomienia | 35%                                            |
-| Poczytalność       | Niskie Morale przy SP -10 · Panika przy SP -45 |
-| Typ paniki         | Przytłoczenie                                  |
-| Odporności         | Cięcie ×2                                      |
+| Parametr          | Wartość                                        |
+| ----------------- | ---------------------------------------------- |
+| Poziom            | 1                                              |
+| HP                | 48 (+2 za poziom)                              |
+| Szybkość          | 2–2                                            |
+| Sloty akcji       | start: 1/2 · maks. 2                           |
+| Progi przełamania | 35%                                            |
+| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45 |
+| Typ paniki        | Przytłoczenie                                  |
+| Odporności        | Cięcie ×2                                      |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
@@ -272,16 +272,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×1 (poz. 1).*
 
-| Parametr           | Wartość                                        |
-| ------------------ | ---------------------------------------------- |
-| Poziom             | 1                                              |
-| HP                 | 48 (+2 za poziom)                              |
-| Szybkość           | 1–1                                            |
-| Sloty akcji        | start: 1/2 · maks. 2                           |
-| Progi oszołomienia | 35%                                            |
-| Poczytalność       | Niskie Morale przy SP -10 · Panika przy SP -45 |
-| Typ paniki         | Przytłoczenie                                  |
-| Odporności         | Cięcie ×2                                      |
+| Parametr          | Wartość                                        |
+| ----------------- | ---------------------------------------------- |
+| Poziom            | 1                                              |
+| HP                | 48 (+2 za poziom)                              |
+| Szybkość          | 1–1                                            |
+| Sloty akcji       | start: 1/2 · maks. 2                           |
+| Progi przełamania | 35%                                            |
+| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45 |
+| Typ paniki        | Przytłoczenie                                  |
+| Odporności        | Cięcie ×2                                      |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
@@ -300,16 +300,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×1 (poz. 1).*
 
-| Parametr           | Wartość                                        |
-| ------------------ | ---------------------------------------------- |
-| Poziom             | 1                                              |
-| HP                 | 48 (+2 za poziom)                              |
-| Szybkość           | 5–5                                            |
-| Sloty akcji        | start: 1/2 · maks. 2                           |
-| Progi oszołomienia | 35%                                            |
-| Poczytalność       | Niskie Morale przy SP -10 · Panika przy SP -45 |
-| Typ paniki         | Przytłoczenie                                  |
-| Odporności         | Cięcie ×2                                      |
+| Parametr          | Wartość                                        |
+| ----------------- | ---------------------------------------------- |
+| Poziom            | 1                                              |
+| HP                | 48 (+2 za poziom)                              |
+| Szybkość          | 5–5                                            |
+| Sloty akcji       | start: 1/2 · maks. 2                           |
+| Progi przełamania | 35%                                            |
+| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45 |
+| Typ paniki        | Przytłoczenie                                  |
+| Odporności        | Cięcie ×2                                      |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
@@ -324,16 +324,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×2 (poz. 1).*
 
-| Parametr           | Wartość                                        |
-| ------------------ | ---------------------------------------------- |
-| Poziom             | 1                                              |
-| HP                 | 48 (+2 za poziom)                              |
-| Szybkość           | 4–4                                            |
-| Sloty akcji        | start: 1/2 · maks. 2                           |
-| Progi oszołomienia | 35%                                            |
-| Poczytalność       | Niskie Morale przy SP -10 · Panika przy SP -45 |
-| Typ paniki         | Przytłoczenie                                  |
-| Odporności         | Cięcie ×2                                      |
+| Parametr          | Wartość                                        |
+| ----------------- | ---------------------------------------------- |
+| Poziom            | 1                                              |
+| HP                | 48 (+2 za poziom)                              |
+| Szybkość          | 4–4                                            |
+| Sloty akcji       | start: 1/2 · maks. 2                           |
+| Progi przełamania | 35%                                            |
+| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45 |
+| Typ paniki        | Przytłoczenie                                  |
+| Odporności        | Cięcie ×2                                      |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
@@ -348,16 +348,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×2 (poz. 1).*
 
-| Parametr           | Wartość                                        |
-| ------------------ | ---------------------------------------------- |
-| Poziom             | 1                                              |
-| HP                 | 48 (+2 za poziom)                              |
-| Szybkość           | 1–1                                            |
-| Sloty akcji        | start: 1/2 · maks. 2                           |
-| Progi oszołomienia | 35%                                            |
-| Poczytalność       | Niskie Morale przy SP -10 · Panika przy SP -45 |
-| Typ paniki         | Przytłoczenie                                  |
-| Odporności         | Cięcie ×2                                      |
+| Parametr          | Wartość                                        |
+| ----------------- | ---------------------------------------------- |
+| Poziom            | 1                                              |
+| HP                | 48 (+2 za poziom)                              |
+| Szybkość          | 1–1                                            |
+| Sloty akcji       | start: 1/2 · maks. 2                           |
+| Progi przełamania | 35%                                            |
+| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45 |
+| Typ paniki        | Przytłoczenie                                  |
+| Odporności        | Cięcie ×2                                      |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Nie wykonuje działań w tej turze.

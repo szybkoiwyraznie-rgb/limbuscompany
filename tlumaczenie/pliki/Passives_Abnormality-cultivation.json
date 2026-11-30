@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=124701].desc": {
-      "pl": "Początek walki: SP tej jednostki zostaje ustalone na -15, zyskuje 3 [LegStrengthHorse] i 1 [CrazyWei]\notrzymuje o 50% mniej obrażeń od [Combustion], [Laceration], [Vibration], [Burst] i [Sinking] (zaokrąglane w dół)\n\nprzy trafieniu rozbitym [SuperCoin]em nie uruchamia efektu [Burst] celu (nie zużywa też jego Licznika)\n\nzadaje +50% obrażeń Oszołomionym wrogom",
+      "pl": "Początek walki: SP tej jednostki zostaje ustalone na -15, zyskuje 3 [LegStrengthHorse] i 1 [CrazyWei]\notrzymuje o 50% mniej obrażeń od [Combustion], [Laceration], [Vibration], [Burst] i [Sinking] (zaokrąglane w dół)\n\nprzy trafieniu rozbitym [SuperCoin]em nie uruchamia efektu [Burst] celu (nie zużywa też jego Licznika)\n\nzadaje +50% obrażeń Przełamanym wrogom",
       "kr_sha256": "8bdc5c2966034224ed616f3060496dd251618916b888bf325da340acd3e8069f",
       "en_sha256": "cb9348f01e4195e45869b677ede6a1d579ffc8d70be6493bc5b513ad50d16bcb",
       "origin": "ai"
@@ -181,7 +181,7 @@
       "origin": "ai"
     },
     "dataList[id=127204].desc": {
-      "pl": "Początek walki: SP tej jednostki zostaje ustalone na 10\notrzymuje o 50% mniej obrażeń od [Combustion], [Laceration], [Vibration], [Burst] i [Sinking] (zaokrąglane w dół)\n\notrzymuje o 30% mniej obrażeń od Grzeszników\n\njeżeli w poprzedniej turze jednostka zyskała 2 lub więcej [SipOfAlcoholJin], na Początku tury przywraca 5 SP za każde 10% brakującego HP (maks. 40)\n\nprzy wejściu w nową fazę, jeżeli jednostka jest w Oszołamieniu, dochodzi do siebie z Oszołamienia",
+      "pl": "Początek walki: SP tej jednostki zostaje ustalone na 10\notrzymuje o 50% mniej obrażeń od [Combustion], [Laceration], [Vibration], [Burst] i [Sinking] (zaokrąglane w dół)\n\notrzymuje o 30% mniej obrażeń od Grzeszników\n\njeżeli w poprzedniej turze jednostka zyskała 2 lub więcej [SipOfAlcoholJin], na Początku tury przywraca 5 SP za każde 10% brakującego HP (maks. 40)\n\nprzy wejściu w nową fazę, jeżeli jednostka jest w Przełamaniu, dochodzi do siebie z Przełamania",
       "kr_sha256": "a533ca85fe36454c84aa856ba0c4ba01774d34a49ee443014853a542bebb2562",
       "en_sha256": "70db997252437fda84f32988944091d6dfd3d7918a70d431b01cd570f00889f5",
       "origin": "ai"

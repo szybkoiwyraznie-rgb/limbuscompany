@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=9103603].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnStartCoin] traci 30% aktualnego HP Korpusu (nie przechodzi w Oszołamienie dzięki temu efektowi; zaokrąglając w dół)",
+      "pl": "[OnStartCoin] traci 30% aktualnego HP Korpusu (nie przechodzi w Przełamanie dzięki temu efektowi; zaokrąglając w dół)",
       "kr_sha256": "3c70ae8ee265b69099f27a647affd6520cd13ba8ef60953a3ed685f1e4ee53bd",
       "en_sha256": "f0b42e5c64d35a63fc0dd05e84e73d01fc3420cfaa30e0321f51f7fa4165195a",
       "origin": "ai"
@@ -193,7 +193,7 @@
       "origin": "ai"
     },
     "dataList[id=9103703].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnStartCoin] traci 30% aktualnego HP Korpusu (nie przechodzi w Oszołamienie dzięki temu efektowi; zaokrąglając w dół)",
+      "pl": "[OnStartCoin] traci 30% aktualnego HP Korpusu (nie przechodzi w Przełamanie dzięki temu efektowi; zaokrąglając w dół)",
       "kr_sha256": "3c70ae8ee265b69099f27a647affd6520cd13ba8ef60953a3ed685f1e4ee53bd",
       "en_sha256": "f0b42e5c64d35a63fc0dd05e84e73d01fc3420cfaa30e0321f51f7fa4165195a",
       "origin": "ai"
@@ -331,7 +331,7 @@
       "origin": "ai"
     },
     "dataList[id=9103803].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnStartCoin] traci 30% aktualnego HP Korpusu (nie przechodzi w Oszołamienie dzięki temu efektowi; zaokrąglając w dół)",
+      "pl": "[OnStartCoin] traci 30% aktualnego HP Korpusu (nie przechodzi w Przełamanie dzięki temu efektowi; zaokrąglając w dół)",
       "kr_sha256": "3c70ae8ee265b69099f27a647affd6520cd13ba8ef60953a3ed685f1e4ee53bd",
       "en_sha256": "f0b42e5c64d35a63fc0dd05e84e73d01fc3420cfaa30e0321f51f7fa4165195a",
       "origin": "ai"

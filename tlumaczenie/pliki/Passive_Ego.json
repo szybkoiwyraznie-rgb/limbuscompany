@@ -121,7 +121,7 @@
       "origin": "ai"
     },
     "dataList[id=2010911].desc": {
-      "pl": "Jeżeli cel posiada [SinkingWhite], +1 do Mocy Starcia\n\nPrzy trafieniu atakiem celu, którego suma [Sinking] i wszystkich [SinkingWhite] wynosi 15+, nakłada 1 [SinkingWhite](Żyjącego) i 1 [SinkingWhite](Zmarłego) (1 raz na turę; w walkach skupionych liczone per Część)\n\n[AlwaysUseEGOPassive2010911]\n\nPrzy trafieniu Umiejętności Podstawowe nakładają na cel 2 [Vibration] (1 raz na Umiejętność)\n\nTa Tożsamość liczy się jako „Tożsamość nakładająca [Vibration] i [Sinking]”\n- przez ten efekt Umiejętności Podstawowe tej Tożsamości liczą się jako „Umiejętności nakładające [Vibration] i [Sinking]”\n\n[WhenUseEGOPassive2010911]\n\nMaksymalny limit sumy Siły i Licznika własnych [BulletLament] +10\nPo [ReloadLament] odzyskuje 10 SP i odrzuca przez [Discard] 1 Umiejętność Podstawowego Ataku najniższej rangi ze wszystkich Slotów Umiejętności tej jednostki (z wyjątkiem „Goodbye Now, a Sorrow in You”) (2 razy na turę)\nNa koniec tury: jeżeli jednostka miała w tej turze wyposażoną Umiejętność Obrony, odzyskuje 10 SP\nNa koniec tury: jeżeli jednostka jest Oszołomiona, usuwa Oszołomienie, po czym wykonuje [ReloadLament] (1 raz na walkę; nie licząc wymuszonych Oszołomień)",
+      "pl": "Jeżeli cel posiada [SinkingWhite], +1 do Mocy Starcia\n\nPrzy trafieniu atakiem celu, którego suma [Sinking] i wszystkich [SinkingWhite] wynosi 15+, nakłada 1 [SinkingWhite](Żyjącego) i 1 [SinkingWhite](Zmarłego) (1 raz na turę; w walkach skupionych liczone per Część)\n\n[AlwaysUseEGOPassive2010911]\n\nPrzy trafieniu Umiejętności Podstawowe nakładają na cel 2 [Vibration] (1 raz na Umiejętność)\n\nTa Tożsamość liczy się jako „Tożsamość nakładająca [Vibration] i [Sinking]”\n- przez ten efekt Umiejętności Podstawowe tej Tożsamości liczą się jako „Umiejętności nakładające [Vibration] i [Sinking]”\n\n[WhenUseEGOPassive2010911]\n\nMaksymalny limit sumy Siły i Licznika własnych [BulletLament] +10\nPo [ReloadLament] odzyskuje 10 SP i odrzuca przez [Discard] 1 Umiejętność Podstawowego Ataku najniższej rangi ze wszystkich Slotów Umiejętności tej jednostki (z wyjątkiem „Goodbye Now, a Sorrow in You”) (2 razy na turę)\nNa koniec tury: jeżeli jednostka miała w tej turze wyposażoną Umiejętność Obrony, odzyskuje 10 SP\nNa koniec tury: jeżeli jednostka jest Przełamana, usuwa Przełamanie, po czym wykonuje [ReloadLament] (1 raz na walkę; nie licząc wymuszonych Przełamań)",
       "kr_sha256": "96d4631e0618464f8fcebe4fc7f20b5eb5248b410df76060994c599b0cbdca08",
       "en_sha256": "27cd4b39c30b84c6d7f5ebd6c7d5fa669a7909b7251f602ed10e5482fdf5d057",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=2020111].desc": {
-      "pl": "Jeżeli wróg zostaje Oszołomiony podczas ataku tej jednostki, nakłada +2 [MentalSystemResultIncrease_Typo] następnej tury na sojusznika z najniższym SP (maks. 3 razy na turę)",
+      "pl": "Jeżeli wróg zostaje Przełamany podczas ataku tej jednostki, nakłada +2 [MentalSystemResultIncrease_Typo] następnej tury na sojusznika z najniższym SP (maks. 3 razy na turę)",
       "kr_sha256": "4f595da6ba74729eaf1a5ed8d2b6b54da62064d10de9d07a7c66851a66974b6e",
       "en_sha256": "06854f64b0bc74a814524e20f7be6eb07de7b047f7245365383e91d0b1825fbd",
       "origin": "ai"
@@ -229,7 +229,7 @@
       "origin": "ai"
     },
     "dataList[id=2020711].desc": {
-      "pl": "Koniec Ataku: jeżeli cel zostaje Oszołomiony lub pokonany, nakłada +1 Licznika [Burst] na 2 losowych wrogów (1 raz na turę; nie kumuluje się; w walkach skupionych na 2 losowe Części)",
+      "pl": "Koniec Ataku: jeżeli cel zostaje Przełamany lub pokonany, nakłada +1 Licznika [Burst] na 2 losowych wrogów (1 raz na turę; nie kumuluje się; w walkach skupionych na 2 losowe Części)",
       "kr_sha256": "3a9ce9fe3b6d3b33cb32e99e9834b2f7e683d943cb16f93cb51c4ab3658a1fef",
       "en_sha256": "e4f907c7efd1dc20163bfc3f1881b5efbbdf172003f5005190ff8cadfde27ce9",
       "origin": "ai"
@@ -241,7 +241,7 @@
       "origin": "ai"
     },
     "dataList[id=2020711].summary": {
-      "pl": "Koniec Ataku: jeżeli cel zostaje Oszołomiony lub pokonany, nakłada +1 Licznika [Burst] na 2 losowych wrogów",
+      "pl": "Koniec Ataku: jeżeli cel zostaje Przełamany lub pokonany, nakłada +1 Licznika [Burst] na 2 losowych wrogów",
       "kr_sha256": "9beed942ceb6fce416fd339bd71e707eab109fda4f69337e1d996d9b592746c6",
       "en_sha256": "125a679a971b4bc2491074f17c84c30915517d1855dee7b62b0b01855c789cac",
       "origin": "ai"
@@ -259,7 +259,7 @@
       "origin": "ai"
     },
     "dataList[id=2020911].desc": {
-      "pl": "Na początku tury leczy siebie i 1 sojusznika z najniższym procentem HP o ([CuredFilm] Stos)% Maks. HP tej jednostki\n- jeżeli HP tej jednostki jest pełne, zamiast tego leczy 2 innych sojuszników z najniższym procentem HP\n- jeżeli HP leczonych jednostek wynosi 25% lub mniej albo są Oszołomione, mnoży leczenie tego efektu x 1,5\n\nNa koniec tury jeżeli ostatnią Umiejętnością E.G.O użytą przez Faust w tej walce było Rozkaz : Roztopienie, na koniec tury [CuredFilm] traci zamiast tego tylko 1 Stos\n- ten efekt działa już w turze użycia Umiejętności E.G.O",
+      "pl": "Na początku tury leczy siebie i 1 sojusznika z najniższym procentem HP o ([CuredFilm] Stos)% Maks. HP tej jednostki\n- jeżeli HP tej jednostki jest pełne, zamiast tego leczy 2 innych sojuszników z najniższym procentem HP\n- jeżeli HP leczonych jednostek wynosi 25% lub mniej albo są Przełamane, mnoży leczenie tego efektu x 1,5\n\nNa koniec tury jeżeli ostatnią Umiejętnością E.G.O użytą przez Faust w tej walce było Rozkaz : Roztopienie, na koniec tury [CuredFilm] traci zamiast tego tylko 1 Stos\n- ten efekt działa już w turze użycia Umiejętności E.G.O",
       "kr_sha256": "7b78bf769f7453225acb0e5a6d7eaa4874cd52ce7c8128ffc31e9c0c1ed2648d",
       "en_sha256": "a93301c7379d04815778da492e7d880056feea8fe4f76f21cbc6faaacacc96c1",
       "origin": "ai"
@@ -319,19 +319,19 @@
       "origin": "ai"
     },
     "dataList[id=2030211].desc": {
-      "pl": "Cel najbardziej prawej Umiejętności na panelu sterowania traci na koniec Ataku tej Umiejętności (2 x Rezonans Absolutny Posępności) SP\n(celami bez SP są jednostki otrzymujące zamiast tego obrażenia Posępności)",
+      "pl": "Cel najbardziej prawej Umiejętności na panelu sterowania traci na koniec Ataku tej Umiejętności (2 x Rezonans Absolutny Przygnębienia) SP\n(celami bez SP są jednostki otrzymujące zamiast tego obrażenia Przygnębienia)",
       "kr_sha256": "aa6e027395bb65b16509a5f77e23d3e37b503c5dbc1ea4f8a9433dcf3774beca",
       "en_sha256": "f3bd6dfdaf4cfcc588bb470e45f1fb9ca989ad3b98ceaccc9b81597de536dd41",
       "origin": "ai"
     },
     "dataList[id=2030211].name": {
-      "pl": "Fala Posępności",
+      "pl": "Fala Przygnębienia",
       "kr_sha256": "5ea6d0a142695cb3b1ffbf6b6aa5d072b9bf68540f3c27b6c84d072396a5d5ec",
       "en_sha256": "cbbb85dab9a98aa74c65859ad49823501c47b5ad03fb2f808b04985b748cba55",
       "origin": "ai"
     },
     "dataList[id=2030311].desc": {
-      "pl": "Początek walki: losowy sojusznik posiadający [Charge] zyskuje +(Rezonans Absolutny Zawiści / 2) Licznika [Charge]",
+      "pl": "Początek walki: losowy sojusznik posiadający [Charge] zyskuje +(Rezonans Absolutny Zazdrości / 2) Licznika [Charge]",
       "kr_sha256": "57bb8dd588d26efcd805dacb5b81ed2180b072e8dbfebd8a7bdbb83aa3d8d257",
       "en_sha256": "41434595201c364b39dc3dbb52452acadb1dee2f18a96a751dc41b8c0fa7b948",
       "origin": "ai"
@@ -379,7 +379,7 @@
       "origin": "ai"
     },
     "dataList[id=2030611].desc": {
-      "pl": "Jeżeli cel ginie na koniec Umiejętności Cięcia lub Grzechu Zawiści tej jednostki, następnej tury zyskuje 1 [Enhancement] (1 raz na turę)",
+      "pl": "Jeżeli cel ginie na koniec Umiejętności Cięcia lub Grzechu Zazdrości tej jednostki, następnej tury zyskuje 1 [Enhancement] (1 raz na turę)",
       "kr_sha256": "1b781e4611a233268cf5555369f860fdd5e178330646e51a4815d16d9ae94d51",
       "en_sha256": "947a878c1da2a4baddb77f1f7820a32422c8f2e6a553aff2bf76dea4e9fdd0c8",
       "origin": "ai"
@@ -415,7 +415,7 @@
       "origin": "ai"
     },
     "dataList[id=2030911].desc": {
-      "pl": "zyskuje 1 [Charge] za każde skumulowane zużycie 10 Liczników [Charge]\n- jeżeli ta jednostka już zyskuje [Charge] zużywając własne Liczniki [Charge], ten efekt nie kumuluje się z tamtym\n- Umiejętności Podstawowego Ataku tej jednostki zużywające Liczniki [Charge]: zadają +5% obrażeń za każde własne [Charge] (maks. 25%)\n\nJeżeli ta jednostka to Lobotomy E.G.O::W Imię Miłości i Nienawiści Don Kichote, zyskuje 1 dodatkowe użycie Umiejętności 3",
+      "pl": "zyskuje 1 [Charge] za każde skumulowane zużycie 10 Liczników [Charge]\n- jeżeli ta jednostka już zyskuje [Charge] zużywając własne Liczniki [Charge], ten efekt nie kumuluje się z tamtym\n- Umiejętności Podstawowego Ataku tej jednostki zużywające Liczniki [Charge]: zadają +5% obrażeń za każde własne [Charge] (maks. 25%)\n\nJeżeli ta jednostka to Lobotomy E.G.O::W Imię Miłości i Nienawiści Don Quixote, zyskuje 1 dodatkowe użycie Umiejętności 3",
       "kr_sha256": "9be965d110517d0fca0246d828ce46401db6722a1cd7681d763a421b88794a18",
       "en_sha256": "a484655176a3e170696371a41bddd5b52356037f80065a806348788c7806aa2c",
       "origin": "ai"
@@ -427,7 +427,7 @@
       "origin": "ai"
     },
     "dataList[id=2031011].desc": {
-      "pl": "Umiejętności Zawiści zadają +10% obrażeń\n- te Umiejętności zadają +1% więcej obrażeń za każdy 1 Rezonans Zawiści (maks. 7%)\n\nNa początku tury zyskuje [AttackUp] równy (skumulowane obrażenia HP otrzymane przez tę jednostkę w tej walce (wliczając obrażenia Tarczy) / 20) (maks. 3)\n\nPoczątek walki: przy Rezonansie Absolutnym Zawiści nakłada 1 [NiddleEGO] na wszystkich wrogów (w walkach skupionych na wszystkich Częściach)",
+      "pl": "Umiejętności Zazdrości zadają +10% obrażeń\n- te Umiejętności zadają +1% więcej obrażeń za każdy 1 Rezonans Zazdrości (maks. 7%)\n\nNa początku tury zyskuje [AttackUp] równy (skumulowane obrażenia HP otrzymane przez tę jednostkę w tej walce (wliczając obrażenia Tarczy) / 20) (maks. 3)\n\nPoczątek walki: przy Rezonansie Absolutnym Zazdrości nakłada 1 [NiddleEGO] na wszystkich wrogów (w walkach skupionych na wszystkich Częściach)",
       "kr_sha256": "ae152c8dc2ba0f5b8b5da9b68c6335ece84fe29efe7e8849856afb8726424711",
       "en_sha256": "c2592ff88b91df5be03e34aeaa5c19639ca858d4f951cdb3d814014e747cdab0",
       "origin": "ai"
@@ -457,7 +457,7 @@
       "origin": "ai"
     },
     "dataList[id=2040211].name": {
-      "pl": "4. Płomyk Zapałki",
+      "pl": "Płomień Czwartej Zapałki",
       "kr_sha256": "55eb362802791c3473d6b71f5456ba7edffa5b2163152b0b9d1177fd46e51adf",
       "en_sha256": "df22cf4f713d57cda1bb0a7643e9ac2156becbe2ed95aa459e3ece38a6e09e50",
       "origin": "ai"
@@ -469,7 +469,7 @@
       "origin": "ai"
     },
     "dataList[id=2040212].name": {
-      "pl": "4. Płomyk Zapałki",
+      "pl": "Płomień Czwartej Zapałki",
       "kr_sha256": "55eb362802791c3473d6b71f5456ba7edffa5b2163152b0b9d1177fd46e51adf",
       "en_sha256": "df22cf4f713d57cda1bb0a7643e9ac2156becbe2ed95aa459e3ece38a6e09e50",
       "origin": "ai"
@@ -517,7 +517,7 @@
       "origin": "ai"
     },
     "dataList[id=2040512].desc": {
-      "pl": "Przy trafieniu jeżeli cel ma 5+ [Sinking], nakłada 1 [Disarming] (maks. 5 razy na turę)\n\n<style=\"highlight\">Przy trafieniu wroga w stanie Oszołomienia lub Paniki następnej tury zyskuje 1 [AttackUp] (3 razy na turę; w walkach skupionych liczone per Rdzeń)</style>",
+      "pl": "Przy trafieniu jeżeli cel ma 5+ [Sinking], nakłada 1 [Disarming] (maks. 5 razy na turę)\n\n<style=\"highlight\">Przy trafieniu wroga w stanie Przełamania lub Paniki następnej tury zyskuje 1 [AttackUp] (3 razy na turę; w walkach skupionych liczone per Rdzeń)</style>",
       "kr_sha256": "4bde7f69cf4e661e636fcf4d864ed187c75e8ef375211aa22cebc08d6658eed9",
       "en_sha256": "f4ba77539f3b69f2a0c4cae4e728d2810368162e1d47c5860a1c96a08cbfc33c",
       "origin": "ai"
@@ -565,7 +565,7 @@
       "origin": "ai"
     },
     "dataList[id=2040911].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel wpada w Oszołomienie lub ginie, następnej tury zyskuje 1 [CriticalDamageUp] (3 razy na turę)",
+      "pl": "[OnSucceedAttack] jeżeli cel wpada w Przełamanie lub ginie, następnej tury zyskuje 1 [CriticalDamageUp] (3 razy na turę)",
       "kr_sha256": "3d990fcf85804ed6573106b4905b51f132ed8ac9714a6b195b030a5206cbdba3",
       "en_sha256": "e67c5e1d89cabc98b16ac35d6e264b77769d978b10b85cd21c1db9258f58e44b",
       "origin": "ai"
@@ -637,7 +637,7 @@
       "origin": "ai"
     },
     "dataList[id=2050611].desc": {
-      "pl": "Początek walki: przy Rezonansie 4+ zyskuje 2 [AttackUp] i 2 [DefenseUp].\njeżeli ten Rezonans był Rezonansem Zawiści, nakłada powyższe efekty także na 2 sojuszników sąsiadujących z tą jednostką przy Panelu Sterowania",
+      "pl": "Początek walki: przy Rezonansie 4+ zyskuje 2 [AttackUp] i 2 [DefenseUp].\njeżeli ten Rezonans był Rezonansem Zazdrości, nakłada powyższe efekty także na 2 sojuszników sąsiadujących z tą jednostką przy Panelu Sterowania",
       "kr_sha256": "e4b27e352022701a6c0e4bbd14ee8c76e81c1026c9813bb3dd8ff787036dd245",
       "en_sha256": "4d1c2392ee7ad0aafbb7948f809d9ba4dee6aefb124cb8abd5d45230ed94ce3a",
       "origin": "ai"
@@ -673,7 +673,7 @@
       "origin": "ai"
     },
     "dataList[id=2050911].desc": {
-      "pl": "[AlwaysUseEGOPassive2050911]\n\nprzy trafieniu Podstawową Umiejętnością Ataku nakłada 2 [Laceration] na cel (1 raz na Umiejętność)\n\nta Tożsamość liczy się jako Tożsamość nakładająca [Laceration] i [Breath]\n- przez ten efekt Podstawowe Umiejętności tej jednostki liczą się jako Umiejętności nakładające [Laceration] i [Breath]\n\n[WhenUseEGOPassive]\n\nprzy pokonaniu sojusznika zyskuje 1 [AlcoholKimPersonal] następnej tury\n- jeżeli pokonany sojusznik należy do Rodu Ostrza, zamiast tego zyskuje 2 [AlcoholKimPersonal]\n\nPoczątek tury: jeżeli ta jednostka ma [AlcoholKimPersonal], wchodzi w stan [GhostKimPersonal]\n- Mentor Rodu Ostrza Meursault zyskuje przy tym dodatkowo [RootSoupKimPersonal]\n\nPoczątek tury: jeżeli ta jednostka nie ma [AlcoholKimPersonal], wygasają następujące efekty: [GhostKimPersonal], [GrudgePersonal] i [RootSoupKimPersonal]\n\njeżeli ta jednostka ma [AlcoholKimPersonal] i otrzymuje obrażenia sprowadzające jej HP do 0, leczy HP równe (Licznik [AlcoholKimPersonal] x 25)% Maks. HP, po czym [AlcoholKimPersonal] wygasa (1 raz na walkę; ten efekt uruchamia się po Pasywach Tożsamości o podobnym działaniu)\n- w stanie Oszołomienia dochodzi do siebie (poza wymuszonym Oszołomieniem)",
+      "pl": "[AlwaysUseEGOPassive2050911]\n\nprzy trafieniu Podstawową Umiejętnością Ataku nakłada 2 [Laceration] na cel (1 raz na Umiejętność)\n\nta Tożsamość liczy się jako Tożsamość nakładająca [Laceration] i [Breath]\n- przez ten efekt Podstawowe Umiejętności tej jednostki liczą się jako Umiejętności nakładające [Laceration] i [Breath]\n\n[WhenUseEGOPassive]\n\nprzy pokonaniu sojusznika zyskuje 1 [AlcoholKimPersonal] następnej tury\n- jeżeli pokonany sojusznik należy do Rodu Ostrza, zamiast tego zyskuje 2 [AlcoholKimPersonal]\n\nPoczątek tury: jeżeli ta jednostka ma [AlcoholKimPersonal], wchodzi w stan [GhostKimPersonal]\n- Mentor Rodu Ostrza Meursault zyskuje przy tym dodatkowo [RootSoupKimPersonal]\n\nPoczątek tury: jeżeli ta jednostka nie ma [AlcoholKimPersonal], wygasają następujące efekty: [GhostKimPersonal], [GrudgePersonal] i [RootSoupKimPersonal]\n\njeżeli ta jednostka ma [AlcoholKimPersonal] i otrzymuje obrażenia sprowadzające jej HP do 0, leczy HP równe (Licznik [AlcoholKimPersonal] x 25)% Maks. HP, po czym [AlcoholKimPersonal] wygasa (1 raz na walkę; ten efekt uruchamia się po Pasywach Tożsamości o podobnym działaniu)\n- w stanie Przełamania dochodzi do siebie (poza wymuszonym Przełamaniem)",
       "kr_sha256": "12557e34bc5bb3b96bab620eeaa391049cb29fd2bd169237ec37e6e7cf8b2480",
       "en_sha256": "5295335e761e62ff055c1ab17e6c52a47a669ab46ebcac4dea2bd792e8a7c489",
       "origin": "ai"
@@ -811,7 +811,7 @@
       "origin": "ai"
     },
     "dataList[id=2060911].desc": {
-      "pl": "Koniec tury: spośród zasobów E.G.O zużywanych przy użyciu To Remain Oneself Hong Lu (Nieczułość, Posępność, Pycha) zyskuje 1 zasób E.G.O najmniej posiadanego Grzechu.\n\nzadaje +1% obrażeń za każde 1 skumulowane zużycie lub utratę [Cianjing] lub [SeniorCianjing] w tej walce (maks. 15%)",
+      "pl": "Koniec tury: spośród zasobów E.G.O zużywanych przy użyciu To Remain Oneself Hong Lu (Nieczułość, Przygnębienie, Pycha) zyskuje 1 zasób E.G.O najmniej posiadanego Grzechu.\n\nzadaje +1% obrażeń za każde 1 skumulowane zużycie lub utratę [Cianjing] lub [SeniorCianjing] w tej walce (maks. 15%)",
       "kr_sha256": "62a19889d6a0f8054805108908392bc6bedaf92a9561978836b7217ea9d443eb",
       "en_sha256": "ba88c465946373e3f20abab191c7cc53409ee1aaef554e0c4a2e10923d9d0a77",
       "origin": "ai"
@@ -841,7 +841,7 @@
       "origin": "ai"
     },
     "dataList[id=2061111].desc": {
-      "pl": "Odporności tej jednostki na typy ataku wyższe niż 1,5 są korygowane do 1,5 (z wyłączeniem stanu Oszołomienia)\njeżeli ta jednostka jest Oszołomiona, otrzymuje -30% obrażeń (w tym wymuszone Oszołomienie)\n\nprzy 999 [DespairKnightEGOMind] użycie Umiejętności E.G.O „The Sword Sharpened with Tears” (zarówno Przebudzenia, jak i Korozji) nie zużywa zasobów E.G.O\n\nzyskuje [DespairKnightEGOMind] równe obrażeniom otrzymanym przez sojuszników, wliczając tę jednostkę (wliczając obrażenia Tarczy)\nprzy śmierci sojusznika zyskuje 1 [DespairKnightEGOSword] (1 raz na turę)\nprzy pokonaniu sojusznika posiadającego [DespairKnightEGOProtect] zyskuje 1 [DespairKnightEGOSword] (1 raz na turę)\n\nPoziom Ataku +1 i Poziom Obrony -1 za każdych 2 pokonanych sojuszników (maks. 5)",
+      "pl": "Odporności tej jednostki na typy ataku wyższe niż 1,5 są korygowane do 1,5 (z wyłączeniem stanu Przełamania)\njeżeli ta jednostka jest Przełamana, otrzymuje -30% obrażeń (w tym wymuszone Przełamanie)\n\nprzy 999 [DespairKnightEGOMind] użycie Umiejętności E.G.O „The Sword Sharpened with Tears” (zarówno Przebudzenia, jak i Korozji) nie zużywa zasobów E.G.O\n\nzyskuje [DespairKnightEGOMind] równe obrażeniom otrzymanym przez sojuszników, wliczając tę jednostkę (wliczając obrażenia Tarczy)\nprzy śmierci sojusznika zyskuje 1 [DespairKnightEGOSword] (1 raz na turę)\nprzy pokonaniu sojusznika posiadającego [DespairKnightEGOProtect] zyskuje 1 [DespairKnightEGOSword] (1 raz na turę)\n\nPoziom Ataku +1 i Poziom Obrony -1 za każdych 2 pokonanych sojuszników (maks. 5)",
       "kr_sha256": "c3cfe9668c5372a3f9f1497acd88ef26a7c5fcdb50a349a314fdef06b20f7e39",
       "en_sha256": "e109d51fddfbf90f2b05a3c65d971a71a67f701dc06d7b2db449293593f288ea",
       "origin": "ai"
@@ -871,7 +871,7 @@
       "origin": "ai"
     },
     "dataList[id=2070211].desc": {
-      "pl": "przy pokonaniu wroga zyskuje (Absolutnego Rezonansu Zawiści w tej turze / 2) Licznika [Charge]",
+      "pl": "przy pokonaniu wroga zyskuje (Absolutnego Rezonansu Zazdrości w tej turze / 2) Licznika [Charge]",
       "kr_sha256": "158386c8c05c4678c79fb786ca9c0ee9976ee17bf9ce262a84e31f96f95f9330",
       "en_sha256": "f93ed8aca0989cb64d25c7729e97528100fe4da87cadd430b962711edf25784d",
       "origin": "ai"
@@ -895,7 +895,7 @@
       "origin": "ai"
     },
     "dataList[id=2070411].desc": {
-      "pl": "przy dochodzeniu do siebie z Oszołomienia Maks. HP tej jednostki rośnie o 15% bazowych Maks. HP Tożsamości.\nnastępnie odzyskuje 15% aktualnych Maks. HP; przy HP niższym niż 30% aktualnych Maks. HP odzyskuje zamiast tego 25%.\n(uruchamia się maks. 3 razy na walkę. na koniec walki Maks. HP wraca do wartości bazowej, a aktualne HP zostaje dostosowane do procentowego HP z chwili zakończenia walki.)",
+      "pl": "przy dochodzeniu do siebie z Przełamania Maks. HP tej jednostki rośnie o 15% bazowych Maks. HP Tożsamości.\nnastępnie odzyskuje 15% aktualnych Maks. HP; przy HP niższym niż 30% aktualnych Maks. HP odzyskuje zamiast tego 25%.\n(uruchamia się maks. 3 razy na walkę. na koniec walki Maks. HP wraca do wartości bazowej, a aktualne HP zostaje dostosowane do procentowego HP z chwili zakończenia walki.)",
       "kr_sha256": "6e615b1b8545b2e235e1cae9817d28810a8087dab661c55ed45b5812f31452c7",
       "en_sha256": "43fde27f29a976f451c0533a580561c9e7be169d197b8e27c70680cca9f4d3d5",
       "origin": "ai"
@@ -961,7 +961,7 @@
       "origin": "ai"
     },
     "dataList[id=2070911].desc": {
-      "pl": "przy trafieniu wroga Umiejętnością nakładającą Siłę [Combustion] lub Szczególne Podpalenie[TabExplain] albo Umiejętnością Grzechu Zawiści, nakłada dodatkowo Siłę [Combustion] równą połowie liczby Monet tej Umiejętności na cel\n(zaokrąglone w górę, 3 razy na turę)",
+      "pl": "przy trafieniu wroga Umiejętnością nakładającą Siłę [Combustion] lub Szczególne Podpalenie[TabExplain] albo Umiejętnością Grzechu Zazdrości, nakłada dodatkowo Siłę [Combustion] równą połowie liczby Monet tej Umiejętności na cel\n(zaokrąglone w górę, 3 razy na turę)",
       "kr_sha256": "246ba60bec95ebc5372070716b872740ca943abcc72915c7dd0bf113df6f0468",
       "en_sha256": "5435ed49c5864741a75e4a29ee03a89c958bd78f8c8f25503742707c4332a2ce",
       "origin": "ai"
@@ -1063,7 +1063,7 @@
       "origin": "ai"
     },
     "dataList[id=2080811].desc": {
-      "pl": "sojusznicy zyskują +1 więcej Licznika [Vibration] z efektów Umiejętności lub Monety (2 razy na turę)\n- jeżeli cel ataku sojusznika jest Oszołomiony, z Niskim Moral lub w Panice, zamiast tego +2\n- nie kumuluje się z Prezentem E.G.O o identycznym efekcie.",
+      "pl": "sojusznicy zyskują +1 więcej Licznika [Vibration] z efektów Umiejętności lub Monety (2 razy na turę)\n- jeżeli cel ataku sojusznika jest Przełamany, z Niskim Moral lub w Panice, zamiast tego +2\n- nie kumuluje się z Prezentem E.G.O o identycznym efekcie.",
       "kr_sha256": "2b014517f260da7fd8999c67db8c8d98105bd1f85447ff27d98d409d0d2c082f",
       "en_sha256": "98c804d19c68477456c42944497ec995a63e4ed04a8d9822c90d4f42e1e0b2be",
       "origin": "ai"
@@ -1165,7 +1165,7 @@
       "origin": "ai"
     },
     "dataList[id=2090511].desc": {
-      "pl": "za każdym Oszołomieniem wroga sojusznik z najniższym aktualnym procentem HP odzyskuje HP równe 4% Maks. HP tego sojusznika (1 raz na turę)",
+      "pl": "za każdym Przełamaniem wroga sojusznik z najniższym aktualnym procentem HP odzyskuje HP równe 4% Maks. HP tego sojusznika (1 raz na turę)",
       "kr_sha256": "4337f5f5fc52893cd86562d8da59f10301b26d9de198005748fa42016369b1fd",
       "en_sha256": "1676a0cd5479e55ac4a8581d26803594a7b4f53125b4850aee0a7870898ac55c",
       "origin": "ai"
@@ -1231,7 +1231,7 @@
       "origin": "ai"
     },
     "dataList[id=2091011].desc": {
-      "pl": "gdy ta jednostka zyskuje Siłę lub Licznik [Breath], zyskuje +1 Licznika [Breath] (2 razy na turę)\n\njeżeli ta jednostka jest [PersonalityBreath] lub [PersonalityVibration], Podstawowe Umiejętności z bazową Wagą Ataku 1 lub typu [WideAreaRampage] zadają +10% obrażeń\n\nna koniec ataku jeżeli cel jest Oszołomiony lub pokonany, następnej tury rozdziela 1/3 Siły [Vibration] celu między innych losowych wrogów (zaokrąglone w górę; w walkach skupionych per Część)\n- nie kumuluje się z efektami Prezentu E.G.O „Lustrzana Dotykowa Synestezja”",
+      "pl": "gdy ta jednostka zyskuje Siłę lub Licznik [Breath], zyskuje +1 Licznika [Breath] (2 razy na turę)\n\njeżeli ta jednostka jest [PersonalityBreath] lub [PersonalityVibration], Podstawowe Umiejętności z bazową Wagą Ataku 1 lub typu [WideAreaRampage] zadają +10% obrażeń\n\nna koniec ataku jeżeli cel jest Przełamany lub pokonany, następnej tury rozdziela 1/3 Siły [Vibration] celu między innych losowych wrogów (zaokrąglone w górę; w walkach skupionych per Część)\n- nie kumuluje się z efektami Prezentu E.G.O „Lustrzana Dotykowa Synestezja”",
       "kr_sha256": "c1043b36e3b3011751bab71e7dea489d0c078af716aaf559ade493d609d6fe91",
       "en_sha256": "8f6df88d0f36828e6e542f5ca3fcee9d6ad9c9dda5f6aa736e945cf5bb9bc25f",
       "origin": "ai"
@@ -1411,7 +1411,7 @@
       "origin": "ai"
     },
     "dataList[id=2110411].desc": {
-      "pl": "po zakończeniu starcia zyskuje 2 [Breath]\ngdy zostaje Oszołamiona, zyskuje 2 [Protection]; gdy wraca z Oszołomienia, zyskuje 5 [Breath]",
+      "pl": "po zakończeniu starcia zyskuje 2 [Breath]\ngdy zostaje Przełamana, zyskuje 2 [Protection]; gdy wraca z Przełamania, zyskuje 5 [Breath]",
       "kr_sha256": "337a0d6f3ed8fa4bbe834f4da52dd55b75a7383bd9106916d56169d3636b0458",
       "en_sha256": "dc44ff9a0fc477f1173bd90a2c7b95d7c738396eaf48010727ba784025996135",
       "origin": "ai"
@@ -1435,7 +1435,7 @@
       "origin": "ai"
     },
     "dataList[id=2110611].desc": {
-      "pl": "na koniec ataku tej jednostki, jeżeli cel stał się Oszołomiony lub został pokonany, zyskuje +1 zasobu E.G.O Pychy i +1 zasobu E.G.O 1 losowej innej Afiniczności (uruchamia się maks. 3 razy na turę)",
+      "pl": "na koniec ataku tej jednostki, jeżeli cel stał się Przełamany lub został pokonany, zyskuje +1 zasobu E.G.O Pychy i +1 zasobu E.G.O 1 losowej innej Afiniczności (uruchamia się maks. 3 razy na turę)",
       "kr_sha256": "affce7667ccd5e78875ddd90d397060a092d9a7a3e0b9dc2f8419acc8b4a6797",
       "en_sha256": "0283d52bd30b76a627abf73596bca45f13ff678b3a881dd5b7e21e3aa0bb821f",
       "origin": "ai"
@@ -1579,7 +1579,7 @@
       "origin": "ai"
     },
     "dataList[id=2120811].desc": {
-      "pl": "na początku walki nakłada na wszystkich wrogów po 1 [AttackDown] lub 1 [DefenseDown] (tyle razy, ile wynosi liczba wrogów Oszołamionych, w Niskim Moralu lub w Panice). (maks. 2 razy na turę)\n- nie kumuluje się z Prezentami E.G.O o tym samym efekcie.",
+      "pl": "na początku walki nakłada na wszystkich wrogów po 1 [AttackDown] lub 1 [DefenseDown] (tyle razy, ile wynosi liczba wrogów Przełamanych, w Niskim Moralu lub w Panice). (maks. 2 razy na turę)\n- nie kumuluje się z Prezentami E.G.O o tym samym efekcie.",
       "kr_sha256": "c44161a585b9df3740645697a33c0e4a121dff9b860534fa04c913fe4a5a379f",
       "en_sha256": "03009965b2220f42ca06d8199e176a1488f94f7499d260741e79e5dc9cf3907f",
       "origin": "ai"
@@ -1591,7 +1591,7 @@
       "origin": "ai"
     },
     "dataList[id=2120911].desc": {
-      "pl": "zyskuje [MlynarWaiting] przy spełnieniu jednego z poniższych warunków\n- zyskuje 1 za każde 3 otrzymanych obrażeń HP\n- zyskuje 1 za każde 5 otrzymanych obrażeń Tarczy\n- zyskuje 10 za każdego sojusznika innego niż ta jednostka, który zostaje Oszołamiony\n- zyskuje 20 za każdego sojusznika innego niż ta jednostka, który zostaje pokonany\n\nna początku tury, jeżeli ta jednostka jest Oszołamiona przez obrażenia i ma 40+ [MlynarWaiting], na czas tej tury ustala wartość wszystkich jej Odporności na 2 i zdejmuje z siebie Oszołomienie (1 raz na walkę; z wyłączeniem wymuszonego Oszołomienia)",
+      "pl": "zyskuje [MlynarWaiting] przy spełnieniu jednego z poniższych warunków\n- zyskuje 1 za każde 3 otrzymanych obrażeń HP\n- zyskuje 1 za każde 5 otrzymanych obrażeń Tarczy\n- zyskuje 10 za każdego sojusznika innego niż ta jednostka, który zostaje Przełamany\n- zyskuje 20 za każdego sojusznika innego niż ta jednostka, który zostaje pokonany\n\nna początku tury, jeżeli ta jednostka jest Przełamana przez obrażenia i ma 40+ [MlynarWaiting], na czas tej tury ustala wartość wszystkich jej Odporności na 2 i zdejmuje z siebie Przełamanie (1 raz na walkę; z wyłączeniem wymuszonego Przełamania)",
       "kr_sha256": "488248e4f575a7f5bd51a8bdc68264e6d7b4570605c3e55c08f0bea3287e4d2d",
       "en_sha256": "2b73ed5e0dffb3079db0eb65c5b57f9a1e8828f03aafc6525e4ab9606dc6efb3",
       "origin": "ai"
@@ -1615,13 +1615,13 @@
       "origin": "ai"
     },
     "dataList[id=50001].desc": {
-      "pl": "— opis] wywołuje poniższe efekty w zależności od liczby Tożsamości „Magiczna Dziewczynka\" lub E.G.O „Magiczna Dziewczynka\" na polu (Tożsamości i E.G.O liczone łącznie)\n(2) Umiejętności sojuszniczych Tożsamości „Magiczna Dziewczynka\" lub sojuszniczego E.G.O „Magiczna Dziewczynka\" zadają +10% obrażeń",
+      "pl": "wywołuje poniższe efekty w zależności od liczby Tożsamości „Magiczna Dziewczynka\" lub E.G.O „Magiczna Dziewczynka\" na polu (Tożsamości i E.G.O liczone łącznie)\n(2) Umiejętności sojuszniczych Tożsamości „Magiczna Dziewczynka\" lub sojuszniczego E.G.O „Magiczna Dziewczynka\" zadają +10% obrażeń",
       "kr_sha256": "1c6c802c4669fd92690260ecabee31959d6d00959216dabea97faab0f47df681",
       "en_sha256": "9344b81c36c1ae5a04ca542c13c6355cb1c4dbd67876e20ce4fecad89ba2da6b",
       "origin": "ai"
     },
     "dataList[id=50001].name": {
-      "pl": "Magiczna Arcana",
+      "pl": "Magical Arcana",
       "kr_sha256": "31fb2225e9615d03ff2d95e5e1728620eaaa76dfb7998bdf483eaef16b773628",
       "en_sha256": "4c1350ee462d5692e3f8ef156a0a7b53e502736c4c4b17c09717be4bf08c6e19",
       "origin": "ai"
@@ -1633,13 +1633,13 @@
       "origin": "ai"
     },
     "dataList[id=50002].desc": {
-      "pl": "— opis] (3) Umiejętności sojuszników z Monetą Minus zadają +10% obrażeń\nna koniec ataku na wroga będącego celem głównym Umiejętności E.G.O „The Sword Sharpened with Tears\", nakłada 1 [DespairKnightEGOAlly] (1 raz na turę)",
+      "pl": "(3) Umiejętności sojuszników z Monetą Minus zadają +10% obrażeń\nna koniec ataku na wroga będącego celem głównym Umiejętności E.G.O „The Sword Sharpened with Tears\", nakłada 1 [DespairKnightEGOAlly] (1 raz na turę)",
       "kr_sha256": "f7b91bff1f11406f1bf5a9699eb36cd629354a91f98d96d1a9e412410eb81e82",
       "en_sha256": "157d80602b5e619b980ef3cfc8e2c2c68d3498f7510e4620d0c52d198bac906b",
       "origin": "ai"
     },
     "dataList[id=50002].name": {
-      "pl": "Magiczna Arcana",
+      "pl": "Magical Arcana",
       "kr_sha256": "31fb2225e9615d03ff2d95e5e1728620eaaa76dfb7998bdf483eaef16b773628",
       "en_sha256": "4c1350ee462d5692e3f8ef156a0a7b53e502736c4c4b17c09717be4bf08c6e19",
       "origin": "ai"
@@ -1651,13 +1651,13 @@
       "origin": "ai"
     },
     "dataList[id=50003].desc": {
-      "pl": "— opis] [SynergyActivationConditions]\nwywołuje [SynergyActivationEffect] w zależności od liczby wyposażonych E.G.O „4. Płomyk Zapałki\" spełniających warunki z [SynergyActivationConditions_ForthMatchFlame] (wliczając Tożsamości nieuczestniczące w walce)\n\n[SynergyActivationEffect]\n(2) jeżeli w Oknie Składu wyposażono 3/5/7/10 lub więcej [PersonalityCombustion], E.G.O „4. Płomyk Zapałki\" zadaje +20%/+40%/+60%/+80% obrażeń\n- wliczając Tożsamości nieuczestniczące w walce\n- zadaje +20% obrażeń za każdego 1 celu poniżej Wagi Ataku tej Umiejętności E.G.O",
+      "pl": "[SynergyActivationConditions]\nwywołuje [SynergyActivationEffect] w zależności od liczby wyposażonych E.G.O „4. Płomyk Zapałki\" spełniających warunki z [SynergyActivationConditions_ForthMatchFlame] (wliczając Tożsamości nieuczestniczące w walce)\n\n[SynergyActivationEffect]\n(2) jeżeli w Oknie Składu wyposażono 3/5/7/10 lub więcej [PersonalityCombustion], E.G.O „4. Płomyk Zapałki\" zadaje +20%/+40%/+60%/+80% obrażeń\n- wliczając Tożsamości nieuczestniczące w walce\n- zadaje +20% obrażeń za każdego 1 celu poniżej Wagi Ataku tej Umiejętności E.G.O",
       "kr_sha256": "0e50af1da8c83a6cd2e8059340c753927274a519979fff3d3c58eba4411131ac",
       "en_sha256": "da6d46ed53eaa05af2ff95846724c140b3804697a254274ca71e4b7b25f5a41f",
       "origin": "ai"
     },
     "dataList[id=50003].name": {
-      "pl": "4. Płomyk Zapałki",
+      "pl": "Płomień Czwartej Zapałki",
       "kr_sha256": "55eb362802791c3473d6b71f5456ba7edffa5b2163152b0b9d1177fd46e51adf",
       "en_sha256": "df22cf4f713d57cda1bb0a7643e9ac2156becbe2ed95aa459e3ece38a6e09e50",
       "origin": "ai"
@@ -1669,13 +1669,13 @@
       "origin": "ai"
     },
     "dataList[id=50004].desc": {
-      "pl": "— opis] (3) na koniec ataku Umiejętności E.G.O „4. Płomyk Zapałki\", zwiększa Licznik [BurningMatch] wszystkich trafionych celów o 1 i losowo rozdziela 25 Siły [BurningMatch] między trafionych celów (uruchamia się 1 raz na turę na każde E.G.O)",
+      "pl": "(3) na koniec ataku Umiejętności E.G.O „4. Płomyk Zapałki\", zwiększa Licznik [BurningMatch] wszystkich trafionych celów o 1 i losowo rozdziela 25 Siły [BurningMatch] między trafionych celów (uruchamia się 1 raz na turę na każde E.G.O)",
       "kr_sha256": "2db84379527edffc5a78c3175e7fc2e391c2bf0e8b4281ff2f9b6c64be01df3d",
       "en_sha256": "3b10810787c99c90abc2a2dfaa5b4bda1361729e6e34551077164e3a905866d4",
       "origin": "ai"
     },
     "dataList[id=50004].name": {
-      "pl": "4. Płomyk Zapałki",
+      "pl": "Płomień Czwartej Zapałki",
       "kr_sha256": "55eb362802791c3473d6b71f5456ba7edffa5b2163152b0b9d1177fd46e51adf",
       "en_sha256": "df22cf4f713d57cda1bb0a7643e9ac2156becbe2ed95aa459e3ece38a6e09e50",
       "origin": "ai"

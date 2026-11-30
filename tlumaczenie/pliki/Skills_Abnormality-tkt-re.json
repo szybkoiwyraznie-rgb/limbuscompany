@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=122803].levelList[level=1].desc": {
-      "pl": "w stanie [TimeAcceleration], Moc Monet +1\n[WhenUse] przy 75% HP lub mniej, zużywa 40 [LimitedTime] i zyskuje Moc Starcia +2\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "w stanie [TimeAcceleration], Moc Monet +1\n[WhenUse] przy 75% HP lub mniej, zużywa 40 [LimitedTime] i zyskuje Moc Starcia +2\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "07f1c973c034ed7b09f3c29a1c0a40f6d47049ee0d6c7721e4ee58a405e029a3",
       "en_sha256": "a09b5422042c9952ada4965474afc939648b0ea208ee056ca6bece533599c730",
       "origin": "ai"
@@ -337,7 +337,7 @@
       "origin": "ai"
     },
     "dataList[id=122903].levelList[level=1].desc": {
-      "pl": "w stanie [TimeAcceleration], Moc Monet +1\n[WhenUse] przy 75% HP lub mniej, zużywa 40 [OwnTime] i zyskuje Moc Starcia +2\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "w stanie [TimeAcceleration], Moc Monet +1\n[WhenUse] przy 75% HP lub mniej, zużywa 40 [OwnTime] i zyskuje Moc Starcia +2\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "8651e3831ec7911a90cd16db0f2981d59472e3533b9bdfadb756e9fa922ee855",
       "en_sha256": "1edca5b9dbdcf2e8d574be5b84771516af2c844ef30538233f7a584917a46ec9",
       "origin": "ai"
@@ -415,7 +415,7 @@
       "origin": "ai"
     },
     "dataList[id=122907].levelList[level=1].desc": {
-      "pl": "[CantDuel]\nSzybkość tej jednostki jest stała (24).\nw tej turze nie może przejść w Oszołamienie.\n[WhenUse] zabiera łącznie 400 [OwnTime] od wszystkich, po czym je zużywa.",
+      "pl": "[CantDuel]\nSzybkość tej jednostki jest stała (24).\nw tej turze nie może przejść w Przełamanie.\n[WhenUse] zabiera łącznie 400 [OwnTime] od wszystkich, po czym je zużywa.",
       "kr_sha256": "ae4b73ef1927d8dc2aa93116779aff8ba529104002957b6804c62cd622a05693",
       "en_sha256": "a3b8c68d8295038b625436893d0f18dfdd49115551906c3284378874d0d8e1a7",
       "origin": "ai"

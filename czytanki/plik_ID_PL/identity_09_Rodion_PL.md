@@ -21,29 +21,29 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                        |           Sezon | Grzech wyróżniony | Słowa kluczowe         |
-| -------: | ----------------------------------------------- | --------------: | ----------------- | ---------------------- |
-|        0 | LCB Grzesznik                                   |               0 | Obżar.            | Krwawienie             |
-|      000 | Klan Kurokumo Wakashu                           |               0 | Posępność         | Krwawienie, Oddech     |
-|       00 | LCCB Zastępca Kierownika                        |               1 | Pycha             | —                      |
-|       00 | Korporacja N Mittelhammer                       |               1 | Pycha             | Krwawienie             |
-|      000 | Warsztat Różanego Klucza Rep                    |               2 | Pycha             | Wstrząs, Ładowanie     |
-|       00 | Południowe Stowarzyszenie Zwei Sekcja 5         |               0 | Gniew             | Oddech                 |
-|      000 | Południowe Stowarzyszenie Dieci Sekcja 4        |               0 | Gniew             | Zatonięcie             |
-|      000 | Południowe Stowarzyszenie Liu Sekcja 4 Dyrektor |               0 | Lenistwo          | Podpalenie             |
-|       00 | T Corp. Klasa 2 Personel Zbierania              |               0 | Zawiść            | Wstrząs                |
-|      000 | Północne Stowarzyszenie Devyat' Sekcja 3        |               0 | Żądza             | Rozdarcie              |
-|      000 | La Manchaland Księżniczka                       |               5 | Pycha             | Krwawienie, Rozdarcie  |
-|      000 | Wataha Heishou - Gałąź Si                       |               6 | Pycha             | Rozdarcie, Oddech      |
-|      000 | Lobotomy E.G.O:: Miecz Zaostrzony Łzami         | wydarzenie 9106 | Posępność         | Ładowanie, Zatonięcie  |
-|      000 | R Corp. 4 Pack Zespół Reniferów                 |               0 | Posępność         | Ładowanie, Zatonięcie  |
-|      000 | Dom Ringu Fowizmu Docent                        |               7 | Obżar.            | Krwawienie, Zatonięcie |
-|      000 | Dom Pajęczyn: Abi Kciuka                        |               7 | Lenistwo          | Podpalenie, Wstrząs    |
-|      000 | Haute Couture:: Pracownia Przeróbek             |               8 | Pycha             | Ładowanie, Wstrząs     |
+| Rzadkość | Identity                                         |           Sezon | Grzech wyróżniony | Słowa kluczowe         |
+| -------: | ------------------------------------------------ | --------------: | ----------------- | ---------------------- |
+|        0 | Grzesznik LCB                                    |               0 | Obżar.            | Krwawienie             |
+|      000 | Wakashu Klanu Kurokumo                           |               0 | Przygnębienie     | Krwawienie, Oddech     |
+|       00 | Zastępca kierownika LCCB                         |               1 | Pycha             | —                      |
+|       00 | Średni Młot N Corp.                              |               1 | Pycha             | Krwawienie             |
+|      000 | Szef Warsztatu Różany Klucz                      |               2 | Pycha             | Wstrząs, Ładowanie     |
+|       00 | Południowa Sekcja 5 Stowarzyszenia Zwei          |               0 | Gniew             | Oddech                 |
+|      000 | Południowa Sekcja 4 Stowarzyszenia Dieci         |               0 | Gniew             | Zatonięcie             |
+|      000 | Dyrektor Południowej Sekcji 4 Stowarzyszenia Liu |               0 | Lenistwo          | Podpalenie             |
+|       00 | Poborca 2. klasy T Corp.                         |               0 | Zazdrość          | Wstrząs                |
+|      000 | Północna Sekcja 3 Stowarzyszenia Devyat'         |               0 | Żądza             | Rozdarcie              |
+|      000 | Księżniczka La Manchalandu                       |               5 | Pycha             | Krwawienie, Rozdarcie  |
+|      000 | Wataha Heishou - Gałąź Si                        |               6 | Pycha             | Rozdarcie, Oddech      |
+|      000 | Lobotomy E.G.O:: Miecz Hartowany Łzami           | wydarzenie 9106 | Przygnębienie     | Ładowanie, Zatonięcie  |
+|      000 | Zespół Reniferów 4. Stada R Corp.                |               0 | Przygnębienie     | Ładowanie, Zatonięcie  |
+|      000 | Docent fowizmu Serdecznego Palca                 |               7 | Obżar.            | Krwawienie, Zatonięcie |
+|      000 | Dom Pająków: Piastun z Kciuka                    |               7 | Lenistwo          | Podpalenie, Wstrząs    |
+|      000 | Haute Couture:: Pracownia przeróbek              |               8 | Pycha             | Ładowanie, Wstrząs     |
 
 ## Profile
 
-### 0 LCB Grzesznik — Rodion
+### 0 Grzesznik LCB — Rodion
 
 > Pierwsza Tożsamość Rodion
 
@@ -55,7 +55,7 @@
 | Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                          |
 | Poziom obrony             | poziom +0                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                                |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                                |
 | Grzech wyróżniony         | Obżar.                                                         |
 | Przynależność             | Limbus_Company, Limbus_Company_Lcb                             |
 | Słowa kluczowe            | Krwawienie                                                     |
@@ -150,7 +150,7 @@ Przy trafieniu 50% szansy na nałożenie 1 Krwawienia.
 - **Zwycięstwo EX CLEAR:** Per~ fek~ cyjnie! Właściwie to nawet trochę za łatwo, nie?
 - **Porażka:** Trzeba było się bardziej postarać~ To nie moja wina, jakby co.
 
-### 000 Klan Kurokumo Wakashu — Rodion
+### 000 Wakashu Klanu Kurokumo — Rodion
 
 > Druga Tożsamość Rodion
 
@@ -162,18 +162,18 @@ Przy trafieniu 50% szansy na nałożenie 1 Krwawienia.
 | Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                          |
 | Poziom obrony             | poziom +2                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 60% / 30%                                                      |
-| Grzech wyróżniony         | Posępność                                                      |
+| Progi Przełamania (HP)    | 60% / 30%                                                      |
+| Grzech wyróżniony         | Przygnębienie                                                  |
 | Przynależność             | Black_Cloud                                                    |
 | Słowa kluczowe            | Krwawienie, Oddech                                             |
 | Data aktualizacji         | 20230227                                                       |
 
 #### Umiejętność 1 (×3): Naostrzone Ostrze
 
-| Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Cięcie |          4 |         +6 |      1 |           +2 |    1 |
-|          3 | Posępność | Cięcie |          5 |         +6 |      1 |           +2 |    1 |
+| Ulepszenie | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Cięcie |          4 |         +6 |      1 |           +2 |    1 |
+|          3 | Przygnębienie | Cięcie |          5 |         +6 |      1 |           +2 |    1 |
 
 *Od ulepszenia 1:* Moneta 1: [Trafienie Awersem] Zyskuje 2 Oddechu
 
@@ -246,7 +246,7 @@ Moneta 1: [Trafienie Krytyczne] Nakłada 10 Krwawienia
 Przy 10+ [Oddech] zadaje +100% obrażeń przy kryt.  
 Moneta 1: [Trafienie Krytyczne] Nakłada 10 Krwawienia
 
-#### Pasywka bojowa: Klinga Czarnego Obłoku
+#### Pasywka bojowa: Kokuuntō
 
 *od ulepszenia 2; posiadane 4× Żądza*
 
@@ -254,7 +254,7 @@ Przy 5+ [Oddech] Kontra używa Umiejętności 3
 
 #### Pasywka wsparcia: Szermierka Czarnego Chmuru
 
-*od ulepszenia 3; posiadane 5× Posępność*
+*od ulepszenia 3; posiadane 5× Przygnębienie*
 
 1 Sojusznik z najniższą Szybkością zadaje +10% obrażeń Umiejętnościami Siecznymi.
 
@@ -285,7 +285,7 @@ Przy 5+ [Oddech] Kontra używa Umiejętności 3
 - **Zwycięstwo EX CLEAR:** No proszę, nie ma rzeczy, której bym nie przecięła.
 - **Porażka:** Czasem się przegrywa~ To nie wina mojego miecza.
 
-### 00 LCCB Zastępca Kierownika — Rodion
+### 00 Zastępca kierownika LCCB — Rodion
 
 > Trzecia Tożsamość Rodion
 
@@ -297,7 +297,7 @@ Przy 5+ [Oddech] Kontra używa Umiejętności 3
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                          |
 | Poziom obrony             | poziom −4                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Pycha                                                          |
 | Przynależność             | Limbus_Company, Limbus_Company_Lcc                             |
 | Słowa kluczowe            | —                                                              |
@@ -334,9 +334,9 @@ Moneta 2: [Przy Trafieniu] Nakłada 4 Spadki Mocy Obrony
 
 #### Umiejętność 3 (×1): Powstrzymanie
 
-| Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          3 | Zawiść | Obuch |          7 |         +2 |      2 |           +5 |    1 |
+| Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          3 | Zazdrość | Obuch |          7 |         +2 |      2 |           +5 |    1 |
 
 *Od ulepszenia 3:* Jeżeli cel nie otrzymał obrażeń od ataków w tej turze, Moc Monet +2  
 Moneta 1: [Trafienie Awersem] Nakłada 4 Spadki Mocy Obrony  
@@ -350,20 +350,20 @@ Moneta 2: [Trafienie Awersem] Nakłada 3 Paraliżu
 
 #### Obrona: Blok
 
-| Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Neutral | obrona: blok |          8 |         +5 |      1 |           −2 |    1 |
-|          4 | Zawiść  | obrona: blok |          8 |         +8 |      1 |           −2 |    1 |
+| Ulepszenie | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Neutral  | obrona: blok |          8 |         +5 |      1 |           −2 |    1 |
+|          4 | Zazdrość | obrona: blok |          8 |         +8 |      1 |           −2 |    1 |
 
 #### Pasywka bojowa: Obalanie Obrony
 
-*od ulepszenia 2; rezonans 3× Zawiść*
+*od ulepszenia 2; rezonans 3× Zazdrość*
 
 Zadaje +10% obrażeń wrogom, którzy w tej turze użyli Umiejętności obrony.
 
 #### Pasywka wsparcia: Wdzieranie się
 
-*od ulepszenia 3; posiadane 5× Zawiść*
+*od ulepszenia 3; posiadane 5× Zazdrość*
 
 1 Sojusznik z najwyższym HP zadaje +20% obrażeń wrogom, którzy w tej turze użyli Umiejętności obrony.
 
@@ -394,7 +394,7 @@ Zadaje +10% obrażeń wrogom, którzy w tej turze użyli Umiejętności obrony.
 - **Zwycięstwo EX CLEAR:** Cel misji w pełni osiągnięty! Wracam~ Bez odbioru!
 - **Porażka:** Ech… Misja nieudana. Tsk, humor mi siadł.
 
-### 00 Korporacja N Mittelhammer — Rodion
+### 00 Średni Młot N Corp. — Rodion
 
 > Czwarta Tożsamość Rodion
 
@@ -406,7 +406,7 @@ Zadaje +10% obrażeń wrogom, którzy w tej turze użyli Umiejętności obrony.
 | Szybkość (ulepszenia 1–4) | 2–6 / 2–7 / 3–7 / 3–7                                          |
 | Poziom obrony             | poziom +0                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Pycha                                                          |
 | Przynależność             | N_Corp, N_Corp_Fnatic                                          |
 | Słowa kluczowe            | Krwawienie                                                     |
@@ -506,7 +506,7 @@ Gdy wróg ginie, Sojusznik z najwyższą Poczytalnością zyskuje w następnej t
 - **Zwycięstwo EX CLEAR:** Ahaha! Dz-dzięki temu wzniosę się jeszcze wyżej…!
 - **Porażka:** Tej… hańby… nigdy nie zapomnę…
 
-### 000 Warsztat Różanego Klucza Rep — Rodion
+### 000 Szef Warsztatu Różany Klucz — Rodion
 
 > Piąta Tożsamość Rodion
 
@@ -518,7 +518,7 @@ Gdy wróg ginie, Sojusznik z najwyższą Poczytalnością zyskuje w następnej t
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                          |
 | Poziom obrony             | poziom −1                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                                |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                                |
 | Grzech wyróżniony         | Pycha                                                          |
 | Przynależność             | Trouble_Shooter                                                |
 | Słowa kluczowe            | Wstrząs, Ładowanie                                             |
@@ -546,10 +546,10 @@ Moneta 2: [Przy Trafieniu] Nakłada +1 Licznika [Wstrząs]
 
 #### Umiejętność 2 (×2): Docisk Wstrząsu
 
-| Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Kłucie |          5 |         +3 |      2 |           +3 |    1 |
-|          3 | Posępność | Kłucie |          6 |         +3 |      2 |           +3 |    1 |
+| Ulepszenie | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Kłucie |          5 |         +3 |      2 |           +3 |    1 |
+|          3 | Przygnębienie | Kłucie |          6 |         +3 |      2 |           +3 |    1 |
 
 *Od ulepszenia 1:* Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Wstrząs]  
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Wstrząs]  
@@ -574,9 +574,9 @@ Po [Wybuch Wstrząsu] zmniejsza Licznik Wstrząsu o 1
 
 #### Umiejętność 3 (×1): Zgarniemy Łupe
 
-| Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          3 | Zawiść | Obuch |          5 |         +4 |      3 |           +3 |    1 |
+| Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          3 | Zazdrość | Obuch |          5 |         +4 |      3 |           +3 |    1 |
 
 [Przy Użyciu] Zwiększa własny Licznik Ładowania o 6  
 Moneta 1: [Przy Trafieniu] Nakłada +2 Licznika Wstrząsu  
@@ -585,7 +585,7 @@ Moneta 2: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu].
 Po [Wybuch Wstrząsu] zmniejsza Licznik Wstrząsu o 1  
 Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu].  
 Po [Wybuch Wstrząsu] zmniejsza Licznik Wstrząsu o 1  
-Moneta 3: [Przy Trafieniu] Jeżeli cel jest Ogłuszony, zadaje dodatkowe obrażenia równe 25% zadanych obrażeń
+Moneta 3: [Przy Trafieniu] Jeżeli cel jest Przełamany, zadaje dodatkowe obrażenia równe 25% zadanych obrażeń
 
 #### Obrona: Rozgrzewka Wstępna
 
@@ -607,7 +607,7 @@ Po wywołaniu [Wybuch Wstrząsu] zyskuje w nast. turze 1 [Pośpiech] i 1 Wzrost 
 
 *od ulepszenia 3; posiadane 4× Pycha*
 
-Gdy 1 Sojusznik z najniższą Szybkością wywołuje [Wybuch Wstrząsu], zwiększa Podnoszenie Progu Oszołomienia o +20%.
+Gdy 1 Sojusznik z najniższą Szybkością wywołuje [Wybuch Wstrząsu], zwiększa Podnoszenie Progu Przełamania o +20%.
 
 #### Kwestie
 
@@ -636,7 +636,7 @@ Gdy 1 Sojusznik z najniższą Szybkością wywołuje [Wybuch Wstrząsu], zwięks
 - **Zwycięstwo EX CLEAR:** Heehey, to jest wielki sukces, nie? Czy dostanę premię?
 - **Porażka:** Ha… To może pogrzebać kontrakt…
 
-### 00 Południowe Stowarzyszenie Zwei Sekcja 5 — Rodion
+### 00 Południowa Sekcja 5 Stowarzyszenia Zwei — Rodion
 
 > Szósta Tożsamość Rodion
 
@@ -648,7 +648,7 @@ Gdy 1 Sojusznik z najniższą Szybkością wywołuje [Wybuch Wstrząsu], zwięks
 | Szybkość (ulepszenia 1–4) | 1–3 / 2–3 / 2–4 / 2–4                                          |
 | Poziom obrony             | poziom +3                                                      |
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
-| Progi Oszołomienia (HP)   | 55% / 20%                                                      |
+| Progi Przełamania (HP)    | 55% / 20%                                                      |
 | Grzech wyróżniony         | Gniew                                                          |
 | Przynależność             | Zwei                                                           |
 | Słowa kluczowe            | Oddech                                                         |
@@ -692,9 +692,9 @@ Moneta 1: [Przy Trafieniu] Zwiększa Licznik Oddechu o 2
 
 #### Umiejętność 3 (×1): Powstrzymanie Groźby
 
-| Ulepszenie | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          3 | Posępność | Obuch |          5 |         +2 |      3 |           −2 |    1 |
+| Ulepszenie | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          3 | Przygnębienie | Obuch |          5 |         +2 |      3 |           −2 |    1 |
 
 *Od ulepszenia 1:* Przy 15+ Tarczy Moc Monet +1  
 Moneta 3: [Trafienie Krytyczne] Nakłada 1 Wrażliwości w następnej turze
@@ -750,7 +750,7 @@ Na początku walki Sojusznik z najniższym procentem HP zyskuje 1 Tarczy za każ
 - **Zwycięstwo EX CLEAR:** Doskonała misja! Fuhu, proszę, zatrudnijcie Zwei ponownie!
 - **Porażka:** Psiakrew... Teraz mam listy wyjaśnień do napisania... Chlip.
 
-### 000 Południowe Stowarzyszenie Dieci Sekcja 4 — Rodion
+### 000 Południowa Sekcja 4 Stowarzyszenia Dieci — Rodion
 
 > Siódma Tożsamość Rodion
 
@@ -762,7 +762,7 @@ Na początku walki Sojusznik z najniższym procentem HP zyskuje 1 Tarczy za każ
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                          |
 | Poziom obrony             | poziom +5                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
-| Progi Oszołomienia (HP)   | 50%                                                            |
+| Progi Przełamania (HP)    | 50%                                                            |
 | Grzech wyróżniony         | Gniew                                                          |
 | Przynależność             | Dieci                                                          |
 | Słowa kluczowe            | Zatonięcie                                                     |
@@ -770,28 +770,28 @@ Na początku walki Sojusznik z najniższym procentem HP zyskuje 1 Tarczy za każ
 
 #### Umiejętność 1 (×3): Rozświetlę Twoją Pustkę
 
-| Ulepszenie | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Obuch |          3 |         +1 |      3 |           −1 |    1 |
-|          3 | Posępność | Obuch |          3 |         +2 |      3 |           −1 |    1 |
+| Ulepszenie | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Obuch |          3 |         +1 |      3 |           −1 |    1 |
+|          3 | Przygnębienie | Obuch |          3 |         +2 |      3 |           −1 |    1 |
 
 *Od ulepszenia 1:* Jeżeli ta Umiejętność zostaje odrzucona, zyskuje Tarczę równą (Zgłębiona Wiedza x 3% Maks. HP)  
-Moneta 3: [Przy Trafieniu] Odzyskuje 5 Ogłuszenia
+Moneta 3: [Przy Trafieniu] Odzyskuje 5 Przełamania
 
 *Od ulepszenia 2:* Jeżeli odrzucona, zyskuje Tarczę równą (Zgłębiona Wiedza x 4% Maks. HP)  
 [Przy Użyciu] Przy 2+ Zgłębionej Wiedzy zyskuje Moc Monet równą (Zgłębiona Wiedza - 1)  
-Moneta 3: [Przy Trafieniu] Obniża Próg Oszołomienia o 8
+Moneta 3: [Przy Trafieniu] Obniża Próg Przełamania o 8
 
 *Od ulepszenia 4:* Jeżeli odrzucona, zyskuje Tarczę równą (Zgłębiona Wiedza x 5% Maks. HP)  
 [Przy Użyciu] Przy 2+ Zgłębionej Wiedzy zyskuje Moc Monet równą (Zgłębiona Wiedza - 1)  
-Moneta 3: [Przy Trafieniu] Obniża Próg Oszołomienia o 10
+Moneta 3: [Przy Trafieniu] Obniża Próg Przełamania o 10
 
 #### Umiejętność 2 (×2): Ciężar Wiedzy
 
-| Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Obuch |          3 |         +2 |      4 |           +1 |    1 |
-|          3 | Zawiść | Obuch |          3 |         +3 |      4 |           +1 |    1 |
+| Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Obuch |          3 |         +2 |      4 |           +1 |    1 |
+|          3 | Zazdrość | Obuch |          3 |         +3 |      4 |           +1 |    1 |
 
 *Od ulepszenia 1:* Jeżeli ta Umiejętność zostaje odrzucona, zyskuje Tarczę równą (Zgłębiona Wiedza x 5% Maks. HP).  
 [Przy Użyciu] Odrzuca 1 Umiejętność o najniższej randze ze wszystkich slotów Umiejętności  
@@ -830,10 +830,10 @@ Moneta 4: [Przy Trafieniu] Nakłada +2 Licznika Zatonięcia
 
 #### Obrona: Obsesyjne Badanie
 
-| Ulepszenie | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Neutral   | obrona: blok |         12 |         +5 |      1 |           +5 |    1 |
-|          4 | Posępność | obrona: blok |         15 |         +5 |      1 |           +5 |    1 |
+| Ulepszenie | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Neutral       | obrona: blok |         12 |         +5 |      1 |           +5 |    1 |
+|          4 | Przygnębienie | obrona: blok |         15 |         +5 |      1 |           +5 |    1 |
 
 *Od ulepszenia 3:* [Przy Użyciu] Odrzuca 1 Umiejętność o najwyższej randze ze wszystkich slotów Umiejętności  
 [Przy Użyciu] Ten slot zyskuje 2 [Wartość Prowokacji] w następnej turze
@@ -843,7 +843,7 @@ Moneta 4: [Przy Trafieniu] Nakłada +2 Licznika Zatonięcia
 
 #### Pasywka bojowa: Rozżarzone Oświecenie
 
-*od ulepszenia 2; posiadane 3× Posępność*
+*od ulepszenia 2; posiadane 3× Przygnębienie*
 
 W następnej turze zyskuje Wzrost Obrażeń Uderzenia proporcjonalny do obrażeń otrzymanych w tej turze.  
 (Obrażenia Tarczy wliczają się do wyliczenia. Maksimum przy otrzymaniu obrażeń równych 25% HP na początku tury. Maks. wartość zyskana tym efektem: 5)  
@@ -851,7 +851,7 @@ Na koniec tury przy 3 [Zgłębiona Wiedza] usuwa 1 negatywny efekt nałożony na
 
 #### Pasywka wsparcia: Misjonarka Wiedzy
 
-*od ulepszenia 3; posiadane 5× Posępność*
+*od ulepszenia 3; posiadane 5× Przygnębienie*
 
 1 Sojusznik z najwyższym Maks. HP zyskuje w następnej turze Wzrost Obrażeń Uderzenia proporcjonalny do obrażeń otrzymanych w tej turze.  
 (Obrażenia Tarczy wliczają się do wyliczenia. Maksimum przy otrzymaniu obrażeń równych 15% HP na początku tury. Maks. wartość zyskana tym efektem: 3)
@@ -883,7 +883,7 @@ Na koniec tury przy 3 [Zgłębiona Wiedza] usuwa 1 negatywny efekt nałożony na
 - **Zwycięstwo EX CLEAR:** Whew, czyli nie zjadam się z tyłu w studiach, tak? No jasne.
 - **Porażka:** Ugh, może jem aż za dużo... Czuję się ospała, także... Zdaje się, powinnałam studiować ambitniej...
 
-### 000 Południowe Stowarzyszenie Liu Sekcja 4 Dyrektor — Rodion
+### 000 Dyrektor Południowej Sekcji 4 Stowarzyszenia Liu — Rodion
 
 > Ósma Tożsamość Rodion
 
@@ -895,7 +895,7 @@ Na koniec tury przy 3 [Zgłębiona Wiedza] usuwa 1 negatywny efekt nałożony na
 | Szybkość (ulepszenia 1–4) | 2–6 / 2–7 / 3–7 / 3–7                                          |
 | Poziom obrony             | poziom +0                                                      |
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                                |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                                |
 | Grzech wyróżniony         | Lenistwo                                                       |
 | Przynależność             | Liu                                                            |
 | Słowa kluczowe            | Podpalenie                                                     |
@@ -1022,7 +1022,7 @@ Na początku walki, jeżeli wszyscy wrogowie mają 6+ Mocy [Podpalenie], nakład
 - **Zwycięstwo EX CLEAR:** Beat 'em up and penetrate 'em! Now that's the Section 4 I know and love. Phew, it's so hot... we should go get something cold to cool us down. Bingsu, anyone?!
 - **Porażka:** Welp, ya win some, ya lose some. Let's fill up with some food, train hard, and try again! I'm sure we'll get 'em next time.
 
-### 00 T Corp. Klasa 2 Personel Zbierania — Rodion
+### 00 Poborca 2. klasy T Corp. — Rodion
 
 > Dziewiąta Tożsamość Rodion
 
@@ -1034,18 +1034,18 @@ Na początku walki, jeżeli wszyscy wrogowie mają 6+ Mocy [Podpalenie], nakład
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 4–7 / 4–7                                          |
 | Poziom obrony             | poziom −1                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                                |
-| Grzech wyróżniony         | Zawiść                                                         |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                                |
+| Grzech wyróżniony         | Zazdrość                                                       |
 | Przynależność             | T_Corp                                                         |
 | Słowa kluczowe            | Wstrząs                                                        |
 | Data aktualizacji         | 20240627                                                       |
 
 #### Umiejętność 1 (×3): Przygotowanie do Zbierania
 
-| Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Obuch |          3 |         +3 |      2 |           +1 |    1 |
-|          3 | Zawiść | Obuch |          3 |         +4 |      2 |           +1 |    1 |
+| Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Obuch |          3 |         +3 |      2 |           +1 |    1 |
+|          3 | Zazdrość | Obuch |          3 |         +4 |      2 |           +1 |    1 |
 
 *Od ulepszenia 1:* [Przy Użyciu] Zwiększa własny Licznik [Wstrząs] o 2  
 Moneta 1: [Przy Trafieniu] Nakłada 1 [Wstrząs]  
@@ -1129,7 +1129,7 @@ Moneta 4: [Przy Trafieniu] [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu
 
 *od ulepszenia 2; posiadane 5× Lenistwo*
 
-Na koniec tury, jeżeli HP wynosi od 16% do 20%, natychmiast odzyskuje do 60% Maks. HP i dochodzi z Ogłuszenia. (1 raz na spotkanie)  
+Na koniec tury, jeżeli HP wynosi od 16% do 20%, natychmiast odzyskuje do 60% Maks. HP i dochodzi z Przełamania. (1 raz na spotkanie)  
   
 W starciu z celami posiadającymi [Zawieszenie Czasu] Moc Starcia +2  
 Przy otrzymaniu obrażeń od wrogów posiadających [Zawieszenie Czasu] otrzymuje -10% obrażeń
@@ -1167,7 +1167,7 @@ Przy otrzymaniu obrażeń od wrogów posiadających [Zawieszenie Czasu] otrzymuj
 - **Zwycięstwo EX CLEAR:** Woah... I think that was a pretty good performance, all things considered. I wonder if I'll finally get some recognition.
 - **Porażka:** We failed this mission, but don't be too hard on yourself. We'll... take our time and try it again. From the start.
 
-### 000 Północne Stowarzyszenie Devyat' Sekcja 3 — Rodion
+### 000 Północna Sekcja 3 Stowarzyszenia Devyat' — Rodion
 
 > Dziesiąta Tożsamość Rodion
 
@@ -1179,7 +1179,7 @@ Przy otrzymaniu obrażeń od wrogów posiadających [Zawieszenie Czasu] otrzymuj
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                          |
 | Poziom obrony             | poziom +2                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 60% / 30%                                                      |
+| Progi Przełamania (HP)    | 60% / 30%                                                      |
 | Grzech wyróżniony         | Żądza                                                          |
 | Przynależność             | Devyat                                                         |
 | Słowa kluczowe            | Rozdarcie                                                      |
@@ -1248,7 +1248,7 @@ Przy 10+ własnym [Kufer Kuriera - Rodion] albo 6+ [Rozdarcie] celu Moc Monet +1
 [Przy Użyciu] Jeżeli cel ma 15+ [Rozdarcie] i 3+ Licznika [Rozdarcie], ta Umiejętność nie nakłada Licznika [Rozdarcie] w efektach trafienia; zamiast tego ponownie używa ostatnią monetę  
 Moneta 2: [Przy Trafieniu] Zwiększa Licznik [Rozdarcie] o 3 (1 raz na turę)  
 Moneta 3: [Przy Trafieniu] Przy 15+ [Kufer Kuriera - Rodion] zadaje +15% obrażeń  
-Moneta 3: [Koniec Ataku] Jeżeli cel zostaje Ogłuszony albo ginie, zyskuje 1 [Pośpiech] w następnej turze (1 raz na turę)
+Moneta 3: [Koniec Ataku] Jeżeli cel zostaje Przełamany albo ginie, zyskuje 1 [Pośpiech] w następnej turze (1 raz na turę)
 
 *Od ulepszenia 4:* Zadaje +4% obrażeń za każde 1 [Kufer Kuriera - Rodion] (maks. 80%)  
 Moc Monet +1 za każde 10 własnego [Kufer Kuriera - Rodion] albo za każde 6 [Rozdarcie] celu (maks. 2)  
@@ -1256,7 +1256,7 @@ Moc Monet +1 za każde 10 własnego [Kufer Kuriera - Rodion] albo za każde 6 [R
 Moneta 2: [Przy Trafieniu] Zwiększa Licznik [Rozdarcie] o 3 (1 raz na turę)  
 - Zwiększa Licznik [Rozdarcie] o 1 więcej za każde 10 [Kufer Kuriera - Rodion] (maks. 2)  
 Moneta 3: [Przy Trafieniu] Przy 15+ [Kufer Kuriera - Rodion] zadaje +25% obrażeń  
-Moneta 3: [Koniec Ataku] Jeżeli cel zostaje Ogłuszony albo ginie, zyskuje 2 [Pośpiech] w następnej turze (1 raz na turę)
+Moneta 3: [Koniec Ataku] Jeżeli cel zostaje Przełamany albo ginie, zyskuje 2 [Pośpiech] w następnej turze (1 raz na turę)
 
 #### Obrona: Sekwencja Wspierania i Sterowania Kurierem
 
@@ -1356,7 +1356,7 @@ Przy Odwrócie nakłada 1 [Wzrost Mocy Starcia] w następnej turze na 2 sojuszni
 - **Zwycięstwo EX CLEAR:** Mm~ we've got plenty of time to spare. I think we can rest up here for a meal? Guys, time to chow down!
 - **Porażka:** ... W-we gotta try this fight again now. C'mon, let's go at 'em right now. I might be late for delivery, for real... T-then...
 
-### 000 La Manchaland Księżniczka — Rodion
+### 000 Księżniczka La Manchalandu — Rodion
 
 > Jedenasta Tożsamość Rodion
 
@@ -1368,7 +1368,7 @@ Przy Odwrócie nakłada 1 [Wzrost Mocy Starcia] w następnej turze na 2 sojuszni
 | Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 4–7 / 4–7                                          |
 | Poziom obrony             | poziom +3                                                      |
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
-| Progi Oszołomienia (HP)   | 70% / 30%                                                      |
+| Progi Przełamania (HP)    | 70% / 30%                                                      |
 | Grzech wyróżniony         | Pycha                                                          |
 | Przynależność             | La_Mancha_Land                                                 |
 | Słowa kluczowe            | Krwawienie, Rozdarcie                                          |
@@ -1406,10 +1406,10 @@ Moneta 2: [Przy Trafieniu] Nakłada 1 [Rozdarcie]
 
 #### Umiejętność 2 (×2): W Deszczu Zmielonych Okruchów
 
-| Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Kłucie |          3 |         +4 |      3 |           +2 |    1 |
-|          3 | Zawiść | Kłucie |          4 |         +4 |      3 |           +2 |    1 |
+| Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Kłucie |          3 |         +4 |      3 |           +2 |    1 |
+|          3 | Zazdrość | Kłucie |          4 |         +4 |      3 |           +2 |    1 |
 
 *Od ulepszenia 1:* [Początek Walki] Sobie i Sojusznikowi z najniższym Maks. HP nakłada 1 [Wzrost Mocy Ataku], zużywa do 30 [Krwawa Uczta], nakłada 1 [Kwitnące Ciernie] za każde 10 zużytego [Krwawa Uczta] (maks. 2 razy na turę)  
 - Najpierw sojusznikom \<Krwiożerca>  
@@ -1536,7 +1536,7 @@ Gdy ta jednostka wchodzi na pole, śpiąca krew nasączająca pole bitwy wypełn
 
 #### Pasywka bojowa: Cierń Krwii
 
-*od ulepszenia 2; posiadane 3× Żądza, posiadane 2× Zawiść*
+*od ulepszenia 2; posiadane 3× Żądza, posiadane 2× Zazdrość*
 
 Gdy sojusznik (poza tą jednostką) otrzymuje obrażenia [Krwawienie] albo zużywa [Krwawa Uczta], zyskuje 1 [Kwitnące Ciernie] (maks. 3 razy na turę)  
 Odzyskuje HP równe 20% obrażeń zadanych podstawowymi Umiejętnościami (maks. 10 na Umiejętność)
@@ -1550,7 +1550,7 @@ Gdy ta jednostka wchodzi na pole, śpiąca krew nasączająca pole bitwy wypełn
 
 #### Pasywka bojowa: Cierń Krwii
 
-*od ulepszenia 4; posiadane 3× Żądza, posiadane 2× Zawiść*
+*od ulepszenia 4; posiadane 3× Żądza, posiadane 2× Zazdrość*
 
 Za każdym razem, gdy sojusznik (poza tą jednostką) otrzymuje obrażenia [Krwawienie] albo zużywa [Krwawa Uczta], zyskuje 1 [Kwitnące Ciernie] (maks. 5 razy na turę)  
 Odzyskuje HP równe 20% obrażeń zadanych podstawowymi Umiejętnościami (maks. 10 na Umiejętność)  
@@ -1558,7 +1558,7 @@ Odzyskuje HP równe 20% obrażeń zadanych podstawowymi Umiejętnościami (maks.
 
 #### Pasywka wsparcia: „Kwitnij krwią..”
 
-*od ulepszenia 3; posiadane 3× Żądza, posiadane 3× Zawiść*
+*od ulepszenia 3; posiadane 3× Żądza, posiadane 3× Zazdrość*
 
 Na koniec tury zmniejsza Moc [Krwawienie] do 6 u 1 Sojusznika z najwyższą Mocą [Krwawienie] i nakłada [Kwitnące Ciernie] równy wartości (zmniejszona Moc Krwawienia / 2) (zaokrąglone w dół)
 
@@ -1601,7 +1601,7 @@ Na koniec tury zmniejsza Moc [Krwawienie] do 6 u 1 Sojusznika z najwyższą Moc�
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–7 / 3–7                                          |
 | Poziom obrony             | poziom +0                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Pycha                                                          |
 | Przynależność             | Black_Beast_Snake, H_Corp                                      |
 | Słowa kluczowe            | Rozdarcie, Oddech                                              |
@@ -1609,10 +1609,10 @@ Na koniec tury zmniejsza Moc [Krwawienie] do 6 u 1 Sojusznika z najwyższą Moc�
 
 #### Umiejętność 1 (×3): Błysk Węża
 
-| Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Cięcie |          2 |         +4 |      2 |           +1 |    1 |
-|          3 | Zawiść | Cięcie |          3 |         +4 |      2 |           +1 |    1 |
+| Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Cięcie |          2 |         +4 |      2 |           +1 |    1 |
+|          3 | Zazdrość | Cięcie |          3 |         +4 |      2 |           +1 |    1 |
 
 *Od ulepszenia 1:* [Przy Użyciu] Zwiększa własny Licznik [Oddech] o 1  
 Moneta 1: [Przy Trafieniu] Nakłada 1 [Rozdarcie]  
@@ -1660,10 +1660,10 @@ Moneta 3: [Trafienie Krytyczne] Zyskuje 1 [Wężowe Ramię]
 
 #### Umiejętność 3 (×1): Śmiertelna Wirówka Węża
 
-| Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          3 | Posępność | Kłucie |          4 |         +4 |      3 |           +5 |    3 |
-|          4 | Posępność | Kłucie |          5 |         +4 |      3 |           +5 |    3 |
+| Ulepszenie | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          3 | Przygnębienie | Kłucie |          4 |         +4 |      3 |           +5 |    3 |
+|          4 | Przygnębienie | Kłucie |          5 |         +4 |      3 |           +5 |    3 |
 
 *Od ulepszenia 3:* [Ostrzał Bez Celowania]  
 [Przy Użyciu] Przy 10+ (suma własnej Mocy [Oddech] i Mocy [Rozdarcie] głównego celu ataku) Moc Monet +1  
@@ -1743,7 +1743,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością zada wrogowi obrażenia [Rozdarcie], 
 - **Zwycięstwo EX CLEAR:** Remember the promise ya made, m'lord? Ya know~ ya told me to complete a hundred missions, and you'd... Lord? Don't tell me you already used up all of your claims...? A-are you kidding me...? This isn't what you promised!
 - **Porażka:** ... Looks like this lord's don't got much time left, either. Well, I never expected much from him anyway. I just have to butter up our next lord. And... and one day, I'll...
 
-### 000 Lobotomy E.G.O:: Miecz Zaostrzony Łzami — Rodion
+### 000 Lobotomy E.G.O:: Miecz Hartowany Łzami — Rodion
 
 > Trzynasta Tożsamość Rodion
 
@@ -1755,18 +1755,18 @@ Gdy 1 Sojusznik z najwyższą Szybkością zada wrogowi obrażenia [Rozdarcie], 
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                          |
 | Poziom obrony             | poziom +5                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 50%                                                            |
-| Grzech wyróżniony         | Posępność                                                      |
+| Progi Przełamania (HP)    | 50%                                                            |
+| Grzech wyróżniony         | Przygnębienie                                                  |
 | Przynależność             | L_Corp                                                         |
 | Słowa kluczowe            | Ładowanie, Zatonięcie                                          |
 | Data aktualizacji         | 20250717                                                       |
 
 #### Umiejętność 1 (×3): Sanktuarium Rycerza
 
-| Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Kłucie |          3 |         +4 |      2 |           +1 |    1 |
-|          3 | Posępność | Kłucie |          4 |         +4 |      2 |           +1 |    1 |
+| Ulepszenie | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Kłucie |          3 |         +4 |      2 |           +1 |    1 |
+|          3 | Przygnębienie | Kłucie |          4 |         +4 |      2 |           +1 |    1 |
 
 *Od ulepszenia 1:* Moneta 1: [Przy Trafieniu] Nakłada 1 [Zatonięcie]  
 Moneta 2: [Przy Trafieniu] Zyskuje 2 [Głębokie Łzy]
@@ -1784,10 +1784,10 @@ Moneta 2: [Przy Trafieniu] Zyskuje 2 [Głębokie Łzy]
 
 #### Umiejętność 2 (×2): Siłą Sprawiedliwości
 
-| Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Kłucie |          3 |         +4 |      3 |           +2 |    1 |
-|          3 | Zawiść | Kłucie |          4 |         +4 |      3 |           +2 |    1 |
+| Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Kłucie |          3 |         +4 |      3 |           +2 |    1 |
+|          3 | Zazdrość | Kłucie |          4 |         +4 |      3 |           +2 |    1 |
 
 *Od ulepszenia 1:* [Przy Użyciu] Przy 15+ [Głębokie Łzy] zużywa 5 [Głębokie Łzy], aby zadać +15% obrażeń  
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Zatonięcie]  
@@ -1836,10 +1836,10 @@ Moneta 3: [Przy Trafieniu] Nakłada [Zatonięcie] równy wartości [Miecz Obroń
 
 #### Umiejętność 4 (×0): Wyblakła Wiara
 
-| Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Kłucie |          8 |         −4 |      2 |           +3 |    1 |
-|          3 | Posępność | Kłucie |         10 |         −4 |      2 |           +3 |    1 |
+| Ulepszenie | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Kłucie |          8 |         −4 |      2 |           +3 |    1 |
+|          3 | Przygnębienie | Kłucie |         10 |         −4 |      2 |           +3 |    1 |
 
 *Od ulepszenia 1:* [Przy Użyciu] Traci 7 Poczytalności  
 Moneta 1: [Przy Trafieniu] Nakłada 1 [Zatonięcie]  
@@ -1859,10 +1859,10 @@ Moneta 2: [Przy Trafieniu] Zyskuje 2 [Głębokie Łzy]
 
 #### Umiejętność 5 (×0): Mieczem Zaostrzonym Łzami
 
-| Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Kłucie |         12 |         −4 |      3 |           +4 |    1 |
-|          3 | Zawiść | Kłucie |         16 |         −4 |      3 |           +4 |    1 |
+| Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Kłucie |         12 |         −4 |      3 |           +4 |    1 |
+|          3 | Zazdrość | Kłucie |         16 |         −4 |      3 |           +4 |    1 |
 
 *Od ulepszenia 1:* [Przy Użyciu] Traci 10 Poczytalności  
 [Przy Użyciu] Przy 15+ [Głębokie Łzy] zużywa 5 [Głębokie Łzy], aby zadać +20% obrażeń  
@@ -1914,10 +1914,10 @@ Moneta 3: [Przy Trafieniu] Jeżeli ta moneta zużyła [Ostrzone Łzami], ponowni
 
 #### Obrona: Wiara Rycerza
 
-| Ulepszenie | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | obrona: blok |          3 |         +7 |      1 |           +1 |    1 |
-|          4 | Posępność | obrona: blok |          3 |        +10 |      1 |           +1 |    1 |
+| Ulepszenie | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | obrona: blok |          3 |         +7 |      1 |           +1 |    1 |
+|          4 | Przygnębienie | obrona: blok |          3 |        +10 |      1 |           +1 |    1 |
 
 *Od ulepszenia 1:* [Blok Zdatny do Starcia]  
 [Początek Walki] Zyskuje Tarczę równy (Poczytalność / 5)% Maks. HP (1 raz na turę)  
@@ -1936,10 +1936,10 @@ Moneta 1: [Moneta Niezniszczalna]
 
 #### Obrona: Zwietrzała Duma
 
-| Ulepszenie | Grzech    | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | obrona: kontra |         10 |         −4 |      2 |           +2 |    1 |
-|          4 | Posępność | obrona: kontra |         12 |         −4 |      2 |           +2 |    1 |
+| Ulepszenie | Grzech        | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | obrona: kontra |         10 |         −4 |      2 |           +2 |    1 |
+|          4 | Przygnębienie | obrona: kontra |         12 |         −4 |      2 |           +2 |    1 |
 
 *Od ulepszenia 1:* [Kontra Starciowa]  
 [Przy Użyciu] Zyskuje 3 [Głębokie Łzy] (2 razy na turę)  
@@ -2034,7 +2034,7 @@ Jeżeli ma 3 [Ostrzone Łzami]: przed trafieniem ostatniej monety podstawowej Um
 
 #### Pasywka bojowa: Czarodziejka Sprawiedliwości / Rycerz Rozpaczy
 
-*od ulepszenia 2; posiadane 3× Posępność, posiadane 3× Pycha*
+*od ulepszenia 2; posiadane 3× Przygnębienie, posiadane 3× Pycha*
 
 W stanie [Błogosławieństwo]:  
 - Otrzymuje -(Poczytalność / 2)% obrażeń HP od ataków (maks. 20%)  
@@ -2080,7 +2080,7 @@ Jeżeli ma 3 [Ostrzone Łzami]: przed trafieniem ostatniej monety podstawowej Um
 
 #### Pasywka bojowa: Czarodziejka Sprawiedliwości / Rycerz Rozpaczy
 
-*od ulepszenia 4; posiadane 3× Posępność, posiadane 3× Pycha*
+*od ulepszenia 4; posiadane 3× Przygnębienie, posiadane 3× Pycha*
 
 W stanie [Błogosławieństwo]:  
 - Otrzymuje -(Poczytalność / 2)% obrażeń HP od ataków (maks. 20%)  
@@ -2094,7 +2094,7 @@ W stanie [Rozpacz]:
 
 #### Pasywka wsparcia: Dla Wszystkich Popadających w Rozpacz...
 
-*od ulepszenia 3; posiadane 5× Posępność*
+*od ulepszenia 3; posiadane 5× Przygnębienie*
 
 Na początku walki dotyczy Sojusznika przydzielonego najwcześniej  
   
@@ -2102,7 +2102,7 @@ Przy Poczytalności -15 lub niższej Monet Minus zyskują Moc Końcowa +1
 
 #### Pasywka wsparcia: Dla Wszystkich Popadających w Rozpacz...
 
-*od ulepszenia 4; posiadane 5× Posępność*
+*od ulepszenia 4; posiadane 5× Przygnębienie*
 
 Na początku walki dotyczy Sojusznika przydzielonego najwcześniej  
   
@@ -2136,7 +2136,7 @@ Przy Poczytalności -30 lub niższej zamiast tego Monet Minus zyskują Moc Końc
 - **Zwycięstwo EX CLEAR:** ... Even I've gotten a lot better than before, I think. Speaking of which, that Abnormality... the kid she blessed is gone, right? ... I wonder if they'll let me manage her again?
 - **Porażka:** I always screw everything up... and in the end, I'll fail to protect anything. Just... just end me, please... So I can't hold a blade ever again.
 
-### 000 R Corp. 4 Pack Zespół Reniferów — Rodion
+### 000 Zespół Reniferów 4. Stada R Corp. — Rodion
 
 > Czternasta Tożsamość Rodion
 
@@ -2148,18 +2148,18 @@ Przy Poczytalności -30 lub niższej zamiast tego Monet Minus zyskują Moc Końc
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                          |
 | Poziom obrony             | poziom +1                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
-| Progi Oszołomienia (HP)   | 70% / 35%                                                      |
-| Grzech wyróżniony         | Posępność                                                      |
+| Progi Przełamania (HP)    | 70% / 35%                                                      |
+| Grzech wyróżniony         | Przygnębienie                                                  |
 | Przynależność             | R_Corp                                                         |
 | Słowa kluczowe            | Ładowanie, Zatonięcie                                          |
 | Data aktualizacji         | 20251218                                                       |
 
 #### Umiejętność 1 (×3): Energetyczne Uderzenie - „Taka cena za wysłanie nas na zmiany świąteczne!”
 
-| Ulepszenie | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Obuch |          3 |         +3 |      2 |           +2 |    1 |
-|          3 | Posępność | Obuch |          3 |         +4 |      2 |           +2 |    1 |
+| Ulepszenie | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Obuch |          3 |         +3 |      2 |           +2 |    1 |
+|          3 | Przygnębienie | Obuch |          3 |         +4 |      2 |           +2 |    1 |
 
 *Od ulepszenia 1:* Moneta 1: [Przy Trafieniu] Nakłada 1 [Zatonięcie]  
 Moneta 2: [Przy Trafieniu] Nakłada 1 [Zatonięcie]
@@ -2182,10 +2182,10 @@ Moneta 2: [Przy Trafieniu] Zwiększa własny Licznik [Ładowanie] o 2
 
 #### Umiejętność 2 (×2): Koncentracja - „Wybuchnij i błysnij kolorem świąt Bożego Narodzenia!”
 
-| Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Obuch |          4 |         +4 |      2 |           +2 |    1 |
-|          3 | Zawiść | Obuch |          4 |         +6 |      2 |           +2 |    1 |
+| Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Obuch |          4 |         +4 |      2 |           +2 |    1 |
+|          3 | Zazdrość | Obuch |          4 |         +6 |      2 |           +2 |    1 |
 
 *Od ulepszenia 1:* Moneta 1: [Przy Trafieniu] Nakłada 1 [Zatonięcie] i zwiększa Licznik [Zatonięcie] o 1
 
@@ -2219,13 +2219,13 @@ Moneta 2: [Przy Trafieniu] Przy 8+ Licznika [Ładowanie] zużywa 4 Licznika [Ła
 - Moc Monet +1  
 - Zadaje +6% obrażeń za każde 1 Licznika [Ładowanie] zużytego ponad 10 (maks. 30%)  
 Moneta 1: [Przy Trafieniu] Nakłada +3 Licznika [Zatonięcie]  
-Moneta 1: [Przy Trafieniu] Podnosi Próg Oszołomienia o 10% zadanych obrażeń  
+Moneta 1: [Przy Trafieniu] Podnosi Próg Przełamania o 10% zadanych obrażeń  
 Moneta 2: [Przy Trafieniu] Nakłada 1 [Zatonięcie]  
-Moneta 2: [Przy Trafieniu] Podnosi Próg Oszołomienia o 10% zadanych obrażeń  
+Moneta 2: [Przy Trafieniu] Podnosi Próg Przełamania o 10% zadanych obrażeń  
 Moneta 3: [Przy Trafieniu] Nakłada 1 [Zatonięcie]  
-Moneta 3: [Przy Trafieniu] Podnosi Próg Oszołomienia o 10% zadanych obrażeń  
+Moneta 3: [Przy Trafieniu] Podnosi Próg Przełamania o 10% zadanych obrażeń  
 Moneta 4: [Przy Trafieniu] Nakłada 1 [Zatonięcie]  
-Moneta 4: [Przy Trafieniu] Podnosi Próg Oszołomienia o 5% zadanych obrażeń
+Moneta 4: [Przy Trafieniu] Podnosi Próg Przełamania o 5% zadanych obrażeń
 
 *Od ulepszenia 4:* Zadaje +10% (maks. 40%) obrażeń za każde 1 [Ładowanie]  
 [Przy Użyciu] Przy 5-9 Licznika [Ładowanie]:  
@@ -2236,21 +2236,21 @@ Moneta 4: [Przy Trafieniu] Podnosi Próg Oszołomienia o 5% zadanych obrażeń
 - Moc Monet +2  
 - Zadaje +12% (maks. 60%) obrażeń za każde 1 Licznika [Ładowanie] zużytego ponad 10  
 Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Zatonięcie] o 3  
-Moneta 1: [Przy Trafieniu] Podnosi Próg Oszołomienia o 10% zadanych obrażeń  
-Moneta 1: - Przy 3+ [Ładowanie] zamiast tego Podnosi Próg Oszołomienia o 20% zadanych obrażeń  
+Moneta 1: [Przy Trafieniu] Podnosi Próg Przełamania o 10% zadanych obrażeń  
+Moneta 1: - Przy 3+ [Ładowanie] zamiast tego Podnosi Próg Przełamania o 20% zadanych obrażeń  
 Moneta 2: [Przy Trafieniu] Nakłada 1 [Zatonięcie]  
-Moneta 2: [Przy Trafieniu] Podnosi Próg Oszołomienia o 10% zadanych obrażeń  
+Moneta 2: [Przy Trafieniu] Podnosi Próg Przełamania o 10% zadanych obrażeń  
 Moneta 3: [Przy Trafieniu] Nakłada 1 [Zatonięcie]  
-Moneta 3: [Przy Trafieniu] Podnosi Próg Oszołomienia o 10% zadanych obrażeń  
+Moneta 3: [Przy Trafieniu] Podnosi Próg Przełamania o 10% zadanych obrażeń  
 Moneta 4: [Przy Trafieniu] Nakłada 1 [Zatonięcie]  
-Moneta 4: [Przy Trafieniu] Podnosi Próg Oszołomienia o 5% zadanych obrażeń
+Moneta 4: [Przy Trafieniu] Podnosi Próg Przełamania o 5% zadanych obrażeń
 
 #### Obrona: Zgęstnienie Energii - „Haha! Wszyscy lśnimy i błyszczymy!”
 
-| Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Neutral | obrona: blok |          8 |         +5 |      1 |           +2 |    1 |
-|          4 | Zawiść  | obrona: blok |         10 |         +5 |      1 |           +2 |    1 |
+| Ulepszenie | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Neutral  | obrona: blok |          8 |         +5 |      1 |           +2 |    1 |
+|          4 | Zazdrość | obrona: blok |         10 |         +5 |      1 |           +2 |    1 |
 
 *Od ulepszenia 1:* [Przy Użyciu] Zwiększa własny Licznik [Ładowanie] o 3 (1 raz na turę)
 
@@ -2259,7 +2259,7 @@ Moneta 4: [Przy Trafieniu] Podnosi Próg Oszołomienia o 5% zadanych obrażeń
 
 #### Pasywka bojowa: Wesołe Rogi
 
-*od ulepszenia 2; posiadane 2× Posępność, posiadane 2× Zawiść*
+*od ulepszenia 2; posiadane 2× Przygnębienie, posiadane 2× Zazdrość*
 
 Za każde łączne zużycie 10 własnego Licznika [Ładowanie] podczas walki zyskuje 1 [Ładowanie]  
   
@@ -2267,7 +2267,7 @@ Przy użyciu podstawowej Umiejętności ataku nakładającej Moc Zatonięcia, je
 
 #### Pasywka bojowa: Wesołe Rogi
 
-*od ulepszenia 4; posiadane 2× Posępność, posiadane 2× Zawiść*
+*od ulepszenia 4; posiadane 2× Przygnębienie, posiadane 2× Zazdrość*
 
 Za każde łączne zużycie 10 własnego Licznika [Ładowanie] podczas walki zyskuje 1 [Ładowanie]  
   
@@ -2277,7 +2277,7 @@ Przy HP poniżej 35% podstawowe Umiejętności ataku zyskują Moc Końcowa +1
 
 #### Pasywka wsparcia: Kolęda Umierających Towarzyszy
 
-*od ulepszenia 3; posiadane 4× Posępność*
+*od ulepszenia 3; posiadane 4× Przygnębienie*
 
 1 Sojusznik z najniższą Poczytalnością: Umiejętności zużywające [Ładowanie] albo Unikalne Ładowanie i mające efekty nakładające [Zatonięcie] wrogom zadają +10% obrażeń (z wyłączeniem Umiejętności E.G.O)
 
@@ -2308,7 +2308,7 @@ Przy HP poniżej 35% podstawowe Umiejętności ataku zyskują Moc Końcowa +1
 - **Zwycięstwo EX CLEAR:** Ooh...? Hey, we wrapped that up ahead of schedule! Y-you guys aren't all tuckered out, right? Let's head back for the Christmas feast! We just gotta reheat 'em a little, y'know...! C'mon, move your butts! We still got, like, 3 hours' til Christmas ends!
 - **Porażka:** Agh... nngh... my antlers... my head... they hurt so much... They're all gone... it's so... silent... Everyone's dead... even the guys... on my team... Was I the one who...? Ah... ahh...! Arrrgggh!!!
 
-### 000 Dom Ringu Fowizmu Docent — Rodion
+### 000 Docent fowizmu Serdecznego Palca — Rodion
 
 > Piętnasta Tożsamość Rodion
 
@@ -2320,7 +2320,7 @@ Przy HP poniżej 35% podstawowe Umiejętności ataku zyskują Moc Końcowa +1
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                          |
 | Poziom obrony             | poziom +0                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
-| Progi Oszołomienia (HP)   | 60% / 30%                                                      |
+| Progi Przełamania (HP)    | 60% / 30%                                                      |
 | Grzech wyróżniony         | Obżar.                                                         |
 | Przynależność             | Ring_Finger, Ring_Finger_Fauvism                               |
 | Słowa kluczowe            | Krwawienie, Zatonięcie                                         |
@@ -2328,11 +2328,11 @@ Przy HP poniżej 35% podstawowe Umiejętności ataku zyskują Moc Końcowa +1
 
 #### Umiejętność 1 (×3): Gwałtowne Przemalowanie
 
-| Ulepszenie | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Obuch |          5 |         +6 |      1 |           +2 |    1 |
-|          3 | Posępność | Obuch |          6 |         +6 |      1 |           +2 |    1 |
-|          4 | Posępność | Obuch |          6 |         +7 |      1 |           +2 |    1 |
+| Ulepszenie | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Obuch |          5 |         +6 |      1 |           +2 |    1 |
+|          3 | Przygnębienie | Obuch |          6 |         +6 |      1 |           +2 |    1 |
+|          4 | Przygnębienie | Obuch |          6 |         +7 |      1 |           +2 |    1 |
 
 *Od ulepszenia 1:* Jeżeli cel ma [Palette Vibrante], zadaje +20% obrażeń  
 Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Krwawienie]  
@@ -2355,11 +2355,11 @@ Moneta 1: [Przy Trafieniu] Nakłada 1 [Rwana Barwa [Rouge]]
 
 #### Umiejętność 2 (×2): Wyraz Barw Podstawowych
 
-| Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Obuch |          4 |         +4 |      2 |           +3 |    1 |
-|          3 | Zawiść | Obuch |          4 |         +5 |      2 |           +3 |    1 |
-|          4 | Zawiść | Obuch |          4 |         +6 |      2 |           +3 |    1 |
+| Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Obuch |          4 |         +4 |      2 |           +3 |    1 |
+|          3 | Zazdrość | Obuch |          4 |         +5 |      2 |           +3 |    1 |
+|          4 | Zazdrość | Obuch |          4 |         +6 |      2 |           +3 |    1 |
 
 *Od ulepszenia 1:* Jeżeli cel ma [Palette Vibrante], zadaje +20% obrażeń  
 Moneta 1: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
@@ -2600,7 +2600,7 @@ Nakłada poniższe efekty na Tożsamość przydzieloną najwcześniej na pozycji
 - **Zwycięstwo EX CLEAR:** Rough, jagged arc... and scars like threads ripped loose from a seam. Hang on, does that mean the House of Spiders actually did it? Okay, this isn't the time to be loitering here... The Maestro needs to hear this. Somewhere in this Corridor... there's a magnum opus that every Finger'll be drooling to get their hands on.
 - **Porażka:** Merde! This doesn't make any sense! I know Corporism's washed-up, but how could a Maestro's gallery be filled with mass-produced trash...? Going back empty-handed's kinda lame, though... Ah! I should probably pick up some usable tools at least. Mediocre ones too, if we can attach some kinda story to tug at the heartstrings.
 
-### 000 Dom Pajęczyn: Abi Kciuka — Rodion
+### 000 Dom Pająków: Piastun z Kciuka — Rodion
 
 > Szesnasta Tożsamość Rodion
 
@@ -2612,7 +2612,7 @@ Nakłada poniższe efekty na Tożsamość przydzieloną najwcześniej na pozycji
 | Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                                          |
 | Poziom obrony             | poziom +0                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 60%                                                            |
+| Progi Przełamania (HP)    | 60%                                                            |
 | Grzech wyróżniony         | Lenistwo                                                       |
 | Przynależność             | Thumb_Finger, Spider_House, Sevenfamilies_Canceled             |
 | Słowa kluczowe            | Podpalenie, Wstrząs                                            |
@@ -2854,10 +2854,10 @@ Moneta 2: [Przy Trafieniu] Nakłada 1 [Wstrząs]
 
 #### Obrona: Przeczuwanie
 
-| Ulepszenie | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Neutral   | obrona: unik |          3 |         +7 |      1 |           +2 |    1 |
-|          4 | Posępność | obrona: unik |          3 |         +7 |      1 |           +2 |    1 |
+| Ulepszenie | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Neutral       | obrona: unik |          3 |         +7 |      1 |           +2 |    1 |
+|          4 | Przygnębienie | obrona: unik |          3 |         +7 |      1 |           +2 |    1 |
 
 *Od ulepszenia 1:* Przy skutecznym uniku wszystkich monet Umiejętności atakuje nieoparciego agresora „Sezionatura di Coniglio” (1 raz na turę)  
 Moc Monet +1 za każde 2 stosy [Oko Prekognicji] (maks. 4)  
@@ -2892,10 +2892,10 @@ Przy posiadaniu [Oko Prekognicji] uruchamia poniższe efekty:
   
 Poniższe warunki powodują zyskanie [Serce (心) - Hańba] w następnej turze:  
 - Jeżeli stos [Oko Prekognicji] spadnie do 0  
-- Jeżeli zostanie Ogłuszona  
+- Jeżeli zostanie Przełamana  
 - Jeżeli Dom Pajęczyn: Uczeń Kciuka Heathcliff ginie (jeżeli ta Tożsamość już nie żyje, gdy ta jednostka Wchodzi z rezerwy, zyskuje [Serce (心) - Hańba] na początku tury)  
   
-Na koniec tury, jeżeli po raz pierwszy w tym spotkaniu zostaje Ogłuszona, dochodzi z Ogłuszenia (z wyłączeniem wymuszonego Ogłuszenia)
+Na koniec tury, jeżeli po raz pierwszy w tym spotkaniu zostaje Przełamana, dochodzi z Przełamania (z wyłączeniem wymuszonego Przełamania)
 
 #### Pasywka bojowa: Wstyd Rodu Bognatelli
 
@@ -2935,10 +2935,10 @@ Przy posiadaniu [Oko Prekognicji] uruchamia poniższe efekty:
   
 Poniższe warunki powodują zyskanie [Serce (心) - Hańba] w następnej turze:  
 - Jeżeli stos [Oko Prekognicji] spadnie do 0  
-- Jeżeli zostanie Ogłuszona  
+- Jeżeli zostanie Przełamana  
 - Jeżeli Dom Pajęczyn: Uczeń Kciuka Heathcliff ginie (jeżeli ta Tożsamość już nie żyje, gdy ta jednostka Wchodzi z rezerwy, zyskuje [Serce (心) - Hańba] na początku tury)  
   
-Na koniec tury, jeżeli po raz pierwszy w tym spotkaniu zostaje Ogłuszona, dochodzi z Ogłuszenia (z wyłączeniem wymuszonego Ogłuszenia)
+Na koniec tury, jeżeli po raz pierwszy w tym spotkaniu zostaje Przełamana, dochodzi z Przełamania (z wyłączeniem wymuszonego Przełamania)
 
 #### Pasywka bojowa: Wstyd Rodu Bognatelli
 
@@ -2991,10 +2991,10 @@ Na koniec tury, w której [Oko Prekognicji] zamieniło się w [Oko Prekognicji -
   
 Poniższe warunki powodują zyskanie [Serce (心) - Hańba] w następnej turze:  
 - Jeżeli stos [Oko Prekognicji] spadnie do 0  
-- Jeżeli zostanie Ogłuszona  
+- Jeżeli zostanie Przełamana  
 - Jeżeli Dom Pajęczyn: Uczeń Kciuka Heathcliff ginie (jeżeli ta Tożsamość już nie żyje, gdy ta jednostka Wchodzi z rezerwy, zyskuje [Serce (心) - Hańba] na początku tury)  
   
-Na koniec tury, jeżeli po raz pierwszy w tym spotkaniu zostaje Ogłuszona obrażeniami, dochodzi z Ogłuszenia (z wyłączeniem wymuszonego Ogłuszenia)
+Na koniec tury, jeżeli po raz pierwszy w tym spotkaniu zostaje Przełamana obrażeniami, dochodzi z Przełamania (z wyłączeniem wymuszonego Przełamania)
 
 #### Pasywka bojowa: Wstyd Rodu Bognatelli
 
@@ -3059,7 +3059,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością wywołuje [Wybuch Wstrząsu] na wrogu
 - **Zwycięstwo EX CLEAR:** ... What, surprised? Told ya, didn't I? I don't lose duels. Never have, never will.
 - **Porażka:** You... you little...! Heathcliff... You... You dare betray me, after everything...? Gah...
 
-### 000 Haute Couture:: Pracownia Przeróbek — Rodion
+### 000 Haute Couture:: Pracownia przeróbek — Rodion
 
 > Siedemnasta Tożsamość Rodion
 
@@ -3071,7 +3071,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością wywołuje [Wybuch Wstrząsu] na wrogu
 | Szybkość (ulepszenia 1–4) | 2–6 / 4–6 / 4–7 / 4–7                                          |
 | Poziom obrony             | poziom +3                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
-| Progi Oszołomienia (HP)   | 70% / 30%                                                      |
+| Progi Przełamania (HP)    | 70% / 30%                                                      |
 | Grzech wyróżniony         | Pycha                                                          |
 | Przynależność             | Sisyphe                                                        |
 | Słowa kluczowe            | Ładowanie, Wstrząs                                             |
@@ -3093,7 +3093,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością wywołuje [Wybuch Wstrząsu] na wrogu
 [Koniec Ataku] Jeżeli celem jest sojusznik, uruchamia poniższe efekty (1 raz na turę):  
 - Nakłada Tarczę równą 5% Maks. HP (min. 1)  
 - Nakłada 1 [Drugie Cięcie]  
-- Jeżeli celem jest [Osobowość Ładowania], nakłada 1 [Wzrost Mocy Ataku]
+- Jeżeli celem jest [Tożsamość Ładowania], nakłada 1 [Wzrost Mocy Ataku]
 
 *Od ulepszenia 2:* [Niestarciowy]  
 [Stały Cel]  
@@ -3103,7 +3103,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością wywołuje [Wybuch Wstrząsu] na wrogu
 [Koniec Ataku] Jeżeli celem jest sojusznik, uruchamia poniższe efekty (1 raz na turę):  
 - Nakłada Tarczę równą 5% Maks. HP (min. 1)  
 - Nakłada 1 [Drugie Cięcie]  
-- Jeżeli celem jest [Osobowość Ładowania], nakłada 1 [Wzrost Mocy Ataku]
+- Jeżeli celem jest [Tożsamość Ładowania], nakłada 1 [Wzrost Mocy Ataku]
 
 *Od ulepszenia 4:* [Niestarciowy]  
 [Stały Cel]  
@@ -3113,19 +3113,19 @@ Gdy 1 Sojusznik z najwyższą Szybkością wywołuje [Wybuch Wstrząsu] na wrogu
 [Koniec Ataku] Jeżeli celem jest sojusznik, uruchamia poniższe efekty (2 razy na turę):  
 - Nakłada Tarczę równą 10% Maks. HP (min. 1)  
 - Nakłada 1 [Drugie Cięcie]  
-- Jeżeli celem jest [Osobowość Ładowania], nakłada 2 [Wzrost Mocy Ataku]
+- Jeżeli celem jest [Tożsamość Ładowania], nakłada 2 [Wzrost Mocy Ataku]
 
 #### Umiejętność 2 (×2): Przypięcie i Docinanie według Szablonów
 
-| Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Cięcie |          3 |         +4 |      3 |           +2 |    1 |
-|          3 | Zawiść | Cięcie |          4 |         +4 |      3 |           +2 |    1 |
+| Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Cięcie |          3 |         +4 |      3 |           +2 |    1 |
+|          3 | Zazdrość | Cięcie |          4 |         +4 |      3 |           +2 |    1 |
 
 *Od ulepszenia 1:* [Początek Walki] Nakłada poniższe efekty na 1 Sojusznika przydzielonego najwcześniej na pozycji (poza tą jednostką; najpierw Tożsamości Ładunkowe; 1 raz na turę):  
 - Nakłada 2 [Wzrost Poziomu Ataku]  
 - Nakłada Tarczę równą 5% Maks. HP (min. 1)  
-- Jeżeli ta Tożsamość jest [Osobowość Ładowania], dodatkowo nakłada 1 [Wzrost Poziomu Ataku] i Tarczę równą 5% Maks. HP  
+- Jeżeli ta Tożsamość jest [Tożsamość Ładowania], dodatkowo nakłada 1 [Wzrost Poziomu Ataku] i Tarczę równą 5% Maks. HP  
   
 [Przy Użyciu] Jeżeli cel ma 6+ Mocy [Wstrząs], Moc Monet +1  
 [Przy Użyciu] Zużywa 5 Licznika [Bezwładność Dryfu], aby zyskać Moc Końcowa +2  
@@ -3136,7 +3136,7 @@ Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstr
 *Od ulepszenia 2:* [Początek Walki] Nakłada poniższe efekty na siebie i 1 Sojusznika przydzielonego najwcześniej na pozycji (poza tą jednostką; najpierw Tożsamości Ładunkowe; 1 raz na turę):  
 - Nakłada 2 [Wzrost Poziomu Ataku]  
 - Nakłada Tarczę równą 5% Maks. HP (min. 1)  
-- Jeżeli ta Tożsamość jest [Osobowość Ładowania], dodatkowo nakłada 1 [Wzrost Poziomu Ataku] i Tarczę równą 5% Maks. HP  
+- Jeżeli ta Tożsamość jest [Tożsamość Ładowania], dodatkowo nakłada 1 [Wzrost Poziomu Ataku] i Tarczę równą 5% Maks. HP  
   
 [Przy Użyciu] Jeżeli cel ma 6+ Mocy [Wstrząs], Moc Monet +1  
 [Przy Użyciu] Zużywa 5 Licznika [Bezwładność Dryfu], aby zyskać Moc Końcowa +2  
@@ -3147,7 +3147,7 @@ Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstr
 *Od ulepszenia 4:* [Początek Walki] Nakłada poniższe efekty na siebie, 1 Sojusznika przydzielonego najwcześniej na pozycji (poza tą jednostką; najpierw Tożsamości Ładunkowe) i 1 Sojusznika z najniższym procentem obecnego HP (1 raz na turę):  
 - Nakłada 2 [Wzrost Poziomu Ataku]  
 - Nakłada Tarczę równą 5% Maks. HP (min. 1)  
-- Jeżeli ten sojusznik jest [Osobowość Ładowania], dodatkowo nakłada 1 [Wzrost Poziomu Ataku] i Tarczę równą 5% Maks. HP  
+- Jeżeli ten sojusznik jest [Tożsamość Ładowania], dodatkowo nakłada 1 [Wzrost Poziomu Ataku] i Tarczę równą 5% Maks. HP  
   
 [Przy Użyciu] Moc Monet +1 za każde 6 Mocy [Wstrząs] celu (maks. 2)  
 [Przy Użyciu] Zużywa 5 Licznika [Bezwładność Dryfu], aby zyskać Moc Końcowa +2  
@@ -3264,7 +3264,7 @@ Na koniec ataku innego sojusznika z [Drugie Cięcie] stosuje „Wycenianie Szabl
 
 #### Pasywka bojowa: Blask Kwiatowych Nożyc w Pracowni Przeróbek
 
-*od ulepszenia 2; posiadane 2× Lenistwo, posiadane 1× Zawiść*
+*od ulepszenia 2; posiadane 2× Lenistwo, posiadane 1× Zazdrość*
 
 Na koniec tury zyskuje Tarczę w następnej turze równy Licznikowi [Bezwładność Dryfu]  
 Przy 2+/3+/5+ Mocy [Bezwładność Dryfu] podstawowe Umiejętności zyskują Moc Końcowa +1/+2/+3

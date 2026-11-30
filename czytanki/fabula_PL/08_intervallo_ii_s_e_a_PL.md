@@ -8,7 +8,7 @@
 
 ### Etap 1 · Morze!
 
-*Miejsce: Wnętrze Mefistofelesa*
+*Miejsce: Wnętrze Mephistophelesa*
 
 > Po długiej podróży tunelem dotarliśmy wreszcie nad tak zwane Wielkie Jezioro.
 > Na widok rozległego błękitnego brzegu Grzesznicy z przejęciem zaczęli snuć plany plażowego wypoczynku.
@@ -205,7 +205,7 @@ But nothing good could ever come out of this conversation, so I decided to table
 *Miejsce: Warsztat Szkutniczy Molar*
 
 > Dwójka imieniem Mika i Rain najwyraźniej już na nas czekała — widać LCCB uprzedziło ich o naszym przybyciu.
-> Aby dotrzeć do kolejnego celu, musimy przebudować tutaj Mefistofelesa.
+> Aby dotrzeć do kolejnego celu, musimy przebudować tutaj Mephistophelesa.
 
 *— Przed walką —*
 
@@ -729,7 +729,7 @@ Mephistopheles' mise à mer was entering its final stages.
 
 *Miejsce: Warsztat Szkutniczy Molar*
 
-> Choć między nami wciąż nic się nie wyjaśniło, przebudowa Mefistofelesa dobiegła niemal końca.
+> Choć między nami wciąż nic się nie wyjaśniło, przebudowa Mephistophelesa dobiegła niemal końca.
 > Mika z poważną miną poprosiła, bym zebrał wszystkich na rejs próbny.
 > Cieszę się z ukończenia prac… ale czy naprawdę możemy ruszać dalej w takim stanie?
 

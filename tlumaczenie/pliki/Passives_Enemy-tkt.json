@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=9014201].desc": {
-      "pl": "na początku tury, jeżeli ta jednostka jest Oszołamiona, zyskuje +3 Licznika [TimeRentalTwo].",
+      "pl": "na początku tury, jeżeli ta jednostka jest Przełamana, zyskuje +3 Licznika [TimeRentalTwo].",
       "kr_sha256": "889e2ac5dc52063558ee7e48c26cd2fb1abd18c200469a37fb9f10bfa9d7f14c",
       "en_sha256": "7021aa81fb0110f125e1016280219981438acfb32fefcb3afe70d44828486d4d",
       "origin": "ai"
@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=9014202].desc": {
-      "pl": "na koniec tury, jeżeli HP wynosi od 16% do 20%, natychmiast przywraca 60% Maks. HP i dochodzi do siebie z Oszołamienia. (maks. 1 raz)",
+      "pl": "na koniec tury, jeżeli HP wynosi od 16% do 20%, natychmiast przywraca 60% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)",
       "kr_sha256": "d59ece71b0c4b1fb82043743e7e6d7c1440afc3b7f026d78f2b2d904089284f0",
       "en_sha256": "b73ba1646e83c975bd48a8d2e808287476c46a6935a71980b1827ac2dc732ebf",
       "origin": "ai"
@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=9014301].desc": {
-      "pl": "na koniec tury, jeżeli HP wynosi od 10% do 20%, natychmiast przywraca 80% Maks. HP i dochodzi do siebie z Oszołamienia. (maks. 1 raz)",
+      "pl": "na koniec tury, jeżeli HP wynosi od 10% do 20%, natychmiast przywraca 80% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)",
       "kr_sha256": "5a4efa50a3a46d81829b5c90b267c78aeee8aed45e850f8d6e629b29947f7b3c",
       "en_sha256": "0124c12ec862cbed3f683961c3fe06b0f6aa9e23e75ba8569a43f83ea0e6bbe4",
       "origin": "ai"
@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=9101701].desc": {
-      "pl": "jeżeli cel staje się Oszołamiony od ataku tej jednostki lub [VibrationExplosion], wszyscy sojusznicy przywracają 10 Poczytalności",
+      "pl": "jeżeli cel staje się Przełamany od ataku tej jednostki lub [VibrationExplosion], wszyscy sojusznicy przywracają 10 Poczytalności",
       "kr_sha256": "b8372dac75812dc861dbc747e874b1d4127369bf931c9b683f4fb6a9d68440e2",
       "en_sha256": "795e4422ae80634f2b96cf784960f570b16c0a805819b3cd9c641e60c59eb471",
       "origin": "ai"

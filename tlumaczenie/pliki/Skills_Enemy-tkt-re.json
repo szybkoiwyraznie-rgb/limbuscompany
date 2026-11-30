@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=9102405].levelList[level=1].desc": {
-      "pl": "priorytet: cele z [VibrationCollapse]\n[WhenUse] nakłada Licznik [Vibration] równy Licznikowi [Vibration] na sobie wszystkim pozostałym sojusznikom\n[WhenUse] uruchamia [Switch_Vibration] na wszystkich sojusznikach (łącznie z tą jednostką), zamieniając ich [Vibration] w [VibrationDistribution]\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "priorytet: cele z [VibrationCollapse]\n[WhenUse] nakłada Licznik [Vibration] równy Licznikowi [Vibration] na sobie wszystkim pozostałym sojusznikom\n[WhenUse] uruchamia [Switch_Vibration] na wszystkich sojusznikach (łącznie z tą jednostką), zamieniając ich [Vibration] w [VibrationDistribution]\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "5bf7c4e2d21361b1d9078e61e723b4ab8444f0b67877d186d52a159f2a3f766b",
       "en_sha256": "62aaa5dae01e543653c9b7630f09c33f5f51d159e67fdf40211e9056605c8916",
       "origin": "ai"

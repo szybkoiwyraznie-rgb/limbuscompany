@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=AlriuneEGOThey].desc": {
-      "pl": "- Maks.: 30\n- Przy otrzymaniu obrażeń Zatonięciem wartość rośnie o 1\n- Przy Wybuchu Wstrząsu nadaje 1-2 Pogłosów 3 losowym sojusznikom poza sobą (w przypadku Anomalii: częściom)\n- Przy maksymalnej wartości zyskuje 2 Wstrząsu i wywołuje Wybuch Wstrząsu, otrzymuje obrażenia Posępnością równe własnemu Zatonięciu, po czym Pogłos znika. Do końca tury nie może zyskać Pogłosu\n- Po śmierci losowo rozdziela połowę swojego Pogłosu między sojuszników (zaokrąglona w dół)",
+      "pl": "- Maks.: 30\n- Przy otrzymaniu obrażeń Zatonięciem wartość rośnie o 1\n- Przy Wybuchu Wstrząsu nadaje 1-2 Pogłosów 3 losowym sojusznikom poza sobą (w przypadku Anomalii: częściom)\n- Przy maksymalnej wartości zyskuje 2 Wstrząsu i wywołuje Wybuch Wstrząsu, otrzymuje obrażenia Przygnębieniem równe własnemu Zatonięciu, po czym Pogłos znika. Do końca tury nie może zyskać Pogłosu\n- Po śmierci losowo rozdziela połowę swojego Pogłosu między sojuszników (zaokrąglona w dół)",
       "kr_sha256": "7be228353e1ebb0306fb3a4e5339ad57a6c0e45a3137046cc05c7f9f0973d3fb",
       "en_sha256": "c510123efda55a5a1ec6337ca06df573c0dfc8e7793e7ce237fb28b18f367150",
       "origin": "ai"
@@ -439,85 +439,85 @@
       "origin": "ai"
     },
     "dataList[id=AzureDamageDown].desc": {
-      "pl": "W tej turze zadawane obrażenia Umiejętnościami Posępności maleją proporcjonalnie do wartości efektu (maks. 10)",
+      "pl": "W tej turze zadawane obrażenia Umiejętnościami Przygnębienia maleją proporcjonalnie do wartości efektu (maks. 10)",
       "kr_sha256": "c65ac757722d6fa11a8caeb4e8acbc0fedeadea104c5664818e27e899bd622dd",
       "en_sha256": "364c6d55fbc2793de5df7ae30e9b4268439d7afe428249325047fdda533f1776",
       "origin": "ai"
     },
     "dataList[id=AzureDamageDown].name": {
-      "pl": "Spadek Obrażeń Posępności",
+      "pl": "Spadek Obrażeń Przygnębienia",
       "kr_sha256": "2c423bd6cfd7d987477e58f70e8270fb6b1f430de559f239a52dc218e1d1e390",
       "en_sha256": "d541783d433653d48b7f6506a4c27ea1d6aa2000e55f738ad8610d6030c542ee",
       "origin": "ai"
     },
     "dataList[id=AzureDamageUp].desc": {
-      "pl": "W tej turze zadawane obrażenia Umiejętnościami Posępności rosną proporcjonalnie do wartości efektu (maks. 10)",
+      "pl": "W tej turze zadawane obrażenia Umiejętnościami Przygnębienia rosną proporcjonalnie do wartości efektu (maks. 10)",
       "kr_sha256": "2bf23a8d911c3e4f674e052227b448c40b2517d2ead2a809f6b2b45b9ea56828",
       "en_sha256": "454270455204396c7c7d97d3c89bbdae0437537f3a1beef0a6dc8efc5b2e47af",
       "origin": "ai"
     },
     "dataList[id=AzureDamageUp].name": {
-      "pl": "Wzrost Obrażeń Posępności",
+      "pl": "Wzrost Obrażeń Przygnębienia",
       "kr_sha256": "722a31499142cd3a368ffd56659676af7ef16928b459f11f00adc5bab99b9182",
       "en_sha256": "cdb007f034df9ecf8ab27ad17159c6583f9f2eeff990129632cd8428071f70d4",
       "origin": "ai"
     },
     "dataList[id=AzureResistDown].desc": {
-      "pl": "Zwiększa Odporność celu na Posępność o (stosy x 0,1)",
+      "pl": "Zwiększa Odporność celu na Przygnębienie o (stosy x 0,1)",
       "kr_sha256": "10eb7936412c89fcdea69cc7e5fd4740df44757de893188ca3492747e76586cd",
       "en_sha256": "3ff889ceafdba7e4b4eaa41619ec56382f6b8caa01aa7fef617bd08ffefae8db",
       "origin": "ai"
     },
     "dataList[id=AzureResistDown].name": {
-      "pl": "Osłabienie Odporności na Posępność",
+      "pl": "Osłabienie Odporności na Przygnębienie",
       "kr_sha256": "420098dcf77fd60423d4aa526ff41e7e99032c01c27137aadbf8b7658b6fc6b7",
       "en_sha256": "236507e3b03bae74326de82542b777b706dfb0b5c3bf4cdee6d99da0905d466d",
       "origin": "ai"
     },
     "dataList[id=AzureResistUp].desc": {
-      "pl": "Zmniejsza Odporność celu na Posępność o (stosy x 0,1)",
+      "pl": "Zmniejsza Odporność celu na Przygnębienie o (stosy x 0,1)",
       "kr_sha256": "8a3a373a1377a6ce9167fefbea4774e613eb9543d428e6ffcba02e4f44e630fe",
       "en_sha256": "acecbcc517e682c20305e7f7ef4be06dd008bcb42d835c95efc1d4fb2306cde5",
       "origin": "ai"
     },
     "dataList[id=AzureResistUp].name": {
-      "pl": "Wzmocnienie Odporności na Posępność",
+      "pl": "Wzmocnienie Odporności na Przygnębienie",
       "kr_sha256": "ba656bfbe9bb10a9eab8ebc8d4464ab9013c5db1a963f5f517710b35704ff9b5",
       "en_sha256": "84a432a6675e3c5401192eb5b7dfa6edfb463624612d044a4061f9886297c0e4",
       "origin": "ai"
     },
     "dataList[id=AzureResultUp].desc": {
-      "pl": "W tej turze Moc Końcowa Umiejętności Posępności rośnie o wartość efektu",
+      "pl": "W tej turze Moc Końcowa Umiejętności Przygnębienia rośnie o wartość efektu",
       "kr_sha256": "30b8825386b15b33c17c24316f7c337ae9db27c0f8d9289dd7ab68a4d86c9884",
       "en_sha256": "89262b291b30cea7ed22c0e8c4b8a0e66fb9acbeb6685ec8f69fefda755ed9e1",
       "origin": "ai"
     },
     "dataList[id=AzureResultUp].name": {
-      "pl": "Wzrost Mocy Posępności",
+      "pl": "Wzrost Mocy Przygnębienia",
       "kr_sha256": "9abaac62d07dd6ce98226fc0cb4b4bc6e942b6f1ff6435a818a15c059628057f",
       "en_sha256": "227f4868e794ee4c485f6d0db57b62dbfdecad63c3233ce685db6def4520c802",
       "origin": "ai"
     },
     "dataList[id=AzureTakeDamageDown].desc": {
-      "pl": "W tej turze otrzymywane obrażenia od Umiejętności Posępności maleją proporcjonalnie do wartości efektu (maks. 10)",
+      "pl": "W tej turze otrzymywane obrażenia od Umiejętności Przygnębienia maleją proporcjonalnie do wartości efektu (maks. 10)",
       "kr_sha256": "4195199ea250b050a68e1cfe79e74957d5318d30f31c1b8ab12a6d093251f009",
       "en_sha256": "a13743c7fad426fc68da2a65eca41b8e1f6a5ae1d518aec189d20a050b0a6030",
       "origin": "ai"
     },
     "dataList[id=AzureTakeDamageDown].name": {
-      "pl": "Ochrona przed Posępnością",
+      "pl": "Ochrona przed Przygnębieniem",
       "kr_sha256": "018baf8be15d7684fb87aa2ead90d39b1ef6c1e409aa20fb2df75449bd94ac6b",
       "en_sha256": "a7a61128711c3894e69f1f7e675c28ba5e879e5fb502766a0c1ccdd3566b3ecc",
       "origin": "ai"
     },
     "dataList[id=AzureTakeDamageUp].desc": {
-      "pl": "W tej turze otrzymywane obrażenia od Umiejętności Posępności rosną proporcjonalnie do wartości efektu (maks. 10)",
+      "pl": "W tej turze otrzymywane obrażenia od Umiejętności Przygnębienia rosną proporcjonalnie do wartości efektu (maks. 10)",
       "kr_sha256": "abf5eb49ce5dc1c60e4fdf1acc609aced251f4bb528c3c202597998761a775e4",
       "en_sha256": "9ecda2800a717a6873cb38c75161ebbae7d8c5164c948a614bedae7390f11353",
       "origin": "ai"
     },
     "dataList[id=AzureTakeDamageUp].name": {
-      "pl": "Wrażliwość na Posępność",
+      "pl": "Wrażliwość na Przygnębienie",
       "kr_sha256": "0ea17714255f82f47533a3c1da8ef600ed41e2d88b0ea1c251206f785d321bd7",
       "en_sha256": "8bd8219fd929ff2cc32eed8873167081b859188cdfac9a04390dcbe4b1484a52",
       "origin": "ai"
@@ -529,7 +529,7 @@
       "origin": "ai"
     },
     "dataList[id=BattleFieldKnow].desc": {
-      "pl": "- Maks.: 5\n- Przy zyskiwaniu wartości tego efektu zyskuje 1 Licznik Oddechu\n- Na koniec tury zyskuje Liczniki Oddechu równe wartości\n- Na początku tury, jeśli jednostka jest Oszołomiona, dochodzi do siebie z Oszołomienia (2 razy na walkę, poza wymuszonym Oszołomieniem)\n- Bazowe Umiejętności ataku zyskują następujące efekty zależnie od wartości:\n· 2 lub więcej: przy użyciu Umiejętności zadaje wrogom +(30 / liczba monet)% obrażeń (zaokrąglona w dół)\n· 3 lub więcej: Moc Monety +1; przy użyciu Umiejętności ostatnia moneta staje się Niezniszczalną Monetą\n· 4 lub więcej: przy użyciu Umiejętności zadaje wrogom +(30 / liczba monet)% obrażeń (zaokrąglona w dół)\n· 5 lub więcej: od początku do końca ataku odporność celu na Przebicie +0.1\n- O tym, czy aktywują się efekty zwiększające obrażenia i zamiany na Niezniszczalne Monety, decyduje wartość bezpośrednio przed użyciem Umiejętności",
+      "pl": "- Maks.: 5\n- Przy zyskiwaniu wartości tego efektu zyskuje 1 Licznik Oddechu\n- Na koniec tury zyskuje Liczniki Oddechu równe wartości\n- Na początku tury, jeśli jednostka jest Przełamana, dochodzi do siebie z Przełamania (2 razy na walkę, poza wymuszonym Przełamaniem)\n- Bazowe Umiejętności ataku zyskują następujące efekty zależnie od wartości:\n· 2 lub więcej: przy użyciu Umiejętności zadaje wrogom +(30 / liczba monet)% obrażeń (zaokrąglona w dół)\n· 3 lub więcej: Moc Monety +1; przy użyciu Umiejętności ostatnia moneta staje się Niezniszczalną Monetą\n· 4 lub więcej: przy użyciu Umiejętności zadaje wrogom +(30 / liczba monet)% obrażeń (zaokrąglona w dół)\n· 5 lub więcej: od początku do końca ataku odporność celu na Przebicie +0.1\n- O tym, czy aktywują się efekty zwiększające obrażenia i zamiany na Niezniszczalne Monety, decyduje wartość bezpośrednio przed użyciem Umiejętności",
       "kr_sha256": "fd61dcc91f5eb551009ace153034ad0da1cbb8d2f2ccc3ed523018a964e6f67b",
       "en_sha256": "14422d4fc0fc71562d0cfe40a4de3f681887c4f16dcd347b6d9d89b3399f0bf9",
       "origin": "ai"
@@ -625,7 +625,7 @@
       "origin": "ai"
     },
     "dataList[id=BlackCloudBlade].name": {
-      "pl": "Ostrze Czarnej Chmury",
+      "pl": "Kokuuntō",
       "kr_sha256": "84160b15fea33de16a223dd7718e4e4519dc6f45f1b4d2d55893d6502d3af9ad",
       "en_sha256": "73d0f8c98753701fd9a5a9a0bee5c8ee6a5f58c657426d70b7bb32e23d8b9959",
       "origin": "ai"
@@ -637,7 +637,7 @@
       "origin": "ai"
     },
     "dataList[id=BlackCloud].desc": {
-      "pl": "Maks.: 1\nZamienia wszystkie monety bazowych Umiejętności ataku użytych w tej turze w Monety Niezniszczalne, do końca Umiejętności chroni przed oszołomieniem od obrażeń i zwiększa o 1 wartość Krwawienia nadawanego monetami\nPo przegranej w Starciu: Moc Końcowa +3\nNa koniec tury wzmocnienie znika",
+      "pl": "Maks.: 1\nZamienia wszystkie monety bazowych Umiejętności ataku użytych w tej turze w Monety Niezniszczalne, do końca Umiejętności chroni przed przełamaniem od obrażeń i zwiększa o 1 wartość Krwawienia nadawanego monetami\nPo przegranej w Starciu: Moc Końcowa +3\nNa koniec tury wzmocnienie znika",
       "kr_sha256": "82c127d99bc54f362cbf9ff0ffa42cc6fe8ab60258bc3395f47e90eae520d589",
       "en_sha256": "6221954ebe0ea384bb10505eb31560ee381302cce40c54183f23758478964889",
       "origin": "ai"
@@ -763,7 +763,7 @@
       "origin": "ai"
     },
     "dataList[id=BloodArmorCasting].desc": {
-      "pl": "- Maks.: 3\n- W Starciach z wrogami z Krwawieniem lub Szczególnym Krwawieniem: Moc Starcia +1\n- Zużywając Ucztę Krwi Umiejętnością ataku, przy niedoborze zużywa 1 HP za każdy brakujący 1 Uczty Krwi, by go wygenerować (obrażenia od tego efektu nie powodują oszołomienia i nie redukują HP poniżej 1)\n- Na koniec tury maleje o 1",
+      "pl": "- Maks.: 3\n- W Starciach z wrogami z Krwawieniem lub Szczególnym Krwawieniem: Moc Starcia +1\n- Zużywając Ucztę Krwi Umiejętnością ataku, przy niedoborze zużywa 1 HP za każdy brakujący 1 Uczty Krwi, by go wygenerować (obrażenia od tego efektu nie powodują przełamania i nie redukują HP poniżej 1)\n- Na koniec tury maleje o 1",
       "kr_sha256": "6a3993b2ec89915afb89ba40e80e33cd0ec3ae304685794f17265416367bf6c5",
       "en_sha256": "c66ea64e40f7cee5fd03cd8c0736a0b34138e4c940dbca72886205e1676ae316",
       "origin": "ai"
@@ -793,7 +793,7 @@
       "origin": "ai"
     },
     "dataList[id=BloodArmorPersonalityFirst].name": {
-      "pl": "Skondensowana Krew",
+      "pl": "Twarda krew",
       "kr_sha256": "953e3acc380ba25b5276a99fe7aeb1311b2a3e40daca35173a78cf0dfa6513df",
       "en_sha256": "3d81490e6ceaf6bee11c9c2cbc6cb9c5857f64f1428cdcef580acd4771448d7d",
       "origin": "ai"
@@ -1081,7 +1081,7 @@
       "origin": "ai"
     },
     "dataList[id=BuffetSinclair].desc": {
-      "pl": "- Maks.: 3\n- Poziom Ataku +1 za każdą wartość (maks. 3)\n- Minimalna i maksymalna Szybkość +1\n- Zadaje +1% obrażeń za każde 1 własnego Krwawienia (maks. 15%)\n\n- Nie może zostać Oszołomiona (poza wymuszonym Oszołomieniem)\n- Otrzymuje -50% obrażeń od Krwawienia\n- Nie umiera od obrażeń Krwawienia\n\n- Przy użyciu bazowej Umiejętności ataku zyskuje 3 Liczniki Krwawienia\n- Przy trafieniu bazową Umiejętnością ataku zyskuje Krwawienie równe wartości Paroksyzmu\n\n- Na koniec tury maleje o 1",
+      "pl": "- Maks.: 3\n- Poziom Ataku +1 za każdą wartość (maks. 3)\n- Minimalna i maksymalna Szybkość +1\n- Zadaje +1% obrażeń za każde 1 własnego Krwawienia (maks. 15%)\n\n- Nie może zostać Przełamana (poza wymuszonym Przełamaniem)\n- Otrzymuje -50% obrażeń od Krwawienia\n- Nie umiera od obrażeń Krwawienia\n\n- Przy użyciu bazowej Umiejętności ataku zyskuje 3 Liczniki Krwawienia\n- Przy trafieniu bazową Umiejętnością ataku zyskuje Krwawienie równe wartości Paroksyzmu\n\n- Na koniec tury maleje o 1",
       "kr_sha256": "6d74dcc45a4b2d0997e2c60c6a40f879c00f1d65bb3e679bf251b40a7bf22cbc",
       "en_sha256": "ceae34fd829dd4c94b85401c06dba38e9a241d1ac2a4ac25d33d46cf772b13aa",
       "origin": "ai"
@@ -1099,7 +1099,7 @@
       "origin": "ai"
     },
     "dataList[id=BuffetThirst].desc": {
-      "pl": "- Poziom Ataku +2\n\n- Na początku monety bazowej Umiejętności ataku użytej przeciw wrogowi zużywa 1 Licznik Ładowania, zadając +5% obrażeń\n· Jeśli Umiejętność nadaje Moc lub Licznik Krwawienia, zamiast tego zadaje +10% obrażeń (łącznie ze Szczególnym Krwawieniem)\n· Jeśli na polu jest 1 lub więcej Bufetu, a Licznik Ładowania nie jest maksymalny, zużywa 1 Bufetu, zyskując 1 Licznik Ładowania\n· Jeśli ani Liczników Ładowania, ani Bufetu nie ma, zamiast tego zużywa 1% własnego maks. HP, by aktywować efekt (zaokrąglona w dół; te obrażenia nie Oszołomią ani nie obniżą HP poniżej 1; aktywuje się nawet przy 1 HP)\n\n- Znika na koniec tury",
+      "pl": "- Poziom Ataku +2\n\n- Na początku monety bazowej Umiejętności ataku użytej przeciw wrogowi zużywa 1 Licznik Ładowania, zadając +5% obrażeń\n· Jeśli Umiejętność nadaje Moc lub Licznik Krwawienia, zamiast tego zadaje +10% obrażeń (łącznie ze Szczególnym Krwawieniem)\n· Jeśli na polu jest 1 lub więcej Bufetu, a Licznik Ładowania nie jest maksymalny, zużywa 1 Bufetu, zyskując 1 Licznik Ładowania\n· Jeśli ani Liczników Ładowania, ani Bufetu nie ma, zamiast tego zużywa 1% własnego maks. HP, by aktywować efekt (zaokrąglona w dół; te obrażenia nie Przełamią ani nie obniżą HP poniżej 1; aktywuje się nawet przy 1 HP)\n\n- Znika na koniec tury",
       "kr_sha256": "d393d2d57d41d7b736fc1730d55481c00356954ffdb483b389d2dcf720b61bee",
       "en_sha256": "63e56ece8fa24d809868df47033d3216084fc1363b6b913ca0d092a65d3f7fc9",
       "origin": "ai"
@@ -1321,7 +1321,7 @@
       "origin": "ai"
     },
     "dataList[id=BurningMatch].name": {
-      "pl": "4. Płomyk Zapałki",
+      "pl": "Płomień Czwartej Zapałki",
       "kr_sha256": "55eb362802791c3473d6b71f5456ba7edffa5b2163152b0b9d1177fd46e51adf",
       "en_sha256": "df22cf4f713d57cda1bb0a7643e9ac2156becbe2ed95aa459e3ece38a6e09e50",
       "origin": "ai"
@@ -1423,7 +1423,7 @@
       "origin": "ai"
     },
     "dataList[id=CanDuelGuard].desc": {
-      "pl": "- Po wygranej w Starciu podnosi Próg Oszołomienia celu o własną końcową Moc Starcia\n- Po przegranej w Starciu, przy trafieniu, obniża końcową Moc Umiejętności atakującego o własną Moc Końcową\n- Po przegranej w Starciu nie zyskuje Mocy Końcowej z Rezonansu ani różnicy poziomów względem Umiejętności ataku",
+      "pl": "- Po wygranej w Starciu podnosi Próg Przełamania celu o własną końcową Moc Starcia\n- Po przegranej w Starciu, przy trafieniu, obniża końcową Moc Umiejętności atakującego o własną Moc Końcową\n- Po przegranej w Starciu nie zyskuje Mocy Końcowej z Rezonansu ani różnicy poziomów względem Umiejętności ataku",
       "kr_sha256": "45805e13e9ee69ef750f2ec23f3ab11f558b0b33099bb56c15cb4e319ff8bef2",
       "en_sha256": "b7d981fe8a64e19b9c0981bcdc46f68c8006341d85b763a287553270a43bf587",
       "origin": "ai"
@@ -1609,7 +1609,7 @@
       "origin": "ai"
     },
     "dataList[id=ChickenStance].desc": {
-      "pl": "- Maks.: 3\n- Bazowe Umiejętności nadają wrogom o 1 więcej Mocy Podpalenia i Rozdarcia\n- Oszołomienie lub pokonanie wroga regeneruje 3 Poczytalności (do 3 razy na turę)\n· Przy pełnej Poczytalności zyskuje w następnej turze 1 Wzrost Poziomu Ataku i 1 Pośpiechu\n- Na koniec tury wartość maleje o 1",
+      "pl": "- Maks.: 3\n- Bazowe Umiejętności nadają wrogom o 1 więcej Mocy Podpalenia i Rozdarcia\n- Przełamanie lub pokonanie wroga regeneruje 3 Poczytalności (do 3 razy na turę)\n· Przy pełnej Poczytalności zyskuje w następnej turze 1 Wzrost Poziomu Ataku i 1 Pośpiechu\n- Na koniec tury wartość maleje o 1",
       "kr_sha256": "39793b6a12aac1db182274914a75b695ccef48acfa654c32ee822dd09da52784",
       "en_sha256": "f5350e8b9b5486efc495d64ccca8a62675c3c9aa5acc7cdfadf7a1baa4a31d04",
       "origin": "ai"
@@ -1627,7 +1627,7 @@
       "origin": "ai"
     },
     "dataList[id=ChoSuperCharge].desc": {
-      "pl": "- Maks.: 100\n- Zużywając Licznik Ładowania, dodaje zużytą ilość do stosów wzmocnienia\n- Limit Liczników Ładowania +10\n- Zyskuje 1 Licznika Ładowania, gdy sojusznicy zyskują Moc lub Licznik Ładowania\n- Zużywając Licznik Ładowania Umiejętnościami, zużywa tę samą ilość jeszcze raz (przy niedoborze zużywa maksymalnie tyle, ile jest dostępne)\n- Zadaje +10% obrażeń za każde 10 stosów\n- Wrogowie zyskują +0,1 Odporności na ataki tej jednostki za każde 20 stosów (maks. +0,5; nie działa na oszołomionych)\n- Po śmierci osobowości z tym wzmocnieniem przechodzi na sojusznika następnego w kolejce składu, zachowując stosy\n- Działa także na Szczególne Ładowanie",
+      "pl": "- Maks.: 100\n- Zużywając Licznik Ładowania, dodaje zużytą ilość do stosów wzmocnienia\n- Limit Liczników Ładowania +10\n- Zyskuje 1 Licznika Ładowania, gdy sojusznicy zyskują Moc lub Licznik Ładowania\n- Zużywając Licznik Ładowania Umiejętnościami, zużywa tę samą ilość jeszcze raz (przy niedoborze zużywa maksymalnie tyle, ile jest dostępne)\n- Zadaje +10% obrażeń za każde 10 stosów\n- Wrogowie zyskują +0,1 Odporności na ataki tej jednostki za każde 20 stosów (maks. +0,5; nie działa na przełamanych)\n- Po śmierci osobowości z tym wzmocnieniem przechodzi na sojusznika następnego w kolejce składu, zachowując stosy\n- Działa także na Szczególne Ładowanie",
       "kr_sha256": "cc20f2529c78f999082634caf8df2435266bb1990ed4f4a97d516016ec5977b7",
       "en_sha256": "5c860bc2181cdee9d76c356370db437410da1dc0b10f4c59c342990d52575e2a",
       "origin": "ai"
@@ -1687,7 +1687,7 @@
       "origin": "ai"
     },
     "dataList[id=Choice_901010].desc": {
-      "pl": "Na początku walki osobowości bez podstawowego ataku atrybutu Żądzy rozpoczynają walkę oszołomione",
+      "pl": "Na początku walki osobowości bez podstawowego ataku atrybutu Żądzy rozpoczynają walkę przełamane",
       "kr_sha256": "663647bcd12e3bdb3da348dd228d999d4c2db29520ae18f89f69435aaded4fe0",
       "en_sha256": "911fb4cb8a2a33da90529a1aa1ce97cba5523bdf41bc91c51eb2249eebc1eb46",
       "origin": "ai"
@@ -1873,7 +1873,7 @@
       "origin": "ai"
     },
     "dataList[id=ComboSkill].desc": {
-      "pl": "Jeśli odpowiednia osobowość jest na polu, żyje i może działać, aktywują się powiązane efekty (nie aktywują się, gdy odpowiednia osobowość jest w dowolnym stanie unieruchomienia, w Korozji E.G.O lub Oszołomiona)",
+      "pl": "Jeśli odpowiednia osobowość jest na polu, żyje i może działać, aktywują się powiązane efekty (nie aktywują się, gdy odpowiednia osobowość jest w dowolnym stanie unieruchomienia, w Korozji E.G.O lub Przełamana)",
       "kr_sha256": "c6f93f7ff144c3f771c52c8d67c76b477ef599b0b37469df265a5bca19476275",
       "en_sha256": "6b229d127f519cf4dd2a021e7ee5e6e7f492050a672ddb5dd6a237057df8ebc3",
       "origin": "ai"
@@ -1897,7 +1897,7 @@
       "origin": "ai"
     },
     "dataList[id=ComboWedge].desc": {
-      "pl": "- Maks.: 30\n- Można zyskać do 20 wartości na turę\nNa początku tury, jeśli jednostka jest Oszołomiona, dochodzi do siebie z Oszołomienia (raz na walkę, poza wymuszonym Oszołomieniem)",
+      "pl": "- Maks.: 30\n- Można zyskać do 20 wartości na turę\nNa początku tury, jeśli jednostka jest Przełamana, dochodzi do siebie z Przełamania (raz na walkę, poza wymuszonym Przełamaniem)",
       "kr_sha256": "b0073384237949e363dfa3fa456612ece6ff19395ba08f797bed7026c778210b",
       "en_sha256": "48f7a42dcfe5de0896db54d3aa7f5ea50fe0fac6b68f9d41cec7e0437854850f",
       "origin": "ai"
@@ -1921,7 +1921,7 @@
       "origin": "ai"
     },
     "dataList[id=CommonExit].desc": {
-      "pl": "- Na koniec tury dochodzi do siebie po oszołomieniu i opuszcza walkę (poza wymuszonym oszołomieniem; nie liczy się jako śmierć)",
+      "pl": "- Na koniec tury dochodzi do siebie po przełamaniu i opuszcza walkę (poza wymuszonym przełamaniem; nie liczy się jako śmierć)",
       "kr_sha256": "418300eb86519eaf84e151815c4810cbde19961b471ad265fc9b2f3a583cdaf0",
       "en_sha256": "69362f815ecb105d72340cba648b1525cec5ec676be31edf951ccd6617782db8",
       "origin": "ai"
@@ -1933,7 +1933,7 @@
       "origin": "ai"
     },
     "dataList[id=ConcussionYisang].desc": {
-      "pl": "- Maks.: 2\n- Podczas działania tego efektu otrzymywane obrażenia Rozdarciem i podnoszenie Progu Oszołomienia przez Wybuch Wstrząsu mnożą się x 1,2 (zaokrąglone w dół)\n- Na koniec tury maleje o 1",
+      "pl": "- Maks.: 2\n- Podczas działania tego efektu otrzymywane obrażenia Rozdarciem i podnoszenie Progu Przełamania przez Wybuch Wstrząsu mnożą się x 1,2 (zaokrąglone w dół)\n- Na koniec tury maleje o 1",
       "kr_sha256": "9742c136abd72d768867d1e64170609cec0ce66fd46b4c5b179e3c90ba4ee348",
       "en_sha256": "c68b76cad0153ae1baa12ec1a64528f8b531c9136735d0acd90d57aafabb5e01",
       "origin": "ai"
@@ -1945,7 +1945,7 @@
       "origin": "ai"
     },
     "dataList[id=CondensedBlood].desc": {
-      "pl": "Maks.: 5\n- Na koniec tury otrzymuje za każdą wartość 20% HP jako obrażenia (nie powodują oszołomienia)\n- Na koniec tury wartość rośnie o 1\n- Znika po śmierci lub Odwrócie",
+      "pl": "Maks.: 5\n- Na koniec tury otrzymuje za każdą wartość 20% HP jako obrażenia (nie powodują przełamania)\n- Na koniec tury wartość rośnie o 1\n- Znika po śmierci lub Odwrócie",
       "kr_sha256": "ba0f9831401167b7aa8307349cfa6bf92f136de3fb4b9ab4c1132ab184b44edd",
       "en_sha256": "5f4bac297033d4fd81687eb9444ca6a72cc94743a11d9c59388c739dbcdbfca9",
       "origin": "ai"
@@ -2167,7 +2167,7 @@
       "origin": "ai"
     },
     "dataList[id=Cromer_Target].desc": {
-      "pl": "Oszołomienie na jedną turę; otrzymuje +100% obrażeń od Kromer",
+      "pl": "Przełamanie na jedną turę; otrzymuje +100% obrażeń od Kromer",
       "kr_sha256": "be37f84199137f446abd6835ec26efd7b76404c72be90d87528e105fae9c019d",
       "en_sha256": "906cd82f4d94b6548fdab065173f76a836097741852e5a5f29f4d4e600caa2a7",
       "origin": "ai"
@@ -2179,7 +2179,7 @@
       "origin": "ai"
     },
     "dataList[id=CrushMarks].desc": {
-      "pl": "- Otrzymuje +10% obrażeń od Umiejętności Obżarstwa i Posępności\n- Jednostki z Poczytalnością: zmienia rodzaj Paniki na „Znamiona Roztrzaskania”\n- Jednostki bez Poczytalności: Moc Starcia -1\n- Na koniec tury maleje o 1\n- Nie kumuluje się — nadanie zastępuje bieżącą wartość\n- Jednostki z Poczytalnością, które nie mogą zmieniać rodzaju Paniki, podlegają regułom jednostek bez Poczytalności\n\n※ Efekty Paniki „Znamion Roztrzaskania”\n- Spadek Moralu: Moc Starcia -1 i Poziom Obrony -2\n- Panika: Moc Starcia -2 i Poziom Obrony -3",
+      "pl": "- Otrzymuje +10% obrażeń od Umiejętności Obżarstwa i Przygnębienia\n- Jednostki z Poczytalnością: zmienia rodzaj Paniki na „Znamiona Roztrzaskania”\n- Jednostki bez Poczytalności: Moc Starcia -1\n- Na koniec tury maleje o 1\n- Nie kumuluje się — nadanie zastępuje bieżącą wartość\n- Jednostki z Poczytalnością, które nie mogą zmieniać rodzaju Paniki, podlegają regułom jednostek bez Poczytalności\n\n※ Efekty Paniki „Znamion Roztrzaskania”\n- Spadek Moralu: Moc Starcia -1 i Poziom Obrony -2\n- Panika: Moc Starcia -2 i Poziom Obrony -3",
       "kr_sha256": "7283350b6d2b7d082d297197509bc4eef4ffcf6f7316e977ddb0a1453619b154",
       "en_sha256": "f7eb5aa6f36d907c87ff6630c8ba68a942e0c1d69f5260e0ec66a31f9c2de929",
       "origin": "ai"
@@ -2191,7 +2191,7 @@
       "origin": "ai"
     },
     "dataList[id=CrushMarks].summary": {
-      "pl": "Otrzymuje +10% obrażeń od Umiejętności Obżarstwa i Posępności\n- Z Poczytalnością: zmienia Panikę na „Znamiona Roztrzaskania”\n- Bez Poczytalności: Moc Starcia -1",
+      "pl": "Otrzymuje +10% obrażeń od Umiejętności Obżarstwa i Przygnębienia\n- Z Poczytalnością: zmienia Panikę na „Znamiona Roztrzaskania”\n- Bez Poczytalności: Moc Starcia -1",
       "kr_sha256": "6e6cad5446331de8f8b37971e826027573866fff72a98e6cf2303af0f65ce117",
       "en_sha256": "6574b71028a91a58e161a8df242e189ab499c6342f632f75bd6e2c1757da4fa2",
       "origin": "ai"
@@ -2305,7 +2305,7 @@
       "origin": "ai"
     },
     "dataList[id=DarkHongluQiuAndHonglu].desc": {
-      "pl": "- Moc Końcowa wszystkich Umiejętności Hong Lua +1\n- Po wygranej w Starciu sojusznik (łącznie z tą jednostką) z najniższą Poczytalnością regeneruje 5 Poczytalności\n- Po śmierci sojusznika ta jednostka zyskuje 2 Wzrosty Mocy Ataku, a pozostali 1 Wzrost Mocy Ataku w następnej turze (raz na turę)",
+      "pl": "- Moc Końcowa wszystkich Umiejętności Hong Lu +1\n- Po wygranej w Starciu sojusznik (łącznie z tą jednostką) z najniższą Poczytalnością regeneruje 5 Poczytalności\n- Po śmierci sojusznika ta jednostka zyskuje 2 Wzrosty Mocy Ataku, a pozostali 1 Wzrost Mocy Ataku w następnej turze (raz na turę)",
       "kr_sha256": "241b65fbf1f3d61922112cbdd36236b1eb6638f0dbfec38cbce5c8ff6a610a9c",
       "en_sha256": "81e1ae27d1e1e1ea705d515c13fced9c648764ee0454433b1c8cb1cf1432e87d",
       "origin": "ai"
@@ -2329,7 +2329,7 @@
       "origin": "ai"
     },
     "dataList[id=DarkHonglu_Ai].desc": {
-      "pl": "- Moc Końcowa Hong Lua +3\n- Po wygranej w Starciu sojusznik (łącznie z tą jednostką) z najniższą Poczytalnością regeneruje 5 Poczytalności\n- Po śmierci sojusznika pozostali sojusznicy zyskują na koniec tury 1 Wzrost Mocy Ataku w następnej turze (raz na turę)\n- W tej walce, gdy żyje co najmniej 1 inny sojusznik: otrzymanie obrażeń redukujących HP Hong Lua do 1 nie zabija go — regeneruje 50% HP\nPo wygranej w Starciu z Jia Mu zyskuje po 1 zasobu losowych atrybutów E.G.O z 3 najbardziej deficytowych",
+      "pl": "- Moc Końcowa Hong Lu +3\n- Po wygranej w Starciu sojusznik (łącznie z tą jednostką) z najniższą Poczytalnością regeneruje 5 Poczytalności\n- Po śmierci sojusznika pozostali sojusznicy zyskują na koniec tury 1 Wzrost Mocy Ataku w następnej turze (raz na turę)\n- W tej walce, gdy żyje co najmniej 1 inny sojusznik: otrzymanie obrażeń redukujących HP Hong Lu do 1 nie zabija go — regeneruje 50% HP\nPo wygranej w Starciu z Jia Mu zyskuje po 1 zasobu losowych atrybutów E.G.O z 3 najbardziej deficytowych",
       "kr_sha256": "119b8ded43795b63dd3ce9528497a9d5dfe89b5b3c77be87dbeb3f09ab83606f",
       "en_sha256": "6dd43865dc8397c8a5dc69ee8af0ddd741883848a7888f1bedc403c9a940d9ea",
       "origin": "ai"
@@ -2341,7 +2341,7 @@
       "origin": "ai"
     },
     "dataList[id=DarkHonglu_EGOResourceup].desc": {
-      "pl": "[Specjalny efekt Hong Lua]\n- W tej walce po zakończeniu ataku Umiejętnością zyskuje 2 dodatkowych zasobów E.G.O jej atrybutu (raz na turę)\n- Po otrzymaniu obrażeń zyskuje w następnej turze 2 Wzrosty Obrażeń Cięcia (raz na turę)",
+      "pl": "[Specjalny efekt Hong Lu]\n- W tej walce po zakończeniu ataku Umiejętnością zyskuje 2 dodatkowych zasobów E.G.O jej atrybutu (raz na turę)\n- Po otrzymaniu obrażeń zyskuje w następnej turze 2 Wzrosty Obrażeń Cięcia (raz na turę)",
       "kr_sha256": "72679ed24c3ca5f8d3e28dd5f9a84ae7c4c08605bdd40b60e369fb0c0c35cbc0",
       "en_sha256": "fe599c235d7931934b02d8ba3e9119a6da086f5cfd985bd3367970526107ebda",
       "origin": "ai"
@@ -2353,7 +2353,7 @@
       "origin": "ai"
     },
     "dataList[id=DarkHonglu_Le].desc": {
-      "pl": "- Moc Końcowa Hong Lua +1\n- Po wygranej w Starciu sojusznik (łącznie z tą jednostką) z najniższą Poczytalnością regeneruje 5 Poczytalności\n- W tej walce, gdy żyje co najmniej 1 inny sojusznik: otrzymanie obrażeń redukujących HP Hong Lua do 1 nie zabija go — regeneruje 50% HP\nPo wygranej w Starciu z Jia Mu zyskuje po 1 zasobu losowych atrybutów E.G.O z 3 najbardziej deficytowych",
+      "pl": "- Moc Końcowa Hong Lu +1\n- Po wygranej w Starciu sojusznik (łącznie z tą jednostką) z najniższą Poczytalnością regeneruje 5 Poczytalności\n- W tej walce, gdy żyje co najmniej 1 inny sojusznik: otrzymanie obrażeń redukujących HP Hong Lu do 1 nie zabija go — regeneruje 50% HP\nPo wygranej w Starciu z Jia Mu zyskuje po 1 zasobu losowych atrybutów E.G.O z 3 najbardziej deficytowych",
       "kr_sha256": "b7a0ac3ca0e518b6aaeb59ff570ab9bf228553f263f96cafd5b857319833189a",
       "en_sha256": "ff8a96b753c5bf1bf431bd1f8316838400d6d13e467d1546c1c841ff53f8699c",
       "origin": "ai"
@@ -2365,7 +2365,7 @@
       "origin": "ai"
     },
     "dataList[id=DarkHonglu_Nu].desc": {
-      "pl": "- Moc Końcowa Hong Lua +5\n- Na początku każdej tury wszyscy sojusznicy regenerują 5 Poczytalności (łącznie z tą jednostką)\n- Po śmierci sojusznika pozostali sojusznicy zyskują na koniec tury 1 Wzrost Mocy Ataku w następnej turze (raz na turę)\n- W tej walce, gdy żyje co najmniej 1 inny sojusznik: otrzymanie obrażeń redukujących HP Hong Lua do 1 nie zabija go — regeneruje 50% HP\n- Zadawane obrażenia rosną o 30% łącznie utraconego procentu HP w tej walce (maks. 100%)\nPo wygranej w Starciu z Jia Mu zyskuje po 1 zasobu losowych atrybutów E.G.O z 3 najbardziej deficytowych",
+      "pl": "- Moc Końcowa Hong Lu +5\n- Na początku każdej tury wszyscy sojusznicy regenerują 5 Poczytalności (łącznie z tą jednostką)\n- Po śmierci sojusznika pozostali sojusznicy zyskują na koniec tury 1 Wzrost Mocy Ataku w następnej turze (raz na turę)\n- W tej walce, gdy żyje co najmniej 1 inny sojusznik: otrzymanie obrażeń redukujących HP Hong Lu do 1 nie zabija go — regeneruje 50% HP\n- Zadawane obrażenia rosną o 30% łącznie utraconego procentu HP w tej walce (maks. 100%)\nPo wygranej w Starciu z Jia Mu zyskuje po 1 zasobu losowych atrybutów E.G.O z 3 najbardziej deficytowych",
       "kr_sha256": "80397367c56e54cd9d47da0ff5b1818aa5d5c6dee80ddd777499d17a7616d040",
       "en_sha256": "7000acf5846b2cf00e14d6448002aceca5da9ba55a5dc84a63c350c64c0d97c8",
       "origin": "ai"
@@ -2377,7 +2377,7 @@
       "origin": "ai"
     },
     "dataList[id=DarkHonglu_Xi].desc": {
-      "pl": "- Moc Starcia Hong Lua +1\n- W tej walce, gdy żyje co najmniej 1 inny sojusznik: otrzymanie obrażeń redukujących HP Hong Lua do 1 nie zabija go — regeneruje 50% HP\n- Jednorazowo unieważnia przemianę w Jadeit; w Starciu z Umiejętnością przemieniającą w Jadeit Moc Starcia +5; po wygranej nie następuje przemiana, oszołomienie zostaje wyleczone, Poczytalność Jia Mu maleje o 10, a Jia Mu otrzymuje 2 Wrażliwości\nPo wygranej w Starciu z Jia Mu zyskuje po 1 zasobu losowych atrybutów E.G.O z 3 najbardziej deficytowych",
+      "pl": "- Moc Starcia Hong Lu +1\n- W tej walce, gdy żyje co najmniej 1 inny sojusznik: otrzymanie obrażeń redukujących HP Hong Lu do 1 nie zabija go — regeneruje 50% HP\n- Jednorazowo unieważnia przemianę w Jadeit; w Starciu z Umiejętnością przemieniającą w Jadeit Moc Starcia +5; po wygranej nie następuje przemiana, przełamanie zostaje wyleczone, Poczytalność Jia Mu maleje o 10, a Jia Mu otrzymuje 2 Wrażliwości\nPo wygranej w Starciu z Jia Mu zyskuje po 1 zasobu losowych atrybutów E.G.O z 3 najbardziej deficytowych",
       "kr_sha256": "c1eb760cdb409f42660d404dc7badacb175c20b646fb566d3d7b7eb3602076bd",
       "en_sha256": "99c10d2033daf0dc4193c851f1d94cacff377ecc9812003e4d13cd3ecfa8ee13",
       "origin": "ai"
@@ -2401,7 +2401,7 @@
       "origin": "ai"
     },
     "dataList[id=DawnFaustDying].desc": {
-      "pl": "- Minimalna Szybkość +2\n- Przy użyciu bazowej Umiejętności ataku zyskuje Moc Bazową +3 i zadaje +(90 / liczba monet)% obrażeń\n\n- Dodaje następujące efekty do „Ostrza Zachodu Słońca”:\n· Przy trafieniu ostatnią monetą, jeśli cel ma 15 lub więcej Podpalenia, aktywuje Podpalenie celu. Traci 1 Licznik Podpalenia celu\n\n- Dodaje następujące efekty do „Płonącego Ciosu”:\n· Zadaje +150% obrażeń\n· Przy użyciu wszystkie monety stają się Niezniszczalnymi Monetami\n· Przy trafieniu wroga aktywuje Podpalenie celu. Traci 1 Licznik Podpalenia celu\n· Przy użyciu zużywa do 100 Strefy Żaru i zadaje +1,5% obrażeń za każdą zużytą wartość (maks. 150%)\n\n- Gdy w tej turze otrzyma obrażenia, które obniżają HP do 0, dochodzi do siebie z Oszołomienia spowodowanego tymi obrażeniami, a HP nie spada poniżej 1 w tej turze (raz na walkę)\n\n※ Efekty Strefy Żaru\n- Gromadzi wszystkie obrażenia Podpaleniem zadane w tej strefie\n- Resetuje się przy zmianie strefy walki\n- Wartość współdzielona przez wszystkie jednostki",
+      "pl": "- Minimalna Szybkość +2\n- Przy użyciu bazowej Umiejętności ataku zyskuje Moc Bazową +3 i zadaje +(90 / liczba monet)% obrażeń\n\n- Dodaje następujące efekty do „Ostrza Zachodu Słońca”:\n· Przy trafieniu ostatnią monetą, jeśli cel ma 15 lub więcej Podpalenia, aktywuje Podpalenie celu. Traci 1 Licznik Podpalenia celu\n\n- Dodaje następujące efekty do „Płonącego Ciosu”:\n· Zadaje +150% obrażeń\n· Przy użyciu wszystkie monety stają się Niezniszczalnymi Monetami\n· Przy trafieniu wroga aktywuje Podpalenie celu. Traci 1 Licznik Podpalenia celu\n· Przy użyciu zużywa do 100 Strefy Żaru i zadaje +1,5% obrażeń za każdą zużytą wartość (maks. 150%)\n\n- Gdy w tej turze otrzyma obrażenia, które obniżają HP do 0, dochodzi do siebie z Przełamania spowodowanego tymi obrażeniami, a HP nie spada poniżej 1 w tej turze (raz na walkę)\n\n※ Efekty Strefy Żaru\n- Gromadzi wszystkie obrażenia Podpaleniem zadane w tej strefie\n- Resetuje się przy zmianie strefy walki\n- Wartość współdzielona przez wszystkie jednostki",
       "kr_sha256": "7f334dd9a8ae732bd013656599f16e5ea1bccdcff852bf283455ae62f13c815b",
       "en_sha256": "1007c9072255b48aafa20254657696f90e791b898ff7bbcc1a37a03a801c59fa",
       "origin": "ai"
@@ -2449,7 +2449,7 @@
       "origin": "ai"
     },
     "dataList[id=DawnGregorDying].desc": {
-      "pl": "- Przy 3 lub więcej Progach Oszołomienia usuwa pierwszy z nich\n- Na koniec tury, jeśli jednostka jest Oszołomiona, dochodzi do siebie z Oszołomienia; a jeśli ma Uptie 3 lub wyższe, zamienia 1 bazową Umiejętność w Umiejętność 3\n(pomijając Wymuszone Oszołomienie; raz na walkę; priorytet dla Umiejętności najniższej rangi)\n\n- Na początku tury regeneruje 8 Poczytalności\n- Z powodu efektów pasywu „Niestabilnej Skorupy Jaźni”, efektów bazowych Umiejętności ataku i efektu Niestabilnej Żarliwości Poczytalność tej jednostki nie spada poniżej 45\n\n- Na początku tury wchodzi w stan Niestabilne E.G.O::Woskowe Skrzydło, regeneruje HP równe 50% maks. HP i przywraca Poczytalność do maksimum (raz na walkę)\n- Stan Niestabilne E.G.O::Woskowe Skrzydło utrzymuje się nawet, gdy na początku tury Poczytalność wynosi 0 lub mniej\n\n- W stanie Niestabilne E.G.O::Woskowe Skrzydło zyskuje następujące efekty:\n· Na początku tury zyskuje Tarczę równą 20% maks. HP\n· Przy trafieniu posiadając Tarczę, nadaje atakującemu 2 Podpalenia (2 razy na turę)\n· Aktywuje Strefę Żaru na tym polu\n\n※ Efekty Strefy Żaru\n- Gromadzi wszystkie obrażenia Podpaleniem zadane w tej strefie\n- Resetuje się przy zmianie strefy walki\n- Wartość współdzielona przez wszystkie jednostki",
+      "pl": "- Przy 3 lub więcej Progach Przełamania usuwa pierwszy z nich\n- Na koniec tury, jeśli jednostka jest Przełamana, dochodzi do siebie z Przełamania; a jeśli ma Uptie 3 lub wyższe, zamienia 1 bazową Umiejętność w Umiejętność 3\n(pomijając Wymuszone Przełamanie; raz na walkę; priorytet dla Umiejętności najniższej rangi)\n\n- Na początku tury regeneruje 8 Poczytalności\n- Z powodu efektów pasywu „Niestabilnej Skorupy Jaźni”, efektów bazowych Umiejętności ataku i efektu Niestabilnej Żarliwości Poczytalność tej jednostki nie spada poniżej 45\n\n- Na początku tury wchodzi w stan Niestabilne E.G.O::Woskowe Skrzydło, regeneruje HP równe 50% maks. HP i przywraca Poczytalność do maksimum (raz na walkę)\n- Stan Niestabilne E.G.O::Woskowe Skrzydło utrzymuje się nawet, gdy na początku tury Poczytalność wynosi 0 lub mniej\n\n- W stanie Niestabilne E.G.O::Woskowe Skrzydło zyskuje następujące efekty:\n· Na początku tury zyskuje Tarczę równą 20% maks. HP\n· Przy trafieniu posiadając Tarczę, nadaje atakującemu 2 Podpalenia (2 razy na turę)\n· Aktywuje Strefę Żaru na tym polu\n\n※ Efekty Strefy Żaru\n- Gromadzi wszystkie obrażenia Podpaleniem zadane w tej strefie\n- Resetuje się przy zmianie strefy walki\n- Wartość współdzielona przez wszystkie jednostki",
       "kr_sha256": "fe9f8156214f8be53672b8b4cee857898373a39504f4288a3eb3391270886d96",
       "en_sha256": "0cb9633f8039b032e98558ff04ba9c27b5d0489d7eddd1be554cc596703a2a37",
       "origin": "ai"
@@ -2467,7 +2467,7 @@
       "origin": "ai"
     },
     "dataList[id=DawnGregor].desc": {
-      "pl": "- Przy 3 lub więcej Progach Oszołomienia usuwa pierwszy z nich\n- Na koniec tury, jeśli jednostka jest Oszołomiona, dochodzi do siebie z Oszołomienia; a jeśli ma Uptie 3 lub wyższe, zamienia 1 bazową Umiejętność w Umiejętność 3\n(pomijając Wymuszone Oszołomienie; raz na walkę; priorytet dla Umiejętności najniższej rangi)\n\n- Na początku tury regeneruje 5 Poczytalności\n- Z powodu efektów pasywu „Niestabilnej Skorupy Jaźni”, efektów bazowych Umiejętności ataku i efektu Niestabilnej Żarliwości Poczytalność tej jednostki nie spada poniżej 25\n\n- W stanie Niestabilne E.G.O::Woskowe Skrzydło zyskuje następujące efekty:\n· Na początku tury zyskuje Tarczę równą 15% maks. HP\n· Przy trafieniu posiadając Tarczę, nadaje atakującemu 1 Podpalenia (2 razy na turę)\n· Aktywuje Strefę Żaru na tym polu\n\n※ Efekty Strefy Żaru\n- Gromadzi wszystkie obrażenia Podpaleniem zadane w tej strefie\n- Resetuje się przy zmianie strefy walki\n- Wartość współdzielona przez wszystkie jednostki",
+      "pl": "- Przy 3 lub więcej Progach Przełamania usuwa pierwszy z nich\n- Na koniec tury, jeśli jednostka jest Przełamana, dochodzi do siebie z Przełamania; a jeśli ma Uptie 3 lub wyższe, zamienia 1 bazową Umiejętność w Umiejętność 3\n(pomijając Wymuszone Przełamanie; raz na walkę; priorytet dla Umiejętności najniższej rangi)\n\n- Na początku tury regeneruje 5 Poczytalności\n- Z powodu efektów pasywu „Niestabilnej Skorupy Jaźni”, efektów bazowych Umiejętności ataku i efektu Niestabilnej Żarliwości Poczytalność tej jednostki nie spada poniżej 25\n\n- W stanie Niestabilne E.G.O::Woskowe Skrzydło zyskuje następujące efekty:\n· Na początku tury zyskuje Tarczę równą 15% maks. HP\n· Przy trafieniu posiadając Tarczę, nadaje atakującemu 1 Podpalenia (2 razy na turę)\n· Aktywuje Strefę Żaru na tym polu\n\n※ Efekty Strefy Żaru\n- Gromadzi wszystkie obrażenia Podpaleniem zadane w tej strefie\n- Resetuje się przy zmianie strefy walki\n- Wartość współdzielona przez wszystkie jednostki",
       "kr_sha256": "308af63cbd79685d58149ab65dd904035251c66ce172d561559b351e72b87d05",
       "en_sha256": "885b43074c5bc10de27fc1c72a97d8a885ee5c99715cd6db6317929f76889a2f",
       "origin": "ai"
@@ -2557,7 +2557,7 @@
       "origin": "ai"
     },
     "dataList[id=DefensiveStance].desc": {
-      "pl": "- Maks.: 2\n- Nie kumuluje się — nadanie przedłuża czas działania\n- Na koniec tury maleje o 1\n- Po nadaniu, w następnej turze:\n· Szybkość zostaje zablokowana na wartości minimalnej\n· 5 Wzrostów Poziomu Obrony\n· Każdy slot zyskuje +(10/liczba slotów) Wartości Prowokacji\n· Może przyciągać ataki wrogów niezależnie od Szybkości przy wskazywaniu Umiejętności (tylko walki skupione)\n· Po wygranej w Starciu wywołuje Wybuch Wstrząsu\n· Nie zostaje oszołomiony przez obrażenia",
+      "pl": "- Maks.: 2\n- Nie kumuluje się — nadanie przedłuża czas działania\n- Na koniec tury maleje o 1\n- Po nadaniu, w następnej turze:\n· Szybkość zostaje zablokowana na wartości minimalnej\n· 5 Wzrostów Poziomu Obrony\n· Każdy slot zyskuje +(10/liczba slotów) Wartości Prowokacji\n· Może przyciągać ataki wrogów niezależnie od Szybkości przy wskazywaniu Umiejętności (tylko walki skupione)\n· Po wygranej w Starciu wywołuje Wybuch Wstrząsu\n· Nie zostaje przełamany przez obrażenia",
       "kr_sha256": "c3f82ef6a39b7f2c3f75f0727ec16ed9d97150f7593c0dafd6a3cae80679318a",
       "en_sha256": "ba39f2105db06a112cbc576c888201e49428b71f345189b61ad4e456777fd576",
       "origin": "ai"
@@ -2695,7 +2695,7 @@
       "origin": "ai"
     },
     "dataList[id=DespairKnightEGOProtect].desc": {
-      "pl": "Wartość bazowa: 3\nOdporności na Typy Ataku tej jednostki powyżej 1.5 zostają doprowadzone do 1.5 (poza Stanem Oszołomienia)\nJeśli jednostka jest Oszołomiona, otrzymuje -30% obrażeń (łącznie z wymuszonym Oszołomieniem)\n\nNa koniec tury maleje o 1\nZnika, gdy nadający się wycofa, polegnie lub przeniesie ten efekt na inną jednostkę; zastępowany, gdy inna jednostka nada równoważny efekt\n\nPo śmierci z rąk wroga nadaje atakującemu w następnej turze 2 Wrażliwości, a nadający ten efekt zyskuje w następnej turze 2 Wzrosty Mocy Ataku i 3 Wzrosty Obrażeń (raz na turę)",
+      "pl": "Wartość bazowa: 3\nOdporności na Typy Ataku tej jednostki powyżej 1.5 zostają doprowadzone do 1.5 (poza Stanem Przełamania)\nJeśli jednostka jest Przełamana, otrzymuje -30% obrażeń (łącznie z wymuszonym Przełamaniem)\n\nNa koniec tury maleje o 1\nZnika, gdy nadający się wycofa, polegnie lub przeniesie ten efekt na inną jednostkę; zastępowany, gdy inna jednostka nada równoważny efekt\n\nPo śmierci z rąk wroga nadaje atakującemu w następnej turze 2 Wrażliwości, a nadający ten efekt zyskuje w następnej turze 2 Wzrosty Mocy Ataku i 3 Wzrosty Obrażeń (raz na turę)",
       "kr_sha256": "7ee971b35dc18efa2afcd46a72d3bf65ff7407d9f6e9f84860ff1945a2cd4d45",
       "en_sha256": "01a9cf80444f0812c73b28f98b921d0b62322c09f027c71cc9ebc411707aa513",
       "origin": "ai"
@@ -2713,7 +2713,7 @@
       "origin": "ai"
     },
     "dataList[id=DespairKnightEGOSword].name": {
-      "pl": "Ostrze Wykute z Łez",
+      "pl": "Miecz Hartowany Łzami",
       "kr_sha256": "1e5e88fe295cdfe7ee170e3642de73a33d90fee1a433c3a139122960843dbde3",
       "en_sha256": "b03ae3ddf39dece1bc22b4f37032fa4785f05ed040705b3eb0023a901ae88539",
       "origin": "ai"
@@ -2749,7 +2749,7 @@
       "origin": "ai"
     },
     "dataList[id=DianxueDonQuixote].name": {
-      "pl": "Punkt Witalny - Don Kichot",
+      "pl": "Punkt Witalny - Don Quixote",
       "kr_sha256": "11603ccce3f8f945be72218c93b6227ab98f239ab8d8496b1951c3bd7c72875b",
       "en_sha256": "ed564faae1e1fece035f49672e873b6c67f9ce7eb49c0910e21ae4a75557a95e",
       "origin": "ai"
@@ -2833,7 +2833,7 @@
       "origin": "ai"
     },
     "dataList[id=DistortedDongrangEmptiness].desc": {
-      "pl": "Przy wartości 4 lub wyższej Dongrang zostaje oszołomiony",
+      "pl": "Przy wartości 4 lub wyższej Dongrang zostaje przełamany",
       "kr_sha256": "933f2d0eb9e74ac183ab4f1cdc4c77d592a35c09387b076a851d1a2ebc25b03c",
       "en_sha256": "2aa41f62522d247fa4faa05825bef98177093c3d429ef15fce04ed4da124e51b",
       "origin": "ai"
@@ -2917,7 +2917,7 @@
       "origin": "ai"
     },
     "dataList[id=DongbaekFascination].desc": {
-      "pl": "W tej turze atakuje sojuszników\nPo oszołomieniu efekt znika na początku następnej tury\nJeśli nie zostanie zdjęty przez 2 tury, na koniec tury traci 30 Poczytalności i znika",
+      "pl": "W tej turze atakuje sojuszników\nPo przełamaniu efekt znika na początku następnej tury\nJeśli nie zostanie zdjęty przez 2 tury, na koniec tury traci 30 Poczytalności i znika",
       "kr_sha256": "02dd94ae03f500834cb49526fe8c3bc5a3b1762b9bc94a35fe00b4d038f318e4",
       "en_sha256": "e6607efe5f283214f47eb37a005fc8dc02f5301f674007d5f30283eb9cfe3455",
       "origin": "ai"
@@ -2983,7 +2983,7 @@
       "origin": "ai"
     },
     "dataList[id=DongbaekScatterPetal].desc": {
-      "pl": "Na koniec tury, przy wartości 6 lub wyższej, zostaje oszołomiony",
+      "pl": "Na koniec tury, przy wartości 6 lub wyższej, zostaje przełamany",
       "kr_sha256": "f2cd93e527d664b03c89e531680c9585459b75be3e9c532b247e551fa50f6471",
       "en_sha256": "873390fdfb444e773743e03880c34659daa09e66252d33ab2a57a43a08efab03",
       "origin": "ai"
@@ -3007,7 +3007,7 @@
       "origin": "ai"
     },
     "dataList[id=DragonLance].desc": {
-      "pl": "Wartość bazowa: 0\nMaks.: 3\n- Wszystkie monety skrajnie lewej bazowej Umiejętności ataku na panelu stają się Monetami Niezniszczalnymi\n- Na początku tury za każdą wartość: 2 Wzrosty Poziomu Ataku i 2 Spadki Poziomu Obrony\n- Na początku tury, przy wartości 3 lub wyższej, zyskuje 1 Splamionej Krwi (raz na walkę)\n- Na koniec tury wartość rośnie o 1\n※ Efekt rośnie wyłącznie dzięki powyższym regułom\n- Znika po śmierci lub Odwrócie\n\n- Gdy jednostka otrzyma obrażenia redukujące HP do 0: zamiast utraty HP poniżej 1, oszołomienia lub śmierci, używa na samym końcu tej tury Umiejętności „Łzy Splamionej Krwi - Kres”. Po zakończeniu Umiejętności Klin Pogrzebania Kwiatów znika.\nGdy na koniec tury jednostka otrzyma obrażenia redukujące HP do 1, w następnej turze użyje Umiejętności „Łzy Splamionej Krwi - Kres” według własnej Szybkości",
+      "pl": "Wartość bazowa: 0\nMaks.: 3\n- Wszystkie monety skrajnie lewej bazowej Umiejętności ataku na panelu stają się Monetami Niezniszczalnymi\n- Na początku tury za każdą wartość: 2 Wzrosty Poziomu Ataku i 2 Spadki Poziomu Obrony\n- Na początku tury, przy wartości 3 lub wyższej, zyskuje 1 Splamionej Krwi (raz na walkę)\n- Na koniec tury wartość rośnie o 1\n※ Efekt rośnie wyłącznie dzięki powyższym regułom\n- Znika po śmierci lub Odwrócie\n\n- Gdy jednostka otrzyma obrażenia redukujące HP do 0: zamiast utraty HP poniżej 1, przełamania lub śmierci, używa na samym końcu tej tury Umiejętności „Łzy Splamionej Krwi - Kres”. Po zakończeniu Umiejętności Klin Pogrzebania Kwiatów znika.\nGdy na koniec tury jednostka otrzyma obrażenia redukujące HP do 1, w następnej turze użyje Umiejętności „Łzy Splamionej Krwi - Kres” według własnej Szybkości",
       "kr_sha256": "8a7dde7db4a506f21220472d03d279b0cd7ea912986b656a11458d7a686c2015",
       "en_sha256": "010d3ccf6e6b17ee11a9c935f96ae1bb2287435285e1394c041cf2bf630d6c5c",
       "origin": "ai"
@@ -3049,7 +3049,7 @@
       "origin": "ai"
     },
     "dataList[id=DuelDeclaration_DonQuixote].name": {
-      "pl": "Wyzwanie na Pojedynek - Don Kichot",
+      "pl": "Wyzwanie na Pojedynek - Don Quixote",
       "kr_sha256": "bcce2f129c4b61b5aae1b134c0c9626ad7ed1ac50af5a2af3247fa655e3cdc84",
       "en_sha256": "7caa6048bcdca828f76c96799605f358b9b21d8e314de423ce579a85b2ea43f1",
       "origin": "ai"
@@ -3109,13 +3109,13 @@
       "origin": "ai"
     },
     "dataList[id=Duress].desc": {
-      "pl": "Pozostaje oszołomiona przez 3 tury; zdolności odwrotu są wyłączone\nEfekt znika, gdy kqe-1j-23 zostanie oszołomione",
+      "pl": "Pozostaje przełamana przez 3 tury; zdolności odwrotu są wyłączone\nEfekt znika, gdy kqe-1j-23 zostanie przełamane",
       "kr_sha256": "029f00e05d1b147ae0eb333bb97dcafa309118a40ee4f7d66782739d4a8bee73",
       "en_sha256": "813b9227e070dd35a5dc99e6d10d6af75f3854d5189e77324ee22023cc9b2435",
       "origin": "ai"
     },
     "dataList[id=Duress].name": {
-      "pl": "Niewola",
+      "pl": "Więzy",
       "kr_sha256": "ead4f51bf6fba539c703b3d6870f8ac2fd986aabf1c77e4e292a75aa3524f9d3",
       "en_sha256": "3ac22f86cfe690109ff80df96e3c7841316701b57ef746bacb9db3c4cce22e63",
       "origin": "ai"
@@ -3229,7 +3229,7 @@
       "origin": "ai"
     },
     "dataList[id=EmergencyChargeForceField].desc": {
-      "pl": "- Maks.: 7\n- Po oszołomieniu zużywa wszystkie stosy i zyskuje Bariery Ładunku równe zużytej liczbie",
+      "pl": "- Maks.: 7\n- Po przełamaniu zużywa wszystkie stosy i zyskuje Bariery Ładunku równe zużytej liczbie",
       "kr_sha256": "6903508fe2d75b9c3a1a61b43e7d1c9fe003522e70e494194f77bb61a625b569",
       "en_sha256": "a122948565644af51ce0090ef91b17ffc9b31d683efdf2734851ebb17597c2bf",
       "origin": "ai"
@@ -3265,7 +3265,7 @@
       "origin": "ai"
     },
     "dataList[id=EmittedCurrent].desc": {
-      "pl": "Przy trafieniu atakujący zyskuje +1 Licznika Ładowania; przy trafieniu atakiem Posępności zyskuje +1 Licznika Rozdarcia, po czym wartość maleje o 1",
+      "pl": "Przy trafieniu atakujący zyskuje +1 Licznika Ładowania; przy trafieniu atakiem Przygnębienia zyskuje +1 Licznika Rozdarcia, po czym wartość maleje o 1",
       "kr_sha256": "02c0ffbffbd28c629a746571e0c95ba7bba842fe34f6cb9061b42733a5e18a23",
       "en_sha256": "5918b656bc471e9678ea2a9dcb96fb4cabef8379d9fce3cf307ef797e7dc3720",
       "origin": "ai"
@@ -3499,7 +3499,7 @@
       "origin": "ai"
     },
     "dataList[id=FellBulletPersonality].name": {
-      "pl": "Mroczny Pocisk",
+      "pl": "Złowieszcza Kula",
       "kr_sha256": "e9d43a5a1796343dd6355379bd406d0a6bdbdec45dc2d5e6b5bd506760ca5d49",
       "en_sha256": "edf02308fdfe774b6b7ac84410f1aaba014cf7ec92cd8db49d685b13ee535bb8",
       "origin": "ai"
@@ -3673,7 +3673,7 @@
       "origin": "ai"
     },
     "dataList[id=Fragile_Mind_Panic].desc": {
-      "pl": "W stanie Paniki zostaje oszołomiony",
+      "pl": "W stanie Paniki zostaje przełamany",
       "kr_sha256": "8e837e305a75df9517d59d141927a749a82998a2cb06ce5d50bdc4f070cd8cc3",
       "en_sha256": "9b813bf97e4f3656112c2f08a0a3759f3f2504a4088d05dc588f50b8367fb27f",
       "origin": "ai"
@@ -3685,7 +3685,7 @@
       "origin": "ai"
     },
     "dataList[id=Fragile_Mind_Panic].summary": {
-      "pl": "W stanie Paniki zostaje oszołomiony",
+      "pl": "W stanie Paniki zostaje przełamany",
       "kr_sha256": "8e837e305a75df9517d59d141927a749a82998a2cb06ce5d50bdc4f070cd8cc3",
       "en_sha256": "9b813bf97e4f3656112c2f08a0a3759f3f2504a4088d05dc588f50b8367fb27f",
       "origin": "ai"
@@ -3697,7 +3697,7 @@
       "origin": "ai"
     },
     "dataList[id=FreischutzShotCount].name": {
-      "pl": "Magiczna Amunicja",
+      "pl": "Zaczarowana Kula",
       "kr_sha256": "d492fcd9372842e8bc6756d99e6fad423624be4b4afa59eebde101b25dcd77f0",
       "en_sha256": "b92fae600ceaf3cccaeb5e4e8db25dbed443f2ebf14684e4195cab3b23822ad0",
       "origin": "ai"
@@ -3715,7 +3715,7 @@
       "origin": "ai"
     },
     "dataList[id=FreishutzOutisEgoBullet_1st].desc": {
-      "pl": "- Zadawane obrażenia +20%\n- Podnosi Próg Oszołomienia celu o zadane obrażenia (maks. 30)",
+      "pl": "- Zadawane obrażenia +20%\n- Podnosi Próg Przełamania celu o zadane obrażenia (maks. 30)",
       "kr_sha256": "44898e7e851dd7c27dac24c9ef73a174b10efe844f71d4b2a1f7c0fdc6dd0ee1",
       "en_sha256": "21627583ec6a42ca18f84ad99494e0ad111908f00a2af848bb7bd6fbad4158d8",
       "origin": "ai"
@@ -3751,7 +3751,7 @@
       "origin": "ai"
     },
     "dataList[id=FreishutzOutisEgoBullet_4th].desc": {
-      "pl": "- Zadawane obrażenia +30%\n- Przed atakiem: wagi +3\n- Przy trafieniu podnosi Próg Oszołomienia celu o zadane obrażenia (maks. 20), a w następnej turze nadaje 3 Wrażliwości",
+      "pl": "- Zadawane obrażenia +30%\n- Przed atakiem: wagi +3\n- Przy trafieniu podnosi Próg Przełamania celu o zadane obrażenia (maks. 20), a w następnej turze nadaje 3 Wrażliwości",
       "kr_sha256": "7bedf0fa48705977a74fa0b65958fc034999f87bd85318e221da528f8129e092",
       "en_sha256": "e06c7d18ee8d6df2d98f46882ca93694edf5ffe8a892e31f60692cf220e0b06b",
       "origin": "ai"
@@ -3775,7 +3775,7 @@
       "origin": "ai"
     },
     "dataList[id=FreishutzOutisEgoBullet_6th].desc": {
-      "pl": "- Przed atakiem: wagi +6\n- Przy trafieniu podnosi Próg Oszołomienia celu o zadane obrażenia (maks. 30)\n- Używa monety ponownie za każde 7 Podpalenia na głównym celu (maks. 2 razy)\n- Moc Bazowa Umiejętności z monetą plus -16\n- Moc Bazowa Umiejętności z monetą minus -22\n- Moc monety plus -8\n- Moc monety minus -12",
+      "pl": "- Przed atakiem: wagi +6\n- Przy trafieniu podnosi Próg Przełamania celu o zadane obrażenia (maks. 30)\n- Używa monety ponownie za każde 7 Podpalenia na głównym celu (maks. 2 razy)\n- Moc Bazowa Umiejętności z monetą plus -16\n- Moc Bazowa Umiejętności z monetą minus -22\n- Moc monety plus -8\n- Moc monety minus -12",
       "kr_sha256": "5dacbae5f40e1a303aff67574415d2745183f10dabf661cc67c42751a952a522",
       "en_sha256": "efe78fb165e6cb4f4aebdb9bdb878e987de9dccec1c0a99a0c2fe7df8a4da1e3",
       "origin": "ai"
@@ -3895,7 +3895,7 @@
       "origin": "ai"
     },
     "dataList[id=GodokPanicType].desc": {
-      "pl": "- Otrzymuje +10% obrażeń od Umiejętności Posępności\n- Jednostki z Poczytalnością: zmienia rodzaj Paniki na „Samotność”\n- Jednostki bez Poczytalności: na koniec tury zyskuje 2 Liczniki Zatonięcia\n\n- Na koniec tury maleje o 1\n- Nie kumuluje się — nadanie zastępuje bieżącą wartość\n- Jednostki z Poczytalnością, które nie mogą zmieniać rodzaju Paniki, podlegają regułom jednostek bez Poczytalności\n※ Efekty Paniki „Samotności”\n- Spadek Moralu: na koniec tury zyskuje 2 Liczniki Zatonięcia\n- Panika: na koniec tury zyskuje 3 Liczniki Zatonięcia",
+      "pl": "- Otrzymuje +10% obrażeń od Umiejętności Przygnębienia\n- Jednostki z Poczytalnością: zmienia rodzaj Paniki na „Samotność”\n- Jednostki bez Poczytalności: na koniec tury zyskuje 2 Liczniki Zatonięcia\n\n- Na koniec tury maleje o 1\n- Nie kumuluje się — nadanie zastępuje bieżącą wartość\n- Jednostki z Poczytalnością, które nie mogą zmieniać rodzaju Paniki, podlegają regułom jednostek bez Poczytalności\n※ Efekty Paniki „Samotności”\n- Spadek Moralu: na koniec tury zyskuje 2 Liczniki Zatonięcia\n- Panika: na koniec tury zyskuje 3 Liczniki Zatonięcia",
       "kr_sha256": "592dcb6739c18821282e7dbd3e44a6f4346da838737749857211e778473f4324",
       "en_sha256": "b823e23e370b0242a0f60a9156cc7c6f9bb8586e40e626fded93278b7d2dcad8",
       "origin": "ai"
@@ -3907,7 +3907,7 @@
       "origin": "ai"
     },
     "dataList[id=GodokPanicType_Main].desc": {
-      "pl": "- Otrzymuje +10% obrażeń od Umiejętności Posępności\n- Zmienia rodzaj Paniki na „Samotność”\n\n- Na koniec tury maleje o 1\n- Nie kumuluje się — nadanie zastępuje bieżącą wartość",
+      "pl": "- Otrzymuje +10% obrażeń od Umiejętności Przygnębienia\n- Zmienia rodzaj Paniki na „Samotność”\n\n- Na koniec tury maleje o 1\n- Nie kumuluje się — nadanie zastępuje bieżącą wartość",
       "kr_sha256": "606adc10cea0cc33471b5bdd868921235fab31b2837a5b173c592fe9ddae493f",
       "en_sha256": "695f5f4a3d5b3665b64d9c6f55bbd2e3d8054507304f730d6f0686cae92ddc0d",
       "origin": "ai"
@@ -3919,7 +3919,7 @@
       "origin": "ai"
     },
     "dataList[id=GodokPanicType_Sub].desc": {
-      "pl": "- Otrzymuje +10% obrażeń od Umiejętności Posępności\n- Na koniec tury zyskuje 2 Liczniki Zatonięcia\n\n- Na koniec tury maleje o 1\n- Nie kumuluje się — nadanie zastępuje bieżącą wartość",
+      "pl": "- Otrzymuje +10% obrażeń od Umiejętności Przygnębienia\n- Na koniec tury zyskuje 2 Liczniki Zatonięcia\n\n- Na koniec tury maleje o 1\n- Nie kumuluje się — nadanie zastępuje bieżącą wartość",
       "kr_sha256": "d175135a71d399f6da4ae94148841b24ce8f1b1146a65a8dbf3fbc18a2074f6c",
       "en_sha256": "357f374d45979e6749555b988221316885fc3f09ec2cd665c4b38ba6dd3a006c",
       "origin": "ai"
@@ -3955,7 +3955,7 @@
       "origin": "ai"
     },
     "dataList[id=GoldBuffet].desc": {
-      "pl": "- Maks.: 1\n- Poziom Obrony +3\n- Przy pierwszym Oszołomieniu w tej walce na koniec tury dochodzi do siebie z Oszołomienia (poza wymuszonym Oszołomieniem; raz na walkę)",
+      "pl": "- Maks.: 1\n- Poziom Obrony +3\n- Przy pierwszym Przełamaniu w tej walce na koniec tury dochodzi do siebie z Przełamania (poza wymuszonym Przełamaniem; raz na walkę)",
       "kr_sha256": "2a17185aff4d109614411583426073e51f9e55fef9d053ab37e59f7af792e457",
       "en_sha256": "cb4b7c5c15db3e9d6a4af24a551a1a3525804545bdb43b099279c5c4d7cb5a6b",
       "origin": "ai"
@@ -4069,7 +4069,7 @@
       "origin": "ai"
     },
     "dataList[id=HanafudaThree].desc": {
-      "pl": "- Moc Bazowa Umiejętności 3 +1\n- Wyposażając i używając na skrajnie lewym slocie bazowej Umiejętności ataku lub Umiejętności E.G.O atrybutu <color=#15c3ee>Posępności</color>, aktywuje efekt „Ręka” pasywu „Koi-Koi”",
+      "pl": "- Moc Bazowa Umiejętności 3 +1\n- Wyposażając i używając na skrajnie lewym slocie bazowej Umiejętności ataku lub Umiejętności E.G.O atrybutu <color=#15c3ee>Przygnębienia</color>, aktywuje efekt „Ręka” pasywu „Koi-Koi”",
       "kr_sha256": "3d780e0ab2d4e37bb294ba2b1149a60ced6f5334942423ca39c87977b0094a29",
       "en_sha256": "bd55309f05875c732124c429fa127b280cee6dec9cef825f3003aa5ad91a6585",
       "origin": "ai"
@@ -4711,7 +4711,7 @@
       "origin": "ai"
     },
     "dataList[id=KnowledgeTraining].desc": {
-      "pl": "- Maks.: 6\n- Odrzucając Umiejętność, zyskuje Tarczę równą (Biegłość x 1,5)% Maks. HP (raz na turę)\n- Odrzucając Umiejętność przy 2 lub więcej Zgłębionej Wiedzy, zyskuje 1 Wzrost Mocy Starcia (raz na turę)\n- Maleje o 1 przy każdej utracie HP od trafienia Umiejętnością ataku wroga\n- Znika po oszołomieniu",
+      "pl": "- Maks.: 6\n- Odrzucając Umiejętność, zyskuje Tarczę równą (Biegłość x 1,5)% Maks. HP (raz na turę)\n- Odrzucając Umiejętność przy 2 lub więcej Zgłębionej Wiedzy, zyskuje 1 Wzrost Mocy Starcia (raz na turę)\n- Maleje o 1 przy każdej utracie HP od trafienia Umiejętnością ataku wroga\n- Znika po przełamaniu",
       "kr_sha256": "cac6d87035d5dd87a12f260a6e3771195afa97a7464c8f84d9a62019f1f3e42a",
       "en_sha256": "14be39b9e2068a151b578582f9f0388dbfae961db6adc76e927b35a24bd7dfc7",
       "origin": "ai"
@@ -4879,7 +4879,7 @@
       "origin": "ai"
     },
     "dataList[id=MatchesPersonality].desc": {
-      "pl": "- Minimalna i maksymalna Szybkość +1\n- Pierwsza użyta w tej turze bazowa Umiejętność ataku zyskuje Moc Końcową +2\n- Przy każdym trafieniu tą Umiejętnością otrzymuje obrażenia HP równe 2% maks. HP (maks. 10%; te obrażenia nie Oszołomią ani nie obniżą HP poniżej 1)\n- Znika na koniec tury",
+      "pl": "- Minimalna i maksymalna Szybkość +1\n- Pierwsza użyta w tej turze bazowa Umiejętność ataku zyskuje Moc Końcową +2\n- Przy każdym trafieniu tą Umiejętnością otrzymuje obrażenia HP równe 2% maks. HP (maks. 10%; te obrażenia nie Przełamią ani nie obniżą HP poniżej 1)\n- Znika na koniec tury",
       "kr_sha256": "1e792abc909d82514303a8449c463fa17eb84126c30f7ee11828038fab05f6c9",
       "en_sha256": "70ea3b57723d9cc589ddaef934339ba91f9089a6fab94ba839af61fd77ffe555",
       "origin": "ai"
@@ -5089,7 +5089,7 @@
       "origin": "ai"
     },
     "dataList[id=MiddleFatherGutsOutis].desc": {
-      "pl": "- Maks.: 3\n- Przywraca każdą Odporność na Typy Ataku powyżej Normalnej (1.0) do Normalnej (1.0) (poza Stanem Oszołomienia)\n- Otrzymuje -(30 + (wartość Środkowy - Tatuaż Zemsty [<s>Wielka Siostra</s>] x 4))% obrażeń od Umiejętności (maks. 50%, zaokrąglona w dół)\n- Przy wygranej Starciu regeneruje dodatkowo (liczba Starć x 5) Poczytalności (maks. 15)\n- Na koniec tury, jeśli w tej turze Poczytalność tej jednostki spadła z powodu jej własnych Umiejętności, zadaje w następnej turze +10% obrażeń bazowymi Umiejętnościami (raz na turę)\n- Na koniec tury maleje o 1",
+      "pl": "- Maks.: 3\n- Przywraca każdą Odporność na Typy Ataku powyżej Normalnej (1.0) do Normalnej (1.0) (poza Stanem Przełamania)\n- Otrzymuje -(30 + (wartość Środkowy - Tatuaż Zemsty [<s>Wielka Siostra</s>] x 4))% obrażeń od Umiejętności (maks. 50%, zaokrąglona w dół)\n- Przy wygranej Starciu regeneruje dodatkowo (liczba Starć x 5) Poczytalności (maks. 15)\n- Na koniec tury, jeśli w tej turze Poczytalność tej jednostki spadła z powodu jej własnych Umiejętności, zadaje w następnej turze +10% obrażeń bazowymi Umiejętnościami (raz na turę)\n- Na koniec tury maleje o 1",
       "kr_sha256": "9260247cd3c4413d9c84f181dfdfc3fcba2b5cea2acf5088749dbf5938033c8f",
       "en_sha256": "9b75a6705cf2b2cac84bf137fb95b95028ddc17968cc1e4dc29dc37250c6523d",
       "origin": "ai"
@@ -5155,7 +5155,7 @@
       "origin": "ai"
     },
     "dataList[id=MiddleFingerTattooID].name": {
-      "pl": "Tatuaż Zemsty",
+      "pl": "Tatuaż urazy",
       "kr_sha256": "a86de75e65c09cf73584bfdaa0dfe4e3c41f30723938005bd9727618c768b733",
       "en_sha256": "bad13faac5d5aa3789b60b854659b1b6f7b4256bf2df7ceaa2b03dbe92f8863e",
       "origin": "ai"
@@ -5413,7 +5413,7 @@
       "origin": "ai"
     },
     "dataList[id=NoirNailDonQuixote].desc": {
-      "pl": "- Maks.: 30\n- Przy Wybuchu Wstrząsu z powodu efektu Umiejętności otrzymuje 1 obrażeń Lenistwa za każdą wartość (maks. 10, raz na Umiejętność)\n- Na koniec tury, przy 4 lub więcej wartości, zyskuje w następnej turze 1 Spętania\n- Na początku tury znika, jeśli na polu nie ma Haute Couture::Menedżerka Marki Le Noir Don Kichot",
+      "pl": "- Maks.: 30\n- Przy Wybuchu Wstrząsu z powodu efektu Umiejętności otrzymuje 1 obrażeń Lenistwa za każdą wartość (maks. 10, raz na Umiejętność)\n- Na koniec tury, przy 4 lub więcej wartości, zyskuje w następnej turze 1 Spętania\n- Na początku tury znika, jeśli na polu nie ma Haute Couture::Menedżerka Marki Le Noir Don Quixote",
       "kr_sha256": "f8949e13782566935094a54851a4d47d1c0f3b9099e96013b8a17ad5386aa9d9",
       "en_sha256": "e955d08e55a2d689f51b2d4bad38327a853eecad4de5002b7f375555873ed10b",
       "origin": "ai"
@@ -5467,7 +5467,7 @@
       "origin": "ai"
     },
     "dataList[id=NoirScissorShield].desc": {
-      "pl": "- Maks.: 1\n- Poziom Ataku +3, Poziom Obrony +3\n- Jeśli to Osobowość Ładowania, przy użyciu Umiejętności regeneruje 5 Poczytalności (raz na turę)\n- Przy trafieniu bazową Umiejętnością zadaje obrażenia Cięciem równe 5% końcowych obrażeń każdej monety\n- Znika na koniec tury",
+      "pl": "- Maks.: 1\n- Poziom Ataku +3, Poziom Obrony +3\n- Jeśli to Tożsamość Ładowania, przy użyciu Umiejętności regeneruje 5 Poczytalności (raz na turę)\n- Przy trafieniu bazową Umiejętnością zadaje obrażenia Cięciem równe 5% końcowych obrażeń każdej monety\n- Znika na koniec tury",
       "kr_sha256": "75f02172f2987fc1816c85c03eea961ca0db082e72a3c8b89ad43642aa2b838a",
       "en_sha256": "c76c0e50ec74921a961ba14a7b572dd31d4cf0f71442681865f8c0f212592a6a",
       "origin": "ai"
@@ -5485,7 +5485,7 @@
       "origin": "ai"
     },
     "dataList[id=NoirShieldUpDonQuixote].desc": {
-      "pl": "- Maks.: 100\n- Na początku tury zyskuje Tarczę równą (wartość / 5)% maks. HP (zaokrąglona w dół)\n- Przy 25 lub więcej wartości, przy użyciu bazowej Umiejętności ataku, wszystkie monety stają się Niezniszczalnymi Monetami\n- Przy 40 lub więcej wartości ta jednostka nie może zostać Oszołomiona (poza wymuszonym Oszołomieniem)",
+      "pl": "- Maks.: 100\n- Na początku tury zyskuje Tarczę równą (wartość / 5)% maks. HP (zaokrąglona w dół)\n- Przy 25 lub więcej wartości, przy użyciu bazowej Umiejętności ataku, wszystkie monety stają się Niezniszczalnymi Monetami\n- Przy 40 lub więcej wartości ta jednostka nie może zostać Przełamana (poza wymuszonym Przełamaniem)",
       "kr_sha256": "0de9d2e16ffc546ad717dbf48713b13d82ed397d9ba673ad1939c9d1d098ebbc",
       "en_sha256": "369de75f81060bff6c1a15efcb3d0bd466983de9417cb57b50594afe88c29b90",
       "origin": "ai"
@@ -5527,7 +5527,7 @@
       "origin": "ai"
     },
     "dataList[id=OathFieldDonQuixote].desc": {
-      "pl": "- Maks.: 5\n- Nadaje następujący efekt wszystkim sojuszniczym osobowościom:\n· Przy użyciu Umiejętności każdy sojusznik zyskuje Tarczę równą (Moc Zachowania Don Kichota x 2)% swojego maks. HP (raz na turę, maks. 10%)\n\n- Nadaje następujące efekty wszystkim sojuszniczym osobowościom Le Noir:\n· Poziom Ataku +(Moc Zachowania Don Kichota / 3) (zaokrąglona w dół, maks. 2)\n· Poziom Obrony +(Moc Zachowania Don Kichota / 2) (zaokrąglona w dół, maks. 3)\n\n- Nadaje następujące efekty wszystkim wrogom:\n· Minimalna i maksymalna Szybkość -1 (ten efekt nie obniża Minimalnej i maksymalnej Szybkości poniżej 1)\n· Przy Wybuchu Wstrząsu otrzymuje +10% obrażeń Oszołomieniem\n· Otrzymuje +10% obrażeń od Umiejętności zużywających Liczniki Ładowania lub Szczególne Ładowanie (z Umiejętności sojuszniczych osobowości Le Noir zamiast tego otrzymuje +20%)\n\n- Na koniec tury maleje o 1",
+      "pl": "- Maks.: 5\n- Nadaje następujący efekt wszystkim sojuszniczym osobowościom:\n· Przy użyciu Umiejętności każdy sojusznik zyskuje Tarczę równą (Moc Zachowania Don Quixote x 2)% swojego maks. HP (raz na turę, maks. 10%)\n\n- Nadaje następujące efekty wszystkim sojuszniczym osobowościom Le Noir:\n· Poziom Ataku +(Moc Zachowania Don Quixote / 3) (zaokrąglona w dół, maks. 2)\n· Poziom Obrony +(Moc Zachowania Don Quixote / 2) (zaokrąglona w dół, maks. 3)\n\n- Nadaje następujące efekty wszystkim wrogom:\n· Minimalna i maksymalna Szybkość -1 (ten efekt nie obniża Minimalnej i maksymalnej Szybkości poniżej 1)\n· Przy Wybuchu Wstrząsu otrzymuje +10% obrażeń Przełamaniem\n· Otrzymuje +10% obrażeń od Umiejętności zużywających Liczniki Ładowania lub Szczególne Ładowanie (z Umiejętności sojuszniczych osobowości Le Noir zamiast tego otrzymuje +20%)\n\n- Na koniec tury maleje o 1",
       "kr_sha256": "450dfeb86ff23886ec4c3199c56dfb454fa74a3387fdb4f5c011e293e9595d71",
       "en_sha256": "6fe1b2d9b39a44f2398da91852bcb60ead7f347484473f08d7f487de77b9b6bf",
       "origin": "ai"
@@ -5719,85 +5719,85 @@
       "origin": "ai"
     },
     "dataList[id=PersonalityBreath].desc": {
-      "pl": "Osobowości posiadające bazowe Umiejętności ataku nadające lub zyskujące Moc Oddechu lub Licznik Oddechu",
+      "pl": "Tożsamości posiadające bazowe Umiejętności ataku nadające lub zyskujące Moc Oddechu lub Licznik Oddechu",
       "kr_sha256": "c1d20b29da49e29b8b57e35e7b035c5f5c8270463cdf9f5b68925e73d5963172",
       "en_sha256": "682b7383c7502747d695c114e47765748edbcfdddf02b27c5fc9ad445147de3c",
       "origin": "ai"
     },
     "dataList[id=PersonalityBreath].name": {
-      "pl": "Osobowość Oddechu",
+      "pl": "Tożsamość Oddechu",
       "kr_sha256": "77acf983d6fafd02acccc9ef0d79b45510da2b1599c698ca054cc2bea71be66b",
       "en_sha256": "6522a45d8134608bb9d498c384026e0b13d923d4191b0077356fe2e7b3030995",
       "origin": "ai"
     },
     "dataList[id=PersonalityBurst].desc": {
-      "pl": "Osobowości posiadające bazowe Umiejętności ataku nadające Moc Rozdarcia, Licznik Rozdarcia lub Szczególne Rozdarcie",
+      "pl": "Tożsamości posiadające bazowe Umiejętności ataku nadające Moc Rozdarcia, Licznik Rozdarcia lub Szczególne Rozdarcie",
       "kr_sha256": "a6911cab7ce1f7fbebc831cbc0d73bee2df56e5d185c59070ac00a9c3097dafe",
       "en_sha256": "67d90ef6748353847674cd8be8ec49119a8f9939805167a8463810947d552cc7",
       "origin": "ai"
     },
     "dataList[id=PersonalityBurst].name": {
-      "pl": "Osobowość Rozdarcia",
+      "pl": "Tożsamość Rozdarcia",
       "kr_sha256": "30a238088a132fa090396761ab34f825f516e61f591c9cc6039aa8b98a8c1ed8",
       "en_sha256": "31f9fc96f528fa1a71fa1defec0699de6ad39bdf0881ceaaa541088a25ef9b5f",
       "origin": "ai"
     },
     "dataList[id=PersonalityCharge].desc": {
-      "pl": "Osobowości posiadające bazowe Umiejętności ataku nadające, zyskujące lub zużywające Ładowanie lub Szczególne Ładowanie",
+      "pl": "Tożsamości posiadające bazowe Umiejętności ataku nadające, zyskujące lub zużywające Ładowanie lub Szczególne Ładowanie",
       "kr_sha256": "0a99d14c0f2e2ef85fe2a24aa0ed6fbb1daa976303df118067adc0bae00e16a9",
       "en_sha256": "4088d2e77a3b4bf50638b99e4987ce114b5ba9398568c771f5a8f4f1803a7371",
       "origin": "ai"
     },
     "dataList[id=PersonalityCharge].name": {
-      "pl": "Osobowość Ładowania",
+      "pl": "Tożsamość Ładowania",
       "kr_sha256": "d29a3e66ee9c3265e60db7c7645e53524c2afcad8805b9a60a5f490d188b6df1",
       "en_sha256": "2f476d4f1827aed0de08f4232bdefe480ee820dba78c72707579c54d75d33da6",
       "origin": "ai"
     },
     "dataList[id=PersonalityCombustion].desc": {
-      "pl": "Osobowości posiadające bazowe Umiejętności ataku nadające Moc Podpalenia, Licznik Podpalenia lub Szczególne Podpalenie",
+      "pl": "Tożsamości posiadające bazowe Umiejętności ataku nadające Moc Podpalenia, Licznik Podpalenia lub Szczególne Podpalenie",
       "kr_sha256": "1551d418379ec9e54586dea7ea19d7661f249f93741120448f79f18f25a9eb9b",
       "en_sha256": "2b6ef8d302a6192dcbd0841b95789cf99d78a3ffcebd96e69eb9fb511a939e69",
       "origin": "ai"
     },
     "dataList[id=PersonalityCombustion].name": {
-      "pl": "Osobowość Podpalenia",
+      "pl": "Tożsamość Podpalenia",
       "kr_sha256": "e1bb1ba12be0f56bd66abf545b1d6512cc06367005c860c33378a828146a086d",
       "en_sha256": "b6208414d75385b8490e22bbf8b8ba2f0063ffdfcc90a858a4836706d7f1bd5e",
       "origin": "ai"
     },
     "dataList[id=PersonalityLaceration].desc": {
-      "pl": "Osobowości posiadające bazowe Umiejętności ataku nadające Moc Krwawienia, Licznik Krwawienia lub Szczególne Krwawienie",
+      "pl": "Tożsamości posiadające bazowe Umiejętności ataku nadające Moc Krwawienia, Licznik Krwawienia lub Szczególne Krwawienie",
       "kr_sha256": "75518bfca0174ed820bf0dc66ba7fdc3b9525951c5b0e9b01bae83838964ab1b",
       "en_sha256": "1f7a4abe9c68f11f66614b3eea1a99959a2f16de9bc38d02bf7410cfe2a579e6",
       "origin": "ai"
     },
     "dataList[id=PersonalityLaceration].name": {
-      "pl": "Osobowość Krwawienia",
+      "pl": "Tożsamość Krwawienia",
       "kr_sha256": "15793ad4746572d37bf03ec5d10953ed359c76a83923ca96e4ea8302caa63834",
       "en_sha256": "fee957f72f5605e7d94f86b67d22e636d71d736a2c68e1c8c81057330e5c2776",
       "origin": "ai"
     },
     "dataList[id=PersonalitySinking].desc": {
-      "pl": "Osobowości posiadające bazowe Umiejętności ataku nadające Moc Zatonięcia, Licznik Zatonięcia lub Szczególne Zatonięcie",
+      "pl": "Tożsamości posiadające bazowe Umiejętności ataku nadające Moc Zatonięcia, Licznik Zatonięcia lub Szczególne Zatonięcie",
       "kr_sha256": "0bdd82f0a5ddf92d5e217f4ce306d76fbc078df12f4602b4f8b03dcfa56f8bd5",
       "en_sha256": "f0f93b350705bf5f923fc4271bf7eec6ef001a0e9875b396227ee3e41efe202c",
       "origin": "ai"
     },
     "dataList[id=PersonalitySinking].name": {
-      "pl": "Osobowość Zatonięcia",
+      "pl": "Tożsamość Zatonięcia",
       "kr_sha256": "719ff61bdcc40fd5cda3be8f678c3a94d516d79fa70f42498815907144811d41",
       "en_sha256": "e289ec96ef308690be3658d473cb4af442138e016731efa8ef3096dad7082814",
       "origin": "ai"
     },
     "dataList[id=PersonalityVibration].desc": {
-      "pl": "Osobowości posiadające bazowe Umiejętności ataku nadające Moc Wstrząsu, Licznik Wstrząsu lub Szczególny Wstrząs",
+      "pl": "Tożsamości posiadające bazowe Umiejętności ataku nadające Moc Wstrząsu, Licznik Wstrząsu lub Szczególny Wstrząs",
       "kr_sha256": "3ba93303ee4a597abc14ce17ac8ed68b7b502de4a1c29eb09d4b449a88b3b7da",
       "en_sha256": "e1e5e6e0741dbaf5113eef39f2c36191d0ec0a8d306228830c3016e5766ea674",
       "origin": "ai"
     },
     "dataList[id=PersonalityVibration].name": {
-      "pl": "Wstrząsowa Osobowość",
+      "pl": "Wstrząsowa Tożsamość",
       "kr_sha256": "09c275d166ffd90fdb106006cb0c8f18ccaedd39fa8bc7fe49ff946c1456f634",
       "en_sha256": "38b3f94f306930dd1f608b986d1f0d38e400f083c1973bdafa761e23f9284601",
       "origin": "ai"
@@ -6181,7 +6181,7 @@
       "origin": "ai"
     },
     "dataList[id=Resonate].desc": {
-      "pl": "Wywołując Wybuch Wstrząsu lub podnosząc Próg Oszołomienia, zadaje dodatkowo 3 obrażeń stałych za każdą wartość i podnosi Próg Oszołomienia o 3% za każdą wartość",
+      "pl": "Wywołując Wybuch Wstrząsu lub podnosząc Próg Przełamania, zadaje dodatkowo 3 obrażeń stałych za każdą wartość i podnosi Próg Przełamania o 3% za każdą wartość",
       "kr_sha256": "39bef386ea58cc38b459eb46d02f1a312845e5ca551cf518863c50b149a06328",
       "en_sha256": "b34406dd899daf10a8dbc76072d6d554bac306c280cb4c7ec7d6b6643ac117a2",
       "origin": "ai"
@@ -6193,7 +6193,7 @@
       "origin": "ai"
     },
     "dataList[id=Resonate].summary": {
-      "pl": "Wywołując Wybuch Wstrząsu lub podnosząc Próg Oszołomienia, zadaje dodatkowe obrażenia i podnosi Próg Oszołomienia",
+      "pl": "Wywołując Wybuch Wstrząsu lub podnosząc Próg Przełamania, zadaje dodatkowe obrażenia i podnosi Próg Przełamania",
       "kr_sha256": "ae21dabdc9e41d0cef19d7de9bda49ce9b9f87403337dba212c091101ea09ed6",
       "en_sha256": "7097a13c8cbb20b199013fe96029db2d4384af7b1a755c0b9635c41ca770e431",
       "origin": "ai"
@@ -6271,7 +6271,7 @@
       "origin": "ai"
     },
     "dataList[id=RetreatForCommon].desc": {
-      "pl": "- Na koniec tury dochodzi do siebie po oszołomieniu i opuszcza walkę (poza wymuszonym oszołomieniem; nie liczy się jako śmierć)\n- W walkach łańcuchowych przekazuje swoje sloty jednostce zastępczej i trafia na koniec kolejki rezerwowych (jeśli w następnej turze nie ma kogo zastąpić, opuszcza walkę całkowicie; przy powrocie wraca w kolejności odwrotu)\n- Wracając do walki zachowuje HP i Poczytalność z chwili odwrotu i traci wszystkie efekty poza nielicznymi wyjątkami (przy Poczytalności poniżej 0 zostaje ona wyzerowana)",
+      "pl": "- Na koniec tury dochodzi do siebie po przełamaniu i opuszcza walkę (poza wymuszonym przełamaniem; nie liczy się jako śmierć)\n- W walkach łańcuchowych przekazuje swoje sloty jednostce zastępczej i trafia na koniec kolejki rezerwowych (jeśli w następnej turze nie ma kogo zastąpić, opuszcza walkę całkowicie; przy powrocie wraca w kolejności odwrotu)\n- Wracając do walki zachowuje HP i Poczytalność z chwili odwrotu i traci wszystkie efekty poza nielicznymi wyjątkami (przy Poczytalności poniżej 0 zostaje ona wyzerowana)",
       "kr_sha256": "6ed706deb24aaaf89290a5115a12708542b2c53a33e0e86031565fdc1d4476ea",
       "en_sha256": "dd6fbcbf4c2d1c4c1720381ff29274b18d2a4b5c453014b1ab3285a50de6b83c",
       "origin": "ai"
@@ -6283,7 +6283,7 @@
       "origin": "ai"
     },
     "dataList[id=Retreat].desc": {
-      "pl": "- Na koniec tury dochodzi do siebie po oszołomieniu i opuszcza walkę (poza wymuszonym oszołomieniem; nie liczy się jako śmierć)\n· W walkach łańcuchowych przekazuje swoje sloty jednostce zastępczej i trafia na koniec kolejki rezerwowych (jeśli w następnej turze nie ma kogo zastąpić, opuszcza walkę całkowicie; przy powrocie wraca w kolejności odwrotu)\n· Wracając do walki zachowuje HP i Poczytalność z chwili odwrotu i traci wszystkie efekty poza nielicznymi wyjątkami (przy Poczytalności poniżej 0 zostaje ona wyzerowana)",
+      "pl": "- Na koniec tury dochodzi do siebie po przełamaniu i opuszcza walkę (poza wymuszonym przełamaniem; nie liczy się jako śmierć)\n· W walkach łańcuchowych przekazuje swoje sloty jednostce zastępczej i trafia na koniec kolejki rezerwowych (jeśli w następnej turze nie ma kogo zastąpić, opuszcza walkę całkowicie; przy powrocie wraca w kolejności odwrotu)\n· Wracając do walki zachowuje HP i Poczytalność z chwili odwrotu i traci wszystkie efekty poza nielicznymi wyjątkami (przy Poczytalności poniżej 0 zostaje ona wyzerowana)",
       "kr_sha256": "3b71b18965218563436ce494b9d03f7b5f2017c270199461fea53d43180a0524",
       "en_sha256": "dd6fbcbf4c2d1c4c1720381ff29274b18d2a4b5c453014b1ab3285a50de6b83c",
       "origin": "ai"
@@ -6295,7 +6295,7 @@
       "origin": "ai"
     },
     "dataList[id=Retreat_FullStop].desc": {
-      "pl": "- Na koniec tury dochodzi do siebie po oszołomieniu i opuszcza walkę (poza wymuszonym oszołomieniem; nie liczy się jako śmierć)\n· W walkach łańcuchowych przekazuje swoje sloty jednostce zastępczej i trafia na koniec kolejki rezerwowych (jeśli w następnej turze nie ma kogo zastąpić, opuszcza walkę całkowicie; przy powrocie wraca w kolejności odwrotu)\n· Wracając do walki zachowuje HP i Poczytalność z chwili odwrotu i traci wszystkie efekty poza nielicznymi wyjątkami (przy Poczytalności poniżej 0 zostaje ona wyzerowana)",
+      "pl": "- Na koniec tury dochodzi do siebie po przełamaniu i opuszcza walkę (poza wymuszonym przełamaniem; nie liczy się jako śmierć)\n· W walkach łańcuchowych przekazuje swoje sloty jednostce zastępczej i trafia na koniec kolejki rezerwowych (jeśli w następnej turze nie ma kogo zastąpić, opuszcza walkę całkowicie; przy powrocie wraca w kolejności odwrotu)\n· Wracając do walki zachowuje HP i Poczytalność z chwili odwrotu i traci wszystkie efekty poza nielicznymi wyjątkami (przy Poczytalności poniżej 0 zostaje ona wyzerowana)",
       "kr_sha256": "3b71b18965218563436ce494b9d03f7b5f2017c270199461fea53d43180a0524",
       "en_sha256": "dd6fbcbf4c2d1c4c1720381ff29274b18d2a4b5c453014b1ab3285a50de6b83c",
       "origin": "ai"
@@ -6427,7 +6427,7 @@
       "origin": "ai"
     },
     "dataList[id=RougeIshmaelCocoon].desc": {
-      "pl": "- Maks.: 2\n- Szybkość zostaje ustalona na 1\n- Otrzymuje -50% obrażeń od Umiejętności\n- Przy zyskaniu tego efektu natychmiast usuwa Progi Oszołomienia, a będąc Oszołomioną, dochodzi do siebie\n- Na początku tury zyskuje 10 Wartości Prowokacji\n- Przy trafieniu zyskuje 1 Licznik Pulsacji (do 20 razy na turę)\n- Na koniec tury maleje o 1\n- Nie może się wycofać\n- Nie wchodzi w Korozję E.G.O; zamiast tego wchodzi w podstawowy stan Paniki (może podlegać efektom zmiany Paniki)\n- W tym stanie nie można wyposażyć Umiejętności Obrony ani Umiejętności E.G.O poza wyłączną Umiejętnością „Jak Głos Przykaże, Radośnie Wstępuję w Głąb Siebie”",
+      "pl": "- Maks.: 2\n- Szybkość zostaje ustalona na 1\n- Otrzymuje -50% obrażeń od Umiejętności\n- Przy zyskaniu tego efektu natychmiast usuwa Progi Przełamania, a będąc Przełamaną, dochodzi do siebie\n- Na początku tury zyskuje 10 Wartości Prowokacji\n- Przy trafieniu zyskuje 1 Licznik Pulsacji (do 20 razy na turę)\n- Na koniec tury maleje o 1\n- Nie może się wycofać\n- Nie wchodzi w Korozję E.G.O; zamiast tego wchodzi w podstawowy stan Paniki (może podlegać efektom zmiany Paniki)\n- W tym stanie nie można wyposażyć Umiejętności Obrony ani Umiejętności E.G.O poza wyłączną Umiejętnością „Jak Głos Przykaże, Radośnie Wstępuję w Głąb Siebie”",
       "kr_sha256": "341b7d724adfeaa64958e2227bce6a25d660e3bad4f4d14c4cda64458a1227b9",
       "en_sha256": "b36de48b99b8e631b1037ff6f7acb4f3321b07f91ea48315c3986dde43e00969",
       "origin": "ai"
@@ -6523,7 +6523,7 @@
       "origin": "ai"
     },
     "dataList[id=RunSinclair].desc": {
-      "pl": "- Po otrzymaniu obrażeń, które obniżają HP do 10, HP tej jednostki nie spada poniżej 10 w tej turze\n- Na koniec tury, w której aktywował się powyższy efekt, dochodzi do siebie z Oszołomienia i opuszcza walkę (poza Wymuszonym Oszołomieniem; nie liczy się jako śmierć; w walkach bez możliwości odwrotu efekt nie aktywuje się i znika na koniec tury)\n\n- W walkach łańcuchowych: przy odwrocie przekazuje liczbę swoich slotów jednostce zastępczej, zostaje wymieniona i przesuwa się na koniec kolejki jednostek rezerwowych\n  (jeśli w następnej turze nie ma rezerwowych do wymiany, opuszcza walkę całkowicie; przy powrocie wraca w kolejności odwrotu)\n- Przy powrocie do walki traci wszystkie efekty poza nielicznymi nadanymi jej efektami, zachowując HP i Poczytalność z momentu odwrotu\n  (przy Poczytalności poniżej 0 jest ona resetowana do 0)",
+      "pl": "- Po otrzymaniu obrażeń, które obniżają HP do 10, HP tej jednostki nie spada poniżej 10 w tej turze\n- Na koniec tury, w której aktywował się powyższy efekt, dochodzi do siebie z Przełamania i opuszcza walkę (poza Wymuszonym Przełamaniem; nie liczy się jako śmierć; w walkach bez możliwości odwrotu efekt nie aktywuje się i znika na koniec tury)\n\n- W walkach łańcuchowych: przy odwrocie przekazuje liczbę swoich slotów jednostce zastępczej, zostaje wymieniona i przesuwa się na koniec kolejki jednostek rezerwowych\n  (jeśli w następnej turze nie ma rezerwowych do wymiany, opuszcza walkę całkowicie; przy powrocie wraca w kolejności odwrotu)\n- Przy powrocie do walki traci wszystkie efekty poza nielicznymi nadanymi jej efektami, zachowując HP i Poczytalność z momentu odwrotu\n  (przy Poczytalności poniżej 0 jest ona resetowana do 0)",
       "kr_sha256": "2df1a0bc9350797fdfe1c01b8a6dae6b3d3a378af928496a7ad3b775febcc269",
       "en_sha256": "bebd2967b474e55fef26762c36ac0513ccbccf53b6d3212cdf52607c9fd413f8",
       "origin": "ai"
@@ -6913,7 +6913,7 @@
       "origin": "ai"
     },
     "dataList[id=SheutFracture].desc": {
-      "pl": "- Szczególne Zatonięcie\n- Maks.: 10\n- Za każdą wartość: +1% otrzymywanych obrażeń od Umiejętności Lenistwa i Posępności\n- Przy maksymalnej wartości zyskuje 1 Wrażliwości na Posępność (raz na turę), otrzymuje obrażenia Posępnością równe własnej Mocy Zatonięcia (traci 1 Licznik Zatonięcia), po czym znika\n- Po śmierci nosiciela przenosi połowę stosów (zaokrąglona w dół) na sojusznika z najwyższą Poczytalnością\n- Na początku tury znika, jeśli w składzie nie ma osobowości LCA",
+      "pl": "- Szczególne Zatonięcie\n- Maks.: 10\n- Za każdą wartość: +1% otrzymywanych obrażeń od Umiejętności Lenistwa i Przygnębienia\n- Przy maksymalnej wartości zyskuje 1 Wrażliwości na Przygnębienie (raz na turę), otrzymuje obrażenia Przygnębieniem równe własnej Mocy Zatonięcia (traci 1 Licznik Zatonięcia), po czym znika\n- Po śmierci nosiciela przenosi połowę stosów (zaokrąglona w dół) na sojusznika z najwyższą Poczytalnością\n- Na początku tury znika, jeśli w składzie nie ma osobowości LCA",
       "kr_sha256": "f593a0375ccc9697ace879cfcdfb3df531bab2587bd2f309cde5d90777614c8e",
       "en_sha256": "9e6236f8b9d9723e53640cd131f714b26a7edec04aff99da0bbf41bcbc3efbff",
       "origin": "ai"
@@ -6967,7 +6967,7 @@
       "origin": "ai"
     },
     "dataList[id=SinkingSurge].desc": {
-      "pl": "Zadaje (Licznik Zatonięcia x Moc Zatonięcia) obrażeń Poczytalności i usuwa Zatonięcie\nJeśli Poczytalność celu wynosi -45 lub mniej, nadwyżka obrażeń Poczytalności trafia jako obrażenia Posępnością\n(Jednostki bez Poczytalności otrzymują całość jako obrażenia Posępnością)",
+      "pl": "Zadaje (Licznik Zatonięcia x Moc Zatonięcia) obrażeń Poczytalności i usuwa Zatonięcie\nJeśli Poczytalność celu wynosi -45 lub mniej, nadwyżka obrażeń Poczytalności trafia jako obrażenia Przygnębieniem\n(Jednostki bez Poczytalności otrzymują całość jako obrażenia Przygnębieniem)",
       "kr_sha256": "1a2d43191a7338c216a763d3628fa33e2f1e06bc988c8b2926b8cb49dde5a7bb",
       "en_sha256": "81d86dd444e71c656b95b3f502fc0937fac028333aa58a9b0d47b12bcfa27845",
       "origin": "ai"
@@ -6991,7 +6991,7 @@
       "origin": "ai"
     },
     "dataList[id=Sinking].desc": {
-      "pl": "Przy trafieniu atakiem traci Poczytalność równą Mocy efektu (jednostki bez Poczytalności otrzymują obrażenia Posępnością)\nNastępnie Licznik maleje o 1",
+      "pl": "Przy trafieniu atakiem traci Poczytalność równą Mocy efektu (jednostki bez Poczytalności otrzymują obrażenia Przygnębieniem)\nNastępnie Licznik maleje o 1",
       "kr_sha256": "60b5005cf33ff46932b1a882e5dc253a9ec677fc55688626b213814c54a7c873",
       "en_sha256": "133072d5b2525b91c1d4cac172bb1d14ec9db74d569d71c395e02552da034a17",
       "origin": "ai"
@@ -7117,13 +7117,13 @@
       "origin": "ai"
     },
     "dataList[id=Snare].name": {
-      "pl": "Lasso",
+      "pl": "Pętla",
       "kr_sha256": "291a495a9de9e08b026f908362790d2e10c6aaf40d9a948bca8962ad533e9936",
       "en_sha256": "eeed3deb90f4a83e4145c38462dfae950d2ff70a28b2328e3c6034ccea077bce",
       "origin": "ai"
     },
     "dataList[id=SnipingArrowMode].desc": {
-      "pl": "- Posiadając ten efekt, jednostka:\n· Zamienia skrajnie lewą bazową Umiejętność ataku na „Błysk Łuku” i używa jej na początku walki\n· Nie zostaje oszołomiona przez obrażenia, Wybuch Wstrząsu ani podniesienie Progu Oszołomienia\n· Nie wykonuje Ataków Wsparcia\n- Efekt znika, jeśli na początku walki wyposażono Umiejętność E.G.O",
+      "pl": "- Posiadając ten efekt, jednostka:\n· Zamienia skrajnie lewą bazową Umiejętność ataku na „Błysk Łuku” i używa jej na początku walki\n· Nie zostaje przełamana przez obrażenia, Wybuch Wstrząsu ani podniesienie Progu Przełamania\n· Nie wykonuje Ataków Wsparcia\n- Efekt znika, jeśli na początku walki wyposażono Umiejętność E.G.O",
       "kr_sha256": "15f39785497d8785645e1e66b7c914e3673b5a9deebbdd4215cc115f7f5d79a2",
       "en_sha256": "b205aa78977cc92056b86d1d5b0654541b9f5c85d6d486693edcda457d7f3de5",
       "origin": "ai"
@@ -7723,7 +7723,7 @@
       "origin": "ai"
     },
     "dataList[id=TimeRentalTwoPersonality].desc": {
-      "pl": "Na koniec tury, przy Liczniku 2+:\n- W następnej turze zyskuje (Licznik Wypożyczonego Czasu - 1) Pośpiechu, Wzrostów Mocy Starcia i Wrażliwości\n- Jeśli w następnej turze ma otrzymać więcej Spętań niż Pośpiechu, efekt znika na początku następnej tury, a jednostka zostaje oszołomiona\nNa koniec tury, przy Liczniku 1, w następnej turze zyskuje (wartość Wypożyczonego Czasu - 1) x 2 Spętań\nNa koniec tury wartość rośnie o 1, a Licznik maleje o 1",
+      "pl": "Na koniec tury, przy Liczniku 2+:\n- W następnej turze zyskuje (Licznik Wypożyczonego Czasu - 1) Pośpiechu, Wzrostów Mocy Starcia i Wrażliwości\n- Jeśli w następnej turze ma otrzymać więcej Spętań niż Pośpiechu, efekt znika na początku następnej tury, a jednostka zostaje przełamana\nNa koniec tury, przy Liczniku 1, w następnej turze zyskuje (wartość Wypożyczonego Czasu - 1) x 2 Spętań\nNa koniec tury wartość rośnie o 1, a Licznik maleje o 1",
       "kr_sha256": "c125822d132df2f88213acc4848e82cb86c0c59ad105fdc1c043de476601cd48",
       "en_sha256": "729400f946c6b935a1ffc4c79ad0058f24e7a1e3364e6288b38ff978794a1a98",
       "origin": "ai"
@@ -7765,7 +7765,7 @@
       "origin": "ai"
     },
     "dataList[id=TimeToListenHonglu].desc": {
-      "pl": "- Maks.: 2\n- Moc Bazowa własnych bazowych Umiejętności +1\n- Na początku walki regeneruje 4 Poczytalności osobowości z Umiejętnościami Monet Plus w skrajnie lewych slotach i odbiera 4 Poczytalności osobowości z Umiejętnościami Monet Minus (raz na turę na więźnia)\n· Ten efekt nie obniża Poczytalności celu poniżej -40\n- Na początku walki nadaje 1 Wzrostu Obrażeń Lenistwa następującym osobowościom (raz na turę na więźnia):\n· Osobowości z Umiejętnościami Monet Plus, których Poczytalność wynosi 40 lub więcej; osobowości Le Noir zyskują dodatkowo 1 Wzrost Mocy Bazowej\n· Osobowości z Umiejętnościami Monet Minus, których Poczytalność wynosi -40 lub mniej; osobowości Le Noir zyskują dodatkowo 1 Wzrost Mocy Bazowej\n- Na koniec tury maleje o 1",
+      "pl": "- Maks.: 2\n- Moc Bazowa własnych bazowych Umiejętności +1\n- Na początku walki regeneruje 4 Poczytalności osobowości z Umiejętnościami Monet Plus w skrajnie lewych slotach i odbiera 4 Poczytalności osobowości z Umiejętnościami Monet Minus (raz na turę na więźnia)\n· Ten efekt nie obniża Poczytalności celu poniżej -40\n- Na początku walki nadaje 1 Wzrostu Obrażeń Lenistwa następującym osobowościom (raz na turę na więźnia):\n· Tożsamości z Umiejętnościami Monet Plus, których Poczytalność wynosi 40 lub więcej; osobowości Le Noir zyskują dodatkowo 1 Wzrost Mocy Bazowej\n· Tożsamości z Umiejętnościami Monet Minus, których Poczytalność wynosi -40 lub mniej; osobowości Le Noir zyskują dodatkowo 1 Wzrost Mocy Bazowej\n- Na koniec tury maleje o 1",
       "kr_sha256": "e27d69aceda8734d1991ed40d7b5a3a0276bf34b9a3eba3d7454f67790e708ee",
       "en_sha256": "cd85405304285c757586baf0458d493c909bcab23d7d41c9ec62cb6f49b32b52",
       "origin": "ai"
@@ -7951,7 +7951,7 @@
       "origin": "ai"
     },
     "dataList[id=VibrationBleeding].desc": {
-      "pl": "- Przy Wybuchu Wstrząsu otrzymuje obrażenia Żądzą równe (suma Mocy Wstrząsu i Mocy Krwawienia / 2) i traci 1 Licznik Krwawienia\n- Przy trafieniu Umiejętnością wyzwalającą Wybuch Wstrząsu podnosi Próg Oszołomienia o moc efektu\n- Na koniec tury Licznik maleje o 1\n(Reaguje tak samo jak zwykły Wstrząs na efekty zmieniające Moc/Licznik Wstrząsu)",
+      "pl": "- Przy Wybuchu Wstrząsu otrzymuje obrażenia Żądzą równe (suma Mocy Wstrząsu i Mocy Krwawienia / 2) i traci 1 Licznik Krwawienia\n- Przy trafieniu Umiejętnością wyzwalającą Wybuch Wstrząsu podnosi Próg Przełamania o moc efektu\n- Na koniec tury Licznik maleje o 1\n(Reaguje tak samo jak zwykły Wstrząs na efekty zmieniające Moc/Licznik Wstrząsu)",
       "kr_sha256": "4c57e96c26b9d9141cac6272530ca93083a8388a01468b62d6effafedf34cb92",
       "en_sha256": "ed1ab6263a348bd620149c726faa5a39c5dfe379311c2d98411cd31bd6b35ef8",
       "origin": "ai"
@@ -7963,7 +7963,7 @@
       "origin": "ai"
     },
     "dataList[id=VibrationChainPersonality].desc": {
-      "pl": "- Moc Starcia maleje o 1 za każde 10 Mocy Wstrząsu (maks. 3)\n- Przy trafieniu Umiejętnością wyzwalającą Wybuch Wstrząsu podnosi Próg Oszołomienia o moc efektu\n- Na koniec tury Licznik maleje o 1\n- (Reaguje tak samo jak zwykły Wstrząs na efekty zmieniające Moc/Licznik Wstrząsu)",
+      "pl": "- Moc Starcia maleje o 1 za każde 10 Mocy Wstrząsu (maks. 3)\n- Przy trafieniu Umiejętnością wyzwalającą Wybuch Wstrząsu podnosi Próg Przełamania o moc efektu\n- Na koniec tury Licznik maleje o 1\n- (Reaguje tak samo jak zwykły Wstrząs na efekty zmieniające Moc/Licznik Wstrząsu)",
       "kr_sha256": "e0f593aef8b06ad88983bf639bb78e578ee2f3b61157921e3221713b498a74c6",
       "en_sha256": "a221df257d9b21a6cfcc5fe31c7e6f85b5f62dee529a247268d2457f5abaa26b",
       "origin": "ai"
@@ -7975,7 +7975,7 @@
       "origin": "ai"
     },
     "dataList[id=VibrationCollapse].desc": {
-      "pl": "Poziom Obrony maleje o 1 za każde 4 Mocy Wstrząsu\nPrzy trafieniu Umiejętnością wyzwalającą Wybuch Wstrząsu podnosi Próg Oszołomienia o moc efektu\nNa koniec tury Licznik maleje o 1\n(Reaguje tak samo jak zwykły Wstrząs na efekty zmieniające Moc/Licznik Wstrząsu)",
+      "pl": "Poziom Obrony maleje o 1 za każde 4 Mocy Wstrząsu\nPrzy trafieniu Umiejętnością wyzwalającą Wybuch Wstrząsu podnosi Próg Przełamania o moc efektu\nNa koniec tury Licznik maleje o 1\n(Reaguje tak samo jak zwykły Wstrząs na efekty zmieniające Moc/Licznik Wstrząsu)",
       "kr_sha256": "529282598133397ae81d19bf48a164665bcb2d4ad4f473b649046377d8d84205",
       "en_sha256": "d87d1923ae465c690aea7e2083448a086c587d285a06dd86322750abaa3702c9",
       "origin": "ai"
@@ -7987,7 +7987,7 @@
       "origin": "ai"
     },
     "dataList[id=VibrationContinue].desc": {
-      "pl": "- Przy trafieniu Umiejętnościami lub monetami wyzwalającymi Wybuch Wstrząsu: szansa równa (Moc Wstrząsu)% na dodatkowy Wybuch Wstrząsu. (maks. 50%)\n- Przy trafieniu Umiejętnościami lub monetami wyzwalającymi Wybuch Wstrząsu: szansa równa (Licznik Wstrząsu)% na dodatkowy Wybuch Wstrząsu. (maks. 50%)\n- Przy trafieniu Umiejętnością wyzwalającą Wybuch Wstrząsu podnosi Próg Oszołomienia o moc efektu\n- Na koniec tury Licznik maleje o 1\n(Reaguje tak samo jak zwykły Wstrząs na efekty zmieniające Moc/Licznik Wstrząsu)",
+      "pl": "- Przy trafieniu Umiejętnościami lub monetami wyzwalającymi Wybuch Wstrząsu: szansa równa (Moc Wstrząsu)% na dodatkowy Wybuch Wstrząsu. (maks. 50%)\n- Przy trafieniu Umiejętnościami lub monetami wyzwalającymi Wybuch Wstrząsu: szansa równa (Licznik Wstrząsu)% na dodatkowy Wybuch Wstrząsu. (maks. 50%)\n- Przy trafieniu Umiejętnością wyzwalającą Wybuch Wstrząsu podnosi Próg Przełamania o moc efektu\n- Na koniec tury Licznik maleje o 1\n(Reaguje tak samo jak zwykły Wstrząs na efekty zmieniające Moc/Licznik Wstrząsu)",
       "kr_sha256": "1a1cbecdcc569b5718dd01629db7e80263c1822044e6875f3a190f274bfec8dd",
       "en_sha256": "68e2dfa0b0a93a931338edf11e3664ba81879f39c4d6bff5a823670b4016e6ca",
       "origin": "ai"
@@ -7999,7 +7999,7 @@
       "origin": "ai"
     },
     "dataList[id=VibrationCrack].desc": {
-      "pl": "- W stanie oszołomienia, przy sumie Mocy i Licznika Wstrząsu wynoszącej 20 lub więcej, Podnosi Poziom Oszołomienia o 1\n- Nie może przekroczyć maksymalnego Poziomu Oszołomienia tym efektem\n\nPrzy trafieniu Umiejętnością wyzwalającą Wybuch Wstrząsu podnosi Próg Oszołomienia o moc efektu\nNa koniec tury Licznik maleje o 1\n(Reaguje tak samo jak zwykły Wstrząs na efekty zmieniające Moc/Licznik Wstrząsu)",
+      "pl": "- W stanie przełamania, przy sumie Mocy i Licznika Wstrząsu wynoszącej 20 lub więcej, Podnosi Poziom Przełamania o 1\n- Nie może przekroczyć maksymalnego Poziomu Przełamania tym efektem\n\nPrzy trafieniu Umiejętnością wyzwalającą Wybuch Wstrząsu podnosi Próg Przełamania o moc efektu\nNa koniec tury Licznik maleje o 1\n(Reaguje tak samo jak zwykły Wstrząs na efekty zmieniające Moc/Licznik Wstrząsu)",
       "kr_sha256": "6fcc21711eff328e1db454ecfd9b035bf99bc7210f0e1be4d5d3b9b647f0a219",
       "en_sha256": "90f33600d5096f748f83f95e125087c7567283c30a5316e5a454b168429cd8c1",
       "origin": "ai"
@@ -8011,7 +8011,7 @@
       "origin": "ai"
     },
     "dataList[id=VibrationEcho].desc": {
-      "pl": "- Przy Wybuchu Wstrząsu otrzymuje obrażenia Lenistwem równe Mocy Wstrząsu.\n- Przy trafieniu Umiejętnością wyzwalającą Wybuch Wstrząsu podnosi Próg Oszołomienia o moc efektu.\n- Na koniec tury Licznik maleje o 1.\n(Reaguje tak samo jak zwykły Wstrząs na efekty zmieniające Moc/Licznik Wstrząsu)",
+      "pl": "- Przy Wybuchu Wstrząsu otrzymuje obrażenia Lenistwem równe Mocy Wstrząsu.\n- Przy trafieniu Umiejętnością wyzwalającą Wybuch Wstrząsu podnosi Próg Przełamania o moc efektu.\n- Na koniec tury Licznik maleje o 1.\n(Reaguje tak samo jak zwykły Wstrząs na efekty zmieniające Moc/Licznik Wstrząsu)",
       "kr_sha256": "2b9a31f4e03194c886698305b8347f0df38bd8ad360ee702b77dddacc96af714",
       "en_sha256": "0aea3b58bc29837e7a289668fd1083fae512d0422388e2e203ae77217d449608",
       "origin": "ai"
@@ -8023,7 +8023,7 @@
       "origin": "ai"
     },
     "dataList[id=VibrationExplosion].desc": {
-      "pl": "Podnosi Próg Oszołomienia celu o Moc Wstrząsu celu",
+      "pl": "Podnosi Próg Przełamania celu o Moc Wstrząsu celu",
       "kr_sha256": "3385ecdeb7115bfacdec01ce2898f0fcb1f58fd8d005da0ecdf645f6a502df20",
       "en_sha256": "ed7b2ce7c172db72da9be8a2e06cc05a2dcd659af3fa6bbb857246d0c0aafba3",
       "origin": "ai"
@@ -8035,7 +8035,7 @@
       "origin": "ai"
     },
     "dataList[id=VibrationSpring].desc": {
-      "pl": "- Maksymalna Szybkość +2\n- Nadając Moc lub Licznik Wstrząsu efektami własnych Umiejętności lub monet, zużywa 1 Licznika Wstrząsu, by nadać o 1 więcej\n- Przy trafieniu Umiejętnością wyzwalającą Wybuch Wstrząsu podnosi Próg Oszołomienia o moc efektu\n- Na koniec tury Licznik maleje o 1\n- (Reaguje tak samo jak zwykły Wstrząs na efekty zmieniające Moc/Licznik Wstrząsu)",
+      "pl": "- Maksymalna Szybkość +2\n- Nadając Moc lub Licznik Wstrząsu efektami własnych Umiejętności lub monet, zużywa 1 Licznika Wstrząsu, by nadać o 1 więcej\n- Przy trafieniu Umiejętnością wyzwalającą Wybuch Wstrząsu podnosi Próg Przełamania o moc efektu\n- Na koniec tury Licznik maleje o 1\n- (Reaguje tak samo jak zwykły Wstrząs na efekty zmieniające Moc/Licznik Wstrząsu)",
       "kr_sha256": "68615e368f894f9acb8c8576b61c939c61b210ba2377dbe1cde333d002bd46c4",
       "en_sha256": "8578480ec81d14660e531051630d4224b5b22df6fb5faf3349720b9210dac958",
       "origin": "ai"
@@ -8047,7 +8047,7 @@
       "origin": "ai"
     },
     "dataList[id=Vibration].desc": {
-      "pl": "Przy trafieniu Umiejętnością wywołującą Wybuch Wstrząsu podnosi Próg Oszołomienia o Moc efektu\nNa koniec tury Licznik maleje o 1",
+      "pl": "Przy trafieniu Umiejętnością wywołującą Wybuch Wstrząsu podnosi Próg Przełamania o Moc efektu\nNa koniec tury Licznik maleje o 1",
       "kr_sha256": "77b203ab7e9dca36b58925f4053a3f6fcec11690e13d353fb6bd93f532736dee",
       "en_sha256": "1a82af5bd311b8719d95b07dde33766b727cc3ec97617196c5fa6ec906f5639c",
       "origin": "ai"
@@ -8161,7 +8161,7 @@
       "origin": "ai"
     },
     "dataList[id=WOverCharge].desc": {
-      "pl": "- Maks.: 1\n- Nie może podejmować działań\n- Otrzymywane obrażenia maleją o 10 + (Moc Ładowania x 5)% (maks. 25%)\n- Na początku tury zyskuje Bariery Ładunku równe Mocy Ładowania (maks. 5)\n- Na koniec tury zyskuje w następnej turze 10 Liczników Ładowania i 2 Wzrosty Mocy Ataku, po czym efekt znika\n- Skrajnie lewy slot zyskuje Wartości Prowokacji równe Mocy Ładowania (maks. 5)\n- Przy trafieniu zyskuje w następnej turze 1 Licznik Ładowania i 1 Obciążenia (do 5 razy na turę)\n- W stanie Paniki lub Korozji E.G.O na początku tury albo po oszołomieniu efekt znika",
+      "pl": "- Maks.: 1\n- Nie może podejmować działań\n- Otrzymywane obrażenia maleją o 10 + (Moc Ładowania x 5)% (maks. 25%)\n- Na początku tury zyskuje Bariery Ładunku równe Mocy Ładowania (maks. 5)\n- Na koniec tury zyskuje w następnej turze 10 Liczników Ładowania i 2 Wzrosty Mocy Ataku, po czym efekt znika\n- Skrajnie lewy slot zyskuje Wartości Prowokacji równe Mocy Ładowania (maks. 5)\n- Przy trafieniu zyskuje w następnej turze 1 Licznik Ładowania i 1 Obciążenia (do 5 razy na turę)\n- W stanie Paniki lub Korozji E.G.O na początku tury albo po przełamaniu efekt znika",
       "kr_sha256": "5ce55810d24c6fdb067cda4af6bb44495e1d18f4e6d84b481d9e0a93d816dd97",
       "en_sha256": "19bbbc27e400fd81e61bc9a8458dd2ea2ec58342856bfdc2fad7380189d2b666",
       "origin": "ai"
@@ -8281,13 +8281,13 @@
       "origin": "ai"
     },
     "dataList[id=WaterPocket].name": {
-      "pl": "Sakiewka Wody",
+      "pl": "Wodny Pęcherz",
       "kr_sha256": "9483c804aa854dfda95aae7da80c2eaa8ebc564a30b9a991cafd25605cbb6d70",
       "en_sha256": "24e873fb91cd8b65080f1cf8a87cd74c3ef06ee68fe8107813d60d94d1e4213b",
       "origin": "ai"
     },
     "dataList[id=WaveSinking].desc": {
-      "pl": "- Maks.: 3\nPrzy trafieniu zyskuje Moc Zatonięcia równą wartości\n\nNa koniec tury, przy Poczytalności -30 lub niższej, aktywuje poniższe efekty (jednostki bez Poczytalności: przy 60 lub więcej Mocy Zatonięcia)\n- Otrzymuje (Moc Zatonięcia x wartość) obrażeń Posępnością\n- Nadaje 1 Refluksu 2 jednostkom (w walkach skupionych: częściom) z najniższą Poczytalnością poza sobą, zadając każdemu (Moc Zatonięcia x wartość) obrażeń Posępnością\n- Jednostka, która umrze z Refluksem, przenosi swoje stosy na sojusznika z najwyższą ich liczbą",
+      "pl": "- Maks.: 3\nPrzy trafieniu zyskuje Moc Zatonięcia równą wartości\n\nNa koniec tury, przy Poczytalności -30 lub niższej, aktywuje poniższe efekty (jednostki bez Poczytalności: przy 60 lub więcej Mocy Zatonięcia)\n- Otrzymuje (Moc Zatonięcia x wartość) obrażeń Przygnębieniem\n- Nadaje 1 Refluksu 2 jednostkom (w walkach skupionych: częściom) z najniższą Poczytalnością poza sobą, zadając każdemu (Moc Zatonięcia x wartość) obrażeń Przygnębieniem\n- Jednostka, która umrze z Refluksem, przenosi swoje stosy na sojusznika z najwyższą ich liczbą",
       "kr_sha256": "9fc66ceff916f2375e357980cb3915eead5e5f4eca63d56b49a39746f9ca4a75",
       "en_sha256": "36ad9943c220a8a994371ef263e88980e4c51f513079cf5e995cd71b5d325b20",
       "origin": "ai"
@@ -8311,7 +8311,7 @@
       "origin": "ai"
     },
     "dataList[id=WedgeMarkGreen].desc": {
-      "pl": "- Maks.: 8\n- Przy wystarczającej wartości wzmacnia określoną Umiejętność Rozwiązującego Biura Klinów Don Kichota\n- Na koniec tury zyskuje 1 Licznik Wstrząsu\n- Na początku tury znika, jeśli na polu nie ma wrogich jednostek Biura Klinów",
+      "pl": "- Maks.: 8\n- Przy wystarczającej wartości wzmacnia określoną Umiejętność Rozwiązującego Biura Klinów Don Quixote\n- Na koniec tury zyskuje 1 Licznik Wstrząsu\n- Na początku tury znika, jeśli na polu nie ma wrogich jednostek Biura Klinów",
       "kr_sha256": "3ac66d8927353a4b96d095b7743717d1d7d49df68c54737c0ab7a5de2930dae6",
       "en_sha256": "0d01b75b39dab8f46058f4be7d5b8126343940d37f4e5c16e4dc6bb13e38c95a",
       "origin": "ai"
@@ -8329,7 +8329,7 @@
       "origin": "ai"
     },
     "dataList[id=WedgeMarkYellow].name": {
-      "pl": "Klin - Don Kichot",
+      "pl": "Klin - Don Quixote",
       "kr_sha256": "b1fff450d3028094ec7a00a07e56182962502d8113d2c0373934413dfc7d3a37",
       "en_sha256": "bb5b89ddb8fde5b42e75ed4b677417ed60ee0deeff29a1db1e4e5e9371060124",
       "origin": "ai"
@@ -8425,7 +8425,7 @@
       "origin": "ai"
     },
     "dataList[id=YesdragonNodie].desc": {
-      "pl": "Gdy jednostka otrzyma obrażenia redukujące HP do 0: jej HP nie spada poniżej 1, a oszołomienie od obrażeń zostaje wyleczone.\nJeśli powyższy efekt się aktywował, jednostka umiera na koniec tury.\nZnika po śmierci, Odwrócie lub na koniec tury",
+      "pl": "Gdy jednostka otrzyma obrażenia redukujące HP do 0: jej HP nie spada poniżej 1, a przełamanie od obrażeń zostaje wyleczone.\nJeśli powyższy efekt się aktywował, jednostka umiera na koniec tury.\nZnika po śmierci, Odwrócie lub na koniec tury",
       "kr_sha256": "27b859372226dd8f8b23995f137a2e04f0db3b862d8322949b6a7972d3e7ed17",
       "en_sha256": "298dcc5f82becce25a2b1f3fc7857f77a503efcb4ccdaa9a7597e881587dce87",
       "origin": "ai"
@@ -8497,7 +8497,7 @@
       "origin": "ai"
     },
     "dataList[id=YisangWeapon05Sledgehammer].desc": {
-      "pl": "- Ta moneta zadaje obrażenia Uderzeniem\n- Ta moneta zadaje +5% obrażeń\n- Przy trafieniu bez Roztrzaskania podnosi Próg Oszołomienia celu o 3",
+      "pl": "- Ta moneta zadaje obrażenia Uderzeniem\n- Ta moneta zadaje +5% obrażeń\n- Przy trafieniu bez Roztrzaskania podnosi Próg Przełamania celu o 3",
       "kr_sha256": "87082a003ba031b4f2ea56ad32b32ce4c0be857bcb81621e20af948297d79f18",
       "en_sha256": "966cb55e445d790b2973de6cff7bca279bb328feea778c269726e257a0a050f7",
       "origin": "ai"

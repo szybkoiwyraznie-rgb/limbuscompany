@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=122303].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Bazowa +1 za każde 4 [Sinking] na celu (maks. 2)\n[WhenUse] jeżeli cel ma 1+ [ColdBlackTear], Moc Monet +1\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "[WhenUse] Moc Bazowa +1 za każde 4 [Sinking] na celu (maks. 2)\n[WhenUse] jeżeli cel ma 1+ [ColdBlackTear], Moc Monet +1\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "2a4a21ca255ddbfafe839729cd6e7be7dcbf54fe3150a289b4bb65df0851039d",
       "en_sha256": "41ffc7362aab49622302f765c8aa6fe60ab3efdd3157250ed6ae7e3a355b7ea5",
       "origin": "ai"
@@ -367,7 +367,7 @@
       "origin": "ai"
     },
     "dataList[id=122404].levelList[level=1].name": {
-      "pl": "Miecz Zaostrzony Łzami",
+      "pl": "Miecz Hartowany Łzami",
       "kr_sha256": "1e5e88fe295cdfe7ee170e3642de73a33d90fee1a433c3a139122960843dbde3",
       "en_sha256": "b03ae3ddf39dece1bc22b4f37032fa4785f05ed040705b3eb0023a901ae88539",
       "origin": "ai"
@@ -379,7 +379,7 @@
       "origin": "ai"
     },
     "dataList[id=122405].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] zadaje dodatkowe obrażenia Posępności równe (Moc Umiejętności)% Maks. HP celu (maks. 30)\n- jeżeli cel ma 2+ [ColdBlackTear], zadaje dodatkowe obrażenia Posępności ponownie",
+      "pl": "[UnBrokenCoinOnSucceedAttack] zadaje dodatkowe obrażenia Przygnębienia równe (Moc Umiejętności)% Maks. HP celu (maks. 30)\n- jeżeli cel ma 2+ [ColdBlackTear], zadaje dodatkowe obrażenia Przygnębienia ponownie",
       "kr_sha256": "9f900cafc9a0a9078c36342c96a9306b1d769009353f6707427bc1a7dde71ddf",
       "en_sha256": "31df70dd0bc96cc41dff0a5e10330b953373fa0c48e31b151a2e2cc34f2b998f",
       "origin": "ai"
@@ -499,7 +499,7 @@
       "origin": "ai"
     },
     "dataList[id=122504].levelList[level=1].name": {
-      "pl": "Miecz Zaostrzony Łzami",
+      "pl": "Miecz Hartowany Łzami",
       "kr_sha256": "1e5e88fe295cdfe7ee170e3642de73a33d90fee1a433c3a139122960843dbde3",
       "en_sha256": "b03ae3ddf39dece1bc22b4f37032fa4785f05ed040705b3eb0023a901ae88539",
       "origin": "ai"
@@ -511,7 +511,7 @@
       "origin": "ai"
     },
     "dataList[id=122505].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] zadaje dodatkowe obrażenia Posępności równe (Moc Umiejętności)% Maks. HP celu (maks. 30)\n- jeżeli cel ma 2+ [ColdBlackTear], zadaje dodatkowe obrażenia Posępności ponownie",
+      "pl": "[UnBrokenCoinOnSucceedAttack] zadaje dodatkowe obrażenia Przygnębienia równe (Moc Umiejętności)% Maks. HP celu (maks. 30)\n- jeżeli cel ma 2+ [ColdBlackTear], zadaje dodatkowe obrażenia Przygnębienia ponownie",
       "kr_sha256": "9f900cafc9a0a9078c36342c96a9306b1d769009353f6707427bc1a7dde71ddf",
       "en_sha256": "31df70dd0bc96cc41dff0a5e10330b953373fa0c48e31b151a2e2cc34f2b998f",
       "origin": "ai"
@@ -631,7 +631,7 @@
       "origin": "ai"
     },
     "dataList[id=122604].levelList[level=1].name": {
-      "pl": "Miecz Zaostrzony Łzami",
+      "pl": "Miecz Hartowany Łzami",
       "kr_sha256": "1e5e88fe295cdfe7ee170e3642de73a33d90fee1a433c3a139122960843dbde3",
       "en_sha256": "b03ae3ddf39dece1bc22b4f37032fa4785f05ed040705b3eb0023a901ae88539",
       "origin": "ai"
@@ -643,7 +643,7 @@
       "origin": "ai"
     },
     "dataList[id=122605].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] zadaje dodatkowe obrażenia Posępności równe (Moc Umiejętności)% Maks. HP celu (maks. 30)\n- jeżeli cel ma 2+ [ColdBlackTear], zadaje dodatkowe obrażenia Posępności ponownie",
+      "pl": "[UnBrokenCoinOnSucceedAttack] zadaje dodatkowe obrażenia Przygnębienia równe (Moc Umiejętności)% Maks. HP celu (maks. 30)\n- jeżeli cel ma 2+ [ColdBlackTear], zadaje dodatkowe obrażenia Przygnębienia ponownie",
       "kr_sha256": "9f900cafc9a0a9078c36342c96a9306b1d769009353f6707427bc1a7dde71ddf",
       "en_sha256": "31df70dd0bc96cc41dff0a5e10330b953373fa0c48e31b151a2e2cc34f2b998f",
       "origin": "ai"
@@ -763,7 +763,7 @@
       "origin": "ai"
     },
     "dataList[id=122704].levelList[level=1].name": {
-      "pl": "Miecz Zaostrzony Łzami",
+      "pl": "Miecz Hartowany Łzami",
       "kr_sha256": "1e5e88fe295cdfe7ee170e3642de73a33d90fee1a433c3a139122960843dbde3",
       "en_sha256": "b03ae3ddf39dece1bc22b4f37032fa4785f05ed040705b3eb0023a901ae88539",
       "origin": "ai"
@@ -775,7 +775,7 @@
       "origin": "ai"
     },
     "dataList[id=122705].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] zadaje dodatkowe obrażenia Posępności równe (Moc Umiejętności)% Maks. HP celu (maks. 30)\n- jeżeli cel ma 2+ [ColdBlackTear], zadaje dodatkowe obrażenia Posępności ponownie",
+      "pl": "[UnBrokenCoinOnSucceedAttack] zadaje dodatkowe obrażenia Przygnębienia równe (Moc Umiejętności)% Maks. HP celu (maks. 30)\n- jeżeli cel ma 2+ [ColdBlackTear], zadaje dodatkowe obrażenia Przygnębienia ponownie",
       "kr_sha256": "9f900cafc9a0a9078c36342c96a9306b1d769009353f6707427bc1a7dde71ddf",
       "en_sha256": "31df70dd0bc96cc41dff0a5e10330b953373fa0c48e31b151a2e2cc34f2b998f",
       "origin": "ai"

@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=835007].levelList[level=1].desc": {
-      "pl": "[CantDuel]\n[WhenUse] podwaja efekt przywracania przez Hardblood[TabExplain] Glaive\n[WhenUse] SP wraca do 0\n[EndSkill] zyskuje 10 [KeptBlood]\nnie przechodzi w Oszołamienie w tej turze; kończy turę po użyciu tej Umiejętności.",
+      "pl": "[CantDuel]\n[WhenUse] podwaja efekt przywracania przez Hardblood[TabExplain] Glaive\n[WhenUse] SP wraca do 0\n[EndSkill] zyskuje 10 [KeptBlood]\nnie przechodzi w Przełamanie w tej turze; kończy turę po użyciu tej Umiejętności.",
       "kr_sha256": "0ce96f1a2e81b29ddd50031b13f8f3d8c4740b9cfa2e708a4b2d1e6674060b20",
       "en_sha256": "4e95d359f16f5e2f3b3e6d77bc9471ee950109e3eecfa513127dda3b750dc44c",
       "origin": "ai"

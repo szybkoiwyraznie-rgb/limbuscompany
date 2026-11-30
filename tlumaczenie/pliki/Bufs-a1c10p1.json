@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=Gourmandise].desc": {
-      "pl": "- Wartość początkowa: 3\n- Zadaje obrażenia +5% za każde 3 własne Krwawienia (maks. 30%)\n- Żadna Część nie może ulec Oszołomieniu; otrzymuje -75% obrażeń od Krwawienia\n- Na koniec tury traci 1 ładunek\n- Gdy efekt znika, zużywa cały Licznik Pulsowania",
+      "pl": "- Wartość początkowa: 3\n- Zadaje obrażenia +5% za każde 3 własne Krwawienia (maks. 30%)\n- Żadna Część nie może ulec Przełamaniu; otrzymuje -75% obrażeń od Krwawienia\n- Na koniec tury traci 1 ładunek\n- Gdy efekt znika, zużywa cały Licznik Pulsowania",
       "kr_sha256": "f1fb5dc5c27a5a79f0cadab10f32e07886a6c39eda7ccea543f8ed9a00adf2b3",
       "en_sha256": "67ddfaf5f76da9b436021838a8b24afbf5ce4b58adfa077b76423506e4022d63",
       "origin": "ai"
@@ -181,7 +181,7 @@
       "origin": "ai"
     },
     "dataList[id=HorribleTerror].desc": {
-      "pl": "- Maks. ładunków: 1\n- Na początku tury, jeżeli jednostka jest w stanie Korozji E.G.O, zadaje wszystkim celom obrażenia -50% w tej turze\n- Na koniec tury otrzymuje obrażenia HP w wysokości 50% obecnego HP i znika (zaokrąglane w dół; ten efekt nie oszołamia jednostki)",
+      "pl": "- Maks. ładunków: 1\n- Na początku tury, jeżeli jednostka jest w stanie Korozji E.G.O, zadaje wszystkim celom obrażenia -50% w tej turze\n- Na koniec tury otrzymuje obrażenia HP w wysokości 50% obecnego HP i znika (zaokrąglane w dół; ten efekt nie przełamuje jednostki)",
       "kr_sha256": "71d4f6f410074e5f7dd6d50d9572b1d46b58356194e9de4069a565d16a821019",
       "en_sha256": "d12ae8aa5423ee2705ea2ceaff5690b6f2b760fddde53c3715683380d2f6e1dd",
       "origin": "ai"

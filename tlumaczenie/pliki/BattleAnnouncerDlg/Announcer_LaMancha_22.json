@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_ally_break_22_1].dlg": {
-      "pl": "„- O nie! Tam wasz przyjaciel jest w niebezpieczeństwie!\n„- Fixer wart swojego imienia nie porzuca tak lekko swego towarzysza. Ojciec wielokroć pouczał nas o tej lekcji.",
+      "pl": "„- O nie! Tam wasz przyjaciel jest w niebezpieczeństwie!\n„- Fikser wart swojego imienia nie porzuca tak lekko swego towarzysza. Ojciec wielokroć pouczał nas o tej lekcji.",
       "kr_sha256": "c1808c40e87b2817b21fce1b1a056919f91ca690fc7219d56d954aa3ff508321",
       "en_sha256": "29285f5935271f422c1771eb4dfc361377fffe1eac404a0b24284959386921ca",
       "origin": "ai"
@@ -121,7 +121,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_equip_22_1].dlg": {
-      "pl": "„- Wiem, że dzieciaczki czekały na ten moment~!\n„- ... «Dziś Jestem Fixerem Tutajszej Strefy» czas.\n„- Atrakcja zaraz się rozpocznie. Prosimy wejść w porządku.",
+      "pl": "„- Wiem, że dzieciaczki czekały na ten moment~!\n„- ... «Dziś Jestem Fikserem Tutajszej Strefy» czas.\n„- Atrakcja zaraz się rozpocznie. Prosimy wejść w porządku.",
       "kr_sha256": "2baf9dc2518ef4e8f5f54cb934f9782178ed041f40b2fc96904e10f3db9874f5",
       "en_sha256": "1242649836e0a4f93655fc7e9cd8aa6fa92357be9c28d962c88991c154d68c00",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_multikillenemy_22_1].dlg": {
-      "pl": "„- Co za występ! Psst, Kapłanie. Czemu oni wszyscy padają jak w dwa uderzenia?\n„- Kolejny świetny Fixer! ... Chyba że był jakiś wypadek na scenie.\n„- ... Skoro mają padać tak niepozornie, to niech lepiej idą się prześpią.",
+      "pl": "„- Co za występ! Psst, Kapłanie. Czemu oni wszyscy padają jak w dwa uderzenia?\n„- Kolejny świetny Fikser! ... Chyba że był jakiś wypadek na scenie.\n„- ... Skoro mają padać tak niepozornie, to niech lepiej idą się prześpią.",
       "kr_sha256": "97e3f9a4590dfdabe717cb5311242a82a6161209230878ca02476804f9665d10",
       "en_sha256": "b984787cb4d96e8d6386aabc30263cfcc02aab8de2d907392a57744918a2e9b2",
       "origin": "ai"

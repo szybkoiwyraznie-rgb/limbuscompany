@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=RedEyeFirst].name": {
-      "pl": "Czerwone Oko",
+      "pl": "Czerwone Oczy",
       "kr_sha256": "d7daefa36f5ad2057316f51869f8755cb20845245ca706d534c8d0bef70e2283",
       "en_sha256": "e495bbd3606a212f07a64af464afb50ba9ac5bbf404ce8271246e91c90b97074",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=SinkingWhite].desc": {
-      "pl": "- Szczególne Zatonięcie\n- Wartość bazowa: 0, maks.: 15\n- Przy trafieniu atakujący odzyskuje {2} Poczytalności.\n- Przy trafieniu, jeśli Poczytalność jest niższa od 0, otrzymuje {3} obrażeń Posępności.\n- Na koniec tury Martwe Motyle tego efektu resetują się do 0, po czym zyskuje Zatonięcie równe Żywym Motylom (Mocy), a Żywe Motyle stają się Martwymi Motylami (Licznik).\n- Efekt znika, gdy Żywe i Martwe Motyle osiągną 0.",
+      "pl": "- Szczególne Zatonięcie\n- Wartość bazowa: 0, maks.: 15\n- Przy trafieniu atakujący odzyskuje {2} Poczytalności.\n- Przy trafieniu, jeśli Poczytalność jest niższa od 0, otrzymuje {3} obrażeń Przygnębienia.\n- Na koniec tury Martwe Motyle tego efektu resetują się do 0, po czym zyskuje Zatonięcie równe Żywym Motylom (Mocy), a Żywe Motyle stają się Martwymi Motylami (Licznik).\n- Efekt znika, gdy Żywe i Martwe Motyle osiągną 0.",
       "kr_sha256": "41d650505c336ae0288938c1c20c01df7f7b0a1fcb68e1d3c656d35b9f704507",
       "en_sha256": "eff09aae1f69afd30d531d17299d79f0de18850778a8afd7770e1b85db351d44",
       "origin": "ai"

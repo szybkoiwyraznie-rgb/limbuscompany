@@ -37,7 +37,7 @@
       "origin": "ai"
     },
     "dataList[id=128802].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Bazowa +1 za każdych 2 wrogów z [ColdAirDOQ] (maks. 2)\n[WhenUse] jeżeli główny cel ma [ColdAirDOQ], Waga Ataku +1\n[WhenUse] Moc Końcowa +1 za każdy [ColdAirDOQ] głównego celu (maks. 2)\n[DefeatDuel] zadaje o 50% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[WhenUse] Moc Bazowa +1 za każdych 2 wrogów z [ColdAirDOQ] (maks. 2)\n[WhenUse] jeżeli główny cel ma [ColdAirDOQ], Waga Ataku +1\n[WhenUse] Moc Końcowa +1 za każdy [ColdAirDOQ] głównego celu (maks. 2)\n[DefeatDuel] zadaje o 50% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "6c8bdfbd64debe8bdb8e697576c3a898ba62f46f35bc1a025471a43cd335bd33",
       "en_sha256": "528b6e3c49977fb24e7f173a068ac6c6effd730451eb41b81ecda1b2e3d7efc6",
       "origin": "ai"
@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=128803].levelList[level=1].desc": {
-      "pl": "priorytet: cele z [FreezingDOQ]\nmoże stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse] atakując cele z [FreezingDOQ], zyskuje Wagę Ataku +2\n[WhenUse] Moc Monety +1 za każdych 2 wrogów z [ColdAirDOQ] (maks. 2)\n[DefeatDuel] zadaje o 50% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "priorytet: cele z [FreezingDOQ]\nmoże stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse] atakując cele z [FreezingDOQ], zyskuje Wagę Ataku +2\n[WhenUse] Moc Monety +1 za każdych 2 wrogów z [ColdAirDOQ] (maks. 2)\n[DefeatDuel] zadaje o 50% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "50e8c706dc245b0c2727b660f3dd0cb53e3a299ed52b93a41e77d5dbdfaa0dd4",
       "en_sha256": "319d0ceb9572e2c835382f80522fb4a732de7de6a5b92b8a63e61a49a8a5746b",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=128804].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] zadaje dodatkowe obrażenia Posępności równe 10(1 + Licznik [ColdAirDOQ] celu)",
+      "pl": "[OnSucceedAttack] zadaje dodatkowe obrażenia Przygnębienia równe 10(1 + Licznik [ColdAirDOQ] celu)",
       "kr_sha256": "d84edb951b10414bbee8db99810b4dfe8b32e4c6be761e39eb4acab3c3d2636b",
       "en_sha256": "3f4eb1c2d48b46403e9c4393b903ee8532c1d1f590a02c1741a0e3631b04e7e5",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=128805].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] zadaje dodatkowe obrażenia Posępności równe 10(1 + Licznik [ColdAirDOQ] celu)",
+      "pl": "[UnBrokenCoinOnSucceedAttack] zadaje dodatkowe obrażenia Przygnębienia równe 10(1 + Licznik [ColdAirDOQ] celu)",
       "kr_sha256": "ab06385a33a707d147d26e6e0a9a7f3f7c61dfbbb5cfb62dd9ca8122fe21ce51",
       "en_sha256": "f2238e788f0af7530385ed8af365d9e814684c6e092acd7502cb90d04dded5bb",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=128805].levelList[level=1].desc": {
-      "pl": "priorytet: cele z [FreezingDOQ]\nmoże stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse] zadaje +5% obrażeń za każdego wroga z [ColdAirDOQ] (maks. 30%)\n[WhenUse] Moc Monety +1 za każdych 2 wrogów z [ColdAirDOQ] (maks. 3)\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "priorytet: cele z [FreezingDOQ]\nmoże stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse] zadaje +5% obrażeń za każdego wroga z [ColdAirDOQ] (maks. 30%)\n[WhenUse] Moc Monety +1 za każdych 2 wrogów z [ColdAirDOQ] (maks. 3)\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "7e9ff2ce1e533cc9b63ff901ec14e2b3d2dcdc69fc23125448dfd77c4c9cfe04",
       "en_sha256": "5fd7ecda8c776e1e83b8c6436416fa38800b30521944aa5df9568cc51f7cd56e",
       "origin": "ai"
@@ -295,7 +295,7 @@
       "origin": "ai"
     },
     "dataList[id=128904].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] zadaje obrażenia Posępności równe [NervousImpairment] celu",
+      "pl": "[OnSucceedAttack] zadaje obrażenia Przygnębienia równe [NervousImpairment] celu",
       "kr_sha256": "8bba7c33fde8991c5c5fcb90a4010f0588d88f9c9eedc79fc7f20a9dae6e5268",
       "en_sha256": "b8cd59da3cc43259fda5d4efa75db67401fc8d0676c865f9ddf6fa9bcc2e0e86",
       "origin": "ai"
@@ -625,7 +625,7 @@
       "origin": "ai"
     },
     "dataList[id=129705].levelList[level=1].desc": {
-      "pl": "[CantIdentify]\nMoc Bazowa +1 za każde 3 [NervousImpairment] głównego celu (maks. 9)\njeżeli Umiejętność celuje w sojusznika, zadaje 0 obrażeń\nmoże stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n\n[DefeatDuel]\n- zyskuje 3 [ResultReduction] i 3 [Paralysis]\n- zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu\n- nakłada o połowę mniejszą wartość [NervousImpairment] tą Umiejętnością i nie nakłada [Sinking] ani Licznika [Sinking]\n- zyskiwane [AbyssalVitality] z tej Umiejętności jest zmniejszone o połowę\n[EndSkill] zyskuje 100 [AbyssalVitality]\n[EndBattle] na początku następnej tury, tworzy [NetherseaBrandUnit] na terenie sojuszników",
+      "pl": "[CantIdentify]\nMoc Bazowa +1 za każde 3 [NervousImpairment] głównego celu (maks. 9)\njeżeli Umiejętność celuje w sojusznika, zadaje 0 obrażeń\nmoże stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n\n[DefeatDuel]\n- zyskuje 3 [ResultReduction] i 3 [Paralysis]\n- zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu\n- nakłada o połowę mniejszą wartość [NervousImpairment] tą Umiejętnością i nie nakłada [Sinking] ani Licznika [Sinking]\n- zyskiwane [AbyssalVitality] z tej Umiejętności jest zmniejszone o połowę\n[EndSkill] zyskuje 100 [AbyssalVitality]\n[EndBattle] na początku następnej tury, tworzy [NetherseaBrandUnit] na terenie sojuszników",
       "kr_sha256": "b8774eafc00265131b985e2063648a4babe9f07c0159806170b23cd5174f6bf0",
       "en_sha256": "59fcc2f04a9e2fa7174361cfe89b9ae074aabe34821a09bcbdb15e0c9c7157bf",
       "origin": "ai"
@@ -805,7 +805,7 @@
       "origin": "ai"
     },
     "dataList[id=129709].levelList[level=1].desc": {
-      "pl": "priorytet: cele z największą liczbą [NervousImpairment]\nMoc Bazowa +1 za każde 3 [NervousImpairment] głównego celu (maks. 9)\nmoże stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n\n[DefeatDuel]\n- zyskuje 3 [ResultReduction] i 3 [Paralysis]\n- zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu\n- nakłada o połowę mniejszą wartość [NervousImpairment] tą Umiejętnością i nie nakłada [Sinking] ani Licznika [Sinking]\n- zyskiwane [AbyssalVitality] i Tarcza z tej Umiejętności są zmniejszone o połowę\n[EndSkill]\n- zyskuje 100 [AbyssalVitality]\n- zyskuje Tarczę równą 20% Maks. HP jednostki\n- kończy tę turę\n[EndBattle] na początku następnej tury, tworzy [NetherseaBrandUnit] na terenie sojuszników",
+      "pl": "priorytet: cele z największą liczbą [NervousImpairment]\nMoc Bazowa +1 za każde 3 [NervousImpairment] głównego celu (maks. 9)\nmoże stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n\n[DefeatDuel]\n- zyskuje 3 [ResultReduction] i 3 [Paralysis]\n- zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu\n- nakłada o połowę mniejszą wartość [NervousImpairment] tą Umiejętnością i nie nakłada [Sinking] ani Licznika [Sinking]\n- zyskiwane [AbyssalVitality] i Tarcza z tej Umiejętności są zmniejszone o połowę\n[EndSkill]\n- zyskuje 100 [AbyssalVitality]\n- zyskuje Tarczę równą 20% Maks. HP jednostki\n- kończy tę turę\n[EndBattle] na początku następnej tury, tworzy [NetherseaBrandUnit] na terenie sojuszników",
       "kr_sha256": "76e97d7b084989699e21d76f2028d09e6397081910fec28e56bab96ca532b9e3",
       "en_sha256": "9ea7a69f2ddccc7e4442070a4e486847fff33cc5defa960ae6c6d2bc476ba1e5",
       "origin": "ai"
@@ -949,7 +949,7 @@
       "origin": "ai"
     },
     "dataList[id=130305].levelList[level=1].desc": {
-      "pl": "[CantIdentify]\nMoc Bazowa +1 za każde 3 [NervousImpairment] głównego celu (maks. 9)\njeżeli Umiejętność celuje w sojusznika, zadaje 0 obrażeń\nmoże stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n\n[DefeatDuel]\n- zyskuje 3 [ResultReduction] i 3 [Paralysis]\n- zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu\n- nakłada o połowę mniejszą wartość [NervousImpairment] tą Umiejętnością i nie nakłada [Sinking] ani Licznika [Sinking]\n- zyskiwane [AbyssalVitality] z tej Umiejętności jest zmniejszone o połowę\n[EndSkill] zyskuje 100 [AbyssalVitality]\n[EndBattle] na początku następnej tury, tworzy [NetherseaBrandUnit] na terenie sojuszników",
+      "pl": "[CantIdentify]\nMoc Bazowa +1 za każde 3 [NervousImpairment] głównego celu (maks. 9)\njeżeli Umiejętność celuje w sojusznika, zadaje 0 obrażeń\nmoże stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n\n[DefeatDuel]\n- zyskuje 3 [ResultReduction] i 3 [Paralysis]\n- zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu\n- nakłada o połowę mniejszą wartość [NervousImpairment] tą Umiejętnością i nie nakłada [Sinking] ani Licznika [Sinking]\n- zyskiwane [AbyssalVitality] z tej Umiejętności jest zmniejszone o połowę\n[EndSkill] zyskuje 100 [AbyssalVitality]\n[EndBattle] na początku następnej tury, tworzy [NetherseaBrandUnit] na terenie sojuszników",
       "kr_sha256": "b8774eafc00265131b985e2063648a4babe9f07c0159806170b23cd5174f6bf0",
       "en_sha256": "59fcc2f04a9e2fa7174361cfe89b9ae074aabe34821a09bcbdb15e0c9c7157bf",
       "origin": "ai"

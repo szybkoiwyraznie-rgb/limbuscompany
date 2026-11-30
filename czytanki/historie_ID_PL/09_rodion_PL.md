@@ -2,7 +2,7 @@
 
 > **Uwaga dla czytelnika:** teksty w wersji polskiej; sceny Historii Tożsamości z `StoryData/` (Teatr Opowieści), kolejność wg numeru Identity. Historie bez przekładu pozostają w oryginale (angielskim).
 
-## Wakashu Klanu Kurokumo: historia Rodion — Klan Kurokumo Wakashu
+## Wakashu Klanu Kurokumo: historia Rodion
 
 **Rodion** (*Kurokumo Wakashu*): Panie szanowny. Ja dobrze wiem, ile pan trzyma w sejfie.
 Dziecko mówi to przymilnym tonem, a jednocześnie z ostrym jak brzytwa, cynicznym uśmieszkiem.
@@ -18,7 +18,7 @@ O, na szczęście nadchodzi chyba przewodniczka, która odwróci uwagę dziecka.
 Przewodniczka, która bez potrzeby lubi wszystko skracać, uniosła kąciki ust i skinęła głową, po czym zapaliła papierosa i powiedziała:
 **Ryōshū:** Zatańczymy na miecze z tymi z Rodu Ostrza.
 
-## Zastępca kierownika LCCB: historia Rodion — LCCB Zastępca Kierownika
+## Zastępca kierownika LCCB: historia Rodion
 
 Oczy dziecka były pełne senności i zmęczenia.
 **Strict Junior** (*LCCB*): …Odczyty czujników w normie. Zabezpieczamy przejście.
@@ -40,7 +40,7 @@ Po czym trochę się porozciągało i zwróciło do pozostałych:
 **Rodion:** Gotowi? Idziemy~?
 **Rodion:** Wejście siłowe!
 
-## Średni Młot N Corp.: historia Rodion — Korporacja N Mittelhammer
+## Średni Młot N Corp.: historia Rodion
 
 **Rodion** (*N Corp. Mittelhammer*): Wspaniale.
 **Rodion:** Doprawdy przecudownie!
@@ -62,7 +62,7 @@ Po czym trochę się porozciągało i zwróciło do pozostałych:
 **Rodion:** Patrząc na nich, nadzianych tak, by byli jak najdalej od ziemi… śmiałam się z radości.
 **Rodion:** Tak bardzo, że miałam ochotę ucałować oczyszczoną ziemię mojego miasta.
 
-## Szefowa Warsztatu Różanego Klucza: historia Rodion — Warsztat Różanego Klucza Rep
+## Szefowa Warsztatu Różanego Klucza: historia Rodion — Szef Warsztatu Różany Klucz
 
 **Rodion** (*Rosespanner Workshop*): Alright... I'm going all in~ Come at me if you can!
 Amidst the sounds of keyboards, flapping papers, and voices...
@@ -116,7 +116,7 @@ Perhaps the effort has paid off.
 **Rodion:** ...Hunh, this one's a request for "scrapping", not tuning up... Hm, guess it's time for a bit of a workout~
 It looks like the child has run into one hell of a job.
 
-## Południowa Sekcja 5 Stowarzyszenia Zwei: historia Rodion — Południowe Stowarzyszenie Zwei Sekcja 5
+## Południowa Sekcja 5 Stowarzyszenia Zwei: historia Rodion
 
 **Rodion** (*Zwei Section 5*): Hello~?
 **Heathcliff** (*Zwei Section 5*): …….
@@ -168,7 +168,7 @@ With that, the child stepped in front of the client with her characteristic defe
 **Rodion:** Alright, who's up next? Come on out!
 Grinning that there was finally something to do.
 
-## Południowa Sekcja 4 Stowarzyszenia Dieci: historia Rodion — Południowe Stowarzyszenie Dieci Sekcja 4
+## Południowa Sekcja 4 Stowarzyszenia Dieci: historia Rodion
 
 **Rodion** (*Dieci Section 4*): 'A Food for Thought'.
 **Rodion:** This book's got a real nice title, don't it?
@@ -211,7 +211,7 @@ Grinning that there was finally something to do.
 **Rodion:** They're just perfect opportunities to show how wide the gap of knowledge is between us and those ignoramuses who don't know the true power of the Dieci Association.
 **Rodion:** Don'tcha think?
 
-## Dyrektor Południowej Sekcji 4 Stowarzyszenia Liu: historia Rodion — Południowe Stowarzyszenie Liu Sekcja 4 Dyrektor
+## Dyrektor Południowej Sekcji 4 Stowarzyszenia Liu: historia Rodion
 
 **Rodion** (*Liu Section 4 Director*): C'mon, Ishy! This way, this way~
 **Ishmael** (*Liu Section 4*): Whew... Director, we've been running from one restaurant to another for the last four hours.
@@ -268,7 +268,7 @@ This, however, also means that they may not have a plan B when the Director is d
 If that happens, then... well, let's not get into that just yet.
 I suppose we will find out when we look into a world with one such tale.
 
-## P10909 — T Corp. Klasa 2 Personel Zbierania
+## P10909 — Poborca 2. klasy T Corp.
 
 A restaurant in T Corp.
 **Don Quixote** (*T Corp.*): By the— Behold this glorious piece of steak! 'Tis practically dripping with juice!
@@ -349,7 +349,7 @@ With every rapid step she takes, the greater the fear grows on the faces of her 
 **Rodion:** I know ya can't hear me, but I gotta say my piece.
 **Rodion:** You'll pay dearly for wasting my time. Oh, just you wait 'till I'm done with ya.
 
-## P10910 — Północne Stowarzyszenie Devyat' Sekcja 3
+## P10910 — Północna Sekcja 3 Stowarzyszenia Devyat'
 
 **Rodion** (*Devyat' North Section 3*): Ya really are one weirdly dedicated gal, huh~?
 **Rodion:** I hardly expected you to follow me all the way out here when it's so cold out.
@@ -435,7 +435,7 @@ Because doing so would also show her anxiety about how many users this Poludnits
 ... or how she might be joining the ever-growing list of its 'former users'.
 And the interviewer would definitely catch onto that anxiety and write it in her report. She would prefer to avoid that if possible.
 
-## P10911 — La Manchaland Księżniczka
+## P10911 — Księżniczka La Manchalandu
 
 We were happy... at first.
 Father spent his days twaddling about silly things like dreams, but... I suppose he had his own charming mirth.
@@ -595,7 +595,7 @@ I didn't want to think anymore.
 Thinking only seemed to sink me, drag me deeper into the endless abyss.
 I'm so cold.
 
-## P10913 — Lobotomy E.G.O:: Miecz Zaostrzony Łzami
+## P10913 — Lobotomy E.G.O:: Miecz Hartowany Łzami
 
 Clack, clack.
 The child's footsteps alone exude a crushing sense of melancholy.
@@ -687,7 +687,7 @@ Because that, in her mind... is the only way for her to be *chosen*, if such a t
 ... Fitting, isn't she?
 Her twisted thoughts... they fit this cold, cold corporation so well.
 
-## P10914 — R Corp. 4 Pack Zespół Reniferów
+## P10914 — Zespół Reniferów 4. Stada R Corp.
 
 **Rodion** (*R Corp. 4th Pack Reindeer*): The tree just needs this little star up here, and...
 **Rodion:** ... there ya go.
@@ -844,7 +844,7 @@ I swallow whatever migraine meds I had on me, the same meds I'd been saving so I
 **Commander:** Thank you for your service, Rodion.
 **Commander:** Merry Christmas.
 
-## P10915 — Dom Ringu Fowizmu Docent
+## P10915 — Docent fowizmu Serdecznego Palca
 
 **Finicky Student** (*The Ring Fauvist Student*): You sure this is the Docent's artwork? Hold on—why doesn't it have any fur? Where are the claws?
 **Meticulous Student** (*The Ring Fauvist Student*): There's no way the Docent would skip using a wolf as the motif of her piece. Maybe you didn't examine it thoroughly enough.
@@ -958,7 +958,7 @@ It's a form of art too intense and overwhelming for the undeserving...
 **Rodion:** But once you've breathed in the sight, there's no helping it.
 **Rodion:** Let it dig a scar in your sensibilities for life.
 
-## P10916 — Dom Pajęczyn: Abi Kciuka
+## P10916 — Dom Pająków: Piastun z Kciuka
 
 **???** (*The Pinky Nursefather*): You have not entered an Entanglement. That's... a relief.
 **Rodion** (*The Thumb Nursefather*): "Relief?" Fuck that, Ticket! Exactly which part of that is a "relief"?
@@ -1287,7 +1287,7 @@ whose body still bore the bruises of his master's beatings...
 **Heathcliff:** .......
 ... finally stirred with a flicker of living light.
 
-## P10917 — Haute Couture:: Pracownia Przeróbek
+## P10917 — Haute Couture:: Pracownia przeróbek
 
 **Dubois** (*Le Kaki*): I always wanted to get rich.
 **Dubois:** .......

@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=800105_whitesnow_success_1_2].content": {
-      "pl": "<color=#ebcaa2>[{0}] wpada w Oszołomienie!</color>",
+      "pl": "<color=#ebcaa2>[{0}] wpada w Przełamanie!</color>",
       "kr_sha256": "b51d0065a0b2a2eb267a8ca0d5386d70a79e432aef3589758f4fd8bae7986744",
       "en_sha256": "ee983739fb8dcff548969248d6aac7af8215a47b3c8fd831476b8ebc7cd500cc",
       "origin": "ai"
@@ -319,7 +319,7 @@
       "origin": "ai"
     },
     "dataList[id=803001_cromer_success_1_1].content": {
-      "pl": "<color=#ebcaa2>[{0}] wpada w Oszołomienie!</color>",
+      "pl": "<color=#ebcaa2>[{0}] wpada w Przełamanie!</color>",
       "kr_sha256": "b51d0065a0b2a2eb267a8ca0d5386d70a79e432aef3589758f4fd8bae7986744",
       "en_sha256": "ee983739fb8dcff548969248d6aac7af8215a47b3c8fd831476b8ebc7cd500cc",
       "origin": "ai"
@@ -541,7 +541,7 @@
       "origin": "ai"
     },
     "dataList[id=851001_cryingtoad_success_1_1].content": {
-      "pl": "<color=#ebcaa2>[{0}] wpada w Oszołomienie!</color>",
+      "pl": "<color=#ebcaa2>[{0}] wpada w Przełamanie!</color>",
       "kr_sha256": "a34a87d1f0f8ecb707ab94a672aaa76eaa9d4242dfed5c7a3c508d827bc2d43a",
       "en_sha256": "ee983739fb8dcff548969248d6aac7af8215a47b3c8fd831476b8ebc7cd500cc",
       "origin": "ai"
@@ -571,7 +571,7 @@
       "origin": "ai"
     },
     "dataList[id=851901_kqe_success_1_2].content": {
-      "pl": "<color=#ebcaa2>[{0}] wpada w Oszołomienie!</color>",
+      "pl": "<color=#ebcaa2>[{0}] wpada w Przełamanie!</color>",
       "kr_sha256": "a34a87d1f0f8ecb707ab94a672aaa76eaa9d4242dfed5c7a3c508d827bc2d43a",
       "en_sha256": "ee983739fb8dcff548969248d6aac7af8215a47b3c8fd831476b8ebc7cd500cc",
       "origin": "ai"
@@ -595,13 +595,13 @@
       "origin": "ai"
     },
     "dataList[id=852701_statue_failure_1_3].content": {
-      "pl": "<color=#ebcaa2>[{0}] wpada w Oszołomienie!</color>",
+      "pl": "<color=#ebcaa2>[{0}] wpada w Przełamanie!</color>",
       "kr_sha256": "a34a87d1f0f8ecb707ab94a672aaa76eaa9d4242dfed5c7a3c508d827bc2d43a",
       "en_sha256": "ee983739fb8dcff548969248d6aac7af8215a47b3c8fd831476b8ebc7cd500cc",
       "origin": "ai"
     },
     "dataList[id=852701_statue_success_1_1].content": {
-      "pl": "<color=#ebcaa2>[{0}] wpada w Oszołomienie!</color>",
+      "pl": "<color=#ebcaa2>[{0}] wpada w Przełamanie!</color>",
       "kr_sha256": "a34a87d1f0f8ecb707ab94a672aaa76eaa9d4242dfed5c7a3c508d827bc2d43a",
       "en_sha256": "ee983739fb8dcff548969248d6aac7af8215a47b3c8fd831476b8ebc7cd500cc",
       "origin": "ai"

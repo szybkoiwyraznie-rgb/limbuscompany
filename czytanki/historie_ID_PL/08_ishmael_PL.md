@@ -2,7 +2,7 @@
 
 > **Uwaga dla czytelnika:** teksty w wersji polskiej; sceny Historii Tożsamości z `StoryData/` (Teatr Opowieści), kolejność wg numeru Identity. Historie bez przekładu pozostają w oryginale (angielskim).
 
-## Zespół Reniferów 4. Stada R Corp.: historia Ishmael — R Corp. 4 Pack Zespół Reniferów
+## Zespół Reniferów 4. Stada R Corp.: historia Ishmael
 
 Pierwsza linijka w notesie zaczynała się od drobnej wątpliwości.
 ‘Architektura R Corp. jest dziwna. Styl zabudowy zwykle przypomina Skrzydła z sąsiednich rejonów, a tu nie widać żadnego związku z J Corp., S Corp. ani T Corp.’
@@ -18,7 +18,7 @@ Jeśli nadarzy się okazja, porozmawiamy o tym innym razem.
 **Ishmael:** Ugh… N-następny punkt…
 Bo na razie wystarczy popatrzeć, jak to dziecko przeżuwa na sucho środki przeciwbólowe, by poczuć, że ta historia jest już aż nadto pełna.
 
-## Południowa Sekcja 5 Stowarzyszenia Shi: historia Ishmael — Południowe Stowarzyszenie Shi Sekcja 5
+## Południowa Sekcja 5 Stowarzyszenia Shi: historia Ishmael
 
 **Ishmael** (*Shi Section 5*): Jednak muszę coś powiedzieć…
 Dziecko zagryzało wargi i mamrotało pod nosem.
@@ -49,7 +49,7 @@ Z takimi myślami dziecko…
 **Ishmael:** Fuu…
 …tylko ciężko westchnęło.
 
-## Zastępca kierownika LCCB: historia Ishmael — LCCB Zastępca Kierownika
+## Zastępca kierownika LCCB: historia Ishmael
 
 **Panicking Colleague** (*LCCB*): Wróg na wprost! 100 m!
 **Anxious Colleague** (*LCCB*): “Kh… a nam już skończyła się amunicja…”
@@ -105,7 +105,7 @@ Her colleagues laugh at the scene, and the child looks quite humiliated...
 But they have yet to know this isn't a mere laughing matter...
 It gives the feeling that they might realize that in the near future.
 
-## Południowa Sekcja 4 Stowarzyszenia Liu: historia Ishmael — Południowe Stowarzyszenie Liu Sekcja 4
+## Południowa Sekcja 4 Stowarzyszenia Liu: historia Ishmael
 
 Within a beef noodle restaurant somewhere in the streets...
 The child was enjoying her lunch alone at the table.
@@ -143,7 +143,7 @@ And, as the remaining foes stumbled before the child...
 Wagging her hand, the child taunted:
 **Ishmael:** Come at me all at once. I'm pissed off 'cause my noodles are soggy.
 
-## Fikserka Stoczni Trzonowca: historia Ishmael — Centrum Łodzi Trzonowca Fikser
+## Fikserka Stoczni Trzonowca: historia Ishmael — Fikser Stoczni Trzonowiec
 
 **Ishmael** (*Molar Boatworks*): Gah... I'm getting steamed alive in here...
 The sounds of ponderous sighs and crab shells cracking open filled the green, squelchy mudflat.
@@ -176,7 +176,7 @@ She dove back into the lake after muttering to herself.
 She whispered, aiming her weapon at the trash crab hiding in the depths of the lake.
 **Ishmael:** Sit still... No use strugglin'!
 
-## Kapitan Pequoda: historia Ishmael — Pequod Kapitan
+## Kapitan Pequoda: historia Ishmael
 
 **Ishmael** (*Captain of the Pequod*): ALL HANDS!
 The child thundered, slamming her giant harpoon upon the ship's deck.
@@ -247,7 +247,7 @@ The child takes a sweeping look at her crew and their conviction...
 ... before leaping head-on against the advancing Whale.
 **Ishmael:** CHARGE!
 
-## Kamerdynerka Rodu Edgarów: historia Ishmael — Rod Edgara Kamerdyner
+## Kamerdynerka Rodu Edgarów: historia Ishmael — Kamerdyner Rodu Edgarów
 
 The Edgar Manor, wreathed in the ambient sunlight, is full of sounds of brooms and Butler boots moving about its premises.
 Butlers of the Edgar Family are busy with their last-minute deep cleaning of the manor before the wolven hunt.
@@ -307,7 +307,7 @@ She routed the forces of the dead with every knife throw and broom swing, handil
 The advance force that assailed the manor is already looking rather thin; the intense light of the sunset shines through the windows still.
 Doesn't seem like housekeeping will cause them to run late to the hunt.
 
-## P10810 — Zachodnie Stowarzyszenie Zwei Sekcja 3
+## P10810 — Zachodnia Sekcja 3 Stowarzyszenia Zwei
 
 **Fixer on the Podium** (*Zwei West Section 3 Director*): ... This contract lasts three days. Any non-Nest residents during this period will not be a priority protection target.
 **Ishmael** (*Zwei West Section 3*): Three-day contract... priority protection targets... Nest residents...
@@ -383,7 +383,7 @@ When the Zwei Fixers arrived few hours later, they found...
 **Ishmael:** ... Hey, you're here.
 And the child, who was polishing her greatsword to get the dirt off its blade.
 
-## P10811 — Klan Kurokumo Kapitan
+## P10811 — Wicedowódca Klanu Kurokumo
 
 **Underling** (*Kurokumo Clan*): Captain, about the— uh...
 **Ishmael** (*Kurokumo Clan Captain*): …….
@@ -450,7 +450,7 @@ Ah, yes...
 **Ishmael:** And I accept your Showdown challenge.
 ... *this* is what I was born for.
 
-## P10812 — Kandydat na Głowę Rodu
+## P10812 — Kandydat na głowę rodu
 
 **Ishmael** (*Jia Family*): Ugh... Makes you wonder why they even hold these banquets, doesn't it?
 **Yi Sang** (*Ishmael's Clan*): Had they come, they would have done naught but bring displeasure to you; have you not said as such yourself?
@@ -566,7 +566,7 @@ Most other candidates would've folded here out of fear...
 The struggle against the current, surviving through these deadly, painful circumstances...
 ... she was used to it all. Just as she was to the smile the man before her wore.
 
-## P10813 — Biuro Jeonga Rep
+## P10813 — Szef Biura Jeonga
 
 The presence of observers in a gambling den does not guarantee that games played there will be completely fair and just. It’s not even a moral obligation.
 Sometimes, the rule itself may state that one may freely cheat as long as they manage to avoid the eyes of us observers–or that even if we were to recognize certain sleights-of-hand, as long as no one else on the table calls it out, we’re not necessarily obligated to intervene.
@@ -663,7 +663,7 @@ Opportunity, in that I've unknowingly managed to give a positive impression to a
 There's no other way to put it. Looks like the biggest winner in today's games...
 ... is me.
 
-## P10814 — Dom Pajęczyn: Uczeń Środkowego
+## P10814 — Dom Pająków: Uczeń ze Środkowego Palca
 
 **Ishmael** (*The Middle Apprentice*): You're working late tonight? Why?
 **Outis** (*The Middle Nursefather*): There's this tricky Vengeance they're having some trouble avenging.
@@ -758,7 +758,7 @@ Some of them were even quite far from her tastes, but...
 ... the child nonetheless smiled happily,
 because Mama had purchased them just for her sake. That's what she believed, anyway.
 
-## P10815 — LCD Zespół Śledczy OSIR
+## P10815 — Zespół Dedukcji Terenowej LCD
 
 The other team in the LCD, the Phenomena Deciphering Team... gave me a set of prosthetic arms today.
 These "Dokkaebi-arms"—that's what they called them, I believe—feel just like my real arms, like I was born with them.
@@ -820,7 +820,7 @@ Whichever journey you embark on—whether you choose to take up the blade again,
 **Ishmael:** Distortion Specialist, Ishmael...
 **Ishmael:** Commencing mission.
 
-## P10816 — Haute Couture:: Butik Le Rouge
+## P10816 — Haute Couture:: Boutique du Rouge
 
 Desire. And to the measure of your desire...
 **Ishmael** (*Boutique du Rouge*): Welcome, dear customer.

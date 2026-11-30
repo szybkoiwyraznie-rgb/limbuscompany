@@ -12,17 +12,17 @@
 
 ## Katalog E.G.O
 
-| Karta                    | Podtytuł                      |
-| ------------------------ | ----------------------------- |
-| To Páthos Máthos         | Podstawowy Sprzęt E.G.O Outis |
-| Hebanowa Łodyga          | Wyłączny Sprzęt E.G.O Outis   |
-| Ya Śūnyatā Tad Rūpam     | Wyłączny Sprzęt E.G.O Outis   |
-| Lisi Deszcz              | Wyłączny Sprzęt E.G.O Outis   |
-| Holiday                  | Wyłączny Sprzęt E.G.O Outis   |
-| Niewola                  | Wyłączny Sprzęt E.G.O Outis   |
-| Rozdzieracz Wymiarów     | Wyłączny Sprzęt E.G.O Outis   |
-| Magiczna Amunicja        | Wyłączny Sprzęt E.G.O Outis   |
-| Ja Graję Nożyczki. A Ty? | Wyłączny Sprzęt E.G.O Outis   |
+| Karta                   | Podtytuł                      |
+| ----------------------- | ----------------------------- |
+| To Páthos Máthos        | Podstawowy Sprzęt E.G.O Outis |
+| Czarna Łodyga           | Wyłączny Sprzęt E.G.O Outis   |
+| Ya Śūnyatā Tad Rūpam    | Wyłączny Sprzęt E.G.O Outis   |
+| Ślepy Deszcz            | Wyłączny Sprzęt E.G.O Outis   |
+| Holiday                 | Wyłączny Sprzęt E.G.O Outis   |
+| Więzy                   | Wyłączny Sprzęt E.G.O Outis   |
+| Rozdzieracz Wymiarów    | Wyłączny Sprzęt E.G.O Outis   |
+| Zaczarowana Kula        | Wyłączny Sprzęt E.G.O Outis   |
+| Ja pokażę nożyce, a ty? | Wyłączny Sprzęt E.G.O Outis   |
 
 ## Karty
 
@@ -58,11 +58,11 @@ jeżeli HP celu jest niższe niż 50%, zadaje +30% obrażeń
 Moneta 1: [Przy Trafieniu] Nakłada 4 [Rozdarcie]  
 Moneta 1: [Przy Zabiciu] nakłada 1 [Wzrost Obrażeń] na losowego sojusznika
 
-### Hebanowa Łodyga
+### Czarna Łodyga
 
 *Wyłączny Sprzęt E.G.O Outis*
 
-#### Przebudzenie: Hebanowa Łodyga
+#### Przebudzenie: Czarna Łodyga
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -77,7 +77,7 @@ Moneta 1: [Trafienie Awersem] Nakłada 2 Krwawienia
 Moneta 1: [Trafienie Awersem] Nakłada 2 Krwawienia  
 Moneta 1: [Przy Trafieniu] nakłada 2 Kruchości Obżarstwa
 
-#### Erozja: Hebanowa Łodyga
+#### Erozja: Czarna Łodyga
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -136,11 +136,11 @@ Moneta 1: [Przy Trafieniu] nakłada 2 Kruchości Żądzy
 Moneta 1: [Przy Trafieniu] nakłada 2 [Wrażliwość]  
 Moneta 1: [Trafienie Rewersem] zyskuje 2 [Wrażliwość]
 
-### Lisi Deszcz
+### Ślepy Deszcz
 
 *Wyłączny Sprzęt E.G.O Outis*
 
-#### Przebudzenie: Lisi Deszcz
+#### Przebudzenie: Ślepy Deszcz
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -162,7 +162,7 @@ Moneta 1: [Przy Trafieniu] Nakłada 6 Zatonięcia
 Moneta 1: [Przy Trafieniu] Nakłada w następnej turze 3 Spętania  
 Moneta 1: [Trafienie Krytyczne] wywołuje [Wybuch Wstrząsu]; nakłada +3 Licznika [Zatonięcie]
 
-#### Erozja: Lisi Deszcz
+#### Erozja: Ślepy Deszcz
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -245,11 +245,11 @@ Moneta 1: [Przy Trafieniu] Wybuch Wstrząsu
 Moneta 1: [Przy Trafieniu] nakłada 2 Kruchości odpowiadającej Afiniczności z najwyższym Rezonansem  
 Moneta 1: [Koniec Ataku Rewersem] zyskuje 1 zwiększenia zadawanych obrażeń odpowiadającego Afiniczności z najwyższym Rezonansem
 
-### Niewola
+### Więzy
 
 *Wyłączny Sprzęt E.G.O Outis*
 
-#### Przebudzenie: Niewola
+#### Przebudzenie: Więzy
 
 | Ulepszenie | Grzech | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -262,20 +262,20 @@ Moneta 1: [Przy Trafieniu] wywołuje [Konwersja Amplitudy] w [Wstrząs - Pękni�
 Moneta 1: [Przy Trafieniu] wywołuje [Wybuch Wstrząsu]
 
 *Od ulepszenia 3:* [Przed Atakiem] zyskuje (najwyższy Rezonans Pychy lub Lenistwa - 2) Wagi Ataku (maks. 2)  
-ilość progu Oszołomienia podnoszona przez [Wybuch Wstrząsu] rośnie o 50%  
+ilość progu Przełamania podnoszona przez [Wybuch Wstrząsu] rośnie o 50%  
 [Koniec Ataku] przez 3 tury traci 9 SP na koniec tury  
 Moneta 1: [Przy Trafieniu] Nakłada 5 [Wstrząs]  
 Moneta 1: [Przy Trafieniu] wywołuje [Konwersja Amplitudy] w [Wstrząs - Pęknięcie]  
 Moneta 1: [Przy Trafieniu] wywołuje [Wybuch Wstrząsu]
 
 *Od ulepszenia 4:* [Przed Atakiem] zyskuje (najwyższy Rezonans Pychy lub Lenistwa - 2) Wagi Ataku (maks. 2)  
-ilość progu Oszołomienia podnoszona przez [Wybuch Wstrząsu] rośnie o 100%  
+ilość progu Przełamania podnoszona przez [Wybuch Wstrząsu] rośnie o 100%  
 [Koniec Ataku] przez 3 tury traci 8 SP na koniec tury  
 Moneta 1: [Przy Trafieniu] nakłada 6 [Wstrząs]  
 Moneta 1: [Przy Trafieniu] wywołuje [Konwersja Amplitudy] w [Wstrząs - Pęknięcie]  
 Moneta 1: [Przy Trafieniu] wywołuje [Wybuch Wstrząsu]
 
-#### Erozja: Niewola
+#### Erozja: Więzy
 
 | Ulepszenie | Grzech | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -292,7 +292,7 @@ Moneta 1: [Przy Trafieniu] wywołuje [Wybuch Wstrząsu]
 *Od ulepszenia 3:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
 [Przed Atakiem] zyskuje (najwyższy Rezonans Pychy lub Lenistwa - 2) Wagi Ataku (maks. 2)  
-ilość progu Oszołomienia podnoszona przez [Wybuch Wstrząsu] rośnie o 50%  
+ilość progu Przełamania podnoszona przez [Wybuch Wstrząsu] rośnie o 50%  
 Moneta 1: [Przy Trafieniu] Nakłada 5 [Wstrząs]  
 Moneta 1: [Przy Trafieniu] Nakłada +2 Licznika [Wstrząs]  
 Moneta 1: [Przy Trafieniu] wywołuje [Konwersja Amplitudy] w [Wstrząs - Pęknięcie]  
@@ -302,7 +302,7 @@ Moneta 1: [Przy Trafieniu] wywołuje [Wybuch Wstrząsu]
 *Od ulepszenia 4:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
 [Przed Atakiem] zyskuje (najwyższy Rezonans Pychy lub Lenistwa - 2) Wagi Ataku (maks. 2)  
-ilość progu Oszołomienia podnoszona przez [Wybuch Wstrząsu] rośnie o 50%  
+ilość progu Przełamania podnoszona przez [Wybuch Wstrząsu] rośnie o 50%  
 Moneta 1: [Przy Trafieniu] nakłada 6 [Wstrząs]  
 Moneta 1: [Przy Trafieniu] Nakłada +3 Licznika [Wstrząs]  
 Moneta 1: [Przy Trafieniu] wywołuje [Konwersja Amplitudy] w [Wstrząs - Pęknięcie]  
@@ -316,10 +316,10 @@ Moneta 1: [Przy Trafieniu] wywołuje [Wybuch Wstrząsu]
 
 #### Przebudzenie: Rozdzieracz Wymiarów
 
-| Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Slash |         21 |         +9 |      1 |           +5 |    3 |
-|          4 | Zawiść | Slash |         21 |         +9 |      1 |           +5 |    4 |
+| Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Slash |         21 |         +9 |      1 |           +5 |    3 |
+|          4 | Zazdrość | Slash |         21 |         +9 |      1 |           +5 |    4 |
 
 *Od ulepszenia 1:* [Przed Atakiem] przy najwyższym Rezonansie 4+ zyskuje +1 Wagi Ataku  
 [Przed Atakiem] przy mniej niż 10 Licznika [Ładowanie], zużywa 15% HP, by zyskać 10 Licznika [Ładowanie] (te obrażenia nie obniżają HP tej jednostki do 0, zaokrąglone w dół)  
@@ -344,10 +344,10 @@ Moneta 1: [Przy Zabiciu] zyskuje +2 Licznika [Ładowanie]
 
 #### Erozja: Rozdzieracz Wymiarów
 
-| Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Slash |         32 |        −13 |      1 |           +5 |    3 |
-|          4 | Zawiść | Slash |         32 |        −13 |      1 |           +5 |    4 |
+| Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Slash |         32 |        −13 |      1 |           +5 |    3 |
+|          4 | Zazdrość | Slash |         32 |        −13 |      1 |           +5 |    4 |
 
 *Od ulepszenia 1:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
@@ -376,19 +376,19 @@ Moneta 1: [Przy Trafieniu] nakłada ([Ładowanie] - 1) [Szczelina Wymiarowa] (ma
 Moneta 1: [Przy Trafieniu] za każdy [Ładowanie] następnej tury zyskuje 1 [Pośpiech] i 1 [Obciążenie] (maks. 3 każdego na Umiejętność)  
 Moneta 1: [Przy Zabiciu] zyskuje +2 Licznika [Ładowanie]
 
-### Magiczna Amunicja
+### Zaczarowana Kula
 
 *Wyłączny Sprzęt E.G.O Outis*
 
-#### Przebudzenie: Magiczna Amunicja
+#### Przebudzenie: Zaczarowana Kula
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Pycha  | Penetrate |         22 |        +14 |      1 |           +3 |    1 |
 
 *Od ulepszenia 1:* zadaje +1% obrażeń za każde 3 Licznika [Podpalenie] na celu (maks. 10%)  
-[Przed Atakiem] przy 0 [Magiczna Amunicja], zyskuje 1 [Magiczna Amunicja].  
-- wartość [Magiczna Amunicja] określa wystrzeliwany pocisk.  
+[Przed Atakiem] przy 0 [Zaczarowana Kula], zyskuje 1 [Zaczarowana Kula].  
+- wartość [Zaczarowana Kula] określa wystrzeliwany pocisk.  
 · [Pierwsza Magiczna Amunicja]  
 · [Druga Magiczna Amunicja]  
 · [Trzecia Magiczna Amunicja]  
@@ -396,14 +396,14 @@ Moneta 1: [Przy Zabiciu] zyskuje +2 Licznika [Ładowanie]
 · [Piąta Magiczna Amunicja]  
 · [Szósta Magiczna Amunicja]  
 · [Siódma Magiczna Amunicja]  
-[Koniec Ataku] zyskuje tyle [Magiczna Amunicja], ile wynosi najwyższy Rezonans (min. 1, maks. 4)  
+[Koniec Ataku] zyskuje tyle [Zaczarowana Kula], ile wynosi najwyższy Rezonans (min. 1, maks. 4)  
 [Koniec Ataku] jeżeli cel główny został pokonany, nakłada 2 [Czarny Płomień] na wszystkich wrogów z [Podpalenie]  
-Moneta 1: [Przy Trafieniu] nakłada tyle [Podpalenie], ile wynosi [Magiczna Amunicja]  
-Moneta 1: [Przy Trafieniu] nakłada tyle [Czarny Płomień], ile wynosi [Magiczna Amunicja] (maks. 1 raz na turę na każdy cel)
+Moneta 1: [Przy Trafieniu] nakłada tyle [Podpalenie], ile wynosi [Zaczarowana Kula]  
+Moneta 1: [Przy Trafieniu] nakłada tyle [Czarny Płomień], ile wynosi [Zaczarowana Kula] (maks. 1 raz na turę na każdy cel)
 
 *Od ulepszenia 3:* zadaje +2% obrażeń za każde 3 Licznika [Podpalenie] na celu (maks. 20%)  
-[Przed Atakiem] przy 0 [Magiczna Amunicja], zyskuje 1 [Magiczna Amunicja].  
-- wartość [Magiczna Amunicja] określa wystrzeliwany pocisk.  
+[Przed Atakiem] przy 0 [Zaczarowana Kula], zyskuje 1 [Zaczarowana Kula].  
+- wartość [Zaczarowana Kula] określa wystrzeliwany pocisk.  
 · [Pierwsza Magiczna Amunicja]  
 · [Druga Magiczna Amunicja]  
 · [Trzecia Magiczna Amunicja]  
@@ -411,14 +411,14 @@ Moneta 1: [Przy Trafieniu] nakłada tyle [Czarny Płomień], ile wynosi [Magiczn
 · [Piąta Magiczna Amunicja]  
 · [Szósta Magiczna Amunicja]  
 · [Siódma Magiczna Amunicja]  
-[Koniec Ataku] zyskuje tyle [Magiczna Amunicja], ile wynosi najwyższy Rezonans (min. 1, maks. 4)  
+[Koniec Ataku] zyskuje tyle [Zaczarowana Kula], ile wynosi najwyższy Rezonans (min. 1, maks. 4)  
 [Koniec Ataku] jeżeli cel główny został pokonany, nakłada 3 [Czarny Płomień] na wszystkich wrogów z [Podpalenie]  
-Moneta 1: [Przy Trafieniu] nakłada tyle [Podpalenie], ile wynosi [Magiczna Amunicja]  
-Moneta 1: [Przy Trafieniu] nakłada tyle [Czarny Płomień], ile wynosi [Magiczna Amunicja] (maks. 1 raz na turę na każdy cel)
+Moneta 1: [Przy Trafieniu] nakłada tyle [Podpalenie], ile wynosi [Zaczarowana Kula]  
+Moneta 1: [Przy Trafieniu] nakłada tyle [Czarny Płomień], ile wynosi [Zaczarowana Kula] (maks. 1 raz na turę na każdy cel)
 
 *Od ulepszenia 4:* zadaje +3% obrażeń za każde 3 Licznika [Podpalenie] na celu (maks. 30%)  
-[Przed Atakiem] przy 0 [Magiczna Amunicja], zyskuje 1 [Magiczna Amunicja].  
-- wartość [Magiczna Amunicja] określa wystrzeliwany pocisk.  
+[Przed Atakiem] przy 0 [Zaczarowana Kula], zyskuje 1 [Zaczarowana Kula].  
+- wartość [Zaczarowana Kula] określa wystrzeliwany pocisk.  
 · [Pierwsza Magiczna Amunicja]  
 · [Druga Magiczna Amunicja]  
 · [Trzecia Magiczna Amunicja]  
@@ -426,12 +426,12 @@ Moneta 1: [Przy Trafieniu] nakłada tyle [Czarny Płomień], ile wynosi [Magiczn
 · [Piąta Magiczna Amunicja]  
 · [Szósta Magiczna Amunicja]  
 · [Siódma Magiczna Amunicja]  
-[Koniec Ataku] zyskuje tyle [Magiczna Amunicja], ile wynosi najwyższy Rezonans (min. 1, maks. 4)  
+[Koniec Ataku] zyskuje tyle [Zaczarowana Kula], ile wynosi najwyższy Rezonans (min. 1, maks. 4)  
 [Koniec Ataku] jeżeli cel główny został pokonany, nakłada 4 [Czarny Płomień] na wszystkich wrogów z [Podpalenie]  
-Moneta 1: [Przy Trafieniu] nakłada tyle [Podpalenie], ile wynosi [Magiczna Amunicja]  
-Moneta 1: [Przy Trafieniu] nakłada tyle [Czarny Płomień], ile wynosi [Magiczna Amunicja] (maks. 1 raz na turę na każdy cel)
+Moneta 1: [Przy Trafieniu] nakłada tyle [Podpalenie], ile wynosi [Zaczarowana Kula]  
+Moneta 1: [Przy Trafieniu] nakłada tyle [Czarny Płomień], ile wynosi [Zaczarowana Kula] (maks. 1 raz na turę na każdy cel)
 
-#### Erozja: Magiczna Amunicja
+#### Erozja: Zaczarowana Kula
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -440,8 +440,8 @@ Moneta 1: [Przy Trafieniu] nakłada tyle [Czarny Płomień], ile wynosi [Magiczn
 *Od ulepszenia 1:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
 zadaje +1% obrażeń za każde 3 Licznika [Podpalenie] na celu (maks. 10%)  
-[Przed Atakiem] przy 0 [Magiczna Amunicja], zyskuje 1 [Magiczna Amunicja].  
-- wartość [Magiczna Amunicja] określa wystrzeliwany pocisk.  
+[Przed Atakiem] przy 0 [Zaczarowana Kula], zyskuje 1 [Zaczarowana Kula].  
+- wartość [Zaczarowana Kula] określa wystrzeliwany pocisk.  
 · [Pierwsza Magiczna Amunicja]  
 · [Druga Magiczna Amunicja]  
 · [Trzecia Magiczna Amunicja]  
@@ -449,16 +449,16 @@ zadaje +1% obrażeń za każde 3 Licznika [Podpalenie] na celu (maks. 10%)
 · [Piąta Magiczna Amunicja]  
 · [Szósta Magiczna Amunicja]  
 · [Siódma Magiczna Amunicja]  
-[Koniec Ataku] zyskuje tyle [Magiczna Amunicja], ile wynosi najwyższy Rezonans (min. 1, maks. 4)  
+[Koniec Ataku] zyskuje tyle [Zaczarowana Kula], ile wynosi najwyższy Rezonans (min. 1, maks. 4)  
 [Koniec Ataku] jeżeli cel główny został pokonany, nakłada 3 [Czarny Płomień] na wszystkich wrogów z [Podpalenie]  
-Moneta 1: [Przy Trafieniu] nakłada tyle [Podpalenie], ile wynosi [Magiczna Amunicja]  
-Moneta 1: [Przy Trafieniu] nakłada tyle [Czarny Płomień], ile wynosi [Magiczna Amunicja] (maks. 1 raz na turę na każdy cel)
+Moneta 1: [Przy Trafieniu] nakłada tyle [Podpalenie], ile wynosi [Zaczarowana Kula]  
+Moneta 1: [Przy Trafieniu] nakłada tyle [Czarny Płomień], ile wynosi [Zaczarowana Kula] (maks. 1 raz na turę na każdy cel)
 
 *Od ulepszenia 3:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
 zadaje +2% obrażeń za każde 3 Licznika [Podpalenie] na celu (maks. 20%)  
-[Przed Atakiem] przy 0 [Magiczna Amunicja], zyskuje 1 [Magiczna Amunicja].  
-- wartość [Magiczna Amunicja] określa wystrzeliwany pocisk.  
+[Przed Atakiem] przy 0 [Zaczarowana Kula], zyskuje 1 [Zaczarowana Kula].  
+- wartość [Zaczarowana Kula] określa wystrzeliwany pocisk.  
 · [Pierwsza Magiczna Amunicja]  
 · [Druga Magiczna Amunicja]  
 · [Trzecia Magiczna Amunicja]  
@@ -466,17 +466,17 @@ zadaje +2% obrażeń za każde 3 Licznika [Podpalenie] na celu (maks. 20%)
 · [Piąta Magiczna Amunicja]  
 · [Szósta Magiczna Amunicja]  
 · [Siódma Magiczna Amunicja]  
-[Koniec Ataku] zyskuje tyle [Magiczna Amunicja], ile wynosi najwyższy Rezonans (min. 1, maks. 4)  
+[Koniec Ataku] zyskuje tyle [Zaczarowana Kula], ile wynosi najwyższy Rezonans (min. 1, maks. 4)  
 [Koniec Ataku] jeżeli cel główny został pokonany, nakłada 5 [Czarny Płomień] na wszystkich wrogów z [Podpalenie]  
-Moneta 1: [Przy Trafieniu] nakłada tyle [Podpalenie], ile wynosi [Magiczna Amunicja]  
-Moneta 1: [Przy Trafieniu] nakłada +([Magiczna Amunicja] / 3) Licznika [Podpalenie] (zaokrąglone w dół)  
-Moneta 1: [Przy Trafieniu] nakłada tyle [Czarny Płomień], ile wynosi [Magiczna Amunicja] (maks. 1 raz na turę na każdy cel)
+Moneta 1: [Przy Trafieniu] nakłada tyle [Podpalenie], ile wynosi [Zaczarowana Kula]  
+Moneta 1: [Przy Trafieniu] nakłada +([Zaczarowana Kula] / 3) Licznika [Podpalenie] (zaokrąglone w dół)  
+Moneta 1: [Przy Trafieniu] nakłada tyle [Czarny Płomień], ile wynosi [Zaczarowana Kula] (maks. 1 raz na turę na każdy cel)
 
 *Od ulepszenia 4:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
 zadaje +3% obrażeń za każde 3 Licznika [Podpalenie] na celu (maks. 30%)  
-[Przed Atakiem] przy 0 [Magiczna Amunicja], zyskuje 1 [Magiczna Amunicja].  
-- wartość [Magiczna Amunicja] określa wystrzeliwany pocisk.  
+[Przed Atakiem] przy 0 [Zaczarowana Kula], zyskuje 1 [Zaczarowana Kula].  
+- wartość [Zaczarowana Kula] określa wystrzeliwany pocisk.  
 · [Pierwsza Magiczna Amunicja]  
 · [Druga Magiczna Amunicja]  
 · [Trzecia Magiczna Amunicja]  
@@ -484,21 +484,21 @@ zadaje +3% obrażeń za każde 3 Licznika [Podpalenie] na celu (maks. 30%)
 · [Piąta Magiczna Amunicja]  
 · [Szósta Magiczna Amunicja]  
 · [Siódma Magiczna Amunicja]  
-[Koniec Ataku] zyskuje tyle [Magiczna Amunicja], ile wynosi najwyższy Rezonans (min. 1, maks. 4)  
+[Koniec Ataku] zyskuje tyle [Zaczarowana Kula], ile wynosi najwyższy Rezonans (min. 1, maks. 4)  
 [Koniec Ataku] jeżeli cel główny został pokonany, nakłada 7 [Czarny Płomień] na wszystkich wrogów z [Podpalenie]  
-Moneta 1: [Przy Trafieniu] nakłada tyle [Podpalenie], ile wynosi [Magiczna Amunicja]  
-Moneta 1: [Przy Trafieniu] nakłada +([Magiczna Amunicja] / 2) Licznika [Podpalenie] (zaokrąglone w dół)  
-Moneta 1: [Przy Trafieniu] nakłada tyle [Czarny Płomień], ile wynosi [Magiczna Amunicja] (maks. 1 raz na turę na każdy cel)
+Moneta 1: [Przy Trafieniu] nakłada tyle [Podpalenie], ile wynosi [Zaczarowana Kula]  
+Moneta 1: [Przy Trafieniu] nakłada +([Zaczarowana Kula] / 2) Licznika [Podpalenie] (zaokrąglone w dół)  
+Moneta 1: [Przy Trafieniu] nakłada tyle [Czarny Płomień], ile wynosi [Zaczarowana Kula] (maks. 1 raz na turę na każdy cel)
 
-### Ja Graję Nożyczki. A Ty?
+### Ja pokażę nożyce, a ty?
 
 *Wyłączny Sprzęt E.G.O Outis*
 
-#### Przebudzenie: Ja Graję Nożyczki. A Ty?
+#### Przebudzenie: Ja pokażę nożyce, a ty?
 
-| Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Slash |         12 |        +12 |      1 |           +0 |    3 |
+| Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Slash |         12 |        +12 |      1 |           +0 |    3 |
 
 *Od ulepszenia 1:* przy ataku bez oporu: nie uruchamia efektów [Trafienie bez Pęknięcia] tej Umiejętności  
 [Wygrane Starcie] zużywa zasób E.G.O Zazdrości w ilości równej Rezonansowi Zazdrości, a za każdy zużyty zasób E.G.O zyskuje po 1 zasobu E.G.O każdej z najmniej posiadanych Afiniczności (maks. zużywanego zasobu Zazdrości: 4)  
@@ -529,11 +529,11 @@ Moneta 1: [Przy Trafieniu] nakłada 2 [Igła]
 Moneta 1: [Przy Trafieniu] nakłada 1 [Klątwa]  
 Moneta 1: [Przy Trafieniu] nakłada 1 [Gwóźdź]
 
-#### Erozja: Ja Graję Nożyczki. A Ty?
+#### Erozja: Ja pokażę nożyce, a ty?
 
-| Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Slash |          4 |         +4 |      3 |           +3 |    1 |
+| Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Slash |          4 |         +4 |      3 |           +3 |    1 |
 
 *Od ulepszenia 1:* [Bez Rozróżnienia]  
 Atakuje losowy cel  

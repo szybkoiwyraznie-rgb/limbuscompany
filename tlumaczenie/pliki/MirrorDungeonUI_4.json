@@ -775,13 +775,13 @@
       "origin": "ai"
     },
     "dataList[id=mirror_battle_reward_card_guide_table_1_desc_0_1].content": {
-      "pl": "Lustrzany Loch — Symulacja",
+      "pl": "Loch Lustra — Symulacja",
       "kr_sha256": "1d6c24c72d031b5acacdf7a3cc02e3b81418ce1a9103e74ab4acf11b9f2efa4e",
       "en_sha256": "9f1df2b637694570067225aa5e6967269fbfe5b286e9d105977b1713d7585916",
       "origin": "ai"
     },
     "dataList[id=mirror_battle_reward_card_guide_table_1_desc_0_2].content": {
-      "pl": "Lustrzany Loch — Ritornello",
+      "pl": "Loch Lustra — Ritornello",
       "kr_sha256": "2ce14eeedfc50d687b69977a4d1b94dcf280be4e1e6d608200c0f392ae1d21d0",
       "en_sha256": "2066a39a2a9f708d57c7fcccb65ff0526dc88032d6390b50765cbabfc8121a6c",
       "origin": "ai"
@@ -877,7 +877,7 @@
       "origin": "ai"
     },
     "dataList[id=mirror_battle_reward_card_guide_text_1].content": {
-      "pl": "Po ukończeniu walki możesz otrzymać kartę nagrody za walkę w zależności od trudności Lustrzanego Lochu oraz bieżącego piętra.",
+      "pl": "Po ukończeniu walki możesz otrzymać kartę nagrody za walkę w zależności od trudności Lochu Lustra oraz bieżącego piętra.",
       "kr_sha256": "e4740f1c9069a76f54f970b073550eaee3ef59d734ce4904bd9fce625484d3ad",
       "en_sha256": "97f0dc6ee2ee395720689b4c298ea65862257b67a1ec0c44fb804095f032923c",
       "origin": "ai"

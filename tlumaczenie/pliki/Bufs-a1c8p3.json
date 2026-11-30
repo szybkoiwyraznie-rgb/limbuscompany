@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=DisengageCombat].desc": {
-      "pl": "- Na koniec tury dochodzi do siebie po oszołomieniu i opuszcza walkę (poza wymuszonym oszołomieniem; nie liczy się jako śmierć)",
+      "pl": "- Na koniec tury dochodzi do siebie po przełamaniu i opuszcza walkę (poza wymuszonym przełamaniem; nie liczy się jako śmierć)",
       "kr_sha256": "418300eb86519eaf84e151815c4810cbde19961b471ad265fc9b2f3a583cdaf0",
       "en_sha256": "69362f815ecb105d72340cba648b1525cec5ec676be31edf951ccd6617782db8",
       "origin": "ai"
@@ -325,7 +325,7 @@
       "origin": "ai"
     },
     "dataList[id=Honglu_Ai].desc": {
-      "pl": "- Moc Końcowa Hong Lua +3\n- Po wygranej w Starciu sojusznik (łącznie z tą jednostką) z najniższą Poczytalnością regeneruje 5 Poczytalności\n- Po śmierci sojusznika pozostali sojusznicy zyskują na koniec tury 1 Wzrost Mocy Ataku w następnej turze (raz na turę)\n- W tej walce, gdy żyje co najmniej 1 inny sojusznik: otrzymanie obrażeń redukujących HP Hong Lua do 1 nie zabija go — regeneruje 50% HP\nPo wygranej w Starciu z Jia Mu zyskuje po 1 zasobu losowych atrybutów E.G.O z 3 najbardziej deficytowych",
+      "pl": "- Moc Końcowa Hong Lu +3\n- Po wygranej w Starciu sojusznik (łącznie z tą jednostką) z najniższą Poczytalnością regeneruje 5 Poczytalności\n- Po śmierci sojusznika pozostali sojusznicy zyskują na koniec tury 1 Wzrost Mocy Ataku w następnej turze (raz na turę)\n- W tej walce, gdy żyje co najmniej 1 inny sojusznik: otrzymanie obrażeń redukujących HP Hong Lu do 1 nie zabija go — regeneruje 50% HP\nPo wygranej w Starciu z Jia Mu zyskuje po 1 zasobu losowych atrybutów E.G.O z 3 najbardziej deficytowych",
       "kr_sha256": "119b8ded43795b63dd3ce9528497a9d5dfe89b5b3c77be87dbeb3f09ab83606f",
       "en_sha256": "6dd43865dc8397c8a5dc69ee8af0ddd741883848a7888f1bedc403c9a940d9ea",
       "origin": "ai"
@@ -361,7 +361,7 @@
       "origin": "ai"
     },
     "dataList[id=Honglu_Le].desc": {
-      "pl": "- Moc Końcowa Hong Lua +1\n- Po wygranej w Starciu sojusznik (łącznie z tą jednostką) z najniższą Poczytalnością regeneruje 5 Poczytalności\n- W tej walce, gdy żyje co najmniej 1 inny sojusznik: otrzymanie obrażeń redukujących HP Hong Lua do 1 nie zabija go — regeneruje 50% HP\nPo wygranej w Starciu z Jia Mu zyskuje po 1 zasobu losowych atrybutów E.G.O z 3 najbardziej deficytowych",
+      "pl": "- Moc Końcowa Hong Lu +1\n- Po wygranej w Starciu sojusznik (łącznie z tą jednostką) z najniższą Poczytalnością regeneruje 5 Poczytalności\n- W tej walce, gdy żyje co najmniej 1 inny sojusznik: otrzymanie obrażeń redukujących HP Hong Lu do 1 nie zabija go — regeneruje 50% HP\nPo wygranej w Starciu z Jia Mu zyskuje po 1 zasobu losowych atrybutów E.G.O z 3 najbardziej deficytowych",
       "kr_sha256": "b7a0ac3ca0e518b6aaeb59ff570ab9bf228553f263f96cafd5b857319833189a",
       "en_sha256": "ff8a96b753c5bf1bf431bd1f8316838400d6d13e467d1546c1c841ff53f8699c",
       "origin": "ai"
@@ -385,7 +385,7 @@
       "origin": "ai"
     },
     "dataList[id=Honglu_Nu].desc": {
-      "pl": "- Moc Końcowa Hong Lua +5\n- Na początku każdej tury wszyscy sojusznicy regenerują 5 Poczytalności (łącznie z tą jednostką)\n- Po śmierci sojusznika pozostali sojusznicy zyskują na koniec tury 1 Wzrost Mocy Ataku w następnej turze (raz na turę)\n- W tej walce, gdy żyje co najmniej 1 inny sojusznik: otrzymanie obrażeń redukujących HP Hong Lua do 1 nie zabija go — regeneruje 50% HP\n- Zadawane obrażenia rosną o 30% łącznie utraconego procentu HP w tej walce (maks. 100%)\nPo wygranej w Starciu z Jia Mu zyskuje po 1 zasobu losowych atrybutów E.G.O z 3 najbardziej deficytowych",
+      "pl": "- Moc Końcowa Hong Lu +5\n- Na początku każdej tury wszyscy sojusznicy regenerują 5 Poczytalności (łącznie z tą jednostką)\n- Po śmierci sojusznika pozostali sojusznicy zyskują na koniec tury 1 Wzrost Mocy Ataku w następnej turze (raz na turę)\n- W tej walce, gdy żyje co najmniej 1 inny sojusznik: otrzymanie obrażeń redukujących HP Hong Lu do 1 nie zabija go — regeneruje 50% HP\n- Zadawane obrażenia rosną o 30% łącznie utraconego procentu HP w tej walce (maks. 100%)\nPo wygranej w Starciu z Jia Mu zyskuje po 1 zasobu losowych atrybutów E.G.O z 3 najbardziej deficytowych",
       "kr_sha256": "80397367c56e54cd9d47da0ff5b1818aa5d5c6dee80ddd777499d17a7616d040",
       "en_sha256": "7000acf5846b2cf00e14d6448002aceca5da9ba55a5dc84a63c350c64c0d97c8",
       "origin": "ai"
@@ -409,7 +409,7 @@
       "origin": "ai"
     },
     "dataList[id=Honglu_Xi].desc": {
-      "pl": "- Moc Starcia Hong Lua +1\n- W tej walce, gdy żyje co najmniej 1 inny sojusznik: otrzymanie obrażeń redukujących HP Hong Lua do 1 nie zabija go — regeneruje 50% HP\n- Jednorazowo unieważnia przemianę w Jadeit; w Starciu z Umiejętnością przemieniającą w Jadeit Moc Starcia +5; po wygranej nie następuje przemiana, oszołomienie zostaje wyleczone, Poczytalność Jia Mu maleje o 10, a Jia Mu otrzymuje 2 Wrażliwości\nPo wygranej w Starciu z Jia Mu zyskuje po 1 zasobu losowych atrybutów E.G.O z 3 najbardziej deficytowych",
+      "pl": "- Moc Starcia Hong Lu +1\n- W tej walce, gdy żyje co najmniej 1 inny sojusznik: otrzymanie obrażeń redukujących HP Hong Lu do 1 nie zabija go — regeneruje 50% HP\n- Jednorazowo unieważnia przemianę w Jadeit; w Starciu z Umiejętnością przemieniającą w Jadeit Moc Starcia +5; po wygranej nie następuje przemiana, przełamanie zostaje wyleczone, Poczytalność Jia Mu maleje o 10, a Jia Mu otrzymuje 2 Wrażliwości\nPo wygranej w Starciu z Jia Mu zyskuje po 1 zasobu losowych atrybutów E.G.O z 3 najbardziej deficytowych",
       "kr_sha256": "c1eb760cdb409f42660d404dc7badacb175c20b646fb566d3d7b7eb3602076bd",
       "en_sha256": "99c10d2033daf0dc4193c851f1d94cacff377ecc9812003e4d13cd3ecfa8ee13",
       "origin": "ai"
@@ -421,7 +421,7 @@
       "origin": "ai"
     },
     "dataList[id=Honglu_Xi_Mirror].desc": {
-      "pl": "- Moc Starcia +1\n- Raz w tej fazie nie staje się Jadeitem. W Starciu z Umiejętnościami zamieniającymi w Jadeit Moc Starcia +5; przy wygranej w takim Starciu nie staje się Jadeitem, dochodzi do siebie z Oszołomienia, Poczytalność Jia Mu spada o 10, a Jia Mu otrzymuje 2 Wrażliwości\nWygrana w Starciu z Jia Mu: zyskuje po 1 zasobu E.G.O losowych atrybutów spośród 3 najmniej posiadanych, łącznie 3 zasoby",
+      "pl": "- Moc Starcia +1\n- Raz w tej fazie nie staje się Jadeitem. W Starciu z Umiejętnościami zamieniającymi w Jadeit Moc Starcia +5; przy wygranej w takim Starciu nie staje się Jadeitem, dochodzi do siebie z Przełamania, Poczytalność Jia Mu spada o 10, a Jia Mu otrzymuje 2 Wrażliwości\nWygrana w Starciu z Jia Mu: zyskuje po 1 zasobu E.G.O losowych atrybutów spośród 3 najmniej posiadanych, łącznie 3 zasoby",
       "kr_sha256": "458f90560d3912394565a8bdfe988e9706356ac56f74ba4da2d6e86f98a53a1a",
       "en_sha256": "9960f59006f3c6406ca91318a7383aaf77ac90500f824ad9057a6334fd77a377",
       "origin": "ai"
@@ -445,7 +445,7 @@
       "origin": "ai"
     },
     "dataList[id=ImperfectEternalLife].desc": {
-      "pl": "- Jest absorbowany przy trafieniu określonymi Umiejętnościami Jia Mu\n- Jeżeli ten efekt nałożono na Jia Mu, zyskuje 1 Wrażliwości za każdy stos; przy 5 stosach przechodzi w stan Oszołomienia",
+      "pl": "- Jest absorbowany przy trafieniu określonymi Umiejętnościami Jia Mu\n- Jeżeli ten efekt nałożono na Jia Mu, zyskuje 1 Wrażliwości za każdy stos; przy 5 stosach przechodzi w stan Przełamania",
       "kr_sha256": "32bf0e41fa8c7671450dc5dec81f0aa50549e5418ee418d01d65f322e70b377a",
       "en_sha256": "cf49af2a4e19d0c9a682f3b601c0b8a344e80f0d819913be847a56befac2756e",
       "origin": "ai"
@@ -661,7 +661,7 @@
       "origin": "ai"
     },
     "dataList[id=VibrationIgnition].desc": {
-      "pl": "- Przy Wyładowaniu Wstrząsu otrzymuje obrażenia Gniewu równe (suma Siły Wstrząsu i Siły Podpalenia / 2) i traci 1 Licznika Podpalenia\n- Przy trafieniu Umiejętnościami wywołującymi Wyładowanie Wstrząsu podnosi Próg Oszołomienia o Siłę tego efektu\n- Po zakończeniu tury traci 1 Licznika\n(Działa tak samo jak zwykły Wstrząs wobec efektów zwiększających lub zmniejszających Siłę i Licznik Wstrząsu)",
+      "pl": "- Przy Wyładowaniu Wstrząsu otrzymuje obrażenia Gniewu równe (suma Siły Wstrząsu i Siły Podpalenia / 2) i traci 1 Licznika Podpalenia\n- Przy trafieniu Umiejętnościami wywołującymi Wyładowanie Wstrząsu podnosi Próg Przełamania o Siłę tego efektu\n- Po zakończeniu tury traci 1 Licznika\n(Działa tak samo jak zwykły Wstrząs wobec efektów zwiększających lub zmniejszających Siłę i Licznik Wstrząsu)",
       "kr_sha256": "32b617923c9d0101055234ba19217aa8792c438a43fd6610e5a2e64d3ee6a01e",
       "en_sha256": "9493deafe8638811e4f8c9eedda72a3ac9b803dda580f330eda0e14aa4dc5668",
       "origin": "ai"

@@ -373,7 +373,7 @@
       "origin": "ai"
     },
     "dataList[id=146607].levelList[level=1].desc": {
-      "pl": "[DuelCounter]\n[RougeThreeCocoon] Umiejętność wyłącznie dla tego stanu\n\n[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "[DuelCounter]\n[RougeThreeCocoon] Umiejętność wyłącznie dla tego stanu\n\n[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "676dfe9cc343061435540d82606b270f79a5d9066b756b61be4dcec8e72ab42e",
       "en_sha256": "f001930424ee792e8079d36e1eaef4a2fb9b66c03b23bcb5816a4d5c9a2c71eb",
       "origin": "ai"
@@ -517,7 +517,7 @@
       "origin": "ai"
     },
     "dataList[id=147404].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Monety +1 za każde 2 [SapsareeYammi] tej jednostki\n[WhenUse] jeżeli główny cel ma [SapsareeSpices], Moc Końcowa +3\n[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu\n[EndSkill] zużywa wszystkie [SapsareeYammi] tej jednostki",
+      "pl": "[WhenUse] Moc Monety +1 za każde 2 [SapsareeYammi] tej jednostki\n[WhenUse] jeżeli główny cel ma [SapsareeSpices], Moc Końcowa +3\n[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu\n[EndSkill] zużywa wszystkie [SapsareeYammi] tej jednostki",
       "kr_sha256": "fe8476799468534e2ab8de8c5299d48f00d1ebe7d84b0c193e1490e659d6ab2b",
       "en_sha256": "92e11cfd6d1072557a5948540e65b381ff3964df5be2054eb38611c1c167a8d8",
       "origin": "ai"
@@ -769,7 +769,7 @@
       "origin": "ai"
     },
     "dataList[id=147505].levelList[level=1].desc": {
-      "pl": "Umiejętność wyłącznie dla [SupportProtect]\n[DefeatDuel] zyskuje 5 [Vulnerable]\n<color=#ff6000><mark=#ff000040><b><u>[EndSkillAll] jeżeli ta jednostka żyje, Sous Chef używa „I'm collecting ingredients, you hear?” na tej jednostce</u></b></mark></color>\n(nie uruchamia się, jeżeli Sous Chef jest w stanie Oszołomienia)",
+      "pl": "Umiejętność wyłącznie dla [SupportProtect]\n[DefeatDuel] zyskuje 5 [Vulnerable]\n<color=#ff6000><mark=#ff000040><b><u>[EndSkillAll] jeżeli ta jednostka żyje, Sous Chef używa „I'm collecting ingredients, you hear?” na tej jednostce</u></b></mark></color>\n(nie uruchamia się, jeżeli Sous Chef jest w stanie Przełamania)",
       "kr_sha256": "38f713e42d2dcfc79d632cdb7abfeb9646c50b752ed5597ba3dd3b1ceacc1e42",
       "en_sha256": "3d8d9842545ff195d4966fa726d5a8519faead8a3a2efa7220bc0959fcb8f8b3",
       "origin": "ai"
@@ -973,7 +973,7 @@
       "origin": "ai"
     },
     "dataList[id=148106].levelList[level=1].desc": {
-      "pl": "[CantChangeTarget]\npriorytet: cele w Panice\nGrzesznicy z [ReliefSense] mogą przyciągnąć tę Umiejętność na siebie\n[WhenUse] jeżeli cel nie ma [ReliefSense], Waga Ataku +2\n[WhenUse] Moc Końcowa +1 za każde 4 ([Vibration] + [Sinking]) głównego celu (maks. 4)\n[DefeatDuel] zyskuje następujące efekty:\n- zadaje -50% obrażeń\n- obrażenia z tej Umiejętności nie Oszołamiają celu, a przy trafieniu nie aktywuje efektu [Sinking] celu",
+      "pl": "[CantChangeTarget]\npriorytet: cele w Panice\nGrzesznicy z [ReliefSense] mogą przyciągnąć tę Umiejętność na siebie\n[WhenUse] jeżeli cel nie ma [ReliefSense], Waga Ataku +2\n[WhenUse] Moc Końcowa +1 za każde 4 ([Vibration] + [Sinking]) głównego celu (maks. 4)\n[DefeatDuel] zyskuje następujące efekty:\n- zadaje -50% obrażeń\n- obrażenia z tej Umiejętności nie Przełamują celu, a przy trafieniu nie aktywuje efektu [Sinking] celu",
       "kr_sha256": "f28b4913ea7b59496669d3e420af5bcfea3f91f057a5b71dcd193a0d4ab06d13",
       "en_sha256": "84b31fc7887fc68fb79203dae61dadac39c9db28fde03fee4456836c37a48de2",
       "origin": "ai"
@@ -1003,7 +1003,7 @@
       "origin": "ai"
     },
     "dataList[id=148107].levelList[level=1].desc": {
-      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n[StartBattle] zyskuje 100 Tarczy\n- zyskuje 4 dodatkowej Tarczy za każde 1% utraconego HP (maks. 200)\n- przed atakiem, jeżeli Tarcza nie została zniszczona, używa ostatniej Monety ponownie 1 raz za każde 100 pozostałej Tarczy (maks. 2 razy)\n[WhenUse] Moc Końcowa +1 i Moc Monety +1 za każde 6 ([Vibration] + [Sinking]) głównego celu (maks. 4 każdy)\n[DefeatDuel] zyskuje następujące efekty:\n- zadaje -75% obrażeń\n- obrażenia z tej Umiejętności nie Oszołamiają celu, a przy trafieniu nie aktywuje efektu [Sinking] celu",
+      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n[StartBattle] zyskuje 100 Tarczy\n- zyskuje 4 dodatkowej Tarczy za każde 1% utraconego HP (maks. 200)\n- przed atakiem, jeżeli Tarcza nie została zniszczona, używa ostatniej Monety ponownie 1 raz za każde 100 pozostałej Tarczy (maks. 2 razy)\n[WhenUse] Moc Końcowa +1 i Moc Monety +1 za każde 6 ([Vibration] + [Sinking]) głównego celu (maks. 4 każdy)\n[DefeatDuel] zyskuje następujące efekty:\n- zadaje -75% obrażeń\n- obrażenia z tej Umiejętności nie Przełamują celu, a przy trafieniu nie aktywuje efektu [Sinking] celu",
       "kr_sha256": "6dca8e3f0d058cadd24d3a463907218c9da34a801b439b1c6629c47fc150c641",
       "en_sha256": "a7e60f2c549a7dd3ab4c26eb417942acbb301caf9c035816b44cfbe13867bee0",
       "origin": "ai"
@@ -1051,7 +1051,7 @@
       "origin": "ai"
     },
     "dataList[id=148108].levelList[level=1].desc": {
-      "pl": "[CantChangeTarget]\npriorytet: cele w Panice\nGrzesznicy z [ReliefSense] mogą przyciągnąć tę Umiejętność na siebie\nta Umiejętność nie uruchamia Umiejętności obrony celu\nmoże stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse] Waga Ataku +3\n- za każde 1 [ReliefSense] głównego celu Wzrost Wagi Ataku maleje o 1\n[WhenUse] zyskuje następujące efekty:\n- Moc Końcowa +1 za każde 4 ([Vibration] + [Sinking]) głównego celu (maks. 4)\n- Moc Starcia +1 za każde 3 [Wariness] głównego celu (maks. 3)\n- zadaje +(Wartość [Wariness] celu x 10)% obrażeń (maks. 100%, rozpatrywane osobno dla każdego celu)\n[DefeatDuel] zyskuje następujące efekty:\n- zadaje -50% obrażeń\n- obrażenia z tej Umiejętności nie Oszołamiają celu, a przy trafieniu nie aktywuje efektu [Sinking] celu",
+      "pl": "[CantChangeTarget]\npriorytet: cele w Panice\nGrzesznicy z [ReliefSense] mogą przyciągnąć tę Umiejętność na siebie\nta Umiejętność nie uruchamia Umiejętności obrony celu\nmoże stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse] Waga Ataku +3\n- za każde 1 [ReliefSense] głównego celu Wzrost Wagi Ataku maleje o 1\n[WhenUse] zyskuje następujące efekty:\n- Moc Końcowa +1 za każde 4 ([Vibration] + [Sinking]) głównego celu (maks. 4)\n- Moc Starcia +1 za każde 3 [Wariness] głównego celu (maks. 3)\n- zadaje +(Wartość [Wariness] celu x 10)% obrażeń (maks. 100%, rozpatrywane osobno dla każdego celu)\n[DefeatDuel] zyskuje następujące efekty:\n- zadaje -50% obrażeń\n- obrażenia z tej Umiejętności nie Przełamują celu, a przy trafieniu nie aktywuje efektu [Sinking] celu",
       "kr_sha256": "3ced85ecbae6a913a3e67d87d1c332aaf442612d44f127d3bea3f5efd423e44f",
       "en_sha256": "d296c5da4c15219169243966eb02cc06e6da618a3aa0249440d5df3636b3dc32",
       "origin": "ai"
@@ -1081,7 +1081,7 @@
       "origin": "ai"
     },
     "dataList[id=148109].levelList[level=1].desc": {
-      "pl": "ta Umiejętność nie uruchamia Umiejętności obrony celu\nmoże stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n[StartBattle] zyskuje 100 Tarczy\n- zyskuje 4 dodatkowej Tarczy za każde 1% utraconego HP (maks. 400)\n- przed atakiem, jeżeli Tarcza nie została zniszczona, używa ostatniej Monety ponownie 1 raz za każde 100 pozostałej Tarczy (maks. 3 razy)\n[WhenUse] zyskuje następujące efekty:\n- Moc Końcowa +1 i Moc Monety +1 za każde 6 ([Vibration] + [Sinking]) głównego celu (maks. 4 każdy)\n- Moc Starcia +1 za każde 2 [Wariness] głównego celu (maks. 5)\n- zadaje +(Wartość [Wariness] celu x 10)% obrażeń (maks. 100%, rozpatrywane osobno dla każdego celu)\n[DefeatDuel] zyskuje następujące efekty:\n- zadaje -75% obrażeń\n- obrażenia z tej Umiejętności nie Oszołamiają celu, a przy trafieniu nie aktywuje efektu [Sinking] celu",
+      "pl": "ta Umiejętność nie uruchamia Umiejętności obrony celu\nmoże stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n[StartBattle] zyskuje 100 Tarczy\n- zyskuje 4 dodatkowej Tarczy za każde 1% utraconego HP (maks. 400)\n- przed atakiem, jeżeli Tarcza nie została zniszczona, używa ostatniej Monety ponownie 1 raz za każde 100 pozostałej Tarczy (maks. 3 razy)\n[WhenUse] zyskuje następujące efekty:\n- Moc Końcowa +1 i Moc Monety +1 za każde 6 ([Vibration] + [Sinking]) głównego celu (maks. 4 każdy)\n- Moc Starcia +1 za każde 2 [Wariness] głównego celu (maks. 5)\n- zadaje +(Wartość [Wariness] celu x 10)% obrażeń (maks. 100%, rozpatrywane osobno dla każdego celu)\n[DefeatDuel] zyskuje następujące efekty:\n- zadaje -75% obrażeń\n- obrażenia z tej Umiejętności nie Przełamują celu, a przy trafieniu nie aktywuje efektu [Sinking] celu",
       "kr_sha256": "1f2b0b33d2cf3fa637765d39b386cdc13e369bb53cd3530c38ba7dead3a28ec1",
       "en_sha256": "7c2761a1cba8ee76434fd9d30c56f064aa3eda4d4e09d707bebfcac697d6fa30",
       "origin": "ai"
@@ -1219,7 +1219,7 @@
       "origin": "ai"
     },
     "dataList[id=148204].levelList[level=1].desc": {
-      "pl": "[WideAreaRampage]\nzadaje +3% obrażeń za każde 1 [ChargeNoir] tej jednostki (maks. 15%)\nprzy każdym trafieniu wywołuje [VibrationExplosion], po czym zmniejsza Licznik [Vibration] celu o 1\n[StartBattle] zyskuje (Licznik [ChargeNoir] tej jednostki - 2) [NoirBindArmor] (maks. 3)\n[WhenUse]\n- nakłada 3 [Vibration] i zwiększa Licznik [Vibration] o 3 na wszystkich celach\n- przy 10+ Licznika [ChargeNoir] zużywa 10 Licznika [ChargeNoir], aby zyskać Moc Bazową +2 i Moc Monety +2\n[DefeatDuel]\n- zadaje -50% obrażeń\n- obrażenia i efekty tej Umiejętności nie Oszołamiają celu",
+      "pl": "[WideAreaRampage]\nzadaje +3% obrażeń za każde 1 [ChargeNoir] tej jednostki (maks. 15%)\nprzy każdym trafieniu wywołuje [VibrationExplosion], po czym zmniejsza Licznik [Vibration] celu o 1\n[StartBattle] zyskuje (Licznik [ChargeNoir] tej jednostki - 2) [NoirBindArmor] (maks. 3)\n[WhenUse]\n- nakłada 3 [Vibration] i zwiększa Licznik [Vibration] o 3 na wszystkich celach\n- przy 10+ Licznika [ChargeNoir] zużywa 10 Licznika [ChargeNoir], aby zyskać Moc Bazową +2 i Moc Monety +2\n[DefeatDuel]\n- zadaje -50% obrażeń\n- obrażenia i efekty tej Umiejętności nie Przełamują celu",
       "kr_sha256": "c3107499e22166d48ab38a86ef1b9d9a483fde953194795b72df04122d8de0aa",
       "en_sha256": "170b55f643e62d05c599c3f5f77138bbea918293ed006554e5876f7404cac314",
       "origin": "ai"
@@ -1333,7 +1333,7 @@
       "origin": "ai"
     },
     "dataList[id=148303].levelList[level=1].desc": {
-      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse] jeżeli ta jednostka ma [NoirSuit], Moc Starcia +1 za każde 30 Stosów (maks. 3)\n[WhenUse] jeżeli ta jednostka ma [Realisation], zadaje +1% obrażeń za każde 2 Stosy (maks. 50%)\n[WhenUse]\n- przy 10+ Licznika [ChargeNoir] zużywa 10 Licznika [ChargeNoir], aby zyskać Moc Monety +2\n- przy mniej niż 10 Licznika [ChargeNoir] zyskuje 5 Licznika [ChargeNoir]\n[DefeatDuel]\n- zadaje -50% obrażeń\n- podnosi Próg Oszołomienia tej jednostki o wartość jej Stosów [DefenseUp]",
+      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse] jeżeli ta jednostka ma [NoirSuit], Moc Starcia +1 za każde 30 Stosów (maks. 3)\n[WhenUse] jeżeli ta jednostka ma [Realisation], zadaje +1% obrażeń za każde 2 Stosy (maks. 50%)\n[WhenUse]\n- przy 10+ Licznika [ChargeNoir] zużywa 10 Licznika [ChargeNoir], aby zyskać Moc Monety +2\n- przy mniej niż 10 Licznika [ChargeNoir] zyskuje 5 Licznika [ChargeNoir]\n[DefeatDuel]\n- zadaje -50% obrażeń\n- podnosi Próg Przełamania tej jednostki o wartość jej Stosów [DefenseUp]",
       "kr_sha256": "75940b941419b62e9814a2295494397f39918f990bdfe47aa76356079324a7cd",
       "en_sha256": "8b078223fa074176b2f7b60869230cfcb810c15588d1757fd6515c89d4a740fc",
       "origin": "ai"
@@ -1399,7 +1399,7 @@
       "origin": "ai"
     },
     "dataList[id=148304].levelList[level=1].desc": {
-      "pl": "[WhenUse] jeżeli ta jednostka ma [NoirSuit]:\n- zadaje +1% obrażeń za każde 3 Stosy (maks. 30%)\n- zyskuje 1 [DefenseUp] za każde 15 Stosów (maks. 5)\n[WhenUse] przy 10+ Licznika [ChargeNoir] zużywa 10 Licznika [ChargeNoir], aby zyskać Moc Monety +2\n- przy HP 50% lub mniej dodatkowo zużywa do 10 pozostałych Liczników [ChargeNoir], zadając +(dodatkowo zużyte Liczniki [ChargeNoir] x 2.5)% obrażeń (maks. 25%)\n[WhenUse] przy 3+/5+ Siły [ChargeNoir] Moc Monety +1/+2\n[DefeatDuel]\n- zadaje -75% obrażeń\n- obrażenia i efekty tej Umiejętności nie Oszołamiają celu",
+      "pl": "[WhenUse] jeżeli ta jednostka ma [NoirSuit]:\n- zadaje +1% obrażeń za każde 3 Stosy (maks. 30%)\n- zyskuje 1 [DefenseUp] za każde 15 Stosów (maks. 5)\n[WhenUse] przy 10+ Licznika [ChargeNoir] zużywa 10 Licznika [ChargeNoir], aby zyskać Moc Monety +2\n- przy HP 50% lub mniej dodatkowo zużywa do 10 pozostałych Liczników [ChargeNoir], zadając +(dodatkowo zużyte Liczniki [ChargeNoir] x 2.5)% obrażeń (maks. 25%)\n[WhenUse] przy 3+/5+ Siły [ChargeNoir] Moc Monety +1/+2\n[DefeatDuel]\n- zadaje -75% obrażeń\n- obrażenia i efekty tej Umiejętności nie Przełamują celu",
       "kr_sha256": "976a4cfa3a5dddb0671eb1d3c6b43e0ef5fb57dd28c80e6668b34a0f9f2332ee",
       "en_sha256": "32323fe4552282ebefb8663ea7afc2cea64893b8f44e75f219e0f4e46e4f136c",
       "origin": "ai"
@@ -1465,7 +1465,7 @@
       "origin": "ai"
     },
     "dataList[id=148305].levelList[level=1].desc": {
-      "pl": "[WhenUse] jeżeli ta jednostka ma [Realisation]:\n- zadaje +1% obrażeń za każde 2 Stosy (maks. 50%)\n- zadaje +(Siła [ChargeNoir] tej jednostki x 6)% obrażeń (maks. 30%)\n- zużywa 15 [Realisation]\n[WhenUse] przy 10+ Licznika [ChargeNoir] zużywa 10 Licznika [ChargeNoir], aby zyskać Moc Końcową +2 i Moc Monety +1\n[WhenUse] przy 3+/5+ Siły [ChargeNoir] Moc Monety +1/+2\n[DefeatDuel]\n- zadaje -75% obrażeń\n- obrażenia i efekty tej Umiejętności nie Oszołamiają celu",
+      "pl": "[WhenUse] jeżeli ta jednostka ma [Realisation]:\n- zadaje +1% obrażeń za każde 2 Stosy (maks. 50%)\n- zadaje +(Siła [ChargeNoir] tej jednostki x 6)% obrażeń (maks. 30%)\n- zużywa 15 [Realisation]\n[WhenUse] przy 10+ Licznika [ChargeNoir] zużywa 10 Licznika [ChargeNoir], aby zyskać Moc Końcową +2 i Moc Monety +1\n[WhenUse] przy 3+/5+ Siły [ChargeNoir] Moc Monety +1/+2\n[DefeatDuel]\n- zadaje -75% obrażeń\n- obrażenia i efekty tej Umiejętności nie Przełamują celu",
       "kr_sha256": "3e4f81702dfe94c7d1dc017da467f6fd72337b9a1f25819560c518a3ea918c5b",
       "en_sha256": "2fe12c0009c54ee6f3c73258f9c5d0c8b8de8852584edc60204809b814b288b4",
       "origin": "ai"
@@ -1609,7 +1609,7 @@
       "origin": "ai"
     },
     "dataList[id=148404].levelList[level=1].desc": {
-      "pl": "priorytet: cel z najniższym aktualnym HP\nzadaje +5% obrażeń za każde 1% utraconego HP celu (maks. 250%)\n[WhenUse] Moc Końcowa +2 za każde 4 [Laceration] celu (maks. 4)\n[WhenUse] jeżeli aktualne HP celu jest niższe niż 50%, Moc Bazowa +3\n[WinDuel] usuwa 1 losowy pozytywny efekt celu (poza Ładowaniem i Równowagą), aby zyskać 2 [Nutrition]\n[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "priorytet: cel z najniższym aktualnym HP\nzadaje +5% obrażeń za każde 1% utraconego HP celu (maks. 250%)\n[WhenUse] Moc Końcowa +2 za każde 4 [Laceration] celu (maks. 4)\n[WhenUse] jeżeli aktualne HP celu jest niższe niż 50%, Moc Bazowa +3\n[WinDuel] usuwa 1 losowy pozytywny efekt celu (poza Ładowaniem i Równowagą), aby zyskać 2 [Nutrition]\n[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "ac9d80b1eff33e06c929ba0b72a3d2cd76d47f57abcf4c6cc3b585c60a33830c",
       "en_sha256": "bf6c26898ab801d1b82ac93454c9cc89ee9380878eb12803c8fbdb03c409e0dd",
       "origin": "ai"
@@ -1693,7 +1693,7 @@
       "origin": "ai"
     },
     "dataList[id=148405].levelList[level=1].desc": {
-      "pl": "priorytet: cel z najniższym aktualnym HP jako główny cel\nzadaje +5% obrażeń za każde 3% utraconego HP celu (maks. 50%)\n[WhenUse] Moc Końcowa +2 za każde 4 [Laceration] głównego celu (maks. 4)\n[WhenUse] jeżeli aktualne HP głównego celu jest niższe niż 50%, Moc Bazowa +2\n[WinDuel] usuwa 1 losowy pozytywny efekt głównego celu (poza Ładowaniem i Równowagą), aby zyskać 2 [Nutrition]\n[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "priorytet: cel z najniższym aktualnym HP jako główny cel\nzadaje +5% obrażeń za każde 3% utraconego HP celu (maks. 50%)\n[WhenUse] Moc Końcowa +2 za każde 4 [Laceration] głównego celu (maks. 4)\n[WhenUse] jeżeli aktualne HP głównego celu jest niższe niż 50%, Moc Bazowa +2\n[WinDuel] usuwa 1 losowy pozytywny efekt głównego celu (poza Ładowaniem i Równowagą), aby zyskać 2 [Nutrition]\n[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "ecc20d0139e39e05210b1251a06866848c458a588423124a7af2974465e0001d",
       "en_sha256": "c232c43ad9a570bf5e74a6f5c401194d52cb31befee270756c043b5da4bbc561",
       "origin": "ai"
@@ -1777,7 +1777,7 @@
       "origin": "ai"
     },
     "dataList[id=148406].levelList[level=1].desc": {
-      "pl": "priorytet: cel z najniższym aktualnym HP jako główny cel\nzadaje +1% obrażeń za każde 1% utraconego HP celu (maks. 30%)\n[WhenUse] Moc Monety +1 za każde 6 [Laceration] głównego celu (maks. 2)\n[WhenUse] jeżeli aktualne HP głównego celu jest niższe niż 50%, Moc Bazowa +2\n[WhenUse] przy 10+ Licznika [ChargeRouge] zużywa wszystkie Liczniki [ChargeRouge] i zyskuje Moc Monety +2 oraz Wagę Ataku +2\n[DefeatDuel] zadaje -95% obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "priorytet: cel z najniższym aktualnym HP jako główny cel\nzadaje +1% obrażeń za każde 1% utraconego HP celu (maks. 30%)\n[WhenUse] Moc Monety +1 za każde 6 [Laceration] głównego celu (maks. 2)\n[WhenUse] jeżeli aktualne HP głównego celu jest niższe niż 50%, Moc Bazowa +2\n[WhenUse] przy 10+ Licznika [ChargeRouge] zużywa wszystkie Liczniki [ChargeRouge] i zyskuje Moc Monety +2 oraz Wagę Ataku +2\n[DefeatDuel] zadaje -95% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "ab59c01872f2b472252a51084060daa333e745684233535248d5e8f09bc33a51",
       "en_sha256": "63dfae3777eaf8f59b2b811f0fedfccd5627a32e9b24ff3cec02f8eb6a8f76ef",
       "origin": "ai"
@@ -1903,7 +1903,7 @@
       "origin": "ai"
     },
     "dataList[id=148410].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Monety +1 za każde 6 [Laceration] głównego celu (maks. 2)\n[WhenUse] przy mniej niż 15 Licznika [ChargeRouge] zyskuje Liczniki [ChargeRouge] do 15 i 1 [BuffetFailed] w następnej turze za każde 5 zyskanych Liczników [ChargeRouge] z tego efektu\n[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "[WhenUse] Moc Monety +1 za każde 6 [Laceration] głównego celu (maks. 2)\n[WhenUse] przy mniej niż 15 Licznika [ChargeRouge] zyskuje Liczniki [ChargeRouge] do 15 i 1 [BuffetFailed] w następnej turze za każde 5 zyskanych Liczników [ChargeRouge] z tego efektu\n[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "572da6c76a249723e9db4b85a7a519077366f104afd041d22bed153c9bdc3119",
       "en_sha256": "e50f792df533210d2d5f15e42813ef9e45829d8d4842f7f6865204e9b5228617",
       "origin": "ai"
@@ -1975,7 +1975,7 @@
       "origin": "ai"
     },
     "dataList[id=148412].levelList[level=1].desc": {
-      "pl": "przy 6+ wartości [Laceration] tej jednostki Moc Monety +1\n[WhenUse] Moc Końcowa +2 za każde 4 [Laceration] głównego celu (maks. 4)\n[DefeatDuel] traci 2 Licznika [ChargeRouge]\n[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "przy 6+ wartości [Laceration] tej jednostki Moc Monety +1\n[WhenUse] Moc Końcowa +2 za każde 4 [Laceration] głównego celu (maks. 4)\n[DefeatDuel] traci 2 Licznika [ChargeRouge]\n[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "0e515a13d775f4dc4ccff987e9ec7d63d6752ef05d4de32eaf107ed5a834c6b9",
       "en_sha256": "82f4a27b730b1aa682bc0ee0a3c644ab281651f80f17a14333fd02d0521bb87c",
       "origin": "ai"
@@ -2023,7 +2023,7 @@
       "origin": "ai"
     },
     "dataList[id=148413].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Końcowa +1 za każde 4 [Laceration] głównego celu (maks. 3)\n[WhenUse] przy 10+ Licznika [ChargeRouge] zużywa 10 Licznika [ChargeRouge], aby zyskać Moc Monety +2\n[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "[WhenUse] Moc Końcowa +1 za każde 4 [Laceration] głównego celu (maks. 3)\n[WhenUse] przy 10+ Licznika [ChargeRouge] zużywa 10 Licznika [ChargeRouge], aby zyskać Moc Monety +2\n[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "d4128ea90f52d7ffcb6f4b8df52a24f2bd40bdc82eb704d9ae9f4a9a6e89b8d5",
       "en_sha256": "f3c422cb9d340b3fd72efdc0bbdfd8ed764c2de2b876086631820ccbe08aa643",
       "origin": "ai"
@@ -2155,7 +2155,7 @@
       "origin": "ai"
     },
     "dataList[id=149403].levelList[level=1].desc": {
-      "pl": "[StartBattle] przy HP tej jednostki poniżej 50% Maks. HP wszystkie Monety tej Umiejętności zamieniają się w [SuperCoin]y\n[DefeatDuel] obrażenia z tej Umiejętności nie Oszołamiają celu\n[EndSkill] zużywa 3 Licznika [ChargeRouge], aby przywrócić 30 HP",
+      "pl": "[StartBattle] przy HP tej jednostki poniżej 50% Maks. HP wszystkie Monety tej Umiejętności zamieniają się w [SuperCoin]y\n[DefeatDuel] obrażenia z tej Umiejętności nie Przełamują celu\n[EndSkill] zużywa 3 Licznika [ChargeRouge], aby przywrócić 30 HP",
       "kr_sha256": "5da295d46d6ec59e5e37698d920d1e006614875c1b683263f09dca78c5f2d1d8",
       "en_sha256": "59aaaf88516634d8ac0bdb5bb24a391b93934d276a58df24b6769e2137e1b87b",
       "origin": "ai"
@@ -2191,7 +2191,7 @@
       "origin": "ai"
     },
     "dataList[id=149404].levelList[level=1].desc": {
-      "pl": "[StartBattle] przy HP tej jednostki poniżej 50% Maks. HP wszystkie Monety tej Umiejętności zamieniają się w [SuperCoin]y, zyskuje 3 [DefenseDown] i 6 Licznika [ChargeRouge]\n[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu\n[WhenUse] ta Umiejętność zadaje +10% obrażeń za każde 1 [ChargeRouge] tej jednostki (maks. 30%)",
+      "pl": "[StartBattle] przy HP tej jednostki poniżej 50% Maks. HP wszystkie Monety tej Umiejętności zamieniają się w [SuperCoin]y, zyskuje 3 [DefenseDown] i 6 Licznika [ChargeRouge]\n[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu\n[WhenUse] ta Umiejętność zadaje +10% obrażeń za każde 1 [ChargeRouge] tej jednostki (maks. 30%)",
       "kr_sha256": "60fc5d972569085d00279742a8c9370ad288c6161a7841f1c2548791189fc5cc",
       "en_sha256": "61c2c84c522d449865937c448c06d3d6c541aba5b1ae6cabc6f0917e8f7d2515",
       "origin": "ai"
@@ -2275,7 +2275,7 @@
       "origin": "ai"
     },
     "dataList[id=149602].levelList[level=1].desc": {
-      "pl": "[WideAreaRampage]\n\nzadaje +5% obrażeń za każde 1 [NiddlePin] celu (maks. 25%)\n\n[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "[WideAreaRampage]\n\nzadaje +5% obrażeń za każde 1 [NiddlePin] celu (maks. 25%)\n\n[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "0100c1d68e2a9691015ba132fc91aef531f960293efc8cf131cb7961932de692",
       "en_sha256": "942a82f30c986b1c87667074459efcc76ba8e19d85e6fd3829a3a9f2ed799249",
       "origin": "ai"
@@ -2383,7 +2383,7 @@
       "origin": "ai"
     },
     "dataList[id=149604].levelList[level=1].desc": {
-      "pl": "[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "4aab8da467bff7193e3132960e6ce10905543cd31053e773e19e5fcd94395584",
       "en_sha256": "a0eb4f4d8439c96f11855aa0d7b7c493331a38ecf7efad46941495230ca0365e",
       "origin": "ai"
@@ -2413,7 +2413,7 @@
       "origin": "ai"
     },
     "dataList[id=149606].levelList[level=1].desc": {
-      "pl": "priorytet: sojusznicy spoza Oszołomienia; obrażenia zawsze wynoszą 0\nta Umiejętność nie uruchamia Umiejętności obrony celu\n\n[EndSkill] wskazany Needlekin[TabExplain] używa losowej Umiejętności ataku (ignoruje Oszołomienie)",
+      "pl": "priorytet: sojusznicy spoza Przełamania; obrażenia zawsze wynoszą 0\nta Umiejętność nie uruchamia Umiejętności obrony celu\n\n[EndSkill] wskazany Needlekin[TabExplain] używa losowej Umiejętności ataku (ignoruje Przełamanie)",
       "kr_sha256": "effd8066f1141a6de981c5e9e3f5b28bb381f26ce8358630cb48bd1c3b4461c7",
       "en_sha256": "67b5707caab9494565396d03f458f971fae1d851178835894a64155a73472f79",
       "origin": "ai"

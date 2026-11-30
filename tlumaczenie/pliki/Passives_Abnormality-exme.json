@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=144803].desc": {
-      "pl": "przy trafieniu, jeżeli cel wpada w Oszołamienie, nakłada 2 [Binding] w następnej turze (1 raz na turę)",
+      "pl": "przy trafieniu, jeżeli cel wpada w Przełamanie, nakłada 2 [Binding] w następnej turze (1 raz na turę)",
       "kr_sha256": "4461495640423b2a41326f3c8cd21318023d2a112b14589780e4603645b46b1a",
       "en_sha256": "612ac3ba074ec4b13dbb8749553d44f85614101985dacce6b243d4ce352c518e",
       "origin": "ai"
@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=145001].desc": {
-      "pl": "Początek walki: zyskuje 5 [ChoiSwordsmanship]\n\n<color=#ff6000><mark color=#ff000040><b><u>co 3 tury zmienia Formę Bojową Ojczyzny</u></b></mark></color>\n\nna koniec tury, jeżeli jednostka ma Tarczę, zyskuje 5 [Breath] i +2 Licznika [Breath] w następnej turze\n\nprzy spełnieniu poniższych warunków używa wzorca zawierającego Umiejętność „Bow of the Homeland - Arrowloose”\n- po przegraniu wszystkich Starć przez 2 tury z rzędu (Ataki Jednostronne nie są sprawdzane)\n- w turze następującej po turze spędzonej w Oszołamieniu\n- przy Niskim Morale albo w Panice",
+      "pl": "Początek walki: zyskuje 5 [ChoiSwordsmanship]\n\n<color=#ff6000><mark color=#ff000040><b><u>co 3 tury zmienia Formę Bojową Ojczyzny</u></b></mark></color>\n\nna koniec tury, jeżeli jednostka ma Tarczę, zyskuje 5 [Breath] i +2 Licznika [Breath] w następnej turze\n\nprzy spełnieniu poniższych warunków używa wzorca zawierającego Umiejętność „Bow of the Homeland - Arrowloose”\n- po przegraniu wszystkich Starć przez 2 tury z rzędu (Ataki Jednostronne nie są sprawdzane)\n- w turze następującej po turze spędzonej w Przełamaniu\n- przy Niskim Morale albo w Panice",
       "kr_sha256": "6d460e4b473082e7c3ef1c85f86de0ce9fce7fdae8a43c4b7358abd3142c7160",
       "en_sha256": "a1fe7236fcaa504f882b31b737dbea2d4e734120a80e4e57540753854fed16f7",
       "origin": "ai"
@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=145001].name": {
-      "pl": "Swordplay of the Homeland [Sal] - Great Hwando",
+      "pl": "Ojczysta szermierka [Sal] - Wielki hwando",
       "kr_sha256": "056e512d47fd9b02d225efb93f952008afd19456800c395324cd8df3aa30ad7c",
       "en_sha256": "e3e7b3e414ec2268b2d174d2c0f6c565df289c7e982cec40add05da92944d20f",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=145002].name": {
-      "pl": "Dujeong Brigandine [Sal] - Iron Bulwark",
+      "pl": "Brygantyna dujeong [Sal] - Żelazny mur",
       "kr_sha256": "acbc9b8541b51bd88cae29c4f7ea1b3c9697ff19584042774958a293ee94cfc8",
       "en_sha256": "c18ec579c64f645a97753fc10d2e4d37909629aef03c44bfe12d0ae18981e1a4",
       "origin": "ai"
@@ -121,7 +121,7 @@
       "origin": "ai"
     },
     "dataList[id=145003].name": {
-      "pl": "Martial Arts of Perseverance",
+      "pl": "Szlifowanie sztuk walki",
       "kr_sha256": "ec5779a0d828089be2b847b3afb473f70f98178db483d3375f80c113b6064bb9",
       "en_sha256": "1b6e790e35ac939fdfc77e38dfe58f45cdc1ac3ba041e3bd66573c06029114f1",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=145004].name": {
-      "pl": "Headsplitting Memory",
+      "pl": "Rozsadzające głowę wspomnienie",
       "kr_sha256": "a67f56db35c211bd29b4e1a6526398671738f7b9b6c1d83216377e5fc0f8c2cf",
       "en_sha256": "97903d57dc6ac6fd13a0c710ca5663cf3784556258c43d09d8f17d83f303cf03",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=145006].name": {
-      "pl": "Developed Memories",
+      "pl": "Wywołane wspomnienia",
       "kr_sha256": "8480cf96fd019c784520535cd67ac94e2c378eaef17568843a3e2a84ba8ffe8e",
       "en_sha256": "1565fb2a3e70ebf752e8ce1fd806b89b0c330fe82c541f29dba84192fb274594",
       "origin": "ai"
@@ -175,13 +175,13 @@
       "origin": "ai"
     },
     "dataList[id=145007].name": {
-      "pl": "Mismatched Memories",
+      "pl": "Rozbieżne wspomnienia",
       "kr_sha256": "7a457614ea9d3c29b1faf2ecbe843241af0ec4534cb9ef8fa1713d373ae3e01a",
       "en_sha256": "03f555f668918a353cb766487704d4b3eb842fb3710b570af463e4de25a82a17",
       "origin": "ai"
     },
     "dataList[id=145101].desc": {
-      "pl": "Początek walki: zyskuje 5 [ChoiSwordsmanship]\n\nco 3 tury zmienia Formę Bojową Ojczyzny\n\nprzy trafieniu Umiejętnością Cięcia zyskuje 1 Siły [Breath] (1 raz na Umiejętność)\n\nprzy spełnieniu poniższych warunków używa wzorca zawierającego Umiejętność „Bow of the Homeland - Arrowloose”\n- po przegraniu wszystkich Starć przez 2 tury z rzędu (Ataki Jednostronne nie są sprawdzane)\n- w turze po Oszołamieniu\n- przy Niskim Morale albo w Panice\n\nna Początku tury, jeżeli Licznik [ChoiSwordsmanship] jednostki osiąga minimum albo maksimum, używa potężnej Umiejętności\njeżeli w poprzedniej turze użyto Umiejętności „Bow of the Homeland - Arrowloose”, używa potężnej Umiejętności niezależnie od Licznika [ChoiSwordsmanship]\nprzy HP równym 55% lub mniej używa potężnej Umiejętności niezależnie od Licznika [ChoiSwordsmanship]",
+      "pl": "Początek walki: zyskuje 5 [ChoiSwordsmanship]\n\nco 3 tury zmienia Formę Bojową Ojczyzny\n\nprzy trafieniu Umiejętnością Cięcia zyskuje 1 Siły [Breath] (1 raz na Umiejętność)\n\nprzy spełnieniu poniższych warunków używa wzorca zawierającego Umiejętność „Bow of the Homeland - Arrowloose”\n- po przegraniu wszystkich Starć przez 2 tury z rzędu (Ataki Jednostronne nie są sprawdzane)\n- w turze po Przełamaniu\n- przy Niskim Morale albo w Panice\n\nna Początku tury, jeżeli Licznik [ChoiSwordsmanship] jednostki osiąga minimum albo maksimum, używa potężnej Umiejętności\njeżeli w poprzedniej turze użyto Umiejętności „Bow of the Homeland - Arrowloose”, używa potężnej Umiejętności niezależnie od Licznika [ChoiSwordsmanship]\nprzy HP równym 55% lub mniej używa potężnej Umiejętności niezależnie od Licznika [ChoiSwordsmanship]",
       "kr_sha256": "0e6905d562a25bde523b24161b1b0775f73850ed60a6b69e3f21a0af95a49280",
       "en_sha256": "17a53845e7450fb39470e8c0e2fd2d71ee8c900765ba301ff9c6faa54cfb88f2",
       "origin": "ai"
@@ -193,19 +193,19 @@
       "origin": "ai"
     },
     "dataList[id=145101].name": {
-      "pl": "Swordplay of the Homeland [Sal] - Rend Flesh from Flesh",
+      "pl": "Ojczysta szermierka [Sal] - Oddzielić ciało od ciała",
       "kr_sha256": "a432cd4978c895450552c5d3067275f21d23b8bc34ef9e3ad1862c0baa56b99a",
       "en_sha256": "e5d1d1a9c2e983d2f1c34fd75643b8c81adacd2a04ea98b9648d03aa84fa9e09",
       "origin": "ai"
     },
     "dataList[id=145104].desc": {
-      "pl": "<color=#ff6000><mark color=#ff000040><b><u>na Początku tury zyskuje albo traci 2 Liczniki [ChoiSwordsmanship] zależnie od Formy Bojowej Ojczyzny (nie uruchamia się w pierwszej turze walki)</u></b></mark></color>\n- w [ChoiSwordsmanshipOne]: zyskuje Liczniki\n- w [ChoiSwordsmanshipMany]: traci Liczniki\n\nw turze, w której jednostka wyposażyła Umiejętności Zawiści, nie podlega efektom korekty Licznika [ChoiSwordsmanship] i <color=#ff6000><mark color=#ff000040><b><u>resetuje Licznik [ChoiSwordsmanship] do 5 w następnej turze</u></b></mark></color>",
+      "pl": "<color=#ff6000><mark color=#ff000040><b><u>na Początku tury zyskuje albo traci 2 Liczniki [ChoiSwordsmanship] zależnie od Formy Bojowej Ojczyzny (nie uruchamia się w pierwszej turze walki)</u></b></mark></color>\n- w [ChoiSwordsmanshipOne]: zyskuje Liczniki\n- w [ChoiSwordsmanshipMany]: traci Liczniki\n\nw turze, w której jednostka wyposażyła Umiejętności Zazdrości, nie podlega efektom korekty Licznika [ChoiSwordsmanship] i <color=#ff6000><mark color=#ff000040><b><u>resetuje Licznik [ChoiSwordsmanship] do 5 w następnej turze</u></b></mark></color>",
       "kr_sha256": "53ba2ce9aacbf29656b567e284f8cd4a84e10b6db7117ebb7d092d783afceb1d",
       "en_sha256": "c6761e457e15a2d5af149cea34e78213c44153568d471d5f9d0d1b812c95f90f",
       "origin": "ai"
     },
     "dataList[id=145104].name": {
-      "pl": "Swordplay of the Homeland [Sal] - Shift Battleform",
+      "pl": "Ojczysta szermierka [Sal] - Zmiana postawy",
       "kr_sha256": "ef35d1c684900c7abbc62d22cb695f2c86268e4dbaa1e584c7ba4f4a075dabf4",
       "en_sha256": "bd92114538c1b968ce8b227a58e164d09fff5af0ff9a59eaebb0fb5761804ff2",
       "origin": "ai"
@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=145105].name": {
-      "pl": "Dujeong Brigandine [Sal] - Great Mountain",
+      "pl": "Brygantyna dujeong [Sal] - Wielka góra",
       "kr_sha256": "6bcbfdc1e1a1581d610832e2b3c76f4e953dfe9972ed3e05b70705e94551dd1d",
       "en_sha256": "4fd127913d6a61608e908e25d889d7f32b8de067983865e76fe8e4ff806244b0",
       "origin": "ai"
@@ -241,7 +241,7 @@
       "origin": "ai"
     },
     "dataList[id=145202].desc": {
-      "pl": "przy uruchomieniu [VibrationExplosion] na wrogu podnosi Próg Oszołomienia celu o Licznik [LensmanNail]",
+      "pl": "przy uruchomieniu [VibrationExplosion] na wrogu podnosi Próg Przełamania celu o Licznik [LensmanNail]",
       "kr_sha256": "7a430624940a81c229add03a70f7433befc7405946a0a5b8f1c5c74dc2bb917d",
       "en_sha256": "5175dab4cf5084deaa4fa93cf9f7f97ba7706f8749614eb37b431c8fb6d96479",
       "origin": "ai"
@@ -271,7 +271,7 @@
       "origin": "ai"
     },
     "dataList[id=146001].name": {
-      "pl": "Wypaczenie typu Lokalizacja: Ciemnia",
+      "pl": "Zniekształcenie miejsca: Ciemnia",
       "kr_sha256": "01744b367bdf2ccb1cb3675af0c4e8c6e5b769364345408b60038be022cd1c22",
       "en_sha256": "97b7fc8a8f4684d7d41bd03f435c961d64f347e316a2d7c3c340f6ec57bfeb0f",
       "origin": "ai"
@@ -295,7 +295,7 @@
       "origin": "ai"
     },
     "dataList[id=146101].name": {
-      "pl": "Scattering Memories",
+      "pl": "Rozwiewające się wspomnienia",
       "kr_sha256": "1051edaf4f7cec42938951ade3a06dbf057ed27aa31f94ab0f4643cda4d39b17",
       "en_sha256": "8562e3e3273ef8bcd2c3201df9059ca5c2d9a33e1ed7620d54295c2d05bed975",
       "origin": "ai"

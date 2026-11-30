@@ -283,37 +283,37 @@
       "origin": "ai"
     },
     "dataList[key=Q4023C].description": {
-      "pl": "To, do czego weszliśmy, okazało się miejscem zwanym Przytułkiem Zagubionych Dzieci. Abnormalność pojawiła się i porwała Dorotheę. Trzeba za nią podążyć.",
+      "pl": "To, do czego weszliśmy, okazało się miejscem zwanym Przytułkiem Zagubionych Dzieci. Anomalia pojawiła się i porwała Dorotheę. Trzeba za nią podążyć.",
       "kr_sha256": "34dc14e51e58c4da56516c9be4338252ff449835d7a16613f6d08f1698efe331",
       "en_sha256": "1f4df0911e06093fa731a60a9c74655f51a39f261c13661bff548cdfa37798df",
       "origin": "ai"
     },
     "dataList[key=Q4023C].steps[#0].goalDescription1": {
-      "pl": "Pogoni za Abnormalnością",
+      "pl": "Pogoni za Anomalią",
       "kr_sha256": "9a212c9e9157669137c9a928c4f456772370b728463aa394042e2dec8da200e4",
       "en_sha256": "cd1094b6e01d2eabf3fb6e9f103c6611a69eae3e9ff9db25b2ae42307f5a6e11",
       "origin": "ai"
     },
     "dataList[key=Q4023C].title": {
-      "pl": "Pogoni za Abnormalnością",
+      "pl": "Pogoni za Anomalią",
       "kr_sha256": "9a212c9e9157669137c9a928c4f456772370b728463aa394042e2dec8da200e4",
       "en_sha256": "cd1094b6e01d2eabf3fb6e9f103c6611a69eae3e9ff9db25b2ae42307f5a6e11",
       "origin": "ai"
     },
     "dataList[key=Q4023D].description": {
-      "pl": "Pokonaliśmy Abnormalność. Przejrzyjmy jej szczątki.",
+      "pl": "Pokonaliśmy Anomalia. Przejrzyjmy jej szczątki.",
       "kr_sha256": "ea715379cf31ed8f204322b15c33049ef48aeac2f52d9c0fc4113e603b73696b",
       "en_sha256": "49e1f6884bc5b396b818684d847538513798b46591043ddf37d5fb03ada18ff6",
       "origin": "ai"
     },
     "dataList[key=Q4023D].steps[#0].goalDescription1": {
-      "pl": "Przejrzyj szczątki Abnormalności",
+      "pl": "Przejrzyj szczątki Anomalii",
       "kr_sha256": "627e732925f92acd701ad24e5b191301a5050b62fd1dcb498b9b98a26c43d272",
       "en_sha256": "dbac62a36d2e45bc74e03a28cb150c535c729ed76d6b246176604fd09ac4805c",
       "origin": "ai"
     },
     "dataList[key=Q4023D].title": {
-      "pl": "Przejrzyj szczątki Abnormalności",
+      "pl": "Przejrzyj szczątki Anomalii",
       "kr_sha256": "627e732925f92acd701ad24e5b191301a5050b62fd1dcb498b9b98a26c43d272",
       "en_sha256": "2c27217b035406bc76934d25f2cf7086576125ee55e8d4c3bcfd497eb95c9331",
       "origin": "ai"
@@ -325,7 +325,7 @@
       "origin": "ai"
     },
     "dataList[key=Q4023E].title": {
-      "pl": "Przejrzyj szczątki Abnormalności",
+      "pl": "Przejrzyj szczątki Anomalii",
       "kr_sha256": "627e732925f92acd701ad24e5b191301a5050b62fd1dcb498b9b98a26c43d272",
       "en_sha256": "2c27217b035406bc76934d25f2cf7086576125ee55e8d4c3bcfd497eb95c9331",
       "origin": "ai"

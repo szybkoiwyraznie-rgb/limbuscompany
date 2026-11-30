@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=1110501].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttackHead] Obniża Próg Oszołomienia o Licznik Wstrząsu (maks. 10)",
+      "pl": "[OnSucceedAttackHead] Obniża Próg Przełamania o Licznik Wstrząsu (maks. 10)",
       "kr_sha256": "613d9e9eeb3b78d2e09c1bff2ad7ccb4a040e011d0f8fa4dda916e453216e15a",
       "en_sha256": "552ecbca3396dd3e40f19afe7947553d91be52ee68999ef4fad721cecc765a60",
       "origin": "ai"
@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=1110501].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Obniża Próg Oszołomienia o Licznik Wstrząsu (maks. 10)",
+      "pl": "[OnSucceedAttack] Obniża Próg Przełamania o Licznik Wstrząsu (maks. 10)",
       "kr_sha256": "22e4f44b8506771a51c20306cfe7ce49a4883be06287466fd47acb94b76d2aa0",
       "en_sha256": "67bd309513d24953ef8eb21c5cd0678206023e5779dfe4442e0c3f61ee3aab55",
       "origin": "ai"
@@ -37,7 +37,7 @@
       "origin": "ai"
     },
     "dataList[id=1110501].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Obniża Próg Oszołomienia o Licznik Wstrząsu (maks. 10)",
+      "pl": "[OnSucceedAttack] Obniża Próg Przełamania o Licznik Wstrząsu (maks. 10)",
       "kr_sha256": "22e4f44b8506771a51c20306cfe7ce49a4883be06287466fd47acb94b76d2aa0",
       "en_sha256": "67bd309513d24953ef8eb21c5cd0678206023e5779dfe4442e0c3f61ee3aab55",
       "origin": "ai"
@@ -805,7 +805,7 @@
       "origin": "ai"
     },
     "dataList[id=1110803].levelList[level=3].coinlist[#3].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Jeżeli cel ma [EchoOfMansion], zadaje obrażenia Posępności równe połowie Mocy [Sinking] celu (maks. 20)",
+      "pl": "[OnSucceedAttack] Jeżeli cel ma [EchoOfMansion], zadaje obrażenia Przygnębienia równe połowie Mocy [Sinking] celu (maks. 20)",
       "kr_sha256": "aad883984b1a7f1748d9a7bc49a6e1ca796076a47618694d353bf99e2315d9e1",
       "en_sha256": "3ee3314f8210dbf2e137a60cceb8d60bce2b7ebc3816dacfe0f32b08673ffa05",
       "origin": "ai"
@@ -829,7 +829,7 @@
       "origin": "ai"
     },
     "dataList[id=1110803].levelList[level=4].coinlist[#3].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Jeżeli cel ma [EchoOfMansion], zadaje obrażenia Posępności równe Mocy [Sinking] celu (maks. 30)",
+      "pl": "[OnSucceedAttack] Jeżeli cel ma [EchoOfMansion], zadaje obrażenia Przygnębienia równe Mocy [Sinking] celu (maks. 30)",
       "kr_sha256": "1b27e01f81583f9b8fcd54c9e35ea4fcd1f076370fb8e01b1b3bd59ecbbb9d2b",
       "en_sha256": "35190773a74a080c0e9790eaf9aa86e05a2cb5424854e645d90fa61d89cb0e15",
       "origin": "ai"
@@ -1015,7 +1015,7 @@
       "origin": "ai"
     },
     "dataList[id=1110903].levelList[level=3].coinlist[#1].coindescs[#2].desc": {
-      "pl": "[EndSkill] Jeżeli cel zostaje Ogłuszony albo ginie, nakłada 1 [PenetrateDamageUp] w następnej turze na 1 innego Sojusznika z najwyższą Poczytalnością",
+      "pl": "[EndSkill] Jeżeli cel zostaje Przełamany albo ginie, nakłada 1 [PenetrateDamageUp] w następnej turze na 1 innego Sojusznika z najwyższą Poczytalnością",
       "kr_sha256": "497f4662e13b8528266481ce2d41e050b1d7586850164f2ac3a76842a3ad1348",
       "en_sha256": "ee5190b80e186d7ccffe178c5cdbcddbc8515e69dbff69fdc057d4085a0d2145",
       "origin": "ai"
@@ -1045,7 +1045,7 @@
       "origin": "ai"
     },
     "dataList[id=1110903].levelList[level=4].coinlist[#1].coindescs[#2].desc": {
-      "pl": "[EndSkill] Jeżeli cel zostaje Ogłuszony albo ginie, nakłada 1 [PenetrateDamageUp] w następnej turze na 1 innego Sojusznika z najwyższą Poczytalnością. <style=\"highlight\">Jeżeli ten sojusznik należy do Pierścienia, nakłada dodatkowo 1 [PenetrateResultUp]</style>",
+      "pl": "[EndSkill] Jeżeli cel zostaje Przełamany albo ginie, nakłada 1 [PenetrateDamageUp] w następnej turze na 1 innego Sojusznika z najwyższą Poczytalnością. <style=\"highlight\">Jeżeli ten sojusznik należy do Pierścienia, nakłada dodatkowo 1 [PenetrateResultUp]</style>",
       "kr_sha256": "871ad611830aaa6050a1021f76e64b70bc4e2d25749776c6b3eb4e3ccd66137f",
       "en_sha256": "88fc9181cd476fedeff3e5358fab52bd326cd3a26b940a212575eb6dc7e56d08",
       "origin": "ai"
@@ -2761,7 +2761,7 @@
       "origin": "ai"
     },
     "dataList[id=1111501].levelList[level=4].coinlist[#0].coindescs[#1].desc": {
-      "pl": "<style=\"highlight\">[OnSucceedAttack] Podnosi Próg Oszołomienia o 5</style>",
+      "pl": "<style=\"highlight\">[OnSucceedAttack] Podnosi Próg Przełamania o 5</style>",
       "kr_sha256": "20b995f85aaf78333bc609a2c87260dc96542dcb07ae4d97501d2a7e21e82a70",
       "en_sha256": "fe786c65e00e08bebe2378413047887db5b07ea6355b843f044f7e057d06c97f",
       "origin": "ai"
@@ -3037,7 +3037,7 @@
       "origin": "ai"
     },
     "dataList[id=1111504].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Obniża Próg Oszołomienia o 5",
+      "pl": "[OnSucceedAttack] Obniża Próg Przełamania o 5",
       "kr_sha256": "301f69ac3bc216c75bed9bf2c19e651e04354fe9480c7dc1698c02515ff88e7c",
       "en_sha256": "4a215ed97cea44306a966a8df2ecacc7bf72a139e5c1bc45e7d19ef426c8f7a3",
       "origin": "ai"
@@ -3061,7 +3061,7 @@
       "origin": "ai"
     },
     "dataList[id=1111504].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Obniża Próg Oszołomienia o <style=\"highlight\">10</style>",
+      "pl": "[OnSucceedAttack] Obniża Próg Przełamania o <style=\"highlight\">10</style>",
       "kr_sha256": "d58c31ddc5fe842599ab9a0d23354d45e7a5fbdb4dfc9a0c9629185e2c97192a",
       "en_sha256": "bb4deb32fc68874380d07c6f6f6a60cf40a26ab1d4e613dc4774077beea47166",
       "origin": "ai"
@@ -3091,7 +3091,7 @@
       "origin": "ai"
     },
     "dataList[id=1111505].levelList[level=3].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] Podnosi Próg Oszołomienia o 5",
+      "pl": "[OnSucceedAttack] Podnosi Próg Przełamania o 5",
       "kr_sha256": "335998a7b813f713e702cff094af91f21e21311f81cefd4d7bfdca5297e0a435",
       "en_sha256": "d9ede7ddbd345e90701adc2daba0b1a2a6857ba4a8fceb8c15232540e2e86116",
       "origin": "ai"
@@ -3139,7 +3139,7 @@
       "origin": "ai"
     },
     "dataList[id=1111505].levelList[level=4].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] Podnosi Próg Oszołomienia o <style=\"highlight\">10</style>",
+      "pl": "[OnSucceedAttack] Podnosi Próg Przełamania o <style=\"highlight\">10</style>",
       "kr_sha256": "2417f3c5b499e11ac42985e6dd07a3f38b29d011e06bb1716bc53be75f9af83d",
       "en_sha256": "1b07e37294efd4471430e279be41d748a729a2906900ef7fc23cff3fb64d694e",
       "origin": "ai"
@@ -3517,7 +3517,7 @@
       "origin": "ai"
     },
     "dataList[id=1111508].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Podnosi Próg Oszołomienia o 10",
+      "pl": "[OnSucceedAttack] Podnosi Próg Przełamania o 10",
       "kr_sha256": "48dfb9bc6632f6b90956bc051094b217ba1667879b4df248e45ac581c2629c6e",
       "en_sha256": "a3b38b17bf3be9cdbac97248759f4353bbc758a0b3ea2d7ed1aa4b668dbe4d19",
       "origin": "ai"
@@ -3577,7 +3577,7 @@
       "origin": "ai"
     },
     "dataList[id=1111508].levelList[level=3].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Podnosi Próg Oszołomienia o 10",
+      "pl": "[OnSucceedAttack] Podnosi Próg Przełamania o 10",
       "kr_sha256": "48dfb9bc6632f6b90956bc051094b217ba1667879b4df248e45ac581c2629c6e",
       "en_sha256": "a3b38b17bf3be9cdbac97248759f4353bbc758a0b3ea2d7ed1aa4b668dbe4d19",
       "origin": "ai"

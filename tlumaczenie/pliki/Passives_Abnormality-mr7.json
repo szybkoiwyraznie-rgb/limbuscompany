@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=135201].desc": {
-      "pl": "co 3 tury, wybiera losowego wroga, ustawia mu Szybkość na 1 i ustanawia go celem wszystkich swoich Umiejętności\n(jeżeli efekt nie mógł się uruchomić wskutek Oszołamienia, uruchamia go w następnej turze)",
+      "pl": "co 3 tury, wybiera losowego wroga, ustawia mu Szybkość na 1 i ustanawia go celem wszystkich swoich Umiejętności\n(jeżeli efekt nie mógł się uruchomić wskutek Przełamania, uruchamia go w następnej turze)",
       "kr_sha256": "c87ed973a2b4ecc68164ea5c62c6b70109b46ace6508d384b9675eba79360186",
       "en_sha256": "44ebba1476a49779496a12cd53b9ab8231d975532cf0af9d70469559367c656a",
       "origin": "ai"
@@ -37,7 +37,7 @@
       "origin": "ai"
     },
     "dataList[id=135503].desc": {
-      "pl": "Na koniec tury: przy 3/6/9 [BlessingOfIndexPrescriptEnemy] albo przy HP 90%/70%/50% lub mniej:\n- zyskuje [UnlockBuff_1]/[UnlockBuff_2]/[UnlockBuff_3]\n- przywraca SP do 45\n- zużywa całe [PressureOfPrescript] i dochodzi do siebie z Oszołamienia\n- zyskuje 1 [BlessingOfIndexPrescriptEnemy] w turze po pierwszym zyskaniu [UnlockBuff_Base]\n\njeżeli [UnlockBuff_Base] został zyskany na skutek warunku HP powyżej:\n- zyskuje [KarmaOfIndexStudent] równe (przywrócone SP / 15)\n- jeżeli jednostka miała mniej niż 3/6/9 [BlessingOfIndexPrescriptEnemy], zwiększa Licznik [BlessingOfIndexPrescriptEnemy] do 3/6/9; za każdy zyskany Licznik [BlessingOfIndexPrescriptEnemy] zyskuje 1 [DefenseDown] i 2 [KarmaOfIndexStudent] w następnej turze",
+      "pl": "Na koniec tury: przy 3/6/9 [BlessingOfIndexPrescriptEnemy] albo przy HP 90%/70%/50% lub mniej:\n- zyskuje [UnlockBuff_1]/[UnlockBuff_2]/[UnlockBuff_3]\n- przywraca SP do 45\n- zużywa całe [PressureOfPrescript] i dochodzi do siebie z Przełamania\n- zyskuje 1 [BlessingOfIndexPrescriptEnemy] w turze po pierwszym zyskaniu [UnlockBuff_Base]\n\njeżeli [UnlockBuff_Base] został zyskany na skutek warunku HP powyżej:\n- zyskuje [KarmaOfIndexStudent] równe (przywrócone SP / 15)\n- jeżeli jednostka miała mniej niż 3/6/9 [BlessingOfIndexPrescriptEnemy], zwiększa Licznik [BlessingOfIndexPrescriptEnemy] do 3/6/9; za każdy zyskany Licznik [BlessingOfIndexPrescriptEnemy] zyskuje 1 [DefenseDown] i 2 [KarmaOfIndexStudent] w następnej turze",
       "kr_sha256": "a79f6d04b59696080484a49e112e0c1c2ac1d798729ee16eb2cd5f87186e19ce",
       "en_sha256": "3c20ba6b56df47472a14000feaf6d134bfde1c079fb56f84e48ff6b722ae1858",
       "origin": "ai"
@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=137904].desc": {
-      "pl": "otrzymuje o 30% mniej obrażeń HP i SP od [Combustion], [Laceration], [Burst], [Sinking]; o 30% mniej podnosi Próg Oszołomienia od [Vibration]\nprzy 1+ [AccelBullet], Umiejętności zużywające [AccelBullet] zadają +30% obrażeń i +150% obrażeń Tarczom\nzyskuje 4 [Breath] za każde zużyte [AccelBullet]\npodczas rzutu Monetą zużywającą [AccelBullet], nie przerywa ataku, nawet jeżeli jednostka nie ma Acceleration Round",
+      "pl": "otrzymuje o 30% mniej obrażeń HP i SP od [Combustion], [Laceration], [Burst], [Sinking]; o 30% mniej podnosi Próg Przełamania od [Vibration]\nprzy 1+ [AccelBullet], Umiejętności zużywające [AccelBullet] zadają +30% obrażeń i +150% obrażeń Tarczom\nzyskuje 4 [Breath] za każde zużyte [AccelBullet]\npodczas rzutu Monetą zużywającą [AccelBullet], nie przerywa ataku, nawet jeżeli jednostka nie ma Acceleration Round",
       "kr_sha256": "e4426ef3ce73bedb5420c62bb5bfa4ebb725de76284df3b3fd07151bf2412bee",
       "en_sha256": "52575a8794530b9238429fb19ea9b6d7b0b8ec620269b5ea298443f0ae983b5b",
       "origin": "ai"
@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=137910].desc": {
-      "pl": "na początku tury, jeżeli jednostka jest Oszołomiona, dochodzi do siebie z Oszołamienia\n\nwybiera losowego Grzesznika i nakłada [TeachersPrey]\n- uruchamia się raz na 4 tury po pierwszym uruchomieniu\n- jeżeli jednostka zabije cel Umiejętnością „Disposal”, uruchamia się ponownie w następnej turze",
+      "pl": "na początku tury, jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania\n\nwybiera losowego Grzesznika i nakłada [TeachersPrey]\n- uruchamia się raz na 4 tury po pierwszym uruchomieniu\n- jeżeli jednostka zabije cel Umiejętnością „Disposal”, uruchamia się ponownie w następnej turze",
       "kr_sha256": "3ea62061b1655b30ba06b997ac2d3de4650a4f3ac316b6a854b7c2b76e4f4c49",
       "en_sha256": "6bbf98f5c0def15ddda8ec4f16ddf33cac9b56bdb60a50d374cb459d7d0db820",
       "origin": "ai"
@@ -367,7 +367,7 @@
       "origin": "ai"
     },
     "dataList[id=138201].desc": {
-      "pl": "otrzymuje o 30% mniej obrażeń od [Combustion], [Laceration], [Vibration] i [Burst] (zaokrąglone w dół)\noprócz tego o 50% mniej podnosi Próg Oszołomienia (zaokrąglone w dół)",
+      "pl": "otrzymuje o 30% mniej obrażeń od [Combustion], [Laceration], [Vibration] i [Burst] (zaokrąglone w dół)\noprócz tego o 50% mniej podnosi Próg Przełamania (zaokrąglone w dół)",
       "kr_sha256": "1dca200e8193151f34c87ba792f3ad9efa172b53383c8dc18a6224b2bfde33d2",
       "en_sha256": "71d396f01b2feb77afb46b1f17ef5bccdf6f4efdd4ed94883d56b704cd371336",
       "origin": "ai"
@@ -385,7 +385,7 @@
       "origin": "ai"
     },
     "dataList[id=138202].name": {
-      "pl": "The Book of Vengeance",
+      "pl": "Księga zemsty",
       "kr_sha256": "e7992abe5dcb6f1972ff5ef5c3a809bb80f5be5e9e445fd0130077ab10de9fd3",
       "en_sha256": "3bc6ced95ec279399009a374664f756f043eaade1d64d5215463c8121d7717f8",
       "origin": "ai"
@@ -427,7 +427,7 @@
       "origin": "ai"
     },
     "dataList[id=138301].desc": {
-      "pl": "otrzymuje o 30% mniej obrażeń HP i SP od [Combustion], [Vibration], [Burst] i [Sinking]\notrzymuje o 50% mniej obrażeń od [Laceration]\n\nna początku tury, jeżeli jednostka jest Oszołomiona, dochodzi do siebie z Oszołamienia. następnie zyskuje 2 [CrimsonTakeDamageUp] i do następnej tury nie może używać „Installation Art no. 3: Improvised Ribcage” (1 raz na walkę)\n\nna koniec tury, zyskuje 1 [DefenseDown] w następnej turze za każde 4 [Combustion] jednostki (maks. 15)",
+      "pl": "otrzymuje o 30% mniej obrażeń HP i SP od [Combustion], [Vibration], [Burst] i [Sinking]\notrzymuje o 50% mniej obrażeń od [Laceration]\n\nna początku tury, jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania. następnie zyskuje 2 [CrimsonTakeDamageUp] i do następnej tury nie może używać „Installation Art no. 3: Improvised Ribcage” (1 raz na walkę)\n\nna koniec tury, zyskuje 1 [DefenseDown] w następnej turze za każde 4 [Combustion] jednostki (maks. 15)",
       "kr_sha256": "ed739ce6741563df623f3d9408754e4e2bbc5f3dd87c769c5177ba70d5f3edba",
       "en_sha256": "74b4b52644a0b6317e8b8d9f4f44a430fcec8dfada890611e118f7007b5e3e9e",
       "origin": "ai"

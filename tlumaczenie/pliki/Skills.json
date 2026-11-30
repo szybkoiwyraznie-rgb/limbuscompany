@@ -1,37 +1,37 @@
 {
   "entries": {
     "dataList[id=0].levelList[level=1].desc": {
-      "pl": "(ulepszenie 1) — opis] Po wygranej w starciu podnosi Próg Oszołomienia przeciwnika",
+      "pl": "Po wygranej w starciu podnosi Próg Przełamania przeciwnika",
       "kr_sha256": "f458c7ffa5b6b8521ef09179db71e61dc49cf651205f2c48b36267cfdac70c53",
       "en_sha256": "b33e1d1859012166da532f84deb4bc755cfc44bbbd4abd9f687097164f6f6c0d",
       "origin": "ai"
     },
     "dataList[id=0].levelList[level=1].name": {
-      "pl": "(ulepszenie 1) — nazwa] Garda",
+      "pl": "Garda",
       "kr_sha256": "1ca3cf82813fd6b9f9a7b7c9549e62ae51b20a03e733709bd4172ddcef314d9d",
       "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094",
       "origin": "ai"
     },
     "dataList[id=1000101].levelList[level=1].name": {
-      "pl": "(ulepszenie 1) — nazwa] Garda",
+      "pl": "Garda",
       "kr_sha256": "1ca3cf82813fd6b9f9a7b7c9549e62ae51b20a03e733709bd4172ddcef314d9d",
       "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094",
       "origin": "ai"
     },
     "dataList[id=1000102].levelList[level=1].name": {
-      "pl": "(ulepszenie 1) — nazwa] Unik",
+      "pl": "Unik",
       "kr_sha256": "36ef7ada0ab2d08d5368ed6d46474882fa1cbad2847f0823b82be92924a17c21",
       "en_sha256": "53e75daf07ad06bd061504213f73a96169e4ef57d29831d888bf4c38187e2824",
       "origin": "ai"
     },
     "dataList[id=1000103].levelList[level=1].name": {
-      "pl": "(ulepszenie 1) — nazwa] Kontra",
+      "pl": "Kontra",
       "kr_sha256": "3690acde30b8feb284afac918def49647698c65cc98ef2849e7bad69341fec13",
       "en_sha256": "a78cfdf4acfc294235d591aeb71a207048d6733d3019b68d69647b8c55d45d33",
       "origin": "ai"
     },
     "dataList[id=1000104].levelList[level=1].name": {
-      "pl": "(ulepszenie 1) — nazwa] Korozja E.G.O",
+      "pl": "Korozja E.G.O",
       "kr_sha256": "ea157f4771bd0669c96f4434dc261133e335abe24384a16f0967e978b3defa0e",
       "en_sha256": "6d0a4600ddb5bb6b5d068194dd9f8cb92a193a04579491a240605857f9b6fc8b",
       "origin": "ai"
@@ -1327,7 +1327,7 @@
       "origin": "ai"
     },
     "dataList[id=1020603].levelList[level=3].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[EndSkill] Jeżeli cel zostanie Ogłuszony lub zginie, zyskuje w następnej turze 1 Pośpiechu i 1 Wzrost Mocy Cięcia",
+      "pl": "[EndSkill] Jeżeli cel zostanie Przełamany lub zginie, zyskuje w następnej turze 1 Pośpiechu i 1 Wzrost Mocy Cięcia",
       "kr_sha256": "def6a81cf493394ad50b472706332da62a7df387d0deecd0ab641cc087228de7",
       "en_sha256": "b4430eb4fd6724d269cceb702b196efbb26bfa6538889a95103f1a4424910f86",
       "origin": "ai"
@@ -1351,7 +1351,7 @@
       "origin": "ai"
     },
     "dataList[id=1020603].levelList[level=4].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[EndSkill] Jeżeli cel zostanie Ogłuszony lub zginie, zyskuje w następnej turze 1 Pośpiechu i 1 Wzrost Mocy Cięcia",
+      "pl": "[EndSkill] Jeżeli cel zostanie Przełamany lub zginie, zyskuje w następnej turze 1 Pośpiechu i 1 Wzrost Mocy Cięcia",
       "kr_sha256": "def6a81cf493394ad50b472706332da62a7df387d0deecd0ab641cc087228de7",
       "en_sha256": "b4430eb4fd6724d269cceb702b196efbb26bfa6538889a95103f1a4424910f86",
       "origin": "ai"
@@ -2419,7 +2419,7 @@
       "origin": "ai"
     },
     "dataList[id=1040302].levelList[level=1].name": {
-      "pl": "Posprzątanie",
+      "pl": "Sprzątanie",
       "kr_sha256": "cf84ae452c774db6e5ed8b154738d6690a273c70848012ea8bbefe0f2366ee10",
       "en_sha256": "650917c85ce8407187e79bc723466d72be4ea35c0b7a3226c36a3d3c949c4c8e",
       "origin": "ai"
@@ -2443,7 +2443,7 @@
       "origin": "ai"
     },
     "dataList[id=1040302].levelList[level=2].name": {
-      "pl": "Posprzątanie",
+      "pl": "Sprzątanie",
       "kr_sha256": "cf84ae452c774db6e5ed8b154738d6690a273c70848012ea8bbefe0f2366ee10",
       "en_sha256": "650917c85ce8407187e79bc723466d72be4ea35c0b7a3226c36a3d3c949c4c8e",
       "origin": "ai"
@@ -2473,7 +2473,7 @@
       "origin": "ai"
     },
     "dataList[id=1040302].levelList[level=4].name": {
-      "pl": "Posprzątanie",
+      "pl": "Sprzątanie",
       "kr_sha256": "cf84ae452c774db6e5ed8b154738d6690a273c70848012ea8bbefe0f2366ee10",
       "en_sha256": "650917c85ce8407187e79bc723466d72be4ea35c0b7a3226c36a3d3c949c4c8e",
       "origin": "ai"
@@ -3241,13 +3241,13 @@
       "origin": "ai"
     },
     "dataList[id=1050401].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Odzyskuje Ogłuszenie równe 30% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] Odzyskuje Przełamanie równe 30% zadanych obrażeń",
       "kr_sha256": "fdb90308c46d7006d949d4d322f90f4b7ad90d8576d6bebe16e94b3ee4687eac",
       "en_sha256": "f580db35f54722c10d6fa3615f31e8b90ee4af07b73bd7e59f74f73a257751d9",
       "origin": "ai"
     },
     "dataList[id=1050401].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Odzyskuje Ogłuszenie równe 30% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] Odzyskuje Przełamanie równe 30% zadanych obrażeń",
       "kr_sha256": "fdb90308c46d7006d949d4d322f90f4b7ad90d8576d6bebe16e94b3ee4687eac",
       "en_sha256": "f580db35f54722c10d6fa3615f31e8b90ee4af07b73bd7e59f74f73a257751d9",
       "origin": "ai"
@@ -3259,13 +3259,13 @@
       "origin": "ai"
     },
     "dataList[id=1050401].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Odzyskuje Ogłuszenie równe 60% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] Odzyskuje Przełamanie równe 60% zadanych obrażeń",
       "kr_sha256": "b2fce6cae2833b9cf9725290a1389fee7edccff113d6a04a9d21dd003ea1e68d",
       "en_sha256": "23bd63fc7dad9781a2f78afdc79ac74a896ab5584558f076579e41fd78f058d0",
       "origin": "ai"
     },
     "dataList[id=1050401].levelList[level=2].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Odzyskuje Ogłuszenie równe 60% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] Odzyskuje Przełamanie równe 60% zadanych obrażeń",
       "kr_sha256": "b2fce6cae2833b9cf9725290a1389fee7edccff113d6a04a9d21dd003ea1e68d",
       "en_sha256": "23bd63fc7dad9781a2f78afdc79ac74a896ab5584558f076579e41fd78f058d0",
       "origin": "ai"
@@ -3277,13 +3277,13 @@
       "origin": "ai"
     },
     "dataList[id=1050401].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Odzyskuje Ogłuszenie równe 60% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] Odzyskuje Przełamanie równe 60% zadanych obrażeń",
       "kr_sha256": "b2fce6cae2833b9cf9725290a1389fee7edccff113d6a04a9d21dd003ea1e68d",
       "en_sha256": "23bd63fc7dad9781a2f78afdc79ac74a896ab5584558f076579e41fd78f058d0",
       "origin": "ai"
     },
     "dataList[id=1050401].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Odzyskuje Ogłuszenie równe 60% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] Odzyskuje Przełamanie równe 60% zadanych obrażeń",
       "kr_sha256": "b2fce6cae2833b9cf9725290a1389fee7edccff113d6a04a9d21dd003ea1e68d",
       "en_sha256": "23bd63fc7dad9781a2f78afdc79ac74a896ab5584558f076579e41fd78f058d0",
       "origin": "ai"
@@ -3601,13 +3601,13 @@
       "origin": "ai"
     },
     "dataList[id=1050503].levelList[level=3].coinlist[#3].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Wywołuje [VibrationExplosion]\nPrzy wywołaniu [VibrationExplosion] zmniejsza Licznik [Vibration] o 3, po czym zużywa całe Ładowanie, dodatkowo podnosząc Próg Oszołomienia o (zużyte Ładowanie x 5)% (maks. 50%)",
+      "pl": "[OnSucceedAttack] Wywołuje [VibrationExplosion]\nPrzy wywołaniu [VibrationExplosion] zmniejsza Licznik [Vibration] o 3, po czym zużywa całe Ładowanie, dodatkowo podnosząc Próg Przełamania o (zużyte Ładowanie x 5)% (maks. 50%)",
       "kr_sha256": "d0b7eeb43229cbe9cdf60b66530c662d8a3250e3ebb245345a46c383dc3b9c0d",
       "en_sha256": "e9006b54dc753c4579d9a762c5e5941079f5a4f0d58c9f3802296f69e286695a",
       "origin": "ai"
     },
     "dataList[id=1050503].levelList[level=3].coinlist[#3].coindescs[#0].summary": {
-      "pl": "[OnSucceedAttack] Wywołuje [VibrationExplosion]. Zmniejsza Licznik [Vibration] o 3. Zużywa Ładowanie, aby podnieść Próg Oszołomienia",
+      "pl": "[OnSucceedAttack] Wywołuje [VibrationExplosion]. Zmniejsza Licznik [Vibration] o 3. Zużywa Ładowanie, aby podnieść Próg Przełamania",
       "kr_sha256": "00519bb1e1e84ce843d1948ae365ea3e103ae44b96fcf45c0ca08c088b6cb79b",
       "en_sha256": "eed1a0cc6ace378cb0e1b7a84a769f7132638910d67bcd4b8cbfd57dab073b33",
       "origin": "ai"
@@ -3655,13 +3655,13 @@
       "origin": "ai"
     },
     "dataList[id=1050503].levelList[level=4].coinlist[#3].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Wywołuje [VibrationExplosion]\nPrzy wywołaniu [VibrationExplosion] zmniejsza Licznik [Vibration] o 3, po czym zużywa całe Ładowanie, dodatkowo podnosząc Próg Oszołomienia o (zużyte Ładowanie x 5)% (maks. 50%)",
+      "pl": "[OnSucceedAttack] Wywołuje [VibrationExplosion]\nPrzy wywołaniu [VibrationExplosion] zmniejsza Licznik [Vibration] o 3, po czym zużywa całe Ładowanie, dodatkowo podnosząc Próg Przełamania o (zużyte Ładowanie x 5)% (maks. 50%)",
       "kr_sha256": "d0b7eeb43229cbe9cdf60b66530c662d8a3250e3ebb245345a46c383dc3b9c0d",
       "en_sha256": "e9006b54dc753c4579d9a762c5e5941079f5a4f0d58c9f3802296f69e286695a",
       "origin": "ai"
     },
     "dataList[id=1050503].levelList[level=4].coinlist[#3].coindescs[#0].summary": {
-      "pl": "[OnSucceedAttack] Wywołuje [VibrationExplosion]. Zmniejsza Licznik [Vibration] o 3. Zużywa Ładowanie, aby podnieść Próg Oszołomienia",
+      "pl": "[OnSucceedAttack] Wywołuje [VibrationExplosion]. Zmniejsza Licznik [Vibration] o 3. Zużywa Ładowanie, aby podnieść Próg Przełamania",
       "kr_sha256": "00519bb1e1e84ce843d1948ae365ea3e103ae44b96fcf45c0ca08c088b6cb79b",
       "en_sha256": "eed1a0cc6ace378cb0e1b7a84a769f7132638910d67bcd4b8cbfd57dab073b33",
       "origin": "ai"
@@ -4507,7 +4507,7 @@
       "origin": "ai"
     },
     "dataList[id=1060403].levelList[level=3].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Jeżeli cel ma 6+ Licznika [Combustion], podnosi Próg Oszołomienia o 30% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] Jeżeli cel ma 6+ Licznika [Combustion], podnosi Próg Przełamania o 30% zadanych obrażeń",
       "kr_sha256": "cf9f14e490ef4a3e1f429965bdba91982a130cea303c17aae606b360c1647db9",
       "en_sha256": "b49410b3a2ec202b6ecf7f4ca49a43a5f76c0b4651e00a2a83f3f59d22101f0e",
       "origin": "ai"
@@ -4531,7 +4531,7 @@
       "origin": "ai"
     },
     "dataList[id=1060403].levelList[level=4].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Jeżeli cel ma 6+ Licznika [Combustion], podnosi Próg Oszołomienia o 30% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] Jeżeli cel ma 6+ Licznika [Combustion], podnosi Próg Przełamania o 30% zadanych obrażeń",
       "kr_sha256": "cf9f14e490ef4a3e1f429965bdba91982a130cea303c17aae606b360c1647db9",
       "en_sha256": "b49410b3a2ec202b6ecf7f4ca49a43a5f76c0b4651e00a2a83f3f59d22101f0e",
       "origin": "ai"
@@ -5953,7 +5953,7 @@
       "origin": "ai"
     },
     "dataList[id=1080203].levelList[level=3].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Podnosi Próg Oszołomienia o 40% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] Podnosi Próg Przełamania o 40% zadanych obrażeń",
       "kr_sha256": "dc556eb24978101cf16fdb8eaec1d49e2c2a0d01c125e3c26e9f23b2feb31eab",
       "en_sha256": "fbfd84f0dab03b052bb51b887c9f01f641905f0d84225930fbf38d49f9a4949f",
       "origin": "ai"
@@ -5965,7 +5965,7 @@
       "origin": "ai"
     },
     "dataList[id=1080203].levelList[level=3].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Podnosi Próg Oszołomienia o 30% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] Podnosi Próg Przełamania o 30% zadanych obrażeń",
       "kr_sha256": "8d60562fe98bc08e658b2bbe5b7042b61e3bbd8760a52b22341a0add5b4ff3a2",
       "en_sha256": "81c574414ab12e643709bd7e5ffaee458cb9e8b95b94d21f6189262d1bff4ba4",
       "origin": "ai"
@@ -5977,7 +5977,7 @@
       "origin": "ai"
     },
     "dataList[id=1080203].levelList[level=3].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Podnosi Próg Oszołomienia o 20% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] Podnosi Próg Przełamania o 20% zadanych obrażeń",
       "kr_sha256": "1fe611f5cc0112b48adae359498106bf24db0fa06766f9b70d41f20fbc09479e",
       "en_sha256": "8e84d0498f58e220ce419ca9d3434c3690f4c08848fa0705e737a1618fbca665",
       "origin": "ai"
@@ -5989,7 +5989,7 @@
       "origin": "ai"
     },
     "dataList[id=1080203].levelList[level=3].coinlist[#3].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Podnosi Próg Oszołomienia o 10% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] Podnosi Próg Przełamania o 10% zadanych obrażeń",
       "kr_sha256": "fa9ca1d75d7cc128e6ff1d5111e384a37a8395b807de24629a5fcac9afe0822f",
       "en_sha256": "4b9083f2739d7f479c73de9e5138383d64170d7bd4246c804faa25eb0406bd59",
       "origin": "ai"
@@ -6013,7 +6013,7 @@
       "origin": "ai"
     },
     "dataList[id=1080203].levelList[level=4].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Podnosi Próg Oszołomienia o 40% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] Podnosi Próg Przełamania o 40% zadanych obrażeń",
       "kr_sha256": "dc556eb24978101cf16fdb8eaec1d49e2c2a0d01c125e3c26e9f23b2feb31eab",
       "en_sha256": "fbfd84f0dab03b052bb51b887c9f01f641905f0d84225930fbf38d49f9a4949f",
       "origin": "ai"
@@ -6025,7 +6025,7 @@
       "origin": "ai"
     },
     "dataList[id=1080203].levelList[level=4].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Podnosi Próg Oszołomienia o 30% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] Podnosi Próg Przełamania o 30% zadanych obrażeń",
       "kr_sha256": "8d60562fe98bc08e658b2bbe5b7042b61e3bbd8760a52b22341a0add5b4ff3a2",
       "en_sha256": "81c574414ab12e643709bd7e5ffaee458cb9e8b95b94d21f6189262d1bff4ba4",
       "origin": "ai"
@@ -6037,7 +6037,7 @@
       "origin": "ai"
     },
     "dataList[id=1080203].levelList[level=4].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Podnosi Próg Oszołomienia o 20% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] Podnosi Próg Przełamania o 20% zadanych obrażeń",
       "kr_sha256": "1fe611f5cc0112b48adae359498106bf24db0fa06766f9b70d41f20fbc09479e",
       "en_sha256": "8e84d0498f58e220ce419ca9d3434c3690f4c08848fa0705e737a1618fbca665",
       "origin": "ai"
@@ -6049,7 +6049,7 @@
       "origin": "ai"
     },
     "dataList[id=1080203].levelList[level=4].coinlist[#3].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Podnosi Próg Oszołomienia o 10% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] Podnosi Próg Przełamania o 10% zadanych obrażeń",
       "kr_sha256": "fa9ca1d75d7cc128e6ff1d5111e384a37a8395b807de24629a5fcac9afe0822f",
       "en_sha256": "4b9083f2739d7f479c73de9e5138383d64170d7bd4246c804faa25eb0406bd59",
       "origin": "ai"
@@ -6769,7 +6769,7 @@
       "origin": "ai"
     },
     "dataList[id=1080603].levelList[level=1].coinlist[#3].coindescs[#0].desc": {
-      "pl": "[EndSkill] Jeżeli cel zostaje Ogłuszony albo ginie, zyskuje 1 Wzmocnienie Monet Plus w następnej turze",
+      "pl": "[EndSkill] Jeżeli cel zostaje Przełamany albo ginie, zyskuje 1 Wzmocnienie Monet Plus w następnej turze",
       "kr_sha256": "b6e19e887d900170fe401084e302c44f4e5c6bf92a1e96159eb936bf7f068aa4",
       "en_sha256": "39f58f4eadafd39c84480d858e023c479c5b83e3ecc9167e3b6f3874c6ed1a61",
       "origin": "ai"
@@ -6805,7 +6805,7 @@
       "origin": "ai"
     },
     "dataList[id=1080603].levelList[level=4].coinlist[#3].coindescs[#0].desc": {
-      "pl": "[EndSkill] Jeżeli cel zostaje Ogłuszony albo ginie, zyskuje 1 Wzmocnienie Monet Plus w następnej turze",
+      "pl": "[EndSkill] Jeżeli cel zostaje Przełamany albo ginie, zyskuje 1 Wzmocnienie Monet Plus w następnej turze",
       "kr_sha256": "b6e19e887d900170fe401084e302c44f4e5c6bf92a1e96159eb936bf7f068aa4",
       "en_sha256": "39f58f4eadafd39c84480d858e023c479c5b83e3ecc9167e3b6f3874c6ed1a61",
       "origin": "ai"
@@ -7735,7 +7735,7 @@
       "origin": "ai"
     },
     "dataList[id=1090503].levelList[level=3].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Jeżeli cel jest Ogłuszony, zadaje dodatkowe obrażenia równe 25% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] Jeżeli cel jest Przełamany, zadaje dodatkowe obrażenia równe 25% zadanych obrażeń",
       "kr_sha256": "6b5ccbaa6f057af6ec8c8f7fdf2a985b2fca29feadcf81e76311ed78798061e9",
       "en_sha256": "6f3d0426e36b23d86505d828c6ef938f735ac533eb6fb2914956a6284053ceb0",
       "origin": "ai"
@@ -8533,7 +8533,7 @@
       "origin": "ai"
     },
     "dataList[id=1100403].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttackHead] Obniża Próg Oszołomienia o 50% zadanych obrażeń",
+      "pl": "[OnSucceedAttackHead] Obniża Próg Przełamania o 50% zadanych obrażeń",
       "kr_sha256": "65947814e00b80d20bf60569e3c70efb6ee50b3bff160314d34f85975040d23e",
       "en_sha256": "eb4a0891ce2ed79a5638cb3c9978aab9366798bb911d8beea051d2c5226bf409",
       "origin": "ai"
@@ -8551,7 +8551,7 @@
       "origin": "ai"
     },
     "dataList[id=1100403].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Obniża Próg Oszołomienia o 50% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] Obniża Próg Przełamania o 50% zadanych obrażeń",
       "kr_sha256": "3f08b7f893bb18bc6f52722df6f5799c993c820bd530cb5334e35e68cedcbe6c",
       "en_sha256": "551fdfbddc92da454e329d1fe013c0220c09ebdf075e7afd8537c6c541358265",
       "origin": "ai"
@@ -8731,7 +8731,7 @@
       "origin": "ai"
     },
     "dataList[id=1100503].levelList[level=3].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Podnosi Próg Oszołomienia o 50% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] Podnosi Próg Przełamania o 50% zadanych obrażeń",
       "kr_sha256": "5e8dc8be898565daf6c5b59f6cf6b9a483328b11613ed6651cb3673d45508d29",
       "en_sha256": "69aad7f65d32102e13d411b3fe37c3cf3b1df6d74c1f4b54e33db54fba4d2d30",
       "origin": "ai"
@@ -8761,7 +8761,7 @@
       "origin": "ai"
     },
     "dataList[id=1100503].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Podnosi Próg Oszołomienia o 50% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] Podnosi Próg Przełamania o 50% zadanych obrażeń",
       "kr_sha256": "5e8dc8be898565daf6c5b59f6cf6b9a483328b11613ed6651cb3673d45508d29",
       "en_sha256": "69aad7f65d32102e13d411b3fe37c3cf3b1df6d74c1f4b54e33db54fba4d2d30",
       "origin": "ai"
@@ -9199,7 +9199,7 @@
       "origin": "ai"
     },
     "dataList[id=1110203].levelList[level=3].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[CriticalOnSucceedAttack] Podnosi pierwszy Próg Oszołomienia o 20% zadanych obrażeń",
+      "pl": "[CriticalOnSucceedAttack] Podnosi pierwszy Próg Przełamania o 20% zadanych obrażeń",
       "kr_sha256": "a715b02a638fd90ee707db399ad67e6eb36299996f2048d50939f0b0b6a21657",
       "en_sha256": "381390f438bca74e5fd3a0c3b3bc47b2903d153f581fc4be122c278e66996417",
       "origin": "ai"
@@ -9217,7 +9217,7 @@
       "origin": "ai"
     },
     "dataList[id=1110203].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[CriticalOnSucceedAttack] Podnosi pierwszy Próg Oszołomienia o 20% zadanych obrażeń",
+      "pl": "[CriticalOnSucceedAttack] Podnosi pierwszy Próg Przełamania o 20% zadanych obrażeń",
       "kr_sha256": "a715b02a638fd90ee707db399ad67e6eb36299996f2048d50939f0b0b6a21657",
       "en_sha256": "381390f438bca74e5fd3a0c3b3bc47b2903d153f581fc4be122c278e66996417",
       "origin": "ai"
@@ -10447,7 +10447,7 @@
       "origin": "ai"
     },
     "dataList[id=1120503].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Jeżeli cel jest Ogłuszony, zadaje +10% obrażeń",
+      "pl": "[OnSucceedAttack] Jeżeli cel jest Przełamany, zadaje +10% obrażeń",
       "kr_sha256": "06b1009789f1b1acaaa9baeff1977567bb753387d4c1015dcb582ae804b376dd",
       "en_sha256": "21897908d49b26e06836069b235b7b5650d86f21b78c2e6b92d720544d5831a2",
       "origin": "ai"
@@ -10459,7 +10459,7 @@
       "origin": "ai"
     },
     "dataList[id=1120503].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Jeżeli cel jest Ogłuszony, zadaje +10% obrażeń",
+      "pl": "[OnSucceedAttack] Jeżeli cel jest Przełamany, zadaje +10% obrażeń",
       "kr_sha256": "06b1009789f1b1acaaa9baeff1977567bb753387d4c1015dcb582ae804b376dd",
       "en_sha256": "21897908d49b26e06836069b235b7b5650d86f21b78c2e6b92d720544d5831a2",
       "origin": "ai"
@@ -10483,7 +10483,7 @@
       "origin": "ai"
     },
     "dataList[id=1120503].levelList[level=4].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Jeżeli cel jest Ogłuszony, zadaje +10% obrażeń",
+      "pl": "[OnSucceedAttack] Jeżeli cel jest Przełamany, zadaje +10% obrażeń",
       "kr_sha256": "06b1009789f1b1acaaa9baeff1977567bb753387d4c1015dcb582ae804b376dd",
       "en_sha256": "21897908d49b26e06836069b235b7b5650d86f21b78c2e6b92d720544d5831a2",
       "origin": "ai"
@@ -10501,7 +10501,7 @@
       "origin": "ai"
     },
     "dataList[id=1120503].levelList[level=4].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Jeżeli cel jest Ogłuszony, zadaje +10% obrażeń",
+      "pl": "[OnSucceedAttack] Jeżeli cel jest Przełamany, zadaje +10% obrażeń",
       "kr_sha256": "06b1009789f1b1acaaa9baeff1977567bb753387d4c1015dcb582ae804b376dd",
       "en_sha256": "21897908d49b26e06836069b235b7b5650d86f21b78c2e6b92d720544d5831a2",
       "origin": "ai"
@@ -10531,133 +10531,133 @@
       "origin": "ai"
     },
     "dataList[id=1].levelList[level=1].desc": {
-      "pl": "(ulepszenie 1) — opis] Po wygranej w starciu obniża własny Próg Oszołomienia",
+      "pl": "Po wygranej w starciu obniża własny Próg Przełamania",
       "kr_sha256": "8ff4fc55b6c866309e49944e3d69b3577af960f15cdeda44174b64b85747673e",
       "en_sha256": "2958ee028ae3009e1f515912df8e60e3a34194e9002905081afded4032735edb",
       "origin": "ai"
     },
     "dataList[id=1].levelList[level=1].name": {
-      "pl": "(ulepszenie 1) — nazwa] Unik",
+      "pl": "Unik",
       "kr_sha256": "36ef7ada0ab2d08d5368ed6d46474882fa1cbad2847f0823b82be92924a17c21",
       "en_sha256": "53e75daf07ad06bd061504213f73a96169e4ef57d29831d888bf4c38187e2824",
       "origin": "ai"
     },
     "dataList[id=2].levelList[level=1].desc": {
-      "pl": "(ulepszenie 1) — opis] Stosowana przy otrzymaniu ataku bez kontr",
+      "pl": "Stosowana przy otrzymaniu ataku bez kontr",
       "kr_sha256": "7fa53ef9f6cb7c58de95af31b898b4a57c24578936d77dd1e1220ba756325dbd",
       "en_sha256": "384f66f189d1409cda84f31181d054d49353388ef8e839cac17907659a6110db",
       "origin": "ai"
     },
     "dataList[id=2].levelList[level=1].name": {
-      "pl": "(ulepszenie 1) — nazwa] Kontra",
+      "pl": "Kontra",
       "kr_sha256": "3690acde30b8feb284afac918def49647698c65cc98ef2849e7bad69341fec13",
       "en_sha256": "a78cfdf4acfc294235d591aeb71a207048d6733d3019b68d69647b8c55d45d33",
       "origin": "ai"
     },
     "dataList[id=999901].levelList[level=1].desc": {
-      "pl": "(ulepszenie 1) — opis] Poza Obserwacją",
+      "pl": "Poza Obserwacją",
       "kr_sha256": "951c9d16809cf92d32b88dc2cbce773fdef4c5ed8a3910e0cc815f79a4632c03",
       "en_sha256": "6b44386458058547b28e7a36d6452b43243e9616e57458fb135f2793e04e7045",
       "origin": "ai"
     },
     "dataList[id=999901].levelList[level=1].name": {
-      "pl": "(ulepszenie 1) — nazwa] Rozżarzony Cios",
+      "pl": "Rozżarzony Cios",
       "kr_sha256": "6f33aaed19a1e2260072ddd9e02e14d39c90af567e77d0eb2cdd7aae70255cf8",
       "en_sha256": "92907d1f01a6a92d2628551937fde0d1806ca67d1d48a0156b3cf9ea91e5b21d",
       "origin": "ai"
     },
     "dataList[id=999902].levelList[level=1].desc": {
-      "pl": "(ulepszenie 1) — opis] Poza Obserwacją",
+      "pl": "Poza Obserwacją",
       "kr_sha256": "951c9d16809cf92d32b88dc2cbce773fdef4c5ed8a3910e0cc815f79a4632c03",
       "en_sha256": "6b44386458058547b28e7a36d6452b43243e9616e57458fb135f2793e04e7045",
       "origin": "ai"
     },
     "dataList[id=999902].levelList[level=1].name": {
-      "pl": "(ulepszenie 1) — nazwa] Płonące Nacięcie",
+      "pl": "Płonące Nacięcie",
       "kr_sha256": "0c0c1697a8150fc8db91baa917ccb92562c15188cf472234da782988f039d014",
       "en_sha256": "5da7117b42cf721c222e1882084c8ac7d81ad65fe571f5302ab750dbb258feb9",
       "origin": "ai"
     },
     "dataList[id=999903].levelList[level=1].desc": {
-      "pl": "(ulepszenie 1) — opis] Poza Obserwacją",
+      "pl": "Poza Obserwacją",
       "kr_sha256": "951c9d16809cf92d32b88dc2cbce773fdef4c5ed8a3910e0cc815f79a4632c03",
       "en_sha256": "6b44386458058547b28e7a36d6452b43243e9616e57458fb135f2793e04e7045",
       "origin": "ai"
     },
     "dataList[id=999903].levelList[level=1].name": {
-      "pl": "(ulepszenie 1) — nazwa] Za Prądem",
+      "pl": "Za Prądem",
       "kr_sha256": "54aa92243d1316f1979e678bc7b491cc8fe3c07693fca7e4a470bfdf439abdab",
       "en_sha256": "66e9de55d5a00ead6a3190437cd32b882a3744643abbee29f984fb709f52c2ff",
       "origin": "ai"
     },
     "dataList[id=999904].levelList[level=1].desc": {
-      "pl": "(ulepszenie 1) — opis] Poza Obserwacją",
+      "pl": "Poza Obserwacją",
       "kr_sha256": "951c9d16809cf92d32b88dc2cbce773fdef4c5ed8a3910e0cc815f79a4632c03",
       "en_sha256": "6b44386458058547b28e7a36d6452b43243e9616e57458fb135f2793e04e7045",
       "origin": "ai"
     },
     "dataList[id=999904].levelList[level=1].name": {
-      "pl": "(ulepszenie 1) — nazwa] Otworzę Drogę",
+      "pl": "Otworzę Drogę",
       "kr_sha256": "9c56f887a1ef654b1d8728b3859b37985b380b4cb3d5729e724f1bdfb71f4281",
       "en_sha256": "a28955f0f2a1595e5a62e9ab4c680b03b3acc5f408ff2bf0229e22d14e0e9197",
       "origin": "ai"
     },
     "dataList[id=999905].levelList[level=1].desc": {
-      "pl": "(ulepszenie 1) — opis] Poza Obserwacją",
+      "pl": "Poza Obserwacją",
       "kr_sha256": "951c9d16809cf92d32b88dc2cbce773fdef4c5ed8a3910e0cc815f79a4632c03",
       "en_sha256": "6b44386458058547b28e7a36d6452b43243e9616e57458fb135f2793e04e7045",
       "origin": "ai"
     },
     "dataList[id=999905].levelList[level=1].name": {
-      "pl": "(ulepszenie 1) — nazwa] Milczenie",
+      "pl": "Milczenie",
       "kr_sha256": "f0ad8b3e578827012a07a8fd5dd1ace7bf3f55ecaf20eacf0c78d1653843a812",
       "en_sha256": "6c61fe498281f4216fd03973936e6f88b0142654174538f4eb41987dfc4c965a",
       "origin": "ai"
     },
     "dataList[id=999906].levelList[level=1].desc": {
-      "pl": "(ulepszenie 1) — opis] Poza Obserwacją",
+      "pl": "Poza Obserwacją",
       "kr_sha256": "951c9d16809cf92d32b88dc2cbce773fdef4c5ed8a3910e0cc815f79a4632c03",
       "en_sha256": "6b44386458058547b28e7a36d6452b43243e9616e57458fb135f2793e04e7045",
       "origin": "ai"
     },
     "dataList[id=999906].levelList[level=1].name": {
-      "pl": "(ulepszenie 1) — nazwa] ?",
+      "pl": "?",
       "kr_sha256": "8a8de823d5ed3e12746a62ef169bcf372be0ca44f0a1236abc35df05d96928e1",
       "en_sha256": "8a8de823d5ed3e12746a62ef169bcf372be0ca44f0a1236abc35df05d96928e1",
       "origin": "ai"
     },
     "dataList[id=999907].levelList[level=1].desc": {
-      "pl": "(ulepszenie 1) — opis] Poza Obserwacją",
+      "pl": "Poza Obserwacją",
       "kr_sha256": "951c9d16809cf92d32b88dc2cbce773fdef4c5ed8a3910e0cc815f79a4632c03",
       "en_sha256": "6b44386458058547b28e7a36d6452b43243e9616e57458fb135f2793e04e7045",
       "origin": "ai"
     },
     "dataList[id=999907].levelList[level=1].name": {
-      "pl": "(ulepszenie 1) — nazwa] ?",
+      "pl": "?",
       "kr_sha256": "8a8de823d5ed3e12746a62ef169bcf372be0ca44f0a1236abc35df05d96928e1",
       "en_sha256": "8a8de823d5ed3e12746a62ef169bcf372be0ca44f0a1236abc35df05d96928e1",
       "origin": "ai"
     },
     "dataList[id=999908].levelList[level=1].desc": {
-      "pl": "(ulepszenie 1) — opis] Poza Obserwacją",
+      "pl": "Poza Obserwacją",
       "kr_sha256": "951c9d16809cf92d32b88dc2cbce773fdef4c5ed8a3910e0cc815f79a4632c03",
       "en_sha256": "6b44386458058547b28e7a36d6452b43243e9616e57458fb135f2793e04e7045",
       "origin": "ai"
     },
     "dataList[id=999908].levelList[level=1].name": {
-      "pl": "(ulepszenie 1) — nazwa] ?",
+      "pl": "?",
       "kr_sha256": "8a8de823d5ed3e12746a62ef169bcf372be0ca44f0a1236abc35df05d96928e1",
       "en_sha256": "8a8de823d5ed3e12746a62ef169bcf372be0ca44f0a1236abc35df05d96928e1",
       "origin": "ai"
     },
     "dataList[id=999909].levelList[level=1].desc": {
-      "pl": "(ulepszenie 1) — opis] Poza Obserwacją",
+      "pl": "Poza Obserwacją",
       "kr_sha256": "951c9d16809cf92d32b88dc2cbce773fdef4c5ed8a3910e0cc815f79a4632c03",
       "en_sha256": "6b44386458058547b28e7a36d6452b43243e9616e57458fb135f2793e04e7045",
       "origin": "ai"
     },
     "dataList[id=999909].levelList[level=1].name": {
-      "pl": "(ulepszenie 1) — nazwa] ?",
+      "pl": "?",
       "kr_sha256": "8a8de823d5ed3e12746a62ef169bcf372be0ca44f0a1236abc35df05d96928e1",
       "en_sha256": "8a8de823d5ed3e12746a62ef169bcf372be0ca44f0a1236abc35df05d96928e1",
       "origin": "ai"

@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=136601].desc": {
-      "pl": "przy pojawieniu się zyskuje 1~3 [RunHallway]\nna początku tury, przy 0 [RunHallway], używa Umiejętności „Herd Migration\"\n(jeżeli jednostka jest Oszołamiona, dochodzi do siebie z Oszołamienia przy aktywacji tego efektu)\n\njeżeli na polu bitwy jest „BunBun\", ta pasywka nie aktywuje się",
+      "pl": "przy pojawieniu się zyskuje 1~3 [RunHallway]\nna początku tury, przy 0 [RunHallway], używa Umiejętności „Herd Migration\"\n(jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)\n\njeżeli na polu bitwy jest „BunBun\", ta pasywka nie aktywuje się",
       "kr_sha256": "1de0d690eaf8551718245925e08f21c55c3a378ee5a12a411889958e15ec87a8",
       "en_sha256": "b3b3dbcba1c71bc74bc0b581723900a0626765da5ab0bef4f0108b09bc1a2c28",
       "origin": "ai"
@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=136901].desc": {
-      "pl": "na początku walki zyskuje 3 [RunHallway]\nna początku tury, przy 0 [RunHallway], używa Umiejętności „Herd Migration\"\n(jeżeli jednostka jest Oszołamiona, dochodzi do siebie z Oszołamienia przy aktywacji tego efektu)\n\njeżeli na polu bitwy nie pozostał żaden „BongBong\" poza „BongBongami przywołanymi przez tę jednostkę\", efekty Umiejętności „Herd Migration\" nie aktywują się, a jednostka zyskuje 3 [RunHallway] w następnej turze",
+      "pl": "na początku walki zyskuje 3 [RunHallway]\nna początku tury, przy 0 [RunHallway], używa Umiejętności „Herd Migration\"\n(jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)\n\njeżeli na polu bitwy nie pozostał żaden „BongBong\" poza „BongBongami przywołanymi przez tę jednostkę\", efekty Umiejętności „Herd Migration\" nie aktywują się, a jednostka zyskuje 3 [RunHallway] w następnej turze",
       "kr_sha256": "42e97f5bffac335b7ba0aa4a38b4786c1dffc66d556cc496dc6b99bdc2b9ada1",
       "en_sha256": "c4ea49142a76a615e9b121a11bb92e22be61db49249830f92ef8140e55295b7e",
       "origin": "ai"

@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=146602].desc": {
-      "pl": "wzorzec [RougeThreeCocoon]\n\nusuwa [RougeThreeNormal] z tej jednostki. Zyskuje 1 [RougeThreeCocoon] i 500 [RougeThreeCocoonShield]\n\n<color=#ff6000><mark=#ff000040><b><u>przy trafieniu zyskuje [RougeThreeCocoonHit]</u></b></mark></color>\nprzy 0 [RougeThreeCocoonShield] lub 3 [RougeThreeCocoon] traci 20 SP i kończy turę. Następnie wchodzi w następnej turze we wzorzec [RougeThreeNormal] i na resztę tej walki zyskuje 1 [AttackDmgUp] (jeżeli ta jednostka jest Oszołamiona, dochodzi do siebie)",
+      "pl": "wzorzec [RougeThreeCocoon]\n\nusuwa [RougeThreeNormal] z tej jednostki. Zyskuje 1 [RougeThreeCocoon] i 500 [RougeThreeCocoonShield]\n\n<color=#ff6000><mark=#ff000040><b><u>przy trafieniu zyskuje [RougeThreeCocoonHit]</u></b></mark></color>\nprzy 0 [RougeThreeCocoonShield] lub 3 [RougeThreeCocoon] traci 20 SP i kończy turę. Następnie wchodzi w następnej turze we wzorzec [RougeThreeNormal] i na resztę tej walki zyskuje 1 [AttackDmgUp] (jeżeli ta jednostka jest Przełamana, dochodzi do siebie)",
       "kr_sha256": "96ac71701fcb06cd375633e128667b030a8c4db5edcaa785907f7a755c78fceb",
       "en_sha256": "ee91a45f5ecb99a9bec73560aa32a8b1401b0caf8c30beee98460f7923f2879e",
       "origin": "ai"
@@ -109,7 +109,7 @@
       "origin": "ai"
     },
     "dataList[id=147402].desc": {
-      "pl": "<color=#ff6000><mark=#ff000040><b><u>jeżeli ta jednostka ma [SapsareeCooking], używa na samym końcu tury Umiejętności „Aah! I'm on lunch break, you hear?”</u></b></mark></color>\n(nie uruchamia się, jeżeli wszystkie inne cele zostały pokonane albo ta jednostka jest Oszołamiona)\nKoniec tury: jeżeli ta jednostka nie użyła Umiejętności „Aah! I'm on lunch break, you hear?”, zyskuje 1 [SapsareeHungry]",
+      "pl": "<color=#ff6000><mark=#ff000040><b><u>jeżeli ta jednostka ma [SapsareeCooking], używa na samym końcu tury Umiejętności „Aah! I'm on lunch break, you hear?”</u></b></mark></color>\n(nie uruchamia się, jeżeli wszystkie inne cele zostały pokonane albo ta jednostka jest Przełamana)\nKoniec tury: jeżeli ta jednostka nie użyła Umiejętności „Aah! I'm on lunch break, you hear?”, zyskuje 1 [SapsareeHungry]",
       "kr_sha256": "a54ba51fbe3e538ec6ad955a2c458982d6cc2d2c40b53165d7e6c1c432a04e2f",
       "en_sha256": "f33711d1cb1267b10384e5749dfe047b2bfe24217e2a4dfb543f6c7adcf88edf",
       "origin": "ai"
@@ -127,7 +127,7 @@
       "origin": "ai"
     },
     "dataList[id=147403].desc": {
-      "pl": "co 4 tury używa potężnej Umiejętności Obżarstwa\n(jeżeli efekt nie mógł się uruchomić przez Oszołamienie, uruchamia się w następnej turze)\n- Koniec tury: przy 5+ [SapsareeYammi] używa w następnej turze potężnej Umiejętności Obżarstwa\n\nKoniec tury: przy 3+ [SapsareeHungry] używa w następnej turze potężnej Umiejętności Gniewu",
+      "pl": "co 4 tury używa potężnej Umiejętności Obżarstwa\n(jeżeli efekt nie mógł się uruchomić przez Przełamanie, uruchamia się w następnej turze)\n- Koniec tury: przy 5+ [SapsareeYammi] używa w następnej turze potężnej Umiejętności Obżarstwa\n\nKoniec tury: przy 3+ [SapsareeHungry] używa w następnej turze potężnej Umiejętności Gniewu",
       "kr_sha256": "4e772a784874b827f683a40dff6a087a9c3a8bf315afbc34a446c94baf73f4d6",
       "en_sha256": "75a213c861b33b9f55f713eb77a364de6f4c7d5ad3d117098156bb6138c23ec3",
       "origin": "ai"
@@ -307,7 +307,7 @@
       "origin": "ai"
     },
     "dataList[id=148201].desc": {
-      "pl": "Na początku etapu: zyskuje 3 [NoirBindArmor]\n\nPoczątek tury: zyskuje Tarczę równą (Stosy [NoirBindArmor])% Maks. HP tej jednostki (chyba że jest Oszołamiona)",
+      "pl": "Na początku etapu: zyskuje 3 [NoirBindArmor]\n\nPoczątek tury: zyskuje Tarczę równą (Stosy [NoirBindArmor])% Maks. HP tej jednostki (chyba że jest Przełamana)",
       "kr_sha256": "1af5ab6f09592b1a326c4badbc3271960ffc0b4c729b571f2e071173c6d742cd",
       "en_sha256": "01f1e823c31fbad878f1a7b79d61eaa0d377b0126c71d9ee282444c648cb5945",
       "origin": "ai"
@@ -379,7 +379,7 @@
       "origin": "ai"
     },
     "dataList[id=148301].desc": {
-      "pl": "Na początku etapu: zyskuje 30 [NoirSuit]\n\nPoczątek tury: zyskuje Tarczę równą (Stosy [NoirSuit] / 5)% Maks. HP tej jednostki (chyba że jest Oszołamiona)",
+      "pl": "Na początku etapu: zyskuje 30 [NoirSuit]\n\nPoczątek tury: zyskuje Tarczę równą (Stosy [NoirSuit] / 5)% Maks. HP tej jednostki (chyba że jest Przełamana)",
       "kr_sha256": "a404ed532ba688ace29a4ab80c52d050495f45b5f04f0d6255544461bd8a6224",
       "en_sha256": "7dd227f7ef4ce8d85eb5229efd14aa0572ab8ef905f4f96a8d5c9ce50622fe31",
       "origin": "ai"
@@ -415,7 +415,7 @@
       "origin": "ai"
     },
     "dataList[id=148303].desc": {
-      "pl": "Początek tury: jeżeli ta jednostka ma [Realisation], zamiast „Single Kick” stosuje „Single Kick - Couture Multiple”\n\nprzy wywołaniu [VibrationExplosion] podniesienie Progu Oszołomienia przez [VibrationExplosion] zwiększa się o 20%\n- przy 12+ Licznika [ChargeNoir] wywołując [VibrationExplosion] zużywa 1 Licznika [ChargeNoir] tej jednostki, a podniesienie Progu Oszołomienia przez [VibrationExplosion] zwiększa się zamiast tego o 40% (na każdego celu)\n\njeżeli przy wywołaniu [VibrationExplosion] cel nie ma Progu Oszołomienia, zadaje obrażenia stałe równe Stosom [DefenseUp] tej jednostki (maks. 20)",
+      "pl": "Początek tury: jeżeli ta jednostka ma [Realisation], zamiast „Single Kick” stosuje „Single Kick - Couture Multiple”\n\nprzy wywołaniu [VibrationExplosion] podniesienie Progu Przełamania przez [VibrationExplosion] zwiększa się o 20%\n- przy 12+ Licznika [ChargeNoir] wywołując [VibrationExplosion] zużywa 1 Licznika [ChargeNoir] tej jednostki, a podniesienie Progu Przełamania przez [VibrationExplosion] zwiększa się zamiast tego o 40% (na każdego celu)\n\njeżeli przy wywołaniu [VibrationExplosion] cel nie ma Progu Przełamania, zadaje obrażenia stałe równe Stosom [DefenseUp] tej jednostki (maks. 20)",
       "kr_sha256": "bea8e6643a624b8eae71413fda3a18f61c8043075d1c9c7075045b44acfa6347",
       "en_sha256": "bf4dec6b87e054c59fbecbc0c96848a5886ead3906ece1de20ca0386a2bdee61",
       "origin": "ai"
@@ -469,7 +469,7 @@
       "origin": "ai"
     },
     "dataList[id=148402].desc": {
-      "pl": "Początek tury: <color=#ff6000><mark=#ff000040><b><u>przy 15+ Licznika [ChargeRouge], jeżeli ta jednostka nie ma [Gourmandise], zużywa wszystkie Liczniki [ChargeRouge] tej jednostki i zyskuje [Gourmandise]</u></b></mark></color>\n\ndopóki ta jednostka ma [Gourmandise], zyskuje następujące efekty:\n- przy użyciu Umiejętności zyskuje 3 Licznika [Laceration]\n- przy trafieniu zyskuje 1 [Laceration]\n- przy trafieniu w którąś ze swoich Części zyskuje 1 [BuffetSick]\n- Po przegranej w Starciu zyskuje 3 [BuffetSick]\n- przy zabiciu celu mającego 3+ [BloodyMucus] generuje w następnej turze „Ripped Flesh of the Crimson God”\n- koniec walki: przywraca 3 SP za każdego wroga mającego [BloodyMucus]\n\nKoniec tury: <color=#ff6000><mark=#ff000040><b><u>jeżeli suma [BuffetSick] tej jednostki wynosi 30+</u></b></mark></color> w momencie wygaśnięcia [Gourmandise], w następnej turze osłabia swoje wzorce i Oszołamia jednostki „Ripped Flesh of the Crimson God” na polu\n\n※ Stosy [BloodyMucus] można zmniejszyć przez: <color=#ff6000><mark=#ff000040><b><u>użycie Umiejętności E.G.O i Umiejętności obrony</u></b></mark></color>\n※ „Ripped Flesh of the Crimson God” zyskuje [DeterioratingBody] równe [BloodyMucus] pokonanego celu\n※ „Ripped Flesh of the Crimson God” mający [DeterioratingBody] nie zostaje pokonany\n※ na polu może powstać maks. 3 „Ripped Flesh of the Crimson God”",
+      "pl": "Początek tury: <color=#ff6000><mark=#ff000040><b><u>przy 15+ Licznika [ChargeRouge], jeżeli ta jednostka nie ma [Gourmandise], zużywa wszystkie Liczniki [ChargeRouge] tej jednostki i zyskuje [Gourmandise]</u></b></mark></color>\n\ndopóki ta jednostka ma [Gourmandise], zyskuje następujące efekty:\n- przy użyciu Umiejętności zyskuje 3 Licznika [Laceration]\n- przy trafieniu zyskuje 1 [Laceration]\n- przy trafieniu w którąś ze swoich Części zyskuje 1 [BuffetSick]\n- Po przegranej w Starciu zyskuje 3 [BuffetSick]\n- przy zabiciu celu mającego 3+ [BloodyMucus] generuje w następnej turze „Ripped Flesh of the Crimson God”\n- koniec walki: przywraca 3 SP za każdego wroga mającego [BloodyMucus]\n\nKoniec tury: <color=#ff6000><mark=#ff000040><b><u>jeżeli suma [BuffetSick] tej jednostki wynosi 30+</u></b></mark></color> w momencie wygaśnięcia [Gourmandise], w następnej turze osłabia swoje wzorce i Przełamuje jednostki „Ripped Flesh of the Crimson God” na polu\n\n※ Stosy [BloodyMucus] można zmniejszyć przez: <color=#ff6000><mark=#ff000040><b><u>użycie Umiejętności E.G.O i Umiejętności obrony</u></b></mark></color>\n※ „Ripped Flesh of the Crimson God” zyskuje [DeterioratingBody] równe [BloodyMucus] pokonanego celu\n※ „Ripped Flesh of the Crimson God” mający [DeterioratingBody] nie zostaje pokonany\n※ na polu może powstać maks. 3 „Ripped Flesh of the Crimson God”",
       "kr_sha256": "89c25724c848dc96f413ab8a550c20f072a93f26d4b13fa01cbdfdf0abdce76a",
       "en_sha256": "3767f8afba4dc5b8b42fa86b06805410e1b5d2538a03cb99e5c22f3b678a2ec6",
       "origin": "ai"
@@ -505,7 +505,7 @@
       "origin": "ai"
     },
     "dataList[id=148404].desc": {
-      "pl": "Początek tury: zyskuje 1 [SavePlacenta] i nakłada 5 [Protection] na Część Lifecord\njeżeli ta jednostka ma [Gourmandise] albo jest Oszołamiona, ta pasywka się nie uruchamia",
+      "pl": "Początek tury: zyskuje 1 [SavePlacenta] i nakłada 5 [Protection] na Część Lifecord\njeżeli ta jednostka ma [Gourmandise] albo jest Przełamana, ta pasywka się nie uruchamia",
       "kr_sha256": "d5ea7ee4499f6522f5de8e5ed3105939b4889636bd2b9fa42a56d0a3e9622eea",
       "en_sha256": "fd2e97759961848037b5ce7d9462a2c198c7e5bf87f374a9c8079f6505f2b83f",
       "origin": "ai"
@@ -559,7 +559,7 @@
       "origin": "ai"
     },
     "dataList[id=149201].desc": {
-      "pl": "Na początku etapu: zyskuje 5 [NoirBindArmor]\n\nPoczątek tury: zyskuje Tarczę równą (Stosy [NoirBindArmor] / 2)% Maks. HP tej jednostki\n\ngdy staje się Oszołamiona, traci wszystkie [NoirBindArmor]\nPoczątek tury: gdy ta jednostka dochodzi do siebie po Oszołamieniu, zyskuje 5 [NoirBindArmor]",
+      "pl": "Na początku etapu: zyskuje 5 [NoirBindArmor]\n\nPoczątek tury: zyskuje Tarczę równą (Stosy [NoirBindArmor] / 2)% Maks. HP tej jednostki\n\ngdy staje się Przełamana, traci wszystkie [NoirBindArmor]\nPoczątek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [NoirBindArmor]",
       "kr_sha256": "bf0e1ca8dc8d761e3da16b6bd874fd212fae0a93bb808ad8d9af3577ee22e331",
       "en_sha256": "9656d39efe5094c6b4915be8f5488159fdc8836790176725eb85cf54660a0c9f",
       "origin": "ai"
@@ -727,7 +727,7 @@
       "origin": "ai"
     },
     "dataList[id=149603].desc": {
-      "pl": "„Cry of the Cocoon” słychać w turach będących wielokrotnością 3\nod wejścia do Fazy 2 „Cry of the Cocoon” słychać w każdej turze\n\nw turze, w której słychać „Cry of the Cocoon”, ta jednostka jest odporna na stan unieruchomienia\n\njeżeli HP tej jednostki spadnie poniżej jej Progu Oszołomienia, zyskuje w następnej turze 2 [Vulnerable]",
+      "pl": "„Cry of the Cocoon” słychać w turach będących wielokrotnością 3\nod wejścia do Fazy 2 „Cry of the Cocoon” słychać w każdej turze\n\nw turze, w której słychać „Cry of the Cocoon”, ta jednostka jest odporna na stan unieruchomienia\n\njeżeli HP tej jednostki spadnie poniżej jej Progu Przełamania, zyskuje w następnej turze 2 [Vulnerable]",
       "kr_sha256": "f083c510a46253b7f9de93dcca334425b340129e98493b34db6683f43db94491",
       "en_sha256": "7f82e89d6ca8865127f29fbe78dfb900e5cb6053d75c3887698602df36d506fc",
       "origin": "ai"

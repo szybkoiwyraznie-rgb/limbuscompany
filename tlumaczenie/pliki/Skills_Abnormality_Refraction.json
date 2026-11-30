@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=851004].levelList[level=1].name": {
-      "pl": "Nawał Posępności",
+      "pl": "Nawał Przygnębienia",
       "kr_sha256": "76bd82c58ab23277bc45ec321f9597360e361176f5cb21b86a167aacbd5b796f",
       "en_sha256": "a8890096ad704c3848bcd0d5dd387a5509a5ad515468bb4a5100c466546c5e87",
       "origin": "ai"
@@ -247,7 +247,7 @@
       "origin": "ai"
     },
     "dataList[id=851906].levelList[level=1].desc": {
-      "pl": "w następnej turze przechodzi w stan Oszołamienia",
+      "pl": "w następnej turze przechodzi w stan Przełamania",
       "kr_sha256": "2cf0882290632f94501d07ba2d476580e13aed9faa90d2972fb2679498825f27",
       "en_sha256": "75638053c8445709cfceb641f6a1c65b6394db890a7b43e63c960ef1555ed235",
       "origin": "ai"

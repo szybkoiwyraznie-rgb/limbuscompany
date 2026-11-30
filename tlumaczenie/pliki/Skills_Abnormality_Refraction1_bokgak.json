@@ -535,7 +535,7 @@
       "origin": "ai"
     },
     "dataList[id=950903].levelList[level=1].desc": {
-      "pl": "[OnSucceedEvade] obniża swój Próg Oszołomienia o 5; zadaje 5 obrażeń Poczytalności",
+      "pl": "[OnSucceedEvade] obniża swój Próg Przełamania o 5; zadaje 5 obrażeń Poczytalności",
       "kr_sha256": "103bedf99fa23d04d585e139e9c19a097284de0c8d6b14c6985cc504261df3d2",
       "en_sha256": "384cea24d1a4b301843a912a5fbcfef8c3885b1a3982c5167c53cbcaa58370e9",
       "origin": "ai"
@@ -589,7 +589,7 @@
       "origin": "ai"
     },
     "dataList[id=950906].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttackHead] obniża swój Próg Oszołomienia o 50% zadanych obrażeń",
+      "pl": "[OnSucceedAttackHead] obniża swój Próg Przełamania o 50% zadanych obrażeń",
       "kr_sha256": "99af287784ad5a84c8f6603d3a1401702b3e86b0ef1a7f9a8daa53cf9fedc7c9",
       "en_sha256": "12c1c8246960ce0cdfaef1810014fdd9fa41b1088b9e6764b37a1f0ab285074c",
       "origin": "ai"
@@ -601,7 +601,7 @@
       "origin": "ai"
     },
     "dataList[id=950906].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttackHead] obniża swój Próg Oszołomienia o 50% zadanych obrażeń",
+      "pl": "[OnSucceedAttackHead] obniża swój Próg Przełamania o 50% zadanych obrażeń",
       "kr_sha256": "99af287784ad5a84c8f6603d3a1401702b3e86b0ef1a7f9a8daa53cf9fedc7c9",
       "en_sha256": "12c1c8246960ce0cdfaef1810014fdd9fa41b1088b9e6764b37a1f0ab285074c",
       "origin": "ai"
@@ -613,7 +613,7 @@
       "origin": "ai"
     },
     "dataList[id=950906].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttackHead] obniża swój Próg Oszołomienia o 50% zadanych obrażeń",
+      "pl": "[OnSucceedAttackHead] obniża swój Próg Przełamania o 50% zadanych obrażeń",
       "kr_sha256": "99af287784ad5a84c8f6603d3a1401702b3e86b0ef1a7f9a8daa53cf9fedc7c9",
       "en_sha256": "12c1c8246960ce0cdfaef1810014fdd9fa41b1088b9e6764b37a1f0ab285074c",
       "origin": "ai"
@@ -625,7 +625,7 @@
       "origin": "ai"
     },
     "dataList[id=950906].levelList[level=1].coinlist[#3].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttackHead] obniża swój Próg Oszołomienia o 50% zadanych obrażeń",
+      "pl": "[OnSucceedAttackHead] obniża swój Próg Przełamania o 50% zadanych obrażeń",
       "kr_sha256": "99af287784ad5a84c8f6603d3a1401702b3e86b0ef1a7f9a8daa53cf9fedc7c9",
       "en_sha256": "12c1c8246960ce0cdfaef1810014fdd9fa41b1088b9e6764b37a1f0ab285074c",
       "origin": "ai"
@@ -733,7 +733,7 @@
       "origin": "ai"
     },
     "dataList[id=951004].levelList[level=1].name": {
-      "pl": "Nawał Posępności",
+      "pl": "Nawał Przygnębienia",
       "kr_sha256": "76bd82c58ab23277bc45ec321f9597360e361176f5cb21b86a167aacbd5b796f",
       "en_sha256": "a8890096ad704c3848bcd0d5dd387a5509a5ad515468bb4a5100c466546c5e87",
       "origin": "ai"
@@ -1219,7 +1219,7 @@
       "origin": "ai"
     },
     "dataList[id=951705].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel ma 5+ [Nail], Oszołamuje cel.",
+      "pl": "[OnSucceedAttack] jeżeli cel ma 5+ [Nail], Przełamuje cel.",
       "kr_sha256": "caccf888618263ee272442a7da8c03b4a23d6939d699953ce859b98a6eb41505",
       "en_sha256": "e9a8566046a00495c428751ae647591edd80d34381da9b8839ac85bd1bea646c",
       "origin": "ai"
@@ -1345,7 +1345,7 @@
       "origin": "ai"
     },
     "dataList[id=951804].levelList[level=1].desc": {
-      "pl": "[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Oszołamują celu",
+      "pl": "[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Przełamują celu",
       "kr_sha256": "d03bdb97c965344f6cf7e8eac453f1f22d1687c279c4657e5d84569dd62fd066",
       "en_sha256": "a0eb4f4d8439c96f11855aa0d7b7c493331a38ecf7efad46941495230ca0365e",
       "origin": "ai"
@@ -1375,7 +1375,7 @@
       "origin": "ai"
     },
     "dataList[id=951805].levelList[level=1].desc": {
-      "pl": "[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Oszołamują celu",
+      "pl": "[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Przełamują celu",
       "kr_sha256": "d03bdb97c965344f6cf7e8eac453f1f22d1687c279c4657e5d84569dd62fd066",
       "en_sha256": "a0eb4f4d8439c96f11855aa0d7b7c493331a38ecf7efad46941495230ca0365e",
       "origin": "ai"
@@ -1447,7 +1447,7 @@
       "origin": "ai"
     },
     "dataList[id=951808].levelList[level=1].desc": {
-      "pl": "[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Oszołamują celu",
+      "pl": "[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Przełamują celu",
       "kr_sha256": "d03bdb97c965344f6cf7e8eac453f1f22d1687c279c4657e5d84569dd62fd066",
       "en_sha256": "a0eb4f4d8439c96f11855aa0d7b7c493331a38ecf7efad46941495230ca0365e",
       "origin": "ai"
@@ -1549,7 +1549,7 @@
       "origin": "ai"
     },
     "dataList[id=951906].levelList[level=1].desc": {
-      "pl": "[WhenUse] w następnej turze przechodzi w stan Oszołamienia",
+      "pl": "[WhenUse] w następnej turze przechodzi w stan Przełamania",
       "kr_sha256": "d09eb6d6663f829225c1ec08ef4ecbf714e933d9cac8b4050d83cd8ff6bfa7da",
       "en_sha256": "66d1a99faa9139080f5a085274ca4353d220155556e408c01e2a8745ae06c424",
       "origin": "ai"
@@ -1561,7 +1561,7 @@
       "origin": "ai"
     },
     "dataList[id=951907].levelList[level=1].desc": {
-      "pl": "[WhenUse] zyskuje 5 [Protection]\n[WhenUse] zyskuje 10 [HitDamageUp] w następnej turze\n[EndBattle] jeżeli nie jest Oszołamiona, zyskuje 5 [Vulnerable] w następnej turze",
+      "pl": "[WhenUse] zyskuje 5 [Protection]\n[WhenUse] zyskuje 10 [HitDamageUp] w następnej turze\n[EndBattle] jeżeli nie jest Przełamana, zyskuje 5 [Vulnerable] w następnej turze",
       "kr_sha256": "87c25343b21547a670f9efe2a605f07d18d0fd253cc4202fda7f1eb85fde8c5c",
       "en_sha256": "5f0a5eb1dc46ed490047ef4472b4bbdf6b9d524a647887d106f1e1a05a60b9b8",
       "origin": "ai"
@@ -1669,7 +1669,7 @@
       "origin": "ai"
     },
     "dataList[id=952105].levelList[level=1].desc": {
-      "pl": "[DefeatDuel] zadaje o 50% mniej obrażeń, a te obrażenia nie Oszołamują celu",
+      "pl": "[DefeatDuel] zadaje o 50% mniej obrażeń, a te obrażenia nie Przełamują celu",
       "kr_sha256": "0d4ce42fdbbc8a5bb0316ceb1ade7e435aa3de1dc179c1536a8167f2b5387c51",
       "en_sha256": "e147d39a16386ecce5f870e2d5eba511a14ed6e52f57549c15f0fb29449c772a",
       "origin": "ai"
@@ -1699,7 +1699,7 @@
       "origin": "ai"
     },
     "dataList[id=952106].levelList[level=1].desc": {
-      "pl": "[DefeatDuel] zadaje o 50% mniej obrażeń, a te obrażenia nie Oszołamują celu",
+      "pl": "[DefeatDuel] zadaje o 50% mniej obrażeń, a te obrażenia nie Przełamują celu",
       "kr_sha256": "0d4ce42fdbbc8a5bb0316ceb1ade7e435aa3de1dc179c1536a8167f2b5387c51",
       "en_sha256": "e147d39a16386ecce5f870e2d5eba511a14ed6e52f57549c15f0fb29449c772a",
       "origin": "ai"
@@ -1759,7 +1759,7 @@
       "origin": "ai"
     },
     "dataList[id=952203].levelList[level=1].desc": {
-      "pl": "[WhenUse] jeżeli Poczytalność celu jest poniżej 0, Moc Bazowa +2\n[WhenUse] zyskuje 5 [AggressiveBokgak]\n[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Oszołamują celu",
+      "pl": "[WhenUse] jeżeli Poczytalność celu jest poniżej 0, Moc Bazowa +2\n[WhenUse] zyskuje 5 [AggressiveBokgak]\n[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Przełamują celu",
       "kr_sha256": "403ae3bd353e251722c925103cf352aeeb64242812b34a06301fe4d47c0e0abe",
       "en_sha256": "e6895d74f358d4b5b73d712c2bc566552468c966b91f4a393a60e204bf4aab10",
       "origin": "ai"
@@ -1843,7 +1843,7 @@
       "origin": "ai"
     },
     "dataList[id=952303].levelList[level=1].desc": {
-      "pl": "[WhenUse] jeżeli Poczytalność celu jest poniżej 0, Moc Bazowa +2\n[WhenUse] zyskuje 5 [AggressiveBokgak]\n[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Oszołamują celu",
+      "pl": "[WhenUse] jeżeli Poczytalność celu jest poniżej 0, Moc Bazowa +2\n[WhenUse] zyskuje 5 [AggressiveBokgak]\n[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Przełamują celu",
       "kr_sha256": "403ae3bd353e251722c925103cf352aeeb64242812b34a06301fe4d47c0e0abe",
       "en_sha256": "e6895d74f358d4b5b73d712c2bc566552468c966b91f4a393a60e204bf4aab10",
       "origin": "ai"
@@ -2185,7 +2185,7 @@
       "origin": "ai"
     },
     "dataList[id=952703].levelList[level=1].desc": {
-      "pl": "celuje w jednostkę z największym HP\n[WhenUse] jeżeli cel ma [Burst], Moc Monet +1\n[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Oszołamują celu",
+      "pl": "celuje w jednostkę z największym HP\n[WhenUse] jeżeli cel ma [Burst], Moc Monet +1\n[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Przełamują celu",
       "kr_sha256": "81105577f32b85b7ecaaa3335b33bda481ececcbe16fb123dffe9d576f42edd5",
       "en_sha256": "ccfbeb1a9c17c7917553b458c670c20e001beee1bc858e0b29689610730b10c3",
       "origin": "ai"
@@ -2299,7 +2299,7 @@
       "origin": "ai"
     },
     "dataList[id=952803].levelList[level=1].desc": {
-      "pl": "celuje w jednostkę z najniższym HP\n[WhenUse] jeżeli cel ma 3+ [Laceration], Moc Monet +1\n[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Oszołamują celu",
+      "pl": "celuje w jednostkę z najniższym HP\n[WhenUse] jeżeli cel ma 3+ [Laceration], Moc Monet +1\n[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Przełamują celu",
       "kr_sha256": "64a39dfebc9e35b8c94342ad5e2e0aafda21ff8bef05e56b172465c3a46e40d3",
       "en_sha256": "896f4ff2a6ac2808c13cc76a6b42e4e3059831797fccc79d8135f50f5f860cd6",
       "origin": "ai"
@@ -2419,7 +2419,7 @@
       "origin": "ai"
     },
     "dataList[id=952904].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] podnosi Próg Oszołomienia o 10",
+      "pl": "[OnSucceedAttack] podnosi Próg Przełamania o 10",
       "kr_sha256": "494723bb084268644220180700cb9c2806653fb4f35b2ca8fe105d13aff335ea",
       "en_sha256": "a3b38b17bf3be9cdbac97248759f4353bbc758a0b3ea2d7ed1aa4b668dbe4d19",
       "origin": "ai"
@@ -2491,7 +2491,7 @@
       "origin": "ai"
     },
     "dataList[id=952906].levelList[level=1].desc": {
-      "pl": "[WhenUse] jeżeli cel ma negatywny efekt, Moc Bazowa +3\n[WhenUse] traci 12 HP; zyskuje 5 [Laceration] w następnej turze\n[DefeatDuel] Moc Bazowa -5\n[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Oszołamują celu",
+      "pl": "[WhenUse] jeżeli cel ma negatywny efekt, Moc Bazowa +3\n[WhenUse] traci 12 HP; zyskuje 5 [Laceration] w następnej turze\n[DefeatDuel] Moc Bazowa -5\n[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Przełamują celu",
       "kr_sha256": "e664c9449afa2a2cf87dfb468294f8d9454d62cb166d6dff6f7b7d21d7d4a323",
       "en_sha256": "b34d01aa70d47108b6894e4d3531b4aa745ceaad742752904f7d342592b96bbd",
       "origin": "ai"
@@ -2659,13 +2659,13 @@
       "origin": "ai"
     },
     "dataList[id=953205].levelList[level=1].coinlist[#3].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel ma 5+ [Nail], Oszołamuje go i usuwa [Nail]",
+      "pl": "[OnSucceedAttack] jeżeli cel ma 5+ [Nail], Przełamuje go i usuwa [Nail]",
       "kr_sha256": "2f563308af720713b6405a10714ca9501669125d7a7b27ebebd2414106fc0890",
       "en_sha256": "ee1a69c25dca554f17bf0578beeeb82faec0f95b3f2af15417fd67f0a09c1ac7",
       "origin": "ai"
     },
     "dataList[id=953205].levelList[level=1].desc": {
-      "pl": "[WhenUse] jeżeli HP celu wynosi mniej niż 60%, Moc Bazowa +2\n[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Oszołamują celu",
+      "pl": "[WhenUse] jeżeli HP celu wynosi mniej niż 60%, Moc Bazowa +2\n[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Przełamują celu",
       "kr_sha256": "74323b1dc7e8f3cbbe656c4877804cb47bcf168bdb094cd414bc1c4588868a38",
       "en_sha256": "6ea3828f888cc47e5f5c7e7f5e1c382453e52df7d5633acfaed87814162230a4",
       "origin": "ai"
@@ -2677,13 +2677,13 @@
       "origin": "ai"
     },
     "dataList[id=953206].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Oszołamuje cel i nakłada 10 Wrażliwości w następnej turze",
+      "pl": "[OnSucceedAttack] Przełamuje cel i nakłada 10 Wrażliwości w następnej turze",
       "kr_sha256": "773424c176752a6a40675f302fc394dae37f194c6119da1b6c56b223a25187c0",
       "en_sha256": "65b5ff87198db03dd5d23712a594e650e76a0a2632597f986a8283a350b6d879",
       "origin": "ai"
     },
     "dataList[id=953206].levelList[level=1].desc": {
-      "pl": "[DefeatDuel] przechodzi w stan Oszołamienia",
+      "pl": "[DefeatDuel] przechodzi w stan Przełamania",
       "kr_sha256": "94e549298a25f1312ba666d123f287b0b92f023ee228ae37073e959e7c0afdbd",
       "en_sha256": "8e3a4e62e619603dfba744c2806a3e2f548647733800de9f196ca5615b9e0e7b",
       "origin": "ai"
@@ -2881,7 +2881,7 @@
       "origin": "ai"
     },
     "dataList[id=953306].levelList[level=1].desc": {
-      "pl": "[WhenUse] jeżeli cel ma 2+ rodzaje negatywnych efektów, Moc Bazowa +3\n[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Oszołamują celu",
+      "pl": "[WhenUse] jeżeli cel ma 2+ rodzaje negatywnych efektów, Moc Bazowa +3\n[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Przełamują celu",
       "kr_sha256": "31494f5bf2c0c5b4aa9d7684cfd6c66bad0dc0b58bb1dc3f332b9278c1babe87",
       "en_sha256": "e0ac759c84faf1a144e64162a304e83a5387900ef8d9d5626c5e5b751185cfcd",
       "origin": "ai"
@@ -2947,7 +2947,7 @@
       "origin": "ai"
     },
     "dataList[id=953307].levelList[level=1].desc": {
-      "pl": "[WhenUse] jeżeli cel ma negatywny efekt, Moc Monet +1\n[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Oszołamują celu",
+      "pl": "[WhenUse] jeżeli cel ma negatywny efekt, Moc Monet +1\n[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Przełamują celu",
       "kr_sha256": "8958dc78dc1ebd479b723731dbfde77670cbd822dd5632e93c71aa683491949e",
       "en_sha256": "90f7db9140e02c7554e66969338794435439090d0961b029510bd09ef2feaa89",
       "origin": "ai"
@@ -2977,7 +2977,7 @@
       "origin": "ai"
     },
     "dataList[id=953308].levelList[level=1].desc": {
-      "pl": "[WhenUse] jeżeli HP celu nie jest pełne, Moc Bazowa +2\n[WhenUse] jeżeli HP celu wynosi mniej niż 60%, zadaje +80% obrażeń\n[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Oszołamują celu",
+      "pl": "[WhenUse] jeżeli HP celu nie jest pełne, Moc Bazowa +2\n[WhenUse] jeżeli HP celu wynosi mniej niż 60%, zadaje +80% obrażeń\n[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Przełamują celu",
       "kr_sha256": "c278b9ace0ab5c8991829a2e4fe2d010b9c1006f486bef4886a342795e15afbd",
       "en_sha256": "85c95894965f6bc0ba791debb63df43f26fabd6d7bf7513f0504bb1ab8fc047b",
       "origin": "ai"
@@ -3007,7 +3007,7 @@
       "origin": "ai"
     },
     "dataList[id=953309].levelList[level=1].desc": {
-      "pl": "[WhenUse] jeżeli HP celu nie jest pełne, Moc Bazowa +2\n[WhenUse] jeżeli HP celu wynosi mniej niż 60%, zadaje +80% obrażeń\n[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Oszołamują celu",
+      "pl": "[WhenUse] jeżeli HP celu nie jest pełne, Moc Bazowa +2\n[WhenUse] jeżeli HP celu wynosi mniej niż 60%, zadaje +80% obrażeń\n[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Przełamują celu",
       "kr_sha256": "c278b9ace0ab5c8991829a2e4fe2d010b9c1006f486bef4886a342795e15afbd",
       "en_sha256": "85c95894965f6bc0ba791debb63df43f26fabd6d7bf7513f0504bb1ab8fc047b",
       "origin": "ai"

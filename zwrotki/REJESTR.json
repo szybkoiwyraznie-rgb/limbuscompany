@@ -69,6 +69,30 @@
     "zwrotki/ai/K02_etykiety_odpornosci"
    ],
    "opis": "Korekta (E-089): 5 tekstów AI (7 adresów) z angielską etykietą odporności „Fatal” → „Zabójcza” (etykiety ResistText z gry, słownik terminów)."
+  },
+  {
+   "id": "K03",
+   "pochodzenie": "ai",
+   "sciezki": [
+    "zwrotki/ai/K03_nomenklatura_tlumacza"
+   ],
+   "opis": "Korekta (E-090): nomenklatura Tłumacza ze stanu pracy (stan_pracy.zip, seria R1 z 30.11: nazwy Tożsamości i E.G.O, umiejętności, pasywek; 882 adresy AI) — teksty Tłumacza przepisane dosłownie przez tools/zwrotka_ze_stanu_pracy.py. Pochodzenie AI do czasu oficjalnej dostawy LC_PL*."
+  },
+  {
+   "id": "K04",
+   "pochodzenie": "ai",
+   "sciezki": [
+    "zwrotki/ai/K04_artefakty_etykiet"
+   ],
+   "opis": "Korekta (E-090): 1587 adresów AI z przeciekiem etykiet elementów pakietu na początku tekstu („— nazwa] ”, „— opis] ”, „(ulepszenie N) — moneta N, efekt N — opis] ”), widocznym w grze od rekonstrukcji R01 — usunięte przez tools/korekta_ai.py artefakty."
+  },
+  {
+   "id": "K05",
+   "pochodzenie": "ai",
+   "sciezki": [
+    "zwrotki/ai/K05_terminy_tlumacza"
+   ],
+   "opis": "Korekta (E-090): 3549 adresów AI ujednoliconych z nomenklaturą Tłumacza (stan_pracy.zip: glossary_pl.tsv, seria R1) przez tools/korekta_ai.py terminy — nazwy o identycznym KR co K03, tytuły wiążące Canto/Intervallo, terminy: Przełamanie (Stagger), Zniekształcenie, Przygnębienie, Zazdrość, Wskaziciel, Mephistopheles/Mefi, Kierownik, Grzesznik, Lochy Lustra, Lustrzana Kolej Refrakcyjna, Interpretacja Anomalii, Hell’s Chicken, Ekipa Tieqiu, Gang Tingtang, Barwny Fikser, imiona nieodmienne."
   }
  ]
 }

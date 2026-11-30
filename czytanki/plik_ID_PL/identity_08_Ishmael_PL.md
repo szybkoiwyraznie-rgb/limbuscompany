@@ -24,26 +24,26 @@
 
 | Rzadkość | Identity                               |           Sezon | Grzech wyróżniony | Słowa kluczowe                 |
 | -------: | -------------------------------------- | --------------: | ----------------- | ------------------------------ |
-|        0 | LCB Grzesznik                          |               0 | Gniew             | Wstrząs                        |
-|      000 | R Corp. 4 Pack Zespół Reniferów        |               0 | Posępność         | Ładowanie, Zatonięcie          |
-|       00 | Południowe Stowarzyszenie Shi Sekcja 5 |               0 | Zawiść            | Oddech                         |
-|       00 | LCCB Zastępca Kierownika               |               1 | Obżar.            | Wstrząs, Rozdarcie             |
+|        0 | Grzesznik LCB                          |               0 | Gniew             | Wstrząs                        |
+|      000 | Zespół Reniferów 4. Stada R Corp.      |               0 | Przygnębienie     | Ładowanie, Zatonięcie          |
+|       00 | Południowa Sekcja 5 Stowarzyszenia Shi |               0 | Zazdrość          | Oddech                         |
+|       00 | Zastępca kierownika LCCB               |               1 | Obżar.            | Wstrząs, Rozdarcie             |
 |       00 | Lobotomy E.G.O:: Chlupot               |               2 | Obżar.            | Wstrząs, Rozdarcie             |
-|      000 | Południowe Stowarzyszenie Liu Sekcja 4 |               0 | Żądza             | Podpalenie                     |
-|      000 | Centrum Łodzi Trzonowca Fikser         |               2 | Lenistwo          | Zatonięcie, Wstrząs            |
-|      000 | Pequod Kapitan                         |               3 | Pycha             | Krwawienie, Podpalenie, Oddech |
-|       00 | Rod Edgara Kamerdyner                  |               4 | Pycha             | Oddech, Zatonięcie             |
-|      000 | Zachodnie Stowarzyszenie Zwei Sekcja 3 |               0 | Pycha             | Wstrząs                        |
-|      000 | Klan Kurokumo Kapitan                  |               5 | Zawiść            | Krwawienie                     |
-|      000 | Kandydat na Głowę Rodu                 |               6 | Posępność         | Rozdarcie, Oddech              |
-|      000 | Biuro Jeonga Rep                       | wydarzenie 9107 | Gniew             | Wstrząs, Zatonięcie            |
-|      000 | Dom Pajęczyn: Uczeń Środkowego         |               7 | Żądza             | Krwawienie, Podpalenie         |
-|      000 | LCD Zespół Śledczy OSIR                |               7 | Gniew             | Krwawienie, Oddech             |
-|      000 | Haute Couture:: Butik Le Rouge         |               8 | Gniew             | Krwawienie, Ładowanie          |
+|      000 | Południowa Sekcja 4 Stowarzyszenia Liu |               0 | Żądza             | Podpalenie                     |
+|      000 | Fikser Stoczni Trzonowiec              |               2 | Lenistwo          | Zatonięcie, Wstrząs            |
+|      000 | Kapitan Pequoda                        |               3 | Pycha             | Krwawienie, Podpalenie, Oddech |
+|       00 | Kamerdyner Rodu Edgarów                |               4 | Pycha             | Oddech, Zatonięcie             |
+|      000 | Zachodnia Sekcja 3 Stowarzyszenia Zwei |               0 | Pycha             | Wstrząs                        |
+|      000 | Wicedowódca Klanu Kurokumo             |               5 | Zazdrość          | Krwawienie                     |
+|      000 | Kandydat na głowę rodu                 |               6 | Przygnębienie     | Rozdarcie, Oddech              |
+|      000 | Szef Biura Jeonga                      | wydarzenie 9107 | Gniew             | Wstrząs, Zatonięcie            |
+|      000 | Dom Pająków: Uczeń ze Środkowego Palca |               7 | Żądza             | Krwawienie, Podpalenie         |
+|      000 | Zespół Dedukcji Terenowej LCD          |               7 | Gniew             | Krwawienie, Oddech             |
+|      000 | Haute Couture:: Boutique du Rouge      |               8 | Gniew             | Krwawienie, Ładowanie          |
 
 ## Profile
 
-### 0 LCB Grzesznik — Ishmael
+### 0 Grzesznik LCB — Ishmael
 
 > Pierwsza Tożsamość Ishmael
 
@@ -55,7 +55,7 @@
 | Szybkość (ulepszenia 1–4) | 5–6 / 5–7 / 5–8 / 5–8                                          |
 | Poziom obrony             | poziom +0                                                      |
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
-| Progi Oszołomienia (HP)   | 60% / 30%                                                      |
+| Progi Przełamania (HP)    | 60% / 30%                                                      |
 | Grzech wyróżniony         | Gniew                                                          |
 | Przynależność             | Limbus_Company, Limbus_Company_Lcb                             |
 | Słowa kluczowe            | Wstrząs                                                        |
@@ -90,10 +90,10 @@ Moneta 1: [Przy Trafieniu] Nakłada 3 [Wstrząs]
 
 #### Umiejętność 3 (×1): Garda
 
-| Ulepszenie | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          3 | Posępność | Obuch |          7 |        +12 |      1 |           −1 |    1 |
-|          4 | Posępność | Obuch |          8 |        +12 |      1 |           −1 |    1 |
+| Ulepszenie | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          3 | Przygnębienie | Obuch |          7 |        +12 |      1 |           −1 |    1 |
+|          4 | Przygnębienie | Obuch |          8 |        +12 |      1 |           −1 |    1 |
 
 Moneta 1: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Nakłada 1 Wrażliwości na Uderzenie
 
@@ -142,7 +142,7 @@ Sojusznik z najniższym HP poniżej 50% Maks. HP zyskuje Moc Starcia +1 w starci
 - **Zwycięstwo EX CLEAR:** Hm… Szczerze mówiąc, tym razem chyba poszło całkiem nieźle. Prawda?
 - **Porażka:** …Kto zignorował, co mówiłam, i rzucił się prosto przed siebie?
 
-### 000 R Corp. 4 Pack Zespół Reniferów — Ishmael
+### 000 Zespół Reniferów 4. Stada R Corp. — Ishmael
 
 > Druga Tożsamość Ishmael
 
@@ -154,19 +154,19 @@ Sojusznik z najniższym HP poniżej 50% Maks. HP zyskuje Moc Starcia +1 w starci
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                          |
 | Poziom obrony             | poziom +3                                                      |
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
-| Progi Oszołomienia (HP)   | 70% / 30%                                                      |
-| Grzech wyróżniony         | Posępność                                                      |
+| Progi Przełamania (HP)    | 70% / 30%                                                      |
+| Grzech wyróżniony         | Przygnębienie                                                  |
 | Przynależność             | R_Corp                                                         |
 | Słowa kluczowe            | Ładowanie, Zatonięcie                                          |
 | Data aktualizacji         | 20230227                                                       |
 
 #### Umiejętność 1 (×3): Cios w Umysł
 
-| Ulepszenie | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Obuch |          2 |         +5 |      2 |           +1 |    1 |
-|          3 | Posępność | Obuch |          3 |         +5 |      2 |           +1 |    1 |
-|          4 | Posępność | Obuch |          4 |         +5 |      2 |           +1 |    1 |
+| Ulepszenie | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Obuch |          2 |         +5 |      2 |           +1 |    1 |
+|          3 | Przygnębienie | Obuch |          3 |         +5 |      2 |           +1 |    1 |
+|          4 | Przygnębienie | Obuch |          4 |         +5 |      2 |           +1 |    1 |
 
 *Od ulepszenia 1:* Moneta 1: [Trafienie Awersem] Nakłada 1 Zatonięcia  
 Moneta 2: [Trafienie Awersem] Nakłada 1 Zatonięcia
@@ -184,11 +184,11 @@ Moneta 2: [Przy Trafieniu] Zyskuje +2 Licznika Ładowania
 
 #### Umiejętność 2 (×2): Przezdzieranie
 
-| Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Obuch |          5 |        +10 |      1 |           +1 |    1 |
-|          3 | Zawiść | Obuch |          6 |        +10 |      1 |           +1 |    1 |
-|          4 | Zawiść | Obuch |          6 |        +12 |      1 |           +1 |    1 |
+| Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Obuch |          5 |        +10 |      1 |           +1 |    1 |
+|          3 | Zazdrość | Obuch |          6 |        +10 |      1 |           +1 |    1 |
+|          4 | Zazdrość | Obuch |          6 |        +12 |      1 |           +1 |    1 |
 
 *Od ulepszenia 1:* Moneta 1: [Trafienie Awersem] Nakłada +3 Licznika Zatonięcia
 
@@ -208,51 +208,51 @@ Moneta 1: [Przy Trafieniu] Nakłada +3 Licznika Zatonięcia
 *Od ulepszenia 3:* [Początek Walki] Zużywa cały Licznik Ładowania.  
 Jeżeli na początku walki ma mniej niż 10 Licznika Ładowania, atakuje nieoparciego losowego celu  
 Moneta 1: [Przy Trafieniu] Nakłada 1 Zatonięcia  
-Moneta 1: [Przy Trafieniu] Podnosi Próg Oszołomienia o 40% zadanych obrażeń  
+Moneta 1: [Przy Trafieniu] Podnosi Próg Przełamania o 40% zadanych obrażeń  
 Moneta 2: [Przy Trafieniu] Nakłada 1 Zatonięcia  
-Moneta 2: [Przy Trafieniu] Podnosi Próg Oszołomienia o 30% zadanych obrażeń  
+Moneta 2: [Przy Trafieniu] Podnosi Próg Przełamania o 30% zadanych obrażeń  
 Moneta 3: [Przy Trafieniu] Nakłada 1 Zatonięcia  
-Moneta 3: [Przy Trafieniu] Podnosi Próg Oszołomienia o 20% zadanych obrażeń  
+Moneta 3: [Przy Trafieniu] Podnosi Próg Przełamania o 20% zadanych obrażeń  
 Moneta 4: [Przy Trafieniu] Nakłada 1 Zatonięcia  
-Moneta 4: [Przy Trafieniu] Podnosi Próg Oszołomienia o 10% zadanych obrażeń
+Moneta 4: [Przy Trafieniu] Podnosi Próg Przełamania o 10% zadanych obrażeń
 
 *Od ulepszenia 4:* [Początek Walki] Zużywa 8 Licznika Ładowania.  
 Jeżeli na początku walki ma mniej niż 8 Licznika Ładowania, atakuje nieoparciego losowego celu  
 Moneta 1: [Przy Trafieniu] Nakłada 1 Zatonięcia  
-Moneta 1: [Przy Trafieniu] Podnosi Próg Oszołomienia o 40% zadanych obrażeń  
+Moneta 1: [Przy Trafieniu] Podnosi Próg Przełamania o 40% zadanych obrażeń  
 Moneta 2: [Przy Trafieniu] Nakłada 1 Zatonięcia  
-Moneta 2: [Przy Trafieniu] Podnosi Próg Oszołomienia o 30% zadanych obrażeń  
+Moneta 2: [Przy Trafieniu] Podnosi Próg Przełamania o 30% zadanych obrażeń  
 Moneta 3: [Przy Trafieniu] Nakłada 1 Zatonięcia  
-Moneta 3: [Przy Trafieniu] Podnosi Próg Oszołomienia o 20% zadanych obrażeń  
+Moneta 3: [Przy Trafieniu] Podnosi Próg Przełamania o 20% zadanych obrażeń  
 Moneta 4: [Przy Trafieniu] Nakłada 1 Zatonięcia  
-Moneta 4: [Przy Trafieniu] Podnosi Próg Oszołomienia o 10% zadanych obrażeń
+Moneta 4: [Przy Trafieniu] Podnosi Próg Przełamania o 10% zadanych obrażeń
 
 #### Obrona: Unik
 
-| Ulepszenie | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Neutral   | obrona: unik |          4 |        +10 |      1 |           +3 |    1 |
-|          4 | Posępność | obrona: unik |          4 |        +10 |      1 |           +3 |    1 |
+| Ulepszenie | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Neutral       | obrona: unik |          4 |        +10 |      1 |           +3 |    1 |
+|          4 | Przygnębienie | obrona: unik |          4 |        +10 |      1 |           +3 |    1 |
 
 *Od ulepszenia 4:* [Udany Unik] Zwiększa własny Licznik Ładowania o 1
 
 #### Pasywka bojowa: Skupienie Fal Mózgowych
 
-*od ulepszenia 2; rezonans 3× Posępność*
+*od ulepszenia 2; rezonans 3× Przygnębienie*
 
 Na początku walki traci 15 Poczytalności.  
-Na początku następnej tury zyskuje Wzrost Mocy Ataku równy (Rezonans Posępności/3)
+Na początku następnej tury zyskuje Wzrost Mocy Ataku równy (Rezonans Przygnębienia/3)
 
 #### Pasywka bojowa: Brainwave Focus
 
-*od ulepszenia 4; rezonans 3× Posępność*
+*od ulepszenia 4; rezonans 3× Przygnębienie*
 
-na początku fazy walki zyskuje Wzrost Mocy Ataku w liczbie równej (Rezonans Posępności / 3)  
+na początku fazy walki zyskuje Wzrost Mocy Ataku w liczbie równej (Rezonans Przygnębienia / 3)  
 jeżeli jednostka nie zada obrażeń w tej turze, traci 15 Poczytalności na koniec tury.
 
 #### Pasywka wsparcia: Upór
 
-*od ulepszenia 3; posiadane 5× Posępność*
+*od ulepszenia 3; posiadane 5× Przygnębienie*
 
 1 Sojusznik z najniższą Poczytalnością zadaje +10% obrażeń Uderzenia.
 
@@ -283,7 +283,7 @@ jeżeli jednostka nie zada obrażeń w tej turze, traci 15 Poczytalności na kon
 - **Zwycięstwo EX CLEAR:** Ugh… Wyładowanie było za silne. Boli, ale… całe szczęście.
 - **Porażka:** Kh… Moja głowa… Czy wszyscy inni są przy zdrowych zmysłach?
 
-### 00 Południowe Stowarzyszenie Shi Sekcja 5 — Ishmael
+### 00 Południowa Sekcja 5 Stowarzyszenia Shi — Ishmael
 
 > Trzecia Tożsamość Ishmael
 
@@ -295,18 +295,18 @@ jeżeli jednostka nie zada obrażeń w tej turze, traci 15 Poczytalności na kon
 | Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                          |
 | Poziom obrony             | poziom +1                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
-| Progi Oszołomienia (HP)   | 80% / 60%                                                      |
-| Grzech wyróżniony         | Zawiść                                                         |
+| Progi Przełamania (HP)    | 80% / 60%                                                      |
+| Grzech wyróżniony         | Zazdrość                                                       |
 | Przynależność             | Shi                                                            |
 | Słowa kluczowe            | Oddech                                                         |
 | Data aktualizacji         | 20230227                                                       |
 
 #### Umiejętność 1 (×3): Latający Miecz
 
-| Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Kłucie |          2 |         +4 |      2 |           +1 |    1 |
-|          3 | Zawiść | Kłucie |          3 |         +4 |      2 |           +1 |    1 |
+| Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Kłucie |          2 |         +4 |      2 |           +1 |    1 |
+|          3 | Zazdrość | Kłucie |          3 |         +4 |      2 |           +1 |    1 |
 
 *Od ulepszenia 1:* Moneta 2: [Trafienie Awersem] Zyskuje 2 Oddechu
 
@@ -350,23 +350,23 @@ Moneta 2: [Trafienie Krytyczne] Przy HP poniżej 25% odzyskuje HP równe 100% za
 
 #### Obrona: Kontra
 
-| Ulepszenie | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | obrona: kontra |          8 |         +5 |      1 |           +1 |    1 |
-|          4 | Zawiść | obrona: kontra |          8 |         +8 |      1 |           +1 |    1 |
+| Ulepszenie | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | obrona: kontra |          8 |         +5 |      1 |           +1 |    1 |
+|          4 | Zazdrość | obrona: kontra |          8 |         +8 |      1 |           +1 |    1 |
 
 *Od ulepszenia 4:* Przy 5+ Liczniku Oddechu zadaje +50% obrażeń przy trafieniu krytycznym  
 Moneta 1: [Przy Trafieniu] Zwiększa Licznik Oddechu o 1
 
 #### Pasywka bojowa: Balansowanie na Linii Śmierci
 
-*od ulepszenia 2; posiadane 2× Zawiść*
+*od ulepszenia 2; posiadane 2× Zazdrość*
 
 Przy HP poniżej 50% zyskuje o 1 więcej Oddechu z efektów Umiejętności
 
 #### Pasywka wsparcia: Zmagania
 
-*od ulepszenia 3; rezonans 2× Zawiść*
+*od ulepszenia 3; rezonans 2× Zazdrość*
 
 1 Sojusznik z najniższym HP: Moc Końcowa Umiejętności Kontry +2
 
@@ -397,7 +397,7 @@ Przy HP poniżej 50% zyskuje o 1 więcej Oddechu z efektów Umiejętności
 - **Zwycięstwo EX CLEAR:** Czysta walka. Rozpoznałam wszystkie czułe punkty wroga.
 - **Porażka:** Czyżbym była za szybka?
 
-### 00 LCCB Zastępca Kierownika — Ishmael
+### 00 Zastępca kierownika LCCB — Ishmael
 
 > Czwarta Tożsamość Ishmael
 
@@ -409,7 +409,7 @@ Przy HP poniżej 50% zyskuje o 1 więcej Oddechu z efektów Umiejętności
 | Szybkość (ulepszenia 1–4) | 1–5 / 1–5 / 2–6 / 2–6                                          |
 | Poziom obrony             | poziom +3                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
-| Progi Oszołomienia (HP)   | 55% / 20%                                                      |
+| Progi Przełamania (HP)    | 55% / 20%                                                      |
 | Grzech wyróżniony         | Obżar.                                                         |
 | Przynależność             | Limbus_Company, Limbus_Company_Lcc                             |
 | Słowa kluczowe            | Wstrząs, Rozdarcie                                             |
@@ -432,10 +432,10 @@ Moneta 1: [Przy Trafieniu] Nakłada 3 Paraliżu
 
 #### Umiejętność 2 (×2): Pociski Wstrząsu
 
-| Ulepszenie | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Obuch |          4 |         +2 |      3 |           −1 |    1 |
-|          3 | Posępność | Obuch |          4 |         +3 |      3 |           −1 |    1 |
+| Ulepszenie | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Obuch |          4 |         +2 |      3 |           −1 |    1 |
+|          3 | Przygnębienie | Obuch |          4 |         +3 |      3 |           −1 |    1 |
 
 *Od ulepszenia 1:* Moneta 1: [Trafienie Awersem] Nakłada 1 Spadek Mocy Ataku  
 Moneta 2: Zużywa 1 amunicji.  
@@ -533,7 +533,7 @@ Po wygranej w starciu każde trafienie nakłada 1 Wstrząsu
 | Szybkość (ulepszenia 1–4) | 1–6 / 2–6 / 2–7 / 2–7                                          |
 | Poziom obrony             | poziom +5                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
-| Progi Oszołomienia (HP)   | 50% / 20%                                                      |
+| Progi Przełamania (HP)    | 50% / 20%                                                      |
 | Grzech wyróżniony         | Obżar.                                                         |
 | Przynależność             | Atl                                                            |
 | Słowa kluczowe            | Wstrząs, Rozdarcie                                             |
@@ -541,10 +541,10 @@ Po wygranej w starciu każde trafienie nakłada 1 Wstrząsu
 
 #### Umiejętność 1 (×3): Ciężkie...!
 
-| Ulepszenie | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Obuch |          3 |         +6 |      1 |           −1 |    1 |
-|          3 | Posępność | Obuch |          4 |         +6 |      1 |           −1 |    1 |
+| Ulepszenie | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Obuch |          3 |         +6 |      1 |           −1 |    1 |
+|          3 | Przygnębienie | Obuch |          4 |         +6 |      1 |           −1 |    1 |
 
 *Od ulepszenia 1:* Moneta 1: [Trafienie Awersem] Nakłada +1 Licznika Wstrząsu
 
@@ -590,28 +590,28 @@ Po wywołaniu [Wybuch Wstrząsu] zmniejsza Licznik Wstrząsu o 4. Nakłada 5 Roz
 
 #### Obrona: Blok
 
-| Ulepszenie | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Neutral   | obrona: blok |         12 |         +5 |      1 |           +5 |    1 |
-|          4 | Posępność | obrona: blok |         15 |         +5 |      1 |           +5 |    1 |
+| Ulepszenie | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Neutral       | obrona: blok |         12 |         +5 |      1 |           +5 |    1 |
+|          4 | Przygnębienie | obrona: blok |         15 |         +5 |      1 |           +5 |    1 |
 
 *Od ulepszenia 4:* [Przy Użyciu] Zwiększa Prowokację tego slotu Umiejętności o 4 w następnej turze
 
 #### Pasywka bojowa: Nabierający Płyn
 
-*od ulepszenia 2; posiadane 3× Posępność*
+*od ulepszenia 2; posiadane 3× Przygnębienie*
 
 Jeżeli w turze nie zada obrażeń HP Umiejętnością ataku, zyskuje w następnej turze Tarczę równą 5% Maks. HP (maks. 30)
 
 #### Pasywka bojowa: Filling Fluid
 
-*od ulepszenia 4; posiadane 3× Posępność*
+*od ulepszenia 4; posiadane 3× Przygnębienie*
 
 jeżeli jednostka nie zada obrażeń HP Umiejętnościami ataku w turze, zyskuje Tarczę równą 10% Maks. HP w następnej turze. (maks. 30)
 
 #### Pasywka wsparcia: Żrący Śluz
 
-*od ulepszenia 3; posiadane 4× Posępność*
+*od ulepszenia 3; posiadane 4× Przygnębienie*
 
 Gdy 1 Sojusznik z najwyższą Szybkością wywołuje [Wybuch Wstrząsu], nakłada 2 Rozdarcia
 
@@ -642,7 +642,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością wywołuje [Wybuch Wstrząsu], nakład
 - **Zwycięstwo EX CLEAR:** Ahah! Skoro to zrobione, napijmy się czegoś baśniowego... Oh, znowu przepadłam w tej bredni... Wracajmy.
 - **Porażka:** Diabli wzięli... Nie udało się wyzwolić. Nic nie wychodzi.
 
-### 000 Południowe Stowarzyszenie Liu Sekcja 4 — Ishmael
+### 000 Południowa Sekcja 4 Stowarzyszenia Liu — Ishmael
 
 > Szósta Tożsamość Ishmael
 
@@ -654,7 +654,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością wywołuje [Wybuch Wstrząsu], nakład
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                          |
 | Poziom obrony             | poziom +0                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                                |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                                |
 | Grzech wyróżniony         | Żądza                                                          |
 | Przynależność             | Liu                                                            |
 | Słowa kluczowe            | Podpalenie                                                     |
@@ -701,21 +701,21 @@ Moneta 3: [Przy Trafieniu] Jeżeli cel ma 6+ [Podpalenie], nakłada 2 Licznika P
 
 #### Umiejętność 3 (×1): Łokieć Wewnętrznej Bramy
 
-| Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          3 | Zawiść | Obuch |          3 |         +3 |      4 |           +2 |    1 |
+| Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          3 | Zazdrość | Obuch |          3 |         +3 |      4 |           +2 |    1 |
 
 *Od ulepszenia 1:* Przy 6+ (suma Podpalenia i Licznika Podpalenia celu) zadaje +30% obrażeń  
 Moneta 1: [Przy Trafieniu] Nakłada 1 Podpalenia  
 Moneta 2: [Przy Trafieniu] Nakłada 1 Podpalenia  
 Moneta 3: [Przy Trafieniu] Nakłada +2 Licznika Podpalenia  
-Moneta 4: [Koniec Ataku] Jeżeli cel zostaje Ogłuszony albo ginie, zyskuje 1 Wzmocnienie Monet Plus w następnej turze
+Moneta 4: [Koniec Ataku] Jeżeli cel zostaje Przełamany albo ginie, zyskuje 1 Wzmocnienie Monet Plus w następnej turze
 
 *Od ulepszenia 4:* Przy 6+ (suma Podpalenia i Licznika Podpalenia celu) zadaje +50% obrażeń  
 Moneta 1: [Przy Trafieniu] Nakłada 1 Podpalenia  
 Moneta 2: [Przy Trafieniu] Nakłada 1 Podpalenia  
 Moneta 3: [Przy Trafieniu] Nakłada +2 Licznika Podpalenia  
-Moneta 4: [Koniec Ataku] Jeżeli cel zostaje Ogłuszony albo ginie, zyskuje 1 Wzmocnienie Monet Plus w następnej turze
+Moneta 4: [Koniec Ataku] Jeżeli cel zostaje Przełamany albo ginie, zyskuje 1 Wzmocnienie Monet Plus w następnej turze
 
 #### Obrona: Kontra
 
@@ -764,7 +764,7 @@ Zadaje +10% obrażeń Uderzenia za każde 3 Licznika Podpalenia celu (maks. 30%)
 - **Zwycięstwo EX CLEAR:** Uff~ To była robota dobrze wykonana. Chcesz zjeść makaron z wołowiną w drodze powrotnej?
 - **Porażka:** Potrzebuję... więcej doświadczenia i treningu, zdaje się...
 
-### 000 Centrum Łodzi Trzonowca Fikser — Ishmael
+### 000 Fikser Stoczni Trzonowiec — Ishmael
 
 > Siódma Tożsamość Ishmael
 
@@ -776,7 +776,7 @@ Zadaje +10% obrażeń Uderzenia za każde 3 Licznika Podpalenia celu (maks. 30%)
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                          |
 | Poziom obrony             | poziom −2                                                      |
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                                |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                                |
 | Grzech wyróżniony         | Lenistwo                                                       |
 | Przynależność             | Molar                                                          |
 | Słowa kluczowe            | Zatonięcie, Wstrząs                                            |
@@ -825,9 +825,9 @@ Moneta 2: [Przy Trafieniu] Nakłada w następnej turze 4 Spadki Poziomu Obrony
 
 #### Umiejętność 3 (×1): Ryzykowny Osąd
 
-| Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          3 | Posępność | Kłucie |          3 |         +5 |      3 |           +5 |    1 |
+| Ulepszenie | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          3 | Przygnębienie | Kłucie |          3 |         +5 |      3 |           +5 |    1 |
 
 *Od ulepszenia 3:* Przy 5+ Liczniku Wstrząsu Moc Monet +1  
 Jeżeli cel ma 6+ Zatonięcia, zadaje +20% obrażeń  
@@ -893,7 +893,7 @@ Gdy Sojusznik z najniższym Maks. HP trafi awersem i efektem monety nakłada Lic
 - **Zwycięstwo EX CLEAR:** Hmm... To będzie całkiem dochodowe. Co powiecie na grilla z jakiegoś lądowego zwierza, po raz pierwszy?
 - **Porażka:** Wzdycham... Teraz muszę zapłacić kary pieniężne, czyż nie?
 
-### 000 Pequod Kapitan — Ishmael
+### 000 Kapitan Pequoda — Ishmael
 
 > Ósma Tożsamość Ishmael
 
@@ -905,7 +905,7 @@ Gdy Sojusznik z najniższym Maks. HP trafi awersem i efektem monety nakłada Lic
 | Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                                          |
 | Poziom obrony             | poziom −3                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Pycha                                                          |
 | Przynależność             | Pequod_Crew                                                    |
 | Słowa kluczowe            | Krwawienie, Podpalenie, Oddech                                 |
@@ -913,11 +913,11 @@ Gdy Sojusznik z najniższym Maks. HP trafi awersem i efektem monety nakłada Lic
 
 #### Umiejętność 1 (×3): Do mnie!
 
-| Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Kłucie |          2 |         +4 |      2 |           +3 |    1 |
-|          3 | Zawiść | Kłucie |          3 |         +4 |      2 |           +3 |    1 |
-|          4 | Zawiść | Kłucie |          4 |         +4 |      2 |           +3 |    1 |
+| Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Kłucie |          2 |         +4 |      2 |           +3 |    1 |
+|          3 | Zazdrość | Kłucie |          3 |         +4 |      2 |           +3 |    1 |
+|          4 | Zazdrość | Kłucie |          4 |         +4 |      2 |           +3 |    1 |
 
 *Od ulepszenia 1:* [Przy Użyciu] Lewy skrajny slot 1 Sojusznika z najwyższym Maks. HP (bez tej jednostki) zyskuje w nast. turze [Wartość Prowokacji] równy (najwyższemu Rezonansowi) (1 raz na turę)  
 Moneta 2: [Trafienie Awersem] Nakłada 2 Krwawienia
@@ -961,14 +961,14 @@ Moneta 3: [Przy Trafieniu] Nakłada 1 Podpalenia
 |          3 | Gniew  | Kłucie |          4 |         +3 |      4 |           +3 |    1 |
 
 *Od ulepszenia 3:* Zadaje +0.2% obrażeń za każde 1% brakującego HP celu (maks. 20%)  
-[Koniec Ataku] Jeżeli wróg zostaje Ogłuszony albo ginie, 1 + (najwyższy Pełny Rezonans/2) Sojuszników z najniższą Poczytalnością odzyskuje 10 Poczytalności, zyskuje 2 Oddechu i +4 Licznika Oddechu (maks. 2 razy. Maks. liczba leczonych sojuszników: 4)  
+[Koniec Ataku] Jeżeli wróg zostaje Przełamany albo ginie, 1 + (najwyższy Pełny Rezonans/2) Sojuszników z najniższą Poczytalnością odzyskuje 10 Poczytalności, zyskuje 2 Oddechu i +4 Licznika Oddechu (maks. 2 razy. Maks. liczba leczonych sojuszników: 4)  
 Moneta 2: [Przy Trafieniu] Nakłada +1 Licznika Krwawienia  
 Moneta 3: [Przy Trafieniu] Nakłada 2 Krwawienia  
 Moneta 4: [Przy Trafieniu] Nakłada +1 Licznika Podpalenia
 
 *Od ulepszenia 4:* Zadaje +0.3% obrażeń za każde 1% brakującego HP celu (maks. 30%)  
 Moc Monet +1 za każde 5 [Krwawienie] celu (maks. 2)  
-[Koniec Ataku] Jeżeli wróg zostaje Ogłuszony albo ginie, 1 + (najwyższy Pełny Rezonans/2) Sojuszników z najniższą Poczytalnością odzyskuje 10 Poczytalności, zyskuje 2 Oddechu i +4 Licznika Oddechu (maks. 4 razy. Maks. liczba leczonych sojuszników: 4)  
+[Koniec Ataku] Jeżeli wróg zostaje Przełamany albo ginie, 1 + (najwyższy Pełny Rezonans/2) Sojuszników z najniższą Poczytalnością odzyskuje 10 Poczytalności, zyskuje 2 Oddechu i +4 Licznika Oddechu (maks. 4 razy. Maks. liczba leczonych sojuszników: 4)  
 Moneta 2: [Przy Trafieniu] Nakłada +1 Licznika Krwawienia  
 Moneta 3: [Przy Trafieniu] Nakłada 2 Krwawienia  
 Moneta 4: [Przy Trafieniu] Nakłada +1 Licznika Podpalenia
@@ -1059,7 +1059,7 @@ Gdy 1 Sojusznik z najwyższą Poczytalnością zabił cel swoim atakiem, zyskuje
 - **Zwycięstwo EX CLEAR:** Not bad, not bad at all... But we are still yet to reach the Whale! Fire the gas turbines again, men! And—
 - **Porażka:** You useless wretches! You dare fall to your knees here? I do not recall ordering any of you to be defeated!
 
-### 00 Rod Edgara Kamerdyner — Ishmael
+### 00 Kamerdyner Rodu Edgarów — Ishmael
 
 > Dziewiąta Tożsamość Ishmael
 
@@ -1071,7 +1071,7 @@ Gdy 1 Sojusznik z najwyższą Poczytalnością zabił cel swoim atakiem, zyskuje
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                          |
 | Poziom obrony             | poziom −1                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                                |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                                |
 | Grzech wyróżniony         | Pycha                                                          |
 | Przynależność             | Linton                                                         |
 | Słowa kluczowe            | Oddech, Zatonięcie                                             |
@@ -1125,9 +1125,9 @@ Moneta 2: [Przy Trafieniu] Nakłada 4 [Zatonięcie]
 
 #### Umiejętność 3 (×1): Technika Spętania
 
-| Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          3 | Posępność | Cięcie |          4 |         +3 |      3 |           +3 |    1 |
+| Ulepszenie | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          3 | Przygnębienie | Cięcie |          4 |         +3 |      3 |           +3 |    1 |
 
 *Od ulepszenia 3:* [Przy Użyciu] Zyskuje 6 [Oddech]  
 Moneta 1: [Przy Trafieniu] Nakłada +3 Licznika [Zatonięcie]  
@@ -1146,28 +1146,28 @@ Moneta 3: [Przy Trafieniu] Nakłada 1 [Wrażliwość na Cięcie] w następnej tu
 
 #### Obrona: Unik
 
-| Ulepszenie | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Neutral   | obrona: unik |          2 |        +10 |      1 |           −1 |    1 |
-|          4 | Posępność | obrona: unik |          3 |        +10 |      1 |           −1 |    1 |
+| Ulepszenie | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Neutral       | obrona: unik |          2 |        +10 |      1 |           −1 |    1 |
+|          4 | Przygnębienie | obrona: unik |          3 |        +10 |      1 |           −1 |    1 |
 
 *Od ulepszenia 4:* [Udany Unik] Odzyskuje 5 Poczytalności (1 raz na turę)
 
 #### Pasywka bojowa: Głębokie Sprzątanie
 
-*od ulepszenia 2; posiadane 5× Posępność*
+*od ulepszenia 2; posiadane 5× Przygnębienie*
 
 Przy trafieniu krytycznym celu z niższą Szybkością, efekty negatywne nakładane jej Umiejętnościami zyskują +1 Mocy (maks. 3 razy na turę)
 
 #### Pasywka wsparcia: Wierny Pomocnik
 
-*od ulepszenia 3; posiadane 5× Posępność*
+*od ulepszenia 3; posiadane 5× Przygnębienie*
 
 Gdy 1 Sojusznik z najwyższą Szybkością atakuje cel z [Zatonięcie], zadaje +0.5% obrażeń za każde 1 [Zatonięcie] celu (maks. 10%)
 
 #### Pasywka wsparcia: Wierny Pomocnik
 
-*od ulepszenia 4; posiadane 5× Posępność*
+*od ulepszenia 4; posiadane 5× Przygnębienie*
 
 Gdy 1 Sojusznik z najwyższą Szybkością atakuje cel z [Zatonięcie], zadaje +1% obrażeń za każde 1 [Zatonięcie] celu (maks. 20%)
 
@@ -1198,7 +1198,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością atakuje cel z [Zatonięcie], zadaje +
 - **Zwycięstwo EX CLEAR:** Didn't even leave a speck of dust behind. I'm sure Master won't even notice what happened overnight.
 - **Porażka:** Guess I'm due for another scolding from Lady Ryōshū. Well, what can I do?
 
-### 000 Zachodnie Stowarzyszenie Zwei Sekcja 3 — Ishmael
+### 000 Zachodnia Sekcja 3 Stowarzyszenia Zwei — Ishmael
 
 > Dziesiąta Tożsamość Ishmael
 
@@ -1210,7 +1210,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością atakuje cel z [Zatonięcie], zadaje +
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                          |
 | Poziom obrony             | poziom +5                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
-| Progi Oszołomienia (HP)   | 55%                                                            |
+| Progi Przełamania (HP)    | 55%                                                            |
 | Grzech wyróżniony         | Pycha                                                          |
 | Przynależność             | Zwei                                                           |
 | Słowa kluczowe            | Wstrząs                                                        |
@@ -1248,11 +1248,11 @@ Moneta 2: [Przy Trafieniu] Zyskuje 2 [Wzrost Poziomu Obrony] w następnej turze
 
 #### Umiejętność 2 (×2): Nie przepuścimy.
 
-| Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Obuch |          3 |         +3 |      3 |           +1 |    1 |
-|          3 | Zawiść | Obuch |          4 |         +3 |      3 |           +1 |    1 |
-|          4 | Zawiść | Obuch |          4 |         +4 |      3 |           +1 |    1 |
+| Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Obuch |          3 |         +3 |      3 |           +1 |    1 |
+|          3 | Zazdrość | Obuch |          4 |         +3 |      3 |           +1 |    1 |
+|          4 | Zazdrość | Obuch |          4 |         +4 |      3 |           +1 |    1 |
 
 *Od ulepszenia 1:* [Przy Użyciu] Zwiększa [Wartość Prowokacji] tego slotu Umiejętności o 3 w następnej turze  
 [Przy Użyciu] Zyskuje 1 [Wzrost Poziomu Obrony] za każde 2 Licznika [Wstrząs] (maks. 3)  
@@ -1375,7 +1375,7 @@ Na początku walki nakłada 2 [Wzrost Poziomu Obrony] na Tożsamość, której H
 - **Zwycięstwo EX CLEAR:** No casualties, minimum collateral damage... that was perfect. Hey, if this story gets out, who knows? Maybe some important folks of the City might be hiring us for those dominion protection jobs.
 - **Porażka:** Territory protection failed... Haah... looks like I'll be leaving a mark on the honor of the Zwei.
 
-### 000 Klan Kurokumo Kapitan — Ishmael
+### 000 Wicedowódca Klanu Kurokumo — Ishmael
 
 > Jedenasta Tożsamość Ishmael
 
@@ -1387,18 +1387,18 @@ Na początku walki nakłada 2 [Wzrost Poziomu Obrony] na Tożsamość, której H
 | Szybkość (ulepszenia 1–4) | 3–4 / 3–5 / 4–6 / 4–6                                          |
 | Poziom obrony             | poziom +3                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
-| Grzech wyróżniony         | Zawiść                                                         |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Zazdrość                                                       |
 | Przynależność             | Black_Cloud                                                    |
 | Słowa kluczowe            | Krwawienie                                                     |
 | Data aktualizacji         | 20250206                                                       |
 
-#### Umiejętność 1 (×3): Posprzątanie
+#### Umiejętność 1 (×3): Sprzątanie
 
-| Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Cięcie |          3 |         +3 |      2 |           +2 |    1 |
-|          3 | Zawiść | Cięcie |          3 |         +4 |      2 |           +2 |    1 |
+| Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Cięcie |          3 |         +3 |      2 |           +2 |    1 |
+|          3 | Zazdrość | Cięcie |          3 |         +4 |      2 |           +2 |    1 |
 
 *Od ulepszenia 1:* Moneta 1: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
@@ -1496,7 +1496,7 @@ Gdy zginie 3 lub więcej sojuszników Klanu Kurokumo, zyskuje [Gotowość Bojowa
 
 *od ulepszenia 2; rezonans 3× Żądza*
 
-Na początku walki, jeżeli 2 lub więcej Tożsamości Klanu Kurokumo (łącznie z tą jednostką) uczestniczy w walce, zyskuje 1 [Ostrze Czarnej Chmury]  
+Na początku walki, jeżeli 2 lub więcej Tożsamości Klanu Kurokumo (łącznie z tą jednostką) uczestniczy w walce, zyskuje 1 [Kokuuntō]  
   
 Na początku walki nakłada 1 [Czarna Chmura] na Tożsamości Klanu Kurokumo przylegające do tej jednostki na panelu
 
@@ -1512,7 +1512,7 @@ Gdy zginie 3 lub więcej sojuszników Klanu Kurokumo, zyskuje [Gotowość Bojowa
 
 *od ulepszenia 4; rezonans 3× Żądza*
 
-Na początku walki, jeżeli 2 lub więcej Tożsamości Klanu Kurokumo (łącznie z tą jednostką) uczestniczy w walce, zyskuje 1 [Ostrze Czarnej Chmury]  
+Na początku walki, jeżeli 2 lub więcej Tożsamości Klanu Kurokumo (łącznie z tą jednostką) uczestniczy w walce, zyskuje 1 [Kokuuntō]  
   
 Na początku walki nakłada 1 [Czarna Chmura] na Tożsamości Klanu Kurokumo przylegające do tej jednostki na panelu  
 - Przy 4+ Rezonansie Żądzy, nakłada 1 [Czarna Chmura] na wszystkich pozostałych sojuszników Klanu Kurokumo
@@ -1550,7 +1550,7 @@ Na początku walki nakłada 1 [Czarna Chmura] na Tożsamości Klanu Kurokumo prz
 - **Zwycięstwo EX CLEAR:** That was disappointing... Now that your leader's dead, looks like our Syndicate will be absorbing yours. ... You won't be a part of our family, though, so know your place.
 - **Porażka:** ... Be honest. Which one of you idiots started this ridiculous fight? I *clearly* remember asking all of you not to get into any trouble...
 
-### 000 Kandydat na Głowę Rodu — Ishmael
+### 000 Kandydat na głowę rodu — Ishmael
 
 > Dwunasta Tożsamość Ishmael
 
@@ -1562,18 +1562,18 @@ Na początku walki nakłada 1 [Czarna Chmura] na Tożsamości Klanu Kurokumo prz
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                          |
 | Poziom obrony             | poziom +0                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 15%                                                |
-| Grzech wyróżniony         | Posępność                                                      |
+| Progi Przełamania (HP)    | 70% / 40% / 15%                                                |
+| Grzech wyróżniony         | Przygnębienie                                                  |
 | Przynależność             | Family_Ga, H_Corp                                              |
 | Słowa kluczowe            | Rozdarcie, Oddech                                              |
 | Data aktualizacji         | 20250605                                                       |
 
 #### Umiejętność 1 (×3): Szkarłatny Cios
 
-| Ulepszenie | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Obuch |          3 |         +3 |      2 |           +1 |    1 |
-|          3 | Posępność | Obuch |          3 |         +4 |      2 |           +1 |    1 |
+| Ulepszenie | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Obuch |          3 |         +3 |      2 |           +1 |    1 |
+|          3 | Przygnębienie | Obuch |          3 |         +4 |      2 |           +1 |    1 |
 
 *Od ulepszenia 1:* [Przy Użyciu] Przy 5+ rodzajach negatywnych efektów celu Moc Starcia +1  
 [Wygrane Starcie] Zyskuje 1 [Oddech] i zwiększa własny Licznik [Oddech] o 1  
@@ -1632,10 +1632,10 @@ Moneta 4: [Zabójstwo Krytyczne Wroga] Zyskuje 3 [Wzrost Poziomu Ataku] w nastę
 
 #### Umiejętność 3 (×1): Szkarłatna Wiosna
 
-| Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          3 | Zawiść | Cięcie |          6 |        +12 |      1 |           +5 |    1 |
-|          4 | Zawiść | Cięcie |          8 |        +14 |      1 |           +5 |    1 |
+| Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          3 | Zazdrość | Cięcie |          6 |        +12 |      1 |           +5 |    1 |
+|          4 | Zazdrość | Cięcie |          8 |        +14 |      1 |           +5 |    1 |
 
 *Od ulepszenia 3:* [Przed Atakiem] Przy 6+ rodzajach negatywnych efektów głównego celu Waga ataku +1  
 [Przy Użyciu] Moc Monet +2 za każde 3 rodzaje negatywnych efektów głównego celu (maks. 4)  
@@ -1665,9 +1665,9 @@ Moneta 1: [Zabójstwo Krytyczne Wroga] Zwiększa własny Licznik [Oddech] o 2 (3
 
 #### Umiejętność 4 (×0): Szkarłatny Cios - Wyrzutnia [始]
 
-| Ulepszenie | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Obuch |          2 |         +2 |      2 |           +0 |    1 |
+| Ulepszenie | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Obuch |          2 |         +2 |      2 |           +0 |    1 |
 
 *Od ulepszenia 1:* [Niestarciowy]  
 [Przy Użyciu] Zyskuje 5 [Oddech] i zwiększa własny Licznik [Oddech] o 2  
@@ -1688,10 +1688,10 @@ Moneta 2: [Przy Trafieniu] Nakłada 1 [Rozdarcie]
 
 #### Obrona: Mistrzowskie Uniki
 
-| Ulepszenie | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Neutral   | obrona: unik |          4 |         +8 |      1 |           +0 |    1 |
-|          4 | Posępność | obrona: unik |          4 |        +10 |      1 |           +0 |    1 |
+| Ulepszenie | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Neutral       | obrona: unik |          4 |         +8 |      1 |           +0 |    1 |
+|          4 | Przygnębienie | obrona: unik |          4 |        +10 |      1 |           +0 |    1 |
 
 *Od ulepszenia 1:* [Początek Walki] Przy 3+ [Inicjator [始]] wycofuje się [Odwrót z Pola Bitwy] na koniec tury.  
 - Przy Odwrócie staje na 1. miejscu kolejki jednostek w rezerwie (Powrót przed innymi jednostkami w rezerwie)  
@@ -1742,7 +1742,7 @@ W starciu, jeżeli Poziom Ataku jest wyższy niż wroga prowadzącego starcie, p
 Jeżeli ta jednostka ginie podczas walki, nakłada [Wsparcie [援]] na początku walki Tożsamości, która Wejdzie z rezerwy w następnej turze (najwcześniej przydzielona jednostka w rezerwie)  
   
 W walkach łańcuchowych, gdy ta jednostka jest w rezerwie albo się wycofała, uruchamia poniższy efekt:  
-Na początku walki Tożsamość z HP równym 50% Maks. HP lub niższym, która użyła Umiejętności obrony i ma najwcześniejszy przydział, na koniec tury dochodzi z Ogłuszenia od obrażeń i wycofuje się [Odwrót z Pola Bitwy] (2 razy na spotkanie)
+Na początku walki Tożsamość z HP równym 50% Maks. HP lub niższym, która użyła Umiejętności obrony i ma najwcześniejszy przydział, na koniec tury dochodzi z Przełamania od obrażeń i wycofuje się [Odwrót z Pola Bitwy] (2 razy na spotkanie)
 
 #### Kwestie
 
@@ -1771,7 +1771,7 @@ Na początku walki Tożsamość z HP równym 50% Maks. HP lub niższym, która u
 - **Zwycięstwo EX CLEAR:** Huh, didn't think it'd be that easy. Guess I could afford to be a bit more generous with the bonuses for my clan today... Hey, this is what money's for. To celebrate good tidings.
 - **Porażka:** ... My clan... destroyed...? They didn't... even stand a chance... Haah, it's... ngh, it's nothing. This is all my fault. I... should've been better prepared.
 
-### 000 Biuro Jeonga Rep — Ishmael
+### 000 Szef Biura Jeonga — Ishmael
 
 > Trzynasta Tożsamość Ishmael
 
@@ -1783,7 +1783,7 @@ Na początku walki Tożsamość z HP równym 50% Maks. HP lub niższym, która u
 | Szybkość (ulepszenia 1–4) | 2–6 / 2–6 / 3–7 / 3–8                                          |
 | Poziom obrony             | poziom +0                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 65% / 35%                                                      |
+| Progi Przełamania (HP)    | 65% / 35%                                                      |
 | Grzech wyróżniony         | Gniew                                                          |
 | Przynależność             | Jeong_Office, Oufi_Coop                                        |
 | Słowa kluczowe            | Wstrząs, Zatonięcie                                            |
@@ -1843,10 +1843,10 @@ Moneta 3: [Przy Trafieniu] Odzyskuje 5 Poczytalności
 
 #### Umiejętność 3 (×1): Sakura-sen [桜閃]
 
-| Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          3 | Posępność | Cięcie |          4 |         +4 |      3 |           +4 |    1 |
-|          4 | Posępność | Cięcie |          5 |         +4 |      3 |           +4 |    1 |
+| Ulepszenie | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          3 | Przygnębienie | Cięcie |          4 |         +4 |      3 |           +4 |    1 |
+|          4 | Przygnębienie | Cięcie |          5 |         +4 |      3 |           +4 |    1 |
 
 *Od ulepszenia 3:* Zadaje +5% obrażeń za każdą 1 Moc [Jasne【光】]  
 [Przy Użyciu] Jeżeli druga Umiejętność w tym slocie jest inna niż ta, [Odrzut] ją  
@@ -1873,10 +1873,10 @@ Moneta 3: [Przy Trafieniu] Jeżeli cel nie jest w stanie [Konwersja Amplitudy], 
 
 #### Umiejętność 4 (×0): Kōzan [光斬]
 
-| Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Cięcie |          4 |         +4 |      1 |           +5 |    1 |
-|          4 | Zawiść | Cięcie |          4 |         +5 |      1 |           +5 |    1 |
+| Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Cięcie |          4 |         +4 |      1 |           +5 |    1 |
+|          4 | Zazdrość | Cięcie |          4 |         +5 |      1 |           +5 |    1 |
 
 *Od ulepszenia 1:* [Niestarciowy]  
 Ta Umiejętność nie uruchamia Umiejętności obrony, a zewnętrzne efekty nie mogą jej ponownie użyć  
@@ -1968,14 +1968,14 @@ Na początku walki, przy użyciu podstawowej Umiejętności ataku albo Umiejętn
 
 #### Pasywka bojowa: Przekładanie Kart
 
-*od ulepszenia 2; posiadane 2× Lenistwo, posiadane 2× Posępność*
+*od ulepszenia 2; posiadane 2× Lenistwo, posiadane 2× Przygnębienie*
 
 Przy trafieniu rewersem odzyskuje 5 Poczytalności (1 raz na turę)  
 Zadaje +10% obrażeń celom w stanie Niskiego Moralu albo Paniki
 
 #### Pasywka wsparcia: Przekaźnik
 
-*od ulepszenia 3; posiadane 3× Lenistwo, posiadane 3× Posępność*
+*od ulepszenia 3; posiadane 3× Lenistwo, posiadane 3× Przygnębienie*
 
 Na początku walki, gdy 1 Sojusznik z najniższą Poczytalnością trafi awersem podstawową Umiejętnością ataku, odzyskuje 5 Poczytalności (2 razy na turę; bez sojuszników z Poczytalnością -40 lub niższą)
 
@@ -2006,7 +2006,7 @@ Na początku walki, gdy 1 Sojusznik z najniższą Poczytalnością trafi awersem
 - **Zwycięstwo EX CLEAR:** I see now why they hired us for the whole gambling den... This hole's full of cheating bottom dealers. Whew... we should be set for the next month even if we don't pick up a single contract. Hell yeah.
 - **Porażka:** I think I'll... fold this round. Can't finish the contract if I'm too dead to carry it out, right? Hah, I've got to get reinforcements from the office.
 
-### 000 Dom Pajęczyn: Uczeń Środkowego — Ishmael
+### 000 Dom Pająków: Uczeń ze Środkowego Palca — Ishmael
 
 > Czternasta Tożsamość Ishmael
 
@@ -2018,7 +2018,7 @@ Na początku walki, gdy 1 Sojusznik z najniższą Poczytalnością trafi awersem
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 4–7 / 4–7                                          |
 | Poziom obrony             | poziom +4                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
-| Progi Oszołomienia (HP)   | 50% / 30%                                                      |
+| Progi Przełamania (HP)    | 50% / 30%                                                      |
 | Grzech wyróżniony         | Żądza                                                          |
 | Przynależność             | Middle_Finger, Spider_House                                    |
 | Słowa kluczowe            | Krwawienie, Podpalenie                                         |
@@ -2077,9 +2077,9 @@ Moneta 3: [Przy Trafieniu] Jeżeli ma [Wzmocnione Tatuaże Stylu Środkowego], n
 
 #### Umiejętność 3 (×1): Fioletowe~ Rozbicie
 
-| Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          3 | Zawiść | Obuch |          4 |         +3 |      4 |           +3 |    1 |
+| Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          3 | Zazdrość | Obuch |          4 |         +3 |      4 |           +3 |    1 |
 
 *Od ulepszenia 3:* Przy 6+ (suma [Podpalenie] i [Krwawienie] celu) Moc Monet +1  
 [Początek Walki] Umiejętność ta zyskuje Wzrost Poziomu Ataku równy (najwyższy Rezonans/2) (maks. 3, zaokrąglone w dół)  
@@ -2105,25 +2105,25 @@ Moneta 4: [Przy Trafieniu] Nakłada 1 [Krwawienie]
 
 #### Obrona: Tego wam nie odpuszczę
 
-| Ulepszenie | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | obrona: kontra |          4 |         +5 |      2 |           +4 |    1 |
+| Ulepszenie | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | obrona: kontra |          4 |         +5 |      2 |           +4 |    1 |
 
 *Od ulepszenia 1:* [Początek Walki] Zyskuje Tarczę równą 25% brakującego HP (1 raz na turę)  
-Moneta 1: [Przy Trafieniu] Obniża Próg Oszołomienia o 6  
+Moneta 1: [Przy Trafieniu] Obniża Próg Przełamania o 6  
 Moneta 2: [Przy Trafieniu] Nakłada 1 [Krwawienie]
 
 *Od ulepszenia 4:* [Początek Walki] Przy 6+ sumie Pełnych Rezonansów Zazdrości odpowiada Kontrą „Fioletowe~ Rozbicie”  
 (uruchamia od najbardziej lewego slotu na panelu; maks. 2 razy na turę)  
 [Początek Walki] Zyskuje Tarczę równą 25% brakującego HP (1 raz na turę)  
-Moneta 1: [Przy Trafieniu] Obniża Próg Oszołomienia o 6  
+Moneta 1: [Przy Trafieniu] Obniża Próg Przełamania o 6  
 Moneta 2: [Przy Trafieniu] Nakłada 1 [Krwawienie]
 
 #### Obrona: 1081405
 
-| Ulepszenie | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
-|          3 | Zawiść | obrona: kontra |          4 |         +3 |      4 |           +3 |    1 |
+| Ulepszenie | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
+|          3 | Zazdrość | obrona: kontra |          4 |         +3 |      4 |           +3 |    1 |
 
 #### Pasywka bojowa: Broń Termiczna
 
@@ -2134,7 +2134,7 @@ Przy posiadaniu efektu [Ostrza Termiczne], Umiejętności nakładające [Krwawie
 
 #### Pasywka bojowa: Środkowy nigdy nie zapomina
 
-*od ulepszenia 2; posiadane 3× Zawiść*
+*od ulepszenia 2; posiadane 3× Zazdrość*
 
 Na koniec tury nakłada [Cel Odwetu] na wroga, który w tej turze zadał sojusznikom najwięcej obrażeń Umiejętnościami  
   
@@ -2155,7 +2155,7 @@ Przy posiadaniu efektu [Ostrza Termiczne], Umiejętności nakładające [Krwawie
 
 #### Pasywka bojowa: Środkowy nigdy nie zapomina
 
-*od ulepszenia 4; posiadane 3× Zawiść*
+*od ulepszenia 4; posiadane 3× Zazdrość*
 
 Na koniec tury nakłada [Cel Odwetu] na wroga, który w tej turze zadał sojusznikom najwięcej obrażeń Umiejętnościami  
   
@@ -2171,7 +2171,7 @@ Na początku walki, jeżeli ma [Ostrza Termiczne], na koniec tury zyskuje [Ostrz
 
 #### Pasywka wsparcia: Hej, to ty lubisz Fikserów?
 
-*od ulepszenia 3; rezonans 3× Zawiść*
+*od ulepszenia 3; rezonans 3× Zazdrość*
 
 Moc Starcia +1 podstawowych Umiejętności ataku Tożsamości przydzielonej na 1. pozycji (1 raz na turę)  
 Przy Pełnym Rezonansie Zazdrości, podstawowe Umiejętności Tożsamości przydzielonej na 1. pozycji zadają +10% obrażeń
@@ -2203,7 +2203,7 @@ Przy Pełnym Rezonansie Zazdrości, podstawowe Umiejętności Tożsamości przyd
 - **Zwycięstwo EX CLEAR:** Hello, Mister and Miss Fixerinos, don't feel too bad about getting folded. It's not that you guys were weak or unprepared, I'm just that rad, mmkay? Phew... Well, that takes care of the last of the "Up-and-Coming Fixer Offices" featured in *Fixers Monthly*.
 - **Porażka:** Huh...? Huhhh...!? But mama said... this strat should work for all enemy types... Why...?
 
-### 000 LCD Zespół Śledczy OSIR — Ishmael
+### 000 Zespół Dedukcji Terenowej LCD — Ishmael
 
 > Piętnasta Tożsamość Ishmael
 
@@ -2215,7 +2215,7 @@ Przy Pełnym Rezonansie Zazdrości, podstawowe Umiejętności Tożsamości przyd
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                          |
 | Poziom obrony             | poziom +3                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 40%                                                            |
+| Progi Przełamania (HP)    | 40%                                                            |
 | Grzech wyróżniony         | Gniew                                                          |
 | Przynależność             | Limbus_Company, Limbus_Company_Lcd, Blade_Lineage              |
 | Słowa kluczowe            | Krwawienie, Oddech                                             |
@@ -2253,10 +2253,10 @@ Moneta 2: [Przy Trafieniu] Jeżeli ma [Ramiona Dokkaebi] i 3+ [Pośpiech], ponow
 
 #### Umiejętność 2 (×2): Akupunktura
 
-| Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Cięcie |          3 |         +3 |      3 |           +3 |    1 |
-|          3 | Posępność | Cięcie |          3 |         +4 |      3 |           +3 |    1 |
+| Ulepszenie | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Cięcie |          3 |         +3 |      3 |           +3 |    1 |
+|          3 | Przygnębienie | Cięcie |          3 |         +4 |      3 |           +3 |    1 |
 
 *Od ulepszenia 1:* [Przy Użyciu] Zwiększa własny Licznik [Oddech] o 3  
 [Koniec Ataku] Zyskuje 1 [Warsztat Mook - Ye [銳] II Dobycie Ostrza] za każdą 1 [Pośpiech] (maks. 2, 1 raz na turę)  
@@ -2418,9 +2418,9 @@ Moneta 1: [Moneta Niezniszczalna]
 
 #### Obrona: Czytanie Kamieni na Płycie
 
-| Ulepszenie | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | obrona: blok |          4 |         +9 |      1 |           +2 |    1 |
+| Ulepszenie | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | obrona: blok |          4 |         +9 |      1 |           +2 |    1 |
 
 *Od ulepszenia 1:* [Blok Zdatny do Starcia]  
 Umiejętność wyłącznie dla [Obrona Wsparcia]  
@@ -2438,7 +2438,7 @@ Moneta 1: [Moneta Niezniszczalna]
 
 *od ulepszenia 1*
 
-Przy przegranej w starciu Umiejętności obrony, przy 3+ [Pośpiech], do końca Umiejętności obrony nie może zostać Ogłuszona obrażeniami, a po trafieniu stosuje „Odbieranie Kości” (2 razy na turę, z wyłączeniem wymuszonego Ogłuszenia)
+Przy przegranej w starciu Umiejętności obrony, przy 3+ [Pośpiech], do końca Umiejętności obrony nie może zostać Przełamana obrażeniami, a po trafieniu stosuje „Odbieranie Kości” (2 razy na turę, z wyłączeniem wymuszonego Przełamania)
 
 #### Pasywka bojowa: Tam, Dokąd Muszę Wrócić
 
@@ -2455,7 +2455,7 @@ Jeżeli w tym spotkaniu ginie 3 lub więcej Tożsamości Ród Ostrza (poza tą j
 
 *od ulepszenia 2*
 
-Przy przegranej w starciu Umiejętności obrony, przy 3+ [Pośpiech], do końca Umiejętności obrony nie może zostać Ogłuszona obrażeniami, a po trafieniu stosuje „Odbieranie Kości” (2 razy na turę, z wyłączeniem wymuszonego Ogłuszenia)
+Przy przegranej w starciu Umiejętności obrony, przy 3+ [Pośpiech], do końca Umiejętności obrony nie może zostać Przełamana obrażeniami, a po trafieniu stosuje „Odbieranie Kości” (2 razy na turę, z wyłączeniem wymuszonego Przełamania)
 
 #### Pasywka bojowa: Tam, Dokąd Muszę Wrócić
 
@@ -2484,7 +2484,7 @@ Na koniec Umiejętności zyskuje 1 [Warsztat Mook - Ye [銳] II Dobycie Ostrza] 
 
 Na koniec podstawowej Umiejętności ataku, przy 15+ stosach [Warsztat Mook - Ye [銳] II Dobycie Ostrza], stosuje „Rozliczenie - Błękitny Falujący Płomień” (1 raz na turę)  
   
-Przy przegranej w starciu Umiejętności obrony, przy 3+ [Pośpiech], do końca Umiejętności obrony nie może zostać Ogłuszona obrażeniami, a po trafieniu stosuje „Odbieranie Kości” (2 razy na turę, z wyłączeniem wymuszonego Ogłuszenia)
+Przy przegranej w starciu Umiejętności obrony, przy 3+ [Pośpiech], do końca Umiejętności obrony nie może zostać Przełamana obrażeniami, a po trafieniu stosuje „Odbieranie Kości” (2 razy na turę, z wyłączeniem wymuszonego Przełamania)
 
 #### Pasywka bojowa: Tam, Dokąd Muszę Wrócić
 
@@ -2541,7 +2541,7 @@ Na koniec Umiejętności zyskuje 1 [Warsztat Mook - Ye [銳] II Dobycie Ostrza] 
 - **Zwycięstwo EX CLEAR:** ... They're coming back. Back from the Distorted form to that of a human. The way of a Salsu would never have achieved this outcome. I finally understand what I must learn here in the OSIR Team before I depart for S Corp.
 - **Porażka:** Our stones on the board are driven to fatal positions, cornered on every side. We ought to devise a proper strategem to counter this... Oh. A Letter of Explanation and Apology? Oh, no, I'll write it, but it's just that... I... I've never had to write one before... Um, all right. I'll submit it at once if you give me the format.
 
-### 000 Haute Couture:: Butik Le Rouge — Ishmael
+### 000 Haute Couture:: Boutique du Rouge — Ishmael
 
 > Szesnasta Tożsamość Ishmael
 
@@ -2553,7 +2553,7 @@ Na koniec Umiejętności zyskuje 1 [Warsztat Mook - Ye [銳] II Dobycie Ostrza] 
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–5 / 4–6 / 4–6                                          |
 | Poziom obrony             | poziom +0                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 50%                                                            |
+| Progi Przełamania (HP)    | 50%                                                            |
 | Grzech wyróżniony         | Gniew                                                          |
 | Przynależność             | Le_Rouge, Sisyphe                                              |
 | Słowa kluczowe            | Krwawienie, Ładowanie                                          |
@@ -2583,10 +2583,10 @@ Moneta 2: [Przy Trafieniu] Zwiększa Licznik [Krwawienie] celu o 2
 
 #### Umiejętność 2 (×2): Nieobecność Głosu Nie Znaczyła Jego Nieobecności!
 
-| Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Kłucie |          4 |         +5 |      2 |           +2 |    1 |
-|          3 | Zawiść | Kłucie |          4 |         +6 |      2 |           +2 |    1 |
+| Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Kłucie |          4 |         +5 |      2 |           +2 |    1 |
+|          3 | Zazdrość | Kłucie |          4 |         +6 |      2 |           +2 |    1 |
 
 *Od ulepszenia 1:* Moneta 1: [Przy Trafieniu] Zwiększa własny Licznik [Pulsacja] o 2  
 Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Krwawienie] celu o 2  
@@ -2704,7 +2704,7 @@ Moneta 1: [Moneta Niezniszczalna]
 
 Za każde łączne zużycie 10 własnego Licznika [Pulsacja] podczas walki zyskuje 1 [Pulsacja]  
   
-Efekty zużycia HP własnych podstawowych Umiejętności nie Ogłuszają ani nie obniżają HP tej jednostki poniżej 1  
+Efekty zużycia HP własnych podstawowych Umiejętności nie Przełamują ani nie obniżają HP tej jednostki poniżej 1  
 (Przy 1 HP efekty zużycia HP podstawowych Umiejętności uruchamiane są bezpłatnie)  
   
 W tym spotkaniu, gdy ta jednostka otrzymuje obrażenia redukujące HP do 0, unieważnia te obrażenia; natychmiast zyskuje 2 [Przebieralnia] i wchodzi w stan [Przebieralnia] (1 raz na spotkanie)  
@@ -2724,7 +2724,7 @@ Na koniec tury, przy 0 stosów [Przebieralnia], stan [Przebieralnia] wygasa, jed
 
 Za każde łączne zużycie 10 własnego Licznika [Pulsacja] podczas walki zyskuje 1 [Pulsacja]  
   
-Efekty zużycia HP własnych podstawowych Umiejętności nie Ogłuszają ani nie obniżają HP tej jednostki poniżej 1  
+Efekty zużycia HP własnych podstawowych Umiejętności nie Przełamują ani nie obniżają HP tej jednostki poniżej 1  
 (Przy 1 HP efekty zużycia HP podstawowych Umiejętności uruchamiane są bezpłatnie)  
   
 W tym spotkaniu, gdy ta jednostka otrzymuje obrażenia redukujące HP do 0, unieważnia te obrażenia; natychmiast zyskuje 2 [Przebieralnia] i wchodzi w stan [Przebieralnia] (1 raz na spotkanie)  
@@ -2740,7 +2740,7 @@ Na koniec tury, przy 0 stosów [Przebieralnia], stan [Przebieralnia] wygasa, jed
 
 #### Pasywka bojowa: Kolebka Zmiany
 
-*od ulepszenia 2; posiadane 1× Gniew, posiadane 1× Żądza, posiadane 2× Zawiść*
+*od ulepszenia 2; posiadane 1× Gniew, posiadane 1× Żądza, posiadane 2× Zazdrość*
 
 Przy użyciu podstawowej Umiejętności, przy mniej niż 10 Licznika [Pulsacja], Moc Starcia +2  
   

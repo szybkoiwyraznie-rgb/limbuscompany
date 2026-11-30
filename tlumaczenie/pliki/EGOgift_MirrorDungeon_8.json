@@ -1,13 +1,13 @@
 {
   "entries": {
     "dataList[id=19291].desc": {
-      "pl": "— opis] [Efekt wyłącznie dla Tożsamości przydzielonej na 1. pozycji]\n\nPrzy trafieniu ostatnią monetą podstawowej Umiejętności Tożsamości Sisyphe lub [PersonalityCharge], zadaje na głównym celu obrażenia Cięcia równe <style=\"upgradeHighlight\">10%</style> końcowych obrażeń tej monety (1 raz na Umiejętność)",
+      "pl": "[Efekt wyłącznie dla Tożsamości przydzielonej na 1. pozycji]\n\nPrzy trafieniu ostatnią monetą podstawowej Umiejętności Tożsamości Sisyphe lub [PersonalityCharge], zadaje na głównym celu obrażenia Cięcia równe <style=\"upgradeHighlight\">10%</style> końcowych obrażeń tej monety (1 raz na Umiejętność)",
       "kr_sha256": "2aade62fd875b4da500976261250241562f14b9853343aeff80df39b08e47627",
       "en_sha256": "a40a9ec6114fc995e0738489725684f8e22af427dc1611f95eaf0d0d10aa4aaa",
       "origin": "ai"
     },
     "dataList[id=19291].name": {
-      "pl": "— nazwa] Kwiatowe Nożyczki+",
+      "pl": "Kwiatowe Nożyczki+",
       "kr_sha256": "9840afdec2458d5d241955b1fbc3918de8597413a81b279910c71b2ec7288173",
       "en_sha256": "d6596d15ccf65272019c0f2209e1279a05dcc74fcf7904334a012d40aef55c7a",
       "origin": "ai"
@@ -19,13 +19,13 @@
       "origin": "ai"
     },
     "dataList[id=29291].desc": {
-      "pl": "— opis] [Efekt wyłącznie dla Tożsamości przydzielonej na 1. pozycji]\n\nPrzy trafieniu ostatnią monetą podstawowej Umiejętności Tożsamości Sisyphe lub [PersonalityCharge], zadaje na głównym celu obrażenia Cięcia równe <style=\"upgradeHighlight\">15%</style> końcowych obrażeń tej monety (1 raz na Umiejętność)",
+      "pl": "[Efekt wyłącznie dla Tożsamości przydzielonej na 1. pozycji]\n\nPrzy trafieniu ostatnią monetą podstawowej Umiejętności Tożsamości Sisyphe lub [PersonalityCharge], zadaje na głównym celu obrażenia Cięcia równe <style=\"upgradeHighlight\">15%</style> końcowych obrażeń tej monety (1 raz na Umiejętność)",
       "kr_sha256": "81a4817becd001bf22f7dc0fcbfdd47a269d3ddd4a0acbed5cea29de4672bb48",
       "en_sha256": "563507940287758897cc1ad74659f6969b1aa0593d8733a6e0619635627ff274",
       "origin": "ai"
     },
     "dataList[id=29291].name": {
-      "pl": "— nazwa] Kwiatowe Nożyczki++",
+      "pl": "Kwiatowe Nożyczki++",
       "kr_sha256": "2daaf7c3af02f12c63d6c298abcdf7a61f70a0a67e913b4e71526de021f6435e",
       "en_sha256": "58c6ec4ab5aeebd6eeadcb0b460c897abd31b193524ab6569c9ae6e031b04cc9",
       "origin": "ai"
@@ -37,7 +37,7 @@
       "origin": "ai"
     },
     "dataList[id=9284].desc": {
-      "pl": "— opis] Gdy sojusznicy odzyskują HP efektem Umiejętności lub Monety podstawowej Umiejętności ataku, odzyskują dodatkowo 50% (3 razy na turę, zaokrąglając w dół)\n\n[Efekt wyłącznie dla Haute Couture::Boutique du Rouge Ishmael]\nJeżeli Haute Couture::Czerwony Bóg Le Rouge Sinclair jest na polu wraz z jednostką, na początku tury zyskuje 1 [RougeIshmaelCocoon] i wchodzi w stan [RougeIshmaelCocoon] (1 raz na walkę)\n- Jeżeli wystąpił efekt pasywki „W głąb <noparse>Przymierzalni</noparse>...”: „W tej walce, gdy jednostka otrzyma obrażenia redukujące HP do 0, nie otrzymuje tych obrażeń i natychmiast zyskuje 2 [RougeIshmaelCocoon] oraz wchodzi w stan [RougeIshmaelCocoon] (1 raz na walkę)”, efekt wyłącznie nie wywołuje się\n- Gdy wywołano efekt wyłącznie, efekt pasywki „W głąb <noparse>Przymierzalni</noparse>...” — „W tej walce, gdy jednostka otrzyma obrażenia redukujące HP do 0, nie otrzymuje tych obrażeń i natychmiast zyskuje 2 [RougeIshmaelCocoon] oraz wchodzi w stan [RougeIshmaelCocoon] (1 raz na walkę)” — nie wywołuje się",
+      "pl": "Gdy sojusznicy odzyskują HP efektem Umiejętności lub Monety podstawowej Umiejętności ataku, odzyskują dodatkowo 50% (3 razy na turę, zaokrąglając w dół)\n\n[Efekt wyłącznie dla Haute Couture::Boutique du Rouge Ishmael]\nJeżeli Haute Couture::Czerwony Bóg Le Rouge Sinclair jest na polu wraz z jednostką, na początku tury zyskuje 1 [RougeIshmaelCocoon] i wchodzi w stan [RougeIshmaelCocoon] (1 raz na walkę)\n- Jeżeli wystąpił efekt pasywki „W głąb <noparse>Przymierzalni</noparse>...”: „W tej walce, gdy jednostka otrzyma obrażenia redukujące HP do 0, nie otrzymuje tych obrażeń i natychmiast zyskuje 2 [RougeIshmaelCocoon] oraz wchodzi w stan [RougeIshmaelCocoon] (1 raz na walkę)”, efekt wyłącznie nie wywołuje się\n- Gdy wywołano efekt wyłącznie, efekt pasywki „W głąb <noparse>Przymierzalni</noparse>...” — „W tej walce, gdy jednostka otrzyma obrażenia redukujące HP do 0, nie otrzymuje tych obrażeń i natychmiast zyskuje 2 [RougeIshmaelCocoon] oraz wchodzi w stan [RougeIshmaelCocoon] (1 raz na walkę)” — nie wywołuje się",
       "kr_sha256": "76de275b5dd985c9bc0005a96f67569f53bb0750e374a061f80324a5f9234e07",
       "en_sha256": "85dacea9635dbd9811d5a3a03fa02db6b7af04fb8ea330c517685c11e24e41c0",
       "origin": "ai"
@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=9285].desc": {
-      "pl": "— opis] Grzesznicy, którzy w tej turze przynajmniej raz odzyskali HP efektem Umiejętności lub Monety, zyskują na następną turę +10% obrażeń Umiejętnościami i [AttackUp] równy (suma odzyskanego HP w tej turze/10) (maks. 6, zaokrąglając w dół)\n\nJeżeli na polu są Tożsamości tej samej frakcji, Tożsamości tej samej frakcji poza jednostką zyskują [AttackUp] równy połowie [AttackUp] uzyskanego przez powyższy efekt (min. 1, maks. 3 na turę, zaokrąglając w dół)",
+      "pl": "Grzesznicy, którzy w tej turze przynajmniej raz odzyskali HP efektem Umiejętności lub Monety, zyskują na następną turę +10% obrażeń Umiejętnościami i [AttackUp] równy (suma odzyskanego HP w tej turze/10) (maks. 6, zaokrąglając w dół)\n\nJeżeli na polu są Tożsamości tej samej frakcji, Tożsamości tej samej frakcji poza jednostką zyskują [AttackUp] równy połowie [AttackUp] uzyskanego przez powyższy efekt (min. 1, maks. 3 na turę, zaokrąglając w dół)",
       "kr_sha256": "1360258166b51bc7a3cdac62e4c7f60cdf9a506966628ccc04080c3da294d1b7",
       "en_sha256": "8e2b40b8293100c95aeaf63d1aaafbf426b7e01625d3269d0ac30b205a24329f",
       "origin": "ai"
@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=9286].desc": {
-      "pl": "— opis] Gdy sojusznik z Mocą [Charge] co najmniej 2 wywołuje [VibrationExplosion], stosuje poniższe efekty:\n- Zadaje obrażenia Żądzy równe (Moc [Charge] jednostki x Liczniki) (2 razy na Umiejętność; maks. 100 obrażeń na 1 wywołanie)\n- Jeżeli powyższy efekt zadał obrażenia Żądzy 2 razy, nakłada 3 [Binding] na cel na następną turę\n\nGdy sojusznik wywołuje [VibrationExplosion] Umiejętnością, za każde [VibrationExplosion] zyskuje (Moc [Charge] jednostki/3) [AttackUp] na następną turę (maks. 5 na turę, zaokrąglając w dół)",
+      "pl": "Gdy sojusznik z Mocą [Charge] co najmniej 2 wywołuje [VibrationExplosion], stosuje poniższe efekty:\n- Zadaje obrażenia Żądzy równe (Moc [Charge] jednostki x Liczniki) (2 razy na Umiejętność; maks. 100 obrażeń na 1 wywołanie)\n- Jeżeli powyższy efekt zadał obrażenia Żądzy 2 razy, nakłada 3 [Binding] na cel na następną turę\n\nGdy sojusznik wywołuje [VibrationExplosion] Umiejętnością, za każde [VibrationExplosion] zyskuje (Moc [Charge] jednostki/3) [AttackUp] na następną turę (maks. 5 na turę, zaokrąglając w dół)",
       "kr_sha256": "f916a152881bce9be5611cf37d4ac575272fb423bab3bab2382b2b0078bd31c4",
       "en_sha256": "31192a9491fcd44b25edfa504186045ddfc30aa8390ba716681a2d308cd1c1d2",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=9287].desc": {
-      "pl": "— opis] Na początku walki, gdy atak trafi z Tożsamości posiadającej najwięcej Tarczy, zadaje obrażenia Lenistwa równe 50% obecnej Tarczy (2 razy na Umiejętność; maks. 100 na 1 wywołanie, zaokrąglając w dół)\n- Jeżeli 2 lub więcej Tożsamości ma tę samą wartość Tarczy, stosuje według kolejności przydziału\n\nJeżeli Tożsamość jest [PersonalityCharge], zadaje zamiast tego obrażenia Lenistwa równe 100% Tarczy (3 razy na Umiejętność; maks. 100 na 1 wywołanie, zaokrąglając w dół)",
+      "pl": "Na początku walki, gdy atak trafi z Tożsamości posiadającej najwięcej Tarczy, zadaje obrażenia Lenistwa równe 50% obecnej Tarczy (2 razy na Umiejętność; maks. 100 na 1 wywołanie, zaokrąglając w dół)\n- Jeżeli 2 lub więcej Tożsamości ma tę samą wartość Tarczy, stosuje według kolejności przydziału\n\nJeżeli Tożsamość jest [PersonalityCharge], zadaje zamiast tego obrażenia Lenistwa równe 100% Tarczy (3 razy na Umiejętność; maks. 100 na 1 wywołanie, zaokrąglając w dół)",
       "kr_sha256": "3bef283741e7c8a3ffe6ce89f687fe3f2e1ed97a108528f0b860abe688c05b1f",
       "en_sha256": "145b056b7b4e8b009e734bd662188c5143d3d31cc32007bb4ba2593d107b3dd7",
       "origin": "ai"
@@ -121,7 +121,7 @@
       "origin": "ai"
     },
     "dataList[id=9288].desc": {
-      "pl": "— opis] Na początku tury, jeżeli żaden wróg nie ma [SewingKingMark], nakłada [SewingKingMark] na losowego wroga (w walkach Skupionych — na Partię)",
+      "pl": "Na początku tury, jeżeli żaden wróg nie ma [SewingKingMark], nakłada [SewingKingMark] na losowego wroga (w walkach Skupionych — na Partię)",
       "kr_sha256": "39af2c891f27fc72ceee1d676b34723b8c076385e3e8fcd2bff1a703e3259247",
       "en_sha256": "a314ddb060ead06e26d6f93126b9a6a35be649bed2297c08b7484705d9279fa9",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=9289].desc": {
-      "pl": "— opis] Umiejętności zużywające Liczniki [Charge] lub Szczególne [Charge] zadają +(Moc [Charge] jednostki x 2)% obrażeń (maks. 10%)\n\nNa koniec tury jednostki, które w tej turze zużyły Liczniki [Charge] lub Szczególne [Charge], zyskują 1 [Agility] na następną turę\n\nJeżeli Szybkość celu jest niższa niż jednostki, Moc Starcia +1\n- Jeżeli Tożsamość należy do Sisyphe, zamiast tego zyskuje Moc Końcową +1",
+      "pl": "Umiejętności zużywające Liczniki [Charge] lub Szczególne [Charge] zadają +(Moc [Charge] jednostki x 2)% obrażeń (maks. 10%)\n\nNa koniec tury jednostki, które w tej turze zużyły Liczniki [Charge] lub Szczególne [Charge], zyskują 1 [Agility] na następną turę\n\nJeżeli Szybkość celu jest niższa niż jednostki, Moc Starcia +1\n- Jeżeli Tożsamość należy do Sisyphe, zamiast tego zyskuje Moc Końcową +1",
       "kr_sha256": "c31e8e6218204b47bbc7d8384f309ff648ab6ec0e8a9f59f9c66d85154b0937e",
       "en_sha256": "56e77c14fc110b5e1feb4fb7ad047847399074cf135c6fe038e39f1c4d8cddc5",
       "origin": "ai"
@@ -157,7 +157,7 @@
       "origin": "ai"
     },
     "dataList[id=9290].desc": {
-      "pl": "— opis] Tożsamości, które w tej turze założyły Umiejętności obronne, otrzymują -20% obrażeń od ataków wrogów\n- Na koniec walki jeżeli jednostka jest [PersonalityCharge], zyskuje 2 [AttackUp] na następną turę\n- Na koniec walki jeżeli Tożsamość należy do Sisyphe, zyskuje 1 [ResultEnhancement] na następną turę",
+      "pl": "Tożsamości, które w tej turze założyły Umiejętności obronne, otrzymują -20% obrażeń od ataków wrogów\n- Na koniec walki jeżeli jednostka jest [PersonalityCharge], zyskuje 2 [AttackUp] na następną turę\n- Na koniec walki jeżeli Tożsamość należy do Sisyphe, zyskuje 1 [ResultEnhancement] na następną turę",
       "kr_sha256": "85184d86d9f098f0544b04e26d0337bc911d4cb0e80ebfcbd3029a6c3ec1e503",
       "en_sha256": "a7699690c9675607448e25e39420d108fffcd84d1d36c991bbaf2ccaeb5a215d",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=9291].desc": {
-      "pl": "— opis] [Efekt wyłącznie dla Tożsamości przydzielonej na 1. pozycji]\n\nPrzy trafieniu ostatnią monetą podstawowej Umiejętności Tożsamości Sisyphe lub [PersonalityCharge], zadaje na głównym celu obrażenia Cięcia równe 5% końcowych obrażeń tej monety (1 raz na Umiejętność)",
+      "pl": "[Efekt wyłącznie dla Tożsamości przydzielonej na 1. pozycji]\n\nPrzy trafieniu ostatnią monetą podstawowej Umiejętności Tożsamości Sisyphe lub [PersonalityCharge], zadaje na głównym celu obrażenia Cięcia równe 5% końcowych obrażeń tej monety (1 raz na Umiejętność)",
       "kr_sha256": "8032a64e90eb7fcd6f4445acaf75ca7a4026c6a913d5bf3be19a4a26f893a7aa",
       "en_sha256": "95e57921ef910f37d0d62cc045abdadb12f127aa38b0e4c2c3f8c618d1fbe1ab",
       "origin": "ai"
@@ -193,13 +193,13 @@
       "origin": "ai"
     },
     "dataList[id=9301].desc": {
-      "pl": "— opis] Na koniec tury, gdy jednostka ulega Oszołomieniu, wychodzi z Oszołomienia, a na początku następnej tury nakłada na wszystkich wrogów 4 Moc [Sinking] i 4 Liczniki [Sinking] (1 wywołanie na walkę; w walkach Skupionych — na Partie)\n- Za każde 2 Tożsamości Wichrowych Wzgórz i Rodu Edgarów w składzie wywołania na walkę rosną o 1 (maks. 4 wywołania na walkę, wliczając jednostki zapasowe)\n\nPrzy zabiciu wroga Liczniki [Sinking] 1 wroga o najniższych Licznikach [Sinking] rosną o 2 (w walkach Skupionych — na Partie)\n\nPrzy trafieniu atakiem wroga posiadającego Poczytalność, jeżeli Poczytalność celu wynosi -45, zadaje obrażenia Posępności równe Mocy [Sinking] celu\n\nW walkach Skupionych przy trafieniu atakiem wroga o sumie Mocy [Sinking] i Liczników [Sinking] co najmniej 10, zadaje obrażenia Posępności równe (Moc [Sinking] celu/2) (1 wywołanie na Umiejętność)\n\nJeżeli Umiejętność, która trafiła wroga atakiem, nakłada [Sinking] (wliczając Liczniki i Szczególne [Sinking]), zadaje zamiast tego obrażenia Posępności równe (Moc [Sinking] celu)\n(stosowane tylko dla Umiejętności nakładającej [Sinking], która pierwsza trafiła atakiem w tej turze)\n\n[Efekt wyłącznie dla Dzikiego Gonu Heathcliff]\nNa początku tury, jeżeli nie ma [NightPathfinding], zyskuje 1 [NightPathfinding]\n- Jeżeli [Coffin] jednostki wynosi 5/10, zamiast tego zyskuje 2/3 [NightPathfinding]\n- Nakłada 1 [SoundOfStorm] na Tożsamości Wichrowych Wzgórz i Rodu Edgarów (3 razy na walkę na Tożsamość)\n\nZa każde zyskanie [Coffin] zyskuje 2 razy więcej\n- Tożsamości Wichrowych Wzgórz i Rodu Edgarów zyskują również 2 [Coffin] przy zabiciu wroga\n\nWartość Poczytalności zmniejszana efektem użycia „Zalujcie, Opłakujcie, Rozpaczajcie” rośnie o 15\n- Dzięki temu Umiejętność i Dar nie pozwalają Poczytalności spaść poniżej -40\n\nPrzy trafieniu ostatnią monetą „Zalujcie, Opłakujcie, Rozpaczajcie”, jeżeli [Sinking] wroga wynosi co najmniej 20, zadaje obrażenia Posępności równe 100% końcowych obrażeń tej monety",
+      "pl": "Na koniec tury, gdy jednostka ulega Przełamaniu, wychodzi z Przełamania, a na początku następnej tury nakłada na wszystkich wrogów 4 Moc [Sinking] i 4 Liczniki [Sinking] (1 wywołanie na walkę; w walkach Skupionych — na Partie)\n- Za każde 2 Tożsamości Wichrowych Wzgórz i Rodu Edgarów w składzie wywołania na walkę rosną o 1 (maks. 4 wywołania na walkę, wliczając jednostki zapasowe)\n\nPrzy zabiciu wroga Liczniki [Sinking] 1 wroga o najniższych Licznikach [Sinking] rosną o 2 (w walkach Skupionych — na Partie)\n\nPrzy trafieniu atakiem wroga posiadającego Poczytalność, jeżeli Poczytalność celu wynosi -45, zadaje obrażenia Przygnębienia równe Mocy [Sinking] celu\n\nW walkach Skupionych przy trafieniu atakiem wroga o sumie Mocy [Sinking] i Liczników [Sinking] co najmniej 10, zadaje obrażenia Przygnębienia równe (Moc [Sinking] celu/2) (1 wywołanie na Umiejętność)\n\nJeżeli Umiejętność, która trafiła wroga atakiem, nakłada [Sinking] (wliczając Liczniki i Szczególne [Sinking]), zadaje zamiast tego obrażenia Przygnębienia równe (Moc [Sinking] celu)\n(stosowane tylko dla Umiejętności nakładającej [Sinking], która pierwsza trafiła atakiem w tej turze)\n\n[Efekt wyłącznie dla Dzikiego Gonu Heathcliff]\nNa początku tury, jeżeli nie ma [NightPathfinding], zyskuje 1 [NightPathfinding]\n- Jeżeli [Coffin] jednostki wynosi 5/10, zamiast tego zyskuje 2/3 [NightPathfinding]\n- Nakłada 1 [SoundOfStorm] na Tożsamości Wichrowych Wzgórz i Rodu Edgarów (3 razy na walkę na Tożsamość)\n\nZa każde zyskanie [Coffin] zyskuje 2 razy więcej\n- Tożsamości Wichrowych Wzgórz i Rodu Edgarów zyskują również 2 [Coffin] przy zabiciu wroga\n\nWartość Poczytalności zmniejszana efektem użycia „Zalujcie, Opłakujcie, Rozpaczajcie” rośnie o 15\n- Dzięki temu Umiejętność i Dar nie pozwalają Poczytalności spaść poniżej -40\n\nPrzy trafieniu ostatnią monetą „Zalujcie, Opłakujcie, Rozpaczajcie”, jeżeli [Sinking] wroga wynosi co najmniej 20, zadaje obrażenia Przygnębienia równe 100% końcowych obrażeń tej monety",
       "kr_sha256": "2315901a47b8ba0c362e45f70b193f943b61439dd38a28f26e4aaf2af6e876a3",
       "en_sha256": "2639f9922c7f11e70dfc2a345dca1fbc92aae1f7f885dd949c9590b84c66b352",
       "origin": "ai"
     },
     "dataList[id=9301].name": {
-      "pl": "— nazwa] Wichrowe Wzgórza",
+      "pl": "Wichrowe Wzgórza",
       "kr_sha256": "e15a0e12dfc04965c2477c6ee29b3a692e865458c819944617e37d1ffea67fb5",
       "en_sha256": "404fcf69f65aa086b9797b4b9794c128e8102b48b7ea4c5afba4a8363ecb63db",
       "origin": "ai"
@@ -229,7 +229,7 @@
       "origin": "ai"
     },
     "dataList[id=9301].simpleDesc[abilityID=93015].simpleDesc": {
-      "pl": "— opis skrócony] „Zalujcie, Opłakujcie, Rozpaczajcie” zadaje obrażenia Posępności przy trafieniu ostatnią monetą",
+      "pl": "— opis skrócony] „Zalujcie, Opłakujcie, Rozpaczajcie” zadaje obrażenia Przygnębienia przy trafieniu ostatnią monetą",
       "kr_sha256": "462bd90416f8b4f5789b39cbfd8a6a9bb351166f1d85fb2b33534d6603c1d8e6",
       "en_sha256": "dab8a54651913cf6cc34b3c1d38532fa400dcd11f5625527a64333a8f2fbd0d1",
       "origin": "ai"
@@ -247,25 +247,25 @@
       "origin": "ai"
     },
     "dataList[id=9301].simpleDesc[abilityID=94361].simpleDesc": {
-      "pl": "— opis skrócony] Zadaje obrażenia Posępności proporcjonalnie do [Sinking] celu",
+      "pl": "— opis skrócony] Zadaje obrażenia Przygnębienia proporcjonalnie do [Sinking] celu",
       "kr_sha256": "d34ecd8b03fe5f7f9a52d37bcf63ddf8825c2a67cab73370127e310c06837c2a",
       "en_sha256": "1a1063cd18b158850487e2b21eae6540abaf6a4d5035416e98c0937bdac864ae",
       "origin": "ai"
     },
     "dataList[id=9301].simpleDesc[abilityID=9436].simpleDesc": {
-      "pl": "— opis skrócony] Zadaje obrażenia Posępności proporcjonalnie do [Sinking] celu",
+      "pl": "— opis skrócony] Zadaje obrażenia Przygnębienia proporcjonalnie do [Sinking] celu",
       "kr_sha256": "d34ecd8b03fe5f7f9a52d37bcf63ddf8825c2a67cab73370127e310c06837c2a",
       "en_sha256": "1a1063cd18b158850487e2b21eae6540abaf6a4d5035416e98c0937bdac864ae",
       "origin": "ai"
     },
     "dataList[id=9302].desc": {
-      "pl": "— opis] Na początku tury, jeżeli Poczytalność wynosi co najmniej 40 lub co najwyżej -40, zyskuje 1 [GainSinStockAdder]\n\n[Efekt wyłącznie dla Tożsamości posiadających co najmniej 2 Umiejętności monety Minus]\nNa początku tury traci 15 Poczytalności (dzięki temu efektowi Poczytalność nie spada poniżej -40)\n\nW tej walce, gdy jednostka otrzyma obrażenia Poczytalności obniżające ją do -45, jej Poczytalność pozostaje na -44 przez tę turę (1 raz na walkę)\n(※ stosowane tylko do obrażeń Poczytalności; nie stosuje się, gdy Poczytalność się zmienia lub jest zużywana, np. przez użycie Umiejętności E.G.O)\n\nPrzed rozpoczęciem ataku Umiejętnością 3 lub Umiejętnością E.G.O, zużywa do 5 Zasobów E.G.O tego samego Grzechu co Umiejętność, zadając <noparse>wzrost Obrażeń</noparse> o (zużyta wartość x 10)%",
+      "pl": "Na początku tury, jeżeli Poczytalność wynosi co najmniej 40 lub co najwyżej -40, zyskuje 1 [GainSinStockAdder]\n\n[Efekt wyłącznie dla Tożsamości posiadających co najmniej 2 Umiejętności monety Minus]\nNa początku tury traci 15 Poczytalności (dzięki temu efektowi Poczytalność nie spada poniżej -40)\n\nW tej walce, gdy jednostka otrzyma obrażenia Poczytalności obniżające ją do -45, jej Poczytalność pozostaje na -44 przez tę turę (1 raz na walkę)\n(※ stosowane tylko do obrażeń Poczytalności; nie stosuje się, gdy Poczytalność się zmienia lub jest zużywana, np. przez użycie Umiejętności E.G.O)\n\nPrzed rozpoczęciem ataku Umiejętnością 3 lub Umiejętnością E.G.O, zużywa do 5 Zasobów E.G.O tego samego Grzechu co Umiejętność, zadając <noparse>wzrost Obrażeń</noparse> o (zużyta wartość x 10)%",
       "kr_sha256": "a33f24e71c8f2c290b216f42e22bf5ddb29267dc2ee25e686af66ed881560730",
       "en_sha256": "ff85d62d97425d944ce92cde877d62e046a45d65592b33d0d55263adfd3549dc",
       "origin": "ai"
     },
     "dataList[id=9302].name": {
-      "pl": "— nazwa] Miara Mrozu",
+      "pl": "Miara Mrozu",
       "kr_sha256": "a01acb6df6988631c4da7487b53eba80784dad8f3c656afd840c40e7635bd1ad",
       "en_sha256": "75c794de9fea9ccc225c2b748445a6f3035707438c45fa4dc77c9e4afddaaa92",
       "origin": "ai"

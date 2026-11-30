@@ -3355,7 +3355,7 @@
       "origin": "ai"
     },
     "dataList[key=D40714].texts[#1].text": {
-      "pl": "<Wow, uprzejmy Wypaczony—znaczy, Mebel po raz pierwszy.>",
+      "pl": "<Wow, uprzejmy Zniekształcony—znaczy, Mebel po raz pierwszy.>",
       "kr_sha256": "5c1dfe5bc1cddd52b2c09a39b5603f316045043845326f314a3ef8dc068e559b",
       "en_sha256": "9f54b8edecae2fd6383d8235833065a1e366bda984b12806dcb2efce17a4c258",
       "origin": "ai"
@@ -3379,7 +3379,7 @@
       "origin": "ai"
     },
     "dataList[key=D40714].texts[#3].text": {
-      "pl": "(ulepszenie 1) — nazwa] Mm.",
+      "pl": "Mm.",
       "kr_sha256": "b7f972781643cdb47b8a724b953dc255d428c8a3b5d9fed94eb8e28e2ec0f693",
       "en_sha256": "f8de5235a137907cc0adb5acf022c750af46981e5b286f2a0116f59d6a810b95",
       "origin": "ai"
@@ -3523,7 +3523,7 @@
       "origin": "ai"
     },
     "dataList[key=D40715].texts[#1].text": {
-      "pl": "(ulepszenie 1) — nazwa] Mm.",
+      "pl": "Mm.",
       "kr_sha256": "b7f972781643cdb47b8a724b953dc255d428c8a3b5d9fed94eb8e28e2ec0f693",
       "en_sha256": "f8de5235a137907cc0adb5acf022c750af46981e5b286f2a0116f59d6a810b95",
       "origin": "ai"

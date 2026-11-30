@@ -26,7 +26,7 @@ Wersja językowa: pl. Kolejność: `indeks_fabuly.json`.
 |  20 | Opowiadanie: Znajomy Alarm                          |     1 |     163 | [20_opowiadanie_a_familiar_siren_PL.md](20_opowiadanie_a_familiar_siren_PL.md)                         |
 |  21 | Intervallo IV: Morderstwo w Warp Expressie          |    15 |    1291 | [21_intervallo_iv_murder_on_the_warp_express_PL.md](21_intervallo_iv_murder_on_the_warp_express_PL.md) |
 |  22 | Opowiadanie: 4. Noc Walpurgii                       |     2 |     155 | [22_opowiadanie_the_4th_walpurgis_night_PL.md](22_opowiadanie_the_4th_walpurgis_night_PL.md)           |
-|  23 | Canto VII: Koniec Snu                               |    66 |    3799 | [23_canto_vii_the_dream_ending_PL.md](23_canto_vii_the_dream_ending_PL.md)                             |
+|  23 | Canto VII: Przebudzona                              |    66 |    3799 | [23_canto_vii_the_dream_ending_PL.md](23_canto_vii_the_dream_ending_PL.md)                             |
 |  24 | Opowiadanie: Piąta Noc Walpurgii                    |     2 |     160 | [24_opowiadanie_the_5th_walpurgis_night_PL.md](24_opowiadanie_the_5th_walpurgis_night_PL.md)           |
 |  25 | Intervallo V: Okresowe badania LCB                  |    23 |    1333 | [25_intervallo_v_lcb_regular_check_up_PL.md](25_intervallo_v_lcb_regular_check_up_PL.md)               |
 |  26 | Intervallo V: Nocne zamiatanie                      |    19 |    1393 | [26_intervallo_v_nocturnal_sweeping_PL.md](26_intervallo_v_nocturnal_sweeping_PL.md)                   |

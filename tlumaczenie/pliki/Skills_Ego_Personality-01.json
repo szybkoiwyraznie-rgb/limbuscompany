@@ -13,13 +13,13 @@
       "origin": "ai"
     },
     "dataList[id=2010611].levelList[level=1].desc": {
-      "pl": "[EndSkill] losowo nakłada (6 + Rezonansu Posępności) [Sinking] między cele ataku",
+      "pl": "[EndSkill] losowo nakłada (6 + Rezonansu Przygnębienia) [Sinking] między cele ataku",
       "kr_sha256": "73b449dae0b2a64f60957632ac942c6992d81630cb1ac6a6d4f930661e868bab",
       "en_sha256": "1234217055f44ad0f5c7caae7bc1b9d8c315ba44b6587974366430baa1b2ed45",
       "origin": "ai"
     },
     "dataList[id=2010611].levelList[level=1].name": {
-      "pl": "Dni Przeszłe",
+      "pl": "Minione Dni",
       "kr_sha256": "c3b811d568cbbcb758f25121338688d6394daff99e04e1ea9df47a0909790998",
       "en_sha256": "0286b189a0626c9a14bb13d0fb849380fbe1d955050f4536d326aa5f614b4f17",
       "origin": "ai"
@@ -37,13 +37,13 @@
       "origin": "ai"
     },
     "dataList[id=2010611].levelList[level=3].desc": {
-      "pl": "[EndSkill] losowo nakłada (6 + Rezonansu Posępności) [Sinking] między cele ataku",
+      "pl": "[EndSkill] losowo nakłada (6 + Rezonansu Przygnębienia) [Sinking] między cele ataku",
       "kr_sha256": "73b449dae0b2a64f60957632ac942c6992d81630cb1ac6a6d4f930661e868bab",
       "en_sha256": "1234217055f44ad0f5c7caae7bc1b9d8c315ba44b6587974366430baa1b2ed45",
       "origin": "ai"
     },
     "dataList[id=2010611].levelList[level=3].name": {
-      "pl": "Dni Przeszłe",
+      "pl": "Minione Dni",
       "kr_sha256": "c3b811d568cbbcb758f25121338688d6394daff99e04e1ea9df47a0909790998",
       "en_sha256": "0286b189a0626c9a14bb13d0fb849380fbe1d955050f4536d326aa5f614b4f17",
       "origin": "ai"
@@ -61,13 +61,13 @@
       "origin": "ai"
     },
     "dataList[id=2010611].levelList[level=4].desc": {
-      "pl": "[EndSkill] losowo nakłada (6 + (<style=\"highlight\">Rezonans Posępności x 1,5</style>)) [Sinking] między cele ataku",
+      "pl": "[EndSkill] losowo nakłada (6 + (<style=\"highlight\">Rezonans Przygnębienia x 1,5</style>)) [Sinking] między cele ataku",
       "kr_sha256": "c395cb15c4f7db94880923b09aa5c43005d0224ae0c1979c62817902616566ea",
       "en_sha256": "d6c99db3bc7b21f33759243e78166196aee6c865605cea742035166263129f2b",
       "origin": "ai"
     },
     "dataList[id=2010611].levelList[level=4].name": {
-      "pl": "Dni Przeszłe",
+      "pl": "Minione Dni",
       "kr_sha256": "c3b811d568cbbcb758f25121338688d6394daff99e04e1ea9df47a0909790998",
       "en_sha256": "0286b189a0626c9a14bb13d0fb849380fbe1d955050f4536d326aa5f614b4f17",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=2010621].levelList[level=1].name": {
-      "pl": "Dni Przeszłe",
+      "pl": "Minione Dni",
       "kr_sha256": "c3b811d568cbbcb758f25121338688d6394daff99e04e1ea9df47a0909790998",
       "en_sha256": "0286b189a0626c9a14bb13d0fb849380fbe1d955050f4536d326aa5f614b4f17",
       "origin": "ai"
@@ -121,13 +121,13 @@
       "origin": "ai"
     },
     "dataList[id=2010621].levelList[level=3].desc": {
-      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] przy Rezonansie Posępności 3+ Waga Ataku +1",
+      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] przy Rezonansie Przygnębienia 3+ Waga Ataku +1",
       "kr_sha256": "6b08313656bbb59c76f15c1ce06ddb58f0f3801c6c3efda4a1c199b6e3a3be1c",
       "en_sha256": "92e04139914554655e5f5275e6221c750ce850215b1f59a9a364d139c751ae93",
       "origin": "ai"
     },
     "dataList[id=2010621].levelList[level=3].name": {
-      "pl": "Dni Przeszłe",
+      "pl": "Minione Dni",
       "kr_sha256": "c3b811d568cbbcb758f25121338688d6394daff99e04e1ea9df47a0909790998",
       "en_sha256": "0286b189a0626c9a14bb13d0fb849380fbe1d955050f4536d326aa5f614b4f17",
       "origin": "ai"
@@ -151,13 +151,13 @@
       "origin": "ai"
     },
     "dataList[id=2010621].levelList[level=4].desc": {
-      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] przy Rezonansie Posępności 3+ Waga Ataku +1\n[BeforeAttack] przy Rezonansie Posępności 5+ dodatkowo Waga Ataku +1",
+      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] przy Rezonansie Przygnębienia 3+ Waga Ataku +1\n[BeforeAttack] przy Rezonansie Przygnębienia 5+ dodatkowo Waga Ataku +1",
       "kr_sha256": "f385e499a147a38814b24340761ff0c97db0b9ac257a7851ba91e9536bee9676",
       "en_sha256": "510c654b2ab3af8e150b48391a7aa3f5ccec6d84fcc102d41daad99d51627e7d",
       "origin": "ai"
     },
     "dataList[id=2010621].levelList[level=4].name": {
-      "pl": "Dni Przeszłe",
+      "pl": "Minione Dni",
       "kr_sha256": "c3b811d568cbbcb758f25121338688d6394daff99e04e1ea9df47a0909790998",
       "en_sha256": "0286b189a0626c9a14bb13d0fb849380fbe1d955050f4536d326aa5f614b4f17",
       "origin": "ai"
@@ -217,7 +217,7 @@
       "origin": "ai"
     },
     "dataList[id=2010711].levelList[level=1].name": {
-      "pl": "Mroczny Pocisk",
+      "pl": "Złowieszcza Kula",
       "kr_sha256": "e9d43a5a1796343dd6355379bd406d0a6bdbdec45dc2d5e6b5bd506760ca5d49",
       "en_sha256": "edf02308fdfe774b6b7ac84410f1aaba014cf7ec92cd8db49d685b13ee535bb8",
       "origin": "ai"
@@ -283,7 +283,7 @@
       "origin": "ai"
     },
     "dataList[id=2010711].levelList[level=3].name": {
-      "pl": "Mroczny Pocisk",
+      "pl": "Złowieszcza Kula",
       "kr_sha256": "e9d43a5a1796343dd6355379bd406d0a6bdbdec45dc2d5e6b5bd506760ca5d49",
       "en_sha256": "edf02308fdfe774b6b7ac84410f1aaba014cf7ec92cd8db49d685b13ee535bb8",
       "origin": "ai"
@@ -349,7 +349,7 @@
       "origin": "ai"
     },
     "dataList[id=2010711].levelList[level=4].name": {
-      "pl": "Mroczny Pocisk",
+      "pl": "Złowieszcza Kula",
       "kr_sha256": "e9d43a5a1796343dd6355379bd406d0a6bdbdec45dc2d5e6b5bd506760ca5d49",
       "en_sha256": "edf02308fdfe774b6b7ac84410f1aaba014cf7ec92cd8db49d685b13ee535bb8",
       "origin": "ai"
@@ -427,7 +427,7 @@
       "origin": "ai"
     },
     "dataList[id=2010721].levelList[level=1].name": {
-      "pl": "Mroczny Pocisk",
+      "pl": "Złowieszcza Kula",
       "kr_sha256": "e9d43a5a1796343dd6355379bd406d0a6bdbdec45dc2d5e6b5bd506760ca5d49",
       "en_sha256": "edf02308fdfe774b6b7ac84410f1aaba014cf7ec92cd8db49d685b13ee535bb8",
       "origin": "ai"
@@ -505,7 +505,7 @@
       "origin": "ai"
     },
     "dataList[id=2010721].levelList[level=3].name": {
-      "pl": "Mroczny Pocisk",
+      "pl": "Złowieszcza Kula",
       "kr_sha256": "e9d43a5a1796343dd6355379bd406d0a6bdbdec45dc2d5e6b5bd506760ca5d49",
       "en_sha256": "edf02308fdfe774b6b7ac84410f1aaba014cf7ec92cd8db49d685b13ee535bb8",
       "origin": "ai"
@@ -589,7 +589,7 @@
       "origin": "ai"
     },
     "dataList[id=2010721].levelList[level=4].name": {
-      "pl": "Mroczny Pocisk",
+      "pl": "Złowieszcza Kula",
       "kr_sha256": "e9d43a5a1796343dd6355379bd406d0a6bdbdec45dc2d5e6b5bd506760ca5d49",
       "en_sha256": "edf02308fdfe774b6b7ac84410f1aaba014cf7ec92cd8db49d685b13ee535bb8",
       "origin": "ai"
@@ -667,7 +667,7 @@
       "origin": "ai"
     },
     "dataList[id=2010811].levelList[level=1].name": {
-      "pl": "Wielki Trichiliokosm [三千大世界]",
+      "pl": "Wielki Trzytysięczny Świat",
       "kr_sha256": "f2fa956ef2c8420fb77e3574b6e3ec7f277db0bf4e532f3165c1ca66c34a6883",
       "en_sha256": "c3d873ec9632f5ca505c4aa4906af8d5b4c48a713cc0f4999e79e6fce50d7e6a",
       "origin": "ai"
@@ -745,7 +745,7 @@
       "origin": "ai"
     },
     "dataList[id=2010811].levelList[level=3].name": {
-      "pl": "Wielki Trichiliokosm [三千大世界]",
+      "pl": "Wielki Trzytysięczny Świat",
       "kr_sha256": "f2fa956ef2c8420fb77e3574b6e3ec7f277db0bf4e532f3165c1ca66c34a6883",
       "en_sha256": "c3d873ec9632f5ca505c4aa4906af8d5b4c48a713cc0f4999e79e6fce50d7e6a",
       "origin": "ai"
@@ -823,7 +823,7 @@
       "origin": "ai"
     },
     "dataList[id=2010811].levelList[level=4].name": {
-      "pl": "Wielki Trichiliokosm [三千大世界]",
+      "pl": "Wielki Trzytysięczny Świat",
       "kr_sha256": "f2fa956ef2c8420fb77e3574b6e3ec7f277db0bf4e532f3165c1ca66c34a6883",
       "en_sha256": "c3d873ec9632f5ca505c4aa4906af8d5b4c48a713cc0f4999e79e6fce50d7e6a",
       "origin": "ai"
@@ -913,7 +913,7 @@
       "origin": "ai"
     },
     "dataList[id=2010821].levelList[level=1].name": {
-      "pl": "Wielki Trichiliokosm [三千大世界]",
+      "pl": "Wielki Trzytysięczny Świat",
       "kr_sha256": "f2fa956ef2c8420fb77e3574b6e3ec7f277db0bf4e532f3165c1ca66c34a6883",
       "en_sha256": "c3d873ec9632f5ca505c4aa4906af8d5b4c48a713cc0f4999e79e6fce50d7e6a",
       "origin": "ai"
@@ -1003,7 +1003,7 @@
       "origin": "ai"
     },
     "dataList[id=2010821].levelList[level=3].name": {
-      "pl": "Wielki Trichiliokosm [三千大世界]",
+      "pl": "Wielki Trzytysięczny Świat",
       "kr_sha256": "f2fa956ef2c8420fb77e3574b6e3ec7f277db0bf4e532f3165c1ca66c34a6883",
       "en_sha256": "c3d873ec9632f5ca505c4aa4906af8d5b4c48a713cc0f4999e79e6fce50d7e6a",
       "origin": "ai"
@@ -1093,7 +1093,7 @@
       "origin": "ai"
     },
     "dataList[id=2010821].levelList[level=4].name": {
-      "pl": "Wielki Trichiliokosm [三千大世界]",
+      "pl": "Wielki Trzytysięczny Świat",
       "kr_sha256": "f2fa956ef2c8420fb77e3574b6e3ec7f277db0bf4e532f3165c1ca66c34a6883",
       "en_sha256": "c3d873ec9632f5ca505c4aa4906af8d5b4c48a713cc0f4999e79e6fce50d7e6a",
       "origin": "ai"
@@ -1195,13 +1195,13 @@
       "origin": "ai"
     },
     "dataList[id=2010911].levelList[level=1].desc": {
-      "pl": "[WideAreaRampage]\nPrzy nakładaniu [SinkingWhite] efektami tej Umiejętności: (szansa na wypadnięcie awersu)% szansy na nałożenie Zmarłego. Jeżeli ta jednostka nie nałożyła Zmarłego, nakłada Żyjącego. (każdy stos [SinkingWhite] liczony osobno)\n\nJeżeli tej Umiejętności użyło Lobotomy E.G.O::Solemn Lament Yi Sang:\n- [BeforeAttack] zyskuje losowy zestaw (Rezonansu Posępności + 1) [BulletLament] (maks. 7)\n- [EndSkill] [ReloadLament]",
+      "pl": "[WideAreaRampage]\nPrzy nakładaniu [SinkingWhite] efektami tej Umiejętności: (szansa na wypadnięcie awersu)% szansy na nałożenie Zmarłego. Jeżeli ta jednostka nie nałożyła Zmarłego, nakłada Żyjącego. (każdy stos [SinkingWhite] liczony osobno)\n\nJeżeli tej Umiejętności użyło Lobotomy E.G.O::Solemn Lament Yi Sang:\n- [BeforeAttack] zyskuje losowy zestaw (Rezonansu Przygnębienia + 1) [BulletLament] (maks. 7)\n- [EndSkill] [ReloadLament]",
       "kr_sha256": "7ef829268c80662a2e68ee79fb74a03a44f705baa4cb37964675748f507e4256",
       "en_sha256": "168a22f52bca1688e3a910ce583e3a438e506abae9fcd717c9e6760109c073a0",
       "origin": "ai"
     },
     "dataList[id=2010911].levelList[level=1].name": {
-      "pl": "Uroczysty Lament",
+      "pl": "Uroczysta Żałoba",
       "kr_sha256": "3610db6b86f58b004efa2668b16a008ec072e42ad51785908c8b761a27888cf8",
       "en_sha256": "6f22b8f6a5c6b5208fc9b0c575e30e966b61d7d79efe7bae917ae35bb112c0c3",
       "origin": "ai"
@@ -1303,25 +1303,25 @@
       "origin": "ai"
     },
     "dataList[id=2010911].levelList[level=3].coinlist[#4].coindescs[#7].desc": {
-      "pl": "<style=\"highlight\">[OnSucceedAttack] zadaje obrażenia Posępności równe sumie wszystkich [SinkingWhite] celu</style>",
+      "pl": "<style=\"highlight\">[OnSucceedAttack] zadaje obrażenia Przygnębienia równe sumie wszystkich [SinkingWhite] celu</style>",
       "kr_sha256": "7a05e184979a91983635af297a1322345d072db10afb8dcf3f32a062c413b5df",
       "en_sha256": "75eed1df1406b8b0685aa7701431b6cab171a7ad71194492e296612d96d2e97a",
       "origin": "ai"
     },
     "dataList[id=2010911].levelList[level=3].coinlist[#4].coindescs[#8].desc": {
-      "pl": "<style=\"highlight\">[OnSucceedAttack] zadaje obrażenia Posępności równe ([BulletLament] zużyte przez tę Monetę x 2)% końcowych obrażeń tej Monety</style>",
+      "pl": "<style=\"highlight\">[OnSucceedAttack] zadaje obrażenia Przygnębienia równe ([BulletLament] zużyte przez tę Monetę x 2)% końcowych obrażeń tej Monety</style>",
       "kr_sha256": "f804ee77a21f04d8cd2aad65d1f72b9f47f4cec8f3aad5ada3c52519620855ed",
       "en_sha256": "923dbba845ead29bcce59217f6c862496c3ef4e37f5aa89e00c440e9405c4f71",
       "origin": "ai"
     },
     "dataList[id=2010911].levelList[level=3].desc": {
-      "pl": "[WideAreaRampage]\nPrzy nakładaniu [SinkingWhite] efektami tej Umiejętności: (szansa na wypadnięcie awersu)% szansy na nałożenie Zmarłego. Jeżeli ta jednostka nie nałożyła Zmarłego, nakłada Żyjącego. (każdy stos [SinkingWhite] liczony osobno)\n\nJeżeli tej Umiejętności użyło Lobotomy E.G.O::Solemn Lament Yi Sang:\n- [BeforeAttack] zyskuje losowy zestaw (Rezonansu Posępności + 1) [BulletLament] (maks. 7)\n- [EndSkill] [ReloadLament]",
+      "pl": "[WideAreaRampage]\nPrzy nakładaniu [SinkingWhite] efektami tej Umiejętności: (szansa na wypadnięcie awersu)% szansy na nałożenie Zmarłego. Jeżeli ta jednostka nie nałożyła Zmarłego, nakłada Żyjącego. (każdy stos [SinkingWhite] liczony osobno)\n\nJeżeli tej Umiejętności użyło Lobotomy E.G.O::Solemn Lament Yi Sang:\n- [BeforeAttack] zyskuje losowy zestaw (Rezonansu Przygnębienia + 1) [BulletLament] (maks. 7)\n- [EndSkill] [ReloadLament]",
       "kr_sha256": "7ef829268c80662a2e68ee79fb74a03a44f705baa4cb37964675748f507e4256",
       "en_sha256": "168a22f52bca1688e3a910ce583e3a438e506abae9fcd717c9e6760109c073a0",
       "origin": "ai"
     },
     "dataList[id=2010911].levelList[level=3].name": {
-      "pl": "Uroczysty Lament",
+      "pl": "Uroczysta Żałoba",
       "kr_sha256": "3610db6b86f58b004efa2668b16a008ec072e42ad51785908c8b761a27888cf8",
       "en_sha256": "6f22b8f6a5c6b5208fc9b0c575e30e966b61d7d79efe7bae917ae35bb112c0c3",
       "origin": "ai"
@@ -1453,25 +1453,25 @@
       "origin": "ai"
     },
     "dataList[id=2010911].levelList[level=4].coinlist[#4].coindescs[#7].desc": {
-      "pl": "[OnSucceedAttack] zadaje obrażenia Posępności równe sumie wszystkich [SinkingWhite] celu<style=\"highlight\"></style>",
+      "pl": "[OnSucceedAttack] zadaje obrażenia Przygnębienia równe sumie wszystkich [SinkingWhite] celu<style=\"highlight\"></style>",
       "kr_sha256": "365e1f586ae0fa656ec33ae421575bbae9b65ed7f53e3ed372fa053fb6480bdf",
       "en_sha256": "e4c1570132e47a218cf46b6a20627ac433b01ee346ab70b1cc03bf61581859c0",
       "origin": "ai"
     },
     "dataList[id=2010911].levelList[level=4].coinlist[#4].coindescs[#8].desc": {
-      "pl": "[OnSucceedAttack] zadaje obrażenia Posępności równe ([BulletLament] zużyte przez tę Monetę x 2)% końcowych obrażeń tej Monety<style=\"highlight\"></style>",
+      "pl": "[OnSucceedAttack] zadaje obrażenia Przygnębienia równe ([BulletLament] zużyte przez tę Monetę x 2)% końcowych obrażeń tej Monety<style=\"highlight\"></style>",
       "kr_sha256": "6832c312bec21faacd608f83119cad0715977f1419a7869c84ac55ddd2fe6ec2",
       "en_sha256": "cf97e453fd685a59fb89b2eb5b1747e1d43b54c2e37452d856e5e3567b59f53f",
       "origin": "ai"
     },
     "dataList[id=2010911].levelList[level=4].desc": {
-      "pl": "[WideAreaRampage]\nPrzy nakładaniu [SinkingWhite] efektami tej Umiejętności: (szansa na wypadnięcie awersu)% szansy na nałożenie Zmarłego. Jeżeli ta jednostka nie nałożyła Zmarłego, nakłada Żyjącego. (każdy stos [SinkingWhite] liczony osobno)\n<style=\"highlight\">+1 do Mocy Starcia za każde 4 (sumy [Sinking] i obu [SinkingWhite]) na celu głównym (maks. 4)</style>\n\nJeżeli tej Umiejętności użyło Lobotomy E.G.O::Solemn Lament Yi Sang:\n- [BeforeAttack] zyskuje losowy zestaw (Rezonansu Posępności + 1) [BulletLament] (maks. 7)\n- [EndSkill] [ReloadLament]",
+      "pl": "[WideAreaRampage]\nPrzy nakładaniu [SinkingWhite] efektami tej Umiejętności: (szansa na wypadnięcie awersu)% szansy na nałożenie Zmarłego. Jeżeli ta jednostka nie nałożyła Zmarłego, nakłada Żyjącego. (każdy stos [SinkingWhite] liczony osobno)\n<style=\"highlight\">+1 do Mocy Starcia za każde 4 (sumy [Sinking] i obu [SinkingWhite]) na celu głównym (maks. 4)</style>\n\nJeżeli tej Umiejętności użyło Lobotomy E.G.O::Solemn Lament Yi Sang:\n- [BeforeAttack] zyskuje losowy zestaw (Rezonansu Przygnębienia + 1) [BulletLament] (maks. 7)\n- [EndSkill] [ReloadLament]",
       "kr_sha256": "6de9b3512a77a1ffcc85d18ad4be88c8c20eea416da807f7945ee7a91dd68ab5",
       "en_sha256": "c76dabb8b8243680d1bd8f649c4e72a9019bfe7aff29c258aa8a3263e42b3a12",
       "origin": "ai"
     },
     "dataList[id=2010911].levelList[level=4].name": {
-      "pl": "Uroczysty Lament",
+      "pl": "Uroczysta Żałoba",
       "kr_sha256": "3610db6b86f58b004efa2668b16a008ec072e42ad51785908c8b761a27888cf8",
       "en_sha256": "6f22b8f6a5c6b5208fc9b0c575e30e966b61d7d79efe7bae917ae35bb112c0c3",
       "origin": "ai"
@@ -1537,7 +1537,7 @@
       "origin": "ai"
     },
     "dataList[id=2010921].levelList[level=1].name": {
-      "pl": "Uroczysty Lament",
+      "pl": "Uroczysta Żałoba",
       "kr_sha256": "3610db6b86f58b004efa2668b16a008ec072e42ad51785908c8b761a27888cf8",
       "en_sha256": "6f22b8f6a5c6b5208fc9b0c575e30e966b61d7d79efe7bae917ae35bb112c0c3",
       "origin": "ai"
@@ -1597,7 +1597,7 @@
       "origin": "ai"
     },
     "dataList[id=2010921].levelList[level=3].coinlist[#2].coindescs[#4].desc": {
-      "pl": "<style=\"highlight\">[OnSucceedAttack] zadaje obrażenia Posępności równe sumie wszystkich [SinkingWhite] celu</style>",
+      "pl": "<style=\"highlight\">[OnSucceedAttack] zadaje obrażenia Przygnębienia równe sumie wszystkich [SinkingWhite] celu</style>",
       "kr_sha256": "7a05e184979a91983635af297a1322345d072db10afb8dcf3f32a062c413b5df",
       "en_sha256": "75eed1df1406b8b0685aa7701431b6cab171a7ad71194492e296612d96d2e97a",
       "origin": "ai"
@@ -1609,7 +1609,7 @@
       "origin": "ai"
     },
     "dataList[id=2010921].levelList[level=3].name": {
-      "pl": "Uroczysty Lament",
+      "pl": "Uroczysta Żałoba",
       "kr_sha256": "3610db6b86f58b004efa2668b16a008ec072e42ad51785908c8b761a27888cf8",
       "en_sha256": "6f22b8f6a5c6b5208fc9b0c575e30e966b61d7d79efe7bae917ae35bb112c0c3",
       "origin": "ai"
@@ -1675,13 +1675,13 @@
       "origin": "ai"
     },
     "dataList[id=2010921].levelList[level=4].coinlist[#2].coindescs[#4].desc": {
-      "pl": "[OnSucceedAttack] zadaje obrażenia Posępności równe sumie wszystkich [SinkingWhite] celu<style=\"highlight\"></style>",
+      "pl": "[OnSucceedAttack] zadaje obrażenia Przygnębienia równe sumie wszystkich [SinkingWhite] celu<style=\"highlight\"></style>",
       "kr_sha256": "365e1f586ae0fa656ec33ae421575bbae9b65ed7f53e3ed372fa053fb6480bdf",
       "en_sha256": "e4c1570132e47a218cf46b6a20627ac433b01ee346ab70b1cc03bf61581859c0",
       "origin": "ai"
     },
     "dataList[id=2010921].levelList[level=4].coinlist[#2].coindescs[#5].desc": {
-      "pl": "<style=\"highlight\">[OnSucceedAttack] zadaje obrażenia Posępności równe Siły [Sinking] celu</style>",
+      "pl": "<style=\"highlight\">[OnSucceedAttack] zadaje obrażenia Przygnębienia równe Siły [Sinking] celu</style>",
       "kr_sha256": "0a2ddab6074c20f9e646b0cd35dc9eb127b9355568b9190b8416d59d3458bc5e",
       "en_sha256": "53e680407dad04da9ff65fc1d6c722809dddc10cc672caa2d0905ba8a5ff547b",
       "origin": "ai"
@@ -1693,7 +1693,7 @@
       "origin": "ai"
     },
     "dataList[id=2010921].levelList[level=4].name": {
-      "pl": "Uroczysty Lament",
+      "pl": "Uroczysta Żałoba",
       "kr_sha256": "3610db6b86f58b004efa2668b16a008ec072e42ad51785908c8b761a27888cf8",
       "en_sha256": "6f22b8f6a5c6b5208fc9b0c575e30e966b61d7d79efe7bae917ae35bb112c0c3",
       "origin": "ai"

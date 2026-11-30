@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=122303].desc": {
-      "pl": "na koniec tury po pierwszym Oszołamieniu, jeżeli jakiś Grzesznik ma 5+ [ColdBlackTear], używa w następnej turze Umiejętności obszarowej\nna koniec tury po pierwszym Oszołamieniu, jeżeli wszyscy Grzesznicy mają [ColdBlackTear], zyskuje w następnej turze [SignOfDespair]",
+      "pl": "na koniec tury po pierwszym Przełamaniu, jeżeli jakiś Grzesznik ma 5+ [ColdBlackTear], używa w następnej turze Umiejętności obszarowej\nna koniec tury po pierwszym Przełamaniu, jeżeli wszyscy Grzesznicy mają [ColdBlackTear], zyskuje w następnej turze [SignOfDespair]",
       "kr_sha256": "81ca349741ba2d546f0c1a9523f99ae5f2cba946f7bbaf3d6a81f1a2c57e81c2",
       "en_sha256": "2dcb32fadafcae055494a080ea17af5334152b5961fa93034c922ce6f87c3d4e",
       "origin": "ai"
@@ -37,7 +37,7 @@
       "origin": "ai"
     },
     "dataList[id=122304].desc": {
-      "pl": "przy pierwszym Oszołamieniu dochodzi do siebie z Oszołamienia w następnej turze, po czym co turę zyskuje 10 [Protection] i 500 Tarczy\nw następnej turze przyzywa Sword of a Forgotten Knight",
+      "pl": "przy pierwszym Przełamaniu dochodzi do siebie z Przełamania w następnej turze, po czym co turę zyskuje 10 [Protection] i 500 Tarczy\nw następnej turze przyzywa Sword of a Forgotten Knight",
       "kr_sha256": "327d8e7a2eec356bd75ab07995060eb89ac2a7dcabc3f036dbde3dde1bb8d72c",
       "en_sha256": "fcc5a4324eabbbfc97520100f52b526826788c9289166b6ff019cb0e33cbc4b8",
       "origin": "ai"
@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=122305].desc": {
-      "pl": "za każdym razem, gdy miecz wbije się w tę jednostkę, zyskuje 1 [CollapsedPride], a zyskiwane co turę [Protection] maleje o 3, a zyskiwane co turę HP Tarczy maleje o 100\nprzy 3 [CollapsedPride] jednostka przestaje zyskiwać [Protection] i Tarczę co turę, a zamiast tego zostaje Oszołamiona w następnej turze i zyskuje [WornOutKnight]",
+      "pl": "za każdym razem, gdy miecz wbije się w tę jednostkę, zyskuje 1 [CollapsedPride], a zyskiwane co turę [Protection] maleje o 3, a zyskiwane co turę HP Tarczy maleje o 100\nprzy 3 [CollapsedPride] jednostka przestaje zyskiwać [Protection] i Tarczę co turę, a zamiast tego zostaje Przełamana w następnej turze i zyskuje [WornOutKnight]",
       "kr_sha256": "c1cc7c67a3b37f9317fb5747fe7abfb88b6355aca44cecb3f2790f165e5a8dbc",
       "en_sha256": "5d2a6a1b8583f35912a0af5dc45c36d7dc88d1a1a02e48b627b1631002fb254b",
       "origin": "ai"
@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=122307].desc": {
-      "pl": "przy pierwszym Oszołamieniu dochodzi do siebie z Oszołamienia w następnej turze, po czym co turę zyskuje 10 [Protection] i 500 Tarczy\nw następnej turze przyzywa Heart-breaking Sword, Heart-tearing Sword i Heart-piercing Sword",
+      "pl": "przy pierwszym Przełamaniu dochodzi do siebie z Przełamania w następnej turze, po czym co turę zyskuje 10 [Protection] i 500 Tarczy\nw następnej turze przyzywa Heart-breaking Sword, Heart-tearing Sword i Heart-piercing Sword",
       "kr_sha256": "b07a8e7962d029875494f5d535092452b701e1bae9f175362d3340f496cd03a6",
       "en_sha256": "8d292a3a718efa6af5014a947839eeeb2271e52698678b584461ec5a06be66b0",
       "origin": "ai"

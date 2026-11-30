@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=130604].levelList[level=1].desc": {
-      "pl": "[CantChangeTarget]\nnie przechodzi w Oszołamienie przed użyciem tej Umiejętności\n\nza każdą w tej turze <color=#ff6000><mark color=#ff000040><b><u>Umiejętność ataku, która przegrała Starcie</u></b></mark></color>, Moc Końcowa -2 i Waga Ataku -1\n(Waga Ataku nie spada poniżej 1)\n\n[DefeatDuel] zadaje o 90% mniej obrażeń, a zadawane obrażenia nie powodują Oszołamienia\n[DefeatDuel] traci 15 SP; w następnej turze zyskuje 6 Spadku Poziomu Ataku",
+      "pl": "[CantChangeTarget]\nnie przechodzi w Przełamanie przed użyciem tej Umiejętności\n\nza każdą w tej turze <color=#ff6000><mark color=#ff000040><b><u>Umiejętność ataku, która przegrała Starcie</u></b></mark></color>, Moc Końcowa -2 i Waga Ataku -1\n(Waga Ataku nie spada poniżej 1)\n\n[DefeatDuel] zadaje o 90% mniej obrażeń, a zadawane obrażenia nie powodują Przełamania\n[DefeatDuel] traci 15 SP; w następnej turze zyskuje 6 Spadku Poziomu Ataku",
       "kr_sha256": "e2ab2a295a7d9a9f51c9bc0d3aa0b4f59a0e7c03e95ac8a87550eb00f606be13",
       "en_sha256": "e57c6f5d2f05d4d3ddd2b4951fbf85ec5edb20f654e6b184adef5cf836edadb9",
       "origin": "ai"
@@ -265,7 +265,7 @@
       "origin": "ai"
     },
     "dataList[id=130703].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Monety +2 za każde 4 łącznie ([Laceration] + [Burst]) celu (maks. 4)\n[WhenUse] jeżeli ta jednostka ma [HowDareYouApple], zyskuje Wagę Ataku +2\n[DefeatDuel] zyskuje następujące efekty:\n- zyskuje 2 [Paralysis]\n- zadaje o 80% mniej obrażeń\n- ta Umiejętność nie może Oszołomić celu\n- nie uruchamia [Burst] celu",
+      "pl": "[WhenUse] Moc Monety +2 za każde 4 łącznie ([Laceration] + [Burst]) celu (maks. 4)\n[WhenUse] jeżeli ta jednostka ma [HowDareYouApple], zyskuje Wagę Ataku +2\n[DefeatDuel] zyskuje następujące efekty:\n- zyskuje 2 [Paralysis]\n- zadaje o 80% mniej obrażeń\n- ta Umiejętność nie może Przełamać celu\n- nie uruchamia [Burst] celu",
       "kr_sha256": "bfdd1c2cd188b2285a5a583d47abfa8695c81487281e03c2707748309c1119fe",
       "en_sha256": "359a97f2e7cd4ae6e4459ff46894022b0b4082558b3800f643317e702c1d5906",
       "origin": "ai"
@@ -409,7 +409,7 @@
       "origin": "ai"
     },
     "dataList[id=130709].levelList[level=1].desc": {
-      "pl": "[DefeatDuel] zyskuje następujące efekty:\n- zyskuje 1 [Paralysis]\n- zadaje o 80% mniej obrażeń\n- ta Umiejętność nie może Oszołomić celu\n- nie uruchamia [Burst] celu",
+      "pl": "[DefeatDuel] zyskuje następujące efekty:\n- zyskuje 1 [Paralysis]\n- zadaje o 80% mniej obrażeń\n- ta Umiejętność nie może Przełamać celu\n- nie uruchamia [Burst] celu",
       "kr_sha256": "be7efdff1dece04740add21979b8ab701653b65eed36473de555ddf999af62a1",
       "en_sha256": "23a70d89886e288bcb2e9a5c347fbf0a53cf8f0e36a1067ccaee016f0730cf34",
       "origin": "ai"
@@ -547,7 +547,7 @@
       "origin": "ai"
     },
     "dataList[id=130804].levelList[level=1].desc": {
-      "pl": "[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "d03bdb97c965344f6cf7e8eac453f1f22d1687c279c4657e5d84569dd62fd066",
       "en_sha256": "a0eb4f4d8439c96f11855aa0d7b7c493331a38ecf7efad46941495230ca0365e",
       "origin": "ai"
@@ -565,7 +565,7 @@
       "origin": "ai"
     },
     "dataList[id=130805].levelList[level=1].desc": {
-      "pl": "jeżeli cel ma 5+ [Burst], zadaje +100% obrażeń\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "jeżeli cel ma 5+ [Burst], zadaje +100% obrażeń\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "ffaa0e1f14387656628228bfd68ec35d9c6dfba033ac70c6973d81fccf5ef06a",
       "en_sha256": "80149d4191ea6a300154cc320051bdd743412b28388732f9cf6c87826be933a7",
       "origin": "ai"
@@ -607,7 +607,7 @@
       "origin": "ai"
     },
     "dataList[id=130807].levelList[level=1].desc": {
-      "pl": "[CantDuel]\nnie przechodzi w Oszołamienie przed użyciem tej Umiejętności\npriorytet: Grzesznicy z [FairyCharm]\nWaga Ataku tej Umiejętności = liczba Grzeszników z [FairyCharm]",
+      "pl": "[CantDuel]\nnie przechodzi w Przełamanie przed użyciem tej Umiejętności\npriorytet: Grzesznicy z [FairyCharm]\nWaga Ataku tej Umiejętności = liczba Grzeszników z [FairyCharm]",
       "kr_sha256": "c1e3e4646924e4df6bb591d7c367e0f29a365f1575968e002144a8f8dd2000f4",
       "en_sha256": "b63eeb11c7fb51812446ae156b2ff03fb7618e038b7b3a37a02295713b89240d",
       "origin": "ai"
@@ -715,7 +715,7 @@
       "origin": "ai"
     },
     "dataList[id=130904].levelList[level=1].desc": {
-      "pl": "przy 10+ Licznika [Charge], zużywa 10 Licznika [Charge], by zyskać Moc Starcia +5 i zadać +100% obrażeń\nprzy mniej niż 10 Licznika [Charge], zużywa 100 HP Korpusu. zadaje +80% obrażeń\ndzięki efektowi tej Umiejętności HP jednostki nie spada do 0.\n[DefeatDuel] zyskuje następujące efekty:\n- zyskuje 2 [Paralysis]\n- zadaje o 80% mniej obrażeń\n- ta Umiejętność nie może Oszołomić celu\n- nie uruchamia [Burst] celu",
+      "pl": "przy 10+ Licznika [Charge], zużywa 10 Licznika [Charge], by zyskać Moc Starcia +5 i zadać +100% obrażeń\nprzy mniej niż 10 Licznika [Charge], zużywa 100 HP Korpusu. zadaje +80% obrażeń\ndzięki efektowi tej Umiejętności HP jednostki nie spada do 0.\n[DefeatDuel] zyskuje następujące efekty:\n- zyskuje 2 [Paralysis]\n- zadaje o 80% mniej obrażeń\n- ta Umiejętność nie może Przełamać celu\n- nie uruchamia [Burst] celu",
       "kr_sha256": "53396a93348d1ced28d0dcb9a77505d9425bd38d1aff6fceab24d13b073773dd",
       "en_sha256": "e4a32b24fd0ce4241c71341d17a364e32b804f5d246b9b073b3df585b10abfae",
       "origin": "ai"
@@ -787,7 +787,7 @@
       "origin": "ai"
     },
     "dataList[id=130907].levelList[level=1].desc": {
-      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości; nie przechodzi w Oszołamienie przed użyciem tej Umiejętności\n[DefeatDuel]\n- zyskuje 2 [ResultReduction] i 1 [Paralysis]\n- zadaje o 90% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu\nzyskuje Moc Starcia +1 za każdy posiadany efekt Wymiaru\nzadaje +10% obrażeń za każdy posiadany efekt Wymiaru",
+      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości; nie przechodzi w Przełamanie przed użyciem tej Umiejętności\n[DefeatDuel]\n- zyskuje 2 [ResultReduction] i 1 [Paralysis]\n- zadaje o 90% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu\nzyskuje Moc Starcia +1 za każdy posiadany efekt Wymiaru\nzadaje +10% obrażeń za każdy posiadany efekt Wymiaru",
       "kr_sha256": "155762122289f2c0a2f5deaffa82a28cc548a097d67db19cc7d6634fd25fd078",
       "en_sha256": "5306deaa00766ff41882244720d47fdb7014c41f86eb0c9f3fc0b8115c727c36",
       "origin": "ai"
@@ -973,7 +973,7 @@
       "origin": "ai"
     },
     "dataList[id=131807].levelList[level=1].desc": {
-      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\nzadaje +1% obrażeń za każdy [DicipleLittleFinger] jednostki\n[WhenUse] Moc Monety +1 za każde 10 [DicipleLittleFinger] jednostki\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\nzadaje +1% obrażeń za każdy [DicipleLittleFinger] jednostki\n[WhenUse] Moc Monety +1 za każde 10 [DicipleLittleFinger] jednostki\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "c139acbdec66e869415f7d9c0a7635a37e91c3c4472e53f75ac1f4e1a801f4cb",
       "en_sha256": "837456cf1979b68b75a9229c8fe1977fa12ee1d4d9d4bbdc883f2cec0bd407e4",
       "origin": "ai"
@@ -1195,7 +1195,7 @@
       "origin": "ai"
     },
     "dataList[id=131904].levelList[level=1].desc": {
-      "pl": "[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "d03bdb97c965344f6cf7e8eac453f1f22d1687c279c4657e5d84569dd62fd066",
       "en_sha256": "a0eb4f4d8439c96f11855aa0d7b7c493331a38ecf7efad46941495230ca0365e",
       "origin": "ai"
@@ -1279,7 +1279,7 @@
       "origin": "ai"
     },
     "dataList[id=131905].levelList[level=1].desc": {
-      "pl": "w turze, w której ta jednostka ma wyposażoną tę Umiejętność, obowiązują następujące efekty:\n- przed użyciem tej Umiejętności, <color=#ff6000><mark=#ff000040><b><u>przy otrzymaniu trafienia od Umiejętności ataku</u></b></mark></color>, zyskuje 1 [UnsteadyTheRings] (1 raz na wrogą Umiejętność, włącznie z Umiejętnościami E.G.O)\n- nie uruchamia efektu Pasywu „Iron Maiden[TabExplain] - Spikes”\n- ta jednostka nie przechodzi w Oszołamienie przed użyciem tej Umiejętności\n\nprzy pokonaniu celu tą Umiejętnością przywraca 15 SP\n[WhenUse] Moc Monety +1 za każde 4 [Laceration] celu (maks. 4)\n[WhenUse] zadaje +10% obrażeń za każde 2 [Laceration] celu (maks. 100%)\n[DefeatDuel] obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu\n[EndSkill] traci [BoneBladeTheRings]",
+      "pl": "w turze, w której ta jednostka ma wyposażoną tę Umiejętność, obowiązują następujące efekty:\n- przed użyciem tej Umiejętności, <color=#ff6000><mark=#ff000040><b><u>przy otrzymaniu trafienia od Umiejętności ataku</u></b></mark></color>, zyskuje 1 [UnsteadyTheRings] (1 raz na wrogą Umiejętność, włącznie z Umiejętnościami E.G.O)\n- nie uruchamia efektu Pasywu „Iron Maiden[TabExplain] - Spikes”\n- ta jednostka nie przechodzi w Przełamanie przed użyciem tej Umiejętności\n\nprzy pokonaniu celu tą Umiejętnością przywraca 15 SP\n[WhenUse] Moc Monety +1 za każde 4 [Laceration] celu (maks. 4)\n[WhenUse] zadaje +10% obrażeń za każde 2 [Laceration] celu (maks. 100%)\n[DefeatDuel] obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu\n[EndSkill] traci [BoneBladeTheRings]",
       "kr_sha256": "9e36a67bf78411c9cb2d59c7a67d88c09c8d446708b4bf61eef36a4e1f1e6b7a",
       "en_sha256": "bba2bad508536feceec3a61d1a193baf4f1729e10419628dbb71de09235cbadf",
       "origin": "ai"

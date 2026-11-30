@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=NextHallway].desc": {
-      "pl": "- Na koniec tury wychodzi z Oszołomienia i opuszcza walkę\n(poza wymuszonym Oszołomieniem; nie liczy się jako śmierć)\n- W walkach łańcuchowych przy odwrocie przekazuje liczbę swoich slotów jednostce zastępującej, po czym przenosi się na koniec kolejki jednostek rezerwowych",
+      "pl": "- Na koniec tury wychodzi z Przełamania i opuszcza walkę\n(poza wymuszonym Przełamaniem; nie liczy się jako śmierć)\n- W walkach łańcuchowych przy odwrocie przekazuje liczbę swoich slotów jednostce zastępującej, po czym przenosi się na koniec kolejki jednostek rezerwowych",
       "kr_sha256": "35635f3ba239ac62f0fe95baaf3cf12e23331a690697d6b5fc10409a145eb1d5",
       "en_sha256": "f05dfccab3d9eefc3f0923f3d2bffebe971990da8c4ce443c4e436f7b9fbae2c",
       "origin": "ai"
@@ -37,7 +37,7 @@
       "origin": "ai"
     },
     "dataList[id=PinkPetals].desc": {
-      "pl": "- Maks. stosów: 30\n- Za każdy stos otrzymuje +1% obrażeń przy trafieniu Umiejętnościami Posępności (maks. 15%)\n- Za każde 10 stosów zyskuje +1 Licznika Zatonięcia przy trafieniu (2 na turę)\n- Po wywołaniu Wybuchu Wstrząsu otrzymuje (Moc Zatonięcia + Różowe Płatki)/5 obrażeń Posępnością\n- Na koniec tury maleje o 1",
+      "pl": "- Maks. stosów: 30\n- Za każdy stos otrzymuje +1% obrażeń przy trafieniu Umiejętnościami Przygnębienia (maks. 15%)\n- Za każde 10 stosów zyskuje +1 Licznika Zatonięcia przy trafieniu (2 na turę)\n- Po wywołaniu Wybuchu Wstrząsu otrzymuje (Moc Zatonięcia + Różowe Płatki)/5 obrażeń Przygnębieniem\n- Na koniec tury maleje o 1",
       "kr_sha256": "1df6fdb8d7995fef9f9efd09343a6a9ec884eada5b43d156958d29db00e697ff",
       "en_sha256": "51d3cce4e0602f09284cfd27dfe0f070b6b5d0c49d83f11653be1867b58b2757",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=TensionUp].desc": {
-      "pl": "- Maks. stosów: 3\n- Za każdy stos zadaje +5% obrażeń Umiejętnościami Gniewu i Żądzy\n- Przy trafieniu otrzymuje (5 x stosy) obrażeń Oszołomienia\n- Znika na koniec tury",
+      "pl": "- Maks. stosów: 3\n- Za każdy stos zadaje +5% obrażeń Umiejętnościami Gniewu i Żądzy\n- Przy trafieniu otrzymuje (5 x stosy) obrażeń Przełamania\n- Znika na koniec tury",
       "kr_sha256": "9258174fc79c7b0d570bcbc5f808b40bd853b297db6747fa84b364cb31f312d7",
       "en_sha256": "f3257d2cd162d045bd18625e51abde324f073fcc0cfbec5ed4161126ff5487cd",
       "origin": "ai"

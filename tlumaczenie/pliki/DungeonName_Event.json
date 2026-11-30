@@ -1,25 +1,25 @@
 {
   "entries": {
     "dataList[id=910301].name": {
-      "pl": "Rozdz. 3.5 — Loch Piekielnego Kurczaka",
+      "pl": "Rozdz. 3.5 — Loch Hell’s Chicken",
       "kr_sha256": "b6337c3bb52e125a01e1d2f3401d5d4c7be1399c01b76f909764f1ebd33112a8",
       "en_sha256": "c7ff249f89f20d8c808ef9ab891fcb51821f9cc10f53ea4f78401648f969e200",
       "origin": "ai"
     },
     "dataList[id=910302].name": {
-      "pl": "Rozdz. 3.5 — Loch Piekielnego Kurczaka (Trudny)",
+      "pl": "Rozdz. 3.5 — Loch Hell’s Chicken (Trudny)",
       "kr_sha256": "ccc19e9cae58bf67c98e0105cb7c8c108e30f13a1a9d333f07b22b8ce3ebe2f1",
       "en_sha256": "d59332d2b0240321fa3e5f75cf15462bff23b50854cd238b8bf0452d8ac77c18",
       "origin": "ai"
     },
     "dataList[id=910701].name": {
-      "pl": "Rozdz. 5.5 — Loch „Oddam Ciało, by Złamać Ich Kości”",
+      "pl": "Rozdz. 5.5 — Loch „Poświęcić ciało, by zmiażdżyć kości”",
       "kr_sha256": "59fda78b96d7d8f2d9ed62d481c25b607e28c354ec5dea100beb5d5060099a8e",
       "en_sha256": "bd7f37fc9dc9379596f2b592098c9ace871bace763744ce64c569fcff61f01e4",
       "origin": "ai"
     },
     "dataList[id=910901].name": {
-      "pl": "Rozdz. 6.5 — Loch Czasu Zabijania Czasu",
+      "pl": "Rozdz. 6.5 — Loch Czasu zabijania czasu",
       "kr_sha256": "fc7a9a34c834ba449fc99c65425110a23305c206306e8d42d5ba7f6d341c8605",
       "en_sha256": "8ca609794ceb7e3fe53225c6e3a9bc2ffe9f75202d2cd73a133478bf674ffd88",
       "origin": "ai"
@@ -31,25 +31,25 @@
       "origin": "ai"
     },
     "dataList[id=911501].name": {
-      "pl": "Rozdz. 5.5 — Loch „Oddam Ciało, by Złamać Ich Kości” (Trudny)",
+      "pl": "Rozdz. 5.5 — Loch „Poświęcić ciało, by zmiażdżyć kości” (Trudny)",
       "kr_sha256": "128129013efbb4229f0b53a8e0aa4b5a4436d0883a9ec29944fc2a138da1f892",
       "en_sha256": "85719d54129651d7e5b8abd4ae991077e70836e6dd0cffceb78403bcc73c4b07",
       "origin": "ai"
     },
     "dataList[id=911801].name": {
-      "pl": "Rozdz. 6.5 — Loch Czasu Zabijania Czasu (Trudny)",
+      "pl": "Rozdz. 6.5 — Loch Czasu zabijania czasu (Trudny)",
       "kr_sha256": "0a59a3a2e3e6b44eb5bcc3d63fb53dbad9e14460fae402ae4614c99a59c9c5be",
       "en_sha256": "d619765fb00cf8597fbaae50a2967776db81197cbcbdc38f29edab41ec1465bb",
       "origin": "ai"
     },
     "dataList[id=912014].name": {
-      "pl": "Loch Pielgrzymki Współczucia",
+      "pl": "Loch Pielgrzymki dobrej woli",
       "kr_sha256": "08638676b04065b31f4309b256f76c7cd25414713c5874e220eeec3ff9aac90c",
       "en_sha256": "c777473397f2ef3fdbef20a22fb2b9e0e1062c31e11888aab1ad7cbbbf77b47d",
       "origin": "ai"
     },
     "dataList[id=912114].name": {
-      "pl": "Loch Pielgrzymki Współczucia (Trudny)",
+      "pl": "Loch Pielgrzymki dobrej woli (Trudny)",
       "kr_sha256": "a4ed27822c2f94b56b37e62d92e0de0b6f8b31988379160f56de1f196fc1221c",
       "en_sha256": "ab69fbed57418e042284fd82db713a80b0f96694ace037556613662623398fbd",
       "origin": "ai"
@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=912711].name": {
-      "pl": "Rozdz. 9.5 — Loch Pamięci Doświadczenia",
+      "pl": "Rozdz. 9.5 — Loch Pamięci doświadczeń",
       "kr_sha256": "3a296cce3cd55058a127efbe3f6123b3c98da3a610ae9761c2dc0a6ff2de49e5",
       "en_sha256": "a7208257b340d12a6972fbbe391ab8d4efc6f1c86586a92febea1e704909cf7a",
       "origin": "ai"

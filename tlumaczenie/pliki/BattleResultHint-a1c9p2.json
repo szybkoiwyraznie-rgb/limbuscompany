@@ -37,13 +37,13 @@
       "origin": "ai"
     },
     "dataList[id=battleTip_10930_1].content": {
-      "pl": "Gdy Uczennica Wskazującego Sora nie zrealizuje Nakazu, zyskuje Karma. Sprawdź treść Nakazu i przeszkadzaj w jego wykonaniu.",
+      "pl": "Gdy Uczennica Wskaziciela Sora nie zrealizuje Nakazu, zyskuje Karma. Sprawdź treść Nakazu i przeszkadzaj w jego wykonaniu.",
       "kr_sha256": "1f59a1a291fa0c61cc36c82f0f2d35402f4b25aeebc0ef68b9d05680c24439f8",
       "en_sha256": "5c5dff67827f9f1ed00f19c85edfe13ea58f30b2aed8d79aa692b72425f6624a",
       "origin": "ai"
     },
     "dataList[id=battleTip_10930_2].content": {
-      "pl": "Aby zablokować wczesne Nakazy, Skazańcy z „Celem Nakazu” powinni unikać Starć z Umiejętnością pierwszego slotu Sory.",
+      "pl": "Aby zablokować wczesne Nakazy, Grzesznicy z „Celem Nakazu” powinni unikać Starć z Umiejętnością pierwszego slotu Sory.",
       "kr_sha256": "914a1eb22b29ed5297007fa5c1b6543e888901f1831bdc17801a4e5d8ed31981",
       "en_sha256": "ba2a05dbc2948a8086855d5db911087bbfeda8910f33f18ac04fcd39c5e8afd6",
       "origin": "ai"

@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=BigWelcome].desc": {
-      "pl": "Po zakończeniu ataku, jeśli cel popadł w stan Oszołomienia lub zginął, zyskuje +1 zasobu E.G.O atrybutu Pychy i +1 zasobu losowego pozostałego atrybutu (maks. 3 razy na turę)",
+      "pl": "Po zakończeniu ataku, jeśli cel popadł w stan Przełamania lub zginął, zyskuje +1 zasobu E.G.O atrybutu Pychy i +1 zasobu losowego pozostałego atrybutu (maks. 3 razy na turę)",
       "kr_sha256": "567886bd752398eb635c0139789cdf80600862ebfa0a0470b50d86fabd035761",
       "en_sha256": "dcc6c857111fcdb57d91da2b24bf85bf4f977c1d179c6d21f043cf342d37c168",
       "origin": "ai"
@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=ConnectedPlug].desc": {
-      "pl": "Na koniec tury:\n- maks. 3\n- przy 3, w następnej turze staje się Oszołomiony\n- przy 3, zużywa wszystkie własne Liczniki Ładowania",
+      "pl": "Na koniec tury:\n- maks. 3\n- przy 3, w następnej turze staje się Przełamany\n- przy 3, zużywa wszystkie własne Liczniki Ładowania",
       "kr_sha256": "6190adc68901c1af66dffc2e46a319078a3f875f108617c15659d572484d94e3",
       "en_sha256": "2548d345d9ecbcd68421d892a938eb13f3d6c3db05993a8420137cb29430fdc5",
       "origin": "ai"
@@ -241,7 +241,7 @@
       "origin": "ai"
     },
     "dataList[id=ThundercloudFormation].desc": {
-      "pl": "- Maks. 5\n- Przy wartości 1 używa potężnej Umiejętności\n- Na koniec tury maleje o 1. Po popadnięciu w stan Oszołomienia rośnie o 1",
+      "pl": "- Maks. 5\n- Przy wartości 1 używa potężnej Umiejętności\n- Na koniec tury maleje o 1. Po popadnięciu w stan Przełamania rośnie o 1",
       "kr_sha256": "05848f186170a06e760d983359c4d9b3adae0f40795465cf50ca945d809d18d6",
       "en_sha256": "0f714ca9417ff008964e9d09c88c09e6656b7e2857f4897020fc996d0317a5bf",
       "origin": "ai"

@@ -697,7 +697,7 @@
       "origin": "ai"
     },
     "dataList[key=D3200C].texts[#31].text": {
-      "pl": "Wasza decyzja, Kierowniku Wykonawczy?",
+      "pl": "Wasza decyzja, Kierowniku?",
       "kr_sha256": "5066cc3bc19e6b0b2a5e1da0b07ce37ad4fb22a4a0fad08e9674196699b27139",
       "en_sha256": "770970e4004dd90ba1c5212b21b311f8be7d685dca61fdf3e68bd89368eb59f1",
       "origin": "ai"
@@ -1105,7 +1105,7 @@
       "origin": "ai"
     },
     "dataList[key=D3203C].texts[#25].text": {
-      "pl": "... Z mojego doświadczenia, rozpoznanie ręki losu niekoniecznie znaczy, że można się wyzwolić z jej uchwytu, Kierowniku Wykonawczy.",
+      "pl": "... Z mojego doświadczenia, rozpoznanie ręki losu niekoniecznie znaczy, że można się wyzwolić z jej uchwytu, Kierowniku.",
       "kr_sha256": "9d27eec2195727df17d1748295c87f4844adf49369768843eed70fbfcc5902d1",
       "en_sha256": "e7564f425168a99cf09ea71ff2a667b209e3e3f70c3a14b60fc3ade5f0b73d21",
       "origin": "ai"
@@ -1141,7 +1141,7 @@
       "origin": "ai"
     },
     "dataList[key=D3203C].texts[#28].text": {
-      "pl": "Cś. O wiele wolałabym służyć ci u twego boku w każdym momencie, Kierowniku Wykonawczy... Przykre, że nie zdołam.",
+      "pl": "Cś. O wiele wolałabym służyć ci u twego boku w każdym momencie, Kierowniku... Przykre, że nie zdołam.",
       "kr_sha256": "339c46be3611d5dafd70ce06481177febacab46ce45db83b565c6c7ac0395e83",
       "en_sha256": "7aac83092913d0accbbcd33bf18f538bf3f599e9693ce92ded4d71d077fd8c2d",
       "origin": "ai"
@@ -1849,7 +1849,7 @@
       "origin": "ai"
     },
     "dataList[key=D32052G].texts[#0].text": {
-      "pl": "Wszystko w porządku, Kierowniku Wykonawczy? Chwilę już bąble sobie pod nosem.",
+      "pl": "Wszystko w porządku, Kierowniku? Chwilę już bąble sobie pod nosem.",
       "kr_sha256": "08d5a67cf37a90bdc65c4143ba2e857d62b7121e45f5c0e99d8e824a309eb3de",
       "en_sha256": "28e41d53df830c5d3d73ab320c79251f60d2ec57d6b6e2da950ca8c33b73f1bb",
       "origin": "ai"
@@ -1885,7 +1885,7 @@
       "origin": "ai"
     },
     "dataList[key=D32052H].texts[#2].text": {
-      "pl": "Heh. Wyborny wybór, Kierowniku Wykonawczy.",
+      "pl": "Heh. Wyborny wybór, Kierowniku.",
       "kr_sha256": "ff12e9bc7bc69cc527245c30d89129aa8faecd802871099d42b000ac7ed08375",
       "en_sha256": "6676cb892b84609350c1c8aefefc9297d1ad83161804ba3206265228f9d9ee0c",
       "origin": "ai"
@@ -2233,7 +2233,7 @@
       "origin": "ai"
     },
     "dataList[key=D32052].texts[#9].text": {
-      "pl": "Kierownik Wykonawczy już zdecydował, co robić.",
+      "pl": "Kierownik już zdecydował, co robić.",
       "kr_sha256": "01de5959c9fff3fb12f84f25c22cf3232c41bf84a52040213d4873d693fcc7e7",
       "en_sha256": "83bce1fe0b608e8db136d7f09eb5e80dfe538a2e5728054b95963f995a0c84c9",
       "origin": "ai"
@@ -2755,7 +2755,7 @@
       "origin": "ai"
     },
     "dataList[key=D3218].texts[#15].text": {
-      "pl": "Nożyczki, gdy doprowadzone do perfekcji, tworzą znakomite bronie. Czy do tej pory nie pojąłeś, że każda akcja, którą podejmuje Kierownik Wykonawczy, podparta jest doskonale rozsądnymi wyjaśnieniami?",
+      "pl": "Nożyczki, gdy doprowadzone do perfekcji, tworzą znakomite bronie. Czy do tej pory nie pojąłeś, że każda akcja, którą podejmuje Kierownik, podparta jest doskonale rozsądnymi wyjaśnieniami?",
       "kr_sha256": "7c4b8c8e1f3c775e6c42a2f6154050e142783eb4cbdc23087412d8f016e93e04",
       "en_sha256": "ca311b2f35e6a5b5681d99ee2b0b7026a074732fc13ad1aae6b60c818341aab2",
       "origin": "ai"
@@ -2899,7 +2899,7 @@
       "origin": "ai"
     },
     "dataList[key=D3222].texts[#0].text": {
-      "pl": "Kierowniku Wykonawczy, wygląda na to, że ich jedyną odpowiedzią będzie powtarzanie „jesteśmy na naradzie” ad nauseam.",
+      "pl": "Kierowniku, wygląda na to, że ich jedyną odpowiedzią będzie powtarzanie „jesteśmy na naradzie” ad nauseam.",
       "kr_sha256": "b009891b0cfd1263d67115a7f11e1ff2c928e677b518048037868637a6485f08",
       "en_sha256": "555105f0e16deee8807e36c69e3ebdf33ab1d9aba2b3d7c5e82765dba63a8497",
       "origin": "ai"
@@ -3217,7 +3217,7 @@
       "origin": "ai"
     },
     "dataList[key=D3302].texts[#9].text": {
-      "pl": "Cś... Będziemy musieli opłynąć dookoła tego monstra, by dotrzeć na drugą stronę, Kierowniku Wykonawczy.",
+      "pl": "Cś... Będziemy musieli opłynąć dookoła tego monstra, by dotrzeć na drugą stronę, Kierowniku.",
       "kr_sha256": "2401814c5385c2fe197e58fd148213b49beaff7030691048720bebf25a125459",
       "en_sha256": "85e5abd4ba354aff7764716a622a12bf8c30c8f1783acdf8fcee9416390c16bf",
       "origin": "ai"
@@ -3253,7 +3253,7 @@
       "origin": "ai"
     },
     "dataList[key=D3303].texts[#1].text": {
-      "pl": "Sprawne jak zawsze, Kierowniku Wykonawczy—hm?",
+      "pl": "Sprawne jak zawsze, Kierowniku—hm?",
       "kr_sha256": "1c8dac73bf06011e5b67010d4ce63e0451587e32d66021f45a2014d69732cdd4",
       "en_sha256": "27c2dfc993ec49e458cfa97efdea7824b1bc40d0fd8b9e038804c76d5a49cc1e",
       "origin": "ai"
@@ -3337,7 +3337,7 @@
       "origin": "ai"
     },
     "dataList[key=D3303].texts[#8].text": {
-      "pl": "... ale nie chcecie mieć bytów o podważalnych intencjach idących z tyłu, Kierowniku Wykonawczy—błagam cię, pozostań czujny. W przeciwieństwie do twojej zawsze-wiarygodnej i godnej zaufania Outis, zawsze grozi podstęp od takich nieznanych czynników.",
+      "pl": "... ale nie chcecie mieć bytów o podważalnych intencjach idących z tyłu, Kierowniku—błagam cię, pozostań czujny. W przeciwieństwie do twojej zawsze-wiarygodnej i godnej zaufania Outis, zawsze grozi podstęp od takich nieznanych czynników.",
       "kr_sha256": "6075d06e886df06960162c1f3e279fdfe9791cdaa88866a4e6b4120da59637bd",
       "en_sha256": "163fadff2b15b1bd946e260735ab0adcc5640afed3e263e5c07d39bd13a22985",
       "origin": "ai"
@@ -3361,7 +3361,7 @@
       "origin": "ai"
     },
     "dataList[key=D3304].texts[#0].text": {
-      "pl": "Co się dziej— ...! Szukajcie osłony, Kierowniku Wykonawczy!",
+      "pl": "Co się dziej— ...! Szukajcie osłony, Kierowniku!",
       "kr_sha256": "125887f2cfb68eaf1e479e12d2fe5c0d0cc52e60b7ba71cb16ff2f9212be34f4",
       "en_sha256": "c54079ee77d4effde2c4e5962e3a537b5e8b842ccc13f210fa8e1194f0d67c59",
       "origin": "ai"
@@ -3937,7 +3937,7 @@
       "origin": "ai"
     },
     "dataList[key=D3817].texts[#3].text": {
-      "pl": "... Czy mieliście kiedyś dostęp do jednego z tych urządzeń, Kierowniku Wykonawczy?",
+      "pl": "... Czy mieliście kiedyś dostęp do jednego z tych urządzeń, Kierowniku?",
       "kr_sha256": "7800f5a97d1c5428efb25cc79ffde23689ad29467ecc5dac926ebdf29ebceddd",
       "en_sha256": "6ca50846143d30fd7dcde434bb1e1b2004c5ce09682bd5e401c0180c1fe110f7",
       "origin": "ai"
@@ -3961,7 +3961,7 @@
       "origin": "ai"
     },
     "dataList[key=D3817].texts[#5].text": {
-      "pl": "... Jak przystało na naszego Kierownika Wykonawczego! Wasza rosnąca namiętność do nauki jest najprawdę godna podziwu.",
+      "pl": "... Jak przystało na naszego Kierownika! Wasza rosnąca namiętność do nauki jest najprawdę godna podziwu.",
       "kr_sha256": "f45fe7d35686ca414c4a73b4df2abbc8e959e18fe9bddb0b415731581d9fc2a8",
       "en_sha256": "037ebb62e2b697b0fa3a25603e9affb61802a0e1e647d12d6a7a6cb636c2ed88",
       "origin": "ai"
@@ -4087,7 +4087,7 @@
       "origin": "ai"
     },
     "dataList[key=D3821].texts[#4].text": {
-      "pl": "Hm, fascynujące. Czemu by tego nie zabrać ze sobą, Kierowniku Wykonawczy? To już nie należy do nikogo.",
+      "pl": "Hm, fascynujące. Czemu by tego nie zabrać ze sobą, Kierowniku? To już nie należy do nikogo.",
       "kr_sha256": "1b9747e16c1c907bed39fc7dbca2122cae3a8894ed120eb7805110e7d74301b9",
       "en_sha256": "084d6b76dc184ced98d6e69aa2e9c869080773f5d9093eb3a25c99fbe3a5f9fa",
       "origin": "ai"
@@ -4177,7 +4177,7 @@
       "origin": "ai"
     },
     "dataList[key=D3833].texts[#5].text": {
-      "pl": "Większość niepoznaczającej hołoty przeszłaby obok bez drugiej myśli... Jak nienaganny masz percepcję! Mniej też nie oczekiwałem od naszego Kierownika Wykonawczego!",
+      "pl": "Większość niepoznaczającej hołoty przeszłaby obok bez drugiej myśli... Jak nienaganny masz percepcję! Mniej też nie oczekiwałem od naszego Kierownika!",
       "kr_sha256": "0cf0b96fd1bca45fe8233abfee3935a4dc98b9242b508ef7f7b8286df56e10f2",
       "en_sha256": "3e05967c27abea8c051cc1c45d8c552b1c84fadd4beb1180a08fe09ac2819092",
       "origin": "ai"
@@ -4735,7 +4735,7 @@
       "origin": "ai"
     },
     "dataList[key=D3916].texts[#1].text": {
-      "pl": "Niezłe zdobycie, Kierowniku Wykonawczy. Weź—to powinno nam wyjść na dobre znaleźć i trzymać tyle z tych, ile zdołamy.",
+      "pl": "Niezłe zdobycie, Kierowniku. Weź—to powinno nam wyjść na dobre znaleźć i trzymać tyle z tych, ile zdołamy.",
       "kr_sha256": "8c8855dfc1d3b37c1c59561e9fefaed2ee48f15bae300e15b98471dddbd6540e",
       "en_sha256": "e25be8dba4577fcf18447389ae1e6bf86f2ed36979460de34f68f8e745566450",
       "origin": "ai"
@@ -5221,7 +5221,7 @@
       "origin": "ai"
     },
     "dataList[key=DDS303].texts[#4].text": {
-      "pl": "Co do reszty strategii bitwy... Bardziej rozmyślne podejście okaże się skuteczne, Kierowniku Wykonawczy. Bierz swój czas na odpieranie natarcia Mobiles i powoli ścieraj głównego wroga.",
+      "pl": "Co do reszty strategii bitwy... Bardziej rozmyślne podejście okaże się skuteczne, Kierowniku. Bierz swój czas na odpieranie natarcia Mobiles i powoli ścieraj głównego wroga.",
       "kr_sha256": "89141028d8bbc2a9b04130bd9fa2775b56d06d55b4839bbdcbfef93112d67cc4",
       "en_sha256": "e801adaaf729197a3204c752e0b73d3b412e248fe5d0f23ffe4995c3c436bb21",
       "origin": "ai"
@@ -5305,7 +5305,7 @@
       "origin": "ai"
     },
     "dataList[key=DDS304].texts[#1].text": {
-      "pl": "Może trzeba będzie poczekać, aż ich „narada” zostanie odroczona, Kierowniku Wykonawczy.",
+      "pl": "Może trzeba będzie poczekać, aż ich „narada” zostanie odroczona, Kierowniku.",
       "kr_sha256": "01bdd4e8cb0dd64418a59caaab50c1b6112a7de832241f1a3d3fe06a457d2c55",
       "en_sha256": "e0b043f22429a1a1c11b9c1438c3a3a9388a16f0cc0a503f21629757becf9604",
       "origin": "ai"

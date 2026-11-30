@@ -25,13 +25,13 @@
       "origin": "ai"
     },
     "dataList[id=attendance_rewards_description_2].content": {
-      "pl": "Darmowe codzienne wejścia do Lustrzanych Loch nie wliczają się do zliczania",
+      "pl": "Darmowe codzienne wejścia do Lochów Lustra nie wliczają się do zliczania",
       "kr_sha256": "d5d498579e90a5036d185e0ed160e0f553ca30efa04339f01e8ae38b65091219",
       "en_sha256": "04729d389452507bd51890b467595030df015b01d619b77f1e7056a58d710d6f",
       "origin": "ai"
     },
     "dataList[id=enkephalin_consumption_encourage].content": {
-      "pl": "Jej! Do pracy, Panie Menedżerze! Tyle Skazańców trzeba wyżywić!",
+      "pl": "Jej! Do pracy, Panie Kierowniku! Tyle Grzeszników trzeba wyżywić!",
       "kr_sha256": "c514513de22ecd90c0bff8a46fbe577a2123d1c289db7f9548196384089b77ca",
       "en_sha256": "cf43c82e084bf0041ac375bdf6d0626ca063788995db69fd8e79dea2a3d9c2f5",
       "origin": "ai"

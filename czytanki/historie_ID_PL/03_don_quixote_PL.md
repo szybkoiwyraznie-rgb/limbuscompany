@@ -2,7 +2,7 @@
 
 > **Uwaga dla czytelnika:** teksty w wersji polskiej; sceny Historii Tożsamości z `StoryData/` (Teatr Opowieści), kolejność wg numeru Identity. Historie bez przekładu pozostają w oryginale (angielskim).
 
-## Agent porządkowy 3. poziomu W Corp.: historia Don Quixote — W Corp. L3 Agentka Oczyszczania
+## Agent porządkowy 3. poziomu W Corp.: historia Don Quixote
 
 **Don Quixote** (*W Corp. Cleanup Agent*): Mościa starsza koleżanko! Mam pytanie!
 **Faust** (*W Corp. Cleanup Agent*): Słucham.
@@ -26,7 +26,7 @@ Niedługo potem dziecko stanęło oko w oko z wnętrzem przybyłego pociągu i z
 Cóż, każdy by tak zareagował.
 Gdyby poznał… prawdziwą naturę tego pociągu.
 
-## Dyrektor Południowej Sekcji 5 Stowarzyszenia Shi: historia Don Quixote — Południowe Stowarzyszenie Shi Dyrektorka Sekcji 5
+## Dyrektor Południowej Sekcji 5 Stowarzyszenia Shi: historia Don Quixote
 
 Dziecko zawsze wybuchało gromkim śmiechem i jak nikt lubiło głupie żarty, ale nie teraz.
 Prawdę mówiąc, wcale nie taka była jego natura.
@@ -39,7 +39,7 @@ Pojawi się szelmowski uśmiech i żarciki rzucane mimochodem.
 Pewnie nikt nie wie,
 jak to dziecko wygląda, kiedy wykonuje zadania w pojedynkę.
 
-## Średni Młot N Corp.: historia Don Quixote — Korporacja N Mittelhammer
+## Średni Młot N Corp.: historia Don Quixote
 
 **Don Quixote** (*N Corp. Mittelhammer*): …Ale z tobą postanowię przymierze moje…
 Dziecko miało marzenie, jeszcze zanim przywdziało ciężką zbroję oblepioną zakrzepłą krwią.
@@ -83,7 +83,7 @@ Podobno najstraszniejsi są ci, którzy wierzą, że zawsze mają rację…
 No tak, pewnie coś w tym jest.
 Kto wie, może dziecko po prostu chciało wierzyć tylko w to, w co chciało wierzyć.
 
-## Dyrektor Południowej Sekcji 5 Stowarzyszenia Cinq: historia Don Quixote — Południowe Stowarzyszenie Cinq Dyrektorka Sekcji 5
+## Dyrektor Południowej Sekcji 5 Stowarzyszenia Cinq: historia Don Quixote
 
 **Don Quixote** (*Cinq Section 5 Director*): Ah! Please, come thee hither!
 The child strode through the alley, excitement clear in her eyes. Following closely behind her was a woman with a small notepad in her hands.
@@ -135,7 +135,7 @@ The child handed a card to the profusely bowing client before returning to the i
 **Don Quixote:** And that is my compromise. What say you, is it still a childish delusion?
 With that, she smiled radiantly.
 
-## Młodsza Siostra Środkowego: historia Don Quixote — Środkowego Młodsza Siostra
+## Młodsza Siostra Środkowego: historia Don Quixote — Młodsza Siostra Środkowego Palca
 
 **Don Quixote** (*The Middle*): 'Tis true honor that I was availed the chance...
 **Don Quixote:** ... to be a squire to none other than the Big Brother himself!
@@ -229,7 +229,7 @@ If a work hath been assigned... I shall meet it with gusto!
 And complete it with heart full of joy.
 Thus doth my daily journaling come to an end!
 
-## Salsu Rodu Ostrza: historia Don Quixote — Ród Ostrza Salsu
+## Salsu Rodu Ostrza: historia Don Quixote
 
 **Outis** (*Blade Lineage Salsu*): Stop, STOP!
 The one seated opposite the child shouted indignantly. The child stopped just as she was about to chug the liquor straight from the bottle.
@@ -289,7 +289,7 @@ Yet, there is a difference.
 **Outis:** …….
 That the blade they used to wield in service of others... is now for no one else but their own.
 
-## P10309 — Korporacja T 3. klasy Personel Poboru
+## P10309 — Poborca 3. klasy T Corp.
 
 **Don Quixote** (*T Corp.*): Ho there! Art thou home~?
 The child boastfully calls upon the homeowner.
@@ -358,7 +358,7 @@ The child and her companions left the decelerated tax evader, who was now moving
 One must wonder how much it would cost to fix that broken door?
 ... Well, that is, if he even manages to make it to the door before the sun sets.
 
-## P10310 — Zarząd La Manchaland
+## P10310 — Zarządca La Manchalandu
 
 **Sancho** (*The Manager of La Manchaland*): …….
 What are you thinking, Father?
@@ -583,7 +583,7 @@ La Manchaland is falling apart.
 Because this crimson rain falls from the cumulus of broken things...
 ... the blood overflows, flooding the land before the earth can claim it.
 
-## P10311 — Wschodnie Stowarzyszenie Cinq Sekcja 3
+## P10311 — Wschodnia Sekcja 3 Stowarzyszenia Cinq
 
 **Don Quixote** (*Cinq East Section 3*): Mm~ Prithee, dost thou truly find this acceptable? For I am in midst of a meal...
 **Interviewer** (*???*): Well, we both know how busy you Association Fixers are. Actually, I hope I'm not taking up too much of your lunchtime.
@@ -850,7 +850,7 @@ The tougher the obstacle, the more their strength surged. Nothing could impede t
 **Don Quixote:** I must hurry onward...
 **Don Quixote:** Farther, farther onward.
 
-## P10314 — Pełnomocnik Wskazującego - Rozkwitła E.G.O:: Pełnomocnictwo
+## P10314 — Pełnomocnik Wskaziciela - Rozkwitłe E.G.O:: Pełnomocnictwo
 
 **???:** ... Whoever... art thou?
 **???:** Hm.
@@ -973,7 +973,7 @@ She has come across a fork in the road: a choice must be made.
 **Don Quixote:** Hee hee. H-hast thou borne witness to it, O Rocinante?
 **Don Quixote:** Once again, the Will of the P-Prescript did align with mine own.
 
-## P10315 — Haute Couture:: Le Noir Menadżerka Marki
+## P10315 — Haute Couture:: Le Noir Menedżer marki
 
 **Don Quixote** (*Le Noir Brand Manager*): How fareth the recall upon the fourth floor?
 **Sales Associate** (*Maison du Noir*): The Footwear Hall has completed its mass recall and begun inspections. The Handbags Hall, however... says it will need a little more time.
@@ -1066,7 +1066,7 @@ Well, now that I've seen the Brand Manager up the escalator...
 **Dubois:** "The human forms... converge again and again... upon the structure of a... tree..."
 **Dubois:** "Past life." Past life, in a past life, I...
 
-## P10316 — Biuro Klin Fikser
+## P10316 — Fikser Biura Klin
 
 **Sinclair** (*Wedge Office Fixer*): Look. You've got some *weird* frame of reference, okay? We took 'em out together with a joint move, and you're taking all the credit for it?
 **Don Quixote** (*Wedge Office Fixer*): 'Tis known in all the corners of the City in all of its vastness, elevation, and depth—the warrior who hath pierced the heart last taketh the final glory and credit! Fair is fair, wouldst thou not say?

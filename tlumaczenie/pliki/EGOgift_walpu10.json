@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=9292].desc": {
-      "pl": "Jeżeli w składzie są co najmniej 2 Tożsamości „Fixerów”, wywołuje następujący efekt dla 1 sojusznika Fixera z najpóźniejszym Przydziałem (nie licząc Rezerwy):\n- Przy pierwszym pojawieniu się w walce zyskuje [Emulation]\n\nNa początku tury: sojusznicy Fixerzy odzyskują 2 SP za każdych 2 Tożsamości Fixerów na polu\n\nJeżeli na polu są co najmniej 3 Tożsamości Fixerów tej samej frakcji, działa następujący efekt:\n- Podstawowe Umiejętności ataku sojuszników z [Emulation] zadają +(liczba sojuszników Fixerów na polu x 3)% obrażeń (maks. 15%)\n\nJeżeli na polu są co najmniej 3 Tożsamości Fixerów różnych frakcji, działa następujący efekt:\n- Gdy sojusznik z [Emulation] użyje Podstawowej Umiejętności ataku, zyskuje 1 [Enhancement] (2 razy na turę)\n- Gdy sojusznik z [Emulation] trafi Podstawową Umiejętnością ataku, nakłada 1 [Vulnerable] (2 razy na turę; w starciach skupionych liczone per Część)",
+      "pl": "Jeżeli w składzie są co najmniej 2 Tożsamości „Fikserów”, wywołuje następujący efekt dla 1 sojusznika Fiksera z najpóźniejszym Przydziałem (nie licząc Rezerwy):\n- Przy pierwszym pojawieniu się w walce zyskuje [Emulation]\n\nNa początku tury: sojusznicy Fikserzy odzyskują 2 SP za każdych 2 Tożsamości Fikserów na polu\n\nJeżeli na polu są co najmniej 3 Tożsamości Fikserów tej samej frakcji, działa następujący efekt:\n- Podstawowe Umiejętności ataku sojuszników z [Emulation] zadają +(liczba sojuszników Fikserów na polu x 3)% obrażeń (maks. 15%)\n\nJeżeli na polu są co najmniej 3 Tożsamości Fikserów różnych frakcji, działa następujący efekt:\n- Gdy sojusznik z [Emulation] użyje Podstawowej Umiejętności ataku, zyskuje 1 [Enhancement] (2 razy na turę)\n- Gdy sojusznik z [Emulation] trafi Podstawową Umiejętnością ataku, nakłada 1 [Vulnerable] (2 razy na turę; w starciach skupionych liczone per Część)",
       "kr_sha256": "3cf47dd4a55dfb97119fee05e3e44331cd416ec92b647db91c6e1adb4d569b8a",
       "en_sha256": "fb03674e87c495deadadefa6392bd8c0a93a1f4c7ba3b0804fd65f0c7d61186f",
       "origin": "ai"
@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=9295].desc": {
-      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziale #1]\nUsuwa wszystkie Progi Oszołomienia. Początek walki: nakłada [BeyondDespair].",
+      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziale #1]\nUsuwa wszystkie Progi Przełamania. Początek walki: nakłada [BeyondDespair].",
       "kr_sha256": "4c1ddda1ea99a7824fb15c8cce8ad9c1177ecd9a87413f8b690a59bcc6178935",
       "en_sha256": "720e4fae5623a64b77e8e46fe9d254cbcd3bdbe4e8812d72224d5f7a2b2c9db5",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=9296].desc": {
-      "pl": "Podstawowe Umiejętności Kłucia nakładające Siłę, Licznik lub Szczególne [Sinking] zyskują +1 do Mocy Końcowej\n\nGdy sojusznik trafi Umiejętnością, a cel ma SP ≤ -20, zadaje celowi obrażenia Posępności równe Sile [Sinking] celu (1 raz na Umiejętność)\n- Jeżeli to była Umiejętność Kłucia, zadaje dodatkowe stałe obrażenia równe (Licznik [Sinking] celu / 2) (1 raz na Umiejętność)\n\n[Lobotomy E.G.O::<noparse>The Sword Sharpened with Tears</noparse> — Efekt wyłącznie dla Rodion]\nGdy ostatnia Moneta Podstawowej Umiejętności zużywającej [BlackTearsAlly] i mającej Wagę Ataku 1 trafi wroga, zadaje wszystkim wrogom obrażenia Pychy równe (zużyte [BlackTearsAlly])% obrażeń końcowych\n\n[<noparse>The Sword Sharpened with Tears</noparse> — Efekt wyłącznie dla Umiejętności E.G.O Hong Lu]\nUmiejętność E.G.O zyskuje +1 do Mocy Końcowej",
+      "pl": "Podstawowe Umiejętności Kłucia nakładające Siłę, Licznik lub Szczególne [Sinking] zyskują +1 do Mocy Końcowej\n\nGdy sojusznik trafi Umiejętnością, a cel ma SP ≤ -20, zadaje celowi obrażenia Przygnębienia równe Sile [Sinking] celu (1 raz na Umiejętność)\n- Jeżeli to była Umiejętność Kłucia, zadaje dodatkowe stałe obrażenia równe (Licznik [Sinking] celu / 2) (1 raz na Umiejętność)\n\n[Lobotomy E.G.O::<noparse>The Sword Sharpened with Tears</noparse> — Efekt wyłącznie dla Rodion]\nGdy ostatnia Moneta Podstawowej Umiejętności zużywającej [BlackTearsAlly] i mającej Wagę Ataku 1 trafi wroga, zadaje wszystkim wrogom obrażenia Pychy równe (zużyte [BlackTearsAlly])% obrażeń końcowych\n\n[<noparse>The Sword Sharpened with Tears</noparse> — Efekt wyłącznie dla Umiejętności E.G.O Hong Lu]\nUmiejętność E.G.O zyskuje +1 do Mocy Końcowej",
       "kr_sha256": "14bcdab3b3051cfa6839b4c7be2cbfc781781d22cb4a0c75e183cb655730d9a8",
       "en_sha256": "2a676b75f6bf6b568880dc03065be0f414dc00bb85b9a8ca2c2f920635ce1b1a",
       "origin": "ai"
@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=9296].simpleDesc[abilityID=9296].simpleDesc": {
-      "pl": "Umiejętności zyskują Moc Końcową, zadają obrażenia Posępności; przy niskim SP celu dodatkowe stałe obrażenia",
+      "pl": "Umiejętności zyskują Moc Końcową, zadają obrażenia Przygnębienia; przy niskim SP celu dodatkowe stałe obrażenia",
       "kr_sha256": "f0e9cad100fc79adda8b644ecf95784aae9d9d5614020fbbafb5f1929d6061fb",
       "en_sha256": "8358c7fa619b8f094369c08b0e583caafd8fa435470fd6d23506e587f7dad9d0",
       "origin": "ai"

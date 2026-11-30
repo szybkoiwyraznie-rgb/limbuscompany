@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=960104].levelList[level=1].coinlist[#0].coindescs[#2].desc": {
-      "pl": "Fairy Gentleman przechodzi w stan Oszołamienia w następnej turze",
+      "pl": "Fairy Gentleman przechodzi w stan Przełamania w następnej turze",
       "kr_sha256": "42b08792eb89f642954de8e7bf9595cdcb418739194c74515c88da0477f9c0d1",
       "en_sha256": "d8396a1076e66e50116229e99820a14bcbeebeb73890f3d510eecdc43b23cc16",
       "origin": "ai"
@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=960104].levelList[level=1].desc": {
-      "pl": "priorytet: cele bez [TipsinessRail]\njeżeli cel nie ma [TipsinessRail], Moc Starcia +8\n[WhenUse] jeżeli cel nie ma [TipsinessRail], zadaje +200% obrażeń\n[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Oszołamują celu",
+      "pl": "priorytet: cele bez [TipsinessRail]\njeżeli cel nie ma [TipsinessRail], Moc Starcia +8\n[WhenUse] jeżeli cel nie ma [TipsinessRail], zadaje +200% obrażeń\n[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Przełamują celu",
       "kr_sha256": "d3f1a5d8fd8167e4a3751c23232879ef3b365fa8e00f7cac4c9118b0f802b40e",
       "en_sha256": "d80332e70576e07ccaf613d2eabb5c4e1e7f3491e8ddbfa9454c28a3e4c6aab1",
       "origin": "ai"
@@ -127,7 +127,7 @@
       "origin": "ai"
     },
     "dataList[id=960106].levelList[level=1].desc": {
-      "pl": "[StartBattle] przywołuje Refracted Fairy Wine w następnej turze\n[DefeatDuel] Refracted Fairy Wine zostaje przywołane z 50% HP\n[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Oszołamują celu",
+      "pl": "[StartBattle] przywołuje Refracted Fairy Wine w następnej turze\n[DefeatDuel] Refracted Fairy Wine zostaje przywołane z 50% HP\n[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Przełamują celu",
       "kr_sha256": "140e97c089d8c4770f0b475995aab46d12f0dc45bac9cf42854e5c17f807db4d",
       "en_sha256": "d3b3c564113af335a95efaecda0993fc9dfff268c78a2253e54625daffa9bdab",
       "origin": "ai"
@@ -229,7 +229,7 @@
       "origin": "ai"
     },
     "dataList[id=960304].levelList[level=1].desc": {
-      "pl": "priorytet: cel z największą Siłą [Laceration]\n[StartBattle] przywołuje Refracted Clover w następnej turze\n[DefeatDuel] Refracted Clover zostaje przywołane z 50% HP\n[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Oszołamują celu",
+      "pl": "priorytet: cel z największą Siłą [Laceration]\n[StartBattle] przywołuje Refracted Clover w następnej turze\n[DefeatDuel] Refracted Clover zostaje przywołane z 50% HP\n[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Przełamują celu",
       "kr_sha256": "9ca8fadfecbf00a519a5ec8d3d78196fd271ceea1d5c72bcdc1e66610e06d0b4",
       "en_sha256": "b40db547c8d90c10c116ebfff67109f518550468007667dfe8ac98b7d91145d3",
       "origin": "ai"
@@ -361,7 +361,7 @@
       "origin": "ai"
     },
     "dataList[id=960504].levelList[level=1].desc": {
-      "pl": "przy 10+ Licznikach [Charge], zużywa 10 Liczników [Charge], by zyskać Moc Starcia +5 i zadać +100% obrażeń\nprzy mniej niż 10 Licznikach [Charge], zużywa 100 HP Core. zadaje +80% obrażeń (HP tej jednostki nie może spaść poniżej 1 z powodu efektu tej Umiejętności)\n\n[DefeatDuel] zyskuje następujące efekty:\n- zyskuje 2 [Paralysis]\n- zadaje o 80% mniej obrażeń\n- ta Umiejętność nie Oszołamuje celu\n- nie uruchamia [Burst] celu",
+      "pl": "przy 10+ Licznikach [Charge], zużywa 10 Liczników [Charge], by zyskać Moc Starcia +5 i zadać +100% obrażeń\nprzy mniej niż 10 Licznikach [Charge], zużywa 100 HP Core. zadaje +80% obrażeń (HP tej jednostki nie może spaść poniżej 1 z powodu efektu tej Umiejętności)\n\n[DefeatDuel] zyskuje następujące efekty:\n- zyskuje 2 [Paralysis]\n- zadaje o 80% mniej obrażeń\n- ta Umiejętność nie Przełamuje celu\n- nie uruchamia [Burst] celu",
       "kr_sha256": "3307557180d0f58dd299afa5bbcc6c468e31ba4f0034b24b4675bed9a925aea7",
       "en_sha256": "6d8c13d8f88bd6a0d13f7310cb22133831ee6692037200e2b1882f2474fd09cc",
       "origin": "ai"
@@ -433,7 +433,7 @@
       "origin": "ai"
     },
     "dataList[id=960507].levelList[level=1].desc": {
-      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości; nie może być Oszołamiona przed użyciem tej Umiejętności\n[DefeatDuel]\n- zyskuje 2 [Reduction] i 1 [Paralysis]\n- zadaje o 90% mniej obrażeń, a te obrażenia nie Oszołamują celu\nzyskuje Moc Starcia +1 za każdy posiadany najliczniejszy efekt Wymiaru\nzadaje +10% obrażeń za każdy efekt Wymiaru tej jednostki",
+      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości; nie może być Przełamana przed użyciem tej Umiejętności\n[DefeatDuel]\n- zyskuje 2 [Reduction] i 1 [Paralysis]\n- zadaje o 90% mniej obrażeń, a te obrażenia nie Przełamują celu\nzyskuje Moc Starcia +1 za każdy posiadany najliczniejszy efekt Wymiaru\nzadaje +10% obrażeń za każdy efekt Wymiaru tej jednostki",
       "kr_sha256": "5521a971db313032efba149e3fdb9d607c40abb69f005c048e3fddd1efc20359",
       "en_sha256": "809db9bdbd16388212e837c92507b82f10513e1e6e255bca82ad0650fabae09c",
       "origin": "ai"
@@ -577,7 +577,7 @@
       "origin": "ai"
     },
     "dataList[id=961002].levelList[level=1].desc": {
-      "pl": "Moc Końcowa +1 za każdego Grzesznika pokonanego w tej walce\n[WhenUse] Moc Końcowa +1 za każde 2 rodzaje negatywnych efektów celu (maks. 3)\n[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Oszołamują celu",
+      "pl": "Moc Końcowa +1 za każdego Grzesznika pokonanego w tej walce\n[WhenUse] Moc Końcowa +1 za każde 2 rodzaje negatywnych efektów celu (maks. 3)\n[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Przełamują celu",
       "kr_sha256": "058c2ce719a3e353bc17f5b2f565f4c646488013e3e538bfd37f35bddda7c2a8",
       "en_sha256": "241d903db12f2934064e198a1c6e7c58f513fdfda2d5ebcad327446d9424a38b",
       "origin": "ai"
@@ -619,13 +619,13 @@
       "origin": "ai"
     },
     "dataList[id=961003].levelList[level=1].desc": {
-      "pl": "Moc Końcowa +1 za każdego Grzesznika pokonanego w tej walce\n[WhenUse] Moc Końcowa +1 za każde 2 rodzaje negatywnych efektów celu (maks. 3)\n[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Oszołamują celu",
+      "pl": "Moc Końcowa +1 za każdego Grzesznika pokonanego w tej walce\n[WhenUse] Moc Końcowa +1 za każde 2 rodzaje negatywnych efektów celu (maks. 3)\n[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Przełamują celu",
       "kr_sha256": "058c2ce719a3e353bc17f5b2f565f4c646488013e3e538bfd37f35bddda7c2a8",
       "en_sha256": "241d903db12f2934064e198a1c6e7c58f513fdfda2d5ebcad327446d9424a38b",
       "origin": "ai"
     },
     "dataList[id=961003].levelList[level=1].name": {
-      "pl": "Uwięzienie",
+      "pl": "Więzy",
       "kr_sha256": "ead4f51bf6fba539c703b3d6870f8ac2fd986aabf1c77e4e292a75aa3524f9d3",
       "en_sha256": "3ac22f86cfe690109ff80df96e3c7841316701b57ef746bacb9db3c4cce22e63",
       "origin": "ai"
@@ -667,7 +667,7 @@
       "origin": "ai"
     },
     "dataList[id=961004].levelList[level=1].desc": {
-      "pl": "priorytet: cele bez [PrepareSinRose]\nMoc Końcowa +1 za każdego Grzesznika pokonanego w tej walce\n[WhenUse] Moc Końcowa +1 za każde 2 rodzaje negatywnych efektów celu (maks. 3)\n[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Oszołamują celu",
+      "pl": "priorytet: cele bez [PrepareSinRose]\nMoc Końcowa +1 za każdego Grzesznika pokonanego w tej walce\n[WhenUse] Moc Końcowa +1 za każde 2 rodzaje negatywnych efektów celu (maks. 3)\n[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Przełamują celu",
       "kr_sha256": "50c9a0fde655daeed055d4b67361f7986f9271a115b2af2887320af15e655f1d",
       "en_sha256": "3c650061a78a28dee2edfdbf0c20afca8a701555a6c375980b5a873044b68de3",
       "origin": "ai"
@@ -781,7 +781,7 @@
       "origin": "ai"
     },
     "dataList[id=961201].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] obniża swój Próg Oszołomienia o 50% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] obniża swój Próg Przełamania o 50% zadanych obrażeń",
       "kr_sha256": "3f08b7f893bb18bc6f52722df6f5799c993c820bd530cb5334e35e68cedcbe6c",
       "en_sha256": "551fdfbddc92da454e329d1fe013c0220c09ebdf075e7afd8537c6c541358265",
       "origin": "ai"
@@ -793,7 +793,7 @@
       "origin": "ai"
     },
     "dataList[id=961201].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] obniża swój Próg Oszołomienia o 50% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] obniża swój Próg Przełamania o 50% zadanych obrażeń",
       "kr_sha256": "3f08b7f893bb18bc6f52722df6f5799c993c820bd530cb5334e35e68cedcbe6c",
       "en_sha256": "551fdfbddc92da454e329d1fe013c0220c09ebdf075e7afd8537c6c541358265",
       "origin": "ai"
@@ -805,7 +805,7 @@
       "origin": "ai"
     },
     "dataList[id=961201].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] obniża swój Próg Oszołomienia o 50% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] obniża swój Próg Przełamania o 50% zadanych obrażeń",
       "kr_sha256": "3f08b7f893bb18bc6f52722df6f5799c993c820bd530cb5334e35e68cedcbe6c",
       "en_sha256": "551fdfbddc92da454e329d1fe013c0220c09ebdf075e7afd8537c6c541358265",
       "origin": "ai"
@@ -991,7 +991,7 @@
       "origin": "ai"
     },
     "dataList[id=961501].levelList[level=1].name": {
-      "pl": "Rozlewająca się Posępność",
+      "pl": "Rozlewająca się Przygnębienie",
       "kr_sha256": "d896fe136a7fc54939a9de2fa1458f1e3819697f007f9fca0a75ae01638e7f8a",
       "en_sha256": "e3bc0b681116ffe479ff5f9266665576f84698d7962a8f3e113c5610b45915bd",
       "origin": "ai"
@@ -1015,7 +1015,7 @@
       "origin": "ai"
     },
     "dataList[id=961502].levelList[level=1].name": {
-      "pl": "Nabierająca Posępność",
+      "pl": "Nabierająca Przygnębienie",
       "kr_sha256": "e037cc66166004de3b4e24719f14e307fbdd6f6702487d026524b9b16e72b37d",
       "en_sha256": "b413e56a4307c0158dac988c9d3944d4d3c15c38370e2b2050d0e0436a38d221",
       "origin": "ai"
@@ -1027,7 +1027,7 @@
       "origin": "ai"
     },
     "dataList[id=961503].levelList[level=1].name": {
-      "pl": "Osłaniająca Posępność",
+      "pl": "Osłaniająca Przygnębienie",
       "kr_sha256": "7b85556d6a69cb3361a539061c40f9412480114fce8bb61ae4d23894aac59dab",
       "en_sha256": "5e62ddbb79e8d1e3aa6929c8584f4a3244a36404efc77fa0ee47176e4d4be5cc",
       "origin": "ai"
@@ -1213,7 +1213,7 @@
       "origin": "ai"
     },
     "dataList[id=961803].levelList[level=1].desc": {
-      "pl": "Moc Bazowa +1 za każdy [TimeRental_Re]\n\n[DefeatDuel]\n- zużywa 3 Liczniki [Charge]\n- zadaje o 80% mniej obrażeń\n- te obrażenia nie Oszołamują celu",
+      "pl": "Moc Bazowa +1 za każdy [TimeRental_Re]\n\n[DefeatDuel]\n- zużywa 3 Liczniki [Charge]\n- zadaje o 80% mniej obrażeń\n- te obrażenia nie Przełamują celu",
       "kr_sha256": "4dde48dc0a6ac461913abaea90525f5cd6581e59d6a8746208dc7ae9abe958c2",
       "en_sha256": "4558b27a1cecd868448c8f2b84e6c3cc9352469a8e4bf1abcfe4553a73e46d19",
       "origin": "ai"
@@ -1315,7 +1315,7 @@
       "origin": "ai"
     },
     "dataList[id=962004].levelList[level=1].desc": {
-      "pl": "[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Oszołamują celu",
+      "pl": "[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Przełamują celu",
       "kr_sha256": "d03bdb97c965344f6cf7e8eac453f1f22d1687c279c4657e5d84569dd62fd066",
       "en_sha256": "a0eb4f4d8439c96f11855aa0d7b7c493331a38ecf7efad46941495230ca0365e",
       "origin": "ai"
@@ -1333,7 +1333,7 @@
       "origin": "ai"
     },
     "dataList[id=962005].levelList[level=1].desc": {
-      "pl": "jeżeli cel ma 5+ [Burst], zadaje +100% obrażeń\n[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Oszołamują celu",
+      "pl": "jeżeli cel ma 5+ [Burst], zadaje +100% obrażeń\n[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Przełamują celu",
       "kr_sha256": "ffaa0e1f14387656628228bfd68ec35d9c6dfba033ac70c6973d81fccf5ef06a",
       "en_sha256": "80149d4191ea6a300154cc320051bdd743412b28388732f9cf6c87826be933a7",
       "origin": "ai"
@@ -1663,7 +1663,7 @@
       "origin": "ai"
     },
     "dataList[id=962201].levelList[level=1].desc": {
-      "pl": "[WhenUse] nakłada 3 [WrappedCurseTagRe] na cel\n\n[DefeatDuel]\n- te obrażenia nie Oszołamują celu\n- nie uruchamia [Burst] celu",
+      "pl": "[WhenUse] nakłada 3 [WrappedCurseTagRe] na cel\n\n[DefeatDuel]\n- te obrażenia nie Przełamują celu\n- nie uruchamia [Burst] celu",
       "kr_sha256": "95b9dc2b71a9fb07a9101654d07a0c82d75b1bebbe81afa4dfe79dd80d7a368e",
       "en_sha256": "82f9dfa687761ac3b51c89f7c6d431a8cd0bd712097e48edf6795662aaa6043e",
       "origin": "ai"
@@ -1735,7 +1735,7 @@
       "origin": "ai"
     },
     "dataList[id=962203].levelList[level=1].desc": {
-      "pl": "[WhenUse] przy 10+ [ReattachedCurseTag_Re], Moc Monet -1\n[WhenUse] jeżeli cel ma 3+ [WrappedCurseTagRe], zamienia wszystkie Monety tej Umiejętności w [SuperCoin]y\n\n[DefeatDuel]\n- Moc Końcowa -10, zadaje o 80% mniej obrażeń\n- te obrażenia nie Oszołamują celu\n- nie uruchamia [Burst] celu\n[EndBattle] wszystkie [ReattachedCurseTag_Re] wygasają",
+      "pl": "[WhenUse] przy 10+ [ReattachedCurseTag_Re], Moc Monet -1\n[WhenUse] jeżeli cel ma 3+ [WrappedCurseTagRe], zamienia wszystkie Monety tej Umiejętności w [SuperCoin]y\n\n[DefeatDuel]\n- Moc Końcowa -10, zadaje o 80% mniej obrażeń\n- te obrażenia nie Przełamują celu\n- nie uruchamia [Burst] celu\n[EndBattle] wszystkie [ReattachedCurseTag_Re] wygasają",
       "kr_sha256": "880f32da0c3a6ec2c428110835191c20bcb564ad1b8ebeff0bc8cb4425d21198",
       "en_sha256": "9bb51a82c5337b15840f20ceaa8a7641e81caa836b52b86ddc64aa15c141a8b7",
       "origin": "ai"
@@ -1807,7 +1807,7 @@
       "origin": "ai"
     },
     "dataList[id=962206].levelList[level=1].desc": {
-      "pl": "[WhenUse] przy 10+ [ReattachedCurseTag_Re], Moc Monet -1\n[WhenUse] jeżeli cel ma 3+ [WrappedCurseTagRe], zamienia wszystkie Monety tej Umiejętności w [SuperCoin]y\n\n[DefeatDuel]\n- Moc Końcowa -10, zadaje o 80% mniej obrażeń\n- te obrażenia nie Oszołamują celu\n- nie uruchamia [Burst] celu\n[EndBattle] wszystkie [ReattachedCurseTag_Re] wygasają",
+      "pl": "[WhenUse] przy 10+ [ReattachedCurseTag_Re], Moc Monet -1\n[WhenUse] jeżeli cel ma 3+ [WrappedCurseTagRe], zamienia wszystkie Monety tej Umiejętności w [SuperCoin]y\n\n[DefeatDuel]\n- Moc Końcowa -10, zadaje o 80% mniej obrażeń\n- te obrażenia nie Przełamują celu\n- nie uruchamia [Burst] celu\n[EndBattle] wszystkie [ReattachedCurseTag_Re] wygasają",
       "kr_sha256": "880f32da0c3a6ec2c428110835191c20bcb564ad1b8ebeff0bc8cb4425d21198",
       "en_sha256": "9bb51a82c5337b15840f20ceaa8a7641e81caa836b52b86ddc64aa15c141a8b7",
       "origin": "ai"
@@ -1831,7 +1831,7 @@
       "origin": "ai"
     },
     "dataList[id=962301].levelList[level=1].desc": {
-      "pl": "zadaje +10% obrażeń za każde 50 [AccumulatedPast] tej jednostki\n[WhenUse] jeżeli [AccumulatedPast] tej jednostki jest liczbą nieparzystą, ta Umiejętność zadaje +30% obrażeń\n[DefeatDuel] te obrażenia nie Oszołamują celu",
+      "pl": "zadaje +10% obrażeń za każde 50 [AccumulatedPast] tej jednostki\n[WhenUse] jeżeli [AccumulatedPast] tej jednostki jest liczbą nieparzystą, ta Umiejętność zadaje +30% obrażeń\n[DefeatDuel] te obrażenia nie Przełamują celu",
       "kr_sha256": "09eac5e3d707144dffddf5ecce85b2fcefd0a6855c0567ecf791f8bb903e063c",
       "en_sha256": "9e77c80f7736c1b53d1a22504797e6e8fd8d0443e9924c869255a437fcd03484",
       "origin": "ai"
@@ -1867,7 +1867,7 @@
       "origin": "ai"
     },
     "dataList[id=962303].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] podnosi Próg Oszołomienia o 50% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] podnosi Próg Przełamania o 50% zadanych obrażeń",
       "kr_sha256": "d1b3e1c3d3deafa90c06845404cebfe2c9d11620ba66ea193cd48eedd4d3bfa0",
       "en_sha256": "69aad7f65d32102e13d411b3fe37c3cf3b1df6d74c1f4b54e33db54fba4d2d30",
       "origin": "ai"
@@ -1897,7 +1897,7 @@
       "origin": "ai"
     },
     "dataList[id=962304].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] podnosi swój Próg Oszołomienia równy [Breath]",
+      "pl": "[OnSucceedAttack] podnosi swój Próg Przełamania równy [Breath]",
       "kr_sha256": "a8697b320d1606523aae9bd018bb1d72d94e721aad5c53a07b0bca941e1925fe",
       "en_sha256": "221fca92480a9e423ebbbd3b281789e3d6e3f8be693388098080e12bd4b924d7",
       "origin": "ai"
@@ -1921,7 +1921,7 @@
       "origin": "ai"
     },
     "dataList[id=962304].levelList[level=1].desc": {
-      "pl": "[WhenUse] wszystkie Części zyskują 3 [Breath] i +3 Licznik [Breath]\n\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- te obrażenia nie Oszołamują celu",
+      "pl": "[WhenUse] wszystkie Części zyskują 3 [Breath] i +3 Licznik [Breath]\n\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- te obrażenia nie Przełamują celu",
       "kr_sha256": "e04e5d777003c6f820da6ae03896d26e5543c5ea441f462d38d0984f2a8452be",
       "en_sha256": "dc5ed2f1fb6a97ac6dda443ba82ea8fd072fd7c110eff311eb901e1061a75f32",
       "origin": "ai"
@@ -1939,7 +1939,7 @@
       "origin": "ai"
     },
     "dataList[id=962305].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] przy 5+ [Breath], podnosi Próg Oszołomienia o 50% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] przy 5+ [Breath], podnosi Próg Przełamania o 50% zadanych obrażeń",
       "kr_sha256": "d8a420870b74d5ca6eece770ac27ce0b60004aa966b3d7501212e4260ab95f71",
       "en_sha256": "b33d1ecaf92051c71a321566890109bee6ae1e1cea43eedbf39dc0d92db4d54d",
       "origin": "ai"
@@ -1951,7 +1951,7 @@
       "origin": "ai"
     },
     "dataList[id=962305].levelList[level=1].desc": {
-      "pl": "przy 7+ [Breath], Moc Monet +1\n\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- te obrażenia nie Oszołamują celu",
+      "pl": "przy 7+ [Breath], Moc Monet +1\n\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- te obrażenia nie Przełamują celu",
       "kr_sha256": "29442ce67c3284c2e73bc4060da22b30e4360093030f2763cb3955280b5caa53",
       "en_sha256": "3320d15f09bcae91c4eb1d5fb48429c636dc95e8b0fa02ef935eb92d5eb61eae",
       "origin": "ai"
@@ -1993,7 +1993,7 @@
       "origin": "ai"
     },
     "dataList[id=962401].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Końcowa +1 za każde 3 (suma [Burst] + [Sinking]) celu (maks. 2)\n\n[DefeatDuel]\n- te obrażenia nie Oszołamują celu",
+      "pl": "[WhenUse] Moc Końcowa +1 za każde 3 (suma [Burst] + [Sinking]) celu (maks. 2)\n\n[DefeatDuel]\n- te obrażenia nie Przełamują celu",
       "kr_sha256": "f296975dd44f9a39ad6171dc82010c1be22ca6d684129aeb0ad527fc072b916f",
       "en_sha256": "c6832b362776f3c8eb8d709b2becac57e02daaefa3ecf740ec93e4928c60bd81",
       "origin": "ai"
@@ -2095,7 +2095,7 @@
       "origin": "ai"
     },
     "dataList[id=962405].levelList[level=1].desc": {
-      "pl": "zadaje +25% obrażeń za każdy Stary Parasol\n[WhenUse] Moc Starcia +2 za każdy żywy Stary Parasol\n\n[DefeatDuel]\n- Moc Końcowa -10, zadaje o 80% mniej obrażeń\n- te obrażenia nie Oszołamują celu\n- nie uruchamia [Burst] i [Sinking] celu\n\n[EndBattle] wszystkie Stare Parasole wygasają\n[EndBattle] zyskuje [WaveFoxUmbrella] w liczbie Stosów [WaveFoxUmbrella] zyskanych w pierwszej turze",
+      "pl": "zadaje +25% obrażeń za każdy Stary Parasol\n[WhenUse] Moc Starcia +2 za każdy żywy Stary Parasol\n\n[DefeatDuel]\n- Moc Końcowa -10, zadaje o 80% mniej obrażeń\n- te obrażenia nie Przełamują celu\n- nie uruchamia [Burst] i [Sinking] celu\n\n[EndBattle] wszystkie Stare Parasole wygasają\n[EndBattle] zyskuje [WaveFoxUmbrella] w liczbie Stosów [WaveFoxUmbrella] zyskanych w pierwszej turze",
       "kr_sha256": "c96abda9de45fe412e8648b5fa112151ee2c017ecaf53f1dd11b3127065b6439",
       "en_sha256": "aa1c2c20744827ea9cbf414a714a6848ced43dd6e9ae130806cbcc2d7426d831",
       "origin": "ai"
@@ -2155,7 +2155,7 @@
       "origin": "ai"
     },
     "dataList[id=962409].levelList[level=1].desc": {
-      "pl": "w Starciu, Moc Starcia +2 za każdy żywy Stary Parasol\nzadaje +25% obrażeń za każdy Stary Parasol\n\n[DefeatDuel]\n- Moc Końcowa -10, zadaje o 80% mniej obrażeń\n- te obrażenia nie Oszołamują celu\n- nie uruchamia [Burst] i [Sinking] celu",
+      "pl": "w Starciu, Moc Starcia +2 za każdy żywy Stary Parasol\nzadaje +25% obrażeń za każdy Stary Parasol\n\n[DefeatDuel]\n- Moc Końcowa -10, zadaje o 80% mniej obrażeń\n- te obrażenia nie Przełamują celu\n- nie uruchamia [Burst] i [Sinking] celu",
       "kr_sha256": "ce1677f7b01f4407daee36ac6c4e7d8f8cc7569a8d3b20a19af198c9cf22adf6",
       "en_sha256": "0d3e57ec251a0462d1ec736bfe35a265db1caa38911a83cb1515ee834b52eb90",
       "origin": "ai"

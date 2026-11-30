@@ -41,7 +41,7 @@ GAME = "Limbus Company"
 TOUR_NAMES = {
     "tuto_exp_mining": "Lochy Wydobywcze (PD)",
     "tuto_lobby_at_start": "Lobby — kontynuacja opowieści",
-    "tuto_mirror_dungeon": "Lustrzane Lochy",
+    "tuto_mirror_dungeon": "Lochy Lustra",
     "tuto_personality_ego_info": "Tożsamości i E.G.O — przegląd informacji",
 }
 RENEWAL_ID = re.compile(r"^tuto_(\d+)_(\d+)_(\d+)_(\d+)$")

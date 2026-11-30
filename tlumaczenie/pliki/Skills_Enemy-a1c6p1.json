@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=9011403].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "jeżeli [VibrationExplosion] oszołomi cel, używa Monety ponownie",
+      "pl": "jeżeli [VibrationExplosion] przełamie cel, używa Monety ponownie",
       "kr_sha256": "4582629ccc9e6be28303b3538d6619d0d3b1fab975871b5cc9348a440a5e97cd",
       "en_sha256": "4cfdb60df1033cf81c39655e73dc67077a415cffa63f9d6d3a7a299ff114bec7",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=9011503].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "jeżeli [VibrationExplosion] oszołomi cel, używa Monety ponownie",
+      "pl": "jeżeli [VibrationExplosion] przełamie cel, używa Monety ponownie",
       "kr_sha256": "4582629ccc9e6be28303b3538d6619d0d3b1fab975871b5cc9348a440a5e97cd",
       "en_sha256": "4cfdb60df1033cf81c39655e73dc67077a415cffa63f9d6d3a7a299ff114bec7",
       "origin": "ai"
@@ -1093,7 +1093,7 @@
       "origin": "ai"
     },
     "dataList[id=9012503].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] podnosi Próg Oszołomienia celu o wartość [Laceration] celu",
+      "pl": "[OnSucceedAttack] podnosi Próg Przełamania celu o wartość [Laceration] celu",
       "kr_sha256": "d4b12284d217e316650c14f3acb6c6a55e2a5561c000ab3d0bef150d122f9b0e",
       "en_sha256": "bc59fcf28cac42bcf534c5701020163dfebe0f34eacfbe3b6db7703ee762f11a",
       "origin": "ai"
@@ -1267,7 +1267,7 @@
       "origin": "ai"
     },
     "dataList[id=9012604].levelList[level=1].desc": {
-      "pl": "Koniec tury: jeżeli ta jednostka ma pozostałe HP Tarczy, obniża Próg Oszołomienia o 10\njeżeli HP Tarczy zostało całkowicie zużyte, ostatni atakujący przywraca 10 SP",
+      "pl": "Koniec tury: jeżeli ta jednostka ma pozostałe HP Tarczy, obniża Próg Przełamania o 10\njeżeli HP Tarczy zostało całkowicie zużyte, ostatni atakujący przywraca 10 SP",
       "kr_sha256": "e891bbc54049365c41424bda82b7122001eec199e86fb575d6251957d59762cc",
       "en_sha256": "1677c680356d38df315153909af6cf1ddb9dc3e70fadfacb93d3191bf9e0b2da",
       "origin": "ai"
@@ -1375,7 +1375,7 @@
       "origin": "ai"
     },
     "dataList[id=9012704].levelList[level=1].desc": {
-      "pl": "Koniec tury: jeżeli ta jednostka ma pozostałe HP Tarczy, obniża Próg Oszołomienia o 10\njeżeli HP Tarczy zostało całkowicie zużyte, ostatni atakujący przywraca 10 SP",
+      "pl": "Koniec tury: jeżeli ta jednostka ma pozostałe HP Tarczy, obniża Próg Przełamania o 10\njeżeli HP Tarczy zostało całkowicie zużyte, ostatni atakujący przywraca 10 SP",
       "kr_sha256": "e891bbc54049365c41424bda82b7122001eec199e86fb575d6251957d59762cc",
       "en_sha256": "1677c680356d38df315153909af6cf1ddb9dc3e70fadfacb93d3191bf9e0b2da",
       "origin": "ai"
@@ -1507,19 +1507,19 @@
       "origin": "ai"
     },
     "dataList[id=9101404].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] zadaje celowi dodatkowe obrażenia Posępności równe Siły [Sinking] celu. Zmniejsza Licznik [Sinking] celu o 1",
+      "pl": "[OnSucceedAttack] zadaje celowi dodatkowe obrażenia Przygnębienia równe Siły [Sinking] celu. Zmniejsza Licznik [Sinking] celu o 1",
       "kr_sha256": "85a2a34da57d43c8bcacb276de94b9ac6edf06de612d20a082b050e5c75f8cdb",
       "en_sha256": "869eff867c95748ace2cc28db0147a58bd01b99d2c75f9f5dd94e90d011f042e",
       "origin": "ai"
     },
     "dataList[id=9101404].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] zadaje celowi dodatkowe obrażenia Posępności równe Siły [Sinking] celu. Zmniejsza Licznik [Sinking] celu o 1",
+      "pl": "[OnSucceedAttack] zadaje celowi dodatkowe obrażenia Przygnębienia równe Siły [Sinking] celu. Zmniejsza Licznik [Sinking] celu o 1",
       "kr_sha256": "85a2a34da57d43c8bcacb276de94b9ac6edf06de612d20a082b050e5c75f8cdb",
       "en_sha256": "869eff867c95748ace2cc28db0147a58bd01b99d2c75f9f5dd94e90d011f042e",
       "origin": "ai"
     },
     "dataList[id=9101404].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] zadaje celowi dodatkowe obrażenia Posępności równe Siły [Sinking] celu. Zmniejsza Licznik [Sinking] celu o 1",
+      "pl": "[OnSucceedAttack] zadaje celowi dodatkowe obrażenia Przygnębienia równe Siły [Sinking] celu. Zmniejsza Licznik [Sinking] celu o 1",
       "kr_sha256": "85a2a34da57d43c8bcacb276de94b9ac6edf06de612d20a082b050e5c75f8cdb",
       "en_sha256": "869eff867c95748ace2cc28db0147a58bd01b99d2c75f9f5dd94e90d011f042e",
       "origin": "ai"
@@ -1549,7 +1549,7 @@
       "origin": "ai"
     },
     "dataList[id=9101405].levelList[level=1].desc": {
-      "pl": "Koniec tury: jeżeli ta jednostka ma pozostałe HP Tarczy, obniża Próg Oszołomienia o 50\njeżeli HP Tarczy zostało całkowicie zużyte, wszyscy wrogowie przywracają 10 SP",
+      "pl": "Koniec tury: jeżeli ta jednostka ma pozostałe HP Tarczy, obniża Próg Przełamania o 50\njeżeli HP Tarczy zostało całkowicie zużyte, wszyscy wrogowie przywracają 10 SP",
       "kr_sha256": "9efb3ed220a670e363c0b2017fd74d5fdba69c3ec40ff17e1058c50f052b958d",
       "en_sha256": "486e8dfe185c12637e69a28e658d8d7c643d3ce13fc5c2d913042ea4fc7b120b",
       "origin": "ai"

@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=record_memory_reward_popup_desc].content": {
-      "pl": "Ukończoną pierwsze etapy wydarzenia i Głównej Opowieści albo Lustrzane Lochy, zdobywasz <color=#96beee>[Zdjęcia]</color>.\n\nW oknie <color=#96beee>[Wymiany nagród]</color> możesz kupić różne nagrody za zebrane <color=#96beee>[Zdjęcia]</color>.",
+      "pl": "Ukończoną pierwsze etapy wydarzenia i Głównej Opowieści albo Lochy Lustra, zdobywasz <color=#96beee>[Zdjęcia]</color>.\n\nW oknie <color=#96beee>[Wymiany nagród]</color> możesz kupić różne nagrody za zebrane <color=#96beee>[Zdjęcia]</color>.",
       "kr_sha256": "0951e6452935393474593e9222b03b9cc420797ea89b636d68e81270614665ae",
       "en_sha256": "084637d90fb9db58b60054fa66f7a5dcdf83d05a5e88621e0f6681c8912ae9a3",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=record_memory_scrap_guide_desc].content": {
-      "pl": "Ukończoną pierwsze etapy wydarzenia i Głównej Opowieści albo Lustrzane Lochy, zdobywasz <color=#96beee>[Zdjęcia]</color>, a z pewnym prawdopodobieństwem dodatkowo <color=#96beee>[Stosy Zdjęć]</color>.\n\n<color=#96beee>[Stosy Zdjęć]</color> od razu zamieniają się na 20 <color=#96beee>[Zdjęć]</color>.",
+      "pl": "Ukończoną pierwsze etapy wydarzenia i Głównej Opowieści albo Lochy Lustra, zdobywasz <color=#96beee>[Zdjęcia]</color>, a z pewnym prawdopodobieństwem dodatkowo <color=#96beee>[Stosy Zdjęć]</color>.\n\n<color=#96beee>[Stosy Zdjęć]</color> od razu zamieniają się na 20 <color=#96beee>[Zdjęć]</color>.",
       "kr_sha256": "ba022541004f4ccb1307126bfa485406f980f552e2ac3f62f76381501250ded7",
       "en_sha256": "381b8dcd0d86be49b2943953e6b520c9fbeecfab4eff67fef94425b7009bdb3c",
       "origin": "ai"

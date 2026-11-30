@@ -1,25 +1,25 @@
 {
   "entries": {
     "dataList[id=AaCfPbBa].desc": {
-      "pl": "- Odporność na Posępność +0,3\n- Pozostałe odporności -0,5\n- Przy trafieniu zadaje atakującemu 3 obrażeń Poczytalności, zyskuje 1 Licznik Zatonięcia i 1 Wzrostu Poziomu Ataku na następną turę (maks. 9 razy na turę)",
+      "pl": "- Odporność na Przygnębienie +0,3\n- Pozostałe odporności -0,5\n- Przy trafieniu zadaje atakującemu 3 obrażeń Poczytalności, zyskuje 1 Licznik Zatonięcia i 1 Wzrostu Poziomu Ataku na następną turę (maks. 9 razy na turę)",
       "kr_sha256": "36191523c827baea79de4b06a49526b78ea716ff692a97810026898df401ef02",
       "en_sha256": "6ef421bd1d26032b0a630b6bee3a77382eafe106bf1e2ccc4c60ed262736f321",
       "origin": "ai"
     },
     "dataList[id=AaCfPbBa].name": {
-      "pl": "Wybuchowa Posępność",
+      "pl": "Wybuchowa Przygnębienie",
       "kr_sha256": "6cbe00a2c3855010b814b99e0141c367e87beee395ef560353e00a5d20acc774",
       "en_sha256": "7bce4a248a6f41676f97b72f4d845af4fac056332d8282673ccd3492c6c29e35",
       "origin": "ai"
     },
     "dataList[id=AaCfPbBb].desc": {
-      "pl": "- Odporność na Zawiść +0,3\n- Pozostałe odporności -0,5\n- Przy trafieniu nakłada na atakującego 1 Wzrost Poziomu Ataku, 2 Siły Krwawienia i 2 Liczniki Krwawienia, a w następnej turze zyskuje 1 Spadek Poziomu Obrony (maks. 9 razy na turę)",
+      "pl": "- Odporność na Zazdrość +0,3\n- Pozostałe odporności -0,5\n- Przy trafieniu nakłada na atakującego 1 Wzrost Poziomu Ataku, 2 Siły Krwawienia i 2 Liczniki Krwawienia, a w następnej turze zyskuje 1 Spadek Poziomu Obrony (maks. 9 razy na turę)",
       "kr_sha256": "9bdc68670b0ae0913173a004ae9e780fcd66ed86818fce36699f218126862cc8",
       "en_sha256": "fcd42116908e1f3ff0889e3e8fe6ab065bac715ff642111660806b21c729171b",
       "origin": "ai"
     },
     "dataList[id=AaCfPbBb].name": {
-      "pl": "Wybuchowa Zawiść",
+      "pl": "Wybuchowa Zazdrość",
       "kr_sha256": "62f6a9252114d03d35f475f024bb43c0e5c6531f635afcc5acf974f48ef2c48e",
       "en_sha256": "fcd6bfd45b03e8fd9899a0a183089bc297fcf3e57f819e42b4662b7ecb807fe6",
       "origin": "ai"

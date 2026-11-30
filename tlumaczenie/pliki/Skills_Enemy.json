@@ -2773,7 +2773,7 @@
       "origin": "ai"
     },
     "dataList[id=9100405].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttackHead] obniża swój Próg Oszołomienia o 50% zadanych obrażeń",
+      "pl": "[OnSucceedAttackHead] obniża swój Próg Przełamania o 50% zadanych obrażeń",
       "kr_sha256": "99af287784ad5a84c8f6603d3a1401702b3e86b0ef1a7f9a8daa53cf9fedc7c9",
       "en_sha256": "eb4a0891ce2ed79a5638cb3c9978aab9366798bb911d8beea051d2c5226bf409",
       "origin": "ai"
@@ -2791,7 +2791,7 @@
       "origin": "ai"
     },
     "dataList[id=9100406].levelList[level=1].desc": {
-      "pl": "[OnSucceedEvade] obniża swój Próg Oszołomienia o 5; zadaje 5 obrażeń Poczytalności",
+      "pl": "[OnSucceedEvade] obniża swój Próg Przełamania o 5; zadaje 5 obrażeń Poczytalności",
       "kr_sha256": "7e3c7f00af27e8cdc9fab1f3c5a8fe39d36100783fe1e496b43887115bc4b1f3",
       "en_sha256": "deac40519f179286e2e3a791d45ce46edbf761714229abd13940f24f4a5d8f2f",
       "origin": "ai"
@@ -2863,7 +2863,7 @@
       "origin": "ai"
     },
     "dataList[id=9100504].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel ma 5+ N Corp's Nails, Oszołamuje go",
+      "pl": "[OnSucceedAttack] jeżeli cel ma 5+ N Corp's Nails, Przełamuje go",
       "kr_sha256": "8e705cab62ee7b486d50bfaff4407257b2dcd9111adad153d00f2e3288435e77",
       "en_sha256": "155915cba67978deb31a7e2879f57046d12e1f9e8fa2a8a829815c7f74a48f7b",
       "origin": "ai"
@@ -2947,7 +2947,7 @@
       "origin": "ai"
     },
     "dataList[id=9100604].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel ma 5+ N Corp's Nails, Oszołamuje go",
+      "pl": "[OnSucceedAttack] jeżeli cel ma 5+ N Corp's Nails, Przełamuje go",
       "kr_sha256": "8e705cab62ee7b486d50bfaff4407257b2dcd9111adad153d00f2e3288435e77",
       "en_sha256": "155915cba67978deb31a7e2879f57046d12e1f9e8fa2a8a829815c7f74a48f7b",
       "origin": "ai"
@@ -3091,7 +3091,7 @@
       "origin": "ai"
     },
     "dataList[id=9100706].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] zadaje o 50% mniej obrażeń\nOszołamuje cel",
+      "pl": "[OnSucceedAttack] zadaje o 50% mniej obrażeń\nPrzełamuje cel",
       "kr_sha256": "52e29f96b1f9d47f5c71a2aa708d0698bccab7cdcec8ef18458ae6f144274259",
       "en_sha256": "1c6fde186c7ca98142e5c7ce22a241f66bc87a2164e38401936b410f8b173c7d",
       "origin": "ai"
@@ -3223,13 +3223,13 @@
       "origin": "ai"
     },
     "dataList[id=9100806].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] podnosi Próg Oszołomienia o 10",
+      "pl": "[OnSucceedAttack] podnosi Próg Przełamania o 10",
       "kr_sha256": "f5d3f0fa4df6415f82ae3c70b452c1d6276b5c2c122e5c36f16f17438c71f632",
       "en_sha256": "a3b38b17bf3be9cdbac97248759f4353bbc758a0b3ea2d7ed1aa4b668dbe4d19",
       "origin": "ai"
     },
     "dataList[id=9100806].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttackHead] podnosi Próg Oszołomienia o 20",
+      "pl": "[OnSucceedAttackHead] podnosi Próg Przełamania o 20",
       "kr_sha256": "aa7282cc95b713a6712c4b61a242f31e89f6de49fa99044b8e0eb27b2b256524",
       "en_sha256": "941b0339d2dd316bc24627e0fbcac004831ee00d902d92c6fc112dcca82ed806",
       "origin": "ai"

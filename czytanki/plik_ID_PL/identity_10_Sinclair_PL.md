@@ -22,29 +22,29 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                         |           Sezon | Grzech wyróżniony | Słowa kluczowe         |
-| -------: | ------------------------------------------------ | --------------: | ----------------- | ---------------------- |
-|        0 | LCB Grzesznik                                    |               0 | Pycha             | Rozdarcie              |
-|      000 | Ród Ostrza Salsu                                 |               0 | Obżar.            | Oddech, Krwawienie     |
-|       00 | Południowe Stowarzyszenie Zwei Sekcja 6          |               0 | Posępność         | Wstrząs                |
-|       00 | Los Mariachis Jefe                               |               1 | Lenistwo          | Oddech, Zatonięcie     |
-|      000 | Ten, Który Zaciska Uścisk                        |               1 | Gniew             | Krwawienie, Podpalenie |
-|       00 | Lobotomy E.G.O:: Czerwony Arkusz                 |               2 | Żądza             | Rozdarcie              |
-|       00 | Centrum Łodzi Trzonowca Fikser                   |               2 | Posępność         | Wstrząs                |
-|      000 | Południowe Stowarzyszenie Cinq Sekcja 4 Dyrektor |               0 | Obżar.            | Oddech                 |
-|      000 | Biuro Świtu Fikser                               | wydarzenie 9103 | Posępność         | Podpalenie             |
-|       00 | Zachodnie Stowarzyszenie Zwei Sekcja 3           |               5 | Żądza             | Wstrząs                |
-|      000 | Północne Stowarzyszenie Devyat' Sekcja 3         |               0 | Obżar.            | Rozdarcie              |
-|      000 | Środkowego Młodsza Siostra                       |               0 | Obżar.            | Krwawienie             |
-|      000 | Kciuk Wschodni Soldato II                        |               6 | Gniew             | Podpalenie, Wstrząs    |
-|      000 | Wataha Heishou - Gałąź You                       |               6 | Żądza             | Rozdarcie, Podpalenie  |
-|      000 | Dom Pajęczyn: Uczeń Małego Palca                 |               7 | Posępność         | Oddech, Krwawienie     |
-|      000 | Haute Couture:: Szkarłatny Bóg Le Rouge          |               8 | Obżar.            | Ładowanie, Krwawienie  |
-|      000 | Biuro Klin Fikser                                | wydarzenie 9110 | Obżar.            | Oddech, Wstrząs        |
+| Rzadkość | Identity                                          |           Sezon | Grzech wyróżniony | Słowa kluczowe         |
+| -------: | ------------------------------------------------- | --------------: | ----------------- | ---------------------- |
+|        0 | Grzesznik LCB                                     |               0 | Pycha             | Rozdarcie              |
+|      000 | Salsu Rodu Ostrza                                 |               0 | Obżar.            | Oddech, Krwawienie     |
+|       00 | Południowa Sekcja 6 Stowarzyszenia Zwei           |               0 | Przygnębienie     | Wstrząs                |
+|       00 | Szef Los Mariachis                                |               1 | Lenistwo          | Oddech, Zatonięcie     |
+|      000 | Ten, który będzie dzierżył                        |               1 | Gniew             | Krwawienie, Podpalenie |
+|       00 | Lobotomy E.G.O:: Czerwony Arkusz                  |               2 | Żądza             | Rozdarcie              |
+|       00 | Fikser Stoczni Trzonowiec                         |               2 | Przygnębienie     | Wstrząs                |
+|      000 | Dyrektor Południowej Sekcji 4 Stowarzyszenia Cinq |               0 | Obżar.            | Oddech                 |
+|      000 | Fikser Biura Jutrzenka                            | wydarzenie 9103 | Przygnębienie     | Podpalenie             |
+|       00 | Zachodnia Sekcja 3 Stowarzyszenia Zwei            |               5 | Żądza             | Wstrząs                |
+|      000 | Północna Sekcja 3 Stowarzyszenia Devyat'          |               0 | Obżar.            | Rozdarcie              |
+|      000 | Młodszy Brat Środkowego Palca                     |               0 | Obżar.            | Krwawienie             |
+|      000 | Soldato II Wschodniego Kciuka                     |               6 | Gniew             | Podpalenie, Wstrząs    |
+|      000 | Wataha Heishou - Gałąź You                        |               6 | Żądza             | Rozdarcie, Podpalenie  |
+|      000 | Dom Pająków: Uczeń z Małego Palca                 |               7 | Przygnębienie     | Oddech, Krwawienie     |
+|      000 | Haute Couture:: Szkarłatny Bóg Le Rouge           |               8 | Obżar.            | Ładowanie, Krwawienie  |
+|      000 | Fikser Biura Klin                                 | wydarzenie 9110 | Obżar.            | Oddech, Wstrząs        |
 
 ## Profile
 
-### 0 LCB Grzesznik — Sinclair
+### 0 Grzesznik LCB — Sinclair
 
 > Pierwsza Tożsamość Sinclair
 
@@ -56,7 +56,7 @@
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                          |
 | Poziom obrony             | poziom −4                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Pycha                                                          |
 | Przynależność             | Limbus_Company, Limbus_Company_Lcb                             |
 | Słowa kluczowe            | Rozdarcie                                                      |
@@ -87,10 +87,10 @@
 
 #### Umiejętność 3 (×1): Rozdzierające Cięcie
 
-| Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          3 | Zawiść | Cięcie |          5 |         +2 |      3 |           +3 |    1 |
-|          4 | Zawiść | Cięcie |          5 |         +3 |      3 |           +3 |    1 |
+| Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          3 | Zazdrość | Cięcie |          5 |         +2 |      3 |           +3 |    1 |
+|          4 | Zazdrość | Cięcie |          5 |         +3 |      3 |           +3 |    1 |
 
 *Od ulepszenia 3:* [Wygrane Starcie] Zyskuje 1 Wzrost Mocy Ataku
 
@@ -143,7 +143,7 @@ Jeżeli w tej turze ginie sojusznik, zyskuje 1 Wzrost Mocy Ataku w następnej tu
 - **Zwycięstwo EX CLEAR:** To chyba nie moja zasługa. Ale dziękuję za pochwałę, Kierowniku. Przez chwilę przypomniała mi się mama.
 - **Porażka:** Przepraszam. Powinienem był się bardziej postarać… Chyba wciąż jeszcze dużo mi brakuje.
 
-### 000 Ród Ostrza Salsu — Sinclair
+### 000 Salsu Rodu Ostrza — Sinclair
 
 > Druga Tożsamość Sinclair
 
@@ -155,7 +155,7 @@ Jeżeli w tej turze ginie sojusznik, zyskuje 1 Wzrost Mocy Ataku w następnej tu
 | Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                          |
 | Poziom obrony             | poziom +2                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
-| Progi Oszołomienia (HP)   | 60% / 30%                                                      |
+| Progi Przełamania (HP)    | 60% / 30%                                                      |
 | Grzech wyróżniony         | Obżar.                                                         |
 | Przynależność             | Blade_Lineage                                                  |
 | Słowa kluczowe            | Oddech, Krwawienie                                             |
@@ -270,7 +270,7 @@ za każdym razem, gdy sojusznik inny niż ta jednostka zyskuje Licznik Poise, ta
 - **Zwycięstwo EX CLEAR:** Ciąć kogoś… to większa rozkosz, niż myślałem.
 - **Porażka:** W decydującej chwili się zawahałem. To moja wina…
 
-### 00 Południowe Stowarzyszenie Zwei Sekcja 6 — Sinclair
+### 00 Południowa Sekcja 6 Stowarzyszenia Zwei — Sinclair
 
 > Trzecia Tożsamość Sinclair
 
@@ -282,18 +282,18 @@ za każdym razem, gdy sojusznik inny niż ta jednostka zyskuje Licznik Poise, ta
 | Szybkość (ulepszenia 1–4) | 1–3 / 2–3 / 2–4 / 2–4                                          |
 | Poziom obrony             | poziom +3                                                      |
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
-| Progi Oszołomienia (HP)   | 55% / 20%                                                      |
-| Grzech wyróżniony         | Posępność                                                      |
+| Progi Przełamania (HP)    | 55% / 20%                                                      |
+| Grzech wyróżniony         | Przygnębienie                                                  |
 | Przynależność             | Zwei                                                           |
 | Słowa kluczowe            | Wstrząs                                                        |
 | Data aktualizacji         | 20230227                                                       |
 
 #### Umiejętność 1 (×3): Obuch
 
-| Ulepszenie | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Obuch |          3 |         +6 |      1 |           −2 |    1 |
-|          3 | Posępność | Obuch |          4 |         +6 |      1 |           −2 |    1 |
+| Ulepszenie | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Obuch |          3 |         +6 |      1 |           −2 |    1 |
+|          3 | Przygnębienie | Obuch |          4 |         +6 |      1 |           −2 |    1 |
 
 *Od ulepszenia 1:* Moneta 1: [Trafienie Awersem] Nakłada 2 [Wstrząs]
 
@@ -339,22 +339,22 @@ Moneta 1: [Przy Trafieniu] Nakłada 2 Wrażliwości na Uderzenie
 
 #### Obrona: Blok
 
-| Ulepszenie | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Neutral   | obrona: blok |         10 |         +3 |      1 |           +5 |    1 |
-|          4 | Posępność | obrona: blok |         12 |         +6 |      1 |           +5 |    1 |
+| Ulepszenie | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Neutral       | obrona: blok |         10 |         +3 |      1 |           +5 |    1 |
+|          4 | Przygnębienie | obrona: blok |         12 |         +6 |      1 |           +5 |    1 |
 
 *Od ulepszenia 4:* [Przy Użyciu] Zwiększa Prowokację tego slotu Umiejętności o 4 w następnej turze
 
 #### Pasywka bojowa: Twoja Tarcza
 
-*od ulepszenia 2; rezonans 2× Posępność*
+*od ulepszenia 2; rezonans 2× Przygnębienie*
 
 Na początku walki nakłada 2 Wzrost Mocy Obrony i 1 Ochrony na postacie przylegające do tej jednostki na panelu
 
 #### Pasywka wsparcia: Upór
 
-*od ulepszenia 3; posiadane 4× Posępność*
+*od ulepszenia 3; posiadane 4× Przygnębienie*
 
 1 Sojusznik z najniższym obecnym HP otrzymuje -10% obrażeń
 
@@ -385,7 +385,7 @@ Na początku walki nakłada 2 Wzrost Mocy Obrony i 1 Ochrony na postacie przyleg
 - **Zwycięstwo EX CLEAR:** Naprawdę się starałem, cieszę się, że zostało to docenione.
 - **Porażka:** Nie udało mi się was ochronić. Myślałem, że tym razem będzie inaczej…
 
-### 00 Los Mariachis Jefe — Sinclair
+### 00 Szef Los Mariachis — Sinclair
 
 > Czwarta Tożsamość Sinclair
 
@@ -397,7 +397,7 @@ Na początku walki nakłada 2 Wzrost Mocy Obrony i 1 Ochrony na postacie przyleg
 | Szybkość (ulepszenia 1–4) | 1–2 / 1–2 / 2–3 / 2–3                                          |
 | Poziom obrony             | poziom +3                                                      |
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
-| Progi Oszołomienia (HP)   | 50%                                                            |
+| Progi Przełamania (HP)    | 50%                                                            |
 | Grzech wyróżniony         | Lenistwo                                                       |
 | Przynależność             | Mariachi                                                       |
 | Słowa kluczowe            | Oddech, Zatonięcie                                             |
@@ -419,10 +419,10 @@ Moneta 1: [Przy Trafieniu] Nakłada 4 [Zatonięcie]
 
 #### Umiejętność 2 (×2): Danza de Pasión
 
-| Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Obuch |          4 |         +1 |      3 |           −3 |    1 |
-|          3 | Zawiść | Obuch |          5 |         +1 |      3 |           −3 |    1 |
+| Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Obuch |          4 |         +1 |      3 |           −3 |    1 |
+|          3 | Zazdrość | Obuch |          5 |         +1 |      3 |           −3 |    1 |
 
 *Od ulepszenia 1:* Moneta 1: [Przy Trafieniu] Zyskuje 2 Oddechu  
 Moneta 2: [Przy Trafieniu] Nakłada 1 Zatonięcia  
@@ -443,35 +443,35 @@ Moneta 3: [Przy Trafieniu] Nakłada 2 Zatonięcia
 
 #### Umiejętność 3 (×1): Pañata Party
 
-| Ulepszenie | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          3 | Posępność | Obuch |          8 |        +11 |      1 |           −3 |    1 |
+| Ulepszenie | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          3 | Przygnębienie | Obuch |          8 |        +11 |      1 |           −3 |    1 |
 
 *Od ulepszenia 3:* Jeżeli Poczytalność celu jest poniżej 0, zwiększa szansę trafienia krytycznego proporcjonalnie do Poczytalności celu  
-Moneta 1: [Trafienie Awersem] Obniża Próg Oszołomienia o 50% zadanych obrażeń
+Moneta 1: [Trafienie Awersem] Obniża Próg Przełamania o 50% zadanych obrażeń
 
 *Od ulepszenia 4:* Jeżeli Poczytalność celu jest poniżej 0, zwiększa szansę trafienia kryt. proporcjonalnie do Poczytalności celu  
 Przy 5+ Licznika [Oddech] +30% obrażeń kryt.  
-Moneta 1: [Przy Trafieniu] Obniża Próg Oszołomienia o 50% zadanych obrażeń
+Moneta 1: [Przy Trafieniu] Obniża Próg Przełamania o 50% zadanych obrażeń
 
 #### Obrona: Unik
 
-| Ulepszenie | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Neutral   | obrona: unik |          5 |        +10 |      1 |           +5 |    1 |
-|          4 | Posępność | obrona: unik |          5 |        +10 |      1 |           +5 |    1 |
+| Ulepszenie | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Neutral       | obrona: unik |          5 |        +10 |      1 |           +5 |    1 |
+|          4 | Przygnębienie | obrona: unik |          5 |        +10 |      1 |           +5 |    1 |
 
 *Od ulepszenia 4:* [Udany Unik] Zwiększa Licznik [Oddech] o 1
 
 #### Pasywka bojowa: Júbilo Hedonista
 
-*od ulepszenia 2; rezonans 3× Posępność*
+*od ulepszenia 2; rezonans 3× Przygnębienie*
 
-Po skutecznym uniku, z szansą (Rezonans Posępności x 5)%, Obniża Próg Oszołomienia o Moc Umiejętności uniku
+Po skutecznym uniku, z szansą (Rezonans Przygnębienia x 5)%, Obniża Próg Przełamania o Moc Umiejętności uniku
 
 #### Pasywka wsparcia: Jugar con Enemigos
 
-*od ulepszenia 3; posiadane 4× Posępność*
+*od ulepszenia 3; posiadane 4× Przygnębienie*
 
 1 Sojusznik z najwyższą Poczytalnością zadaje +10% obrażeń wrogom z niższą Poczytalnością niż jego własna
 
@@ -502,7 +502,7 @@ Po skutecznym uniku, z szansą (Rezonans Posępności x 5)%, Obniża Próg Oszo�
 - **Zwycięstwo EX CLEAR:** Dzisiejszy występ był udany. Bawiłem się bez końca.
 - **Porażka:** Będzie jeszcze okazja. Wystarczy znów potrząsnąć.
 
-### 000 Ten, Który Zaciska Uścisk — Sinclair
+### 000 Ten, który będzie dzierżył — Sinclair
 
 > Piąta Tożsamość Sinclair
 
@@ -514,7 +514,7 @@ Po skutecznym uniku, z szansą (Rezonans Posępności x 5)%, Obniża Próg Oszo�
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                          |
 | Poziom obrony             | poziom −4                                                      |
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
-| Progi Oszołomienia (HP)   | 70% / 30%                                                      |
+| Progi Przełamania (HP)    | 70% / 30%                                                      |
 | Grzech wyróżniony         | Gniew                                                          |
 | Przynależność             | N_Corp, N_Corp_Fnatic                                          |
 | Słowa kluczowe            | Krwawienie, Podpalenie                                         |
@@ -522,10 +522,10 @@ Po skutecznym uniku, z szansą (Rezonans Posępności x 5)%, Obniża Próg Oszo�
 
 #### Umiejętność 1 (×3): Przymuszony Wyrok
 
-| Ulepszenie | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Obuch |          7 |         −2 |      2 |           +4 |    1 |
-|          3 | Posępność | Obuch |          8 |         −2 |      2 |           +4 |    1 |
+| Ulepszenie | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Obuch |          7 |         −2 |      2 |           +4 |    1 |
+|          3 | Przygnębienie | Obuch |          8 |         −2 |      2 |           +4 |    1 |
 
 *Od ulepszenia 1:* [Przy Użyciu] Traci 7 Poczytalności  
 Moneta 2: [Trafienie Rewersem] Nakłada 2 Podpalenia
@@ -569,14 +569,14 @@ Moneta 4: [Przy Trafieniu] Nakłada 2 Krwawienia
 *Od ulepszenia 3:* - [Przy Użyciu] Traci 15 Poczytalności  
 - Jeżeli ma Fanatyzm, zadaje +15% obrażeń  
 - Jeżeli cel jest „Zlewem Mechanicznym”, zadaje +10% obrażeń  
-Moneta 2: [Przy Trafieniu] Podnosi Próg Oszołomienia o 50% zadanych obrażeń  
+Moneta 2: [Przy Trafieniu] Podnosi Próg Przełamania o 50% zadanych obrażeń  
 Moneta 3: [Przy Trafieniu] Jeżeli cel ma 5+ Krwawienia, nakłada 5 Podpalenia  
 Moneta 3: [Przy Zabiciu] Zyskuje 1 Wzrost Mocy Uderzenia w następnej turze
 
 *Od ulepszenia 4:* - [Przy Użyciu] Traci 15 Poczytalności  
 - Jeżeli ma Fanatyzm, zadaje +15% obrażeń  
 - Jeżeli cel jest „Zlewem Mechanicznym”, zadaje +10% obrażeń  
-Moneta 2: [Przy Trafieniu] Podnosi Próg Oszołomienia o 50% zadanych obrażeń  
+Moneta 2: [Przy Trafieniu] Podnosi Próg Przełamania o 50% zadanych obrażeń  
 Moneta 3: [Przy Trafieniu] Jeżeli cel ma 5+ Krwawienia, nakłada 7 Podpalenia  
 Moneta 3: [Przy Zabiciu] Zyskuje 1 Wzrost Mocy Uderzenia w następnej turze
 
@@ -647,7 +647,7 @@ Jeżeli Poczytalność tego sojusznika jest poniżej 0, im niższa Poczytalnoś�
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                          |
 | Poziom obrony             | poziom +0                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 70% / 30%                                                      |
+| Progi Przełamania (HP)    | 70% / 30%                                                      |
 | Grzech wyróżniony         | Żądza                                                          |
 | Przynależność             | Atl                                                            |
 | Słowa kluczowe            | Rozdarcie                                                      |
@@ -751,7 +751,7 @@ Przy trafieniu, jeżeli cel ma [Rozdarcie], zyskuje 1 Talizmanu
 - **Zwycięstwo EX CLEAR:** Oni wszyscy zostali zatrzymani... Teraz, zdołamy wyzwolić technologię.
 - **Porażka:** Zdaje się... że przeklęci nie zdołają nawet rzucać klątwy na innych...
 
-### 00 Centrum Łodzi Trzonowca Fikser — Sinclair
+### 00 Fikser Stoczni Trzonowiec — Sinclair
 
 > Siódma Tożsamość Sinclair
 
@@ -763,17 +763,17 @@ Przy trafieniu, jeżeli cel ma [Rozdarcie], zyskuje 1 Talizmanu
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                          |
 | Poziom obrony             | poziom −2                                                      |
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                                |
-| Grzech wyróżniony         | Posępność                                                      |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                                |
+| Grzech wyróżniony         | Przygnębienie                                                  |
 | Przynależność             | Molar                                                          |
 | Słowa kluczowe            | Wstrząs                                                        |
 | Data aktualizacji         | 20230727                                                       |
 
 #### Umiejętność 1 (×3): Gwałtowny Szturm
 
-| Ulepszenie | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Obuch |          2 |         +1 |      4 |           +1 |    1 |
+| Ulepszenie | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Obuch |          2 |         +1 |      4 |           +1 |    1 |
 
 *Od ulepszenia 1:* Moneta 2: [Przy Trafieniu] Zwiększa własny Licznik Wstrząsu o 1  
 Moneta 4: [Przy Trafieniu] Zwiększa własny Licznik Wstrząsu o 1
@@ -792,10 +792,10 @@ Moneta 4: [Przy Trafieniu] Nakłada +1 Licznika [Wstrząs]
 
 #### Umiejętność 2 (×2): Spokojnie...
 
-| Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Kłucie |          3 |        +12 |      1 |           +1 |    1 |
-|          3 | Zawiść | Kłucie |          4 |        +12 |      1 |           +1 |    1 |
+| Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Kłucie |          3 |        +12 |      1 |           +1 |    1 |
+|          3 | Zazdrość | Kłucie |          4 |        +12 |      1 |           +1 |    1 |
 
 *Od ulepszenia 1:* [Przy Użyciu] Zwiększa własny Licznik Wstrząsu o 2  
 Moneta 1: [Przy Trafieniu] Nakłada 2 [Wstrząs]
@@ -823,22 +823,22 @@ Zadaje celowi obrażenia Uderzenia równe obrażeniom [Wybuch Wstrząsu]
 
 #### Obrona: Skorupiaki-Chamy...!
 
-| Ulepszenie | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Neutral   | obrona: blok |          8 |         +5 |      1 |           −2 |    1 |
-|          4 | Posępność | obrona: blok |          8 |         +8 |      1 |           −2 |    1 |
+| Ulepszenie | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Neutral       | obrona: blok |          8 |         +5 |      1 |           −2 |    1 |
+|          4 | Przygnębienie | obrona: blok |          8 |         +8 |      1 |           −2 |    1 |
 
 [Przy Użyciu] Zyskuje 1 Ochrony przed Rozdarciami (maks. 3 razy na turę)
 
 #### Pasywka bojowa: Niestabilne Wyjście Mocy
 
-*od ulepszenia 2; posiadane 4× Posępność*
+*od ulepszenia 2; posiadane 4× Przygnębienie*
 
 Przy trafieniu awersem przy 10+ Licznika Wstrząsu, efekty monet nakładają o 1 więcej Wstrząsu i Licznika Wstrząsu
 
 #### Pasywka wsparcia: Zmodyfikowane Wyjście Mocy
 
-*od ulepszenia 3; posiadane 4× Posępność*
+*od ulepszenia 3; posiadane 4× Przygnębienie*
 
 1 Sojusznik z najwyższym Maks. HP nakłada o 1 więcej Wstrząsu efektami swoich Umiejętności ataku i monet
 
@@ -869,7 +869,7 @@ Przy trafieniu awersem przy 10+ Licznika Wstrząsu, efekty monet nakładają o 1
 - **Zwycięstwo EX CLEAR:** To było czyste, prawda? Jestem całkiem dumny z tego, jeśli mogę tak rzec. Huh, moja broń się... Wha, co z nią nie tak?
 - **Porażka:** Nooo... Nie myślałem, że pójdzie w ten sposób... Czego mi brakowało...
 
-### 000 Południowe Stowarzyszenie Cinq Sekcja 4 Dyrektor — Sinclair
+### 000 Dyrektor Południowej Sekcji 4 Stowarzyszenia Cinq — Sinclair
 
 > Ósma Tożsamość Sinclair
 
@@ -881,7 +881,7 @@ Przy trafieniu awersem przy 10+ Licznika Wstrząsu, efekty monet nakładają o 1
 | Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                          |
 | Poziom obrony             | poziom +0                                                      |
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
-| Progi Oszołomienia (HP)   | 65% / 35%                                                      |
+| Progi Przełamania (HP)    | 65% / 35%                                                      |
 | Grzech wyróżniony         | Obżar.                                                         |
 | Przynależność             | Cinq                                                           |
 | Słowa kluczowe            | Oddech                                                         |
@@ -999,7 +999,7 @@ Na początku walki, jeżeli Szybkość wszystkich sojuszników jest wyższa niż
 - **Zwycięstwo EX CLEAR:** More... Oh hey, guys! Uh... why are you backing away?
 - **Porażka:** It can't end like this. I have—I know I can do better!
 
-### 000 Biuro Świtu Fikser — Sinclair
+### 000 Fikser Biura Jutrzenka — Sinclair
 
 > Dziewiąta Tożsamość Sinclair
 
@@ -1011,18 +1011,18 @@ Na początku walki, jeżeli Szybkość wszystkich sojuszników jest wyższa niż
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                          |
 | Poziom obrony             | poziom +0                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
-| Grzech wyróżniony         | Posępność                                                      |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Przygnębienie                                                  |
 | Przynależność             | Dawn                                                           |
 | Słowa kluczowe            | Podpalenie                                                     |
 | Data aktualizacji         | 20240502                                                       |
 
 #### Umiejętność 1 (×3): Gwałtowny Napór
 
-| Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Cięcie |          2 |         +7 |      1 |           +2 |    1 |
-|          3 | Posępność | Cięcie |          3 |         +7 |      1 |           +2 |    1 |
+| Ulepszenie | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Cięcie |          2 |         +7 |      1 |           +2 |    1 |
+|          3 | Przygnębienie | Cięcie |          3 |         +7 |      1 |           +2 |    1 |
 
 *Od ulepszenia 1:* Moneta 1: [Przy Trafieniu] Nakłada 1 [Podpalenie]  
 Moneta 1: [Trafienie Awersem] Jeżeli jest w stanie Niestabilnego E.G.O, ponownie używa monetę (1 raz na Umiejętność)
@@ -1035,10 +1035,10 @@ Moneta 1: [Trafienie Awersem] Jeżeli jest w stanie Niestabilnego E.G.O, ponowni
 
 #### Umiejętność 2 (×2): Miecz Zachodzącego Słońca
 
-| Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Cięcie |          4 |         +3 |      3 |           +2 |    1 |
-|          3 | Zawiść | Cięcie |          5 |         +3 |      3 |           +2 |    1 |
+| Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Cięcie |          4 |         +3 |      3 |           +2 |    1 |
+|          3 | Zazdrość | Cięcie |          5 |         +3 |      3 |           +2 |    1 |
 
 *Od ulepszenia 1:* [Przy Użyciu] W stanie Niestabilnego E.G.O zużywa 5 Poczytalności  
 [Przed Atakiem] W stanie Niestabilnego E.G.O Waga ataku +1  
@@ -1112,7 +1112,7 @@ Moneta 1: [Przy Trafieniu] Jeżeli cel ma 10+ [Podpalenie], nakłada 2 [Podpalen
 Moneta 1: [Przy Trafieniu] Nakłada 10 [Podpalenie]  
 Moneta 1: [Przy Zabiciu] Rozdziela Moc [Podpalenie] pokonanego celu losowo między wrogów (maks. 10; w walkach skupionych Party)
 
-#### Obrona: Skrucha
+#### Obrona: Żal
 
 | Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1130,7 +1130,7 @@ Moneta 1: [Przy Zabiciu] Rozdziela Moc [Podpalenie] pokonanego celu losowo międ
 Na początku tury, przy Poczytalności 40 lub wyższej, zużywa 20 Poczytalności, aby wejść w stan Niestabilnego E.G.O::Woskowe Skrzydło. (efekt „na początku tury” nie uruchamia się ponownie)  
 Albo, gdy 2 lub więcej sojuszników ginie w jednej turze, na koniec tury, jeżeli Poczytalność nie wynosi -45, zmienia ją na 20, po czym wchodzi w stan Niestabilnego E.G.O::Woskowe Skrzydło. (jeżeli oba warunki zostały spełnione jednocześnie, wyższa wartość Poczytalności decyduje)  
   
-Wchodząc w stan Niestabilnego E.G.O, jeżeli zostanie Ogłuszona obrażeniami albo Podniesieniem Progu Oszołomienia, dochodzi z Ogłuszenia. Jeżeli Ogłuszenia nie można naturalnie wyleczyć, nie może wejść w stan Niestabilnego E.G.O.  
+Wchodząc w stan Niestabilnego E.G.O, jeżeli zostanie Przełamana obrażeniami albo Podniesieniem Progu Przełamania, dochodzi z Przełamania. Jeżeli Przełamania nie można naturalnie wyleczyć, nie może wejść w stan Niestabilnego E.G.O.  
   
 W stanie Niestabilnego E.G.O zyskuje [Niestabilne Namiętności].  
   
@@ -1149,7 +1149,7 @@ Na początku tury, przy Poczytalności 0 lub niższej, stan Niestabilnego E.G.O 
 Na początku tury, przy Poczytalności 40 lub wyższej, zużywa 20 Poczytalności, aby wejść w stan Niestabilnego E.G.O::Woskowe Skrzydło. (efekt „na początku tury” nie uruchamia się ponownie)  
 Albo, gdy 2 lub więcej sojuszników ginie w jednej turze, na koniec tury, jeżeli Poczytalność nie wynosi -45, zmienia ją na 20, po czym wchodzi w stan Niestabilnego E.G.O::Woskowe Skrzydło. (jeżeli oba warunki zostały spełnione jednocześnie, wyższa wartość Poczytalności decyduje)  
   
-Wchodząc w stan Niestabilnego E.G.O, jeżeli zostanie Ogłuszona obrażeniami albo Podniesieniem Progu Oszołomienia, dochodzi z Ogłuszenia. Jeżeli Ogłuszenia nie można naturalnie wyleczyć, nie może wejść w stan Niestabilnego E.G.O.  
+Wchodząc w stan Niestabilnego E.G.O, jeżeli zostanie Przełamana obrażeniami albo Podniesieniem Progu Przełamania, dochodzi z Przełamania. Jeżeli Przełamania nie można naturalnie wyleczyć, nie może wejść w stan Niestabilnego E.G.O.  
   
 W stanie Niestabilnego E.G.O zyskuje [Niestabilne Namiętności].  
   
@@ -1175,7 +1175,7 @@ W stanie Niestabilnego E.G.O, przy Poczytalności 0 lub wyższej, Moc Monet +(Po
 Na początku tury, przy Poczytalności 40 lub wyższej, zużywa 20 Poczytalności, aby wejść w stan Niestabilnego E.G.O::Woskowe Skrzydło. (efekt „na początku tury” nie uruchamia się ponownie)  
 Albo, gdy 2 lub więcej sojuszników ginie w jednej turze, na koniec tury, jeżeli Poczytalność nie wynosi -45, zmienia ją na 20, po czym wchodzi w stan Niestabilnego E.G.O::Woskowe Skrzydło. (jeżeli oba warunki zostały spełnione jednocześnie, wyższa wartość Poczytalności decyduje)  
   
-Wchodząc w stan Niestabilnego E.G.O, jeżeli zostanie Ogłuszona obrażeniami albo Podniesieniem Progu Oszołomienia, dochodzi z Ogłuszenia. Jeżeli Ogłuszenia nie można naturalnie wyleczyć, nie może wejść w stan Niestabilnego E.G.O.  
+Wchodząc w stan Niestabilnego E.G.O, jeżeli zostanie Przełamana obrażeniami albo Podniesieniem Progu Przełamania, dochodzi z Przełamania. Jeżeli Przełamania nie można naturalnie wyleczyć, nie może wejść w stan Niestabilnego E.G.O.  
   
 W stanie Niestabilnego E.G.O zyskuje [Niestabilne Namiętności].  
   
@@ -1228,7 +1228,7 @@ Gdy Sojusznik przydzielony na 1. pozycji trafi awersem, nakłada 1 Licznika [Pod
 - **Zwycięstwo EX CLEAR:** That was certainly a perfect victory. How about we throw a house party like we did last time?
 - **Porażka:** Not yet... I've got to, I've got to go ask for help...!
 
-### 00 Zachodnie Stowarzyszenie Zwei Sekcja 3 — Sinclair
+### 00 Zachodnia Sekcja 3 Stowarzyszenia Zwei — Sinclair
 
 > Dziesiąta Tożsamość Sinclair
 
@@ -1240,7 +1240,7 @@ Gdy Sojusznik przydzielony na 1. pozycji trafi awersem, nakłada 1 Licznika [Pod
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 3–7 / 3–7                                          |
 | Poziom obrony             | poziom +4                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
-| Progi Oszołomienia (HP)   | 60%                                                            |
+| Progi Przełamania (HP)    | 60%                                                            |
 | Grzech wyróżniony         | Żądza                                                          |
 | Przynależność             | Zwei                                                           |
 | Słowa kluczowe            | Wstrząs                                                        |
@@ -1275,10 +1275,10 @@ Moneta 2: [Przy Trafieniu] Zyskuje 2 [Wzrost Poziomu Obrony] w następnej turze
 
 #### Umiejętność 2 (×2): Przygotowanie do walki
 
-| Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Cięcie |          3 |         +5 |      2 |           +1 |    1 |
-|          3 | Posępność | Cięcie |          4 |         +5 |      2 |           +1 |    1 |
+| Ulepszenie | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Cięcie |          3 |         +5 |      2 |           +1 |    1 |
+|          3 | Przygnębienie | Cięcie |          4 |         +5 |      2 |           +1 |    1 |
 
 *Od ulepszenia 1:* [Przy Użyciu] Zwiększa [Wartość Prowokacji] tego slotu o 3 w następnej turze  
 [Wygrane Starcie] Zwiększa własny Licznik [Wstrząs] o 2  
@@ -1374,7 +1374,7 @@ Na koniec tury nakłada 1 [Pośpiech] i 3 [Wzrost Poziomu Obrony] w następnej t
 - **Zwycięstwo EX CLEAR:** We actually rescued everyone. I guess days of hard work does pay off... sometimes.
 - **Porażka:** We... failed the contract. I couldn't protect anyone... They're... all dead...
 
-### 000 Północne Stowarzyszenie Devyat' Sekcja 3 — Sinclair
+### 000 Północna Sekcja 3 Stowarzyszenia Devyat' — Sinclair
 
 > Jedenasta Tożsamość Sinclair
 
@@ -1386,7 +1386,7 @@ Na koniec tury nakłada 1 [Pośpiech] i 3 [Wzrost Poziomu Obrony] w następnej t
 | Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 3–7 / 3–7                                          |
 | Poziom obrony             | poziom −2                                                      |
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Obżar.                                                         |
 | Przynależność             | Devyat                                                         |
 | Słowa kluczowe            | Rozdarcie                                                      |
@@ -1565,7 +1565,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością trafi wroga z [Rozdarcie], nakłada 1
 - **Zwycięstwo EX CLEAR:** This package will be delivered earlier than expected. The client will be happy to hear that.
 - **Porażka:** Pant... pant... I-I'm almost there, Poludnitsa! I just need five more minutes, please...!
 
-### 000 Środkowego Młodsza Siostra — Sinclair
+### 000 Młodszy Brat Środkowego Palca — Sinclair
 
 > Dwunasta Tożsamość Sinclair
 
@@ -1577,7 +1577,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością trafi wroga z [Rozdarcie], nakłada 1
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                          |
 | Poziom obrony             | poziom +5                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
-| Progi Oszołomienia (HP)   | 50% / 20%                                                      |
+| Progi Przełamania (HP)    | 50% / 20%                                                      |
 | Grzech wyróżniony         | Obżar.                                                         |
 | Przynależność             | Middle_Finger                                                  |
 | Słowa kluczowe            | Krwawienie                                                     |
@@ -1610,10 +1610,10 @@ Moneta 2: [Przy Trafieniu] Nakłada 1 [Krwawienie]
 
 #### Umiejętność 2 (×2): Zwróć z Nawiązką
 
-| Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Obuch |          4 |         +3 |      3 |           +3 |    1 |
-|          3 | Zawiść | Obuch |          4 |         +4 |      3 |           +3 |    1 |
+| Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Obuch |          4 |         +3 |      3 |           +3 |    1 |
+|          3 | Zazdrość | Obuch |          4 |         +4 |      3 |           +3 |    1 |
 
 *Od ulepszenia 1:* [Przy Użyciu] Zwiększa [Wartość Prowokacji] tego slotu o 2 w następnej turze  
 [Początek Walki] Ta Umiejętność zyskuje (najwyższy Rezonans / 3) Poziomu Ataku (maks. 2, zaokrąglone w dół)  
@@ -1635,10 +1635,10 @@ Moneta 3: Przy Rezonansie 3+, w skład którego wchodzi ta Umiejętność, zadaj
 
 #### Umiejętność 3 (×1): Zapisz Wszystkich
 
-| Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          3 | Zawiść | Obuch |          5 |         +3 |      3 |           +4 |    1 |
-|          4 | Zawiść | Obuch |          5 |         +4 |      3 |           +4 |    1 |
+| Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          3 | Zazdrość | Obuch |          5 |         +3 |      3 |           +4 |    1 |
+|          4 | Zazdrość | Obuch |          5 |         +4 |      3 |           +4 |    1 |
 
 *Od ulepszenia 3:* Zadaje +1% obrażeń za każde 2 [Rejestr Odwetu [Sinclair]] (maks. 15%)  
 Jeżeli cel ma 6+ [Krwawienie], Moc Monet +1  
@@ -1657,9 +1657,9 @@ Moneta 3: Zadaje +15% (maks. 45%) obrażeń za każde 10 [Rejestr Odwetu [Sincla
 
 #### Obrona: Rozgrzewka na Wschodzie
 
-| Ulepszenie | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | obrona: kontra |          5 |         +4 |      2 |           +5 |    1 |
+| Ulepszenie | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | obrona: kontra |          5 |         +4 |      2 |           +5 |    1 |
 
 *Od ulepszenia 1:* [Początek Walki] Zyskuje Tarczę równą 20% brakującego HP (1 raz na turę)  
 Moneta 1: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
@@ -1675,21 +1675,21 @@ Moneta 2: [Przy Trafieniu] Nakłada 1 [Krwawienie]
 
 #### Obrona: 1101205
 
-| Ulepszenie | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | obrona: kontra |          4 |         +3 |      3 |           +3 |    1 |
-|          3 | Zawiść | obrona: kontra |          4 |         +4 |      3 |           +3 |    1 |
+| Ulepszenie | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | obrona: kontra |          4 |         +3 |      3 |           +3 |    1 |
+|          3 | Zazdrość | obrona: kontra |          4 |         +4 |      3 |           +3 |    1 |
 
 #### Obrona: 1101206
 
-| Ulepszenie | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
-|          3 | Zawiść | obrona: kontra |          5 |         +3 |      3 |           +4 |    1 |
-|          4 | Zawiść | obrona: kontra |          5 |         +4 |      3 |           +4 |    1 |
+| Ulepszenie | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
+|          3 | Zazdrość | obrona: kontra |          5 |         +3 |      3 |           +4 |    1 |
+|          4 | Zazdrość | obrona: kontra |          5 |         +4 |      3 |           +4 |    1 |
 
 #### Pasywka bojowa: Środkowy Nigdy Nie Zapomina
 
-*od ulepszenia 2; posiadane 3× Zawiść*
+*od ulepszenia 2; posiadane 3× Zazdrość*
 
 Za każdym razem, gdy zostaje zaatakowana przez wroga, nakłada 3 [Cel Zemsty] na agresora (lub Party) (1 raz na turę)  
   
@@ -1700,7 +1700,7 @@ Na koniec ataku podstawową Umiejętnością ataku albo Umiejętnością Kontry 
 
 #### Pasywka bojowa: Środkowy Nigdy Nie Zapomina
 
-*od ulepszenia 4; posiadane 3× Zawiść*
+*od ulepszenia 4; posiadane 3× Zazdrość*
 
 Za każdym razem, gdy zostaje zaatakowana przez wroga, nakłada 5 [Cel Zemsty] na agresora (lub Party) (1 raz na turę)  
   
@@ -1712,13 +1712,13 @@ Na koniec ataku podstawową Umiejętnością ataku albo Umiejętnością Kontry 
 
 #### Pasywka wsparcia: Mamy twoje plecy
 
-*od ulepszenia 3; posiadane 5× Zawiść*
+*od ulepszenia 3; posiadane 5× Zazdrość*
 
 Na początku walki 1 Sojusznik z najniższym procentem obecnego HP zyskuje 2 [Wzrost Poziomu Obrony]
 
 #### Pasywka wsparcia: Mamy twoje plecy
 
-*od ulepszenia 4; posiadane 5× Zawiść*
+*od ulepszenia 4; posiadane 5× Zazdrość*
 
 Na początku walki 1 Sojusznik z najniższym procentem obecnego HP zyskuje 2 [Wzrost Poziomu Obrony]  
 - Jeżeli ten sojusznik należy do Środkowego, dodatkowo zyskuje 2 [Wzrost Poziomu Ataku]
@@ -1750,7 +1750,7 @@ Na początku walki 1 Sojusznik z najniższym procentem obecnego HP zyskuje 2 [Wz
 - **Zwycięstwo EX CLEAR:** Big Brother gave us some tortoise Boluses as a reward for a job well done. Here's some info for the Brothers and Sisters who've never been to District 8 before—these things are pretty darn rare. So consider yourselves lucky.
 - **Porażka:** ... I don't care that we failed. It's my failure, not the Middle's. And the Middle always pays its debts.
 
-### 000 Kciuk Wschodni Soldato II — Sinclair
+### 000 Soldato II Wschodniego Kciuka — Sinclair
 
 > Trzynasta Tożsamość Sinclair
 
@@ -1762,7 +1762,7 @@ Na początku walki 1 Sojusznik z najniższym procentem obecnego HP zyskuje 2 [Wz
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                          |
 | Poziom obrony             | poziom +0                                                      |
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Gniew                                                          |
 | Przynależność             | Thumb_Finger                                                   |
 | Słowa kluczowe            | Podpalenie, Wstrząs                                            |
@@ -1977,7 +1977,7 @@ Gdy zakończy atak 1 Sojusznik przydzielony najwcześniej na pozycji wśród To�
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                          |
 | Poziom obrony             | poziom −4                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                                |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                                |
 | Grzech wyróżniony         | Żądza                                                          |
 | Przynależność             | Black_Beast_Chicken, H_Corp                                    |
 | Słowa kluczowe            | Rozdarcie, Podpalenie                                          |
@@ -2093,7 +2093,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 1 [Podpalenie]
 Przy uruchomieniu [Czcigodny Rozkaz], Wataha Heishou: Lord Hongyuan Hong Lu zyskuje poniższy efekt jako [Heishou - Zakażenie [黑獣丸染]]:  
 - Przy nakładaniu Mocy albo Licznika [Rozdarcie] Umiejętnością nakłada 1 [Podpalenie] (3 razy na turę)  
   
-Nie może zostać Ogłuszona ani spaść poniżej 1 HP z powodu obrażeń [Podpalenie].  
+Nie może zostać Przełamana ani spaść poniżej 1 HP z powodu obrażeń [Podpalenie].  
   
 Zyskuje 3 [Krwawy Płomień [血炎]] w turze, w której Weszła z rezerwy albo Powróciła
 
@@ -2104,7 +2104,7 @@ Zyskuje 3 [Krwawy Płomień [血炎]] w turze, w której Weszła z rezerwy albo 
 Przy uruchomieniu [Czcigodny Rozkaz], Wataha Heishou: Lord Hongyuan Hong Lu zyskuje poniższy efekt jako [Heishou - Zakażenie [黑獣丸染]]:  
 - Przy nakładaniu Mocy albo Licznika [Rozdarcie] Umiejętnością nakłada 1 [Podpalenie] (3 razy na turę)  
   
-Nie może zostać Ogłuszona ani spaść poniżej 1 HP z powodu obrażeń [Podpalenie].  
+Nie może zostać Przełamana ani spaść poniżej 1 HP z powodu obrażeń [Podpalenie].  
   
 Zyskuje 3 [Krwawy Płomień [血炎]] w turze, w której Weszła z rezerwy albo Powróciła
 
@@ -2151,7 +2151,7 @@ Gdy Sojusznik z najwyższą Szybkością nakłada Moc [Podpalenie] albo [Rozdarc
 - **Zwycięstwo EX CLEAR:** A family has been reduced to ash(家門一消). Just give us roosters feed... and we'll make sure the sand circle's picked clean of any vermin. Now that you've seen how useful the roosters can be, my lord, command us to our next battlefield, so that we may spread our wings there.
 - **Porażka:** My talons may break... my wings may burn... and my flesh may tear, but... I need to fight... more...! More...! Nngh...
 
-### 000 Dom Pajęczyn: Uczeń Małego Palca — Sinclair
+### 000 Dom Pająków: Uczeń z Małego Palca — Sinclair
 
 > Piętnasta Tożsamość Sinclair
 
@@ -2163,18 +2163,18 @@ Gdy Sojusznik z najwyższą Szybkością nakłada Moc [Podpalenie] albo [Rozdarc
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                          |
 | Poziom obrony             | poziom −2                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
-| Progi Oszołomienia (HP)   | 65% / 35%                                                      |
-| Grzech wyróżniony         | Posępność                                                      |
+| Progi Przełamania (HP)    | 65% / 35%                                                      |
+| Grzech wyróżniony         | Przygnębienie                                                  |
 | Przynależność             | Spider_House                                                   |
 | Słowa kluczowe            | Oddech, Krwawienie                                             |
 | Data aktualizacji         | 20260205                                                       |
 
 #### Umiejętność 1 (×3): Seria Ciosów [連擊]
 
-| Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Cięcie |          3 |         +3 |      2 |           +1 |    1 |
-|          3 | Posępność | Cięcie |          3 |         +4 |      2 |           +1 |    1 |
+| Ulepszenie | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Cięcie |          3 |         +3 |      2 |           +1 |    1 |
+|          3 | Przygnębienie | Cięcie |          3 |         +4 |      2 |           +1 |    1 |
 
 *Od ulepszenia 1:* [Przy Użyciu] Zwiększa własny Licznik [Oddech] o 2  
 Moneta 1: [Przy Trafieniu] Zyskuje 1 [Oddech]  
@@ -2362,7 +2362,7 @@ Na koniec walki, przy Mocy [Oddech] 20+, zwiększa własny Licznik [Oddech] o 1
 | Szybkość (ulepszenia 1–4) | 3–6 / 4–6 / 4–7 / 4–7                                          |
 | Poziom obrony             | poziom +0                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 55%                                                            |
+| Progi Przełamania (HP)    | 55%                                                            |
 | Grzech wyróżniony         | Obżar.                                                         |
 | Przynależność             | Le_Rouge, Sisyphe                                              |
 | Słowa kluczowe            | Ładowanie, Krwawienie                                          |
@@ -2428,7 +2428,7 @@ Moneta 1: [Koniec Ataku Tej Monety] Jeżeli celem jest sojusznik, uruchamia poni
 [Przy Użyciu] Jeżeli celem jest sojusznik, uruchamia wyłącznie efekty monety 1, po czym kończy Umiejętność  
 Moneta 1: [Koniec Ataku Tej Monety] Jeżeli celem jest sojusznik, uruchamia poniższe efekty:  
 - Nakłada 1 [Rozpaczliwy Głód]  
-- Jeżeli celem jest [Osobowość Ładowania], nakłada 4 Licznika [Ładowanie]  
+- Jeżeli celem jest [Tożsamość Ładowania], nakłada 4 Licznika [Ładowanie]  
 - Jeżeli cel należy do Le Rouge, zużywa 10% Maks. HP celu i nakłada 2 [Wzrost Poziomu Ataku]  
 Moneta 2: [Przy Trafieniu] Nakłada 3 [Krwawienie]
 
@@ -2440,7 +2440,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 3 [Krwawienie]
 [Przy Użyciu] Jeżeli celem jest sojusznik, uruchamia wyłącznie efekty monety 1, po czym kończy Umiejętność  
 Moneta 1: [Koniec Ataku Tej Monety] Jeżeli celem jest sojusznik, uruchamia poniższe efekty:  
 - Nakłada 1 [Rozpaczliwy Głód]  
-- Jeżeli celem jest [Osobowość Ładowania], nakłada 4 Licznika [Ładowanie]  
+- Jeżeli celem jest [Tożsamość Ładowania], nakłada 4 Licznika [Ładowanie]  
 - Jeżeli cel należy do Le Rouge, zużywa 10% Maks. HP celu i nakłada 2 [Wzrost Poziomu Ataku]  
 Moneta 2: [Przy Trafieniu] Nakłada 3 [Krwawienie]
 
@@ -2455,7 +2455,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 3 [Krwawienie]
 [Przy Użyciu] Jeżeli celem jest sojusznik, uruchamia wyłącznie efekty monety 1, po czym kończy Umiejętność  
 Moneta 1: [Koniec Ataku Tej Monety] Jeżeli celem jest sojusznik, uruchamia poniższe efekty:  
 - Nakłada 1 [Wzrost Mocy Starcia] i 1 [Rozpaczliwy Głód]  
-- Jeżeli celem jest [Osobowość Ładowania], nakłada 4 Licznika [Ładowanie]  
+- Jeżeli celem jest [Tożsamość Ładowania], nakłada 4 Licznika [Ładowanie]  
 - Jeżeli cel należy do Le Rouge, zużywa 10% Maks. HP celu i nakłada 2 [Wzrost Poziomu Ataku]  
 Moneta 2: [Przy Trafieniu] Nakłada 3 [Krwawienie]
 
@@ -2616,13 +2616,13 @@ Moneta 2: [Przy Trafieniu] Usuwa cały [L'Abject] celu i nakłada 2 [Wrażliwoś
 Zewnętrzne efekty nie mogą ponownie użyć tej Umiejętności  
   
 [Przy Użyciu] Zyskuje 5 [Spętanie] w następnej turze  
-Moneta 1: [Koniec Ataku Tej Monety] Dochodzi z Ogłuszenia celu
+Moneta 1: [Koniec Ataku Tej Monety] Dochodzi z Przełamania celu
 
 *Od ulepszenia 4:* [Niestarciowy]  
 [Stały Cel]  
 [Dwubiegunowość]  
 Zewnętrzne efekty nie mogą ponownie użyć tej Umiejętności  
-Moneta 1: [Koniec Ataku Tej Monety] Dochodzi z Ogłuszenia celu  
+Moneta 1: [Koniec Ataku Tej Monety] Dochodzi z Przełamania celu  
 Moneta 1: [Koniec Ataku Tej Monety] Cel odzyskuje HP równy 15% Maks. HP celu
 
 #### Umiejętność 9 (×0): La Voracité
@@ -2782,13 +2782,13 @@ Moneta 2: [Przy Trafieniu] Jeżeli jest w stanie [Paroksyzm], nakłada 1 [L'Abje
 
 *od ulepszenia 1*
 
-Gdy efekty jej podstawowych Umiejętności zużywają HP sojusznika, ten nie zostaje Ogłuszony tymi efektami, a jego HP nie spada poniżej 1  
+Gdy efekty jej podstawowych Umiejętności zużywają HP sojusznika, ten nie zostaje Przełamany tymi efektami, a jego HP nie spada poniżej 1  
   
 Przy Rezonansie Żądzy 3+, na koniec walki nakłada [Rozpaczliwy Głód] w następnej turze na (Rezonans Żądzy / 3) Sojuszników poza tą jednostką (zaokrąglone w górę)  
 - Najpierw sojusznicy Le Rouge, nakładane w kolejności przydziału  
   
 Przy użyciu Umiejętności [Dwubiegunowość] na sojuszniku nakłada 1 [Asysta przy Boskości] na działającego sojusznika Le Rouge z najwyższym obecnym HP (1 raz na turę)  
-Na koniec podstawowego ataku [Osobowość Ładowania] poza tą jednostką, jeżeli główny cel nie zginął, stosuje „Je vous aide” przeciwko temu wrogowi (1 raz na turę)
+Na koniec podstawowego ataku [Tożsamość Ładowania] poza tą jednostką, jeżeli główny cel nie zginął, stosuje „Je vous aide” przeciwko temu wrogowi (1 raz na turę)
 
 #### Pasywka bojowa: La Jouissance phallique
 
@@ -2809,13 +2809,13 @@ Podstawowe Umiejętności ataku i umiejętności Kontry możliwe w starciu trakt
 
 *od ulepszenia 2*
 
-Gdy efekty jej podstawowych Umiejętności zużywają HP sojusznika, ten nie zostaje Ogłuszony tymi efektami, a jego HP nie spada poniżej 1  
+Gdy efekty jej podstawowych Umiejętności zużywają HP sojusznika, ten nie zostaje Przełamany tymi efektami, a jego HP nie spada poniżej 1  
   
 Przy Rezonansie Żądzy 3+, na koniec walki nakłada [Rozpaczliwy Głód] w następnej turze na (Rezonans Żądzy / 3) Sojuszników poza tą jednostką (zaokrąglone w górę)  
 - Najpierw sojusznicy Le Rouge, nakładane w kolejności przydziału  
   
 Przy użyciu Umiejętności [Dwubiegunowość] na sojuszniku nakłada 1 [Asysta przy Boskości] na działającego sojusznika Le Rouge z najwyższym obecnym HP (1 raz na turę)  
-Na koniec podstawowego ataku [Osobowość Ładowania] poza tą jednostką, jeżeli główny cel nie zginął, stosuje „Je vous aide” przeciwko temu wrogowi (1 raz na turę)
+Na koniec podstawowego ataku [Tożsamość Ładowania] poza tą jednostką, jeżeli główny cel nie zginął, stosuje „Je vous aide” przeciwko temu wrogowi (1 raz na turę)
 
 #### Pasywka bojowa: La Jouissance phallique
 
@@ -2845,7 +2845,7 @@ Zyskuje [Nieustający Głód] według następujących warunków (maks. 50 na tur
   
 Na koniec tury, przy 100+ [Nieustający Głód], jeżeli nie ma [Szlachetna Duma], na początku następnej tury zamienia Umiejętność dolnego wiersza lewego slotu na „La Voracité”  
   
-Na początku walki, jeżeli po raz pierwszy w tej walce wyposażona jest „La Voracité” albo „La Castration”, zyskuje [Rozpaczliwy Głód] i [Szlachetna Duma] oraz usuwa swój Próg Oszołomienia  
+Na początku walki, jeżeli po raz pierwszy w tej walce wyposażona jest „La Voracité” albo „La Castration”, zyskuje [Rozpaczliwy Głód] i [Szlachetna Duma] oraz usuwa swój Próg Przełamania  
 - Zamienia wyposażone podstawowe Umiejętności na Umiejętności wyłączne [Szlachetna Duma]  
 - Podstawowe Umiejętności celujące w sojuszników atakują nieoparciego losowego wroga  
 - Na koniec ataku Umiejętności uruchomionej tym efektem zużywa cały [Nieustający Głód]  
@@ -2856,7 +2856,7 @@ Na koniec tury, przy 150 [Nieustający Głód], jeżeli ma [Szlachetna Duma], a 
 
 *od ulepszenia 3*
 
-Gdy efekty jej podstawowych Umiejętności zużywają HP sojusznika, ten nie zostaje Ogłuszony tymi efektami, a jego HP nie spada poniżej 1  
+Gdy efekty jej podstawowych Umiejętności zużywają HP sojusznika, ten nie zostaje Przełamany tymi efektami, a jego HP nie spada poniżej 1  
   
 Przy Rezonansie Żądzy 3+, na koniec walki nakłada [Rozpaczliwy Głód] w następnej turze na (Rezonans Żądzy / 3) Sojuszników poza tą jednostką (zaokrąglone w górę)  
 - Najpierw sojusznicy Le Rouge, nakładane w kolejności przydziału  
@@ -2864,7 +2864,7 @@ Przy Rezonansie Żądzy 3+, na koniec walki nakłada [Rozpaczliwy Głód] w nast
   
 Jeżeli nie ma [Szlachetna Duma]:  
 - Przy użyciu Umiejętności [Dwubiegunowość] na sojuszniku nakłada 1 [Asysta przy Boskości] na działającego sojusznika Le Rouge z najwyższym obecnym HP (1 raz na turę)  
-- Na koniec podstawowego ataku [Osobowość Ładowania] poza tą jednostką, jeżeli główny cel nie zginął, stosuje „Je vous aide” przeciwko temu wrogowi (1 raz na turę)  
+- Na koniec podstawowego ataku [Tożsamość Ładowania] poza tą jednostką, jeżeli główny cel nie zginął, stosuje „Je vous aide” przeciwko temu wrogowi (1 raz na turę)  
   
 Jeżeli ma [Szlachetna Duma]:  
 - Zyskuje [Czerwona Kołyska]  
@@ -2892,10 +2892,10 @@ Podstawowe Umiejętności ataku i umiejętności Kontry możliwe w starciu trakt
 
 *od ulepszenia 3; posiadane 2× Żądza, posiadane 2× Obżar.*
 
-Gdy sojusznik Le Rouge zostaje Ogłuszony obrażeniami, stosuje na nim „Le Manque-à-être” (1 raz na turę, z wyłączeniem wymuszonego Ogłuszenia)  
+Gdy sojusznik Le Rouge zostaje Przełamany obrażeniami, stosuje na nim „Le Manque-à-être” (1 raz na turę, z wyłączeniem wymuszonego Przełamania)  
   
 Jeżeli nie ma [Szlachetna Duma]:  
-- Gdy sojusznik spoza Le Rouge zostaje Ogłuszony obrażeniami, stosuje na nim „Le Manque-à-être” (1 raz na spotkanie, z wyłączeniem wymuszonego Ogłuszenia)  
+- Gdy sojusznik spoza Le Rouge zostaje Przełamany obrażeniami, stosuje na nim „Le Manque-à-être” (1 raz na spotkanie, z wyłączeniem wymuszonego Przełamania)  
   
 Jeżeli ma [Szlachetna Duma]:  
 - Gdy inny sojusznik Le Rouge otrzymuje obrażenia sprowadzające HP do 0, HP nie spada poniżej 1, a ten sojusznik odzyskuje 50% Maks. HP (zaokrąglone w górę, 1 raz na spotkanie na Tożsamość)
@@ -2940,7 +2940,7 @@ Na koniec ataku Umiejętnością ataku ten sojusznik odzyskuje 5% Maks. HP (min.
 - **Zwycięstwo EX CLEAR:** Mark my words, Obsidian God. At the end of this adventure... I *will* wrest free of my fate as you have gazed it.
 - **Porażka:** ... I am once again reduced to an experience. I am still nothing more than an experience that ravenously devours...
 
-### 000 Biuro Klin Fikser — Sinclair
+### 000 Fikser Biura Klin — Sinclair
 
 > Siedemnasta Tożsamość Sinclair
 
@@ -2952,7 +2952,7 @@ Na koniec ataku Umiejętnością ataku ten sojusznik odzyskuje 5% Maks. HP (min.
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                          |
 | Poziom obrony             | poziom +0                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 60% / 30%                                                      |
+| Progi Przełamania (HP)    | 60% / 30%                                                      |
 | Grzech wyróżniony         | Obżar.                                                         |
 | Przynależność             | Wedge                                                          |
 | Słowa kluczowe            | Oddech, Wstrząs                                                |
@@ -2972,7 +2972,7 @@ Na koniec ataku Umiejętnością ataku ten sojusznik odzyskuje 5% Maks. HP (min.
 - [Przy Użyciu] Ponownie używa ostatnią monetę 1 raz  
 Moneta 1: [Przy Trafieniu] Zyskuje 1 [Oddech]  
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Wstrząs]  
-Moneta 2: [Ponowne Użycie - Przy Trafieniu] Nakłada 1 [Klin - Don Kichot]
+Moneta 2: [Ponowne Użycie - Przy Trafieniu] Nakłada 1 [Klin - Don Quixote]
 
 *Od ulepszenia 2:* [Przy Użyciu] Moc Końcowa +1 za każde 4 (suma Mocy [Oddech] własnej i Mocy [Wstrząs] celu) (maks. 2)  
 [Przy Użyciu] Zyskuje 2 [Oddech]  
@@ -2982,7 +2982,7 @@ Moneta 2: [Ponowne Użycie - Przy Trafieniu] Nakłada 1 [Klin - Don Kichot]
 - [Przy Użyciu] Ponownie używa ostatnią monetę 1 raz  
 Moneta 1: [Przy Trafieniu] Zyskuje 2 [Oddech]  
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Wstrząs]  
-Moneta 2: [Ponowne Użycie - Przy Trafieniu] Nakłada 1 [Klin - Don Kichot]
+Moneta 2: [Ponowne Użycie - Przy Trafieniu] Nakłada 1 [Klin - Don Quixote]
 
 *Od ulepszenia 4:* [Przy Użyciu] Moc Końcowa +1 za każde 4 (suma Mocy [Oddech] własnej i Mocy [Wstrząs] celu) (maks. 3)  
 [Przy Użyciu] Zyskuje 2 [Oddech]  
@@ -2992,7 +2992,7 @@ Moneta 2: [Ponowne Użycie - Przy Trafieniu] Nakłada 1 [Klin - Don Kichot]
 - [Przy Użyciu] Ponownie używa ostatnią monetę 1 raz  
 Moneta 1: [Przy Trafieniu] Zyskuje 2 [Oddech]  
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Wstrząs]  
-Moneta 2: [Ponowne Użycie - Przy Trafieniu] Nakłada 1 [Klin - Don Kichot]
+Moneta 2: [Ponowne Użycie - Przy Trafieniu] Nakłada 1 [Klin - Don Quixote]
 
 #### Umiejętność 2 (×2): Korzystając z Impetu
 
@@ -3058,14 +3058,14 @@ Moneta 4: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstr
 |          4 | Pycha  | Kłucie |          5 |         +5 |      3 |           +4 |    1 |
 
 *Od ulepszenia 3:* Ta Umiejętność traktowana jest jako Umiejętność ataku nawet przy uruchomieniu zamiast Umiejętności obrony; nie podlega efektom zmieniającym Moc obrony, a podlega efektom zmieniającym Moc ataku  
-Moc Starcia +1 za każde 2 [Klin - Don Kichot] celu (maks. 4)  
+Moc Starcia +1 za każde 2 [Klin - Don Quixote] celu (maks. 4)  
 [Przy Użyciu] Przy 6+ (suma Mocy [Oddech] własnej i Mocy [Wstrząs] celu) Moc Monet +1  
 [Przy Użyciu] Zyskuje 2 [Oddech]  
 [Więź]: Po Rezonansie z Umiejętnościami Wedge Office Fikser Don Quixote uruchamia poniższe efekty (1 raz na turę):  
 - [Przy Użyciu] Moc Starcia +1  
 - [Przy Użyciu] Zyskuje 1 [Ocena Pola Walki]  
 - [Przy Użyciu] Zadaje +20% obrażeń  
-[Koniec Ataku] Usuwa cały [Klin - Don Kichot] celu  
+[Koniec Ataku] Usuwa cały [Klin - Don Quixote] celu  
 [Koniec Ataku] Sojusznik Tożsamości Wedge Office Rep Outis zyskuje 3 [Przewaga]  
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 1: [Przy Trafieniu] Zyskuje 4 [Oddech]  
@@ -3076,18 +3076,18 @@ Moneta 3: Zadaje +10% obrażeń za każde 1 [Ocena Pola Walki] (maks. 40%)
 Moneta 3: Jeżeli cel jest w stanie [Konwersja Amplitudy] lub [Splątanie Amplitudy], zadaje +30% obrażeń  
 Moneta 3: [Przy Trafieniu] Ponownie używa tę monetę (1 raz na Umiejętność)  
 Moneta 3: [Ponowne Użycie - Przy Trafieniu] Jeżeli cel nie jest w stanie [Konwersja Amplitudy], uruchamia [Konwersja Amplitudy] w [Wstrząs - Rozpad]  
-Moneta 3: [Ponowne Użycie - Przy Trafieniu] Zadaje obrażenia Przebijające równe ([Klin - Don Kichot] celu x 6)% końcowych obrażeń tej monety (maks. 48%)  
+Moneta 3: [Ponowne Użycie - Przy Trafieniu] Zadaje obrażenia Przebijające równe ([Klin - Don Quixote] celu x 6)% końcowych obrażeń tej monety (maks. 48%)  
 Moneta 3: [Ponowne Użycie - Przy Trafieniu] Wywołuje [Wybuch Wstrząsu] 2 razy. Zmniejsza Licznik [Wstrząs] celu o 2
 
 *Od ulepszenia 4:* Ta Umiejętność traktowana jest jako Umiejętność ataku nawet przy uruchomieniu zamiast Umiejętności obrony; nie podlega efektom zmieniającym Moc obrony, a podlega efektom zmieniającym Moc ataku  
-Moc Starcia +1 za każde 2 [Klin - Don Kichot] celu (maks. 4)  
+Moc Starcia +1 za każde 2 [Klin - Don Quixote] celu (maks. 4)  
 [Przy Użyciu] Przy 6+ (suma Mocy [Oddech] własnej i Mocy [Wstrząs] celu) Moc Monet +1  
 [Przy Użyciu] Zyskuje 2 [Oddech]  
 [Więź]: Po Rezonansie z Umiejętnościami Wedge Office Fikser Don Quixote uruchamia poniższe efekty (1 raz na turę):  
 - [Przy Użyciu] Moc Starcia +3  
 - [Przy Użyciu] Zyskuje 1 [Ocena Pola Walki]  
 - [Przy Użyciu] Zadaje +30% obrażeń  
-[Koniec Ataku] Usuwa cały [Klin - Don Kichot] celu  
+[Koniec Ataku] Usuwa cały [Klin - Don Quixote] celu  
 [Koniec Ataku] Sojusznik Tożsamości Wedge Office Rep Outis zyskuje 3 [Przewaga]  
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 1: [Przy Trafieniu] Zyskuje 4 [Oddech]  
@@ -3098,7 +3098,7 @@ Moneta 3: Zadaje +10% obrażeń za każde 1 [Ocena Pola Walki] (maks. 40%)
 Moneta 3: Jeżeli cel jest w stanie [Konwersja Amplitudy] lub [Splątanie Amplitudy], zadaje +30% obrażeń  
 Moneta 3: [Przy Trafieniu] Ponownie używa tę monetę (1 raz na Umiejętność)  
 Moneta 3: [Ponowne Użycie - Przy Trafieniu] Jeżeli cel nie jest w stanie [Konwersja Amplitudy], uruchamia [Konwersja Amplitudy] w [Wstrząs - Rozpad]  
-Moneta 3: [Ponowne Użycie - Przy Trafieniu] Zadaje obrażenia Przebijające równe ([Klin - Don Kichot] celu x 6)% końcowych obrażeń tej monety (maks. 48%)  
+Moneta 3: [Ponowne Użycie - Przy Trafieniu] Zadaje obrażenia Przebijające równe ([Klin - Don Quixote] celu x 6)% końcowych obrażeń tej monety (maks. 48%)  
 Moneta 3: [Ponowne Użycie - Przy Trafieniu] Wywołuje [Wybuch Wstrząsu] 2 razy. Zmniejsza Licznik [Wstrząs] celu o 2
 
 #### Obrona: Wyrównanie Oddechu
@@ -3112,12 +3112,12 @@ Moneta 3: [Ponowne Użycie - Przy Trafieniu] Wywołuje [Wybuch Wstrząsu] 2 razy
 [Udany Unik] Zyskuje 1 [Oddech] (3 razy na turę)  
 [Koniec Walki] Jeżeli ta jednostka nie zyskała w tej turze [Ocena Pola Walki] efektami Umiejętności, zyskuje 1 [Ocena Pola Walki] (1 raz na turę)
 
-*Od ulepszenia 3:* [Początek Walki] Jeżeli cel ma 4+ [Klin - Don Kichot], zamiast tego stosuje „Przebiję cię Szybko i Pewnie” (1 raz na turę; uruchamia się także przy atakach nieopartych)  
+*Od ulepszenia 3:* [Początek Walki] Jeżeli cel ma 4+ [Klin - Don Quixote], zamiast tego stosuje „Przebiję cię Szybko i Pewnie” (1 raz na turę; uruchamia się także przy atakach nieopartych)  
 [Przy Użyciu] Przy Mocy [Oddech] 6 lub wyższej Moc Monet +1  
 [Udany Unik] Zyskuje 2 [Oddech] (3 razy na turę)  
 [Koniec Walki] Jeżeli w tej turze nie zyskała [Ocena Pola Walki] efektami Umiejętności, zyskuje 1 [Ocena Pola Walki] (1 raz na turę)
 
-*Od ulepszenia 4:* [Początek Walki] Jeżeli cel ma 4+ [Klin - Don Kichot], zamiast tego stosuje „Przebiję cię Szybko i Pewnie” (1 raz na turę; uruchamia się także przy atakach nieopartych)  
+*Od ulepszenia 4:* [Początek Walki] Jeżeli cel ma 4+ [Klin - Don Quixote], zamiast tego stosuje „Przebiję cię Szybko i Pewnie” (1 raz na turę; uruchamia się także przy atakach nieopartych)  
 [Przy Użyciu] Przy Mocy [Oddech] 6 lub wyższej Moc Monet +1  
 [Udany Unik] Zyskuje 2 [Oddech] (3 razy na turę)  
 [Udany Unik] Zyskuje 1 [Pośpiech] w następnej turze (1 raz na turę)  

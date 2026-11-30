@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[id=600201].flavor": {
-      "pl": "„Ciąg reprezentacji, zbudowany w grupowaniu schematów. Przez ten trening można doświadczyć bardzo wiele, więc... powodzenia, Menedżerze. Zwłaszcza Tobie, cóż... powiem, że pasuje to do Ciebie szczególnie dobrze.”\n\n„Gdyby Wieża Syzyfa wciąż stała, zastanawiam się, jaką formę przyjęłaby Twoja wersja systemu?”",
+      "pl": "„Ciąg reprezentacji, zbudowany w grupowaniu schematów. Przez ten trening można doświadczyć bardzo wiele, więc... powodzenia, Kierowniku. Zwłaszcza Tobie, cóż... powiem, że pasuje to do Ciebie szczególnie dobrze.”\n\n„Gdyby Wieża Syzyfa wciąż stała, zastanawiam się, jaką formę przyjęłaby Twoja wersja systemu?”",
       "kr_sha256": "7ea726de4798aa203b2f61185521c04037978ed7c2434366c19d1daf74e95d38",
       "en_sha256": "4487b19b2c8939a18f0984da7ef834e7c297db14b135976392f0004e290b3ef3",
       "origin": "ai"
@@ -61,13 +61,13 @@
       "origin": "ai"
     },
     "dataList[id=600405].desc": {
-      "pl": "w tej walce stosuje następujące efekty na Kurokumo Clan Captain Jun:\n- Maks. HP +75%, usunięcie jednego Progu Oszołomienia (30%)\n- <color=#ff6000><mark=#ff000040><b><u>otrzymuje +50% obrażeń od Umiejętności Cięcia (w przypadku Umiejętności E.G.O, zamiast tego +100% obrażeń)</u></b></mark></color>\n- gdy HP jednostki po raz pierwszy spadnie do 50% lub mniej, tura natychmiast się kończy;\njeżeli na polu jest mniej niż 5 sojuszników „Kurokumo Clan” (poza tą jednostką), przywołuje do 5 sojuszników (łącznie <noparse>Determined</noparse> Kurokumo Henchmen i Tense Kurokumo Henchmen; nowo przywołane jednostki wchodzą na pole z 30 Poczytalności)",
+      "pl": "w tej walce stosuje następujące efekty na Kurokumo Clan Captain Jun:\n- Maks. HP +75%, usunięcie jednego Progu Przełamania (30%)\n- <color=#ff6000><mark=#ff000040><b><u>otrzymuje +50% obrażeń od Umiejętności Cięcia (w przypadku Umiejętności E.G.O, zamiast tego +100% obrażeń)</u></b></mark></color>\n- gdy HP jednostki po raz pierwszy spadnie do 50% lub mniej, tura natychmiast się kończy;\njeżeli na polu jest mniej niż 5 sojuszników „Kurokumo Clan” (poza tą jednostką), przywołuje do 5 sojuszników (łącznie <noparse>Determined</noparse> Kurokumo Henchmen i Tense Kurokumo Henchmen; nowo przywołane jednostki wchodzą na pole z 30 Poczytalności)",
       "kr_sha256": "6971d23c49db608430b4d3b8bed23c04e82a556aecfd1c80e80a24e6344aecbc",
       "en_sha256": "524ef6d46a883c8683762da9d021876fc8dc5b0197ae814484520c052b9c7826",
       "origin": "ai"
     },
     "dataList[id=600405].flavor": {
-      "pl": "„Ciąg reprezentacji, zbudowany w grupowaniu schematów. Przez ten trening można doświadczyć bardzo wiele, więc... powodzenia, Menedżerze. Zwłaszcza Tobie, cóż... powiem, że pasuje to do Ciebie szczególnie dobrze.”\n\n„Gdyby Wieża Syzyfa wciąż stała, zastanawiam się, jaką formę przyjęłaby Twoja wersja systemu?”",
+      "pl": "„Ciąg reprezentacji, zbudowany w grupowaniu schematów. Przez ten trening można doświadczyć bardzo wiele, więc... powodzenia, Kierowniku. Zwłaszcza Tobie, cóż... powiem, że pasuje to do Ciebie szczególnie dobrze.”\n\n„Gdyby Wieża Syzyfa wciąż stała, zastanawiam się, jaką formę przyjęłaby Twoja wersja systemu?”",
       "kr_sha256": "7ea726de4798aa203b2f61185521c04037978ed7c2434366c19d1daf74e95d38",
       "en_sha256": "4487b19b2c8939a18f0984da7ef834e7c297db14b135976392f0004e290b3ef3",
       "origin": "ai"
@@ -79,13 +79,13 @@
       "origin": "ai"
     },
     "dataList[id=600508].desc": {
-      "pl": "w tej walce stosuje następujące efekty na Ricardo:\n- Maks. HP +25%, usunięcie jednego Progu Oszołomienia (25%)\n- <color=#ff6000><mark=#ff000040><b><u>otrzymuje +50% obrażeń od Umiejętności Uderzenia (w przypadku Umiejętności E.G.O, zamiast tego +100% obrażeń)</u></b></mark></color>\n- Poczytalność nie spada poniżej 0\n- Minimalna i Maksymalna Szybkość +1 za każdym razem, gdy ginie sojusznik tej jednostki ze „The Middle” (każda maks. 3)\n- po użyciu Umiejętności „Assemble”, przywołuje 2 dodatkowych sojuszników",
+      "pl": "w tej walce stosuje następujące efekty na Ricardo:\n- Maks. HP +25%, usunięcie jednego Progu Przełamania (25%)\n- <color=#ff6000><mark=#ff000040><b><u>otrzymuje +50% obrażeń od Umiejętności Uderzenia (w przypadku Umiejętności E.G.O, zamiast tego +100% obrażeń)</u></b></mark></color>\n- Poczytalność nie spada poniżej 0\n- Minimalna i Maksymalna Szybkość +1 za każdym razem, gdy ginie sojusznik tej jednostki ze „The Middle” (każda maks. 3)\n- po użyciu Umiejętności „Assemble”, przywołuje 2 dodatkowych sojuszników",
       "kr_sha256": "27c1683cad717fdb5d3fb8355c234b3b8d9cb8531818fb635b1e8810a4c06f4d",
       "en_sha256": "fd8efe911a7d6a63af21db32401822500bc7ab29299269d094d59c6b98151e9a",
       "origin": "ai"
     },
     "dataList[id=600508].flavor": {
-      "pl": "„Ciąg reprezentacji, zbudowany w grupowaniu schematów. Przez ten trening można doświadczyć bardzo wiele, więc... powodzenia, Menedżerze. Zwłaszcza Tobie, cóż... powiem, że pasuje to do Ciebie szczególnie dobrze.”\n\n„Gdyby Wieża Syzyfa wciąż stała, zastanawiam się, jaką formę przyjęłaby Twoja wersja systemu?”",
+      "pl": "„Ciąg reprezentacji, zbudowany w grupowaniu schematów. Przez ten trening można doświadczyć bardzo wiele, więc... powodzenia, Kierowniku. Zwłaszcza Tobie, cóż... powiem, że pasuje to do Ciebie szczególnie dobrze.”\n\n„Gdyby Wieża Syzyfa wciąż stała, zastanawiam się, jaką formę przyjęłaby Twoja wersja systemu?”",
       "kr_sha256": "7ea726de4798aa203b2f61185521c04037978ed7c2434366c19d1daf74e95d38",
       "en_sha256": "4487b19b2c8939a18f0984da7ef834e7c297db14b135976392f0004e290b3ef3",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=600605].flavor": {
-      "pl": "„Ciąg reprezentacji, zbudowany w grupowaniu schematów. Przez ten trening można doświadczyć bardzo wiele, więc... powodzenia, Menedżerze. Zwłaszcza Tobie, cóż... powiem, że pasuje to do Ciebie szczególnie dobrze.”\n\n„Gdyby Wieża Syzyfa wciąż stała, zastanawiam się, jaką formę przyjęłaby Twoja wersja systemu?”",
+      "pl": "„Ciąg reprezentacji, zbudowany w grupowaniu schematów. Przez ten trening można doświadczyć bardzo wiele, więc... powodzenia, Kierowniku. Zwłaszcza Tobie, cóż... powiem, że pasuje to do Ciebie szczególnie dobrze.”\n\n„Gdyby Wieża Syzyfa wciąż stała, zastanawiam się, jaką formę przyjęłaby Twoja wersja systemu?”",
       "kr_sha256": "7ea726de4798aa203b2f61185521c04037978ed7c2434366c19d1daf74e95d38",
       "en_sha256": "4487b19b2c8939a18f0984da7ef834e7c297db14b135976392f0004e290b3ef3",
       "origin": "ai"
@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=601104].desc": {
-      "pl": "gdy Telepole zostaje Oszołamiony lub zniszczony, [DogThunder] spada do 0;\nwszystkie Umiejętności ataku Alleyway Watchdog zostają w tej turze anulowane",
+      "pl": "gdy Telepole zostaje Przełamany lub zniszczony, [DogThunder] spada do 0;\nwszystkie Umiejętności ataku Alleyway Watchdog zostają w tej turze anulowane",
       "kr_sha256": "4414433ccf3e78a9a557b4f5dfc02f4ddd48c64dbf43a9eb7d8ce91470df6285",
       "en_sha256": "c0357a96b2866dd883953bc947a9b0065f82f12d2eeabcd208a3243ea80e6201",
       "origin": "ai"
@@ -163,13 +163,13 @@
       "origin": "ai"
     },
     "dataList[id=601305].desc": {
-      "pl": "w tej walce stosuje następujące efekty na Kurokumo Clan Captain Jun:\n- Maks. HP +75%, usunięcie jednego Progu Oszołomienia (30%)\n- <color=#ff6000><mark=#ff000040><b><u>otrzymuje +50% obrażeń od Umiejętności Cięcia (w przypadku Umiejętności E.G.O, zamiast tego +100% obrażeń)</u></b></mark></color>",
+      "pl": "w tej walce stosuje następujące efekty na Kurokumo Clan Captain Jun:\n- Maks. HP +75%, usunięcie jednego Progu Przełamania (30%)\n- <color=#ff6000><mark=#ff000040><b><u>otrzymuje +50% obrażeń od Umiejętności Cięcia (w przypadku Umiejętności E.G.O, zamiast tego +100% obrażeń)</u></b></mark></color>",
       "kr_sha256": "61bd5015dd3d8a9f9625e9ef3e7ae0a905fa7accad9082d09de7032821abd33e",
       "en_sha256": "a5e1ba0e5b09ba79dd3e753ed371e6f2647dda6547bccd1c9d9f55d289331d3d",
       "origin": "ai"
     },
     "dataList[id=601305].flavor": {
-      "pl": "„Ciąg reprezentacji, zbudowany w grupowaniu schematów. Przez ten trening można doświadczyć bardzo wiele, więc... powodzenia, Menedżerze. Zwłaszcza Tobie, cóż... powiem, że pasuje to do Ciebie szczególnie dobrze.”\n\n„Gdyby Wieża Syzyfa wciąż stała, zastanawiam się, jaką formę przyjęłaby Twoja wersja systemu?”",
+      "pl": "„Ciąg reprezentacji, zbudowany w grupowaniu schematów. Przez ten trening można doświadczyć bardzo wiele, więc... powodzenia, Kierowniku. Zwłaszcza Tobie, cóż... powiem, że pasuje to do Ciebie szczególnie dobrze.”\n\n„Gdyby Wieża Syzyfa wciąż stała, zastanawiam się, jaką formę przyjęłaby Twoja wersja systemu?”",
       "kr_sha256": "7ea726de4798aa203b2f61185521c04037978ed7c2434366c19d1daf74e95d38",
       "en_sha256": "4487b19b2c8939a18f0984da7ef834e7c297db14b135976392f0004e290b3ef3",
       "origin": "ai"

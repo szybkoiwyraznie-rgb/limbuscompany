@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=RedEyeFirst].name": {
-      "pl": "Czerwone Oko",
+      "pl": "Czerwone Oczy",
       "kr_sha256": "d7daefa36f5ad2057316f51869f8755cb20845245ca706d534c8d0bef70e2283",
       "en_sha256": "e495bbd3606a212f07a64af464afb50ba9ac5bbf404ce8271246e91c90b97074",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=SinkingWhite].desc": {
-      "pl": "- Szczególne Zatonięcie\n- Wartość bazowa: 0, maks.: 15\n- Moc tego efektu to „Żywe Motyle”, a Licznik — „Martwe Motyle”.\n- Przy trafieniu atakujący odzyskuje (Żywe Motyle/4) Poczytalności (min. 1, zaokrąglone w dół).\n- Przy trafieniu, jeśli Poczytalność jest niższa od 0, otrzymuje za każdego Martwego Motyla (Moc Zatonięcia/5) obrażeń Posępnością (maks. obrażeń: 30, zaokrąglone w dół; jednostki bez Poczytalności otrzymują połowę).\n- Na koniec tury Martwe Motyle tego efektu resetują się do 0, po czym zyskuje Zatonięcie równe Żywym Motylom, które stają się Martwymi Motylami.\n- Wartości tego efektu nie można zwiększać efektami zewnętrznymi. Efekty „+ do nadawania Zatonięcia” nadają dodatkowe Zatonięcie zamiast Motyli.\n- Efekt znika, gdy Żywe i Martwe Motyle osiągną 0.",
+      "pl": "- Szczególne Zatonięcie\n- Wartość bazowa: 0, maks.: 15\n- Moc tego efektu to „Żywe Motyle”, a Licznik — „Martwe Motyle”.\n- Przy trafieniu atakujący odzyskuje (Żywe Motyle/4) Poczytalności (min. 1, zaokrąglone w dół).\n- Przy trafieniu, jeśli Poczytalność jest niższa od 0, otrzymuje za każdego Martwego Motyla (Moc Zatonięcia/5) obrażeń Przygnębieniem (maks. obrażeń: 30, zaokrąglone w dół; jednostki bez Poczytalności otrzymują połowę).\n- Na koniec tury Martwe Motyle tego efektu resetują się do 0, po czym zyskuje Zatonięcie równe Żywym Motylom, które stają się Martwymi Motylami.\n- Wartości tego efektu nie można zwiększać efektami zewnętrznymi. Efekty „+ do nadawania Zatonięcia” nadają dodatkowe Zatonięcie zamiast Motyli.\n- Efekt znika, gdy Żywe i Martwe Motyle osiągną 0.",
       "kr_sha256": "b327dc2211e9af07c5a3c814d6041c8feb0236a6591462c173c285dd5001a625",
       "en_sha256": "b0a91e9a5c8e07758f551640fee2034032d6411b161338eb657d1f01fba30df1",
       "origin": "ai"

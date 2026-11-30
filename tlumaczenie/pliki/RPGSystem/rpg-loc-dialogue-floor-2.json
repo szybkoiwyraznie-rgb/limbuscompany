@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[key=D2002].texts[#1].text": {
-      "pl": "Ej... Czy tamte Wypaczenia to wypaczenia?",
+      "pl": "Ej... Czy tamte Zniekształcenia to zniekształcenia?",
       "kr_sha256": "eb40d9ecd80c44da417c0b158c2f7d6bd11613fb55a33a638cd715a36ce7fc60",
       "en_sha256": "e21b9afcb814356ad5e2af9ad2db1747a7f0ed317959583672c9f34ba82caad1",
       "origin": "ai"
@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[key=D2002].texts[#2].text": {
-      "pl": "<Uh... Kinds. Nikt ich <i>nie rozpoznaje</i> jako Wypaczenia, a to miejsce ma dla nich inną nazwę, ale... to są Wypaczenia.>",
+      "pl": "<Uh... Kinds. Nikt ich <i>nie rozpoznaje</i> jako Zniekształcenia, a to miejsce ma dla nich inną nazwę, ale... to są Zniekształcenia.>",
       "kr_sha256": "f3f195bae0a61755fcb408bc7d047d708bfe54e2a1a19949a61cea71608403f9",
       "en_sha256": "c8a1a76d2e8a176b441644c99a92678fdebb14cdfce7fe49a2e0198b4f024cab",
       "origin": "ai"

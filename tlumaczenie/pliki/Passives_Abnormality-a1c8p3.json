@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=113501].desc": {
-      "pl": "przy trafieniu własnym atakiem we wroga nakłada 1 [GazeReplica] (1 raz na Osobowość na turę)\ngdy zostaje zaatakowana przez wroga, nakłada 1 [GazeReplica] atakującemu (1 raz na Osobowość na turę)\nna Początku tury, jeżeli Hong Lu jest na polu bitwy, nakłada 1 [GazeReplica] Hong Lu",
+      "pl": "przy trafieniu własnym atakiem we wroga nakłada 1 [GazeReplica] (1 raz na Tożsamość na turę)\ngdy zostaje zaatakowana przez wroga, nakłada 1 [GazeReplica] atakującemu (1 raz na Tożsamość na turę)\nna Początku tury, jeżeli Hong Lu jest na polu bitwy, nakłada 1 [GazeReplica] Hong Lu",
       "kr_sha256": "a35aa5e3edf41befe2981ae9f9a0707f301156a27acc1765e1f0a5294033f4ae",
       "en_sha256": "b052d9e8747dceba6805a76422a54b4eba5511bb7bb0c66a6aedc758ecc206d3",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=114501].name": {
-      "pl": "The Thumb's Officer, Capo IIII",
+      "pl": "Oficer Kciuka, Capo IIII",
       "kr_sha256": "bebf3e9f057d41d53144582ac7e3f07f8441e966659225247da2e18474c8c21e",
       "en_sha256": "ae7186e775ed74e89917be56301511d23a1acf7f78be8e7ea4ae72cdd4509487",
       "origin": "ai"
@@ -127,19 +127,19 @@
       "origin": "ai"
     },
     "dataList[id=114502].name": {
-      "pl": "Ten Blades of the East",
+      "pl": "Dziesięć Ostrzy Wschodu",
       "kr_sha256": "9646b9f26c12bcf763445fafbccc2191bf97cfc4773530cfea133edf09a86b07",
       "en_sha256": "b3b4638d018967a41144533b0df4d881923af10e02bc0b34002cde80e4217b51",
       "origin": "ai"
     },
     "dataList[id=114503].desc": {
-      "pl": "na Początku tury nakłada 1 [Prey] celowi, który zadał tej jednostce najwięcej obrażeń w poprzedniej turze\n\npo tym, jak Lei Heng zaatakuje cel z [Prey], jeżeli cel:\n- przeszedł w Oszołamienie, wszyscy wrogowie tracą 10 SP i zyskują 1 [ParryingResultDown] w tej i następnej turze (1 raz na turę)\n- został pokonany, uruchamia powyższy efekt dodatkowy raz",
+      "pl": "na Początku tury nakłada 1 [Prey] celowi, który zadał tej jednostce najwięcej obrażeń w poprzedniej turze\n\npo tym, jak Lei Heng zaatakuje cel z [Prey], jeżeli cel:\n- przeszedł w Przełamanie, wszyscy wrogowie tracą 10 SP i zyskują 1 [ParryingResultDown] w tej i następnej turze (1 raz na turę)\n- został pokonany, uruchamia powyższy efekt dodatkowy raz",
       "kr_sha256": "aa7004dd7e3a075f004532d959405e37bb55503d01363b71b613fa0427ae0266",
       "en_sha256": "96248a00103d825c12e8a0f44c08b0202523b50e1a0de552361bb0c1262b4849",
       "origin": "ai"
     },
     "dataList[id=114503].name": {
-      "pl": "Chosen Prey",
+      "pl": "Wybór zwierzyny",
       "kr_sha256": "413218540755005fe4f1944e16a6cc9a7a8780f6c0fb177db58561ccfd8680c1",
       "en_sha256": "e7fd96dd41815ee18d9bb2ce6dc8db7c760f9100d09cb6f19b6dcc5b001a5745",
       "origin": "ai"
@@ -151,55 +151,55 @@
       "origin": "ai"
     },
     "dataList[id=114504].name": {
-      "pl": "Tiantui Star's Blade [天退星刀]",
+      "pl": "Ostrze Gwiazdy Tiantui",
       "kr_sha256": "b2e3ce12cc41a5c5a99981992055c576595d6239c95669d14f115f0f3ca3f168",
       "en_sha256": "1eeaf17b4a395e22220bf2d4c0b798f9d6c4ea67f1c9b187c4981dc49bfcdf64",
       "origin": "ai"
     },
     "dataList[id=114505].desc": {
-      "pl": "na koniec tury, jeżeli HP spadło do 90% lub mniej, albo na koniec 2. tury, ładuje [BulletPropellant] i przybiera nowy wzorzec w następnej turze\n- jeżeli jest w Oszołamieniu, dochodzi do siebie z Oszołamienia",
+      "pl": "na koniec tury, jeżeli HP spadło do 90% lub mniej, albo na koniec 2. tury, ładuje [BulletPropellant] i przybiera nowy wzorzec w następnej turze\n- jeżeli jest w Przełamaniu, dochodzi do siebie z Przełamania",
       "kr_sha256": "3c0f5fe0620a01a09babe5d2ebe40dec49e4e7a6c9c071f0a98f64bd2460e481",
       "en_sha256": "dd65ac61d8141af1b17e29d60b8c196df572a10ba136e725759261d1ecccc817",
       "origin": "ai"
     },
     "dataList[id=114505].name": {
-      "pl": "Tigermark Round Reload",
+      "pl": "Ładowanie tygrysiego pocisku",
       "kr_sha256": "3605648a0ec2b6530724880ebb5d934d36a013611f8439b2f5da8f0e8283a2a8",
       "en_sha256": "47243f08d809250a6357089c60c4b9997bf8869f49a4debd2a9f3bcf634b4ad5",
       "origin": "ai"
     },
     "dataList[id=114506].desc": {
-      "pl": "na koniec tury, jeżeli HP spadło do 80% lub mniej, albo na koniec 4. tury, przybiera nowy wzorzec w następnej turze\n- używa potężnego ataku („Tanglecleaver”), powtarza go co 3. turę. Min. i Maks. Szybkość +10 w turach, w których używa tej Umiejętności\n- na Początku tej tury zyskuje 25 [BattleSense]\n- jeżeli jest w Oszołamieniu, dochodzi do siebie z Oszołamienia",
+      "pl": "na koniec tury, jeżeli HP spadło do 80% lub mniej, albo na koniec 4. tury, przybiera nowy wzorzec w następnej turze\n- używa potężnego ataku („Tanglecleaver”), powtarza go co 3. turę. Min. i Maks. Szybkość +10 w turach, w których używa tej Umiejętności\n- na Początku tej tury zyskuje 25 [BattleSense]\n- jeżeli jest w Przełamaniu, dochodzi do siebie z Przełamania",
       "kr_sha256": "ddd79355289d2056b53a858cb8a106e8acebca946b07c5caaaecd92ebb795f4a",
       "en_sha256": "acc5825ef60fe3cc02e44e4034360a0017b24a2244506c8185f250980efec2c8",
       "origin": "ai"
     },
     "dataList[id=114506].name": {
-      "pl": "Lei Heng [雷橫]",
+      "pl": "Lei Heng",
       "kr_sha256": "cc00a00a1706a0effa66080380bf6a2a19d236e4da14c9b48e1242ec8f2006a7",
       "en_sha256": "a93a06ac397da9cb538f85b3c70deb73bc56f15df290953ad9532d626724996c",
       "origin": "ai"
     },
     "dataList[id=114507].desc": {
-      "pl": "jeżeli na koniec tury HP spadło do 60% lub mniej, albo jeżeli w następnej turze ma po raz drugi w tej walce użyć potężnego ataku („Tanglecleaver”), przybiera nowy wzorzec w następnej turze\n- na Początku tej tury zyskuje 1 [Irritation]\n- na Początku tej tury zyskuje 18 [BulletPropellantSpecial] i natychmiast je ładuje\n· jeżeli zużyje wszystkie [BulletPropellantSpecial], ten efekt zmienia się w [BulletPropellant], a w następnej turze przywołuje 2 jednostki „Stern Soldato of the Thumb”, które dostarczają jej [BulletPropellantSpecial]\n- jeżeli jest w Oszołamieniu, dochodzi do siebie z Oszołamienia",
+      "pl": "jeżeli na koniec tury HP spadło do 60% lub mniej, albo jeżeli w następnej turze ma po raz drugi w tej walce użyć potężnego ataku („Tanglecleaver”), przybiera nowy wzorzec w następnej turze\n- na Początku tej tury zyskuje 1 [Irritation]\n- na Początku tej tury zyskuje 18 [BulletPropellantSpecial] i natychmiast je ładuje\n· jeżeli zużyje wszystkie [BulletPropellantSpecial], ten efekt zmienia się w [BulletPropellant], a w następnej turze przywołuje 2 jednostki „Stern Soldato of the Thumb”, które dostarczają jej [BulletPropellantSpecial]\n- jeżeli jest w Przełamaniu, dochodzi do siebie z Przełamania",
       "kr_sha256": "5b707dba3ef514016c3295c602d45836ef76ab42656cc8b2e36f72ac4b6711b0",
       "en_sha256": "eceb790a49acc6de52bed9d645ab097fdf00f2611444132cbb1b63f48ad39898",
       "origin": "ai"
     },
     "dataList[id=114507].name": {
-      "pl": "Tiantui Star [天退星]",
+      "pl": "Gwiazda Tiantui",
       "kr_sha256": "514e702ffe7f93a730e6f8b6eb080e1e8e7b2dbce7368cdf4a32ab7298d0d99a",
       "en_sha256": "d1c7efebf5a98e3d3aa34b0589eb7d5693958a551702a1ba48f1f9ca87083ee9",
       "origin": "ai"
     },
     "dataList[id=114508].desc": {
-      "pl": "jeżeli na koniec tury HP spadło do 40% lub mniej, albo jeżeli w następnej turze ma po raz trzeci w tej walce użyć potężnego ataku („Tanglecleaver”), przybiera nowy wzorzec w następnej turze\n- potężny atak „Tanglecleaver” zmienia się w „Savage Tigerslayer's Perfected Flurry of Blades”. Min. i Maks. Szybkość +15 w turach, w których używa tej Umiejętności\n- [BattleSense] zmienia się w [RestoredBattleSense]\n- [Irritation] zmienia się w [HugeIrritation]\n- jeżeli jest w Oszołamieniu, dochodzi do siebie z Oszołamienia",
+      "pl": "jeżeli na koniec tury HP spadło do 40% lub mniej, albo jeżeli w następnej turze ma po raz trzeci w tej walce użyć potężnego ataku („Tanglecleaver”), przybiera nowy wzorzec w następnej turze\n- potężny atak „Tanglecleaver” zmienia się w „Savage Tigerslayer's Perfected Flurry of Blades”. Min. i Maks. Szybkość +15 w turach, w których używa tej Umiejętności\n- [BattleSense] zmienia się w [RestoredBattleSense]\n- [Irritation] zmienia się w [HugeIrritation]\n- jeżeli jest w Przełamaniu, dochodzi do siebie z Przełamania",
       "kr_sha256": "440b9b5369d3bda1bd5600c5f9ea9bad182c393017f56621455a01c749e4db55",
       "en_sha256": "7f4bf3f4530c8949e8f0692bdfac96c30c419b71faa68783a45075e2625f1663",
       "origin": "ai"
     },
     "dataList[id=114508].name": {
-      "pl": "Lei Heng, The Pinky's Tiantui Star",
+      "pl": "Lei Heng, Gwiazda Tiantui Małego Palca",
       "kr_sha256": "31ec32d274a1110d591b4bc010c83dfbea8cf7a31b95f1f9448199b16f42f12d",
       "en_sha256": "5635a4379350276fdd23c5a7736dbaed2a56d4d5c8eb101e4ba5dfcc21818d5a",
       "origin": "ai"
@@ -211,7 +211,7 @@
       "origin": "ai"
     },
     "dataList[id=114510].name": {
-      "pl": "Chachihu [揷翅虎]",
+      "pl": "Chachihu",
       "kr_sha256": "d276285af848c7f62abec5873fcd1311d05fa216a295e525dada88d39183ba75",
       "en_sha256": "1e4eb7f246c9a0b9eeb242d2ba47d93a4acd7c56954c3a00d238f004968a621b",
       "origin": "ai"
@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=114512].name": {
-      "pl": "Tiantui Star's Blade - Overheat",
+      "pl": "Ostrze Gwiazdy Tiantui - przegrzanie",
       "kr_sha256": "b1777961f058279d78a8d72bba6e7f134dc46a8750366b89c090f4c40878b661",
       "en_sha256": "4f261ae5aa7be01cd43373a7723371efd04d57850fe15336eb9c1b739670919a",
       "origin": "ai"
@@ -253,7 +253,7 @@
       "origin": "ai"
     },
     "dataList[id=114602].desc": {
-      "pl": "porażka w walce, gdy Hong Lu ginie. wszystkie Umiejętności wskazują Hong Lua jako cel priorytetowy",
+      "pl": "porażka w walce, gdy Hong Lu ginie. wszystkie Umiejętności wskazują Hong Lu jako cel priorytetowy",
       "kr_sha256": "33f66743a855b10f50caeacca308a52cfcbc7a2c8fd19792ef57a25fd80993ca",
       "en_sha256": "89c21206c4e2e4fbe394a6b813539fc94b8f1bf476b35fe3fe15a3407ad3536d",
       "origin": "ai"
@@ -397,7 +397,7 @@
       "origin": "ai"
     },
     "dataList[id=115208].desc": {
-      "pl": "przy 0 HP, Część Korpusu przechodzi w Oszołamienie w następnej turze\nnastępnie zostaje wycięta, a Część Korpusu zyskuje 2 [Vulnerable]",
+      "pl": "przy 0 HP, Część Korpusu przechodzi w Przełamanie w następnej turze\nnastępnie zostaje wycięta, a Część Korpusu zyskuje 2 [Vulnerable]",
       "kr_sha256": "f0e6aea3441e336887b03f3ac3d59b0c7a526fda092c77f81ed004daa1b53048",
       "en_sha256": "7900c5b850d6df13f237b0152def680a0dcc65292ddb56fe240293d3b05c0fc7",
       "origin": "ai"
@@ -511,7 +511,7 @@
       "origin": "ai"
     },
     "dataList[id=117101].name": {
-      "pl": "Savage Tigermark Support",
+      "pl": "Wsparcie dzikim tygrysim pociskiem",
       "kr_sha256": "ecee0bd70d5cf67b139d604b2c455c69991fe2c68ddb4885ea51ca793b3a9d16",
       "en_sha256": "932c682270fe97e59df00a69ea29de658e839d67fd80b40c12670b4469e2b04a",
       "origin": "ai"

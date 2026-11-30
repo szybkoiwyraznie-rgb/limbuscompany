@@ -12,31 +12,31 @@
 
 ## Katalog E.G.O
 
-| Karta                           | Podtytuł                      |
-| ------------------------------- | ----------------------------- |
-| Zaczepiony Harpun               | Podstawowe E.G.O Ishmael      |
-| Różowe Pożądanie                | Wyłączny Sprzęt E.G.O Ishmael |
-| Gwiazda Żarzącego Kwiatu        | Wyłączny Sprzęt E.G.O Ishmael |
-| Capote                          | Wyłączny Sprzęt E.G.O Ishmael |
-| Zaślepiona Obsesja              | Wyłączny Sprzęt E.G.O Ishmael |
-| Uderzenie Skrzydłami            | Wyłączny Sprzęt E.G.O Ishmael |
-| Dni Przeszłe                    | Wyłączny Sprzęt E.G.O Ishmael |
-| Bożonarodzeniowy Koszmar        | Wyłączny Sprzęt E.G.O Ishmael |
-| Stuponoga Śmierć Larwy [蝍蛆殺] | Wyłączny Sprzęt E.G.O Ishmael |
-| Tidal Elegy                     | Wyłączny Sprzęt E.G.O Ishmael |
+| Karta                      | Podtytuł                      |
+| -------------------------- | ----------------------------- |
+| Wbity Harpun               | Podstawowe E.G.O Ishmael      |
+| Różowe Pożądanie           | Wyłączny Sprzęt E.G.O Ishmael |
+| Gwiazda Płomiennego Kwiatu | Wyłączny Sprzęt E.G.O Ishmael |
+| Capote                     | Wyłączny Sprzęt E.G.O Ishmael |
+| Ślepa Obsesja              | Wyłączny Sprzęt E.G.O Ishmael |
+| Trzepot Skrzydeł           | Wyłączny Sprzęt E.G.O Ishmael |
+| Minione Dni                | Wyłączny Sprzęt E.G.O Ishmael |
+| Świąteczny Koszmar         | Wyłączny Sprzęt E.G.O Ishmael |
+| Śmiertelna Stonoga         | Wyłączny Sprzęt E.G.O Ishmael |
+| Elegia Fal                 | Wyłączny Sprzęt E.G.O Ishmael |
 
 ## Karty
 
-### Zaczepiony Harpun
+### Wbity Harpun
 
 *Podstawowe E.G.O Ishmael*
 
-#### Przebudzenie: Zaczepiony Harpun
+#### Przebudzenie: Wbity Harpun
 
-| Ulepszenie | Grzech    | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Hit |         15 |         +4 |      1 |           −4 |    1 |
-|          3 | Posępność | Hit |         19 |         +4 |      1 |           −4 |    1 |
+| Ulepszenie | Grzech        | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Hit |         15 |         +4 |      1 |           −4 |    1 |
+|          3 | Przygnębienie | Hit |         19 |         +4 |      1 |           −4 |    1 |
 
 *Od ulepszenia 1:* Atakuje najdalszy cel (tylko w zwykłych walkach)  
 Moneta 1: [Przy Trafieniu] nakłada 4 [Spętanie] następnej tury  
@@ -100,11 +100,11 @@ Moneta 1: [Przy Trafieniu] nakłada 10 zmniejszenia Poziomu Ataku
 Moneta 1: [Przy Trafieniu] Nakłada 5 Paraliżu  
 Moneta 1: [Przy Trafieniu] nakłada 5 [Spętanie] następnej tury
 
-### Gwiazda Żarzącego Kwiatu
+### Gwiazda Płomiennego Kwiatu
 
 *Wyłączny Sprzęt E.G.O Ishmael*
 
-#### Przebudzenie: Gwiazda Żarzącego Kwiatu
+#### Przebudzenie: Gwiazda Płomiennego Kwiatu
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -117,16 +117,16 @@ Moneta 1: nakłada Podpalenie równe (Rezonansu Gniewu / 2)
 Moneta 1: [Trafienie Awersem] nakłada 3 Podpalenia na 3 losowych wrogów
 
 *Od ulepszenia 3:* Atakuje najdalszy cel (tylko w zwykłych walkach)  
-Moneta 1: [Trafienie Awersem] podnosi Próg Oszołomienia o wartość 40% zadanych obrażeń  
+Moneta 1: [Trafienie Awersem] podnosi Próg Przełamania o wartość 40% zadanych obrażeń  
 Moneta 1: [Przy Trafieniu] nakłada Podpalenie równe Rezonansowi Gniewu  
 Moneta 1: [Trafienie Awersem] nakłada 3 Podpalenia na 3 losowych wrogów
 
 *Od ulepszenia 4:* Atakuje najdalszy cel (tylko w zwykłych walkach)  
-Moneta 1: [Trafienie Awersem] podnosi Próg Oszołomienia o wartość 40% zadanych obrażeń  
+Moneta 1: [Trafienie Awersem] podnosi Próg Przełamania o wartość 40% zadanych obrażeń  
 Moneta 1: [Przy Trafieniu] nakłada Podpalenie równe Rezonansowi Gniewu  
 Moneta 1: [Koniec Ataku Awersem] nakłada 5 Podpalenia na 3 losowych wrogów
 
-#### Erozja: Gwiazda Żarzącego Kwiatu
+#### Erozja: Gwiazda Płomiennego Kwiatu
 
 | Ulepszenie | Grzech | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -143,13 +143,13 @@ Moneta 1: [Przy Trafieniu] nakłada Podpalenie równe Rezonansowi Gniewu na wszy
 Atakuje losowy cel  
 [Przy Użyciu] traci HP równe 10% Maks. HP  
 Moneta 1: [Przy Trafieniu] nakłada Podpalenie równe (Rezonansu Gniewu x 2) na wszystkich jednostek  
-Moneta 1: [Przy Trafieniu] podnosi Próg Oszołomienia o wartość 60% zadanych obrażeń
+Moneta 1: [Przy Trafieniu] podnosi Próg Przełamania o wartość 60% zadanych obrażeń
 
 *Od ulepszenia 4:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
 [Przy Użyciu] traci HP równe 10% Maks. HP  
 Moneta 1: [Koniec Ataku] nakłada Podpalenie równe (Rezonansu Gniewu x 2) na wszystkich jednostek  
-Moneta 1: [Przy Trafieniu] podnosi Próg Oszołomienia o wartość 60% zadanych obrażeń
+Moneta 1: [Przy Trafieniu] podnosi Próg Przełamania o wartość 60% zadanych obrażeń
 
 ### Capote
 
@@ -191,13 +191,13 @@ Atakuje losowy cel
 [Koniec Ataku] następnej tury nakłada 1 Kruchości Gniewu i zwiększenia obrażeń od Gniewu wszystkim jednostkom  
 Moneta 1: [Przy Trafieniu] nakłada 5 Podpalenia  
 Moneta 1: [Przy Trafieniu] zadaje celowi 15 obrażeń SP  
-Moneta 1: [Przy Trafieniu] wyzwala [Wybuch Wstrząsu], po czym zmniejsza Licznik [Wstrząs] o 2; jeżeli [Wybuch Wstrząsu] Oszołomił cel, nakłada +2 Licznika [Podpalenie] na 3 losowych jednostek
+Moneta 1: [Przy Trafieniu] wyzwala [Wybuch Wstrząsu], po czym zmniejsza Licznik [Wstrząs] o 2; jeżeli [Wybuch Wstrząsu] Przełamał cel, nakłada +2 Licznika [Podpalenie] na 3 losowych jednostek
 
-### Zaślepiona Obsesja
+### Ślepa Obsesja
 
 *Wyłączny Sprzęt E.G.O Ishmael*
 
-#### Przebudzenie: Zaślepiona Obsesja
+#### Przebudzenie: Ślepa Obsesja
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -218,7 +218,7 @@ Moneta 1: [Przy Trafieniu] zyskuje +6 Licznika [Ładowanie]
 Moneta 1: [Przy Trafieniu] nakłada 2 Licznika Równowagi na 1 losowego sojusznika  
 Moneta 1: [Koniec Ataku] nakłada 2 [Wzrost Mocy Przebicia] i 2 [Wzrost Obrażeń] na 4 sojuszników z najwyższym SP
 
-#### Erozja: Zaślepiona Obsesja
+#### Erozja: Ślepa Obsesja
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -244,11 +244,11 @@ Moneta 1: [Przy Trafieniu] zyskuje 1 Równowagi i +1 Licznika Równowagi
 Moneta 1: [Przy Trafieniu] nakłada 3 Kruchości Pychy w tej i następnej turze  
 Moneta 1: [Koniec Ataku] nakłada 2 zwiększenia zadawanych obrażeń w tej i następnej turze na 4 sojuszników z najniższym SP
 
-### Uderzenie Skrzydłami
+### Trzepot Skrzydeł
 
 *Wyłączny Sprzęt E.G.O Ishmael*
 
-#### Przebudzenie: Uderzenie Skrzydłami
+#### Przebudzenie: Trzepot Skrzydeł
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -277,7 +277,7 @@ Moneta 2: [Przy Trafieniu] odzyskuje HP równe 8~12% zadanych obrażeń
 Moneta 2: [Przy Trafieniu] nakłada 1 [Wrażliwość na Obżarstwo]  
 Moneta 2: [Przy Trafieniu] nakłada 1~4 [Krwawienie]
 
-#### Erozja: Uderzenie Skrzydłami
+#### Erozja: Trzepot Skrzydeł
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -315,15 +315,15 @@ Moneta 1: [Trafienie Rewersem] odzyskuje HP równe 20% zadanych obrażeń
 Moneta 1: [Trafienie Rewersem] nakłada 3~6 [Krwawienie]  
 Moneta 1: [Przy Zabiciu] następnej tury zyskuje 1 [Wzrost Mocy Ataku] (maks. 3)
 
-### Dni Przeszłe
+### Minione Dni
 
 *Wyłączny Sprzęt E.G.O Ishmael*
 
-#### Przebudzenie: Dni Przeszłe
+#### Przebudzenie: Minione Dni
 
-| Ulepszenie | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Slash |         17 |         +9 |      1 |           +2 |    1 |
+| Ulepszenie | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Slash |         17 |         +9 |      1 |           +2 |    1 |
 
 *Od ulepszenia 1:* [Przed Atakiem] przy najwyższym Rezonansie 4+ Waga Ataku +1  
 [Koniec Ataku] leczy 2 sojuszników z najniższym aktualnym procentem HP o (5 + (Siła [Zatonięcie] głównego celu ataku + Licznik [Zatonięcie] głównego celu ataku) / 3)% Maks. HP (maks. 15% leczenia)  
@@ -332,93 +332,93 @@ Moneta 1: [Przy Trafieniu] nakłada 1 [Klątwa]
 Moneta 1: [Przy Trafieniu] nakłada 2 [Nieproszony Gość]
 
 *Od ulepszenia 3:* [Przed Atakiem] przy najwyższym Rezonansie 4+ Waga Ataku +1  
-- jeżeli ten Rezonans był Rezonansem Posępności, Waga Ataku +1  
+- jeżeli ten Rezonans był Rezonansem Przygnębienia, Waga Ataku +1  
 [Koniec Ataku] leczy 2 sojuszników z najniższym aktualnym procentem HP o (10 + (Siła [Zatonięcie] głównego celu ataku + Licznik [Zatonięcie] głównego celu ataku) / 3)% Maks. HP (maks. 15% leczenia)  
 Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Zatonięcie] celu o 2  
 Moneta 1: [Przy Trafieniu] nakłada 1 [Klątwa]  
-Moneta 1: [Przy Trafieniu] przy Rezonansie Posępności 4+ nakłada 1 [Wrażliwość na Posępność]  
+Moneta 1: [Przy Trafieniu] przy Rezonansie Przygnębienia 4+ nakłada 1 [Wrażliwość na Przygnębienie]  
 Moneta 1: [Przy Trafieniu] nakłada 2 [Nieproszony Gość]
 
 *Od ulepszenia 4:* [Przed Atakiem] przy najwyższym Rezonansie 4+ Waga Ataku +1  
-- jeżeli ten Rezonans był Rezonansem Posępności, Waga Ataku +1  
+- jeżeli ten Rezonans był Rezonansem Przygnębienia, Waga Ataku +1  
 [Koniec Ataku] leczy 2 sojuszników z najniższym aktualnym procentem HP o (10 + (Siła [Zatonięcie] głównego celu ataku + Licznik [Zatonięcie] głównego celu ataku) / 3)% Maks. HP (maks. 20% leczenia)  
-- jeżeli najwyższy Rezonans był Rezonansem Posępności 4+, leczenie rośnie o 10% Maks. HP  
+- jeżeli najwyższy Rezonans był Rezonansem Przygnębienia 4+, leczenie rośnie o 10% Maks. HP  
 Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Zatonięcie] o 3  
 Moneta 1: [Przy Trafieniu] nakłada 2 [Klątwa]  
-Moneta 1: [Przy Trafieniu] przy Rezonansie Posępności 4+ nakłada 1 [Wrażliwość na Posępność]  
+Moneta 1: [Przy Trafieniu] przy Rezonansie Przygnębienia 4+ nakłada 1 [Wrażliwość na Przygnębienie]  
 Moneta 1: [Przy Trafieniu] nakłada 2 [Nieproszony Gość]
 
-#### Erozja: Dni Przeszłe
+#### Erozja: Minione Dni
 
-| Ulepszenie | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Slash |         28 |        −10 |      1 |           −3 |    3 |
+| Ulepszenie | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Slash |         28 |        −10 |      1 |           −3 |    3 |
 
 *Od ulepszenia 1:* [Bez Rozróżnienia]  
 Priorytet ataku: cel z najwyższą wartością [Zatonięcie]  
-[Przed Atakiem] traci HP równe 10% Maks. HP (ten efekt nie powoduje Oszołomienia)  
+[Przed Atakiem] traci HP równe 10% Maks. HP (ten efekt nie powoduje Przełamania)  
 [Koniec Ataku] leczy 3 innych sojuszników z najniższym aktualnym procentem HP o (5 + (Siła [Zatonięcie] głównego celu ataku + Licznik [Zatonięcie] głównego celu ataku) / 3)% Maks. HP (maks. 10% leczenia)  
 - przy najwyższym Rezonansie 4+ liczba leczonych sojuszników +1  
 Moneta 1: [Przy Trafieniu] Nakłada +2 Licznika [Zatonięcie]  
 Moneta 1: [Przy Trafieniu] nakłada 1 [Klątwa]  
-Moneta 1: [Przy Trafieniu] przy Rezonansie Posępności 3+ nakłada 1 [Wrażliwość na Posępność]  
+Moneta 1: [Przy Trafieniu] przy Rezonansie Przygnębienia 3+ nakłada 1 [Wrażliwość na Przygnębienie]  
 Moneta 1: [Przy Trafieniu] nakłada 2 [Nieproszony Gość]
 
 *Od ulepszenia 3:* [Bez Rozróżnienia]  
 Priorytet ataku: cel z najwyższą wartością [Zatonięcie]  
-[Przed Atakiem] traci HP równe 10% Maks. HP (ten efekt nie powoduje Oszołomienia)  
+[Przed Atakiem] traci HP równe 10% Maks. HP (ten efekt nie powoduje Przełamania)  
 [Koniec Ataku] leczy 3 innych sojuszników z najniższym aktualnym procentem HP o (10 + (Siła [Zatonięcie] głównego celu ataku + Licznik [Zatonięcie] głównego celu ataku) / 3)% Maks. HP (maks. 15% leczenia)  
 - przy najwyższym Rezonansie 4+ liczba leczonych sojuszników +1  
 Moneta 1: [Przy Trafieniu] Nakłada +2 Licznika [Zatonięcie]  
 Moneta 1: [Przy Trafieniu] nakłada 2 [Klątwa]  
-Moneta 1: [Przy Trafieniu] przy Rezonansie Posępności 3+ nakłada 1 [Wrażliwość na Posępność]  
+Moneta 1: [Przy Trafieniu] przy Rezonansie Przygnębienia 3+ nakłada 1 [Wrażliwość na Przygnębienie]  
 Moneta 1: [Przy Trafieniu] nakłada 2 [Nieproszony Gość]  
 Moneta 1: [Przy Trafieniu] Nakłada w następnej turze 2 [Echa Rezydencji]
 
 *Od ulepszenia 4:* [Bez Rozróżnienia]  
 Priorytet ataku: cel z najwyższą wartością [Zatonięcie]  
-[Przed Atakiem] traci HP równe 10% Maks. HP (ten efekt nie powoduje Oszołomienia)  
+[Przed Atakiem] traci HP równe 10% Maks. HP (ten efekt nie powoduje Przełamania)  
 [Koniec Ataku] leczy 3 innych sojuszników z najniższym aktualnym procentem HP o (10 + (Siła [Zatonięcie] głównego celu ataku + Licznik [Zatonięcie] głównego celu ataku) / 3)% Maks. HP (maks. 15% leczenia)  
 - przy najwyższym Rezonansie 4+ liczba leczonych sojuszników +1  
-- jeżeli ten Rezonans był Rezonansem Posępności, leczenie rośnie dodatkowo o 5% Maks. HP  
+- jeżeli ten Rezonans był Rezonansem Przygnębienia, leczenie rośnie dodatkowo o 5% Maks. HP  
 Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Zatonięcie] o 3  
 Moneta 1: [Przy Trafieniu] nakłada 2 [Klątwa]  
-Moneta 1: [Przy Trafieniu] za każde 3 Rezonansu Posępności nakłada 1 [Wrażliwość na Posępność] (maks. 2)  
+Moneta 1: [Przy Trafieniu] za każde 3 Rezonansu Przygnębienia nakłada 1 [Wrażliwość na Przygnębienie] (maks. 2)  
 Moneta 1: [Przy Trafieniu] nakłada 2 [Nieproszony Gość]  
 Moneta 1: [Przy Trafieniu] Nakłada w następnej turze 2 [Echa Rezydencji]
 
-### Bożonarodzeniowy Koszmar
+### Świąteczny Koszmar
 
 *Wyłączny Sprzęt E.G.O Ishmael*
 
-#### Przebudzenie: Bożonarodzeniowy Koszmar
+#### Przebudzenie: Świąteczny Koszmar
 
 | Ulepszenie | Grzech   | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Lenistwo | Hit |         12 |         +5 |      2 |           +1 |    3 |
 
 *Od ulepszenia 1:* [Przed Atakiem] zyskuje (najwyższy Rezonans + 5) Licznika [Wstrząs] (maks. 10)  
-[Koniec Ataku] jeżeli wśród celów ataku są jednostki Oszołomione, z Niskim Moral lub w Panice, odzyskuje 10 SP  
+[Koniec Ataku] jeżeli wśród celów ataku są jednostki Przełamane, z Niskim Moral lub w Panice, odzyskuje 10 SP  
 Moneta 1: [Przy Trafieniu] nakłada +5 Licznika [Wstrząs]  
 Moneta 2: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1
 
 *Od ulepszenia 3:* jeżeli SP celu jest niższy niż 0, zadaje +1% obrażeń za każdy 1 punktu SP poniżej 0 (maks. 45%)  
 [Przed Atakiem] zyskuje (najwyższy Rezonans + 5) Licznika [Wstrząs] (maks. 10)  
-[Koniec Ataku] jeżeli wśród celów ataku są jednostki Oszołomione, z Niskim Moral lub w Panice, odzyskuje 10 SP  
+[Koniec Ataku] jeżeli wśród celów ataku są jednostki Przełamane, z Niskim Moral lub w Panice, odzyskuje 10 SP  
 Moneta 1: [Przy Trafieniu] nakłada +5 Licznika [Wstrząs]  
-Moneta 1: [Przy Trafieniu] jeżeli cel nie jest Oszołomiony, z Niskim Moral ani w Panice, nakłada 5 [Zatonięcie]  
-Moneta 1: [Przy Trafieniu] jeżeli cel nie jest Oszołomiony, z Niskim Moral ani w Panice, wyzwala [Wybuch Wstrząsu], po czym zmniejsza Licznik [Wstrząs] celu o 2  
+Moneta 1: [Przy Trafieniu] jeżeli cel nie jest Przełamany, z Niskim Moral ani w Panice, nakłada 5 [Zatonięcie]  
+Moneta 1: [Przy Trafieniu] jeżeli cel nie jest Przełamany, z Niskim Moral ani w Panice, wyzwala [Wybuch Wstrząsu], po czym zmniejsza Licznik [Wstrząs] celu o 2  
 Moneta 2: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1
 
 *Od ulepszenia 4:* jeżeli SP celu jest niższy niż 0, zadaje +1% obrażeń za każdy 1 punktu SP poniżej 0 (maks. 45%)  
 [Przed Atakiem] zyskuje (najwyższy Rezonans + 5) Licznika [Wstrząs] (maks. 10)  
-[Koniec Ataku] jeżeli wśród celów ataku są jednostki Oszołomione, z Niskim Moral lub w Panice, odzyskuje 10 SP  
+[Koniec Ataku] jeżeli wśród celów ataku są jednostki Przełamane, z Niskim Moral lub w Panice, odzyskuje 10 SP  
 Moneta 1: [Przy Trafieniu] nakłada +5 Licznika [Wstrząs]  
-Moneta 1: [Przy Trafieniu] jeżeli cel nie jest Oszołomiony, z Niskim Moral ani w Panice, nakłada 5 [Zatonięcie]  
-Moneta 1: [Przy Trafieniu] jeżeli cel nie jest Oszołomiony, z Niskim Moral ani w Panice, wyzwala [Wybuch Wstrząsu] 2 razy. po czym zmniejsza Licznik [Wstrząs] celu o 2  
+Moneta 1: [Przy Trafieniu] jeżeli cel nie jest Przełamany, z Niskim Moral ani w Panice, nakłada 5 [Zatonięcie]  
+Moneta 1: [Przy Trafieniu] jeżeli cel nie jest Przełamany, z Niskim Moral ani w Panice, wyzwala [Wybuch Wstrząsu] 2 razy. po czym zmniejsza Licznik [Wstrząs] celu o 2  
 Moneta 2: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1
 
-#### Erozja: Bożonarodzeniowy Koszmar
+#### Erozja: Świąteczny Koszmar
 
 | Ulepszenie | Grzech   | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -434,141 +434,141 @@ Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstr
 
 *Od ulepszenia 3:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
-jeżeli główny cel ataku jest Oszołomiony, z Niskim Moral lub w Panice, Moc Bazowa +1  
+jeżeli główny cel ataku jest Przełamany, z Niskim Moral lub w Panice, Moc Bazowa +1  
 [Przed Atakiem] zyskuje (najwyższy Rezonans + 5) Licznika [Wstrząs] (maks. 10)  
 [Przed Atakiem] odzyskuje 10 HP  
-[Koniec Ataku] odzyskuje 5 SP za każdego 1 wroga Oszołomionego, z Niskim Moral lub w Panice  
+[Koniec Ataku] odzyskuje 5 SP za każdego 1 wroga Przełamanego, z Niskim Moral lub w Panice  
 Moneta 1: [Przy Trafieniu] nakłada +5 Licznika [Wstrząs]  
-Moneta 1: [Przy Trafieniu] jeżeli cel nie jest Oszołomiony, z Niskim Moral ani w Panice, nakłada 5 [Zatonięcie] i +2 Licznika [Zatonięcie]  
+Moneta 1: [Przy Trafieniu] jeżeli cel nie jest Przełamany, z Niskim Moral ani w Panice, nakłada 5 [Zatonięcie] i +2 Licznika [Zatonięcie]  
 Moneta 2: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1  
-Moneta 3: [Przy Trafieniu] jeżeli cel nie jest Oszołomiony, z Niskim Moral ani w Panice, wyzwala [Wybuch Wstrząsu], po czym zmniejsza Licznik [Wstrząs] celu o 1  
+Moneta 3: [Przy Trafieniu] jeżeli cel nie jest Przełamany, z Niskim Moral ani w Panice, wyzwala [Wybuch Wstrząsu], po czym zmniejsza Licznik [Wstrząs] celu o 1  
 Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1
 
 *Od ulepszenia 4:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
-jeżeli główny cel ataku jest Oszołomiony, z Niskim Moral lub w Panice, Moc Bazowa +2  
+jeżeli główny cel ataku jest Przełamany, z Niskim Moral lub w Panice, Moc Bazowa +2  
 [Przed Atakiem] zyskuje (najwyższy Rezonans + 5) Licznika [Wstrząs] (maks. 10)  
 [Przed Atakiem] odzyskuje 10 HP  
-[Koniec Ataku] odzyskuje 5 SP za każdego 1 wroga Oszołomionego, z Niskim Moral lub w Panice  
+[Koniec Ataku] odzyskuje 5 SP za każdego 1 wroga Przełamanego, z Niskim Moral lub w Panice  
 Moneta 1: [Przy Trafieniu] nakłada +5 Licznika [Wstrząs]  
-Moneta 1: [Przy Trafieniu] jeżeli cel nie jest Oszołomiony, z Niskim Moral ani w Panice, nakłada 5 [Zatonięcie] i +2 Licznika [Zatonięcie]  
-Moneta 2: [Przy Trafieniu] jeżeli cel nie jest Oszołomiony, z Niskim Moral ani w Panice, wyzwala [Wybuch Wstrząsu], po czym zmniejsza Licznik [Wstrząs] celu o 1  
+Moneta 1: [Przy Trafieniu] jeżeli cel nie jest Przełamany, z Niskim Moral ani w Panice, nakłada 5 [Zatonięcie] i +2 Licznika [Zatonięcie]  
+Moneta 2: [Przy Trafieniu] jeżeli cel nie jest Przełamany, z Niskim Moral ani w Panice, wyzwala [Wybuch Wstrząsu], po czym zmniejsza Licznik [Wstrząs] celu o 1  
 Moneta 2: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1  
-Moneta 3: [Przy Trafieniu] jeżeli cel nie jest Oszołomiony, z Niskim Moral ani w Panice, wyzwala [Wybuch Wstrząsu], po czym zmniejsza Licznik [Wstrząs] celu o 1  
+Moneta 3: [Przy Trafieniu] jeżeli cel nie jest Przełamany, z Niskim Moral ani w Panice, wyzwala [Wybuch Wstrząsu], po czym zmniejsza Licznik [Wstrząs] celu o 1  
 Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1
 
-### Stuponoga Śmierć Larwy [蝍蛆殺]
+### Śmiertelna Stonoga
 
 *Wyłączny Sprzęt E.G.O Ishmael*
 
-#### Przebudzenie: Stuponoga Śmierć Larwy [蝍蛆殺]
+#### Przebudzenie: Śmiertelna Stonoga
 
-| Ulepszenie | Grzech    | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Hit |         10 |         +5 |      2 |           +2 |    3 |
+| Ulepszenie | Grzech        | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Hit |         10 |         +5 |      2 |           +2 |    3 |
 
 *Od ulepszenia 1:* [Koniec Ataku] nakłada [Trucizna Skolopendry] równe sumie LICZBY RODZAJÓW negatywnych efektów tej jednostki i głównego celu (maks. 5)  
 Moneta 1: [Przy Trafieniu] Nakłada 1 [Zatonięcie]  
 Moneta 2: [Przy Trafieniu] Nakłada 1 [Rozdarcie]  
-Moneta 2: [Przy Trafieniu] przy Rezonansie Obżarstwa lub Posępności 4+ nakłada [Trucizna Skolopendry] równe wartości tego Rezonansu (maks. 4)
+Moneta 2: [Przy Trafieniu] przy Rezonansie Obżarstwa lub Przygnębienia 4+ nakłada [Trucizna Skolopendry] równe wartości tego Rezonansu (maks. 4)
 
 *Od ulepszenia 3:* [Koniec Ataku] nakłada [Trucizna Skolopendry] równe sumie LICZBY RODZAJÓW negatywnych efektów tej jednostki i głównego celu (maks. 8)  
 Moneta 1: [Przy Trafieniu] Nakłada 1 [Zatonięcie]  
 Moneta 2: [Przy Trafieniu] Nakłada 1 [Rozdarcie]  
-Moneta 2: [Przy Trafieniu] przy Rezonansie Obżarstwa lub Posępności 4+ nakłada [Trucizna Skolopendry] równe wartości tego Rezonansu (maks. 4)
+Moneta 2: [Przy Trafieniu] przy Rezonansie Obżarstwa lub Przygnębienia 4+ nakłada [Trucizna Skolopendry] równe wartości tego Rezonansu (maks. 4)
 
 *Od ulepszenia 4:* [Koniec Ataku] nakłada [Trucizna Skolopendry] równe sumie LICZBY RODZAJÓW negatywnych efektów tej jednostki i głównego celu (maks. 10)  
 Moneta 1: [Przy Trafieniu] Nakłada 2 [Zatonięcie]  
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Rozdarcie]  
-Moneta 2: [Przy Trafieniu] przy Rezonansie Obżarstwa lub Posępności 4+ nakłada [Trucizna Skolopendry] równe wartości tego Rezonansu (maks. 5)
+Moneta 2: [Przy Trafieniu] przy Rezonansie Obżarstwa lub Przygnębienia 4+ nakłada [Trucizna Skolopendry] równe wartości tego Rezonansu (maks. 5)
 
-#### Erozja: Stuponoga Śmierć Larwy [蝍蛆殺]
+#### Erozja: Śmiertelna Stonoga
 
-| Ulepszenie | Grzech    | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Hit |         16 |         −7 |      2 |           +3 |    3 |
+| Ulepszenie | Grzech        | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Hit |         16 |         −7 |      2 |           +3 |    3 |
 
 *Od ulepszenia 1:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
 [Koniec Ataku] nakłada [Trucizna Skolopendry] równe sumie LICZBY RODZAJÓW negatywnych efektów tej jednostki i głównego celu (maks. 8)  
 Moneta 1: [Przy Trafieniu] Nakłada 2 [Zatonięcie]  
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Rozdarcie]  
-Moneta 2: [Przy Trafieniu] przy Rezonansie Obżarstwa lub Posępności 4+ nakłada [Trucizna Skolopendry] równe wartości tego Rezonansu (maks. 4)
+Moneta 2: [Przy Trafieniu] przy Rezonansie Obżarstwa lub Przygnębienia 4+ nakłada [Trucizna Skolopendry] równe wartości tego Rezonansu (maks. 4)
 
 *Od ulepszenia 3:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
 [Koniec Ataku] nakłada [Trucizna Skolopendry] równe sumie LICZBY RODZAJÓW negatywnych efektów tej jednostki i głównego celu (maks. 10)  
 Moneta 1: [Przy Trafieniu] Nakłada 2 [Zatonięcie]  
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Rozdarcie]  
-Moneta 2: [Przy Trafieniu] przy Rezonansie Obżarstwa lub Posępności 4+ nakłada [Trucizna Skolopendry] równe wartości tego Rezonansu (maks. 4)
+Moneta 2: [Przy Trafieniu] przy Rezonansie Obżarstwa lub Przygnębienia 4+ nakłada [Trucizna Skolopendry] równe wartości tego Rezonansu (maks. 4)
 
 *Od ulepszenia 4:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
 [Koniec Ataku] nakłada [Trucizna Skolopendry] równe sumie LICZBY RODZAJÓW negatywnych efektów tej jednostki i głównego celu (maks. 10)  
 Moneta 1: [Przy Trafieniu] Nakłada 2 [Zatonięcie]  
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Rozdarcie]  
-Moneta 2: [Przy Trafieniu] przy Rezonansie Obżarstwa lub Posępności 4+ nakłada [Trucizna Skolopendry] równe wartości tego Rezonansu (maks. 5)
+Moneta 2: [Przy Trafieniu] przy Rezonansie Obżarstwa lub Przygnębienia 4+ nakłada [Trucizna Skolopendry] równe wartości tego Rezonansu (maks. 5)
 
-### Tidal Elegy
+### Elegia Fal
 
 *Wyłączny Sprzęt E.G.O Ishmael*
 
-#### Przebudzenie: Tidal Elegy
+#### Przebudzenie: Elegia Fal
 
-| Ulepszenie | Grzech    | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Hit |          8 |         +4 |      3 |           +3 |    3 |
+| Ulepszenie | Grzech        | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Hit |          8 |         +4 |      3 |           +3 |    3 |
 
 *Od ulepszenia 1:* jeżeli liczba celów ataku wynosi 1, Moc Monety +2, +100% obrażeń (w walkach skupionych ocenia się względem Rdzenia)  
 [Przy Użyciu] jeżeli główny cel ma [Zatonięcie] 4+, Moc Walce +1  
-[Przed Atakiem] jeżeli Odporność na Posępność głównego celu przekracza 1, zadaje +2% obrażeń za każde 0.1 nadwyżki (maks. 10%)  
-[Przed Atakiem] przy Rezonansie Posępności 2+ zadaje +5% obrażeń za każdy 1 Rezonansu Posępności (maks. 20%)  
-[Koniec Ataku] jeżeli zginął co najmniej 1 cel ataku, zadaje (Siła [Zatonięcie] każdego celu / 2) obrażeń od Posępności 2 losowym wrogom (maks. 15; priorytet celom ataku z najwyższą Siłą [Zatonięcie])  
+[Przed Atakiem] jeżeli Odporność na Przygnębienie głównego celu przekracza 1, zadaje +2% obrażeń za każde 0.1 nadwyżki (maks. 10%)  
+[Przed Atakiem] przy Rezonansie Przygnębienia 2+ zadaje +5% obrażeń za każdy 1 Rezonansu Przygnębienia (maks. 20%)  
+[Koniec Ataku] jeżeli zginął co najmniej 1 cel ataku, zadaje (Siła [Zatonięcie] każdego celu / 2) obrażeń od Przygnębienia 2 losowym wrogom (maks. 15; priorytet celom ataku z najwyższą Siłą [Zatonięcie])  
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 1: [Przy Trafieniu] Nakłada 1 [Zatonięcie]  
 Moneta 1: [Przy Trafieniu] Nakłada 1 [Wstrząs]  
 Moneta 2: [Moneta Niezniszczalna]  
 Moneta 2: [Trafienie bez Pęknięcia] nakłada 1 [Spętanie] następnej tury  
 Moneta 3: [Moneta Niezniszczalna]  
-Moneta 3: [Przy Trafieniu] jeżeli wśród celów ataku są jednostki Oszołomione, ze Zniszczoną Częścią lub pokonane, nakłada 2 [Zatonięcie] na 1 losowego wroga, który nie jest celem ataku (1 raz na turę; w walkach skupionych każda Część liczy się jako 1 cel)  
+Moneta 3: [Przy Trafieniu] jeżeli wśród celów ataku są jednostki Przełamane, ze Zniszczoną Częścią lub pokonane, nakłada 2 [Zatonięcie] na 1 losowego wroga, który nie jest celem ataku (1 raz na turę; w walkach skupionych każda Część liczy się jako 1 cel)  
 Moneta 3: - jeżeli celów ataku jest tylko 1, zamiast tego dotyczy 3 celów  
 Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1
 
 *Od ulepszenia 3:* jeżeli liczba celów ataku wynosi 1, Moc Monety +2, +100% obrażeń (w walkach skupionych ocenia się względem Rdzenia)  
 [Przy Użyciu] jeżeli główny cel ma [Zatonięcie] 4+, Moc Walce +1  
-[Przed Atakiem] jeżeli Odporność na Posępność głównego celu przekracza 1, zadaje +3% obrażeń za każde 0.1 nadwyżki (maks. 15%)  
-[Przed Atakiem] przy Rezonansie Posępności 2+ zadaje +8% obrażeń za każdy 1 Rezonansu Posępności (maks. 32%)  
-[Koniec Ataku] jeżeli zginął co najmniej 1 cel ataku, zadaje (Siła [Zatonięcie] każdego celu / 2) obrażeń od Posępności 2 losowym wrogom (maks. 15; priorytet celom ataku z najwyższą Siłą [Zatonięcie])  
+[Przed Atakiem] jeżeli Odporność na Przygnębienie głównego celu przekracza 1, zadaje +3% obrażeń za każde 0.1 nadwyżki (maks. 15%)  
+[Przed Atakiem] przy Rezonansie Przygnębienia 2+ zadaje +8% obrażeń za każdy 1 Rezonansu Przygnębienia (maks. 32%)  
+[Koniec Ataku] jeżeli zginął co najmniej 1 cel ataku, zadaje (Siła [Zatonięcie] każdego celu / 2) obrażeń od Przygnębienia 2 losowym wrogom (maks. 15; priorytet celom ataku z najwyższą Siłą [Zatonięcie])  
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 1: [Przy Trafieniu] Nakłada 2 [Zatonięcie]  
 Moneta 1: [Przy Trafieniu] Nakłada 2 [Wstrząs]  
 Moneta 2: [Moneta Niezniszczalna]  
 Moneta 2: [Trafienie bez Pęknięcia] nakłada 1 [Spętanie] następnej tury  
 Moneta 3: [Moneta Niezniszczalna]  
-Moneta 3: [Przy Trafieniu] jeżeli wśród celów ataku są jednostki Oszołomione, ze Zniszczoną Częścią lub pokonane, nakłada 2 [Zatonięcie] na 1 losowego wroga, który nie jest celem ataku (1 raz na turę; w walkach skupionych każda Część liczy się jako 1 cel)  
+Moneta 3: [Przy Trafieniu] jeżeli wśród celów ataku są jednostki Przełamane, ze Zniszczoną Częścią lub pokonane, nakłada 2 [Zatonięcie] na 1 losowego wroga, który nie jest celem ataku (1 raz na turę; w walkach skupionych każda Część liczy się jako 1 cel)  
 Moneta 3: - jeżeli celów ataku jest tylko 1, zamiast tego dotyczy 3 celów  
 Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1
 
 *Od ulepszenia 4:* jeżeli liczba celów ataku wynosi 1, Moc Monety +2, +100% obrażeń (w walkach skupionych ocenia się względem Rdzenia)  
 [Przy Użyciu] Moc Walce +1 za każde 4 [Zatonięcie] głównego celu (maks. 2)  
-[Przed Atakiem] jeżeli Odporność na Posępność głównego celu przekracza 1, zadaje +5% obrażeń za każde 0.1 nadwyżki (maks. 20%)  
-[Przed Atakiem] przy Rezonansie Posępności 2+ zadaje +10% obrażeń za każdy 1 Rezonansu Posępności (maks. 40%)  
-[Koniec Ataku] jeżeli zginął co najmniej 1 cel ataku, zadaje (Siła [Zatonięcie] każdego celu / 2) obrażeń od Posępności 2 losowym wrogom (maks. 15; priorytet celom ataku z najwyższą Siłą [Zatonięcie])  
+[Przed Atakiem] jeżeli Odporność na Przygnębienie głównego celu przekracza 1, zadaje +5% obrażeń za każde 0.1 nadwyżki (maks. 20%)  
+[Przed Atakiem] przy Rezonansie Przygnębienia 2+ zadaje +10% obrażeń za każdy 1 Rezonansu Przygnębienia (maks. 40%)  
+[Koniec Ataku] jeżeli zginął co najmniej 1 cel ataku, zadaje (Siła [Zatonięcie] każdego celu / 2) obrażeń od Przygnębienia 2 losowym wrogom (maks. 15; priorytet celom ataku z najwyższą Siłą [Zatonięcie])  
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 1: [Przy Trafieniu] Nakłada 3 [Zatonięcie]  
 Moneta 1: [Przy Trafieniu] Nakłada 3 [Wstrząs]  
 Moneta 2: [Moneta Niezniszczalna]  
 Moneta 2: [Trafienie bez Pęknięcia] nakłada 2 [Spętanie] następnej tury  
 Moneta 3: [Moneta Niezniszczalna]  
-Moneta 3: [Przy Trafieniu] jeżeli wśród celów ataku są jednostki Oszołomione, ze Zniszczoną Częścią lub pokonane, nakłada 2 [Zatonięcie] na 1 losowego wroga, który nie jest celem ataku (1 raz na turę; w walkach skupionych każda Część liczy się jako 1 cel)  
+Moneta 3: [Przy Trafieniu] jeżeli wśród celów ataku są jednostki Przełamane, ze Zniszczoną Częścią lub pokonane, nakłada 2 [Zatonięcie] na 1 losowego wroga, który nie jest celem ataku (1 raz na turę; w walkach skupionych każda Część liczy się jako 1 cel)  
 Moneta 3: - jeżeli celów ataku jest tylko 1, zamiast tego dotyczy 3 celów  
 Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1
 
-#### Erozja: Tidal Elegy
+#### Erozja: Elegia Fal
 
-| Ulepszenie | Grzech    | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Hit |         13 |         −3 |      4 |           +5 |    3 |
+| Ulepszenie | Grzech        | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Hit |         13 |         −3 |      4 |           +5 |    3 |
 
 *Od ulepszenia 1:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
@@ -590,27 +590,27 @@ Atakuje losowy cel
 - Waga Ataku +1 (maks. 2)  
 - +15% obrażeń (maks. 30%)  
 [Koniec Ataku] następnej tury nakłada 1 [Wzrost Obrażeń Uderzenia] na (liczba najwyższego Rezonansu) losowych sojuszników (wliczając tę jednostkę, maks. 4 sojuszników, 1 raz na turę)  
-- jeżeli ten Rezonans był Rezonansem Posępności lub Rezonansem Absolutnym, dodatkowo nakłada 1 [Wzrost Obrażeń Posępności]  
+- jeżeli ten Rezonans był Rezonansem Przygnębienia lub Rezonansem Absolutnym, dodatkowo nakłada 1 [Wzrost Obrażeń Przygnębienia]  
 Moneta 1: [Przy Trafieniu] Nakłada 1 [Zatonięcie]  
 Moneta 2: [Przy Trafieniu] Nakłada 1 [Zatonięcie]  
 Moneta 3: [Przy Trafieniu] Nakłada 1 [Wstrząs]  
 Moneta 4: [Przy Trafieniu] Nakłada 1 [Wstrząs]  
-Moneta 4: [Przy Trafieniu] jeżeli wśród celów ataku są jednostki Oszołomione, ze Zniszczoną Częścią lub pokonane, następnej tury nakłada 1 [Wrażliwość na Posępność] na 1 losowego wroga, który nie jest celem ataku (1 raz na turę; w walkach skupionych każda Część liczy się jako 1 cel)  
+Moneta 4: [Przy Trafieniu] jeżeli wśród celów ataku są jednostki Przełamane, ze Zniszczoną Częścią lub pokonane, następnej tury nakłada 1 [Wrażliwość na Przygnębienie] na 1 losowego wroga, który nie jest celem ataku (1 raz na turę; w walkach skupionych każda Część liczy się jako 1 cel)  
 Moneta 4: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1
 
 *Od ulepszenia 4:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
 [Przy Użyciu] Moc Walce +1 za każde 5 [Zatonięcie] głównego celu (maks. 3)  
-[Przed Atakiem] zyskuje poniższe efekty za każde 3 najwyższego Rezonansu (przy Rezonansie Posępności wymagana wartość Rezonansu zmniejsza się do 2)  
+[Przed Atakiem] zyskuje poniższe efekty za każde 3 najwyższego Rezonansu (przy Rezonansie Przygnębienia wymagana wartość Rezonansu zmniejsza się do 2)  
 - Waga Ataku +1 (maks. 2)  
 - +15% obrażeń (maks. 30%)  
 [Koniec Ataku] następnej tury nakłada 1 [Wzrost Obrażeń Uderzenia] na (liczba najwyższego Rezonansu) losowych sojuszników (wliczając tę jednostkę, maks. 4 sojuszników, 1 raz na turę)  
-- jeżeli ten Rezonans był Rezonansem Posępności lub Rezonansem Absolutnym, dodatkowo nakłada 1 [Wzrost Obrażeń Posępności]  
+- jeżeli ten Rezonans był Rezonansem Przygnębienia lub Rezonansem Absolutnym, dodatkowo nakłada 1 [Wzrost Obrażeń Przygnębienia]  
 Moneta 1: [Przy Trafieniu] Nakłada 1 [Zatonięcie]  
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Zatonięcie]  
 Moneta 3: [Przy Trafieniu] Nakłada 1 [Wstrząs]  
 Moneta 4: [Przy Trafieniu] Nakłada 2 [Wstrząs]  
-Moneta 4: [Przy Trafieniu] jeżeli wśród celów ataku są jednostki Oszołomione, ze Zniszczoną Częścią lub pokonane, następnej tury nakłada 1 [Wrażliwość na Posępność] na 1 losowego wroga, który nie jest celem ataku (1 raz na turę; w walkach skupionych każda Część liczy się jako 1 cel)  
+Moneta 4: [Przy Trafieniu] jeżeli wśród celów ataku są jednostki Przełamane, ze Zniszczoną Częścią lub pokonane, następnej tury nakłada 1 [Wrażliwość na Przygnębienie] na 1 losowego wroga, który nie jest celem ataku (1 raz na turę; w walkach skupionych każda Część liczy się jako 1 cel)  
 Moneta 4: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1
 
 ## Kwestie E.G.O

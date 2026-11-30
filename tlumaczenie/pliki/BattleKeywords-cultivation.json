@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=ConcussionWei].desc": {
-      "pl": "- Maks. stosów: 3\n- Przy trafieniu otrzymuje +30% obrażeń za każdy stos (maks. 90%)\n- Podczas tego efektu otrzymuje x1,5 podniesienia Progu Oszołomienia od Wyładowania Wstrząsu i obrażeń Rozdarcia (zaokrąglone w dół)\n- Przy Maks. stosów zużywa je wszystkie na koniec tury i przechodzi w wymuszone Oszołomienie w następnej turze",
+      "pl": "- Maks. stosów: 3\n- Przy trafieniu otrzymuje +30% obrażeń za każdy stos (maks. 90%)\n- Podczas tego efektu otrzymuje x1,5 podniesienia Progu Przełamania od Wyładowania Wstrząsu i obrażeń Rozdarcia (zaokrąglone w dół)\n- Przy Maks. stosów zużywa je wszystkie na koniec tury i przechodzi w wymuszone Przełamanie w następnej turze",
       "kr_sha256": "165000a15e0e7c8a27fa00bbbbed7d92700de8775793134013c0f140cb811ec4",
       "en_sha256": "b87731afaf51c3e4aeae1d2a7cb4467cac0ebebdc8ed36e03b52fbf1bb1b2be0",
       "origin": "ai"
@@ -295,7 +295,7 @@
       "origin": "ai"
     },
     "dataList[id=SweptAwayWei].desc": {
-      "pl": "- Maks. stosów: 10\n- Podwaja podniesienie Progu Oszołomienia od Wyładowania Wstrząsu\n- Na koniec tury maleje o 1",
+      "pl": "- Maks. stosów: 10\n- Podwaja podniesienie Progu Przełamania od Wyładowania Wstrząsu\n- Na koniec tury maleje o 1",
       "kr_sha256": "fece6bbab39b5fdeb67616328ec812b5df9af788331c4706aea283bbabdbacf5",
       "en_sha256": "09229c107bc1b660fd993b3972d1f2c75daff835f385ead9d583cec97b009d89",
       "origin": "ai"

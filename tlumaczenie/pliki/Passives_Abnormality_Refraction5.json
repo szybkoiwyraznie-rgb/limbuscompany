@@ -181,7 +181,7 @@
       "origin": "ai"
     },
     "dataList[id=863301].desc": {
-      "pl": "na koniec tury, przy 20+ [BloodDinner], zużywa do 50 [BloodDinner] i przywraca Core i Części-Głowie HP równe zużytemu [BloodDinner]\n- nie uruchamia się, jeżeli Część-Głowa jest Oszołamiona albo zniszczona",
+      "pl": "na koniec tury, przy 20+ [BloodDinner], zużywa do 50 [BloodDinner] i przywraca Core i Części-Głowie HP równe zużytemu [BloodDinner]\n- nie uruchamia się, jeżeli Część-Głowa jest Przełamana albo zniszczona",
       "kr_sha256": "36422bdde3f177f93cc7c66af6e9a8f1f09595326d1c669eaad2db5e6826f475",
       "en_sha256": "1ea35db3f81552e1e8a4ee1c66161f3e648bc0e70d8d6009022812346f9567a2",
       "origin": "ai"
@@ -193,7 +193,7 @@
       "origin": "ai"
     },
     "dataList[id=863302].desc": {
-      "pl": "na koniec ataku, przywraca Core i Części HP równe obrażeniom zadanym przez Umiejętność ataku tej jednostki\n- nie uruchamia się, jeżeli Część-Głowa jest Oszołamiona albo zniszczona",
+      "pl": "na koniec ataku, przywraca Core i Części HP równe obrażeniom zadanym przez Umiejętność ataku tej jednostki\n- nie uruchamia się, jeżeli Część-Głowa jest Przełamana albo zniszczona",
       "kr_sha256": "c5f437c89042eed0a13c5c056a0d62e0f24e030b579159d643b4864c246f7cb8",
       "en_sha256": "6f33e40eaacaeab7cbc6a4248fe7ca0fc3acb2a5f0d65277d8acf9bb46624426",
       "origin": "ai"
@@ -241,7 +241,7 @@
       "origin": "ai"
     },
     "dataList[id=863306].desc": {
-      "pl": "gdy Część-Korpus tej jednostki przyjmuje obrażenia od Umiejętności wroga, nakłada +1 Licznik [Laceration] na atakującego (1 raz na turę na Osobowość)",
+      "pl": "gdy Część-Korpus tej jednostki przyjmuje obrażenia od Umiejętności wroga, nakłada +1 Licznik [Laceration] na atakującego (1 raz na turę na Tożsamość)",
       "kr_sha256": "68f443068732b6879fa7ecddfc973579bd580c283958915e4d6c79f3df69045a",
       "en_sha256": "ec6931d6ee9956828c3351234999bfc1d638099c0a98f699f6957210b4342173",
       "origin": "ai"

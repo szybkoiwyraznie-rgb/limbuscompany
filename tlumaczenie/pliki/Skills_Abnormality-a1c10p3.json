@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=148501].levelList[level=1].desc": {
-      "pl": "[WhenUse]\n- <color=#ff6000><mark=#ff000040><b><u>Moc Końcowa +1 za każdą 1 Candle of Retribution na polu</u></b></mark></color> (maks. 4)\n- przy 10+ Licznika [ChargeNoir] Moc Starcia +1\n[WhenUse] zyskuje 3 Licznika [ChargeNoir]\n[DefeatDuel] obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "[WhenUse]\n- <color=#ff6000><mark=#ff000040><b><u>Moc Końcowa +1 za każdą 1 Candle of Retribution na polu</u></b></mark></color> (maks. 4)\n- przy 10+ Licznika [ChargeNoir] Moc Starcia +1\n[WhenUse] zyskuje 3 Licznika [ChargeNoir]\n[DefeatDuel] obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "85795990a245fed5afe19ea2ad358ca235d6a20fadc1a9b4e00204889f429b3f",
       "en_sha256": "09f114b478f8c96463bc5cd052e2dce50b82530d92eb1d832e4d7aaef76b1605",
       "origin": "ai"
@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=148502].levelList[level=1].desc": {
-      "pl": "[WhenUse]\n- <color=#ff6000><mark=#ff000040><b><u>Moc Końcowa +2 za każdą 1 Candle of Retribution na polu</u></b></mark></color> (maks. 8)\n- przy 15+ Licznika [ChargeNoir] zużywa 5 Licznika [ChargeNoir], aby zyskać Moc Końcową +2\n[WhenUse] zyskuje 5 Licznika [ChargeNoir]\n[DefeatDuel] obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "[WhenUse]\n- <color=#ff6000><mark=#ff000040><b><u>Moc Końcowa +2 za każdą 1 Candle of Retribution na polu</u></b></mark></color> (maks. 8)\n- przy 15+ Licznika [ChargeNoir] zużywa 5 Licznika [ChargeNoir], aby zyskać Moc Końcową +2\n[WhenUse] zyskuje 5 Licznika [ChargeNoir]\n[DefeatDuel] obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "664b8e8ef4717937ac9b62026a679bd02ae98f4b7d9288968b60bdb5c8935126",
       "en_sha256": "b6bb3eff35d71149e665b0ffe4ba94accd4ef155ccfc13a18fe2c66d8cc02472",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=148503].levelList[level=1].desc": {
-      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n[BeforeAttack] <color=#ff6000><mark=#ff000040><b><u>zyskuje Wagę Ataku równą liczbie Candle of Retribution na polu (maks. 2)</u></b></mark></color>\n[WhenUse]\n- jeżeli główny cel ma <color=#ff6000><mark=#ff000040><b><u>Szybkość 1</u></b></mark></color>, zadaje +50% obrażeń\n- <color=#ff6000><mark=#ff000040><b><u>Moc Końcowa +2 za każdą 1 Candle of Retribution na polu (maks. 8)</u></b></mark></color>\n- przy 15+ Licznika [ChargeNoir] zużywa 10 Licznika [ChargeNoir], aby zyskać Moc Monety +1\n[DefeatDuel] zyskuje 3 [Paralysis], zadaje -50% obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n[BeforeAttack] <color=#ff6000><mark=#ff000040><b><u>zyskuje Wagę Ataku równą liczbie Candle of Retribution na polu (maks. 2)</u></b></mark></color>\n[WhenUse]\n- jeżeli główny cel ma <color=#ff6000><mark=#ff000040><b><u>Szybkość 1</u></b></mark></color>, zadaje +50% obrażeń\n- <color=#ff6000><mark=#ff000040><b><u>Moc Końcowa +2 za każdą 1 Candle of Retribution na polu (maks. 8)</u></b></mark></color>\n- przy 15+ Licznika [ChargeNoir] zużywa 10 Licznika [ChargeNoir], aby zyskać Moc Monety +1\n[DefeatDuel] zyskuje 3 [Paralysis], zadaje -50% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "ecc7fd83162e16d5074bc5c05bb2d5900ce121ba094a642cdddc1e0eba55cb06",
       "en_sha256": "a04cb14cf0d10ba6e147cae415cb9fd5d8cf59ce1eb63d43b1ac843145a92521",
       "origin": "ai"
@@ -181,7 +181,7 @@
       "origin": "ai"
     },
     "dataList[id=148504].levelList[level=1].desc": {
-      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n[BeforeAttack] zyskuje Wagę Ataku równą liczbie Candle of Retribution na polu (maks. 4)\n[WhenUse]\n- jeżeli główny cel ma <color=#ff6000><mark=#ff000040><b><u>Szybkość 1</u></b></mark></color>, zadaje +100% obrażeń\n- <color=#ff6000><mark=#ff000040><b><u>Moc Końcowa +2 za każdą 1 Candle of Retribution na polu (maks. 8)</u></b></mark></color>\n- jeżeli na polu nie ma Candle of Retribution, Moc Starcia -3\n- przy 15+ Licznika [ChargeNoir] zużywa 10 Licznika [ChargeNoir], aby zyskać Moc Końcową +1 i Moc Monety +1\n[DefeatDuel] zyskuje 4 [Paralysis], zadaje -50% obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n[BeforeAttack] zyskuje Wagę Ataku równą liczbie Candle of Retribution na polu (maks. 4)\n[WhenUse]\n- jeżeli główny cel ma <color=#ff6000><mark=#ff000040><b><u>Szybkość 1</u></b></mark></color>, zadaje +100% obrażeń\n- <color=#ff6000><mark=#ff000040><b><u>Moc Końcowa +2 za każdą 1 Candle of Retribution na polu (maks. 8)</u></b></mark></color>\n- jeżeli na polu nie ma Candle of Retribution, Moc Starcia -3\n- przy 15+ Licznika [ChargeNoir] zużywa 10 Licznika [ChargeNoir], aby zyskać Moc Końcową +1 i Moc Monety +1\n[DefeatDuel] zyskuje 4 [Paralysis], zadaje -50% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "584639fbfe6e4773b1ff0410d12014cbfd0356b30c46ed363451416ef0f1f3a2",
       "en_sha256": "e51f2f9de876b8d9ec92eddfbbc83d654786d0ccd75cd5ddd0bb0fbb7a742112",
       "origin": "ai"
@@ -229,7 +229,7 @@
       "origin": "ai"
     },
     "dataList[id=148505].levelList[level=1].desc": {
-      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- jeżeli główny cel ma <color=#ff6000><mark=#ff000040><b><u>Szybkość 1</u></b></mark></color>, zadaje +100% obrażeń\n- <color=#ff6000><mark=#ff000040><b><u>Moc Końcowa +2 za każdą 1 Candle of Retribution na polu (maks. 8)</u></b></mark></color>\n- jeżeli na polu nie ma Candle of Retribution, Moc Starcia -5\n- jeżeli ta jednostka ma Liczniki [ChargeNoir], zużywa wszystkie [ChargeNoir] tej jednostki, aby zyskać Moc Monety +2\n[DefeatDuel] zyskuje 4 [Paralysis], zadaje -50% obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- jeżeli główny cel ma <color=#ff6000><mark=#ff000040><b><u>Szybkość 1</u></b></mark></color>, zadaje +100% obrażeń\n- <color=#ff6000><mark=#ff000040><b><u>Moc Końcowa +2 za każdą 1 Candle of Retribution na polu (maks. 8)</u></b></mark></color>\n- jeżeli na polu nie ma Candle of Retribution, Moc Starcia -5\n- jeżeli ta jednostka ma Liczniki [ChargeNoir], zużywa wszystkie [ChargeNoir] tej jednostki, aby zyskać Moc Monety +2\n[DefeatDuel] zyskuje 4 [Paralysis], zadaje -50% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "9843286b2cb4ebea05df74ca58a966ba9b1cc31bfc037f4a15912a390da6a4d0",
       "en_sha256": "190028bba3c176d89f1745d1a0c2699baedcb411a9771f819df8f9e44f511e87",
       "origin": "ai"
@@ -271,7 +271,7 @@
       "origin": "ai"
     },
     "dataList[id=148601].levelList[level=1].desc": {
-      "pl": "<color=#ff6000><mark=#ff000040><b><u>jeżeli HP The Warden wynosi 50% lub mniej</u></b></mark></color>, pierwsza <color=#ff6000><mark=#ff000040><b><u>Moneta tej Umiejętności zamienia się w [SuperCoin]</u></b></mark></color>\njeżeli cel ma <color=#ff6000><mark=#ff000040><b><u>9 [ConfessionSecondPhase], Moc Końcowa +2</u></b></mark></color>\n[WhenUse] zyskuje 4 Licznika [ChargeNoir]\n[WhenUse] zyskuje 1 [Breath] i 1 Licznika [Breath]\n[DefeatDuel] obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "<color=#ff6000><mark=#ff000040><b><u>jeżeli HP The Warden wynosi 50% lub mniej</u></b></mark></color>, pierwsza <color=#ff6000><mark=#ff000040><b><u>Moneta tej Umiejętności zamienia się w [SuperCoin]</u></b></mark></color>\njeżeli cel ma <color=#ff6000><mark=#ff000040><b><u>9 [ConfessionSecondPhase], Moc Końcowa +2</u></b></mark></color>\n[WhenUse] zyskuje 4 Licznika [ChargeNoir]\n[WhenUse] zyskuje 1 [Breath] i 1 Licznika [Breath]\n[DefeatDuel] obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "1a932fcf087eb8e75f63e883922b64f5c1b2c446dc1df1af31d80fdc63d5d706",
       "en_sha256": "e8355695200129ce6a6cb67d0cd81424211a4bd1fee257d1e89403eee0417fb1",
       "origin": "ai"
@@ -313,7 +313,7 @@
       "origin": "ai"
     },
     "dataList[id=148602].levelList[level=1].desc": {
-      "pl": "<color=#ff6000><mark=#ff000040><b><u>jeżeli HP The Warden wynosi 50% lub mniej</u></b></mark></color>, pierwsza <color=#ff6000><mark=#ff000040><b><u>Moneta tej Umiejętności zamienia się w [SuperCoin]</u></b></mark></color>\njeżeli cel ma <color=#ff6000><mark=#ff000040><b><u>6+/9+ [ConfessionSecondPhase], Moc Końcowa +2/+3</u></b></mark></color>\n[WhenUse] zyskuje 4 Licznika [ChargeNoir]\n[WhenUse] zyskuje 2 [Breath] i 2 Licznika [Breath]\n[DefeatDuel] obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "<color=#ff6000><mark=#ff000040><b><u>jeżeli HP The Warden wynosi 50% lub mniej</u></b></mark></color>, pierwsza <color=#ff6000><mark=#ff000040><b><u>Moneta tej Umiejętności zamienia się w [SuperCoin]</u></b></mark></color>\njeżeli cel ma <color=#ff6000><mark=#ff000040><b><u>6+/9+ [ConfessionSecondPhase], Moc Końcowa +2/+3</u></b></mark></color>\n[WhenUse] zyskuje 4 Licznika [ChargeNoir]\n[WhenUse] zyskuje 2 [Breath] i 2 Licznika [Breath]\n[DefeatDuel] obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "9309bbf848b71ff3b0fdf6612f74f998cbb812fa74e87d36fe38573b96e683da",
       "en_sha256": "e909377b265f1a64f9e75be586a3227ef655246dde5066c10863d0e1b19fc6d1",
       "origin": "ai"
@@ -361,7 +361,7 @@
       "origin": "ai"
     },
     "dataList[id=148603].levelList[level=1].desc": {
-      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\njeżeli główny cel ma <color=#ff6000><mark=#ff000040><b><u>3+/6+/9+ [ConfessionSecondPhase], Moc Końcowa +2/+3/+5</u></b></mark></color>\n[BeforeAttack] <color=#ff6000><mark=#ff000040><b><u>jeżeli główny cel ma 5+/9+ [ConfessionSecondPhase], zyskuje +1/+3 Wagi Ataku</u></b></mark></color>\n[WhenUse] jeżeli ta jednostka ma Liczniki [ChargeNoir], zużywa wszystkie [ChargeNoir] tej jednostki, aby zyskać Moc Monety +2\n[DefeatDuel] zyskuje 3 [Paralysis], zadaje -50% obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\njeżeli główny cel ma <color=#ff6000><mark=#ff000040><b><u>3+/6+/9+ [ConfessionSecondPhase], Moc Końcowa +2/+3/+5</u></b></mark></color>\n[BeforeAttack] <color=#ff6000><mark=#ff000040><b><u>jeżeli główny cel ma 5+/9+ [ConfessionSecondPhase], zyskuje +1/+3 Wagi Ataku</u></b></mark></color>\n[WhenUse] jeżeli ta jednostka ma Liczniki [ChargeNoir], zużywa wszystkie [ChargeNoir] tej jednostki, aby zyskać Moc Monety +2\n[DefeatDuel] zyskuje 3 [Paralysis], zadaje -50% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "3833ad2bbff9239143e6856070ca67f3e48fcfe0244f4ed6f8f20ee629bdb27a",
       "en_sha256": "de30a8d83831979bf91cb602b7afbb28bcc0c9a37d34705eb1cba01c34c24a8e",
       "origin": "ai"
@@ -415,7 +415,7 @@
       "origin": "ai"
     },
     "dataList[id=148605].levelList[level=1].desc": {
-      "pl": "jeżeli cel ma <color=#ff6000><mark=#ff000040><b><u>9 [ConfessionSecondPhase], Moc Końcowa +2</u></b></mark></color>\n[WhenUse] zużywa do 15 [SpreadingVoiceSecondPhase]\n- Moc Końcowa +1, zadaje +15% obrażeń\n[WhenUse] zyskuje 4 Licznika [ChargeNoir]\n[DefeatDuel] obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "jeżeli cel ma <color=#ff6000><mark=#ff000040><b><u>9 [ConfessionSecondPhase], Moc Końcowa +2</u></b></mark></color>\n[WhenUse] zużywa do 15 [SpreadingVoiceSecondPhase]\n- Moc Końcowa +1, zadaje +15% obrażeń\n[WhenUse] zyskuje 4 Licznika [ChargeNoir]\n[DefeatDuel] obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "e50f09122f2cf5e392f7fdfe013c714706c88ff8912d5d3a9f173afa9005581a",
       "en_sha256": "a1dd855ffa001051943e8ad4b811a4e0ffccde3d2f319cdc1039cfd3d2bc4fd5",
       "origin": "ai"
@@ -457,7 +457,7 @@
       "origin": "ai"
     },
     "dataList[id=148606].levelList[level=1].desc": {
-      "pl": "jeżeli cel ma <color=#ff6000><mark=#ff000040><b><u>6+/9+ [ConfessionSecondPhase], Moc Końcowa +2/+3</u></b></mark></color>\n[WhenUse] zużywa do 15 [SpreadingVoiceSecondPhase]\n- Moc Końcowa +2, zadaje +30% obrażeń\n[WhenUse] zyskuje 4 Licznika [ChargeNoir]\n[DefeatDuel] obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "jeżeli cel ma <color=#ff6000><mark=#ff000040><b><u>6+/9+ [ConfessionSecondPhase], Moc Końcowa +2/+3</u></b></mark></color>\n[WhenUse] zużywa do 15 [SpreadingVoiceSecondPhase]\n- Moc Końcowa +2, zadaje +30% obrażeń\n[WhenUse] zyskuje 4 Licznika [ChargeNoir]\n[DefeatDuel] obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "f87b5721f0ad86f5c2359d794ec1b291c95c390fe9166da94d56f12470de74ee",
       "en_sha256": "5085989c2a9703cd12c2a20e493c59fe2692934090d3aca6da998627e129548f",
       "origin": "ai"
@@ -487,7 +487,7 @@
       "origin": "ai"
     },
     "dataList[id=148607].levelList[level=1].desc": {
-      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\nta Umiejętność nie uruchamia Umiejętności obrony celu\nnie przechodzi w Oszołamienie przed użyciem tej Umiejętności\njeżeli główny cel ma <color=#ff6000><mark=#ff000040><b><u>3+/6+/9+ [ConfessionSecondPhase], Moc Końcowa +2/+3/+5</u></b></mark></color>\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>jeżeli główny cel ma [GoldenFabricWarderSecondPhase]:</u></b></mark></color>\n<color=#ff6000><mark=#ff000040><b><u>- Moc Końcowa -5, Moc Starcia -5</u></b></mark></color>\n[WhenUse] zużywa do 40 [SpreadingVoiceSecondPhase]:\n- zyskuje Moc Końcową +3\n- zadaje +50% obrażeń\n[WhenUse] zadaje +(Stosy [SpreadingVoiceSecondPhase])% obrażeń; po zakończeniu ataku zużywa wszystkie [SpreadingVoiceSecondPhase] tej jednostki\n- <color=#ff6000><mark=#ff000040><b><u>po przegranej w Starciu ten efekt się nie uruchamia</u></b></mark></color>\n[WhenUse] jeżeli ta jednostka ma Liczniki [ChargeNoir], zużywa wszystkie [ChargeNoir] tej jednostki, aby zyskać Moc Monety +2\n[DefeatDuel] zyskuje 5 [Paralysis], zadaje -75% obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu\n[EndSkill]\n- zyskuje 2 [Vulnerable] w następnej turze\n- kończy tę turę",
+      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\nta Umiejętność nie uruchamia Umiejętności obrony celu\nnie przechodzi w Przełamanie przed użyciem tej Umiejętności\njeżeli główny cel ma <color=#ff6000><mark=#ff000040><b><u>3+/6+/9+ [ConfessionSecondPhase], Moc Końcowa +2/+3/+5</u></b></mark></color>\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>jeżeli główny cel ma [GoldenFabricWarderSecondPhase]:</u></b></mark></color>\n<color=#ff6000><mark=#ff000040><b><u>- Moc Końcowa -5, Moc Starcia -5</u></b></mark></color>\n[WhenUse] zużywa do 40 [SpreadingVoiceSecondPhase]:\n- zyskuje Moc Końcową +3\n- zadaje +50% obrażeń\n[WhenUse] zadaje +(Stosy [SpreadingVoiceSecondPhase])% obrażeń; po zakończeniu ataku zużywa wszystkie [SpreadingVoiceSecondPhase] tej jednostki\n- <color=#ff6000><mark=#ff000040><b><u>po przegranej w Starciu ten efekt się nie uruchamia</u></b></mark></color>\n[WhenUse] jeżeli ta jednostka ma Liczniki [ChargeNoir], zużywa wszystkie [ChargeNoir] tej jednostki, aby zyskać Moc Monety +2\n[DefeatDuel] zyskuje 5 [Paralysis], zadaje -75% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu\n[EndSkill]\n- zyskuje 2 [Vulnerable] w następnej turze\n- kończy tę turę",
       "kr_sha256": "37ef0cead5f4b40db3abb9850bd4a5538944753675a9b2d08fea5d15e9ab9688",
       "en_sha256": "ed9be235f07f70755a780b07a04dce2eeed7ce192db965ae922d3b3e810e975b",
       "origin": "ai"
@@ -511,7 +511,7 @@
       "origin": "ai"
     },
     "dataList[id=148608].levelList[level=1].desc": {
-      "pl": "<color=#ff6000><mark=#ff000040><b><u>[CantChangeTarget]</u></b></mark></color>\n- <color=#ff6000><mark=#ff000040><b><u>Grzesznicy mający [GoldenHideWarderSecondPhase] mogą stoczyć Starcie z tą Umiejętnością</u></b></mark></color> niezależnie od Szybkości\npriorytet: Grzesznicy mający [RestrainingNailSecondPhase]\nta Umiejętność nie uruchamia Umiejętności obrony celu\nnie przechodzi w Oszołamienie przed użyciem tej Umiejętności\n[WhenUse] jeżeli cel ma <color=#ff6000><mark=#ff000040><b><u>[GoldenHideWarderSecondPhase], Moc Starcia -15</u></b></mark></color>\n[DefeatDuel] zyskuje 5 [Vulnerable] w następnej turze\n[EndBattle] zużywa wszystkie [SpreadingVoiceSecondPhase] tej jednostki",
+      "pl": "<color=#ff6000><mark=#ff000040><b><u>[CantChangeTarget]</u></b></mark></color>\n- <color=#ff6000><mark=#ff000040><b><u>Grzesznicy mający [GoldenHideWarderSecondPhase] mogą stoczyć Starcie z tą Umiejętnością</u></b></mark></color> niezależnie od Szybkości\npriorytet: Grzesznicy mający [RestrainingNailSecondPhase]\nta Umiejętność nie uruchamia Umiejętności obrony celu\nnie przechodzi w Przełamanie przed użyciem tej Umiejętności\n[WhenUse] jeżeli cel ma <color=#ff6000><mark=#ff000040><b><u>[GoldenHideWarderSecondPhase], Moc Starcia -15</u></b></mark></color>\n[DefeatDuel] zyskuje 5 [Vulnerable] w następnej turze\n[EndBattle] zużywa wszystkie [SpreadingVoiceSecondPhase] tej jednostki",
       "kr_sha256": "bcc36e26c72dbf89006083c9a9e94f0fdbb9107315feb89d423a721e73724c1f",
       "en_sha256": "2f7b755e5eea6c8326ba0984c53c32378bc05ab933667d4b9a5fc59b7628d206",
       "origin": "ai"
@@ -535,7 +535,7 @@
       "origin": "ai"
     },
     "dataList[id=148609].levelList[level=1].desc": {
-      "pl": "[WhenUse] zyskuje 2 Licznika [ChargeNoir]\n[WhenUse] zyskuje 1 [Breath] i 2 Licznika [Breath]\n[DefeatDuel] obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "[WhenUse] zyskuje 2 Licznika [ChargeNoir]\n[WhenUse] zyskuje 1 [Breath] i 2 Licznika [Breath]\n[DefeatDuel] obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "a013d57a257ea47679971c8999e08434ed06a9e444dbc785e2c11c282e0b6f2e",
       "en_sha256": "db791f8a2f26ad5c0d1d53637f75afb99260aa0a453aa3510af4f15e0b0cf596",
       "origin": "ai"
@@ -559,7 +559,7 @@
       "origin": "ai"
     },
     "dataList[id=148610].levelList[level=1].desc": {
-      "pl": "[WhenUse] zyskuje 2 Licznika [ChargeNoir]\n[WhenUse] zyskuje 2 [Breath] i 1 Licznika [Breath]\n[DefeatDuel] obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "[WhenUse] zyskuje 2 Licznika [ChargeNoir]\n[WhenUse] zyskuje 2 [Breath] i 1 Licznika [Breath]\n[DefeatDuel] obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "e3bbca900bab220aaa8fde24de6c886fe9b06abe282e24da9ae24fab2b0ed527",
       "en_sha256": "36e889043d0214ca1e02a3dd170f2e086e9cfd84156768c03f103756ed362633",
       "origin": "ai"
@@ -673,7 +673,7 @@
       "origin": "ai"
     },
     "dataList[id=148703].levelList[level=1].desc": {
-      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\njeżeli główny cel ma <color=#ff6000><mark=#ff000040><b><u>3+/6+/9+ [ConfessionThirdPhase], Moc Końcowa +2/+3/+5</u></b></mark></color>\n[BeforeAttack] <color=#ff6000><mark=#ff000040><b><u>jeżeli główny cel ma 5+/9+ [ConfessionThirdPhase], zyskuje +1/+3 Wagi Ataku</u></b></mark></color>\n[WhenUse] jeżeli ta jednostka ma Liczniki [ChargeNoir], zużywa wszystkie [ChargeNoir] tej jednostki, aby zyskać Moc Monety +2\n[DefeatDuel] zyskuje 3 [Paralysis], zadaje -75% obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\njeżeli główny cel ma <color=#ff6000><mark=#ff000040><b><u>3+/6+/9+ [ConfessionThirdPhase], Moc Końcowa +2/+3/+5</u></b></mark></color>\n[BeforeAttack] <color=#ff6000><mark=#ff000040><b><u>jeżeli główny cel ma 5+/9+ [ConfessionThirdPhase], zyskuje +1/+3 Wagi Ataku</u></b></mark></color>\n[WhenUse] jeżeli ta jednostka ma Liczniki [ChargeNoir], zużywa wszystkie [ChargeNoir] tej jednostki, aby zyskać Moc Monety +2\n[DefeatDuel] zyskuje 3 [Paralysis], zadaje -75% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "c64d307e006651ff8938ec20281402cae6416a82b0944f965df85ce809abb49c",
       "en_sha256": "b653ac9482e38c27e9f0b028cea4cb027af034c293ce7ec4b525f62bf6d0ee7f",
       "origin": "ai"
@@ -817,7 +817,7 @@
       "origin": "ai"
     },
     "dataList[id=148707].levelList[level=1].desc": {
-      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\nta Umiejętność nie uruchamia Umiejętności obrony celu\nnie przechodzi w Oszołamienie przed użyciem tej Umiejętności\nzadaje +5% obrażeń za każdą 1 [ConfessionThirdPhase] celu (rozpatrywane osobno dla każdego celu)\njeżeli główny cel ma <color=#ff6000><mark=#ff000040><b><u>3+/6+/9+ [ConfessionThirdPhase], Moc Końcowa +2/+3/+5</u></b></mark></color>\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>jeżeli główny cel ma [GoldenFabricWarderThirdPhase]:\n- Moc Końcowa -5\n- Moc Starcia -5</u></b></mark></color>\n- wszystkie cele tej Umiejętności <color=#ff6000><mark=#ff000040><b><u>zyskują Tarczę równą 50% ich Maks. HP, każdy osobno</u></b></mark></color>; po zakończeniu ataku Tarcza zyskana tym efektem zostaje odjęta od Tarczy Grzesznika\n[WhenUse] zużywa do 40 [SpreadingVoiceThirdPhase]:\n- zyskuje Moc Końcową +3\n- zadaje +50% obrażeń\n[WhenUse] zadaje +(Stosy [SpreadingVoiceThirdPhase])% obrażeń; po zakończeniu ataku zużywa wszystkie [SpreadingVoiceThirdPhase] tej jednostki\n- <color=#ff6000><mark=#ff000040><b><u>po przegranej w Starciu ten efekt się nie uruchamia</u></b></mark></color>\n[WhenUse] jeżeli ta jednostka ma Liczniki [ChargeNoir], zużywa wszystkie [ChargeNoir] tej jednostki, aby zyskać Moc Monety +2\n[DefeatDuel] zyskuje 5 [Paralysis], zadaje -90% obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu\n[EndSkill]\n- zyskuje 2 [Vulnerable] w następnej turze\n- kończy tę turę",
+      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\nta Umiejętność nie uruchamia Umiejętności obrony celu\nnie przechodzi w Przełamanie przed użyciem tej Umiejętności\nzadaje +5% obrażeń za każdą 1 [ConfessionThirdPhase] celu (rozpatrywane osobno dla każdego celu)\njeżeli główny cel ma <color=#ff6000><mark=#ff000040><b><u>3+/6+/9+ [ConfessionThirdPhase], Moc Końcowa +2/+3/+5</u></b></mark></color>\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>jeżeli główny cel ma [GoldenFabricWarderThirdPhase]:\n- Moc Końcowa -5\n- Moc Starcia -5</u></b></mark></color>\n- wszystkie cele tej Umiejętności <color=#ff6000><mark=#ff000040><b><u>zyskują Tarczę równą 50% ich Maks. HP, każdy osobno</u></b></mark></color>; po zakończeniu ataku Tarcza zyskana tym efektem zostaje odjęta od Tarczy Grzesznika\n[WhenUse] zużywa do 40 [SpreadingVoiceThirdPhase]:\n- zyskuje Moc Końcową +3\n- zadaje +50% obrażeń\n[WhenUse] zadaje +(Stosy [SpreadingVoiceThirdPhase])% obrażeń; po zakończeniu ataku zużywa wszystkie [SpreadingVoiceThirdPhase] tej jednostki\n- <color=#ff6000><mark=#ff000040><b><u>po przegranej w Starciu ten efekt się nie uruchamia</u></b></mark></color>\n[WhenUse] jeżeli ta jednostka ma Liczniki [ChargeNoir], zużywa wszystkie [ChargeNoir] tej jednostki, aby zyskać Moc Monety +2\n[DefeatDuel] zyskuje 5 [Paralysis], zadaje -90% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu\n[EndSkill]\n- zyskuje 2 [Vulnerable] w następnej turze\n- kończy tę turę",
       "kr_sha256": "9ff1ea19ab1ad4f4024def6ca00d3c2409400dfcfd226ad6f36da37288ad43bf",
       "en_sha256": "91e7a4341460d6620bfaa85391530cf1f8e1e7a4e7a76cdf52aab41272c29c9d",
       "origin": "ai"
@@ -841,7 +841,7 @@
       "origin": "ai"
     },
     "dataList[id=148708].levelList[level=1].desc": {
-      "pl": "<color=#ff6000><mark=#ff000040><b><u>[CantChangeTarget]</u></b></mark></color>\n- <color=#ff6000><mark=#ff000040><b><u>Grzesznicy mający [GoldenHideWarderThirdPhase] mogą stoczyć Starcie z tą Umiejętnością</u></b></mark></color> niezależnie od Szybkości\npriorytet: Grzesznicy mający [RestrainingNailThirdPhase]\nta Umiejętność nie uruchamia Umiejętności obrony celu\nnie przechodzi w Oszołamienie przed użyciem tej Umiejętności\n[WhenUse] jeżeli cel ma <color=#ff6000><mark=#ff000040><b><u>[GoldenHideWarderThirdPhase], Moc Starcia -15</u></b></mark></color>\n[DefeatDuel] zyskuje 5 [Vulnerable] w następnej turze\n[EndBattle] zużywa wszystkie [SpreadingVoiceThirdPhase] tej jednostki",
+      "pl": "<color=#ff6000><mark=#ff000040><b><u>[CantChangeTarget]</u></b></mark></color>\n- <color=#ff6000><mark=#ff000040><b><u>Grzesznicy mający [GoldenHideWarderThirdPhase] mogą stoczyć Starcie z tą Umiejętnością</u></b></mark></color> niezależnie od Szybkości\npriorytet: Grzesznicy mający [RestrainingNailThirdPhase]\nta Umiejętność nie uruchamia Umiejętności obrony celu\nnie przechodzi w Przełamanie przed użyciem tej Umiejętności\n[WhenUse] jeżeli cel ma <color=#ff6000><mark=#ff000040><b><u>[GoldenHideWarderThirdPhase], Moc Starcia -15</u></b></mark></color>\n[DefeatDuel] zyskuje 5 [Vulnerable] w następnej turze\n[EndBattle] zużywa wszystkie [SpreadingVoiceThirdPhase] tej jednostki",
       "kr_sha256": "500b6a71528b9398dcf35aaae41dd5d4f08884e98b96f8121ad83e220616c5ad",
       "en_sha256": "8cabd03e781ae62c9a2249a47e32f9909185d766cb8f4a5bb599f475986d9112",
       "origin": "ai"
@@ -889,7 +889,7 @@
       "origin": "ai"
     },
     "dataList[id=148709].levelList[level=1].desc": {
-      "pl": "ta Umiejętność nie uruchamia Umiejętności obrony celu\npriorytet: Grzesznicy inni niż Meursault\n<color=#ff6000><mark=#ff000040><b><u>w Starciu z Meursaultem</u></b></mark></color> Moc Starcia -20\nnie przechodzi w Oszołamienie przed użyciem tej Umiejętności\n[DefeatDuel] zyskuje 10 [Vulnerable] w tej turze i następnej\n[EndSkill] jeżeli The Chaplain przegrał Starcie, <color=#ff6000><mark=#ff000040><b><u>The Chaplain traci 50% swojej aktualnej Tarczy</u></b></mark></color> (min. 0)",
+      "pl": "ta Umiejętność nie uruchamia Umiejętności obrony celu\npriorytet: Grzesznicy inni niż Meursault\n<color=#ff6000><mark=#ff000040><b><u>w Starciu z Meursaultem</u></b></mark></color> Moc Starcia -20\nnie przechodzi w Przełamanie przed użyciem tej Umiejętności\n[DefeatDuel] zyskuje 10 [Vulnerable] w tej turze i następnej\n[EndSkill] jeżeli The Chaplain przegrał Starcie, <color=#ff6000><mark=#ff000040><b><u>The Chaplain traci 50% swojej aktualnej Tarczy</u></b></mark></color> (min. 0)",
       "kr_sha256": "43b222467076013a9f8f5335dfa1130a4e1f5aeeb8e8883179c53381c146199f",
       "en_sha256": "46068c5bdd1c0af3339f73fb51f796e57b72eac062f977e4dd628363a74627f4",
       "origin": "ai"
@@ -913,7 +913,7 @@
       "origin": "ai"
     },
     "dataList[id=151701].levelList[level=1].desc": {
-      "pl": "[WhenUse] jeżeli główny cel ma 6+ [Laceration], Moc Monety +1\n<color=#ff6000><mark=#ff000040><b><u>[WhenUse] jeżeli główny cel nie ma [Laceration],</u></b></mark></color> wszystkie Monety tej Umiejętności zamieniają się w [SuperCoin]y\n[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "[WhenUse] jeżeli główny cel ma 6+ [Laceration], Moc Monety +1\n<color=#ff6000><mark=#ff000040><b><u>[WhenUse] jeżeli główny cel nie ma [Laceration],</u></b></mark></color> wszystkie Monety tej Umiejętności zamieniają się w [SuperCoin]y\n[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "3255638beeebb626a15747c91f4bc5d9cccc4bb46c8096757602a4c0e6482b74",
       "en_sha256": "7bc2c672629b9306d3fa7ba404357555b4d7a4536a7447a18a6162bcc7af0cf9",
       "origin": "ai"
@@ -1033,7 +1033,7 @@
       "origin": "ai"
     },
     "dataList[id=151705].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[EndCoin] przywraca cel z Oszołamienia",
+      "pl": "[EndCoin] przywraca cel z Przełamania",
       "kr_sha256": "13652e281d17e92a0a5a325a3b1c45ca02206472eccc666490747b2e50184a00",
       "en_sha256": "aed4d288dc631634e56d811f44b7464d6dd227a901a7ab5d333cd322b61fa764",
       "origin": "ai"
@@ -1111,7 +1111,7 @@
       "origin": "ai"
     },
     "dataList[id=151706].levelList[level=1].desc": {
-      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>przywraca 15 SP i zyskuje Moc Starcia +2 za każdego Le Rouge Senior Staff na polu</u></b></mark></color>\n[WhenUse] jeżeli <color=#ff6000><mark=#ff000040><b><u>wszyscy Le Rouge Senior Staff zostali pokonani</u></b></mark></color>, Moc Starcia -3\n[DefeatDuel]\n- <color=#ff6000><mark=#ff000040><b><u>zyskuje 1 [BuffetDream].</u></b></mark></color>\n- zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu\n[EndSkill] zamienia [BuffetScruple] głównego celu w [BuffetResolve]",
+      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>przywraca 15 SP i zyskuje Moc Starcia +2 za każdego Le Rouge Senior Staff na polu</u></b></mark></color>\n[WhenUse] jeżeli <color=#ff6000><mark=#ff000040><b><u>wszyscy Le Rouge Senior Staff zostali pokonani</u></b></mark></color>, Moc Starcia -3\n[DefeatDuel]\n- <color=#ff6000><mark=#ff000040><b><u>zyskuje 1 [BuffetDream].</u></b></mark></color>\n- zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu\n[EndSkill] zamienia [BuffetScruple] głównego celu w [BuffetResolve]",
       "kr_sha256": "c3dfd8d007ca327d99fed1dad7011cc616f8010617f2ae1965acba6bee963b38",
       "en_sha256": "0cb352c8e16f52ce84c162fca9fbeb56976f8afc87119520d240140ae31a5763",
       "origin": "ai"
@@ -1195,7 +1195,7 @@
       "origin": "ai"
     },
     "dataList[id=151708].levelList[level=1].desc": {
-      "pl": "[StartBattle] <color=#ff6000><mark=#ff000040><b><u>jeżeli ta jednostka ma [BuffetRouge],</u></b></mark></color> wszystkie Monety tej Umiejętności zamieniają się w [SuperCoin]y\n[WhenUse] Moc Monety +1 za każde 4 [Laceration] na głównym celu (maks. 2)\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>jeżeli główny cel ma [BuffetScruple],</u></b></mark></color> traci 2 Wagi Ataku\n[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu\n[EndSkill] usuwa [BuffetScruple] głównego celu",
+      "pl": "[StartBattle] <color=#ff6000><mark=#ff000040><b><u>jeżeli ta jednostka ma [BuffetRouge],</u></b></mark></color> wszystkie Monety tej Umiejętności zamieniają się w [SuperCoin]y\n[WhenUse] Moc Monety +1 za każde 4 [Laceration] na głównym celu (maks. 2)\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>jeżeli główny cel ma [BuffetScruple],</u></b></mark></color> traci 2 Wagi Ataku\n[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu\n[EndSkill] usuwa [BuffetScruple] głównego celu",
       "kr_sha256": "a54509b72cc9e8d050cd814e5876b0b0bdfbccd5d6bdd7d1fd40698e268cf8f1",
       "en_sha256": "19a8ceb6b103331e7bb6a827d1aef5c0117ee42174ead9be49b4bd78df9901f3",
       "origin": "ai"
@@ -1255,7 +1255,7 @@
       "origin": "ai"
     },
     "dataList[id=151709].levelList[level=1].desc": {
-      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\nnie przechodzi w Oszołamienie przed użyciem tej Umiejętności\n\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>jeżeli ta jednostka ma mniej niż 5 [BuffetDream], wszystkie Monety tej Umiejętności zamieniają się w [SuperCoin]</u></b></mark></color>\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>jeżeli główny cel ma [BuffetScruple],</u></b></mark></color> Moc Monety -3\n[WhenUse] Moc Końcowa +1 za każde 4 [Laceration] na głównym celu (maks. 3)\n[DefeatDuel] zadaje -95% obrażeń, obrażenia z tej Umiejętności nie Oszołamiają celu, <color=#ff6000><mark=#ff000040><b><u>a zyskuje 1 [BuffetDream]</u></b></mark></color>",
+      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\nnie przechodzi w Przełamanie przed użyciem tej Umiejętności\n\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>jeżeli ta jednostka ma mniej niż 5 [BuffetDream], wszystkie Monety tej Umiejętności zamieniają się w [SuperCoin]</u></b></mark></color>\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>jeżeli główny cel ma [BuffetScruple],</u></b></mark></color> Moc Monety -3\n[WhenUse] Moc Końcowa +1 za każde 4 [Laceration] na głównym celu (maks. 3)\n[DefeatDuel] zadaje -95% obrażeń, obrażenia z tej Umiejętności nie Przełamują celu, <color=#ff6000><mark=#ff000040><b><u>a zyskuje 1 [BuffetDream]</u></b></mark></color>",
       "kr_sha256": "428dff16abdfac004ba40a23f85338296cb900e43bdcef30ee5238f1d27e46a1",
       "en_sha256": "6a17d28bb0871ea001718c0ae3cbe4a17abb43ce7ab257d718a4fdae566bfb2b",
       "origin": "ai"
@@ -1315,7 +1315,7 @@
       "origin": "ai"
     },
     "dataList[id=151710].levelList[level=1].desc": {
-      "pl": "[DuelCounter]\n[WhenUse] jeżeli cel ma 6+ [Laceration], Moc Monety +1\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>zyskuje Wagę Ataku +1 za każde 5 łącznej sumy [BoneNail] wszystkich wrogów</u></b></mark></color> (maks. 3)\n[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "[DuelCounter]\n[WhenUse] jeżeli cel ma 6+ [Laceration], Moc Monety +1\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>zyskuje Wagę Ataku +1 za każde 5 łącznej sumy [BoneNail] wszystkich wrogów</u></b></mark></color> (maks. 3)\n[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "df36b3b817e841451a60afe55f5c22b17b993b80a49743bf9c0ee0995a82ccc3",
       "en_sha256": "c137940c48351a85129830a1a1da8a05de9bf6150261f8fdf131c13e2dfd3867",
       "origin": "ai"
@@ -1345,7 +1345,7 @@
       "origin": "ai"
     },
     "dataList[id=151711].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Końcowa +1 za każde 4 [Laceration] celu (maks. 2)\n<color=#ff6000><mark=#ff000040><b><u>[WhenUse] jeżeli cel nie ma [Laceration],</u></b></mark></color> wszystkie Monety tej Umiejętności zamieniają się w [SuperCoin]y\n[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "[WhenUse] Moc Końcowa +1 za każde 4 [Laceration] celu (maks. 2)\n<color=#ff6000><mark=#ff000040><b><u>[WhenUse] jeżeli cel nie ma [Laceration],</u></b></mark></color> wszystkie Monety tej Umiejętności zamieniają się w [SuperCoin]y\n[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "1972e499d48226062e4afcdabb936f3e61e7171c445efc2ccbe6473dd40992cb",
       "en_sha256": "eacf134bf3b0db2d6eba7d00203a6b46eea92af3c895b7dbe7d2dca82fbd6a4f",
       "origin": "ai"
@@ -1393,7 +1393,7 @@
       "origin": "ai"
     },
     "dataList[id=151712].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Końcowa +1 za każde 4 [Laceration] celu (maks. 3)\n<color=#ff6000><mark=#ff000040><b><u>[WhenUse] jeżeli cel nie ma [Laceration],</u></b></mark></color> wszystkie Monety tej Umiejętności zamieniają się w [SuperCoin]y\n[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "[WhenUse] Moc Końcowa +1 za każde 4 [Laceration] celu (maks. 3)\n<color=#ff6000><mark=#ff000040><b><u>[WhenUse] jeżeli cel nie ma [Laceration],</u></b></mark></color> wszystkie Monety tej Umiejętności zamieniają się w [SuperCoin]y\n[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "b7fb8fe09ada83853aba6a5133f881df9066d096d1925b566b76e1424390f47f",
       "en_sha256": "d1418fa1b9863345f0aed222a6148cb56a2e00ac6f82abb5e950b2793338ceb6",
       "origin": "ai"
@@ -1453,7 +1453,7 @@
       "origin": "ai"
     },
     "dataList[id=151713].levelList[level=1].desc": {
-      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n\n[WhenUse] jeżeli <color=#ff6000><mark=#ff000040><b><u>główny cel ma [BuffetScruple]</u></b></mark></color>, traci 20 SP i Moc Monety -3\n[DefeatDuel]\n- <color=#ff6000><mark=#ff000040><b><u>zyskuje 1 [BuffetDream].</u></b></mark></color>\n- zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu\n[EndSkill] zamienia [BuffetScruple] głównego celu w [BuffetResolve]",
+      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n\n[WhenUse] jeżeli <color=#ff6000><mark=#ff000040><b><u>główny cel ma [BuffetScruple]</u></b></mark></color>, traci 20 SP i Moc Monety -3\n[DefeatDuel]\n- <color=#ff6000><mark=#ff000040><b><u>zyskuje 1 [BuffetDream].</u></b></mark></color>\n- zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu\n[EndSkill] zamienia [BuffetScruple] głównego celu w [BuffetResolve]",
       "kr_sha256": "112c38e7c2926e29f6874e23fe8f1e2eb521c48995d423dfd05657c511affea0",
       "en_sha256": "9d2523eebbeae7e829a1d993bb4a712fd00901c95782d292ed7a5e4db88fd7f3",
       "origin": "ai"
@@ -1609,7 +1609,7 @@
       "origin": "ai"
     },
     "dataList[id=152103].levelList[level=1].desc": {
-      "pl": "[StartBattle] przy HP tej jednostki poniżej 50% Maks. HP, wszystkie Monety tej Umiejętności zamieniają się w [SuperCoin]\n[WhenUse] jeżeli cel ma 6+ [Laceration], Moc Monety +1\n[WhenUse] przy 10+ Licznika [ChargeRouge] zużywa 10 Licznika [ChargeRouge], aby zyskać Moc Monety +1\n[DefeatDuel] obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "[StartBattle] przy HP tej jednostki poniżej 50% Maks. HP, wszystkie Monety tej Umiejętności zamieniają się w [SuperCoin]\n[WhenUse] jeżeli cel ma 6+ [Laceration], Moc Monety +1\n[WhenUse] przy 10+ Licznika [ChargeRouge] zużywa 10 Licznika [ChargeRouge], aby zyskać Moc Monety +1\n[DefeatDuel] obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "326c1d16c287ad43a6103df8a999a22c35f6d117e13887f8e3bbdc78a134efa9",
       "en_sha256": "c1981b2580b7b2e518df1b5ae4b3b05e5ec7ed7970b1e4c5ad1105af7cebd4b2",
       "origin": "ai"
@@ -1669,7 +1669,7 @@
       "origin": "ai"
     },
     "dataList[id=152104].levelList[level=1].desc": {
-      "pl": "[StartBattle] przy HP tej jednostki poniżej 50% Maks. HP, wszystkie Monety tej Umiejętności zamieniają się w [SuperCoin]\n[WhenUse] jeżeli cel ma 6+ [Laceration], Moc Monety +1\n[WhenUse] przy 10+ Licznika [ChargeRouge] zużywa 10 Licznika [ChargeRouge], aby zyskać Moc Monety +1\n[WinDuel] zyskuje 10 Licznika [ChargeRouge]\n[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "[StartBattle] przy HP tej jednostki poniżej 50% Maks. HP, wszystkie Monety tej Umiejętności zamieniają się w [SuperCoin]\n[WhenUse] jeżeli cel ma 6+ [Laceration], Moc Monety +1\n[WhenUse] przy 10+ Licznika [ChargeRouge] zużywa 10 Licznika [ChargeRouge], aby zyskać Moc Monety +1\n[WinDuel] zyskuje 10 Licznika [ChargeRouge]\n[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "20e15e11941411f32135a55d07fcdb84cfc08f355fa1bb35140fcc899df845a1",
       "en_sha256": "f6f274f6691a67a132bf4038bf74ccb74cb8ba9d7713a338ba04500f743e0bd9",
       "origin": "ai"
@@ -1771,7 +1771,7 @@
       "origin": "ai"
     },
     "dataList[id=152202].levelList[level=1].desc": {
-      "pl": "[WhenUse] zyskuje 3 Licznika [ChargeKhaki]\n[WhenUse] zyskuje 2 Licznika [Breath]\n[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "[WhenUse] zyskuje 3 Licznika [ChargeKhaki]\n[WhenUse] zyskuje 2 Licznika [Breath]\n[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "143782eb8ba038bdd1a8b413139d84533a37de98d1f74740af609cf027691a37",
       "en_sha256": "433bbcaaf09e728e859b97b9d6710234ead5f4e24e0951455ef5d42325198684",
       "origin": "ai"
@@ -1831,7 +1831,7 @@
       "origin": "ai"
     },
     "dataList[id=152203].levelList[level=1].desc": {
-      "pl": "[WhenUse] zużywa wszystkie [ChargeKhaki] tej jednostki, zadając +25% obrażeń za każde 3 zużyte Liczniki [ChargeKhaki] (maks. 50%)\n[WhenUse] zyskuje 3 Licznika [ChargeKhaki]\n[WhenUse] zyskuje 2 Licznika [Breath]\n[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "[WhenUse] zużywa wszystkie [ChargeKhaki] tej jednostki, zadając +25% obrażeń za każde 3 zużyte Liczniki [ChargeKhaki] (maks. 50%)\n[WhenUse] zyskuje 3 Licznika [ChargeKhaki]\n[WhenUse] zyskuje 2 Licznika [Breath]\n[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "a376e4ff677f856cd6b0413e8dd1bb6b828a5cbe2c45857a5eca2c4f5c365fd7",
       "en_sha256": "d2b8908f1e14f8384d7c5eb0938d6b78ffe06967110287ad426cac76539a2e4e",
       "origin": "ai"
@@ -2137,7 +2137,7 @@
       "origin": "ai"
     },
     "dataList[id=152406].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Końcowa +1 za każde 4 Unikalnego [Charge] (Siła + Licznik) tej jednostki (maks. 3)\n[WhenUse] zadaje +10% obrażeń za każde 2 rodzaje negatywnych efektów na wszystkich celach (maks. 50%; nakładające się efekty między jednostkami rozpatrywane są osobno)\n<color=#ff6000><mark color=#ff000040><b><u>[WinDuel] nakłada 1 [JeanneCheat] w następnej turze</u></b></mark></color>\n[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "[WhenUse] Moc Końcowa +1 za każde 4 Unikalnego [Charge] (Siła + Licznik) tej jednostki (maks. 3)\n[WhenUse] zadaje +10% obrażeń za każde 2 rodzaje negatywnych efektów na wszystkich celach (maks. 50%; nakładające się efekty między jednostkami rozpatrywane są osobno)\n<color=#ff6000><mark color=#ff000040><b><u>[WinDuel] nakłada 1 [JeanneCheat] w następnej turze</u></b></mark></color>\n[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "e7a00e695f3bf4dddd862d7ad7d22d36a7548c6750d06e8550e20813c9b4d2e2",
       "en_sha256": "5895cc25f22fe8930a766ce80b23778305e5d5ed0e0811c36738ce26cded96f9",
       "origin": "ai"

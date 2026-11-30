@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[id=899901].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel ma [CandyForCharon], w następnej turze wpada w Oszołamienie.",
+      "pl": "[OnSucceedAttack] jeżeli cel ma [CandyForCharon], w następnej turze wpada w Przełamanie.",
       "kr_sha256": "12893f9060f1592716ad8b2a9b456c9ec3bc74b696ccac963a1414d1fde26c11",
       "en_sha256": "bb2d2acc097888708a1ec3c1cab3e0ebf37b212b0c765485e435345496e0b3ff",
       "origin": "ai"

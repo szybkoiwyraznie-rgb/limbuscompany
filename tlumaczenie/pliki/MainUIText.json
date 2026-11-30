@@ -331,7 +331,7 @@
       "origin": "ai"
     },
     "dataList[id=ego_preview_notice].content": {
-      "pl": "Na tym ekranie wyświetlany jest maksymalny poziom Splotu Nici E.G.O.",
+      "pl": "Na tym ekranie wyświetlany jest maksymalny poziom Interpretacji Anomalii E.G.O.",
       "kr_sha256": "6608bb99f4e0b67aa80f7bfafa5f00b618f2ba8cf8060197280bd3c006bf29d8",
       "en_sha256": "4eeeb19d421a46ee1dcc38bf19cb77b7b2b2ae73d5ec5234acfeee0cc22e396a",
       "origin": "ai"
@@ -991,13 +991,13 @@
       "origin": "ai"
     },
     "dataList[id=mainui_abnormality_analysis].content": {
-      "pl": "Splot Nici",
+      "pl": "Interpretacja Anomalii",
       "kr_sha256": "92c48bfa94cdf90c990c236c2c639ea41b2489a704a8ce9a00f55787edc271dc",
       "en_sha256": "358844d8ed1b124df0d9b2b23efd54492b1705616e8c121db7bcaa9d39137163",
       "origin": "ai"
     },
     "dataList[id=mainui_abnormality_analysis_level].content": {
-      "pl": "Poziom Splotu Nici",
+      "pl": "Poziom Interpretacji Anomalii",
       "kr_sha256": "f8564156d508512a8fedbccb6fe8bd56db33b461fa10c3b9ba6d42a0f58d286d",
       "en_sha256": "a8fd423db94231962ad70ddf8098f6e46b53734624b22f71edcb000d3fae2c91",
       "origin": "ai"
@@ -1045,7 +1045,7 @@
       "origin": "ai"
     },
     "dataList[id=mainui_analysis].content": {
-      "pl": "Splot Nici",
+      "pl": "Interpretacja Anomalii",
       "kr_sha256": "7cebddfbc69e9faf8925b99f0eeb92c4d66715d0cf48a8ce56542865f1461874",
       "en_sha256": "892753b1175aec6d7dee187b40ba2a2808719ba4f071e2a0f53f4da482d37899",
       "origin": "ai"
@@ -1171,7 +1171,7 @@
       "origin": "ai"
     },
     "dataList[id=mainui_battleselection_everydungeon].content": {
-      "pl": "Lustrzane Lochy",
+      "pl": "Lochy Lustra",
       "kr_sha256": "2317f4133280cdc740348b484a5e263c6c1757d20935498dd9fa7d6a05f418b5",
       "en_sha256": "a35363b9f083591460a3edb04d6f661f8f27f7238689f2319cdadfa4cad1cdee",
       "origin": "ai"
@@ -1315,7 +1315,7 @@
       "origin": "ai"
     },
     "dataList[id=mainui_ego_awaken_completion].content": {
-      "pl": "Splot Nici Ukończony",
+      "pl": "Interpretacja Anomalii ukończona",
       "kr_sha256": "5e45dbbc69f6296fe9a2136ae00c629458bf37110d03f8e22d7673a82e001e0f",
       "en_sha256": "093cc053eea9d4e052745c21a78a16870423117667b490e95526eb1fdacd1915",
       "origin": "ai"
@@ -2364,7 +2364,7 @@
       "origin": "ai"
     },
     "dataList[id=mainui_unlock_condition_by_ego_awaken_level].content": {
-      "pl": "Odblokowanie na {0}. poz. Splotu Nici",
+      "pl": "Odblokowanie na {0}. poz. Interpretacji Anomalii",
       "kr_sha256": "df40424b7f8c6301af76133925d106ff139d178365be2e581a0b0e92f8c846f6",
       "en_sha256": "db7fa80026c0e9ebcfa562427461429732752023be71d272ed7ae18d6ed12b0f",
       "origin": "ai"
@@ -2478,7 +2478,7 @@
       "origin": "ai"
     },
     "dataList[id=mirror_dungeon_opened_desc].content": {
-      "pl": "Odblokowano Lustrzany Loch.",
+      "pl": "Odblokowano Loch Lustra.",
       "kr_sha256": "52fbe006727190a337e8c904610ad594478603679d06c0786be738be150d9c70",
       "en_sha256": "61e92dcede3d8e359fed357210ec3cc2998802b7f1748e90bf01fde1b75bd348",
       "origin": "ai"
@@ -2790,7 +2790,7 @@
       "origin": "ai"
     },
     "dataList[id=progress_ego_gacksung].content": {
-      "pl": "Wykonaj\nSplot Nici",
+      "pl": "Wykonaj\nInterpretację Anomalii",
       "kr_sha256": "142cc48099c8404631e4f934f16dde66eb491397074126720f5c828668796cc0",
       "en_sha256": "e33bb3bdfb410bbbd1f48a85e8f7117d982e6d35c2c5e21805a3e6b7b452d941",
       "origin": "ai"

@@ -211,13 +211,13 @@
       "origin": "ai"
     },
     "dataList[id=1030604].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Odzyskuje 3 Ogłuszenia",
+      "pl": "[OnSucceedAttack] Odzyskuje 3 Przełamania",
       "kr_sha256": "630f5cc6c390e6cfe2cde8bbd596f6cdae10b714b164ea8485301bb20666f6fb",
       "en_sha256": "eb3b2161e3bc0d5006c87bb126fdb1b55f05395758c4aa85fa5da72a0ba22358",
       "origin": "ai"
     },
     "dataList[id=1030604].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Odzyskuje 3 Ogłuszenia",
+      "pl": "[OnSucceedAttack] Odzyskuje 3 Przełamania",
       "kr_sha256": "630f5cc6c390e6cfe2cde8bbd596f6cdae10b714b164ea8485301bb20666f6fb",
       "en_sha256": "eb3b2161e3bc0d5006c87bb126fdb1b55f05395758c4aa85fa5da72a0ba22358",
       "origin": "ai"
@@ -229,13 +229,13 @@
       "origin": "ai"
     },
     "dataList[id=1030604].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Odzyskuje 5 Ogłuszenia",
+      "pl": "[OnSucceedAttack] Odzyskuje 5 Przełamania",
       "kr_sha256": "10f917209bcd43f574d28e8bda022c411cd38a41657ef84bf2f40aa4109eb8d3",
       "en_sha256": "4a215ed97cea44306a966a8df2ecacc7bf72a139e5c1bc45e7d19ef426c8f7a3",
       "origin": "ai"
     },
     "dataList[id=1030604].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Odzyskuje 5 Ogłuszenia",
+      "pl": "[OnSucceedAttack] Odzyskuje 5 Przełamania",
       "kr_sha256": "10f917209bcd43f574d28e8bda022c411cd38a41657ef84bf2f40aa4109eb8d3",
       "en_sha256": "4a215ed97cea44306a966a8df2ecacc7bf72a139e5c1bc45e7d19ef426c8f7a3",
       "origin": "ai"

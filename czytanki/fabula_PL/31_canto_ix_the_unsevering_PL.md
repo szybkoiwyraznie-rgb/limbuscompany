@@ -3209,7 +3209,7 @@ Some time prior to the group's entry into the Backdoor portal...
 **Moses:** Well, I'm sure you've been monitoring the situation here, Manager Dante. So...
 **Moses:** ... please proceed according to plan.
 
-### Etap 9-39 · Wskazujący
+### Etap 9-39 · Wskaziciel
 
 *— Przed walką —*
 

@@ -12,16 +12,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×4 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                |
-| ------------------ | ---------------------------------------------------------------------- |
-| Poziom             | 3                                                                      |
-| HP                 | 65 (+2,24 za poziom)                                                   |
-| Szybkość           | 2–4                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                 |
-| Progi oszołomienia | 60% / 0%                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki         | Wzburzenie                                                             |
-| Odporności         | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                |
+| ----------------- | ---------------------------------------------------------------------- |
+| Poziom            | 3                                                                      |
+| HP                | 65 (+2,24 za poziom)                                                   |
+| Szybkość          | 2–4                                                                    |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
+| Progi przełamania | 60% / 0%                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki        | Wzburzenie                                                             |
+| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -58,16 +58,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×7 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                |
-| ------------------ | ---------------------------------------------------------------------- |
-| Poziom             | 3                                                                      |
-| HP                 | 54 (+1,86 za poziom)                                                   |
-| Szybkość           | 1–3                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                 |
-| Progi oszołomienia | 70% / 0%                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki         | Wzburzenie                                                             |
-| Odporności         | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                |
+| ----------------- | ---------------------------------------------------------------------- |
+| Poziom            | 3                                                                      |
+| HP                | 54 (+1,86 za poziom)                                                   |
+| Szybkość          | 1–3                                                                    |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
+| Progi przełamania | 70% / 0%                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki        | Wzburzenie                                                             |
+| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -108,16 +108,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×6 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                |
-| ------------------ | ---------------------------------------------------------------------- |
-| Poziom             | 3                                                                      |
-| HP                 | 54 (+1,86 za poziom)                                                   |
-| Szybkość           | 1–3                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                 |
-| Progi oszołomienia | 70% / 0%                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki         | Wzburzenie                                                             |
-| Odporności         | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                |
+| ----------------- | ---------------------------------------------------------------------- |
+| Poziom            | 3                                                                      |
+| HP                | 54 (+1,86 za poziom)                                                   |
+| Szybkość          | 1–3                                                                    |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
+| Progi przełamania | 70% / 0%                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki        | Wzburzenie                                                             |
+| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -154,16 +154,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×5 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                |
-| ------------------ | ---------------------------------------------------------------------- |
-| Poziom             | 3                                                                      |
-| HP                 | 42 (+1,45 za poziom)                                                   |
-| Szybkość           | 1–3                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                 |
-| Progi oszołomienia | 50% / 0%                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki         | Wzburzenie                                                             |
-| Odporności         | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                |
+| ----------------- | ---------------------------------------------------------------------- |
+| Poziom            | 3                                                                      |
+| HP                | 42 (+1,45 za poziom)                                                   |
+| Szybkość          | 1–3                                                                    |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
+| Progi przełamania | 50% / 0%                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki        | Wzburzenie                                                             |
+| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -204,16 +204,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×6 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                |
-| ------------------ | ---------------------------------------------------------------------- |
-| Poziom             | 3                                                                      |
-| HP                 | 54 (+1,86 za poziom)                                                   |
-| Szybkość           | 1–3                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                 |
-| Progi oszołomienia | 70% / 0%                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki         | Wzburzenie                                                             |
-| Odporności         | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                |
+| ----------------- | ---------------------------------------------------------------------- |
+| Poziom            | 3                                                                      |
+| HP                | 54 (+1,86 za poziom)                                                   |
+| Szybkość          | 1–3                                                                    |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
+| Progi przełamania | 70% / 0%                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki        | Wzburzenie                                                             |
+| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -250,16 +250,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×5 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                |
-| ------------------ | ---------------------------------------------------------------------- |
-| Poziom             | 3                                                                      |
-| HP                 | 50 (+1,72 za poziom)                                                   |
-| Szybkość           | 2–4                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                 |
-| Progi oszołomienia | 50% / 0%                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki         | Wzburzenie                                                             |
-| Odporności         | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                |
+| ----------------- | ---------------------------------------------------------------------- |
+| Poziom            | 3                                                                      |
+| HP                | 50 (+1,72 za poziom)                                                   |
+| Szybkość          | 2–4                                                                    |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
+| Progi przełamania | 50% / 0%                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki        | Wzburzenie                                                             |
+| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -272,7 +272,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +2 |      3 |    1 |
 
-##### Umiejętność: Wyostrzony Cios
+##### Umiejętność: Precyzyjny cios
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -300,16 +300,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×4 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                |
-| ------------------ | ---------------------------------------------------------------------- |
-| Poziom             | 3                                                                      |
-| HP                 | 54 (+1,86 za poziom)                                                   |
-| Szybkość           | 1–3                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                 |
-| Progi oszołomienia | 70% / 0%                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki         | Wzburzenie                                                             |
-| Odporności         | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                |
+| ----------------- | ---------------------------------------------------------------------- |
+| Poziom            | 3                                                                      |
+| HP                | 54 (+1,86 za poziom)                                                   |
+| Szybkość          | 1–3                                                                    |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
+| Progi przełamania | 70% / 0%                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki        | Wzburzenie                                                             |
+| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -346,16 +346,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×4 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                |
-| ------------------ | ---------------------------------------------------------------------- |
-| Poziom             | 3                                                                      |
-| HP                 | 42 (+1,45 za poziom)                                                   |
-| Szybkość           | 1–3                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                 |
-| Progi oszołomienia | 50% / 0%                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki         | Wzburzenie                                                             |
-| Odporności         | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                |
+| ----------------- | ---------------------------------------------------------------------- |
+| Poziom            | 3                                                                      |
+| HP                | 42 (+1,45 za poziom)                                                   |
+| Szybkość          | 1–3                                                                    |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
+| Progi przełamania | 50% / 0%                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki        | Wzburzenie                                                             |
+| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -392,16 +392,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×2 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                |
-| ------------------ | ---------------------------------------------------------------------- |
-| Poziom             | 3                                                                      |
-| HP                 | 65 (+2,24 za poziom)                                                   |
-| Szybkość           | 2–4                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                 |
-| Progi oszołomienia | 60% / 0%                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki         | Wzburzenie                                                             |
-| Odporności         | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                |
+| ----------------- | ---------------------------------------------------------------------- |
+| Poziom            | 3                                                                      |
+| HP                | 65 (+2,24 za poziom)                                                   |
+| Szybkość          | 2–4                                                                    |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
+| Progi przełamania | 60% / 0%                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki        | Wzburzenie                                                             |
+| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -438,16 +438,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×1 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                |
-| ------------------ | ---------------------------------------------------------------------- |
-| Poziom             | 3                                                                      |
-| HP                 | 50 (+1,72 za poziom)                                                   |
-| Szybkość           | 2–4                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                 |
-| Progi oszołomienia | 50% / 0%                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki         | Wzburzenie                                                             |
-| Odporności         | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                |
+| ----------------- | ---------------------------------------------------------------------- |
+| Poziom            | 3                                                                      |
+| HP                | 50 (+1,72 za poziom)                                                   |
+| Szybkość          | 2–4                                                                    |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
+| Progi przełamania | 50% / 0%                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki        | Wzburzenie                                                             |
+| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -460,7 +460,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +2 |      3 |    1 |
 
-##### Umiejętność: Wyostrzony Cios
+##### Umiejętność: Precyzyjny cios
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -488,16 +488,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×4 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                |
-| ------------------ | ---------------------------------------------------------------------- |
-| Poziom             | 3                                                                      |
-| HP                 | 65 (+2,24 za poziom)                                                   |
-| Szybkość           | 2–4                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                 |
-| Progi oszołomienia | 60% / 0%                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki         | Wzburzenie                                                             |
-| Odporności         | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                |
+| ----------------- | ---------------------------------------------------------------------- |
+| Poziom            | 3                                                                      |
+| HP                | 65 (+2,24 za poziom)                                                   |
+| Szybkość          | 2–4                                                                    |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
+| Progi przełamania | 60% / 0%                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki        | Wzburzenie                                                             |
+| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -534,16 +534,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×4 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                |
-| ------------------ | ---------------------------------------------------------------------- |
-| Poziom             | 3                                                                      |
-| HP                 | 54 (+1,86 za poziom)                                                   |
-| Szybkość           | 1–3                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                 |
-| Progi oszołomienia | 70% / 0%                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki         | Wzburzenie                                                             |
-| Odporności         | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                |
+| ----------------- | ---------------------------------------------------------------------- |
+| Poziom            | 3                                                                      |
+| HP                | 54 (+1,86 za poziom)                                                   |
+| Szybkość          | 1–3                                                                    |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
+| Progi przełamania | 70% / 0%                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki        | Wzburzenie                                                             |
+| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -580,16 +580,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×2 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                |
-| ------------------ | ---------------------------------------------------------------------- |
-| Poziom             | 3                                                                      |
-| HP                 | 42 (+1,45 za poziom)                                                   |
-| Szybkość           | 1–3                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                 |
-| Progi oszołomienia | 50% / 0%                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki         | Wzburzenie                                                             |
-| Odporności         | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                |
+| ----------------- | ---------------------------------------------------------------------- |
+| Poziom            | 3                                                                      |
+| HP                | 42 (+1,45 za poziom)                                                   |
+| Szybkość          | 1–3                                                                    |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
+| Progi przełamania | 50% / 0%                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki        | Wzburzenie                                                             |
+| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -626,16 +626,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×1 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                |
-| ------------------ | ---------------------------------------------------------------------- |
-| Poziom             | 3                                                                      |
-| HP                 | 50 (+1,72 za poziom)                                                   |
-| Szybkość           | 2–4                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                 |
-| Progi oszołomienia | 50% / 0%                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki         | Wzburzenie                                                             |
-| Odporności         | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                |
+| ----------------- | ---------------------------------------------------------------------- |
+| Poziom            | 3                                                                      |
+| HP                | 50 (+1,72 za poziom)                                                   |
+| Szybkość          | 2–4                                                                    |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
+| Progi przełamania | 50% / 0%                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki        | Wzburzenie                                                             |
+| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -648,7 +648,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +2 |      3 |    1 |
 
-##### Umiejętność: Wyostrzony Cios
+##### Umiejętność: Precyzyjny cios
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -676,16 +676,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×4 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                |
-| ------------------ | ---------------------------------------------------------------------- |
-| Poziom             | 3                                                                      |
-| HP                 | 65 (+2,24 za poziom)                                                   |
-| Szybkość           | 2–4                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                 |
-| Progi oszołomienia | 60% / 0%                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki         | Wzburzenie                                                             |
-| Odporności         | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                |
+| ----------------- | ---------------------------------------------------------------------- |
+| Poziom            | 3                                                                      |
+| HP                | 65 (+2,24 za poziom)                                                   |
+| Szybkość          | 2–4                                                                    |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
+| Progi przełamania | 60% / 0%                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki        | Wzburzenie                                                             |
+| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -722,16 +722,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×3 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                |
-| ------------------ | ---------------------------------------------------------------------- |
-| Poziom             | 3                                                                      |
-| HP                 | 54 (+1,86 za poziom)                                                   |
-| Szybkość           | 1–3                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                 |
-| Progi oszołomienia | 70% / 0%                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki         | Wzburzenie                                                             |
-| Odporności         | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                |
+| ----------------- | ---------------------------------------------------------------------- |
+| Poziom            | 3                                                                      |
+| HP                | 54 (+1,86 za poziom)                                                   |
+| Szybkość          | 1–3                                                                    |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
+| Progi przełamania | 70% / 0%                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki        | Wzburzenie                                                             |
+| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -768,16 +768,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×2 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                |
-| ------------------ | ---------------------------------------------------------------------- |
-| Poziom             | 3                                                                      |
-| HP                 | 42 (+1,45 za poziom)                                                   |
-| Szybkość           | 1–3                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                 |
-| Progi oszołomienia | 50% / 0%                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki         | Wzburzenie                                                             |
-| Odporności         | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                |
+| ----------------- | ---------------------------------------------------------------------- |
+| Poziom            | 3                                                                      |
+| HP                | 42 (+1,45 za poziom)                                                   |
+| Szybkość          | 1–3                                                                    |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
+| Progi przełamania | 50% / 0%                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki        | Wzburzenie                                                             |
+| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -814,16 +814,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×2 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                |
-| ------------------ | ---------------------------------------------------------------------- |
-| Poziom             | 3                                                                      |
-| HP                 | 50 (+1,72 za poziom)                                                   |
-| Szybkość           | 2–4                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                 |
-| Progi oszołomienia | 50% / 0%                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki         | Wzburzenie                                                             |
-| Odporności         | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                |
+| ----------------- | ---------------------------------------------------------------------- |
+| Poziom            | 3                                                                      |
+| HP                | 50 (+1,72 za poziom)                                                   |
+| Szybkość          | 2–4                                                                    |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
+| Progi przełamania | 50% / 0%                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki        | Wzburzenie                                                             |
+| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -836,7 +836,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +2 |      3 |    1 |
 
-##### Umiejętność: Wyostrzony Cios
+##### Umiejętność: Precyzyjny cios
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -864,16 +864,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×4 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                |
-| ------------------ | ---------------------------------------------------------------------- |
-| Poziom             | 3                                                                      |
-| HP                 | 65 (+2,24 za poziom)                                                   |
-| Szybkość           | 2–4                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                 |
-| Progi oszołomienia | 60% / 0%                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki         | Wzburzenie                                                             |
-| Odporności         | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                |
+| ----------------- | ---------------------------------------------------------------------- |
+| Poziom            | 3                                                                      |
+| HP                | 65 (+2,24 za poziom)                                                   |
+| Szybkość          | 2–4                                                                    |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
+| Progi przełamania | 60% / 0%                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki        | Wzburzenie                                                             |
+| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -910,16 +910,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×3 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                |
-| ------------------ | ---------------------------------------------------------------------- |
-| Poziom             | 3                                                                      |
-| HP                 | 54 (+1,86 za poziom)                                                   |
-| Szybkość           | 1–3                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                 |
-| Progi oszołomienia | 70% / 0%                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki         | Wzburzenie                                                             |
-| Odporności         | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                |
+| ----------------- | ---------------------------------------------------------------------- |
+| Poziom            | 3                                                                      |
+| HP                | 54 (+1,86 za poziom)                                                   |
+| Szybkość          | 1–3                                                                    |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
+| Progi przełamania | 70% / 0%                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki        | Wzburzenie                                                             |
+| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -956,16 +956,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×1 (poz. 50).*
 
-| Parametr           | Wartość                                                                |
-| ------------------ | ---------------------------------------------------------------------- |
-| Poziom             | 3                                                                      |
-| HP                 | 42 (+1,45 za poziom)                                                   |
-| Szybkość           | 1–3                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                 |
-| Progi oszołomienia | 50% / 0%                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki         | Wzburzenie                                                             |
-| Odporności         | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                |
+| ----------------- | ---------------------------------------------------------------------- |
+| Poziom            | 3                                                                      |
+| HP                | 42 (+1,45 za poziom)                                                   |
+| Szybkość          | 1–3                                                                    |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
+| Progi przełamania | 50% / 0%                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki        | Wzburzenie                                                             |
+| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -1002,16 +1002,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×3 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                |
-| ------------------ | ---------------------------------------------------------------------- |
-| Poziom             | 3                                                                      |
-| HP                 | 50 (+1,72 za poziom)                                                   |
-| Szybkość           | 2–4                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                 |
-| Progi oszołomienia | 50% / 0%                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki         | Wzburzenie                                                             |
-| Odporności         | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                |
+| ----------------- | ---------------------------------------------------------------------- |
+| Poziom            | 3                                                                      |
+| HP                | 50 (+1,72 za poziom)                                                   |
+| Szybkość          | 2–4                                                                    |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
+| Progi przełamania | 50% / 0%                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki        | Wzburzenie                                                             |
+| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -1024,7 +1024,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +2 |      3 |    1 |
 
-##### Umiejętność: Wyostrzony Cios
+##### Umiejętność: Precyzyjny cios
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1046,8 +1046,8 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 9
 
-- **Fala 1:** Peccatulum Gniewu ×2 (poz. 50); Peccatulum Posępności ×2 (poz. 50)
-- **Fala 2:** Peccatulum Gniewu ×1 (poz. 50); Peccatulum Posępności ×1 (poz. 50); Peccatulum Irae? ×2 (poz. 50); Peccatulum Morositatis? ×2 (poz. 50)
+- **Fala 1:** Peccatulum Gniewu ×2 (poz. 50); Peccatulum Przygnębienia ×2 (poz. 50)
+- **Fala 2:** Peccatulum Gniewu ×1 (poz. 50); Peccatulum Przygnębienia ×1 (poz. 50); Peccatulum Irae? ×2 (poz. 50); Peccatulum Morositatis? ×2 (poz. 50)
 
 #### Peccatulum Gniewu
 
@@ -1066,13 +1066,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                              |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                    |
-| HP                 | 33 (+0,79 za poziom)                                                                                                                                 |
-| Szybkość           | 2–5                                                                                                                                                  |
-| Progi oszołomienia | 60%                                                                                                                                                  |
-| Odporności         | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Posępność ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                  |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                        |
+| HP                | 33 (+0,79 za poziom)                                                                                                                                     |
+| Szybkość          | 2–5                                                                                                                                                      |
+| Progi przełamania | 60%                                                                                                                                                      |
+| Odporności        | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1088,7 +1088,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
 
-#### Peccatulum Posępności
+#### Peccatulum Przygnębienia
 
 *Wystąpienia: ×3 (poz. 50).*
 
@@ -1105,27 +1105,27 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                              |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                    |
-| HP                 | 33 (+0,67 za poziom)                                                                                                                                 |
-| Szybkość           | 4–6                                                                                                                                                  |
-| Progi oszołomienia | 60%                                                                                                                                                  |
-| Odporności         | Kłucie ×2; Gniew ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Posępność ×0,75 (Odporna); Zawiść ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                          |
+| HP                | 33 (+0,67 za poziom)                                                                                                                                       |
+| Szybkość          | 4–6                                                                                                                                                        |
+| Progi przełamania | 60%                                                                                                                                                        |
+| Odporności        | Kłucie ×2; Gniew ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Przygnębienie ×0,75 (Odporna); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Strzelanie Serią
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          2 |         +1 |      2 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Kłucie |          2 |         +1 |      2 |    1 |
 
-##### Umiejętność: Wybuchająca Posępność
+##### Umiejętność: Wybuchająca Przygnębienie
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          3 |         +6 |      1 |    1 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
 
 #### Peccatulum Irae?
 
@@ -1144,13 +1144,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                       |
-| HP                 | 75 (+2,6 za poziom)                                                                                                                     |
-| Szybkość           | 1–3                                                                                                                                     |
-| Progi oszołomienia | 50% / 0%                                                                                                                                |
-| Odporności         | Obuch ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Posępność ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                           |
+| HP                | 75 (+2,6 za poziom)                                                                                                                         |
+| Szybkość          | 1–3                                                                                                                                         |
+| Progi przełamania | 50% / 0%                                                                                                                                    |
+| Odporności        | Obuch ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1195,39 +1195,39 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                       |
-| HP                 | 69 (+2,36 za poziom)                                                                                                                    |
-| Szybkość           | 2–4                                                                                                                                     |
-| Progi oszołomienia | 50% / 0%                                                                                                                                |
-| Odporności         | Kłucie ×1,75; Gniew ×0,5 (Nieskut.); Obżar. ×1,75; Posępność ×0,5 (Nieskut.); Zawiść ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                       |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                             |
+| HP                | 69 (+2,36 za poziom)                                                                                                                          |
+| Szybkość          | 2–4                                                                                                                                           |
+| Progi przełamania | 50% / 0%                                                                                                                                      |
+| Odporności        | Kłucie ×1,75; Gniew ×0,5 (Nieskut.); Obżar. ×1,75; Przygnębienie ×0,5 (Nieskut.); Zazdrość ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Wpadnięcie
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          4 |         +2 |      2 |    1 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          4 |         +2 |      2 |    1 |
 
 ##### Umiejętność: Zgryzienie
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          4 |         +8 |      1 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Cięcie |          4 |         +8 |      1 |    1 |
 
 ##### Umiejętność: Wodna Bomba
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          6 |        +10 |      1 |    1 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          6 |        +10 |      1 |    1 |
 
 ##### Umiejętność: Unik
 
-| Poz. | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | obrona: unik |          4 |         +8 |      1 |    1 |
+| Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | obrona: unik |          4 |         +8 |      1 |    1 |
 
 ### Etap 10
 
@@ -1237,16 +1237,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×3 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                |
-| ------------------ | ---------------------------------------------------------------------- |
-| Poziom             | 3                                                                      |
-| HP                 | 65 (+2,24 za poziom)                                                   |
-| Szybkość           | 2–4                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                 |
-| Progi oszołomienia | 60% / 0%                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki         | Wzburzenie                                                             |
-| Odporności         | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                |
+| ----------------- | ---------------------------------------------------------------------- |
+| Poziom            | 3                                                                      |
+| HP                | 65 (+2,24 za poziom)                                                   |
+| Szybkość          | 2–4                                                                    |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
+| Progi przełamania | 60% / 0%                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki        | Wzburzenie                                                             |
+| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -1283,16 +1283,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×2 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                |
-| ------------------ | ---------------------------------------------------------------------- |
-| Poziom             | 3                                                                      |
-| HP                 | 54 (+1,86 za poziom)                                                   |
-| Szybkość           | 1–3                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                 |
-| Progi oszołomienia | 70% / 0%                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki         | Wzburzenie                                                             |
-| Odporności         | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                |
+| ----------------- | ---------------------------------------------------------------------- |
+| Poziom            | 3                                                                      |
+| HP                | 54 (+1,86 za poziom)                                                   |
+| Szybkość          | 1–3                                                                    |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
+| Progi przełamania | 70% / 0%                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki        | Wzburzenie                                                             |
+| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -1329,16 +1329,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×2 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                |
-| ------------------ | ---------------------------------------------------------------------- |
-| Poziom             | 3                                                                      |
-| HP                 | 42 (+1,45 za poziom)                                                   |
-| Szybkość           | 1–3                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                 |
-| Progi oszołomienia | 50% / 0%                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki         | Wzburzenie                                                             |
-| Odporności         | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                |
+| ----------------- | ---------------------------------------------------------------------- |
+| Poziom            | 3                                                                      |
+| HP                | 42 (+1,45 za poziom)                                                   |
+| Szybkość          | 1–3                                                                    |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
+| Progi przełamania | 50% / 0%                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki        | Wzburzenie                                                             |
+| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -1375,16 +1375,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×2 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                |
-| ------------------ | ---------------------------------------------------------------------- |
-| Poziom             | 3                                                                      |
-| HP                 | 50 (+1,72 za poziom)                                                   |
-| Szybkość           | 2–4                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                 |
-| Progi oszołomienia | 50% / 0%                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki         | Wzburzenie                                                             |
-| Odporności         | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                |
+| ----------------- | ---------------------------------------------------------------------- |
+| Poziom            | 3                                                                      |
+| HP                | 50 (+1,72 za poziom)                                                   |
+| Szybkość          | 2–4                                                                    |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
+| Progi przełamania | 50% / 0%                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki        | Wzburzenie                                                             |
+| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -1397,7 +1397,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +2 |      3 |    1 |
 
-##### Umiejętność: Wyostrzony Cios
+##### Umiejętność: Precyzyjny cios
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1421,16 +1421,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×1 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                               |
-| ------------------ | --------------------------------------------------------------------- |
-| Poziom             | 3                                                                     |
-| HP                 | 151 (+5,21 za poziom)                                                 |
-| Szybkość           | 2–5                                                                   |
-| Sloty akcji        | start: 2/3/3 · maks. 4                                                |
-| Progi oszołomienia | 30% / 0%                                                              |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                        |
-| Typ paniki         | Wzburzenie                                                            |
-| Odporności         | Cięcie ×1,2; Kłucie ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                               |
+| ----------------- | --------------------------------------------------------------------- |
+| Poziom            | 3                                                                     |
+| HP                | 151 (+5,21 za poziom)                                                 |
+| Szybkość          | 2–5                                                                   |
+| Sloty akcji       | start: 2/3/3 · maks. 4                                                |
+| Progi przełamania | 30% / 0%                                                              |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                        |
+| Typ paniki        | Wzburzenie                                                            |
+| Odporności        | Cięcie ×1,2; Kłucie ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -1443,7 +1443,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +3 |      2 |    1 |
 
-##### Umiejętność: Posprzątanie
+##### Umiejętność: Sprzątanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1469,17 +1469,17 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Umiejętność: Zasady Zauloków
 
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | obrona: kontra |          4 |         +2 |      1 |    1 |
+| Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | obrona: kontra |          4 |         +2 |      1 |    1 |
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
 ### Etap 11
 
-- **Fala 1:** Wypaczający Kim w Bambusowym Kapeluszu ×1 (poz. 50)
+- **Fala 1:** Zniekształcający Kim w Bambusowym Kapeluszu ×1 (poz. 50)
 
-#### Wypaczający Kim w Bambusowym Kapeluszu
+#### Zniekształcający Kim w Bambusowym Kapeluszu
 
 *Wystąpienia: ×1 (poz. 50).*
 
@@ -1500,13 +1500,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                                    |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                          |
-| HP                 | 217 (+22,41 za poziom)                                                                                                                                                     |
-| Szybkość           | 2–5                                                                                                                                                                        |
-| Progi oszołomienia | 60% / 20% / 0%                                                                                                                                                             |
-| Odporności         | Cięcie ×1,5; Obuch ×0,75; Gniew ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Posępność ×0,5 (Nieskut.); Pycha ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                        |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                                              |
+| HP                | 217 (+22,41 za poziom)                                                                                                                                                         |
+| Szybkość          | 2–5                                                                                                                                                                            |
+| Progi przełamania | 60% / 20% / 0%                                                                                                                                                                 |
+| Odporności        | Cięcie ×1,5; Obuch ×0,75; Gniew ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Przygnębienie ×0,5 (Nieskut.); Pycha ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1542,9 +1542,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Umiejętność: Unik
 
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | obrona: unik |         12 |         −8 |      1 |    1 |
+| Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | obrona: unik |         12 |         −8 |      1 |    1 |
 
 ##### Umiejętność: Oddam Ciało
 
@@ -1559,7 +1559,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ## Pula Część `a1c9115` — jednostki bez przypisanego etapu
 
-#### Wypaczony Kim w Bambusowym Kapeluszu
+#### Zniekształcony Kim w Bambusowym Kapeluszu
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1580,13 +1580,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                                           |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                                 |
-| HP                 | 359 (+45,76 za poziom)                                                                                                                                                            |
-| Szybkość           | 2–5                                                                                                                                                                               |
-| Progi oszołomienia | 60% / 0%                                                                                                                                                                          |
-| Odporności         | Cięcie ×1,2; Obuch ×0,5; Gniew ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×0,5 (Nieskut.); Posępność ×0,5 (Nieskut.); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                               |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                     |
+| HP                | 359 (+45,76 za poziom)                                                                                                                                                                |
+| Szybkość          | 2–5                                                                                                                                                                                   |
+| Progi przełamania | 60% / 0%                                                                                                                                                                              |
+| Odporności        | Cięcie ×1,2; Obuch ×0,5; Gniew ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×0,5 (Nieskut.); Przygnębienie ×0,5 (Nieskut.); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1622,9 +1622,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Umiejętność: Unik
 
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | obrona: unik |         12 |         −8 |      1 |    1 |
+| Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | obrona: unik |         12 |         −8 |      1 |    1 |
 
 ##### Umiejętność: Oddam Ciało
 
@@ -1656,16 +1656,16 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr           | Wartość                                                               |
-| ------------------ | --------------------------------------------------------------------- |
-| Poziom             | 3                                                                     |
-| HP                 | 151 (+5,21 za poziom)                                                 |
-| Szybkość           | 2–5                                                                   |
-| Sloty akcji        | start: 2/3/3 · maks. 4                                                |
-| Progi oszołomienia | 30% / 0%                                                              |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                        |
-| Typ paniki         | Wzburzenie                                                            |
-| Odporności         | Cięcie ×1,2; Kłucie ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                               |
+| ----------------- | --------------------------------------------------------------------- |
+| Poziom            | 3                                                                     |
+| HP                | 151 (+5,21 za poziom)                                                 |
+| Szybkość          | 2–5                                                                   |
+| Sloty akcji       | start: 2/3/3 · maks. 4                                                |
+| Progi przełamania | 30% / 0%                                                              |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                        |
+| Typ paniki        | Wzburzenie                                                            |
+| Odporności        | Cięcie ×1,2; Kłucie ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -1678,7 +1678,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +3 |      2 |    1 |
 
-##### Umiejętność: Posprzątanie
+##### Umiejętność: Sprzątanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1704,9 +1704,9 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ##### Umiejętność: Zasady Zauloków
 
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | obrona: kontra |          4 |         +2 |      1 |    1 |
+| Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | obrona: kontra |          4 |         +2 |      1 |    1 |
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
@@ -1736,13 +1736,13 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                           |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                 |
-| HP                 | 543 (+37,44 za poziom)                                                                                                                                            |
-| Szybkość           | 2–4                                                                                                                                                               |
-| Progi oszołomienia | 25%                                                                                                                                                               |
-| Odporności         | Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×0,75 (Odporna); Zawiść ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                 |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                       |
+| HP                | 543 (+37,44 za poziom)                                                                                                                                                  |
+| Szybkość          | 2–4                                                                                                                                                                     |
+| Progi przełamania | 25%                                                                                                                                                                     |
+| Odporności        | Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1772,9 +1772,9 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ##### Umiejętność: Kontemplacja
 
-| Poz. | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | obrona: blok |          4 |         +4 |      1 |    1 |
+| Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | obrona: blok |          4 |         +4 |      1 |    1 |
 
 **Pasywki:**
 
@@ -2281,16 +2281,16 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr           | Wartość                                                                                                                                                            |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                                                  |
-| HP                 | 42 (+1,45 za poziom)                                                                                                                                               |
-| Szybkość           | 1–4                                                                                                                                                                |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                                             |
-| Progi oszołomienia | 60% / 0%                                                                                                                                                           |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                     |
-| Typ paniki         | Obłęd                                                                                                                                                              |
-| Odporności         | Cięcie ×0,8; Obuch ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                      |
+| HP                | 42 (+1,45 za poziom)                                                                                                                                                   |
+| Szybkość          | 1–4                                                                                                                                                                    |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                                 |
+| Progi przełamania | 60% / 0%                                                                                                                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                         |
+| Typ paniki        | Obłęd                                                                                                                                                                  |
+| Odporności        | Cięcie ×0,8; Obuch ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Przy pierwszym wejściu w Niskie Morale atakuje cele bez rozróżnienia
 **Efekt Paniki:** Atakuje bez rozróżnienia; Moc Starcia +1 oraz zyskaj 2 Wzrost Obrażeń
@@ -2327,16 +2327,16 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr           | Wartość                                                                                                                                                            |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                                                  |
-| HP                 | 42 (+1,45 za poziom)                                                                                                                                               |
-| Szybkość           | 1–4                                                                                                                                                                |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                                             |
-| Progi oszołomienia | 60% / 0%                                                                                                                                                           |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                     |
-| Typ paniki         | Obłęd                                                                                                                                                              |
-| Odporności         | Cięcie ×0,8; Obuch ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                      |
+| HP                | 42 (+1,45 za poziom)                                                                                                                                                   |
+| Szybkość          | 1–4                                                                                                                                                                    |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                                 |
+| Progi przełamania | 60% / 0%                                                                                                                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                         |
+| Typ paniki        | Obłęd                                                                                                                                                                  |
+| Odporności        | Cięcie ×0,8; Obuch ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Przy pierwszym wejściu w Niskie Morale atakuje cele bez rozróżnienia
 **Efekt Paniki:** Atakuje bez rozróżnienia; Moc Starcia +1 oraz zyskaj 2 Wzrost Obrażeń
@@ -2373,16 +2373,16 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr           | Wartość                                                                                                                                                            |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                                                  |
-| HP                 | 42 (+1,45 za poziom)                                                                                                                                               |
-| Szybkość           | 1–4                                                                                                                                                                |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                                             |
-| Progi oszołomienia | 60% / 0%                                                                                                                                                           |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                     |
-| Typ paniki         | Obłęd                                                                                                                                                              |
-| Odporności         | Cięcie ×0,8; Obuch ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                      |
+| HP                | 42 (+1,45 za poziom)                                                                                                                                                   |
+| Szybkość          | 1–4                                                                                                                                                                    |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                                 |
+| Progi przełamania | 60% / 0%                                                                                                                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                         |
+| Typ paniki        | Obłęd                                                                                                                                                                  |
+| Odporności        | Cięcie ×0,8; Obuch ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Przy pierwszym wejściu w Niskie Morale atakuje cele bez rozróżnienia
 **Efekt Paniki:** Atakuje bez rozróżnienia; Moc Starcia +1 oraz zyskaj 2 Wzrost Obrażeń
@@ -2419,16 +2419,16 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr           | Wartość                                                                                                                                                            |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                                                  |
-| HP                 | 42 (+1,45 za poziom)                                                                                                                                               |
-| Szybkość           | 1–4                                                                                                                                                                |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                                             |
-| Progi oszołomienia | 60% / 0%                                                                                                                                                           |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                     |
-| Typ paniki         | Obłęd                                                                                                                                                              |
-| Odporności         | Cięcie ×0,8; Obuch ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                      |
+| HP                | 42 (+1,45 za poziom)                                                                                                                                                   |
+| Szybkość          | 1–4                                                                                                                                                                    |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                                 |
+| Progi przełamania | 60% / 0%                                                                                                                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                         |
+| Typ paniki        | Obłęd                                                                                                                                                                  |
+| Odporności        | Cięcie ×0,8; Obuch ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Przy pierwszym wejściu w Niskie Morale atakuje cele bez rozróżnienia
 **Efekt Paniki:** Atakuje bez rozróżnienia; Moc Starcia +1 oraz zyskaj 2 Wzrost Obrażeń
@@ -2481,13 +2481,13 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                      |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                            |
-| HP                 | 392 (+13,52 za poziom)                                                                                                       |
-| Szybkość           | 1–3                                                                                                                          |
-| Progi oszołomienia | 30% / 0%                                                                                                                     |
-| Odporności         | Gniew ×0,8; Lenistwo ×0,5 (Nieskut.); Obżar. ×0,8; Posępność ×1,25; Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                          |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                |
+| HP                | 392 (+13,52 za poziom)                                                                                                           |
+| Szybkość          | 1–3                                                                                                                              |
+| Progi przełamania | 30% / 0%                                                                                                                         |
+| Odporności        | Gniew ×0,8; Lenistwo ×0,5 (Nieskut.); Obżar. ×0,8; Przygnębienie ×1,25; Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2517,9 +2517,9 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ##### Umiejętność: Dostrzeżenie Słabości
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          8 |        +10 |      1 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Kłucie |          8 |        +10 |      1 |    1 |
 
 ##### Umiejętność: Wystrzał Wskazanego Celu
 
@@ -2561,13 +2561,13 @@ przy zmianie wzorca przywołuje G Corp. Head Manager i Downcast Veteran; następ
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                                                |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                      |
-| HP                 | 104 (+3,04 za poziom)                                                                                                                                                  |
-| Szybkość           | 2–5                                                                                                                                                                    |
-| Progi oszołomienia | 50%                                                                                                                                                                    |
-| Odporności         | Obuch ×2; Gniew ×2 (Zabójcza); Żądza ×0,75 (Odporna); Posępność ×1,5 (Słaba); Pycha ×2 (Zabójcza); Zawiść ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                      |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                            |
+| HP                | 104 (+3,04 za poziom)                                                                                                                                                        |
+| Szybkość          | 2–5                                                                                                                                                                          |
+| Progi przełamania | 50%                                                                                                                                                                          |
+| Odporności        | Obuch ×2; Gniew ×2 (Zabójcza); Żądza ×0,75 (Odporna); Przygnębienie ×1,5 (Słaba); Pycha ×2 (Zabójcza); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2616,13 +2616,13 @@ przy zmianie wzorca przywołuje G Corp. Head Manager i Downcast Veteran; następ
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                                                |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                      |
-| HP                 | 104 (+3,04 za poziom)                                                                                                                                                  |
-| Szybkość           | 2–5                                                                                                                                                                    |
-| Progi oszołomienia | 50%                                                                                                                                                                    |
-| Odporności         | Obuch ×2; Gniew ×2 (Zabójcza); Żądza ×0,75 (Odporna); Posępność ×1,5 (Słaba); Pycha ×2 (Zabójcza); Zawiść ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                      |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                            |
+| HP                | 104 (+3,04 za poziom)                                                                                                                                                        |
+| Szybkość          | 2–5                                                                                                                                                                          |
+| Progi przełamania | 50%                                                                                                                                                                          |
+| Odporności        | Obuch ×2; Gniew ×2 (Zabójcza); Żądza ×0,75 (Odporna); Przygnębienie ×1,5 (Słaba); Pycha ×2 (Zabójcza); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2671,13 +2671,13 @@ przy zmianie wzorca przywołuje G Corp. Head Manager i Downcast Veteran; następ
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                          |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                                |
-| HP                 | 184 (+6,34 za poziom)                                                                                                                            |
-| Szybkość           | 1–2                                                                                                                                              |
-| Progi oszołomienia | 40%                                                                                                                                              |
-| Odporności         | Kłucie ×1,5; Gniew ×2 (Zabójcza); Żądza ×0,5 (Nieskut.); Pycha ×1,5 (Słaba); Zawiść ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                            |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                  |
+| HP                | 184 (+6,34 za poziom)                                                                                                                              |
+| Szybkość          | 1–2                                                                                                                                                |
+| Progi przełamania | 40%                                                                                                                                                |
+| Odporności        | Kłucie ×1,5; Gniew ×2 (Zabójcza); Żądza ×0,5 (Nieskut.); Pycha ×1,5 (Słaba); Zazdrość ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2737,13 +2737,13 @@ przy zmianie wzorca przywołuje G Corp. Head Manager i Downcast Veteran; następ
 
 ##### Korpus
 
-| Parametr           | Wartość                                               |
-| ------------------ | ----------------------------------------------------- |
-| Poziom             | —                                                     |
-| HP                 | 31 (+2,15 za poziom)                                  |
-| Szybkość           | 1–1                                                   |
-| Progi oszołomienia | 60% / 30%                                             |
-| Odporności         | Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                               |
+| ----------------- | ----------------------------------------------------- |
+| Poziom            | —                                                     |
+| HP                | 31 (+2,15 za poziom)                                  |
+| Szybkość          | 1–1                                                   |
+| Progi przełamania | 60% / 30%                                             |
+| Odporności        | Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2755,9 +2755,9 @@ przy zmianie wzorca przywołuje G Corp. Head Manager i Downcast Veteran; następ
 
 ##### Umiejętność: Rozkaz Obrony
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          3 |         +6 |      1 |    1 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Rozkaz Natarcia
 
@@ -2793,13 +2793,13 @@ przy zmianie wzorca przywołuje G Corp. Head Manager i Downcast Veteran; następ
 
 ##### Korpus
 
-| Parametr           | Wartość                                                |
-| ------------------ | ------------------------------------------------------ |
-| Poziom             | —                                                      |
-| HP                 | 31 (+2,15 za poziom)                                   |
-| Szybkość           | 1–1                                                    |
-| Progi oszołomienia | 60%                                                    |
-| Odporności         | Cięcie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                |
+| ----------------- | ------------------------------------------------------ |
+| Poziom            | —                                                      |
+| HP                | 31 (+2,15 za poziom)                                   |
+| Szybkość          | 1–1                                                    |
+| Progi przełamania | 60%                                                    |
+| Odporności        | Cięcie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2829,16 +2829,16 @@ przy zmianie wzorca przywołuje G Corp. Head Manager i Downcast Veteran; następ
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr           | Wartość                                                            |
-| ------------------ | ------------------------------------------------------------------ |
-| Poziom             | —                                                                  |
-| HP                 | 117 (+4,03 za poziom)                                              |
-| Szybkość           | 2–4                                                                |
-| Sloty akcji        | start: 1/2/2 · maks. 3                                             |
-| Progi oszołomienia | 40% / 0%                                                           |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                     |
-| Typ paniki         | Odwet                                                              |
-| Odporności         | Cięcie ×0,8; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                            |
+| ----------------- | ------------------------------------------------------------------ |
+| Poziom            | —                                                                  |
+| HP                | 117 (+4,03 za poziom)                                              |
+| Szybkość          | 2–4                                                                |
+| Sloty akcji       | start: 1/2/2 · maks. 3                                             |
+| Progi przełamania | 40% / 0%                                                           |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                     |
+| Typ paniki        | Odwet                                                              |
+| Odporności        | Cięcie ×0,8; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Mocy Ataku i 3 Spadek Poziomu Obrony oraz zyskaj Wzrost Obrażeń zależnie od obrażeń otrzymanych w poprzedniej turze
 (1 Wzrost Obrażeń za każde 3% Maks. PŻ)
@@ -2867,11 +2867,11 @@ przy zmianie wzorca przywołuje G Corp. Head Manager i Downcast Veteran; następ
 
 ##### Umiejętność: Zemsta czeka na was wszystkich!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +4 |      3 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Łap Szansę
+##### Umiejętność: Łap okazję
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -2905,27 +2905,27 @@ przy zmianie wzorca przywołuje G Corp. Head Manager i Downcast Veteran; następ
 
 ##### Korpus
 
-| Parametr           | Wartość                                                               |
-| ------------------ | --------------------------------------------------------------------- |
-| Poziom             | —                                                                     |
-| HP                 | 144 (+4,98 za poziom)                                                 |
-| Szybkość           | 4–6                                                                   |
-| Progi oszołomienia | 20%                                                                   |
-| Odporności         | Cięcie ×1,25; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                               |
+| ----------------- | --------------------------------------------------------------------- |
+| Poziom            | —                                                                     |
+| HP                | 144 (+4,98 za poziom)                                                 |
+| Szybkość          | 4–6                                                                   |
+| Progi przełamania | 20%                                                                   |
+| Odporności        | Cięcie ×1,25; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          4 |         +6 |      1 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Cięcie |          4 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Styl Naładowanej Klingi (充刀流) - Cięcie z Zamachem
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Cięcie |          6 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Cięcie |          6 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Styl Naładowanej Klingi (充刀流) - Zgniatające Cięcie
 
@@ -2935,9 +2935,9 @@ przy zmianie wzorca przywołuje G Corp. Head Manager i Downcast Veteran; następ
 
 ##### Umiejętność: Styl Naładowanej Klingi (充刀流) - Płynne Cięcie
 
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | obrona: kontra |          5 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | obrona: kontra |          5 |         +4 |      2 |    1 |
 
 **Pasywki:**
 
@@ -2970,13 +2970,13 @@ przy zmianie wzorca przywołuje G Corp. Head Manager i Downcast Veteran; następ
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                              |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                    |
-| HP                 | 154 (+6,37 za poziom)                                                                                                |
-| Szybkość           | 4–6                                                                                                                  |
-| Progi oszołomienia | 20%                                                                                                                  |
-| Odporności         | Obuch ×0,5; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,25; Zawiść ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                          |
+| HP                | 154 (+6,37 za poziom)                                                                                                      |
+| Szybkość          | 4–6                                                                                                                        |
+| Progi przełamania | 20%                                                                                                                        |
+| Odporności        | Obuch ×0,5; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,25; Zazdrość ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2988,9 +2988,9 @@ przy zmianie wzorca przywołuje G Corp. Head Manager i Downcast Veteran; następ
 
 ##### Umiejętność: Styl Naładowanej Pięści (充拳流) - Cios Okrężny
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +5 |      2 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          4 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Styl Naładowanej Pięści (充拳流) - Rozbijanie
 
@@ -3000,9 +3000,9 @@ przy zmianie wzorca przywołuje G Corp. Head Manager i Downcast Veteran; następ
 
 ##### Umiejętność: Styl Naładowanej Pięści (充拳流) - Trzymanie Rytmu
 
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | obrona: kontra |          5 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | obrona: kontra |          5 |         +4 |      2 |    1 |
 
 **Pasywki:**
 
@@ -3036,13 +3036,13 @@ Początek Tury: zyskaj 3 [Wzrost Obrażeń] i 2 [Wrażliwość]
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                            |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                  |
-| HP                 | 184 (+8,25 za poziom)                                                                                                                              |
-| Szybkość           | 4–6                                                                                                                                                |
-| Progi oszołomienia | 20%                                                                                                                                                |
-| Odporności         | Cięcie ×1,25; Obuch ×0,5; Żądza ×0,5 (Nieskut.); Obżar. ×1,25; Posępność ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                      |
+| HP                | 184 (+8,25 za poziom)                                                                                                                                  |
+| Szybkość          | 4–6                                                                                                                                                    |
+| Progi przełamania | 20%                                                                                                                                                    |
+| Odporności        | Cięcie ×1,25; Obuch ×0,5; Żądza ×0,5 (Nieskut.); Obżar. ×1,25; Przygnębienie ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -3104,13 +3104,13 @@ na Początku tury przy SP równym 20 lub więcej zyskuje 1 [Wzrost Mocy Ataku]
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                     |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                           |
-| HP                 | 261 (+13,5 za poziom)                                                                                                                                       |
-| Szybkość           | 4–6                                                                                                                                                         |
-| Progi oszołomienia | 20%                                                                                                                                                         |
-| Odporności         | Obuch ×0,8; Gniew ×1,25; Żądza ×0,75 (Odporna); Lenistwo ×0,75 (Odporna); Posępność ×1,25; Zawiść ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                           |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                 |
+| HP                | 261 (+13,5 za poziom)                                                                                                                                             |
+| Szybkość          | 4–6                                                                                                                                                               |
+| Progi przełamania | 20%                                                                                                                                                               |
+| Odporności        | Obuch ×0,8; Gniew ×1,25; Żądza ×0,75 (Odporna); Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -3128,9 +3128,9 @@ na Początku tury przy SP równym 20 lub więcej zyskuje 1 [Wzrost Mocy Ataku]
 
 ##### Umiejętność: ...
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          6 |         +4 |      2 |    1 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          6 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Dziecinada jakaś?
 
@@ -3168,13 +3168,13 @@ na Początku tury przy SP równym 20 lub więcej zyskuje 1 [Wzrost Mocy Ataku]
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                               |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                     |
-| HP                 | 168 (+16,8 za poziom)                                                                                                                 |
-| Szybkość           | 3–7                                                                                                                                   |
-| Progi oszołomienia | 70% / 0%                                                                                                                              |
-| Odporności         | Cięcie ×0,5; Kłucie ×2; Gniew ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                               |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                     |
+| HP                | 168 (+16,8 za poziom)                                                                                                                 |
+| Szybkość          | 3–7                                                                                                                                   |
+| Progi przełamania | 70% / 0%                                                                                                                              |
+| Odporności        | Cięcie ×0,5; Kłucie ×2; Gniew ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -3192,9 +3192,9 @@ na Początku tury przy SP równym 20 lub więcej zyskuje 1 [Wzrost Mocy Ataku]
 
 ##### Umiejętność: Mocne Machanie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          5 |         +3 |      3 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          5 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Kontra
 
@@ -3212,9 +3212,9 @@ na Początku tury przy SP równym 20 lub więcej zyskuje 1 [Wzrost Mocy Ataku]
 
 - **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Determination** — gdy dochodzi do siebie z Oszołamienia, zyskuje 1 [Wzrost Mocy Ataku]
+- **Determination** — gdy dochodzi do siebie z Przełamania, zyskuje 1 [Wzrost Mocy Ataku]
 - **Fruits of Education** — przy wejściu na etap zyskuje [Tęsknota za Wykluciem] zależnie od sumy Zhi, Yong i Ren zdobytych na zajęciach
-- **If I lend my ear to the inner self...** — na Początku tury, jeżeli jednostka jest w Oszołamieniu, dochodzi do siebie z Oszołamienia, a następnie zyskuje [Pewien Znak] (1 raz na walkę)
+- **If I lend my ear to the inner self...** — na Początku tury, jeżeli jednostka jest w Przełamaniu, dochodzi do siebie z Przełamania, a następnie zyskuje [Pewien Znak] (1 raz na walkę)
 - każda Umiejętność użyta po uruchomieniu tego efektu ma Niezniszczalne Monety
 - **Sparring Complete** — kończy walkę, gdy HP tej jednostki spadnie poniżej 20%
 
@@ -3242,13 +3242,13 @@ na Początku tury przy SP równym 20 lub więcej zyskuje 1 [Wzrost Mocy Ataku]
 
 ##### Korpus
 
-| Parametr           | Wartość                                                               |
-| ------------------ | --------------------------------------------------------------------- |
-| Poziom             | —                                                                     |
-| HP                 | 912 (+31,44 za poziom)                                                |
-| Szybkość           | 2–3                                                                   |
-| Progi oszołomienia | 40%                                                                   |
-| Odporności         | Cięcie ×1,25; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                               |
+| ----------------- | --------------------------------------------------------------------- |
+| Poziom            | —                                                                     |
+| HP                | 912 (+31,44 za poziom)                                                |
+| Szybkość          | 2–3                                                                   |
+| Progi przełamania | 40%                                                                   |
+| Odporności        | Cięcie ×1,25; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -3290,9 +3290,9 @@ na Początku tury przy SP równym 20 lub więcej zyskuje 1 [Wzrost Mocy Ataku]
 
 ##### Umiejętność: Nie Przejdziesz Dalej...!
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |         12 |         −2 |      4 |    1 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |         12 |         −2 |      4 |    1 |
 
 ##### Umiejętność: Rozdarcie Pustki Szalonym Wierzchowcem (狂馬裂空衝)
 
@@ -3307,7 +3307,7 @@ otrzymuje o 50% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozd
 
 przy trafieniu rozbitym [Moneta Niezniszczalna]em nie uruchamia efektu [Rozdarcie] celu (nie zużywa też jego Licznika)
 
-zadaje +50% obrażeń Oszołomionym wrogom
+zadaje +50% obrażeń Przełamanym wrogom
 - **I will trample... and crush you to mulch** — jeżeli jednostka ma [Kroczący【Wu】], nakłada 1 [Wstrząs Mózgu] na główny cel za każdym razem, gdy uruchamia na nim [Wybuch Wstrząsu]
 - **Soul Lost in Daylight (魂飛中天)** — jeżeli jednostka ma [Kroczący【Wu】], zyskuje 1 [Odrzut] przy trafieniu Umiejętnością uruchamiającą [Wybuch Wstrząsu] na celach bez [Wstrząs] (nie zyskuje [Odrzut], jeżeli Licznik osiągnął maksimum)
 
@@ -3321,16 +3321,16 @@ przy Szybkości 5+ dodatkowo zyskuje 1 [Wzrost Obrażeń Cięcia] i 1 [Wzrost Ob
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr           | Wartość                                                               |
-| ------------------ | --------------------------------------------------------------------- |
-| Poziom             | 2                                                                     |
-| HP                 | 198 (+6,83 za poziom)                                                 |
-| Szybkość           | 3–5                                                                   |
-| Sloty akcji        | start: 3 · maks. 4                                                    |
-| Progi oszołomienia | 60% / 0%                                                              |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                        |
-| Typ paniki         | Podao                                                                 |
-| Odporności         | Cięcie ×1,25; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                               |
+| ----------------- | --------------------------------------------------------------------- |
+| Poziom            | 2                                                                     |
+| HP                | 198 (+6,83 za poziom)                                                 |
+| Szybkość          | 3–5                                                                   |
+| Sloty akcji       | start: 3 · maks. 4                                                    |
+| Progi przełamania | 60% / 0%                                                              |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                        |
+| Typ paniki        | Podao                                                                 |
+| Odporności        | Cięcie ×1,25; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Otrzymywane obrażenia od Ataków Jednostronnych +10%; obrażenia Kontrataków +30%
 **Efekt Paniki:** Otrzymywane obrażenia od Ataków Jednostronnych +20%; obrażenia Kontrataków +50%
@@ -3375,9 +3375,9 @@ przy Szybkości 5+ dodatkowo zyskuje 1 [Wzrost Obrażeń Cięcia] i 1 [Wzrost Ob
 
 ##### Umiejętność: Pochył pijaka
 
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | obrona: blok |         10 |        +10 |      1 |    1 |
+| Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | obrona: blok |         10 |        +10 |      1 |    1 |
 
 **Pasywki:**
 
@@ -3386,23 +3386,23 @@ przy Szybkości 5+ dodatkowo zyskuje 1 [Wzrost Obrażeń Cięcia] i 1 [Wzrost Ob
 - **Damage Taken** — przy otrzymaniu trafienia podczas fazy walki: +20% obrażeń w tej turze
 podczas fazy walki: po przegranej w Starciu otrzymuje +15% obrażeń od tej Umiejętności
 - **Plastered Training** — zadaje +2% obrażeń za każde 1% brakującego HP jednostki (maks. 100%)
-- **Well, well... Hic. This won't do** — przy 50% HP dochodzi do siebie z Oszołamienia i kończy tę turę.
+- **Well, well... Hic. This won't do** — przy 50% HP dochodzi do siebie z Przełamania i kończy tę turę.
 Szybkość w następnej turze jest ustalona na 10
 
 #### jednostka 91026
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr           | Wartość                                                                                                                               |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 3                                                                                                                                     |
-| HP                 | 92 (+3,17 za poziom)                                                                                                                  |
-| Szybkość           | 3–7                                                                                                                                   |
-| Sloty akcji        | start: 2/2/2 · maks. 5                                                                                                                |
-| Progi oszołomienia | 40% / 0%                                                                                                                              |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                        |
-| Typ paniki         | Przytłoczenie                                                                                                                         |
-| Odporności         | Cięcie ×0,5; Kłucie ×2; Gniew ×2 (Zabójcza); Obżar. ×0,5 (Nieskut.); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                               |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 3                                                                                                                                     |
+| HP                | 92 (+3,17 za poziom)                                                                                                                  |
+| Szybkość          | 3–7                                                                                                                                   |
+| Sloty akcji       | start: 2/2/2 · maks. 5                                                                                                                |
+| Progi przełamania | 40% / 0%                                                                                                                              |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                        |
+| Typ paniki        | Przytłoczenie                                                                                                                         |
+| Odporności        | Cięcie ×0,5; Kłucie ×2; Gniew ×2 (Zabójcza); Obżar. ×0,5 (Nieskut.); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
@@ -3421,9 +3421,9 @@ Szybkość w następnej turze jest ustalona na 10
 
 ##### Umiejętność: Mocne Machanie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          5 |         +3 |      3 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          5 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Kontra
 
@@ -3441,9 +3441,9 @@ Szybkość w następnej turze jest ustalona na 10
 
 - **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Determination** — gdy dochodzi do siebie z Oszołamienia, zyskuje 1 [Wzrost Mocy Ataku]
+- **Determination** — gdy dochodzi do siebie z Przełamania, zyskuje 1 [Wzrost Mocy Ataku]
 - **Fruits of Education** — przy wejściu na etap zyskuje [Tęsknota za Wykluciem] zależnie od sumy Zhi, Yong i Ren zdobytych na zajęciach
-- **If I lend my ear to the inner self...** — na Początku tury, jeżeli jednostka jest w Oszołamieniu, dochodzi do siebie z Oszołamienia, a następnie zyskuje [Pewien Znak] (1 raz na walkę)
+- **If I lend my ear to the inner self...** — na Początku tury, jeżeli jednostka jest w Przełamaniu, dochodzi do siebie z Przełamania, a następnie zyskuje [Pewien Znak] (1 raz na walkę)
 - każda Umiejętność użyta po uruchomieniu tego efektu ma Niezniszczalne Monety
 
 ## Część: Część `event1`
@@ -3469,14 +3469,14 @@ Szybkość w następnej turze jest ustalona na 10
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                                              |
-| HP                 | 38 (+6,06 za poziom)                                                                                                                                                                           |
-| Szybkość           | 1–4                                                                                                                                                                                            |
-| Progi oszołomienia | 50% / 0%                                                                                                                                                                                       |
-| Odporności         | Gniew ×2 (Zabójcza); Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Posępność ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zawiść ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); |
-|                    |   Trwoga ×2 (Zabójcza)                                                                                                                                                                         |
+| Parametr          | Wartość                                                                                                                                                                                  |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                        |
+| HP                | 38 (+6,06 za poziom)                                                                                                                                                                     |
+| Szybkość          | 1–4                                                                                                                                                                                      |
+| Progi przełamania | 50% / 0%                                                                                                                                                                                 |
+| Odporności        | Gniew ×2 (Zabójcza); Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zazdrość ×0,5 (Nieskut.); Szaleń. ×2 |
+|                   |   (Zabójcza); Trwoga ×2 (Zabójcza)                                                                                                                                                       |
 
 *Opis:* Część
 
@@ -3523,14 +3523,14 @@ Szybkość w następnej turze jest ustalona na 10
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                                              |
-| HP                 | 38 (+6,06 za poziom)                                                                                                                                                                           |
-| Szybkość           | 1–4                                                                                                                                                                                            |
-| Progi oszołomienia | 50% / 0%                                                                                                                                                                                       |
-| Odporności         | Gniew ×2 (Zabójcza); Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Posępność ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zawiść ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); |
-|                    |   Trwoga ×2 (Zabójcza)                                                                                                                                                                         |
+| Parametr          | Wartość                                                                                                                                                                                  |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                        |
+| HP                | 38 (+6,06 za poziom)                                                                                                                                                                     |
+| Szybkość          | 1–4                                                                                                                                                                                      |
+| Progi przełamania | 50% / 0%                                                                                                                                                                                 |
+| Odporności        | Gniew ×2 (Zabójcza); Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zazdrość ×0,5 (Nieskut.); Szaleń. ×2 |
+|                   |   (Zabójcza); Trwoga ×2 (Zabójcza)                                                                                                                                                       |
 
 *Opis:* Część
 
@@ -3577,14 +3577,14 @@ Szybkość w następnej turze jest ustalona na 10
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                                              |
-| HP                 | 38 (+6,06 za poziom)                                                                                                                                                                           |
-| Szybkość           | 1–4                                                                                                                                                                                            |
-| Progi oszołomienia | 50% / 0%                                                                                                                                                                                       |
-| Odporności         | Gniew ×2 (Zabójcza); Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Posępność ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zawiść ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); |
-|                    |   Trwoga ×2 (Zabójcza)                                                                                                                                                                         |
+| Parametr          | Wartość                                                                                                                                                                                  |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                        |
+| HP                | 38 (+6,06 za poziom)                                                                                                                                                                     |
+| Szybkość          | 1–4                                                                                                                                                                                      |
+| Progi przełamania | 50% / 0%                                                                                                                                                                                 |
+| Odporności        | Gniew ×2 (Zabójcza); Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zazdrość ×0,5 (Nieskut.); Szaleń. ×2 |
+|                   |   (Zabójcza); Trwoga ×2 (Zabójcza)                                                                                                                                                       |
 
 *Opis:* Część
 
@@ -3631,14 +3631,14 @@ Szybkość w następnej turze jest ustalona na 10
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                                              |
-| HP                 | 38 (+6,06 za poziom)                                                                                                                                                                           |
-| Szybkość           | 1–4                                                                                                                                                                                            |
-| Progi oszołomienia | 50% / 0%                                                                                                                                                                                       |
-| Odporności         | Gniew ×2 (Zabójcza); Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Posępność ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zawiść ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); |
-|                    |   Trwoga ×2 (Zabójcza)                                                                                                                                                                         |
+| Parametr          | Wartość                                                                                                                                                                                  |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                        |
+| HP                | 38 (+6,06 za poziom)                                                                                                                                                                     |
+| Szybkość          | 1–4                                                                                                                                                                                      |
+| Progi przełamania | 50% / 0%                                                                                                                                                                                 |
+| Odporności        | Gniew ×2 (Zabójcza); Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zazdrość ×0,5 (Nieskut.); Szaleń. ×2 |
+|                   |   (Zabójcza); Trwoga ×2 (Zabójcza)                                                                                                                                                       |
 
 *Opis:* Część
 
@@ -3689,14 +3689,14 @@ Szybkość w następnej turze jest ustalona na 10
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                                              |
-| HP                 | 38 (+6,06 za poziom)                                                                                                                                                                           |
-| Szybkość           | 1–4                                                                                                                                                                                            |
-| Progi oszołomienia | 50% / 0%                                                                                                                                                                                       |
-| Odporności         | Gniew ×2 (Zabójcza); Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Posępność ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zawiść ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); |
-|                    |   Trwoga ×2 (Zabójcza)                                                                                                                                                                         |
+| Parametr          | Wartość                                                                                                                                                                                  |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                        |
+| HP                | 38 (+6,06 za poziom)                                                                                                                                                                     |
+| Szybkość          | 1–4                                                                                                                                                                                      |
+| Progi przełamania | 50% / 0%                                                                                                                                                                                 |
+| Odporności        | Gniew ×2 (Zabójcza); Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zazdrość ×0,5 (Nieskut.); Szaleń. ×2 |
+|                   |   (Zabójcza); Trwoga ×2 (Zabójcza)                                                                                                                                                       |
 
 *Opis:* Część
 
@@ -3743,14 +3743,14 @@ Szybkość w następnej turze jest ustalona na 10
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                                              |
-| HP                 | 38 (+6,06 za poziom)                                                                                                                                                                           |
-| Szybkość           | 1–4                                                                                                                                                                                            |
-| Progi oszołomienia | 50% / 0%                                                                                                                                                                                       |
-| Odporności         | Gniew ×2 (Zabójcza); Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Posępność ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zawiść ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); |
-|                    |   Trwoga ×2 (Zabójcza)                                                                                                                                                                         |
+| Parametr          | Wartość                                                                                                                                                                                  |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                        |
+| HP                | 38 (+6,06 za poziom)                                                                                                                                                                     |
+| Szybkość          | 1–4                                                                                                                                                                                      |
+| Progi przełamania | 50% / 0%                                                                                                                                                                                 |
+| Odporności        | Gniew ×2 (Zabójcza); Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zazdrość ×0,5 (Nieskut.); Szaleń. ×2 |
+|                   |   (Zabójcza); Trwoga ×2 (Zabójcza)                                                                                                                                                       |
 
 *Opis:* Część
 
@@ -3797,14 +3797,14 @@ Szybkość w następnej turze jest ustalona na 10
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                                              |
-| HP                 | 38 (+6,06 za poziom)                                                                                                                                                                           |
-| Szybkość           | 1–4                                                                                                                                                                                            |
-| Progi oszołomienia | 50% / 0%                                                                                                                                                                                       |
-| Odporności         | Gniew ×2 (Zabójcza); Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Posępność ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zawiść ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); |
-|                    |   Trwoga ×2 (Zabójcza)                                                                                                                                                                         |
+| Parametr          | Wartość                                                                                                                                                                                  |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                        |
+| HP                | 38 (+6,06 za poziom)                                                                                                                                                                     |
+| Szybkość          | 1–4                                                                                                                                                                                      |
+| Progi przełamania | 50% / 0%                                                                                                                                                                                 |
+| Odporności        | Gniew ×2 (Zabójcza); Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zazdrość ×0,5 (Nieskut.); Szaleń. ×2 |
+|                   |   (Zabójcza); Trwoga ×2 (Zabójcza)                                                                                                                                                       |
 
 *Opis:* Część
 
@@ -3851,14 +3851,14 @@ Szybkość w następnej turze jest ustalona na 10
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                                              |
-| HP                 | 38 (+6,06 za poziom)                                                                                                                                                                           |
-| Szybkość           | 1–4                                                                                                                                                                                            |
-| Progi oszołomienia | 50% / 0%                                                                                                                                                                                       |
-| Odporności         | Gniew ×2 (Zabójcza); Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Posępność ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zawiść ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); |
-|                    |   Trwoga ×2 (Zabójcza)                                                                                                                                                                         |
+| Parametr          | Wartość                                                                                                                                                                                  |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                        |
+| HP                | 38 (+6,06 za poziom)                                                                                                                                                                     |
+| Szybkość          | 1–4                                                                                                                                                                                      |
+| Progi przełamania | 50% / 0%                                                                                                                                                                                 |
+| Odporności        | Gniew ×2 (Zabójcza); Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zazdrość ×0,5 (Nieskut.); Szaleń. ×2 |
+|                   |   (Zabójcza); Trwoga ×2 (Zabójcza)                                                                                                                                                       |
 
 *Opis:* Część
 
@@ -3896,15 +3896,15 @@ Szybkość w następnej turze jest ustalona na 10
 
 *Wystąpienia: ×11 (poz. 20, 25, 30, 33, 35) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                   |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 30                                                                                                                        |
-| HP                 | 10 (+2,4 za poziom)                                                                                                       |
-| Szybkość           | 2–5                                                                                                                       |
-| Sloty akcji        | start: 1/1/1 · maks. 1                                                                                                    |
-| Progi oszołomienia | 50%                                                                                                                       |
-| Typ paniki         | (brak danych)                                                                                                             |
-| Odporności         | Kłucie ×1,2; Obuch ×1,5; Gniew ×1,5 (Słaba); Żądza ×1,2; Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                   |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 30                                                                                                                        |
+| HP                | 10 (+2,4 za poziom)                                                                                                       |
+| Szybkość          | 2–5                                                                                                                       |
+| Sloty akcji       | start: 1/1/1 · maks. 1                                                                                                    |
+| Progi przełamania | 50%                                                                                                                       |
+| Typ paniki        | (brak danych)                                                                                                             |
+| Odporności        | Kłucie ×1,2; Obuch ×1,5; Gniew ×1,5 (Słaba); Żądza ×1,2; Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Wróg zwykły
 
@@ -3938,15 +3938,15 @@ Szybkość w następnej turze jest ustalona na 10
 
 *Wystąpienia: ×12 (poz. 20, 25, 30, 33, 35) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                   |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 30                                                                                                                        |
-| HP                 | 10 (+1,6 za poziom)                                                                                                       |
-| Szybkość           | 2–5                                                                                                                       |
-| Sloty akcji        | start: 1/1/1 · maks. 1                                                                                                    |
-| Progi oszołomienia | 50%                                                                                                                       |
-| Typ paniki         | (brak danych)                                                                                                             |
-| Odporności         | Kłucie ×1,2; Obuch ×1,5; Gniew ×1,5 (Słaba); Żądza ×1,2; Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                   |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 30                                                                                                                        |
+| HP                | 10 (+1,6 za poziom)                                                                                                       |
+| Szybkość          | 2–5                                                                                                                       |
+| Sloty akcji       | start: 1/1/1 · maks. 1                                                                                                    |
+| Progi przełamania | 50%                                                                                                                       |
+| Typ paniki        | (brak danych)                                                                                                             |
+| Odporności        | Kłucie ×1,2; Obuch ×1,5; Gniew ×1,5 (Słaba); Żądza ×1,2; Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Wróg zwykły
 
@@ -3980,15 +3980,15 @@ Szybkość w następnej turze jest ustalona na 10
 
 *Wystąpienia: ×5 (poz. 30, 33, 35) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                   |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 30                                                                                                                        |
-| HP                 | 10 (+3,2 za poziom)                                                                                                       |
-| Szybkość           | 2–5                                                                                                                       |
-| Sloty akcji        | start: 1/1/1 · maks. 1                                                                                                    |
-| Progi oszołomienia | 50%                                                                                                                       |
-| Typ paniki         | (brak danych)                                                                                                             |
-| Odporności         | Kłucie ×1,2; Obuch ×1,5; Gniew ×1,5 (Słaba); Żądza ×1,2; Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                   |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 30                                                                                                                        |
+| HP                | 10 (+3,2 za poziom)                                                                                                       |
+| Szybkość          | 2–5                                                                                                                       |
+| Sloty akcji       | start: 1/1/1 · maks. 1                                                                                                    |
+| Progi przełamania | 50%                                                                                                                       |
+| Typ paniki        | (brak danych)                                                                                                             |
+| Odporności        | Kłucie ×1,2; Obuch ×1,5; Gniew ×1,5 (Słaba); Żądza ×1,2; Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Wróg zwykły
 
@@ -4022,15 +4022,15 @@ Szybkość w następnej turze jest ustalona na 10
 
 *Wystąpienia: ×2 (poz. 35, 40) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                   |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 30                                                                                                                        |
-| HP                 | 10 (+4,3 za poziom)                                                                                                       |
-| Szybkość           | 2–5                                                                                                                       |
-| Sloty akcji        | start: 1/1/1 · maks. 1                                                                                                    |
-| Progi oszołomienia | 30%                                                                                                                       |
-| Typ paniki         | (brak danych)                                                                                                             |
-| Odporności         | Kłucie ×1,2; Obuch ×1,5; Gniew ×1,5 (Słaba); Żądza ×1,2; Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                   |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 30                                                                                                                        |
+| HP                | 10 (+4,3 za poziom)                                                                                                       |
+| Szybkość          | 2–5                                                                                                                       |
+| Sloty akcji       | start: 1/1/1 · maks. 1                                                                                                    |
+| Progi przełamania | 30%                                                                                                                       |
+| Typ paniki        | (brak danych)                                                                                                             |
+| Odporności        | Kłucie ×1,2; Obuch ×1,5; Gniew ×1,5 (Słaba); Żądza ×1,2; Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Wróg zwykły
 
@@ -4068,15 +4068,15 @@ Szybkość w następnej turze jest ustalona na 10
 
 *Wystąpienia: ×32 (poz. 20, 25, 27, 30, 33, 35, 37, 40) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                   |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 30                                                                                                                        |
-| HP                 | 10 (+2,4 za poziom)                                                                                                       |
-| Szybkość           | 2–5                                                                                                                       |
-| Sloty akcji        | start: 1/1/1 · maks. 1                                                                                                    |
-| Progi oszołomienia | 50%                                                                                                                       |
-| Typ paniki         | (brak danych)                                                                                                             |
-| Odporności         | Kłucie ×1,2; Obuch ×1,5; Gniew ×1,5 (Słaba); Żądza ×1,2; Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                   |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 30                                                                                                                        |
+| HP                | 10 (+2,4 za poziom)                                                                                                       |
+| Szybkość          | 2–5                                                                                                                       |
+| Sloty akcji       | start: 1/1/1 · maks. 1                                                                                                    |
+| Progi przełamania | 50%                                                                                                                       |
+| Typ paniki        | (brak danych)                                                                                                             |
+| Odporności        | Kłucie ×1,2; Obuch ×1,5; Gniew ×1,5 (Słaba); Żądza ×1,2; Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Wróg zwykły
 
@@ -4110,15 +4110,15 @@ Szybkość w następnej turze jest ustalona na 10
 
 *Wystąpienia: ×31 (poz. 20, 25, 27, 30, 33, 35, 37, 40) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                   |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 30                                                                                                                        |
-| HP                 | 10 (+1,6 za poziom)                                                                                                       |
-| Szybkość           | 2–5                                                                                                                       |
-| Sloty akcji        | start: 1/1/1 · maks. 1                                                                                                    |
-| Progi oszołomienia | 50%                                                                                                                       |
-| Typ paniki         | (brak danych)                                                                                                             |
-| Odporności         | Kłucie ×1,2; Obuch ×1,5; Gniew ×1,5 (Słaba); Żądza ×1,2; Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                   |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 30                                                                                                                        |
+| HP                | 10 (+1,6 za poziom)                                                                                                       |
+| Szybkość          | 2–5                                                                                                                       |
+| Sloty akcji       | start: 1/1/1 · maks. 1                                                                                                    |
+| Progi przełamania | 50%                                                                                                                       |
+| Typ paniki        | (brak danych)                                                                                                             |
+| Odporności        | Kłucie ×1,2; Obuch ×1,5; Gniew ×1,5 (Słaba); Żądza ×1,2; Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Wróg zwykły
 
@@ -4152,15 +4152,15 @@ Szybkość w następnej turze jest ustalona na 10
 
 *Wystąpienia: ×9 (poz. 27, 30, 33, 35, 37, 40) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                   |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 30                                                                                                                        |
-| HP                 | 10 (+3,2 za poziom)                                                                                                       |
-| Szybkość           | 2–5                                                                                                                       |
-| Sloty akcji        | start: 1/1/1 · maks. 1                                                                                                    |
-| Progi oszołomienia | 50%                                                                                                                       |
-| Typ paniki         | (brak danych)                                                                                                             |
-| Odporności         | Kłucie ×1,2; Obuch ×1,5; Gniew ×1,5 (Słaba); Żądza ×1,2; Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                   |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 30                                                                                                                        |
+| HP                | 10 (+3,2 za poziom)                                                                                                       |
+| Szybkość          | 2–5                                                                                                                       |
+| Sloty akcji       | start: 1/1/1 · maks. 1                                                                                                    |
+| Progi przełamania | 50%                                                                                                                       |
+| Typ paniki        | (brak danych)                                                                                                             |
+| Odporności        | Kłucie ×1,2; Obuch ×1,5; Gniew ×1,5 (Słaba); Żądza ×1,2; Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Wróg zwykły
 
@@ -4194,15 +4194,15 @@ Szybkość w następnej turze jest ustalona na 10
 
 *Wystąpienia: ×5 (poz. 33, 35, 40) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                   |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 30                                                                                                                        |
-| HP                 | 10 (+4,3 za poziom)                                                                                                       |
-| Szybkość           | 2–5                                                                                                                       |
-| Sloty akcji        | start: 1/1/1 · maks. 1                                                                                                    |
-| Progi oszołomienia | 30%                                                                                                                       |
-| Typ paniki         | (brak danych)                                                                                                             |
-| Odporności         | Kłucie ×1,2; Obuch ×1,5; Gniew ×1,5 (Słaba); Żądza ×1,2; Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                   |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 30                                                                                                                        |
+| HP                | 10 (+4,3 za poziom)                                                                                                       |
+| Szybkość          | 2–5                                                                                                                       |
+| Sloty akcji       | start: 1/1/1 · maks. 1                                                                                                    |
+| Progi przełamania | 30%                                                                                                                       |
+| Typ paniki        | (brak danych)                                                                                                             |
+| Odporności        | Kłucie ×1,2; Obuch ×1,5; Gniew ×1,5 (Słaba); Żądza ×1,2; Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Wróg zwykły
 
@@ -4240,15 +4240,15 @@ Szybkość w następnej turze jest ustalona na 10
 
 *Wystąpienia: ×11 (poz. 20, 25, 30, 33, 35) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                   |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 30                                                                                                                        |
-| HP                 | 10 (+2,4 za poziom)                                                                                                       |
-| Szybkość           | 2–5                                                                                                                       |
-| Sloty akcji        | start: 1/1/1 · maks. 1                                                                                                    |
-| Progi oszołomienia | 50%                                                                                                                       |
-| Typ paniki         | (brak danych)                                                                                                             |
-| Odporności         | Kłucie ×1,2; Obuch ×1,5; Gniew ×1,5 (Słaba); Żądza ×1,2; Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                   |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 30                                                                                                                        |
+| HP                | 10 (+2,4 za poziom)                                                                                                       |
+| Szybkość          | 2–5                                                                                                                       |
+| Sloty akcji       | start: 1/1/1 · maks. 1                                                                                                    |
+| Progi przełamania | 50%                                                                                                                       |
+| Typ paniki        | (brak danych)                                                                                                             |
+| Odporności        | Kłucie ×1,2; Obuch ×1,5; Gniew ×1,5 (Słaba); Żądza ×1,2; Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Wróg zwykły
 
@@ -4282,15 +4282,15 @@ Szybkość w następnej turze jest ustalona na 10
 
 *Wystąpienia: ×12 (poz. 20, 25, 30, 33, 35) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                   |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 30                                                                                                                        |
-| HP                 | 10 (+1,6 za poziom)                                                                                                       |
-| Szybkość           | 2–5                                                                                                                       |
-| Sloty akcji        | start: 1/1/1 · maks. 1                                                                                                    |
-| Progi oszołomienia | 50%                                                                                                                       |
-| Typ paniki         | (brak danych)                                                                                                             |
-| Odporności         | Kłucie ×1,2; Obuch ×1,5; Gniew ×1,5 (Słaba); Żądza ×1,2; Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                   |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 30                                                                                                                        |
+| HP                | 10 (+1,6 za poziom)                                                                                                       |
+| Szybkość          | 2–5                                                                                                                       |
+| Sloty akcji       | start: 1/1/1 · maks. 1                                                                                                    |
+| Progi przełamania | 50%                                                                                                                       |
+| Typ paniki        | (brak danych)                                                                                                             |
+| Odporności        | Kłucie ×1,2; Obuch ×1,5; Gniew ×1,5 (Słaba); Żądza ×1,2; Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Wróg zwykły
 
@@ -4324,15 +4324,15 @@ Szybkość w następnej turze jest ustalona na 10
 
 *Wystąpienia: ×5 (poz. 30, 33, 35) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                   |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 30                                                                                                                        |
-| HP                 | 10 (+3,2 za poziom)                                                                                                       |
-| Szybkość           | 2–5                                                                                                                       |
-| Sloty akcji        | start: 1/1/1 · maks. 1                                                                                                    |
-| Progi oszołomienia | 50%                                                                                                                       |
-| Typ paniki         | (brak danych)                                                                                                             |
-| Odporności         | Kłucie ×1,2; Obuch ×1,5; Gniew ×1,5 (Słaba); Żądza ×1,2; Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                   |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 30                                                                                                                        |
+| HP                | 10 (+3,2 za poziom)                                                                                                       |
+| Szybkość          | 2–5                                                                                                                       |
+| Sloty akcji       | start: 1/1/1 · maks. 1                                                                                                    |
+| Progi przełamania | 50%                                                                                                                       |
+| Typ paniki        | (brak danych)                                                                                                             |
+| Odporności        | Kłucie ×1,2; Obuch ×1,5; Gniew ×1,5 (Słaba); Żądza ×1,2; Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Wróg zwykły
 
@@ -4366,15 +4366,15 @@ Szybkość w następnej turze jest ustalona na 10
 
 *Wystąpienia: ×2 (poz. 35, 40) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                   |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 30                                                                                                                        |
-| HP                 | 10 (+4,3 za poziom)                                                                                                       |
-| Szybkość           | 2–5                                                                                                                       |
-| Sloty akcji        | start: 1/1/1 · maks. 1                                                                                                    |
-| Progi oszołomienia | 30%                                                                                                                       |
-| Typ paniki         | (brak danych)                                                                                                             |
-| Odporności         | Kłucie ×1,2; Obuch ×1,5; Gniew ×1,5 (Słaba); Żądza ×1,2; Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                   |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 30                                                                                                                        |
+| HP                | 10 (+4,3 za poziom)                                                                                                       |
+| Szybkość          | 2–5                                                                                                                       |
+| Sloty akcji       | start: 1/1/1 · maks. 1                                                                                                    |
+| Progi przełamania | 30%                                                                                                                       |
+| Typ paniki        | (brak danych)                                                                                                             |
+| Odporności        | Kłucie ×1,2; Obuch ×1,5; Gniew ×1,5 (Słaba); Żądza ×1,2; Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Wróg zwykły
 
@@ -4418,7 +4418,7 @@ Szybkość w następnej turze jest ustalona na 10
 | HP           | 720 (+82 za poziom)                            |
 | Sloty akcji  | start: 9 · maks. 9                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Wywołane Wspomnienia                           |
+| Typ paniki   | Wywołane wspomnienia                           |
 | Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zyskaj 1 [Wrażliwość], zadawane obrażenia +10%, obrażenia krytyczne +15%
@@ -4430,13 +4430,13 @@ Szybkość w następnej turze jest ustalona na 10
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                 |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                       |
-| HP                 | 720 (+82 za poziom)                                                                                                     |
-| Szybkość           | 2–3                                                                                                                     |
-| Progi oszołomienia | 40%                                                                                                                     |
-| Odporności         | Gniew ×1,25; Lenistwo ×0,5 (Nieskut.); Obżar. ×0,5 (Nieskut.); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                 |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                       |
+| HP                | 720 (+82 za poziom)                                                                                                     |
+| Szybkość          | 2–3                                                                                                                     |
+| Progi przełamania | 40%                                                                                                                     |
+| Odporności        | Gniew ×1,25; Lenistwo ×0,5 (Nieskut.); Obżar. ×0,5 (Nieskut.); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -4454,15 +4454,15 @@ Szybkość w następnej turze jest ustalona na 10
 
 ##### Umiejętność: Łamanie Kręgosłupa Niedźwiedzia
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |         11 |         +4 |      1 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Cięcie |         11 |         +4 |      1 |    1 |
 
 ##### Umiejętność: Nawet Sangun Rozszczepi się pod Tym Ostrzem
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Cięcie |         12 |         +4 |      1 |    1 |
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Cięcie |         12 |         +4 |      1 |    1 |
 
 ##### Umiejętność: Forma Miecza Ojczyzny - Rozłam Sal
 
@@ -4478,15 +4478,15 @@ Szybkość w następnej turze jest ustalona na 10
 
 ##### Umiejętność: Przecięcie Tygrysa
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          4 |         +3 |      4 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Cięcie |          4 |         +3 |      4 |    1 |
 
 ##### Umiejętność: Żaden Tygrys nie zostanie Nierozcięty pod tym Ostrzem
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Cięcie |          4 |         +4 |      4 |    7 |
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Cięcie |          4 |         +4 |      4 |    7 |
 
 ##### Umiejętność: Miecz Ojczyzny [Sal] - Powrót do Postawy
 
@@ -4520,12 +4520,12 @@ Szybkość w następnej turze jest ustalona na 10
 
 **Pasywki:**
 
-- **Swordplay of the Homeland [Sal] - Shift Battleform** — **na Początku tury zyskuje albo traci 2 Liczniki [Rodzima Szermierka [Sal]] zależnie od Formy Bojowej Ojczyzny (nie uruchamia się w pierwszej turze walki)**
+- **Ojczysta szermierka [Sal] - Zmiana postawy** — **na Początku tury zyskuje albo traci 2 Liczniki [Rodzima Szermierka [Sal]] zależnie od Formy Bojowej Ojczyzny (nie uruchamia się w pierwszej turze walki)**
 - w [Rodzima Postawa Bojowa - Polowanie na Niedźwiedzia]: zyskuje Liczniki
 - w [Rodzima Postawa Bojowa - Polowanie na Tygrysa]: traci Liczniki
 
-w turze, w której jednostka wyposażyła Umiejętności Zawiści, nie podlega efektom korekty Licznika [Rodzima Szermierka [Sal]] i **resetuje Licznik [Rodzima Szermierka [Sal]] do 5 w następnej turze**
-- **Dujeong Brigandine [Sal] - Great Mountain** — otrzymuje o 30% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] (zaokrąglane w dół)
+w turze, w której jednostka wyposażyła Umiejętności Zazdrości, nie podlega efektom korekty Licznika [Rodzima Szermierka [Sal]] i **resetuje Licznik [Rodzima Szermierka [Sal]] do 5 w następnej turze**
+- **Brygantyna dujeong [Sal] - Wielka góra** — otrzymuje o 30% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] (zaokrąglane w dół)
 
 korzysta z efektu [Zablokowana Panika]; jeżeli na koniec tury jednostka jest w Panice, SP wraca do 45
 
@@ -4534,7 +4534,7 @@ na Początku tury stosowane są następujące efekty:
 - w [Rodzima Postawa Bojowa - Polowanie na Niedźwiedzia], jeżeli Licznik [Rodzima Szermierka [Sal]] jest niższy niż 5, zyskuje (5 - Licznik [Rodzima Szermierka [Sal]]) **[Wrażliwość]**
 
 - w [Rodzima Postawa Bojowa - Polowanie na Tygrysa], jeżeli Licznik [Rodzima Szermierka [Sal]] przekracza 5, zyskuje **[Wrażliwość]** równe nadmiarowi Licznika [Rodzima Szermierka [Sal]] ponad 5
-- **Swordplay of the Homeland [Sal] - Rend Flesh from Flesh** — Początek walki: zyskuje 5 [Rodzima Szermierka [Sal]]
+- **Ojczysta szermierka [Sal] - Oddzielić ciało od ciała** — Początek walki: zyskuje 5 [Rodzima Szermierka [Sal]]
 
 co 3 tury zmienia Formę Bojową Ojczyzny
 
@@ -4542,16 +4542,16 @@ przy trafieniu Umiejętnością Cięcia zyskuje 1 Siły [Oddech] (1 raz na Umiej
 
 przy spełnieniu poniższych warunków używa wzorca zawierającego Umiejętność „Bow of the Homeland - Arrowloose”
 - po przegraniu wszystkich Starć przez 2 tury z rzędu (Ataki Jednostronne nie są sprawdzane)
-- w turze po Oszołamieniu
+- w turze po Przełamaniu
 - przy Niskim Morale albo w Panice
 
 na Początku tury, jeżeli Licznik [Rodzima Szermierka [Sal]] jednostki osiąga minimum albo maksimum, używa potężnej Umiejętności
 jeżeli w poprzedniej turze użyto Umiejętności „Bow of the Homeland - Arrowloose”, używa potężnej Umiejętności niezależnie od Licznika [Rodzima Szermierka [Sal]]
 przy HP równym 55% lub mniej używa potężnej Umiejętności niezależnie od Licznika [Rodzima Szermierka [Sal]]
-- **Martial Arts of Perseverance** — po wygranej w Starciu nakłada +2 Licznika [Oddech] (2 razy na turę)
+- **Szlifowanie sztuk walki** — po wygranej w Starciu nakłada +2 Licznika [Oddech] (2 razy na turę)
 
 jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niższa niż 5, na koniec Ataku nakłada 1 [Krwawienie] i +2 Licznika [Krwawienie] (1 raz na Umiejętność, 2 razy na turę, priorytet: główny cel)
-- **Headsplitting Memory** — po przegranej w Starciu zyskuje 1 [Kolące w Skroniach Wspomnienie] (1 raz na turę)
+- **Rozsadzające głowę wspomnienie** — po przegranej w Starciu zyskuje 1 [Rozsadzające głowę wspomnienie] (1 raz na turę)
 - **Yield My Flesh** — zadaje i otrzymuje +20% obrażeń przy trafieniu krytycznym w starciu z Kimem w Bambusowym Kapeluszu
 
 #### Ch'unokkun - Incapacitate
@@ -4576,13 +4576,13 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                               |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                     |
-| HP                 | 56 (+2,88 za poziom)                                                                                                                  |
-| Szybkość           | 2–4                                                                                                                                   |
-| Progi oszołomienia | 60% / 0%                                                                                                                              |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                               |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                     |
+| HP                | 56 (+2,88 za poziom)                                                                                                                  |
+| Szybkość          | 2–4                                                                                                                                   |
+| Progi przełamania | 60% / 0%                                                                                                                              |
+| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -4638,13 +4638,13 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                               |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                     |
-| HP                 | 56 (+2,88 za poziom)                                                                                                                  |
-| Szybkość           | 2–4                                                                                                                                   |
-| Progi oszołomienia | 40% / 0%                                                                                                                              |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                               |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                     |
+| HP                | 56 (+2,88 za poziom)                                                                                                                  |
+| Szybkość          | 2–4                                                                                                                                   |
+| Progi przełamania | 40% / 0%                                                                                                                              |
+| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -4688,7 +4688,7 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 | HP           | 720 (+82 za poziom)                            |
 | Sloty akcji  | start: 9 · maks. 9                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Wywołane Wspomnienia                           |
+| Typ paniki   | Wywołane wspomnienia                           |
 | Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zyskaj 1 [Wrażliwość], zadawane obrażenia +10%, obrażenia krytyczne +15%
@@ -4700,13 +4700,13 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                 |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                       |
-| HP                 | 720 (+82 za poziom)                                                                                                     |
-| Szybkość           | 2–3                                                                                                                     |
-| Progi oszołomienia | 40%                                                                                                                     |
-| Odporności         | Gniew ×1,25; Lenistwo ×0,5 (Nieskut.); Obżar. ×0,5 (Nieskut.); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                 |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                       |
+| HP                | 720 (+82 za poziom)                                                                                                     |
+| Szybkość          | 2–3                                                                                                                     |
+| Progi przełamania | 40%                                                                                                                     |
+| Odporności        | Gniew ×1,25; Lenistwo ×0,5 (Nieskut.); Obżar. ×0,5 (Nieskut.); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -4724,15 +4724,15 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 ##### Umiejętność: Łamanie Kręgosłupa Niedźwiedzia
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |         11 |         +4 |      1 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Cięcie |         11 |         +4 |      1 |    1 |
 
 ##### Umiejętność: Nawet Sangun Rozszczepi się pod Tym Ostrzem
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Cięcie |         12 |         +4 |      1 |    1 |
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Cięcie |         12 |         +4 |      1 |    1 |
 
 ##### Umiejętność: Forma Miecza Ojczyzny - Rozłam Sal
 
@@ -4748,15 +4748,15 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 ##### Umiejętność: Przecięcie Tygrysa
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          4 |         +3 |      4 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Cięcie |          4 |         +3 |      4 |    1 |
 
 ##### Umiejętność: Żaden Tygrys nie zostanie Nierozcięty pod tym Ostrzem
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Cięcie |          4 |         +4 |      4 |    7 |
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Cięcie |          4 |         +4 |      4 |    7 |
 
 ##### Umiejętność: Miecz Ojczyzny [Sal] - Powrót do Postawy
 
@@ -4790,12 +4790,12 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 **Pasywki:**
 
-- **Swordplay of the Homeland [Sal] - Shift Battleform** — **na Początku tury zyskuje albo traci 2 Liczniki [Rodzima Szermierka [Sal]] zależnie od Formy Bojowej Ojczyzny (nie uruchamia się w pierwszej turze walki)**
+- **Ojczysta szermierka [Sal] - Zmiana postawy** — **na Początku tury zyskuje albo traci 2 Liczniki [Rodzima Szermierka [Sal]] zależnie od Formy Bojowej Ojczyzny (nie uruchamia się w pierwszej turze walki)**
 - w [Rodzima Postawa Bojowa - Polowanie na Niedźwiedzia]: zyskuje Liczniki
 - w [Rodzima Postawa Bojowa - Polowanie na Tygrysa]: traci Liczniki
 
-w turze, w której jednostka wyposażyła Umiejętności Zawiści, nie podlega efektom korekty Licznika [Rodzima Szermierka [Sal]] i **resetuje Licznik [Rodzima Szermierka [Sal]] do 5 w następnej turze**
-- **Dujeong Brigandine [Sal] - Great Mountain** — otrzymuje o 30% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] (zaokrąglane w dół)
+w turze, w której jednostka wyposażyła Umiejętności Zazdrości, nie podlega efektom korekty Licznika [Rodzima Szermierka [Sal]] i **resetuje Licznik [Rodzima Szermierka [Sal]] do 5 w następnej turze**
+- **Brygantyna dujeong [Sal] - Wielka góra** — otrzymuje o 30% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] (zaokrąglane w dół)
 
 korzysta z efektu [Zablokowana Panika]; jeżeli na koniec tury jednostka jest w Panice, SP wraca do 45
 
@@ -4804,7 +4804,7 @@ na Początku tury stosowane są następujące efekty:
 - w [Rodzima Postawa Bojowa - Polowanie na Niedźwiedzia], jeżeli Licznik [Rodzima Szermierka [Sal]] jest niższy niż 5, zyskuje (5 - Licznik [Rodzima Szermierka [Sal]]) **[Wrażliwość]**
 
 - w [Rodzima Postawa Bojowa - Polowanie na Tygrysa], jeżeli Licznik [Rodzima Szermierka [Sal]] przekracza 5, zyskuje **[Wrażliwość]** równe nadmiarowi Licznika [Rodzima Szermierka [Sal]] ponad 5
-- **Swordplay of the Homeland [Sal] - Rend Flesh from Flesh** — Początek walki: zyskuje 5 [Rodzima Szermierka [Sal]]
+- **Ojczysta szermierka [Sal] - Oddzielić ciało od ciała** — Początek walki: zyskuje 5 [Rodzima Szermierka [Sal]]
 
 co 3 tury zmienia Formę Bojową Ojczyzny
 
@@ -4812,16 +4812,16 @@ przy trafieniu Umiejętnością Cięcia zyskuje 1 Siły [Oddech] (1 raz na Umiej
 
 przy spełnieniu poniższych warunków używa wzorca zawierającego Umiejętność „Bow of the Homeland - Arrowloose”
 - po przegraniu wszystkich Starć przez 2 tury z rzędu (Ataki Jednostronne nie są sprawdzane)
-- w turze po Oszołamieniu
+- w turze po Przełamaniu
 - przy Niskim Morale albo w Panice
 
 na Początku tury, jeżeli Licznik [Rodzima Szermierka [Sal]] jednostki osiąga minimum albo maksimum, używa potężnej Umiejętności
 jeżeli w poprzedniej turze użyto Umiejętności „Bow of the Homeland - Arrowloose”, używa potężnej Umiejętności niezależnie od Licznika [Rodzima Szermierka [Sal]]
 przy HP równym 55% lub mniej używa potężnej Umiejętności niezależnie od Licznika [Rodzima Szermierka [Sal]]
-- **Martial Arts of Perseverance** — po wygranej w Starciu nakłada +2 Licznika [Oddech] (2 razy na turę)
+- **Szlifowanie sztuk walki** — po wygranej w Starciu nakłada +2 Licznika [Oddech] (2 razy na turę)
 
 jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niższa niż 5, na koniec Ataku nakłada 1 [Krwawienie] i +2 Licznika [Krwawienie] (1 raz na Umiejętność, 2 razy na turę, priorytet: główny cel)
-- **Headsplitting Memory** — po przegranej w Starciu zyskuje 1 [Kolące w Skroniach Wspomnienie] (1 raz na turę)
+- **Rozsadzające głowę wspomnienie** — po przegranej w Starciu zyskuje 1 [Rozsadzające głowę wspomnienie] (1 raz na turę)
 
 #### Icy N Corp. Class 2 Staff
 
@@ -4847,13 +4847,13 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                               |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                     |
-| HP                 | 56 (+2,88 za poziom)                                                                                                                  |
-| Szybkość           | 2–4                                                                                                                                   |
-| Progi oszołomienia | 60% / 0%                                                                                                                              |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                               |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                     |
+| HP                | 56 (+2,88 za poziom)                                                                                                                  |
+| Szybkość          | 2–4                                                                                                                                   |
+| Progi przełamania | 60% / 0%                                                                                                                              |
+| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -4905,13 +4905,13 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                               |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                     |
-| HP                 | 56 (+2,88 za poziom)                                                                                                                  |
-| Szybkość           | 2–4                                                                                                                                   |
-| Progi oszołomienia | 40% / 0%                                                                                                                              |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                               |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                     |
+| HP                | 56 (+2,88 za poziom)                                                                                                                  |
+| Szybkość          | 2–4                                                                                                                                   |
+| Progi przełamania | 40% / 0%                                                                                                                              |
+| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -4943,16 +4943,16 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr           | Wartość                                                                                                                               |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                     |
-| HP                 | 90 (+2,41 za poziom)                                                                                                                  |
-| Szybkość           | 1–4                                                                                                                                   |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                |
-| Progi oszołomienia | 40% / 0%                                                                                                                              |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                        |
-| Typ paniki         | Zadrza                                                                                                                                |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                               |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                     |
+| HP                | 90 (+2,41 za poziom)                                                                                                                  |
+| Szybkość          | 1–4                                                                                                                                   |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                |
+| Progi przełamania | 40% / 0%                                                                                                                              |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                        |
+| Typ paniki        | Zadrza                                                                                                                                |
+| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 [Wzrost Obrażeń] i 3 [Spadek Poziomu Obrony]
 **Efekt Paniki:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku] i 5 [Spadek Poziomu Obrony]
@@ -4988,28 +4988,28 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 - **The Last Breath** — jeżeli jednostka zostanie pokonana, na następnym Początku tury nakłada 5 [Oddech] i +2 Licznika [Oddech] wszystkim sojusznikom z Linii Miecza
 
 na Początku tury przy 20+ Siły [Oddech] wyposaża „Slash Series” w skrajnie lewy Slot
-- **Bearing of a Salsu** — przy 1 Liczniku [Oddech] zamiast tracić Licznik [Oddech] traci 10 HP (ten efekt nie Oszołomi jednostki i nie obniży jej HP poniżej 1)
+- **Bearing of a Salsu** — przy 1 Liczniku [Oddech] zamiast tracić Licznik [Oddech] traci 10 HP (ten efekt nie Przełamie jednostki i nie obniży jej HP poniżej 1)
 
 Umiejętnościami bazowymi zadaje +((procent brakującego HP jednostki) / 2) obrażeń przy trafieniu krytycznym (maks. 50%)
 - **A Breath Taken Together** — zyskując Siłę [Oddech] efektami własnych Umiejętności i Monet, nakłada 1 [Oddech] sojusznikowi bez [Oddech] albo z najniższą Siłą [Oddech] (maks. 5 razy na turę)
 
 na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuje 1 [Wzrost Obrażeń Cięcia] i nakłada +2 Licznika [Krwawienie]
-- **Headsplitting Memory** — po przegranej w Starciu zyskuje 1 [Kolące w Skroniach Wspomnienie]
+- **Rozsadzające głowę wspomnienie** — po przegranej w Starciu zyskuje 1 [Rozsadzające głowę wspomnienie]
 
 #### Resentful Blade Lineage Salsu
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr           | Wartość                                                                                                                               |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                     |
-| HP                 | 90 (+2,41 za poziom)                                                                                                                  |
-| Szybkość           | 1–4                                                                                                                                   |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                |
-| Progi oszołomienia | 40% / 0%                                                                                                                              |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                        |
-| Typ paniki         | Zadrza                                                                                                                                |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                               |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                     |
+| HP                | 90 (+2,41 za poziom)                                                                                                                  |
+| Szybkość          | 1–4                                                                                                                                   |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                |
+| Progi przełamania | 40% / 0%                                                                                                                              |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                        |
+| Typ paniki        | Zadrza                                                                                                                                |
+| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 [Wzrost Obrażeń] i 3 [Spadek Poziomu Obrony]
 **Efekt Paniki:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku] i 5 [Spadek Poziomu Obrony]
@@ -5045,28 +5045,28 @@ na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuj
 - **The Last Breath** — jeżeli jednostka zostanie pokonana, na następnym Początku tury nakłada 5 [Oddech] i +2 Licznika [Oddech] wszystkim sojusznikom z Linii Miecza
 
 na Początku tury przy 20+ Siły [Oddech] wyposaża „Slash Series” w skrajnie lewy Slot
-- **Bearing of a Salsu** — przy 1 Liczniku [Oddech] zamiast tracić Licznik [Oddech] traci 10 HP (ten efekt nie Oszołomi jednostki i nie obniży jej HP poniżej 1)
+- **Bearing of a Salsu** — przy 1 Liczniku [Oddech] zamiast tracić Licznik [Oddech] traci 10 HP (ten efekt nie Przełamie jednostki i nie obniży jej HP poniżej 1)
 
 Umiejętnościami bazowymi zadaje +((procent brakującego HP jednostki) / 2) obrażeń przy trafieniu krytycznym (maks. 50%)
 - **A Breath Taken Together** — zyskując Siłę [Oddech] efektami własnych Umiejętności i Monet, nakłada 1 [Oddech] sojusznikowi bez [Oddech] albo z najniższą Siłą [Oddech] (maks. 5 razy na turę)
 
 na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuje 1 [Wzrost Obrażeń Cięcia] i nakłada +2 Licznika [Krwawienie]
-- **Headsplitting Memory** — po przegranej w Starciu zyskuje 1 [Kolące w Skroniach Wspomnienie]
+- **Rozsadzające głowę wspomnienie** — po przegranej w Starciu zyskuje 1 [Rozsadzające głowę wspomnienie]
 
 #### Hateful Blade Lineage Salsu
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr           | Wartość                                                                                                                               |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                     |
-| HP                 | 90 (+2,41 za poziom)                                                                                                                  |
-| Szybkość           | 1–4                                                                                                                                   |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                |
-| Progi oszołomienia | 40% / 0%                                                                                                                              |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                        |
-| Typ paniki         | Zadrza                                                                                                                                |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                               |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                     |
+| HP                | 90 (+2,41 za poziom)                                                                                                                  |
+| Szybkość          | 1–4                                                                                                                                   |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                |
+| Progi przełamania | 40% / 0%                                                                                                                              |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                        |
+| Typ paniki        | Zadrza                                                                                                                                |
+| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 [Wzrost Obrażeń] i 3 [Spadek Poziomu Obrony]
 **Efekt Paniki:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku] i 5 [Spadek Poziomu Obrony]
@@ -5102,28 +5102,28 @@ na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuj
 - **The Last Breath** — jeżeli jednostka zostanie pokonana, na następnym Początku tury nakłada 5 [Oddech] i +2 Licznika [Oddech] wszystkim sojusznikom z Linii Miecza
 
 na Początku tury przy 20+ Siły [Oddech] wyposaża „Slash Series” w skrajnie lewy Slot
-- **Bearing of a Salsu** — przy 1 Liczniku [Oddech] zamiast tracić Licznik [Oddech] traci 10 HP (ten efekt nie Oszołomi jednostki i nie obniży jej HP poniżej 1)
+- **Bearing of a Salsu** — przy 1 Liczniku [Oddech] zamiast tracić Licznik [Oddech] traci 10 HP (ten efekt nie Przełamie jednostki i nie obniży jej HP poniżej 1)
 
 Umiejętnościami bazowymi zadaje +((procent brakującego HP jednostki) / 2) obrażeń przy trafieniu krytycznym (maks. 50%)
 - **A Breath Taken Together** — zyskując Siłę [Oddech] efektami własnych Umiejętności i Monet, nakłada 1 [Oddech] sojusznikowi bez [Oddech] albo z najniższą Siłą [Oddech] (maks. 5 razy na turę)
 
 na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuje 1 [Wzrost Obrażeń Cięcia] i nakłada +2 Licznika [Krwawienie]
-- **Headsplitting Memory** — po przegranej w Starciu zyskuje 1 [Kolące w Skroniach Wspomnienie]
+- **Rozsadzające głowę wspomnienie** — po przegranej w Starciu zyskuje 1 [Rozsadzające głowę wspomnienie]
 
 #### Resentful Blade Lineage Salsu
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr           | Wartość                                                                                                                               |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                     |
-| HP                 | 90 (+2,41 za poziom)                                                                                                                  |
-| Szybkość           | 1–4                                                                                                                                   |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                |
-| Progi oszołomienia | 40% / 0%                                                                                                                              |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                        |
-| Typ paniki         | Zadrza                                                                                                                                |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                               |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                     |
+| HP                | 90 (+2,41 za poziom)                                                                                                                  |
+| Szybkość          | 1–4                                                                                                                                   |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                |
+| Progi przełamania | 40% / 0%                                                                                                                              |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                        |
+| Typ paniki        | Zadrza                                                                                                                                |
+| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 [Wzrost Obrażeń] i 3 [Spadek Poziomu Obrony]
 **Efekt Paniki:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku] i 5 [Spadek Poziomu Obrony]
@@ -5159,13 +5159,13 @@ na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuj
 - **The Last Breath** — jeżeli jednostka zostanie pokonana, na następnym Początku tury nakłada 5 [Oddech] i +2 Licznika [Oddech] wszystkim sojusznikom z Linii Miecza
 
 na Początku tury przy 20+ Siły [Oddech] wyposaża „Slash Series” w skrajnie lewy Slot
-- **Bearing of a Salsu** — przy 1 Liczniku [Oddech] zamiast tracić Licznik [Oddech] traci 10 HP (ten efekt nie Oszołomi jednostki i nie obniży jej HP poniżej 1)
+- **Bearing of a Salsu** — przy 1 Liczniku [Oddech] zamiast tracić Licznik [Oddech] traci 10 HP (ten efekt nie Przełamie jednostki i nie obniży jej HP poniżej 1)
 
 Umiejętnościami bazowymi zadaje +((procent brakującego HP jednostki) / 2) obrażeń przy trafieniu krytycznym (maks. 50%)
 - **A Breath Taken Together** — zyskując Siłę [Oddech] efektami własnych Umiejętności i Monet, nakłada 1 [Oddech] sojusznikowi bez [Oddech] albo z najniższą Siłą [Oddech] (maks. 5 razy na turę)
 
 na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuje 1 [Wzrost Obrażeń Cięcia] i nakłada +2 Licznika [Krwawienie]
-- **Headsplitting Memory** — po przegranej w Starciu zyskuje 1 [Kolące w Skroniach Wspomnienie]
+- **Rozsadzające głowę wspomnienie** — po przegranej w Starciu zyskuje 1 [Rozsadzające głowę wspomnienie]
 
 ## Część: Część `pilgrimage`
 
@@ -5195,21 +5195,21 @@ na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuj
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                 |
-| ------------------ | ------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                       |
-| HP                 | 616 (+42,48 za poziom)                                                                                  |
-| Szybkość           | 1–2                                                                                                     |
-| Progi oszołomienia | 0%                                                                                                      |
-| Odporności         | Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,25; Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                     |
+| ----------------- | ----------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                           |
+| HP                | 616 (+42,48 za poziom)                                                                                      |
+| Szybkość          | 1–2                                                                                                         |
+| Progi przełamania | 0%                                                                                                          |
+| Odporności        | Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,25; Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Boczna Ścieżka Niecierpliwego Ego
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |         12 |        +12 |      1 |    7 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |         12 |        +12 |      1 |    7 |
 
 ##### Umiejętność: Echa Odpoczynku
 
@@ -5231,15 +5231,15 @@ na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuj
 
 ##### Umiejętność: Z Głęboką Błękitną Życzliwością.
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          3 |         +4 |      3 |   13 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          3 |         +4 |      3 |   13 |
 
 ##### Umiejętność: Tor Fali
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +3 |      2 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          4 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Gwałtowne Prądy
 
@@ -5255,9 +5255,9 @@ na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuj
 
 ##### Umiejętność: Zanim dobroć, w którą wierzą, straci wartość.
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          3 |         +5 |      3 |    7 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          3 |         +5 |      3 |    7 |
 
 **Pasywki:**
 
@@ -5317,21 +5317,21 @@ na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuj
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                 |
-| ------------------ | ------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                       |
-| HP                 | 385 (+26,55 za poziom)                                                                                  |
-| Szybkość           | 1–2                                                                                                     |
-| Progi oszołomienia | 20% / -20%                                                                                              |
-| Odporności         | Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,25; Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                     |
+| ----------------- | ----------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                           |
+| HP                | 385 (+26,55 za poziom)                                                                                      |
+| Szybkość          | 1–2                                                                                                         |
+| Progi przełamania | 20% / -20%                                                                                                  |
+| Odporności        | Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,25; Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Boczna Ścieżka Niecierpliwego Ego
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |         12 |        +12 |      1 |    7 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |         12 |        +12 |      1 |    7 |
 
 ##### Umiejętność: Echa Odpoczynku
 
@@ -5353,15 +5353,15 @@ na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuj
 
 ##### Umiejętność: Z Głęboką Błękitną Życzliwością.
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          3 |         +4 |      3 |   13 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          3 |         +4 |      3 |   13 |
 
 ##### Umiejętność: Tor Fali
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Gwałtowne Prądy
 
@@ -5377,9 +5377,9 @@ na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuj
 
 ##### Umiejętność: Zanim dobroć, w którą wierzą, straci wartość.
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          3 |         +5 |      3 |    7 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          3 |         +5 |      3 |    7 |
 
 **Pasywki:**
 
@@ -5390,14 +5390,14 @@ na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuj
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr           | Wartość                                                                                                                                              |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 55                                                                                                                                                   |
-| HP                 | 36 (+2,8 za poziom)                                                                                                                                  |
-| Szybkość           | 2–3                                                                                                                                                  |
-| Sloty akcji        | start: 1/1/1/1 · maks. 1                                                                                                                             |
-| Progi oszołomienia | 40% / 0%                                                                                                                                             |
-| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Posępność ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                  |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 55                                                                                                                                                       |
+| HP                | 36 (+2,8 za poziom)                                                                                                                                      |
+| Szybkość          | 2–3                                                                                                                                                      |
+| Sloty akcji       | start: 1/1/1/1 · maks. 1                                                                                                                                 |
+| Progi przełamania | 40% / 0%                                                                                                                                                 |
+| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Standardowy Wróg
 
@@ -5409,9 +5409,9 @@ na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuj
 
 ##### Umiejętność: Nieustanne Żerowanie
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          2 |         +3 |      3 |    1 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          2 |         +3 |      3 |    1 |
 
 **Pasywki:**
 
@@ -5423,14 +5423,14 @@ na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuj
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 55                                                                                                                                      |
-| HP                 | 18 (+1,6 za poziom)                                                                                                                     |
-| Szybkość           | 1–2                                                                                                                                     |
-| Sloty akcji        | start: 1/1/1/1 · maks. 1                                                                                                                |
-| Progi oszołomienia | 40% / 0%                                                                                                                                |
-| Odporności         | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Gniew ×0,8; Żądza ×0,8; Posępność ×1,25; Zawiść ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                       |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 55                                                                                                                                            |
+| HP                | 18 (+1,6 za poziom)                                                                                                                           |
+| Szybkość          | 1–2                                                                                                                                           |
+| Sloty akcji       | start: 1/1/1/1 · maks. 1                                                                                                                      |
+| Progi przełamania | 40% / 0%                                                                                                                                      |
+| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Gniew ×0,8; Żądza ×0,8; Przygnębienie ×1,25; Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Standardowy Wróg
 
@@ -5442,9 +5442,9 @@ na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuj
 
 ##### Umiejętność: Wyrzut
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          4 |         +3 |      3 |    3 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Kłucie |          4 |         +3 |      3 |    3 |
 
 **Pasywki:**
 
@@ -5508,13 +5508,13 @@ gdy [Piętno Głębin] pojawi się na polu walki, jednostka staje się aktywna i
 
 ##### Korpus
 
-| Parametr           | Wartość                                                            |
-| ------------------ | ------------------------------------------------------------------ |
-| Poziom             | —                                                                  |
-| HP                 | 50 (+2,56 za poziom)                                               |
-| Szybkość           | 1–5                                                                |
-| Progi oszołomienia | 70% / 0%                                                           |
-| Odporności         | Cięcie ×0,8; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                            |
+| ----------------- | ------------------------------------------------------------------ |
+| Poziom            | —                                                                  |
+| HP                | 50 (+2,56 za poziom)                                               |
+| Szybkość          | 1–5                                                                |
+| Progi przełamania | 70% / 0%                                                           |
+| Odporności        | Cięcie ×0,8; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -5538,7 +5538,7 @@ gdy [Piętno Głębin] pojawi się na polu walki, jednostka staje się aktywna i
 
 **Pasywki:**
 
-- **Golden Time I** — na koniec tury, jeżeli HP wynosi od 16% do 20%, natychmiast przywraca 60% Maks. HP i dochodzi do siebie z Oszołamienia. (maks. 1 raz)
+- **Golden Time I** — na koniec tury, jeżeli HP wynosi od 16% do 20%, natychmiast przywraca 60% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
 - **Time Recoil I** — po uaktywnieniu Golden Time, zyskuje 2 [Wrażliwość] na początku następnej tury
 - **Ready to Borrow Time** — na początku tury, jeżeli ta jednostka nie ma [Pożyczony Czas Korporacji T], zyskuje +5 Licznika Wstrząsu
 - **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
@@ -5565,13 +5565,13 @@ gdy [Piętno Głębin] pojawi się na polu walki, jednostka staje się aktywna i
 
 ##### Korpus
 
-| Parametr           | Wartość                                                            |
-| ------------------ | ------------------------------------------------------------------ |
-| Poziom             | —                                                                  |
-| HP                 | 50 (+2,56 za poziom)                                               |
-| Szybkość           | 2–4                                                                |
-| Progi oszołomienia | 70% / 15%                                                          |
-| Odporności         | Cięcie ×0,8; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                            |
+| ----------------- | ------------------------------------------------------------------ |
+| Poziom            | —                                                                  |
+| HP                | 50 (+2,56 za poziom)                                               |
+| Szybkość          | 2–4                                                                |
+| Progi przełamania | 70% / 15%                                                          |
+| Odporności        | Cięcie ×0,8; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -5601,7 +5601,7 @@ gdy [Piętno Głębin] pojawi się na polu walki, jednostka staje się aktywna i
 
 **Pasywki:**
 
-- **Golden Time II** — na koniec tury, jeżeli HP wynosi od 10% do 20%, natychmiast przywraca 80% Maks. HP i dochodzi do siebie z Oszołamienia. (maks. 1 raz)
+- **Golden Time II** — na koniec tury, jeżeli HP wynosi od 10% do 20%, natychmiast przywraca 80% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
 - **Time Recoil II** — po uaktywnieniu Golden Time, zyskuje 3 [Wrażliwość] na początku następnej tury
 - **Wypożyczony Czas** — na początku walki: zyskuje +4 Licznika [Pożyczony Czas Korporacji T]
 - **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
@@ -5628,13 +5628,13 @@ gdy [Piętno Głębin] pojawi się na polu walki, jednostka staje się aktywna i
 
 ##### Korpus
 
-| Parametr           | Wartość                                                               |
-| ------------------ | --------------------------------------------------------------------- |
-| Poziom             | —                                                                     |
-| HP                 | 45 (+2,65 za poziom)                                                  |
-| Szybkość           | 1–3                                                                   |
-| Progi oszołomienia | 57% / 0%                                                              |
-| Odporności         | Cięcie ×0,6; Kłucie ×1,6; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                               |
+| ----------------- | --------------------------------------------------------------------- |
+| Poziom            | —                                                                     |
+| HP                | 45 (+2,65 za poziom)                                                  |
+| Szybkość          | 1–3                                                                   |
+| Progi przełamania | 57% / 0%                                                              |
+| Odporności        | Cięcie ×0,6; Kłucie ×1,6; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -5664,7 +5664,7 @@ gdy [Piętno Głębin] pojawi się na polu walki, jednostka staje się aktywna i
 
 **Pasywki:**
 
-- **Golden Time II** — na koniec tury, jeżeli HP wynosi od 10% do 20%, natychmiast przywraca 80% Maks. HP i dochodzi do siebie z Oszołamienia. (maks. 1 raz)
+- **Golden Time II** — na koniec tury, jeżeli HP wynosi od 10% do 20%, natychmiast przywraca 80% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
 - **Time Recoil II** — po uaktywnieniu Golden Time, zyskuje 3 [Wrażliwość] na początku następnej tury
 - **Wypożyczony Czas** — na początku walki: zyskuje +4 Licznika [Pożyczony Czas Korporacji T]
 - **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
@@ -5673,16 +5673,16 @@ gdy [Piętno Głębin] pojawi się na polu walki, jednostka staje się aktywna i
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr           | Wartość                                                             |
-| ------------------ | ------------------------------------------------------------------- |
-| Poziom             | 3                                                                   |
-| HP                 | 74 (+2,55 za poziom)                                                |
-| Szybkość           | 2–4                                                                 |
-| Sloty akcji        | start: 1/2/2 · maks. 3                                              |
-| Progi oszołomienia | 70% / 15%                                                           |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                      |
-| Typ paniki         | Wzburzenie                                                          |
-| Odporności         | Cięcie ×0,5; Kłucie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                             |
+| ----------------- | ------------------------------------------------------------------- |
+| Poziom            | 3                                                                   |
+| HP                | 74 (+2,55 za poziom)                                                |
+| Szybkość          | 2–4                                                                 |
+| Sloty akcji       | start: 1/2/2 · maks. 3                                              |
+| Progi przełamania | 70% / 15%                                                           |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                      |
+| Typ paniki        | Wzburzenie                                                          |
+| Odporności        | Cięcie ×0,5; Kłucie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -5715,7 +5715,7 @@ gdy [Piętno Głębin] pojawi się na polu walki, jednostka staje się aktywna i
 
 **Pasywki:**
 
-- **Golden Time II** — na koniec tury, jeżeli HP wynosi od 10% do 20%, natychmiast przywraca 80% Maks. HP i dochodzi do siebie z Oszołamienia. (maks. 1 raz)
+- **Golden Time II** — na koniec tury, jeżeli HP wynosi od 10% do 20%, natychmiast przywraca 80% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
 - **Time Recoil II** — po uaktywnieniu Golden Time, zyskuje 3 [Wrażliwość] na początku następnej tury
 - **Wypożyczony Czas** — na początku walki: zyskuje +4 Licznika [Pożyczony Czas Korporacji T]
 - **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
@@ -5724,16 +5724,16 @@ gdy [Piętno Głębin] pojawi się na polu walki, jednostka staje się aktywna i
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr           | Wartość                                                               |
-| ------------------ | --------------------------------------------------------------------- |
-| Poziom             | 3                                                                     |
-| HP                 | 248 (+8,55 za poziom)                                                 |
-| Szybkość           | 3–4                                                                   |
-| Sloty akcji        | start: 3/3/3 · maks. 3                                                |
-| Progi oszołomienia | 75% / 0%                                                              |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                        |
-| Typ paniki         | Złamana Jedność                                                       |
-| Odporności         | Cięcie ×0,6; Kłucie ×1,6; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                               |
+| ----------------- | --------------------------------------------------------------------- |
+| Poziom            | 3                                                                     |
+| HP                | 248 (+8,55 za poziom)                                                 |
+| Szybkość          | 3–4                                                                   |
+| Sloty akcji       | start: 3/3/3 · maks. 3                                                |
+| Progi przełamania | 75% / 0%                                                              |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                        |
+| Typ paniki        | Złamana Jedność                                                       |
+| Odporności        | Cięcie ×0,6; Kłucie ×1,6; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Zyskaj 1 [Wrażliwość]. Przy otrzymaniu trafienia zyskaj +1 Licznika [Wstrząs] (maks. 3 razy)
 **Efekt Paniki:** Zyskaj 2 [Wrażliwość]. Przy otrzymaniu trafienia zyskaj +2 Licznika [Wstrząs] (maks. 3 razy)
@@ -5742,9 +5742,9 @@ gdy [Piętno Głębin] pojawi się na polu walki, jednostka staje się aktywna i
 
 ##### Umiejętność: Wstydu Nie Masz?
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          3 |         +3 |      2 |    1 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          3 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Widzę, Wstydu Nie Masz
 
@@ -5784,7 +5784,7 @@ gdy [Piętno Głębin] pojawi się na polu walki, jednostka staje się aktywna i
 
 **Pasywki:**
 
-- **Collective Achievement** — jeżeli cel staje się Oszołamiony od ataku tej jednostki lub [Wybuch Wstrząsu], wszyscy sojusznicy przywracają 10 Poczytalności
+- **Collective Achievement** — jeżeli cel staje się Przełamany od ataku tej jednostki lub [Wybuch Wstrząsu], wszyscy sojusznicy przywracają 10 Poczytalności
 - **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ## Część: Część `twth`
@@ -5815,13 +5815,13 @@ gdy [Piętno Głębin] pojawi się na polu walki, jednostka staje się aktywna i
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                       |
-| HP                 | 81 (+2,79 za poziom)                                                                                                                    |
-| Szybkość           | 2–4                                                                                                                                     |
-| Progi oszołomienia | 60% / 0%                                                                                                                                |
-| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                           |
+| HP                | 81 (+2,79 za poziom)                                                                                                                        |
+| Szybkość          | 2–4                                                                                                                                         |
+| Progi przełamania | 60% / 0%                                                                                                                                    |
+| Odporności        | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -5882,13 +5882,13 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                       |
-| HP                 | 81 (+2,79 za poziom)                                                                                                                    |
-| Szybkość           | 2–4                                                                                                                                     |
-| Progi oszołomienia | 60% / 0%                                                                                                                                |
-| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                           |
+| HP                | 81 (+2,79 za poziom)                                                                                                                        |
+| Szybkość          | 2–4                                                                                                                                         |
+| Progi przełamania | 60% / 0%                                                                                                                                    |
+| Odporności        | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -5949,13 +5949,13 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                       |
-| HP                 | 64 (+2,21 za poziom)                                                                                                                    |
-| Szybkość           | 2–4                                                                                                                                     |
-| Progi oszołomienia | 70% / 0%                                                                                                                                |
-| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                           |
+| HP                | 64 (+2,21 za poziom)                                                                                                                        |
+| Szybkość          | 2–4                                                                                                                                         |
+| Progi przełamania | 70% / 0%                                                                                                                                    |
+| Odporności        | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -6017,13 +6017,13 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                       |
-| HP                 | 64 (+2,21 za poziom)                                                                                                                    |
-| Szybkość           | 2–4                                                                                                                                     |
-| Progi oszołomienia | 70% / 0%                                                                                                                                |
-| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                           |
+| HP                | 64 (+2,21 za poziom)                                                                                                                        |
+| Szybkość          | 2–4                                                                                                                                         |
+| Progi przełamania | 70% / 0%                                                                                                                                    |
+| Odporności        | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -6085,21 +6085,21 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                    |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                          |
-| HP                 | 480 (+29,81 za poziom)                                                                                                     |
-| Szybkość           | 2–4                                                                                                                        |
-| Progi oszołomienia | 75% / 0%                                                                                                                   |
-| Odporności         | Żądza ×1,25; Lenistwo ×0,5 (Nieskut.); Posępność ×1,25; Pycha ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                        |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                              |
+| HP                | 480 (+29,81 za poziom)                                                                                                         |
+| Szybkość          | 2–4                                                                                                                            |
+| Progi przełamania | 75% / 0%                                                                                                                       |
+| Odporności        | Żądza ×1,25; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×1,25; Pycha ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Ozdobienie Barwami Podstawowymi
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +3 |      2 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          4 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Namiętny Przemal
 
@@ -6115,9 +6115,9 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 ##### Umiejętność: Dreszcz Inspiracji
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          6 |         +8 |      1 |    3 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          6 |         +8 |      1 |    3 |
 
 ##### Umiejętność: Niech Pulsujący Karmazyn Wybuchnie pod Twoją Skórą.
 
@@ -6149,13 +6149,13 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                       |
-| HP                 | 81 (+2,79 za poziom)                                                                                                                    |
-| Szybkość           | 2–4                                                                                                                                     |
-| Progi oszołomienia | 50% / 0%                                                                                                                                |
-| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                           |
+| HP                | 81 (+2,79 za poziom)                                                                                                                        |
+| Szybkość          | 2–4                                                                                                                                         |
+| Progi przełamania | 50% / 0%                                                                                                                                    |
+| Odporności        | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -6216,13 +6216,13 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                       |
-| HP                 | 81 (+2,79 za poziom)                                                                                                                    |
-| Szybkość           | 2–4                                                                                                                                     |
-| Progi oszołomienia | 60% / 0%                                                                                                                                |
-| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                           |
+| HP                | 81 (+2,79 za poziom)                                                                                                                        |
+| Szybkość          | 2–4                                                                                                                                         |
+| Progi przełamania | 60% / 0%                                                                                                                                    |
+| Odporności        | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -6283,13 +6283,13 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                       |
-| HP                 | 64 (+2,21 za poziom)                                                                                                                    |
-| Szybkość           | 2–4                                                                                                                                     |
-| Progi oszołomienia | 70% / 0%                                                                                                                                |
-| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                           |
+| HP                | 64 (+2,21 za poziom)                                                                                                                        |
+| Szybkość          | 2–4                                                                                                                                         |
+| Progi przełamania | 70% / 0%                                                                                                                                    |
+| Odporności        | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -6351,13 +6351,13 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                       |
-| HP                 | 64 (+2,21 za poziom)                                                                                                                    |
-| Szybkość           | 2–4                                                                                                                                     |
-| Progi oszołomienia | 70% / 0%                                                                                                                                |
-| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                           |
+| HP                | 64 (+2,21 za poziom)                                                                                                                        |
+| Szybkość          | 2–4                                                                                                                                         |
+| Progi przełamania | 70% / 0%                                                                                                                                    |
+| Odporności        | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -6419,21 +6419,21 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                  |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                        |
-| HP                 | 480 (+29,81 za poziom)                                                                                                   |
-| Szybkość           | 2–4                                                                                                                      |
-| Progi oszołomienia | 75% / 0%                                                                                                                 |
-| Odporności         | Żądza ×1,2; Lenistwo ×0,75 (Odporna); Posępność ×1,2; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                      |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                            |
+| HP                | 480 (+29,81 za poziom)                                                                                                       |
+| Szybkość          | 2–4                                                                                                                          |
+| Progi przełamania | 75% / 0%                                                                                                                     |
+| Odporności        | Żądza ×1,2; Lenistwo ×0,75 (Odporna); Przygnębienie ×1,2; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          3 |         +3 |      2 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          3 |         +3 |      2 |    1 |
 
 ##### Umiejętność: (bez nazwy)
 
@@ -6449,9 +6449,9 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          4 |         +4 |      1 |    1 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          4 |         +4 |      1 |    1 |
 
 #### Rufo
 
@@ -6477,21 +6477,21 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                    |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                          |
-| HP                 | 480 (+29,81 za poziom)                                                                                                     |
-| Szybkość           | 2–4                                                                                                                        |
-| Progi oszołomienia | 75% / 0%                                                                                                                   |
-| Odporności         | Żądza ×1,25; Lenistwo ×0,5 (Nieskut.); Posępność ×1,25; Pycha ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                        |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                              |
+| HP                | 480 (+29,81 za poziom)                                                                                                         |
+| Szybkość          | 2–4                                                                                                                            |
+| Progi przełamania | 75% / 0%                                                                                                                       |
+| Odporności        | Żądza ×1,25; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×1,25; Pycha ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +3 |      2 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          4 |         +3 |      2 |    1 |
 
 ##### Umiejętność: (bez nazwy)
 
@@ -6507,9 +6507,9 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          6 |         +8 |      1 |    3 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          6 |         +8 |      1 |    3 |
 
 ##### Umiejętność: (bez nazwy)
 
@@ -6541,13 +6541,13 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                       |
-| HP                 | 81 (+2,79 za poziom)                                                                                                                    |
-| Szybkość           | 2–4                                                                                                                                     |
-| Progi oszołomienia | 60% / 0%                                                                                                                                |
-| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                           |
+| HP                | 81 (+2,79 za poziom)                                                                                                                        |
+| Szybkość          | 2–4                                                                                                                                         |
+| Progi przełamania | 60% / 0%                                                                                                                                    |
+| Odporności        | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -6609,13 +6609,13 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                       |
-| HP                 | 81 (+2,79 za poziom)                                                                                                                    |
-| Szybkość           | 2–4                                                                                                                                     |
-| Progi oszołomienia | 60% / 0%                                                                                                                                |
-| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                           |
+| HP                | 81 (+2,79 za poziom)                                                                                                                        |
+| Szybkość          | 2–4                                                                                                                                         |
+| Progi przełamania | 60% / 0%                                                                                                                                    |
+| Odporności        | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -6677,13 +6677,13 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                       |
-| HP                 | 64 (+2,21 za poziom)                                                                                                                    |
-| Szybkość           | 2–4                                                                                                                                     |
-| Progi oszołomienia | 70% / 0%                                                                                                                                |
-| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                           |
+| HP                | 64 (+2,21 za poziom)                                                                                                                        |
+| Szybkość          | 2–4                                                                                                                                         |
+| Progi przełamania | 70% / 0%                                                                                                                                    |
+| Odporności        | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -6746,13 +6746,13 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                       |
-| HP                 | 64 (+2,21 za poziom)                                                                                                                    |
-| Szybkość           | 2–4                                                                                                                                     |
-| Progi oszołomienia | 70% / 0%                                                                                                                                |
-| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                           |
+| HP                | 64 (+2,21 za poziom)                                                                                                                        |
+| Szybkość          | 2–4                                                                                                                                         |
+| Progi przełamania | 70% / 0%                                                                                                                                    |
+| Odporności        | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -6804,10 +6804,10 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 | Typ paniki   | Ryzyko Złamania Nakazu                         |
 | Odporności   | wszystkie ×1 (Zwykła)                          |
 
-**Efekt Niskiego Morale:** Zadawane obrażenia celowi [Cel Nakazu - Wskazujący] +20%
-Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskazujący] +10%
-**Efekt Paniki:** Zadawane obrażenia celowi [Cel Nakazu - Wskazujący] +30%
-Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskazujący] +20%
+**Efekt Niskiego Morale:** Zadawane obrażenia celowi [Cel Nakazu - Wskaziciel] +20%
+Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskaziciel] +10%
+**Efekt Paniki:** Zadawane obrażenia celowi [Cel Nakazu - Wskaziciel] +30%
+Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskaziciel] +20%
 
 *Opis:* Prozelita The Index
 
@@ -6815,13 +6815,13 @@ Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskazujący] +20%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                 |
-| ------------------ | ----------------------------------------------------------------------- |
-| Poziom             | —                                                                       |
-| HP                 | 70 (+2,41 za poziom)                                                    |
-| Szybkość           | 3–5                                                                     |
-| Progi oszołomienia | 50% / 0%                                                                |
-| Odporności         | Cięcie ×0,75; Kłucie ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                 |
+| ----------------- | ----------------------------------------------------------------------- |
+| Poziom            | —                                                                       |
+| HP                | 70 (+2,41 za poziom)                                                    |
+| Szybkość          | 3–5                                                                     |
+| Progi przełamania | 50% / 0%                                                                |
+| Odporności        | Cięcie ×0,75; Kłucie ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -6839,26 +6839,26 @@ Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskazujący] +20%
 
 ##### Umiejętność: Wykonaj Z-zlecenie
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          4 |         +3 |      3 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Cięcie |          4 |         +3 |      3 |    1 |
 
 **Pasywki:**
 
 - **Prescript Delivered on Paper Slips** — na początku tury
 - zyskuje [Nakaz [Kartka] I]/[Nakaz [Kartka] II]/[Nakaz [Kartka] III]/[Nakaz [Kartka] IV] zależnie od Stosu [Łaska Nakazu] na sobie
-- nakłada [Cel Nakazu - Wskazujący] na 1 losowego Grzesznika
-(w walce skupionej ataki priorytetowo traktują Grzesznika z [Cel Nakazu - Wskazujący])
+- nakłada [Cel Nakazu - Wskaziciel] na 1 losowego Grzesznika
+(w walce skupionej ataki priorytetowo traktują Grzesznika z [Cel Nakazu - Wskaziciel])
 - **Will of the Prescript** — na koniec tury, jeżeli w tej turze wykonano [Nakaz], przywraca 5 Poczytalności i zyskuje 2 [Łaska Nakazu] (1 raz na turę)
-- jeżeli ta jednostka ma [Nakaz [Kartka] III] lub gdy wykonuje [Nakaz] cel ma [Cel Nakazu - Wskazujący], zamiast tego przywraca 10 Poczytalności i zyskuje 3 [Łaska Nakazu]
+- jeżeli ta jednostka ma [Nakaz [Kartka] III] lub gdy wykonuje [Nakaz] cel ma [Cel Nakazu - Wskaziciel], zamiast tego przywraca 10 Poczytalności i zyskuje 3 [Łaska Nakazu]
 
 na koniec tury, jeżeli w tej turze nie wykonano [Nakaz], zyskuje 10 [Karma]
 - przy poniżej 6 [Łaska Nakazu], zyskuje 1 [Łaska Nakazu] na koniec tury
 - przy 9 [Łaska Nakazu], nie zyskuje [Karma]
-- **Proselyte's Blade** — zadaje +2.5% obrażeń [Cel Nakazu - Wskazujący] za każdy [Łaska Nakazu] na sobie (maks. 20%)
+- **Proselyte's Blade** — zadaje +2.5% obrażeń [Cel Nakazu - Wskaziciel] za każdy [Łaska Nakazu] na sobie (maks. 20%)
 - przy 9 [Łaska Nakazu], zamiast tego zadaje +30% obrażeń wszystkim celom
 
-przy trafieniu celu z [Cel Nakazu - Wskazujący], zyskuje 1 [Oddech] i nakłada 1 [Zatonięcie] (1 raz na turę)
+przy trafieniu celu z [Cel Nakazu - Wskaziciel], zyskuje 1 [Oddech] i nakłada 1 [Zatonięcie] (1 raz na turę)
 - za każde 3 [Łaska Nakazu], liczba aktywacji tego efektu na turę rośnie o 1 (maks. 2)
 
 #### Prescript-conforming Proselyte of the Index
@@ -6874,10 +6874,10 @@ przy trafieniu celu z [Cel Nakazu - Wskazujący], zyskuje 1 [Oddech] i nakłada 
 | Typ paniki   | Ryzyko Złamania Nakazu                         |
 | Odporności   | wszystkie ×1 (Zwykła)                          |
 
-**Efekt Niskiego Morale:** Zadawane obrażenia celowi [Cel Nakazu - Wskazujący] +20%
-Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskazujący] +10%
-**Efekt Paniki:** Zadawane obrażenia celowi [Cel Nakazu - Wskazujący] +30%
-Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskazujący] +20%
+**Efekt Niskiego Morale:** Zadawane obrażenia celowi [Cel Nakazu - Wskaziciel] +20%
+Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskaziciel] +10%
+**Efekt Paniki:** Zadawane obrażenia celowi [Cel Nakazu - Wskaziciel] +30%
+Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskaziciel] +20%
 
 *Opis:* Prozelita The Index
 
@@ -6885,13 +6885,13 @@ Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskazujący] +20%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                 |
-| ------------------ | ----------------------------------------------------------------------- |
-| Poziom             | —                                                                       |
-| HP                 | 70 (+2,41 za poziom)                                                    |
-| Szybkość           | 3–5                                                                     |
-| Progi oszołomienia | 50% / 0%                                                                |
-| Odporności         | Cięcie ×0,75; Kłucie ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                 |
+| ----------------- | ----------------------------------------------------------------------- |
+| Poziom            | —                                                                       |
+| HP                | 70 (+2,41 za poziom)                                                    |
+| Szybkość          | 3–5                                                                     |
+| Progi przełamania | 50% / 0%                                                                |
+| Odporności        | Cięcie ×0,75; Kłucie ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -6909,47 +6909,47 @@ Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskazujący] +20%
 
 ##### Umiejętność: Wykonaj Z-zlecenie
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          4 |         +3 |      3 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Cięcie |          4 |         +3 |      3 |    1 |
 
 **Pasywki:**
 
 - **Prescript Delivered on Paper Slips** — na początku tury
 - zyskuje [Nakaz [Kartka] I]/[Nakaz [Kartka] II]/[Nakaz [Kartka] III]/[Nakaz [Kartka] IV] zależnie od Stosu [Łaska Nakazu] na sobie
-- nakłada [Cel Nakazu - Wskazujący] na 1 losowego Grzesznika
-(w walce skupionej ataki priorytetowo traktują Grzesznika z [Cel Nakazu - Wskazujący])
+- nakłada [Cel Nakazu - Wskaziciel] na 1 losowego Grzesznika
+(w walce skupionej ataki priorytetowo traktują Grzesznika z [Cel Nakazu - Wskaziciel])
 - **Will of the Prescript** — na koniec tury, jeżeli w tej turze wykonano [Nakaz], przywraca 5 Poczytalności i zyskuje 2 [Łaska Nakazu] (1 raz na turę)
-- jeżeli ta jednostka ma [Nakaz [Kartka] III] lub gdy wykonuje [Nakaz] cel ma [Cel Nakazu - Wskazujący], zamiast tego przywraca 10 Poczytalności i zyskuje 3 [Łaska Nakazu]
+- jeżeli ta jednostka ma [Nakaz [Kartka] III] lub gdy wykonuje [Nakaz] cel ma [Cel Nakazu - Wskaziciel], zamiast tego przywraca 10 Poczytalności i zyskuje 3 [Łaska Nakazu]
 
 na koniec tury, jeżeli w tej turze nie wykonano [Nakaz], zyskuje 10 [Karma]
 - przy poniżej 6 [Łaska Nakazu], zyskuje 1 [Łaska Nakazu] na koniec tury
 - przy 9 [Łaska Nakazu], nie zyskuje [Karma]
-- **Proselyte's Blade** — zadaje +2.5% obrażeń [Cel Nakazu - Wskazujący] za każdy [Łaska Nakazu] na sobie (maks. 20%)
+- **Proselyte's Blade** — zadaje +2.5% obrażeń [Cel Nakazu - Wskaziciel] za każdy [Łaska Nakazu] na sobie (maks. 20%)
 - przy 9 [Łaska Nakazu], zamiast tego zadaje +30% obrażeń wszystkim celom
 
-przy trafieniu celu z [Cel Nakazu - Wskazujący], zyskuje 1 [Oddech] i nakłada 1 [Zatonięcie] (1 raz na turę)
+przy trafieniu celu z [Cel Nakazu - Wskaziciel], zyskuje 1 [Oddech] i nakłada 1 [Zatonięcie] (1 raz na turę)
 - za każde 3 [Łaska Nakazu], liczba aktywacji tego efektu na turę rośnie o 1 (maks. 2)
 
 #### Prescript-chasing Proselyte of the Index
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr           | Wartość                                                                 |
-| ------------------ | ----------------------------------------------------------------------- |
-| Poziom             | 60                                                                      |
-| HP                 | 70 (+2,41 za poziom)                                                    |
-| Szybkość           | 3–5                                                                     |
-| Sloty akcji        | start: 1 · maks. 3                                                      |
-| Progi oszołomienia | 50% / 0%                                                                |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                          |
-| Typ paniki         | Ryzyko Złamania Nakazu                                                  |
-| Odporności         | Cięcie ×0,75; Kłucie ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                 |
+| ----------------- | ----------------------------------------------------------------------- |
+| Poziom            | 60                                                                      |
+| HP                | 70 (+2,41 za poziom)                                                    |
+| Szybkość          | 3–5                                                                     |
+| Sloty akcji       | start: 1 · maks. 3                                                      |
+| Progi przełamania | 50% / 0%                                                                |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                          |
+| Typ paniki        | Ryzyko Złamania Nakazu                                                  |
+| Odporności        | Cięcie ×0,75; Kłucie ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-**Efekt Niskiego Morale:** Zadawane obrażenia celowi [Cel Nakazu - Wskazujący] +20%
-Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskazujący] +10%
-**Efekt Paniki:** Zadawane obrażenia celowi [Cel Nakazu - Wskazujący] +30%
-Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskazujący] +20%
+**Efekt Niskiego Morale:** Zadawane obrażenia celowi [Cel Nakazu - Wskaziciel] +20%
+Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskaziciel] +10%
+**Efekt Paniki:** Zadawane obrażenia celowi [Cel Nakazu - Wskaziciel] +30%
+Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskaziciel] +20%
 
 *Opis:* Prozelita The Index
 
@@ -6967,47 +6967,47 @@ Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskazujący] +20%
 
 ##### Umiejętność: Wykonaj Z-zlecenie
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          4 |         +3 |      3 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Cięcie |          4 |         +3 |      3 |    1 |
 
 **Pasywki:**
 
 - **Prescript Delivered on Paper Slips** — na początku tury
 - zyskuje [Nakaz [Kartka] I]/[Nakaz [Kartka] II]/[Nakaz [Kartka] III]/[Nakaz [Kartka] IV] zależnie od Stosu [Łaska Nakazu] na sobie
-- nakłada [Cel Nakazu - Wskazujący] na 1 losowego Grzesznika
-(w walce skupionej ataki priorytetowo traktują Grzesznika z [Cel Nakazu - Wskazujący])
+- nakłada [Cel Nakazu - Wskaziciel] na 1 losowego Grzesznika
+(w walce skupionej ataki priorytetowo traktują Grzesznika z [Cel Nakazu - Wskaziciel])
 - **Will of the Prescript** — na koniec tury, jeżeli w tej turze wykonano [Nakaz], przywraca 5 Poczytalności i zyskuje 2 [Łaska Nakazu] (1 raz na turę)
-- jeżeli ta jednostka ma [Nakaz [Kartka] III] lub gdy wykonuje [Nakaz] cel ma [Cel Nakazu - Wskazujący], zamiast tego przywraca 10 Poczytalności i zyskuje 3 [Łaska Nakazu]
+- jeżeli ta jednostka ma [Nakaz [Kartka] III] lub gdy wykonuje [Nakaz] cel ma [Cel Nakazu - Wskaziciel], zamiast tego przywraca 10 Poczytalności i zyskuje 3 [Łaska Nakazu]
 
 na koniec tury, jeżeli w tej turze nie wykonano [Nakaz], zyskuje 10 [Karma]
 - przy poniżej 6 [Łaska Nakazu], zyskuje 1 [Łaska Nakazu] na koniec tury
 - przy 9 [Łaska Nakazu], nie zyskuje [Karma]
-- **Proselyte's Blade** — zadaje +2.5% obrażeń [Cel Nakazu - Wskazujący] za każdy [Łaska Nakazu] na sobie (maks. 20%)
+- **Proselyte's Blade** — zadaje +2.5% obrażeń [Cel Nakazu - Wskaziciel] za każdy [Łaska Nakazu] na sobie (maks. 20%)
 - przy 9 [Łaska Nakazu], zamiast tego zadaje +30% obrażeń wszystkim celom
 
-przy trafieniu celu z [Cel Nakazu - Wskazujący], zyskuje 1 [Oddech] i nakłada 1 [Zatonięcie] (1 raz na turę)
+przy trafieniu celu z [Cel Nakazu - Wskaziciel], zyskuje 1 [Oddech] i nakłada 1 [Zatonięcie] (1 raz na turę)
 - za każde 3 [Łaska Nakazu], liczba aktywacji tego efektu na turę rośnie o 1 (maks. 2)
 
 #### jednostka 71035
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr           | Wartość                                                                 |
-| ------------------ | ----------------------------------------------------------------------- |
-| Poziom             | 60                                                                      |
-| HP                 | 70 (+2,41 za poziom)                                                    |
-| Szybkość           | 3–5                                                                     |
-| Sloty akcji        | start: 1 · maks. 3                                                      |
-| Progi oszołomienia | 50% / 0%                                                                |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                          |
-| Typ paniki         | Ryzyko Złamania Nakazu                                                  |
-| Odporności         | Cięcie ×0,75; Kłucie ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                 |
+| ----------------- | ----------------------------------------------------------------------- |
+| Poziom            | 60                                                                      |
+| HP                | 70 (+2,41 za poziom)                                                    |
+| Szybkość          | 3–5                                                                     |
+| Sloty akcji       | start: 1 · maks. 3                                                      |
+| Progi przełamania | 50% / 0%                                                                |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                          |
+| Typ paniki        | Ryzyko Złamania Nakazu                                                  |
+| Odporności        | Cięcie ×0,75; Kłucie ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-**Efekt Niskiego Morale:** Zadawane obrażenia celowi [Cel Nakazu - Wskazujący] +20%
-Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskazujący] +10%
-**Efekt Paniki:** Zadawane obrażenia celowi [Cel Nakazu - Wskazujący] +30%
-Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskazujący] +20%
+**Efekt Niskiego Morale:** Zadawane obrażenia celowi [Cel Nakazu - Wskaziciel] +20%
+Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskaziciel] +10%
+**Efekt Paniki:** Zadawane obrażenia celowi [Cel Nakazu - Wskaziciel] +30%
+Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskaziciel] +20%
 
 ##### Umiejętność: Cel Zauważony
 
@@ -7023,42 +7023,42 @@ Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskazujący] +20%
 
 ##### Umiejętność: Wykonaj Z-zlecenie
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          4 |         +3 |      3 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Cięcie |          4 |         +3 |      3 |    1 |
 
 **Pasywki:**
 
 - **Prescript Delivered on Paper Slips** — na początku tury
 - zyskuje [Nakaz [Kartka] I]/[Nakaz [Kartka] II]/[Nakaz [Kartka] III]/[Nakaz [Kartka] IV] zależnie od Stosu [Łaska Nakazu] na sobie
-- nakłada [Cel Nakazu - Wskazujący] na 1 losowego Grzesznika
-(w walce skupionej ataki priorytetowo traktują Grzesznika z [Cel Nakazu - Wskazujący])
+- nakłada [Cel Nakazu - Wskaziciel] na 1 losowego Grzesznika
+(w walce skupionej ataki priorytetowo traktują Grzesznika z [Cel Nakazu - Wskaziciel])
 - **Will of the Prescript** — na koniec tury, jeżeli w tej turze wykonano [Nakaz], przywraca 5 Poczytalności i zyskuje 2 [Łaska Nakazu] (1 raz na turę)
-- jeżeli ta jednostka ma [Nakaz [Kartka] III] lub gdy wykonuje [Nakaz] cel ma [Cel Nakazu - Wskazujący], zamiast tego przywraca 10 Poczytalności i zyskuje 3 [Łaska Nakazu]
+- jeżeli ta jednostka ma [Nakaz [Kartka] III] lub gdy wykonuje [Nakaz] cel ma [Cel Nakazu - Wskaziciel], zamiast tego przywraca 10 Poczytalności i zyskuje 3 [Łaska Nakazu]
 
 na koniec tury, jeżeli w tej turze nie wykonano [Nakaz], zyskuje 10 [Karma]
 - przy poniżej 6 [Łaska Nakazu], zyskuje 1 [Łaska Nakazu] na koniec tury
 - przy 9 [Łaska Nakazu], nie zyskuje [Karma]
-- **Proselyte's Blade** — zadaje +2.5% obrażeń [Cel Nakazu - Wskazujący] za każdy [Łaska Nakazu] na sobie (maks. 20%)
+- **Proselyte's Blade** — zadaje +2.5% obrażeń [Cel Nakazu - Wskaziciel] za każdy [Łaska Nakazu] na sobie (maks. 20%)
 - przy 9 [Łaska Nakazu], zamiast tego zadaje +30% obrażeń wszystkim celom
 
-przy trafieniu celu z [Cel Nakazu - Wskazujący], zyskuje 1 [Oddech] i nakłada 1 [Zatonięcie] (1 raz na turę)
+przy trafieniu celu z [Cel Nakazu - Wskaziciel], zyskuje 1 [Oddech] i nakłada 1 [Zatonięcie] (1 raz na turę)
 - za każde 3 [Łaska Nakazu], liczba aktywacji tego efektu na turę rośnie o 1 (maks. 2)
 
 #### Impulsive Fauvist Student of the Ring
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 60                                                                                                                                      |
-| HP                 | 81 (+2,79 za poziom)                                                                                                                    |
-| Szybkość           | 2–4                                                                                                                                     |
-| Sloty akcji        | start: 1 · maks. 3                                                                                                                      |
-| Progi oszołomienia | 60% / 0%                                                                                                                                |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                          |
-| Typ paniki         | Gasnące Natchnienie                                                                                                                     |
-| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 60                                                                                                                                          |
+| HP                | 81 (+2,79 za poziom)                                                                                                                        |
+| Szybkość          | 2–4                                                                                                                                         |
+| Sloty akcji       | start: 1 · maks. 3                                                                                                                          |
+| Progi przełamania | 60% / 0%                                                                                                                                    |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                              |
+| Typ paniki        | Gasnące Natchnienie                                                                                                                         |
+| Odporności        | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -7104,16 +7104,16 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 60                                                                                                                                      |
-| HP                 | 81 (+2,79 za poziom)                                                                                                                    |
-| Szybkość           | 2–4                                                                                                                                     |
-| Sloty akcji        | start: 1 · maks. 3                                                                                                                      |
-| Progi oszołomienia | 60% / 0%                                                                                                                                |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                          |
-| Typ paniki         | Gasnące Natchnienie                                                                                                                     |
-| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 60                                                                                                                                          |
+| HP                | 81 (+2,79 za poziom)                                                                                                                        |
+| Szybkość          | 2–4                                                                                                                                         |
+| Sloty akcji       | start: 1 · maks. 3                                                                                                                          |
+| Progi przełamania | 60% / 0%                                                                                                                                    |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                              |
+| Typ paniki        | Gasnące Natchnienie                                                                                                                         |
+| Odporności        | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -7159,16 +7159,16 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 60                                                                                                                                      |
-| HP                 | 64 (+2,21 za poziom)                                                                                                                    |
-| Szybkość           | 2–4                                                                                                                                     |
-| Sloty akcji        | start: 1 · maks. 3                                                                                                                      |
-| Progi oszołomienia | 70% / 0%                                                                                                                                |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                          |
-| Typ paniki         | Gasnące Natchnienie                                                                                                                     |
-| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 60                                                                                                                                          |
+| HP                | 64 (+2,21 za poziom)                                                                                                                        |
+| Szybkość          | 2–4                                                                                                                                         |
+| Sloty akcji       | start: 1 · maks. 3                                                                                                                          |
+| Progi przełamania | 70% / 0%                                                                                                                                    |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                              |
+| Typ paniki        | Gasnące Natchnienie                                                                                                                         |
+| Odporności        | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -7215,16 +7215,16 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr           | Wartość                                                                                                                                               |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 60                                                                                                                                                    |
-| HP                 | 64 (+2,21 za poziom)                                                                                                                                  |
-| Szybkość           | 2–4                                                                                                                                                   |
-| Sloty akcji        | start: 1 · maks. 3                                                                                                                                    |
-| Progi oszołomienia | 70% / 0%                                                                                                                                              |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                        |
-| Typ paniki         | Gasnące Natchnienie                                                                                                                                   |
-| Odporności         | Kłucie ×1,25; Obuch ×0,75; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                   |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 60                                                                                                                                                        |
+| HP                | 64 (+2,21 za poziom)                                                                                                                                      |
+| Szybkość          | 2–4                                                                                                                                                       |
+| Sloty akcji       | start: 1 · maks. 3                                                                                                                                        |
+| Progi przełamania | 70% / 0%                                                                                                                                                  |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                            |
+| Typ paniki        | Gasnące Natchnienie                                                                                                                                       |
+| Odporności        | Kłucie ×1,25; Obuch ×0,75; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -7271,9 +7271,9 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 ### Etap 13
 
-- **Fala 1:** Wypaczony Kim w Bambusowym Kapeluszu ×1 (poz. 40)
+- **Fala 1:** Zniekształcony Kim w Bambusowym Kapeluszu ×1 (poz. 40)
 
-#### Wypaczony Kim w Bambusowym Kapeluszu
+#### Zniekształcony Kim w Bambusowym Kapeluszu
 
 *Wystąpienia: ×1 (poz. 40).*
 
@@ -7294,13 +7294,13 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                                           |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                                 |
-| HP                 | 582 (+24,09 za poziom)                                                                                                                                                            |
-| Szybkość           | 2–5                                                                                                                                                                               |
-| Progi oszołomienia | 60% / 0%                                                                                                                                                                          |
-| Odporności         | Cięcie ×1,2; Obuch ×0,5; Gniew ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×0,5 (Nieskut.); Posępność ×0,5 (Nieskut.); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                               |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                     |
+| HP                | 582 (+24,09 za poziom)                                                                                                                                                                |
+| Szybkość          | 2–5                                                                                                                                                                                   |
+| Progi przełamania | 60% / 0%                                                                                                                                                                              |
+| Odporności        | Cięcie ×1,2; Obuch ×0,5; Gniew ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×0,5 (Nieskut.); Przygnębienie ×0,5 (Nieskut.); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -7336,9 +7336,9 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 ##### Umiejętność: Unik
 
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | obrona: unik |         12 |         −8 |      1 |    1 |
+| Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | obrona: unik |         12 |         −8 |      1 |    1 |
 
 ##### Umiejętność: Oddam Ciało
 
@@ -7368,7 +7368,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ### Etap 29
 
-- **Fala 1:** Peccatulum Gniewu ×1 (poz. 40); Peccatulum Posępności ×1 (poz. 40); Peccatulum Irae? ×2 (poz. 40); Peccatulum Morositatis? ×1 (poz. 40)
+- **Fala 1:** Peccatulum Gniewu ×1 (poz. 40); Peccatulum Przygnębienia ×1 (poz. 40); Peccatulum Irae? ×2 (poz. 40); Peccatulum Morositatis? ×1 (poz. 40)
 
 #### Peccatulum Gniewu
 
@@ -7387,13 +7387,13 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                              |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                    |
-| HP                 | 33 (+0,79 za poziom)                                                                                                                                 |
-| Szybkość           | 2–5                                                                                                                                                  |
-| Progi oszołomienia | 60%                                                                                                                                                  |
-| Odporności         | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Posępność ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                  |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                        |
+| HP                | 33 (+0,79 za poziom)                                                                                                                                     |
+| Szybkość          | 2–5                                                                                                                                                      |
+| Progi przełamania | 60%                                                                                                                                                      |
+| Odporności        | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -7409,7 +7409,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
 
-#### Peccatulum Posępności
+#### Peccatulum Przygnębienia
 
 *Wystąpienia: ×1 (poz. 40).*
 
@@ -7426,27 +7426,27 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                              |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                    |
-| HP                 | 33 (+0,67 za poziom)                                                                                                                                 |
-| Szybkość           | 4–6                                                                                                                                                  |
-| Progi oszołomienia | 60%                                                                                                                                                  |
-| Odporności         | Kłucie ×2; Gniew ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Posępność ×0,75 (Odporna); Zawiść ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                          |
+| HP                | 33 (+0,67 za poziom)                                                                                                                                       |
+| Szybkość          | 4–6                                                                                                                                                        |
+| Progi przełamania | 60%                                                                                                                                                        |
+| Odporności        | Kłucie ×2; Gniew ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Przygnębienie ×0,75 (Odporna); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Strzelanie Serią
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          2 |         +1 |      2 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Kłucie |          2 |         +1 |      2 |    1 |
 
-##### Umiejętność: Wybuchająca Posępność
+##### Umiejętność: Wybuchająca Przygnębienie
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          3 |         +6 |      1 |    1 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
 
 #### Peccatulum Irae?
 
@@ -7465,13 +7465,13 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                       |
-| HP                 | 75 (+2,6 za poziom)                                                                                                                     |
-| Szybkość           | 1–3                                                                                                                                     |
-| Progi oszołomienia | 50% / 0%                                                                                                                                |
-| Odporności         | Obuch ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Posępność ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                           |
+| HP                | 75 (+2,6 za poziom)                                                                                                                         |
+| Szybkość          | 1–3                                                                                                                                         |
+| Progi przełamania | 50% / 0%                                                                                                                                    |
+| Odporności        | Obuch ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -7516,43 +7516,43 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                       |
-| HP                 | 69 (+2,36 za poziom)                                                                                                                    |
-| Szybkość           | 2–4                                                                                                                                     |
-| Progi oszołomienia | 50% / 0%                                                                                                                                |
-| Odporności         | Kłucie ×1,75; Gniew ×0,5 (Nieskut.); Obżar. ×1,75; Posępność ×0,5 (Nieskut.); Zawiść ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                       |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                             |
+| HP                | 69 (+2,36 za poziom)                                                                                                                          |
+| Szybkość          | 2–4                                                                                                                                           |
+| Progi przełamania | 50% / 0%                                                                                                                                      |
+| Odporności        | Kłucie ×1,75; Gniew ×0,5 (Nieskut.); Obżar. ×1,75; Przygnębienie ×0,5 (Nieskut.); Zazdrość ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Wpadnięcie
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          4 |         +2 |      2 |    1 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          4 |         +2 |      2 |    1 |
 
 ##### Umiejętność: Zgryzienie
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          4 |         +8 |      1 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Cięcie |          4 |         +8 |      1 |    1 |
 
 ##### Umiejętność: Wodna Bomba
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          6 |        +10 |      1 |    1 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          6 |        +10 |      1 |    1 |
 
 ##### Umiejętność: Unik
 
-| Poz. | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | obrona: unik |          4 |         +8 |      1 |    1 |
+| Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | obrona: unik |          4 |         +8 |      1 |    1 |
 
 ### Etap 30
 
-- **Fala 1:** Peccatulum Gniewu ×1 (poz. 40); Peccatulum Posępności ×1 (poz. 40); Peccatulum Irae? ×1 (poz. 40); Peccatulum Morositatis? ×2 (poz. 40)
+- **Fala 1:** Peccatulum Gniewu ×1 (poz. 40); Peccatulum Przygnębienia ×1 (poz. 40); Peccatulum Irae? ×1 (poz. 40); Peccatulum Morositatis? ×2 (poz. 40)
 
 #### Peccatulum Gniewu
 
@@ -7571,13 +7571,13 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                              |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                    |
-| HP                 | 33 (+0,79 za poziom)                                                                                                                                 |
-| Szybkość           | 2–5                                                                                                                                                  |
-| Progi oszołomienia | 60%                                                                                                                                                  |
-| Odporności         | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Posępność ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                  |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                        |
+| HP                | 33 (+0,79 za poziom)                                                                                                                                     |
+| Szybkość          | 2–5                                                                                                                                                      |
+| Progi przełamania | 60%                                                                                                                                                      |
+| Odporności        | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -7593,7 +7593,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
 
-#### Peccatulum Posępności
+#### Peccatulum Przygnębienia
 
 *Wystąpienia: ×1 (poz. 40).*
 
@@ -7610,27 +7610,27 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                              |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                    |
-| HP                 | 33 (+0,67 za poziom)                                                                                                                                 |
-| Szybkość           | 4–6                                                                                                                                                  |
-| Progi oszołomienia | 60%                                                                                                                                                  |
-| Odporności         | Kłucie ×2; Gniew ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Posępność ×0,75 (Odporna); Zawiść ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                          |
+| HP                | 33 (+0,67 za poziom)                                                                                                                                       |
+| Szybkość          | 4–6                                                                                                                                                        |
+| Progi przełamania | 60%                                                                                                                                                        |
+| Odporności        | Kłucie ×2; Gniew ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Przygnębienie ×0,75 (Odporna); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Strzelanie Serią
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          2 |         +1 |      2 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Kłucie |          2 |         +1 |      2 |    1 |
 
-##### Umiejętność: Wybuchająca Posępność
+##### Umiejętność: Wybuchająca Przygnębienie
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          3 |         +6 |      1 |    1 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
 
 #### Peccatulum Irae?
 
@@ -7649,13 +7649,13 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                       |
-| HP                 | 75 (+2,6 za poziom)                                                                                                                     |
-| Szybkość           | 1–3                                                                                                                                     |
-| Progi oszołomienia | 50% / 0%                                                                                                                                |
-| Odporności         | Obuch ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Posępność ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                           |
+| HP                | 75 (+2,6 za poziom)                                                                                                                         |
+| Szybkość          | 1–3                                                                                                                                         |
+| Progi przełamania | 50% / 0%                                                                                                                                    |
+| Odporności        | Obuch ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -7700,39 +7700,39 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                       |
-| HP                 | 69 (+2,36 za poziom)                                                                                                                    |
-| Szybkość           | 2–4                                                                                                                                     |
-| Progi oszołomienia | 50% / 0%                                                                                                                                |
-| Odporności         | Kłucie ×1,75; Gniew ×0,5 (Nieskut.); Obżar. ×1,75; Posępność ×0,5 (Nieskut.); Zawiść ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                       |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                             |
+| HP                | 69 (+2,36 za poziom)                                                                                                                          |
+| Szybkość          | 2–4                                                                                                                                           |
+| Progi przełamania | 50% / 0%                                                                                                                                      |
+| Odporności        | Kłucie ×1,75; Gniew ×0,5 (Nieskut.); Obżar. ×1,75; Przygnębienie ×0,5 (Nieskut.); Zazdrość ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Wpadnięcie
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          4 |         +2 |      2 |    1 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          4 |         +2 |      2 |    1 |
 
 ##### Umiejętność: Zgryzienie
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          4 |         +8 |      1 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Cięcie |          4 |         +8 |      1 |    1 |
 
 ##### Umiejętność: Wodna Bomba
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          6 |        +10 |      1 |    1 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          6 |        +10 |      1 |    1 |
 
 ##### Umiejętność: Unik
 
-| Poz. | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | obrona: unik |          4 |         +8 |      1 |    1 |
+| Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | obrona: unik |          4 |         +8 |      1 |    1 |
 
 ### Etap 31
 
@@ -7755,13 +7755,13 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                              |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                    |
-| HP                 | 33 (+0,79 za poziom)                                                                                                                                 |
-| Szybkość           | 2–5                                                                                                                                                  |
-| Progi oszołomienia | 60%                                                                                                                                                  |
-| Odporności         | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Posępność ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                  |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                        |
+| HP                | 33 (+0,79 za poziom)                                                                                                                                     |
+| Szybkość          | 2–5                                                                                                                                                      |
+| Progi przełamania | 60%                                                                                                                                                      |
+| Odporności        | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -7794,13 +7794,13 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                       |
-| HP                 | 75 (+2,6 za poziom)                                                                                                                     |
-| Szybkość           | 1–3                                                                                                                                     |
-| Progi oszołomienia | 50% / 0%                                                                                                                                |
-| Odporności         | Obuch ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Posępność ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                           |
+| HP                | 75 (+2,6 za poziom)                                                                                                                         |
+| Szybkość          | 1–3                                                                                                                                         |
+| Progi przełamania | 50% / 0%                                                                                                                                    |
+| Odporności        | Obuch ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -7845,45 +7845,45 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                       |
-| HP                 | 69 (+2,36 za poziom)                                                                                                                    |
-| Szybkość           | 2–4                                                                                                                                     |
-| Progi oszołomienia | 50% / 0%                                                                                                                                |
-| Odporności         | Kłucie ×1,75; Gniew ×0,5 (Nieskut.); Obżar. ×1,75; Posępność ×0,5 (Nieskut.); Zawiść ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                       |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                             |
+| HP                | 69 (+2,36 za poziom)                                                                                                                          |
+| Szybkość          | 2–4                                                                                                                                           |
+| Progi przełamania | 50% / 0%                                                                                                                                      |
+| Odporności        | Kłucie ×1,75; Gniew ×0,5 (Nieskut.); Obżar. ×1,75; Przygnębienie ×0,5 (Nieskut.); Zazdrość ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Wpadnięcie
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          4 |         +2 |      2 |    1 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          4 |         +2 |      2 |    1 |
 
 ##### Umiejętność: Zgryzienie
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          4 |         +8 |      1 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Cięcie |          4 |         +8 |      1 |    1 |
 
 ##### Umiejętność: Wodna Bomba
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          6 |        +10 |      1 |    1 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          6 |        +10 |      1 |    1 |
 
 ##### Umiejętność: Unik
 
-| Poz. | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | obrona: unik |          4 |         +8 |      1 |    1 |
+| Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | obrona: unik |          4 |         +8 |      1 |    1 |
 
 ### Etap 32
 
-- **Fala 1:** Peccatulum Posępności ×1 (poz. 40); Peccatulum Irae? ×2 (poz. 40); Peccatulum Morositatis? ×2 (poz. 40)
+- **Fala 1:** Peccatulum Przygnębienia ×1 (poz. 40); Peccatulum Irae? ×2 (poz. 40); Peccatulum Morositatis? ×2 (poz. 40)
 
-#### Peccatulum Posępności
+#### Peccatulum Przygnębienia
 
 *Wystąpienia: ×1 (poz. 40).*
 
@@ -7900,27 +7900,27 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                              |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                    |
-| HP                 | 33 (+0,67 za poziom)                                                                                                                                 |
-| Szybkość           | 4–6                                                                                                                                                  |
-| Progi oszołomienia | 60%                                                                                                                                                  |
-| Odporności         | Kłucie ×2; Gniew ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Posępność ×0,75 (Odporna); Zawiść ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                          |
+| HP                | 33 (+0,67 za poziom)                                                                                                                                       |
+| Szybkość          | 4–6                                                                                                                                                        |
+| Progi przełamania | 60%                                                                                                                                                        |
+| Odporności        | Kłucie ×2; Gniew ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Przygnębienie ×0,75 (Odporna); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Strzelanie Serią
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          2 |         +1 |      2 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Kłucie |          2 |         +1 |      2 |    1 |
 
-##### Umiejętność: Wybuchająca Posępność
+##### Umiejętność: Wybuchająca Przygnębienie
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          3 |         +6 |      1 |    1 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
 
 #### Peccatulum Irae?
 
@@ -7939,13 +7939,13 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                       |
-| HP                 | 75 (+2,6 za poziom)                                                                                                                     |
-| Szybkość           | 1–3                                                                                                                                     |
-| Progi oszołomienia | 50% / 0%                                                                                                                                |
-| Odporności         | Obuch ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Posępność ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                           |
+| HP                | 75 (+2,6 za poziom)                                                                                                                         |
+| Szybkość          | 1–3                                                                                                                                         |
+| Progi przełamania | 50% / 0%                                                                                                                                    |
+| Odporności        | Obuch ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -7990,43 +7990,43 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                       |
-| HP                 | 69 (+2,36 za poziom)                                                                                                                    |
-| Szybkość           | 2–4                                                                                                                                     |
-| Progi oszołomienia | 50% / 0%                                                                                                                                |
-| Odporności         | Kłucie ×1,75; Gniew ×0,5 (Nieskut.); Obżar. ×1,75; Posępność ×0,5 (Nieskut.); Zawiść ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                       |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                             |
+| HP                | 69 (+2,36 za poziom)                                                                                                                          |
+| Szybkość          | 2–4                                                                                                                                           |
+| Progi przełamania | 50% / 0%                                                                                                                                      |
+| Odporności        | Kłucie ×1,75; Gniew ×0,5 (Nieskut.); Obżar. ×1,75; Przygnębienie ×0,5 (Nieskut.); Zazdrość ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Wpadnięcie
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          4 |         +2 |      2 |    1 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          4 |         +2 |      2 |    1 |
 
 ##### Umiejętność: Zgryzienie
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          4 |         +8 |      1 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Cięcie |          4 |         +8 |      1 |    1 |
 
 ##### Umiejętność: Wodna Bomba
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          6 |        +10 |      1 |    1 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          6 |        +10 |      1 |    1 |
 
 ##### Umiejętność: Unik
 
-| Poz. | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | obrona: unik |          4 |         +8 |      1 |    1 |
+| Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | obrona: unik |          4 |         +8 |      1 |    1 |
 
 ### Etap 33
 
-- **Fala 1:** Peccatulum Gniewu ×2 (poz. 40); Peccatulum Posępności ×1 (poz. 40); Peccatulum Irae? ×1 (poz. 40); Peccatulum Morositatis? ×1 (poz. 40)
+- **Fala 1:** Peccatulum Gniewu ×2 (poz. 40); Peccatulum Przygnębienia ×1 (poz. 40); Peccatulum Irae? ×1 (poz. 40); Peccatulum Morositatis? ×1 (poz. 40)
 
 #### Peccatulum Gniewu
 
@@ -8045,13 +8045,13 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                              |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                    |
-| HP                 | 33 (+0,79 za poziom)                                                                                                                                 |
-| Szybkość           | 2–5                                                                                                                                                  |
-| Progi oszołomienia | 60%                                                                                                                                                  |
-| Odporności         | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Posępność ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                  |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                        |
+| HP                | 33 (+0,79 za poziom)                                                                                                                                     |
+| Szybkość          | 2–5                                                                                                                                                      |
+| Progi przełamania | 60%                                                                                                                                                      |
+| Odporności        | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -8067,7 +8067,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
 
-#### Peccatulum Posępności
+#### Peccatulum Przygnębienia
 
 *Wystąpienia: ×1 (poz. 40).*
 
@@ -8084,27 +8084,27 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                              |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                    |
-| HP                 | 33 (+0,67 za poziom)                                                                                                                                 |
-| Szybkość           | 4–6                                                                                                                                                  |
-| Progi oszołomienia | 60%                                                                                                                                                  |
-| Odporności         | Kłucie ×2; Gniew ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Posępność ×0,75 (Odporna); Zawiść ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                          |
+| HP                | 33 (+0,67 za poziom)                                                                                                                                       |
+| Szybkość          | 4–6                                                                                                                                                        |
+| Progi przełamania | 60%                                                                                                                                                        |
+| Odporności        | Kłucie ×2; Gniew ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Przygnębienie ×0,75 (Odporna); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Strzelanie Serią
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          2 |         +1 |      2 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Kłucie |          2 |         +1 |      2 |    1 |
 
-##### Umiejętność: Wybuchająca Posępność
+##### Umiejętność: Wybuchająca Przygnębienie
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          3 |         +6 |      1 |    1 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
 
 #### Peccatulum Irae?
 
@@ -8123,13 +8123,13 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                       |
-| HP                 | 75 (+2,6 za poziom)                                                                                                                     |
-| Szybkość           | 1–3                                                                                                                                     |
-| Progi oszołomienia | 50% / 0%                                                                                                                                |
-| Odporności         | Obuch ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Posępność ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                           |
+| HP                | 75 (+2,6 za poziom)                                                                                                                         |
+| Szybkość          | 1–3                                                                                                                                         |
+| Progi przełamania | 50% / 0%                                                                                                                                    |
+| Odporności        | Obuch ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -8174,43 +8174,43 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                       |
-| HP                 | 69 (+2,36 za poziom)                                                                                                                    |
-| Szybkość           | 2–4                                                                                                                                     |
-| Progi oszołomienia | 50% / 0%                                                                                                                                |
-| Odporności         | Kłucie ×1,75; Gniew ×0,5 (Nieskut.); Obżar. ×1,75; Posępność ×0,5 (Nieskut.); Zawiść ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                       |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                             |
+| HP                | 69 (+2,36 za poziom)                                                                                                                          |
+| Szybkość          | 2–4                                                                                                                                           |
+| Progi przełamania | 50% / 0%                                                                                                                                      |
+| Odporności        | Kłucie ×1,75; Gniew ×0,5 (Nieskut.); Obżar. ×1,75; Przygnębienie ×0,5 (Nieskut.); Zazdrość ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Wpadnięcie
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          4 |         +2 |      2 |    1 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          4 |         +2 |      2 |    1 |
 
 ##### Umiejętność: Zgryzienie
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          4 |         +8 |      1 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Cięcie |          4 |         +8 |      1 |    1 |
 
 ##### Umiejętność: Wodna Bomba
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          6 |        +10 |      1 |    1 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          6 |        +10 |      1 |    1 |
 
 ##### Umiejętność: Unik
 
-| Poz. | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | obrona: unik |          4 |         +8 |      1 |    1 |
+| Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | obrona: unik |          4 |         +8 |      1 |    1 |
 
 ### Etap 34
 
-- **Fala 1:** Peccatulum Gniewu ×1 (poz. 40); Peccatulum Posępności ×2 (poz. 40); Peccatulum Irae? ×1 (poz. 40); Peccatulum Morositatis? ×1 (poz. 40)
+- **Fala 1:** Peccatulum Gniewu ×1 (poz. 40); Peccatulum Przygnębienia ×2 (poz. 40); Peccatulum Irae? ×1 (poz. 40); Peccatulum Morositatis? ×1 (poz. 40)
 
 #### Peccatulum Gniewu
 
@@ -8229,13 +8229,13 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                              |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                    |
-| HP                 | 33 (+0,79 za poziom)                                                                                                                                 |
-| Szybkość           | 2–5                                                                                                                                                  |
-| Progi oszołomienia | 60%                                                                                                                                                  |
-| Odporności         | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Posępność ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                  |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                        |
+| HP                | 33 (+0,79 za poziom)                                                                                                                                     |
+| Szybkość          | 2–5                                                                                                                                                      |
+| Progi przełamania | 60%                                                                                                                                                      |
+| Odporności        | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -8251,7 +8251,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
 
-#### Peccatulum Posępności
+#### Peccatulum Przygnębienia
 
 *Wystąpienia: ×2 (poz. 40).*
 
@@ -8268,27 +8268,27 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                              |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                    |
-| HP                 | 33 (+0,67 za poziom)                                                                                                                                 |
-| Szybkość           | 4–6                                                                                                                                                  |
-| Progi oszołomienia | 60%                                                                                                                                                  |
-| Odporności         | Kłucie ×2; Gniew ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Posępność ×0,75 (Odporna); Zawiść ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                          |
+| HP                | 33 (+0,67 za poziom)                                                                                                                                       |
+| Szybkość          | 4–6                                                                                                                                                        |
+| Progi przełamania | 60%                                                                                                                                                        |
+| Odporności        | Kłucie ×2; Gniew ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Przygnębienie ×0,75 (Odporna); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Strzelanie Serią
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          2 |         +1 |      2 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Kłucie |          2 |         +1 |      2 |    1 |
 
-##### Umiejętność: Wybuchająca Posępność
+##### Umiejętność: Wybuchająca Przygnębienie
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          3 |         +6 |      1 |    1 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
 
 #### Peccatulum Irae?
 
@@ -8307,13 +8307,13 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                       |
-| HP                 | 75 (+2,6 za poziom)                                                                                                                     |
-| Szybkość           | 1–3                                                                                                                                     |
-| Progi oszołomienia | 50% / 0%                                                                                                                                |
-| Odporności         | Obuch ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Posępność ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                           |
+| HP                | 75 (+2,6 za poziom)                                                                                                                         |
+| Szybkość          | 1–3                                                                                                                                         |
+| Progi przełamania | 50% / 0%                                                                                                                                    |
+| Odporności        | Obuch ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -8358,39 +8358,39 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                       |
-| HP                 | 69 (+2,36 za poziom)                                                                                                                    |
-| Szybkość           | 2–4                                                                                                                                     |
-| Progi oszołomienia | 50% / 0%                                                                                                                                |
-| Odporności         | Kłucie ×1,75; Gniew ×0,5 (Nieskut.); Obżar. ×1,75; Posępność ×0,5 (Nieskut.); Zawiść ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                       |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                             |
+| HP                | 69 (+2,36 za poziom)                                                                                                                          |
+| Szybkość          | 2–4                                                                                                                                           |
+| Progi przełamania | 50% / 0%                                                                                                                                      |
+| Odporności        | Kłucie ×1,75; Gniew ×0,5 (Nieskut.); Obżar. ×1,75; Przygnębienie ×0,5 (Nieskut.); Zazdrość ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Wpadnięcie
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          4 |         +2 |      2 |    1 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          4 |         +2 |      2 |    1 |
 
 ##### Umiejętność: Zgryzienie
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          4 |         +8 |      1 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Cięcie |          4 |         +8 |      1 |    1 |
 
 ##### Umiejętność: Wodna Bomba
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          6 |        +10 |      1 |    1 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          6 |        +10 |      1 |    1 |
 
 ##### Umiejętność: Unik
 
-| Poz. | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | obrona: unik |          4 |         +8 |      1 |    1 |
+| Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | obrona: unik |          4 |         +8 |      1 |    1 |
 
 ### Etap 35
 
@@ -8413,13 +8413,13 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                              |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                    |
-| HP                 | 33 (+0,79 za poziom)                                                                                                                                 |
-| Szybkość           | 2–5                                                                                                                                                  |
-| Progi oszołomienia | 60%                                                                                                                                                  |
-| Odporności         | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Posępność ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                  |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                        |
+| HP                | 33 (+0,79 za poziom)                                                                                                                                     |
+| Szybkość          | 2–5                                                                                                                                                      |
+| Progi przełamania | 60%                                                                                                                                                      |
+| Odporności        | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -8452,13 +8452,13 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                       |
-| HP                 | 75 (+2,6 za poziom)                                                                                                                     |
-| Szybkość           | 1–3                                                                                                                                     |
-| Progi oszołomienia | 50% / 0%                                                                                                                                |
-| Odporności         | Obuch ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Posępność ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                           |
+| HP                | 75 (+2,6 za poziom)                                                                                                                         |
+| Szybkość          | 1–3                                                                                                                                         |
+| Progi przełamania | 50% / 0%                                                                                                                                    |
+| Odporności        | Obuch ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -8507,13 +8507,13 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                              |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                    |
-| HP                 | 33 (+0,79 za poziom)                                                                                                                                 |
-| Szybkość           | 2–5                                                                                                                                                  |
-| Progi oszołomienia | 60%                                                                                                                                                  |
-| Odporności         | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Posępność ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                  |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                        |
+| HP                | 33 (+0,79 za poziom)                                                                                                                                     |
+| Szybkość          | 2–5                                                                                                                                                      |
+| Progi przełamania | 60%                                                                                                                                                      |
+| Odporności        | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -8546,45 +8546,45 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                       |
-| HP                 | 69 (+2,36 za poziom)                                                                                                                    |
-| Szybkość           | 2–4                                                                                                                                     |
-| Progi oszołomienia | 50% / 0%                                                                                                                                |
-| Odporności         | Kłucie ×1,75; Gniew ×0,5 (Nieskut.); Obżar. ×1,75; Posępność ×0,5 (Nieskut.); Zawiść ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                       |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                             |
+| HP                | 69 (+2,36 za poziom)                                                                                                                          |
+| Szybkość          | 2–4                                                                                                                                           |
+| Progi przełamania | 50% / 0%                                                                                                                                      |
+| Odporności        | Kłucie ×1,75; Gniew ×0,5 (Nieskut.); Obżar. ×1,75; Przygnębienie ×0,5 (Nieskut.); Zazdrość ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Wpadnięcie
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          4 |         +2 |      2 |    1 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          4 |         +2 |      2 |    1 |
 
 ##### Umiejętność: Zgryzienie
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          4 |         +8 |      1 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Cięcie |          4 |         +8 |      1 |    1 |
 
 ##### Umiejętność: Wodna Bomba
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          6 |        +10 |      1 |    1 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          6 |        +10 |      1 |    1 |
 
 ##### Umiejętność: Unik
 
-| Poz. | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | obrona: unik |          4 |         +8 |      1 |    1 |
+| Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | obrona: unik |          4 |         +8 |      1 |    1 |
 
 ### Etap 37
 
-- **Fala 1:** Peccatulum Posępności ×2 (poz. 40); Peccatulum Irae? ×3 (poz. 40)
+- **Fala 1:** Peccatulum Przygnębienia ×2 (poz. 40); Peccatulum Irae? ×3 (poz. 40)
 
-#### Peccatulum Posępności
+#### Peccatulum Przygnębienia
 
 *Wystąpienia: ×2 (poz. 40).*
 
@@ -8601,27 +8601,27 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                              |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                    |
-| HP                 | 33 (+0,67 za poziom)                                                                                                                                 |
-| Szybkość           | 4–6                                                                                                                                                  |
-| Progi oszołomienia | 60%                                                                                                                                                  |
-| Odporności         | Kłucie ×2; Gniew ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Posępność ×0,75 (Odporna); Zawiść ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                          |
+| HP                | 33 (+0,67 za poziom)                                                                                                                                       |
+| Szybkość          | 4–6                                                                                                                                                        |
+| Progi przełamania | 60%                                                                                                                                                        |
+| Odporności        | Kłucie ×2; Gniew ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Przygnębienie ×0,75 (Odporna); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Strzelanie Serią
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          2 |         +1 |      2 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Kłucie |          2 |         +1 |      2 |    1 |
 
-##### Umiejętność: Wybuchająca Posępność
+##### Umiejętność: Wybuchająca Przygnębienie
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          3 |         +6 |      1 |    1 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
 
 #### Peccatulum Irae?
 
@@ -8640,13 +8640,13 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                       |
-| HP                 | 75 (+2,6 za poziom)                                                                                                                     |
-| Szybkość           | 1–3                                                                                                                                     |
-| Progi oszołomienia | 50% / 0%                                                                                                                                |
-| Odporności         | Obuch ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Posępność ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                           |
+| HP                | 75 (+2,6 za poziom)                                                                                                                         |
+| Szybkość          | 1–3                                                                                                                                         |
+| Progi przełamania | 50% / 0%                                                                                                                                    |
+| Odporności        | Obuch ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -8700,13 +8700,13 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                           |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                 |
-| HP                 | 708 (+48,8 za poziom)                                                                                                                                             |
-| Szybkość           | 2–4                                                                                                                                                               |
-| Progi oszołomienia | 25%                                                                                                                                                               |
-| Odporności         | Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×0,75 (Odporna); Zawiść ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                 |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                       |
+| HP                | 708 (+48,8 za poziom)                                                                                                                                                   |
+| Szybkość          | 2–4                                                                                                                                                                     |
+| Progi przełamania | 25%                                                                                                                                                                     |
+| Odporności        | Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -8736,9 +8736,9 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ##### Umiejętność: Kontemplacja
 
-| Poz. | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | obrona: blok |          4 |         +4 |      1 |    1 |
+| Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | obrona: blok |          4 |         +4 |      1 |    1 |
 
 **Pasywki:**
 
@@ -8747,11 +8747,11 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 na Początku tury nakłada 1 [Obiekt Obserwacji] celom, które nie mają [Obiekt Obserwacji]
 
 za każde 10 [Obiekt Obserwacji] celu nakłada o 1 więcej Siły i Liczników [Wstrząs] Umiejętnościami tej jednostki (maks. 3)
-- **Establish Hypothesis** — w 3. turze przybiera nowy wzorzec i zaczyna przygotowywać potężną Umiejętność.
+- **Postawienie hipotezy** — w 3. turze przybiera nowy wzorzec i zaczyna przygotowywać potężną Umiejętność.
 od tury po 3. turze: powyższy efekt uruchamia się na koniec tury, gdy Licznik [Oddech] tej jednostki wynosi 30 lub więcej
 
 jeżeli podczas przygotowywania potężnej Umiejętności jednostka nie otrzyma obrażeń HP, mocno wzmacnia tę Umiejętność (nie liczy obrażeń otrzymanych przez HP Tarczy)
-- **Adaptation** — zyskuje 1 Siły [Oddech] za każdym razem, gdy zadaje obrażenia efektami Umiejętności ataku (maks. 15 na turę)
+- **Adaptacja** — zyskuje 1 Siły [Oddech] za każdym razem, gdy zadaje obrażenia efektami Umiejętności ataku (maks. 15 na turę)
 - jeżeli cel ma 15+ [Obiekt Obserwacji], zyskuje dodatkowe 1 Siły [Oddech] przy każdym trafieniu
 
 zyskuje 1 Licznika [Oddech] za każdym razem, gdy otrzymuje obrażenia od efektów Umiejętności ataku Grzesznika (maks. 15 na turę)
@@ -8759,7 +8759,7 @@ zyskuje 1 Licznika [Oddech] za każdym razem, gdy otrzymuje obrażenia od efekt�
 
 **na Początku tury nakłada 3 [Spadek Mocy] i 5 [Obiekt Obserwacji] Grzesznikowi, który zadał tej jednostce najwięcej obrażeń w poprzedniej turze
 - jeżeli cel ma 30 [Obiekt Obserwacji], zamiast tego nakłada 5 [Spadek Mocy]**
-- **Maladaptation** — gdy zostanie osłabiona przez Zdarzenie Wyboru, ten Pasyw zastępuje „Adaptation”
+- **Nieprzystosowanie** — gdy zostanie osłabiona przez Zdarzenie Wyboru, ten Pasyw zastępuje „Adaptation”
 
 zyskuje 1 Siły [Oddech] za każdym razem, gdy zadaje obrażenia efektami Umiejętności ataku (maks. 15 na turę)
 - jeżeli cel ma 15+ [Obiekt Obserwacji], zyskuje dodatkowe 1 Siły [Oddech] przy każdym trafieniu, ale zmniejsza [Obiekt Obserwacji] celu o 3
@@ -8768,23 +8768,23 @@ zyskuje 1 Licznika [Oddech] za każdym razem, gdy otrzymuje obrażenia od efekt�
 - jeżeli cel ma 15+ [Obiekt Obserwacji], zyskuje dodatkowe 1 Licznika [Oddech] przy każdym otrzymanym trafieniu, ale zmniejsza [Obiekt Obserwacji] celu o 3
 
 obrażenia krytyczne nie rosną ani nie maleją
-- **Defense Mechanism** — na Początku tury **zyskuje Tarczę równą 30% brakującego HP (HP Tarczy nie może przekroczyć 25% Maks. HP)**
+- **Mechanizm obronny** — na Początku tury **zyskuje Tarczę równą 30% brakującego HP (HP Tarczy nie może przekroczyć 25% Maks. HP)**
 - jeżeli jednostka ma [Podpalenie], traci ([Podpalenie] Licznik x 1.5)% HP Tarczy
 - Tarcza otrzymuje +100% obrażeń od efektów [Rozdarcie]
 
 na koniec tury, jeżeli Tarcza zyskana dzięki temu efektowi została zniszczona, przez resztę tej walki na Początku tury zyskuje 1 [Spadek Poziomu Obrony] za każde jej zniszczenie (maks. 5)
-- **Inadequate Defense Mechanism** — gdy zostanie osłabiona przez Zdarzenie Wyboru, ten Pasyw zastępuje „Defense Mechanism”
+- **Nieudolny mechanizm obronny** — gdy zostanie osłabiona przez Zdarzenie Wyboru, ten Pasyw zastępuje „Defense Mechanism”
 
 na Początku tury zyskuje Tarczę równą 15% brakującego HP (HP Tarczy nie może przekroczyć 5% Maks. HP)
 - jeżeli jednostka ma [Podpalenie], traci ([Podpalenie] Licznik x 2)% HP Tarczy
 - Tarcza otrzymuje +150% obrażeń od efektów [Rozdarcie]
 
 na koniec tury, jeżeli Tarcza zyskana dzięki temu efektowi została zniszczona, przez resztę tej walki na Początku tury zyskuje 2 [Spadek Poziomu Obrony] za każde jej zniszczenie (maks. 10)
-- **Confirmation Bias** — na koniec tury ** wysysa 10 SP od Grzeszników** (maks. 3 Grzeszników, w kolejności od najwyższego SP; nie kumuluje się na tym samym celu)
+- **Efekt potwierdzenia** — na koniec tury ** wysysa 10 SP od Grzeszników** (maks. 3 Grzeszników, w kolejności od najwyższego SP; nie kumuluje się na tym samym celu)
 (nie uruchamia się, gdy Hohenheim jest w Panice)
 
 **SP tej jednostki nie spada poniżej 15**
-- **Self-doubt** — gdy zostanie osłabiona przez Zdarzenie Wyboru, ten Pasyw zastępuje „Confirmation Bias”
+- **Zwątpienie w siebie** — gdy zostanie osłabiona przez Zdarzenie Wyboru, ten Pasyw zastępuje „Confirmation Bias”
 
 na Początku tury **zyskuje 3 [Wrażliwość]** i traci 15 SP
 na koniec tury wysysa 5 SP od celów z wyższym SP niż ta jednostka (maks. 3 cele; w kolejności od najwyższego SP; nie kumuluje się na tym samym celu)
@@ -8806,7 +8806,7 @@ na koniec tury wysysa 5 SP od celów z wyższym SP niż ta jednostka (maks. 3 ce
 | HP           | 720 (+82 za poziom)                            |
 | Sloty akcji  | start: 6 · maks. 6                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Wywołane Wspomnienia                           |
+| Typ paniki   | Wywołane wspomnienia                           |
 | Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zyskaj 1 [Wrażliwość], zadawane obrażenia +10%, obrażenia krytyczne +15%
@@ -8818,12 +8818,12 @@ na koniec tury wysysa 5 SP od celów z wyższym SP niż ta jednostka (maks. 3 ce
 
 ##### Korpus
 
-| Parametr   | Wartość                                                                        |
-| ---------- | ------------------------------------------------------------------------------ |
-| Poziom     | —                                                                              |
-| HP         | 720 (+82 za poziom)                                                            |
-| Szybkość   | 2–3                                                                            |
-| Odporności | Gniew ×1,25; Lenistwo ×1,25; Obżar. ×0,75 (Odporna); Posępność ×0,75 (Odporna) |
+| Parametr   | Wartość                                                                            |
+| ---------- | ---------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                  |
+| HP         | 720 (+82 za poziom)                                                                |
+| Szybkość   | 2–3                                                                                |
+| Odporności | Gniew ×1,25; Lenistwo ×1,25; Obżar. ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna) |
 
 *Opis:* Część
 
@@ -8841,9 +8841,9 @@ na koniec tury wysysa 5 SP od celów z wyższym SP niż ta jednostka (maks. 3 ce
 
 ##### Umiejętność: Łamanie Kręgosłupa Niedźwiedzia
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |         11 |         +4 |      1 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Cięcie |         11 |         +4 |      1 |    1 |
 
 ##### Umiejętność: (bez nazwy)
 
@@ -8859,9 +8859,9 @@ na koniec tury wysysa 5 SP od celów z wyższym SP niż ta jednostka (maks. 3 ce
 
 ##### Umiejętność: Przecięcie Tygrysa
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          4 |         +3 |      4 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Cięcie |          4 |         +3 |      4 |    1 |
 
 ##### Umiejętność: Miecz Ojczyzny [Sal] - Powrót do Postawy
 
@@ -8905,7 +8905,7 @@ na koniec tury wysysa 5 SP od celów z wyższym SP niż ta jednostka (maks. 3 ce
 | HP           | 720 (+82 za poziom)                            |
 | Sloty akcji  | start: 6 · maks. 6                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Wywołane Wspomnienia                           |
+| Typ paniki   | Wywołane wspomnienia                           |
 | Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zyskaj 1 [Wrażliwość], zadawane obrażenia +10%, obrażenia krytyczne +15%
@@ -8940,15 +8940,15 @@ na koniec tury wysysa 5 SP od celów z wyższym SP niż ta jednostka (maks. 3 ce
 
 ##### Umiejętność: Łamanie Kręgosłupa Niedźwiedzia
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |         11 |         +4 |      1 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Cięcie |         11 |         +4 |      1 |    1 |
 
 ##### Umiejętność: Nawet Sangun Rozszczepi się pod Tym Ostrzem
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Cięcie |         12 |         +4 |      1 |    1 |
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Cięcie |         12 |         +4 |      1 |    1 |
 
 ##### Umiejętność: (bez nazwy)
 
@@ -8964,15 +8964,15 @@ na koniec tury wysysa 5 SP od celów z wyższym SP niż ta jednostka (maks. 3 ce
 
 ##### Umiejętność: Przecięcie Tygrysa
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          4 |         +3 |      4 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Cięcie |          4 |         +3 |      4 |    1 |
 
 ##### Umiejętność: Żaden Tygrys nie zostanie Nierozcięty pod tym Ostrzem
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Cięcie |          4 |         +4 |      4 |    7 |
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Cięcie |          4 |         +4 |      4 |    7 |
 
 ##### Umiejętność: Miecz Ojczyzny [Sal] - Powrót do Postawy
 
@@ -9059,13 +9059,13 @@ na koniec tury wysysa 5 SP od celów z wyższym SP niż ta jednostka (maks. 3 ce
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                               |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                     |
-| HP                 | 56 (+2,88 za poziom)                                                                                                                  |
-| Szybkość           | 2–4                                                                                                                                   |
-| Progi oszołomienia | 60% / 0%                                                                                                                              |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                               |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                     |
+| HP                | 56 (+2,88 za poziom)                                                                                                                  |
+| Szybkość          | 2–4                                                                                                                                   |
+| Progi przełamania | 60% / 0%                                                                                                                              |
+| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -9121,13 +9121,13 @@ na koniec tury wysysa 5 SP od celów z wyższym SP niż ta jednostka (maks. 3 ce
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                               |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                     |
-| HP                 | 56 (+2,88 za poziom)                                                                                                                  |
-| Szybkość           | 2–4                                                                                                                                   |
-| Progi oszołomienia | 40% / 0%                                                                                                                              |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                               |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                     |
+| HP                | 56 (+2,88 za poziom)                                                                                                                  |
+| Szybkość          | 2–4                                                                                                                                   |
+| Progi przełamania | 40% / 0%                                                                                                                              |
+| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -9181,13 +9181,13 @@ na koniec tury wysysa 5 SP od celów z wyższym SP niż ta jednostka (maks. 3 ce
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                               |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                     |
-| HP                 | 56 (+2,88 za poziom)                                                                                                                  |
-| Szybkość           | 2–4                                                                                                                                   |
-| Progi oszołomienia | 60% / 0%                                                                                                                              |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                               |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                     |
+| HP                | 56 (+2,88 za poziom)                                                                                                                  |
+| Szybkość          | 2–4                                                                                                                                   |
+| Progi przełamania | 60% / 0%                                                                                                                              |
+| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -9247,13 +9247,13 @@ na koniec tury wysysa 5 SP od celów z wyższym SP niż ta jednostka (maks. 3 ce
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                               |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                     |
-| HP                 | 56 (+2,88 za poziom)                                                                                                                  |
-| Szybkość           | 2–4                                                                                                                                   |
-| Progi oszołomienia | 40% / 0%                                                                                                                              |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                               |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                     |
+| HP                | 56 (+2,88 za poziom)                                                                                                                  |
+| Szybkość          | 2–4                                                                                                                                   |
+| Progi przełamania | 40% / 0%                                                                                                                              |
+| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -9319,13 +9319,13 @@ Początek Tury: zyskaj 1 [Wzmocnienie Monet Plus], 2 [Wzrost Obrażeń] i 2 [Wra
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                           |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                 |
-| HP                 | 570 (+44,2 za poziom)                                                                                                             |
-| Szybkość           | 2–4                                                                                                                               |
-| Progi oszołomienia | 70%                                                                                                                               |
-| Odporności         | Cięcie ×0,9; Kłucie ×0,9; Obuch ×0,9; Gniew ×0,9; Żądza ×0,9; Lenistwo ×0,9; Obżar. ×0,9; Posępność ×0,9; Pycha ×0,9; Zawiść ×0,9 |
+| Parametr          | Wartość                                                                                                                                 |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                       |
+| HP                | 570 (+44,2 za poziom)                                                                                                                   |
+| Szybkość          | 2–4                                                                                                                                     |
+| Progi przełamania | 70%                                                                                                                                     |
+| Odporności        | Cięcie ×0,9; Kłucie ×0,9; Obuch ×0,9; Gniew ×0,9; Żądza ×0,9; Lenistwo ×0,9; Obżar. ×0,9; Przygnębienie ×0,9; Pycha ×0,9; Zazdrość ×0,9 |
 
 *Opis:* Część
 
@@ -9337,9 +9337,9 @@ Początek Tury: zyskaj 1 [Wzmocnienie Monet Plus], 2 [Wzrost Obrażeń] i 2 [Wra
 
 ##### Umiejętność: Potrójne Cięcie
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Cięcie |          3 |         +2 |      3 |    1 |
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Cięcie |          3 |         +2 |      3 |    1 |
 
 ##### Umiejętność: Podwójne Cięcie - Wybuch [爆]
 
@@ -9349,9 +9349,9 @@ Początek Tury: zyskaj 1 [Wzmocnienie Monet Plus], 2 [Wzrost Obrażeń] i 2 [Wra
 
 ##### Umiejętność: Potrójne Cięcie - Wybuch [爆]
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Cięcie |          3 |         +3 |      3 |    1 |
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Cięcie |          3 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Wybuchowe Cięcie Roztrzaskujące [爆碎斬]
 
@@ -9373,9 +9373,9 @@ Początek Tury: zyskaj 1 [Wzmocnienie Monet Plus], 2 [Wzrost Obrażeń] i 2 [Wra
 
 ##### Umiejętność: Przeładowanie Ostrza Gwiazdy Tianhui
 
-| Poz. | Grzech    | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | obrona: kontra |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech        | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | obrona: kontra |          4 |         +4 |      2 |    1 |
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
@@ -9404,17 +9404,17 @@ Jeśli nie nałożono żadnego z nich: zyskaj 3 [Spadek Poziomu Obrony]
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                           |
-| ------------------ | --------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                 |
-| HP                 | 78 (+2,69 za poziom)                                                              |
-| Szybkość           | 2–5                                                                               |
-| Progi oszołomienia | 60% / 20% / 0%                                                                    |
-| Odporności         | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                           |
+| ----------------- | --------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                 |
+| HP                | 78 (+2,69 za poziom)                                                              |
+| Szybkość          | 2–5                                                                               |
+| Progi przełamania | 60% / 20% / 0%                                                                    |
+| Odporności        | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
-##### Umiejętność: Wsparcie Znaku Wściekłego Tygrysa
+##### Umiejętność: Wsparcie dzikim tygrysim pociskiem
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
@@ -9449,27 +9449,27 @@ Jeśli nie nałożono żadnego z nich: zyskaj 3 [Spadek Poziomu Obrony]
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                      |
-| ------------------ | ---------------------------------------------------------------------------- |
-| Poziom             | —                                                                            |
-| HP                 | 1500 (+100 za poziom)                                                        |
-| Szybkość           | 2–4                                                                          |
-| Progi oszołomienia | 65% / 30%                                                                    |
-| Odporności         | Obżar. ×1,25; Posępność ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zawiść ×1,25 |
+| Parametr          | Wartość                                                                            |
+| ----------------- | ---------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                  |
+| HP                | 1500 (+100 za poziom)                                                              |
+| Szybkość          | 2–4                                                                                |
+| Progi przełamania | 65% / 30%                                                                          |
+| Odporności        | Obżar. ×1,25; Przygnębienie ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zazdrość ×1,25 |
 
 *Opis:* Część
 
 ##### Umiejętność: Uderzenia Pięścią
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          3 |         +2 |      3 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          3 |         +2 |      3 |    1 |
 
 ##### Umiejętność: Kopniak
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          3 |         +3 |      3 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          3 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Odwet
 
@@ -9497,11 +9497,11 @@ Jeśli nie nałożono żadnego z nich: zyskaj 3 [Spadek Poziomu Obrony]
 
 ##### Umiejętność: Obiecane Cierpienie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +4 |      3 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Zabawa się Skończyła
+##### Umiejętność: Dość tych zabaw
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
@@ -9551,7 +9551,7 @@ Jeśli nie nałożono żadnego z nich: zyskaj 3 [Spadek Poziomu Obrony]
 
 **Pasywki:**
 
-- **Reflectrial** — przy 10+ Starciach z tym samym wrogiem Moc Starcia w Starciach losowo rośnie lub maleje o (Liczba Starć/10) (zaokrąglone w dół)
+- **Bój odbić** — przy 10+ Starciach z tym samym wrogiem Moc Starcia w Starciach losowo rośnie lub maleje o (Liczba Starć/10) (zaokrąglone w dół)
 
 Moc [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] akumuluje się do maks. 30, a Licznik do maks. 10
 
@@ -9578,27 +9578,27 @@ Moc [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] akumuluj
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                     |
-| ------------------ | --------------------------------------------------------------------------- |
-| Poziom             | —                                                                           |
-| HP                 | 1500 (+100 za poziom)                                                       |
-| Szybkość           | 2–4                                                                         |
-| Progi oszołomienia | 65% / 30%                                                                   |
-| Odporności         | Żądza ×0,75 (Odporna); Lenistwo ×0,75 (Odporna); Obżar. ×1,25; Zawiść ×1,25 |
+| Parametr          | Wartość                                                                       |
+| ----------------- | ----------------------------------------------------------------------------- |
+| Poziom            | —                                                                             |
+| HP                | 1500 (+100 za poziom)                                                         |
+| Szybkość          | 2–4                                                                           |
+| Progi przełamania | 65% / 30%                                                                     |
+| Odporności        | Żądza ×0,75 (Odporna); Lenistwo ×0,75 (Odporna); Obżar. ×1,25; Zazdrość ×1,25 |
 
 *Opis:* Część
 
 ##### Umiejętność: Uderzenia Pięścią
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          3 |         +2 |      3 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          3 |         +2 |      3 |    1 |
 
 ##### Umiejętność: Kopniak
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          3 |         +3 |      3 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          3 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Odwet
 
@@ -9614,9 +9614,9 @@ Moc [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] akumuluj
 
 ##### Umiejętność: Zbiórka
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          6 |         +8 |      1 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          6 |         +8 |      1 |    1 |
 
 ##### Umiejętność: MOJE KUPONY NA WŁOSYYYYY!!!
 
@@ -9626,11 +9626,11 @@ Moc [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] akumuluj
 
 ##### Umiejętność: Obiecane Cierpienie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +4 |      3 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Zabawa się Skończyła
+##### Umiejętność: Dość tych zabaw
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
@@ -9662,10 +9662,10 @@ Moc [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] akumuluj
 
 **Pasywki:**
 
-- **Reflectrial** — przy 10+ Starciach z tym samym wrogiem Moc Starcia w Starciach losowo rośnie lub maleje o (Liczba Starć/10) (zaokrąglone w dół)
+- **Bój odbić** — przy 10+ Starciach z tym samym wrogiem Moc Starcia w Starciach losowo rośnie lub maleje o (Liczba Starć/10) (zaokrąglone w dół)
 
 Moc [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] akumuluje się do maks. 30, a Licznik do maks. 10
-- **Chains of Loyalty** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze. (maks. 2)
+- **Łańcuch lojalności** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze. (maks. 2)
 
 #### Little Brother Werner
 
@@ -9689,13 +9689,13 @@ Moc [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] akumuluj
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                      |
-| ------------------ | -------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                            |
-| HP                 | 184 (+30 za poziom)                                                                          |
-| Szybkość           | 2–4                                                                                          |
-| Progi oszołomienia | 45% / 0%                                                                                     |
-| Odporności         | Obuch ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×1,25; Posępność ×0,75 (Odporna); Zawiść ×1,25 |
+| Parametr          | Wartość                                                                                            |
+| ----------------- | -------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                  |
+| HP                | 184 (+30 za poziom)                                                                                |
+| Szybkość          | 2–4                                                                                                |
+| Progi przełamania | 45% / 0%                                                                                           |
+| Odporności        | Obuch ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×1,25; Przygnębienie ×0,75 (Odporna); Zazdrość ×1,25 |
 
 *Opis:* Część
 
@@ -9719,11 +9719,11 @@ Moc [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] akumuluj
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +4 |      3 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Łap Szansę
+##### Umiejętność: Łap okazję
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -9753,27 +9753,27 @@ Moc [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] akumuluj
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                      |
-| ------------------ | -------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                            |
-| HP                 | 74 (+2,54 za poziom)                                                                         |
-| Szybkość           | 1–2                                                                                          |
-| Progi oszołomienia | 45% / 0%                                                                                     |
-| Odporności         | Obuch ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×1,25; Posępność ×0,75 (Odporna); Zawiść ×1,25 |
+| Parametr          | Wartość                                                                                            |
+| ----------------- | -------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                  |
+| HP                | 74 (+2,54 za poziom)                                                                               |
+| Szybkość          | 1–2                                                                                                |
+| Progi przełamania | 45% / 0%                                                                                           |
+| Odporności        | Obuch ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×1,25; Przygnębienie ×0,75 (Odporna); Zazdrość ×1,25 |
 
 *Opis:* Część
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          5 |         +6 |      1 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          5 |         +6 |      1 |    1 |
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          5 |         +6 |      2 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          5 |         +6 |      2 |    1 |
 
 ##### Umiejętność: Wielokrotna Zemsta
 
@@ -9783,9 +9783,9 @@ Moc [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] akumuluj
 
 **Pasywki:**
 
-- **Vengeance Tattoo** — za każdego sojusznika Środkowego pokonanego w tej walce zyskuje 1 Wzrost Poziomu Ataku (maks. 5)
+- **Tatuaż urazy** — za każdego sojusznika Środkowego pokonanego w tej walce zyskuje 1 Wzrost Poziomu Ataku (maks. 5)
 - **Little Vengeance** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
-- **Chains of Loyalty** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze.
+- **Łańcuch lojalności** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze.
 
 #### Stern Little Brother of the Middle
 
@@ -9808,27 +9808,27 @@ Moc [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] akumuluj
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                      |
-| ------------------ | -------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                            |
-| HP                 | 74 (+2,54 za poziom)                                                                         |
-| Szybkość           | 1–2                                                                                          |
-| Progi oszołomienia | 45% / 0%                                                                                     |
-| Odporności         | Obuch ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×1,25; Posępność ×0,75 (Odporna); Zawiść ×1,25 |
+| Parametr          | Wartość                                                                                            |
+| ----------------- | -------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                  |
+| HP                | 74 (+2,54 za poziom)                                                                               |
+| Szybkość          | 1–2                                                                                                |
+| Progi przełamania | 45% / 0%                                                                                           |
+| Odporności        | Obuch ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×1,25; Przygnębienie ×0,75 (Odporna); Zazdrość ×1,25 |
 
 *Opis:* Część
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          5 |         +6 |      1 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          5 |         +6 |      1 |    1 |
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          3 |         +7 |      2 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          3 |         +7 |      2 |    1 |
 
 ##### Umiejętność: Wielokrotna Zemsta
 
@@ -9838,9 +9838,9 @@ Moc [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] akumuluj
 
 **Pasywki:**
 
-- **Vengeance Tattoo** — za każdego sojusznika Środkowego pokonanego w tej walce zyskuje 1 Wzrost Poziomu Ataku (maks. 5)
+- **Tatuaż urazy** — za każdego sojusznika Środkowego pokonanego w tej walce zyskuje 1 Wzrost Poziomu Ataku (maks. 5)
 - **Little Vengeance** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
-- **Chains of Loyalty** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze.
+- **Łańcuch lojalności** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze.
 
 #### Rufo
 
@@ -9866,21 +9866,21 @@ Moc [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] akumuluj
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                  |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                        |
-| HP                 | 720 (+45,24 za poziom)                                                                                                   |
-| Szybkość           | 2–4                                                                                                                      |
-| Progi oszołomienia | 75% / 0%                                                                                                                 |
-| Odporności         | Żądza ×1,2; Lenistwo ×0,75 (Odporna); Posępność ×1,2; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                      |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                            |
+| HP                | 720 (+45,24 za poziom)                                                                                                       |
+| Szybkość          | 2–4                                                                                                                          |
+| Progi przełamania | 75% / 0%                                                                                                                     |
+| Odporności        | Żądza ×1,2; Lenistwo ×0,75 (Odporna); Przygnębienie ×1,2; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          3 |         +3 |      2 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          3 |         +3 |      2 |    1 |
 
 ##### Umiejętność: (bez nazwy)
 
@@ -9896,9 +9896,9 @@ Moc [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] akumuluj
 
 ##### Umiejętność: Krytyka
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          4 |         +4 |      1 |    1 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          4 |         +4 |      1 |    1 |
 
 #### Rufo
 
@@ -9924,21 +9924,21 @@ Moc [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] akumuluj
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                    |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                          |
-| HP                 | 720 (+45,24 za poziom)                                                                                                     |
-| Szybkość           | 2–4                                                                                                                        |
-| Progi oszołomienia | 75% / 0%                                                                                                                   |
-| Odporności         | Żądza ×1,25; Lenistwo ×0,5 (Nieskut.); Posępność ×1,25; Pycha ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                        |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                              |
+| HP                | 720 (+45,24 za poziom)                                                                                                         |
+| Szybkość          | 2–4                                                                                                                            |
+| Progi przełamania | 75% / 0%                                                                                                                       |
+| Odporności        | Żądza ×1,25; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×1,25; Pycha ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +3 |      2 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          4 |         +3 |      2 |    1 |
 
 ##### Umiejętność: (bez nazwy)
 
@@ -9954,9 +9954,9 @@ Moc [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] akumuluj
 
 ##### Umiejętność: Dreszcz Inspiracji
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          6 |         +8 |      1 |    3 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          6 |         +8 |      1 |    3 |
 
 ##### Umiejętność: Niech Pulsujący Karmazyn Wybuchnie pod Twoją Skórą.
 
@@ -9988,13 +9988,13 @@ Moc [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] akumuluj
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                       |
-| HP                 | 117 (+4,04 za poziom)                                                                                                                   |
-| Szybkość           | 2–4                                                                                                                                     |
-| Progi oszołomienia | 60% / 0%                                                                                                                                |
-| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                           |
+| HP                | 117 (+4,04 za poziom)                                                                                                                       |
+| Szybkość          | 2–4                                                                                                                                         |
+| Progi przełamania | 60% / 0%                                                                                                                                    |
+| Odporności        | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -10056,13 +10056,13 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                       |
-| HP                 | 117 (+4,04 za poziom)                                                                                                                   |
-| Szybkość           | 2–4                                                                                                                                     |
-| Progi oszołomienia | 60% / 0%                                                                                                                                |
-| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                           |
+| HP                | 117 (+4,04 za poziom)                                                                                                                       |
+| Szybkość          | 2–4                                                                                                                                         |
+| Progi przełamania | 60% / 0%                                                                                                                                    |
+| Odporności        | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -10124,13 +10124,13 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                       |
-| HP                 | 88 (+3,04 za poziom)                                                                                                                    |
-| Szybkość           | 2–4                                                                                                                                     |
-| Progi oszołomienia | 70% / 0%                                                                                                                                |
-| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                           |
+| HP                | 88 (+3,04 za poziom)                                                                                                                        |
+| Szybkość          | 2–4                                                                                                                                         |
+| Progi przełamania | 70% / 0%                                                                                                                                    |
+| Odporności        | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -10193,13 +10193,13 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                       |
-| HP                 | 88 (+3,04 za poziom)                                                                                                                    |
-| Szybkość           | 2–4                                                                                                                                     |
-| Progi oszołomienia | 70% / 0%                                                                                                                                |
-| Odporności         | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Posępność ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                           |
+| HP                | 88 (+3,04 za poziom)                                                                                                                        |
+| Szybkość          | 2–4                                                                                                                                         |
+| Progi przełamania | 70% / 0%                                                                                                                                    |
+| Odporności        | Obuch ×1,25; Żądza ×1,25; Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -10259,63 +10259,63 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 ##### Korpus
 
-| Parametr           | Wartość                                     |
-| ------------------ | ------------------------------------------- |
-| Poziom             | —                                           |
-| HP                 | 783 (+27 za poziom)                         |
-| Szybkość           | 2–4                                         |
-| Progi oszołomienia | 90% / 10%                                   |
-| Odporności         | Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                     |
+| ----------------- | ------------------------------------------- |
+| Poziom            | —                                           |
+| HP                | 783 (+27 za poziom)                         |
+| Szybkość          | 2–4                                         |
+| Progi przełamania | 90% / 10%                                   |
+| Odporności        | Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Kaskada Rozpaczy
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          4 |         +3 |      3 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Kłucie |          4 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Ostre Łzy
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          4 |         +4 |      3 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Kłucie |          4 |         +4 |      3 |    1 |
 
 ##### Umiejętność: Płynące Łzy Rozpaczy
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          4 |         +3 |      5 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Kłucie |          4 |         +3 |      5 |    1 |
 
 ##### Umiejętność: Dzielony Smutek, Stępiały
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          5 |        +11 |      1 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Kłucie |          5 |        +11 |      1 |    1 |
 
 ##### Umiejętność: Gwałtowna Kaskada Pustej Rozpaczy
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          6 |        +10 |      1 |   10 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Kłucie |          6 |        +10 |      1 |   10 |
 
 ##### Umiejętność: Arkan: Łza i Przebicie
 
-| Poz. | Grzech    | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | obrona: kontra |          4 |         +4 |      5 |   10 |
+| Poz. | Grzech        | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | obrona: kontra |          4 |         +4 |      5 |   10 |
 
 **Pasywki:**
 
 - **Rycerz Rozpaczy** — otrzymuje -50% obrażeń z [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] (zaokrąglone w dół)
 jeżeli trafi zniszczonym [Moneta Niezniszczalna], nie aktywuje efektu [Zatonięcie] celu (nie zużywa też Licznika)
 - **River of Helpless Tears** — na początku tury, jeżeli żaden z mieczy na polu nie ma [Bezsilne Łzy], nakłada [Bezsilne Łzy] na 1 losowy miecz (1 raz na turę; nie aktywuje się, jeżeli jakiś miecz ma [Bezsilne Łzy])
-- **Shared Sorrow** — przy pierwszym Oszołamieniu dochodzi do siebie z Oszołamienia w następnej turze, po czym co turę zyskuje 10 [Ochrona] i 500 Tarczy
+- **Shared Sorrow** — przy pierwszym Przełamaniu dochodzi do siebie z Przełamania w następnej turze, po czym co turę zyskuje 10 [Ochrona] i 500 Tarczy
 w następnej turze przyzywa Heart-breaking Sword, Heart-tearing Sword i Heart-piercing Sword
 - **Weathered Knight** — za każdym razem, gdy miecz wbije się w tę jednostkę, zyskuje 1 [Pokruszona Duma], a zyskiwane co turę [Ochrona] maleje o 3, a zyskiwane co turę HP Tarczy maleje o 100
-przy 3 [Pokruszona Duma] jednostka przestaje zyskiwać [Ochrona] i Tarczę co turę, a zamiast tego zostaje Oszołamiona w następnej turze i zyskuje [Zwietczały Rycerz]
-- **Hollow Pride** — na koniec tury po pierwszym Oszołamieniu, jeżeli jakiś Grzesznik ma 5+ [Zimne, Czarne Łzy], używa w następnej turze Umiejętności obszarowej
-na koniec tury po pierwszym Oszołamieniu, jeżeli wszyscy Grzesznicy mają [Zimne, Czarne Łzy], zyskuje w następnej turze [Błogosławieństwo Rozpaczy]
+przy 3 [Pokruszona Duma] jednostka przestaje zyskiwać [Ochrona] i Tarczę co turę, a zamiast tego zostaje Przełamana w następnej turze i zyskuje [Zwietczały Rycerz]
+- **Hollow Pride** — na koniec tury po pierwszym Przełamaniu, jeżeli jakiś Grzesznik ma 5+ [Zimne, Czarne Łzy], używa w następnej turze Umiejętności obszarowej
+na koniec tury po pierwszym Przełamaniu, jeżeli wszyscy Grzesznicy mają [Zimne, Czarne Łzy], zyskuje w następnej turze [Błogosławieństwo Rozpaczy]
 - **One Last Justice** — gdy ta jednostka zostanie trafiona ARCANA SLAVE mając [Zwietczały Rycerz] i mniej niż 600 HP: nie traci HP poniżej 5%, a na koniec tury unicestwia się
 
 #### Sword of a Forgotten Knight
@@ -10335,44 +10335,44 @@ na koniec tury po pierwszym Oszołamieniu, jeżeli wszyscy Grzesznicy mają [Zim
 
 ##### Korpus
 
-| Parametr   | Wartość                                                                                                                                                  |
-| ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom     | —                                                                                                                                                        |
-| HP         | 42 (+1,45 za poziom)                                                                                                                                     |
-| Szybkość   | 1–3                                                                                                                                                      |
-| Odporności | Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Posępność ×1,1; Pycha ×1,5 (Słaba); Zawiść ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr   | Wartość                                                                                                                                                        |
+| ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                                                                                              |
+| HP         | 42 (+1,45 za poziom)                                                                                                                                           |
+| Szybkość   | 1–3                                                                                                                                                            |
+| Odporności | Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Przygnębienie ×1,1; Pycha ×1,5 (Słaba); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Wyblakła Wiara
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Cięcie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Zwietrzała Duma
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Kłucie |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Nieskończona Rozpacz
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          5 |         +5 |      2 |    1 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          5 |         +5 |      2 |    1 |
 
-##### Umiejętność: Miecz Zaostrzony Łzami
+##### Umiejętność: Miecz Hartowany Łzami
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          5 |        +10 |      1 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Cięcie |          5 |        +10 |      1 |    1 |
 
 ##### Umiejętność: Klinga Przesiąknięta Żałobą
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          8 |         +8 |      1 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Kłucie |          8 |         +8 |      1 |    1 |
 
 **Pasywki:**
 
@@ -10399,44 +10399,44 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 
 ##### Korpus
 
-| Parametr   | Wartość                                                                                                                                                                                      |
-| ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom     | —                                                                                                                                                                                            |
-| HP         | 63 (+2,17 za poziom)                                                                                                                                                                         |
-| Szybkość   | 1–3                                                                                                                                                                                          |
-| Odporności | Cięcie ×0,1; Kłucie ×0,1; Obuch ×2; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Posępność ×1,1; Pycha ×1,5 (Słaba); Zawiść ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr   | Wartość                                                                                                                                                                                            |
+| ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                                                                                                                                  |
+| HP         | 63 (+2,17 za poziom)                                                                                                                                                                               |
+| Szybkość   | 1–3                                                                                                                                                                                                |
+| Odporności | Cięcie ×0,1; Kłucie ×0,1; Obuch ×2; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Przygnębienie ×1,1; Pycha ×1,5 (Słaba); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Wyblakła Wiara
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Zwietrzała Duma
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          4 |         +5 |      2 |    1 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          4 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Nieskończona Rozpacz
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          5 |         +5 |      2 |    1 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          5 |         +5 |      2 |    1 |
 
-##### Umiejętność: Miecz Zaostrzony Łzami
+##### Umiejętność: Miecz Hartowany Łzami
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          5 |        +10 |      1 |    1 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          5 |        +10 |      1 |    1 |
 
 ##### Umiejętność: Klinga Przesiąknięta Żałobą
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          8 |         +8 |      1 |    1 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          8 |         +8 |      1 |    1 |
 
 **Pasywki:**
 
@@ -10463,44 +10463,44 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 
 ##### Korpus
 
-| Parametr   | Wartość                                                                                                                                                                                      |
-| ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom     | —                                                                                                                                                                                            |
-| HP         | 63 (+2,17 za poziom)                                                                                                                                                                         |
-| Szybkość   | 1–3                                                                                                                                                                                          |
-| Odporności | Cięcie ×2; Kłucie ×0,1; Obuch ×0,1; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Posępność ×1,1; Pycha ×1,5 (Słaba); Zawiść ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr   | Wartość                                                                                                                                                                                            |
+| ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                                                                                                                                  |
+| HP         | 63 (+2,17 za poziom)                                                                                                                                                                               |
+| Szybkość   | 1–3                                                                                                                                                                                                |
+| Odporności | Cięcie ×2; Kłucie ×0,1; Obuch ×0,1; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Przygnębienie ×1,1; Pycha ×1,5 (Słaba); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Wyblakła Wiara
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Cięcie |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Zwietrzała Duma
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          4 |         +5 |      2 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Cięcie |          4 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Nieskończona Rozpacz
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          5 |         +5 |      2 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Cięcie |          5 |         +5 |      2 |    1 |
 
-##### Umiejętność: Miecz Zaostrzony Łzami
+##### Umiejętność: Miecz Hartowany Łzami
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          5 |        +10 |      1 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Cięcie |          5 |        +10 |      1 |    1 |
 
 ##### Umiejętność: Klinga Przesiąknięta Żałobą
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          8 |         +8 |      1 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Cięcie |          8 |         +8 |      1 |    1 |
 
 **Pasywki:**
 
@@ -10527,44 +10527,44 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 
 ##### Korpus
 
-| Parametr   | Wartość                                                                                                                                                                                      |
-| ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom     | —                                                                                                                                                                                            |
-| HP         | 63 (+2,17 za poziom)                                                                                                                                                                         |
-| Szybkość   | 1–3                                                                                                                                                                                          |
-| Odporności | Cięcie ×0,1; Kłucie ×2; Obuch ×0,1; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Posępność ×1,1; Pycha ×1,5 (Słaba); Zawiść ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr   | Wartość                                                                                                                                                                                            |
+| ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                                                                                                                                  |
+| HP         | 63 (+2,17 za poziom)                                                                                                                                                                               |
+| Szybkość   | 1–3                                                                                                                                                                                                |
+| Odporności | Cięcie ×0,1; Kłucie ×2; Obuch ×0,1; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Przygnębienie ×1,1; Pycha ×1,5 (Słaba); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Wyblakła Wiara
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Kłucie |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Zwietrzała Duma
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          4 |         +5 |      2 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Kłucie |          4 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Nieskończona Rozpacz
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          5 |         +5 |      2 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Kłucie |          5 |         +5 |      2 |    1 |
 
-##### Umiejętność: Miecz Zaostrzony Łzami
+##### Umiejętność: Miecz Hartowany Łzami
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          5 |        +10 |      1 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Kłucie |          5 |        +10 |      1 |    1 |
 
 ##### Umiejętność: Klinga Przesiąknięta Żałobą
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          8 |         +8 |      1 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Kłucie |          8 |         +8 |      1 |    1 |
 
 **Pasywki:**
 
@@ -10595,13 +10595,13 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                  |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                        |
-| HP                 | 42 (+1,86 za poziom)                                                                                                                                     |
-| Szybkość           | 2–4                                                                                                                                                      |
-| Progi oszołomienia | 60% / 20%                                                                                                                                                |
-| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Posępność ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                      |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                            |
+| HP                | 42 (+1,86 za poziom)                                                                                                                                         |
+| Szybkość          | 2–4                                                                                                                                                          |
+| Progi przełamania | 60% / 20%                                                                                                                                                    |
+| Odporności        | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Korpus BongBong [Orange]
 
@@ -10633,7 +10633,7 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 
 - **Wandering Ordeal** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
-(jeżeli jednostka jest Oszołamiona, dochodzi do siebie z Oszołamienia przy aktywacji tego efektu)
+(jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 - **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
@@ -10656,13 +10656,13 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                  |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                        |
-| HP                 | 42 (+1,86 za poziom)                                                                                                                                     |
-| Szybkość           | 2–4                                                                                                                                                      |
-| Progi oszołomienia | 60% / 20%                                                                                                                                                |
-| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Posępność ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                      |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                            |
+| HP                | 42 (+1,86 za poziom)                                                                                                                                         |
+| Szybkość          | 2–4                                                                                                                                                          |
+| Progi przełamania | 60% / 20%                                                                                                                                                    |
+| Odporności        | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Korpus BongBong [Orange]
 
@@ -10694,7 +10694,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 - **Wandering Ordeal** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
-(jeżeli jednostka jest Oszołamiona, dochodzi do siebie z Oszołamienia przy aktywacji tego efektu)
+(jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 - **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
@@ -10717,13 +10717,13 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                  |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                        |
-| HP                 | 42 (+1,86 za poziom)                                                                                                                                     |
-| Szybkość           | 2–4                                                                                                                                                      |
-| Progi oszołomienia | 60% / 20%                                                                                                                                                |
-| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Posępność ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                      |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                            |
+| HP                | 42 (+1,86 za poziom)                                                                                                                                         |
+| Szybkość          | 2–4                                                                                                                                                          |
+| Progi przełamania | 60% / 20%                                                                                                                                                    |
+| Odporności        | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Korpus BongBong [Orange]
 
@@ -10755,7 +10755,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 - **Wandering Ordeal** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
-(jeżeli jednostka jest Oszołamiona, dochodzi do siebie z Oszołamienia przy aktywacji tego efektu)
+(jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 - **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
@@ -10778,13 +10778,13 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                                         |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                               |
-| HP                 | 494 (+34,03 za poziom)                                                                                                                                                          |
-| Szybkość           | 1–3                                                                                                                                                                             |
-| Progi oszołomienia | 70% / 40% / 0%                                                                                                                                                                  |
-| Odporności         | Cięcie ×0,75; Kłucie ×1,5; Obuch ×0,5; Gniew ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Posępność ×2 (Zabójcza); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                             |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                   |
+| HP                | 494 (+34,03 za poziom)                                                                                                                                                              |
+| Szybkość          | 1–3                                                                                                                                                                                 |
+| Progi przełamania | 70% / 40% / 0%                                                                                                                                                                      |
+| Odporności        | Cięcie ×0,75; Kłucie ×1,5; Obuch ×0,5; Gniew ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Korpus BunBun [Juicy Squeezer - Orange]
 
@@ -10816,7 +10816,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 - **Wandering Ordeal** — na początku walki zyskuje 3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
-(jeżeli jednostka jest Oszołamiona, dochodzi do siebie z Oszołamienia przy aktywacji tego efektu)
+(jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy nie pozostał żaden „BongBong" poza „BongBongami przywołanymi przez tę jednostkę", efekty Umiejętności „Herd Migration" nie aktywują się, a jednostka zyskuje 3 [Przygotowanie do Wędrówki Stada] w następnej turze
 - **Lasting Ordeal** — gdy po wycofaniu tej jednostki upłyną 4 tury, „ta jednostka" i wszystkie „BongBongi przywołane przez tę jednostkę" wracają na pole bitwy w liczbie dostępnych slotów. Następnie zyskuje 3 [Przygotowanie do Wędrówki Stada]
@@ -10837,16 +10837,16 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 *Wystąpienia: ×3 (poz. 65) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                               |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                     |
-| HP                 | 82 (+2,83 za poziom)                                                                                                  |
-| Szybkość           | 2–6                                                                                                                   |
-| Sloty akcji        | start: 1 · maks. 1                                                                                                    |
-| Progi oszołomienia | 25%                                                                                                                   |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                        |
-| Typ paniki         | Noc w Zaułkach                                                                                                        |
-| Odporności         | Kłucie ×2; Obuch ×0,75; Żądza ×1,75; Pycha ×1,75; Zawiść ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                 |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 1                                                                                                                       |
+| HP                | 82 (+2,83 za poziom)                                                                                                    |
+| Szybkość          | 2–6                                                                                                                     |
+| Sloty akcji       | start: 1 · maks. 1                                                                                                      |
+| Progi przełamania | 25%                                                                                                                     |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                          |
+| Typ paniki        | Noc w Zaułkach                                                                                                          |
+| Odporności        | Kłucie ×2; Obuch ×0,75; Żądza ×1,75; Pycha ×1,75; Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku], 1 [Wzrost Leczenia HP] i 1 [Wrażliwość]
 **Efekt Paniki:** Początek Tury: zyskaj 2 [Wzrost Mocy Ataku], 2 [Wzrost Leczenia HP] i 1 [Wrażliwość]
@@ -10883,16 +10883,16 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 *Wystąpienia: ×3 (poz. 65) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                               |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                     |
-| HP                 | 82 (+2,83 za poziom)                                                                                                  |
-| Szybkość           | 2–6                                                                                                                   |
-| Sloty akcji        | start: 1 · maks. 1                                                                                                    |
-| Progi oszołomienia | 25%                                                                                                                   |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                        |
-| Typ paniki         | Noc w Zaułkach                                                                                                        |
-| Odporności         | Kłucie ×2; Obuch ×0,75; Żądza ×1,75; Pycha ×1,75; Zawiść ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                 |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 1                                                                                                                       |
+| HP                | 82 (+2,83 za poziom)                                                                                                    |
+| Szybkość          | 2–6                                                                                                                     |
+| Sloty akcji       | start: 1 · maks. 1                                                                                                      |
+| Progi przełamania | 25%                                                                                                                     |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                          |
+| Typ paniki        | Noc w Zaułkach                                                                                                          |
+| Odporności        | Kłucie ×2; Obuch ×0,75; Żądza ×1,75; Pycha ×1,75; Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku], 1 [Wzrost Leczenia HP] i 1 [Wrażliwość]
 **Efekt Paniki:** Początek Tury: zyskaj 2 [Wzrost Mocy Ataku], 2 [Wzrost Leczenia HP] i 1 [Wrażliwość]
@@ -10917,7 +10917,7 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          2 |         +4 |      2 |    1 |
 
-##### Umiejętność: Dla Rodziny
+##### Umiejętność: Dla rodziny
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
@@ -10935,16 +10935,16 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 *Wystąpienia: ×2 (poz. 65) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                               |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                     |
-| HP                 | 82 (+2,83 za poziom)                                                                                                  |
-| Szybkość           | 2–6                                                                                                                   |
-| Sloty akcji        | start: 1 · maks. 1                                                                                                    |
-| Progi oszołomienia | 25%                                                                                                                   |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                        |
-| Typ paniki         | Noc w Zaułkach                                                                                                        |
-| Odporności         | Kłucie ×2; Obuch ×0,75; Żądza ×1,75; Pycha ×1,75; Zawiść ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                 |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 1                                                                                                                       |
+| HP                | 82 (+2,83 za poziom)                                                                                                    |
+| Szybkość          | 2–6                                                                                                                     |
+| Sloty akcji       | start: 1 · maks. 1                                                                                                      |
+| Progi przełamania | 25%                                                                                                                     |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                          |
+| Typ paniki        | Noc w Zaułkach                                                                                                          |
+| Odporności        | Kłucie ×2; Obuch ×0,75; Żądza ×1,75; Pycha ×1,75; Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku], 1 [Wzrost Leczenia HP] i 1 [Wrażliwość]
 **Efekt Paniki:** Początek Tury: zyskaj 2 [Wzrost Mocy Ataku], 2 [Wzrost Leczenia HP] i 1 [Wrażliwość]
@@ -10969,7 +10969,7 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          2 |         +4 |      2 |    1 |
 
-##### Umiejętność: Dla Rodziny
+##### Umiejętność: Dla rodziny
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
@@ -10987,16 +10987,16 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 *Wystąpienia: ×2 (poz. 65) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                               |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                                                     |
-| HP                 | 82 (+2,83 za poziom)                                                                                                  |
-| Szybkość           | 2–6                                                                                                                   |
-| Sloty akcji        | start: 1 · maks. 1                                                                                                    |
-| Progi oszołomienia | 25%                                                                                                                   |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                        |
-| Typ paniki         | Noc w Zaułkach                                                                                                        |
-| Odporności         | Kłucie ×2; Obuch ×0,75; Żądza ×1,75; Pycha ×1,75; Zawiść ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                 |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 1                                                                                                                       |
+| HP                | 82 (+2,83 za poziom)                                                                                                    |
+| Szybkość          | 2–6                                                                                                                     |
+| Sloty akcji       | start: 1 · maks. 1                                                                                                      |
+| Progi przełamania | 25%                                                                                                                     |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                          |
+| Typ paniki        | Noc w Zaułkach                                                                                                          |
+| Odporności        | Kłucie ×2; Obuch ×0,75; Żądza ×1,75; Pycha ×1,75; Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku], 1 [Wzrost Leczenia HP] i 1 [Wrażliwość]
 **Efekt Paniki:** Początek Tury: zyskaj 2 [Wzrost Mocy Ataku], 2 [Wzrost Leczenia HP] i 1 [Wrażliwość]
@@ -11049,48 +11049,48 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                                                           |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                                 |
-| HP                 | 374 (+7,9 za poziom)                                                                                                                                                              |
-| Szybkość           | 2–5                                                                                                                                                                               |
-| Progi oszołomienia | 20%                                                                                                                                                                               |
-| Odporności         | Kłucie ×0,5; Obuch ×2; Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Posępność ×0,75 (Odporna); Pycha ×1,25; Zawiść ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                 |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                       |
+| HP                | 374 (+7,9 za poziom)                                                                                                                                                                    |
+| Szybkość          | 2–5                                                                                                                                                                                     |
+| Progi przełamania | 20%                                                                                                                                                                                     |
+| Odporności        | Kłucie ×0,5; Obuch ×2; Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Pycha ×1,25; Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Part
 
-##### Słup Energetyczny
+##### Słup Telegraficzny
 
-| Parametr           | Wartość                                                                                                                                                                           |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                                 |
-| HP                 | 374 (+7,9 za poziom)                                                                                                                                                              |
-| Szybkość           | 2–5                                                                                                                                                                               |
-| Progi oszołomienia | 20%                                                                                                                                                                               |
-| Odporności         | Kłucie ×0,5; Obuch ×2; Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Posępność ×0,75 (Odporna); Pycha ×1,25; Zawiść ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                 |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                       |
+| HP                | 374 (+7,9 za poziom)                                                                                                                                                                    |
+| Szybkość          | 2–5                                                                                                                                                                                     |
+| Progi przełamania | 20%                                                                                                                                                                                     |
+| Odporności        | Kłucie ×0,5; Obuch ×2; Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Pycha ×1,25; Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Part
 
 ##### Człowiek
 
-| Parametr           | Wartość                                                                                                                                                                           |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                                 |
-| HP                 | 280 (+5,92 za poziom)                                                                                                                                                             |
-| Szybkość           | 2–5                                                                                                                                                                               |
-| Progi oszołomienia | 45%                                                                                                                                                                               |
-| Odporności         | Kłucie ×0,5; Obuch ×2; Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Posępność ×0,75 (Odporna); Pycha ×1,25; Zawiść ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                 |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                       |
+| HP                | 280 (+5,92 za poziom)                                                                                                                                                                   |
+| Szybkość          | 2–5                                                                                                                                                                                     |
+| Progi przełamania | 45%                                                                                                                                                                                     |
+| Odporności        | Kłucie ×0,5; Obuch ×2; Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Pycha ×1,25; Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Part
 
 ##### Głowa
 
-| Parametr   | Wartość                                                                                                                                                                           |
-| ---------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom     | —                                                                                                                                                                                 |
-| HP         | 140 (+2,96 za poziom)                                                                                                                                                             |
-| Szybkość   | 2–5                                                                                                                                                                               |
-| Odporności | Kłucie ×0,5; Obuch ×2; Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Posępność ×0,75 (Odporna); Pycha ×1,25; Zawiść ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr   | Wartość                                                                                                                                                                                 |
+| ---------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                                                                                                                       |
+| HP         | 140 (+2,96 za poziom)                                                                                                                                                                   |
+| Szybkość   | 2–5                                                                                                                                                                                     |
+| Odporności | Kłucie ×0,5; Obuch ×2; Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Pycha ×1,25; Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Part
 
@@ -11114,9 +11114,9 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 ##### Umiejętność: Zelektryfikowany Wyj
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Kłucie |         14 |         +8 |      1 |    4 |
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Kłucie |         14 |         +8 |      1 |    4 |
 
 ##### Umiejętność: Wyj
 
@@ -11132,15 +11132,15 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 ##### Umiejętność: Piorunochron
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Cięcie |          3 |         +5 |      2 |    1 |
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Cięcie |          3 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Czerwone Pociski
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Cięcie |         20 |         −4 |      2 |    3 |
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Cięcie |         20 |         −4 |      2 |    3 |
 
 **Pasywki:**
 
@@ -11151,7 +11151,7 @@ jeżeli [Wysokonapięciowe Wyładowanie] utrzyma się do końca tury, jednostka 
 gdy zostanie trafiona atakiem atrybutu Lenistwa, nakładana liczba [Porażenie] zostaje zmniejszona o połowę (zaokrąglona w górę)
 - **Lightning** — dopóki Telepole nie zostanie zniszczony, zyskuje 1 [Piorun] po ataku
 za każdym razem, gdy Telepole zostanie trafiony atakiem, traci 1 [Piorun]
-- **Breaking Pieces** — gdy Telepole zostaje Oszołamiony lub zniszczony, [Piorun] spada do 0;
+- **Breaking Pieces** — gdy Telepole zostaje Przełamany lub zniszczony, [Piorun] spada do 0;
 wszystkie Umiejętności ataku Alleyway Watchdog zostają w tej turze anulowane
 
 #### Four-legs
@@ -11174,21 +11174,21 @@ wszystkie Umiejętności ataku Alleyway Watchdog zostają w tej turze anulowane
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                         |
-| ------------------ | ----------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                               |
-| HP                 | 133 (+5,52 za poziom)                                                                           |
-| Szybkość           | 1–3                                                                                             |
-| Progi oszołomienia | 40% / 0%                                                                                        |
-| Odporności         | Kłucie ×0,5; Obuch ×2; Żądza ×1,25; Lenistwo ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                         |
+| ----------------- | ----------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                               |
+| HP                | 133 (+5,52 za poziom)                                                                           |
+| Szybkość          | 1–3                                                                                             |
+| Progi przełamania | 40% / 0%                                                                                        |
+| Odporności        | Kłucie ×0,5; Obuch ×2; Żądza ×1,25; Lenistwo ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          4 |         +2 |      2 |    1 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          4 |         +2 |      2 |    1 |
 
 ##### Umiejętność: (bez nazwy)
 
@@ -11198,9 +11198,9 @@ wszystkie Umiejętności ataku Alleyway Watchdog zostają w tej turze anulowane
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          2 |         +4 |      3 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          2 |         +4 |      3 |    1 |
 
 ##### Umiejętność: (bez nazwy)
 
@@ -11212,7 +11212,7 @@ wszystkie Umiejętności ataku Alleyway Watchdog zostają w tej turze anulowane
 
 - **Le Noir: Fabric** — Na początku etapu: zyskuje 3 [Le Noir: Tkanina Czesankowa]
 
-Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% Maks. HP tej jednostki (chyba że jest Oszołamiona)
+Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% Maks. HP tej jednostki (chyba że jest Przełamana)
 
 ### Etap 60007
 
@@ -11222,16 +11222,16 @@ Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% M
 
 *Wystąpienia: ×6 (poz. 58) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                          |
-| ------------------ | -------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                |
-| HP                 | 56 (+1,93 za poziom)                                                             |
-| Szybkość           | 1–4                                                                              |
-| Sloty akcji        | start: 1/2/2/2 · maks. 2                                                         |
-| Progi oszołomienia | 70% / 30% / 0%                                                                   |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
-| Typ paniki         | Żądza Krwi                                                                       |
-| Odporności         | Cięcie ×2; Kłucie ×0,75; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                          |
+| ----------------- | -------------------------------------------------------------------------------- |
+| Poziom            | 1                                                                                |
+| HP                | 56 (+1,93 za poziom)                                                             |
+| Szybkość          | 1–4                                                                              |
+| Sloty akcji       | start: 1/2/2/2 · maks. 2                                                         |
+| Progi przełamania | 70% / 30% / 0%                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
+| Typ paniki        | Żądza Krwi                                                                       |
+| Odporności        | Cięcie ×2; Kłucie ×0,75; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -11277,16 +11277,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Wystąpienia: ×6 (poz. 58) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                          |
-| ------------------ | -------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                |
-| HP                 | 56 (+1,93 za poziom)                                                             |
-| Szybkość           | 1–4                                                                              |
-| Sloty akcji        | start: 1/2/2/2 · maks. 2                                                         |
-| Progi oszołomienia | 70% / 30% / 0%                                                                   |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
-| Typ paniki         | Żądza Krwi                                                                       |
-| Odporności         | Cięcie ×2; Kłucie ×0,75; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                          |
+| ----------------- | -------------------------------------------------------------------------------- |
+| Poziom            | 1                                                                                |
+| HP                | 56 (+1,93 za poziom)                                                             |
+| Szybkość          | 1–4                                                                              |
+| Sloty akcji       | start: 1/2/2/2 · maks. 2                                                         |
+| Progi przełamania | 70% / 30% / 0%                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
+| Typ paniki        | Żądza Krwi                                                                       |
+| Odporności        | Cięcie ×2; Kłucie ×0,75; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -11336,16 +11336,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Wystąpienia: ×6 (poz. 58) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                          |
-| ------------------ | -------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                |
-| HP                 | 72 (+2,48 za poziom)                                                             |
-| Szybkość           | 1–3                                                                              |
-| Sloty akcji        | start: 1/2/2/2 · maks. 2                                                         |
-| Progi oszołomienia | 70% / 35% / 0%                                                                   |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
-| Typ paniki         | Żądza Krwi                                                                       |
-| Odporności         | Cięcie ×0,5; Kłucie ×2; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                          |
+| ----------------- | -------------------------------------------------------------------------------- |
+| Poziom            | 1                                                                                |
+| HP                | 72 (+2,48 za poziom)                                                             |
+| Szybkość          | 1–3                                                                              |
+| Sloty akcji       | start: 1/2/2/2 · maks. 2                                                         |
+| Progi przełamania | 70% / 35% / 0%                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
+| Typ paniki        | Żądza Krwi                                                                       |
+| Odporności        | Cięcie ×0,5; Kłucie ×2; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -11360,9 +11360,9 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 ##### Umiejętność: Hardblood Carve
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Cięcie |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Cięcie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Unik
 
@@ -11390,16 +11390,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Wystąpienia: ×6 (poz. 58) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                          |
-| ------------------ | -------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                |
-| HP                 | 69 (+2,499 za poziom)                                                            |
-| Szybkość           | 2–3                                                                              |
-| Sloty akcji        | start: 1/2/2/2 · maks. 2                                                         |
-| Progi oszołomienia | 70% / 35% / 0%                                                                   |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
-| Typ paniki         | Żądza Krwi                                                                       |
-| Odporności         | Cięcie ×0,5; Kłucie ×2; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                          |
+| ----------------- | -------------------------------------------------------------------------------- |
+| Poziom            | 1                                                                                |
+| HP                | 69 (+2,499 za poziom)                                                            |
+| Szybkość          | 2–3                                                                              |
+| Sloty akcji       | start: 1/2/2/2 · maks. 2                                                         |
+| Progi przełamania | 70% / 35% / 0%                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
+| Typ paniki        | Żądza Krwi                                                                       |
+| Odporności        | Cięcie ×0,5; Kłucie ×2; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -11414,9 +11414,9 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 ##### Umiejętność: Hardblood Wild Jag
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Cięcie |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Cięcie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Unik
 
@@ -11448,16 +11448,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Wystąpienia: ×6 (poz. 58) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                          |
-| ------------------ | -------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                |
-| HP                 | 80 (+2,76 za poziom)                                                             |
-| Szybkość           | 1–3                                                                              |
-| Sloty akcji        | start: 1/2/2/2 · maks. 2                                                         |
-| Progi oszołomienia | 70% / 30% / 0%                                                                   |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
-| Typ paniki         | Żądza Krwi                                                                       |
-| Odporności         | Cięcie ×0,75; Kłucie ×0,5; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                          |
+| ----------------- | -------------------------------------------------------------------------------- |
+| Poziom            | 1                                                                                |
+| HP                | 80 (+2,76 za poziom)                                                             |
+| Szybkość          | 1–3                                                                              |
+| Sloty akcji       | start: 1/2/2/2 · maks. 2                                                         |
+| Progi przełamania | 70% / 30% / 0%                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
+| Typ paniki        | Żądza Krwi                                                                       |
+| Odporności        | Cięcie ×0,75; Kłucie ×0,5; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -11466,9 +11466,9 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 ##### Umiejętność: Hardblood Thrash
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          4 |         +7 |      1 |    1 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          4 |         +7 |      1 |    1 |
 
 ##### Umiejętność: Hardblood Lash
 
@@ -11496,16 +11496,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Wystąpienia: ×6 (poz. 58) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                          |
-| ------------------ | -------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                |
-| HP                 | 80 (+2,76 za poziom)                                                             |
-| Szybkość           | 1–3                                                                              |
-| Sloty akcji        | start: 1/2/2/2 · maks. 2                                                         |
-| Progi oszołomienia | 70% / 30% / 0%                                                                   |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
-| Typ paniki         | Żądza Krwi                                                                       |
-| Odporności         | Cięcie ×0,75; Kłucie ×0,5; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                          |
+| ----------------- | -------------------------------------------------------------------------------- |
+| Poziom            | 1                                                                                |
+| HP                | 80 (+2,76 za poziom)                                                             |
+| Szybkość          | 1–3                                                                              |
+| Sloty akcji       | start: 1/2/2/2 · maks. 2                                                         |
+| Progi przełamania | 70% / 30% / 0%                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
+| Typ paniki        | Żądza Krwi                                                                       |
+| Odporności        | Cięcie ×0,75; Kłucie ×0,5; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -11514,9 +11514,9 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 ##### Umiejętność: Hardblood Thrash
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          4 |         +7 |      1 |    1 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          4 |         +7 |      1 |    1 |
 
 ##### Umiejętność: Hardblood Lash
 
@@ -11548,25 +11548,25 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Wystąpienia: ×2 (poz. 63).*
 
-| Parametr           | Wartość                                                                          |
-| ------------------ | -------------------------------------------------------------------------------- |
-| Poziom             | 63                                                                               |
-| HP                 | 120 (+4,14 za poziom)                                                            |
-| Szybkość           | 2–5                                                                              |
-| Sloty akcji        | start: 2/2/2/2 · maks. 3                                                         |
-| Progi oszołomienia | 30% / 0%                                                                         |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
-| Typ paniki         | Porzucić Skórę!                                                                  |
-| Odporności         | Cięcie ×2; Kłucie ×0,75; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                          |
+| ----------------- | -------------------------------------------------------------------------------- |
+| Poziom            | 63                                                                               |
+| HP                | 120 (+4,14 za poziom)                                                            |
+| Szybkość          | 2–5                                                                              |
+| Sloty akcji       | start: 2/2/2/2 · maks. 3                                                         |
+| Progi przełamania | 30% / 0%                                                                         |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
+| Typ paniki        | Porzucić Skórę!                                                                  |
+| Odporności        | Cięcie ×2; Kłucie ×0,75; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Poziom Obrony -3, Poziom Ataku +1
 **Efekt Paniki:** Poziom Obrony -5, Poziom Ataku +2
 
 ##### Umiejętność: Szywanie
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Kłucie |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Kłucie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Tłoczenie
 
@@ -11612,25 +11612,25 @@ Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
 
 *Wystąpienia: ×2 (poz. 63).*
 
-| Parametr           | Wartość                                                                          |
-| ------------------ | -------------------------------------------------------------------------------- |
-| Poziom             | 63                                                                               |
-| HP                 | 120 (+4,14 za poziom)                                                            |
-| Szybkość           | 2–5                                                                              |
-| Sloty akcji        | start: 2/2/2/2 · maks. 3                                                         |
-| Progi oszołomienia | 30% / 0%                                                                         |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
-| Typ paniki         | Porzucić Skórę!                                                                  |
-| Odporności         | Cięcie ×2; Kłucie ×0,75; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                          |
+| ----------------- | -------------------------------------------------------------------------------- |
+| Poziom            | 63                                                                               |
+| HP                | 120 (+4,14 za poziom)                                                            |
+| Szybkość          | 2–5                                                                              |
+| Sloty akcji       | start: 2/2/2/2 · maks. 3                                                         |
+| Progi przełamania | 30% / 0%                                                                         |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
+| Typ paniki        | Porzucić Skórę!                                                                  |
+| Odporności        | Cięcie ×2; Kłucie ×0,75; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Poziom Obrony -3, Poziom Ataku +1
 **Efekt Paniki:** Poziom Obrony -5, Poziom Ataku +2
 
 ##### Umiejętność: Szywanie
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Kłucie |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Kłucie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Tłoczenie
 
@@ -11672,16 +11672,16 @@ Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
 
 *Wystąpienia: ×2 (poz. 63).*
 
-| Parametr           | Wartość                                                                          |
-| ------------------ | -------------------------------------------------------------------------------- |
-| Poziom             | 63                                                                               |
-| HP                 | 100 (+3,45 za poziom)                                                            |
-| Szybkość           | 1–3                                                                              |
-| Sloty akcji        | start: 2/3/3/3 · maks. 3                                                         |
-| Progi oszołomienia | 30% / 0%                                                                         |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
-| Typ paniki         | Z Powrotem do Skorupy…                                                           |
-| Odporności         | Cięcie ×0,5; Kłucie ×2; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                          |
+| ----------------- | -------------------------------------------------------------------------------- |
+| Poziom            | 63                                                                               |
+| HP                | 100 (+3,45 za poziom)                                                            |
+| Szybkość          | 1–3                                                                              |
+| Sloty akcji       | start: 2/3/3/3 · maks. 3                                                         |
+| Progi przełamania | 30% / 0%                                                                         |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
+| Typ paniki        | Z Powrotem do Skorupy…                                                           |
+| Odporności        | Cięcie ×0,5; Kłucie ×2; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Maks. Szybkość -1, Poziom Obrony +1
 **Efekt Paniki:** Maks. Szybkość -5, Poziom Obrony +3
@@ -11694,9 +11694,9 @@ Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
 
 ##### Umiejętność: Zabierz łapy...!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          2 |         +3 |      3 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          2 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Nie powinniśmy nic robić...!
 
@@ -11727,16 +11727,16 @@ Po przegranej w Starciu zyskuje 2 Licznika [Zachowanie]
 
 *Wystąpienia: ×2 (poz. 50).*
 
-| Parametr           | Wartość                                                                          |
-| ------------------ | -------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                |
-| HP                 | 56 (+1,93 za poziom)                                                             |
-| Szybkość           | 1–4                                                                              |
-| Sloty akcji        | start: 1/2/2/2 · maks. 2                                                         |
-| Progi oszołomienia | 70% / 30% / 0%                                                                   |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
-| Typ paniki         | Żądza Krwi                                                                       |
-| Odporności         | Cięcie ×2; Kłucie ×0,75; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                          |
+| ----------------- | -------------------------------------------------------------------------------- |
+| Poziom            | 1                                                                                |
+| HP                | 56 (+1,93 za poziom)                                                             |
+| Szybkość          | 1–4                                                                              |
+| Sloty akcji       | start: 1/2/2/2 · maks. 2                                                         |
+| Progi przełamania | 70% / 30% / 0%                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
+| Typ paniki        | Żądza Krwi                                                                       |
+| Odporności        | Cięcie ×2; Kłucie ×0,75; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -11782,16 +11782,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Wystąpienia: ×2 (poz. 50).*
 
-| Parametr           | Wartość                                                                          |
-| ------------------ | -------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                |
-| HP                 | 56 (+1,93 za poziom)                                                             |
-| Szybkość           | 1–4                                                                              |
-| Sloty akcji        | start: 1/2/2/2 · maks. 2                                                         |
-| Progi oszołomienia | 70% / 30% / 0%                                                                   |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
-| Typ paniki         | Żądza Krwi                                                                       |
-| Odporności         | Cięcie ×2; Kłucie ×0,75; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                          |
+| ----------------- | -------------------------------------------------------------------------------- |
+| Poziom            | 1                                                                                |
+| HP                | 56 (+1,93 za poziom)                                                             |
+| Szybkość          | 1–4                                                                              |
+| Sloty akcji       | start: 1/2/2/2 · maks. 2                                                         |
+| Progi przełamania | 70% / 30% / 0%                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
+| Typ paniki        | Żądza Krwi                                                                       |
+| Odporności        | Cięcie ×2; Kłucie ×0,75; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -11841,16 +11841,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Wystąpienia: ×3 (poz. 100).*
 
-| Parametr           | Wartość                                                                          |
-| ------------------ | -------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                |
-| HP                 | 56 (+1,93 za poziom)                                                             |
-| Szybkość           | 1–4                                                                              |
-| Sloty akcji        | start: 1/2/2/2 · maks. 2                                                         |
-| Progi oszołomienia | 70% / 30% / 0%                                                                   |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
-| Typ paniki         | Żądza Krwi                                                                       |
-| Odporności         | Cięcie ×2; Kłucie ×0,75; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                          |
+| ----------------- | -------------------------------------------------------------------------------- |
+| Poziom            | 1                                                                                |
+| HP                | 56 (+1,93 za poziom)                                                             |
+| Szybkość          | 1–4                                                                              |
+| Sloty akcji       | start: 1/2/2/2 · maks. 2                                                         |
+| Progi przełamania | 70% / 30% / 0%                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
+| Typ paniki        | Żądza Krwi                                                                       |
+| Odporności        | Cięcie ×2; Kłucie ×0,75; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -11896,16 +11896,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Wystąpienia: ×3 (poz. 100).*
 
-| Parametr           | Wartość                                                                          |
-| ------------------ | -------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                |
-| HP                 | 56 (+1,93 za poziom)                                                             |
-| Szybkość           | 1–4                                                                              |
-| Sloty akcji        | start: 1/2/2/2 · maks. 2                                                         |
-| Progi oszołomienia | 70% / 30% / 0%                                                                   |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
-| Typ paniki         | Żądza Krwi                                                                       |
-| Odporności         | Cięcie ×2; Kłucie ×0,75; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                          |
+| ----------------- | -------------------------------------------------------------------------------- |
+| Poziom            | 1                                                                                |
+| HP                | 56 (+1,93 za poziom)                                                             |
+| Szybkość          | 1–4                                                                              |
+| Sloty akcji       | start: 1/2/2/2 · maks. 2                                                         |
+| Progi przełamania | 70% / 30% / 0%                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
+| Typ paniki        | Żądza Krwi                                                                       |
+| Odporności        | Cięcie ×2; Kłucie ×0,75; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -11955,16 +11955,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Wystąpienia: ×4 (poz. 58).*
 
-| Parametr           | Wartość                                                                          |
-| ------------------ | -------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                |
-| HP                 | 56 (+1,93 za poziom)                                                             |
-| Szybkość           | 1–4                                                                              |
-| Sloty akcji        | start: 1/2/2/2 · maks. 2                                                         |
-| Progi oszołomienia | 70% / 30% / 0%                                                                   |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
-| Typ paniki         | Żądza Krwi                                                                       |
-| Odporności         | Cięcie ×2; Kłucie ×0,75; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                          |
+| ----------------- | -------------------------------------------------------------------------------- |
+| Poziom            | 1                                                                                |
+| HP                | 56 (+1,93 za poziom)                                                             |
+| Szybkość          | 1–4                                                                              |
+| Sloty akcji       | start: 1/2/2/2 · maks. 2                                                         |
+| Progi przełamania | 70% / 30% / 0%                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
+| Typ paniki        | Żądza Krwi                                                                       |
+| Odporności        | Cięcie ×2; Kłucie ×0,75; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -12010,16 +12010,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Wystąpienia: ×4 (poz. 58).*
 
-| Parametr           | Wartość                                                                          |
-| ------------------ | -------------------------------------------------------------------------------- |
-| Poziom             | 1                                                                                |
-| HP                 | 56 (+1,93 za poziom)                                                             |
-| Szybkość           | 1–4                                                                              |
-| Sloty akcji        | start: 1/2/2/2 · maks. 2                                                         |
-| Progi oszołomienia | 70% / 30% / 0%                                                                   |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
-| Typ paniki         | Żądza Krwi                                                                       |
-| Odporności         | Cięcie ×2; Kłucie ×0,75; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                          |
+| ----------------- | -------------------------------------------------------------------------------- |
+| Poziom            | 1                                                                                |
+| HP                | 56 (+1,93 za poziom)                                                             |
+| Szybkość          | 1–4                                                                              |
+| Sloty akcji       | start: 1/2/2/2 · maks. 2                                                         |
+| Progi przełamania | 70% / 30% / 0%                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
+| Typ paniki        | Żądza Krwi                                                                       |
+| Odporności        | Cięcie ×2; Kłucie ×0,75; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -12069,16 +12069,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Wystąpienia: ×3 (poz. 58) · też jako wsparcie.*
 
-| Parametr           | Wartość                                        |
-| ------------------ | ---------------------------------------------- |
-| Poziom             | 60                                             |
-| HP                 | 90 (+3,1 za poziom)                            |
-| Szybkość           | 1–3                                            |
-| Sloty akcji        | start: 1 · maks. 2                             |
-| Progi oszołomienia | 40% / 0%                                       |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki         | Wzburzenie                                     |
-| Odporności         | Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza)    |
+| Parametr          | Wartość                                        |
+| ----------------- | ---------------------------------------------- |
+| Poziom            | 60                                             |
+| HP                | 90 (+3,1 za poziom)                            |
+| Szybkość          | 1–3                                            |
+| Sloty akcji       | start: 1 · maks. 2                             |
+| Progi przełamania | 40% / 0%                                       |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki        | Wzburzenie                                     |
+| Odporności        | Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza)    |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -12091,9 +12091,9 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 ##### Umiejętność: Bodnięcie Tułowiem
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          3 |         +5 |      2 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          3 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Rozbicie
 
@@ -12119,16 +12119,16 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 *Wystąpienia: ×3 (poz. 58) · też jako wsparcie.*
 
-| Parametr           | Wartość                                        |
-| ------------------ | ---------------------------------------------- |
-| Poziom             | 60                                             |
-| HP                 | 90 (+3,1 za poziom)                            |
-| Szybkość           | 1–3                                            |
-| Sloty akcji        | start: 1 · maks. 2                             |
-| Progi oszołomienia | 40% / 0%                                       |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki         | Wzburzenie                                     |
-| Odporności         | Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza)    |
+| Parametr          | Wartość                                        |
+| ----------------- | ---------------------------------------------- |
+| Poziom            | 60                                             |
+| HP                | 90 (+3,1 za poziom)                            |
+| Szybkość          | 1–3                                            |
+| Sloty akcji       | start: 1 · maks. 2                             |
+| Progi przełamania | 40% / 0%                                       |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki        | Wzburzenie                                     |
+| Odporności        | Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza)    |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -12143,9 +12143,9 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 ##### Umiejętność: Popychanie Tułowiem
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          3 |         +5 |      2 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          3 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Rozbicie
 
@@ -12171,14 +12171,14 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 *Wystąpienia: ×3 (poz. 58) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                            |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 50                                                                                                                                                 |
-| HP                 | 65 (+2,24 za poziom)                                                                                                                               |
-| Szybkość           | 2–4                                                                                                                                                |
-| Sloty akcji        | start: 1/2/2/2 · maks. 2                                                                                                                           |
-| Progi oszołomienia | 80% / 0%                                                                                                                                           |
-| Odporności         | Kłucie ×1,2; Gniew ×0,75 (Odporna); Żądza ×0,75 (Odporna); Obżar. ×1,3; Posępność ×1,25; Zawiść ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                  |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 50                                                                                                                                                       |
+| HP                | 65 (+2,24 za poziom)                                                                                                                                     |
+| Szybkość          | 2–4                                                                                                                                                      |
+| Sloty akcji       | start: 1/2/2/2 · maks. 2                                                                                                                                 |
+| Progi przełamania | 80% / 0%                                                                                                                                                 |
+| Odporności        | Kłucie ×1,2; Gniew ×0,75 (Odporna); Żądza ×0,75 (Odporna); Obżar. ×1,3; Przygnębienie ×1,25; Zazdrość ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* jednostka
 
@@ -12202,13 +12202,13 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 ##### Umiejętność: Kontra
 
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | obrona: kontra |          3 |         +4 |      1 |    1 |
+| Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | obrona: kontra |          3 |         +4 |      1 |    1 |
 
 **Pasywki:**
 
-- **Off-mark Curse** — gdy ta jednostka przechodzi w Oszołamienie, Siła [Rozdarcie] i Licznik [Rozdarcie] ostatnio przez nią trafionego celu maleją o połowę
+- **Off-mark Curse** — gdy ta jednostka przechodzi w Przełamanie, Siła [Rozdarcie] i Licznik [Rozdarcie] ostatnio przez nią trafionego celu maleją o połowę
 - **Jar-haunting Curse** — Koniec tury: jeżeli ta jednostka trafiła cel w tej turze, zyskuje 1 [Wzrost Mocy Ataku] w następnej turze
 jeżeli zabije się sama, nakłada 1 [Wzrost Mocy Ataku] wszystkim sojusznikom
 
@@ -12216,14 +12216,14 @@ jeżeli zabije się sama, nakłada 1 [Wzrost Mocy Ataku] wszystkim sojusznikom
 
 *Wystąpienia: ×3 (poz. 58) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                            |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 50                                                                                                                                                 |
-| HP                 | 66 (+2,28 za poziom)                                                                                                                               |
-| Szybkość           | 2–4                                                                                                                                                |
-| Sloty akcji        | start: 1/2/2/2 · maks. 2                                                                                                                           |
-| Progi oszołomienia | 70% / 0%                                                                                                                                           |
-| Odporności         | Kłucie ×1,2; Gniew ×0,75 (Odporna); Żądza ×0,75 (Odporna); Obżar. ×1,3; Posępność ×1,25; Zawiść ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                  |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 50                                                                                                                                                       |
+| HP                | 66 (+2,28 za poziom)                                                                                                                                     |
+| Szybkość          | 2–4                                                                                                                                                      |
+| Sloty akcji       | start: 1/2/2/2 · maks. 2                                                                                                                                 |
+| Progi przełamania | 70% / 0%                                                                                                                                                 |
+| Odporności        | Kłucie ×1,2; Gniew ×0,75 (Odporna); Żądza ×0,75 (Odporna); Obżar. ×1,3; Przygnębienie ×1,25; Zazdrość ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* jednostka
 
@@ -12247,13 +12247,13 @@ jeżeli zabije się sama, nakłada 1 [Wzrost Mocy Ataku] wszystkim sojusznikom
 
 ##### Umiejętność: Kontra
 
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | obrona: kontra |          3 |         +4 |      1 |    1 |
+| Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | obrona: kontra |          3 |         +4 |      1 |    1 |
 
 **Pasywki:**
 
-- **Off-mark Curse** — gdy ta jednostka przechodzi w Oszołamienie, Siła [Rozdarcie] i Licznik [Rozdarcie] ostatnio przez nią trafionego celu maleją o połowę
+- **Off-mark Curse** — gdy ta jednostka przechodzi w Przełamanie, Siła [Rozdarcie] i Licznik [Rozdarcie] ostatnio przez nią trafionego celu maleją o połowę
 - **Jar-haunting Curse** — przy trafieniu Umiejętnością: jeżeli cel ma 1 pozostałego Licznika [Rozdarcie], nakłada 1 Licznika [Rozdarcie] (2 razy na turę)
 przy trafieniu: jeżeli cel ma 1 pozostałe [Rozdarcie], nakłada 2 [Rozdarcie] (2 razy na turę)
 jeżeli jednostka zabije się sama, nakłada 2 [Rozdarcie] i 1 Licznika [Rozdarcie] wszystkim wrogom
@@ -12266,25 +12266,25 @@ jeżeli jednostka zabije się sama, nakłada 2 [Rozdarcie] i 1 Licznika [Rozdarc
 
 *Wystąpienia: ×1 (poz. 63).*
 
-| Parametr           | Wartość                                                                          |
-| ------------------ | -------------------------------------------------------------------------------- |
-| Poziom             | 63                                                                               |
-| HP                 | 120 (+4,14 za poziom)                                                            |
-| Szybkość           | 2–5                                                                              |
-| Sloty akcji        | start: 2/2/2/2 · maks. 3                                                         |
-| Progi oszołomienia | 30% / 0%                                                                         |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
-| Typ paniki         | Porzucić Skórę!                                                                  |
-| Odporności         | Cięcie ×2; Kłucie ×0,75; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                          |
+| ----------------- | -------------------------------------------------------------------------------- |
+| Poziom            | 63                                                                               |
+| HP                | 120 (+4,14 za poziom)                                                            |
+| Szybkość          | 2–5                                                                              |
+| Sloty akcji       | start: 2/2/2/2 · maks. 3                                                         |
+| Progi przełamania | 30% / 0%                                                                         |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
+| Typ paniki        | Porzucić Skórę!                                                                  |
+| Odporności        | Cięcie ×2; Kłucie ×0,75; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Poziom Obrony -3, Poziom Ataku +1
 **Efekt Paniki:** Poziom Obrony -5, Poziom Ataku +2
 
 ##### Umiejętność: Szywanie
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Kłucie |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Kłucie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Tłoczenie
 
@@ -12346,27 +12346,27 @@ Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                                        |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                                                              |
-| HP                 | 626 (+25,9 za poziom)                                                                                                                                                          |
-| Szybkość           | 2–4                                                                                                                                                                            |
-| Progi oszołomienia | 20%                                                                                                                                                                            |
-| Odporności         | Cięcie ×0,9; Kłucie ×0,9; Obuch ×0,9; Gniew ×0,75 (Odporna); Żądza ×1,5 (Słaba); Lenistwo ×1,5 (Słaba); Posępność ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                            |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                  |
+| HP                | 626 (+25,9 za poziom)                                                                                                                                                              |
+| Szybkość          | 2–4                                                                                                                                                                                |
+| Progi przełamania | 20%                                                                                                                                                                                |
+| Odporności        | Cięcie ×0,9; Kłucie ×0,9; Obuch ×0,9; Gniew ×0,75 (Odporna); Żądza ×1,5 (Słaba); Lenistwo ×1,5 (Słaba); Przygnębienie ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          8 |         −4 |      2 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          8 |         −4 |      2 |    1 |
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          9 |         −4 |      2 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          9 |         −4 |      2 |    1 |
 
 ##### Umiejętność: (bez nazwy)
 
@@ -12420,21 +12420,21 @@ Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                      |
-| HP                 | 80 (+2,73 za poziom)                                                                                                   |
-| Szybkość           | 2–4                                                                                                                    |
-| Progi oszołomienia | 40% / 0%                                                                                                               |
-| Odporności         | Kłucie ×1,25; Gniew ×0,8; Żądza ×1,5 (Słaba); Obżar. ×1,2; Posępność ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                          |
+| HP                | 80 (+2,73 za poziom)                                                                                                       |
+| Szybkość          | 2–4                                                                                                                        |
+| Progi przełamania | 40% / 0%                                                                                                                   |
+| Odporności        | Kłucie ×1,25; Gniew ×0,8; Żądza ×1,5 (Słaba); Obżar. ×1,2; Przygnębienie ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: (bez nazwy) (×9)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Kłucie |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Kłucie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: (bez nazwy) (×6)
 
@@ -12462,16 +12462,16 @@ Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
 
 *Wystąpienia: ×1 (poz. 63).*
 
-| Parametr           | Wartość                                                                                                                                       |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 3                                                                                                                                             |
-| HP                 | 486 (+16,25 za poziom)                                                                                                                        |
-| Szybkość           | 3–6                                                                                                                                           |
-| Sloty akcji        | start: 2/2/2 · maks. 5                                                                                                                        |
-| Progi oszołomienia | 0%                                                                                                                                            |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                |
-| Typ paniki         | Zuchwała Buta                                                                                                                                 |
-| Odporności         | Cięcie ×2; Obuch ×0,75; Lenistwo ×0,75 (Odporna); Posępność ×0,75 (Odporna); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                           |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 3                                                                                                                                                 |
+| HP                | 486 (+16,25 za poziom)                                                                                                                            |
+| Szybkość          | 3–6                                                                                                                                               |
+| Sloty akcji       | start: 2/2/2 · maks. 5                                                                                                                            |
+| Progi przełamania | 0%                                                                                                                                                |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                    |
+| Typ paniki        | Zuchwała Buta                                                                                                                                     |
+| Odporności        | Cięcie ×2; Obuch ×0,75; Lenistwo ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Wzrost Obrażeń] i 1 [Wrażliwość]
 **Efekt Paniki:** Początek Tury: zyskaj 2 [Wzrost Obrażeń] i 2 [Wrażliwość]
@@ -12490,9 +12490,9 @@ Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
 
 ##### Umiejętność: Battō Shisei
 
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | obrona: kontra |          3 |         +3 |      2 |    1 |
+| Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | obrona: kontra |          3 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Kumogiri
 
@@ -12542,7 +12542,7 @@ gdy HP jednostki po raz pierwszy w tej walce spadnie do 50% lub mniej, tura naty
 po zmianie wzoru zyskuje następujące efekty:
 - zadaje +(procent brakującego HP jednostki)% obrażeń (maks. 100%)
 - zamienia „Kumogiri” w „Rend Space”
-- **Mine, Patriarcha Trzeciej Rodziny Klanu Kurokumo** — sojusznicze jednostki „Kurokumo Clan”, włączając tę jednostkę, zyskują 1 [Ostrze Czarnej Chmury] na czas walki
+- **Mine, Patriarcha Trzeciej Rodziny Klanu Kurokumo** — sojusznicze jednostki „Kurokumo Clan”, włączając tę jednostkę, zyskują 1 [Kokuuntō] na czas walki
 - gdy HP objętej efektem jednostki po raz pierwszy w tej walce spadnie do 50% lub mniej, dodatkowo zyskuje 1 [Gotowość Bojowa]
 
 **za każdym razem, gdy sojusznicza jednostka „Kurokumo Clan” zostaje pokonana, Minimalna i Maksymalna Szybkość Mine, Patriarchy Trzeciej Rodziny Klanu Kurokumo +1 (każda maks. +5)**
@@ -12551,16 +12551,16 @@ po zmianie wzoru zyskuje następujące efekty:
 
 *Wystąpienia: ×1 (poz. 63).*
 
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 3                                                                                                                                              |
-| HP                 | 151 (+5,21 za poziom)                                                                                                                          |
-| Szybkość           | 2–5                                                                                                                                            |
-| Sloty akcji        | start: 1/2/2 · maks. 4                                                                                                                         |
-| Progi oszołomienia | 30% / 0%                                                                                                                                       |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                 |
-| Typ paniki         | Wzburzenie                                                                                                                                     |
-| Odporności         | Cięcie ×2; Lenistwo ×0,75 (Odporna); Obżar. ×1,25; Posępność ×0,75 (Odporna); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                            |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 3                                                                                                                                                  |
+| HP                | 151 (+5,21 za poziom)                                                                                                                              |
+| Szybkość          | 2–5                                                                                                                                                |
+| Sloty akcji       | start: 1/2/2 · maks. 4                                                                                                                             |
+| Progi przełamania | 30% / 0%                                                                                                                                           |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                     |
+| Typ paniki        | Wzburzenie                                                                                                                                         |
+| Odporności        | Cięcie ×2; Lenistwo ×0,75 (Odporna); Obżar. ×1,25; Przygnębienie ×0,75 (Odporna); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -12573,7 +12573,7 @@ po zmianie wzoru zyskuje następujące efekty:
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +3 |      2 |    1 |
 
-##### Umiejętność: Posprzątanie
+##### Umiejętność: Sprzątanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -12599,30 +12599,30 @@ po zmianie wzoru zyskuje następujące efekty:
 
 ##### Umiejętność: Zasady Zauloków
 
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | obrona: kontra |          4 |         +2 |      1 |    1 |
+| Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | obrona: kontra |          4 |         +2 |      1 |    1 |
 
 **Pasywki:**
 
 - **Schemacraft** — w tej walce stosuje następujące efekty na Kurokumo Clan Captain Jun:
-- Maks. HP +75%, usunięcie jednego Progu Oszołomienia (30%)
+- Maks. HP +75%, usunięcie jednego Progu Przełamania (30%)
 - **otrzymuje +50% obrażeń od Umiejętności Cięcia (w przypadku Umiejętności E.G.O, zamiast tego +100% obrażeń)**
 
 #### Tired Kurokumo Henchwoman
 
 *Wystąpienia: ×2 (poz. 63) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                  |
-| ------------------ | -------------------------------------------------------- |
-| Poziom             | 3                                                        |
-| HP                 | 50 (+1,72 za poziom)                                     |
-| Szybkość           | 2–4                                                      |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                   |
-| Progi oszołomienia | 50% / 0%                                                 |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45           |
-| Typ paniki         | Wzburzenie                                               |
-| Odporności         | Cięcie ×1,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                  |
+| ----------------- | -------------------------------------------------------- |
+| Poziom            | 3                                                        |
+| HP                | 50 (+1,72 za poziom)                                     |
+| Szybkość          | 2–4                                                      |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                   |
+| Progi przełamania | 50% / 0%                                                 |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45           |
+| Typ paniki        | Wzburzenie                                               |
+| Odporności        | Cięcie ×1,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -12635,7 +12635,7 @@ po zmianie wzoru zyskuje następujące efekty:
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +2 |      3 |    1 |
 
-##### Umiejętność: Wyostrzony Cios
+##### Umiejętność: Precyzyjny cios
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -12659,16 +12659,16 @@ po zmianie wzoru zyskuje następujące efekty:
 
 *Wystąpienia: ×2 (poz. 63) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                  |
-| ------------------ | -------------------------------------------------------- |
-| Poziom             | 3                                                        |
-| HP                 | 42 (+1,45 za poziom)                                     |
-| Szybkość           | 1–3                                                      |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                   |
-| Progi oszołomienia | 50% / 0%                                                 |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45           |
-| Typ paniki         | Wzburzenie                                               |
-| Odporności         | Cięcie ×1,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                  |
+| ----------------- | -------------------------------------------------------- |
+| Poziom            | 3                                                        |
+| HP                | 42 (+1,45 za poziom)                                     |
+| Szybkość          | 1–3                                                      |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                   |
+| Progi przełamania | 50% / 0%                                                 |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45           |
+| Typ paniki        | Wzburzenie                                               |
+| Odporności        | Cięcie ×1,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -12705,16 +12705,16 @@ po zmianie wzoru zyskuje następujące efekty:
 
 *Wystąpienia: ×1 (poz. 63).*
 
-| Parametr           | Wartość                                                  |
-| ------------------ | -------------------------------------------------------- |
-| Poziom             | 3                                                        |
-| HP                 | 54 (+1,86 za poziom)                                     |
-| Szybkość           | 1–3                                                      |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                   |
-| Progi oszołomienia | 70% / 0%                                                 |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45           |
-| Typ paniki         | Wzburzenie                                               |
-| Odporności         | Cięcie ×1,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                  |
+| ----------------- | -------------------------------------------------------- |
+| Poziom            | 3                                                        |
+| HP                | 54 (+1,86 za poziom)                                     |
+| Szybkość          | 1–3                                                      |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                   |
+| Progi przełamania | 70% / 0%                                                 |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45           |
+| Typ paniki        | Wzburzenie                                               |
+| Odporności        | Cięcie ×1,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -12751,16 +12751,16 @@ po zmianie wzoru zyskuje następujące efekty:
 
 *Wystąpienia: ×1 (poz. 63).*
 
-| Parametr           | Wartość                                                  |
-| ------------------ | -------------------------------------------------------- |
-| Poziom             | 3                                                        |
-| HP                 | 65 (+2,24 za poziom)                                     |
-| Szybkość           | 2–4                                                      |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                   |
-| Progi oszołomienia | 60% / 0%                                                 |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45           |
-| Typ paniki         | Wzburzenie                                               |
-| Odporności         | Cięcie ×1,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                  |
+| ----------------- | -------------------------------------------------------- |
+| Poziom            | 3                                                        |
+| HP                | 65 (+2,24 za poziom)                                     |
+| Szybkość          | 2–4                                                      |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                   |
+| Progi przełamania | 60% / 0%                                                 |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45           |
+| Typ paniki        | Wzburzenie                                               |
+| Odporności        | Cięcie ×1,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -12806,16 +12806,16 @@ po zmianie wzoru zyskuje następujące efekty:
 
 *Wystąpienia: ×6 (poz. 50).*
 
-| Parametr           | Wartość                                                                                                                                                |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                                      |
-| HP                 | 42 (+1,45 za poziom)                                                                                                                                   |
-| Szybkość           | 1–4                                                                                                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                                 |
-| Progi oszołomienia | 60% / 0%                                                                                                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                         |
-| Typ paniki         | Wzburzenie                                                                                                                                             |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                          |
+| HP                | 42 (+1,45 za poziom)                                                                                                                                       |
+| Szybkość          | 1–4                                                                                                                                                        |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                     |
+| Progi przełamania | 60% / 0%                                                                                                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
+| Typ paniki        | Wzburzenie                                                                                                                                                 |
+| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -12849,16 +12849,16 @@ po zmianie wzoru zyskuje następujące efekty:
 
 *Wystąpienia: ×4 (poz. 50).*
 
-| Parametr           | Wartość                                                                                                                                                |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                                      |
-| HP                 | 45 (+1,55 za poziom)                                                                                                                                   |
-| Szybkość           | 1–3                                                                                                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                                 |
-| Progi oszołomienia | 70% / 0%                                                                                                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                         |
-| Typ paniki         | Wzburzenie                                                                                                                                             |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                          |
+| HP                | 45 (+1,55 za poziom)                                                                                                                                       |
+| Szybkość          | 1–3                                                                                                                                                        |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                     |
+| Progi przełamania | 70% / 0%                                                                                                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
+| Typ paniki        | Wzburzenie                                                                                                                                                 |
+| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -12892,16 +12892,16 @@ po zmianie wzoru zyskuje następujące efekty:
 
 *Wystąpienia: ×2 (poz. 50).*
 
-| Parametr           | Wartość                                                                                                                                                |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                                      |
-| HP                 | 48 (+1,66 za poziom)                                                                                                                                   |
-| Szybkość           | 1–2                                                                                                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                                 |
-| Progi oszołomienia | 50% / 0%                                                                                                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                         |
-| Typ paniki         | Wzburzenie                                                                                                                                             |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                          |
+| HP                | 48 (+1,66 za poziom)                                                                                                                                       |
+| Szybkość          | 1–2                                                                                                                                                        |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                     |
+| Progi przełamania | 50% / 0%                                                                                                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
+| Typ paniki        | Wzburzenie                                                                                                                                                 |
+| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -12935,16 +12935,16 @@ po zmianie wzoru zyskuje następujące efekty:
 
 *Wystąpienia: ×1 (poz. 50).*
 
-| Parametr           | Wartość                                                                                                                                                |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                                      |
-| HP                 | 89 (+3,07 za poziom)                                                                                                                                   |
-| Szybkość           | 2–5                                                                                                                                                    |
-| Sloty akcji        | start: 1/2/3 · maks. 3                                                                                                                                 |
-| Progi oszołomienia | 45% / 0%                                                                                                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                         |
-| Typ paniki         | Wzburzenie                                                                                                                                             |
-| Odporności         | Kłucie ×1,2; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                          |
+| HP                | 89 (+3,07 za poziom)                                                                                                                                       |
+| Szybkość          | 2–5                                                                                                                                                        |
+| Sloty akcji       | start: 1/2/3 · maks. 3                                                                                                                                     |
+| Progi przełamania | 45% / 0%                                                                                                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
+| Typ paniki        | Wzburzenie                                                                                                                                                 |
+| Odporności        | Kłucie ×1,2; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -12988,16 +12988,16 @@ po zmianie wzoru zyskuje następujące efekty:
 
 *Wystąpienia: ×5 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                                      |
-| HP                 | 42 (+1,45 za poziom)                                                                                                                                   |
-| Szybkość           | 1–4                                                                                                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                                 |
-| Progi oszołomienia | 60% / 0%                                                                                                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                         |
-| Typ paniki         | Wzburzenie                                                                                                                                             |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                          |
+| HP                | 42 (+1,45 za poziom)                                                                                                                                       |
+| Szybkość          | 1–4                                                                                                                                                        |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                     |
+| Progi przełamania | 60% / 0%                                                                                                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
+| Typ paniki        | Wzburzenie                                                                                                                                                 |
+| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -13031,16 +13031,16 @@ po zmianie wzoru zyskuje następujące efekty:
 
 *Wystąpienia: ×5 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                                      |
-| HP                 | 45 (+1,55 za poziom)                                                                                                                                   |
-| Szybkość           | 1–3                                                                                                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                                 |
-| Progi oszołomienia | 70% / 0%                                                                                                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                         |
-| Typ paniki         | Wzburzenie                                                                                                                                             |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                          |
+| HP                | 45 (+1,55 za poziom)                                                                                                                                       |
+| Szybkość          | 1–3                                                                                                                                                        |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                     |
+| Progi przełamania | 70% / 0%                                                                                                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
+| Typ paniki        | Wzburzenie                                                                                                                                                 |
+| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -13078,16 +13078,16 @@ po zmianie wzoru zyskuje następujące efekty:
 
 *Wystąpienia: ×6 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                                      |
-| HP                 | 45 (+1,55 za poziom)                                                                                                                                   |
-| Szybkość           | 1–3                                                                                                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                                 |
-| Progi oszołomienia | 70% / 0%                                                                                                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                         |
-| Typ paniki         | Wzburzenie                                                                                                                                             |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                          |
+| HP                | 45 (+1,55 za poziom)                                                                                                                                       |
+| Szybkość          | 1–3                                                                                                                                                        |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                     |
+| Progi przełamania | 70% / 0%                                                                                                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
+| Typ paniki        | Wzburzenie                                                                                                                                                 |
+| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -13121,16 +13121,16 @@ po zmianie wzoru zyskuje następujące efekty:
 
 *Wystąpienia: ×4 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                                      |
-| HP                 | 48 (+1,66 za poziom)                                                                                                                                   |
-| Szybkość           | 1–2                                                                                                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                                 |
-| Progi oszołomienia | 50% / 0%                                                                                                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                         |
-| Typ paniki         | Wzburzenie                                                                                                                                             |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                          |
+| HP                | 48 (+1,66 za poziom)                                                                                                                                       |
+| Szybkość          | 1–2                                                                                                                                                        |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                     |
+| Progi przełamania | 50% / 0%                                                                                                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
+| Typ paniki        | Wzburzenie                                                                                                                                                 |
+| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -13168,16 +13168,16 @@ po zmianie wzoru zyskuje następujące efekty:
 
 *Wystąpienia: ×3 (poz. 50).*
 
-| Parametr           | Wartość                                                                                                                                                |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                                      |
-| HP                 | 42 (+1,45 za poziom)                                                                                                                                   |
-| Szybkość           | 1–4                                                                                                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                                 |
-| Progi oszołomienia | 60% / 0%                                                                                                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                         |
-| Typ paniki         | Wzburzenie                                                                                                                                             |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                          |
+| HP                | 42 (+1,45 za poziom)                                                                                                                                       |
+| Szybkość          | 1–4                                                                                                                                                        |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                     |
+| Progi przełamania | 60% / 0%                                                                                                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
+| Typ paniki        | Wzburzenie                                                                                                                                                 |
+| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -13211,16 +13211,16 @@ po zmianie wzoru zyskuje następujące efekty:
 
 *Wystąpienia: ×4 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                                      |
-| HP                 | 48 (+1,66 za poziom)                                                                                                                                   |
-| Szybkość           | 1–2                                                                                                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                                 |
-| Progi oszołomienia | 50% / 0%                                                                                                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                         |
-| Typ paniki         | Wzburzenie                                                                                                                                             |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                          |
+| HP                | 48 (+1,66 za poziom)                                                                                                                                       |
+| Szybkość          | 1–2                                                                                                                                                        |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                     |
+| Progi przełamania | 50% / 0%                                                                                                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
+| Typ paniki        | Wzburzenie                                                                                                                                                 |
+| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -13254,16 +13254,16 @@ po zmianie wzoru zyskuje następujące efekty:
 
 *Wystąpienia: ×3 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                                      |
-| HP                 | 45 (+1,55 za poziom)                                                                                                                                   |
-| Szybkość           | 1–3                                                                                                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                                 |
-| Progi oszołomienia | 70% / 0%                                                                                                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                         |
-| Typ paniki         | Wzburzenie                                                                                                                                             |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                          |
+| HP                | 45 (+1,55 za poziom)                                                                                                                                       |
+| Szybkość          | 1–3                                                                                                                                                        |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                     |
+| Progi przełamania | 70% / 0%                                                                                                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
+| Typ paniki        | Wzburzenie                                                                                                                                                 |
+| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -13301,16 +13301,16 @@ po zmianie wzoru zyskuje następujące efekty:
 
 *Wystąpienia: ×4 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                                      |
-| HP                 | 45 (+1,55 za poziom)                                                                                                                                   |
-| Szybkość           | 1–3                                                                                                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                                 |
-| Progi oszołomienia | 70% / 0%                                                                                                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                         |
-| Typ paniki         | Wzburzenie                                                                                                                                             |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                          |
+| HP                | 45 (+1,55 za poziom)                                                                                                                                       |
+| Szybkość          | 1–3                                                                                                                                                        |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                     |
+| Progi przełamania | 70% / 0%                                                                                                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
+| Typ paniki        | Wzburzenie                                                                                                                                                 |
+| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -13344,16 +13344,16 @@ po zmianie wzoru zyskuje następujące efekty:
 
 *Wystąpienia: ×3 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                                      |
-| HP                 | 48 (+1,66 za poziom)                                                                                                                                   |
-| Szybkość           | 1–2                                                                                                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                                 |
-| Progi oszołomienia | 50% / 0%                                                                                                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                         |
-| Typ paniki         | Wzburzenie                                                                                                                                             |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                          |
+| HP                | 48 (+1,66 za poziom)                                                                                                                                       |
+| Szybkość          | 1–2                                                                                                                                                        |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                     |
+| Progi przełamania | 50% / 0%                                                                                                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
+| Typ paniki        | Wzburzenie                                                                                                                                                 |
+| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -13387,16 +13387,16 @@ po zmianie wzoru zyskuje następujące efekty:
 
 *Wystąpienia: ×2 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                                      |
-| HP                 | 42 (+1,45 za poziom)                                                                                                                                   |
-| Szybkość           | 1–4                                                                                                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                                 |
-| Progi oszołomienia | 60% / 0%                                                                                                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                         |
-| Typ paniki         | Wzburzenie                                                                                                                                             |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                          |
+| HP                | 42 (+1,45 za poziom)                                                                                                                                       |
+| Szybkość          | 1–4                                                                                                                                                        |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                     |
+| Progi przełamania | 60% / 0%                                                                                                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
+| Typ paniki        | Wzburzenie                                                                                                                                                 |
+| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -13430,16 +13430,16 @@ po zmianie wzoru zyskuje następujące efekty:
 
 *Wystąpienia: ×1 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                                      |
-| HP                 | 79 (+2,72 za poziom)                                                                                                                                   |
-| Szybkość           | 2–5                                                                                                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                                 |
-| Progi oszołomienia | 45% / 0%                                                                                                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                         |
-| Typ paniki         | Wzburzenie                                                                                                                                             |
-| Odporności         | Kłucie ×1,2; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                          |
+| HP                | 79 (+2,72 za poziom)                                                                                                                                       |
+| Szybkość          | 2–5                                                                                                                                                        |
+| Sloty akcji       | start: 1/2/2 · maks. 3                                                                                                                                     |
+| Progi przełamania | 45% / 0%                                                                                                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
+| Typ paniki        | Wzburzenie                                                                                                                                                 |
+| Odporności        | Kłucie ×1,2; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -13483,16 +13483,16 @@ po zmianie wzoru zyskuje następujące efekty:
 
 *Wystąpienia: ×4 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                                      |
-| HP                 | 42 (+1,45 za poziom)                                                                                                                                   |
-| Szybkość           | 1–4                                                                                                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                                 |
-| Progi oszołomienia | 60% / 0%                                                                                                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                         |
-| Typ paniki         | Wzburzenie                                                                                                                                             |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                          |
+| HP                | 42 (+1,45 za poziom)                                                                                                                                       |
+| Szybkość          | 1–4                                                                                                                                                        |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                     |
+| Progi przełamania | 60% / 0%                                                                                                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
+| Typ paniki        | Wzburzenie                                                                                                                                                 |
+| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -13526,16 +13526,16 @@ po zmianie wzoru zyskuje następujące efekty:
 
 *Wystąpienia: ×4 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                                      |
-| HP                 | 45 (+1,55 za poziom)                                                                                                                                   |
-| Szybkość           | 1–3                                                                                                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                                 |
-| Progi oszołomienia | 70% / 0%                                                                                                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                         |
-| Typ paniki         | Wzburzenie                                                                                                                                             |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                          |
+| HP                | 45 (+1,55 za poziom)                                                                                                                                       |
+| Szybkość          | 1–3                                                                                                                                                        |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                     |
+| Progi przełamania | 70% / 0%                                                                                                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
+| Typ paniki        | Wzburzenie                                                                                                                                                 |
+| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -13569,16 +13569,16 @@ po zmianie wzoru zyskuje następujące efekty:
 
 *Wystąpienia: ×1 (poz. 50).*
 
-| Parametr           | Wartość                                                                                                                                                |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                                      |
-| HP                 | 48 (+1,66 za poziom)                                                                                                                                   |
-| Szybkość           | 1–2                                                                                                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                                 |
-| Progi oszołomienia | 50% / 0%                                                                                                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                         |
-| Typ paniki         | Wzburzenie                                                                                                                                             |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                          |
+| HP                | 48 (+1,66 za poziom)                                                                                                                                       |
+| Szybkość          | 1–2                                                                                                                                                        |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                     |
+| Progi przełamania | 50% / 0%                                                                                                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
+| Typ paniki        | Wzburzenie                                                                                                                                                 |
+| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -13612,16 +13612,16 @@ po zmianie wzoru zyskuje następujące efekty:
 
 *Wystąpienia: ×1 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                                      |
-| HP                 | 79 (+2,72 za poziom)                                                                                                                                   |
-| Szybkość           | 2–5                                                                                                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                                 |
-| Progi oszołomienia | 45% / 0%                                                                                                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                         |
-| Typ paniki         | Wzburzenie                                                                                                                                             |
-| Odporności         | Kłucie ×1,2; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                          |
+| HP                | 79 (+2,72 za poziom)                                                                                                                                       |
+| Szybkość          | 2–5                                                                                                                                                        |
+| Sloty akcji       | start: 1/2/2 · maks. 3                                                                                                                                     |
+| Progi przełamania | 45% / 0%                                                                                                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
+| Typ paniki        | Wzburzenie                                                                                                                                                 |
+| Odporności        | Kłucie ×1,2; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -13665,16 +13665,16 @@ po zmianie wzoru zyskuje następujące efekty:
 
 *Wystąpienia: ×4 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                                      |
-| HP                 | 42 (+1,45 za poziom)                                                                                                                                   |
-| Szybkość           | 1–4                                                                                                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                                 |
-| Progi oszołomienia | 60% / 0%                                                                                                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                         |
-| Typ paniki         | Wzburzenie                                                                                                                                             |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                          |
+| HP                | 42 (+1,45 za poziom)                                                                                                                                       |
+| Szybkość          | 1–4                                                                                                                                                        |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                     |
+| Progi przełamania | 60% / 0%                                                                                                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
+| Typ paniki        | Wzburzenie                                                                                                                                                 |
+| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -13708,16 +13708,16 @@ po zmianie wzoru zyskuje następujące efekty:
 
 *Wystąpienia: ×3 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                                      |
-| HP                 | 45 (+1,55 za poziom)                                                                                                                                   |
-| Szybkość           | 1–3                                                                                                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                                 |
-| Progi oszołomienia | 70% / 0%                                                                                                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                         |
-| Typ paniki         | Wzburzenie                                                                                                                                             |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                          |
+| HP                | 45 (+1,55 za poziom)                                                                                                                                       |
+| Szybkość          | 1–3                                                                                                                                                        |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                     |
+| Progi przełamania | 70% / 0%                                                                                                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
+| Typ paniki        | Wzburzenie                                                                                                                                                 |
+| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -13751,16 +13751,16 @@ po zmianie wzoru zyskuje następujące efekty:
 
 *Wystąpienia: ×1 (poz. 50).*
 
-| Parametr           | Wartość                                                                                                                                                |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                                      |
-| HP                 | 48 (+1,66 za poziom)                                                                                                                                   |
-| Szybkość           | 1–2                                                                                                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                                 |
-| Progi oszołomienia | 50% / 0%                                                                                                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                         |
-| Typ paniki         | Wzburzenie                                                                                                                                             |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                          |
+| HP                | 48 (+1,66 za poziom)                                                                                                                                       |
+| Szybkość          | 1–2                                                                                                                                                        |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                     |
+| Progi przełamania | 50% / 0%                                                                                                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
+| Typ paniki        | Wzburzenie                                                                                                                                                 |
+| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -13794,16 +13794,16 @@ po zmianie wzoru zyskuje następujące efekty:
 
 *Wystąpienia: ×2 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                                      |
-| HP                 | 79 (+2,72 za poziom)                                                                                                                                   |
-| Szybkość           | 2–5                                                                                                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                                 |
-| Progi oszołomienia | 45% / 0%                                                                                                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                         |
-| Typ paniki         | Wzburzenie                                                                                                                                             |
-| Odporności         | Kłucie ×1,2; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                          |
+| HP                | 79 (+2,72 za poziom)                                                                                                                                       |
+| Szybkość          | 2–5                                                                                                                                                        |
+| Sloty akcji       | start: 1/2/2 · maks. 3                                                                                                                                     |
+| Progi przełamania | 45% / 0%                                                                                                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
+| Typ paniki        | Wzburzenie                                                                                                                                                 |
+| Odporności        | Kłucie ×1,2; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -13847,16 +13847,16 @@ po zmianie wzoru zyskuje następujące efekty:
 
 *Wystąpienia: ×4 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                                      |
-| HP                 | 42 (+1,45 za poziom)                                                                                                                                   |
-| Szybkość           | 1–4                                                                                                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                                 |
-| Progi oszołomienia | 60% / 0%                                                                                                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                         |
-| Typ paniki         | Wzburzenie                                                                                                                                             |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                          |
+| HP                | 42 (+1,45 za poziom)                                                                                                                                       |
+| Szybkość          | 1–4                                                                                                                                                        |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                     |
+| Progi przełamania | 60% / 0%                                                                                                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
+| Typ paniki        | Wzburzenie                                                                                                                                                 |
+| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -13890,16 +13890,16 @@ po zmianie wzoru zyskuje następujące efekty:
 
 *Wystąpienia: ×2 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                                      |
-| HP                 | 45 (+1,55 za poziom)                                                                                                                                   |
-| Szybkość           | 1–3                                                                                                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                                 |
-| Progi oszołomienia | 70% / 0%                                                                                                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                         |
-| Typ paniki         | Wzburzenie                                                                                                                                             |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                          |
+| HP                | 45 (+1,55 za poziom)                                                                                                                                       |
+| Szybkość          | 1–3                                                                                                                                                        |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                     |
+| Progi przełamania | 70% / 0%                                                                                                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
+| Typ paniki        | Wzburzenie                                                                                                                                                 |
+| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -13933,16 +13933,16 @@ po zmianie wzoru zyskuje następujące efekty:
 
 *Wystąpienia: ×1 (poz. 50).*
 
-| Parametr           | Wartość                                                                                                                                                |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                                      |
-| HP                 | 48 (+1,66 za poziom)                                                                                                                                   |
-| Szybkość           | 1–2                                                                                                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                                 |
-| Progi oszołomienia | 50% / 0%                                                                                                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                         |
-| Typ paniki         | Wzburzenie                                                                                                                                             |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                          |
+| HP                | 48 (+1,66 za poziom)                                                                                                                                       |
+| Szybkość          | 1–2                                                                                                                                                        |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                     |
+| Progi przełamania | 50% / 0%                                                                                                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
+| Typ paniki        | Wzburzenie                                                                                                                                                 |
+| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -13976,16 +13976,16 @@ po zmianie wzoru zyskuje następujące efekty:
 
 *Wystąpienia: ×3 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                                      |
-| HP                 | 79 (+2,72 za poziom)                                                                                                                                   |
-| Szybkość           | 2–5                                                                                                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                                 |
-| Progi oszołomienia | 45% / 0%                                                                                                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                         |
-| Typ paniki         | Wzburzenie                                                                                                                                             |
-| Odporności         | Kłucie ×1,2; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                          |
+| HP                | 79 (+2,72 za poziom)                                                                                                                                       |
+| Szybkość          | 2–5                                                                                                                                                        |
+| Sloty akcji       | start: 1/2/2 · maks. 3                                                                                                                                     |
+| Progi przełamania | 45% / 0%                                                                                                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
+| Typ paniki        | Wzburzenie                                                                                                                                                 |
+| Odporności        | Kłucie ×1,2; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -14049,13 +14049,13 @@ po zmianie wzoru zyskuje następujące efekty:
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                                      |
-| HP                 | 52 (+1,61 za poziom)                                                                                                                                   |
-| Szybkość           | 1–4                                                                                                                                                    |
-| Progi oszołomienia | 60% / 0%                                                                                                                                               |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                          |
+| HP                | 52 (+1,61 za poziom)                                                                                                                                       |
+| Szybkość          | 1–4                                                                                                                                                        |
+| Progi przełamania | 60% / 0%                                                                                                                                                   |
+| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -14099,13 +14099,13 @@ po zmianie wzoru zyskuje następujące efekty:
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                                      |
-| HP                 | 52 (+1,61 za poziom)                                                                                                                                   |
-| Szybkość           | 1–3                                                                                                                                                    |
-| Progi oszołomienia | 70% / 0%                                                                                                                                               |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                          |
+| HP                | 52 (+1,61 za poziom)                                                                                                                                       |
+| Szybkość          | 1–3                                                                                                                                                        |
+| Progi przełamania | 70% / 0%                                                                                                                                                   |
+| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -14149,13 +14149,13 @@ po zmianie wzoru zyskuje następujące efekty:
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                                      |
-| HP                 | 52 (+1,61 za poziom)                                                                                                                                   |
-| Szybkość           | 1–2                                                                                                                                                    |
-| Progi oszołomienia | 50% / 0%                                                                                                                                               |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                          |
+| HP                | 52 (+1,61 za poziom)                                                                                                                                       |
+| Szybkość          | 1–2                                                                                                                                                        |
+| Progi przełamania | 50% / 0%                                                                                                                                                   |
+| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -14199,13 +14199,13 @@ po zmianie wzoru zyskuje następujące efekty:
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                                      |
-| HP                 | 78 (+2,67 za poziom)                                                                                                                                   |
-| Szybkość           | 1–4                                                                                                                                                    |
-| Progi oszołomienia | 45% / 0%                                                                                                                                               |
-| Odporności         | Kłucie ×1,2; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                          |
+| HP                | 78 (+2,67 za poziom)                                                                                                                                       |
+| Szybkość          | 1–4                                                                                                                                                        |
+| Progi przełamania | 45% / 0%                                                                                                                                                   |
+| Odporności        | Kłucie ×1,2; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -14255,25 +14255,25 @@ po zmianie wzoru zyskuje następujące efekty:
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                              |
-| HP                 | 211 (+8 za poziom)                                                                                                                             |
-| Szybkość           | 2–5                                                                                                                                            |
-| Progi oszołomienia | 30% / 0% / -10%                                                                                                                                |
-| Odporności         | Kłucie ×1,2; Gniew ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×1,2; Posępność ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                            |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                  |
+| HP                | 211 (+8 za poziom)                                                                                                                                 |
+| Szybkość          | 2–5                                                                                                                                                |
+| Progi przełamania | 30% / 0% / -10%                                                                                                                                    |
+| Odporności        | Kłucie ×1,2; Gniew ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×1,2; Przygnębienie ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Gift Sack
 
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                              |
-| HP                 | 51 (+1,94 za poziom)                                                                                                                           |
-| Szybkość           | 2–5                                                                                                                                            |
-| Progi oszołomienia | 20% / 0% / -10%                                                                                                                                |
-| Odporności         | Kłucie ×1,2; Gniew ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×1,2; Posępność ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                            |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                  |
+| HP                | 51 (+1,94 za poziom)                                                                                                                               |
+| Szybkość          | 2–5                                                                                                                                                |
+| Progi przełamania | 20% / 0% / -10%                                                                                                                                    |
+| Odporności        | Kłucie ×1,2; Gniew ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×1,2; Przygnębienie ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -14311,7 +14311,7 @@ po zmianie wzoru zyskuje następujące efekty:
 
 - **Santata's Guffaw** — przy 10+ Licznika [Ładowanie], zyskuje [HO! HO! HO!] w następnej turze.
 przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
-- **Lights Out** — traci wszystkie Liczniki [Ładowanie], gdy przechodzi w Oszołamienie.
+- **Lights Out** — traci wszystkie Liczniki [Ładowanie], gdy przechodzi w Przełamanie.
 - **Scattering Breath** — traci 1 [Oddech], gdy otrzymuje trafienie od Umiejętności ataku
 - **I CAN'T BAG THE GIFTS!!** — Moc Bazowa „Let's Get Packing” -2, jeżeli Część Gift Sack została zniszczona.
 
@@ -14343,13 +14343,13 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                                      |
-| HP                 | 52 (+1,61 za poziom)                                                                                                                                   |
-| Szybkość           | 1–4                                                                                                                                                    |
-| Progi oszołomienia | 60% / 0%                                                                                                                                               |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                          |
+| HP                | 52 (+1,61 za poziom)                                                                                                                                       |
+| Szybkość          | 1–4                                                                                                                                                        |
+| Progi przełamania | 60% / 0%                                                                                                                                                   |
+| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -14393,13 +14393,13 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                                      |
-| HP                 | 52 (+1,61 za poziom)                                                                                                                                   |
-| Szybkość           | 1–3                                                                                                                                                    |
-| Progi oszołomienia | 70% / 0%                                                                                                                                               |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                          |
+| HP                | 52 (+1,61 za poziom)                                                                                                                                       |
+| Szybkość          | 1–3                                                                                                                                                        |
+| Progi przełamania | 70% / 0%                                                                                                                                                   |
+| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -14443,13 +14443,13 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                                      |
-| HP                 | 52 (+1,61 za poziom)                                                                                                                                   |
-| Szybkość           | 1–2                                                                                                                                                    |
-| Progi oszołomienia | 50% / 0%                                                                                                                                               |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                          |
+| HP                | 52 (+1,61 za poziom)                                                                                                                                       |
+| Szybkość          | 1–2                                                                                                                                                        |
+| Progi przełamania | 50% / 0%                                                                                                                                                   |
+| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -14493,13 +14493,13 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                                      |
-| HP                 | 78 (+2,67 za poziom)                                                                                                                                   |
-| Szybkość           | 1–4                                                                                                                                                    |
-| Progi oszołomienia | 45% / 0%                                                                                                                                               |
-| Odporności         | Kłucie ×1,2; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Posępność ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                          |
+| HP                | 78 (+2,67 za poziom)                                                                                                                                       |
+| Szybkość          | 1–4                                                                                                                                                        |
+| Progi przełamania | 45% / 0%                                                                                                                                                   |
+| Odporności        | Kłucie ×1,2; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -14549,25 +14549,25 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                              |
-| HP                 | 211 (+8 za poziom)                                                                                                                             |
-| Szybkość           | 2–5                                                                                                                                            |
-| Progi oszołomienia | 30% / 0% / -10%                                                                                                                                |
-| Odporności         | Kłucie ×1,2; Gniew ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×1,2; Posępność ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                            |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                  |
+| HP                | 211 (+8 za poziom)                                                                                                                                 |
+| Szybkość          | 2–5                                                                                                                                                |
+| Progi przełamania | 30% / 0% / -10%                                                                                                                                    |
+| Odporności        | Kłucie ×1,2; Gniew ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×1,2; Przygnębienie ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Gift Sack
 
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                              |
-| HP                 | 51 (+1,94 za poziom)                                                                                                                           |
-| Szybkość           | 2–5                                                                                                                                            |
-| Progi oszołomienia | 20% / 0% / -10%                                                                                                                                |
-| Odporności         | Kłucie ×1,2; Gniew ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×1,2; Posępność ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                            |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                  |
+| HP                | 51 (+1,94 za poziom)                                                                                                                               |
+| Szybkość          | 2–5                                                                                                                                                |
+| Progi przełamania | 20% / 0% / -10%                                                                                                                                    |
+| Odporności        | Kłucie ×1,2; Gniew ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×1,2; Przygnębienie ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -14605,7 +14605,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 - **Santata's Guffaw** — przy 10+ Licznika [Ładowanie], zyskuje [HO! HO! HO!] w następnej turze.
 przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
-- **Lights Out** — traci wszystkie Liczniki [Ładowanie], gdy przechodzi w Oszołamienie.
+- **Lights Out** — traci wszystkie Liczniki [Ładowanie], gdy przechodzi w Przełamanie.
 - **Scattering Breath** — traci 1 [Oddech], gdy otrzymuje trafienie od Umiejętności ataku
 - **I CAN'T BAG THE GIFTS!!** — Moc Bazowa „Let's Get Packing” -2, jeżeli Część Gift Sack została zniszczona.
 
@@ -14619,15 +14619,15 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 *Wystąpienia: ×2 (poz. 45).*
 
-| Parametr           | Wartość                                                             |
-| ------------------ | ------------------------------------------------------------------- |
-| Poziom             | 1                                                                   |
-| HP                 | 76 (+2,62 za poziom)                                                |
-| Szybkość           | 1–3                                                                 |
-| Progi oszołomienia | 70% / 25%                                                           |
-| Poczytalność       | Niskie Morale przy SP -15 · Panika przy SP -20                      |
-| Typ paniki         | Wzburzenie                                                          |
-| Odporności         | Cięcie ×2; Kłucie ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                             |
+| ----------------- | ------------------------------------------------------------------- |
+| Poziom            | 1                                                                   |
+| HP                | 76 (+2,62 za poziom)                                                |
+| Szybkość          | 1–3                                                                 |
+| Progi przełamania | 70% / 25%                                                           |
+| Poczytalność      | Niskie Morale przy SP -15 · Panika przy SP -20                      |
+| Typ paniki        | Wzburzenie                                                          |
+| Odporności        | Cięcie ×2; Kłucie ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -14664,15 +14664,15 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 *Wystąpienia: ×3 (poz. 45).*
 
-| Parametr           | Wartość                                                             |
-| ------------------ | ------------------------------------------------------------------- |
-| Poziom             | 1                                                                   |
-| HP                 | 76 (+2,62 za poziom)                                                |
-| Szybkość           | 1–3                                                                 |
-| Progi oszołomienia | 70% / 25%                                                           |
-| Poczytalność       | Niskie Morale przy SP -15 · Panika przy SP -20                      |
-| Typ paniki         | Wzburzenie                                                          |
-| Odporności         | Cięcie ×2; Kłucie ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                             |
+| ----------------- | ------------------------------------------------------------------- |
+| Poziom            | 1                                                                   |
+| HP                | 76 (+2,62 za poziom)                                                |
+| Szybkość          | 1–3                                                                 |
+| Progi przełamania | 70% / 25%                                                           |
+| Poczytalność      | Niskie Morale przy SP -15 · Panika przy SP -20                      |
+| Typ paniki        | Wzburzenie                                                          |
+| Odporności        | Cięcie ×2; Kłucie ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -14713,15 +14713,15 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 *Wystąpienia: ×6 (poz. 43) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                            |
-| ------------------ | ------------------------------------------------------------------ |
-| Poziom             | 1                                                                  |
-| HP                 | 76 (+2,62 za poziom)                                               |
-| Szybkość           | 1–3                                                                |
-| Progi oszołomienia | 50% / 10%                                                          |
-| Poczytalność       | Niskie Morale przy SP -15 · Panika przy SP -20                     |
-| Typ paniki         | Wzburzenie                                                         |
-| Odporności         | Cięcie ×2; Obuch ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                            |
+| ----------------- | ------------------------------------------------------------------ |
+| Poziom            | 1                                                                  |
+| HP                | 76 (+2,62 za poziom)                                               |
+| Szybkość          | 1–3                                                                |
+| Progi przełamania | 50% / 10%                                                          |
+| Poczytalność      | Niskie Morale przy SP -15 · Panika przy SP -20                     |
+| Typ paniki        | Wzburzenie                                                         |
+| Odporności        | Cięcie ×2; Obuch ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -14756,15 +14756,15 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 *Wystąpienia: ×4 (poz. 43) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                            |
-| ------------------ | ------------------------------------------------------------------ |
-| Poziom             | 1                                                                  |
-| HP                 | 76 (+2,62 za poziom)                                               |
-| Szybkość           | 1–3                                                                |
-| Progi oszołomienia | 50% / 10%                                                          |
-| Poczytalność       | Niskie Morale przy SP -15 · Panika przy SP -20                     |
-| Typ paniki         | Wzburzenie                                                         |
-| Odporności         | Cięcie ×2; Obuch ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                            |
+| ----------------- | ------------------------------------------------------------------ |
+| Poziom            | 1                                                                  |
+| HP                | 76 (+2,62 za poziom)                                               |
+| Szybkość          | 1–3                                                                |
+| Progi przełamania | 50% / 10%                                                          |
+| Poczytalność      | Niskie Morale przy SP -15 · Panika przy SP -20                     |
+| Typ paniki        | Wzburzenie                                                         |
+| Odporności        | Cięcie ×2; Obuch ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -14803,15 +14803,15 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 *Wystąpienia: ×6 (poz. 43) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                            |
-| ------------------ | ------------------------------------------------------------------ |
-| Poziom             | 1                                                                  |
-| HP                 | 76 (+2,62 za poziom)                                               |
-| Szybkość           | 1–3                                                                |
-| Progi oszołomienia | 50% / 10%                                                          |
-| Poczytalność       | Niskie Morale przy SP -15 · Panika przy SP -20                     |
-| Typ paniki         | Wzburzenie                                                         |
-| Odporności         | Cięcie ×2; Obuch ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                            |
+| ----------------- | ------------------------------------------------------------------ |
+| Poziom            | 1                                                                  |
+| HP                | 76 (+2,62 za poziom)                                               |
+| Szybkość          | 1–3                                                                |
+| Progi przełamania | 50% / 10%                                                          |
+| Poczytalność      | Niskie Morale przy SP -15 · Panika przy SP -20                     |
+| Typ paniki        | Wzburzenie                                                         |
+| Odporności        | Cięcie ×2; Obuch ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -14846,15 +14846,15 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 *Wystąpienia: ×4 (poz. 43) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                            |
-| ------------------ | ------------------------------------------------------------------ |
-| Poziom             | 1                                                                  |
-| HP                 | 76 (+2,62 za poziom)                                               |
-| Szybkość           | 1–3                                                                |
-| Progi oszołomienia | 50% / 10%                                                          |
-| Poczytalność       | Niskie Morale przy SP -15 · Panika przy SP -20                     |
-| Typ paniki         | Wzburzenie                                                         |
-| Odporności         | Cięcie ×2; Obuch ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                            |
+| ----------------- | ------------------------------------------------------------------ |
+| Poziom            | 1                                                                  |
+| HP                | 76 (+2,62 za poziom)                                               |
+| Szybkość          | 1–3                                                                |
+| Progi przełamania | 50% / 10%                                                          |
+| Poczytalność      | Niskie Morale przy SP -15 · Panika przy SP -20                     |
+| Typ paniki        | Wzburzenie                                                         |
+| Odporności        | Cięcie ×2; Obuch ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -14893,15 +14893,15 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 *Wystąpienia: ×3 (poz. 60).*
 
-| Parametr           | Wartość                                                                |
-| ------------------ | ---------------------------------------------------------------------- |
-| Poziom             | 1                                                                      |
-| HP                 | 75 (+2,59 za poziom)                                                   |
-| Szybkość           | 3–5                                                                    |
-| Progi oszołomienia | 70% / 25%                                                              |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki         | Podstęp                                                                |
-| Odporności         | Cięcie ×1,25; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                |
+| ----------------- | ---------------------------------------------------------------------- |
+| Poziom            | 1                                                                      |
+| HP                | 75 (+2,59 za poziom)                                                   |
+| Szybkość          | 3–5                                                                    |
+| Progi przełamania | 70% / 25%                                                              |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki        | Podstęp                                                                |
+| Odporności        | Cięcie ×1,25; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +10%
 **Efekt Paniki:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +20%; jeśli Szybkość jest wyższa od celu: otrzymywane obrażenia -20%
@@ -14938,15 +14938,15 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 *Wystąpienia: ×2 (poz. 60).*
 
-| Parametr           | Wartość                                                                |
-| ------------------ | ---------------------------------------------------------------------- |
-| Poziom             | 1                                                                      |
-| HP                 | 75 (+2,59 za poziom)                                                   |
-| Szybkość           | 3–5                                                                    |
-| Progi oszołomienia | 70% / 25%                                                              |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki         | Podstęp                                                                |
-| Odporności         | Cięcie ×1,25; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                |
+| ----------------- | ---------------------------------------------------------------------- |
+| Poziom            | 1                                                                      |
+| HP                | 75 (+2,59 za poziom)                                                   |
+| Szybkość          | 3–5                                                                    |
+| Progi przełamania | 70% / 25%                                                              |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki        | Podstęp                                                                |
+| Odporności        | Cięcie ×1,25; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +10%
 **Efekt Paniki:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +20%; jeśli Szybkość jest wyższa od celu: otrzymywane obrażenia -20%
@@ -14987,15 +14987,15 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 *Wystąpienia: ×2 (poz. 60).*
 
-| Parametr           | Wartość                                                                |
-| ------------------ | ---------------------------------------------------------------------- |
-| Poziom             | 1                                                                      |
-| HP                 | 75 (+2,59 za poziom)                                                   |
-| Szybkość           | 3–5                                                                    |
-| Progi oszołomienia | 70% / 25%                                                              |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki         | Podstęp                                                                |
-| Odporności         | Cięcie ×1,25; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                |
+| ----------------- | ---------------------------------------------------------------------- |
+| Poziom            | 1                                                                      |
+| HP                | 75 (+2,59 za poziom)                                                   |
+| Szybkość          | 3–5                                                                    |
+| Progi przełamania | 70% / 25%                                                              |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki        | Podstęp                                                                |
+| Odporności        | Cięcie ×1,25; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +10%
 **Efekt Paniki:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +20%; jeśli Szybkość jest wyższa od celu: otrzymywane obrażenia -20%
@@ -15032,15 +15032,15 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 *Wystąpienia: ×3 (poz. 60).*
 
-| Parametr           | Wartość                                                                |
-| ------------------ | ---------------------------------------------------------------------- |
-| Poziom             | 1                                                                      |
-| HP                 | 75 (+2,59 za poziom)                                                   |
-| Szybkość           | 3–5                                                                    |
-| Progi oszołomienia | 70% / 25%                                                              |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki         | Podstęp                                                                |
-| Odporności         | Cięcie ×1,25; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                |
+| ----------------- | ---------------------------------------------------------------------- |
+| Poziom            | 1                                                                      |
+| HP                | 75 (+2,59 za poziom)                                                   |
+| Szybkość          | 3–5                                                                    |
+| Progi przełamania | 70% / 25%                                                              |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki        | Podstęp                                                                |
+| Odporności        | Cięcie ×1,25; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +10%
 **Efekt Paniki:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +20%; jeśli Szybkość jest wyższa od celu: otrzymywane obrażenia -20%
@@ -15101,13 +15101,13 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 ##### Tułów
 
-| Parametr           | Wartość                  |
-| ------------------ | ------------------------ |
-| Poziom             | —                        |
-| HP                 | 209 (+26,67 za poziom)   |
-| Szybkość           | 3–5                      |
-| Progi oszołomienia | 85% / 50% / 0%           |
-| Odporności         | Cięcie ×1,25; Obuch ×0,5 |
+| Parametr          | Wartość                  |
+| ----------------- | ------------------------ |
+| Poziom            | —                        |
+| HP                | 209 (+26,67 za poziom)   |
+| Szybkość          | 3–5                      |
+| Progi przełamania | 85% / 50% / 0%           |
+| Odporności        | Cięcie ×1,25; Obuch ×0,5 |
 
 *Opis:* Część
 
@@ -15137,9 +15137,9 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 ##### Umiejętność: Klętwopis
 
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | obrona: kontra |          4 |         +4 |      3 |    1 |
+| Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | obrona: kontra |          4 |         +4 |      3 |    1 |
 
 **Pasywki:**
 
@@ -15168,27 +15168,27 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 ##### Tułów
 
-| Parametr           | Wartość               |
-| ------------------ | --------------------- |
-| Poziom             | —                     |
-| HP                 | 74 (+2,54 za poziom)  |
-| Szybkość           | 1–2                   |
-| Progi oszołomienia | 45% / 0%              |
-| Odporności         | Cięcie ×0,5; Obuch ×2 |
+| Parametr          | Wartość               |
+| ----------------- | --------------------- |
+| Poziom            | —                     |
+| HP                | 74 (+2,54 za poziom)  |
+| Szybkość          | 1–2                   |
+| Progi przełamania | 45% / 0%              |
+| Odporności        | Cięcie ×0,5; Obuch ×2 |
 
 *Opis:* Część
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          5 |         +6 |      1 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          5 |         +6 |      1 |    1 |
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          5 |         +6 |      2 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          5 |         +6 |      2 |    1 |
 
 ##### Umiejętność: (bez nazwy)
 
@@ -15210,9 +15210,9 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 **Pasywki:**
 
-- **Vengeance Tattoo** — za każdego sojusznika Środkowego pokonanego w tej walce zyskuje 1 Wzrost Poziomu Ataku (maks. 5)
+- **Tatuaż urazy** — za każdego sojusznika Środkowego pokonanego w tej walce zyskuje 1 Wzrost Poziomu Ataku (maks. 5)
 - **Little Vengeance** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
-- **Chains of Loyalty** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze.
+- **Łańcuch lojalności** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze.
 
 #### Sturdy Little Brother of the Middle
 
@@ -15235,27 +15235,27 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 ##### Tułów
 
-| Parametr           | Wartość               |
-| ------------------ | --------------------- |
-| Poziom             | —                     |
-| HP                 | 74 (+2,54 za poziom)  |
-| Szybkość           | 1–2                   |
-| Progi oszołomienia | 45% / 0%              |
-| Odporności         | Cięcie ×0,5; Obuch ×2 |
+| Parametr          | Wartość               |
+| ----------------- | --------------------- |
+| Poziom            | —                     |
+| HP                | 74 (+2,54 za poziom)  |
+| Szybkość          | 1–2                   |
+| Progi przełamania | 45% / 0%              |
+| Odporności        | Cięcie ×0,5; Obuch ×2 |
 
 *Opis:* Część
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          5 |         +6 |      1 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          5 |         +6 |      1 |    1 |
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          3 |         +7 |      2 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          3 |         +7 |      2 |    1 |
 
 ##### Umiejętność: (bez nazwy)
 
@@ -15277,9 +15277,9 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 **Pasywki:**
 
-- **Vengeance Tattoo** — za każdego sojusznika Środkowego pokonanego w tej walce zyskuje 1 Wzrost Poziomu Ataku (maks. 5)
+- **Tatuaż urazy** — za każdego sojusznika Środkowego pokonanego w tej walce zyskuje 1 Wzrost Poziomu Ataku (maks. 5)
 - **Little Vengeance** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
-- **Chains of Loyalty** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze.
+- **Łańcuch lojalności** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze.
 
 #### Ricardo
 
@@ -15304,27 +15304,27 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 ##### Tułów
 
-| Parametr           | Wartość                |
-| ------------------ | ---------------------- |
-| Poziom             | —                      |
-| HP                 | 732 (+50,51 za poziom) |
-| Szybkość           | 2–7                    |
-| Progi oszołomienia | 75% / 50% / 25% / 0%   |
-| Odporności         | Cięcie ×0,5; Obuch ×2  |
+| Parametr          | Wartość                |
+| ----------------- | ---------------------- |
+| Poziom            | —                      |
+| HP                | 732 (+50,51 za poziom) |
+| Szybkość          | 2–7                    |
+| Progi przełamania | 75% / 50% / 25% / 0%   |
+| Odporności        | Cięcie ×0,5; Obuch ×2  |
 
 *Opis:* Część
 
 ##### Umiejętność: Uderzenia Pięścią
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          3 |         +2 |      3 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          3 |         +2 |      3 |    1 |
 
 ##### Umiejętność: Kopniak
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          3 |         +2 |      3 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          3 |         +2 |      3 |    1 |
 
 ##### Umiejętność: Odwet
 
@@ -15340,9 +15340,9 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 ##### Umiejętność: Zbiórka
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          6 |         +8 |      1 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          6 |         +8 |      1 |    1 |
 
 ##### Umiejętność: Testy Zakończone
 
@@ -15352,11 +15352,11 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 ##### Umiejętność: Obiecane Cierpienie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +4 |      3 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Zabawa się Skończyła
+##### Umiejętność: Dość tych zabaw
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
@@ -15372,11 +15372,11 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 - **The Big Brother** — na Początku tury wszyscy sojusznicy, wliczając tę jednostkę, przywracają 10 SP
 otrzymuje o 20% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie]
-- **Chains of Loyalty** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze. (maks. 2)
-- **Brush it Off** — gdy przechodzi w Panikę, na początku następnej tury dochodzi do siebie z Paniki, a SP wraca do 0.
-- **Vengeance Tattoo** — za każdym razem, gdy w tej walce ginie sojusznik z The Middle, zyskuje 1 [Wzrost Poziomu Ataku] (maks. 5)
+- **Łańcuch lojalności** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze. (maks. 2)
+- **Otrząsnąć się** — gdy przechodzi w Panikę, na początku następnej tury dochodzi do siebie z Paniki, a SP wraca do 0.
+- **Tatuaż urazy** — za każdym razem, gdy w tej walce ginie sojusznik z The Middle, zyskuje 1 [Wzrost Poziomu Ataku] (maks. 5)
 - **Deeper in the World of Bristly** — po 2 przegranych Starciach zyskuje 6 [Spadek Poziomu Obrony] w następnej turze
-- **The Book of Vengeance** — gdy ta jednostka lub sojuszniczy członek The Middle otrzymuje trafienie, nakłada 1 [Cel Zemsty Środkowego] atakującemu, a następnie zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (do 5 razy na turę)
+- **Księga zemsty** — gdy ta jednostka lub sojuszniczy członek The Middle otrzymuje trafienie, nakłada 1 [Cel Zemsty Środkowego] atakującemu, a następnie zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (do 5 razy na turę)
 - gdy sojuszniczy członek The Middle ginie od Umiejętności, nakłada dodatkowe 2 [Cel Zemsty Środkowego] atakującemu
 - **Wounded in Battle** — rozpoczyna walkę z HP mniejszym o 40% Maks. HP (włącznie z Częściami)
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
@@ -15402,13 +15402,13 @@ otrzymuje o 20% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozd
 
 ##### Tułów
 
-| Parametr           | Wartość               |
-| ------------------ | --------------------- |
-| Poziom             | —                     |
-| HP                 | 100 (+3,45 za poziom) |
-| Szybkość           | 2–4                   |
-| Progi oszołomienia | 45% / 0%              |
-| Odporności         | Cięcie ×0,5; Obuch ×2 |
+| Parametr          | Wartość               |
+| ----------------- | --------------------- |
+| Poziom            | —                     |
+| HP                | 100 (+3,45 za poziom) |
+| Szybkość          | 2–4                   |
+| Progi przełamania | 45% / 0%              |
+| Odporności        | Cięcie ×0,5; Obuch ×2 |
 
 *Opis:* Część
 
@@ -15432,9 +15432,9 @@ otrzymuje o 20% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozd
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +4 |      3 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          4 |         +4 |      3 |    1 |
 
 ##### Umiejętność: (bez nazwy)
 
@@ -15454,16 +15454,16 @@ otrzymuje o 20% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozd
 
 *Wystąpienia: ×10 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                |
-| ------------------ | ---------------------------------------------------------------------- |
-| Poziom             | 1                                                                      |
-| HP                 | 80 (+0,19 za poziom)                                                   |
-| Szybkość           | 2–6                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                 |
-| Progi oszołomienia | 25%                                                                    |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki         | Noc w Zaułkach                                                         |
-| Odporności         | Kłucie ×1,5; Obżar. ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                |
+| ----------------- | ---------------------------------------------------------------------- |
+| Poziom            | 1                                                                      |
+| HP                | 80 (+0,19 za poziom)                                                   |
+| Szybkość          | 2–6                                                                    |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
+| Progi przełamania | 25%                                                                    |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki        | Noc w Zaułkach                                                         |
+| Odporności        | Kłucie ×1,5; Obżar. ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku], 1 [Wzrost Leczenia HP] i 1 [Wrażliwość]
 **Efekt Paniki:** Początek Tury: zyskaj 2 [Wzrost Mocy Ataku], 2 [Wzrost Leczenia HP] i 1 [Wrażliwość]
@@ -15500,16 +15500,16 @@ otrzymuje o 20% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozd
 
 *Wystąpienia: ×10 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                |
-| ------------------ | ---------------------------------------------------------------------- |
-| Poziom             | 1                                                                      |
-| HP                 | 100 (+0,21 za poziom)                                                  |
-| Szybkość           | 2–6                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                 |
-| Progi oszołomienia | 25%                                                                    |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki         | Noc w Zaułkach                                                         |
-| Odporności         | Kłucie ×1,5; Obżar. ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                |
+| ----------------- | ---------------------------------------------------------------------- |
+| Poziom            | 1                                                                      |
+| HP                | 100 (+0,21 za poziom)                                                  |
+| Szybkość          | 2–6                                                                    |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
+| Progi przełamania | 25%                                                                    |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki        | Noc w Zaułkach                                                         |
+| Odporności        | Kłucie ×1,5; Obżar. ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku], 1 [Wzrost Leczenia HP] i 1 [Wrażliwość]
 **Efekt Paniki:** Początek Tury: zyskaj 2 [Wzrost Mocy Ataku], 2 [Wzrost Leczenia HP] i 1 [Wrażliwość]
@@ -15534,7 +15534,7 @@ otrzymuje o 20% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozd
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Dla Rodziny
+##### Umiejętność: Dla rodziny
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
@@ -15552,16 +15552,16 @@ otrzymuje o 20% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozd
 
 *Wystąpienia: ×10 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                |
-| ------------------ | ---------------------------------------------------------------------- |
-| Poziom             | 1                                                                      |
-| HP                 | 100 (+0,21 za poziom)                                                  |
-| Szybkość           | 2–6                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                 |
-| Progi oszołomienia | 25%                                                                    |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki         | Noc w Zaułkach                                                         |
-| Odporności         | Kłucie ×1,5; Obżar. ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                |
+| ----------------- | ---------------------------------------------------------------------- |
+| Poziom            | 1                                                                      |
+| HP                | 100 (+0,21 za poziom)                                                  |
+| Szybkość          | 2–6                                                                    |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
+| Progi przełamania | 25%                                                                    |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki        | Noc w Zaułkach                                                         |
+| Odporności        | Kłucie ×1,5; Obżar. ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku], 1 [Wzrost Leczenia HP] i 1 [Wrażliwość]
 **Efekt Paniki:** Początek Tury: zyskaj 2 [Wzrost Mocy Ataku], 2 [Wzrost Leczenia HP] i 1 [Wrażliwość]
@@ -15586,7 +15586,7 @@ otrzymuje o 20% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozd
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Dla Rodziny
+##### Umiejętność: Dla rodziny
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
@@ -15604,16 +15604,16 @@ otrzymuje o 20% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozd
 
 *Wystąpienia: ×10 (poz. 50) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                |
-| ------------------ | ---------------------------------------------------------------------- |
-| Poziom             | 1                                                                      |
-| HP                 | 80 (+0,19 za poziom)                                                   |
-| Szybkość           | 2–6                                                                    |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                 |
-| Progi oszołomienia | 25%                                                                    |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki         | Noc w Zaułkach                                                         |
-| Odporności         | Kłucie ×1,5; Obżar. ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                |
+| ----------------- | ---------------------------------------------------------------------- |
+| Poziom            | 1                                                                      |
+| HP                | 80 (+0,19 za poziom)                                                   |
+| Szybkość          | 2–6                                                                    |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
+| Progi przełamania | 25%                                                                    |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki        | Noc w Zaułkach                                                         |
+| Odporności        | Kłucie ×1,5; Obżar. ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku], 1 [Wzrost Leczenia HP] i 1 [Wrażliwość]
 **Efekt Paniki:** Początek Tury: zyskaj 2 [Wzrost Mocy Ataku], 2 [Wzrost Leczenia HP] i 1 [Wrażliwość]
@@ -15674,13 +15674,13 @@ otrzymuje o 20% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozd
 
 ##### Korpus
 
-| Parametr           | Wartość                                     |
-| ------------------ | ------------------------------------------- |
-| Poziom             | —                                           |
-| HP                 | 292 (+20,14 za poziom)                      |
-| Szybkość           | 1–4                                         |
-| Progi oszołomienia | 40%                                         |
-| Odporności         | Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                     |
+| ----------------- | ------------------------------------------- |
+| Poziom            | —                                           |
+| HP                | 292 (+20,14 za poziom)                      |
+| Szybkość          | 1–4                                         |
+| Progi przełamania | 40%                                         |
+| Odporności        | Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -15710,9 +15710,9 @@ otrzymuje o 20% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozd
 
 ##### Umiejętność: (bez nazwy)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Kłucie |         10 |        +15 |      2 |   12 |
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Kłucie |         10 |        +15 |      2 |   12 |
 
 ##### Umiejętność: (bez nazwy)
 

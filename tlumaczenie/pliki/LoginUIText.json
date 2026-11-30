@@ -205,7 +205,7 @@
       "origin": "ai"
     },
     "dataList[id=push_notification_message_full_stamina_12_text].content": {
-      "pl": "Melduję, Kierowniku Wykonawczy. Enkefalina osiągnęła pełny stan. Zalecam jej zużycie bądź konwersję.",
+      "pl": "Melduję, Kierowniku. Enkefalina osiągnęła pełny stan. Zalecam jej zużycie bądź konwersję.",
       "kr_sha256": "9227564d184fb0f48921efa14b6f9cfeef73a2419dd2b4ee818eb7d42556aec1",
       "en_sha256": "7b828095fa67631bfbb0c663b3c24f0be6c207cd35fef44d119673a2b183a6ea",
       "origin": "ai"

@@ -241,7 +241,7 @@
       "origin": "ai"
     },
     "dataList[id=2110611].levelList[level=1].name": {
-      "pl": "Niewola",
+      "pl": "Więzy",
       "kr_sha256": "ead4f51bf6fba539c703b3d6870f8ac2fd986aabf1c77e4e292a75aa3524f9d3",
       "en_sha256": "f61993f45462313356a2bc51f7c65cc036652c81698b897a6fba6b3ddf047464",
       "origin": "ai"
@@ -271,13 +271,13 @@
       "origin": "ai"
     },
     "dataList[id=2110611].levelList[level=3].desc": {
-      "pl": "[BeforeAttack] zyskuje (najwyższy Rezonans Pychy lub Lenistwa - 2) Wagi Ataku (maks. 2)\nilość progu Oszołomienia podnoszona przez [VibrationExplosion] rośnie o 50%\n[EndSkill] przez 3 tury traci 9 SP na koniec tury",
+      "pl": "[BeforeAttack] zyskuje (najwyższy Rezonans Pychy lub Lenistwa - 2) Wagi Ataku (maks. 2)\nilość progu Przełamania podnoszona przez [VibrationExplosion] rośnie o 50%\n[EndSkill] przez 3 tury traci 9 SP na koniec tury",
       "kr_sha256": "2610ee1ed1820fe5d967e482a378470d21f3337cf8e8daf77ff11bd514c62ae9",
       "en_sha256": "a6ecfab5a5f474e97cebe5e848ecd33e3f556eb1c8ef919e55e6b6f44a420518",
       "origin": "ai"
     },
     "dataList[id=2110611].levelList[level=3].name": {
-      "pl": "Niewola",
+      "pl": "Więzy",
       "kr_sha256": "ead4f51bf6fba539c703b3d6870f8ac2fd986aabf1c77e4e292a75aa3524f9d3",
       "en_sha256": "f61993f45462313356a2bc51f7c65cc036652c81698b897a6fba6b3ddf047464",
       "origin": "ai"
@@ -307,13 +307,13 @@
       "origin": "ai"
     },
     "dataList[id=2110611].levelList[level=4].desc": {
-      "pl": "[BeforeAttack] zyskuje (najwyższy Rezonans Pychy lub Lenistwa - 2) Wagi Ataku (maks. 2)\nilość progu Oszołomienia podnoszona przez [VibrationExplosion] rośnie o 100%\n[EndSkill] przez 3 tury traci 8 SP na koniec tury",
+      "pl": "[BeforeAttack] zyskuje (najwyższy Rezonans Pychy lub Lenistwa - 2) Wagi Ataku (maks. 2)\nilość progu Przełamania podnoszona przez [VibrationExplosion] rośnie o 100%\n[EndSkill] przez 3 tury traci 8 SP na koniec tury",
       "kr_sha256": "1924ed8c37c203979da4f7e6b9ca05302ac09de728fb7f30c9acd506531b2db9",
       "en_sha256": "fc7f2882565371448c7fbdd873368cd99a9458476b189b317e1706a3be3baf22",
       "origin": "ai"
     },
     "dataList[id=2110611].levelList[level=4].name": {
-      "pl": "Niewola",
+      "pl": "Więzy",
       "kr_sha256": "ead4f51bf6fba539c703b3d6870f8ac2fd986aabf1c77e4e292a75aa3524f9d3",
       "en_sha256": "f61993f45462313356a2bc51f7c65cc036652c81698b897a6fba6b3ddf047464",
       "origin": "ai"
@@ -355,7 +355,7 @@
       "origin": "ai"
     },
     "dataList[id=2110621].levelList[level=1].name": {
-      "pl": "Niewola",
+      "pl": "Więzy",
       "kr_sha256": "ead4f51bf6fba539c703b3d6870f8ac2fd986aabf1c77e4e292a75aa3524f9d3",
       "en_sha256": "f61993f45462313356a2bc51f7c65cc036652c81698b897a6fba6b3ddf047464",
       "origin": "ai"
@@ -397,13 +397,13 @@
       "origin": "ai"
     },
     "dataList[id=2110621].levelList[level=3].desc": {
-      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] zyskuje (najwyższy Rezonans Pychy lub Lenistwa - 2) Wagi Ataku (maks. 2)\nilość progu Oszołomienia podnoszona przez [VibrationExplosion] rośnie o 50%",
+      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] zyskuje (najwyższy Rezonans Pychy lub Lenistwa - 2) Wagi Ataku (maks. 2)\nilość progu Przełamania podnoszona przez [VibrationExplosion] rośnie o 50%",
       "kr_sha256": "85817808f023ba03cc6ef137e95d79fb5657684acf3044b7203a842f1d872edd",
       "en_sha256": "b45bb71b145236d26f1d95e208259f72baaafa950d98721fe2399b76acd6ba48",
       "origin": "ai"
     },
     "dataList[id=2110621].levelList[level=3].name": {
-      "pl": "Niewola",
+      "pl": "Więzy",
       "kr_sha256": "ead4f51bf6fba539c703b3d6870f8ac2fd986aabf1c77e4e292a75aa3524f9d3",
       "en_sha256": "f61993f45462313356a2bc51f7c65cc036652c81698b897a6fba6b3ddf047464",
       "origin": "ai"
@@ -451,13 +451,13 @@
       "origin": "ai"
     },
     "dataList[id=2110621].levelList[level=4].desc": {
-      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] zyskuje (najwyższy Rezonans Pychy lub Lenistwa - 2) Wagi Ataku (maks. 2)\nilość progu Oszołomienia podnoszona przez [VibrationExplosion] rośnie o 50%",
+      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] zyskuje (najwyższy Rezonans Pychy lub Lenistwa - 2) Wagi Ataku (maks. 2)\nilość progu Przełamania podnoszona przez [VibrationExplosion] rośnie o 50%",
       "kr_sha256": "85817808f023ba03cc6ef137e95d79fb5657684acf3044b7203a842f1d872edd",
       "en_sha256": "b45bb71b145236d26f1d95e208259f72baaafa950d98721fe2399b76acd6ba48",
       "origin": "ai"
     },
     "dataList[id=2110621].levelList[level=4].name": {
-      "pl": "Niewola",
+      "pl": "Więzy",
       "kr_sha256": "ead4f51bf6fba539c703b3d6870f8ac2fd986aabf1c77e4e292a75aa3524f9d3",
       "en_sha256": "f61993f45462313356a2bc51f7c65cc036652c81698b897a6fba6b3ddf047464",
       "origin": "ai"
@@ -703,7 +703,7 @@
       "origin": "ai"
     },
     "dataList[id=2110811].levelList[level=1].name": {
-      "pl": "Magiczna Amunicja",
+      "pl": "Zaczarowana Kula",
       "kr_sha256": "d492fcd9372842e8bc6756d99e6fad423624be4b4afa59eebde101b25dcd77f0",
       "en_sha256": "b92fae600ceaf3cccaeb5e4e8db25dbed443f2ebf14684e4195cab3b23822ad0",
       "origin": "ai"
@@ -733,7 +733,7 @@
       "origin": "ai"
     },
     "dataList[id=2110811].levelList[level=3].name": {
-      "pl": "Magiczna Amunicja",
+      "pl": "Zaczarowana Kula",
       "kr_sha256": "d492fcd9372842e8bc6756d99e6fad423624be4b4afa59eebde101b25dcd77f0",
       "en_sha256": "b92fae600ceaf3cccaeb5e4e8db25dbed443f2ebf14684e4195cab3b23822ad0",
       "origin": "ai"
@@ -763,7 +763,7 @@
       "origin": "ai"
     },
     "dataList[id=2110811].levelList[level=4].name": {
-      "pl": "Magiczna Amunicja",
+      "pl": "Zaczarowana Kula",
       "kr_sha256": "d492fcd9372842e8bc6756d99e6fad423624be4b4afa59eebde101b25dcd77f0",
       "en_sha256": "b92fae600ceaf3cccaeb5e4e8db25dbed443f2ebf14684e4195cab3b23822ad0",
       "origin": "ai"
@@ -793,7 +793,7 @@
       "origin": "ai"
     },
     "dataList[id=2110821].levelList[level=1].name": {
-      "pl": "Magiczna Amunicja",
+      "pl": "Zaczarowana Kula",
       "kr_sha256": "d492fcd9372842e8bc6756d99e6fad423624be4b4afa59eebde101b25dcd77f0",
       "en_sha256": "b92fae600ceaf3cccaeb5e4e8db25dbed443f2ebf14684e4195cab3b23822ad0",
       "origin": "ai"
@@ -829,7 +829,7 @@
       "origin": "ai"
     },
     "dataList[id=2110821].levelList[level=3].name": {
-      "pl": "Magiczna Amunicja",
+      "pl": "Zaczarowana Kula",
       "kr_sha256": "d492fcd9372842e8bc6756d99e6fad423624be4b4afa59eebde101b25dcd77f0",
       "en_sha256": "b92fae600ceaf3cccaeb5e4e8db25dbed443f2ebf14684e4195cab3b23822ad0",
       "origin": "ai"
@@ -865,7 +865,7 @@
       "origin": "ai"
     },
     "dataList[id=2110821].levelList[level=4].name": {
-      "pl": "Magiczna Amunicja",
+      "pl": "Zaczarowana Kula",
       "kr_sha256": "d492fcd9372842e8bc6756d99e6fad423624be4b4afa59eebde101b25dcd77f0",
       "en_sha256": "b92fae600ceaf3cccaeb5e4e8db25dbed443f2ebf14684e4195cab3b23822ad0",
       "origin": "ai"
@@ -913,7 +913,7 @@
       "origin": "ai"
     },
     "dataList[id=2110911].levelList[level=1].name": {
-      "pl": "Ja Graję Nożyczki. A Ty?",
+      "pl": "Ja pokażę nożyce, a ty?",
       "kr_sha256": "8701c9ba41bc14b5b3c96827d95da940bd231386314a9479cd27aa46bd010cd7",
       "en_sha256": "5720c328ea58799cae76ef1f70a8b93bc9c71b18baf403ece9f86f08abdbf81c",
       "origin": "ai"
@@ -967,7 +967,7 @@
       "origin": "ai"
     },
     "dataList[id=2110911].levelList[level=3].name": {
-      "pl": "Ja Graję Nożyczki. A Ty?",
+      "pl": "Ja pokażę nożyce, a ty?",
       "kr_sha256": "8701c9ba41bc14b5b3c96827d95da940bd231386314a9479cd27aa46bd010cd7",
       "en_sha256": "5720c328ea58799cae76ef1f70a8b93bc9c71b18baf403ece9f86f08abdbf81c",
       "origin": "ai"
@@ -1021,7 +1021,7 @@
       "origin": "ai"
     },
     "dataList[id=2110911].levelList[level=4].name": {
-      "pl": "Ja Graję Nożyczki. A Ty?",
+      "pl": "Ja pokażę nożyce, a ty?",
       "kr_sha256": "8701c9ba41bc14b5b3c96827d95da940bd231386314a9479cd27aa46bd010cd7",
       "en_sha256": "5720c328ea58799cae76ef1f70a8b93bc9c71b18baf403ece9f86f08abdbf81c",
       "origin": "ai"
@@ -1069,7 +1069,7 @@
       "origin": "ai"
     },
     "dataList[id=2110921].levelList[level=1].name": {
-      "pl": "Ja Graję Nożyczki. A Ty?",
+      "pl": "Ja pokażę nożyce, a ty?",
       "kr_sha256": "8701c9ba41bc14b5b3c96827d95da940bd231386314a9479cd27aa46bd010cd7",
       "en_sha256": "5720c328ea58799cae76ef1f70a8b93bc9c71b18baf403ece9f86f08abdbf81c",
       "origin": "ai"
@@ -1123,7 +1123,7 @@
       "origin": "ai"
     },
     "dataList[id=2110921].levelList[level=3].name": {
-      "pl": "Ja Graję Nożyczki. A Ty?",
+      "pl": "Ja pokażę nożyce, a ty?",
       "kr_sha256": "8701c9ba41bc14b5b3c96827d95da940bd231386314a9479cd27aa46bd010cd7",
       "en_sha256": "5720c328ea58799cae76ef1f70a8b93bc9c71b18baf403ece9f86f08abdbf81c",
       "origin": "ai"
@@ -1177,7 +1177,7 @@
       "origin": "ai"
     },
     "dataList[id=2110921].levelList[level=4].name": {
-      "pl": "Ja Graję Nożyczki. A Ty?",
+      "pl": "Ja pokażę nożyce, a ty?",
       "kr_sha256": "8701c9ba41bc14b5b3c96827d95da940bd231386314a9479cd27aa46bd010cd7",
       "en_sha256": "5720c328ea58799cae76ef1f70a8b93bc9c71b18baf403ece9f86f08abdbf81c",
       "origin": "ai"

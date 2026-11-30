@@ -37,7 +37,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_ally_specialdebuff_3_1].dlg": {
-      "pl": "„...Torby na chorobę macie pod siedzeniami. Nie urzywać na Mephiego.",
+      "pl": "„...Torby na chorobę macie pod siedzeniami. Nie urzywać na Mefiego.",
       "kr_sha256": "a9b2fb44a1d609251437a694e70e849ad51d674a853f39cbdca4206e8603577c",
       "en_sha256": "09a04f4a75017f653fb880e0e004ed40a21ef4938203fffbebfeec1772558e18",
       "origin": "ai"
@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_cheer_3_2].dlg": {
-      "pl": "„Spóźnicie się — odjadę z Mephim.",
+      "pl": "„Spóźnicie się — odjadę z Mefim.",
       "kr_sha256": "d0aba4cd3ad47bca9ce7daff836f3f0a58ddc5f44f3f4dc4fb1f332f5b1a7abe",
       "en_sha256": "a475d39b5ea70c7467cf331bf8d8b3058e7dc24f5a5bdc7292c4b8d57bc0920c",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_specialbuff_3_1].dlg": {
-      "pl": "„Tamci łotrzykowie wyglądają, jakby miały dobry humor. Charonowi przykro.",
+      "pl": "„Tamci łotrzykowie wyglądają, jakby miały dobry humor. Charon przykro.",
       "kr_sha256": "6c047dda423ac9aa89aaa71a4d8d26a6f81c16238b7bc0510ff3cdda5d495e3c",
       "en_sha256": "c5fda35ed458325ffd6c8224235ae6c3f063bd088cfcf44befacbfefeffd2432",
       "origin": "ai"
@@ -127,7 +127,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_killenemy_3_1].dlg": {
-      "pl": "„Mephi była głodniutka. Ładna robota, co?",
+      "pl": "„Mefi był głodniutki. Ładna robota, co?",
       "kr_sha256": "54b0bf65e4b62ba39a081135ad6bf5c75d5bef6b11b8f47169c4b920c3d0a8f3",
       "en_sha256": "12438d4d21ad30354d6f1ce6c10ab036b73d47fe6d38ce40d170472074f1dd45",
       "origin": "ai"
@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_specialcheer_3_2].dlg": {
-      "pl": "„Czemu stali się przysmakami Mephiego? Charonowi smutno.",
+      "pl": "„Czemu stali się przysmakami Mefiego? Charon smutno.",
       "kr_sha256": "39e6fdc7d4bd780a7e86ce5b7d6e216f427d9da5d4d9e37f761cf7b76e0f7f9b",
       "en_sha256": "0a82440aa82e570a083dc8dad9f624fc2dddd5268a00d8b2a5abba45730322a4",
       "origin": "ai"

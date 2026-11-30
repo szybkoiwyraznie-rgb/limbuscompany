@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=DisengageCombat].desc": {
-      "pl": "- Na koniec tury wychodzi z Oszołomienia i opuszcza walkę (poza wymuszonym Oszołomieniem; nie liczy się jako śmierć)",
+      "pl": "- Na koniec tury wychodzi z Przełamania i opuszcza walkę (poza wymuszonym Przełamaniem; nie liczy się jako śmierć)",
       "kr_sha256": "418300eb86519eaf84e151815c4810cbde19961b471ad265fc9b2f3a583cdaf0",
       "en_sha256": "69362f815ecb105d72340cba648b1525cec5ec676be31edf951ccd6617782db8",
       "origin": "ai"
@@ -373,7 +373,7 @@
       "origin": "ai"
     },
     "dataList[id=Honglu_Xi].desc": {
-      "pl": "- Moc Starcia Hong Lu +1\n- Jeżeli w tej walce żyje co najmniej 1 inny sojusznik, gdy Hong Lu otrzyma obrażenia obniżające HP do 1, nie ginie i leczy 50% Maks. HP\n- Raz na fazę nie przechodzi w stan Jadeitu. W Starciu z Umiejętnościami zamieniającymi w Jadeit Moc Starcia +5; jeżeli wygra to Starcie, nie przechodzi w stan Jadeitu, wychodzi z Oszołomienia, obniża Poczytalność Jia Mu o 10 i nakłada na Jia Mu 2 Wrażliwości\nPo wygranym Starciu z Jia Mu zyskuje 1 losowy Zasób E.G.O z każdego z 3 Grzechów o najmniejszej liczbie zasobów",
+      "pl": "- Moc Starcia Hong Lu +1\n- Jeżeli w tej walce żyje co najmniej 1 inny sojusznik, gdy Hong Lu otrzyma obrażenia obniżające HP do 1, nie ginie i leczy 50% Maks. HP\n- Raz na fazę nie przechodzi w stan Jadeitu. W Starciu z Umiejętnościami zamieniającymi w Jadeit Moc Starcia +5; jeżeli wygra to Starcie, nie przechodzi w stan Jadeitu, wychodzi z Przełamania, obniża Poczytalność Jia Mu o 10 i nakłada na Jia Mu 2 Wrażliwości\nPo wygranym Starciu z Jia Mu zyskuje 1 losowy Zasób E.G.O z każdego z 3 Grzechów o najmniejszej liczbie zasobów",
       "kr_sha256": "c1eb760cdb409f42660d404dc7badacb175c20b646fb566d3d7b7eb3602076bd",
       "en_sha256": "99c10d2033daf0dc4193c851f1d94cacff377ecc9812003e4d13cd3ecfa8ee13",
       "origin": "ai"
@@ -397,7 +397,7 @@
       "origin": "ai"
     },
     "dataList[id=ImperfectEternalLife].desc": {
-      "pl": "- Jest absorbowany przy trafieniu określonymi Umiejętnościami Jia Mu\n- Jeżeli ten efekt nałożono na Jia Mu, zyskuje 1 Wrażliwości za każdy stos; przy 5 stosach przechodzi w stan Oszołomienia",
+      "pl": "- Jest absorbowany przy trafieniu określonymi Umiejętnościami Jia Mu\n- Jeżeli ten efekt nałożono na Jia Mu, zyskuje 1 Wrażliwości za każdy stos; przy 5 stosach przechodzi w stan Przełamania",
       "kr_sha256": "32bf0e41fa8c7671450dc5dec81f0aa50549e5418ee418d01d65f322e70b377a",
       "en_sha256": "cf49af2a4e19d0c9a682f3b601c0b8a344e80f0d819913be847a56befac2756e",
       "origin": "ai"
@@ -613,7 +613,7 @@
       "origin": "ai"
     },
     "dataList[id=VibrationIgnition].desc": {
-      "pl": "- Przy Wyładowaniu Wstrząsu otrzymuje obrażenia Gniewu równe (suma Siły Wstrząsu i Siły Podpalenia / 2) i traci 1 Licznika Podpalenia\n- Przy trafieniu Umiejętnościami wywołującymi Wyładowanie Wstrząsu podnosi Próg Oszołomienia o Siłę tego efektu\n- Po zakończeniu tury traci 1 Licznika\n(Działa tak samo jak zwykły Wstrząs wobec efektów zwiększających lub zmniejszających Siłę i Licznik Wstrząsu)",
+      "pl": "- Przy Wyładowaniu Wstrząsu otrzymuje obrażenia Gniewu równe (suma Siły Wstrząsu i Siły Podpalenia / 2) i traci 1 Licznika Podpalenia\n- Przy trafieniu Umiejętnościami wywołującymi Wyładowanie Wstrząsu podnosi Próg Przełamania o Siłę tego efektu\n- Po zakończeniu tury traci 1 Licznika\n(Działa tak samo jak zwykły Wstrząs wobec efektów zwiększających lub zmniejszających Siłę i Licznik Wstrząsu)",
       "kr_sha256": "32b617923c9d0101055234ba19217aa8792c438a43fd6610e5a2e64d3ee6a01e",
       "en_sha256": "9493deafe8638811e4f8c9eedda72a3ac9b803dda580f330eda0e14aa4dc5668",
       "origin": "ai"

@@ -2,7 +2,7 @@
 
 > **Uwaga dla czytelnika:** teksty w wersji polskiej; sceny Historii Tożsamości z `StoryData/` (Teatr Opowieści), kolejność wg numeru Identity. Historie bez przekładu pozostają w oryginale (angielskim).
 
-## Południowa Sekcja 6 Stowarzyszenia Seven: historia Yi Sanga — Południowe Stowarzyszenie Seven Sekcja 6
+## Południowa Sekcja 6 Stowarzyszenia Seven: historia Yi Sanga
 
 **Yi Sang** (*Seven Section 6*): Twój styl walki, jak mniemam, wywodzi się od Zwei.
 **Preoccupied Coworker** (*Seven Section 6*): …Ach, tak! W walce z panem Yi Sangiem zawsze przegrywam… więc tym razem stawiam na obronę.
@@ -24,7 +24,7 @@ Sprawiał wrażenie chłodnego i oschłego, ale kiedy trzeba było, nie skąpił
 **Yi Sang:** …Zacna ta kawa.
 Choć on sam, rzecz jasna, wcale się nad tym nie zastanawiał.
 
-## Salsu Rodu Ostrza: historia Yi Sanga — Ród Ostrza Salsu
+## Salsu Rodu Ostrza: historia Yi Sanga
 
 **Yi Sang** (*Blade Lineage Salsu*): Chciałbym ledwie popatrzeć przez okno, lecz tu blask księżyca rozmywa się na papierze i nie sięga serca.
 Dziecko, wciąż z niezadowoleniem mrużąc oczy na okno z papieru, zdawało się nie zwracać na rozmówczynię najmniejszej uwagi.
@@ -49,7 +49,7 @@ Jak gdyby nigdy nic, dziecko przytknęło usta do czarki.
 Mina po drugiej stronie stołu mówiła bardzo wiele, ale tłumaczenie jej byłoby chyba nie na miejscu.
 Prawda?
 
-## Rozkwitłe E.G.O::Krzew Korzenny: historia Yi Sanga — Rozkwitłe E.G.O:: Spicebush
+## Rozkwitłe E.G.O::Krzew Korzenny: historia Yi Sanga — Rozkwitłe E.G.O:: Kamelia
 
 **Yi Sang** (*Technology Liberation Alliance*): So... Is this the trespasser?
 The child's voice was rather dry.
@@ -101,7 +101,7 @@ Then he gave his reply with a snicker.
 The child's mind was clear and steadfast.
 It seemed that no one could dare snap it.
 
-## Fikser Biura Trzonowca: historia Yi Sanga — Biuro Trzonowca Fixer
+## Fikser Biura Trzonowca: historia Yi Sanga — Fikser Biura Trzonowiec
 
 **Yi Sang** (*Molar Office*): You intend to leave the Office... again?
 **Outis** (*Molar Office*): "Again"...? I don't appreciate your tone. This business outing is strictly for professional purposes only. Do you understand?
@@ -134,7 +134,7 @@ The child looked away from work for a moment, got up, and opened the windows.
 Sighing, he hoped that the pitter—patter of the rain could wash away the heavy doubts cast upon his heart.
 But there was something ominous about this contract that rubbed him the wrong way.
 
-## Agent porządkowy 3. poziomu W Corp.: historia Yi Sanga — W Corp. L3 Agent Oczyszczania
+## Agent porządkowy 3. poziomu W Corp.: historia Yi Sanga
 
 The iron horse rumbles onward. The air is heavy inside the locomotive.
 Voiceless ones ride the iron horse. Have we lost our tongues? Nay, we are but lonesome souls. Companionship is a comfort seldom sought, scarcely expected here, whether that be with the ones adjacent to or with ones opposite of.
@@ -165,7 +165,7 @@ For half of today I am charged with educating our new fellow employees. It will 
 An insignificant consolation, yet relief is relief. I leave the iron horse behind and make my way to the trains.
 A wry and worthless grin passes my face, knowing there is no place for a self on this path I walk.
 
-## Pierwszy oficer Pequoda: historia Yi Sanga — Pequod Pierwszy Oficer
+## Pierwszy oficer Pequoda: historia Yi Sanga
 
 **Yi Sang** (*The Pequod*): See! Is this approach not much more convenient?
 **Sailors** (*The Pequod*): Oh, ooh...
@@ -203,7 +203,7 @@ He had naught but a single wish left.
 And the most he could do to speed the voyage on even a little bit... was to obey the Captain of the Pequod without question.
 To obey Captain Ishmael.
 
-## Południowa Sekcja 4 Stowarzyszenia Dieci: historia Yi Sanga — Południowe Stowarzyszenie Dieci Sekcja 4
+## Południowa Sekcja 4 Stowarzyszenia Dieci: historia Yi Sanga
 
 It is paramount in the mastery of the fist that I remain fully aware of the structure of the human anatomy.
 Sparring, basic cardiovascular fitness training, striking at punching bags... The ways of improving one's body are truly numerous. However...
@@ -231,7 +231,7 @@ Thus completed is the mastery of the fist.
 The mastery of an art that, instead of the polymorphous fickleness of the Keys that unnecessarily destroys the outer layer, strikes at the core of the structure.
 Indubitably, that is why I, a structure myself, have selected these fists as my passion.
 
-## Student Pointylizmu Serdecznego: historia Yi Sanga — Pointilliści Serdecznego Student
+## Student Pointylizmu Serdecznego: historia Yi Sanga — Student pointylizmu Serdecznego Palca
 
 The nature of art is what shatters like diffuse reflection of radiance upon the irregular surfaces of fragmented mirror shards.
 It is labyrinthine, unpredictable, completely devoid of any plainly coherent pattern... and unfathomably beautiful.
@@ -274,7 +274,7 @@ How could I give them anything else but a review most glowing?
 Thus I rate this artwork...
 A+.
 
-## P10110 — Lobotomy E.G.O:: Uroczysty Lament
+## P10110 — Lobotomy E.G.O:: Uroczysta Żałoba
 
 **Yi Sang** (*Safety Team Agent*): Nay, I have rested well enough. Oft I am summoned for work, yet I despise it not; thus there is no need for you to worry.
 An invisible bell resounds two pleasant, high-pitched rings.
@@ -431,7 +431,7 @@ The hammer was swung, and the Abnormality shrouded within leapt out of his skin 
 The child continues to swing the hammer, again, and again.
 To complete this tragic Abnormality suppression, so commonplace in all companies that deal with Abnormalities.
 
-## P10112 — Południowe Stowarzyszenie Liu Sekcja 3
+## P10112 — Południowa Sekcja 3 Stowarzyszenia Liu
 
 Hm...
 A stroll in the City streets is a rare affair indeed.
@@ -467,7 +467,7 @@ Though the martial forms, traditions, and the disparity between Sections may dif
 And, in that process...
 ... I will learn how one might grow closer to the fellows of my Section, those who have pushed me to live this day.
 
-## P10113 — E.G.O Korp. N:: Mroczny Pocisk
+## P10113 — N Corp. E.G.O:: Złowieszcza Kula
 
 Breaths of loathing, gestures shrinking, eyes avoidant, yet lips loose and leaking shrouded slights...
 All but sights and sensations too familiar to irk my heart.
@@ -524,7 +524,7 @@ Those with memories of love shall be gone from here.
 And so too...
 ... shall I.
 
-## P10114 — Adept Watahy Heishou - Gałąź Wu
+## P10114 — Wataha Heishou - Przodownik Gałęzi Wu
 
 Are you at peace?
 I ask in this aimless letter without a recipient, for you've sailed off on a journey to where my words may never reach.
@@ -616,7 +616,7 @@ Yet, you needn't be impatient.
 My gait is swifter than any in Hongyuan...
 ... so I don't suppose it will be long ere I embark on a journey to find you.
 
-## P10115 — Dom Pajęczyn: Ojciec Wskazującego
+## P10115 — Dom Pająków: Piastun ze Wskaziciela
 
 **@!($&$2w!** (*???*): ... Biosignal identified. Begin recording.
 …….
@@ -753,7 +753,7 @@ My gait is swifter than any in Hongyuan...
 **@!($&$2w!:** !($!CHV(@!#^$&%H2!!
 **@!($&$2w!:** ... Upload complete.
 
-## P10116 — LCE E.G.O:: Rozpruwacz Wymiarów
+## P10116 — LCE E.G.O:: Rozdzieracz Wymiarów
 
 Strictly construed, I could not rightly be described as a person of sociable disposition.
 Nay... Even should such a strict observation be dispensed with, many would naturally arrive at that judgment, for I myself have long thought the same.

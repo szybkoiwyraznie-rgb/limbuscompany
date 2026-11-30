@@ -7,13 +7,13 @@
       "origin": "ai"
     },
     "dataList[id=BlackCloudBladeEnemy].name": {
-      "pl": "Ostrze Czarnej Chmury",
+      "pl": "Kokuuntō",
       "kr_sha256": "84160b15fea33de16a223dd7718e4e4519dc6f45f1b4d2d55893d6502d3af9ad",
       "en_sha256": "73d0f8c98753701fd9a5a9a0bee5c8ee6a5f58c657426d70b7bb32e23d8b9959",
       "origin": "ai"
     },
     "dataList[id=ElectricPolePower].desc": {
-      "pl": "- Maks. stosów: 10\n- Przy trafieniu Wyładowaniem Wstrząsu traci 5 stosów (raz na Umiejętność)\n- Przy trafieniu Umiejętnościami Lenistwa traci 1 stos (raz na Umiejętność)\n- Otrzymuje -100% obrażeń od Umiejętności poza Lenistwem\n- Nie może zostać oszołomiony",
+      "pl": "- Maks. stosów: 10\n- Przy trafieniu Wyładowaniem Wstrząsu traci 5 stosów (raz na Umiejętność)\n- Przy trafieniu Umiejętnościami Lenistwa traci 1 stos (raz na Umiejętność)\n- Otrzymuje -100% obrażeń od Umiejętności poza Lenistwem\n- Nie może zostać przełamany",
       "kr_sha256": "afe1e22a2a12d794daf1a4d264bfe57bc08b77629aeae40c78ab8521c49d851a",
       "en_sha256": "16a1c5fca3fb1a3971a8a6e17e3e255d5babdfe10c5bbad8e7fca3556b965d0b",
       "origin": "ai"

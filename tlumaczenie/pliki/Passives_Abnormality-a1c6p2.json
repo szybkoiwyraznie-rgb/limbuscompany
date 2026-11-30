@@ -1,25 +1,25 @@
 {
   "entries": {
     "dataList[id=815901].desc": {
-      "pl": "o ile ta jednostka nie jest w Oszołamieniu i nie ma zniszczonej Części, przy trafieniu Umiejętnością ataku obniża swój Próg Oszołomienia o 5",
+      "pl": "o ile ta jednostka nie jest w Przełamaniu i nie ma zniszczonej Części, przy trafieniu Umiejętnością ataku obniża swój Próg Przełamania o 5",
       "kr_sha256": "211d7995aee63588bb971a8380f9ccb96b154293f3b7c1b3feb0806e0d01e8c9",
       "en_sha256": "2111df7b4c4b13eadbdec294df1d73d7e91bb5848960d4ad3b6b023c6e106d6e",
       "origin": "ai"
     },
     "dataList[id=815901].name": {
-      "pl": "Sin Resistance",
+      "pl": "Odporność na grzechy",
       "kr_sha256": "e0225fd2b37545f663453ee8119035b6aeb1af9f54f92436869731c9f2b2d3b4",
       "en_sha256": "c01eb1c5614f56584aa23d3c868e3685afaf86bf18c1fae202c5477c0424ef9e",
       "origin": "ai"
     },
     "dataList[id=816001].desc": {
-      "pl": "o ile ta jednostka nie jest w Oszołamieniu i nie ma zniszczonej Części, otrzymuje o 50% mniej obrażeń [Burst]",
+      "pl": "o ile ta jednostka nie jest w Przełamaniu i nie ma zniszczonej Części, otrzymuje o 50% mniej obrażeń [Burst]",
       "kr_sha256": "656927f521a937cd57c9edbb816c88d9bb271eac2ca8299e70c1c542be20630b",
       "en_sha256": "7e788cd2ccb2c7400d31a13d84e6f34fdf5eb6365295871f0f09462197b91310",
       "origin": "ai"
     },
     "dataList[id=816001].name": {
-      "pl": "Sin Resistance",
+      "pl": "Odporność na grzechy",
       "kr_sha256": "e0225fd2b37545f663453ee8119035b6aeb1af9f54f92436869731c9f2b2d3b4",
       "en_sha256": "c01eb1c5614f56584aa23d3c868e3685afaf86bf18c1fae202c5477c0424ef9e",
       "origin": "ai"
@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=816405].desc": {
-      "pl": "jeżeli jednostka nie trafiła Heathcliffa do końca Umiejętności, traci 1 Explosive Emotion\njeżeli na koniec tury jest w Oszołamieniu, traci 3 Explosive Emotion\nnie traci więcej niż 3 Explosive Emotion na turę; jeżeli na koniec tury wartość wynosi 1, efekt zostaje odebrany",
+      "pl": "jeżeli jednostka nie trafiła Heathcliffa do końca Umiejętności, traci 1 Explosive Emotion\njeżeli na koniec tury jest w Przełamaniu, traci 3 Explosive Emotion\nnie traci więcej niż 3 Explosive Emotion na turę; jeżeli na koniec tury wartość wynosi 1, efekt zostaje odebrany",
       "kr_sha256": "824a170238588d212ec2966d85a762be89cb27816deea038dc995ee1d8acc145",
       "en_sha256": "3d21abc036c0f596c79f2e6a6e767512191e72c3fb33bff29995961a984f2cb7",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=816407].desc": {
-      "pl": "jeżeli jednostka nie trafiła przeciwnika do końca Umiejętności, traci 1 Explosive Emotion\njeżeli na koniec tury jest w Oszołamieniu, traci 3 Explosive Emotion\nnie traci więcej niż 3 Explosive Emotion na turę; jeżeli na koniec tury wartość wynosi 1, efekt zostaje odebrany",
+      "pl": "jeżeli jednostka nie trafiła przeciwnika do końca Umiejętności, traci 1 Explosive Emotion\njeżeli na koniec tury jest w Przełamaniu, traci 3 Explosive Emotion\nnie traci więcej niż 3 Explosive Emotion na turę; jeżeli na koniec tury wartość wynosi 1, efekt zostaje odebrany",
       "kr_sha256": "9fa9e9489976f2eb533c098968b2ad55d1bc49c6d9935da3ae40a4acd3022958",
       "en_sha256": "0a46d2faafa07a9b4d8ef338c44b7edf98c1a63910bb34a59c40ff4ea8de8271",
       "origin": "ai"
@@ -127,7 +127,7 @@
       "origin": "ai"
     },
     "dataList[id=816502].desc": {
-      "pl": "po pierwszym dojściu do siebie z Oszołamienia, po wygranej w Starciu zadaje przy trafieniu dodatkowe obrażenia Gniewu równe 10% zadanych obrażeń.",
+      "pl": "po pierwszym dojściu do siebie z Przełamania, po wygranej w Starciu zadaje przy trafieniu dodatkowe obrażenia Gniewu równe 10% zadanych obrażeń.",
       "kr_sha256": "7769368060613e16c703db039af047e5154006f3b2d72bcf960775d2299e8ff6",
       "en_sha256": "919056cada2952e7dac3246c5daae28007e65cabb28ec9d0187fa510e0e2a081",
       "origin": "ai"

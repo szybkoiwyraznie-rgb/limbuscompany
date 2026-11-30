@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=955110].levelList[level=1].desc": {
-      "pl": "[WideAreaRampage]\n<color=#ff6000><mark=#ff000040><b><u>ta Umiejętność nie aktywuje Umiejętności obronnych celu</u></b></mark></color>\nmoże przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- zyskuje 3 [Breath] i zwiększa Licznik [Breath] o 3\n- Moc Starcia +5 (<color=#ff6000><mark=#ff000040><b><u>maleje o 1 za każde 8 [KarmaOfIndexRien] na tej jednostce, do minimum 0</u></b></mark></color>)\n[WhenUse] przy Poczytalności 0 lub wyższej, tworzy 1 Mang\n- zadaje +20% obrażeń; Moc Końcowa +3\n[WinDuel]\n- zyskuje 3 [Breath] i zwiększa Licznik [Breath] o 3\n- po zakończeniu ataku nakłada na wszystkie trafione cele, w następnej turze, 3 [Laceration], 1 [Binding] i 1 [Vulnerable]\n[DefeatDuel]\n- zyskuje 4 [AttackDmgDown] i 9 [Paralysis]\n- obrażenia z tej Umiejętności nie Oszołamiają celu; przy trafieniu nie aktywuje [Sinking] na celu\n[EndSkill] jeżeli ta Umiejętność utworzyła Mang, traci 20 Poczytalności\n[EndSkill] kończy tę turę",
+      "pl": "[WideAreaRampage]\n<color=#ff6000><mark=#ff000040><b><u>ta Umiejętność nie aktywuje Umiejętności obronnych celu</u></b></mark></color>\nmoże przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- zyskuje 3 [Breath] i zwiększa Licznik [Breath] o 3\n- Moc Starcia +5 (<color=#ff6000><mark=#ff000040><b><u>maleje o 1 za każde 8 [KarmaOfIndexRien] na tej jednostce, do minimum 0</u></b></mark></color>)\n[WhenUse] przy Poczytalności 0 lub wyższej, tworzy 1 Mang\n- zadaje +20% obrażeń; Moc Końcowa +3\n[WinDuel]\n- zyskuje 3 [Breath] i zwiększa Licznik [Breath] o 3\n- po zakończeniu ataku nakłada na wszystkie trafione cele, w następnej turze, 3 [Laceration], 1 [Binding] i 1 [Vulnerable]\n[DefeatDuel]\n- zyskuje 4 [AttackDmgDown] i 9 [Paralysis]\n- obrażenia z tej Umiejętności nie Przełamują celu; przy trafieniu nie aktywuje [Sinking] na celu\n[EndSkill] jeżeli ta Umiejętność utworzyła Mang, traci 20 Poczytalności\n[EndSkill] kończy tę turę",
       "kr_sha256": "c9e07b2b8790fc57e97936d865a59a068fc43f153a048747adb20c53d29a1358",
       "en_sha256": "bf6e555336f92f9859021a39bd376935145345c047669fab0a7504b0375e51fe",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=955207].levelList[level=1].desc": {
-      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\njeżeli ta jednostka ma [BlackNightmare]:\n- wszystkie monety zmieniają się w [SuperCoin]y\n- <color=#ff6000><mark=#ff000040><b><u>gdy toczy Starcie z Umiejętnością inną niż Uderzenie</u></b></mark></color>, Moc Monet +2 i zadaje +50% obrażeń\n- przy przegranej Starcia z Umiejętnością Uderzenia:\n  - Moc Monet -2 i zadaje -50% obrażeń\n  - obrażenia z tej Umiejętności nie Oszołamiają celu; przy trafieniu nie aktywuje [Sinking] na celu\n\nbroń Uderzenia pojawia się częściej\n- przy 75+ [KarmaOfIndexRien_2Phase], broń Uderzenia pojawia się rzadziej\n- przy 150+ [KarmaOfIndexRien_2Phase], broń Uderzenia pojawia się jeszcze rzadziej\nefekty zależą od typu ataku używanej broni\n- broń Uderzenia zadaje +60% obrażeń\n- broń innego typu zadaje -30% obrażeń\n[WhenUse] zyskuje 3 [Breath] i zwiększa Licznik [Breath] o 2\n[WinDuel] podnosi Próg Oszołomienia celu o 25\n- przy 150+ [KarmaOfIndexRien_2Phase], ten efekt nie aktywuje się",
+      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\njeżeli ta jednostka ma [BlackNightmare]:\n- wszystkie monety zmieniają się w [SuperCoin]y\n- <color=#ff6000><mark=#ff000040><b><u>gdy toczy Starcie z Umiejętnością inną niż Uderzenie</u></b></mark></color>, Moc Monet +2 i zadaje +50% obrażeń\n- przy przegranej Starcia z Umiejętnością Uderzenia:\n  - Moc Monet -2 i zadaje -50% obrażeń\n  - obrażenia z tej Umiejętności nie Przełamują celu; przy trafieniu nie aktywuje [Sinking] na celu\n\nbroń Uderzenia pojawia się częściej\n- przy 75+ [KarmaOfIndexRien_2Phase], broń Uderzenia pojawia się rzadziej\n- przy 150+ [KarmaOfIndexRien_2Phase], broń Uderzenia pojawia się jeszcze rzadziej\nefekty zależą od typu ataku używanej broni\n- broń Uderzenia zadaje +60% obrażeń\n- broń innego typu zadaje -30% obrażeń\n[WhenUse] zyskuje 3 [Breath] i zwiększa Licznik [Breath] o 2\n[WinDuel] podnosi Próg Przełamania celu o 25\n- przy 150+ [KarmaOfIndexRien_2Phase], ten efekt nie aktywuje się",
       "kr_sha256": "7b4eaa7db782eab96bb644ab2315c8647e4fa6cf915f2b0f2baac669f394477f",
       "en_sha256": "c13492de7c2bf0912bcb2eb6d074930ea30ba238243c728cdb28ac9751da0976",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=955208].levelList[level=1].desc": {
-      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\njeżeli ta jednostka ma [BlackNightmare]:\n- wszystkie monety zmieniają się w [SuperCoin]y\n- <color=#ff6000><mark=#ff000040><b><u>gdy toczy Starcie z Umiejętnością inną niż Przebicie</u></b></mark></color>, Moc Monet +2 i zadaje +50% obrażeń\n- przy przegranej Starcia z Umiejętnością Przebicia:\n  - Moc Monet -2 i zadaje -50% obrażeń\n  - obrażenia z tej Umiejętności nie Oszołamiają celu; przy trafieniu nie aktywuje [Sinking] na celu\n\nbroń Przebicia pojawia się częściej\n- przy 75+ [KarmaOfIndexRien_2Phase], broń Przebicia pojawia się rzadziej\n- przy 150+ [KarmaOfIndexRien_2Phase], broń Przebicia pojawia się jeszcze rzadziej\nefekty zależą od typu ataku używanej broni\n- broń Przebicia zadaje +60% obrażeń\n- broń innego typu zadaje -30% obrażeń\n[WhenUse] zyskuje 3 [Breath] i zwiększa Licznik [Breath] o 2\n[WinDuel] zyskuje 2 [AttackDmgUp] w następnej turze\n- przy 150+ [KarmaOfIndexRien_2Phase], ten efekt nie aktywuje się",
+      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\njeżeli ta jednostka ma [BlackNightmare]:\n- wszystkie monety zmieniają się w [SuperCoin]y\n- <color=#ff6000><mark=#ff000040><b><u>gdy toczy Starcie z Umiejętnością inną niż Przebicie</u></b></mark></color>, Moc Monet +2 i zadaje +50% obrażeń\n- przy przegranej Starcia z Umiejętnością Przebicia:\n  - Moc Monet -2 i zadaje -50% obrażeń\n  - obrażenia z tej Umiejętności nie Przełamują celu; przy trafieniu nie aktywuje [Sinking] na celu\n\nbroń Przebicia pojawia się częściej\n- przy 75+ [KarmaOfIndexRien_2Phase], broń Przebicia pojawia się rzadziej\n- przy 150+ [KarmaOfIndexRien_2Phase], broń Przebicia pojawia się jeszcze rzadziej\nefekty zależą od typu ataku używanej broni\n- broń Przebicia zadaje +60% obrażeń\n- broń innego typu zadaje -30% obrażeń\n[WhenUse] zyskuje 3 [Breath] i zwiększa Licznik [Breath] o 2\n[WinDuel] zyskuje 2 [AttackDmgUp] w następnej turze\n- przy 150+ [KarmaOfIndexRien_2Phase], ten efekt nie aktywuje się",
       "kr_sha256": "c3cb90d7d810d963efe76561914750b560cebdbde983f9dc0732e63ca4312978",
       "en_sha256": "097f7ce11ebfd57cd933bf87a4ef8c9d0788108f341299a7d66bc5dc22cce433",
       "origin": "ai"
@@ -193,7 +193,7 @@
       "origin": "ai"
     },
     "dataList[id=955209].levelList[level=1].desc": {
-      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\njeżeli ta jednostka ma [BlackNightmare]:\n- wszystkie monety zmieniają się w [SuperCoin]y\n- <color=#ff6000><mark=#ff000040><b><u>gdy toczy Starcie z Umiejętnością inną niż Ścięcie</u></b></mark></color>, Moc Monet +2 i zadaje +50% obrażeń\n- przy przegranej Starcia z Umiejętnością Ścięcia:\n  - Moc Monet -2 i zadaje -50% obrażeń\n  - obrażenia z tej Umiejętności nie Oszołamiają celu; przy trafieniu nie aktywuje [Sinking] na celu\n\nbroń Ścięcia pojawia się częściej\n- przy 75+ [KarmaOfIndexRien_2Phase], broń Ścięcia pojawia się rzadziej\n- przy 150+ [KarmaOfIndexRien_2Phase], broń Ścięcia pojawia się jeszcze rzadziej\nefekty zależą od typu ataku używanej broni\n- broń Ścięcia zadaje +60% obrażeń\n- broń innego typu zadaje -30% obrażeń\n[WhenUse] zyskuje 3 [Breath] i zwiększa Licznik [Breath] o 2\n[WinDuel] Moc Końcowa +3\n- przy 150+ [KarmaOfIndexRien_2Phase], ten efekt nie aktywuje się",
+      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\njeżeli ta jednostka ma [BlackNightmare]:\n- wszystkie monety zmieniają się w [SuperCoin]y\n- <color=#ff6000><mark=#ff000040><b><u>gdy toczy Starcie z Umiejętnością inną niż Ścięcie</u></b></mark></color>, Moc Monet +2 i zadaje +50% obrażeń\n- przy przegranej Starcia z Umiejętnością Ścięcia:\n  - Moc Monet -2 i zadaje -50% obrażeń\n  - obrażenia z tej Umiejętności nie Przełamują celu; przy trafieniu nie aktywuje [Sinking] na celu\n\nbroń Ścięcia pojawia się częściej\n- przy 75+ [KarmaOfIndexRien_2Phase], broń Ścięcia pojawia się rzadziej\n- przy 150+ [KarmaOfIndexRien_2Phase], broń Ścięcia pojawia się jeszcze rzadziej\nefekty zależą od typu ataku używanej broni\n- broń Ścięcia zadaje +60% obrażeń\n- broń innego typu zadaje -30% obrażeń\n[WhenUse] zyskuje 3 [Breath] i zwiększa Licznik [Breath] o 2\n[WinDuel] Moc Końcowa +3\n- przy 150+ [KarmaOfIndexRien_2Phase], ten efekt nie aktywuje się",
       "kr_sha256": "a4d530be7e505495b70b501ed74bb18e4c5dbfab73dd3df4fff6b64934c4ebb8",
       "en_sha256": "e9c5eb9b60f6b8b026e1e9b66b7dba2fbc0ccca5e23a8d68e671fff965e8e0a5",
       "origin": "ai"
@@ -229,7 +229,7 @@
       "origin": "ai"
     },
     "dataList[id=955210].levelList[level=1].desc": {
-      "pl": "[WideAreaRampage]\n<color=#ff6000><mark=#ff000040><b><u>ta Umiejętność nie aktywuje Umiejętności obronnych celu</u></b></mark></color>\nmoże przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- zyskuje 6 [Breath] i zwiększa Licznik [Breath] o 6\n- Moc Starcia +10 (<color=#ff6000><mark=#ff000040><b><u>maleje o 1 za każde 8 [KarmaOfIndexRien_2Phase] na tej jednostce</u></b></mark></color>)\n[WhenUse] przy Poczytalności 0 lub wyższej, tworzy 2 Mangi\n- zadaje +40% obrażeń; Moc Końcowa +5\n[WinDuel]\n- po zakończeniu ataku nakłada na wszystkie trafione cele, w następnej turze, 4 [Laceration], 2 [Binding] i 2 [Vulnerable]\n[DefeatDuel]\n- zyskuje 6 [AttackDmgDown] i 9 [Paralysis]\n- obrażenia z tej Umiejętności nie Oszołamiają celu; przy trafieniu nie aktywuje [Sinking] na celu\n[EndSkill] jeżeli ta Umiejętność utworzyła Mang, traci 25 Poczytalności\n[EndSkill] kończy tę turę",
+      "pl": "[WideAreaRampage]\n<color=#ff6000><mark=#ff000040><b><u>ta Umiejętność nie aktywuje Umiejętności obronnych celu</u></b></mark></color>\nmoże przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- zyskuje 6 [Breath] i zwiększa Licznik [Breath] o 6\n- Moc Starcia +10 (<color=#ff6000><mark=#ff000040><b><u>maleje o 1 za każde 8 [KarmaOfIndexRien_2Phase] na tej jednostce</u></b></mark></color>)\n[WhenUse] przy Poczytalności 0 lub wyższej, tworzy 2 Mangi\n- zadaje +40% obrażeń; Moc Końcowa +5\n[WinDuel]\n- po zakończeniu ataku nakłada na wszystkie trafione cele, w następnej turze, 4 [Laceration], 2 [Binding] i 2 [Vulnerable]\n[DefeatDuel]\n- zyskuje 6 [AttackDmgDown] i 9 [Paralysis]\n- obrażenia z tej Umiejętności nie Przełamują celu; przy trafieniu nie aktywuje [Sinking] na celu\n[EndSkill] jeżeli ta Umiejętność utworzyła Mang, traci 25 Poczytalności\n[EndSkill] kończy tę turę",
       "kr_sha256": "58f43f7ba70dbbf2a4fdb6d467d7e1c33e0bd2dd8dbcef93b97789024103d60b",
       "en_sha256": "b742ee258ce5ab10f587a1ce577d86106ba0c0c5ab37e5341d2eb71c01d8d6c4",
       "origin": "ai"
@@ -265,7 +265,7 @@
       "origin": "ai"
     },
     "dataList[id=955211].levelList[level=1].desc": {
-      "pl": "[WideAreaRampage]\n<color=#ff6000><mark=#ff000040><b><u>ta Umiejętność nie aktywuje Umiejętności obronnych celu</u></b></mark></color>\nmoże przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- zyskuje 9 [Breath] i zwiększa Licznik [Breath] o 9\n- Moc Starcia +15 (maleje o 1 za każde 8 [KarmaOfIndexRien_2Phase] na tej jednostce)\n[WhenUse] przy Poczytalności 0 lub wyższej, tworzy 3 Mangi\n- zadaje +60% obrażeń; Moc Końcowa +8\n[WinDuel]\n- po zakończeniu ataku nakłada na wszystkie trafione cele, w następnej turze, 5 [Laceration], 3 [Binding] i 3 [Vulnerable]\n[DefeatDuel]\n- zyskuje 8 [AttackDmgDown] i 9 [Paralysis]\n- obrażenia z tej Umiejętności nie Oszołamiają celu; przy trafieniu nie aktywuje [Sinking] na celu\n[EndSkill] jeżeli ta Umiejętność utworzyła Mang, traci 30 Poczytalności\n[EndSkill] kończy tę turę",
+      "pl": "[WideAreaRampage]\n<color=#ff6000><mark=#ff000040><b><u>ta Umiejętność nie aktywuje Umiejętności obronnych celu</u></b></mark></color>\nmoże przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- zyskuje 9 [Breath] i zwiększa Licznik [Breath] o 9\n- Moc Starcia +15 (maleje o 1 za każde 8 [KarmaOfIndexRien_2Phase] na tej jednostce)\n[WhenUse] przy Poczytalności 0 lub wyższej, tworzy 3 Mangi\n- zadaje +60% obrażeń; Moc Końcowa +8\n[WinDuel]\n- po zakończeniu ataku nakłada na wszystkie trafione cele, w następnej turze, 5 [Laceration], 3 [Binding] i 3 [Vulnerable]\n[DefeatDuel]\n- zyskuje 8 [AttackDmgDown] i 9 [Paralysis]\n- obrażenia z tej Umiejętności nie Przełamują celu; przy trafieniu nie aktywuje [Sinking] na celu\n[EndSkill] jeżeli ta Umiejętność utworzyła Mang, traci 30 Poczytalności\n[EndSkill] kończy tę turę",
       "kr_sha256": "f8c42ae7a007bd47e54e7ec39edc236d5be83b7adc4e5d2a5a49894cf338d71d",
       "en_sha256": "a1af1718a3ae08576c8fe33caf71d6f98c6de4965c78160f933969cdf3128905",
       "origin": "ai"
@@ -289,7 +289,7 @@
       "origin": "ai"
     },
     "dataList[id=955401].levelList[level=1].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack]\n<color=#ff6000><mark=#ff000040><b><u>oszołomia cel i w następnej turze zamienia go w [LivingSpecimenTheRings]</u></b></mark></color>",
+      "pl": "[OnSucceedAttack]\n<color=#ff6000><mark=#ff000040><b><u>przełamuje cel i w następnej turze zamienia go w [LivingSpecimenTheRings]</u></b></mark></color>",
       "kr_sha256": "ad7ebcf1b25792d46e5b2a95f5451121a4666e125b2549a4af7fcc7bcb6d9561",
       "en_sha256": "f97a453d8da56f9ca0d9dcc66166485cc54c60a304826cbd5c3dcb4d1c40f247",
       "origin": "ai"
@@ -373,7 +373,7 @@
       "origin": "ai"
     },
     "dataList[id=955404].levelList[level=1].desc": {
-      "pl": "w turze, w której ta jednostka ma wyposażoną tę Umiejętność, zyskuje 1 [PlusCoinValueDown] i 1 [ResultReduction] <color=#ff6000><mark=#ff000040><b><u>przy trafieniu Umiejętnością ataku</u></b></mark></color> (1 raz na Umiejętność; maks. 3 razy na turę)\nnie przechodzi w Oszołamienie przed użyciem tej Umiejętności\nza każdego celu zabitego tą Umiejętnością przywraca 15 Poczytalności\n[StartBattle] zyskuje 4 [Protection]\n[WhenUse] zadaje +3% obrażeń za każde 6 ([Laceration] na głównym celu + [Laceration] na celu drugorzędnym) (maks. 30%)\n[DefeatDuel] zadaje o 90% mniej obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu\n[EndSkill] [MineTheRings] wygasa",
+      "pl": "w turze, w której ta jednostka ma wyposażoną tę Umiejętność, zyskuje 1 [PlusCoinValueDown] i 1 [ResultReduction] <color=#ff6000><mark=#ff000040><b><u>przy trafieniu Umiejętnością ataku</u></b></mark></color> (1 raz na Umiejętność; maks. 3 razy na turę)\nnie przechodzi w Przełamanie przed użyciem tej Umiejętności\nza każdego celu zabitego tą Umiejętnością przywraca 15 Poczytalności\n[StartBattle] zyskuje 4 [Protection]\n[WhenUse] zadaje +3% obrażeń za każde 6 ([Laceration] na głównym celu + [Laceration] na celu drugorzędnym) (maks. 30%)\n[DefeatDuel] zadaje o 90% mniej obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu\n[EndSkill] [MineTheRings] wygasa",
       "kr_sha256": "90d9f5778bfe8c895d2d54530025fc1c8a55ba4bb551ce08bf9eec53bd410051",
       "en_sha256": "89f18a8cd760f06d7f67e17a260a0b38e683cac5e8ff007e0b1275684640ffba",
       "origin": "ai"
@@ -451,7 +451,7 @@
       "origin": "ai"
     },
     "dataList[id=955505].levelList[level=1].desc": {
-      "pl": "w turze, w której ta jednostka ma wyposażoną tę Umiejętność, zyskuje 1 [PlusCoinValueDown] i 1 [ResultReduction] <color=#ff6000><mark=#ff000040><b><u>przy trafieniu Umiejętnością ataku</u></b></mark></color> (1 raz na Umiejętność; maks. 3 razy na turę)\nnie przechodzi w Oszołamienie przed użyciem tej Umiejętności\nza każdego celu zabitego tą Umiejętnością przywraca 15 Poczytalności\n[StartBattle] zyskuje 4 [Protection]\n[WhenUse] zadaje +3% obrażeń za każde 6 ([Laceration] na głównym celu + [Laceration] na celu drugorzędnym) (maks. 30%)\n[DefeatDuel] zadaje o 90% mniej obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu\n[EndSkill] [BoneBladeTheRings] wygasa",
+      "pl": "w turze, w której ta jednostka ma wyposażoną tę Umiejętność, zyskuje 1 [PlusCoinValueDown] i 1 [ResultReduction] <color=#ff6000><mark=#ff000040><b><u>przy trafieniu Umiejętnością ataku</u></b></mark></color> (1 raz na Umiejętność; maks. 3 razy na turę)\nnie przechodzi w Przełamanie przed użyciem tej Umiejętności\nza każdego celu zabitego tą Umiejętnością przywraca 15 Poczytalności\n[StartBattle] zyskuje 4 [Protection]\n[WhenUse] zadaje +3% obrażeń za każde 6 ([Laceration] na głównym celu + [Laceration] na celu drugorzędnym) (maks. 30%)\n[DefeatDuel] zadaje o 90% mniej obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu\n[EndSkill] [BoneBladeTheRings] wygasa",
       "kr_sha256": "910dba118ebc499d09e220909b228ef4675f6ea64bb7dfa078cabbf11de16862",
       "en_sha256": "768dd4a76c30bce155520c258536dc0f4735a9a56ac22360d2e341b3d8c59894",
       "origin": "ai"
@@ -499,7 +499,7 @@
       "origin": "ai"
     },
     "dataList[id=955602].levelList[level=1].desc": {
-      "pl": "Moc Końcowa +1 i zadaje +5% obrażeń za każdego pokonanego sojusznika w tej walce\n[DefeatDuel] Moc Bazowa -7\n[DefeatDuel] obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "Moc Końcowa +1 i zadaje +5% obrażeń za każdego pokonanego sojusznika w tej walce\n[DefeatDuel] Moc Bazowa -7\n[DefeatDuel] obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "91b03d7138485d3b36ef89d7d70fbd29c0a134612bfcdc1d2c9b06003c8a5e51",
       "en_sha256": "eac461d7e19d3f9df4aa678406d39325050ff33430e9e93ad0873851ccceef27",
       "origin": "ai"
@@ -523,7 +523,7 @@
       "origin": "ai"
     },
     "dataList[id=955603].levelList[level=1].desc": {
-      "pl": "Moc Końcowa +1 i zadaje +10% obrażeń za każdego pokonanego sojusznika w tej walce\n[DefeatDuel] Moc Bazowa -8\n[DefeatDuel] obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "Moc Końcowa +1 i zadaje +10% obrażeń za każdego pokonanego sojusznika w tej walce\n[DefeatDuel] Moc Bazowa -8\n[DefeatDuel] obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "0d04c17324aabe91b24aefe56e0065a63c3a30ae4384c8389638b9acb47d73b6",
       "en_sha256": "93726adc50fe0acf6e54e148b9238ebc117a4f296807e96b4b1465be2a204d54",
       "origin": "ai"
@@ -553,7 +553,7 @@
       "origin": "ai"
     },
     "dataList[id=955604].levelList[level=1].desc": {
-      "pl": "Moc Końcowa +1 i zadaje +5% obrażeń za każdego pokonanego sojusznika w tej walce\n[DefeatDuel] Moc Bazowa -10\n[DefeatDuel] obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "Moc Końcowa +1 i zadaje +5% obrażeń za każdego pokonanego sojusznika w tej walce\n[DefeatDuel] Moc Bazowa -10\n[DefeatDuel] obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "9b4fbc04ea30f0cd5973e971c3ed4c0b11d319d96551d83d808ad41a6fa36314",
       "en_sha256": "070c2a60d79155a1147742a963c8c1d44d9a5c4b17d77fb1f686ce62444a8eaa",
       "origin": "ai"
@@ -595,7 +595,7 @@
       "origin": "ai"
     },
     "dataList[id=955605].levelList[level=1].name": {
-      "pl": "Ja Graję Nożyczki. A Ty?",
+      "pl": "Ja pokażę nożyce, a ty?",
       "kr_sha256": "8701c9ba41bc14b5b3c96827d95da940bd231386314a9479cd27aa46bd010cd7",
       "en_sha256": "5720c328ea58799cae76ef1f70a8b93bc9c71b18baf403ece9f86f08abdbf81c",
       "origin": "ai"
@@ -637,7 +637,7 @@
       "origin": "ai"
     },
     "dataList[id=955607].levelList[level=1].desc": {
-      "pl": "ta Umiejętność nie aktywuje Umiejętności obronnych i można ją przeprowadzić w Starcie niezależnie od Szybkości\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>zadaje o 90% mniej obrażeń celom z wyposażoną Umiejętnością obronną</u></b></mark></color>\n<color=#ff6000><mark=#ff000040><b><u>[StartDuel] Moc Końcowa +20</u></b></mark></color>\n[WinDuel] zadaje +100% obrażeń\n[DefeatDuel] zadaje o 90% mniej obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu\n[DefeatDuel] w następnej turze wszystkie Części przechodzą w Oszołamienie\n[EndSkill] kończy tę turę",
+      "pl": "ta Umiejętność nie aktywuje Umiejętności obronnych i można ją przeprowadzić w Starcie niezależnie od Szybkości\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>zadaje o 90% mniej obrażeń celom z wyposażoną Umiejętnością obronną</u></b></mark></color>\n<color=#ff6000><mark=#ff000040><b><u>[StartDuel] Moc Końcowa +20</u></b></mark></color>\n[WinDuel] zadaje +100% obrażeń\n[DefeatDuel] zadaje o 90% mniej obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu\n[DefeatDuel] w następnej turze wszystkie Części przechodzą w Przełamanie\n[EndSkill] kończy tę turę",
       "kr_sha256": "68e3ca5b8a394d431d73ac129312b5279836736e5b16c67a2c62c27051a16491",
       "en_sha256": "43fbde32e946aee21bed6682d4b0b147f343e55fe62d46203f3808de7baebe84",
       "origin": "ai"
@@ -973,7 +973,7 @@
       "origin": "ai"
     },
     "dataList[id=956704].levelList[level=1].desc": {
-      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- Moc Starcia +1 za każde 6 [Combustion] na celu (maks. 6)\n- przy poniżej 66% HP druga moneta zmienia się w [SuperCoin]\n- przy poniżej 33% HP wszystkie monety zmieniają się w [SuperCoin]y\n[DefeatDuel] do końca Ataku tą Umiejętnością cel nie może być Oszołamiony",
+      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- Moc Starcia +1 za każde 6 [Combustion] na celu (maks. 6)\n- przy poniżej 66% HP druga moneta zmienia się w [SuperCoin]\n- przy poniżej 33% HP wszystkie monety zmieniają się w [SuperCoin]y\n[DefeatDuel] do końca Ataku tą Umiejętnością cel nie może być Przełamany",
       "kr_sha256": "768729ca7319c4d5a165696ebe38d0d4e85bbc21d6cf37e278acc02efcbffa54",
       "en_sha256": "1ca482b5fac3545b57ef3868dce648ac2bfa1012370a4db8cf01a3cad06e7209",
       "origin": "ai"
@@ -1015,7 +1015,7 @@
       "origin": "ai"
     },
     "dataList[id=956705].levelList[level=1].desc": {
-      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- Moc Starcia +1 za każde 6 [Combustion] na głównym celu (maks. 6)\n- zadaje <color=#ff6000><mark=#ff000040><b><u>+([StackPastActivate] x 2)% obrażeń</u></b></mark></color> (maks. 60%)\n- przy poniżej 66% HP druga moneta zmienia się w [SuperCoin]\n- przy poniżej 33% HP wszystkie monety zmieniają się w [SuperCoin]y\n[DefeatDuel] do końca Ataku tą Umiejętnością cel nie może być Oszołamiony",
+      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- Moc Starcia +1 za każde 6 [Combustion] na głównym celu (maks. 6)\n- zadaje <color=#ff6000><mark=#ff000040><b><u>+([StackPastActivate] x 2)% obrażeń</u></b></mark></color> (maks. 60%)\n- przy poniżej 66% HP druga moneta zmienia się w [SuperCoin]\n- przy poniżej 33% HP wszystkie monety zmieniają się w [SuperCoin]y\n[DefeatDuel] do końca Ataku tą Umiejętnością cel nie może być Przełamany",
       "kr_sha256": "1939561bb1246a476a0b67c710abe379373dff44b9e5805c2cfd8b761df47c46",
       "en_sha256": "0f05ded11b35851a9a247d98d3981d633ebce9920190b726fa77a7932016a957",
       "origin": "ai"
@@ -1081,7 +1081,7 @@
       "origin": "ai"
     },
     "dataList[id=956706].levelList[level=1].desc": {
-      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- Moc Końcowa +1 za każde 6 [Combustion] na głównym celu (maks. 6)\n- zadaje <color=#ff6000><mark=#ff000040><b><u>+([StackPastActivate] x 4)% obrażeń</u></b></mark></color> (maks. 120%)\n[WinDuel] zyskuje 5 [StackPastActivate]\n[DefeatDuel]\n- zmniejsza [StackPastActivate] o połowę (zaokrąglone w dół)\n- zyskuje 2 [AttackDmgDown] i 4 [Paralysis]\n- do końca Ataku tą Umiejętnością cel nie może być Oszołamiony",
+      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- Moc Końcowa +1 za każde 6 [Combustion] na głównym celu (maks. 6)\n- zadaje <color=#ff6000><mark=#ff000040><b><u>+([StackPastActivate] x 4)% obrażeń</u></b></mark></color> (maks. 120%)\n[WinDuel] zyskuje 5 [StackPastActivate]\n[DefeatDuel]\n- zmniejsza [StackPastActivate] o połowę (zaokrąglone w dół)\n- zyskuje 2 [AttackDmgDown] i 4 [Paralysis]\n- do końca Ataku tą Umiejętnością cel nie może być Przełamany",
       "kr_sha256": "a0ed8d28c1ba61ac4364ddaf4ba3f68dbe3921730cc084af75478c456bdd8776",
       "en_sha256": "6e7bbdbc62019217b29a9ecfa692306b910153ac60cc2188241e82ac197b6b55",
       "origin": "ai"
@@ -1105,7 +1105,7 @@
       "origin": "ai"
     },
     "dataList[id=956707].levelList[level=1].desc": {
-      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- Moc Starcia +1 i zadaje +10% obrażeń za każde 6 [Breath] na sobie (maks. odpowiednio 6 i 60%)\n- przy poniżej 66% HP druga moneta zmienia się w [SuperCoin]\n- przy poniżej 33% HP wszystkie monety zmieniają się w [SuperCoin]y\n[BeforeAttack] zyskuje 2 [Breath] i zwiększa Licznik [Breath] o 2\n[DefeatDuel] do końca Ataku tą Umiejętnością cel nie może być Oszołamiony",
+      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- Moc Starcia +1 i zadaje +10% obrażeń za każde 6 [Breath] na sobie (maks. odpowiednio 6 i 60%)\n- przy poniżej 66% HP druga moneta zmienia się w [SuperCoin]\n- przy poniżej 33% HP wszystkie monety zmieniają się w [SuperCoin]y\n[BeforeAttack] zyskuje 2 [Breath] i zwiększa Licznik [Breath] o 2\n[DefeatDuel] do końca Ataku tą Umiejętnością cel nie może być Przełamany",
       "kr_sha256": "422ab6bade76f7488675754f27486c1f03c4df0a81b709487373ab0379bc2260",
       "en_sha256": "214153d371e3c2ecff4c2e42801604a4172ee2a193086a21e47c3f0d6c9b8023",
       "origin": "ai"
@@ -1165,7 +1165,7 @@
       "origin": "ai"
     },
     "dataList[id=956708].levelList[level=1].desc": {
-      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- Moc Starcia +1 i zadaje +10% obrażeń za każde 6 [Breath] na sobie (maks. odpowiednio 6 i 60%)\n- zadaje <color=#ff6000><mark=#ff000040><b><u>+([StackPresentActivate] x 2)% obrażeń</u></b></mark></color> (maks. 60%)\n- przy poniżej 66% HP druga moneta zmienia się w [SuperCoin]\n- przy poniżej 33% HP wszystkie monety zmieniają się w [SuperCoin]y\n[BeforeAttack] zyskuje 3 [Breath] i zwiększa Licznik [Breath] o 2\n[DefeatDuel] do końca Ataku tą Umiejętnością cel nie może być Oszołamiony",
+      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- Moc Starcia +1 i zadaje +10% obrażeń za każde 6 [Breath] na sobie (maks. odpowiednio 6 i 60%)\n- zadaje <color=#ff6000><mark=#ff000040><b><u>+([StackPresentActivate] x 2)% obrażeń</u></b></mark></color> (maks. 60%)\n- przy poniżej 66% HP druga moneta zmienia się w [SuperCoin]\n- przy poniżej 33% HP wszystkie monety zmieniają się w [SuperCoin]y\n[BeforeAttack] zyskuje 3 [Breath] i zwiększa Licznik [Breath] o 2\n[DefeatDuel] do końca Ataku tą Umiejętnością cel nie może być Przełamany",
       "kr_sha256": "0853babb5a44b69d3b9cca8b2478c5f9786fbe22245571915ee2e24203c936b1",
       "en_sha256": "548b223f396d8d412970f9f53804b0469b41546ebba8932e6ff834cc967e0e3a",
       "origin": "ai"
@@ -1195,7 +1195,7 @@
       "origin": "ai"
     },
     "dataList[id=956709].levelList[level=1].desc": {
-      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- Moc Końcowa +1 i zadaje +20% obrażeń za każde 6 [Breath] na sobie (maks. odpowiednio 6 i 120%)\n- zyskuje 4 [Breath] i zwiększa Licznik [Breath] o 4\n- zadaje <color=#ff6000><mark=#ff000040><b><u>+([StackPresentActivate] x 4)% obrażeń (maks. 120%)</u></b></mark></color>\n[BeforeAttack] jeżeli Siła [Breath] tej jednostki przekracza 20, zużywa nadwyżkową Siłę [Breath] ponad 20 (do maks. 20), zadając +(zużyte [Breath] x 5)% obrażeń (maks. 100%)\n- nie aktywuje się w razie przegranej Starcia\n[WinDuel] zyskuje 5 [StackPresentActivate]\n[DefeatDuel]\n- zmniejsza [StackPresentActivate] o połowę (zaokrąglone w dół)\n- zyskuje 2 [AttackDmgDown] i 1 [Paralysis]\n- do końca Ataku tą Umiejętnością cel nie może być Oszołamiony\n[EndSkill] jeżeli cel zginął, ponownie używa tej Umiejętności na celu z najwyższym HP (1 raz na turę)\n- nie aktywuje się w razie przegranej Starcia",
+      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- Moc Końcowa +1 i zadaje +20% obrażeń za każde 6 [Breath] na sobie (maks. odpowiednio 6 i 120%)\n- zyskuje 4 [Breath] i zwiększa Licznik [Breath] o 4\n- zadaje <color=#ff6000><mark=#ff000040><b><u>+([StackPresentActivate] x 4)% obrażeń (maks. 120%)</u></b></mark></color>\n[BeforeAttack] jeżeli Siła [Breath] tej jednostki przekracza 20, zużywa nadwyżkową Siłę [Breath] ponad 20 (do maks. 20), zadając +(zużyte [Breath] x 5)% obrażeń (maks. 100%)\n- nie aktywuje się w razie przegranej Starcia\n[WinDuel] zyskuje 5 [StackPresentActivate]\n[DefeatDuel]\n- zmniejsza [StackPresentActivate] o połowę (zaokrąglone w dół)\n- zyskuje 2 [AttackDmgDown] i 1 [Paralysis]\n- do końca Ataku tą Umiejętnością cel nie może być Przełamany\n[EndSkill] jeżeli cel zginął, ponownie używa tej Umiejętności na celu z najwyższym HP (1 raz na turę)\n- nie aktywuje się w razie przegranej Starcia",
       "kr_sha256": "144c37b9155a296ea00b194e3868ae8ce0b85edd12863c43a8c957b50c08c650",
       "en_sha256": "0c70a5950930da2da9f725ddf85dae5f3b5bd2f213e1871191f1348b527a5be2",
       "origin": "ai"
@@ -1219,7 +1219,7 @@
       "origin": "ai"
     },
     "dataList[id=956710].levelList[level=1].desc": {
-      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- Moc Starcia +1 za każde 6 [Laceration] na celu (maks. 6)\n- przy poniżej 66% HP druga moneta zmienia się w [SuperCoin]\n- przy poniżej 33% HP wszystkie monety zmieniają się w [SuperCoin]y\n[DefeatDuel] do końca Ataku tą Umiejętnością cel nie może być Oszołamiony",
+      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- Moc Starcia +1 za każde 6 [Laceration] na celu (maks. 6)\n- przy poniżej 66% HP druga moneta zmienia się w [SuperCoin]\n- przy poniżej 33% HP wszystkie monety zmieniają się w [SuperCoin]y\n[DefeatDuel] do końca Ataku tą Umiejętnością cel nie może być Przełamany",
       "kr_sha256": "2063be95f304396912011a479326ac91a91829b7fbfd3fa79ad5b37d41c66a7b",
       "en_sha256": "57d7bb09aa78a768fca5c587412a628616b147ef81026f33df56cdf2b6b10c83",
       "origin": "ai"
@@ -1249,7 +1249,7 @@
       "origin": "ai"
     },
     "dataList[id=956711].levelList[level=1].desc": {
-      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\ndopóki toczy Starcie z tą Umiejętnością, <color=#ff6000><mark=#ff000040><b><u>Licznik [Laceration] głównego celu nie spada poniżej 1</u></b></mark></color>\n[WhenUse]\n- Moc Starcia +1 za każde 6 [Laceration] na głównym celu (maks. 6)\n- zadaje +([StackFutureActivate] x 2)% obrażeń (maks. 60%)\n- przy poniżej 66% HP druga moneta zmienia się w [SuperCoin]\n- przy poniżej 33% HP wszystkie monety zmieniają się w [SuperCoin]y\n[DefeatDuel] do końca Ataku tą Umiejętnością cel nie może być Oszołamiony",
+      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\ndopóki toczy Starcie z tą Umiejętnością, <color=#ff6000><mark=#ff000040><b><u>Licznik [Laceration] głównego celu nie spada poniżej 1</u></b></mark></color>\n[WhenUse]\n- Moc Starcia +1 za każde 6 [Laceration] na głównym celu (maks. 6)\n- zadaje +([StackFutureActivate] x 2)% obrażeń (maks. 60%)\n- przy poniżej 66% HP druga moneta zmienia się w [SuperCoin]\n- przy poniżej 33% HP wszystkie monety zmieniają się w [SuperCoin]y\n[DefeatDuel] do końca Ataku tą Umiejętnością cel nie może być Przełamany",
       "kr_sha256": "679358ee81f69456e371a9ecd377856725b3b02ffe1753b9edea27584b3de5aa",
       "en_sha256": "52de99085fd4d972dbe34dfb3489f93837b444bc22493467c98cfebe53ca7218",
       "origin": "ai"
@@ -1297,7 +1297,7 @@
       "origin": "ai"
     },
     "dataList[id=956712].levelList[level=1].desc": {
-      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\ndopóki toczy Starcie z tą Umiejętnością, <color=#ff6000><mark=#ff000040><b><u>Licznik [Laceration] głównego celu nie spada poniżej 1</u></b></mark></color>\n[WhenUse]\n- Moc Końcowa +1 za każde 6 [Laceration] na głównym celu (maks. 6)\n- zadaje +([StackFutureActivate] x 4)% obrażeń (maks. 120%)\n[WinDuel] zyskuje 5 [StackFutureActivate]\n[DefeatDuel]\n- zmniejsza [StackFutureActivate] o połowę (zaokrąglone w dół)\n- zyskuje 2 [AttackDmgDown] i 2 [Paralysis]\n- do końca Ataku tą Umiejętnością cel nie może być Oszołamiony",
+      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\ndopóki toczy Starcie z tą Umiejętnością, <color=#ff6000><mark=#ff000040><b><u>Licznik [Laceration] głównego celu nie spada poniżej 1</u></b></mark></color>\n[WhenUse]\n- Moc Końcowa +1 za każde 6 [Laceration] na głównym celu (maks. 6)\n- zadaje +([StackFutureActivate] x 4)% obrażeń (maks. 120%)\n[WinDuel] zyskuje 5 [StackFutureActivate]\n[DefeatDuel]\n- zmniejsza [StackFutureActivate] o połowę (zaokrąglone w dół)\n- zyskuje 2 [AttackDmgDown] i 2 [Paralysis]\n- do końca Ataku tą Umiejętnością cel nie może być Przełamany",
       "kr_sha256": "be8824a767d84dc4d6c7f6f60211a1e7374757cfc472f353182678cc3cb1b255",
       "en_sha256": "e6070648bac304bc561cd1939b3a52336a4f46bac0262e18770ead678bb0e4ef",
       "origin": "ai"
@@ -1483,7 +1483,7 @@
       "origin": "ai"
     },
     "dataList[id=956806].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Bazowa +1 <color=#ff6000><mark=#ff000040><b><u>za każdy [YesdragonSelfRefraction]</u></b></mark></color> na sobie\n[WhenUse] jeżeli ta jednostka ma <color=#ff6000><mark=#ff000040><b><u>5+ [YesdragonSelfRefraction]</u></b></mark></color>, Moc Monet +1 i Waga Ataku +1\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[WhenUse] Moc Bazowa +1 <color=#ff6000><mark=#ff000040><b><u>za każdy [YesdragonSelfRefraction]</u></b></mark></color> na sobie\n[WhenUse] jeżeli ta jednostka ma <color=#ff6000><mark=#ff000040><b><u>5+ [YesdragonSelfRefraction]</u></b></mark></color>, Moc Monet +1 i Waga Ataku +1\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "738fbba6685ff2369e8b4490255c958657396b3fa99f66a4463a4b67b67a193c",
       "en_sha256": "63830f43ef5cd1fb275e938573fa96e418dbf41cf44448a072c7b28634173907",
       "origin": "ai"
@@ -1579,7 +1579,7 @@
       "origin": "ai"
     },
     "dataList[id=956902].levelList[level=1].desc": {
-      "pl": "[WhenUse] zużywa <color=#ff6000><mark=#ff000040><b><u>wszystkie własne [YesdragonSelfRefraction]</u></b></mark></color> i ponownie używa ostatniej monety (liczba zużytych Stosów) razy (maks. 5)\n[DefeatDuel] zadaje o 50% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[WhenUse] zużywa <color=#ff6000><mark=#ff000040><b><u>wszystkie własne [YesdragonSelfRefraction]</u></b></mark></color> i ponownie używa ostatniej monety (liczba zużytych Stosów) razy (maks. 5)\n[DefeatDuel] zadaje o 50% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "b16d41cf2c7f2da243f3ad9d94841c454f75d55325b2a8ad06772ecc559988c8",
       "en_sha256": "231ad4801f8d43c6d7f2ff1097e625cca6fc09dd46bc657ca04092d05cfcd4b6",
       "origin": "ai"
@@ -1627,7 +1627,7 @@
       "origin": "ai"
     },
     "dataList[id=956903].levelList[level=1].desc": {
-      "pl": "[WhenUse] jeżeli główny cel ma poniżej 35 Poczytalności, Moc Bazowa +1\n[DefeatDuel] zadaje o 50% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[WhenUse] jeżeli główny cel ma poniżej 35 Poczytalności, Moc Bazowa +1\n[DefeatDuel] zadaje o 50% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "b62738751bad6357f4a1a3ccebda435137251e915143d1912c138cbf16c21d8e",
       "en_sha256": "5f4f969d83e1af5e814681415309ec4bcaea8972e24ef3300a36be88643c7703",
       "origin": "ai"
@@ -1669,7 +1669,7 @@
       "origin": "ai"
     },
     "dataList[id=956904].levelList[level=1].desc": {
-      "pl": "[WhenUse] jeżeli główny cel ma poniżej 35 Poczytalności, Moc Monet +1\n[DefeatDuel] zadaje o 50% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[WhenUse] jeżeli główny cel ma poniżej 35 Poczytalności, Moc Monet +1\n[DefeatDuel] zadaje o 50% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "f19d70bb7c9dcc62333b8837effd2aaa8e475e17e022e85c9ca0e3f16d2f2f29",
       "en_sha256": "6c43d40b8b481b629a7e1ad3d92edccf3c05adf42cd6f99df9245cf07f11aa56",
       "origin": "ai"
@@ -1801,7 +1801,7 @@
       "origin": "ai"
     },
     "dataList[id=956907].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Bazowa +1 <color=#ff6000><mark=#ff000040><b><u>za każdy [YesdragonSelfRefraction]</u></b></mark></color> na sobie\n[WhenUse] jeżeli ta jednostka ma <color=#ff6000><mark=#ff000040><b><u>5+ [YesdragonSelfRefraction]</u></b></mark></color>, Moc Monet +1 i Waga Ataku +1\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[WhenUse] Moc Bazowa +1 <color=#ff6000><mark=#ff000040><b><u>za każdy [YesdragonSelfRefraction]</u></b></mark></color> na sobie\n[WhenUse] jeżeli ta jednostka ma <color=#ff6000><mark=#ff000040><b><u>5+ [YesdragonSelfRefraction]</u></b></mark></color>, Moc Monet +1 i Waga Ataku +1\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "738fbba6685ff2369e8b4490255c958657396b3fa99f66a4463a4b67b67a193c",
       "en_sha256": "63830f43ef5cd1fb275e938573fa96e418dbf41cf44448a072c7b28634173907",
       "origin": "ai"
@@ -1897,7 +1897,7 @@
       "origin": "ai"
     },
     "dataList[id=956909].levelList[level=1].desc": {
-      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse] do końca tej Umiejętności ta jednostka nie może być Oszołamiona obrażeniami\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>za każdy własny [DragonLanceRefraction]</u></b></mark></color>, Moc Monet +1 i Waga Ataku +1\n- jeżeli [DragonLanceRefraction] osiągnie maks. Stosów, zadaje dodatkowo +100% obrażeń\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu\n[DefeatDuel] zyskuje 3 [Vulnerable] do końca następnej tury\n[EndSkillAll] zmniejsza Stosy [DragonLanceRefraction] do 1",
+      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse] do końca tej Umiejętności ta jednostka nie może być Przełamana obrażeniami\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>za każdy własny [DragonLanceRefraction]</u></b></mark></color>, Moc Monet +1 i Waga Ataku +1\n- jeżeli [DragonLanceRefraction] osiągnie maks. Stosów, zadaje dodatkowo +100% obrażeń\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu\n[DefeatDuel] zyskuje 3 [Vulnerable] do końca następnej tury\n[EndSkillAll] zmniejsza Stosy [DragonLanceRefraction] do 1",
       "kr_sha256": "dbf8342fb2ba5a853f87e83980ee148cd2c5a63fa194e82c73e3a1d5606b5d83",
       "en_sha256": "a9a07215726a537531e6637be4def11d2e2d2b5be732028e63d087b2204ea946",
       "origin": "ai"

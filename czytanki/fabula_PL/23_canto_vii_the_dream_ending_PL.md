@@ -1,4 +1,4 @@
-# Limbus Company — Canto VII: Koniec Snu
+# Limbus Company — Canto VII: Przebudzona
 
 *rok 984-12 · P Corp. · Dystrykt 16*
 

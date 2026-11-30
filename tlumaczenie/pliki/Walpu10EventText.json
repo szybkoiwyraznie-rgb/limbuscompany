@@ -109,7 +109,7 @@
       "origin": "ai"
     },
     "dataList[id=missionConditionTitle_10170].content": {
-      "pl": "Ukończ Przyjęcie, nie dopuszczając do Oszołomienia sojuszników 5 razy lub więcej",
+      "pl": "Ukończ Przyjęcie, nie dopuszczając do Przełamania sojuszników 5 razy lub więcej",
       "kr_sha256": "a53c24aacba7ae9c02d7af337296695b44cbdd1fb6aca80797dad311a64f1493",
       "en_sha256": "e5e24f42f45f24480368bbd2c1780550ab759829144b032cfa2981f83088df47",
       "origin": "ai"
@@ -301,13 +301,13 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_walpu10_03_desc_01].content": {
-      "pl": "Dotknij drzwi, aby wejść do walki na poziomie Łatwym. Walka zużywa Moduł Enkefalinu przy wejściu. Na poziomie Łatwym Tożsamości na poziomie niższym niż 65 podnoszone są do poziomu 65. Ponadto Stopień Synchronizacji Tożsamości i Stopień Splotu Nici E.G.O niższy niż 3 podnoszony jest do 3.",
+      "pl": "Dotknij drzwi, aby wejść do walki na poziomie Łatwym. Walka zużywa Moduł Enkefalinu przy wejściu. Na poziomie Łatwym Tożsamości na poziomie niższym niż 65 podnoszone są do poziomu 65. Ponadto Stopień Synchronizacji Tożsamości i Stopień Interpretacji Anomalii E.G.O niższy niż 3 podnoszony jest do 3.",
       "kr_sha256": "e18004a3b327f08e2c8da8520d43e29a508afa554cb129f448795fbdcfc94393",
       "en_sha256": "afdee1eab0f609faad615defea7b96c598ebdef14c1d83fb3375e2eae5b5301b",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_walpu10_03_desc_02].content": {
-      "pl": "Ukończenie walki na poziomie Łatwym odblokowuje walkę na poziomie Trudnym. Na poziomie Trudnym obowiązują obecne Poziomy Tożsamości, Stopnie Synchronizacji Tożsamości i Stopnie Splotu Nici E.G.O.",
+      "pl": "Ukończenie walki na poziomie Łatwym odblokowuje walkę na poziomie Trudnym. Na poziomie Trudnym obowiązują obecne Poziomy Tożsamości, Stopnie Synchronizacji Tożsamości i Stopnie Interpretacji Anomalii E.G.O.",
       "kr_sha256": "d8be413b31b42f908ba2bacfd5c6ecbb71d5c42c5adaaea8f53686c7e070fd10",
       "en_sha256": "f8561d1616f1cf97fa69d0f64ab58213e419ac56f297c8698789a9d207d5a9a8",
       "origin": "ai"

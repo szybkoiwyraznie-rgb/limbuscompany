@@ -27,33 +27,33 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                  |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                        |
-| HP                 | 89 (+3,08 za poziom)                                                                                                                     |
-| Szybkość           | 1–2                                                                                                                                      |
-| Progi oszołomienia | 20%                                                                                                                                      |
-| Odporności         | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Posępność ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                      |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                            |
+| HP                | 89 (+3,08 za poziom)                                                                                                                         |
+| Szybkość          | 1–2                                                                                                                                          |
+| Progi przełamania | 20%                                                                                                                                          |
+| Odporności        | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Zrozumienie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +5 |      1 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          4 |         +5 |      1 |    1 |
 
 ##### Umiejętność: Percepcja (×2)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Rozkład
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          5 |         +5 |      1 |    6 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          5 |         +5 |      1 |    6 |
 
 **Pasywki:**
 
@@ -76,39 +76,39 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                  |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                        |
-| HP                 | 89 (+3,39 za poziom)                                                                                                                     |
-| Szybkość           | 1–2                                                                                                                                      |
-| Progi oszołomienia | 20%                                                                                                                                      |
-| Odporności         | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Posępność ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                      |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                            |
+| HP                | 89 (+3,39 za poziom)                                                                                                                         |
+| Szybkość          | 1–2                                                                                                                                          |
+| Progi przełamania | 20%                                                                                                                                          |
+| Odporności        | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Zrozumienie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +5 |      1 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          4 |         +5 |      1 |    1 |
 
 ##### Umiejętność: Zbawienie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          6 |         +3 |      2 |    3 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          6 |         +3 |      2 |    3 |
 
 ##### Umiejętność: To, Czego Nie Zrozumieć
 
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | obrona: blok |          8 |         +4 |      1 |    1 |
+| Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | obrona: blok |          8 |         +4 |      1 |    1 |
 
 ##### Umiejętność: Rozkład
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          5 |         +5 |      1 |    6 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          5 |         +5 |      1 |    6 |
 
 **Pasywki:**
 
@@ -131,33 +131,33 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                  |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                        |
-| HP                 | 89 (+3,71 za poziom)                                                                                                                     |
-| Szybkość           | 1–2                                                                                                                                      |
-| Progi oszołomienia | 20%                                                                                                                                      |
-| Odporności         | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Posępność ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                      |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                            |
+| HP                | 89 (+3,71 za poziom)                                                                                                                         |
+| Szybkość          | 1–2                                                                                                                                          |
+| Progi przełamania | 20%                                                                                                                                          |
+| Odporności        | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Zrozumienie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +5 |      1 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          4 |         +5 |      1 |    1 |
 
 ##### Umiejętność: To, Czego Nie Zrozumieć
 
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | obrona: blok |          8 |         +4 |      1 |    1 |
+| Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | obrona: blok |          8 |         +4 |      1 |    1 |
 
 ##### Umiejętność: Rozkład
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          5 |         +5 |      1 |    6 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          5 |         +5 |      1 |    6 |
 
 **Pasywki:**
 
@@ -187,33 +187,33 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                  |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                        |
-| HP                 | 89 (+3,08 za poziom)                                                                                                                     |
-| Szybkość           | 1–2                                                                                                                                      |
-| Progi oszołomienia | 20%                                                                                                                                      |
-| Odporności         | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Posępność ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                      |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                            |
+| HP                | 89 (+3,08 za poziom)                                                                                                                         |
+| Szybkość          | 1–2                                                                                                                                          |
+| Progi przełamania | 20%                                                                                                                                          |
+| Odporności        | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Zrozumienie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +5 |      1 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          4 |         +5 |      1 |    1 |
 
 ##### Umiejętność: Percepcja (×2)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Rozkład
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          5 |         +5 |      1 |    6 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          5 |         +5 |      1 |    6 |
 
 **Pasywki:**
 
@@ -236,39 +236,39 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                  |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                        |
-| HP                 | 89 (+3,39 za poziom)                                                                                                                     |
-| Szybkość           | 1–2                                                                                                                                      |
-| Progi oszołomienia | 20%                                                                                                                                      |
-| Odporności         | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Posępność ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                      |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                            |
+| HP                | 89 (+3,39 za poziom)                                                                                                                         |
+| Szybkość          | 1–2                                                                                                                                          |
+| Progi przełamania | 20%                                                                                                                                          |
+| Odporności        | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Zrozumienie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +5 |      1 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          4 |         +5 |      1 |    1 |
 
 ##### Umiejętność: Zbawienie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          6 |         +3 |      2 |    3 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          6 |         +3 |      2 |    3 |
 
 ##### Umiejętność: To, Czego Nie Zrozumieć
 
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | obrona: blok |          8 |         +4 |      1 |    1 |
+| Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | obrona: blok |          8 |         +4 |      1 |    1 |
 
 ##### Umiejętność: Rozkład
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          5 |         +5 |      1 |    6 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          5 |         +5 |      1 |    6 |
 
 **Pasywki:**
 
@@ -291,33 +291,33 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                  |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                        |
-| HP                 | 89 (+3,71 za poziom)                                                                                                                     |
-| Szybkość           | 1–2                                                                                                                                      |
-| Progi oszołomienia | 20%                                                                                                                                      |
-| Odporności         | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Posępność ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                      |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                            |
+| HP                | 89 (+3,71 za poziom)                                                                                                                         |
+| Szybkość          | 1–2                                                                                                                                          |
+| Progi przełamania | 20%                                                                                                                                          |
+| Odporności        | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Zrozumienie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +5 |      1 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          4 |         +5 |      1 |    1 |
 
 ##### Umiejętność: To, Czego Nie Zrozumieć
 
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | obrona: blok |          8 |         +4 |      1 |    1 |
+| Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | obrona: blok |          8 |         +4 |      1 |    1 |
 
 ##### Umiejętność: Rozkład
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          5 |         +5 |      1 |    6 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          5 |         +5 |      1 |    6 |
 
 **Pasywki:**
 
@@ -339,69 +339,69 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                             |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                   |
-| HP                 | 309 (+21,34 za poziom)                                                                                                                              |
-| Szybkość           | 1–2                                                                                                                                                 |
-| Progi oszołomienia | 30%                                                                                                                                                 |
-| Odporności         | Cięcie ×0,5; Obuch ×1,2; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Posępność ×2 (Zabójcza); Zawiść ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                   |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                         |
+| HP                | 309 (+21,34 za poziom)                                                                                                                                    |
+| Szybkość          | 1–2                                                                                                                                                       |
+| Progi przełamania | 30%                                                                                                                                                       |
+| Odporności        | Cięcie ×0,5; Obuch ×1,2; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Przygnębienie ×2 (Zabójcza); Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Lewe Ramię
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                       |
-| HP                 | 62 (+4,27 za poziom)                                                                                                                    |
-| Szybkość           | 1–5                                                                                                                                     |
-| Progi oszołomienia | 60% / 30%                                                                                                                               |
-| Odporności         | Cięcie ×0,5; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Posępność ×2 (Zabójcza); Zawiść ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                       |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                             |
+| HP                | 62 (+4,27 za poziom)                                                                                                                          |
+| Szybkość          | 1–5                                                                                                                                           |
+| Progi przełamania | 60% / 30%                                                                                                                                     |
+| Odporności        | Cięcie ×0,5; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Przygnębienie ×2 (Zabójcza); Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Wróg zwykły
 
 ##### Prawe Ramię
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                       |
-| HP                 | 62 (+4,27 za poziom)                                                                                                                    |
-| Szybkość           | 1–5                                                                                                                                     |
-| Progi oszołomienia | 60% / 30%                                                                                                                               |
-| Odporności         | Cięcie ×0,5; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Posępność ×2 (Zabójcza); Zawiść ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                       |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                             |
+| HP                | 62 (+4,27 za poziom)                                                                                                                          |
+| Szybkość          | 1–5                                                                                                                                           |
+| Progi przełamania | 60% / 30%                                                                                                                                     |
+| Odporności        | Cięcie ×0,5; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Przygnębienie ×2 (Zabójcza); Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Wróg zwykły
 
 ##### Umiejętność: Łaska
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          6 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          6 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Miłość
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          6 |         +5 |      2 |    3 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          6 |         +5 |      2 |    3 |
 
 ##### Umiejętność: Migoczące Glify Zrozumienia
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          5 |         +6 |      2 |    6 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          5 |         +6 |      2 |    6 |
 
 ##### Umiejętność: To, Czego Nie Zrozumieć
 
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | obrona: blok |         10 |         +5 |      1 |    1 |
+| Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | obrona: blok |         10 |         +5 |      1 |    1 |
 
 ##### Umiejętność: Pędzące Ramiona Odpoczynku
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |         20 |         +0 |      2 |   10 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |         20 |         +0 |      2 |   10 |
 
 **Pasywki:**
 
@@ -431,33 +431,33 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                  |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                        |
-| HP                 | 89 (+3,08 za poziom)                                                                                                                     |
-| Szybkość           | 1–2                                                                                                                                      |
-| Progi oszołomienia | 20%                                                                                                                                      |
-| Odporności         | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Posępność ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                      |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                            |
+| HP                | 89 (+3,08 za poziom)                                                                                                                         |
+| Szybkość          | 1–2                                                                                                                                          |
+| Progi przełamania | 20%                                                                                                                                          |
+| Odporności        | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Zrozumienie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +5 |      1 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          4 |         +5 |      1 |    1 |
 
 ##### Umiejętność: Percepcja (×2)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Rozkład
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          5 |         +5 |      1 |    6 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          5 |         +5 |      1 |    6 |
 
 **Pasywki:**
 
@@ -480,39 +480,39 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                  |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                        |
-| HP                 | 89 (+3,39 za poziom)                                                                                                                     |
-| Szybkość           | 1–2                                                                                                                                      |
-| Progi oszołomienia | 20%                                                                                                                                      |
-| Odporności         | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Posępność ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                      |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                            |
+| HP                | 89 (+3,39 za poziom)                                                                                                                         |
+| Szybkość          | 1–2                                                                                                                                          |
+| Progi przełamania | 20%                                                                                                                                          |
+| Odporności        | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Zrozumienie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +5 |      1 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          4 |         +5 |      1 |    1 |
 
 ##### Umiejętność: Zbawienie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          6 |         +3 |      2 |    3 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          6 |         +3 |      2 |    3 |
 
 ##### Umiejętność: To, Czego Nie Zrozumieć
 
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | obrona: blok |          8 |         +4 |      1 |    1 |
+| Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | obrona: blok |          8 |         +4 |      1 |    1 |
 
 ##### Umiejętność: Rozkład
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          5 |         +5 |      1 |    6 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          5 |         +5 |      1 |    6 |
 
 **Pasywki:**
 
@@ -535,33 +535,33 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                  |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                        |
-| HP                 | 89 (+3,71 za poziom)                                                                                                                     |
-| Szybkość           | 1–2                                                                                                                                      |
-| Progi oszołomienia | 20%                                                                                                                                      |
-| Odporności         | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Posępność ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                      |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                            |
+| HP                | 89 (+3,71 za poziom)                                                                                                                         |
+| Szybkość          | 1–2                                                                                                                                          |
+| Progi przełamania | 20%                                                                                                                                          |
+| Odporności        | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Zrozumienie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +5 |      1 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          4 |         +5 |      1 |    1 |
 
 ##### Umiejętność: To, Czego Nie Zrozumieć
 
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | obrona: blok |          8 |         +4 |      1 |    1 |
+| Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | obrona: blok |          8 |         +4 |      1 |    1 |
 
 ##### Umiejętność: Rozkład
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          5 |         +5 |      1 |    6 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          5 |         +5 |      1 |    6 |
 
 **Pasywki:**
 
@@ -591,33 +591,33 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                  |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                        |
-| HP                 | 89 (+3,08 za poziom)                                                                                                                     |
-| Szybkość           | 1–2                                                                                                                                      |
-| Progi oszołomienia | 20%                                                                                                                                      |
-| Odporności         | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Posępność ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                      |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                            |
+| HP                | 89 (+3,08 za poziom)                                                                                                                         |
+| Szybkość          | 1–2                                                                                                                                          |
+| Progi przełamania | 20%                                                                                                                                          |
+| Odporności        | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Zrozumienie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +5 |      1 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          4 |         +5 |      1 |    1 |
 
 ##### Umiejętność: Percepcja (×2)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Rozkład
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          5 |         +5 |      1 |    6 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          5 |         +5 |      1 |    6 |
 
 **Pasywki:**
 
@@ -640,39 +640,39 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                  |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                        |
-| HP                 | 89 (+3,39 za poziom)                                                                                                                     |
-| Szybkość           | 1–2                                                                                                                                      |
-| Progi oszołomienia | 20%                                                                                                                                      |
-| Odporności         | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Posępność ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                      |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                            |
+| HP                | 89 (+3,39 za poziom)                                                                                                                         |
+| Szybkość          | 1–2                                                                                                                                          |
+| Progi przełamania | 20%                                                                                                                                          |
+| Odporności        | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Zrozumienie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +5 |      1 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          4 |         +5 |      1 |    1 |
 
 ##### Umiejętność: Zbawienie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          6 |         +3 |      2 |    3 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          6 |         +3 |      2 |    3 |
 
 ##### Umiejętność: To, Czego Nie Zrozumieć
 
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | obrona: blok |          8 |         +4 |      1 |    1 |
+| Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | obrona: blok |          8 |         +4 |      1 |    1 |
 
 ##### Umiejętność: Rozkład
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          5 |         +5 |      1 |    6 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          5 |         +5 |      1 |    6 |
 
 **Pasywki:**
 
@@ -695,33 +695,33 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                  |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                        |
-| HP                 | 89 (+3,71 za poziom)                                                                                                                     |
-| Szybkość           | 1–2                                                                                                                                      |
-| Progi oszołomienia | 20%                                                                                                                                      |
-| Odporności         | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Posępność ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                      |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                            |
+| HP                | 89 (+3,71 za poziom)                                                                                                                         |
+| Szybkość          | 1–2                                                                                                                                          |
+| Progi przełamania | 20%                                                                                                                                          |
+| Odporności        | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Zrozumienie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +5 |      1 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          4 |         +5 |      1 |    1 |
 
 ##### Umiejętność: To, Czego Nie Zrozumieć
 
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | obrona: blok |          8 |         +4 |      1 |    1 |
+| Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | obrona: blok |          8 |         +4 |      1 |    1 |
 
 ##### Umiejętność: Rozkład
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          5 |         +5 |      1 |    6 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          5 |         +5 |      1 |    6 |
 
 **Pasywki:**
 
@@ -743,69 +743,69 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                             |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                   |
-| HP                 | 309 (+21,34 za poziom)                                                                                                                              |
-| Szybkość           | 1–2                                                                                                                                                 |
-| Progi oszołomienia | 30%                                                                                                                                                 |
-| Odporności         | Cięcie ×0,5; Obuch ×1,2; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Posępność ×2 (Zabójcza); Zawiść ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                   |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                         |
+| HP                | 309 (+21,34 za poziom)                                                                                                                                    |
+| Szybkość          | 1–2                                                                                                                                                       |
+| Progi przełamania | 30%                                                                                                                                                       |
+| Odporności        | Cięcie ×0,5; Obuch ×1,2; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Przygnębienie ×2 (Zabójcza); Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Lewe Ramię
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                       |
-| HP                 | 62 (+4,27 za poziom)                                                                                                                    |
-| Szybkość           | 1–5                                                                                                                                     |
-| Progi oszołomienia | 60% / 30%                                                                                                                               |
-| Odporności         | Cięcie ×0,5; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Posępność ×2 (Zabójcza); Zawiść ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                       |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                             |
+| HP                | 62 (+4,27 za poziom)                                                                                                                          |
+| Szybkość          | 1–5                                                                                                                                           |
+| Progi przełamania | 60% / 30%                                                                                                                                     |
+| Odporności        | Cięcie ×0,5; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Przygnębienie ×2 (Zabójcza); Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Wróg zwykły
 
 ##### Prawe Ramię
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                       |
-| HP                 | 62 (+4,27 za poziom)                                                                                                                    |
-| Szybkość           | 1–5                                                                                                                                     |
-| Progi oszołomienia | 60% / 30%                                                                                                                               |
-| Odporności         | Cięcie ×0,5; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Posępność ×2 (Zabójcza); Zawiść ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                       |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                             |
+| HP                | 62 (+4,27 za poziom)                                                                                                                          |
+| Szybkość          | 1–5                                                                                                                                           |
+| Progi przełamania | 60% / 30%                                                                                                                                     |
+| Odporności        | Cięcie ×0,5; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Przygnębienie ×2 (Zabójcza); Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Wróg zwykły
 
 ##### Umiejętność: Łaska
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          6 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          6 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Miłość
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          6 |         +5 |      2 |    3 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          6 |         +5 |      2 |    3 |
 
 ##### Umiejętność: Migoczące Glify Zrozumienia
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          5 |         +6 |      2 |    6 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          5 |         +6 |      2 |    6 |
 
 ##### Umiejętność: To, Czego Nie Zrozumieć
 
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | obrona: blok |         10 |         +5 |      1 |    1 |
+| Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | obrona: blok |         10 |         +5 |      1 |    1 |
 
 ##### Umiejętność: Pędzące Ramiona Odpoczynku
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |         20 |         +0 |      2 |   10 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |         20 |         +0 |      2 |   10 |
 
 **Pasywki:**
 
@@ -831,33 +831,33 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                  |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                        |
-| HP                 | 89 (+3,08 za poziom)                                                                                                                     |
-| Szybkość           | 1–2                                                                                                                                      |
-| Progi oszołomienia | 20%                                                                                                                                      |
-| Odporności         | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Posępność ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                      |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                            |
+| HP                | 89 (+3,08 za poziom)                                                                                                                         |
+| Szybkość          | 1–2                                                                                                                                          |
+| Progi przełamania | 20%                                                                                                                                          |
+| Odporności        | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Zrozumienie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +5 |      1 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          4 |         +5 |      1 |    1 |
 
 ##### Umiejętność: Percepcja (×2)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Rozkład
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          5 |         +5 |      1 |    6 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          5 |         +5 |      1 |    6 |
 
 **Pasywki:**
 
@@ -880,39 +880,39 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                  |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                        |
-| HP                 | 89 (+3,39 za poziom)                                                                                                                     |
-| Szybkość           | 1–2                                                                                                                                      |
-| Progi oszołomienia | 20%                                                                                                                                      |
-| Odporności         | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Posępność ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                      |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                            |
+| HP                | 89 (+3,39 za poziom)                                                                                                                         |
+| Szybkość          | 1–2                                                                                                                                          |
+| Progi przełamania | 20%                                                                                                                                          |
+| Odporności        | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Zrozumienie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +5 |      1 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          4 |         +5 |      1 |    1 |
 
 ##### Umiejętność: Zbawienie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          6 |         +3 |      2 |    3 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          6 |         +3 |      2 |    3 |
 
 ##### Umiejętność: To, Czego Nie Zrozumieć
 
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | obrona: blok |          8 |         +4 |      1 |    1 |
+| Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | obrona: blok |          8 |         +4 |      1 |    1 |
 
 ##### Umiejętność: Rozkład
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          5 |         +5 |      1 |    6 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          5 |         +5 |      1 |    6 |
 
 **Pasywki:**
 
@@ -935,33 +935,33 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                  |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                        |
-| HP                 | 89 (+3,71 za poziom)                                                                                                                     |
-| Szybkość           | 1–2                                                                                                                                      |
-| Progi oszołomienia | 20%                                                                                                                                      |
-| Odporności         | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Posępność ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                      |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                            |
+| HP                | 89 (+3,71 za poziom)                                                                                                                         |
+| Szybkość          | 1–2                                                                                                                                          |
+| Progi przełamania | 20%                                                                                                                                          |
+| Odporności        | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Zrozumienie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +5 |      1 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          4 |         +5 |      1 |    1 |
 
 ##### Umiejętność: To, Czego Nie Zrozumieć
 
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | obrona: blok |          8 |         +4 |      1 |    1 |
+| Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | obrona: blok |          8 |         +4 |      1 |    1 |
 
 ##### Umiejętność: Rozkład
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          5 |         +5 |      1 |    6 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          5 |         +5 |      1 |    6 |
 
 **Pasywki:**
 
@@ -983,69 +983,69 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                             |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                   |
-| HP                 | 309 (+21,34 za poziom)                                                                                                                              |
-| Szybkość           | 1–2                                                                                                                                                 |
-| Progi oszołomienia | 30%                                                                                                                                                 |
-| Odporności         | Cięcie ×0,5; Obuch ×1,2; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Posępność ×2 (Zabójcza); Zawiść ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                   |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                         |
+| HP                | 309 (+21,34 za poziom)                                                                                                                                    |
+| Szybkość          | 1–2                                                                                                                                                       |
+| Progi przełamania | 30%                                                                                                                                                       |
+| Odporności        | Cięcie ×0,5; Obuch ×1,2; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Przygnębienie ×2 (Zabójcza); Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Lewe Ramię
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                       |
-| HP                 | 62 (+4,27 za poziom)                                                                                                                    |
-| Szybkość           | 1–5                                                                                                                                     |
-| Progi oszołomienia | 60% / 30%                                                                                                                               |
-| Odporności         | Cięcie ×0,5; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Posępność ×2 (Zabójcza); Zawiść ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                       |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                             |
+| HP                | 62 (+4,27 za poziom)                                                                                                                          |
+| Szybkość          | 1–5                                                                                                                                           |
+| Progi przełamania | 60% / 30%                                                                                                                                     |
+| Odporności        | Cięcie ×0,5; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Przygnębienie ×2 (Zabójcza); Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Wróg zwykły
 
 ##### Prawe Ramię
 
-| Parametr           | Wartość                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                       |
-| HP                 | 62 (+4,27 za poziom)                                                                                                                    |
-| Szybkość           | 1–5                                                                                                                                     |
-| Progi oszołomienia | 60% / 30%                                                                                                                               |
-| Odporności         | Cięcie ×0,5; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Posępność ×2 (Zabójcza); Zawiść ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                       |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                             |
+| HP                | 62 (+4,27 za poziom)                                                                                                                          |
+| Szybkość          | 1–5                                                                                                                                           |
+| Progi przełamania | 60% / 30%                                                                                                                                     |
+| Odporności        | Cięcie ×0,5; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Przygnębienie ×2 (Zabójcza); Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Wróg zwykły
 
 ##### Umiejętność: Łaska
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          6 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          6 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Miłość
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          6 |         +5 |      2 |    3 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          6 |         +5 |      2 |    3 |
 
 ##### Umiejętność: Migoczące Glify Zrozumienia
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          5 |         +6 |      2 |    6 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          5 |         +6 |      2 |    6 |
 
 ##### Umiejętność: To, Czego Nie Zrozumieć
 
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | obrona: blok |         10 |         +5 |      1 |    1 |
+| Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | obrona: blok |         10 |         +5 |      1 |    1 |
 
 ##### Umiejętność: Pędzące Ramiona Odpoczynku
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |         20 |         +0 |      2 |   10 |
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |         20 |         +0 |      2 |   10 |
 
 **Pasywki:**
 

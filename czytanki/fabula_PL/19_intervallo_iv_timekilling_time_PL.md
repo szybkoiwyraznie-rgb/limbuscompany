@@ -1250,7 +1250,7 @@ Ryōshū quickly shut us down with her brief summary of the circumstances. We di
 
 ### Etap 15 · Ostatnia Sprawa
 
-*Miejsce: Lustrzany Loch Głębi*
+*Miejsce: Loch Lustra Głębi*
 
 *— Przed walką —*
 
@@ -1359,7 +1359,7 @@ The Time Ripper, cornered, grabs the lapels of his long coat, and...
 
 ### Etap 15 · Ostatnia Sprawa
 
-*Miejsce: Lustrzany Loch Głębi*
+*Miejsce: Loch Lustra Głębi*
 
 *— Po walce —*
 

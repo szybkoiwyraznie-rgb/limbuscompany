@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=DelusionHohenheimBigBird].desc": {
-      "pl": "- Na początku tury, jeżeli nie jest oszołomiona, Umiejętność ataku w ostatnim slocie celuje priorytetowo w Hohenheima i nie może zmienić celu\n- Efekt znika na koniec tury, w której zadziałał",
+      "pl": "- Na początku tury, jeżeli nie jest przełamana, Umiejętność ataku w ostatnim slocie celuje priorytetowo w Hohenheima i nie może zmienić celu\n- Efekt znika na koniec tury, w której zadziałał",
       "kr_sha256": "a7e141f9e435d55e57981dcc89c7032e507b17104d27b7050b5e5610810b8e43",
       "en_sha256": "eb2bf6cef052df174304bd3652f6b697c5810f48252c20098017c226572245d1",
       "origin": "ai"
@@ -415,7 +415,7 @@
       "origin": "ai"
     },
     "dataList[id=Gebura_Reinforcement].desc": {
-      "pl": "- Wszystkie Monety Umiejętności stają się Niezniszczalnymi Monetami\n- Zadaje +100% obrażeń\n- Umiejętności z Monetami Plus zyskują Moc Monety +1; Umiejętności z Monetami Minus zyskują Moc Końcowa +1\n- W tej turze nie przechodzi w Oszołomienie od żadnych obrażeń\n- Przy HP poniżej 10 leczy do 10 HP\n- W tej turze HP nie spada poniżej 10\n- W tej turze każde trafienie Monetą podstawowej Umiejętności ataku i Kontrą leczy 10% zadanych obrażeń (maks. leczenia na Umiejętność: 100)\n- Znika na koniec tury",
+      "pl": "- Wszystkie Monety Umiejętności stają się Niezniszczalnymi Monetami\n- Zadaje +100% obrażeń\n- Umiejętności z Monetami Plus zyskują Moc Monety +1; Umiejętności z Monetami Minus zyskują Moc Końcowa +1\n- W tej turze nie przechodzi w Przełamanie od żadnych obrażeń\n- Przy HP poniżej 10 leczy do 10 HP\n- W tej turze HP nie spada poniżej 10\n- W tej turze każde trafienie Monetą podstawowej Umiejętności ataku i Kontrą leczy 10% zadanych obrażeń (maks. leczenia na Umiejętność: 100)\n- Znika na koniec tury",
       "kr_sha256": "343f5dcec0c4e9ebf84df6768cc60951e9aae20da463d906ed3c7b55afc46b9e",
       "en_sha256": "60a175515a718738b488c87e482c7859bf078c401f84723e4baa43632d342226",
       "origin": "ai"
@@ -625,7 +625,7 @@
       "origin": "ai"
     },
     "dataList[id=KAmpouleA1C94TH].desc": {
-      "pl": "Gdy co najmniej 1 sojusznik poza tą jednostką żyje, a otrzymane obrażenia obniżyłyby jej HP do 0, działają następujące efekty\n- Jeżeli jest oszołomiona, wychodzi z Oszołomienia\n- Pełne leczenie HP\n- Wszyscy sojusznicy tracą 1 Ampułki Awaryjnej Korporacji K\n- Ten efekt działa przed efektami „X nie obniża HP poniżej 1” z Tożsamości i pasywnych E.G.O",
+      "pl": "Gdy co najmniej 1 sojusznik poza tą jednostką żyje, a otrzymane obrażenia obniżyłyby jej HP do 0, działają następujące efekty\n- Jeżeli jest przełamana, wychodzi z Przełamania\n- Pełne leczenie HP\n- Wszyscy sojusznicy tracą 1 Ampułki Awaryjnej Korporacji K\n- Ten efekt działa przed efektami „X nie obniża HP poniżej 1” z Tożsamości i pasywnych E.G.O",
       "kr_sha256": "8f890ae589ebf18c4b73ca108164859f27270081a4142bcd5d3b6837ad1dbaab",
       "en_sha256": "800eccbd896db687f5b5754a5b6c3dfaf65d716d8295019880a1ddc77cf78549",
       "origin": "ai"
@@ -1225,7 +1225,7 @@
       "origin": "ai"
     },
     "dataList[id=ReinforcedTattooSpiderDaughter].desc": {
-      "pl": "- Maks. stosów: 3\n- Znika na koniec tury\n- Zadaje +10% obrażeń Obuchu i Zawiści",
+      "pl": "- Maks. stosów: 3\n- Znika na koniec tury\n- Zadaje +10% obrażeń Obuchu i Zazdrości",
       "kr_sha256": "58e080328e6a18f9ee039db4cd5df2e2cfe5ed2cd91cbbe2ee3f28110a1535b6",
       "en_sha256": "104749dde7e6270bd9be550367525541901984ca2ae215486de80cf41fea26d3",
       "origin": "ai"
@@ -1237,7 +1237,7 @@
       "origin": "ai"
     },
     "dataList[id=ReinforcedTattooSpider].desc": {
-      "pl": "- Maks. stosów: 2\n- Znika na koniec tury\n- Zadaje +10% obrażeń Obuchu i Zawiści",
+      "pl": "- Maks. stosów: 2\n- Znika na koniec tury\n- Zadaje +10% obrażeń Obuchu i Zazdrości",
       "kr_sha256": "2ae47929f372adf4d178f0dbd88b9941d6246daae7bd97c66e63c86d08b7a7bc",
       "en_sha256": "77bc86cd06eca9023fb3b64c78298437c6bdb12e25c99a751adf161209a2e70a",
       "origin": "ai"
@@ -1405,7 +1405,7 @@
       "origin": "ai"
     },
     "dataList[id=RienWeapon05Sledgehammer2phase].desc": {
-      "pl": "- Zadaje obrażenia Obuchu\n- Ta Moneta zadaje +7,5% obrażeń\n- Przy trafieniu bez Roztrzaskania podnosi Próg Oszołomienia celu o 5",
+      "pl": "- Zadaje obrażenia Obuchu\n- Ta Moneta zadaje +7,5% obrażeń\n- Przy trafieniu bez Roztrzaskania podnosi Próg Przełamania celu o 5",
       "kr_sha256": "4100480c172455bcffe38da43a86909c50b787fb2cc23718dcabc8000a32496a",
       "en_sha256": "0ba4982df375b7a9d073b77eff3ff0c4c08a927bdc618d230b5b9257bacd800a",
       "origin": "ai"
@@ -1423,7 +1423,7 @@
       "origin": "ai"
     },
     "dataList[id=RienWeapon05Sledgehammer].desc": {
-      "pl": "- Zadaje obrażenia Obuchu\n- Ta Moneta zadaje +5% obrażeń\n- Przy trafieniu bez Roztrzaskania podnosi Próg Oszołomienia celu o 3",
+      "pl": "- Zadaje obrażenia Obuchu\n- Ta Moneta zadaje +5% obrażeń\n- Przy trafieniu bez Roztrzaskania podnosi Próg Przełamania celu o 3",
       "kr_sha256": "d66efadc71bf6cd0807869f05784ee3459f9d2c968f34fb786f900aa9823c4ed",
       "en_sha256": "f0f04534b6b97e46af5340541139a0f25e1680f2f12f14994eab016bdc939931",
       "origin": "ai"
@@ -1441,7 +1441,7 @@
       "origin": "ai"
     },
     "dataList[id=RienWeapon06Ultragreatsword2phase].flavor": {
-      "pl": "„Przy tak wielkiej i ciężkiej broni najważniejszy jest środek ciężkości.”\n„I wykorzystuj jej masę.”\n„Przypominam sobie, jak, spadając z dachu pięciopiętrowego budynku, udało mi się jednym ciosem zabić tą bronią Fixera I klasy.”",
+      "pl": "„Przy tak wielkiej i ciężkiej broni najważniejszy jest środek ciężkości.”\n„I wykorzystuj jej masę.”\n„Przypominam sobie, jak, spadając z dachu pięciopiętrowego budynku, udało mi się jednym ciosem zabić tą bronią Fiksera I klasy.”",
       "kr_sha256": "7447a70eb5c26298a7b48d08922ca130fcb97f5a6768671344361f54364d3012",
       "en_sha256": "2e71bcf6750e8104c9a18c273b16866d04220e681857863c5662dd36b2e53db1",
       "origin": "ai"
@@ -1603,7 +1603,7 @@
       "origin": "ai"
     },
     "dataList[id=RyoshuParrySojiThree].desc": {
-      "pl": "- Zadaje i otrzymuje +20% obrażeń od i wobec Ojca Małego Palca; po wygranym Starciu zadaje Ojcu Małego Palca 5 obrażeń Poczytalności\n- Przy otrzymaniu obrażeń, które oszołomiłyby ją, nie zostaje oszołomiona i usuwa dany Próg Oszołomienia; w następnej turze zyskuje 1 Wzrost Mocy Ataku\n- W tej walce po użyciu Umiejętności zyskuje +1 Zasób E.G.O Grzechu tej Umiejętności i +1 losowy Zasób E.G.O najmniej posiadanego Grzechu (2 razy na turę)\n- Wycofanie niemożliwe (w tym sojuszników)",
+      "pl": "- Zadaje i otrzymuje +20% obrażeń od i wobec Ojca Małego Palca; po wygranym Starciu zadaje Ojcu Małego Palca 5 obrażeń Poczytalności\n- Przy otrzymaniu obrażeń, które przełamałyby ją, nie zostaje przełamana i usuwa dany Próg Przełamania; w następnej turze zyskuje 1 Wzrost Mocy Ataku\n- W tej walce po użyciu Umiejętności zyskuje +1 Zasób E.G.O Grzechu tej Umiejętności i +1 losowy Zasób E.G.O najmniej posiadanego Grzechu (2 razy na turę)\n- Wycofanie niemożliwe (w tym sojuszników)",
       "kr_sha256": "c583b067e7251a39eba200f3851b77ef0579f4aacb7038005d6035defe0d9a96",
       "en_sha256": "2a6eff7c68e5672b34a28f9a6e463990052efc9765c3da4294db1fae11c5d067",
       "origin": "ai"
@@ -1621,7 +1621,7 @@
       "origin": "ai"
     },
     "dataList[id=RyoshuParrySojiTwo].desc": {
-      "pl": "- Zadaje i otrzymuje +20% obrażeń od i wobec Ojca Małego Palca; po wygranym Starciu zadaje Ojcu Małego Palca 5 obrażeń Poczytalności\n- Przy otrzymaniu obrażeń, które oszołomiłyby ją, nie zostaje oszołomiona i usuwa dany Próg Oszołomienia; w następnej turze zyskuje 1 Wzrost Mocy Ataku\n- Wycofanie niemożliwe",
+      "pl": "- Zadaje i otrzymuje +20% obrażeń od i wobec Ojca Małego Palca; po wygranym Starciu zadaje Ojcu Małego Palca 5 obrażeń Poczytalności\n- Przy otrzymaniu obrażeń, które przełamałyby ją, nie zostaje przełamana i usuwa dany Próg Przełamania; w następnej turze zyskuje 1 Wzrost Mocy Ataku\n- Wycofanie niemożliwe",
       "kr_sha256": "61b8e104a154620d551d8482bb60c4f41da5b611f8b6eeff2455d1231c1c53f6",
       "en_sha256": "4aec49553bb537bf65ff03504a0ea5dde97e6fa3ab631bcab96f14aa44a0bf5a",
       "origin": "ai"
@@ -1657,7 +1657,7 @@
       "origin": "ai"
     },
     "dataList[id=Ryoshu_RienBattle_1Phase].desc": {
-      "pl": "- Dopóki w tej walce żyje co najmniej 1 inny sojusznik, HP Ryōshū nie spada poniżej 1\n- Moc Starcia +1; przy trafieniu zadaje +10% obrażeń\n- Po wygranym Starciu zyskuje 1 Zasób E.G.O z każdego z 3 najmniej posiadanych Grzechów\n- Przy otrzymaniu obrażeń, które oszołomiłyby ją, nie zostaje oszołomiona i usuwa dany Próg Oszołomienia; w następnej turze zyskuje 1 Wzrost Mocy Ataku (bez limitu)\n- Wycofanie niemożliwe",
+      "pl": "- Dopóki w tej walce żyje co najmniej 1 inny sojusznik, HP Ryōshū nie spada poniżej 1\n- Moc Starcia +1; przy trafieniu zadaje +10% obrażeń\n- Po wygranym Starciu zyskuje 1 Zasób E.G.O z każdego z 3 najmniej posiadanych Grzechów\n- Przy otrzymaniu obrażeń, które przełamałyby ją, nie zostaje przełamana i usuwa dany Próg Przełamania; w następnej turze zyskuje 1 Wzrost Mocy Ataku (bez limitu)\n- Wycofanie niemożliwe",
       "kr_sha256": "019e29c60efdbb3cb6f337349d7bec3bb1df8b0603e8b8d817e357e72afe882f",
       "en_sha256": "659e467418b17f989d7bfa162cf56b80682f21e2f78fb7155b8d0544128066a4",
       "origin": "ai"
@@ -1675,7 +1675,7 @@
       "origin": "ai"
     },
     "dataList[id=Ryoshu_RienBattle_2Phase].desc": {
-      "pl": "- Dopóki w tej walce żyje co najmniej 1 inny sojusznik, HP Ryōshū nie spada poniżej 1\n- Moc Starcia +2; przy trafieniu zadaje +25% obrażeń\n- Za każdy stos Kipiącej Rany celu:\n· Poziom Ataku +1, Poziom Obrony +1\n· Przy trafieniu zadaje +5% obrażeń (maks. 25%); jeżeli użyła podstawowej Umiejętności E.G.O, zamiast tego +50% za stos (maks. 250%)\n- Po wygranym Starciu zyskuje 1 Zasób E.G.O z każdego z 3 najmniej posiadanych Grzechów\n- Przy otrzymaniu obrażeń, które oszołomiłyby ją, nie zostaje oszołomiona i usuwa dany Próg Oszołomienia; w następnej turze zyskuje 1 Wzrost Mocy Ataku (bez limitu)\n- Wycofanie niemożliwe",
+      "pl": "- Dopóki w tej walce żyje co najmniej 1 inny sojusznik, HP Ryōshū nie spada poniżej 1\n- Moc Starcia +2; przy trafieniu zadaje +25% obrażeń\n- Za każdy stos Kipiącej Rany celu:\n· Poziom Ataku +1, Poziom Obrony +1\n· Przy trafieniu zadaje +5% obrażeń (maks. 25%); jeżeli użyła podstawowej Umiejętności E.G.O, zamiast tego +50% za stos (maks. 250%)\n- Po wygranym Starciu zyskuje 1 Zasób E.G.O z każdego z 3 najmniej posiadanych Grzechów\n- Przy otrzymaniu obrażeń, które przełamałyby ją, nie zostaje przełamana i usuwa dany Próg Przełamania; w następnej turze zyskuje 1 Wzrost Mocy Ataku (bez limitu)\n- Wycofanie niemożliwe",
       "kr_sha256": "af6e9870728a1087899e2dfc93bc5999ec2133113c4d741d30fa474203cbe9b2",
       "en_sha256": "b074162d301064329ff914f0881925d6367b172f4c4f634cd0c3b2fcc108ad4d",
       "origin": "ai"
@@ -1705,7 +1705,7 @@
       "origin": "ai"
     },
     "dataList[id=SignAwakenSinclair].desc": {
-      "pl": "- W Starciu z celami o wyższym poziomie Moc Starcia +2\n- Na koniec tury, jeżeli jest oszołomiony, w następnej turze wychodzi z Oszołomienia",
+      "pl": "- W Starciu z celami o wyższym poziomie Moc Starcia +2\n- Na koniec tury, jeżeli jest przełamany, w następnej turze wychodzi z Przełamania",
       "kr_sha256": "b5bbe5005b6f7fabddf1b13887f343730cb9eea71187ad500b6392825c225706",
       "en_sha256": "bdbd30079b84eee55d2177890e8bc59d76e1afa93f35f00cbc49b39aa79876df",
       "origin": "ai"
@@ -1861,7 +1861,7 @@
       "origin": "ai"
     },
     "dataList[id=ThreeMirrorpartYiSang].desc": {
-      "pl": "- Maks. stosów: 1\n- Znika na koniec tury\n- Otrzymuje x1,2 obrażeń od Podpalenia (zaokrąglone w dół; poza Specjalnym Podpaleniem)\n- Otrzymuje +10% obrażeń od podstawowych ataków Yisanga z Gniewu i Posępności",
+      "pl": "- Maks. stosów: 1\n- Znika na koniec tury\n- Otrzymuje x1,2 obrażeń od Podpalenia (zaokrąglone w dół; poza Specjalnym Podpaleniem)\n- Otrzymuje +10% obrażeń od podstawowych ataków Yisanga z Gniewu i Przygnębienia",
       "kr_sha256": "131a8a9483b92eef3d7e12688f459cff30871d30a1b6e0bec3a0b083546a5bc5",
       "en_sha256": "4edf4a172fad9a8ed93e0c39d925ffa1e1c63dde3298afa1f9cd34d5331de6d2",
       "origin": "ai"
@@ -1939,7 +1939,7 @@
       "origin": "ai"
     },
     "dataList[id=VengeanceBookSpider].name": {
-      "pl": "Księga Zemsty",
+      "pl": "Księga zemsty",
       "kr_sha256": "e7992abe5dcb6f1972ff5ef5c3a809bb80f5be5e9e445fd0130077ab10de9fd3",
       "en_sha256": "3bc6ced95ec279399009a374664f756f043eaade1d64d5215463c8121d7717f8",
       "origin": "ai"
@@ -1951,7 +1951,7 @@
       "origin": "ai"
     },
     "dataList[id=VergiliusSin].name": {
-      "pl": "Shin (心) - Czerwone Spojrzenie",
+      "pl": "Shin - Szkarłatne Spojrzenie",
       "kr_sha256": "c8f003a4bbfe85fcda17db16905bdb1999b78c88a08f1cc740ded363a9603fea",
       "en_sha256": "69ccbfb60720c5a19fbc9e49801740b8ac2655df580228c0e8dd273933d08433",
       "origin": "ai"

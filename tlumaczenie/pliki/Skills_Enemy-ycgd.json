@@ -271,7 +271,7 @@
       "origin": "ai"
     },
     "dataList[id=9011302].levelList[level=1].name": {
-      "pl": "Wyostrzony Cios",
+      "pl": "Precyzyjny cios",
       "kr_sha256": "0093684025d48c8b5115973a819fff9961db41b2861db276a2b5880926f0638b",
       "en_sha256": "2c77cd0560bb21a00f83f0643d9ece3838c98c9929a6741f22b5dde78f61c27a",
       "origin": "ai"
@@ -367,7 +367,7 @@
       "origin": "ai"
     },
     "dataList[id=9101302].levelList[level=1].name": {
-      "pl": "Posprzątanie",
+      "pl": "Sprzątanie",
       "kr_sha256": "cf84ae452c774db6e5ed8b154738d6690a273c70848012ea8bbefe0f2366ee10",
       "en_sha256": "650917c85ce8407187e79bc723466d72be4ea35c0b7a3226c36a3d3c949c4c8e",
       "origin": "ai"

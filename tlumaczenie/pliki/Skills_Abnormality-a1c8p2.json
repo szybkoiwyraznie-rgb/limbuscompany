@@ -457,7 +457,7 @@
       "origin": "ai"
     },
     "dataList[id=113307].levelList[level=1].desc": {
-      "pl": "[CanDuelGuard]\n[BeforeUse] przy 2+ [SupportProtect], uruchamia zamiast tego „Ascendant Heishou - Mao Technique: Cloudsplitting Manifestation”\n[WhenUse] zyskuje 1 Poziomu Obrony za każde 5% HP łącznie utracone przez jednostkę w tej walce (maks. 10)\n[WhenUse] do zakończenia tej Umiejętności nie może przejść w Oszołamienie od obrażeń",
+      "pl": "[CanDuelGuard]\n[BeforeUse] przy 2+ [SupportProtect], uruchamia zamiast tego „Ascendant Heishou - Mao Technique: Cloudsplitting Manifestation”\n[WhenUse] zyskuje 1 Poziomu Obrony za każde 5% HP łącznie utracone przez jednostkę w tej walce (maks. 10)\n[WhenUse] do zakończenia tej Umiejętności nie może przejść w Przełamanie od obrażeń",
       "kr_sha256": "2c3e187923b759ff7d37e311a3fca33e2ad536b51b1e577ab289ccecc33de13c",
       "en_sha256": "a8e807d3faf84ea276e86cfebc02eb37b3179ae7bf936ad0830d8cea74edacc6",
       "origin": "ai"
@@ -1111,7 +1111,7 @@
       "origin": "ai"
     },
     "dataList[id=114109].levelList[level=1].desc": {
-      "pl": "priorytet: Hong Lu\nMoc Monety -2 za każdy [Teaching] celu\n[DefeatDuel] tym atakiem nie może doprowadzić do Oszołamienia. na czas tej walki zyskuje 24 [DefenseDown]\n[DefeatDuel] zadaje o 50% mniej obrażeń",
+      "pl": "priorytet: Hong Lu\nMoc Monety -2 za każdy [Teaching] celu\n[DefeatDuel] tym atakiem nie może doprowadzić do Przełamania. na czas tej walki zyskuje 24 [DefenseDown]\n[DefeatDuel] zadaje o 50% mniej obrażeń",
       "kr_sha256": "afce0f8ea91ce38bdd5109f570fb72df59c83697c26bfa64cdf0643f364f5468",
       "en_sha256": "f7f80259cc3054f3aa9aa0d771fdfadb377573a2a56916629dd588c6a8146462",
       "origin": "ai"
@@ -1129,7 +1129,7 @@
       "origin": "ai"
     },
     "dataList[id=114110].levelList[level=1].desc": {
-      "pl": "[CantDuel]\n[CantChangeTarget]\nta Umiejętność atakuje cele inne niż Hong Lu\nw następnej turze używa Heishou Pack - Mao Branch, by Oszołamić wszystkie Osobowości poza Hong Lu; ta jednostka dochodzi do siebie z Oszołamienia\n[EndSkill] kończy turę",
+      "pl": "[CantDuel]\n[CantChangeTarget]\nta Umiejętność atakuje cele inne niż Hong Lu\nw następnej turze używa Heishou Pack - Mao Branch, by Przełamać wszystkie Tożsamości poza Hong Lu; ta jednostka dochodzi do siebie z Przełamania\n[EndSkill] kończy turę",
       "kr_sha256": "2fab7a48e9a2223952b2816e5fa10e14eff3c6e688e7489fd783df2c4329df13",
       "en_sha256": "4a1257f855d99da00adb741d2de04d227cc2d8fb17ab621811f9f7ee3f24af8f",
       "origin": "ai"
@@ -1255,7 +1255,7 @@
       "origin": "ai"
     },
     "dataList[id=115704].levelList[level=1].desc": {
-      "pl": "[WhenUse] przywraca 15 SP\n[WhenUse] jeżeli cel ma 3+ typy negatywnych efektów, Moc Bazowa +1\n[EndSkill] 1 Słoik z najniższym aktualnym HP używa wobec celu Umiejętności „Leaping Cracked Jar” (ignoruje Oszołamienie)",
+      "pl": "[WhenUse] przywraca 15 SP\n[WhenUse] jeżeli cel ma 3+ typy negatywnych efektów, Moc Bazowa +1\n[EndSkill] 1 Słoik z najniższym aktualnym HP używa wobec celu Umiejętności „Leaping Cracked Jar” (ignoruje Przełamanie)",
       "kr_sha256": "ee80569b969055be8a47f6038166a717be02f4b545783320f54c645bcb28894d",
       "en_sha256": "65a95e60e9ef40ee2506c7a6ae30147fa81226a73e974b08f7f440613962c1f6",
       "origin": "ai"
@@ -1693,7 +1693,7 @@
       "origin": "ai"
     },
     "dataList[id=115904].levelList[level=1].desc": {
-      "pl": "[StartBattle] Waga Ataku +1 za każde 20% brakującego HP jednostki (maks. 4)\n[WhenUse] Moc Końcowa +1 za każde 4 [Burst] celu (maks. 4)\n[DefeatDuel] zadaje o 50% mniej obrażeń; ta Umiejętność nie może Oszołomić celu ani obrażeniami, ani efektem\n[EndSkill] jeżeli ta Umiejętność pokonała wroga, nakłada 2 [ResultEnhancement] i 2 [AttackDmgUp] wszystkim sojusznikom, wliczając tę jednostkę, w następnej turze (1 raz na turę)",
+      "pl": "[StartBattle] Waga Ataku +1 za każde 20% brakującego HP jednostki (maks. 4)\n[WhenUse] Moc Końcowa +1 za każde 4 [Burst] celu (maks. 4)\n[DefeatDuel] zadaje o 50% mniej obrażeń; ta Umiejętność nie może Przełamać celu ani obrażeniami, ani efektem\n[EndSkill] jeżeli ta Umiejętność pokonała wroga, nakłada 2 [ResultEnhancement] i 2 [AttackDmgUp] wszystkim sojusznikom, wliczając tę jednostkę, w następnej turze (1 raz na turę)",
       "kr_sha256": "8f61eabb5c84f34553c65efa0c40f8168e2e1a1747bd52a404696321964a1140",
       "en_sha256": "575b712661ed23c228e228c8132a55e7c97e04efbed3a3b8ff5493a7ff142956",
       "origin": "ai"
@@ -1813,7 +1813,7 @@
       "origin": "ai"
     },
     "dataList[id=116003].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Końcowa +1 za każde 6 [Burst] celu (maks. 2)\n[WhenUse] zużywa 5 Licznika [Charge], by zyskać Moc Monety +1 (maks. 3)\n[WhenUse] jeżeli zużyto 5+ Licznika [Charge], nakłada o 2 więcej [Burst]\n[WhenUse] jeżeli zużyto 10+ Licznika [Charge], nakłada 3 Licznika [Burst] celowi\n[DefeatDuel] zadaje o 80% mniej obrażeń; obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[WhenUse] Moc Końcowa +1 za każde 6 [Burst] celu (maks. 2)\n[WhenUse] zużywa 5 Licznika [Charge], by zyskać Moc Monety +1 (maks. 3)\n[WhenUse] jeżeli zużyto 5+ Licznika [Charge], nakłada o 2 więcej [Burst]\n[WhenUse] jeżeli zużyto 10+ Licznika [Charge], nakłada 3 Licznika [Burst] celowi\n[DefeatDuel] zadaje o 80% mniej obrażeń; obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "1c03cb544cc3eb2cb65b95caeffbd32e2f48cd87065765632108e301104db072",
       "en_sha256": "dfc96a37f5a134b333a9bc58023e21f56e563a7df7bc9e392231bad3c119b044",
       "origin": "ai"
@@ -1963,7 +1963,7 @@
       "origin": "ai"
     },
     "dataList[id=116703].levelList[level=1].desc": {
-      "pl": "[WhenUse] zużywa 5 Licznika [Charge], by zyskać Moc Monety +1 (maks. 2)\n[WhenUse] jeżeli zużyto 5+ Licznika [Charge], nakłada o 2 więcej [Burst]\n[WhenUse] jeżeli zużyto 10+ Licznika [Charge], nakłada 3 Licznika [Burst]\n[WhenUse] przy 5–9 Licznika [Charge], zyskuje 2(13 - aktualny Licznik [Charge]) Siły [Burst], podnosząc Licznik [Charge] jednostki do 10\n[DefeatDuel] zadaje o 75% mniej obrażeń; obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[WhenUse] zużywa 5 Licznika [Charge], by zyskać Moc Monety +1 (maks. 2)\n[WhenUse] jeżeli zużyto 5+ Licznika [Charge], nakłada o 2 więcej [Burst]\n[WhenUse] jeżeli zużyto 10+ Licznika [Charge], nakłada 3 Licznika [Burst]\n[WhenUse] przy 5–9 Licznika [Charge], zyskuje 2(13 - aktualny Licznik [Charge]) Siły [Burst], podnosząc Licznik [Charge] jednostki do 10\n[DefeatDuel] zadaje o 75% mniej obrażeń; obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "ace1cdaebd04649fd1afbd746dfc89ed1dd93467398cba1d7ef138713b46b696",
       "en_sha256": "35812d82e4f371c20389fa9a111d61a7f52ec14fca1b00260c2b6800ed757daf",
       "origin": "ai"

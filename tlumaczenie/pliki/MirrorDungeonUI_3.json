@@ -253,13 +253,13 @@
       "origin": "ai"
     },
     "dataList[id=mirror_dungeon_select_chip_effect_desc_not_selected].content": {
-      "pl": "Zużyj posiadany Gwiezdny Blask, aby aktywować specjalne efekty w tej wyprawie do Lustrzanego Lochu.",
+      "pl": "Zużyj posiadany Gwiezdny Blask, aby aktywować specjalne efekty w tej wyprawie do Lochu Lustra.",
       "kr_sha256": "3c3c43ddca828bfe1e89cbf2d6316a3a766cbdde57ab19d183708e573c59b1d7",
       "en_sha256": "7d7bd11d08e9ec3664b9de1b539d5080b11d77cb5b643c1e37166cffff78dccd",
       "origin": "ai"
     },
     "dataList[id=mirror_dungeon_select_chip_effect_desc_selected].content": {
-      "pl": "Zużyj {0} Gwiezdnego Blasku, aby aktywować wybrany efekt w tej wyprawie do Lustrzanego Lochu.\nDopóki nie wyłączysz efektu lub nie wyczerpiesz Gwiezdnego Blasku, pozostanie on automatycznie zaznaczony przy kolejnych wejściach.",
+      "pl": "Zużyj {0} Gwiezdnego Blasku, aby aktywować wybrany efekt w tej wyprawie do Lochu Lustra.\nDopóki nie wyłączysz efektu lub nie wyczerpiesz Gwiezdnego Blasku, pozostanie on automatycznie zaznaczony przy kolejnych wejściach.",
       "kr_sha256": "d947b4a43559e5cfc824ad4d9b823587a7cca78af1d54b52d177da5e3b2779cf",
       "en_sha256": "10673494b41483f865367b95f6c283937179b25899e49d62706231facfb979d2",
       "origin": "ai"
@@ -283,7 +283,7 @@
       "origin": "ai"
     },
     "dataList[id=mirror_dungeon_unable_to_modify_activation_of_start_buff_during_running].content": {
-      "pl": "Nie można zmieniać aktywacji wzmocnień początkowych podczas trwającej wyprawy do Lustrzanego Lochu.",
+      "pl": "Nie można zmieniać aktywacji wzmocnień początkowych podczas trwającej wyprawy do Lochu Lustra.",
       "kr_sha256": "691ee912e6299864ff6444ccb04141da41678b9ca772f136123ad45fa58c41c3",
       "en_sha256": "050c9b5127aa5b9a1f790e4f7c91d93cb42a8c6a119a5974ed8ee73ce19cff5f",
       "origin": "ai"
@@ -313,7 +313,7 @@
       "origin": "ai"
     },
     "dataList[id=mirrordungeon_unable_to_change_activation_buffs_when_running_dungeon].content": {
-      "pl": "Nie można zmieniać aktywacji wzmocnień początkowych podczas trwającej wyprawy do Lustrzanego Lochu.",
+      "pl": "Nie można zmieniać aktywacji wzmocnień początkowych podczas trwającej wyprawy do Lochu Lustra.",
       "kr_sha256": "691ee912e6299864ff6444ccb04141da41678b9ca772f136123ad45fa58c41c3",
       "en_sha256": "050c9b5127aa5b9a1f790e4f7c91d93cb42a8c6a119a5974ed8ee73ce19cff5f",
       "origin": "ai"

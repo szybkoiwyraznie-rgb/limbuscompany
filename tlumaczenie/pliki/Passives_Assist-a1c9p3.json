@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=40000702].desc": {
-      "pl": "Obrażenia od [Combustion] nie Oszołamiają tej jednostki i nie obniżają jej HP poniżej 1; ta jednostka nie może zostać unieruchomiona przez efekty zewnętrzne\n\nOtrzymuje -50% obrażeń od [Combustion]",
+      "pl": "Obrażenia od [Combustion] nie Przełamują tej jednostki i nie obniżają jej HP poniżej 1; ta jednostka nie może zostać unieruchomiona przez efekty zewnętrzne\n\nOtrzymuje -50% obrażeń od [Combustion]",
       "kr_sha256": "f5311c4cd3a8beefa9a7d7927d3ddc8588ba73b4ba5a17ed056c6702e4c94961",
       "en_sha256": "b9d964aec3059c4bcf4229a56818a32475940c82ca8cfc68ed72bc0c3eb35531",
       "origin": "ai"
@@ -331,7 +331,7 @@
       "origin": "ai"
     },
     "dataList[id=40001202].name": {
-      "pl": "Rozżarzony Gladius",
+      "pl": "Rozżarzony gladius",
       "kr_sha256": "f9d8afc34ff166b115a68d83ee57d7262e3496d6ef5bbd636b9819991f9e3588",
       "en_sha256": "e8fbc1e1833104154c376e82695164860a9ca4860075c2426b6f34f0e4e3166e",
       "origin": "ai"
@@ -343,7 +343,7 @@
       "origin": "ai"
     },
     "dataList[id=40001203].name": {
-      "pl": "Krwawe Łzy",
+      "pl": "Krwawe łzy",
       "kr_sha256": "0827d20529a1e131866738015ed38ea9c0617144efba5a40b7c6d85486751ca3",
       "en_sha256": "7d59a56ec9f17d38f9f15ac23bf3af5b8931805d78ec0a512d3378eb61688f38",
       "origin": "ai"
@@ -355,7 +355,7 @@
       "origin": "ai"
     },
     "dataList[id=40001204].name": {
-      "pl": "Krwawa Bariera",
+      "pl": "Krwawa zasłona",
       "kr_sha256": "851c432c3c3aa0cab2f159e43ec02f02e7ccff3c9ba8aeff5fc7406d21b6ec7b",
       "en_sha256": "b3b7161ae3e8b1744718471b0e619491f957bbdc69004abce3dde9e3ffb9fca0",
       "origin": "ai"
@@ -367,7 +367,7 @@
       "origin": "ai"
     },
     "dataList[id=40001205].name": {
-      "pl": "Shin (心) - Czerwone Spojrzenie",
+      "pl": "Shin - Szkarłatne Spojrzenie",
       "kr_sha256": "c8f003a4bbfe85fcda17db16905bdb1999b78c88a08f1cc740ded363a9603fea",
       "en_sha256": "69ccbfb60720c5a19fbc9e49801740b8ac2655df580228c0e8dd273933d08433",
       "origin": "ai"
@@ -499,7 +499,7 @@
       "origin": "ai"
     },
     "dataList[id=40001308].desc": {
-      "pl": "Zabijając wroga z Maks. HP 1000+, zyskuje [SignAwakenSinclair] i [LimitedAwakenSinclair] (1 raz na walkę)\n- potem, używając Umiejętności o Afiniczności Pychy, Gniewu lub Zawiści, zamienia wszystkie Monety na [SuperCoin]",
+      "pl": "Zabijając wroga z Maks. HP 1000+, zyskuje [SignAwakenSinclair] i [LimitedAwakenSinclair] (1 raz na walkę)\n- potem, używając Umiejętności o Afiniczności Pychy, Gniewu lub Zazdrości, zamienia wszystkie Monety na [SuperCoin]",
       "kr_sha256": "ffdd7b06955d45dedb20e1d4321b92097b3fa023b6809280c378f0b5736f9b5b",
       "en_sha256": "7300fe549fc6ca38a01600dd48978d44f494df481478b9039c5c43fcb4f26634",
       "origin": "ai"
@@ -553,7 +553,7 @@
       "origin": "ai"
     },
     "dataList[id=40001401].name": {
-      "pl": "Shin (心) - Czerwone Spojrzenie",
+      "pl": "Shin - Szkarłatne Spojrzenie",
       "kr_sha256": "c8f003a4bbfe85fcda17db16905bdb1999b78c88a08f1cc740ded363a9603fea",
       "en_sha256": "69ccbfb60720c5a19fbc9e49801740b8ac2655df580228c0e8dd273933d08433",
       "origin": "ai"

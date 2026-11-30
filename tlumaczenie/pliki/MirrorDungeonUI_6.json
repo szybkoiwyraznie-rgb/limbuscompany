@@ -37,7 +37,7 @@
       "origin": "ai"
     },
     "dataList[id=mirror_cleared_railway_theme_pack_count].content": {
-      "pl": "Ukończone pakiety Kolei Załamania",
+      "pl": "Ukończone pakiety Lustrzanej Kolei Refrakcyjnej",
       "kr_sha256": "738533a335869618db67ad0b49aa5b9671bd75ee5554a24826e37748cca6c7e5",
       "en_sha256": "6e552e52643cfce8fad57f7de2081c92ef306f8929d67e08cf7774538661dae0",
       "origin": "ai"
@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[id=mirror_dungeon_option_participation_modification].content": {
-      "pl": "Automatyczne przywracanie kolejności składu w Lustrzanych Lochach",
+      "pl": "Automatyczne przywracanie kolejności składu w Lochach Lustra",
       "kr_sha256": "5834039ffbef5c8ea77088f30d56d66edd0684b2d657a7792e5441d3d20742e0",
       "en_sha256": "87a113b1faa81543206f81d56f7c9bf5f9b5018e7a67243e35bb3c5ede42d79c",
       "origin": "ai"
@@ -535,7 +535,7 @@
       "origin": "ai"
     },
     "dataList[id=mirror_starlight_result_dungeon_play_point_tooltip_item_railway_theme_pack].content": {
-      "pl": "Pakiet Kolei Załamania",
+      "pl": "Pakiet Lustrzanej Kolei Refrakcyjnej",
       "kr_sha256": "9e2192c071a7a4579a5652bb1ec6976d26ffe269e15baee449659361619c17ae",
       "en_sha256": "fd16885de69103a4314f6804dca08f8e98ebe355af4f218b43276f2258fb7cb6",
       "origin": "ai"
@@ -715,7 +715,7 @@
       "origin": "ai"
     },
     "dataList[id=mirrordungeon_starlight_personality_desc].content": {
-      "pl": "W okresie zachowania ukończenie Lustrzanego Lochu tymi Tożsamościami nie zużywa ich Premii Gwiezdnego Blasku.",
+      "pl": "W okresie zachowania ukończenie Lochu Lustra tymi Tożsamościami nie zużywa ich Premii Gwiezdnego Blasku.",
       "kr_sha256": "5a08977dc49dfd8ba009a7eb235913122d95f66ea6d4335a5252e43dff0a7334",
       "en_sha256": "8be8c4c6bde0ca236d93c4d352a2e091c3860d78104848f7a4a0b3a93ab37b68",
       "origin": "ai"

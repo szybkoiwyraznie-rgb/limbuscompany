@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[id=ColorFixer].content": {
-      "pl": "Kolorowi Fikserzy",
+      "pl": "Barwni Fikserzy",
       "kr_sha256": "170ea061f211bcb646096def1138f986427aa72c1943b8c6530264a608fe4d74",
       "en_sha256": "cafde8cbb99d9c92b5724eff85cdc9ec1022791b4bbfe2a632720d7e658532d5",
       "origin": "ai"
@@ -37,7 +37,7 @@
       "origin": "ai"
     },
     "dataList[id=TheIndex].content": {
-      "pl": "Wskazujący",
+      "pl": "Wskaziciel",
       "kr_sha256": "97d0cc0e32bb24a74e0de1f3d4d14cbba104b42f6da65e85ef3293f4fbcb9780",
       "en_sha256": "612bcb87f4a613658040693316c5da3c4af764b3af384494dbc1f439ff5927c0",
       "origin": "ai"

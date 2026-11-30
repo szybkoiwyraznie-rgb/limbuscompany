@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=ui_lobby_bgm_add_failed_by_empty_character].content": {
-      "pl": "Aby ustawić BGM, wybierz najpierw Skazańca",
+      "pl": "Aby ustawić BGM, wybierz najpierw Grzesznika",
       "kr_sha256": "d4f33b869657b1c1ae7336bbf1f2f8db5518b0f18f02be8f8d07cb7050e526b8",
       "en_sha256": "468767aecb2410cd78dff54a18961b1d15cad0259487c11d4fba0d8b968e9e89",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=ui_lobby_bgm_title].content": {
-      "pl": "Ustawienia BGM Skazańca",
+      "pl": "Ustawienia BGM Grzesznika",
       "kr_sha256": "58ad407694b8c1bf385fef3494c90671bbdafaba01ffad5b58ac1fa3abcdbe59",
       "en_sha256": "1c10f40d0ac6fb254c777afbd7ab578157e0ff397d0bc931e908f8fd5cba6dac",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=ui_playing_character_bgm].content": {
-      "pl": "Odtwarzanie: BGM wybranego Skazańca",
+      "pl": "Odtwarzanie: BGM wybranego Grzesznika",
       "kr_sha256": "eca11686594db6d5c810fcda6834cadec7a1d87b862c9789370a391761ca3c09",
       "en_sha256": "99dc9a9951d59d5c2156c3d42fba5e0443be7b35549a2e37791b53cc0bb2bd37",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=ui_setting_character_bgm_button].content": {
-      "pl": "Ustawienia BGM Skazańca",
+      "pl": "Ustawienia BGM Grzesznika",
       "kr_sha256": "58ad407694b8c1bf385fef3494c90671bbdafaba01ffad5b58ac1fa3abcdbe59",
       "en_sha256": "1c10f40d0ac6fb254c777afbd7ab578157e0ff397d0bc931e908f8fd5cba6dac",
       "origin": "ai"

@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=AaCfPcBc].desc": {
-      "pl": "- Maks. 3\n- Na koniec tury rośnie o 1\n- Na koniec tury zyskuje w następnej turze Spętanie równe wartości.\n- Na koniec tury, przy wartości 3, popada w stan Oszołomienia na resztę walki.\nNie znika.",
+      "pl": "- Maks. 3\n- Na koniec tury rośnie o 1\n- Na koniec tury zyskuje w następnej turze Spętanie równe wartości.\n- Na koniec tury, przy wartości 3, popada w stan Przełamania na resztę walki.\nNie znika.",
       "kr_sha256": "0d1bd7b099a3eb29a717d12c5af537d3064e2bf3254fa30d6de928cce8bc6d4f",
       "en_sha256": "987d5497c9308162817eb0b07d3cad320274d3323bb2504b069c5118f1519a85",
       "origin": "ai"
@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=AaCfPcBc].summary": {
-      "pl": "W następnej turze zyskuje Spętań w liczbie wartości.\nPrzy wartości 3 przechodzi w stan Oszołomienia na resztę walki.",
+      "pl": "W następnej turze zyskuje Spętań w liczbie wartości.\nPrzy wartości 3 przechodzi w stan Przełamania na resztę walki.",
       "kr_sha256": "31bdca313d7026ddac8d2424614b460e1f075f37a02932e619a1d1e6951d3756",
       "en_sha256": "3e728bf7ab2842216abad61a62f8bcc70085d05bbcbf6590297281fbcea8d17d",
       "origin": "ai"
@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=AaCfPcBf].desc": {
-      "pl": "- Przy określonym warunku, przy wartości 3+ na koniec tury, wszystkie części przechodzą w Oszołomienie w następnej turze.\nNakłada 3 Wrażliwości na część Łańcucha i znika",
+      "pl": "- Przy określonym warunku, przy wartości 3+ na koniec tury, wszystkie części przechodzą w Przełamanie w następnej turze.\nNakłada 3 Wrażliwości na część Łańcucha i znika",
       "kr_sha256": "9e451cec804288fb81f35787461f748f88b787c11bf8232f6d079fdbb7af3c6b",
       "en_sha256": "37b47291aea2598353f2ccb909c99846ed5520d4aac6c8353ed7b3c072478671",
       "origin": "ai"
@@ -121,7 +121,7 @@
       "origin": "ai"
     },
     "dataList[id=AaCfPcBn].desc": {
-      "pl": "- Zwiększa odporność na wszystkie Grzechy o (wartość x 0,2)\n- Przy wartości 3 przechodzi w stan Oszołomienia.",
+      "pl": "- Zwiększa odporność na wszystkie Grzechy o (wartość x 0,2)\n- Przy wartości 3 przechodzi w stan Przełamania.",
       "kr_sha256": "2a3b95ae65deab79b1bb13cf5410fd0ea16e5018a0fabdcc6a601d4428c1ca82",
       "en_sha256": "3b45651dc33ef5ee0d96a632ac0c1b5885dc62bbc9c0f152e509ca695c8a8435",
       "origin": "ai"

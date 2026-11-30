@@ -211,7 +211,7 @@
       "origin": "ai"
     },
     "dataList[id=136505].levelList[level=1].desc": {
-      "pl": "[DefeatDuel] zadaje o 50% mniej obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "[DefeatDuel] zadaje o 50% mniej obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "2d93c24fc362de1786a4dd874f2f88883f99596a933ee9624378488838c5ed0e",
       "en_sha256": "e147d39a16386ecce5f870e2d5eba511a14ed6e52f57549c15f0fb29449c772a",
       "origin": "ai"

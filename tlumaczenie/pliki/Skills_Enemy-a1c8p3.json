@@ -253,7 +253,7 @@
       "origin": "ai"
     },
     "dataList[id=9021703].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Monety +1 za każde 7 łącznie ([Combustion] + [Vibration]) celu (maks. 2)\n[DefeatDuel] zadaje o 75% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[WhenUse] Moc Monety +1 za każde 7 łącznie ([Combustion] + [Vibration]) celu (maks. 2)\n[DefeatDuel] zadaje o 75% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "5c5f3bb605ef59217d5039e81f28a1d3fdf2da482101681c8d92555e73e978d3",
       "en_sha256": "41533eaecc3c6cf655ebe3c7abe7b9a95f63a7e9680d4a59c3161f41b276304b",
       "origin": "ai"
@@ -373,7 +373,7 @@
       "origin": "ai"
     },
     "dataList[id=9021803].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Monety +1 za każde 7 łącznie ([Combustion] + [Vibration]) celu (maks. 2)\n[DefeatDuel] zadaje o 75% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[WhenUse] Moc Monety +1 za każde 7 łącznie ([Combustion] + [Vibration]) celu (maks. 2)\n[DefeatDuel] zadaje o 75% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "5c5f3bb605ef59217d5039e81f28a1d3fdf2da482101681c8d92555e73e978d3",
       "en_sha256": "41533eaecc3c6cf655ebe3c7abe7b9a95f63a7e9680d4a59c3161f41b276304b",
       "origin": "ai"

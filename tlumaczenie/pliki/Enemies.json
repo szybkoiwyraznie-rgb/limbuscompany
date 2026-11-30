@@ -685,7 +685,7 @@
       "origin": "ai"
     },
     "dataList[id=8016].name": {
-      "pl": "Peccatulum Posępności",
+      "pl": "Peccatulum Przygnębienia",
       "kr_sha256": "e13e84ff92aa2ed30b685c43d80d1279f34916855a77164a97b038db69a5e565",
       "en_sha256": "e5f0fc4c9beb904b715598f6b1b6adebb47d4ddff653e5336098aca29e3b2f8b",
       "origin": "ai"
@@ -1177,7 +1177,7 @@
       "origin": "ai"
     },
     "dataList[id=803202].name": {
-      "pl": "Słup Energetyczny",
+      "pl": "Słup Telegraficzny",
       "kr_sha256": "e196e21cea900937abccc75582e9a804d3ed23f8934d4fb714a234550b4f8f2f",
       "en_sha256": "5f63bcb4a0a15558433f22b4159c953d171cb104262308b5f7084bafd426f643",
       "origin": "ai"
@@ -2209,7 +2209,7 @@
       "origin": "ai"
     },
     "dataList[id=8067].name": {
-      "pl": "Peccatulum Posępności",
+      "pl": "Peccatulum Przygnębienia",
       "kr_sha256": "e13e84ff92aa2ed30b685c43d80d1279f34916855a77164a97b038db69a5e565",
       "en_sha256": "e5f0fc4c9beb904b715598f6b1b6adebb47d4ddff653e5336098aca29e3b2f8b",
       "origin": "ai"
@@ -2617,7 +2617,7 @@
       "origin": "ai"
     },
     "dataList[id=808502].name": {
-      "pl": "Słup Energetyczny",
+      "pl": "Słup Telegraficzny",
       "kr_sha256": "e196e21cea900937abccc75582e9a804d3ed23f8934d4fb714a234550b4f8f2f",
       "en_sha256": "5f63bcb4a0a15558433f22b4159c953d171cb104262308b5f7084bafd426f643",
       "origin": "ai"
@@ -3373,7 +3373,7 @@
       "origin": "ai"
     },
     "dataList[id=870502].name": {
-      "pl": "Słup Energetyczny",
+      "pl": "Słup Telegraficzny",
       "kr_sha256": "e196e21cea900937abccc75582e9a804d3ed23f8934d4fb714a234550b4f8f2f",
       "en_sha256": "5f63bcb4a0a15558433f22b4159c953d171cb104262308b5f7084bafd426f643",
       "origin": "ai"
@@ -3925,7 +3925,7 @@
       "origin": "ai"
     },
     "dataList[id=872502].name": {
-      "pl": "Słup Energetyczny",
+      "pl": "Słup Telegraficzny",
       "kr_sha256": "e196e21cea900937abccc75582e9a804d3ed23f8934d4fb714a234550b4f8f2f",
       "en_sha256": "5f63bcb4a0a15558433f22b4159c953d171cb104262308b5f7084bafd426f643",
       "origin": "ai"
@@ -4597,7 +4597,7 @@
       "origin": "ai"
     },
     "dataList[id=90026].name": {
-      "pl": "Zagrażający Członek Gangu Tieqiu",
+      "pl": "Zagrażający Członek Ekipy Tieqiu",
       "kr_sha256": "16aa9d15797c78b4978b97954b10f4b40e6b322f152f8626576dd4c69b33e014",
       "en_sha256": "0461258e021195ca79e33c1c955e2f2cc6cbef25f78847947a98965dcae30296",
       "origin": "ai"
@@ -4609,7 +4609,7 @@
       "origin": "ai"
     },
     "dataList[id=90027].name": {
-      "pl": "Rozgrzewający Się Członek Gangu Tieqiu",
+      "pl": "Rozgrzewający Się Członek Ekipy Tieqiu",
       "kr_sha256": "c7d4a4a74b214e1e34e9b67090ab25ae045a38c6dc2032caa8696467beb1157c",
       "en_sha256": "46e990b64f582b4deaf1395901d1816b424c2c74f15f05dd56c4718c271d2bb2",
       "origin": "ai"
@@ -5533,7 +5533,7 @@
       "origin": "ai"
     },
     "dataList[id=97206].name": {
-      "pl": "Zagrażający Członek Gangu Tieqiu",
+      "pl": "Zagrażający Członek Ekipy Tieqiu",
       "kr_sha256": "16aa9d15797c78b4978b97954b10f4b40e6b322f152f8626576dd4c69b33e014",
       "en_sha256": "0461258e021195ca79e33c1c955e2f2cc6cbef25f78847947a98965dcae30296",
       "origin": "ai"
@@ -5545,7 +5545,7 @@
       "origin": "ai"
     },
     "dataList[id=97207].name": {
-      "pl": "Rozgrzewający Się Członek Gangu Tieqiu",
+      "pl": "Rozgrzewający Się Członek Ekipy Tieqiu",
       "kr_sha256": "c7d4a4a74b214e1e34e9b67090ab25ae045a38c6dc2032caa8696467beb1157c",
       "en_sha256": "46e990b64f582b4deaf1395901d1816b424c2c74f15f05dd56c4718c271d2bb2",
       "origin": "ai"

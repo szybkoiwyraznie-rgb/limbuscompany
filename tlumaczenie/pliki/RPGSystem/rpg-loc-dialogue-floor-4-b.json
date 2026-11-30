@@ -4045,7 +4045,7 @@
       "origin": "ai"
     },
     "dataList[key=D40714].texts[#2].text": {
-      "pl": "(ulepszenie 1) — nazwa] Mm.",
+      "pl": "Mm.",
       "kr_sha256": "b7f972781643cdb47b8a724b953dc255d428c8a3b5d9fed94eb8e28e2ec0f693",
       "en_sha256": "f8de5235a137907cc0adb5acf022c750af46981e5b286f2a0116f59d6a810b95",
       "origin": "ai"
@@ -4237,7 +4237,7 @@
       "origin": "ai"
     },
     "dataList[key=D40715].texts[#1].text": {
-      "pl": "(ulepszenie 1) — nazwa] Mm.",
+      "pl": "Mm.",
       "kr_sha256": "b7f972781643cdb47b8a724b953dc255d428c8a3b5d9fed94eb8e28e2ec0f693",
       "en_sha256": "7f2302c86d005fed4397eef4134c2c03eb6324268449f5cf97595e6307942c31",
       "origin": "ai"
@@ -6715,7 +6715,7 @@
       "origin": "ai"
     },
     "dataList[key=D42030A].texts[#12].text": {
-      "pl": "Hm! <i>Bus!</i> jest naszym miejscem do powrotu... Istotnie, <i>bus!</i> tak wspaniały i prędko sunący, młody Mephi... I wewnątrz tego pięknego <i>busa</i>, Pan Czerwone Spojrzenie, Fikser Kolorowy najbardziej znakomity... i młoda Charon czekają na nasz powrót.",
+      "pl": "Hm! <i>Bus!</i> jest naszym miejscem do powrotu... Istotnie, <i>bus!</i> tak wspaniały i prędko sunący, młody Mefi... I wewnątrz tego pięknego <i>busa</i>, Pan Czerwone Spojrzenie, Fikser Kolorowy najbardziej znakomity... i młoda Charon czekają na nasz powrót.",
       "kr_sha256": "91bfcef6db2dee79b7ff94d657932f162c7074fedf8bd1fe824a2dc065553008",
       "en_sha256": "953ac5237ddfaba638b7429b41292c4477d6e662a68eb6ed2ab612992e92059b",
       "origin": "ai"

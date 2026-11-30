@@ -121,7 +121,7 @@
       "origin": "ai"
     },
     "dataList[id=810004].levelList[level=1].desc": {
-      "pl": "[CantDuel][CantChangeTarget]\nprzyjmuje obrażenia zamiast celu. Przechodzi w Oszołamienie w następnej turze.\nnakłada w następnej turze Oznaczenie na losowego wroga bez [AaCePcBa].\n[EndBattle] przywraca wszystkie Candle do Maks. HP",
+      "pl": "[CantDuel][CantChangeTarget]\nprzyjmuje obrażenia zamiast celu. Przechodzi w Przełamanie w następnej turze.\nnakłada w następnej turze Oznaczenie na losowego wroga bez [AaCePcBa].\n[EndBattle] przywraca wszystkie Candle do Maks. HP",
       "kr_sha256": "5c618f1662eeb70eb939435f30b6c8fa5d98d5e7abd226d74348ed1e399dce8d",
       "en_sha256": "017b69107c1012cac8b3a4a5626ace2273686f480a73aec2f2b727a4200a9d10",
       "origin": "ai"
@@ -487,7 +487,7 @@
       "origin": "ai"
     },
     "dataList[id=810204].levelList[level=1].name": {
-      "pl": "Zaślepiona Obsesja",
+      "pl": "Ślepa Obsesja",
       "kr_sha256": "e3cd010eb775ce408be8368a13811a011457000a52093bc0e39953da655eb611",
       "en_sha256": "f0df4fc91e8024737be82202e9e7b843b7809e061d810de63e129c2f10a34db8",
       "origin": "ai"
@@ -691,7 +691,7 @@
       "origin": "ai"
     },
     "dataList[id=810306].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[CriticalOnSucceedAttack] podnosi pierwszy Próg Oszołomienia celu o 50% zadanych obrażeń",
+      "pl": "[CriticalOnSucceedAttack] podnosi pierwszy Próg Przełamania celu o 50% zadanych obrażeń",
       "kr_sha256": "b02a389e46934b1a7de2ac0e5b1a621263e56756631a31c3c17b6c8a2aac4dde",
       "en_sha256": "ee8037f79f384126c9a7929bb9affd853f45ee1e6d4997503356d02c8af4173e",
       "origin": "ai"
@@ -721,13 +721,13 @@
       "origin": "ai"
     },
     "dataList[id=810307].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] powoduje Oszołamienie celu w następnej turze",
+      "pl": "[OnSucceedAttack] powoduje Przełamanie celu w następnej turze",
       "kr_sha256": "fbc3e13138f5c8fe3e41bdebabb6ecafc60b24188984f622a73f0763c8d0c348",
       "en_sha256": "a6eaa5e9f7a24cbcfde88546a1e57268de79c7336a018c8cc4b0c93b337501dc",
       "origin": "ai"
     },
     "dataList[id=810307].levelList[level=1].desc": {
-      "pl": "przy trafieniu krytycznym tą Umiejętnością Licznik Oddechu nie maleje.\nzadaje +5% obrażeń za każde [Laceration] celu\n[WhenUse] jeżeli ta jednostka nie ma Oddechu, na koniec tury przechodzi w Oszołamienie.",
+      "pl": "przy trafieniu krytycznym tą Umiejętnością Licznik Oddechu nie maleje.\nzadaje +5% obrażeń za każde [Laceration] celu\n[WhenUse] jeżeli ta jednostka nie ma Oddechu, na koniec tury przechodzi w Przełamanie.",
       "kr_sha256": "145427dd0361c635922ebcc27511b5c84d728a5407afd7485d7709b9707a165b",
       "en_sha256": "e289146e4ca2c5eaf1b88c8e9b77849e3556bf0b638b82efb5493eefa48ce4f3",
       "origin": "ai"
@@ -829,7 +829,7 @@
       "origin": "ai"
     },
     "dataList[id=810312].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] powoduje Oszołamienie celu w następnej turze",
+      "pl": "[OnSucceedAttack] powoduje Przełamanie celu w następnej turze",
       "kr_sha256": "1ff93f564dc8d67bbc1985d6c8677617dfbaf6f12d625b681b115e41d9517c02",
       "en_sha256": "a6eaa5e9f7a24cbcfde88546a1e57268de79c7336a018c8cc4b0c93b337501dc",
       "origin": "ai"
@@ -931,7 +931,7 @@
       "origin": "ai"
     },
     "dataList[id=810404].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[CriticalOnSucceedAttack] podnosi pierwszy Próg Oszołomienia celu o 50% zadanych obrażeń",
+      "pl": "[CriticalOnSucceedAttack] podnosi pierwszy Próg Przełamania celu o 50% zadanych obrażeń",
       "kr_sha256": "b02a389e46934b1a7de2ac0e5b1a621263e56756631a31c3c17b6c8a2aac4dde",
       "en_sha256": "ee8037f79f384126c9a7929bb9affd853f45ee1e6d4997503356d02c8af4173e",
       "origin": "ai"
@@ -1021,7 +1021,7 @@
       "origin": "ai"
     },
     "dataList[id=810407].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[CriticalOnSucceedAttack] podnosi pierwszy Próg Oszołomienia celu o 50% zadanych obrażeń",
+      "pl": "[CriticalOnSucceedAttack] podnosi pierwszy Próg Przełamania celu o 50% zadanych obrażeń",
       "kr_sha256": "b02a389e46934b1a7de2ac0e5b1a621263e56756631a31c3c17b6c8a2aac4dde",
       "en_sha256": "ee8037f79f384126c9a7929bb9affd853f45ee1e6d4997503356d02c8af4173e",
       "origin": "ai"
@@ -1051,7 +1051,7 @@
       "origin": "ai"
     },
     "dataList[id=810502].levelList[level=1].desc": {
-      "pl": "[StartBattle] wydaje Queequeg rozkaz Obrony Wsparcia na następną turę. Rozkaz jest anulowany, gdy ta jednostka przechodzi w Oszołamienie.",
+      "pl": "[StartBattle] wydaje Queequeg rozkaz Obrony Wsparcia na następną turę. Rozkaz jest anulowany, gdy ta jednostka przechodzi w Przełamanie.",
       "kr_sha256": "c710a8908282453af08e08932938cb04186674b327be71401e8dfe1cddb5a696",
       "en_sha256": "656ef363913ad42ab31828895c45ba02a69a93198e409ee99a825961835909db",
       "origin": "ai"
@@ -1063,7 +1063,7 @@
       "origin": "ai"
     },
     "dataList[id=810503].levelList[level=1].desc": {
-      "pl": "[StartBattle] wydaje Starbuck rozkaz uruchomienia Ataku Wsparcia w następnej turze. Rozkaz jest anulowany, gdy ta jednostka przechodzi w Oszołamienie.\n[WhenUse] nakłada w następnej turze 1 Znak Ofiary",
+      "pl": "[StartBattle] wydaje Starbuck rozkaz uruchomienia Ataku Wsparcia w następnej turze. Rozkaz jest anulowany, gdy ta jednostka przechodzi w Przełamanie.\n[WhenUse] nakłada w następnej turze 1 Znak Ofiary",
       "kr_sha256": "971c0ec10bb1e12ecb6ac4ed616710877012af5c844c2e67ed1bfbad3d264ee2",
       "en_sha256": "bc513c16b332a0983432af34463b104d9b1edd6eae9ac0d377343136025b89ef",
       "origin": "ai"
@@ -1207,7 +1207,7 @@
       "origin": "ai"
     },
     "dataList[id=810509].levelList[level=1].desc": {
-      "pl": "[WhenUse] wydaje Rozkaz Bez Dyskusji 1 sojusznikowi z najniższym SP\n[DefeatDuel] podnosi Próg Oszołomienia o 20 u 1 sojusznika z najniższym SP",
+      "pl": "[WhenUse] wydaje Rozkaz Bez Dyskusji 1 sojusznikowi z najniższym SP\n[DefeatDuel] podnosi Próg Przełamania o 20 u 1 sojusznika z najniższym SP",
       "kr_sha256": "aaac7658c8d1c3567a3d1c8fad1bc21a11eb709eab65cebfbcd751c1af65a5e0",
       "en_sha256": "6c783a7a9b313e1387801b66f611e8f584d70dff27758c6e9cc233479804d4d2",
       "origin": "ai"
@@ -1327,7 +1327,7 @@
       "origin": "ai"
     },
     "dataList[id=810605].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] podnosi Próg Oszołomienia o 30",
+      "pl": "[OnSucceedAttack] podnosi Próg Przełamania o 30",
       "kr_sha256": "a82f876c634036b864a3cd3efb7e2bf46c6a5b0bcda7aca23e3e208cb9cc4f73",
       "en_sha256": "07c62eab644019e4b4c1e174d616d838f9a4b4a2d9500b93fda92347fc5f7540",
       "origin": "ai"
@@ -1525,7 +1525,7 @@
       "origin": "ai"
     },
     "dataList[id=810611].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] powoduje Oszołamienie celu",
+      "pl": "[OnSucceedAttack] powoduje Przełamanie celu",
       "kr_sha256": "8ce72714970fbd5a297fdf3dfb9b4bbc711628e88efdd139d718dc5ab5362cbd",
       "en_sha256": "305b0afacef119a1bf5a920fc00f91235866fbd8990cf493bf14717e35f480bd",
       "origin": "ai"

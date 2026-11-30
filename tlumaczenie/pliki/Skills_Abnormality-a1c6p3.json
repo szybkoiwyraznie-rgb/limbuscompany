@@ -253,7 +253,7 @@
       "origin": "ai"
     },
     "dataList[id=816605].levelList[level=1].name": {
-      "pl": "Worek z Zwłok",
+      "pl": "Worek na Zwłoki",
       "kr_sha256": "b53b2ec5cfdbb83d5b8314889650469b9356ce84718fdf861301883082de5d29",
       "en_sha256": "26d039dcbeaa34e462f9c4fe540c10ccabadb52a64f0468d687cc009617eeaeb",
       "origin": "ai"
@@ -283,7 +283,7 @@
       "origin": "ai"
     },
     "dataList[id=816606].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Bazowa +1 za każde 5 [Laceration] celu (maks. 4)\n[WhenUse] Moc Starcia +1 za każdy negatywny efekt celu (maks. 2)\n[DefeatDuel] jeżeli cel ma [AaCfPcBg], zadaje celowi 100 obrażeń Oszołamieniem w następnej turze. jeżeli cel nie ma Progu Oszołomienia, tworzy go na poziomie 0.",
+      "pl": "[WhenUse] Moc Bazowa +1 za każde 5 [Laceration] celu (maks. 4)\n[WhenUse] Moc Starcia +1 za każdy negatywny efekt celu (maks. 2)\n[DefeatDuel] jeżeli cel ma [AaCfPcBg], zadaje celowi 100 obrażeń Przełamaniem w następnej turze. jeżeli cel nie ma Progu Przełamania, tworzy go na poziomie 0.",
       "kr_sha256": "f2af204d8e8c8177bd839e086fb8742ffcc29669190c33a7536f642d2acf24af",
       "en_sha256": "72cb3614de1637a4a0cc2f85e32729ec9f7ea4b09852df47b53fa13f9a4c8ab3",
       "origin": "ai"
@@ -715,13 +715,13 @@
       "origin": "ai"
     },
     "dataList[id=817105].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel nie ma Progu Oszołomienia, zadaje 200 obrażeń HP.",
+      "pl": "[OnSucceedAttack] jeżeli cel nie ma Progu Przełamania, zadaje 200 obrażeń HP.",
       "kr_sha256": "434f82587c533f22a0ed3f7e028e180b1e32288d01f4f24a6e2352770ed072fa",
       "en_sha256": "05b0b2ccfbb81f9fdb09bc4d7d962e80dea493a1ab78be1e7f4e4d61d54e064b",
       "origin": "ai"
     },
     "dataList[id=817105].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] podnosi Próg Oszołomienia o 200",
+      "pl": "[OnSucceedAttack] podnosi Próg Przełamania o 200",
       "kr_sha256": "607529ea2aca4bd939fa00fd68699b1cac4fe3f79ef268c7d84ffd1a5facf148",
       "en_sha256": "a8dd140ab004a86b2fa3e585f50f30e4eefd7a63f4d36ef588b0a5d765bd7083",
       "origin": "ai"
@@ -883,7 +883,7 @@
       "origin": "ai"
     },
     "dataList[id=817110].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Oszołomia cel.",
+      "pl": "[OnSucceedAttack] Przełamuje cel.",
       "kr_sha256": "b22e7aa7229bced6fc38eabecf575805ab85da8969c93ed6e134d82ce3adcf4a",
       "en_sha256": "368d3f1c39772c92985d7db3d3ec638f84d7c51e4cedd833d6b315a05b4565f4",
       "origin": "ai"
@@ -1123,7 +1123,7 @@
       "origin": "ai"
     },
     "dataList[id=817304].levelList[level=1].desc": {
-      "pl": "[CantDuel]\n[StartBattle] kwota podnoszenia Progu Oszołomienia przez [VibrationExplosion] i inne efekty podnoszące Próg Oszołomienia rośnie o 100%\n[WhenUse] nakłada 3 [Enhancement] i 3 [AttackDmgUp] wszystkim sojusznikom (łącznie z tą jednostką) w następnej turze",
+      "pl": "[CantDuel]\n[StartBattle] kwota podnoszenia Progu Przełamania przez [VibrationExplosion] i inne efekty podnoszące Próg Przełamania rośnie o 100%\n[WhenUse] nakłada 3 [Enhancement] i 3 [AttackDmgUp] wszystkim sojusznikom (łącznie z tą jednostką) w następnej turze",
       "kr_sha256": "7730b933bbfc76da8fed6ac9f97e6ce0bc25ed7ce929ffbfc131ceac5e1f2402",
       "en_sha256": "7ca3fea460b4dd9fb3f6c21b6fab38e1375e7fa7fea3833d2807df71db301ba9",
       "origin": "ai"
@@ -1237,7 +1237,7 @@
       "origin": "ai"
     },
     "dataList[id=817310].levelList[level=1].desc": {
-      "pl": "[CantChangeTarget]\n[CantDuel]\nnie przechodzi w Oszołamienie w tej turze",
+      "pl": "[CantChangeTarget]\n[CantDuel]\nnie przechodzi w Przełamanie w tej turze",
       "kr_sha256": "5706f21bf7d129ae4dcbd43d4ac8502c6f1150aeaf6282226e931042766cc3d2",
       "en_sha256": "9a9c491c8a3e6f9a911604ec1a592be632ac3ebe80fb4c793bcb9e2697f3962d",
       "origin": "ai"

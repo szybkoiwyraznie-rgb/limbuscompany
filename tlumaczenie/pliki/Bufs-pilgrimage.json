@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=ColdAirDOQ].desc": {
-      "pl": "- Maks. stosów: 3\n- Traci 1 Szybkości za każdy stos Chłodu\n- Jeżeli na koniec Umiejętności ma 3 stosy: otrzymuje 20 obrażeń Posępności i 20 obrażeń Poczytalności, a w tej i następnej turze zyskuje 1 Zamarznięcia\n- Chłód znika po wywołaniu wszystkich efektów\n- Na koniec tury znika, jeżeli w tej turze nie zaatakował Ostatniego Rycerza",
+      "pl": "- Maks. stosów: 3\n- Traci 1 Szybkości za każdy stos Chłodu\n- Jeżeli na koniec Umiejętności ma 3 stosy: otrzymuje 20 obrażeń Przygnębienia i 20 obrażeń Poczytalności, a w tej i następnej turze zyskuje 1 Zamarznięcia\n- Chłód znika po wywołaniu wszystkich efektów\n- Na koniec tury znika, jeżeli w tej turze nie zaatakował Ostatniego Rycerza",
       "kr_sha256": "b38263c902852aff82edd146b50accba69abd5be296cb6a477669a5686a7ec29",
       "en_sha256": "1575ada5a1f02b7b1751759656ad259352e933881ab95945534cfdac2a49d0ae",
       "origin": "ai"
@@ -217,7 +217,7 @@
       "origin": "ai"
     },
     "dataList[id=IncrementalMotionFirmware].desc": {
-      "pl": "- Usuwa 1 najwyższy Próg Oszołomienia z każdej jednostki sojusznika\n- Przy Oszołomieniu natychmiast wychodzi z Oszołomienia na początku następnej tury (1 raz)",
+      "pl": "- Usuwa 1 najwyższy Próg Przełamania z każdej jednostki sojusznika\n- Przy Przełamaniu natychmiast wychodzi z Przełamania na początku następnej tury (1 raz)",
       "kr_sha256": "00cc050fa6e249f36e060b1880c62ce1163d82ac920f02f63dbbbdc3d45157c5",
       "en_sha256": "c4222dcebffee248cfd544bc04cb7ba7a9e4f8407d041c21499e86f889dc545c",
       "origin": "ai"
@@ -229,13 +229,13 @@
       "origin": "ai"
     },
     "dataList[id=IncrementalMotionFirmware].summary": {
-      "pl": "Usuwa jeden Próg Oszołomienia\nPrzy Oszołomieniu natychmiast wychodzi z Oszołomienia w następnej turze",
+      "pl": "Usuwa jeden Próg Przełamania\nPrzy Przełamaniu natychmiast wychodzi z Przełamania w następnej turze",
       "kr_sha256": "aeff846e6bfb3112eb9feb4af002563f1ec86bbe0bb9c980053b5aee61137a31",
       "en_sha256": "6879b4abe33bb29c7ea9fb000646806b9652bf09416821731c0f14e2dcccbe97",
       "origin": "ai"
     },
     "dataList[id=IndelibleGoodwill].desc": {
-      "pl": "- Na koniec tury Tarcza nie znika (chyba że zniknęła od obrażeń lub efektów)\n- Gdy Tarcza pęknie od trafienia, zostaje oszołomiona i zyskuje 5 Wrażliwości do następnej tury\n- Gdy zostaje oszołomiona przez podniesiony Próg Oszołomienia, zyskuje 5 Wrażliwości do następnej tury\n- Wrażliwości zdobyte dzięki temu buffowi się nie kumulują\n- HP Tarczy może się kumulować; podczas tego efektu HP Tarczy nie może przekraczać 50% Maks. HP chronionej jednostki\n- Ten efekt liczy się jako „Zarządzanie Tarczą” (zastępowany przy zdobyciu innego efektu Zarządzania Tarczą)",
+      "pl": "- Na koniec tury Tarcza nie znika (chyba że zniknęła od obrażeń lub efektów)\n- Gdy Tarcza pęknie od trafienia, zostaje przełamana i zyskuje 5 Wrażliwości do następnej tury\n- Gdy zostaje przełamana przez podniesiony Próg Przełamania, zyskuje 5 Wrażliwości do następnej tury\n- Wrażliwości zdobyte dzięki temu buffowi się nie kumulują\n- HP Tarczy może się kumulować; podczas tego efektu HP Tarczy nie może przekraczać 50% Maks. HP chronionej jednostki\n- Ten efekt liczy się jako „Zarządzanie Tarczą” (zastępowany przy zdobyciu innego efektu Zarządzania Tarczą)",
       "kr_sha256": "5b0dc43aa589428dd6959d414ac99287638a6be88a3a61addc576c04164b7bc8",
       "en_sha256": "00c91c3c96f876ac28d6284eb7103a9388170dd3a4ce9e79ae03671347db3611",
       "origin": "ai"
@@ -271,7 +271,7 @@
       "origin": "ai"
     },
     "dataList[id=NervousImpairment].desc": {
-      "pl": "- Maks. stosów: 30\n- Przy 30 stosach zostaje oszołomiony, a następnie otrzymuje obrażenia stałe równe 25% HP i traci ten efekt",
+      "pl": "- Maks. stosów: 30\n- Przy 30 stosach zostaje przełamany, a następnie otrzymuje obrażenia stałe równe 25% HP i traci ten efekt",
       "kr_sha256": "04e0bcc385b69f8beb108e25cd7ba3c3863ec8062203ff6a65e422865016b87e",
       "en_sha256": "3db055ee5712670ac1dbe71b379c12f661d44b07f262fa327db5c363304807e9",
       "origin": "ai"
@@ -283,7 +283,7 @@
       "origin": "ai"
     },
     "dataList[id=NervousImpairment].summary": {
-      "pl": "Zostaje oszołomiony i otrzymuje znaczne obrażenia HP",
+      "pl": "Zostaje przełamany i otrzymuje znaczne obrażenia HP",
       "kr_sha256": "918a8522ea995369017ceef1fa7c0a38855c1ad1ea7b9ef8fe5ca0b6d7fda626",
       "en_sha256": "64a17bdb2ed33b15ce9b1f5210743fed00050f3100df5e25f4a8e74f5a046530",
       "origin": "ai"

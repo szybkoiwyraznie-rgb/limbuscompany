@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=128801].desc": {
-      "pl": "początek walki: zyskuje 8 [Protection]\n- początek walki: jeżeli jednostka ma Niskie Morale, zyskiwane [Protection] jest zmniejszone o połowę\n- początek walki: jeżeli jednostka jest Oszołomiona albo w Panice, nie zyskuje [Protection]",
+      "pl": "początek walki: zyskuje 8 [Protection]\n- początek walki: jeżeli jednostka ma Niskie Morale, zyskiwane [Protection] jest zmniejszone o połowę\n- początek walki: jeżeli jednostka jest Przełamana albo w Panice, nie zyskuje [Protection]",
       "kr_sha256": "5062901a5b5802f86308a854b4f2b394c130a57fc86ab31535479f58f0dedc0d",
       "en_sha256": "24df8ba132c30f1705c0f037d7dfc6b8753b2f2ef114fb73ced80e1a1ac81e8a",
       "origin": "ai"
@@ -181,7 +181,7 @@
       "origin": "ai"
     },
     "dataList[id=129703].desc": {
-      "pl": "przy HP 50% lub mniej, natychmiast kończy fazę walki i zmienia wzorzec\n- dezaktywuje passivkę Phototaxic Procession\n- zyskuje 100 [AbyssalVitality]\n- przy zyskiwaniu tej passivki albo dochodzeniu do siebie z Oszołamienia, zyskuje Tarczę równą utraconemu HP (maks. 1 raz na turę)\n- przy zyskiwaniu Tarczy, uruchamia efekty [IndelibleGoodwill]\n\nna początku tury:\n- nakłada 5 [NervousImpairment] wszystkim wrogom z mniej niż 15 [NervousImpairment]\n- zyskuje [Vulnerable] równe dwukrotności liczby użyć („Before the compassion they believe in loses its worth.”) w tej walce (maks. 6)\n\npo zmianie wzorca: co turę zmniejsza liczbę slotów Umiejętności jednostki o liczbę Oszołomionych wrogów (maks. 6; nie dotyczy tur, w których jednostka używa potężnej Umiejętności)",
+      "pl": "przy HP 50% lub mniej, natychmiast kończy fazę walki i zmienia wzorzec\n- dezaktywuje passivkę Phototaxic Procession\n- zyskuje 100 [AbyssalVitality]\n- przy zyskiwaniu tej passivki albo dochodzeniu do siebie z Przełamania, zyskuje Tarczę równą utraconemu HP (maks. 1 raz na turę)\n- przy zyskiwaniu Tarczy, uruchamia efekty [IndelibleGoodwill]\n\nna początku tury:\n- nakłada 5 [NervousImpairment] wszystkim wrogom z mniej niż 15 [NervousImpairment]\n- zyskuje [Vulnerable] równe dwukrotności liczby użyć („Before the compassion they believe in loses its worth.”) w tej walce (maks. 6)\n\npo zmianie wzorca: co turę zmniejsza liczbę slotów Umiejętności jednostki o liczbę Przełamanych wrogów (maks. 6; nie dotyczy tur, w których jednostka używa potężnej Umiejętności)",
       "kr_sha256": "adf6f28c746eda2daaf579108175ff6b2646357f1baeefabae80715403d993d0",
       "en_sha256": "e4570c01cb21b5c8a893c2850ac456c96479e1507e3d1907f31325a66b260d20",
       "origin": "ai"

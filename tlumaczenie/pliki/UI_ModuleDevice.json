@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[id=check_default_ego_leap_up].content": {
-      "pl": "To E.G.O można podnieść do Stopnia 3 Splotu Nici bezkosztowo, postępując w Głównej Fabule.\n\nCzy mimo to przeprowadzić Splot Nici?",
+      "pl": "To E.G.O można podnieść do Stopnia 3 Interpretacji Anomalii bezkosztowo, postępując w Głównej Fabule.\n\nCzy mimo to przeprowadzić Interpretacja Anomalii?",
       "kr_sha256": "c13fccddd4b4dfba361d6749887ecb1fb35ae71bac35c7d4f6cceeb4946eac04",
       "en_sha256": "4fa8380a14aad640c0314dcd1d3e7b6988e4406239fbaa2e91913ea0fadb6133",
       "origin": "ai"
@@ -19,19 +19,19 @@
       "origin": "ai"
     },
     "dataList[id=ego_gacksung_grade].content": {
-      "pl": "Stopień Splotu Nici",
+      "pl": "Stopień Interpretacji Anomalii",
       "kr_sha256": "f8564156d508512a8fedbccb6fe8bd56db33b461fa10c3b9ba6d42a0f58d286d",
       "en_sha256": "3e434850cfbd77be87eef8d17b5f14798feb338d738a2aaa60b1063194d2cb57",
       "origin": "ai"
     },
     "dataList[id=ego_leap_up_confim_main_only_gacksung].content": {
-      "pl": "Stopień Splotu Nici E.G.O [{0}] zmieni się następująco.",
+      "pl": "Stopień Interpretacji Anomalii E.G.O [{0}] zmieni się następująco.",
       "kr_sha256": "a4578c1b81e4686d434630a22f5174d2e8fbfb0d5e49762e759200734f879fc5",
       "en_sha256": "d9dea9957b1c7156e174c03385a44b7b1a908993b811d349b56a6a7fe798e75a",
       "origin": "ai"
     },
     "dataList[id=leap_up_able_uptie_ego_tier].content": {
-      "pl": "Można podnieść Stopień Splotu Nici",
+      "pl": "Można podnieść Stopień Interpretacji Anomalii",
       "kr_sha256": "a9ba62fc4a3778232f4cacff50bd358e21f7cfdf975d12c425be123d82c16bfe",
       "en_sha256": "a4917dd976ec86e2500658dbe6915d975a6f3843b3cefea38ba95e436194dd61",
       "origin": "ai"

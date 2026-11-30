@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=battleTip_10937_1].content": {
-      "pl": "Uważaj, by Hohenheim i Alyssa nie zginęli przed Skazańcami.",
+      "pl": "Uważaj, by Hohenheim i Alyssa nie zginęli przed Grzesznikami.",
       "kr_sha256": "34a44c34f299b434b764c0fc9250812cc56d5521ea3280d5fc67959393b1b212",
       "en_sha256": "022ee592d34fc9fedc41ddcd75e8db23cae5b8b636de021ec9e86b3d5641b12f",
       "origin": "ai"
@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=battleTip_10938_1].content": {
-      "pl": "Ojcowie są trudnymi przeciwnikami dla Skazańców.",
+      "pl": "Ojcowie są trudnymi przeciwnikami dla Grzeszników.",
       "kr_sha256": "89fb53a6903d01a8bd1d4a2e5a57d0782f3f7417ae5262e05b83d10a8ef60715",
       "en_sha256": "388671d61dc88ca48e37a06e881bae1434ed9efbb6fe78449b21a684078f7699",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=battleTip_10941_1].content": {
-      "pl": "Sprawdź, którzy Skazańcy mogą prowadzić Starcia z Umiejętnością „Gwarantowany Przeciwnik”, wydaj odpowiednie rozkazy ataku i kumuluj obrażenia na Ojcu Małego Palca.",
+      "pl": "Sprawdź, którzy Grzesznicy mogą prowadzić Starcia z Umiejętnością „Gwarantowany Przeciwnik”, wydaj odpowiednie rozkazy ataku i kumuluj obrażenia na Ojcu Małego Palca.",
       "kr_sha256": "8d24c1b05defaf6260bbe8a3acfeff4d0c3af6d33dc9f7f3f5e259f5e062d4a2",
       "en_sha256": "041ebdd8196889945da6d66e86fa362a4f45077ee5634945118646c42a4c0ccb",
       "origin": "ai"
@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=battleTip_10942_phase1_1].content": {
-      "pl": "Zanim Uczeń Kciuka użyje potężnej Umiejętności, osłabij ją, prowadząc Starcia innymi Skazańcami.",
+      "pl": "Zanim Uczeń Kciuka użyje potężnej Umiejętności, osłabij ją, prowadząc Starcia innymi Grzesznikami.",
       "kr_sha256": "10e239f1a6423461046c0996918485627a6c680b59cb95b9d65b97538db14422",
       "en_sha256": "b4a74c927ba0c6f1ac9e2b100483c1765cfb450cc7a92b59ebc470cb14fffa53",
       "origin": "ai"
@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=battleTip_10942_phase2_1].content": {
-      "pl": "Uczeń Kciuka przeszkadza atakom jednostek wspierających.\nZaleca się najpierw skupić ataki Skazańców na Uczniu Kciuka.",
+      "pl": "Uczeń Kciuka przeszkadza atakom jednostek wspierających.\nZaleca się najpierw skupić ataki Grzeszników na Uczniu Kciuka.",
       "kr_sha256": "2a8875d1c1e0a8dd449069f345646cb10e12cef25e15fbbdb969fcec85639a45",
       "en_sha256": "9272a348595d82993686b6222890033455fd9b49b1623088099bdb81076d1895",
       "origin": "ai"
@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=battleTip_10944_2].content": {
-      "pl": "Taktycznie wykorzystaj momenty, w których atak jednostronny pozwala oszołomić wrogów.",
+      "pl": "Taktycznie wykorzystaj momenty, w których atak jednostronny pozwala przełamać wrogów.",
       "kr_sha256": "cb9b028307ffaf21049030fd79b5b75c9958154770afa869bbe5ea78dd6bc141",
       "en_sha256": "4cf77e94ee22ad670ec4c8ea0d450dfbd85c86d0b55c14938daf565608aaa9f7",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=battleTip_10945_1].content": {
-      "pl": "Im więcej Starych wygrywa Cesarz Karaluchów ze Skazańcami, tym słabszy się staje.\nJednak przyjmowanie wszystkich ataków przez Skazańców jest ryzykowne.",
+      "pl": "Im więcej Starych wygrywa Cesarz Karaluchów z Grzesznikami, tym słabszy się staje.\nJednak przyjmowanie wszystkich ataków przez Grzeszników jest ryzykowne.",
       "kr_sha256": "a9dc429bf4caba3ee0a7cd0a6ae629550488981f57d7c570a52fa627014064aa",
       "en_sha256": "30bb6d4c3b8ea504d6ad7fd028c13b1d70b9c26958244af6bf9495ddd6fd6964",
       "origin": "ai"
@@ -133,25 +133,25 @@
       "origin": "ai"
     },
     "dataList[id=battleTip_10949_1].content": {
-      "pl": "Uważaj, by Meursault i Outis nie zginęli pierwsi, zanim upadną Uczennica Wskazującego i Uczeń Małego Palca.",
+      "pl": "Uważaj, by Meursault i Outis nie zginęli pierwsi, zanim upadną Uczennica Wskaziciela i Uczeń Małego Palca.",
       "kr_sha256": "ef86763b13edf0eb97574e9b2b1567ad9df2a29b6e8658e73aa0d6233d4b4d3c",
       "en_sha256": "036b613f00c952ce908110e85b885d13b783de99d1136e77058c9f3f08e6587b",
       "origin": "ai"
     },
     "dataList[id=battleTip_10949_2].content": {
-      "pl": "W każdej turze Ryōshū atakuje jednego z dwóch wrogów: Uczennicę Wskazującego albo Ucznia Małego Palca.",
+      "pl": "W każdej turze Ryōshū atakuje jednego z dwóch wrogów: Uczennicę Wskaziciela albo Ucznia Małego Palca.",
       "kr_sha256": "f06c4fd5e9b74621ec1f77e1041a35edd35c167e0e0b434d9e5da2409f1776b0",
       "en_sha256": "4e0797e959e4483b68e2ba26ed1f301fb6a9a4c2b8b004654e3644f1e460a014",
       "origin": "ai"
     },
     "dataList[id=battleTip_10949_3].content": {
-      "pl": "Warto pozwolić, by Ryōshū w każdej turze w pełni zajęła się jednym z Uczniów, a Skazańcy skupili się na drugim.",
+      "pl": "Warto pozwolić, by Ryōshū w każdej turze w pełni zajęła się jednym z Uczniów, a Grzesznicy skupili się na drugim.",
       "kr_sha256": "5f56c5f1b84954b6afd62df7312e6de88db0fddeb41c3c00e1fccb96cea6c8f5",
       "en_sha256": "6f6b5c5805d10592060df7490f12e2598861a8dd1d25df4a95528451139f7c4d",
       "origin": "ai"
     },
     "dataList[id=battleTip_10950_1].content": {
-      "pl": "Gdy Ojciec Wskazującego zawiedzie w wykonywaniu Nakazów, zyskuje Karma. Im więcej Karmy, tym słabsze jego ogólne zdolności, w tym Moc Starcia.",
+      "pl": "Gdy Ojciec Wskaziciela zawiedzie w wykonywaniu Nakazów, zyskuje Karma. Im więcej Karmy, tym słabsze jego ogólne zdolności, w tym Moc Starcia.",
       "kr_sha256": "a6b7c5344de4776338c25c3bd873c4e35a5dcbc3d9a1f09d151f775836aa162b",
       "en_sha256": "bcf54253283e48f006e89598d0d3b15ae4f1b7cc7a913f661df80bf3555dba12",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=battleTip_10950_3].content": {
-      "pl": "Potężna Umiejętność używana przez Ojca Wskazującego przy niskim HP ma bardzo wysoką Moc. Spróbuj przeciwstawić jej bazowe E.G.O Ryōshū — „Las dla Płomieni”",
+      "pl": "Potężna Umiejętność używana przez Ojca Wskaziciela przy niskim HP ma bardzo wysoką Moc. Spróbuj przeciwstawić jej bazowe E.G.O Ryōshū — „Las dla Płomieni”",
       "kr_sha256": "4963916e227d71b1cab114fbb0f192bae771b3f3ff920044d958dd6d3c171044",
       "en_sha256": "d3155ff3d96e8f36d6588a0cb0ab1c4a638d4e2d1ca09013d48bf2fcb036cd41",
       "origin": "ai"

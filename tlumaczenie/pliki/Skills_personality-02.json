@@ -373,19 +373,19 @@
       "origin": "ai"
     },
     "dataList[id=1020703].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Wybuch Wstrząsu\nPrzy Wybuchu Wstrząsu zadaje obrażenia Gniewu równe 20% końcowego podniesienia Progu Oszołomienia (maks. 13)",
+      "pl": "[OnSucceedAttack] Wybuch Wstrząsu\nPrzy Wybuchu Wstrząsu zadaje obrażenia Gniewu równe 20% końcowego podniesienia Progu Przełamania (maks. 13)",
       "kr_sha256": "6b677461bba2f4306223cb9adf6c0799abee59cd7d5e141b10a2a36b14a96d9d",
       "en_sha256": "8eb93813c20eba4fd538b5560d46311ab177695a34690abcec8a7733314567d9",
       "origin": "ai"
     },
     "dataList[id=1020703].levelList[level=3].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Wybuch Wstrząsu\nPrzy Wybuchu Wstrząsu zadaje obrażenia Gniewu równe 20% końcowego podniesienia Progu Oszołomienia (maks. 13)",
+      "pl": "[OnSucceedAttack] Wybuch Wstrząsu\nPrzy Wybuchu Wstrząsu zadaje obrażenia Gniewu równe 20% końcowego podniesienia Progu Przełamania (maks. 13)",
       "kr_sha256": "6b677461bba2f4306223cb9adf6c0799abee59cd7d5e141b10a2a36b14a96d9d",
       "en_sha256": "8eb93813c20eba4fd538b5560d46311ab177695a34690abcec8a7733314567d9",
       "origin": "ai"
     },
     "dataList[id=1020703].levelList[level=3].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Wybuch Wstrząsu\nPrzy Wybuchu Wstrząsu zadaje obrażenia Gniewu równe 20% końcowego podniesienia Progu Oszołomienia (maks. 13)\nZmniejsza Licznik Wstrząsu o 3",
+      "pl": "[OnSucceedAttack] Wybuch Wstrząsu\nPrzy Wybuchu Wstrząsu zadaje obrażenia Gniewu równe 20% końcowego podniesienia Progu Przełamania (maks. 13)\nZmniejsza Licznik Wstrząsu o 3",
       "kr_sha256": "8f24339e4039ea5e6318cae897ccacebd51e14fb24f53db63d67bb6c5dd9ee99",
       "en_sha256": "64de76348074f4e39a597eb7b986feb52dc8b28a6bb034ceba7f9b55234920ce",
       "origin": "ai"
@@ -403,19 +403,19 @@
       "origin": "ai"
     },
     "dataList[id=1020703].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Wybuch Wstrząsu\nPrzy Wybuchu Wstrząsu zadaje obrażenia Gniewu równe 30% końcowego podniesienia Progu Oszołomienia (maks. 20)",
+      "pl": "[OnSucceedAttack] Wybuch Wstrząsu\nPrzy Wybuchu Wstrząsu zadaje obrażenia Gniewu równe 30% końcowego podniesienia Progu Przełamania (maks. 20)",
       "kr_sha256": "b719021807710dcec13c70f4ebb142c3f4e59036757d6833d4f78388076b76e8",
       "en_sha256": "40e2374abd9b3ad3a9fe83a2ddb2618fa4415f8b9ec798032324106c7c3b45c7",
       "origin": "ai"
     },
     "dataList[id=1020703].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Wybuch Wstrząsu\nPrzy Wybuchu Wstrząsu zadaje obrażenia Gniewu równe 30% końcowego podniesienia Progu Oszołomienia (maks. 20)",
+      "pl": "[OnSucceedAttack] Wybuch Wstrząsu\nPrzy Wybuchu Wstrząsu zadaje obrażenia Gniewu równe 30% końcowego podniesienia Progu Przełamania (maks. 20)",
       "kr_sha256": "b719021807710dcec13c70f4ebb142c3f4e59036757d6833d4f78388076b76e8",
       "en_sha256": "40e2374abd9b3ad3a9fe83a2ddb2618fa4415f8b9ec798032324106c7c3b45c7",
       "origin": "ai"
     },
     "dataList[id=1020703].levelList[level=4].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Wybuch Wstrząsu\nPrzy Wybuchu Wstrząsu zadaje obrażenia Gniewu równe 30% końcowego podniesienia Progu Oszołomienia (maks. 20)\nZmniejsza Licznik Wstrząsu o 3",
+      "pl": "[OnSucceedAttack] Wybuch Wstrząsu\nPrzy Wybuchu Wstrząsu zadaje obrażenia Gniewu równe 30% końcowego podniesienia Progu Przełamania (maks. 20)\nZmniejsza Licznik Wstrząsu o 3",
       "kr_sha256": "fb8656dcc04216ca08b84886a967bac4fbe2937527060a932b8e517c2867bad8",
       "en_sha256": "cf01ed8cc6587886ad44684ea8b93d699bf386c6c651f5ae42f1e99e73774901",
       "origin": "ai"
@@ -1915,7 +1915,7 @@
       "origin": "ai"
     },
     "dataList[id=1021206].levelList[level=1].desc": {
-      "pl": "[CanDuelGuard]\nUmiejętność wyłącznie dla [SupportProtect]\n[BeforeUse] Przy 10+ [EnhanceZilu] zamiast tego uruchamia „Wyższy Heishou - Technika Mao: Objawienie Morza Chmur”\n[WhenUse] Ta Umiejętność zyskuje +1 Poziomu Obrony za każde 10% łącznie utraconego HP tej jednostki podczas tej potyczki (maks. 6; według Maks. HP z chwili uruchomienia)\n[WhenUse] Do końca działania tej Umiejętności nie zostaje Ogłuszona przez obrażenia\n[WhenUse] Zyskuje 2 [Protection] (1 raz na turę)",
+      "pl": "[CanDuelGuard]\nUmiejętność wyłącznie dla [SupportProtect]\n[BeforeUse] Przy 10+ [EnhanceZilu] zamiast tego uruchamia „Wyższy Heishou - Technika Mao: Objawienie Morza Chmur”\n[WhenUse] Ta Umiejętność zyskuje +1 Poziomu Obrony za każde 10% łącznie utraconego HP tej jednostki podczas tej potyczki (maks. 6; według Maks. HP z chwili uruchomienia)\n[WhenUse] Do końca działania tej Umiejętności nie zostaje Przełamana przez obrażenia\n[WhenUse] Zyskuje 2 [Protection] (1 raz na turę)",
       "kr_sha256": "09d0692829af80881c06e7eae87c420d22cbc7b717306b22979ff078dae51770",
       "en_sha256": "bb374b59f571fe5b62da2cc7861ae79fd2bf6139da79ca15a0b3c234ada05f31",
       "origin": "ai"
@@ -1933,7 +1933,7 @@
       "origin": "ai"
     },
     "dataList[id=1021206].levelList[level=4].desc": {
-      "pl": "[CanDuelGuard]\nUmiejętność wyłącznie dla [SupportProtect]\n[BeforeUse] Przy 10+ [EnhanceZilu] zamiast tego uruchamia „Wyższy Heishou - Technika Mao: Objawienie Morza Chmur”\n[WhenUse] Ta Umiejętność zyskuje +1 Poziomu Obrony za każde 10% łącznie utraconego HP tej jednostki podczas tej potyczki (maks. 6; według Maks. HP z chwili uruchomienia)\n[WhenUse] Do końca działania tej Umiejętności nie zostaje Ogłuszona przez obrażenia\n[WhenUse] Zyskuje 2 [Protection] (1 raz na turę)<style=\"highlight\"></style>",
+      "pl": "[CanDuelGuard]\nUmiejętność wyłącznie dla [SupportProtect]\n[BeforeUse] Przy 10+ [EnhanceZilu] zamiast tego uruchamia „Wyższy Heishou - Technika Mao: Objawienie Morza Chmur”\n[WhenUse] Ta Umiejętność zyskuje +1 Poziomu Obrony za każde 10% łącznie utraconego HP tej jednostki podczas tej potyczki (maks. 6; według Maks. HP z chwili uruchomienia)\n[WhenUse] Do końca działania tej Umiejętności nie zostaje Przełamana przez obrażenia\n[WhenUse] Zyskuje 2 [Protection] (1 raz na turę)<style=\"highlight\"></style>",
       "kr_sha256": "4c1c7bdb94504e084aa8348d3e5680403af1b00fe5f53b48b84e244dc61e896f",
       "en_sha256": "e6632e77575d5eac9fd49412541a2d14df476ab6a2000beb5e5a533d3f055b05",
       "origin": "ai"

@@ -757,7 +757,7 @@
       "origin": "ai"
     },
     "dataList[id=mirrordungeon_start_bonus_personality_desc].content": {
-      "pl": "W okresie zachowania Premii ukończenie Lustrzanego Lochu tymi Tożsamościami nie zużywa ich Premii Gwiezdnego Blasku.",
+      "pl": "W okresie zachowania Premii ukończenie Lochu Lustra tymi Tożsamościami nie zużywa ich Premii Gwiezdnego Blasku.",
       "kr_sha256": "a84cff8bf1733fea24ee92c2fa2f6ca2f34755f3964641e6a2cd4feef31f128c",
       "en_sha256": "8be8c4c6bde0ca236d93c4d352a2e091c3860d78104848f7a4a0b3a93ab37b68",
       "origin": "ai"

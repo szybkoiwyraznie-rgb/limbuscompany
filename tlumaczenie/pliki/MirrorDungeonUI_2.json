@@ -817,7 +817,7 @@
       "origin": "ai"
     },
     "dataList[id=mirror_dungeon_3_buffs_title_2].content": {
-      "pl": "Chwytanie Okazji",
+      "pl": "Łap okazję",
       "kr_sha256": "2cad27303c63c7ee710a558518dbacb1a289b0dc8bee7feec7c6b92713e3f039",
       "en_sha256": "38c70aaaeffc5c5ff68cabcb0c0c8c16cb7554204c12a31bfb26800a104bea47",
       "origin": "ai"
@@ -1027,7 +1027,7 @@
       "origin": "ai"
     },
     "dataList[id=mirror_dungeon_hard_require_condition_ego_gacksung].content": {
-      "pl": "- Splot Nici E.G.O poz. 3",
+      "pl": "- Interpretacja Anomalii E.G.O poz. 3",
       "kr_sha256": "2f5a86c8945f19e97c072d9187be7e10186ee81fd88e425664b8d9c253fc7d7a",
       "en_sha256": "191c245c24971d6b3377e2626ca8946923f53995c15afc53561b1d52d5d000bc",
       "origin": "ai"
@@ -1069,7 +1069,7 @@
       "origin": "ai"
     },
     "dataList[id=mirror_dungeon_rewards_back_to_lobby_desc].content": {
-      "pl": "Przejść do Okna?\nOkno odbioru nagród za wyprawę pojawi się ponownie przy kolejnym wejściu do Lustrzanych Lochów.",
+      "pl": "Przejść do Okna?\nOkno odbioru nagród za wyprawę pojawi się ponownie przy kolejnym wejściu do Lochów Lustra.",
       "kr_sha256": "71b1dddd7d5b1418e651e479d4b99a240e415c4f087a17bfe6764b72e8f336cb",
       "en_sha256": "dcffd50a7f4fcb66a68b424570b4b0ce5861351b935f12b62649b54fd9de0081",
       "origin": "ai"
@@ -1375,7 +1375,7 @@
       "origin": "ai"
     },
     "dataList[id=mirrordungeon_with_number].content": {
-      "pl": "Lustrzany Loch {0}",
+      "pl": "Loch Lustra {0}",
       "kr_sha256": "f4c655850f84986769fb689315e7746dd508e20fdb077d8a6471cf14e43beb68",
       "en_sha256": "48f54bf38a5861d5a847e8817b81e9f5778ea0ae04144ec088d21b6a11979bc5",
       "origin": "ai"

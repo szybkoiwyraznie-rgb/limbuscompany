@@ -8,7 +8,7 @@
 
 ### Etap 1 · Nuda
 
-*Miejsce: Autobus-Łódź Mefistofeles*
+*Miejsce: Autobus-Łódź Mephistopheles*
 
 > Oczekiwanie na Jeziorze dłuży się bez końca, a Grzesznicy niemal padają z nudów.
 > Wtem zniecierpliwiony Heathcliff zagaduje Vergiliusa…
@@ -122,7 +122,7 @@ Don Quixote wore a confident smile. She slowly, gingerly walked over to presentl
 
 ### Etap 2 · Kusząca Propozycja
 
-*Miejsce: Autobus-Łódź Mefistofeles*
+*Miejsce: Autobus-Łódź Mephistopheles*
 
 > Don Quixote z tajemniczą miną zaprowadziła nas do sterówki.
 > Widniał tam monitor, w który Faust wpatrywała się przy każdym wahaniu Tylnych Drzwi… a na ekranie ciągnęły się nieznane znaki.

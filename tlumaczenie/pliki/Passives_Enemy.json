@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=9004603].desc": {
-      "pl": "Próg Oszołomienia tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst",
+      "pl": "Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst",
       "kr_sha256": "77705efe449edd7834b5b6e9eceda2e087c35471190af92681620007793e171f",
       "en_sha256": "02835c00259ff9d80a28b916fdfd513c325c1869ce94720d1879bcd78e403400",
       "origin": "ai"
@@ -193,7 +193,7 @@
       "origin": "ai"
     },
     "dataList[id=9004901].desc": {
-      "pl": "po przejściu w stan Oszołamienia, nakłada o 1 mniej Rozdarcia i Liczników Rozdarcia",
+      "pl": "po przejściu w stan Przełamania, nakłada o 1 mniej Rozdarcia i Liczników Rozdarcia",
       "kr_sha256": "e05413e9811f3587f088a9e736f12cc498fccc388e09d65cf7f70f26e8caa775",
       "en_sha256": "7f7ddca201015e42a6cf6610ca786518736402491c1d538be637a1cdb13daa15",
       "origin": "ai"
@@ -205,7 +205,7 @@
       "origin": "ai"
     },
     "dataList[id=9005001].desc": {
-      "pl": "po przejściu w stan Oszołamienia, nakłada o 1 mniej Wstrząsu i Liczników Wstrząsu",
+      "pl": "po przejściu w stan Przełamania, nakłada o 1 mniej Wstrząsu i Liczników Wstrząsu",
       "kr_sha256": "5bfe8cced2dd4ea2978f8ac80f9d41ebacd9c1b06341eb3947f92f592cb9a90d",
       "en_sha256": "f90f6081442a485b1d4b88a834cd52bd7e36f1c70b10809f16e666709b5db0b8",
       "origin": "ai"
@@ -337,7 +337,7 @@
       "origin": "ai"
     },
     "dataList[id=9007001].desc": {
-      "pl": "na koniec tury, jeżeli HP wynosi między 12% a 24%, natychmiast przywraca do 65% Maks. HP i dochodzi do siebie z Oszołamienia. (tylko 1 raz)",
+      "pl": "na koniec tury, jeżeli HP wynosi między 12% a 24%, natychmiast przywraca do 65% Maks. HP i dochodzi do siebie z Przełamania. (tylko 1 raz)",
       "kr_sha256": "a5141edc9195742a66b843b663b558af36702c5456c2b9d214026249b144cdd5",
       "en_sha256": "5518d1ee32c1077ea54ff48bc06eff0666ff64da1c2dd35b1d001a2f52b3e8fd",
       "origin": "ai"
@@ -445,7 +445,7 @@
       "origin": "ai"
     },
     "dataList[id=9100701].desc": {
-      "pl": "gdy oszołomi jednostkę atakiem, zyskuje 3 Wzrost Obrażeń w następnej turze.",
+      "pl": "gdy przełamie jednostkę atakiem, zyskuje 3 Wzrost Obrażeń w następnej turze.",
       "kr_sha256": "d79d9158b044005fa273a075250f96aef4f540e0ea7d0ef2d5ecc36938a0a70a",
       "en_sha256": "4c7bd94bc2395ad9351b0b2ed75560264e2af65a2b6bb9d20f4336f357deedb6",
       "origin": "ai"
@@ -457,7 +457,7 @@
       "origin": "ai"
     },
     "dataList[id=9100702].desc": {
-      "pl": "po przejściu w stan Oszołamienia, nakłada o 3 mniej Rozdarcia i Liczników Rozdarcia",
+      "pl": "po przejściu w stan Przełamania, nakłada o 3 mniej Rozdarcia i Liczników Rozdarcia",
       "kr_sha256": "9fe309434827c16c50ca75a0dbcf00edebf7342a2ecf376a0ab622e7ae1fc038",
       "en_sha256": "5bc1255286ea007a073aa1edf3b3945731d41e790d1c03f52d13effa6baaf022",
       "origin": "ai"
@@ -469,7 +469,7 @@
       "origin": "ai"
     },
     "dataList[id=9100703].desc": {
-      "pl": "po przejściu w stan Oszołamienia, nakłada o 3 mniej Wstrząsu i Liczników Wstrząsu",
+      "pl": "po przejściu w stan Przełamania, nakłada o 3 mniej Wstrząsu i Liczników Wstrząsu",
       "kr_sha256": "a1651a2a990fc63e5cfc564925574bdcab55868096d0ba6998f99c3210f546e1",
       "en_sha256": "0b81270e4ccdfb831705011ea849020ff617511a1e6a2ae1cec2b83d20cff73f",
       "origin": "ai"
@@ -541,7 +541,7 @@
       "origin": "ai"
     },
     "dataList[id=9100902].desc": {
-      "pl": "przy 10 Splątanych Talizmanach Przekleństwa, podnosi Próg Oszołomienia o 10, a następnie usuwa ten status.",
+      "pl": "przy 10 Splątanych Talizmanach Przekleństwa, podnosi Próg Przełamania o 10, a następnie usuwa ten status.",
       "kr_sha256": "2e3d5a83be678fa13fc0bb86f66dc2757330d9c1b789729a4bfb8b872fa81cb4",
       "en_sha256": "ea3c4daf6fa4d74e7f20abe9bc9ca4dd831010fa569d0c59b8ed6412572bf8cb",
       "origin": "ai"

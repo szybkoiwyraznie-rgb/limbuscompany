@@ -14,22 +14,22 @@
 
 | Karta                       | Podtytuł                          |
 | --------------------------- | --------------------------------- |
-| La Sangre de Sancho         | Podstawowe E.G.O Don Kichota      |
-| Sakiewka Wody               | Wyłączny Sprzęt E.G.O Don Kichota |
-| Telepole                    | Wyłączny Sprzęt E.G.O Don Kichota |
-| Dożywotni Gulasz            | Wyłączny Sprzęt E.G.O Don Kichota |
-| Kopczyk Życzeń              | Wyłączny Sprzęt E.G.O Don Kichota |
-| Elektryczny Wrzask          | Wyłączny Sprzęt E.G.O Don Kichota |
-| Tęsknota-Mircalla           | Wyłączny Sprzęt E.G.O Don Kichota |
-| Czerwony Arkusz             | Wyłączny Sprzęt E.G.O Don Kichota |
-| W Imię Miłości i Nienawiści | Wyłączny Sprzęt E.G.O Don Kichota |
-| Idę w nożyce. A ty?         | Wyłączny Sprzęt E.G.O Don Kichota |
+| La Sangre de Sancho         | Podstawowe E.G.O Don Quixote      |
+| Wodny Pęcherz               | Wyłączny Sprzęt E.G.O Don Quixote |
+| Słup Telegraficzny          | Wyłączny Sprzęt E.G.O Don Quixote |
+| Dożywotni Gulasz            | Wyłączny Sprzęt E.G.O Don Quixote |
+| Kamień Życzeń               | Wyłączny Sprzęt E.G.O Don Quixote |
+| Elektryczny Wrzask          | Wyłączny Sprzęt E.G.O Don Quixote |
+| Pragnienie-Mircalla         | Wyłączny Sprzęt E.G.O Don Quixote |
+| Czerwony Arkusz             | Wyłączny Sprzęt E.G.O Don Quixote |
+| W Imię Miłości i Nienawiści | Wyłączny Sprzęt E.G.O Don Quixote |
+| Ja pokażę nożyce, a ty?     | Wyłączny Sprzęt E.G.O Don Quixote |
 
 ## Karty
 
 ### La Sangre de Sancho
 
-*Podstawowe E.G.O Don Kichota*
+*Podstawowe E.G.O Don Quixote*
 
 #### Przebudzenie: La Sangre de Sancho
 
@@ -56,37 +56,37 @@ Moneta 1: [Przy Trafieniu] Odzyskuje HP równe 50% zadanych obrażeń
 Moneta 1: [Przy Trafieniu] nakłada 8 [Krwawienie]  
 Moneta 1: [Przy Trafieniu] Odzyskuje HP równe 50% zadanych obrażeń
 
-### Sakiewka Wody
+### Wodny Pęcherz
 
-*Wyłączny Sprzęt E.G.O Don Kichota*
+*Wyłączny Sprzęt E.G.O Don Quixote*
 
-#### Przebudzenie: Sakiewka Wody
+#### Przebudzenie: Wodny Pęcherz
 
-| Ulepszenie | Grzech    | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Hit |         15 |        +18 |      1 |           +0 |    1 |
-|          3 | Posępność | Hit |         20 |        +18 |      1 |           +0 |    1 |
-|          4 | Posępność | Hit |         20 |        +18 |      1 |           +0 |    3 |
+| Ulepszenie | Grzech        | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Hit |         15 |        +18 |      1 |           +0 |    1 |
+|          3 | Przygnębienie | Hit |         20 |        +18 |      1 |           +0 |    1 |
+|          4 | Przygnębienie | Hit |         20 |        +18 |      1 |           +0 |    3 |
 
 *Od ulepszenia 1:* Moneta 1: [Trafienie Awersem] Wybuch Wstrząsu  
 Moneta 1: [Przy Trafieniu] zadaje 15 obrażeń SP
 
 *Od ulepszenia 3:* Moneta 1: [Przy Trafieniu] Wybuch Wstrząsu  
 Moneta 1: [Przy Trafieniu] zadaje 25 obrażeń SP  
-Moneta 1: jeżeli cel jest Oszołomiony, w Niskim Moralu lub w Panice, zadaje dodatkowe obrażenia równe 30% zadanych obrażeń
+Moneta 1: jeżeli cel jest Przełamany, w Niskim Moralu lub w Panice, zadaje dodatkowe obrażenia równe 30% zadanych obrażeń
 
 *Od ulepszenia 4:* Moneta 1: [Przy Trafieniu] Wybuch Wstrząsu  
 Moneta 1: [Przy Trafieniu] zadaje 25 obrażeń SP  
-Moneta 1: jeżeli cel jest Oszołomiony, w Niskim Moralu lub w Panice, zadaje dodatkowe obrażenia równe 30% zadanych obrażeń  
+Moneta 1: jeżeli cel jest Przełamany, w Niskim Moralu lub w Panice, zadaje dodatkowe obrażenia równe 30% zadanych obrażeń  
 Moneta 1: [Przy Trafieniu] Nakłada 2 Zatonięcia
 
-#### Erozja: Sakiewka Wody
+#### Erozja: Wodny Pęcherz
 
-| Ulepszenie | Grzech    | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Hit |         37 |        −25 |      1 |           +0 |    1 |
-|          3 | Posępność | Hit |         42 |        −25 |      1 |           +0 |    1 |
-|          4 | Posępność | Hit |         42 |        −25 |      1 |           +0 |    3 |
+| Ulepszenie | Grzech        | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Hit |         37 |        −25 |      1 |           +0 |    1 |
+|          3 | Przygnębienie | Hit |         42 |        −25 |      1 |           +0 |    1 |
+|          4 | Przygnębienie | Hit |         42 |        −25 |      1 |           +0 |    3 |
 
 *Od ulepszenia 1:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
@@ -97,41 +97,41 @@ Moneta 1: [Przy Trafieniu] Nakłada 5 [Zatonięcie]
 Atakuje losowy cel  
 Moneta 1: [Przy Trafieniu] nakłada 7 [Wstrząs]  
 Moneta 1: [Przy Trafieniu] nakłada 7 [Zatonięcie]  
-Moneta 1: jeżeli cel NIE jest Oszołomiony, w Niskim Moralu ani w Panice, zadaje dodatkowe obrażenia równe 50% zadanych obrażeń
+Moneta 1: jeżeli cel NIE jest Przełamany, w Niskim Moralu ani w Panice, zadaje dodatkowe obrażenia równe 50% zadanych obrażeń
 
 *Od ulepszenia 4:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
 Moneta 1: [Przy Trafieniu] nakłada 10 [Wstrząs]  
 Moneta 1: [Przy Trafieniu] nakłada 10 [Zatonięcie]  
-Moneta 1: jeżeli cel NIE jest Oszołomiony, w Niskim Moralu ani w Panice, zadaje dodatkowe obrażenia równe 50% zadanych obrażeń
+Moneta 1: jeżeli cel NIE jest Przełamany, w Niskim Moralu ani w Panice, zadaje dodatkowe obrażenia równe 50% zadanych obrażeń
 
-### Telepole
+### Słup Telegraficzny
 
-*Wyłączny Sprzęt E.G.O Don Kichota*
+*Wyłączny Sprzęt E.G.O Don Quixote*
 
-#### Przebudzenie: Telepole
+#### Przebudzenie: Słup Telegraficzny
 
-| Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Penetrate |         14 |         +8 |      1 |           +0 |    1 |
-|          3 | Zawiść | Penetrate |         18 |         +8 |      1 |           +0 |    1 |
-|          4 | Zawiść | Penetrate |         18 |         +8 |      1 |           +0 |    3 |
+| Ulepszenie | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Penetrate |         14 |         +8 |      1 |           +0 |    1 |
+|          3 | Zazdrość | Penetrate |         18 |         +8 |      1 |           +0 |    1 |
+|          4 | Zazdrość | Penetrate |         18 |         +8 |      1 |           +0 |    3 |
 
 *Od ulepszenia 1:* Moneta 1: [Przy Trafieniu] zyskuje +10 Licznika [Ładowanie]
 
 *Od ulepszenia 3:* Moneta 1: [Przy Trafieniu] zyskuje +10 Licznika [Ładowanie]  
-Moneta 1: [Trafienie Awersem] daje wszystkim sojusznikom Liczniki [Ładowanie] proporcjonalnie do Rezonansu Zawiści.
+Moneta 1: [Trafienie Awersem] daje wszystkim sojusznikom Liczniki [Ładowanie] proporcjonalnie do Rezonansu Zazdrości.
 
 *Od ulepszenia 4:* Moneta 1: [Przy Trafieniu] zyskuje +10 Licznika [Ładowanie]  
-Moneta 1: [Koniec Ataku] daje wszystkim sojusznikom Liczniki [Ładowanie] proporcjonalnie do Rezonansu Zawiści.
+Moneta 1: [Koniec Ataku] daje wszystkim sojusznikom Liczniki [Ładowanie] proporcjonalnie do Rezonansu Zazdrości.
 
-#### Erozja: Telepole
+#### Erozja: Słup Telegraficzny
 
-| Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Penetrate |         16 |        +10 |      1 |           +0 |    1 |
-|          3 | Zawiść | Penetrate |         19 |        +10 |      1 |           +0 |    1 |
-|          4 | Zawiść | Penetrate |         19 |        +10 |      1 |           +0 |    3 |
+| Ulepszenie | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Penetrate |         16 |        +10 |      1 |           +0 |    1 |
+|          3 | Zazdrość | Penetrate |         19 |        +10 |      1 |           +0 |    1 |
+|          4 | Zazdrość | Penetrate |         19 |        +10 |      1 |           +0 |    3 |
 
 *Od ulepszenia 1:* Moneta 1: [Przy Trafieniu] zyskuje +10 Licznika [Ładowanie] i 10 [Rozdarcie]
 
@@ -143,7 +143,7 @@ Moneta 1: [Koniec Ataku] daje wszystkim sojusznikom 5 [Wrażliwość], 10 [Rozda
 
 ### Dożywotni Gulasz
 
-*Wyłączny Sprzęt E.G.O Don Kichota*
+*Wyłączny Sprzęt E.G.O Don Quixote*
 
 #### Przebudzenie: Dożywotni Gulasz
 
@@ -210,11 +210,11 @@ Moneta 1: [Moneta Niezniszczalna]
 Moneta 1: [Przy Trafieniu] nakłada +4 Licznika [Podpalenie]  
 Moneta 1: [Przy Trafieniu] nakłada +4 Licznika [Krwawienie]
 
-### Kopczyk Życzeń
+### Kamień Życzeń
 
-*Wyłączny Sprzęt E.G.O Don Kichota*
+*Wyłączny Sprzęt E.G.O Don Quixote*
 
-#### Przebudzenie: Kopczyk Życzeń
+#### Przebudzenie: Kamień Życzeń
 
 | Ulepszenie | Grzech   | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -232,7 +232,7 @@ Moneta 1: [Trafienie Awersem] nakłada 2 [Paraliż]
 Moneta 1: [Przy Trafieniu] Nakłada 5 [Wstrząs]  
 Moneta 1: [Trafienie Awersem] nakłada 2 [Paraliż]
 
-#### Erozja: Kopczyk Życzeń
+#### Erozja: Kamień Życzeń
 
 | Ulepszenie | Grzech   | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -261,67 +261,67 @@ Moneta 1: [Przy Trafieniu] wyzwala [Wybuch Wstrząsu]; następnie zmniejsza Licz
 
 ### Elektryczny Wrzask
 
-*Wyłączny Sprzęt E.G.O Don Kichota*
+*Wyłączny Sprzęt E.G.O Don Quixote*
 
 #### Przebudzenie: Elektryczny Wrzask
 
-| Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Penetrate |         19 |         +8 |      1 |           +3 |    2 |
+| Ulepszenie | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Penetrate |         19 |         +8 |      1 |           +3 |    2 |
 
-*Od ulepszenia 1:* [Przed Atakiem] zyskuje (Rezonans Zawiści - 2) Wagi Ataku (maks. 1)  
+*Od ulepszenia 1:* [Przed Atakiem] zyskuje (Rezonans Zazdrości - 2) Wagi Ataku (maks. 1)  
 [Przed Atakiem] jeżeli ta jednostka ma 20+ Licznika [Ładowanie], zużywa 20 Liczników [Ładowanie], zadając +30% obrażeń  
 Moneta 1: [Przy Zabiciu] zyskuje +2 Licznika [Ładowanie]
 
 *Od ulepszenia 3:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
-[Przed Atakiem] zyskuje (Rezonans Zawiści - 2) Wagi Ataku (maks. 2)  
-[Przed Atakiem] zadaje +((Rezonans Zawiści - 3) x 5)% obrażeń (maks. 15)  
+[Przed Atakiem] zyskuje (Rezonans Zazdrości - 2) Wagi Ataku (maks. 2)  
+[Przed Atakiem] zadaje +((Rezonans Zazdrości - 3) x 5)% obrażeń (maks. 15)  
 [Przed Atakiem] przy 20+ Licznika [Ładowanie] zużywa 20, zadając +35% obrażeń  
 Moneta 1: [Przy Zabiciu] zyskuje +2 Licznika [Ładowanie]
 
 *Od ulepszenia 4:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
-[Przed Atakiem] zyskuje (Rezonans Zawiści - 2) Wagi Ataku (maks. 3)  
-[Przed Atakiem] zadaje +((Rezonans Zawiści - 3) x 10)% obrażeń (maks. 30)  
+[Przed Atakiem] zyskuje (Rezonans Zazdrości - 2) Wagi Ataku (maks. 3)  
+[Przed Atakiem] zadaje +((Rezonans Zazdrości - 3) x 10)% obrażeń (maks. 30)  
 [Przed Atakiem] przy 20+ Licznika [Ładowanie] zużywa 20, zadając +40% obrażeń  
 Moneta 1: [Przy Zabiciu] zyskuje +2 Licznika [Ładowanie]
 
 #### Erozja: Elektryczny Wrzask
 
-| Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Penetrate |         28 |        −12 |      1 |           +5 |    2 |
+| Ulepszenie | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Penetrate |         28 |        −12 |      1 |           +5 |    2 |
 
 *Od ulepszenia 1:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
-[Przed Atakiem] zyskuje (Rezonans Zawiści - 2) Wagi Ataku (maks. 1)  
-[Przed Atakiem] zadaje +((Rezonans Zawiści - 3) x 5)% obrażeń (maks. 15%)  
+[Przed Atakiem] zyskuje (Rezonans Zazdrości - 2) Wagi Ataku (maks. 1)  
+[Przed Atakiem] zadaje +((Rezonans Zazdrości - 3) x 5)% obrażeń (maks. 15%)  
 [Przed Atakiem] przy Liczniku [Ładowanie] niższym niż 20 zużywa 1,5% Maks. HP za każdy brakujący Licznik [Ładowanie], podnosząc Licznik [Ładowanie] do 20  
 [Przed Atakiem] zużywa do 20 Liczników [Ładowanie], zadając +2,5% obrażeń za każdy zużyty Licznik [Ładowanie] (maks. 50%)  
 Moneta 1: [Przy Zabiciu] zyskuje +3 Licznika [Ładowanie]
 
 *Od ulepszenia 3:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
-[Przed Atakiem] zyskuje (Rezonans Zawiści - 2) Wagi Ataku (maks. 2)  
-[Przed Atakiem] zadaje +((Rezonans Zawiści - 3) x 8)% obrażeń (maks. 24%)  
+[Przed Atakiem] zyskuje (Rezonans Zazdrości - 2) Wagi Ataku (maks. 2)  
+[Przed Atakiem] zadaje +((Rezonans Zazdrości - 3) x 8)% obrażeń (maks. 24%)  
 [Przed Atakiem] przy Liczniku [Ładowanie] niższym niż 20 zużywa 1,5% Maks. HP za każdy brakujący Licznik [Ładowanie], podnosząc Licznik [Ładowanie] do 20  
 [Przed Atakiem] zużywa do 20 Liczników [Ładowanie], zadając +3,5% obrażeń za każdy zużyty Licznik [Ładowanie] (maks. 70%)  
 Moneta 1: [Przy Zabiciu] zyskuje +3 Licznika [Ładowanie]
 
 *Od ulepszenia 4:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
-[Przed Atakiem] zyskuje (Rezonans Zawiści - 2) Wagi Ataku (maks. 3)  
-[Przed Atakiem] zadaje +((Rezonans Zawiści - 3) x 12)% obrażeń (maks. 36%)  
+[Przed Atakiem] zyskuje (Rezonans Zazdrości - 2) Wagi Ataku (maks. 3)  
+[Przed Atakiem] zadaje +((Rezonans Zazdrości - 3) x 12)% obrażeń (maks. 36%)  
 [Przed Atakiem] przy Liczniku [Ładowanie] niższym niż 20 zużywa 1%% Maks. HP za każdy brakujący Licznik [Ładowanie], podnosząc Licznik [Ładowanie] do 20  
 [Przed Atakiem] zużywa do 20 Liczników [Ładowanie], zadając +5% obrażeń za każdy zużyty Licznik [Ładowanie] (maks. 100%)  
 Moneta 1: [Przy Zabiciu] zyskuje +3 Licznika [Ładowanie]
 
-### Tęsknota-Mircalla
+### Pragnienie-Mircalla
 
-*Wyłączny Sprzęt E.G.O Don Kichota*
+*Wyłączny Sprzęt E.G.O Don Quixote*
 
-#### Przebudzenie: Tęsknota - Mircalla
+#### Przebudzenie: Pragnienie - Mircalla
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -372,7 +372,7 @@ Moneta 4: [Moneta Niezniszczalna]
 Moneta 4: przy 300+ [Krwawa Uczta (wspólna)]: zadaje +0,1% obrażeń za każdą wartość (maks. 50%)  
 Moneta 4: [Trafienie po Wygranym Starciu] nakłada [Spragniona Róża] proporcjonalnie do najwyższego Rezonansu Absolutnego Żądzy (maks. 4)
 
-#### Erozja: Tęsknota - Mircalla
+#### Erozja: Pragnienie - Mircalla
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -419,7 +419,7 @@ Moneta 2: [Trafienie po Wygranym Starciu] leczy 50% zadanych obrażeń HP (maks.
 
 ### Czerwony Arkusz
 
-*Wyłączny Sprzęt E.G.O Don Kichota*
+*Wyłączny Sprzęt E.G.O Don Quixote*
 
 #### Przebudzenie: Czerwony Arkusz
 
@@ -470,50 +470,50 @@ Moneta 2: [Przy Trafieniu] nakłada +([Spleciony Talizman Klątwy] celu / 3) Lic
 
 ### W Imię Miłości i Nienawiści
 
-*Wyłączny Sprzęt E.G.O Don Kichota*
+*Wyłączny Sprzęt E.G.O Don Quixote*
 
 #### Przebudzenie: W Imię Miłości i Nienawiści - Major Arcana Slave!!!
 
-| Ulepszenie | Grzech | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | --- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Hit |         16 |         +5 |      2 |           +3 |    5 |
+| Ulepszenie | Grzech   | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Hit |         16 |         +5 |      2 |           +3 |    5 |
 
-*Od ulepszenia 1:* [Przed Atakiem] nakłada 1 [Inkantacja Czarodziejki] na (1 + (Rezonans Zawiści / 3)) losowych innych sojuszników (maks. 3 sojuszników)  
+*Od ulepszenia 1:* [Przed Atakiem] nakłada 1 [Inkantacja Czarodziejki] na (1 + (Rezonans Zazdrości / 3)) losowych innych sojuszników (maks. 3 sojuszników)  
   
 [Przed Atakiem] zyskuje +([Ładowanie] - 1) Wagi Ataku (maks. 3)  
   
-[Koniec Ataku]  zużywa wszystkie Liczniki [Ładowanie] tej jednostki, lecąc (2 + (Rezonans Zawiści / 2)) sojuszników z najniższym procentem HP o (zużyte Liczniki [Ładowanie])% HP  (maks. 5 sojuszników, maks. 5%)  
+[Koniec Ataku]  zużywa wszystkie Liczniki [Ładowanie] tej jednostki, lecąc (2 + (Rezonans Zazdrości / 2)) sojuszników z najniższym procentem HP o (zużyte Liczniki [Ładowanie])% HP  (maks. 5 sojuszników, maks. 5%)  
   
-[Koniec Ataku] jeżeli ta jednostka to Lobotomy E.G.O::W Imię Miłości i Nienawiści Don Kichote, zyskuje 1 [Magiczna Arcana]  
+[Koniec Ataku] jeżeli ta jednostka to Lobotomy E.G.O::W Imię Miłości i Nienawiści Don Quixote, zyskuje 1 [Magical Arcana]  
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 1: [Przy Trafieniu] zyskuje +1 Licznika [Ładowanie] (maks. 5 na turę)  
 Moneta 2: [Moneta Niezniszczalna]  
 Moneta 2: [Trafienie Awersem] nakłada [Znak Złoczyńcy] na cel główny następnej tury  
 Moneta 2: [Przy Trafieniu] nakłada ([Ładowanie] - 1) [Rozdarcie] (maks. 2)
 
-*Od ulepszenia 3:* [Przed Atakiem] nakłada 1 [Inkantacja Czarodziejki] na (1 + (Rezonans Zawiści / 3)) losowych innych sojuszników (maks. 3 sojuszników)  
-- jeżeli ta jednostka ma [Pojawia się Czarodziejka!], zamiast tego nakłada 2 [Inkantacja Czarodziejki] na (1 + (Rezonans Zawiści / 3)) losowych innych sojuszników (maks. 3 sojuszników)  
+*Od ulepszenia 3:* [Przed Atakiem] nakłada 1 [Inkantacja Czarodziejki] na (1 + (Rezonans Zazdrości / 3)) losowych innych sojuszników (maks. 3 sojuszników)  
+- jeżeli ta jednostka ma [Pojawia się Czarodziejka!], zamiast tego nakłada 2 [Inkantacja Czarodziejki] na (1 + (Rezonans Zazdrości / 3)) losowych innych sojuszników (maks. 3 sojuszników)  
   
 [Przed Atakiem] zyskuje +([Ładowanie] - 1) Wagi Ataku (maks. 5)  
   
-[Koniec Ataku] zużywa wszystkie Liczniki [Ładowanie] tej jednostki, lecąc (2 + (Rezonans Zawiści / 2)) sojuszników z najniższym procentem HP o (zużyte Liczniki [Ładowanie])% HP (maks. 5 sojuszników, maks. 8%)  
+[Koniec Ataku] zużywa wszystkie Liczniki [Ładowanie] tej jednostki, lecąc (2 + (Rezonans Zazdrości / 2)) sojuszników z najniższym procentem HP o (zużyte Liczniki [Ładowanie])% HP (maks. 5 sojuszników, maks. 8%)  
   
-[Koniec Ataku] jeżeli ta jednostka to Lobotomy E.G.O::W Imię Miłości i Nienawiści Don Kichote, zyskuje 1 [Magiczna Arcana]  
+[Koniec Ataku] jeżeli ta jednostka to Lobotomy E.G.O::W Imię Miłości i Nienawiści Don Quixote, zyskuje 1 [Magical Arcana]  
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 1: [Przy Trafieniu] zyskuje +1 Licznika [Ładowanie] (maks. 5 na turę)  
 Moneta 2: [Moneta Niezniszczalna]  
 Moneta 2: [Trafienie Awersem] nakłada [Znak Złoczyńcy] na cel główny następnej tury  
 Moneta 2: [Przy Trafieniu] nakłada ([Ładowanie] - 1) [Rozdarcie] (maks. 3)
 
-*Od ulepszenia 4:* [Przed Atakiem] nakłada 1 [Inkantacja Czarodziejki] na (1 + (Rezonans Zawiści / 2)) losowych innych sojuszników (maks. 4 sojuszników)  
-- jeżeli ta jednostka ma [Pojawia się Czarodziejka!], zamiast tego nakłada 2 [Inkantacja Czarodziejki] na (1 + (Rezonans Zawiści / 2)) losowych innych sojuszników (maks. 4 sojuszników)  
+*Od ulepszenia 4:* [Przed Atakiem] nakłada 1 [Inkantacja Czarodziejki] na (1 + (Rezonans Zazdrości / 2)) losowych innych sojuszników (maks. 4 sojuszników)  
+- jeżeli ta jednostka ma [Pojawia się Czarodziejka!], zamiast tego nakłada 2 [Inkantacja Czarodziejki] na (1 + (Rezonans Zazdrości / 2)) losowych innych sojuszników (maks. 4 sojuszników)  
   
 [Przed Atakiem] zyskuje +([Ładowanie] - 1) Wagi Ataku (maks. 5)  
 - jeżeli ta jednostka ma [Pojawia się Czarodziejka!], zamiast tego zyskuje +([Ładowanie]) Wagi Ataku (maks. 5)  
   
-[Koniec Ataku] zużywa wszystkie Liczniki [Ładowanie] tej jednostki, lecąc (2 + (Rezonans Zawiści / 2)) sojuszników z najniższym procentem HP o (zużyte Liczniki [Ładowanie])% HP (maks. 5 sojuszników, maks. 10%)  
+[Koniec Ataku] zużywa wszystkie Liczniki [Ładowanie] tej jednostki, lecąc (2 + (Rezonans Zazdrości / 2)) sojuszników z najniższym procentem HP o (zużyte Liczniki [Ładowanie])% HP (maks. 5 sojuszników, maks. 10%)  
   
-[Koniec Ataku] jeżeli ta jednostka to Lobotomy E.G.O::W Imię Miłości i Nienawiści Don Kichote, zyskuje 1 [Magiczna Arcana]  
+[Koniec Ataku] jeżeli ta jednostka to Lobotomy E.G.O::W Imię Miłości i Nienawiści Don Quixote, zyskuje 1 [Magical Arcana]  
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 1: [Przy Trafieniu] zyskuje +2 Licznika [Ładowanie] (10 razy na turę)  
 Moneta 2: [Moneta Niezniszczalna]  
@@ -521,11 +521,11 @@ Moneta 2: [Przy Trafieniu] nakłada [Znak Złoczyńcy] na cel główny następne
 Moneta 2: [Przy Trafieniu] nakłada ([Ładowanie] - 1) [Rozdarcie] (maks. 4)  
 Moneta 2: - jeżeli ta jednostka ma [Pojawia się Czarodziejka!], nakłada +1 Licznika [Rozdarcie]
 
-#### Erozja: Zmaksymalizowane Odwrócone Arcana Slave - Zatarcie Nienawiści
+#### Erozja: Maximized Reversed Arcana Slave - Erasure of Hatred
 
-| Ulepszenie | Grzech | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | --- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Hit |         31 |        −12 |      2 |           +5 |    5 |
+| Ulepszenie | Grzech   | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Hit |         31 |        −12 |      2 |           +5 |    5 |
 
 *Od ulepszenia 1:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
@@ -535,11 +535,11 @@ Atakuje losowy cel
   
 [Przed Atakiem] jeżeli cel główny ma [Znak Złoczyńcy], zadaje +3% obrażeń za każde [Ładowanie] (maks. 15%)  
   
-[Przed Atakiem] +5% obrażeń za każde 3 Rezonansu Zawiści (maks. 10%, zaokrąglone w dół)  
+[Przed Atakiem] +5% obrażeń za każde 3 Rezonansu Zazdrości (maks. 10%, zaokrąglone w dół)  
   
 [Przed Atakiem] -12 do Mocy Bazowej za każdą zniszczoną Monetę (maks. -24)  
   
-[Koniec Ataku] jeżeli ta jednostka to Lobotomy E.G.O::W Imię Miłości i Nienawiści Don Kichote, zyskuje 1 [Histeria]  
+[Koniec Ataku] jeżeli ta jednostka to Lobotomy E.G.O::W Imię Miłości i Nienawiści Don Quixote, zyskuje 1 [Histeria]  
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 1: [Przy Trafieniu] zyskuje +1 Licznika [Ładowanie] (maks. 7 razy na turę)  
 Moneta 2: [Moneta Niezniszczalna]  
@@ -556,11 +556,11 @@ Atakuje losowy cel
 [Przed Atakiem] jeżeli cel główny ma [Znak Złoczyńcy], zadaje +5% obrażeń za każde [Ładowanie] (maks. 25%)  
 - jeżeli ta jednostka ma [Histeria], zamiast tego zadaje +7% obrażeń za każde [Ładowanie] (maks. 35%)  
   
-[Przed Atakiem] +7% obrażeń za każde 2 Rezonansu Zawiści (maks. 21%, zaokrąglone w dół)  
+[Przed Atakiem] +7% obrażeń za każde 2 Rezonansu Zazdrości (maks. 21%, zaokrąglone w dół)  
   
 [Przed Atakiem] -12 do Mocy Bazowej za każdą zniszczoną Monetę (maks. -24)  
   
-[Koniec Ataku] jeżeli ta jednostka to Lobotomy E.G.O::W Imię Miłości i Nienawiści Don Kichote, zyskuje 1 [Histeria]  
+[Koniec Ataku] jeżeli ta jednostka to Lobotomy E.G.O::W Imię Miłości i Nienawiści Don Quixote, zyskuje 1 [Histeria]  
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 1: [Przy Trafieniu] zyskuje +2 Licznika [Ładowanie] (10 razy na turę)  
 Moneta 2: [Moneta Niezniszczalna]  
@@ -577,11 +577,11 @@ Atakuje losowy cel
 [Przed Atakiem] jeżeli cel główny ma [Znak Złoczyńcy], zadaje +5% obrażeń za każde [Ładowanie] (maks. 25%)  
 - jeżeli ta jednostka ma [Histeria], zamiast tego zadaje +10% obrażeń za każde [Ładowanie] (maks. 50%)  
   
-[Przed Atakiem] +10% obrażeń za każde 2 Rezonansu Zawiści (maks. 30%, zaokrąglone w dół)  
+[Przed Atakiem] +10% obrażeń za każde 2 Rezonansu Zazdrości (maks. 30%, zaokrąglone w dół)  
   
 [Przed Atakiem] -12 do Mocy Bazowej za każdą zniszczoną Monetę (maks. -24)  
   
-[Koniec Ataku] jeżeli ta jednostka to Lobotomy E.G.O::W Imię Miłości i Nienawiści Don Kichote, zyskuje 1 [Histeria]  
+[Koniec Ataku] jeżeli ta jednostka to Lobotomy E.G.O::W Imię Miłości i Nienawiści Don Quixote, zyskuje 1 [Histeria]  
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 1: [Przy Trafieniu] zyskuje +2 Licznika [Ładowanie] (14 razy na turę)  
 Moneta 2: [Moneta Niezniszczalna]  
@@ -589,48 +589,48 @@ Moneta 2: [Przy Trafieniu] Nakłada w następnej turze [Znak Złoczyńcy] na gł
 Moneta 2: [Przy Trafieniu] nakłada ([Ładowanie] - 1) [Zatonięcie] (maks. 4)  
 Moneta 2: - jeżeli ta jednostka ma [Transformacja Wsteczna - Odwrócona], nakłada +1 Licznika [Zatonięcie]
 
-### Idę w nożyce. A ty?
+### Ja pokażę nożyce, a ty?
 
-*Wyłączny Sprzęt E.G.O Don Kichota*
+*Wyłączny Sprzęt E.G.O Don Quixote*
 
-#### Przebudzenie: Idę w nożyce. A ty?
+#### Przebudzenie: Ja pokażę nożyce, a ty?
 
-| Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Slash |         12 |        +12 |      1 |           +2 |    3 |
+| Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Slash |         12 |        +12 |      1 |           +2 |    3 |
 
-*Od ulepszenia 1:* [Koniec Ataku po Wygranym Starciu] leczy (2 + Rezonans Zawiści / 2) sojuszników z najniższym aktualnym procentem HP po 2% HP i 5 SP każdego (maks. 3 jednostek)  
-[Przegrane Starcie] zyskuje (Rezonans Zawiści x 5) Tarczy (maks. 20)  
+*Od ulepszenia 1:* [Koniec Ataku po Wygranym Starciu] leczy (2 + Rezonans Zazdrości / 2) sojuszników z najniższym aktualnym procentem HP po 2% HP i 5 SP każdego (maks. 3 jednostek)  
+[Przegrane Starcie] zyskuje (Rezonans Zazdrości x 5) Tarczy (maks. 20)  
 [Przegrane Starcie] zadaje +100% obrażeń celowi głównemu  
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 1: [Trafienie po Wygranym Starciu] nakłada 1 [Spadek Mocy] następnej tury (1 raz na turę na cel)  
 Moneta 1: [Przy Trafieniu] Nakłada 4 [Krwawienie]
 
-*Od ulepszenia 3:* [Koniec Ataku po Wygranym Starciu] leczy (2 + Rezonans Zawiści / 2) sojuszników z najniższym aktualnym procentem HP po 4% HP i 5 SP każdego (maks. 4 jednostek)  
-[Przegrane Starcie] zyskuje (Rezonans Zawiści x 5) Tarczy (maks. 25)  
+*Od ulepszenia 3:* [Koniec Ataku po Wygranym Starciu] leczy (2 + Rezonans Zazdrości / 2) sojuszników z najniższym aktualnym procentem HP po 4% HP i 5 SP każdego (maks. 4 jednostek)  
+[Przegrane Starcie] zyskuje (Rezonans Zazdrości x 5) Tarczy (maks. 25)  
 [Przegrane Starcie] zadaje +150% obrażeń celowi głównemu  
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 1: [Trafienie po Wygranym Starciu] nakłada 1 [Spadek Mocy] następnej tury (1 raz na turę na cel)  
 Moneta 1: [Przy Trafieniu] Nakłada 4 [Krwawienie]
 
-*Od ulepszenia 4:* [Koniec Ataku po Wygranym Starciu] leczy (2 + Rezonans Zawiści / 2) sojuszników z najniższym aktualnym procentem HP po 6% HP i 5 SP każdego (maks. 4 jednostek)  
-[Przegrane Starcie] zyskuje (Rezonans Zawiści x 5) Tarczy (maks. 30)  
+*Od ulepszenia 4:* [Koniec Ataku po Wygranym Starciu] leczy (2 + Rezonans Zazdrości / 2) sojuszników z najniższym aktualnym procentem HP po 6% HP i 5 SP każdego (maks. 4 jednostek)  
+[Przegrane Starcie] zyskuje (Rezonans Zazdrości x 5) Tarczy (maks. 30)  
 [Przegrane Starcie] zadaje +200% obrażeń celowi głównemu  
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 1: [Trafienie po Wygranym Starciu] nakłada 1 [Spadek Mocy] następnej tury (1 raz na turę na cel)  
 Moneta 1: [Przy Trafieniu] Nakłada 4 [Krwawienie]
 
-#### Erozja: Idę w nożyce. A ty?
+#### Erozja: Ja pokażę nożyce, a ty?
 
-| Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Slash |          4 |         +4 |      3 |           +3 |    3 |
+| Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Slash |          4 |         +4 |      3 |           +3 |    3 |
 
 *Od ulepszenia 1:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
-przy Rezonansie Zawiści 2+ +1 do Mocy Końcowej  
+przy Rezonansie Zazdrości 2+ +1 do Mocy Końcowej  
 [Wygrane Starcie] zadaje +60% obrażeń celowi głównemu  
-[Przegrane Starcie] zyskuje Tarczę równą (Rezonans Zawiści x 5) (maks. 20)  
+[Przegrane Starcie] zyskuje Tarczę równą (Rezonans Zazdrości x 5) (maks. 20)  
 [Przegrane Starcie] ta Umiejętność nakłada +1 więcej [Spadek Mocy]  
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 2: [Moneta Niezniszczalna]  
@@ -640,9 +640,9 @@ Moneta 3: [Przy Trafieniu] Nakłada 6 [Krwawienie]
 
 *Od ulepszenia 3:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
-+1 do Mocy Końcowej za każde 2 Rezonansu Zawiści (maks. 2)  
++1 do Mocy Końcowej za każde 2 Rezonansu Zazdrości (maks. 2)  
 [Wygrane Starcie] zadaje +80% obrażeń celowi głównemu  
-[Przegrane Starcie] zyskuje Tarczę równą (Rezonans Zawiści x 5) (maks. 25)  
+[Przegrane Starcie] zyskuje Tarczę równą (Rezonans Zazdrości x 5) (maks. 25)  
 [Przegrane Starcie] ta Umiejętność nakłada +1 więcej [Spadek Mocy]  
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 2: [Moneta Niezniszczalna]  
@@ -652,9 +652,9 @@ Moneta 3: [Przy Trafieniu] Nakłada 6 [Krwawienie]
 
 *Od ulepszenia 4:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
-+1 do Mocy Końcowej za każde 2 Rezonansu Zawiści (maks. 3)  
++1 do Mocy Końcowej za każde 2 Rezonansu Zazdrości (maks. 3)  
 [Wygrane Starcie] zadaje +100% obrażeń celowi głównemu  
-[Przegrane Starcie] zyskuje Tarczę równą (Rezonans Zawiści x 5) (maks. 30)  
+[Przegrane Starcie] zyskuje Tarczę równą (Rezonans Zazdrości x 5) (maks. 30)  
 [Przegrane Starcie] ta Umiejętność nakłada +1 więcej [Spadek Mocy]  
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 2: [Moneta Niezniszczalna]  

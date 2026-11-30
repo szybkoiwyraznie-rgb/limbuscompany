@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=10101].title": {
-      "pl": "LCB\nGrzesznik",
+      "pl": "Grzesznik\nLCB",
       "kr_sha256": "62fc6ddc6e9747f9fdbaccf6fbfb4620c2b0a82f423636490171b2ab6c529ae9",
       "en_sha256": "aca04260f3990debe638b5fa44cb402ba1267cc6048be7ba53b6714ea8b42542",
       "origin": "ai"
@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=10102].title": {
-      "pl": "Południowe Stowarzyszenie Seven\nSekcja 6",
+      "pl": "Południowa Sekcja 6\nStowarzyszenia Seven",
       "kr_sha256": "21a06f1bcb8507ca4fbc2263a9e7cf12a650de5065475d3dd22a38eee451e71d",
       "en_sha256": "86ff6fb873979802de6224fdb942980a300790376501b60786dd99263f8a6d03",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=10103].title": {
-      "pl": "Ród Ostrza\nSalsu",
+      "pl": "Salsu\nRodu Ostrza",
       "kr_sha256": "08d1b99aab5ceff62d7a7df030487119c93faf8ba0d57a036d529425173020ce",
       "en_sha256": "565a7e6db7bcdf742809293e2fae609e19c45992cfbc13e601d4eac8cda78007",
       "origin": "ai"
@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=10104].title": {
-      "pl": "Rozkwitłe E.G.O::\nSpicebush",
+      "pl": "Rozkwitłe E.G.O::\nKamelia",
       "kr_sha256": "ef761fc5000d3700a01da1698fe86d4bb549ed4b1151a56b491b073f8cb4de46",
       "en_sha256": "96556def38c1cb2473f9283ae12a9ced2d8618b0aaf81de419026f026508b35d",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=10105].title": {
-      "pl": "Biuro Trzonowca\nFixer",
+      "pl": "Fikser\nBiura Trzonowiec",
       "kr_sha256": "ed83b5353775369210912d43762450cee39857b33ac6c8857d3e612841c3ef9e",
       "en_sha256": "065d8a177a9d6789cd58ca8c67a56bbcd6e7c2f50c53ffafe33b66dd36f0e155",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=10106].title": {
-      "pl": "W Corp. L3\nAgent Oczyszczania",
+      "pl": "Agent porządkowy\n3. poziomu W Corp.",
       "kr_sha256": "7b03a4f185fbac59dda960683f6925c69b9a4b7ddf124c3b57353fab166c37a7",
       "en_sha256": "230664d3b835508c6f5f47fe4137ff4f40e19b29c7821ce22b7fb9d564cd50bb",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=10107].title": {
-      "pl": "Pequod\nPierwszy Oficer",
+      "pl": "Pierwszy oficer\nPequoda",
       "kr_sha256": "a4acca78328714d04d0c845a3fe5dccdb6b462b2cf6addd222ff96e2ebffd58c",
       "en_sha256": "924a2357266ff0679cb74e689f6da37a9748acd1045072db6a7eb15acf6f7cad",
       "origin": "ai"
@@ -187,7 +187,7 @@
       "origin": "ai"
     },
     "dataList[id=10108].title": {
-      "pl": "Południowe Stowarzyszenie Dieci\nSekcja 4",
+      "pl": "Południowa Sekcja 4\nStowarzyszenia Dieci",
       "kr_sha256": "834addd604e11f1e76c8a2dfd9a257200049bab5b2168dc7c57322dcb9e79699",
       "en_sha256": "ca040aea0df862458bebc20b7106a52bb035dd2d3a8eae421d6f50461121c87d",
       "origin": "ai"
@@ -211,7 +211,7 @@
       "origin": "ai"
     },
     "dataList[id=10109].title": {
-      "pl": "Pointilliści Serdecznego\nStudent",
+      "pl": "Student pointylizmu\nSerdecznego Palca",
       "kr_sha256": "ba07103d9d5600b05fe5f729d065f38bc8ab461fe25bc9d0bc6beda29952476c",
       "en_sha256": "a87e8ed1c4a6b1155b7d0f8816cce912184e281144cf57ea2b13a97b9793062c",
       "origin": "ai"
@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[id=10110].title": {
-      "pl": "Lobotomy E.G.O::\nUroczysty Lament",
+      "pl": "Lobotomy E.G.O::\nUroczysta Żałoba",
       "kr_sha256": "c0eaf563d7a0ad5db706a24b5f91a0a6a10b16e618c094d1377a9fba9cb5f7f8",
       "en_sha256": "d70d188bcb4218c4455c4934a26ada8be4b2a6ac86ca6a4477e8489c81a9d015",
       "origin": "ai"
@@ -283,7 +283,7 @@
       "origin": "ai"
     },
     "dataList[id=10112].title": {
-      "pl": "Południowe Stowarzyszenie Liu\nSekcja 3",
+      "pl": "Południowa Sekcja 3\nStowarzyszenia Liu",
       "kr_sha256": "c30cff3071f8acd0bc81abfa14a57572dafefb2e93ec3089415e5432344e9234",
       "en_sha256": "cb70f41ca65dbe8a640c4a51f0d462d367fb4123d547262ecc6bf12536a7b76d",
       "origin": "ai"
@@ -307,7 +307,7 @@
       "origin": "ai"
     },
     "dataList[id=10113].title": {
-      "pl": "E.G.O Korp. N::\nMroczny Pocisk",
+      "pl": "N Corp. E.G.O::\nZłowieszcza Kula",
       "kr_sha256": "e119a90277358cbab80c25014b7902765f97f4f7de2c54dcaf1643fabd36a5bd",
       "en_sha256": "b239956ccfadc29efc8add4f0957fc646977e8a5539a8a1fb4863ebd1868f7be",
       "origin": "ai"
@@ -331,7 +331,7 @@
       "origin": "ai"
     },
     "dataList[id=10114].title": {
-      "pl": "Adept Watahy Heishou -\nGałąź Wu",
+      "pl": "Wataha Heishou -\nPrzodownik Gałęzi Wu",
       "kr_sha256": "43654585c7ca47219fd3a95134fdebeb7e6acca311d68c6ddde6209ec35a7aad",
       "en_sha256": "b40f3e32e5e5dd7e2a1d31cd93104a21cdcb76ba277d39cbf078492a27f74e80",
       "origin": "ai"
@@ -355,7 +355,7 @@
       "origin": "ai"
     },
     "dataList[id=10115].title": {
-      "pl": "Dom Pajęczyn:\nOjciec Wskazującego",
+      "pl": "Dom Pająków:\nPiastun ze Wskaziciela",
       "kr_sha256": "1a67c4b70b0ad122448001cdda2cbf921812909b6e466f86b866aeabf7b6b14a",
       "en_sha256": "56fabec8bc96d6c462b3b2499dc8926389f83f6db32186c099ad7b3f3dd26520",
       "origin": "ai"
@@ -379,7 +379,7 @@
       "origin": "ai"
     },
     "dataList[id=10116].title": {
-      "pl": "LCE E.G.O::\nRozpruwacz Wymiarów",
+      "pl": "LCE E.G.O::\nRozdzieracz Wymiarów",
       "kr_sha256": "3089bf3333fc5d017b8b3a4b685e1d58151263424bb068e337bcd62aa64b8141",
       "en_sha256": "61ef8afc07e9edeca8fc61e8de3230b657d158ed22683ac2db0f102c2c3f5ae5",
       "origin": "ai"
@@ -427,7 +427,7 @@
       "origin": "ai"
     },
     "dataList[id=10201].title": {
-      "pl": "LCB\nGrzesznik",
+      "pl": "Grzesznik\nLCB",
       "kr_sha256": "62fc6ddc6e9747f9fdbaccf6fbfb4620c2b0a82f423636490171b2ab6c529ae9",
       "en_sha256": "aca04260f3990debe638b5fa44cb402ba1267cc6048be7ba53b6714ea8b42542",
       "origin": "ai"
@@ -451,7 +451,7 @@
       "origin": "ai"
     },
     "dataList[id=10202].title": {
-      "pl": "W Corp. L2\nAgentka Oczyszczania",
+      "pl": "Agent porządkowy\n2. poziomu W Corp.",
       "kr_sha256": "9e2971fe561e01493b1b73bd02a678d19778a15ee89f98289cda1c42042cddee",
       "en_sha256": "8d8e43b8ef3f462c4db23cd5ba630c84ce445c6e493b4dd46f814b5d720cdc2e",
       "origin": "ai"
@@ -499,7 +499,7 @@
       "origin": "ai"
     },
     "dataList[id=10204].title": {
-      "pl": "Ta, Która Ściska",
+      "pl": "Dzierżąca",
       "kr_sha256": "0c6277c8641f607db8aa69957c06046424631c69cd2de46cc6b11478656e3730",
       "en_sha256": "4012d9e14b5f5288c8b2b4931e2573b340de262fb0624767584c7e47f6d8ebdb",
       "origin": "ai"
@@ -523,7 +523,7 @@
       "origin": "ai"
     },
     "dataList[id=10205].title": {
-      "pl": "Południowe Stowarzyszenie Zwei\nSekcja 4",
+      "pl": "Południowa Sekcja 4\nStowarzyszenia Zwei",
       "kr_sha256": "bcb6e6015a8c5d91151c4f6b64d7aa8216f556757ccda574b7adef733913bf9e",
       "en_sha256": "8be23922f00e5abb09df67ea898b5365e2b756da536d305bd7b5980f3117c0fe",
       "origin": "ai"
@@ -547,7 +547,7 @@
       "origin": "ai"
     },
     "dataList[id=10206].title": {
-      "pl": "Południowe Stowarzyszenie Seven\nSekcja 4",
+      "pl": "Południowa Sekcja 4\nStowarzyszenia Seven",
       "kr_sha256": "fe8152184ff5561871105e740f4a362e898c427b2d4a98eb81ef671315e93879",
       "en_sha256": "bcc9aa4ed429d42ce309d4c17e22a0ef737c424ff210e98c95c8587294896b0a",
       "origin": "ai"
@@ -571,7 +571,7 @@
       "origin": "ai"
     },
     "dataList[id=10207].title": {
-      "pl": "Lobotomy E.G.O::\nSkrucha",
+      "pl": "Lobotomy E.G.O::\nŻal",
       "kr_sha256": "df5d17b02e1ee4496b3948ebdf495b9aab62548f2b250ddc6c35d00706d6b81a",
       "en_sha256": "1a1b04da0f9e1f8cd28b0b1c39319eced7498d0724765bd6f249c39e66fd3310",
       "origin": "ai"
@@ -595,7 +595,7 @@
       "origin": "ai"
     },
     "dataList[id=10208].title": {
-      "pl": "Ród Ostrza\nSalsu",
+      "pl": "Salsu\nRodu Ostrza",
       "kr_sha256": "08d1b99aab5ceff62d7a7df030487119c93faf8ba0d57a036d529425173020ce",
       "en_sha256": "565a7e6db7bcdf742809293e2fae609e19c45992cfbc13e601d4eac8cda78007",
       "origin": "ai"
@@ -619,7 +619,7 @@
       "origin": "ai"
     },
     "dataList[id=10209].title": {
-      "pl": "Wichrowe Wzgórza\nKamerdyner",
+      "pl": "Kamerdyner\nWichrowych Wzgórz",
       "kr_sha256": "196fdbd40046116b62dc2154a0c28cdc9801bd8c36caa6e39095b791a1a4d33c",
       "en_sha256": "5ac0ea629e4f7ebc28774b51a952e6ea5902efaf1026804cf7e9ff814768cfad",
       "origin": "ai"
@@ -643,7 +643,7 @@
       "origin": "ai"
     },
     "dataList[id=10210].title": {
-      "pl": "Biuro MultiCrack\nSzefowa",
+      "pl": "Szef\nBiura MultiCrack",
       "kr_sha256": "6e64ca972805e08541d208dc7a2716977ef7725bd9b4e48d7be7c0e3ef278df5",
       "en_sha256": "0f7eb74686abae78eaabbd24b25e7b95adaada635e98bdaf6bc9f4c398157ec5",
       "origin": "ai"
@@ -667,7 +667,7 @@
       "origin": "ai"
     },
     "dataList[id=10211].title": {
-      "pl": "LCE E.G.O::\nGwiazda Żarzącego Kwiatu",
+      "pl": "LCE E.G.O::\nGwiazda Płomiennego Kwiatu",
       "kr_sha256": "7f07b2cbefcb76be97c082ce78acfafece706f732bbe68774b14151aaf85bcc7",
       "en_sha256": "a2e1efea3d8e618d445daab2ae9fb9d6c57b3a8d6a17136086d00e001ec7f05e",
       "origin": "ai"
@@ -691,7 +691,7 @@
       "origin": "ai"
     },
     "dataList[id=10212].title": {
-      "pl": "Wataha Heishou -\nGałąź Mao, Adept",
+      "pl": "Wataha Heishou -\nPrzodownik Gałęzi Mao",
       "kr_sha256": "9fba997801f51001b916ce1e9196d665c432e017843100b6398cd696f5d1f148",
       "en_sha256": "b49d4a99174dd5f650f2e150b9f4cfff977a2026137639f03b311533b9834585",
       "origin": "ai"
@@ -715,7 +715,7 @@
       "origin": "ai"
     },
     "dataList[id=10213].title": {
-      "pl": "Wschodnie Stowarzyszenie Shi\nSekcja 3",
+      "pl": "Wschodnia Sekcja 3\nStowarzyszenia Shi",
       "kr_sha256": "9ce0240671814992802a23be9162a1315b7cda50e79618647d2b294bc2abfbae",
       "en_sha256": "443e62abf161bc9ab4746777dc9bf81218449ffd03dee6fccd15aca2b15a62ef",
       "origin": "ai"
@@ -739,7 +739,7 @@
       "origin": "ai"
     },
     "dataList[id=10214].title": {
-      "pl": "Akolitka Wskazującego:\n【Karteczka】",
+      "pl": "Prozelita Wskaziciela:\n[Karteczka]",
       "kr_sha256": "bf8397229ebfebac4c51d0ec78440131cb014b4e365af677d7ad28a36f169918",
       "en_sha256": "42b64a583cbdf213e60043148ee2fd864bae03a5fcb85518e5006e8e0201b48d",
       "origin": "ai"
@@ -763,7 +763,7 @@
       "origin": "ai"
     },
     "dataList[id=10215].title": {
-      "pl": "Dom Pajęczyn:\nUczeń Serdecznego",
+      "pl": "Dom Pająków:\nUczeń z Serdecznego Palca",
       "kr_sha256": "d630b0f4b5eb2cbc17eae0ed90ef7b77890ce76b8fe829f35384b18237cc0947",
       "en_sha256": "83599b600cf933eb965f1be0215ac28c09abe30c63a054c884361e083c03ab52",
       "origin": "ai"
@@ -787,7 +787,7 @@
       "origin": "ai"
     },
     "dataList[id=10216].title": {
-      "pl": "Biuro Świtu\nFikser",
+      "pl": "Fikser\nBiura Jutrzenka",
       "kr_sha256": "a96597729a24c3741c1f7c78c2c369c1a56551a8baa3aa9f6ae4ab5bf5b554b3",
       "en_sha256": "eda6e8167c0a7d428a0c4173d42767a0f1c3a86707e094d2c587a096e83bf4ee",
       "origin": "ai"
@@ -811,7 +811,7 @@
       "origin": "ai"
     },
     "dataList[id=10301].title": {
-      "pl": "LCB\nGrzesznik",
+      "pl": "Grzesznik\nLCB",
       "kr_sha256": "62fc6ddc6e9747f9fdbaccf6fbfb4620c2b0a82f423636490171b2ab6c529ae9",
       "en_sha256": "aca04260f3990debe638b5fa44cb402ba1267cc6048be7ba53b6714ea8b42542",
       "origin": "ai"
@@ -835,7 +835,7 @@
       "origin": "ai"
     },
     "dataList[id=10302].title": {
-      "pl": "W Corp. L3\nAgentka Oczyszczania",
+      "pl": "Agent porządkowy\n3. poziomu W Corp.",
       "kr_sha256": "7b03a4f185fbac59dda960683f6925c69b9a4b7ddf124c3b57353fab166c37a7",
       "en_sha256": "230664d3b835508c6f5f47fe4137ff4f40e19b29c7821ce22b7fb9d564cd50bb",
       "origin": "ai"
@@ -859,7 +859,7 @@
       "origin": "ai"
     },
     "dataList[id=10303].title": {
-      "pl": "Południowe Stowarzyszenie Shi\nDyrektorka Sekcji 5",
+      "pl": "Dyrektor Południowej Sekcji 5\nStowarzyszenia Shi",
       "kr_sha256": "f1c61c963225b7a088edeab949bfa7d9868ac721053019bf2df0854f2e678546",
       "en_sha256": "a2d895e839b9e4d909d8028ce20df8938efc21840b932ca2fd6b77533a5923f3",
       "origin": "ai"
@@ -883,7 +883,7 @@
       "origin": "ai"
     },
     "dataList[id=10304].title": {
-      "pl": "Korporacja N\nMittelhammer",
+      "pl": "Średni Młot\nN Corp.",
       "kr_sha256": "35b2a7d8329d6126470b7eb727f1399b67eb691e757e63fdad89021c17573e22",
       "en_sha256": "bab100d3b733026762e58236f14f3091a862c2b073862190824eb6b542b93c75",
       "origin": "ai"
@@ -907,7 +907,7 @@
       "origin": "ai"
     },
     "dataList[id=10305].title": {
-      "pl": "Południowe Stowarzyszenie Cinq\nDyrektorka Sekcji 5",
+      "pl": "Dyrektor Południowej Sekcji 5\nStowarzyszenia Cinq",
       "kr_sha256": "75dc246c2ee786e743a2905af247ae87561c4fd6edfc28e07f5bd581025d1bbb",
       "en_sha256": "038b1ee9d975fc68cc05eef2a0461e116b35c978c0ae8d1fb66d57cea411cc89",
       "origin": "ai"
@@ -931,7 +931,7 @@
       "origin": "ai"
     },
     "dataList[id=10306].title": {
-      "pl": "Środkowego\nMłodsza Siostra",
+      "pl": "Młodsza Siostra\nŚrodkowego Palca",
       "kr_sha256": "c854e0390c031e4227b409a31984fe3243606b99d7251e6a8036a6d2ddda5de3",
       "en_sha256": "e7aa0a9cfe68b6fc85c5ec1d10b1ce7cf32a6bdcf67b99e3476ce86600995249",
       "origin": "ai"
@@ -979,7 +979,7 @@
       "origin": "ai"
     },
     "dataList[id=10308].title": {
-      "pl": "Ród Ostrza\nSalsu",
+      "pl": "Salsu\nRodu Ostrza",
       "kr_sha256": "08d1b99aab5ceff62d7a7df030487119c93faf8ba0d57a036d529425173020ce",
       "en_sha256": "565a7e6db7bcdf742809293e2fae609e19c45992cfbc13e601d4eac8cda78007",
       "origin": "ai"
@@ -1003,7 +1003,7 @@
       "origin": "ai"
     },
     "dataList[id=10309].title": {
-      "pl": "Korporacja T 3. klasy\nPersonel Poboru",
+      "pl": "Poborca 3. klasy\nT Corp.",
       "kr_sha256": "612527127ec166bc80abd9c3fe76cf1e88cae72115441e634ae137a5bede4949",
       "en_sha256": "8b4e6a8b232f4bac1824c65348331c02cce82a6fcf09f8d39ff4d578ac77bb9e",
       "origin": "ai"
@@ -1027,7 +1027,7 @@
       "origin": "ai"
     },
     "dataList[id=10310].title": {
-      "pl": "Zarząd\nLa Manchaland",
+      "pl": "Zarządca\nLa Manchalandu",
       "kr_sha256": "ee395384788b1c2a10e1f692cf636cd10b9844a063fe67ff74a85beeefadc810",
       "en_sha256": "1526c93ebcef2bada8ac6b4a7ea4ac755b5fbf590cca385adb4b72b02bf5c7c3",
       "origin": "ai"
@@ -1051,7 +1051,7 @@
       "origin": "ai"
     },
     "dataList[id=10311].title": {
-      "pl": "Wschodnie Stowarzyszenie Cinq\nSekcja 3",
+      "pl": "Wschodnia Sekcja 3\nStowarzyszenia Cinq",
       "kr_sha256": "9cd4434f324ca534e00ef7524a3f28ab31e7d145540932abbd3339569aa159b1",
       "en_sha256": "ec3fb99d964fc6bcf98246b8245d96a917d64eb8b500c1220bdb569fb2c347c1",
       "origin": "ai"
@@ -1075,7 +1075,7 @@
       "origin": "ai"
     },
     "dataList[id=10312].title": {
-      "pl": "Lobotomy E.G.O::\nW Imię\nMiłości i Nienawiści",
+      "pl": "Lobotomy E.G.O::\nW Imię Miłości i Nienawiści",
       "kr_sha256": "8e2bc0c7493c7fbf46069f279d5632f14595e1fb1e55dd7afe9d95bb9ae998bb",
       "en_sha256": "0d3eecb7dd6427b5be618f6d65bbe62a5eac71fb915aca49b2f44ca6c9ce21e5",
       "origin": "ai"
@@ -1099,7 +1099,7 @@
       "origin": "ai"
     },
     "dataList[id=10313].title": {
-      "pl": "Wataha Heishou - Gałąź Wei",
+      "pl": "Wataha Heishou -\nGałąź Wei",
       "kr_sha256": "17d3e7a8d2d50ec9c2ce4522fd3f43c7a3d3e70a9acd1a694768784df860bfd2",
       "en_sha256": "2b5f13b8dd1d75b2788827ef88fd29163134dc361ca85395c9b3c3ea243c32c2",
       "origin": "ai"
@@ -1123,7 +1123,7 @@
       "origin": "ai"
     },
     "dataList[id=10314].title": {
-      "pl": "Pełnomocnik Wskazującego -\nRozkwitła E.G.O::\nPełnomocnictwo",
+      "pl": "Pełnomocnik Wskaziciela -\nRozkwitłe E.G.O::\nPełnomocnictwo",
       "kr_sha256": "cb96bd0c8c2cd78cdc4ca9b886b45a0078f3213daf4249b1eff44c99dba75017",
       "en_sha256": "30753bd5e33ba51135456a456ecd88ef92f111dad9b614f2b4b7ccbd25d8e010",
       "origin": "ai"
@@ -1147,7 +1147,7 @@
       "origin": "ai"
     },
     "dataList[id=10315].title": {
-      "pl": "Haute Couture::\nLe Noir\nMenadżerka Marki",
+      "pl": "Haute Couture::\nLe Noir\nMenedżer marki",
       "kr_sha256": "8437b734e3ea16e66b24aded3ab9d0221b771b530f8ece38bb157bde14950c44",
       "en_sha256": "ba0539158d679789ebc520075e9b8398e889fb5dbc9b1cb04c1252d9de0334e0",
       "origin": "ai"
@@ -1171,7 +1171,7 @@
       "origin": "ai"
     },
     "dataList[id=10316].title": {
-      "pl": "Biuro Klin\nFikser",
+      "pl": "Fikser\nBiura Klin",
       "kr_sha256": "b5c5b60602f7b48cb949665fb713887302850a54f9b869cce087eeb861b1ee55",
       "en_sha256": "8f379211924faa03a8dfd73ba076641f802f1c0d14575bb584d9c847828804e1",
       "origin": "ai"
@@ -1195,7 +1195,7 @@
       "origin": "ai"
     },
     "dataList[id=10401].title": {
-      "pl": "LCB\nGrzesznik",
+      "pl": "Grzesznik\nLCB",
       "kr_sha256": "62fc6ddc6e9747f9fdbaccf6fbfb4620c2b0a82f423636490171b2ab6c529ae9",
       "en_sha256": "aca04260f3990debe638b5fa44cb402ba1267cc6048be7ba53b6714ea8b42542",
       "origin": "ai"
@@ -1219,7 +1219,7 @@
       "origin": "ai"
     },
     "dataList[id=10402].title": {
-      "pl": "Południowe Stowarzyszenie Seven\nSekcja 6",
+      "pl": "Południowa Sekcja 6\nStowarzyszenia Seven",
       "kr_sha256": "21a06f1bcb8507ca4fbc2263a9e7cf12a650de5065475d3dd22a38eee451e71d",
       "en_sha256": "86ff6fb873979802de6224fdb942980a300790376501b60786dd99263f8a6d03",
       "origin": "ai"
@@ -1243,7 +1243,7 @@
       "origin": "ai"
     },
     "dataList[id=10403].title": {
-      "pl": "Klan Kurokumo\nWakashu",
+      "pl": "Wakashu\nKlanu Kurokumo",
       "kr_sha256": "924e1ef14fac36e716b24ba8c162336a175c780b9dc52368d8b09538feb58506",
       "en_sha256": "476c6c1cf1971c3e4319f6cec8dbed8f80616c9e1b2fe4a5fb7d9ec69c3c80c8",
       "origin": "ai"
@@ -1267,7 +1267,7 @@
       "origin": "ai"
     },
     "dataList[id=10404].title": {
-      "pl": "R. B.\nSzef Kuchni",
+      "pl": "Szef kuchni\nR.P.M.",
       "kr_sha256": "7ab4212c6501e4b35f72b072593f7c11e336eb641623aa142e33d995b4e3c1e0",
       "en_sha256": "7cb0b6ec3bb58d3ea737ae722a72e6201e37616c15d8cf3820366682bc99fe1f",
       "origin": "ai"
@@ -1291,7 +1291,7 @@
       "origin": "ai"
     },
     "dataList[id=10405].title": {
-      "pl": "W Corp. L3\nAgentka Oczyszczania",
+      "pl": "Agent porządkowy\n3. poziomu W Corp.",
       "kr_sha256": "7b03a4f185fbac59dda960683f6925c69b9a4b7ddf124c3b57353fab166c37a7",
       "en_sha256": "230664d3b835508c6f5f47fe4137ff4f40e19b29c7821ce22b7fb9d564cd50bb",
       "origin": "ai"
@@ -1315,7 +1315,7 @@
       "origin": "ai"
     },
     "dataList[id=10406].title": {
-      "pl": "LCCB\nZastępca Kierownika",
+      "pl": "Zastępca kierownika\nLCCB",
       "kr_sha256": "ccbdcc5c033787890ceed474cc97c66d121ddb3601d9510bcb7e93547b6bf454",
       "en_sha256": "57b357d35ae6b16d1cbdf6b3311cda682da7c1560d8ebfd2294a69ea6603d7de",
       "origin": "ai"
@@ -1339,7 +1339,7 @@
       "origin": "ai"
     },
     "dataList[id=10407].title": {
-      "pl": "Południowe Stowarzyszenie Liu\nSekcja 4",
+      "pl": "Południowa Sekcja 4\nStowarzyszenia Liu",
       "kr_sha256": "9aedcf2bcb3908e5c6474f359d53f947155b483bd907bdefd4b23fd89e665cb0",
       "en_sha256": "ad58993e2812dcd7bf6d25760fa5db98c05d1ba75b0a972737547b55a3e86e53",
       "origin": "ai"
@@ -1363,7 +1363,7 @@
       "origin": "ai"
     },
     "dataList[id=10408].title": {
-      "pl": "Rodzina Edgar\nGłówna Kamerdynerka",
+      "pl": "Główny kamerdyner\nRodu Edgarów",
       "kr_sha256": "291d1edbe9b4be28f5ac3f1e9f3382a1abc519ed324b8225f1b56a4f68c0851e",
       "en_sha256": "46ed60b0360a2ab5d43edeb1f861dbc2eb13cb2945ddf4c3851bd4ab31a4fa8b",
       "origin": "ai"
@@ -1387,7 +1387,7 @@
       "origin": "ai"
     },
     "dataList[id=10409].title": {
-      "pl": "Dystrykt 20\nJurodiwyj",
+      "pl": "Jurodiwy\nz Dystryktu 20",
       "kr_sha256": "5f127444e9f5fd68d8399e3b9c0f5c6de4d9979514cf47dc148abf1b7b0360ee",
       "en_sha256": "4ddede255a3d6964667cf267c75b9bc8e166deb3277cf3dedacd94276843ece6",
       "origin": "ai"
@@ -1411,7 +1411,7 @@
       "origin": "ai"
     },
     "dataList[id=10410].title": {
-      "pl": "Lobotomy E.G.O::\nCzerwone Oczy i\nPokuta",
+      "pl": "Lobotomy E.G.O::\nCzerwone Oczy i Skrucha",
       "kr_sha256": "56f52fe69ade28b0dbc34b8b4125af7e6acaf92096f6666c5599c80066925fd3",
       "en_sha256": "a46929d26d4f34f5586e6acbf72e1967c11c65a420a71f4309ddd1ef3d00080e",
       "origin": "ai"
@@ -1459,7 +1459,7 @@
       "origin": "ai"
     },
     "dataList[id=10412].title": {
-      "pl": "E.G.O N Corp.::\nPogarda, Groza",
+      "pl": "N Corp. E.G.O::\nPogarda, Bojaźń",
       "kr_sha256": "5bcedf3c191bcc021a4dd82a20c2bb4434700f9fac5ad432b740b4c923af2c01",
       "en_sha256": "fb2d22783bb2ad1c8562538a9bf947a481dc51ce99fbbdd0d2e253a958dcff9a",
       "origin": "ai"
@@ -1483,7 +1483,7 @@
       "origin": "ai"
     },
     "dataList[id=10413].title": {
-      "pl": "Wędrowne Ostrze Hongyuan",
+      "pl": "Wędrowny szermierz z Hongyuan",
       "kr_sha256": "01779da64ea13a484cfd391be0715d063b01a49dedb3f15ba0297d07c32bbde7",
       "en_sha256": "924199fae22e5fe2b001094bfb76626d98c10eba67487612e48622a1841c5a21",
       "origin": "ai"
@@ -1507,7 +1507,7 @@
       "origin": "ai"
     },
     "dataList[id=10414].title": {
-      "pl": "Lobotomy E.G.O::\nNikła Woń i\nSamotność",
+      "pl": "Lobotomy E.G.O::\nUlotna Woń i Samotność",
       "kr_sha256": "4305da524554ff244bbc93487d42dcbe98cca5a9d1c8ac7234142e7c92652139",
       "en_sha256": "283c52e50f9374460fb17e0826b188853bee2c6a9c018bbbb40eef047d8c37b4",
       "origin": "ai"
@@ -1531,7 +1531,7 @@
       "origin": "ai"
     },
     "dataList[id=10415].title": {
-      "pl": "Ostrze Domu Pajęczyn",
+      "pl": "Ostrze Domu Pająków",
       "kr_sha256": "f8383c8dd33d568ae8c1c79bdc899407b025e606a6d406ef528cd740c02f9715",
       "en_sha256": "03dd9e59830a58166271e425bee4603d4af976c36b8691c02821f4b3244a9d22",
       "origin": "ai"
@@ -1555,7 +1555,7 @@
       "origin": "ai"
     },
     "dataList[id=10416].title": {
-      "pl": "Haute Couture::\nLe Noir\nGaleria Obuwia",
+      "pl": "Haute Couture::\nDział obuwia Le Noir",
       "kr_sha256": "452da4687aa4f242210d6944fe936ba60bb62a8d169938d9a37402eeb40d1175",
       "en_sha256": "642d7f373caab636b49be8ead8dd2b6c273ecf79e35047ff9250e7c7cfb9f623",
       "origin": "ai"
@@ -1579,7 +1579,7 @@
       "origin": "ai"
     },
     "dataList[id=10501].title": {
-      "pl": "LCB\nGrzesznik",
+      "pl": "Grzesznik\nLCB",
       "kr_sha256": "62fc6ddc6e9747f9fdbaccf6fbfb4620c2b0a82f423636490171b2ab6c529ae9",
       "en_sha256": "aca04260f3990debe638b5fa44cb402ba1267cc6048be7ba53b6714ea8b42542",
       "origin": "ai"
@@ -1603,7 +1603,7 @@
       "origin": "ai"
     },
     "dataList[id=10502].title": {
-      "pl": "Południowe Stowarzyszenie Liu\nSekcja 6",
+      "pl": "Południowa Sekcja 6\nStowarzyszenia Liu",
       "kr_sha256": "e93bec226e838b0e729b643a795b9b4d1abf575020bec22c5be5021b7482da2c",
       "en_sha256": "e505453e45fd3e0b2a65cc6bd0e2cdc060cf6fe379ccea26c40c9bae039b3f85",
       "origin": "ai"
@@ -1627,7 +1627,7 @@
       "origin": "ai"
     },
     "dataList[id=10503].title": {
-      "pl": "W Corp. L2\nAgentka Oczyszczania",
+      "pl": "Agent porządkowy\n2. poziomu W Corp.",
       "kr_sha256": "9e2971fe561e01493b1b73bd02a678d19778a15ee89f98289cda1c42042cddee",
       "en_sha256": "8d8e43b8ef3f462c4db23cd5ba630c84ce445c6e493b4dd46f814b5d720cdc2e",
       "origin": "ai"
@@ -1651,7 +1651,7 @@
       "origin": "ai"
     },
     "dataList[id=10504].title": {
-      "pl": "N Corp.\nWielki Młot",
+      "pl": "Wielki Młot\nN Corp.",
       "kr_sha256": "b5575529e69f118e81ec3ef396a5b79a250dd8b9e4ad50f74f0ef6a841165ca2",
       "en_sha256": "1c862981c3ace3338f8b29ee3209a94edcb285c13d340641da81e7c9c75a313c",
       "origin": "ai"
@@ -1675,7 +1675,7 @@
       "origin": "ai"
     },
     "dataList[id=10505].title": {
-      "pl": "Warsztat Różanego Klucza\nFikser",
+      "pl": "Fikser\nWarsztatu Różany Klucz",
       "kr_sha256": "c2927098384cc3360286ce4b3245f6901292463398b0cceab65d2f8f3f6e773a",
       "en_sha256": "930ebd8481cd7b9759d9249ff93a7c1347ce600677820cee8b7e7854b519b206",
       "origin": "ai"
@@ -1699,7 +1699,7 @@
       "origin": "ai"
     },
     "dataList[id=10506].title": {
-      "pl": "R Corp. 4 Pack\nOddział Nosorożców",
+      "pl": "Zespół Nosorożców\n4. Stada R Corp.",
       "kr_sha256": "458f70bff0d88d2268e02e38506cddfec899f615a390efb8c4fd967857a176bd",
       "en_sha256": "4cf7e1dc2bcba6bb0ffc88574d8722fbe2c667a3b76cfc4a7d5cc110297b99a2",
       "origin": "ai"
@@ -1723,7 +1723,7 @@
       "origin": "ai"
     },
     "dataList[id=10507].title": {
-      "pl": "Środkowego\nMłodszy Brat",
+      "pl": "Młodszy Brat\nŚrodkowego Palca",
       "kr_sha256": "c854e0390c031e4227b409a31984fe3243606b99d7251e6a8036a6d2ddda5de3",
       "en_sha256": "264c3dca7ef51d02939017f5542ad9f74e774a88e5e7846da7396fcd085537e5",
       "origin": "ai"
@@ -1747,7 +1747,7 @@
       "origin": "ai"
     },
     "dataList[id=10508].title": {
-      "pl": "Ród Ostrza\nMentor",
+      "pl": "Przywódca\nRodu Ostrza",
       "kr_sha256": "c144d9d4f09f29b4b9f2f3939f150118dc7707383b2ee3cd1802bcc37de29155",
       "en_sha256": "9d15b772b00c37909a2b8072f6e897bffeb98933e57d541d9c23e0508d7ecccd",
       "origin": "ai"
@@ -1771,7 +1771,7 @@
       "origin": "ai"
     },
     "dataList[id=10509].title": {
-      "pl": "Martwe Króliki\nSzef",
+      "pl": "Szef\nDead Rabbits",
       "kr_sha256": "08d209231d8216fbc51bddb7d3077babfb4457ecb099bd656b063ebc5914370a",
       "en_sha256": "605fce8319536ed8d060d59c55058f5f22f92ac6ab5870406c0606d2b7b42c8d",
       "origin": "ai"
@@ -1795,7 +1795,7 @@
       "origin": "ai"
     },
     "dataList[id=10510].title": {
-      "pl": "Południowe Stowarzyszenie Dieci\nDyrektor Sekcji 4",
+      "pl": "Dyrektor Południowej Sekcji 4\nStowarzyszenia Dieci",
       "kr_sha256": "1712c3dfd938db4c2b2fa146b2a6c06daaea9b93f691957563632170b47c208a",
       "en_sha256": "f56616527e78a85a88cbcfc33cd3e407a361839c2289d0d196b1ec8265f8ef6b",
       "origin": "ai"
@@ -1819,7 +1819,7 @@
       "origin": "ai"
     },
     "dataList[id=10511].title": {
-      "pl": "Zachodnie Stowarzyszenie Cinq\nSekcja 3",
+      "pl": "Zachodnia Sekcja 3\nStowarzyszenia Cinq",
       "kr_sha256": "486c28e5f15fc086e35804ab1b61942415a4362fcb4154e6d7a9dee1fc676257",
       "en_sha256": "32e359a4505e0e61b60a6f8a43f6b680c5322f77bebbcdb18ccca4f5a7387029",
       "origin": "ai"
@@ -1843,7 +1843,7 @@
       "origin": "ai"
     },
     "dataList[id=10512].title": {
-      "pl": "Kciuk ze Wschodu\nCapo IIII",
+      "pl": "Capo IIII\nWschodniego Kciuka",
       "kr_sha256": "8714e90f6c81555210155f342bbd43330a948d6d9b46be77060bbbe74e3dee7e",
       "en_sha256": "c9af0086919b334437f78ef75ef7baa31c7bbc421daf7edb581fd29761405133",
       "origin": "ai"
@@ -1891,7 +1891,7 @@
       "origin": "ai"
     },
     "dataList[id=10514].title": {
-      "pl": "Lobotomy E.G.O::\nHornet 【Zmodyfikowany】",
+      "pl": "Lobotomy E.G.O::\nSzerszeń [Modyfikacja]",
       "kr_sha256": "027adab91abeb2d6424c8946ab2d359d94b6c8f2cecab1ff35fdf65c2de57318",
       "en_sha256": "cc5ec7ea41e5092e7253a83cb770e681b091231293b9a509063eb641427698af",
       "origin": "ai"
@@ -1915,7 +1915,7 @@
       "origin": "ai"
     },
     "dataList[id=10515].title": {
-      "pl": "Ringu Fauwista\nStudent",
+      "pl": "Student fowizmu\nSerdecznego Palca",
       "kr_sha256": "d2d77d878f9ef2780e387244ad9ed7a2dffa4775e6199cddb5f76e3e08fc63f6",
       "en_sha256": "1cf6b3189ecb073c5ba2b79931a093039ff3e470d84828cd8891e97bde3bc7a5",
       "origin": "ai"
@@ -1939,7 +1939,7 @@
       "origin": "ai"
     },
     "dataList[id=10601].title": {
-      "pl": "LCB\nGrzesznik",
+      "pl": "Grzesznik\nLCB",
       "kr_sha256": "62fc6ddc6e9747f9fdbaccf6fbfb4620c2b0a82f423636490171b2ab6c529ae9",
       "en_sha256": "aca04260f3990debe638b5fa44cb402ba1267cc6048be7ba53b6714ea8b42542",
       "origin": "ai"
@@ -1963,7 +1963,7 @@
       "origin": "ai"
     },
     "dataList[id=10602].title": {
-      "pl": "Klan Kurokumo\nWakashu",
+      "pl": "Wakashu\nKlanu Kurokumo",
       "kr_sha256": "924e1ef14fac36e716b24ba8c162336a175c780b9dc52368d8b09538feb58506",
       "en_sha256": "476c6c1cf1971c3e4319f6cec8dbed8f80616c9e1b2fe4a5fb7d9ec69c3c80c8",
       "origin": "ai"
@@ -1987,7 +1987,7 @@
       "origin": "ai"
     },
     "dataList[id=10603].title": {
-      "pl": "Gang Kongkongi\nSzef Szefów",
+      "pl": "Szef gangu\nTingtang",
       "kr_sha256": "47ec6b772e975fa20f02d09d610353ce830e14eaa0e93322dd0b945a446b1065",
       "en_sha256": "4b3c549ac39cf9f1aabf544449a7c96e54a24a95c146835084c7d519b8c6e24d",
       "origin": "ai"
@@ -2011,7 +2011,7 @@
       "origin": "ai"
     },
     "dataList[id=10604].title": {
-      "pl": "Południowe Stowarzyszenie Liu\nSekcja 5",
+      "pl": "Południowa Sekcja 5\nStowarzyszenia Liu",
       "kr_sha256": "0119da068fa6bc43154f728129f88d3e72f6819f4a41f7a9ed858b1ad306e5a8",
       "en_sha256": "5820906ec3299d60f22178753de48a53177ca93ee0dcb81e1cc79cdc6058d96c",
       "origin": "ai"
@@ -2035,7 +2035,7 @@
       "origin": "ai"
     },
     "dataList[id=10605].title": {
-      "pl": "Pracownik Ekstrakcji 3. Klasy\nK Corp.",
+      "pl": "Pracownik ekscyzji 3. klasy\nK Corp.",
       "kr_sha256": "4e491595e38ca5d3d9bbcf7676e39f0d92cba4a4d40bf2562fe16388ca106c33",
       "en_sha256": "1a075ce2b43d7468b6484c17bacbc7b597dc6d60a20b65074136fccb27fa0e57",
       "origin": "ai"
@@ -2059,7 +2059,7 @@
       "origin": "ai"
     },
     "dataList[id=10606].title": {
-      "pl": "W Corp. L2\nAgentka Oczyszczania",
+      "pl": "Agent porządkowy\n2. poziomu W Corp.",
       "kr_sha256": "9e2971fe561e01493b1b73bd02a678d19778a15ee89f98289cda1c42042cddee",
       "en_sha256": "8d8e43b8ef3f462c4db23cd5ba630c84ce445c6e493b4dd46f814b5d720cdc2e",
       "origin": "ai"
@@ -2083,7 +2083,7 @@
       "origin": "ai"
     },
     "dataList[id=10607].title": {
-      "pl": "Biuro Haka\nFikser",
+      "pl": "Fikser\nBiura Hak",
       "kr_sha256": "34ff26dba80ed2cca6cc6e79de4acf6e7d06ceadfceed7fee95c0bbf69802f2f",
       "en_sha256": "70532a39eef8e9eed2e25089a28f9a541cff69d2a56ec0388b5de927327e536c",
       "origin": "ai"
@@ -2107,7 +2107,7 @@
       "origin": "ai"
     },
     "dataList[id=10608].title": {
-      "pl": "Południowe Stowarzyszenie Dieci\nSekcja 4",
+      "pl": "Południowa Sekcja 4\nStowarzyszenia Dieci",
       "kr_sha256": "834addd604e11f1e76c8a2dfd9a257200049bab5b2168dc7c57322dcb9e79699",
       "en_sha256": "ca040aea0df862458bebc20b7106a52bb035dd2d3a8eae421d6f50461121c87d",
       "origin": "ai"
@@ -2131,7 +2131,7 @@
       "origin": "ai"
     },
     "dataList[id=10609].title": {
-      "pl": "Dystrykt 20\nJurodiwyj",
+      "pl": "Jurodiwy\nz Dystryktu 20",
       "kr_sha256": "5f127444e9f5fd68d8399e3b9c0f5c6de4d9979514cf47dc148abf1b7b0360ee",
       "en_sha256": "4ddede255a3d6964667cf267c75b9bc8e166deb3277cf3dedacd94276843ece6",
       "origin": "ai"
@@ -2155,7 +2155,7 @@
       "origin": "ai"
     },
     "dataList[id=10610].title": {
-      "pl": "Biuro Fanghunt\nFikser",
+      "pl": "Fikser\nBiura Łowców Kłów",
       "kr_sha256": "29b7c6fba1541d0508277e55f3985c8b3ccfa629549856331b4d65dc457577a9",
       "en_sha256": "e81d8474d7beb83be9f5debc1789926301da4a456d8de38a5cee393f598f4e62",
       "origin": "ai"
@@ -2179,7 +2179,7 @@
       "origin": "ai"
     },
     "dataList[id=10611].title": {
-      "pl": "Biuro Kropka\nRep",
+      "pl": "Szef\nBiura Kropka",
       "kr_sha256": "205028c1d254a52c397c0a74a259e0e5cb333264ae8e9ca862d2cb62f46b9885",
       "en_sha256": "f3e1cc2ddebba02a0126d957f50a5c68a460bad8866aa53b88e890173d24bef5",
       "origin": "ai"
@@ -2203,7 +2203,7 @@
       "origin": "ai"
     },
     "dataList[id=10612].title": {
-      "pl": "R Corp. 4 Pack\nZespół Reniferów",
+      "pl": "Zespół Reniferów\n4. Stada R Corp.",
       "kr_sha256": "98150772ab1799f2d2d2168ac16e941e288221cca9965f43dc257adf5835b1f9",
       "en_sha256": "8341860ba0654580ad0b1cd3298ccbee96d7c061a1278e2d4352daa1421f4a76",
       "origin": "ai"
@@ -2251,7 +2251,7 @@
       "origin": "ai"
     },
     "dataList[id=10614].title": {
-      "pl": "Dom Pajęczyn:\nRingu Abi",
+      "pl": "Dom Pająków:\nPiastun z Serdecznego Palca",
       "kr_sha256": "636217cc1d5fd5cb4ff3e13f89c8d97f4bdccc7ecc937aa5da28618983cb53fc",
       "en_sha256": "0ccbc9f7296e488c5b24b6c5f29b382711c8c1b1fedb80c63468f09020a28140",
       "origin": "ai"
@@ -2275,7 +2275,7 @@
       "origin": "ai"
     },
     "dataList[id=10615].title": {
-      "pl": "Łowca S Corp. Ch'unokkun",
+      "pl": "Ch'unokkun S Corp.",
       "kr_sha256": "1849dc681fd2ed48c1f28bb6963cce9ae2471d4082bfd954a4b3f5a056d1d93f",
       "en_sha256": "b0c662eb9058fce433c3d606ac4f6cd60f1370fead3676721fd011e4df92f7de",
       "origin": "ai"
@@ -2299,7 +2299,7 @@
       "origin": "ai"
     },
     "dataList[id=10616].title": {
-      "pl": "Stowarzyszenie Cinq\nSekcja Wschodnia 3",
+      "pl": "Wschodnia Sekcja 3\nStowarzyszenia Cinq",
       "kr_sha256": "9cd4434f324ca534e00ef7524a3f28ab31e7d145540932abbd3339569aa159b1",
       "en_sha256": "ec3fb99d964fc6bcf98246b8245d96a917d64eb8b500c1220bdb569fb2c347c1",
       "origin": "ai"
@@ -2323,7 +2323,7 @@
       "origin": "ai"
     },
     "dataList[id=10617].title": {
-      "pl": "Haute Couture::\nLe Noir\nStudio Nadawczy na 3. Piętrze",
+      "pl": "Haute Couture::\nRadiowęzeł Le Noir, 3. piętro",
       "kr_sha256": "702e5a2a7b9f341fd9f6eacb6878b1c3333e314685d52446910b59c1c51388a3",
       "en_sha256": "b5a723eefb41bd0c5b3b8ab74524258b375113da56cd88f606424d25c5a4ec24",
       "origin": "ai"
@@ -2347,7 +2347,7 @@
       "origin": "ai"
     },
     "dataList[id=10701].title": {
-      "pl": "LCB\nGrzesznik",
+      "pl": "Grzesznik\nLCB",
       "kr_sha256": "62fc6ddc6e9747f9fdbaccf6fbfb4620c2b0a82f423636490171b2ab6c529ae9",
       "en_sha256": "aca04260f3990debe638b5fa44cb402ba1267cc6048be7ba53b6714ea8b42542",
       "origin": "ai"
@@ -2371,7 +2371,7 @@
       "origin": "ai"
     },
     "dataList[id=10702].title": {
-      "pl": "Południowe Stowarzyszenie Shi\nSekcja 5",
+      "pl": "Południowa Sekcja 5\nStowarzyszenia Shi",
       "kr_sha256": "ec855cf97d46768ff42adeeb646ba0184f88cfc94d6da74d7c42842f7ad2dec6",
       "en_sha256": "a561e30bed1bf1e9640a258f3341789e458077ad115917670ac7174bf0b85200",
       "origin": "ai"
@@ -2395,7 +2395,7 @@
       "origin": "ai"
     },
     "dataList[id=10703].title": {
-      "pl": "R Corp. 4 Pack\nOddział Królików",
+      "pl": "Zespół Królików\n4. Stada R Corp.",
       "kr_sha256": "976672d1995d0ef5696fd545e15fb8b3fcab5ca5f348cb16f72898f8e0455888",
       "en_sha256": "9d90b1ab6606a2814ba1b9745e069614c8459058afee2e581a9bcb560c761842",
       "origin": "ai"
@@ -2419,7 +2419,7 @@
       "origin": "ai"
     },
     "dataList[id=10704].title": {
-      "pl": "N Corp.\nMały Młot",
+      "pl": "Mały Młot\nN Corp.",
       "kr_sha256": "512f73cdcdb74026ca26b3382cdd61575aa84c83ae46dc563523ea70f05b0158",
       "en_sha256": "db9e92c98048b4d5336543ca85db6cc82792476fd25f2e0f59b61392c0a7b244",
       "origin": "ai"
@@ -2443,7 +2443,7 @@
       "origin": "ai"
     },
     "dataList[id=10705].title": {
-      "pl": "Lobotomy E.G.O::\nLisi Deszcz",
+      "pl": "Lobotomy E.G.O::\nŚlepy Deszcz",
       "kr_sha256": "2747c714c53d938eaa4ba93c27bcec724a1b841cb356585a92247defc5537739",
       "en_sha256": "039950f6a04d5895ecb57d5bff9ba45a94833517d8d30b711214310350ea180b",
       "origin": "ai"
@@ -2467,7 +2467,7 @@
       "origin": "ai"
     },
     "dataList[id=10706].title": {
-      "pl": "Południowe Stowarzyszenie Seven\nSekcja 4",
+      "pl": "Południowa Sekcja 4\nStowarzyszenia Seven",
       "kr_sha256": "fe8152184ff5561871105e740f4a362e898c427b2d4a98eb81ef671315e93879",
       "en_sha256": "bcc9aa4ed429d42ce309d4c17e22a0ef737c424ff210e98c95c8587294896b0a",
       "origin": "ai"
@@ -2491,7 +2491,7 @@
       "origin": "ai"
     },
     "dataList[id=10707].title": {
-      "pl": "Pequod\nHarpuonier",
+      "pl": "Harpunnik\nPequoda",
       "kr_sha256": "9536d4e220e44501b05785fa44796f6b83a6aca6c3d4f2be2200294254481f5f",
       "en_sha256": "548aa8802650a5de50ead870d8b1b19717df592f99e9a7963daaccdad780345a",
       "origin": "ai"
@@ -2515,7 +2515,7 @@
       "origin": "ai"
     },
     "dataList[id=10708].title": {
-      "pl": "Południowe Stowarzyszenie Öufi\nSekcja 3",
+      "pl": "Południowa Sekcja 3\nStowarzyszenia Öufi",
       "kr_sha256": "9e0e7d0ab0cb908bd358f8ab4cf2c75665dd988752170249da170aefbc950723",
       "en_sha256": "ed58b72d66f1c9ec065ca6684e55ee2a6c20a9bc7ba68a1db96f6bca0e31f5b8",
       "origin": "ai"
@@ -2539,7 +2539,7 @@
       "origin": "ai"
     },
     "dataList[id=10709].title": {
-      "pl": "Biuro MultiCrack\nFikser",
+      "pl": "Fikser\nBiura MultiCrack",
       "kr_sha256": "8dc439a8393da092078abacbe97d981a125cc8ede4785b9f27c212ec13464d71",
       "en_sha256": "8fa160739dc069021c83fbc5a1488c20187f8a1f7faaee3473d93e20ed6ab3a0",
       "origin": "ai"
@@ -2587,7 +2587,7 @@
       "origin": "ai"
     },
     "dataList[id=10711].title": {
-      "pl": "Biuro Kropka\nFikser",
+      "pl": "Fikser\nBiura Kropka",
       "kr_sha256": "430afd788f72dd3a76a7ef7dba65665370cdba07c17fb91b3569f7ba15067674",
       "en_sha256": "f16ba2383344edac6c6bbf05a80a099c4b4034157f15239735d7e29ce576fb00",
       "origin": "ai"
@@ -2611,7 +2611,7 @@
       "origin": "ai"
     },
     "dataList[id=10712].title": {
-      "pl": "Klan Kurokumo\nWakashu",
+      "pl": "Wakashu\nKlanu Kurokumo",
       "kr_sha256": "924e1ef14fac36e716b24ba8c162336a175c780b9dc52368d8b09538feb58506",
       "en_sha256": "476c6c1cf1971c3e4319f6cec8dbed8f80616c9e1b2fe4a5fb7d9ec69c3c80c8",
       "origin": "ai"
@@ -2635,7 +2635,7 @@
       "origin": "ai"
     },
     "dataList[id=10713].title": {
-      "pl": "W Corp. L4\nAgentka Oczyszczania - CCA",
+      "pl": "Agent porządkowy\n4. poziomu W Corp. - CCA",
       "kr_sha256": "24b2395f172335a4a2ae06024f24618ac091f9c2ee373d07823715844edcf1fa",
       "en_sha256": "1f972b22081acf687210845a2bf62395aad3178529dc23c823de37ca9e3aa074",
       "origin": "ai"
@@ -2659,7 +2659,7 @@
       "origin": "ai"
     },
     "dataList[id=10714].title": {
-      "pl": "Wataha Heishou -\nGałąź You, Adept",
+      "pl": "Wataha Heishou -\nPrzodownik Gałęzi You",
       "kr_sha256": "a6af668d1640a7921c6aa9bd06d02c08b2eb9a1ee46896bfdba9f16aea3efed1",
       "en_sha256": "5ec29177c3451c2ecb98aa255be804af33d4928dd280b69345d79a98e566333d",
       "origin": "ai"
@@ -2683,7 +2683,7 @@
       "origin": "ai"
     },
     "dataList[id=10715].title": {
-      "pl": "Środkowego\nStarszy Brat",
+      "pl": "Starszy Brat\nŚrodkowego Palca",
       "kr_sha256": "2f2e84984ffda6980ec014f06c1d40f614b1325dd759d8b91e8da4fed2843294",
       "en_sha256": "4f3997b7797ebc3e246859ec83e430ecd37162b4b80f0a7270d3b73d8331ce13",
       "origin": "ai"
@@ -2707,7 +2707,7 @@
       "origin": "ai"
     },
     "dataList[id=10716].title": {
-      "pl": "Dom Pajęczyn:\nUczeń Kciuka",
+      "pl": "Dom Pająków:\nUczeń z Kciuka",
       "kr_sha256": "cffdf2775664941c892a717109e4123aa2e2d6286c8b3f5874e6c5f54d0ccabf",
       "en_sha256": "fa0b074da39d1f589053d07c5f8fe9181541a7797051fe576b0a93a409a438a9",
       "origin": "ai"
@@ -2731,7 +2731,7 @@
       "origin": "ai"
     },
     "dataList[id=10717].title": {
-      "pl": "Haute Couture::\nLe Rouge\nKról Obszywek",
+      "pl": "Haute Couture::\nKról Szycia Le Rouge",
       "kr_sha256": "0c4f5504cebfc282ef82070a07587ad9a1685bc1e6fe56b2b80e5f3b72833201",
       "en_sha256": "72b2369796d9025947c3ec354cdd367d2f0de2d97804ce3e90a0a3519836fa65",
       "origin": "ai"
@@ -2755,7 +2755,7 @@
       "origin": "ai"
     },
     "dataList[id=10801].title": {
-      "pl": "LCB\nGrzesznik",
+      "pl": "Grzesznik\nLCB",
       "kr_sha256": "62fc6ddc6e9747f9fdbaccf6fbfb4620c2b0a82f423636490171b2ab6c529ae9",
       "en_sha256": "aca04260f3990debe638b5fa44cb402ba1267cc6048be7ba53b6714ea8b42542",
       "origin": "ai"
@@ -2779,7 +2779,7 @@
       "origin": "ai"
     },
     "dataList[id=10802].title": {
-      "pl": "R Corp. 4 Pack\nZespół Reniferów",
+      "pl": "Zespół Reniferów\n4. Stada R Corp.",
       "kr_sha256": "98150772ab1799f2d2d2168ac16e941e288221cca9965f43dc257adf5835b1f9",
       "en_sha256": "8341860ba0654580ad0b1cd3298ccbee96d7c061a1278e2d4352daa1421f4a76",
       "origin": "ai"
@@ -2803,7 +2803,7 @@
       "origin": "ai"
     },
     "dataList[id=10803].title": {
-      "pl": "Południowe Stowarzyszenie Shi\nSekcja 5",
+      "pl": "Południowa Sekcja 5\nStowarzyszenia Shi",
       "kr_sha256": "ec855cf97d46768ff42adeeb646ba0184f88cfc94d6da74d7c42842f7ad2dec6",
       "en_sha256": "a561e30bed1bf1e9640a258f3341789e458077ad115917670ac7174bf0b85200",
       "origin": "ai"
@@ -2827,7 +2827,7 @@
       "origin": "ai"
     },
     "dataList[id=10804].title": {
-      "pl": "LCCB\nZastępca Kierownika",
+      "pl": "Zastępca kierownika\nLCCB",
       "kr_sha256": "ccbdcc5c033787890ceed474cc97c66d121ddb3601d9510bcb7e93547b6bf454",
       "en_sha256": "57b357d35ae6b16d1cbdf6b3311cda682da7c1560d8ebfd2294a69ea6603d7de",
       "origin": "ai"
@@ -2875,7 +2875,7 @@
       "origin": "ai"
     },
     "dataList[id=10806].title": {
-      "pl": "Południowe Stowarzyszenie Liu\nSekcja 4",
+      "pl": "Południowa Sekcja 4\nStowarzyszenia Liu",
       "kr_sha256": "9aedcf2bcb3908e5c6474f359d53f947155b483bd907bdefd4b23fd89e665cb0",
       "en_sha256": "ad58993e2812dcd7bf6d25760fa5db98c05d1ba75b0a972737547b55a3e86e53",
       "origin": "ai"
@@ -2899,7 +2899,7 @@
       "origin": "ai"
     },
     "dataList[id=10807].title": {
-      "pl": "Centrum Łodzi Trzonowca\nFikser",
+      "pl": "Fikser\nStoczni Trzonowiec",
       "kr_sha256": "b37dbc956d14972b34216965a508d18f03e14063f6635a90980a40fb7d5d8036",
       "en_sha256": "08a82f348b037c8db233e544aa4bdd21144ccdffe057d538c02fcfb8e3e2323c",
       "origin": "ai"
@@ -2923,7 +2923,7 @@
       "origin": "ai"
     },
     "dataList[id=10808].title": {
-      "pl": "Pequod\nKapitan",
+      "pl": "Kapitan\nPequoda",
       "kr_sha256": "d59f241c4989fbfe4cfe223a41202174b5e80fb203aa37e8e793ecb6e9ae2949",
       "en_sha256": "39361c28cf74dcd8e059ba19215322a9d674ed13c7bbeb48cab4ec8dd435f48c",
       "origin": "ai"
@@ -2947,7 +2947,7 @@
       "origin": "ai"
     },
     "dataList[id=10809].title": {
-      "pl": "Rod Edgara\nKamerdyner",
+      "pl": "Kamerdyner\nRodu Edgarów",
       "kr_sha256": "eade12c3e57e32eedce2c32680e8c62f34978305a002c6b83654b0f812e9f038",
       "en_sha256": "4761fa6c748fc3dbdb4365b60fb93f7ecb82dabbf9fb2a5c7d67d078361612c2",
       "origin": "ai"
@@ -2971,7 +2971,7 @@
       "origin": "ai"
     },
     "dataList[id=10810].title": {
-      "pl": "Zachodnie Stowarzyszenie Zwei\nSekcja 3",
+      "pl": "Zachodnia Sekcja 3\nStowarzyszenia Zwei",
       "kr_sha256": "9d4d71d38460da9a7c8ae710a9e3f51780eb1eb21786d2397a9728837845d95d",
       "en_sha256": "5dcdadc88d11803163be3154ba42ff6051816d01f3fafd3c07632d07e8a25182",
       "origin": "ai"
@@ -2995,7 +2995,7 @@
       "origin": "ai"
     },
     "dataList[id=10811].title": {
-      "pl": "Klan Kurokumo\nKapitan",
+      "pl": "Wicedowódca\nKlanu Kurokumo",
       "kr_sha256": "ba28b856e6475d18786c6d012768da94f8e79ec513b141867658e9ef1b7ba13a",
       "en_sha256": "95f1f498735ebd873f8ac659617ee7fb9b2255a5f37b0f1e28835b183c772855",
       "origin": "ai"
@@ -3019,7 +3019,7 @@
       "origin": "ai"
     },
     "dataList[id=10812].title": {
-      "pl": "Kandydat na Głowę Rodu",
+      "pl": "Kandydat na głowę rodu",
       "kr_sha256": "370985c4c889146fa31ff97026a9a98fd780538e47f07001cea531fc765c4427",
       "en_sha256": "d7eeaeee21ca4080eaeee8b4d23ff9977746c9f570162cf5bda6dc15fdb0b898",
       "origin": "ai"
@@ -3043,7 +3043,7 @@
       "origin": "ai"
     },
     "dataList[id=10813].title": {
-      "pl": "Biuro Jeonga\nRep",
+      "pl": "Szef\nBiura Jeonga",
       "kr_sha256": "2399be98dbe11faf769ba54b28e462001d63e5262ebbec77623cf37070e63106",
       "en_sha256": "fc1b8f29a7b6485fde3dcd650004ff2c1b188b3d38894dc32f8e74f39d2e756e",
       "origin": "ai"
@@ -3067,7 +3067,7 @@
       "origin": "ai"
     },
     "dataList[id=10814].title": {
-      "pl": "Dom Pajęczyn:\nUczeń Środkowego",
+      "pl": "Dom Pająków:\nUczeń ze Środkowego Palca",
       "kr_sha256": "894eeb7f7990cee9fbcbbeed0a7223ab7e830e6fe5c8b4559a1276aa08ae15eb",
       "en_sha256": "208b0cf6811a822f1ca6a165cf9cc57c92843b4caeec8b28bb1f332da73318a9",
       "origin": "ai"
@@ -3091,7 +3091,7 @@
       "origin": "ai"
     },
     "dataList[id=10815].title": {
-      "pl": "LCD\nZespół Śledczy OSIR",
+      "pl": "Zespół Dedukcji Terenowej\nLCD",
       "kr_sha256": "4e80ffbbe32790d00bea2bb70fe82fb4b6e1049097c46ad7f62bb8a11a85c855",
       "en_sha256": "f8e8e93e45402da60a1abc162480f3dfa371438dd9953b90bc61a7136bc1e76c",
       "origin": "ai"
@@ -3115,7 +3115,7 @@
       "origin": "ai"
     },
     "dataList[id=10816].title": {
-      "pl": "Haute Couture::\nButik Le Rouge",
+      "pl": "Haute Couture::\nBoutique du Rouge",
       "kr_sha256": "76999ff23d075b9a5b9bc751a08b411a604a73e5959f1d43505a7bdbde370858",
       "en_sha256": "371ee5ad011a3aaf7701e427378a7f7025efab741c70cf6168f35985ddfdbcc8",
       "origin": "ai"
@@ -3139,7 +3139,7 @@
       "origin": "ai"
     },
     "dataList[id=10901].title": {
-      "pl": "LCB\nGrzesznik",
+      "pl": "Grzesznik\nLCB",
       "kr_sha256": "62fc6ddc6e9747f9fdbaccf6fbfb4620c2b0a82f423636490171b2ab6c529ae9",
       "en_sha256": "aca04260f3990debe638b5fa44cb402ba1267cc6048be7ba53b6714ea8b42542",
       "origin": "ai"
@@ -3163,7 +3163,7 @@
       "origin": "ai"
     },
     "dataList[id=10902].title": {
-      "pl": "Klan Kurokumo\nWakashu",
+      "pl": "Wakashu\nKlanu Kurokumo",
       "kr_sha256": "924e1ef14fac36e716b24ba8c162336a175c780b9dc52368d8b09538feb58506",
       "en_sha256": "476c6c1cf1971c3e4319f6cec8dbed8f80616c9e1b2fe4a5fb7d9ec69c3c80c8",
       "origin": "ai"
@@ -3187,7 +3187,7 @@
       "origin": "ai"
     },
     "dataList[id=10903].title": {
-      "pl": "LCCB\nZastępca Kierownika",
+      "pl": "Zastępca kierownika\nLCCB",
       "kr_sha256": "ccbdcc5c033787890ceed474cc97c66d121ddb3601d9510bcb7e93547b6bf454",
       "en_sha256": "57b357d35ae6b16d1cbdf6b3311cda682da7c1560d8ebfd2294a69ea6603d7de",
       "origin": "ai"
@@ -3211,7 +3211,7 @@
       "origin": "ai"
     },
     "dataList[id=10904].title": {
-      "pl": "Korporacja N\nMittelhammer",
+      "pl": "Średni Młot\nN Corp.",
       "kr_sha256": "35b2a7d8329d6126470b7eb727f1399b67eb691e757e63fdad89021c17573e22",
       "en_sha256": "bab100d3b733026762e58236f14f3091a862c2b073862190824eb6b542b93c75",
       "origin": "ai"
@@ -3235,7 +3235,7 @@
       "origin": "ai"
     },
     "dataList[id=10905].title": {
-      "pl": "Warsztat Różanego Klucza\nRep",
+      "pl": "Szef\nWarsztatu Różany Klucz",
       "kr_sha256": "70579726bf9842f74f6983ea390da41c0f64b6ab81de7733cc37612bd21413c7",
       "en_sha256": "71b4b62d3c4a73673d03e328968e7a8f7b61b3632f203e24247ee004e23f8312",
       "origin": "ai"
@@ -3259,7 +3259,7 @@
       "origin": "ai"
     },
     "dataList[id=10906].title": {
-      "pl": "Południowe Stowarzyszenie Zwei\nSekcja 5",
+      "pl": "Południowa Sekcja 5\nStowarzyszenia Zwei",
       "kr_sha256": "4a838f12cd87c972f2da564582960d34b3e6a86662126bea097f5c4f014d9b5e",
       "en_sha256": "be6efe55522524f927a3f7b4d123aeca15d37192d85ee3d2b1e9a7c93db0882c",
       "origin": "ai"
@@ -3283,7 +3283,7 @@
       "origin": "ai"
     },
     "dataList[id=10907].title": {
-      "pl": "Południowe Stowarzyszenie Dieci\nSekcja 4",
+      "pl": "Południowa Sekcja 4\nStowarzyszenia Dieci",
       "kr_sha256": "834addd604e11f1e76c8a2dfd9a257200049bab5b2168dc7c57322dcb9e79699",
       "en_sha256": "ca040aea0df862458bebc20b7106a52bb035dd2d3a8eae421d6f50461121c87d",
       "origin": "ai"
@@ -3307,7 +3307,7 @@
       "origin": "ai"
     },
     "dataList[id=10908].title": {
-      "pl": "Południowe Stowarzyszenie Liu\nSekcja 4 Dyrektor",
+      "pl": "Dyrektor Południowej Sekcji 4\nStowarzyszenia Liu",
       "kr_sha256": "04747c3607e35b6e629740530cab5bb328980028b0ecc9db68d05272e4291335",
       "en_sha256": "2e3e201b5492ac44f17e309db545f0c496b1fa31c2dae9fde5d09e0d904e998c",
       "origin": "ai"
@@ -3331,7 +3331,7 @@
       "origin": "ai"
     },
     "dataList[id=10909].title": {
-      "pl": "T Corp. Klasa 2\nPersonel Zbierania",
+      "pl": "Poborca 2. klasy\nT Corp.",
       "kr_sha256": "09068d871a3152808faeb94a3ee0bacaf98a6dfdb665de3581fe6b9648019aa0",
       "en_sha256": "d775519d4c02d71ca61496292c23dd9c5333d1e217be4d0a54a9fbdb92a570b0",
       "origin": "ai"
@@ -3355,7 +3355,7 @@
       "origin": "ai"
     },
     "dataList[id=10910].title": {
-      "pl": "Północne Stowarzyszenie Devyat'\nSekcja 3",
+      "pl": "Północna Sekcja 3\nStowarzyszenia Devyat'",
       "kr_sha256": "80a82b6245f4bfafa98a6d229d9c80cd1f5979e53d7d4dd149b44797e92aebf1",
       "en_sha256": "3d8bb37886c95b934252f9faecf9f2e2c39b55224794f1a9d8a301b9044f2f3f",
       "origin": "ai"
@@ -3379,7 +3379,7 @@
       "origin": "ai"
     },
     "dataList[id=10911].title": {
-      "pl": "La Manchaland\nKsiężniczka",
+      "pl": "Księżniczka\nLa Manchalandu",
       "kr_sha256": "6159152b5de9ffee32393990bc7a6f581976cba5b04c7b3a7d7ed4943a87a3e9",
       "en_sha256": "8b6cfc8e6e48f8e301870735eca24f4dfb27f4b2f3e1ff5a056b14bee724c542",
       "origin": "ai"
@@ -3427,7 +3427,7 @@
       "origin": "ai"
     },
     "dataList[id=10913].title": {
-      "pl": "Lobotomy E.G.O::\nMiecz Zaostrzony\nŁzami",
+      "pl": "Lobotomy E.G.O::\nMiecz Hartowany Łzami",
       "kr_sha256": "7b6688f302011db0ef9719ad1b18c3480271471f1b06dc78100451f0f03b906f",
       "en_sha256": "0d98a4f9f0bfaefb8c15826b4ae4149375ae57e20f9187421a4df953143e6c73",
       "origin": "ai"
@@ -3451,7 +3451,7 @@
       "origin": "ai"
     },
     "dataList[id=10914].title": {
-      "pl": "R Corp. 4 Pack\nZespół Reniferów",
+      "pl": "Zespół Reniferów\n4. Stada R Corp.",
       "kr_sha256": "98150772ab1799f2d2d2168ac16e941e288221cca9965f43dc257adf5835b1f9",
       "en_sha256": "8341860ba0654580ad0b1cd3298ccbee96d7c061a1278e2d4352daa1421f4a76",
       "origin": "ai"
@@ -3475,7 +3475,7 @@
       "origin": "ai"
     },
     "dataList[id=10915].title": {
-      "pl": "Dom Ringu Fowizmu\nDocent",
+      "pl": "Docent fowizmu\nSerdecznego Palca",
       "kr_sha256": "21f3a7e556a39655d11332f3ba3cd973094276a63d00ddb3933c702a711e7f82",
       "en_sha256": "c7509cdedada4cc6e8416ce1068f38abdd8d47278d891843dff8ee09aaa85224",
       "origin": "ai"
@@ -3499,7 +3499,7 @@
       "origin": "ai"
     },
     "dataList[id=10916].title": {
-      "pl": "Dom Pajęczyn:\nAbi Kciuka",
+      "pl": "Dom Pająków:\nPiastun z Kciuka",
       "kr_sha256": "ac1048f0d3e7fba11acbb416dfec329bab65a9525facd454027262c1a8498fa1",
       "en_sha256": "3a6dec1eed4a8d9dd057500d3165232def1ca59ab7dc9e8b1fe8acbbfe9cbd10",
       "origin": "ai"
@@ -3523,7 +3523,7 @@
       "origin": "ai"
     },
     "dataList[id=10917].title": {
-      "pl": "Haute Couture::\nPracownia Przeróbek",
+      "pl": "Haute Couture::\nPracownia przeróbek",
       "kr_sha256": "f8024c99100322415570d47b3d50bf4ce9b421cfd58cc204567f32ad9b1d06ca",
       "en_sha256": "5096a5bcd7489f60561a3173c1a88208891d745fa0c2be8fc00a5091e9698472",
       "origin": "ai"
@@ -3547,7 +3547,7 @@
       "origin": "ai"
     },
     "dataList[id=11001].title": {
-      "pl": "LCB\nGrzesznik",
+      "pl": "Grzesznik\nLCB",
       "kr_sha256": "62fc6ddc6e9747f9fdbaccf6fbfb4620c2b0a82f423636490171b2ab6c529ae9",
       "en_sha256": "aca04260f3990debe638b5fa44cb402ba1267cc6048be7ba53b6714ea8b42542",
       "origin": "ai"
@@ -3571,7 +3571,7 @@
       "origin": "ai"
     },
     "dataList[id=11002].title": {
-      "pl": "Ród Ostrza\nSalsu",
+      "pl": "Salsu\nRodu Ostrza",
       "kr_sha256": "08d1b99aab5ceff62d7a7df030487119c93faf8ba0d57a036d529425173020ce",
       "en_sha256": "565a7e6db7bcdf742809293e2fae609e19c45992cfbc13e601d4eac8cda78007",
       "origin": "ai"
@@ -3595,7 +3595,7 @@
       "origin": "ai"
     },
     "dataList[id=11003].title": {
-      "pl": "Południowe Stowarzyszenie Zwei\nSekcja 6",
+      "pl": "Południowa Sekcja 6\nStowarzyszenia Zwei",
       "kr_sha256": "4ead955774559ae50e64bb01ddd4577da7b6ff5a7971008fbe3558b6b95338c8",
       "en_sha256": "119243401682038cea374af36c10a4b15da79fd8e39053d0bb4b054fdebc5b49",
       "origin": "ai"
@@ -3619,7 +3619,7 @@
       "origin": "ai"
     },
     "dataList[id=11004].title": {
-      "pl": "Los Mariachis\nJefe",
+      "pl": "Szef\nLos Mariachis",
       "kr_sha256": "1a782e15141dc5a5ae7802d7e224bfd1ffe6da3e3b7710161f4b05946f410704",
       "en_sha256": "6864f6d2aed3644e2c0b221bd2b7bd61e48652d51edd0bc96a9d3f954125b5fb",
       "origin": "ai"
@@ -3643,7 +3643,7 @@
       "origin": "ai"
     },
     "dataList[id=11005].title": {
-      "pl": "Ten, Który Zaciska Uścisk",
+      "pl": "Ten, który będzie dzierżył",
       "kr_sha256": "3066e3754315873f1d52a7f33f501ba633b2fc9dadfb1db217a12ed30c6ed323",
       "en_sha256": "4ee3e222e5f1bcddc2954fa32393b68b3865adc1de2754e0ffbfce6021a70a43",
       "origin": "ai"
@@ -3691,7 +3691,7 @@
       "origin": "ai"
     },
     "dataList[id=11007].title": {
-      "pl": "Centrum Łodzi Trzonowca\nFikser",
+      "pl": "Fikser\nStoczni Trzonowiec",
       "kr_sha256": "b37dbc956d14972b34216965a508d18f03e14063f6635a90980a40fb7d5d8036",
       "en_sha256": "08a82f348b037c8db233e544aa4bdd21144ccdffe057d538c02fcfb8e3e2323c",
       "origin": "ai"
@@ -3715,7 +3715,7 @@
       "origin": "ai"
     },
     "dataList[id=11008].title": {
-      "pl": "Południowe Stowarzyszenie Cinq\nSekcja 4 Dyrektor",
+      "pl": "Dyrektor Południowej Sekcji 4\nStowarzyszenia Cinq",
       "kr_sha256": "23d38b44da1ad4505061e46eca637d562d7f7f53023b40fe3a9dee9436f1bcf6",
       "en_sha256": "0ee4fcf9a788f8c876c7891ac98dd2a8eeda1121a6e47006781ae512dfe55e92",
       "origin": "ai"
@@ -3739,7 +3739,7 @@
       "origin": "ai"
     },
     "dataList[id=11009].title": {
-      "pl": "Biuro Świtu\nFikser",
+      "pl": "Fikser\nBiura Jutrzenka",
       "kr_sha256": "a96597729a24c3741c1f7c78c2c369c1a56551a8baa3aa9f6ae4ab5bf5b554b3",
       "en_sha256": "eda6e8167c0a7d428a0c4173d42767a0f1c3a86707e094d2c587a096e83bf4ee",
       "origin": "ai"
@@ -3763,7 +3763,7 @@
       "origin": "ai"
     },
     "dataList[id=11010].title": {
-      "pl": "Zachodnie Stowarzyszenie Zwei\nSekcja 3",
+      "pl": "Zachodnia Sekcja 3\nStowarzyszenia Zwei",
       "kr_sha256": "9d4d71d38460da9a7c8ae710a9e3f51780eb1eb21786d2397a9728837845d95d",
       "en_sha256": "5dcdadc88d11803163be3154ba42ff6051816d01f3fafd3c07632d07e8a25182",
       "origin": "ai"
@@ -3787,7 +3787,7 @@
       "origin": "ai"
     },
     "dataList[id=11011].title": {
-      "pl": "Północne Stowarzyszenie Devyat'\nSekcja 3",
+      "pl": "Północna Sekcja 3\nStowarzyszenia Devyat'",
       "kr_sha256": "80a82b6245f4bfafa98a6d229d9c80cd1f5979e53d7d4dd149b44797e92aebf1",
       "en_sha256": "3d8bb37886c95b934252f9faecf9f2e2c39b55224794f1a9d8a301b9044f2f3f",
       "origin": "ai"
@@ -3811,7 +3811,7 @@
       "origin": "ai"
     },
     "dataList[id=11012].title": {
-      "pl": "Środkowego\nMłodsza Siostra",
+      "pl": "Młodszy Brat\nŚrodkowego Palca",
       "kr_sha256": "c854e0390c031e4227b409a31984fe3243606b99d7251e6a8036a6d2ddda5de3",
       "en_sha256": "264c3dca7ef51d02939017f5542ad9f74e774a88e5e7846da7396fcd085537e5",
       "origin": "ai"
@@ -3835,7 +3835,7 @@
       "origin": "ai"
     },
     "dataList[id=11013].title": {
-      "pl": "Kciuk\nWschodni Soldato II",
+      "pl": "Soldato II\nWschodniego Kciuka",
       "kr_sha256": "8b16e26c6ad5f08016723b87af79061ea4b2dc81a871fb5a9164d143e909ae3b",
       "en_sha256": "bcd0c4ec516ce3b1e55354d626a448b5328b74f1aebe2c976c44822a4b628afe",
       "origin": "ai"
@@ -3859,7 +3859,7 @@
       "origin": "ai"
     },
     "dataList[id=11014].title": {
-      "pl": "Wataha Heishou - Gałąź You",
+      "pl": "Wataha Heishou -\nGałąź You",
       "kr_sha256": "2582a5d94e16337fae679bddb937703df62cbab8dd9550bc600ccde142522db5",
       "en_sha256": "3df3175355af88b762aad4c3effa0284a21492381d42ecd8914580e7526d4478",
       "origin": "ai"
@@ -3883,7 +3883,7 @@
       "origin": "ai"
     },
     "dataList[id=11015].title": {
-      "pl": "Dom Pajęczyn:\nUczeń Małego Palca",
+      "pl": "Dom Pająków:\nUczeń z Małego Palca",
       "kr_sha256": "b22d20e5ddc96021eccce11d02af8a42ac48abc9b02de0fb74565451e4e05d6f",
       "en_sha256": "c66e40e87b56f4db21b4b759a857e46485a701fdc2cb50ed9636aedfa96806c8",
       "origin": "ai"
@@ -3931,7 +3931,7 @@
       "origin": "ai"
     },
     "dataList[id=11017].title": {
-      "pl": "Biuro Klin\nFikser",
+      "pl": "Fikser\nBiura Klin",
       "kr_sha256": "b5c5b60602f7b48cb949665fb713887302850a54f9b869cce087eeb861b1ee55",
       "en_sha256": "8f379211924faa03a8dfd73ba076641f802f1c0d14575bb584d9c847828804e1",
       "origin": "ai"
@@ -3955,7 +3955,7 @@
       "origin": "ai"
     },
     "dataList[id=11101].title": {
-      "pl": "LCB\nGrzesznik",
+      "pl": "Grzesznik\nLCB",
       "kr_sha256": "62fc6ddc6e9747f9fdbaccf6fbfb4620c2b0a82f423636490171b2ab6c529ae9",
       "en_sha256": "aca04260f3990debe638b5fa44cb402ba1267cc6048be7ba53b6714ea8b42542",
       "origin": "ai"
@@ -3979,7 +3979,7 @@
       "origin": "ai"
     },
     "dataList[id=11102].title": {
-      "pl": "Ród Ostrza\nSalsu",
+      "pl": "Salsu\nRodu Ostrza",
       "kr_sha256": "08d1b99aab5ceff62d7a7df030487119c93faf8ba0d57a036d529425173020ce",
       "en_sha256": "565a7e6db7bcdf742809293e2fae609e19c45992cfbc13e601d4eac8cda78007",
       "origin": "ai"
@@ -4003,7 +4003,7 @@
       "origin": "ai"
     },
     "dataList[id=11103].title": {
-      "pl": "Korp. G\nGłówny Kierownik",
+      "pl": "Dyrektor\nG Corp.",
       "kr_sha256": "4324994c989d4278d073064e7fb44c5b39951ef4797d38028edeaed246578864",
       "en_sha256": "4f13115953f766e14ed1731c1b4e809210ff62dbe655fcffa61fb0c92f1666f8",
       "origin": "ai"
@@ -4027,7 +4027,7 @@
       "origin": "ai"
     },
     "dataList[id=11104].title": {
-      "pl": "Południowe Stowarzyszenie Seven\nSekcja 6 Dyrektor",
+      "pl": "Dyrektor Południowej Sekcji 6\nStowarzyszenia Seven",
       "kr_sha256": "e585b6f07944d0d802bd1a46701a6f26721620f33842988477ac9402f70ddf66",
       "en_sha256": "4c107401d2a780754fe25d944753f32eb7de6444108de36e8ff13a270b20da05",
       "origin": "ai"
@@ -4051,7 +4051,7 @@
       "origin": "ai"
     },
     "dataList[id=11105].title": {
-      "pl": "Biuro Trzonowca\nFixer",
+      "pl": "Fikser\nBiura Trzonowiec",
       "kr_sha256": "ed83b5353775369210912d43762450cee39857b33ac6c8857d3e612841c3ef9e",
       "en_sha256": "065d8a177a9d6789cd58ca8c67a56bbcd6e7c2f50c53ffafe33b66dd36f0e155",
       "origin": "ai"
@@ -4075,7 +4075,7 @@
       "origin": "ai"
     },
     "dataList[id=11106].title": {
-      "pl": "Południowe Stowarzyszenie Cinq\nSekcja 4",
+      "pl": "Południowa Sekcja 4\nStowarzyszenia Cinq",
       "kr_sha256": "5e6565d1c47bd7ebe4688f6d9fef45c8b9234c3dfdaaa364b3ca241a8d4697fa",
       "en_sha256": "b9898bf682456210ed799997e20cb4076bbbcb39d421db23298fc48c7ab3c3e0",
       "origin": "ai"
@@ -4099,7 +4099,7 @@
       "origin": "ai"
     },
     "dataList[id=11107].title": {
-      "pl": "Lobotomy E.G.O::\nMagic Bullet",
+      "pl": "Lobotomy E.G.O::\nZaczarowana Kula",
       "kr_sha256": "252e122196a518613b42a75ca75670df7198b0e669c5a19a05441caeabbd42af",
       "en_sha256": "b739b3d27d23c9947b318dfd86bbd7573fcdf25ee3add1e764795165caaf431f",
       "origin": "ai"
@@ -4123,7 +4123,7 @@
       "origin": "ai"
     },
     "dataList[id=11108].title": {
-      "pl": "Wuthering Heights\nKwatermistrz Kamerdynerów",
+      "pl": "Główny kamerdyner\nWichrowych Wzgórz",
       "kr_sha256": "4d69992a4b6b4c0e38da9d53c915a4f99c6188d069d2dc384d73aca93bf07e43",
       "en_sha256": "3d1b94f8dc3508b2b97f07e1edf516759acd3de7a951701d172e7e1a37da7a7a",
       "origin": "ai"
@@ -4147,7 +4147,7 @@
       "origin": "ai"
     },
     "dataList[id=11109].title": {
-      "pl": "Pointilliści Serdecznego\nStudent",
+      "pl": "Student pointylizmu\nSerdecznego Palca",
       "kr_sha256": "ba07103d9d5600b05fe5f729d065f38bc8ab461fe25bc9d0bc6beda29952476c",
       "en_sha256": "a87e8ed1c4a6b1155b7d0f8816cce912184e281144cf57ea2b13a97b9793062c",
       "origin": "ai"
@@ -4171,7 +4171,7 @@
       "origin": "ai"
     },
     "dataList[id=11110].title": {
-      "pl": "Korp. W\nL3\nKapitan Oczyszczania",
+      "pl": "Szef porządkowych\n3. poziomu W Corp.",
       "kr_sha256": "d7349ccb155bcfe38a179295f459b59ab0f7dbc82f77fdaea25e7cdebc611c0e",
       "en_sha256": "a16d67274c504bdd38399cf99270bb761f0df691cc39f845017a037d4b145956",
       "origin": "ai"
@@ -4195,7 +4195,7 @@
       "origin": "ai"
     },
     "dataList[id=11111].title": {
-      "pl": "Fryzjer\nz La Manchaland",
+      "pl": "Balwierz\nLa Manchalandu",
       "kr_sha256": "d7efd312c1a2f15f15517412ea9103e66961e10add8021d1f36d46b2d4ab4f8b",
       "en_sha256": "ea31521e46fe7120d27249d68199f36a848b4bb48484eb1b94c7891db7531aa5",
       "origin": "ai"
@@ -4243,7 +4243,7 @@
       "origin": "ai"
     },
     "dataList[id=11113].title": {
-      "pl": "Korp. T\nKlasa 3\nPersonel VDCU",
+      "pl": "Poborca siłowy 3. klasy\nT Corp.",
       "kr_sha256": "01518e918cc63062329f1a8afdaf98a5b8fa2ab14abaf5af00ad7568a79a28bf",
       "en_sha256": "0940565b017cc357494201c1abf039c5ea3037dec2a9530dd9774d343b3cd54b",
       "origin": "ai"
@@ -4267,7 +4267,7 @@
       "origin": "ai"
     },
     "dataList[id=11114].title": {
-      "pl": "LCA\nUdjat Awangarda\nDowódca 3. Zespołu",
+      "pl": "Dowódca Zespołu 3\nAwangardy Udjat LCA",
       "kr_sha256": "c9564408508a7bf4965344f45b64ffcf2a28314cee76f9c15e42b3ef1507db9f",
       "en_sha256": "c6d17aad91af0b940261846c30f763b99133db307020aeba1d21fc28fcb0a404",
       "origin": "ai"
@@ -4291,7 +4291,7 @@
       "origin": "ai"
     },
     "dataList[id=11115].title": {
-      "pl": "Dom Pajęczyn:\nŚrodkowa Niania-Ojciec",
+      "pl": "Dom Pająków:\nPiastun ze Środkowego Palca",
       "kr_sha256": "7157677c2057c2e034c6116914cb266f55c8cbe025678e936e07389fdba9f266",
       "en_sha256": "c64f55df0efb87f21777674c4f4533dc0e0689b7a9a8c1e5f63e4a61358a6cde",
       "origin": "ai"
@@ -4315,7 +4315,7 @@
       "origin": "ai"
     },
     "dataList[id=11116].title": {
-      "pl": "Biuro Klina\nRep",
+      "pl": "Szef\nBiura Klin",
       "kr_sha256": "376ab24179423bd223b6178c4814893ff43cbefa58cd195df4cec7c7cdfd1459",
       "en_sha256": "63f0da526563f545d8e4e72d4cf7eb8c9e4beb8bf67279c913e8a1b3823a6f8c",
       "origin": "ai"
@@ -4339,7 +4339,7 @@
       "origin": "ai"
     },
     "dataList[id=11201].title": {
-      "pl": "LCB\nGrzesznik",
+      "pl": "Grzesznik\nLCB",
       "kr_sha256": "62fc6ddc6e9747f9fdbaccf6fbfb4620c2b0a82f423636490171b2ab6c529ae9",
       "en_sha256": "aca04260f3990debe638b5fa44cb402ba1267cc6048be7ba53b6714ea8b42542",
       "origin": "ai"
@@ -4363,7 +4363,7 @@
       "origin": "ai"
     },
     "dataList[id=11202].title": {
-      "pl": "Południowe Stowarzyszenie Liu\nSekcja 6",
+      "pl": "Południowa Sekcja 6\nStowarzyszenia Liu",
       "kr_sha256": "e93bec226e838b0e729b643a795b9b4d1abf575020bec22c5be5021b7482da2c",
       "en_sha256": "e505453e45fd3e0b2a65cc6bd0e2cdc060cf6fe379ccea26c40c9bae039b3f85",
       "origin": "ai"
@@ -4387,7 +4387,7 @@
       "origin": "ai"
     },
     "dataList[id=11203].title": {
-      "pl": "Korp. G\nPierwszy Porucznik",
+      "pl": "Zastępca kierownika\npierwszej klasy G Corp.",
       "kr_sha256": "76e9db48b1ac210114ef6bbf9ae97c1c73005a1a9621f5a1be21ff31ac482c5e",
       "en_sha256": "bb0e5eadd1b89a96513645d17e4f0cd004eebe12a680c0b5f471292441b46533",
       "origin": "ai"
@@ -4411,7 +4411,7 @@
       "origin": "ai"
     },
     "dataList[id=11204].title": {
-      "pl": "R. B. O. P.\nSous-chef",
+      "pl": "Pomoc kuchenna\nR.P.M.",
       "kr_sha256": "bb4f7a2a0751a0b8c0b8da0dff774d3206cf87c68ecf5809fef90554300540c3",
       "en_sha256": "108c70b0c5a7e179422aba0b2b28cd02c191e061fd20fde207f0447ffdb9ddaf",
       "origin": "ai"
@@ -4435,7 +4435,7 @@
       "origin": "ai"
     },
     "dataList[id=11205].title": {
-      "pl": "Warsztat Różanego Klucza\nFikser",
+      "pl": "Fikser\nWarsztatu Różany Klucz",
       "kr_sha256": "c2927098384cc3360286ce4b3245f6901292463398b0cceab65d2f8f3f6e773a",
       "en_sha256": "25159dcbe342a3777e4c45d4e255d0ab25c1fff495b0f3ad685dc5dfa29c68ee",
       "origin": "ai"
@@ -4459,7 +4459,7 @@
       "origin": "ai"
     },
     "dataList[id=11206].title": {
-      "pl": "Południowe Stowarzyszenie Zwei\nSekcja 4",
+      "pl": "Południowa Sekcja 4\nStowarzyszenia Zwei",
       "kr_sha256": "bcb6e6015a8c5d91151c4f6b64d7aa8216f556757ccda574b7adef733913bf9e",
       "en_sha256": "8be23922f00e5abb09df67ea898b5365e2b756da536d305bd7b5980f3117c0fe",
       "origin": "ai"
@@ -4483,7 +4483,7 @@
       "origin": "ai"
     },
     "dataList[id=11207].title": {
-      "pl": "Piraci Podwójnego Haka\nPierwsza Oficer",
+      "pl": "Zastępca kapitana\nPiratów Dwóch Haków",
       "kr_sha256": "7e6e2de574a7e9aad51d93b3af8316a9614ba1e5a23672244d00f7332dd5866f",
       "en_sha256": "089cffe5dea7c068971b5d9768467c77339824a38a6216cb9b3b5aaa093b8a02",
       "origin": "ai"
@@ -4507,7 +4507,7 @@
       "origin": "ai"
     },
     "dataList[id=11208].title": {
-      "pl": "Klan Kurokumo\nKapitan",
+      "pl": "Wicedowódca\nKlanu Kurokumo",
       "kr_sha256": "ba28b856e6475d18786c6d012768da94f8e79ec513b141867658e9ef1b7ba13a",
       "en_sha256": "95f1f498735ebd873f8ac659617ee7fb9b2255a5f37b0f1e28835b183c772855",
       "origin": "ai"
@@ -4531,7 +4531,7 @@
       "origin": "ai"
     },
     "dataList[id=11209].title": {
-      "pl": "Rodzina Edgar\nNastępca",
+      "pl": "Dziedzic\nRodu Edgarów",
       "kr_sha256": "6d4894a02e1e93fedf416229f6675dd5cba6c2eed894efd7246537f57f9e5196",
       "en_sha256": "012d996b727d269dea13a642df9cb1551cc49c506e142bb47f4837b3a1e83930",
       "origin": "ai"
@@ -4555,7 +4555,7 @@
       "origin": "ai"
     },
     "dataList[id=11210].title": {
-      "pl": "Kapłan\nz La Manchaland",
+      "pl": "Proboszcz\nLa Manchalandu",
       "kr_sha256": "3a6d347a4b873ceebba00c60abfe9079aa5af8f802bdcab817a9ad924a5cd750",
       "en_sha256": "0d131125448bb3d457efd230dd3e460477f86061235e0077951dde9cc4d5240e",
       "origin": "ai"
@@ -4579,7 +4579,7 @@
       "origin": "ai"
     },
     "dataList[id=11211].title": {
-      "pl": "Biuro Ognistej Pięści\nOcalały",
+      "pl": "Ocalały\nz Biura Ognista Pięść",
       "kr_sha256": "45a4b770714fee51804504000bb28827f698f155b19af4129c71f7376c3fb8b6",
       "en_sha256": "9be8a60b4f90211661d7896ae30e6528a16e5dc1edb162ac397793d44cc3be83",
       "origin": "ai"
@@ -4627,7 +4627,7 @@
       "origin": "ai"
     },
     "dataList[id=11213].title": {
-      "pl": "Szydła Nocy\nCapitano",
+      "pl": "Capitano\nNocnych Szydeł",
       "kr_sha256": "178a35c3c10be0900ad2b393d75cb4691379c2ed3af9fc6370e78d3dbdfeb7f9",
       "en_sha256": "ebdb8daec865c021ce963db552f5d817b25affb46441343f395fa61de510cd87",
       "origin": "ai"
@@ -4651,7 +4651,7 @@
       "origin": "ai"
     },
     "dataList[id=11214].title": {
-      "pl": "Lobotomy E.G.O::\nLamp",
+      "pl": "Lobotomy E.G.O::\nLampa",
       "kr_sha256": "5a3904f859de34806c99f570fcc4c51c959131b5501254649e3b157a7dbe2e6d",
       "en_sha256": "0d459ef7620fd1ba7a06ef02868ed166ba85793abc415d6fe95b38b8c384b7cb",
       "origin": "ai"
@@ -4699,7 +4699,7 @@
       "origin": "ai"
     },
     "dataList[id=11216].title": {
-      "pl": "Biuro Świtu\nRep",
+      "pl": "Szef\nBiura Jutrzenka",
       "kr_sha256": "21d6fb210682f63edb07149022cc36cb42d1cf00e4e3d095e9dc14ce893471c2",
       "en_sha256": "b051e2306a24c0a35863c3b36a22c79998988ea907e9879951d8047f8ff79a55",
       "origin": "ai"
@@ -4753,7 +4753,7 @@
       "origin": "ai"
     },
     "dataList[id=40501].title": {
-      "pl": "Nocne Pożegnanie z Domem",
+      "pl": "Noc, gdy trzeba było opuścić dom",
       "kr_sha256": "36115ba0f54c5b02332dae296c1f4a00475ed3390423d0e4e8bef1465019fdae",
       "en_sha256": "4e550277ab541cad5bb19fc2e6c8d5fe5eec5c82c44be230a7db7b110f783817",
       "origin": "ai"

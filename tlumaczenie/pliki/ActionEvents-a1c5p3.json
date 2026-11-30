@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=10501].options[#0].messageDesc": {
-      "pl": "Poczytalność Ishmaela +10. Pojawia się następny punkt wyboru.",
+      "pl": "Poczytalność Ishmael +10. Pojawia się następny punkt wyboru.",
       "kr_sha256": "6480eac23e04761c27540377515b327ab46b8b893fe72c26f62cdf5090a24d58",
       "en_sha256": "cf736e2557680881432f6aeec87735a18b679580955964967a567dcb6b59eae7",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=10501].options[#1].messageDesc": {
-      "pl": "Poczytalność Ishmaela -10. 50% szansy na Spotkanie bojowe. Po zwycięstwie zdobądź podarunek E.G.O",
+      "pl": "Poczytalność Ishmael -10. 50% szansy na Spotkanie bojowe. Po zwycięstwie zdobądź podarunek E.G.O",
       "kr_sha256": "248e7afe65d9a8db70f078539631555b8cd3fc5de0127cce7a1a84f52175babe",
       "en_sha256": "0457e3f3a04af42a5f911d7d75431b946f433ba600d679a0e42c64f445ef5775",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=810601].desc": {
-      "pl": "\"Poniosłam porażkę.\"\n\n\"<...!>\"\n\nCzy to złudzenie? Czy... to znowu Ishmael?\n\nZa plecami Kapitan pojawia się sylwetka Ishmaela, jakby owinięta w tę bladą błonę.\n\n\"Nie zdołałam niczego rozwiązać. Poniosłam porażkę we wszystkim.\"\n\n\"Jedyne, co potrafiłam, to przetrwać. Żałośnie, jak nędznica. Zwisając na trumnie mojej drogiej przyjaciółki.\"\n\nKapitan wybuchuje szaloną wesołością. \"No właśnie, Ishmael! Nie uratowałaś nikogo! Ani załogi! Ani przyjaciółki! Nikogo!\"\n\n\"I znów się poddasz. Bo się boisz! Przemyślisz, że się nie da, zanim jeszcze spróbujesz!\"\n\nGrzesznicy zaczynają się niepokoić.\n\n\"Ten przeklęty dran...!\"\n\n\"Nie słuchaj jej, Ishmael! O-ona nie wie, co mówi!\"\n\n\"<......>\"\n\nKierownik trwa w milczeniu.\nPo czym cicho wypowiada jedno zdanie.\n",
+      "pl": "\"Poniosłam porażkę.\"\n\n\"<...!>\"\n\nCzy to złudzenie? Czy... to znowu Ishmael?\n\nZa plecami Kapitan pojawia się sylwetka Ishmael, jakby owinięta w tę bladą błonę.\n\n\"Nie zdołałam niczego rozwiązać. Poniosłam porażkę we wszystkim.\"\n\n\"Jedyne, co potrafiłam, to przetrwać. Żałośnie, jak nędznica. Zwisając na trumnie mojej drogiej przyjaciółki.\"\n\nKapitan wybuchuje szaloną wesołością. \"No właśnie, Ishmael! Nie uratowałaś nikogo! Ani załogi! Ani przyjaciółki! Nikogo!\"\n\n\"I znów się poddasz. Bo się boisz! Przemyślisz, że się nie da, zanim jeszcze spróbujesz!\"\n\nGrzesznicy zaczynają się niepokoić.\n\n\"Ten przeklęty dran...!\"\n\n\"Nie słuchaj jej, Ishmael! O-ona nie wie, co mówi!\"\n\n\"<......>\"\n\nKierownik trwa w milczeniu.\nPo czym cicho wypowiada jedno zdanie.",
       "kr_sha256": "ebc2f401543b6555007b6599203b2a3db8e09b20a51e8f75167b7d4c683bb50b",
       "en_sha256": "a69679495eec9b041732fed6149e6a609b8cc3c9881abbd39f21c253ab5bfe5e",
       "origin": "ai"

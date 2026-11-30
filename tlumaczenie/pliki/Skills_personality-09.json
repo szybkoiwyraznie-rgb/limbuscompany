@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=1090701].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Odzyskuje 5 Ogłuszenia",
+      "pl": "[OnSucceedAttack] Odzyskuje 5 Przełamania",
       "kr_sha256": "10f917209bcd43f574d28e8bda022c411cd38a41657ef84bf2f40aa4109eb8d3",
       "en_sha256": "4a215ed97cea44306a966a8df2ecacc7bf72a139e5c1bc45e7d19ef426c8f7a3",
       "origin": "ai"
@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=1090701].levelList[level=2].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Obniża Próg Oszołomienia o 8",
+      "pl": "[OnSucceedAttack] Obniża Próg Przełamania o 8",
       "kr_sha256": "d5a19d147ef62cf249adba6947b7c3a7758054b988ff1e5d23fe06aa86daf7cd",
       "en_sha256": "d224ba5d6947ea3d0acb4c2828606a0d619aef668dc2c66ba32497e6076af6b9",
       "origin": "ai"
@@ -37,7 +37,7 @@
       "origin": "ai"
     },
     "dataList[id=1090701].levelList[level=4].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Obniża Próg Oszołomienia o 10",
+      "pl": "[OnSucceedAttack] Obniża Próg Przełamania o 10",
       "kr_sha256": "d5fcaff39136b6d0ffba3828b5e7b2a8f4d25d332afe698aa8b7acd5a4c30e05",
       "en_sha256": "4d23d411e63fb71f4cfbc47fa8ce247adee04bb71cbb5e067218435bead8a544",
       "origin": "ai"
@@ -901,7 +901,7 @@
       "origin": "ai"
     },
     "dataList[id=1091003].levelList[level=3].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[EndSkill] Jeżeli cel zostaje Ogłuszony albo ginie, zyskuje 1 [Agility] w następnej turze (1 raz na turę)",
+      "pl": "[EndSkill] Jeżeli cel zostaje Przełamany albo ginie, zyskuje 1 [Agility] w następnej turze (1 raz na turę)",
       "kr_sha256": "b7292baf427e1a64811160ba53fd81aa4fd684b01b31b6c811b6b923fc6c6a23",
       "en_sha256": "b69c9f4a045647a521a552e7311311e4f3c4c3306a06eff80a1b83c2e23548ec",
       "origin": "ai"
@@ -931,7 +931,7 @@
       "origin": "ai"
     },
     "dataList[id=1091003].levelList[level=4].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[EndSkill] Jeżeli cel zostaje Ogłuszony albo ginie, zyskuje <style=\"highlight\">2</style> [Agility] w następnej turze (1 raz na turę)",
+      "pl": "[EndSkill] Jeżeli cel zostaje Przełamany albo ginie, zyskuje <style=\"highlight\">2</style> [Agility] w następnej turze (1 raz na turę)",
       "kr_sha256": "2cb80993ce69718254556d5cc15fc2944c3ff9968cce104811cb454454e823ca",
       "en_sha256": "10d02a03ed37f8565ea29fb0a76c9edb7fbdef2041c1d1235b11211362ebb388",
       "origin": "ai"
@@ -2443,7 +2443,7 @@
       "origin": "ai"
     },
     "dataList[id=1091403].levelList[level=3].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Podnosi Próg Oszołomienia o 10% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] Podnosi Próg Przełamania o 10% zadanych obrażeń",
       "kr_sha256": "fa9ca1d75d7cc128e6ff1d5111e384a37a8395b807de24629a5fcac9afe0822f",
       "en_sha256": "4b9083f2739d7f479c73de9e5138383d64170d7bd4246c804faa25eb0406bd59",
       "origin": "ai"
@@ -2455,7 +2455,7 @@
       "origin": "ai"
     },
     "dataList[id=1091403].levelList[level=3].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Podnosi Próg Oszołomienia o 10% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] Podnosi Próg Przełamania o 10% zadanych obrażeń",
       "kr_sha256": "fa9ca1d75d7cc128e6ff1d5111e384a37a8395b807de24629a5fcac9afe0822f",
       "en_sha256": "4b9083f2739d7f479c73de9e5138383d64170d7bd4246c804faa25eb0406bd59",
       "origin": "ai"
@@ -2467,7 +2467,7 @@
       "origin": "ai"
     },
     "dataList[id=1091403].levelList[level=3].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Podnosi Próg Oszołomienia o 10% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] Podnosi Próg Przełamania o 10% zadanych obrażeń",
       "kr_sha256": "fa9ca1d75d7cc128e6ff1d5111e384a37a8395b807de24629a5fcac9afe0822f",
       "en_sha256": "4b9083f2739d7f479c73de9e5138383d64170d7bd4246c804faa25eb0406bd59",
       "origin": "ai"
@@ -2479,7 +2479,7 @@
       "origin": "ai"
     },
     "dataList[id=1091403].levelList[level=3].coinlist[#3].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Podnosi Próg Oszołomienia o 5% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] Podnosi Próg Przełamania o 5% zadanych obrażeń",
       "kr_sha256": "2b5d092756f7f0c52816f35cfa69b800ec58d84e30ba10c79a2c099cecb675c2",
       "en_sha256": "1008d4e06c0adacb669a2d87ed8b945efea5e173548e7573a58c887dc35c61a1",
       "origin": "ai"
@@ -2503,13 +2503,13 @@
       "origin": "ai"
     },
     "dataList[id=1091403].levelList[level=4].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Podnosi Próg Oszołomienia o 10% zadanych obrażeń<style=\"highlight\"></style>",
+      "pl": "[OnSucceedAttack] Podnosi Próg Przełamania o 10% zadanych obrażeń<style=\"highlight\"></style>",
       "kr_sha256": "d87049766847aa0ec18af60c8e731af2128ff263bd5077c1b7f3f6134b718774",
       "en_sha256": "6dba7f9670b474ce09ea2282085900fbae467e64954677f5178267c3ac1f7043",
       "origin": "ai"
     },
     "dataList[id=1091403].levelList[level=4].coinlist[#0].coindescs[#2].desc": {
-      "pl": "<style=\"highlight\">- Przy 3+ [Charge] zamiast tego Podnosi Próg Oszołomienia o 20% zadanych obrażeń</style>",
+      "pl": "<style=\"highlight\">- Przy 3+ [Charge] zamiast tego Podnosi Próg Przełamania o 20% zadanych obrażeń</style>",
       "kr_sha256": "fe31a39678eb7a4cf4b2e55ced465e320087c4be44888d359e259319e2b8cbe7",
       "en_sha256": "53db6a6458d961de5c978347b7954b689e78682bff533af4af61d430ffd04634",
       "origin": "ai"
@@ -2521,7 +2521,7 @@
       "origin": "ai"
     },
     "dataList[id=1091403].levelList[level=4].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Podnosi Próg Oszołomienia o 10% zadanych obrażeń<style=\"highlight\"></style>",
+      "pl": "[OnSucceedAttack] Podnosi Próg Przełamania o 10% zadanych obrażeń<style=\"highlight\"></style>",
       "kr_sha256": "d87049766847aa0ec18af60c8e731af2128ff263bd5077c1b7f3f6134b718774",
       "en_sha256": "6dba7f9670b474ce09ea2282085900fbae467e64954677f5178267c3ac1f7043",
       "origin": "ai"
@@ -2533,7 +2533,7 @@
       "origin": "ai"
     },
     "dataList[id=1091403].levelList[level=4].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Podnosi Próg Oszołomienia o 10% zadanych obrażeń<style=\"highlight\"></style>",
+      "pl": "[OnSucceedAttack] Podnosi Próg Przełamania o 10% zadanych obrażeń<style=\"highlight\"></style>",
       "kr_sha256": "d87049766847aa0ec18af60c8e731af2128ff263bd5077c1b7f3f6134b718774",
       "en_sha256": "6dba7f9670b474ce09ea2282085900fbae467e64954677f5178267c3ac1f7043",
       "origin": "ai"
@@ -2545,7 +2545,7 @@
       "origin": "ai"
     },
     "dataList[id=1091403].levelList[level=4].coinlist[#3].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Podnosi Próg Oszołomienia o 5% zadanych obrażeń<style=\"highlight\"></style>",
+      "pl": "[OnSucceedAttack] Podnosi Próg Przełamania o 5% zadanych obrażeń<style=\"highlight\"></style>",
       "kr_sha256": "8b1252692605dfa7cf9d240a448de54f4022abb8a3bc21be59bcd7855d5f88cd",
       "en_sha256": "007be00f32a6baddddd3ca527f492d7aff068fda0f54cf1dcbb882a8af9ea922",
       "origin": "ai"

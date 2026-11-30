@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=twining_threads_reward_popup_desc].content": {
-      "pl": "Ukończoną pierwsze etapy wydarzenia i Głównej Opowieści albo Lustrzane Lochy, zdobywasz <color=#eeeeee>[Odcięte Nici]</color>.\n\nW oknie <color=#eeeeee>[Wymiany nagród]</color> możesz kupić różne nagrody za zebrane <color=#eeeeee>[Odcięte Nici]</color>.",
+      "pl": "Ukończoną pierwsze etapy wydarzenia i Głównej Opowieści albo Lochy Lustra, zdobywasz <color=#eeeeee>[Odcięte Nici]</color>.\n\nW oknie <color=#eeeeee>[Wymiany nagród]</color> możesz kupić różne nagrody za zebrane <color=#eeeeee>[Odcięte Nici]</color>.",
       "kr_sha256": "82f0a8b736a7ba9ada473cef90b913792293bf16269d957a2cad8e3388c7d822",
       "en_sha256": "7c3cefa53280c361c4f53da77fcaf0394eee60c63aef3b321d12ce680f9f2881",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=twining_threads_scrap_guide_desc].content": {
-      "pl": "Ukończoną pierwsze etapy wydarzenia i Głównej Opowieści albo Lustrzane Lochy, zdobywasz <color=#5c53e7>[Odcięte Nici]</color>, a z pewnym prawdopodobieństwem dodatkowo <color=#5c53e7>[Odcięty i Nadpalony Motek]</color>.\n\n<color=#5c53e7>[Odcięty i Nadpalony Motek]</color> od razu zamienia się na 20 <color=#5c53e7>[Odciętych Nici]</color>.",
+      "pl": "Ukończoną pierwsze etapy wydarzenia i Głównej Opowieści albo Lochy Lustra, zdobywasz <color=#5c53e7>[Odcięte Nici]</color>, a z pewnym prawdopodobieństwem dodatkowo <color=#5c53e7>[Odcięty i Nadpalony Motek]</color>.\n\n<color=#5c53e7>[Odcięty i Nadpalony Motek]</color> od razu zamienia się na 20 <color=#5c53e7>[Odciętych Nici]</color>.",
       "kr_sha256": "1ea992f37caab2e471c8546ad5532159291c399b751dcb98788a545467c5f637",
       "en_sha256": "d4789c85a79c55ebe6f380fc41d08b72e183d839da3d4883364151ee161e4d87",
       "origin": "ai"

@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=9836].desc": {
-      "pl": "Przy trafieniu atakiem Umiejętnością ataku (łącznie z Umiejętnościami E.G.O) w pojedynczy cel (lub Partię Anomalii) zadaje +10% obrażeń.\nJeżeli Umiejętność nakłada Siłę, Licznik [Sinking] lub Szczególne Zatonięcie, efekt jest wzmocniony: zamiast tego +25% obrażeń.\n\n[Efekt wyłącznie dla E.G.O Ishmaela — Elegia Przypływu]\nJeżeli ta Umiejętność E.G.O celuje w 1 wroga, jej ostatnia Moneta zyskuje +4 Moc Monety i zadaje +20% obrażeń.",
+      "pl": "Przy trafieniu atakiem Umiejętnością ataku (łącznie z Umiejętnościami E.G.O) w pojedynczy cel (lub Partię Anomalii) zadaje +10% obrażeń.\nJeżeli Umiejętność nakłada Siłę, Licznik [Sinking] lub Szczególne Zatonięcie, efekt jest wzmocniony: zamiast tego +25% obrażeń.\n\n[Efekt wyłącznie dla E.G.O Ishmael — Elegia Przypływu]\nJeżeli ta Umiejętność E.G.O celuje w 1 wroga, jej ostatnia Moneta zyskuje +4 Moc Monety i zadaje +20% obrażeń.",
       "kr_sha256": "9b1538411d462f04c4b3128aeb8e3e6f878dafb8864fc0cc0a9759d8e3944d44",
       "en_sha256": "f76cbc9435b8d0cbc79078aa17ed542e66bc48c9f449d32f04005e53882cc446",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=9836].simpleDesc[abilityID=98362].simpleDesc": {
-      "pl": "Wzmacnia E.G.O Ishmaela — Elegia Przypływu",
+      "pl": "Wzmacnia E.G.O Ishmael — Elegia Przypływu",
       "kr_sha256": "330cba896211a6d4718f71ba92843035c4700d44930e086e7055b1e7d3eb8d7c",
       "en_sha256": "815967f59cf5ea77ebb73095ac9d08d855cb777bad00710c5aacb2e07a3608bb",
       "origin": "ai"

@@ -883,7 +883,7 @@
       "origin": "ai"
     },
     "dataList[id=1120903].levelList[level=3].desc": {
-      "pl": "[WhenUse] Moc Starcia +1 za każde 3 Licznika [Sinking] celu (maks. 2)\n[EndSkill] Jeżeli cel jest Ogłuszony, zwiększa Licznik [Sinking] o 3\n[EndSkill] Jeżeli cel ginie, zwiększa Licznik [Sinking] o 3 u 1 losowego wroga",
+      "pl": "[WhenUse] Moc Starcia +1 za każde 3 Licznika [Sinking] celu (maks. 2)\n[EndSkill] Jeżeli cel jest Przełamany, zwiększa Licznik [Sinking] o 3\n[EndSkill] Jeżeli cel ginie, zwiększa Licznik [Sinking] o 3 u 1 losowego wroga",
       "kr_sha256": "c1092e3e4bd6390219672993165b190986c50a84d2b555b1c47e7d55079fa905",
       "en_sha256": "b458df146c24f2a1e38d1c22f02c180934f000e9322387f08e48a5ba9309cb20",
       "origin": "ai"
@@ -919,7 +919,7 @@
       "origin": "ai"
     },
     "dataList[id=1120903].levelList[level=4].desc": {
-      "pl": "[WhenUse] Moc Starcia +1 za każde 3 Licznika [Sinking] celu (maks. 3)\n[EndSkill] Jeżeli cel jest Ogłuszony, zwiększa Licznik [Sinking] o 3\n[EndSkill] Jeżeli cel ginie, zwiększa Licznik [Sinking] o 3 u 2 losowych wrogów",
+      "pl": "[WhenUse] Moc Starcia +1 za każde 3 Licznika [Sinking] celu (maks. 3)\n[EndSkill] Jeżeli cel jest Przełamany, zwiększa Licznik [Sinking] o 3\n[EndSkill] Jeżeli cel ginie, zwiększa Licznik [Sinking] o 3 u 2 losowych wrogów",
       "kr_sha256": "e010c5077b7d972b52b2a57bcccbdc5ac456e3cde1e24faf5a39eecbcb1d029b",
       "en_sha256": "1fcaaf3c83f0e2319ce808aa47f9a6e2151b3f1ea5e8774794d39e5089c4cdd0",
       "origin": "ai"
@@ -2077,7 +2077,7 @@
       "origin": "ai"
     },
     "dataList[id=1121303].levelList[level=3].coinlist[#3].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] Jeżeli cel jest Ogłuszony, ma [HorrHurtNightStiletto] albo wróg (Rdzeń) ma 20% HP lub mniej, stosuje „Mercé”",
+      "pl": "[OnSucceedAttack] Jeżeli cel jest Przełamany, ma [HorrHurtNightStiletto] albo wróg (Rdzeń) ma 20% HP lub mniej, stosuje „Mercé”",
       "kr_sha256": "8776c3c6282f249da9effecca8c18863c13eb76eb0c63b86fefbcc12b1072574",
       "en_sha256": "7959122340d16cc08d8b5ddc2a4e8accdf19283e6ee899a497cc54a5080abd0b",
       "origin": "ai"
@@ -2131,7 +2131,7 @@
       "origin": "ai"
     },
     "dataList[id=1121303].levelList[level=4].coinlist[#3].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] Jeżeli cel jest Ogłuszony, ma [HorrHurtNightStiletto] albo wróg (Rdzeń) ma 20% HP lub mniej, stosuje „Mercé”",
+      "pl": "[OnSucceedAttack] Jeżeli cel jest Przełamany, ma [HorrHurtNightStiletto] albo wróg (Rdzeń) ma 20% HP lub mniej, stosuje „Mercé”",
       "kr_sha256": "8776c3c6282f249da9effecca8c18863c13eb76eb0c63b86fefbcc12b1072574",
       "en_sha256": "7959122340d16cc08d8b5ddc2a4e8accdf19283e6ee899a497cc54a5080abd0b",
       "origin": "ai"
@@ -2617,13 +2617,13 @@
       "origin": "ai"
     },
     "dataList[id=1121403].levelList[level=3].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Jeżeli cel ma [DelusionGregBigBird], zadaje obrażenia Posępności równe 60% końcowych obrażeń tej monety",
+      "pl": "[OnSucceedAttack] Jeżeli cel ma [DelusionGregBigBird], zadaje obrażenia Przygnębienia równe 60% końcowych obrażeń tej monety",
       "kr_sha256": "a790b0c93ab24b7eac51d9404015fe90c7e5bdefacd084cf8cfb659c29f64d90",
       "en_sha256": "69fe4acf206b0431fa6d372e11889c854575ce89c2bc907494db5ca7c44c1cd2",
       "origin": "ai"
     },
     "dataList[id=1121403].levelList[level=3].coinlist[#2].coindescs[#1].summary": {
-      "pl": "[OnSucceedAttack] Zadaje obrażenia Posępności równe 60% końcowych obrażeń tej monety",
+      "pl": "[OnSucceedAttack] Zadaje obrażenia Przygnębienia równe 60% końcowych obrażeń tej monety",
       "kr_sha256": "7d9d7a32c63cd307ca1dc760a43c56a57828f00a159e959428004d32c8c921b2",
       "en_sha256": "b1c65eea95d6c14847aed98927b2d2fe6586351661256784f61aa1e10fc23035",
       "origin": "ai"
@@ -2677,13 +2677,13 @@
       "origin": "ai"
     },
     "dataList[id=1121403].levelList[level=4].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Jeżeli cel ma [DelusionGregBigBird], zadaje obrażenia Posępności równe 80% końcowych obrażeń tej monety",
+      "pl": "[OnSucceedAttack] Jeżeli cel ma [DelusionGregBigBird], zadaje obrażenia Przygnębienia równe 80% końcowych obrażeń tej monety",
       "kr_sha256": "3ff32c70b6a7f54be7aefc872d567980bcd48b84a7d6240c2244188134591e33",
       "en_sha256": "430c5581ca7089892d69255ec659f75e6dd89f1d4185065957b0e2a66cc340fa",
       "origin": "ai"
     },
     "dataList[id=1121403].levelList[level=4].coinlist[#2].coindescs[#1].summary": {
-      "pl": "[OnSucceedAttack] Zadaje obrażenia Posępności równe 80% końcowych obrażeń tej monety",
+      "pl": "[OnSucceedAttack] Zadaje obrażenia Przygnębienia równe 80% końcowych obrażeń tej monety",
       "kr_sha256": "d6c67483a58acc8529fd3fbb211c9e6923b44354ccc4f2a76ddf0c541da74c47",
       "en_sha256": "d4d2383b0144f665e1c1b05a1cea1e5e18e371b0c25c4d6a2dbe0b15d9acee05",
       "origin": "ai"

@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=852001].desc": {
-      "pl": "gdy ta jednostka zostaje pokonana, Kqe-1j-23 otrzymuje 100 obrażeń i w następnej turze przechodzi w stan Oszołamienia.\npóźniej, do końca walki, traci Umiejętności wykorzystujące ramiona.",
+      "pl": "gdy ta jednostka zostaje pokonana, Kqe-1j-23 otrzymuje 100 obrażeń i w następnej turze przechodzi w stan Przełamania.\npóźniej, do końca walki, traci Umiejętności wykorzystujące ramiona.",
       "kr_sha256": "971f41c94d59ad5b600654845f6e0805b958f36495320e08d57c1f5c029fa4d3",
       "en_sha256": "30a2a01c14aa9e06b327ae38cfbc273fe0953b8b4890f1b26b66e42a1b9add2d",
       "origin": "ai"
@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=852102].desc": {
-      "pl": "na początku tury: jeżeli HP jednostki nie jest pełne, przywraca 25% HP (maks. 3 razy; dochodzi do siebie z Oszołamienia, jeżeli jest Oszołamiona)",
+      "pl": "na początku tury: jeżeli HP jednostki nie jest pełne, przywraca 25% HP (maks. 3 razy; dochodzi do siebie z Przełamania, jeżeli jest Przełamana)",
       "kr_sha256": "8e4d6463ecf3981d883037def372d0f1d26e6b5031113f57ce233a25080399eb",
       "en_sha256": "7c299832aeac81ce859519cf5ad00e29a04fbbdf32f1ed9b547e66a7c425ad7f",
       "origin": "ai"

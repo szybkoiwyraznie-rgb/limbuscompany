@@ -12,18 +12,18 @@
 
 ## Katalog E.G.O
 
-| Karta               | Podtytuł                     |
-| ------------------- | ---------------------------- |
-| To, co Rzucone      | Podstawowe E.G.O Rodion      |
-| 4. Płomyk Zapałki   | Wyłączny Sprzęt E.G.O Rodion |
-| Rime Shank          | Wyłączny Sprzęt E.G.O Rodion |
-| Musująca Korozja    | Wyłączny Sprzęt E.G.O Rodion |
-| Egzekucja           | Wyłączny Sprzęt E.G.O Rodion |
-| Krwiste Pożądanie   | Wyłączny Sprzęt E.G.O Rodion |
-| Gwóźdź Klątwy       | Wyłączny Sprzęt E.G.O Rodion |
-| Proces Wyznaczonego | Wyłączny Sprzęt E.G.O Rodion |
-| W Zmierzch          | Wyłączny Sprzęt E.G.O Rodion |
-| Lustrzany Dotyk     | Wyłączny Sprzęt E.G.O Rodion |
+| Karta                    | Podtytuł                     |
+| ------------------------ | ---------------------------- |
+| To, co Rzucone           | Podstawowe E.G.O Rodion      |
+| Płomień Czwartej Zapałki | Wyłączny Sprzęt E.G.O Rodion |
+| Lodowa Goleń             | Wyłączny Sprzęt E.G.O Rodion |
+| Wrząca Korozja           | Wyłączny Sprzęt E.G.O Rodion |
+| Egzekucja                | Wyłączny Sprzęt E.G.O Rodion |
+| Krwawe Pożądanie         | Wyłączny Sprzęt E.G.O Rodion |
+| Gwóźdź Klątwy            | Wyłączny Sprzęt E.G.O Rodion |
+| Wyznaczony Sąd           | Wyłączny Sprzęt E.G.O Rodion |
+| W Łunę Zachodu           | Wyłączny Sprzęt E.G.O Rodion |
+| Lustrzany Dotyk          | Wyłączny Sprzęt E.G.O Rodion |
 
 ## Karty
 
@@ -49,11 +49,11 @@ Moneta 1: [Przy Trafieniu] Nakłada 4 Krwawienia
 Moneta 1: [Przy Trafieniu] następnej tury zyskuje +2 wydajności odzysku SP  
 Moneta 1: [Przy Trafieniu] następnej tury zyskuje -2 wydajności utraty SP
 
-### 4. Płomyk Zapałki
+### Płomień Czwartej Zapałki
 
 *Wyłączny Sprzęt E.G.O Rodion*
 
-#### Przebudzenie: 4. Płomyk Zapałki
+#### Przebudzenie: Płomień Czwartej Zapałki
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -73,7 +73,7 @@ Moneta 1: [Moneta Niezniszczalna]
 Moneta 1: [Trafienie bez Pęknięcia] [Podpalenie] 6 Podpalenia  
 Moneta 1: [Przy Trafieniu] następnej tury nakłada 3 [Wrażliwość na Gniew]
 
-#### Erozja: 4. Płomyk Zapałki
+#### Erozja: Płomień Czwartej Zapałki
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -100,16 +100,16 @@ Moneta 1: [Moneta Niezniszczalna]
 Moneta 1: [Przy Trafieniu] [Podpalenie] 10 Podpalenia  
 Moneta 1: [Przy Trafieniu] następnej tury nakłada 3 [Wrażliwość na Gniew]
 
-### Rime Shank
+### Lodowa Goleń
 
 *Wyłączny Sprzęt E.G.O Rodion*
 
-#### Przebudzenie: Rime Shank
+#### Przebudzenie: Lodowa Goleń
 
-| Ulepszenie | Grzech    | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Hit |         13 |        +15 |      1 |           +1 |    3 |
-|          3 | Posępność | Hit |         15 |        +15 |      1 |           +1 |    3 |
+| Ulepszenie | Grzech        | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Hit |         13 |        +15 |      1 |           +1 |    3 |
+|          3 | Przygnębienie | Hit |         15 |        +15 |      1 |           +1 |    3 |
 
 *Od ulepszenia 1:* jeżeli HP celu wynosi 50% lub więcej, zadaje +10% obrażeń  
 Moneta 1: [Trafienie Awersem] Wybuch Wstrząsu  
@@ -124,13 +124,13 @@ Moneta 1: [Przy Trafieniu] Wybuch Wstrząsu
 Moneta 1: [Przy Trafieniu] nakłada 5 [Zatonięcie]  
 [Przy Trafieniu] nakłada +5 Licznika [Zatonięcie]
 
-#### Erozja: Rime Shank
+#### Erozja: Lodowa Goleń
 
-| Ulepszenie | Grzech    | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Hit |         17 |         +6 |      1 |           +1 |    1 |
-|          3 | Posępność | Hit |         21 |         +6 |      1 |           +1 |    1 |
-|          4 | Posępność | Hit |         21 |         +6 |      1 |           +1 |    3 |
+| Ulepszenie | Grzech        | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Hit |         17 |         +6 |      1 |           +1 |    1 |
+|          3 | Przygnębienie | Hit |         21 |         +6 |      1 |           +1 |    1 |
+|          4 | Przygnębienie | Hit |         21 |         +6 |      1 |           +1 |    3 |
 
 *Od ulepszenia 1:* [Bez Rozróżnienia]  
 Atakuje cel z najwyższym HP  
@@ -151,11 +151,11 @@ Moneta 1: [Przy Trafieniu] Wybuch Wstrząsu
 Moneta 1: [Przy Trafieniu] nakłada 10 [Zatonięcie]  
 [Przy Trafieniu] nakłada +8 Licznika [Zatonięcie]
 
-### Musująca Korozja
+### Wrząca Korozja
 
 *Wyłączny Sprzęt E.G.O Rodion*
 
-#### Przebudzenie: Musująca Korozja
+#### Przebudzenie: Wrząca Korozja
 
 | Ulepszenie | Grzech | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -175,7 +175,7 @@ Moneta 1: [Przy Trafieniu] nakłada 3 Trzęsienia i +7 Licznika Trzęsienia
 Moneta 1: [Trafienie Awersem] następnej tury nakłada 2 Bind  
 Moneta 1: [Przy Trafieniu] Wybuch Wstrząsu
 
-#### Erozja: Musująca Korozja
+#### Erozja: Wrząca Korozja
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -218,11 +218,11 @@ Moneta 1: [Koniec Ataku] odzyskuje HP równe 15% Maks. HP tej jednostki dla 2 in
 
 *Od ulepszenia 3:* Moneta 1: [Trafienie Awersem] następnej tury nakłada 1 Kruchości Nieczułości  
 Moneta 1: [Koniec Ataku] odzyskuje HP równe 25% Maks. HP tej jednostki dla 2 innych sojuszników z najniższym aktualnym procentem HP  
-Moneta 1: [Koniec Ataku Awersem] jeżeli cel jest Oszołomiony lub pokonany, nakłada Tarczę równą 10% Maks. HP tej jednostki na sojuszników, których ta jednostka leczyła
+Moneta 1: [Koniec Ataku Awersem] jeżeli cel jest Przełamany lub pokonany, nakłada Tarczę równą 10% Maks. HP tej jednostki na sojuszników, których ta jednostka leczyła
 
 *Od ulepszenia 4:* Moneta 1: [Przy Trafieniu] następnej tury nakłada 1 Kruchości Nieczułości  
 Moneta 1: [Koniec Ataku] odzyskuje HP równe 30% Maks. HP tej jednostki dla 2 innych sojuszników z najniższym aktualnym procentem HP  
-Moneta 1: [Koniec Ataku Awersem] jeżeli cel jest Oszołomiony lub pokonany, nakłada Tarczę równą 15% Maks. HP tej jednostki na sojuszników, których ta jednostka leczyła
+Moneta 1: [Koniec Ataku Awersem] jeżeli cel jest Przełamany lub pokonany, nakłada Tarczę równą 15% Maks. HP tej jednostki na sojuszników, których ta jednostka leczyła
 
 #### Erozja: Egzekucja
 
@@ -240,20 +240,20 @@ Atakuje losowy cel
 [Przed Atakiem] przy HP tej jednostki niższym niż 50%, Waga Ataku +1  
 Moneta 1: [Przy Trafieniu] Wybuch Wstrząsu  
 Moneta 1: [Przy Trafieniu] zadaje celowi 20 obrażeń SP  
-Moneta 1: [Trafienie Rewersem] jeżeli cel jest Oszołomiony lub pokonany, odzyskuje 5 SP
+Moneta 1: [Trafienie Rewersem] jeżeli cel jest Przełamany lub pokonany, odzyskuje 5 SP
 
 *Od ulepszenia 4:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
 [Przed Atakiem] przy HP tej jednostki niższym niż 50%, Waga Ataku +2  
 Moneta 1: [Przy Trafieniu] Wybuch Wstrząsu  
 Moneta 1: [Przy Trafieniu] zadaje celowi 20 obrażeń SP  
-Moneta 1: [Przy Trafieniu] jeżeli cel jest Oszołomiony lub pokonany, odzyskuje 7 SP
+Moneta 1: [Przy Trafieniu] jeżeli cel jest Przełamany lub pokonany, odzyskuje 7 SP
 
-### Krwiste Pożądanie
+### Krwawe Pożądanie
 
 *Wyłączny Sprzęt E.G.O Rodion*
 
-#### Przebudzenie: Krwiste Pożądanie
+#### Przebudzenie: Krwawe Pożądanie
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -288,7 +288,7 @@ Moneta 1: [Przy Trafieniu] zadaje obrażenia Grzechu Żądzy równe (Siła [Krwa
 Moneta 1: [Przy Zabiciu] jeżeli ta Umiejętność lub jej efekty Monety zadały obrażenia przekraczające pozostałe HP celu, rozdziela nadwyżkę obrażeń jako stałe obrażenia między wszystkich wrogów.  
 (w walkach skupionych oblicza się względem HP Rdzenia)
 
-#### Erozja: Krwiste Pożądanie
+#### Erozja: Krwawe Pożądanie
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -320,10 +320,10 @@ Moneta 1: [Przy Trafieniu] nakłada +3 Licznika [Krwawienie]
 
 #### Przebudzenie: Gwóźdź Klątwy
 
-| Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Slash |          6 |         +8 |      2 |           −3 |    3 |
-|          4 | Zawiść | Slash |          8 |         +8 |      2 |           −3 |    3 |
+| Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Slash |          6 |         +8 |      2 |           −3 |    3 |
+|          4 | Zazdrość | Slash |          8 |         +8 |      2 |           −3 |    3 |
 
 *Od ulepszenia 1:* [Koniec Ataku] odzyskuje HP równe 12.5% Maks. HP tej jednostki dla siebie i 2 innych sojuszników z najniższym aktualnym procentem HP  
 Moneta 1: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
@@ -338,17 +338,17 @@ Moneta 2: [Trafienie Awersem] nakłada 2 [Gwóźdź]
 
 *Od ulepszenia 4:* [Koniec Ataku] odzyskuje HP równe 15% Maks. HP tej jednostki dla siebie i 2 innych sojuszników z najniższym aktualnym procentem HP  
 - leczenie każdego leczonego celu rośnie o 2.5% HP za każdy 1 negatywny efekt, jaki ten cel posiada (maks. 10%)  
-- przy Rezonansie Zawiści 4+ wliczając tę Umiejętność, liczba leczonych sojuszników +1  
+- przy Rezonansie Zazdrości 4+ wliczając tę Umiejętność, liczba leczonych sojuszników +1  
 Moneta 1: [Przy Trafieniu] Nakłada 4 [Krwawienie]  
 Moneta 2: [Przy Trafieniu] nakłada 3 [Klątwa]  
 Moneta 2: [Trafienie Awersem] nakłada 3 [Gwóźdź]
 
 #### Erozja: Gwóźdź Klątwy
 
-| Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Slash |         24 |         −6 |      2 |           +0 |    3 |
-|          4 | Zawiść | Slash |         28 |         −6 |      2 |           +0 |    3 |
+| Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Slash |         24 |         −6 |      2 |           +0 |    3 |
+|          4 | Zazdrość | Slash |         28 |         −6 |      2 |           +0 |    3 |
 
 *Od ulepszenia 1:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
@@ -371,17 +371,17 @@ Moneta 2: [Trafienie Rewersem] nakłada 2 [Gwóźdź]
 Atakuje losowy cel  
 [Koniec Ataku] odzyskuje HP równe 20% Maks. HP tej jednostki dla 3 innych sojuszników z najniższym aktualnym procentem HP  
 - każdy leczony cel zyskuje 1 [Wzrost Poziomu Ataku] do następnej tury za każdy 1 negatywny efekt, jaki ten cel posiada (maks. 3)  
-- przy Rezonansie Zawiści 4+ wliczając tę Umiejętność, liczba leczonych sojuszników +1  
+- przy Rezonansie Zazdrości 4+ wliczając tę Umiejętność, liczba leczonych sojuszników +1  
 Moneta 1: [Przy Trafieniu] Nakłada 4 [Krwawienie]  
 Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Krwawienie] celu o 2  
 Moneta 2: [Przy Trafieniu] nakłada 3 [Klątwa]  
 Moneta 2: [Trafienie Rewersem] nakłada 3 [Gwóźdź]
 
-### Proces Wyznaczonego
+### Wyznaczony Sąd
 
 *Wyłączny Sprzęt E.G.O Rodion*
 
-#### Przebudzenie: Proces Wyznaczonego
+#### Przebudzenie: Wyznaczony Sąd
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -404,7 +404,7 @@ Moneta 1: [Przy Trafieniu] jeżeli to trafienie główne, następnej tury nakła
 Moneta 1: [Przy Trafieniu] [Podpalenie] 8 Podpalenia  
 Moneta 1: [Przy Trafieniu] jeżeli to trafienie główne, następnej tury nakłada (1 + (Rezonans Gniewu / 3)) [Rozgrzana Klatka] na główny cel (maks. 3, zaokrąglone w dół)
 
-#### Erozja: Proces Wyznaczonego
+#### Erozja: Wyznaczony Sąd
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -441,11 +441,11 @@ Moneta 2: [Moneta Niezniszczalna]
 Moneta 2: zadaje +2% obrażeń głównemu celowi za każde 1 Siły [Podpalenie] głównego celu (maks. 100%)  
 Moneta 2: [Przy Zabiciu] nakłada 1 [Wzrost Mocy Gniewu] i 1 [Wzrost Obrażeń Gniewu] na (1 + najwyższy Rezonans) sojuszników z najniższym aktualnym procentem HP (maks. 6 sojuszników, 1 raz na Umiejętność)
 
-### W Zmierzch
+### W Łunę Zachodu
 
 *Wyłączny Sprzęt E.G.O Rodion*
 
-#### Przebudzenie: W Zmierzch
+#### Przebudzenie: W Łunę Zachodu
 
 | Ulepszenie | Grzech | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -473,7 +473,7 @@ Moneta 1: [Przy Trafieniu] Nakłada 3 [Podpalenie]
 Moneta 1: [Przy Trafieniu] Nakłada 3 [Krwawienie]  
 Moneta 1: [Koniec Ataku Tej Monety] następnej tury nakłada 1 [Wrażliwość na Gniew] i 1 [Wrażliwość na Żądzę] trafionemu celowi
 
-#### Erozja: W Zmierzch
+#### Erozja: W Łunę Zachodu
 
 | Ulepszenie | Grzech | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --- | ---------: | ---------: | -----: | -----------: | ---: |

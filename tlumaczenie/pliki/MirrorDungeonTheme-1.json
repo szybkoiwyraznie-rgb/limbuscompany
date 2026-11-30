@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=1015].name": {
-      "pl": "Naznaczające Zło",
+      "pl": "Uznana za zło",
       "kr_sha256": "49507d4dc9c4fcab7ef261127cca48339f52630331b3566dfcdf468b5c7f9601",
       "en_sha256": "a83133b00078a1e03bcbcefec8eff4d745d6615d0a72235ae5be13e434caece2",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=1018].name": {
-      "pl": "Rozdzierające Serca",
+      "pl": "Rozdarty",
       "kr_sha256": "c19c3d65fdacc9c64f7e001f28ff36569e85938141ff3898ec01ea349b2b6486",
       "en_sha256": "bc9c9697c5f46ad35075e5b0f66f55c181d9f7b11068183f7e5038866fe825f3",
       "origin": "ai"
@@ -121,7 +121,7 @@
       "origin": "ai"
     },
     "dataList[id=1021].name": {
-      "pl": "Koniec Snu",
+      "pl": "Przebudzona",
       "kr_sha256": "8487a3f89fc2a0f23a13121a392351483e54f5419a6d19e4a1e8f6924597025e",
       "en_sha256": "54a08f57f33ebd9ed34ae110c956464f4383b17081cb4d37bac67f0db61dcb32",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=1023].name": {
-      "pl": "Skazany na Patrzenie",
+      "pl": "Skazany na patrzenie",
       "kr_sha256": "3447a84e69b818bdca94c8d70f6c317bac62ffe75fcbdab87e09a4eb0a9412da",
       "en_sha256": "5c67c8c0bb0bb842e0f869b42bcc9d03a274f708440dde31001fffe8f0e0a509",
       "origin": "ai"
@@ -157,7 +157,7 @@
       "origin": "ai"
     },
     "dataList[id=1027].name": {
-      "pl": "Nierozerwalne",
+      "pl": "Nierozerwana",
       "kr_sha256": "18c0788f03f26c696ec9f6df65ad9f2acc26e6772fab8b66a8fcd2aa97daabe3",
       "en_sha256": "eda93433982ecd7f3a3b194ba6774ed96bc4369f6dd08f2ac1a9f8407b5d2b95",
       "origin": "ai"
@@ -187,7 +187,7 @@
       "origin": "ai"
     },
     "dataList[id=1101].name": {
-      "pl": "Piekielny Kurczak",
+      "pl": "Hell’s Chicken",
       "kr_sha256": "e1db8d4ca1f3bb4bea17bc3b65f6099f7a4d3996a27ae8e4ab61a6e41d068674",
       "en_sha256": "c1fc0b633108c3c9cf396b0c65d9fc696aecdb7139851cd1b12ece1babdfb808",
       "origin": "ai"
@@ -205,13 +205,13 @@
       "origin": "ai"
     },
     "dataList[id=1104].name": {
-      "pl": "Oddam Ciało, by Złamać Ich Kości",
+      "pl": "Poświęcić ciało, by zmiażdżyć kości",
       "kr_sha256": "9509ec09eb2b43783f11239f2ca90599d3658ab19069fb09a3ca4b93231cb723",
       "en_sha256": "c720dfea4335cbf0876933d387d947209aeb83862fd66e0f451e965431a88374",
       "origin": "ai"
     },
     "dataList[id=1105].name": {
-      "pl": "Czas Zabijania Czasu",
+      "pl": "Czas zabijania czasu",
       "kr_sha256": "c69542103a65b1ae48bbc11729f9d1fe743394e73df134c756cca95aeb4e4ed0",
       "en_sha256": "4f6bb38b5d15b5696ef94bc157228a44c4e1f9b13f394949b1eeab46e961ae3a",
       "origin": "ai"
@@ -271,19 +271,19 @@
       "origin": "ai"
     },
     "dataList[id=1115].name": {
-      "pl": "Okresowe Badania LCB",
+      "pl": "Okresowe badania LCB",
       "kr_sha256": "65c5e58a8bd7a86fe398040bee99a7add09898b4b1b363a24746832ccc2c98d6",
       "en_sha256": "5a1f00b1efc7ac94c8e8c40a3ba4610ee90675355389d7025457fdcaf18b741a",
       "origin": "ai"
     },
     "dataList[id=1116].name": {
-      "pl": "Oddam Ciało, by Złamać Ich Kości BokGak",
+      "pl": "Poświęcić ciało, by zmiażdżyć kości BokGak",
       "kr_sha256": "33ed1077cf16924480239050d8b14da0489019989057d78b6c8e0ef6cff148d6",
       "en_sha256": "ee515c295c03c812a1139eaef87ce6efd3a419323d4ea59d18123854594e7502",
       "origin": "ai"
     },
     "dataList[id=1117].name": {
-      "pl": "Nocne Sprzątanie",
+      "pl": "Nocne zamiatanie",
       "kr_sha256": "0e5d3b316cc6023f3e65d07f618dd0b16950d03736e7c5c88382863bde671114",
       "en_sha256": "0f36a2f9ac9610687d75510e61862a902fab0ae6e8260394e567b107a7d7b9d9",
       "origin": "ai"
@@ -307,19 +307,19 @@
       "origin": "ai"
     },
     "dataList[id=1120].name": {
-      "pl": "Czas Zabijania Czasu BokGak",
+      "pl": "Czas zabijania czasu BokGak",
       "kr_sha256": "3d5b5a8002ec363b9d26915e3a875c9bfc2ac70c389fca0be3abedca5fbda7e7",
       "en_sha256": "55025a5f4452a443ea0194f90472f3d20b88a3ef50abd7b88441e1cf1ff6c8fe",
       "origin": "ai"
     },
     "dataList[id=1121].name": {
-      "pl": "Wiosenny Szlif",
+      "pl": "Wiosenne szlify",
       "kr_sha256": "6752961b28158e5ae4597a751f56155788f1bbb4bbc35d15401c371d23dd20f0",
       "en_sha256": "f67d2577b913960a2f6a63f1557db66fc048cea270a266f4d964a9f0c39cb129",
       "origin": "ai"
     },
     "dataList[id=1122].name": {
-      "pl": "Pielgrzymka Współczucia",
+      "pl": "Pielgrzymka dobrej woli",
       "kr_sha256": "263eaa64c692918a03c19ea0e799baa8140fc83a9cc391374af2db249f56dd05",
       "en_sha256": "50f5016d85c6ff8d894bd5a6f1c6cc72c3b8a6d9fa36df52b16f97745eedbadd",
       "origin": "ai"
@@ -337,25 +337,25 @@
       "origin": "ai"
     },
     "dataList[id=1125].name": {
-      "pl": "Okresowe Badania LCB BokGak",
+      "pl": "Okresowe badania LCB BokGak",
       "kr_sha256": "cbc989bebc0e930cd10a2ed750cba8cedf0a9a8a75e239a372571449cf90795e",
       "en_sha256": "af65b1b7b65f76c039b92776e3a59bda8ff50d144ca9e3fbcaed3ec41f36344c",
       "origin": "ai"
     },
     "dataList[id=1126].name": {
-      "pl": "Splatanie Pasm",
+      "pl": "Splatanie nici",
       "kr_sha256": "3833f728fb44196fc3a13162c0d6fd08614bf7c7a193876fad0340a66795992b",
       "en_sha256": "262b8fedec51286669b3f159f0ca7f508059b66280e63eb1a496384f38050b36",
       "origin": "ai"
     },
     "dataList[id=1127].name": {
-      "pl": "Nocne Sprzątanie BokGak",
+      "pl": "Nocne zamiatanie BokGak",
       "kr_sha256": "aa8b7ae3b04835bc3a63539ffdf7b570f8f46618af28c0cf7635ed39decaa8eb",
       "en_sha256": "bdb10e10b3a806369f31ac52a1fec2441bc70c07185b453d5809c2a0dbc94c8a",
       "origin": "ai"
     },
     "dataList[id=1128].name": {
-      "pl": "Pamięć Doświadczenia",
+      "pl": "Pamięć doświadczeń",
       "kr_sha256": "f9eb86699cc3a3ef89e3845d4f72b1be96dcd5b68ad7cad3f55e08ab7a938439",
       "en_sha256": "9c7cf3d4194cada8e7293e15fea03daca222d9e843c9e158aaf19e1e0dd44db4",
       "origin": "ai"
@@ -475,13 +475,13 @@
       "origin": "ai"
     },
     "dataList[id=1313].name": {
-      "pl": "Upadła Posępność",
+      "pl": "Upadła Przygnębienie",
       "kr_sha256": "73f1f395631e652ae399f93971edbeabe99f53325f79085e5a493954d5c68607",
       "en_sha256": "a1455cfdcb38e406cccc625fde20d00d37ed2d055f41b937a768a65f309f7533",
       "origin": "ai"
     },
     "dataList[id=1314].name": {
-      "pl": "Zatopiona Posępność",
+      "pl": "Zatopiona Przygnębienie",
       "kr_sha256": "fd6769f709608c7e043f467bada51b5d8b79538a662223e677d93df47cdd79b4",
       "en_sha256": "59c571dc50d84f801bc24ddc80dd26f226cbc2d4a95ba533dfd8e4d400612f47",
       "origin": "ai"
@@ -511,13 +511,13 @@
       "origin": "ai"
     },
     "dataList[id=1319].name": {
-      "pl": "Nędzna Zawiść",
+      "pl": "Nędzna Zazdrość",
       "kr_sha256": "4c7b8278da163ea70f0e14e212e8256fa0e05773ad79f8f4bc31f258827d581e",
       "en_sha256": "f3c311b72035d3705c3444c6b5d3ee0935b3c5552034fe427869473d642f55d5",
       "origin": "ai"
     },
     "dataList[id=1320].name": {
-      "pl": "Żałosna Zawiść",
+      "pl": "Żałosna Zazdrość",
       "kr_sha256": "44a0db60fc2c9ba36a09f567a02d22d15027442401f76bf9d46956682451f708",
       "en_sha256": "2e995ca8d796a5b8ca763175f3813073ac7e33787a914093572889e0dac37e1d",
       "origin": "ai"

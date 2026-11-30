@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=816101].desc": {
-      "pl": "o ile ta jednostka nie jest w Oszołamieniu i nie ma zniszczonej Części, otrzymuje o 80% mniej obrażeń [Combustion].",
+      "pl": "o ile ta jednostka nie jest w Przełamaniu i nie ma zniszczonej Części, otrzymuje o 80% mniej obrażeń [Combustion].",
       "kr_sha256": "c6c48f230e5a68cfb7f045ef7adb22b9ff5889d4cf251b9820a1bec9d69ac65c",
       "en_sha256": "a5dd59a288131e011e667e27e1ccbb23ee5884915e34c7e8cc850945dbacb1d8",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=817102].desc": {
-      "pl": "jeżeli istnieją wrogowie w Oszołamieniu, priorytet: cele w Oszołamieniu dla Umiejętności ataku\nprzy trafieniu w wroga w Oszołamieniu zadaje +20% obrażeń",
+      "pl": "jeżeli istnieją wrogowie w Przełamaniu, priorytet: cele w Przełamaniu dla Umiejętności ataku\nprzy trafieniu w wroga w Przełamaniu zadaje +20% obrażeń",
       "kr_sha256": "d0e431191b4df8addb8fe34d661313cfeed3fdaa1d5f2e180c8e24f2f04a034f",
       "en_sha256": "7e9461099213bc698a5e0ed42fb4aab538f0cfcc070e4bebabbf23415961a556",
       "origin": "ai"
@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=817104].desc": {
-      "pl": "gdy ta jednostka przechodzi w Oszołamienie, wszystkie [AaCfPcBc] o wartości 2 lub mniejszej znikają",
+      "pl": "gdy ta jednostka przechodzi w Przełamanie, wszystkie [AaCfPcBc] o wartości 2 lub mniejszej znikają",
       "kr_sha256": "f02c05821bea2c3e18d4305e00e24bcaa43df43e8f01e14192723fac70c3ec19",
       "en_sha256": "5163aa81f7531d6b6b9203ebaeced7dcbbb816216c70e0eaf46773b14dbad7ba",
       "origin": "ai"
@@ -289,7 +289,7 @@
       "origin": "ai"
     },
     "dataList[id=821401].desc": {
-      "pl": "podczas gdy HP wynosi 1, jednostka jest w Oszołamieniu; HP nie spada poniżej 1.",
+      "pl": "podczas gdy HP wynosi 1, jednostka jest w Przełamaniu; HP nie spada poniżej 1.",
       "kr_sha256": "b3ec162cc67402168308c87cf2d52723f2946204b46d9d4c0eccf7cc260d6837",
       "en_sha256": "47c79482d309fed9b792cd5ad0b1c8a92f039a72bda60b1b81ae8ce4ce8f6fe5",
       "origin": "ai"

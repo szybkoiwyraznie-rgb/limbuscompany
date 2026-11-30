@@ -1,25 +1,25 @@
 {
   "entries": {
     "dataList[id=837301].desc": {
-      "pl": "o ile ta jednostka nie jest w Oszołamieniu i nie ma zniszczonej Części, otrzymuje o 50% mniej obrażeń [Laceration]",
+      "pl": "o ile ta jednostka nie jest w Przełamaniu i nie ma zniszczonej Części, otrzymuje o 50% mniej obrażeń [Laceration]",
       "kr_sha256": "f5a9e6bf4d0728afe504d8fa22d7404885dd6bf94524dedb1742050fb1d5be00",
       "en_sha256": "de772dd385b020978d9e9721e014e0a7aee38afbca15b7578348abf2f77f23d9",
       "origin": "ai"
     },
     "dataList[id=837301].name": {
-      "pl": "Sin Resistance",
+      "pl": "Odporność na grzechy",
       "kr_sha256": "e0225fd2b37545f663453ee8119035b6aeb1af9f54f92436869731c9f2b2d3b4",
       "en_sha256": "c01eb1c5614f56584aa23d3c868e3685afaf86bf18c1fae202c5477c0424ef9e",
       "origin": "ai"
     },
     "dataList[id=837401].desc": {
-      "pl": "o ile ta jednostka nie jest w Oszołamieniu i nie ma zniszczonej Części, otrzymuje tylko połowę obrażeń krytycznych.",
+      "pl": "o ile ta jednostka nie jest w Przełamaniu i nie ma zniszczonej Części, otrzymuje tylko połowę obrażeń krytycznych.",
       "kr_sha256": "a9a85d2e9229578f91e8efedf968897ff29a01db4e35deee5005df95226c6686",
       "en_sha256": "599680f25d749eb90fbc4b5d312fc27c0712fd66c7137ae197856e9464cb7604",
       "origin": "ai"
     },
     "dataList[id=837401].name": {
-      "pl": "Sin Resistance",
+      "pl": "Odporność na grzechy",
       "kr_sha256": "e0225fd2b37545f663453ee8119035b6aeb1af9f54f92436869731c9f2b2d3b4",
       "en_sha256": "c01eb1c5614f56584aa23d3c868e3685afaf86bf18c1fae202c5477c0424ef9e",
       "origin": "ai"
@@ -199,7 +199,7 @@
       "origin": "ai"
     },
     "dataList[id=837903].desc": {
-      "pl": "jeżeli Oszołamienie nastąpiło przez efekt końca tury „A Sad Embrace”, na Początku następnej tury zyskuje 10 [FaintMemory]",
+      "pl": "jeżeli Przełamanie nastąpiło przez efekt końca tury „A Sad Embrace”, na Początku następnej tury zyskuje 10 [FaintMemory]",
       "kr_sha256": "0a28a1a8a1df65cdd92da8ed2218f4935d385f23de49b9fa87db11db9bcdfe0d",
       "en_sha256": "a21a19b9a54054b440a18c51d413d81246416d0e35f6605fc9dbc49c72fc7e9b",
       "origin": "ai"
@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[id=838001].desc": {
-      "pl": "przy 80%, 60% i 40% HP przestaje tracić HP i przybiera nowy wzorzec\npo zmianie wzorca dochodzi do siebie z Oszołamienia, a Szybkość w następnej turze wynosi 10",
+      "pl": "przy 80%, 60% i 40% HP przestaje tracić HP i przybiera nowy wzorzec\npo zmianie wzorca dochodzi do siebie z Przełamania, a Szybkość w następnej turze wynosi 10",
       "kr_sha256": "c33d395281a26c1ff780d198caeddc1f312b1e557c64abf6f76d5f3f2760575b",
       "en_sha256": "85c67205e1f9cc2a7dbb887908bce1e65b84991be5cc26ba06687f3b18fafa71",
       "origin": "ai"
@@ -295,7 +295,7 @@
       "origin": "ai"
     },
     "dataList[id=838005].name": {
-      "pl": "Hardblood",
+      "pl": "Twarda krew",
       "kr_sha256": "953e3acc380ba25b5276a99fe7aeb1311b2a3e40daca35173a78cf0dfa6513df",
       "en_sha256": "3d81490e6ceaf6bee11c9c2cbc6cb9c5857f64f1428cdcef580acd4771448d7d",
       "origin": "ai"

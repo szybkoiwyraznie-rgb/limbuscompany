@@ -343,7 +343,7 @@
       "origin": "ai"
     },
     "dataList[id=827807].levelList[level=1].desc": {
-      "pl": "[CantDuel]\nSzybkość tej jednostki jest stała (24).\nw tej turze nie może przejść w Oszołamienie.\n[WhenUse] zabiera łącznie 400 [OwnTime] od wszystkich, po czym je zużywa.",
+      "pl": "[CantDuel]\nSzybkość tej jednostki jest stała (24).\nw tej turze nie może przejść w Przełamanie.\n[WhenUse] zabiera łącznie 400 [OwnTime] od wszystkich, po czym je zużywa.",
       "kr_sha256": "ae4b73ef1927d8dc2aa93116779aff8ba529104002957b6804c62cd622a05693",
       "en_sha256": "a3b8c68d8295038b625436893d0f18dfdd49115551906c3284378874d0d8e1a7",
       "origin": "ai"

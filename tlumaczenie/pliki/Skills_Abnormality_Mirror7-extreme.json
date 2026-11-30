@@ -301,7 +301,7 @@
       "origin": "ai"
     },
     "dataList[id=139303].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] podnosi Próg Oszołomienia o 50% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] podnosi Próg Przełamania o 50% zadanych obrażeń",
       "kr_sha256": "73202c325140defdfc6e56271a8e8232812fa5951c48c998db52351731bf4344",
       "en_sha256": "69aad7f65d32102e13d411b3fe37c3cf3b1df6d74c1f4b54e33db54fba4d2d30",
       "origin": "ai"
@@ -325,7 +325,7 @@
       "origin": "ai"
     },
     "dataList[id=139304].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] podnosi Próg Oszołomienia o wartość [Breath]",
+      "pl": "[OnSucceedAttack] podnosi Próg Przełamania o wartość [Breath]",
       "kr_sha256": "7c957ab798193b53f5ae48de427629e9dd29ccc09e181428a28a349e6bd4e5e1",
       "en_sha256": "e91a661980575e1ce0f6700c0888d6f12c365b29dbe18f9ac1770f155333b8a3",
       "origin": "ai"
@@ -355,7 +355,7 @@
       "origin": "ai"
     },
     "dataList[id=139305].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] przy 5+ [Breath], podnosi Próg Oszołomienia o 50% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] przy 5+ [Breath], podnosi Próg Przełamania o 50% zadanych obrażeń",
       "kr_sha256": "adee70f7732e2642d71aafe94ddc9f2135e31f44b92d142daa7f709cbfce68f4",
       "en_sha256": "b33d1ecaf92051c71a321566890109bee6ae1e1cea43eedbf39dc0d92db4d54d",
       "origin": "ai"
@@ -811,7 +811,7 @@
       "origin": "ai"
     },
     "dataList[id=139804].levelList[level=1].name": {
-      "pl": "Nawał Posępności",
+      "pl": "Nawał Przygnębienia",
       "kr_sha256": "76bd82c58ab23277bc45ec321f9597360e361176f5cb21b86a167aacbd5b796f",
       "en_sha256": "a8890096ad704c3848bcd0d5dd387a5509a5ad515468bb4a5100c466546c5e87",
       "origin": "ai"
@@ -931,7 +931,7 @@
       "origin": "ai"
     },
     "dataList[id=139905].levelList[level=1].desc": {
-      "pl": "[DefeatDuel] zadaje o 50% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[DefeatDuel] zadaje o 50% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "0d4ce42fdbbc8a5bb0316ceb1ade7e435aa3de1dc179c1536a8167f2b5387c51",
       "en_sha256": "e147d39a16386ecce5f870e2d5eba511a14ed6e52f57549c15f0fb29449c772a",
       "origin": "ai"
@@ -961,7 +961,7 @@
       "origin": "ai"
     },
     "dataList[id=139906].levelList[level=1].desc": {
-      "pl": "[DefeatDuel] zadaje o 50% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[DefeatDuel] zadaje o 50% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "0d4ce42fdbbc8a5bb0316ceb1ade7e435aa3de1dc179c1536a8167f2b5387c51",
       "en_sha256": "e147d39a16386ecce5f870e2d5eba511a14ed6e52f57549c15f0fb29449c772a",
       "origin": "ai"
@@ -1057,7 +1057,7 @@
       "origin": "ai"
     },
     "dataList[id=140004].levelList[level=1].desc": {
-      "pl": "[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "d03bdb97c965344f6cf7e8eac453f1f22d1687c279c4657e5d84569dd62fd066",
       "en_sha256": "a0eb4f4d8439c96f11855aa0d7b7c493331a38ecf7efad46941495230ca0365e",
       "origin": "ai"
@@ -1087,7 +1087,7 @@
       "origin": "ai"
     },
     "dataList[id=140005].levelList[level=1].desc": {
-      "pl": "[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "d03bdb97c965344f6cf7e8eac453f1f22d1687c279c4657e5d84569dd62fd066",
       "en_sha256": "a0eb4f4d8439c96f11855aa0d7b7c493331a38ecf7efad46941495230ca0365e",
       "origin": "ai"
@@ -1159,7 +1159,7 @@
       "origin": "ai"
     },
     "dataList[id=140008].levelList[level=1].desc": {
-      "pl": "[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "d03bdb97c965344f6cf7e8eac453f1f22d1687c279c4657e5d84569dd62fd066",
       "en_sha256": "a0eb4f4d8439c96f11855aa0d7b7c493331a38ecf7efad46941495230ca0365e",
       "origin": "ai"
@@ -1225,7 +1225,7 @@
       "origin": "ai"
     },
     "dataList[id=140103].levelList[level=1].desc": {
-      "pl": "[WhenUse] jeżeli SP celu poniżej 0, Moc Bazowa +2\n[WhenUse] zyskuje 5 [Aggressive]\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[WhenUse] jeżeli SP celu poniżej 0, Moc Bazowa +2\n[WhenUse] zyskuje 5 [Aggressive]\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "74470dbd8a0c41cfd70ccd973d3575b74dda019425049228835d048e3dfffb8e",
       "en_sha256": "9b84157a5242cf2c595743fb3f2d1b26f2de28bc87427590bddc1773d33e4034",
       "origin": "ai"
@@ -1315,7 +1315,7 @@
       "origin": "ai"
     },
     "dataList[id=140203].levelList[level=1].desc": {
-      "pl": "[WhenUse] jeżeli SP celu poniżej 0, Moc Bazowa +2\n[WhenUse] zyskuje 5 [Aggressive]\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[WhenUse] jeżeli SP celu poniżej 0, Moc Bazowa +2\n[WhenUse] zyskuje 5 [Aggressive]\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "74470dbd8a0c41cfd70ccd973d3575b74dda019425049228835d048e3dfffb8e",
       "en_sha256": "9b84157a5242cf2c595743fb3f2d1b26f2de28bc87427590bddc1773d33e4034",
       "origin": "ai"
@@ -1453,7 +1453,7 @@
       "origin": "ai"
     },
     "dataList[id=140303].levelList[level=1].desc": {
-      "pl": "celuje w jednostkę z najniższym HP\n[WhenUse] jeżeli cel ma 3+ [Laceration], Moc Monety +1\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "celuje w jednostkę z najniższym HP\n[WhenUse] jeżeli cel ma 3+ [Laceration], Moc Monety +1\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "64a39dfebc9e35b8c94342ad5e2e0aafda21ff8bef05e56b172465c3a46e40d3",
       "en_sha256": "b8408603bc73452c30f2bc6ce3a8b02f75acb38fb44ae9281e0b42d2d3c162a4",
       "origin": "ai"
@@ -1573,7 +1573,7 @@
       "origin": "ai"
     },
     "dataList[id=140404].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] podnosi Próg Oszołomienia o 10",
+      "pl": "[OnSucceedAttack] podnosi Próg Przełamania o 10",
       "kr_sha256": "494723bb084268644220180700cb9c2806653fb4f35b2ca8fe105d13aff335ea",
       "en_sha256": "a3b38b17bf3be9cdbac97248759f4353bbc758a0b3ea2d7ed1aa4b668dbe4d19",
       "origin": "ai"
@@ -1645,7 +1645,7 @@
       "origin": "ai"
     },
     "dataList[id=140406].levelList[level=1].desc": {
-      "pl": "[WhenUse] jeżeli cel ma negatywny efekt, Moc Bazowa +3\n[WhenUse] traci 12 HP; zyskuje 5 [Laceration] w następnej turze\n[DefeatDuel] Moc Bazowa -5\n[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Oszołamują celu",
+      "pl": "[WhenUse] jeżeli cel ma negatywny efekt, Moc Bazowa +3\n[WhenUse] traci 12 HP; zyskuje 5 [Laceration] w następnej turze\n[DefeatDuel] Moc Bazowa -5\n[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Przełamują celu",
       "kr_sha256": "e664c9449afa2a2cf87dfb468294f8d9454d62cb166d6dff6f7b7d21d7d4a323",
       "en_sha256": "b34d01aa70d47108b6894e4d3531b4aa745ceaad742752904f7d342592b96bbd",
       "origin": "ai"
@@ -1849,7 +1849,7 @@
       "origin": "ai"
     },
     "dataList[id=140507].levelList[level=1].desc": {
-      "pl": "[CantDuel]\n[WhenUse] zyskuje 4 [Paralysis]\n[WhenUse] podwaja efekt przywracania przez Hardblood[TabExplain] Glaive\n[WhenUse] SP wraca do 0\n[EndSkill] zyskuje 10 [KeptBlood]\nW tej turze nie przechodzi w stan Oszołamienia; po użyciu tej Umiejętności kończy turę.",
+      "pl": "[CantDuel]\n[WhenUse] zyskuje 4 [Paralysis]\n[WhenUse] podwaja efekt przywracania przez Hardblood[TabExplain] Glaive\n[WhenUse] SP wraca do 0\n[EndSkill] zyskuje 10 [KeptBlood]\nW tej turze nie przechodzi w stan Przełamania; po użyciu tej Umiejętności kończy turę.",
       "kr_sha256": "ac0581e46bd5aee16ca4f5ba3bbbb0ef21768d58cba4eafb58993e29d98fea3c",
       "en_sha256": "533b416594d4c9f462ee7c3b13d03e46b39d08ec65487a193d10bf5bdb9ed31d",
       "origin": "ai"
@@ -1891,7 +1891,7 @@
       "origin": "ai"
     },
     "dataList[id=140508].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Starcia +1 za każde 5 [Laceration] głównego celu (maks. 3)\n[WhenUse] przy 4+ Licznikach [Laceration] głównego celu, Moc Monet +1\n[WhenUse] zadaje +5% obrażeń za każdy Licznik [Laceration] głównego celu (maks. 20%)\n[WinDuel] podwaja efekt przywracania przez Hardblood[TabExplain] Glaive\n[DefeatDuel] efekt przywracania przez Hardblood[TabExplain] Glaive nie uaktywnia się\n[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Oszołamują celu\n[EndSkill] zyskuje 10 [KeptBlood]",
+      "pl": "[WhenUse] Moc Starcia +1 za każde 5 [Laceration] głównego celu (maks. 3)\n[WhenUse] przy 4+ Licznikach [Laceration] głównego celu, Moc Monet +1\n[WhenUse] zadaje +5% obrażeń za każdy Licznik [Laceration] głównego celu (maks. 20%)\n[WinDuel] podwaja efekt przywracania przez Hardblood[TabExplain] Glaive\n[DefeatDuel] efekt przywracania przez Hardblood[TabExplain] Glaive nie uaktywnia się\n[DefeatDuel] zadaje o 80% mniej obrażeń, a te obrażenia nie Przełamują celu\n[EndSkill] zyskuje 10 [KeptBlood]",
       "kr_sha256": "4971cc93c8e23a3f44ff9d5f794b0fa3e7fca84065df24a249e5a93eae40b42c",
       "en_sha256": "9576160c878d71080629b4ab3235d0dd6015b5a60bb5994c5bf540c2140ce330",
       "origin": "ai"
@@ -2017,7 +2017,7 @@
       "origin": "ai"
     },
     "dataList[id=140603].levelList[level=1].desc": {
-      "pl": "[WhenUse] zużywa 10% swojego HP, by zyskać +15 Liczników [Charge]\n[DefeatDuel] zadaje o 50% mniej obrażeń, a te obrażenia nie Oszołamują celu",
+      "pl": "[WhenUse] zużywa 10% swojego HP, by zyskać +15 Liczników [Charge]\n[DefeatDuel] zadaje o 50% mniej obrażeń, a te obrażenia nie Przełamują celu",
       "kr_sha256": "9ca9ad4698714cb627a576dfb1670600fb1eb607d4b1004d168ef6bdbf74ce7b",
       "en_sha256": "85bc3f6395c863958b2f71d397a2d09e3adb5d181910d92b7664bdd526eab038",
       "origin": "ai"
@@ -2131,7 +2131,7 @@
       "origin": "ai"
     },
     "dataList[id=140606].levelList[level=1].desc": {
-      "pl": "[WhenUse] zużywa 10% swojego HP, by zyskać +15 Liczników [Charge]\n[DefeatDuel] zadaje o 50% mniej obrażeń, a te obrażenia nie Oszołamują celu",
+      "pl": "[WhenUse] zużywa 10% swojego HP, by zyskać +15 Liczników [Charge]\n[DefeatDuel] zadaje o 50% mniej obrażeń, a te obrażenia nie Przełamują celu",
       "kr_sha256": "9ca9ad4698714cb627a576dfb1670600fb1eb607d4b1004d168ef6bdbf74ce7b",
       "en_sha256": "85bc3f6395c863958b2f71d397a2d09e3adb5d181910d92b7664bdd526eab038",
       "origin": "ai"

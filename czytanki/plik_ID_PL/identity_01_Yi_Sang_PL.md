@@ -23,27 +23,27 @@
 
 | Rzadkość | Identity                                 |           Sezon | Grzech wyróżniony | Słowa kluczowe       |
 | -------: | ---------------------------------------- | --------------: | ----------------- | -------------------- |
-|        0 | LCB Grzesznik                            |               0 | Posępność         | Zatonięcie           |
-|       00 | Południowe Stowarzyszenie Seven Sekcja 6 |               0 | Posępność         | Rozdarcie            |
-|      000 | Ród Ostrza Salsu                         |               0 | Pycha             | Oddech               |
-|      000 | Rozkwitłe E.G.O:: Spicebush              |               2 | Lenistwo          | Wstrząs, Zatonięcie  |
-|       00 | Biuro Trzonowca Fixer                    |               2 | Lenistwo          | Wstrząs              |
-|      000 | W Corp. L3 Agent Oczyszczania            |               0 | Zawiść            | Ładowanie, Rozdarcie |
-|       00 | Pequod Pierwszy Oficer                   |               3 | Pycha             | Krwawienie, Oddech   |
-|       00 | Południowe Stowarzyszenie Dieci Sekcja 4 |               0 | Obżar.            | Zatonięcie           |
-|      000 | Pointilliści Serdecznego Student         |               0 | Żądza             | Krwawienie           |
-|      000 | Lobotomy E.G.O:: Uroczysty Lament        | wydarzenie 9104 | Posępność         | Zatonięcie           |
+|        0 | Grzesznik LCB                            |               0 | Przygnębienie     | Zatonięcie           |
+|       00 | Południowa Sekcja 6 Stowarzyszenia Seven |               0 | Przygnębienie     | Rozdarcie            |
+|      000 | Salsu Rodu Ostrza                        |               0 | Pycha             | Oddech               |
+|      000 | Rozkwitłe E.G.O:: Kamelia                |               2 | Lenistwo          | Wstrząs, Zatonięcie  |
+|       00 | Fikser Biura Trzonowiec                  |               2 | Lenistwo          | Wstrząs              |
+|      000 | Agent porządkowy 3. poziomu W Corp.      |               0 | Zazdrość          | Ładowanie, Rozdarcie |
+|       00 | Pierwszy oficer Pequoda                  |               3 | Pycha             | Krwawienie, Oddech   |
+|       00 | Południowa Sekcja 4 Stowarzyszenia Dieci |               0 | Obżar.            | Zatonięcie           |
+|      000 | Student pointylizmu Serdecznego Palca    |               0 | Żądza             | Krwawienie           |
+|      000 | Lobotomy E.G.O:: Uroczysta Żałoba        | wydarzenie 9104 | Przygnębienie     | Zatonięcie           |
 |       00 | LCE E.G.O:: Latarnia                     |               5 | Obżar.            | Rozdarcie            |
-|      000 | Południowe Stowarzyszenie Liu Sekcja 3   |               0 | Lenistwo          | Podpalenie           |
-|      000 | E.G.O Korp. N:: Mroczny Pocisk           |               6 | Gniew             | Krwawienie, Oddech   |
-|      000 | Adept Watahy Heishou - Gałąź Wu          |               6 | Lenistwo          | Rozdarcie, Wstrząs   |
-|      000 | Dom Pajęczyn: Ojciec Wskazującego        |               7 | Obżar.            | Zatonięcie, Oddech   |
-|      000 | LCE E.G.O:: Rozpruwacz Wymiarów          |               7 | Pycha             | Ładowanie, Rozdarcie |
+|      000 | Południowa Sekcja 3 Stowarzyszenia Liu   |               0 | Lenistwo          | Podpalenie           |
+|      000 | N Corp. E.G.O:: Złowieszcza Kula         |               6 | Gniew             | Krwawienie, Oddech   |
+|      000 | Wataha Heishou - Przodownik Gałęzi Wu    |               6 | Lenistwo          | Rozdarcie, Wstrząs   |
+|      000 | Dom Pająków: Piastun ze Wskaziciela      |               7 | Obżar.            | Zatonięcie, Oddech   |
+|      000 | LCE E.G.O:: Rozdzieracz Wymiarów         |               7 | Pycha             | Ładowanie, Rozdarcie |
 |      000 | Haute Couture:: Le Noir B3F Suszarnia    |               8 | Obżar.            | Ładowanie, Wstrząs   |
 
 ## Profile
 
-### 0 LCB Grzesznik — Yi Sang
+### 0 Grzesznik LCB — Yi Sang
 
 > Pierwsza Tożsamość Yi Sanga
 
@@ -55,19 +55,19 @@
 | Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                          |
 | Poziom obrony             | poziom −2                                                      |
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                                |
-| Grzech wyróżniony         | Posępność                                                      |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                                |
+| Grzech wyróżniony         | Przygnębienie                                                  |
 | Przynależność             | Limbus_Company, Limbus_Company_Lcb                             |
 | Słowa kluczowe            | Zatonięcie                                                     |
 | Data aktualizacji         | 20230227                                                       |
 
 #### Umiejętność 1 (×3): Odbicie
 
-| Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Cięcie |          2 |         +7 |      1 |           +0 |    1 |
-|          3 | Posępność | Cięcie |          3 |         +7 |      1 |           +0 |    1 |
-|          4 | Posępność | Cięcie |          4 |         +7 |      1 |           +0 |    1 |
+| Ulepszenie | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Cięcie |          2 |         +7 |      1 |           +0 |    1 |
+|          3 | Przygnębienie | Cięcie |          3 |         +7 |      1 |           +0 |    1 |
+|          4 | Przygnębienie | Cięcie |          4 |         +7 |      1 |           +0 |    1 |
 
 *Od ulepszenia 1:* Moneta 1: [Trafienie Awersem] Nakłada 1 Zatonięcia
 
@@ -77,10 +77,10 @@
 
 #### Umiejętność 2 (×2): Pchnięcie z Odepchnięciem
 
-| Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Kłucie |          3 |         +4 |      2 |           +0 |    1 |
-|          3 | Zawiść | Kłucie |          4 |         +4 |      2 |           +0 |    1 |
+| Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Kłucie |          3 |         +4 |      2 |           +0 |    1 |
+|          3 | Zazdrość | Kłucie |          4 |         +4 |      2 |           +0 |    1 |
 
 *Od ulepszenia 1:* Moneta 2: [Trafienie Awersem] Nakłada +1 Licznika Zatonięcia
 
@@ -103,20 +103,20 @@ Moneta 3: [Przy Trafieniu] Jeżeli cel ma mniej niż 0 Poczytalności, nakłada 
 
 #### Obrona: Garda
 
-| Ulepszenie | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Neutral   | obrona: blok |          7 |         +3 |      1 |           −2 |    1 |
-|          4 | Posępność | obrona: blok |          7 |         +3 |      1 |           −2 |    1 |
+| Ulepszenie | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Neutral       | obrona: blok |          7 |         +3 |      1 |           −2 |    1 |
+|          4 | Przygnębienie | obrona: blok |          7 |         +3 |      1 |           −2 |    1 |
 
 #### Pasywka bojowa: Przekaz Informacji
 
-*od ulepszenia 1; rezonans 4× Posępność*
+*od ulepszenia 1; rezonans 4× Przygnębienie*
 
 Na panelu sterowania nakłada 1 Wzrostu Obrażeń na 2 sojuszników ustawionych za tą jednostką
 
 #### Pasywka wsparcia: Neutralizacja Informacji
 
-*od ulepszenia 3; posiadane 4× Posępność*
+*od ulepszenia 3; posiadane 4× Przygnębienie*
 
 Sojusznik z najniższą Poczytalnością: jeżeli w tej turze stracił Poczytalność, na koniec tury odzyskuje 10 Poczytalności
 
@@ -144,7 +144,7 @@ Sojusznik z najniższą Poczytalnością: jeżeli w tej turze stracił Poczytaln
 - **Zwycięstwo EX CLEAR:** Oto zapłata za harówkę wśród guzów. Zda się, że więdnę.
 - **Porażka:** Mgliście… blednie…
 
-### 00 Południowe Stowarzyszenie Seven Sekcja 6 — Yi Sang
+### 00 Południowa Sekcja 6 Stowarzyszenia Seven — Yi Sang
 
 > Druga Tożsamość Yi Sanga
 
@@ -156,19 +156,19 @@ Sojusznik z najniższą Poczytalnością: jeżeli w tej turze stracił Poczytaln
 | Szybkość (ulepszenia 1–4) | 5–6 / 5–7 / 5–8 / 5–8                                          |
 | Poziom obrony             | poziom +2                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 60% / 30%                                                      |
-| Grzech wyróżniony         | Posępność                                                      |
+| Progi Przełamania (HP)    | 60% / 30%                                                      |
+| Grzech wyróżniony         | Przygnębienie                                                  |
 | Przynależność             | Seven                                                          |
 | Słowa kluczowe            | Rozdarcie                                                      |
 | Data aktualizacji         | 20230227                                                       |
 
 #### Umiejętność 1 (×3): Flèche
 
-| Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Kłucie |          3 |         +6 |      1 |           +0 |    1 |
-|          3 | Posępność | Kłucie |          4 |         +6 |      1 |           +0 |    1 |
-|          4 | Posępność | Kłucie |          5 |         +7 |      1 |           +0 |    1 |
+| Ulepszenie | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Kłucie |          3 |         +6 |      1 |           +0 |    1 |
+|          3 | Przygnębienie | Kłucie |          4 |         +6 |      1 |           +0 |    1 |
+|          4 | Przygnębienie | Kłucie |          5 |         +7 |      1 |           +0 |    1 |
 
 *Od ulepszenia 1:* Moneta 1: [Trafienie Awersem] Nakłada 1 Rozdarcia
 
@@ -253,7 +253,7 @@ Podczas Starcia Moc Starcia celu -2
 - **Zwycięstwo EX CLEAR:** Skutecznie przejrzałem słabości wszystkich.
 - **Porażka:** Trzeba będzie poszukać innej metody…
 
-### 000 Ród Ostrza Salsu — Yi Sang
+### 000 Salsu Rodu Ostrza — Yi Sang
 
 > Trzecia Tożsamość Yi Sanga
 
@@ -265,7 +265,7 @@ Podczas Starcia Moc Starcia celu -2
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                          |
 | Poziom obrony             | poziom −4                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Pycha                                                          |
 | Przynależność             | Blade_Lineage                                                  |
 | Słowa kluczowe            | Oddech                                                         |
@@ -302,10 +302,10 @@ Moneta 1: [Przy Trafieniu] Zyskuje w następnej turze 3 Oddechu
 
 #### Umiejętność 3 (×1): Pchnięcie z Boku
 
-| Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          3 | Zawiść | Cięcie |          8 |         +1 |      3 |           +5 |    1 |
-|          4 | Zawiść | Cięcie |          8 |         +2 |      3 |           +5 |    1 |
+| Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          3 | Zazdrość | Cięcie |          8 |         +1 |      3 |           +5 |    1 |
+|          4 | Zazdrość | Cięcie |          8 |         +2 |      3 |           +5 |    1 |
 
 *Od ulepszenia 3:* Moneta 1: [Trafienie Awersem] Zyskuje w następnej turze 2 Oddechu  
 Moneta 3: Zadaje +50% obrażeń Krytycznych
@@ -369,7 +369,7 @@ Moc Monet +1 za każde 5 Liczników [Oddech] (maks. 3)
 - **Zwycięstwo EX CLEAR:** Posiekałem ich na strzępy. Nigdy nie miałem jaśniejszego umysłu.
 - **Porażka:** Mój miecz naciął się do syta. Niczego więc nie żałuję.
 
-### 000 Rozkwitłe E.G.O:: Spicebush — Yi Sang
+### 000 Rozkwitłe E.G.O:: Kamelia — Yi Sang
 
 > Czwarta Tożsamość Yi Sanga
 
@@ -381,7 +381,7 @@ Moc Monet +1 za każde 5 Liczników [Oddech] (maks. 3)
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                          |
 | Poziom obrony             | poziom −4                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Lenistwo                                                       |
 | Przynależność             | Atl                                                            |
 | Słowa kluczowe            | Wstrząs, Zatonięcie                                            |
@@ -497,7 +497,7 @@ Przy atakowaniu 2 lub więcej celów naraz zadaje +30% obrażeń
 - **Zwycięstwo EX CLEAR:** Iż rozkwitło… Chciałbym utrwalić tę chwilę gdziekolwiek.
 - **Porażka:** Dotąd sprzyjało nam po prostu szczęście… To jedynie ziemia, którą uprawialiśmy, była urodzajna…
 
-### 00 Biuro Trzonowca Fixer — Yi Sang
+### 00 Fikser Biura Trzonowiec — Yi Sang
 
 > Piąta Tożsamość Yi Sanga
 
@@ -509,7 +509,7 @@ Przy atakowaniu 2 lub więcej celów naraz zadaje +30% obrażeń
 | Szybkość (ulepszenia 1–4) | 3–6 / 4–6 / 4–7 / 4–7                                          |
 | Poziom obrony             | poziom −2                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Lenistwo                                                       |
 | Przynależność             | Molar                                                          |
 | Słowa kluczowe            | Wstrząs                                                        |
@@ -590,13 +590,13 @@ Moneta 3: [Przy Trafieniu] Jeżeli Umiejętność zużyła Licznik Wstrząsu, wy
 
 *od ulepszenia 2; posiadane 3× Lenistwo*
 
-Przy wywołaniu Wybuchu Wstrząsu na wrogu nakłada 1 [Spadek Poziomu Obrony] za każde 4 podniesienia Progu Oszołomienia (maks. 5 [Spadek Poziomu Obrony] na wroga na turę)
+Przy wywołaniu Wybuchu Wstrząsu na wrogu nakłada 1 [Spadek Poziomu Obrony] za każde 4 podniesienia Progu Przełamania (maks. 5 [Spadek Poziomu Obrony] na wroga na turę)
 
 #### Pasywka wsparcia: Naprawianie Szkód
 
 *od ulepszenia 3; posiadane 3× Lenistwo*
 
-1 sojusznik z najniższym Maks. HP: za każde 4 podniesienia Progu Oszołomienia zadane wywołaniem Wybuchu Wstrząsu na wrogu, nakłada w następnej turze 1 [Spadek Poziomu Obrony] (maks. 3 [Spadek Poziomu Obrony] na wroga na turę)
+1 sojusznik z najniższym Maks. HP: za każde 4 podniesienia Progu Przełamania zadane wywołaniem Wybuchu Wstrząsu na wrogu, nakłada w następnej turze 1 [Spadek Poziomu Obrony] (maks. 3 [Spadek Poziomu Obrony] na wroga na turę)
 
 #### Kwestie
 
@@ -625,7 +625,7 @@ Przy wywołaniu Wybuchu Wstrząsu na wrogu nakłada 1 [Spadek Poziomu Obrony] za
 - **Zwycięstwo EX CLEAR:** Zakładając, że pozostaniemy stali, kontrakt takiego kalibru nie powinien stanowić dla nas trudności.
 - **Porażka:** Nafabrykowałem zbyt wiele błędów… Przepraszam. Nie pomogłem ci w niczym.
 
-### 000 W Corp. L3 Agent Oczyszczania — Yi Sang
+### 000 Agent porządkowy 3. poziomu W Corp. — Yi Sang
 
 > Szósta Tożsamość Yi Sanga
 
@@ -637,8 +637,8 @@ Przy wywołaniu Wybuchu Wstrząsu na wrogu nakłada 1 [Spadek Poziomu Obrony] za
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                          |
 | Poziom obrony             | poziom −2                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 65% / 35%                                                      |
-| Grzech wyróżniony         | Zawiść                                                         |
+| Progi Przełamania (HP)    | 65% / 35%                                                      |
+| Grzech wyróżniony         | Zazdrość                                                       |
 | Przynależność             | W_Corp                                                         |
 | Słowa kluczowe            | Ładowanie, Rozdarcie                                           |
 | Data aktualizacji         | 20231109                                                       |
@@ -687,9 +687,9 @@ Moneta 2: [Przy Trafieniu] Przy 10+ Licznika Ładowania nakłada 3 Rozdarcia i +
 
 #### Umiejętność 3 (×1): Szczelina Wymiaru
 
-| Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          3 | Posępność | Kłucie |          5 |         +4 |      3 |           +5 |    1 |
+| Ulepszenie | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          3 | Przygnębienie | Kłucie |          5 |         +4 |      3 |           +5 |    1 |
 
 *Od ulepszenia 3:* [Przy Użyciu] Przy mniej niż 15 Licznika Ładowania zużywa 10 Licznika Ładowania, by zyskać Moc Monet +1  
 [Przy Użyciu] Zużywa 15 Licznika Ładowania, by zyskać Moc Monet +2  
@@ -710,10 +710,10 @@ Moneta 3: [Przy Zabiciu] Zyskuje 5 Bariery Ładunku
 
 #### Obrona: Pusty Wymiar
 
-| Ulepszenie | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Neutral   | obrona: unik |          4 |        +10 |      1 |           +0 |    1 |
-|          4 | Posępność | obrona: unik |          4 |        +10 |      1 |           +0 |    1 |
+| Ulepszenie | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Neutral       | obrona: unik |          4 |        +10 |      1 |           +0 |    1 |
+|          4 | Przygnębienie | obrona: unik |          4 |        +10 |      1 |           +0 |    1 |
 
 *Od ulepszenia 1:* Moc Bazowa +1 za każde 5 Licznika Ładowania (maks. 2)
 
@@ -767,7 +767,7 @@ Moneta 3: [Przy Zabiciu] Zyskuje 5 Bariery Ładunku
 - **Zwycięstwo EX CLEAR:** Zdaje się, że rozwiązałem także część odpowiedzialności moich wspólników. Czy za te wyniki przysługuje nagroda? Doceniłbym choćby przeniesienie do innej linii pracy.
 - **Porażka:** …Proszę, rozejrzyj się uważnie. Nie wierzę już, że nadaję się do tej linii pracy. Zweryfikuj swoją ocenę mojej przydatności, jeśli zechcesz…
 
-### 00 Pequod Pierwszy Oficer — Yi Sang
+### 00 Pierwszy oficer Pequoda — Yi Sang
 
 > Siódma Tożsamość Yi Sanga
 
@@ -779,7 +779,7 @@ Moneta 3: [Przy Zabiciu] Zyskuje 5 Bariery Ładunku
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 4–7 / 4–7                                          |
 | Poziom obrony             | poziom −3                                                      |
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                                |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                                |
 | Grzech wyróżniony         | Pycha                                                          |
 | Przynależność             | Pequod_Crew                                                    |
 | Słowa kluczowe            | Krwawienie, Oddech                                             |
@@ -805,10 +805,10 @@ Moneta 2: [Przy Trafieniu] Nakłada 2 Krwawienia
 
 #### Umiejętność 2 (×2): Niesłabnące Kłucie
 
-| Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Kłucie |          4 |         +3 |      2 |           +2 |    1 |
-|          3 | Zawiść | Kłucie |          4 |         +4 |      2 |           +2 |    1 |
+| Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Kłucie |          4 |         +3 |      2 |           +2 |    1 |
+|          3 | Zazdrość | Kłucie |          4 |         +4 |      2 |           +2 |    1 |
 
 *Od ulepszenia 1:* [Przy Użyciu] Zyskuje +2 Licznika Oddechu  
 Przy 5+ Oddechu Moc Starcia +2  
@@ -890,7 +890,7 @@ Przy trafieniu krytycznym 1 sojusznik z najwyższym [Oddech] nadaje o 2 więcej 
 - **Zwycięstwo EX CLEAR:** We have done it! Not many pirates or Whales shall dare attack this vessel again. Hm hm, this was quite the satisfactory outcome.
 - **Porażka:** ... Our vessel is far too damaged to continue... Let us anchor and repair. ... Then we shall set sail to the Lake once again.
 
-### 00 Południowe Stowarzyszenie Dieci Sekcja 4 — Yi Sang
+### 00 Południowa Sekcja 4 Stowarzyszenia Dieci — Yi Sang
 
 > Ósma Tożsamość Yi Sanga
 
@@ -902,7 +902,7 @@ Przy trafieniu krytycznym 1 sojusznik z najwyższym [Oddech] nadaje o 2 więcej 
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                          |
 | Poziom obrony             | poziom +3                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
-| Progi Oszołomienia (HP)   | 60% / 30%                                                      |
+| Progi Przełamania (HP)    | 60% / 30%                                                      |
 | Grzech wyróżniony         | Obżar.                                                         |
 | Przynależność             | Dieci                                                          |
 | Słowa kluczowe            | Zatonięcie                                                     |
@@ -917,19 +917,19 @@ Przy trafieniu krytycznym 1 sojusznik z najwyższym [Oddech] nadaje o 2 więcej 
 
 *Od ulepszenia 1:* Jeżeli ta Umiejętność zostanie odrzucona, zyskuje Tarczę równą ([Zgłębiona Wiedza] × 2% Maks. HP)  
 [Przy Użyciu] Odrzuca 1 Umiejętność najwyższej Rangi ze wszystkich swoich slotów  
-Moneta 1: [Trafienie Awersem] Odzyskuje [Zgłębiona Wiedza] Ogłuszenia  
-Moneta 2: [Trafienie Awersem] Odzyskuje [Zgłębiona Wiedza] Ogłuszenia
+Moneta 1: [Trafienie Awersem] Odzyskuje [Zgłębiona Wiedza] Przełamania  
+Moneta 2: [Trafienie Awersem] Odzyskuje [Zgłębiona Wiedza] Przełamania
 
 *Od ulepszenia 2:* Jeżeli ta Umiejętność zostanie odrzucona, zyskuje Tarczę równą ([Zgłębiona Wiedza] × 3% Maks. HP)  
 [Przy Użyciu] Odrzuca 1 Umiejętność najwyższej Rangi ze wszystkich swoich slotów  
-Moneta 1: [Przy Trafieniu] Odzyskuje [Zgłębiona Wiedza] Ogłuszenia  
-Moneta 2: [Przy Trafieniu] Odzyskuje [Zgłębiona Wiedza] Ogłuszenia
+Moneta 1: [Przy Trafieniu] Odzyskuje [Zgłębiona Wiedza] Przełamania  
+Moneta 2: [Przy Trafieniu] Odzyskuje [Zgłębiona Wiedza] Przełamania
 
 *Od ulepszenia 4:* Jeżeli ta Umiejętność zostanie odrzucona, zyskuje Tarczę równą ([Zgłębiona Wiedza] × 3% Maks. HP)  
 [Przy Użyciu] Odrzuca 1 Umiejętność najwyższej Rangi ze wszystkich swoich slotów  
 [Przy Użyciu] Jeżeli cel ma 5+ [Zatonięcie], Moc Monet +1  
-Moneta 1: [Przy Trafieniu] Odzyskuje [Zgłębiona Wiedza] Ogłuszenia  
-Moneta 2: [Przy Trafieniu] Odzyskuje [Zgłębiona Wiedza] Ogłuszenia
+Moneta 1: [Przy Trafieniu] Odzyskuje [Zgłębiona Wiedza] Przełamania  
+Moneta 2: [Przy Trafieniu] Odzyskuje [Zgłębiona Wiedza] Przełamania
 
 #### Umiejętność 2 (×2): Zaryglowanie
 
@@ -1035,7 +1035,7 @@ Gdy 1 sojusznik z najwyższą Szybkością odrzuca Umiejętność, zyskuje Tarcz
 - **Zwycięstwo EX CLEAR:** The hand is mightier than the key. I am certain that I have smote that understanding into them. And... Hm. I do not recall what I had planned to say hereafter.
 - **Porażka:** You must be disappointed. It appears that my studies were not enough... I must delve deeper in my erudition.
 
-### 000 Pointilliści Serdecznego Student — Yi Sang
+### 000 Student pointylizmu Serdecznego Palca — Yi Sang
 
 > Dziewiąta Tożsamość Yi Sanga
 
@@ -1047,7 +1047,7 @@ Gdy 1 sojusznik z najwyższą Szybkością odrzuca Umiejętność, zyskuje Tarcz
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                          |
 | Poziom obrony             | poziom −2                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                                |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                                |
 | Grzech wyróżniony         | Żądza                                                          |
 | Przynależność             | Ring_Finger_Pointillism, Ring_Finger                           |
 | Słowa kluczowe            | Krwawienie                                                     |
@@ -1055,10 +1055,10 @@ Gdy 1 sojusznik z najwyższą Szybkością odrzuca Umiejętność, zyskuje Tarcz
 
 #### Umiejętność 1 (×3): Przemalowanie
 
-| Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Kłucie |          2 |         +2 |      3 |           +3 |    1 |
-|          3 | Posępność | Kłucie |          2 |         +3 |      3 |           +3 |    1 |
+| Ulepszenie | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Kłucie |          2 |         +2 |      3 |           +3 |    1 |
+|          3 | Przygnębienie | Kłucie |          2 |         +3 |      3 |           +3 |    1 |
 
 *Od ulepszenia 1:* Moneta 2: [Trafienie Awersem] Wybiera 1 losowy efekt spośród [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] i nakłada +2 jego Licznika  
 Moneta 3: [Trafienie Awersem] Nakłada 2 [Krwawienie]
@@ -1104,7 +1104,7 @@ Moneta 2: [Przy Trafieniu] Wybiera 1 losowy efekt spośród [Podpalenie], [Krwaw
 Moneta 3: [Przy Trafieniu] Nakłada 1 [Krwawienie]. Jeżeli cel ma 4+ rodzaje negatywnych efektów, nakłada dodatkowe 2  
 Moneta 3: [Przy Trafieniu] Wybiera 1 losowy efekt spośród [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] i nakłada 2 jego Mocy  
 Moneta 4: Zadaje +15% obrażeń za każdy rodzaj negatywnego efektu na celu (maks. 75%)  
-Moneta 4: [Koniec Ataku] Jeżeli cel został Oszołomiony lub zginął, nakłada 2 Mocy losowego statusu spośród [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] na 1 wroga z najmniejszą liczbą rodzajów negatywnych efektów
+Moneta 4: [Koniec Ataku] Jeżeli cel został Przełamany lub zginął, nakłada 2 Mocy losowego statusu spośród [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] na 1 wroga z najmniejszą liczbą rodzajów negatywnych efektów
 
 *Od ulepszenia 4:* Moc Starcia +1 za każde 3 [Krwawienie] na celu (maks. 2)  
 Moc Monet +1 za każde 3 Licznika [Krwawienie] na celu (maks. 2)  
@@ -1113,7 +1113,7 @@ Moneta 2: [Przy Trafieniu] Wybiera 1 losowy efekt spośród [Podpalenie], [Krwaw
 Moneta 3: [Przy Trafieniu] Nakłada 1 [Krwawienie]. Jeżeli cel ma 3+ rodzaje negatywnych efektów, nakłada dodatkowe 2  
 Moneta 3: [Przy Trafieniu] Wybiera 1 losowy efekt spośród [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] i nakłada 2 jego Mocy  
 Moneta 4: Zadaje +25% obrażeń za każdy rodzaj negatywnego efektu na celu (maks. 125%)  
-Moneta 4: [Koniec Ataku] Jeżeli cel został Oszołomiony lub zginął, wybiera 1 losowy efekt spośród [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] i nakłada 2 jego Mocy na 2 wrogów z najmniejszą liczbą rodzajów negatywnych efektów
+Moneta 4: [Koniec Ataku] Jeżeli cel został Przełamany lub zginął, wybiera 1 losowy efekt spośród [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] i nakłada 2 jego Mocy na 2 wrogów z najmniejszą liczbą rodzajów negatywnych efektów
 
 #### Obrona: Otrząsanie Pędzla
 
@@ -1204,7 +1204,7 @@ Jeżeli cel ma [Krwawienie], odzyskuje dodatkowe 3 Poczytalności.
 - **Zwycięstwo EX CLEAR:** Quite the artistic tour de force we have produced... Ah, I cannot help but be overcome with anticipation for the Maestro's critique of this piece.
 - **Porażka:** How dreadful... The ingredients lay broken, and not an ounce of inspiration remains. I have not felt such shame in a long time.
 
-### 000 Lobotomy E.G.O:: Uroczysty Lament — Yi Sang
+### 000 Lobotomy E.G.O:: Uroczysta Żałoba — Yi Sang
 
 > Dziesiąta Tożsamość Yi Sanga
 
@@ -1216,8 +1216,8 @@ Jeżeli cel ma [Krwawienie], odzyskuje dodatkowe 3 Poczytalności.
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                          |
 | Poziom obrony             | poziom +2                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 60% / 30% / 15%                                                |
-| Grzech wyróżniony         | Posępność                                                      |
+| Progi Przełamania (HP)    | 60% / 30% / 15%                                                |
+| Grzech wyróżniony         | Przygnębienie                                                  |
 | Przynależność             | L_Corp                                                         |
 | Słowa kluczowe            | Zatonięcie                                                     |
 | Data aktualizacji         | 20240905                                                       |
@@ -1251,10 +1251,10 @@ Moneta 2: [Przy Trafieniu] Nakłada [Motyl] równe zużytym [Żywe i Martwe Moty
 
 #### Umiejętność 2 (×2): Uroczysty Lament dla Żywych
 
-| Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Kłucie |          4 |         +5 |      2 |           +2 |    1 |
-|          3 | Posępność | Kłucie |          4 |         +6 |      2 |           +2 |    1 |
+| Ulepszenie | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Kłucie |          4 |         +5 |      2 |           +2 |    1 |
+|          3 | Przygnębienie | Kłucie |          4 |         +6 |      2 |           +2 |    1 |
 
 *Od ulepszenia 1:* Moneta 1: Zużywa 5 [Żywe i Martwe Motyle]  
 Moneta 1: [Przy Trafieniu] Nakłada [Motyl] równe zużytym [Żywe i Martwe Motyle]  
@@ -1297,7 +1297,7 @@ Moneta 2: [Przy Trafieniu] Nakłada [Motyl] równe zużytym [Żywe i Martwe Moty
 Moneta 3: Zużywa wszystkie posiadane [Żywe i Martwe Motyle]  
 Moneta 3: [Przy Trafieniu] Nakłada [Motyl] równe zużytym [Żywe i Martwe Motyle]  
 Moneta 3: [Przy Trafieniu] Zadaje +2% obrażeń za każde 1 zużyte przez tę Umiejętność [Żywe i Martwe Motyle]  
-Moneta 4: [Przy Trafieniu] Zadaje obrażenia Posępnością równe "wszystkim" [Motyl] na celu  
+Moneta 4: [Przy Trafieniu] Zadaje obrażenia Przygnębieniem równe "wszystkim" [Motyl] na celu  
 - "Wszystkie" = suma Żywych i Zmarłych Motyli na celu
 
 *Od ulepszenia 4:* Moc Bazowa +1 za każdą wartość 5 [Żywe i Martwe Motyle] (maks. 4)  
@@ -1311,15 +1311,15 @@ Moneta 2: [Przy Trafieniu] Nakłada [Motyl] równe zużytym [Żywe i Martwe Moty
 Moneta 3: Zużywa wszystkie posiadane [Żywe i Martwe Motyle]  
 Moneta 3: [Przy Trafieniu] Nakłada [Motyl] równe zużytym [Żywe i Martwe Motyle]  
 Moneta 3: [Przy Trafieniu] Zadaje +4% obrażeń za każde 1 zużyte przez tę Umiejętność [Żywe i Martwe Motyle]  
-Moneta 4: [Przy Trafieniu] Zadaje obrażenia Posępnością równe "wszystkim" [Motyl] na celu  
+Moneta 4: [Przy Trafieniu] Zadaje obrażenia Przygnębieniem równe "wszystkim" [Motyl] na celu  
 - "Wszystkie" = suma Żywych i Zmarłych Motyli na celu
 
 #### Obrona: ZTrumnyWzleciMotyl
 
-| Ulepszenie | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Neutral   | obrona: blok |         10 |         +4 |      1 |           +1 |    1 |
-|          4 | Posępność | obrona: blok |         10 |         +4 |      1 |           +1 |    1 |
+| Ulepszenie | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Neutral       | obrona: blok |         10 |         +4 |      1 |           +1 |    1 |
+|          4 | Przygnębienie | obrona: blok |         10 |         +4 |      1 |           +1 |    1 |
 
 *Od ulepszenia 1:* [Początek Walki] [Przeładowanie] (raz na turę)
 
@@ -1372,7 +1372,7 @@ Wykonując [Przeładowanie] lub zyskując [Żywe i Martwe Motyle], otrzymuje Ży
 
 #### Pasywka bojowa: Strzelaj.StrzelaćBędę.
 
-*od ulepszenia 2; rezonans 3× Posępność*
+*od ulepszenia 2; rezonans 3× Przygnębienie*
 
 Gdy ta jednostka zyska [Żywe i Martwe Motyle], zyskuje 2 [Pośpiech] w następnej turze (raz na turę)
 
@@ -1403,7 +1403,7 @@ Wykonując [Przeładowanie] lub zyskując [Żywe i Martwe Motyle], otrzymuje Ży
 
 #### Pasywka bojowa: Strzelaj.StrzelaćBędę.
 
-*od ulepszenia 4; rezonans 3× Posępność*
+*od ulepszenia 4; rezonans 3× Przygnębienie*
 
 Na koniec ataku, jeżeli Umiejętność tej jednostki zabiła cel, wykonuje [Przeładowanie]  
 Gdy ta jednostka zyska [Żywe i Martwe Motyle], zyskuje 2 [Pośpiech] w następnej turze (raz na turę)
@@ -1416,7 +1416,7 @@ Gdy ta jednostka zyska [Żywe i Martwe Motyle], zyskuje 2 [Pośpiech] w następn
 
 #### Pasywka wsparcia: Ręka Zbawienia
 
-*od ulepszenia 3; posiadane 6× Posępność*
+*od ulepszenia 3; posiadane 6× Przygnębienie*
 
 Gdy sojusznik trafi Umiejętnością, zużywa 2 [Zatonięcie] celu, by nałożyć na niego 1 [Motyl] (3 razy na turę)
 
@@ -1459,7 +1459,7 @@ Gdy sojusznik trafi Umiejętnością, zużywa 2 [Zatonięcie] celu, by nałoży�
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                          |
 | Poziom obrony             | poziom +0                                                      |
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
-| Progi Oszołomienia (HP)   | 50%                                                            |
+| Progi Przełamania (HP)    | 50%                                                            |
 | Grzech wyróżniony         | Obżar.                                                         |
 | Przynależność             | Limbus_Company, Limbus_Company_Lce                             |
 | Słowa kluczowe            | Rozdarcie                                                      |
@@ -1497,12 +1497,12 @@ Moneta 1: [Przy Trafieniu] Nakłada 1 [Rozdarcie]
 Moneta 2: [Moneta Niezniszczalna]  
 Moneta 2: [Przy Trafieniu] Nakłada 1 [Rozdarcie]
 
-#### Umiejętność 2 (×2): w porównaniu z ekwipunkiem E.G.O z czasów L Corp., zależnie od stopnia dostrojenia do Abnormalności,
+#### Umiejętność 2 (×2): w porównaniu z ekwipunkiem E.G.O z czasów L Corp., zależnie od stopnia dostrojenia do Anomalii,
 
-| Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Kłucie |          6 |         +6 |      1 |           +1 |    1 |
-|          3 | Zawiść | Kłucie |          8 |         +6 |      1 |           +1 |    1 |
+| Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Kłucie |          6 |         +6 |      1 |           +1 |    1 |
+|          3 | Zazdrość | Kłucie |          8 |         +6 |      1 |           +1 |    1 |
 
 *Od ulepszenia 1:* [Przy Użyciu] Zyskuje +2 [Wartość Prowokacji] w następnej turze  
 [Przy Użyciu] Jeżeli cel ma 15+ [Rozdarcie] i 3+ Licznika [Rozdarcie], ta Umiejętność nie nakłada Licznika [Rozdarcie] swoimi efektami  
@@ -1567,14 +1567,14 @@ Moneta 1: [Przy Trafieniu] Nakłada +2 Licznika [Rozdarcie]
 [Przy Użyciu] Jeżeli cel ma 15+ Mocy [Rozdarcie] i 3+ Licznika [Rozdarcie], ta Umiejętność nie nakłada Licznika [Rozdarcie] swoimi efektami; zamiast tego zyskuje Moc Bazową +3  
 Moneta 1: [Przy Trafieniu] Nakłada +2 Licznika [Rozdarcie]
 
-#### Pasywka bojowa: Zewnętrzna postać również może być wyekstrahowana bliżej Abnormalności niż w przypadku dawnego E.G.O L Corp.
+#### Pasywka bojowa: Zewnętrzna postać również może być wyekstrahowana bliżej Anomalii niż w przypadku dawnego E.G.O L Corp.
 
 *od ulepszenia 2; posiadane 3× Obżar.*
 
 Po śmierci nakłada 4 [Rozdarcie] i +2 Licznika [Rozdarcie] na cel, który zaatakował tę jednostkę ostatni; następnie zyskuje po 2 zasobów E.G.O dla 4 Afinności o najmniejszym posiadaniu  
 - Jeżeli nikt nie zaatakował tej jednostki lub zabił ją sojusznik, nakłada 4 [Rozdarcie] i +2 Licznika [Rozdarcie] na wroga z najmniejszym Licznikiem [Rozdarcie]
 
-#### Pasywka bojowa: Zewnętrzna postać również może być wyekstrahowana bliżej Abnormalności niż w przypadku dawnego E.G.O L Corp.
+#### Pasywka bojowa: Zewnętrzna postać również może być wyekstrahowana bliżej Anomalii niż w przypadku dawnego E.G.O L Corp.
 
 *od ulepszenia 4; posiadane 3× Obżar.*
 
@@ -1615,7 +1615,7 @@ Po śmierci 1 sojusznika z najniższym obecnym HP zyskuje po 2 zasobów E.G.O dl
 - **Zwycięstwo EX CLEAR:** Let the records state that this was a resounding success. Exceptional coordination with the equipment, and... Mm, this report must be completed elsewhere, for there isn't much room here to write the full chronicling of the events.
 - **Porażka:** Worry not. To researchers, failure is like a shadow—one may not exist without it. Thus, all manner of failures are acceptable as long as they are used as building blocks to forge a path to a singular success.
 
-### 000 Południowe Stowarzyszenie Liu Sekcja 3 — Yi Sang
+### 000 Południowa Sekcja 3 Stowarzyszenia Liu — Yi Sang
 
 > Dwunasta Tożsamość Yi Sanga
 
@@ -1627,7 +1627,7 @@ Po śmierci 1 sojusznika z najniższym obecnym HP zyskuje po 2 zasobów E.G.O dl
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                          |
 | Poziom obrony             | poziom +2                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                                |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                                |
 | Grzech wyróżniony         | Lenistwo                                                       |
 | Przynależność             | Liu                                                            |
 | Słowa kluczowe            | Podpalenie                                                     |
@@ -1682,9 +1682,9 @@ Moneta 3: [Przy Trafieniu] Jeżeli cel ma 6+ [Podpalenie], nakłada na cel +2 Li
 
 #### Umiejętność 3 (×1): Przepływ Miecza
 
-| Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          3 | Zawiść | Cięcie |          4 |         +3 |      4 |           +4 |    1 |
+| Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          3 | Zazdrość | Cięcie |          4 |         +3 |      4 |           +4 |    1 |
 
 *Od ulepszenia 3:* Jeżeli cel ma 6+ [Podpalenie], Moc Monet +1  
 Zadaje +10% obrażeń za każde 6 [Podpalenie] na celu (maks. 30%)  
@@ -1781,7 +1781,7 @@ Na koniec tury 1 sojusznik z najniższą Poczytalnością (poza tą jednostką o
 - **Zwycięstwo EX CLEAR:** I regret not, the choice of taking the forefront of the assault; I have burned hotter than I ever have. This blade-form feels more familiar in the hand as well.
 - **Porażka:** Ah... an overreliance on text over practice, is it? I must expand my trainings. Should such failures continue, I shan't be selected for dispatches to different regions, let alone claim promotion to Section 2...
 
-### 000 E.G.O Korp. N:: Mroczny Pocisk — Yi Sang
+### 000 N Corp. E.G.O:: Złowieszcza Kula — Yi Sang
 
 > Trzynasta Tożsamość Yi Sanga
 
@@ -1793,7 +1793,7 @@ Na koniec tury 1 sojusznik z najniższą Poczytalnością (poza tą jednostką o
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                          |
 | Poziom obrony             | poziom +2                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 70% / 30% / 15%                                                |
+| Progi Przełamania (HP)    | 70% / 30% / 15%                                                |
 | Grzech wyróżniony         | Gniew                                                          |
 | Przynależność             | N_Corp                                                         |
 | Słowa kluczowe            | Krwawienie, Oddech                                             |
@@ -1957,11 +1957,11 @@ Na koniec tury usuwa całe swoje [Naderwane Wspomnienie]; w następnej turze zys
 
 Na koniec tury usuwa całe swoje [Naderwane Wspomnienie]; w następnej turze zyskuje tyle [Naderwane Wspomnienie], ile usunięto
 
-#### Pasywka bojowa: Mroczny Pocisk
+#### Pasywka bojowa: Złowieszcza Kula
 
 *od ulepszenia 2; posiadane 6× Pycha*
 
-Jeżeli podczas walki ta jednostka zabiła atakiem sojusznika, zyskuje [Mroczny Pocisk] na następną turę (w tym Korozję E.G.O tej jednostki i ataki na sojuszników)  
+Jeżeli podczas walki ta jednostka zabiła atakiem sojusznika, zyskuje [Złowieszcza Kula] na następną turę (w tym Korozję E.G.O tej jednostki i ataki na sojuszników)  
 Gdy ta jednostka używa swojego E.G.O „Mroczny Pocisk” i zużywa [Naderwane Wspomnienie]: w następnej turze zyskuje [Naderwane Wspomnienie] równe ilości zużytej do końca ostatniej tury
 
 #### Pasywka wsparcia: Wskazanie Celu
@@ -1999,7 +1999,7 @@ Gdy sojusznik z najniższą Szybkością zaatakował sojusznika, na koniec ataku
 - **Zwycięstwo EX CLEAR:** This taste of salt—ah, blood of my departed comrade must have splattered there. Hmh... so, this is how it tastes.
 - **Porażka:** Tsk... we must make ourselves scarce with haste. Those who would assist in our extraction have arrived; now, with me!
 
-### 000 Adept Watahy Heishou - Gałąź Wu — Yi Sang
+### 000 Wataha Heishou - Przodownik Gałęzi Wu — Yi Sang
 
 > Czternasta Tożsamość Yi Sanga
 
@@ -2011,7 +2011,7 @@ Gdy sojusznik z najniższą Szybkością zaatakował sojusznika, na koniec ataku
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                          |
 | Poziom obrony             | poziom +5                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
-| Progi Oszołomienia (HP)   | 60% / 30%                                                      |
+| Progi Przełamania (HP)    | 60% / 30%                                                      |
 | Grzech wyróżniony         | Lenistwo                                                       |
 | Przynależność             | Family_Ga, Black_Beast_Horse, H_Corp                           |
 | Słowa kluczowe            | Rozdarcie, Wstrząs                                             |
@@ -2043,10 +2043,10 @@ Moneta 2: [Przy Trafieniu] Nakłada 2 [Wstrząs]
 
 #### Umiejętność 2 (×2): Cięcie Woldo [月刀擊]
 
-| Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Cięcie |          3 |         +5 |      2 |           +2 |    1 |
-|          3 | Zawiść | Cięcie |          4 |         +5 |      2 |           +2 |    1 |
+| Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Cięcie |          3 |         +5 |      2 |           +2 |    1 |
+|          3 | Zazdrość | Cięcie |          4 |         +5 |      2 |           +2 |    1 |
 
 *Od ulepszenia 1:* [Przy Użyciu] Moc Monet +1 za każde 5 sumy [Rozdarcie] i [Wstrząs] celu (maks. 2)  
 [Przy Użyciu] Zyskuje 1 [Pośpiech] w następnej turze (raz na turę)  
@@ -2288,7 +2288,7 @@ Nakłada następujący efekt na 1 sojusznika z najwyższym Maks. HP
 - **Zwycięstwo EX CLEAR:** One of many cycles is now broken. The Hongyuan you had dreamed of, young Miss... a land where its inhabitants may thrive without fear is a step nearer to fruition. So, upon the day of our reunion, do exercise generosity and hold a banquet for me. I gallop on endlessly through bloodsplattered fields for that singular goal.
 - **Porażka:** ... The efforts have failed to bear fruit. It will take far too many years to reach the young Miss's ideal. I shall hold until His Majesty makes the next move. There lies too much fear in my heart to gallop on alone.
 
-### 000 Dom Pajęczyn: Ojciec Wskazującego — Yi Sang
+### 000 Dom Pająków: Piastun ze Wskaziciela — Yi Sang
 
 > Piętnasta Tożsamość Yi Sanga
 
@@ -2300,7 +2300,7 @@ Nakłada następujący efekt na 1 sojusznika z najwyższym Maks. HP
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                          |
 | Poziom obrony             | poziom +2                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
-| Progi Oszołomienia (HP)   | 65%                                                            |
+| Progi Przełamania (HP)    | 65%                                                            |
 | Grzech wyróżniony         | Obżar.                                                         |
 | Przynależność             | Index_Finger, Spider_House                                     |
 | Słowa kluczowe            | Zatonięcie, Oddech                                             |
@@ -2377,10 +2377,10 @@ Moneta 3: [Trafienie bez Pęknięcia] Nakłada +1 Licznika [Zatonięcie]
 
 #### Umiejętność 3 (×1): „Podnieś Ostrze i Śmiej się, Płacz Wodospadem Jak Zapach Liści”
 
-| Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          3 | Posępność | Cięcie |          3 |         +3 |      4 |           +4 |    1 |
-|          4 | Posępność | Cięcie |          4 |         +3 |      4 |           +4 |    1 |
+| Ulepszenie | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          3 | Przygnębienie | Cięcie |          3 |         +3 |      4 |           +4 |    1 |
+|          4 | Przygnębienie | Cięcie |          4 |         +3 |      4 |           +4 |    1 |
 
 *Od ulepszenia 3:* Na początku tury przy 9 [Procuration [Hermes]] zamienia tę Umiejętność w „Furioso-Replica” (raz na turę)  
 - Priorytetowo zamienia Umiejętność z dolnego rzędu skrajnie lewego slotu  
@@ -2459,10 +2459,10 @@ Moneta 9: [Trafienie bez Pęknięcia] Nakłada +3 Licznika Zatonięcia
 
 #### Obrona: Z Nieprzewidywalnego Kaprysu
 
-| Ulepszenie | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Neutral   | obrona: unik |          4 |        +10 |      1 |           +2 |    1 |
-|          4 | Posępność | obrona: unik |          4 |        +10 |      1 |           +2 |    1 |
+| Ulepszenie | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Neutral       | obrona: unik |          4 |        +10 |      1 |           +2 |    1 |
+|          4 | Przygnębienie | obrona: unik |          4 |        +10 |      1 |           +2 |    1 |
 
 *Od ulepszenia 1:* [Początek Walki] Zyskuje +2 Licznika [Oddech] (raz na turę)  
 [Udany Unik] Zyskuje 1 [Oddech] (2 razy na turę)  
@@ -2488,7 +2488,7 @@ Na początku tury:
 - Nakłada [Cel Nakazu] na 1 losowego wroga (w walkach skupionych: na część)  
 - Nakłada [Znak Nakazu] na Umiejętności bazowego ataku na panelu tej jednostki (1 na slot, maks. 2 Umiejętności)  
 · Przy [Odblokowanie - II]+ efekt ten priorytetowo obejmuje Umiejętność 3 (priorytetowo ulepszoną Umiejętność)  
-- Wszystkie powyższe efekty oraz sprawdzanie wykonania [Nakaz] nie działają, gdy ta jednostka jest Oszołomiona, Unieruchomiona, w Panice lub w Korozji E.G.O
+- Wszystkie powyższe efekty oraz sprawdzanie wykonania [Nakaz] nie działają, gdy ta jednostka jest Przełamana, Unieruchomiona, w Panice lub w Korozji E.G.O
 
 #### Pasywka bojowa: Pełnomocnik Wyroczni / Odblokowanie
 
@@ -2507,14 +2507,14 @@ Jeżeli w tej turze nie wykonano [Nakaz], na koniec tury zyskuje 5 [Karma]
 Na koniec tury przy 3/6/9 [Łaska Nakazu] zyskuje [Odblokowanie - I]/[Odblokowanie - II]/[Odblokowanie - III]  
 Na początku tury przy [Odblokowanie - III] zyskuje [Serce (心) - Przeznaczenie]
 
-#### Pasywka bojowa: Ojciec Wskazującego
+#### Pasywka bojowa: Ojciec Wskaziciela
 
 *od ulepszenia 1*
 
 Przy pierwszym pojawieniu się na etapie zyskuje [Maska Kryjąca Ranę]  
-- Jeżeli podczas posiadania tego efektu jednostka zostanie Oszołomiona po raz pierwszy w tej walce, na koniec tury dochodzi do siebie z Oszołomienia (z wyłączeniem wymuszonego Ogłuszenia), a [Maska Kryjąca Ranę] zamienia się w [Kipiąca Rana]  
+- Jeżeli podczas posiadania tego efektu jednostka zostanie Przełamana po raz pierwszy w tej walce, na koniec tury dochodzi do siebie z Przełamania (z wyłączeniem wymuszonego Przełamania), a [Maska Kryjąca Ranę] zamienia się w [Kipiąca Rana]  
   
-Nakłada [Zaspokojony Głód Uznania] na Pełnomocnika Wskazującego - Rozkwitłe E.G.O::Pełnomocnictwo Don Quixote, gdy oba te elementy są na polu walki
+Nakłada [Zaspokojony Głód Uznania] na Pełnomocnika Wskaziciela - Rozkwitłe E.G.O::Pełnomocnictwo Don Quixote, gdy oba te elementy są na polu walki
 
 #### Pasywka bojowa: Terminal Wyroczni [Kaduceusz]
 
@@ -2542,7 +2542,7 @@ Na początku tury:
 - Nakłada [Cel Nakazu] na 1 losowego wroga (w walkach skupionych: na część)  
 - Nakłada [Znak Nakazu] na Umiejętności bazowego ataku na panelu tej jednostki (1 na slot, maks. 2 Umiejętności)  
 · Przy [Odblokowanie - II]+ efekt ten priorytetowo obejmuje Umiejętność 3 (priorytetowo ulepszoną Umiejętność)  
-- Wszystkie powyższe efekty oraz sprawdzanie wykonania [Nakaz] nie działają, gdy ta jednostka jest Oszołomiona, Unieruchomiona, w Panice lub w Korozji E.G.O
+- Wszystkie powyższe efekty oraz sprawdzanie wykonania [Nakaz] nie działają, gdy ta jednostka jest Przełamana, Unieruchomiona, w Panice lub w Korozji E.G.O
 
 #### Pasywka bojowa: Pełnomocnik Wyroczni / Odblokowanie
 
@@ -2561,14 +2561,14 @@ Jeżeli w tej turze nie wykonano [Nakaz], na koniec tury zyskuje 5 [Karma]
 Na koniec tury przy 3/6/9 [Łaska Nakazu] zyskuje [Odblokowanie - I]/[Odblokowanie - II]/[Odblokowanie - III]  
 Na początku tury przy [Odblokowanie - III] zyskuje [Serce (心) - Przeznaczenie]
 
-#### Pasywka bojowa: Ojciec Wskazującego
+#### Pasywka bojowa: Ojciec Wskaziciela
 
 *od ulepszenia 2*
 
 Przy pierwszym pojawieniu się na etapie zyskuje [Maska Kryjąca Ranę]  
-- Jeżeli podczas posiadania tego efektu jednostka zostanie Oszołomiona po raz pierwszy w tej walce, na koniec tury dochodzi do siebie z Oszołomienia (z wyłączeniem wymuszonego Ogłuszenia), a [Maska Kryjąca Ranę] zamienia się w [Kipiąca Rana]  
+- Jeżeli podczas posiadania tego efektu jednostka zostanie Przełamana po raz pierwszy w tej walce, na koniec tury dochodzi do siebie z Przełamania (z wyłączeniem wymuszonego Przełamania), a [Maska Kryjąca Ranę] zamienia się w [Kipiąca Rana]  
   
-Nakłada [Zaspokojony Głód Uznania] na Pełnomocnika Wskazującego - Rozkwitłe E.G.O::Pełnomocnictwo Don Quixote, gdy oba te elementy są na polu walki
+Nakłada [Zaspokojony Głód Uznania] na Pełnomocnika Wskaziciela - Rozkwitłe E.G.O::Pełnomocnictwo Don Quixote, gdy oba te elementy są na polu walki
 
 #### Pasywka bojowa: Terminal Wyroczni [Kaduceusz]
 
@@ -2589,7 +2589,7 @@ Zyskuje 1 [Procuration [Hermes]] przy użyciu Umiejętności z [Znak Nakazu]
 
 #### Pasywka bojowa: Naśladownictwo Życia
 
-*od ulepszenia 2; posiadane 1× Obżar., posiadane 1× Posępność, posiadane 1× Pycha*
+*od ulepszenia 2; posiadane 1× Obżar., posiadane 1× Przygnębienie, posiadane 1× Pycha*
 
 Zadaje +2% obrażeń Umiejętnościami oznaczonymi [Znak Nakazu] za każdy [Łaska Nakazu] na tej jednostce (maks. 16%)  
  - Przy 9 [Łaska Nakazu] zamiast tego zadaje +20% obrażeń Umiejętnościami bazowymi  
@@ -2606,7 +2606,7 @@ Na początku tury:
 - Nakłada [Cel Nakazu] na 1 losowego wroga (w walkach skupionych: na część)  
 - Nakłada [Znak Nakazu] na Umiejętności bazowego ataku na panelu tej jednostki (1 na slot, maks. 2 Umiejętności)  
 · Przy [Odblokowanie - II]+ efekt ten priorytetowo obejmuje Umiejętność 3 (priorytetowo ulepszoną Umiejętność)  
-- Wszystkie powyższe efekty oraz sprawdzanie wykonania [Nakaz] nie działają, gdy ta jednostka jest Oszołomiona, Unieruchomiona, w Panice lub w Korozji E.G.O
+- Wszystkie powyższe efekty oraz sprawdzanie wykonania [Nakaz] nie działają, gdy ta jednostka jest Przełamana, Unieruchomiona, w Panice lub w Korozji E.G.O
 
 #### Pasywka bojowa: Pełnomocnik Wyroczni / Odblokowanie
 
@@ -2625,14 +2625,14 @@ Jeżeli w tej turze nie wykonano [Nakaz], na koniec tury zyskuje 5 [Karma]
 Na koniec tury przy 3/6/9 [Łaska Nakazu] zyskuje [Odblokowanie - I]/[Odblokowanie - II]/[Odblokowanie - III]  
 Na początku tury przy [Odblokowanie - III] zyskuje [Serce (心) - Przeznaczenie]
 
-#### Pasywka bojowa: Ojciec Wskazującego
+#### Pasywka bojowa: Ojciec Wskaziciela
 
 *od ulepszenia 3*
 
 Przy pierwszym pojawieniu się na etapie zyskuje [Maska Kryjąca Ranę]  
-- Jeżeli podczas posiadania tego efektu jednostka zostanie Oszołomiona po raz pierwszy w tej walce, na koniec tury dochodzi do siebie z Oszołomienia (z wyłączeniem wymuszonego Ogłuszenia), a [Maska Kryjąca Ranę] zamienia się w [Kipiąca Rana]  
+- Jeżeli podczas posiadania tego efektu jednostka zostanie Przełamana po raz pierwszy w tej walce, na koniec tury dochodzi do siebie z Przełamania (z wyłączeniem wymuszonego Przełamania), a [Maska Kryjąca Ranę] zamienia się w [Kipiąca Rana]  
   
-Nakłada [Zaspokojony Głód Uznania] na Pełnomocnika Wskazującego - Rozkwitłe E.G.O::Pełnomocnictwo Don Quixote, gdy oba te elementy są na polu walki
+Nakłada [Zaspokojony Głód Uznania] na Pełnomocnika Wskaziciela - Rozkwitłe E.G.O::Pełnomocnictwo Don Quixote, gdy oba te elementy są na polu walki
 
 #### Pasywka bojowa: Terminal Wyroczni [Kaduceusz]
 
@@ -2658,7 +2658,7 @@ Na początku tury, jeżeli jednostka posiada [Kipiąca Rana], a „Furioso-Repli
 
 #### Pasywka bojowa: Naśladownictwo Życia
 
-*od ulepszenia 3; posiadane 1× Obżar., posiadane 1× Posępność, posiadane 1× Pycha*
+*od ulepszenia 3; posiadane 1× Obżar., posiadane 1× Przygnębienie, posiadane 1× Pycha*
 
 Zadaje +2% obrażeń Umiejętnościami oznaczonymi [Znak Nakazu] za każdy [Łaska Nakazu] na tej jednostce (maks. 16%)  
  - Przy 9 [Łaska Nakazu] zamiast tego zadaje +20% obrażeń Umiejętnościami bazowymi  
@@ -2671,10 +2671,10 @@ Jeżeli na koniec tury [Procuration [Hermes]] osiągnęło 9 stosów w tej turze
 
 #### Pasywka wsparcia: Łaska Boga
 
-*od ulepszenia 3; posiadane 1× Obżar., posiadane 1× Posępność, posiadane 1× Pycha*
+*od ulepszenia 3; posiadane 1× Obżar., posiadane 1× Przygnębienie, posiadane 1× Pycha*
 
 Umiejętności bazowe Cięcia, Kłucia i Obuchu użyte po raz pierwszy w tej turze przez dowolnego sojusznika zadają po +5% obrażeń (raz na typ wśród wszystkich sojuszników)  
-- Tożsamości frakcji Wskazującego zadają zamiast tego +10% obrażeń  
+- Tożsamości frakcji Wskaziciela zadają zamiast tego +10% obrażeń  
 - Efekt jest rozliczany przed rozpoczęciem ataku
 
 #### Kwestie
@@ -2704,7 +2704,7 @@ Umiejętności bazowe Cięcia, Kłucia i Obuchu użyte po raz pierwszy w tej tur
 - **Zwycięstwo EX CLEAR:** Immaculate in its completion, so it would seem. However... **beep** that which I await yet remains suspended, lingering beyond any promise of arrival. Does this inertia then bid me to persist as "nothing" still?
 - **Porażka:** There come moments wherein I find myself longing to be tagged unfrozen; alas, my darling daughter appears to have mislaid the memory to do so. **beep** Hah... how draining this is. Yet I persist, for the device is yet to quiet, and respite from the engenderment of this spiraling motion is a luxury well without my reach.
 
-### 000 LCE E.G.O:: Rozpruwacz Wymiarów — Yi Sang
+### 000 LCE E.G.O:: Rozdzieracz Wymiarów — Yi Sang
 
 > Szesnasta Tożsamość Yi Sanga
 
@@ -2716,7 +2716,7 @@ Umiejętności bazowe Cięcia, Kłucia i Obuchu użyte po raz pierwszy w tej tur
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                          |
 | Poziom obrony             | poziom −2                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Pycha                                                          |
 | Przynależność             | Limbus_Company, Limbus_Company_Lce                             |
 | Słowa kluczowe            | Ładowanie, Rozdarcie                                           |
@@ -2779,10 +2779,10 @@ Moneta 2: [Przy Trafieniu] Zadaje obrażenia Cięciem równe (Moc [Ładowanie] n
 
 #### Umiejętność 3 (×1): Rozcięcie Przestrzeni
 
-| Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          3 | Zawiść | Cięcie |          4 |         +4 |      3 |           +4 |    1 |
-|          4 | Zawiść | Cięcie |          5 |         +4 |      3 |           +4 |    1 |
+| Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          3 | Zazdrość | Cięcie |          4 |         +4 |      3 |           +4 |    1 |
+|          4 | Zazdrość | Cięcie |          5 |         +4 |      3 |           +4 |    1 |
 
 *Od ulepszenia 3:* [Przed Użyciem] Przy 15+ Licznika [Ładowanie] aktywuje „Czterowymiarowe Złamanie Szeregów Czasu”  
 [Przy Użyciu] Przy 7~14 Licznika [Ładowanie]:  
@@ -2813,9 +2813,9 @@ Moneta 3: [Przy Trafieniu] Zadaje obrażenia Cięciem równe (Moc [Ładowanie] n
 
 #### Umiejętność 4 (×0): Czterowymiarowe Złamanie Szeregów Czasu
 
-| Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          3 | Zawiść | Cięcie |          5 |         +3 |      4 |           +5 |    4 |
+| Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          3 | Zazdrość | Cięcie |          5 |         +3 |      4 |           +5 |    4 |
 
 [Ostrzał Bez Celowania]  
 [Przy Użyciu] Moc Końcowa +1 za każde 6 sumy [Rozdarcie] i [Szczelina Wymiarowa] głównego celu (maks. 3)  
@@ -2838,10 +2838,10 @@ Moneta 4: [Przy Trafieniu] Przy 5+ Mocy [Ładowanie] ponownie używa tej monety 
 
 #### Obrona: Unik
 
-| Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Neutral | obrona: unik |          4 |        +10 |      1 |           +2 |    1 |
-|          4 | Zawiść  | obrona: unik |          4 |        +10 |      1 |           +2 |    1 |
+| Ulepszenie | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Neutral  | obrona: unik |          4 |        +10 |      1 |           +2 |    1 |
+|          4 | Zazdrość | obrona: unik |          4 |        +10 |      1 |           +2 |    1 |
 
 *Od ulepszenia 1:* [Początek Walki] Zyskuje 1 [Dryf Wymiarowy] i 1 [Czterobarwne Wymiary] (raz na turę)  
  - Przy 3+ Mocy [Ładowanie] zyskuje dodatkowy 1 stos powyższych efektów  
@@ -2880,7 +2880,7 @@ Gdy Umiejętność innego sojusznika trafi wroga: na koniec ataku zużywa 1 [Dry
 
 #### Pasywka bojowa: PrędkośćIWspółrzędneIPrędkość
 
-*od ulepszenia 2; posiadane 4× Zawiść*
+*od ulepszenia 2; posiadane 4× Zazdrość*
 
 Jeżeli Szybkość tej jednostki jest większa niż celu, zadaje +(różnica Szybkości × Moc [Ładowanie] tej jednostki)% obrażeń (maks. 20%)  
   
@@ -2888,7 +2888,7 @@ Na koniec tury zyskuje (Moc [Ładowanie] tej jednostki / 2) [Pośpiech] w nastę
 
 #### Pasywka wsparcia: NiechCzłowiekUciekaSzybciejNiżŚwiatło
 
-*od ulepszenia 3; posiadane 3× Zawiść*
+*od ulepszenia 3; posiadane 3× Zazdrość*
 
 Gdy 1 sojusznik z najwyższą Szybkością użyje Umiejętności zyskującej lub zużywającej Licznik [Ładowanie], zyskuje 1 [Pośpiech] w następnej turze (raz na turę)
 
@@ -2931,7 +2931,7 @@ Gdy 1 sojusznik z najwyższą Szybkością użyje Umiejętności zyskującej lub
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 3–7 / 3–7                                          |
 | Poziom obrony             | poziom +2                                                      |
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
-| Progi Oszołomienia (HP)   | 60% / 30%                                                      |
+| Progi Przełamania (HP)    | 60% / 30%                                                      |
 | Grzech wyróżniony         | Obżar.                                                         |
 | Przynależność             | Le_Noir, Sisyphe                                               |
 | Słowa kluczowe            | Ładowanie, Wstrząs                                             |
@@ -2964,10 +2964,10 @@ Moneta 2: [Przy Trafieniu] Nakłada 3 [Wstrząs]
 
 #### Umiejętność 2 (×2): Splitting
 
-| Ulepszenie | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Obuch |          3 |         +4 |      3 |           +3 |    1 |
-|          3 | Posępność | Obuch |          4 |         +4 |      3 |           +3 |    1 |
+| Ulepszenie | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Obuch |          3 |         +4 |      3 |           +3 |    1 |
+|          3 | Przygnębienie | Obuch |          4 |         +4 |      3 |           +3 |    1 |
 
 *Od ulepszenia 1:* [Przy Użyciu] Zużywa 3 Licznika [Zachowanie], by zyskać Moc Końcową +1  
 Moneta 1: [Przy Trafieniu] Zyskuje +8 Licznika [Zachowanie]  
@@ -3103,7 +3103,7 @@ Zawsze aktywne: Rozpoczyna spotkania z 6 [Pocisk - Więzień]
 Na koniec tury przy mniej niż 6 [Pocisk - Więzień] wykonuje [Uzupełnienie Personelu]  
   
 Na początku monety zużywającej [Pocisk - Więzień], jeżeli brakuje [Pocisk - Więzień], otrzymuje (brakująca wartość × 3)% obrażeń HP (wliczając obrażenia Tarczy) i zyskuje brakującą ilość [Pocisk - Więzień]  
-- Ten efekt nie powoduje Oszołomienia ani nie obniża HP poniżej 1  
+- Ten efekt nie powoduje Przełamania ani nie obniża HP poniżej 1  
   
 Zyskuje 1 Mocy [Zachowanie] za każde skumulowane zużycie 10 Licznika [Zachowanie] w tym spotkaniu
 
@@ -3116,7 +3116,7 @@ Zawsze aktywne: Rozpoczyna spotkania z 6 [Pocisk - Więzień]
 Na koniec tury przy mniej niż 6 [Pocisk - Więzień] wykonuje [Uzupełnienie Personelu]  
   
 Na początku monety zużywającej [Pocisk - Więzień], jeżeli brakuje [Pocisk - Więzień], otrzymuje (brakująca wartość × 3)% obrażeń HP (wliczając obrażenia Tarczy) i zyskuje brakującą ilość [Pocisk - Więzień]  
-- Ten efekt nie powoduje Oszołomienia ani nie obniża HP poniżej 1  
+- Ten efekt nie powoduje Przełamania ani nie obniża HP poniżej 1  
   
 Zyskuje 1 Mocy [Zachowanie] za każde skumulowane zużycie 10 Licznika [Zachowanie] w tym spotkaniu
 
@@ -3138,7 +3138,7 @@ Zawsze aktywne: Rozpoczyna spotkania z 6 [Pocisk - Więzień]
 Na koniec tury przy mniej niż 6 [Pocisk - Więzień] wykonuje [Uzupełnienie Personelu]  
   
 Na początku monety zużywającej [Pocisk - Więzień], jeżeli brakuje [Pocisk - Więzień], otrzymuje (brakująca wartość × 3)% obrażeń HP (wliczając obrażenia Tarczy) i zyskuje brakującą ilość [Pocisk - Więzień]  
-- Ten efekt nie powoduje Oszołomienia ani nie obniża HP poniżej 1  
+- Ten efekt nie powoduje Przełamania ani nie obniża HP poniżej 1  
   
 Zyskuje 1 Mocy [Zachowanie] za każde skumulowane zużycie 10 Licznika [Zachowanie] w tym spotkaniu
 
@@ -3177,7 +3177,7 @@ Zawsze aktywne: Rozpoczyna spotkania z 6 [Pocisk - Więzień]
 Na koniec tury przy mniej niż 6 [Pocisk - Więzień] wykonuje [Uzupełnienie Personelu]  
   
 Na początku monety zużywającej [Pocisk - Więzień], jeżeli brakuje [Pocisk - Więzień], otrzymuje (brakująca wartość × 3)% obrażeń HP (wliczając obrażenia Tarczy) i zyskuje brakującą ilość [Pocisk - Więzień]  
-- Ten efekt nie powoduje Oszołomienia ani nie obniża HP poniżej 1  
+- Ten efekt nie powoduje Przełamania ani nie obniża HP poniżej 1  
   
 Zyskuje 1 Mocy [Zachowanie] za każde skumulowane zużycie 10 Licznika [Zachowanie] w tym spotkaniu
 
@@ -3209,9 +3209,9 @@ Za każdy [Pocisk - Więzień] zdobyty przez [Uzupełnienie Personelu] odzyskuje
 
 #### Pasywka wsparcia: Różnica Między Zasadą a Prawem
 
-*od ulepszenia 3; rezonans 3× Zawiść*
+*od ulepszenia 3; rezonans 3× Zazdrość*
 
-Na koniec walki 1 sojusznik [Osobowość Ładowania] z najmniejszym Licznikiem [Ładowanie] zyskuje +1 Licznika [Ładowanie] (jeżeli Tożsamość sojusznika należy do Sisyphe, zamiast tego zyskuje +2 Licznika [Ładowanie])  
+Na koniec walki 1 sojusznik [Tożsamość Ładowania] z najmniejszym Licznikiem [Ładowanie] zyskuje +1 Licznika [Ładowanie] (jeżeli Tożsamość sojusznika należy do Sisyphe, zamiast tego zyskuje +2 Licznika [Ładowanie])  
 - Nie wchodzi w interakcje z unikalnym [Ładowanie] o stałej Mocy
 
 #### Kwestie

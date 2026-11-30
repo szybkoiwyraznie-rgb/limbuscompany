@@ -12,25 +12,25 @@
 
 ## Katalog E.G.O
 
-| Karta                          | Podtytuł                         |
-| ------------------------------ | -------------------------------- |
-| Gałąź Wiedzy                   | Podstawowy Sprzęt E.G.O Sinclair |
-| Nadchodzący Dzień              | Wyłączny Sprzęt E.G.O Sinclair   |
-| Dożywotni Gulasz               | Wyłączny Sprzęt E.G.O Sinclair   |
-| Lampa                          | Wyłączny Sprzęt E.G.O Sinclair   |
-| 9:2                            | Wyłączny Sprzęt E.G.O Sinclair   |
-| Niskie Ualenie                 | Wyłączny Sprzęt E.G.O Sinclair   |
-| Gwóźdź Klątwy                  | Wyłączny Sprzęt E.G.O Sinclair   |
-| Łzy Splamionej Krwi [汚血泣淚] | Wyłączny Sprzęt E.G.O Sinclair   |
-| Harmonia                       | Wyłączny Sprzęt E.G.O Sinclair   |
+| Karta                 | Podtytuł                         |
+| --------------------- | -------------------------------- |
+| Gałąź Drzewa Poznania | Podstawowy Sprzęt E.G.O Sinclair |
+| Nadchodzący Dzień     | Wyłączny Sprzęt E.G.O Sinclair   |
+| Dożywotni Gulasz      | Wyłączny Sprzęt E.G.O Sinclair   |
+| Latarnia              | Wyłączny Sprzęt E.G.O Sinclair   |
+| 9:2                   | Wyłączny Sprzęt E.G.O Sinclair   |
+| Głuche Zawodzenie     | Wyłączny Sprzęt E.G.O Sinclair   |
+| Gwóźdź Klątwy         | Wyłączny Sprzęt E.G.O Sinclair   |
+| Łzy Skażonej Krwi     | Wyłączny Sprzęt E.G.O Sinclair   |
+| Harmonia              | Wyłączny Sprzęt E.G.O Sinclair   |
 
 ## Karty
 
-### Gałąź Wiedzy
+### Gałąź Drzewa Poznania
 
 *Podstawowy Sprzęt E.G.O Sinclair*
 
-#### Przebudzenie: Gałąź Wiedzy
+#### Przebudzenie: Gałąź Drzewa Poznania
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -176,11 +176,11 @@ Moneta 1: [Przy Trafieniu] [Podpalenie] 2 Podpalenia
 Moneta 1: [Przy Trafieniu] nakłada +2 Licznika [Podpalenie]  
 Moneta 1: [Trafienie bez Pęknięcia] jeżeli zużyto zasób E.G.O przez efekt tej Umiejętności, zadaje obrażenia Żądzy równe 50% końcowych obrażeń tej Monety
 
-### Lampa
+### Latarnia
 
 *Wyłączny Sprzęt E.G.O Sinclair*
 
-#### Przebudzenie: Lampa
+#### Przebudzenie: Latarnia
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -197,7 +197,7 @@ Moneta 1: [Przy Trafieniu] leczy 2 sojuszników z najniższym aktualnym procente
 Moneta 1: [Przy Trafieniu] Nakłada 3 Rozdarcia  
 Moneta 1: [Przy Trafieniu] leczy 2 sojuszników z najniższym aktualnym procentem HP o 15% Maks. HP.
 
-#### Erozja: Lampa
+#### Erozja: Latarnia
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -271,37 +271,37 @@ Moneta 1: [Przy Trafieniu] jeżeli cel nie ma [Podpalenie], nakłada 6 Podpaleni
 Moneta 1: [Przy Trafieniu] nakłada 4 Podpalenia  
 Moneta 1: [Trafienie Rewersem] jeżeli cel ma 10+ [Podpalenie], następnej tury nakłada 2 Kruchości Żądzy
 
-### Niskie Ualenie
+### Głuche Zawodzenie
 
 *Wyłączny Sprzęt E.G.O Sinclair*
 
-#### Przebudzenie: Niskie Ualenie
+#### Przebudzenie: Głuche Zawodzenie
 
-| Ulepszenie | Grzech    | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Hit |         16 |         +8 |      1 |           −2 |    1 |
+| Ulepszenie | Grzech        | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Hit |         16 |         +8 |      1 |           −2 |    1 |
 
 *Od ulepszenia 1:* [Przed Atakiem] przy najwyższym Rezonansie 4+ Waga Ataku +1  
 Moneta 1: [Koniec Ataku] nakłada Tarczę równą 10% Maks. HP tej jednostki na siebie i 1 sojusznika z najniższym aktualnym HP oraz nakłada 2 [Pękająca Bańka]  
 Moneta 1: - przy najwyższym Rezonansie 4+ nakłada na 1 dodatkowego sojusznika  
 Moneta 1: - jeżeli wskazana jednostka ma już [Pękająca Bańka], zmienia wartość [Pękająca Bańka] na 2  
-Moneta 1: - przy 4+ (najwyższym Rezonansie Absolutnym Posępności) powyższe efekty tej Umiejętności zmieniają się odpowiednio na „nakłada 3 [Pękająca Bańka]" i „zmienia wartość [Pękająca Bańka] na 3"
+Moneta 1: - przy 4+ (najwyższym Rezonansie Absolutnym Przygnębienia) powyższe efekty tej Umiejętności zmieniają się odpowiednio na „nakłada 3 [Pękająca Bańka]" i „zmienia wartość [Pękająca Bańka] na 3"
 
 *Od ulepszenia 3:* [Przed Atakiem] zyskuje (najwyższy Rezonans - 2) Wagi Ataku (maks. 2)  
 Moneta 1: [Koniec Ataku] nakłada Tarczę równą 14% Maks. HP tej jednostki na siebie i 1+(najwyższy Rezonans - 2) sojuszników z najniższym aktualnym HP oraz nakłada 2 [Pękająca Bańka] (maks. liczba innych sojuszników zyskujących [Pękająca Bańka]: 3)  
 Moneta 1: - jeżeli wskazana jednostka ma już [Pękająca Bańka], zmienia wartość [Pękająca Bańka] na 2  
-Moneta 1: - przy 4+ (najwyższym Rezonansie Absolutnym Posępności) powyższe efekty tej Umiejętności zmieniają się odpowiednio na „nakłada 3 [Pękająca Bańka]" i „zmienia wartość [Pękająca Bańka] na 3"
+Moneta 1: - przy 4+ (najwyższym Rezonansie Absolutnym Przygnębienia) powyższe efekty tej Umiejętności zmieniają się odpowiednio na „nakłada 3 [Pękająca Bańka]" i „zmienia wartość [Pękająca Bańka] na 3"
 
 *Od ulepszenia 4:* [Przed Atakiem] zyskuje (najwyższy Rezonans - 2) Wagi Ataku (maks. 2)  
 Moneta 1: [Koniec Ataku] nakłada Tarczę równą 20% Maks. HP tej jednostki na siebie i 1+(najwyższy Rezonans - 2) sojuszników z najniższym aktualnym HP oraz nakłada 2 [Pękająca Bańka] (maks. liczba innych sojuszników zyskujących [Pękająca Bańka]: 3)  
 Moneta 1: - jeżeli wskazana jednostka ma już [Pękająca Bańka], zmienia wartość [Pękająca Bańka] na 2  
-Moneta 1: - przy 4+ (najwyższym Rezonansie Absolutnym Posępności) powyższe efekty tej Umiejętności zmieniają się odpowiednio na „nakłada 3 [Pękająca Bańka]" i „zmienia wartość [Pękająca Bańka] na 3"
+Moneta 1: - przy 4+ (najwyższym Rezonansie Absolutnym Przygnębienia) powyższe efekty tej Umiejętności zmieniają się odpowiednio na „nakłada 3 [Pękająca Bańka]" i „zmienia wartość [Pękająca Bańka] na 3"
 
-#### Erozja: Niskie Ualenie
+#### Erozja: Głuche Zawodzenie
 
-| Ulepszenie | Grzech    | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Hit |         24 |         −8 |      1 |           +0 |    1 |
+| Ulepszenie | Grzech        | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Hit |         24 |         −8 |      1 |           +0 |    1 |
 
 *Od ulepszenia 1:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
@@ -310,7 +310,7 @@ Atakuje losowy cel
 Moneta 1: [Przy Trafieniu] nakłada 2 [Zatonięcie]  
 Moneta 1: [Koniec Ataku] nakłada na siebie Tarczę równą (15 + najwyższy Rezonans x 2.5)% Maks. HP tej jednostki i zyskuje 2 [Pękająca Bańka]. (maks. 25%)  
 Moneta 1: - jeżeli ta jednostka ma już [Pękająca Bańka], zmienia wartość [Pękająca Bańka] na 2  
-Moneta 1: - przy 4+ (najwyższym Rezonansie Absolutnym Posępności) powyższe efekty tej Umiejętności zmieniają się odpowiednio na „zyskuje 3 [Pękająca Bańka]" i „zmienia wartość [Pękająca Bańka] na 3"
+Moneta 1: - przy 4+ (najwyższym Rezonansie Absolutnym Przygnębienia) powyższe efekty tej Umiejętności zmieniają się odpowiednio na „zyskuje 3 [Pękająca Bańka]" i „zmienia wartość [Pękająca Bańka] na 3"
 
 *Od ulepszenia 3:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
@@ -319,7 +319,7 @@ Atakuje losowy cel
 Moneta 1: [Przy Trafieniu] nakłada 2 [Zatonięcie]  
 Moneta 1: [Koniec Ataku] nakłada na siebie Tarczę równą (18 + najwyższy Rezonans x 3)% Maks. HP tej jednostki i zyskuje 2 [Pękająca Bańka]. (maks. 30%)  
 Moneta 1: - jeżeli ta jednostka ma już [Pękająca Bańka], zmienia wartość [Pękająca Bańka] na 2  
-Moneta 1: - przy 4+ (najwyższym Rezonansie Absolutnym Posępności) powyższe efekty tej Umiejętności zmieniają się odpowiednio na „nakłada 3 [Pękająca Bańka]" i „zmienia wartość [Pękająca Bańka] na 3"
+Moneta 1: - przy 4+ (najwyższym Rezonansie Absolutnym Przygnębienia) powyższe efekty tej Umiejętności zmieniają się odpowiednio na „nakłada 3 [Pękająca Bańka]" i „zmienia wartość [Pękająca Bańka] na 3"
 
 *Od ulepszenia 4:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
@@ -328,8 +328,8 @@ Atakuje losowy cel
 Moneta 1: [Przy Trafieniu] nakłada 2 [Zatonięcie] i 3 Licznika [Zatonięcie]  
 Moneta 1: [Koniec Ataku] nakłada na siebie Tarczę równą (20 + najwyższy Rezonans x 5)% Maks. HP tej jednostki i zyskuje 2 [Pękająca Bańka]. (maks. 40%)  
 Moneta 1: - jeżeli ta jednostka ma już [Pękająca Bańka], zmienia wartość [Pękająca Bańka] na 2  
-Moneta 1: - przy 4+ (najwyższym Rezonansie Absolutnym Posępności) powyższe efekty tej Umiejętności zmieniają się odpowiednio na „nakłada 3 [Pękająca Bańka]" i „zmienia wartość [Pękająca Bańka] na 3"  
-Moneta 1: - przy Rezonansie Posępności 4+ dodatkowo nakłada na siebie Tarczę równą 10% Maks. HP tej jednostki
+Moneta 1: - przy 4+ (najwyższym Rezonansie Absolutnym Przygnębienia) powyższe efekty tej Umiejętności zmieniają się odpowiednio na „nakłada 3 [Pękająca Bańka]" i „zmienia wartość [Pękająca Bańka] na 3"  
+Moneta 1: - przy Rezonansie Przygnębienia 4+ dodatkowo nakłada na siebie Tarczę równą 10% Maks. HP tej jednostki
 
 ### Gwóźdź Klątwy
 
@@ -337,10 +337,10 @@ Moneta 1: - przy Rezonansie Posępności 4+ dodatkowo nakłada na siebie Tarczę
 
 #### Przebudzenie: Gwóźdź Klątwy
 
-| Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Penetrate |          7 |         +6 |      2 |           +0 |    1 |
-|          4 | Zawiść | Penetrate |          9 |         +6 |      2 |           +0 |    1 |
+| Ulepszenie | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Penetrate |          7 |         +6 |      2 |           +0 |    1 |
+|          4 | Zazdrość | Penetrate |          9 |         +6 |      2 |           +0 |    1 |
 
 *Od ulepszenia 1:* [Koniec Ataku] jeżeli cel ma [Klątwa], natychmiast uruchamia jego efekt 2 razy i zmniejsza [Klątwa] o 2  
 Moneta 1: [Trafienie Awersem] Nakłada 2 [Krwawienie]  
@@ -367,10 +367,10 @@ Moneta 2: [Trafienie Awersem] następnej tury nakłada 2 [Spętanie] (1 raz na t
 
 #### Erozja: Gwóźdź Klątwy
 
-| Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Penetrate |         22 |         −6 |      2 |           +2 |    3 |
-|          4 | Zawiść | Penetrate |         25 |         −6 |      2 |           +2 |    3 |
+| Ulepszenie | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Penetrate |         22 |         −6 |      2 |           +2 |    3 |
+|          4 | Zazdrość | Penetrate |         25 |         −6 |      2 |           +2 |    3 |
 
 *Od ulepszenia 1:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
@@ -397,11 +397,11 @@ Moneta 2: [Przy Trafieniu] przy Rezonansie Zazdrości 4+ (wliczając tę Umieję
 Moneta 2: [Trafienie Rewersem] następnej tury nakłada 2 [Spętanie] (1 raz na turę)  
 Moneta 2: [Trafienie Rewersem] następnej tury nakłada 2 [Spadek Poziomu Obrony] (1 raz na turę)
 
-### Łzy Splamionej Krwi [汚血泣淚]
+### Łzy Skażonej Krwi
 
 *Wyłączny Sprzęt E.G.O Sinclair*
 
-#### Przebudzenie: Łzy Splamionej Krwi
+#### Przebudzenie: Łzy Skażonej Krwi
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -410,7 +410,7 @@ Moneta 2: [Trafienie Rewersem] następnej tury nakłada 2 [Spadek Poziomu Obrony
 *Od ulepszenia 1:* [Początek Walki] zyskuje [Zakaz [不許]]  
 [Przed Atakiem] zyskuje tyle [Igła Pogrzebania Kwiatów [埋花針]], ile wynosi Rezonans Obżarstwa (maks. 5)  
 [Przed Atakiem] otrzymuje (posiadane [Igła Pogrzebania Kwiatów [埋花針]] x 2) obrażeń HP  
-- jeżeli przez ten efekt HP spadłoby poniżej progu Oszołomienia, ta jednostka nie zostaje Oszołamiona; zamiast tego usuwa próg Oszołomienia wyższy niż jej aktualne HP  
+- jeżeli przez ten efekt HP spadłoby poniżej progu Przełamania, ta jednostka nie zostaje Przełamana; zamiast tego usuwa próg Przełamania wyższy niż jej aktualne HP  
 [Koniec Ataku] przez 3 tury traci 10 SP na koniec tury  
 Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Rozdarcie]  
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Rozdarcie]  
@@ -421,7 +421,7 @@ Moneta 2: [Ponowne Użycie - Przy Trafieniu] zużywa całe własne HP, by zadawa
 [Początek Walki] zyskuje [Zakaz [不許]]  
 [Przed Atakiem] zyskuje tyle [Igła Pogrzebania Kwiatów [埋花針]], ile wynosi Rezonans Obżarstwa (maks. 5)  
 [Przed Atakiem] otrzymuje (posiadane [Igła Pogrzebania Kwiatów [埋花針]] x 2) obrażeń HP  
-- jeżeli przez ten efekt HP spadłoby poniżej progu Oszołomienia, ta jednostka nie zostaje Oszołamiona; zamiast tego usuwa próg Oszołomienia wyższy niż jej aktualne HP  
+- jeżeli przez ten efekt HP spadłoby poniżej progu Przełamania, ta jednostka nie zostaje Przełamana; zamiast tego usuwa próg Przełamania wyższy niż jej aktualne HP  
 [Koniec Ataku] przez 3 tury traci 10 SP na koniec tury  
 Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Rozdarcie]  
 Moneta 2: [Przy Trafieniu] Nakłada 3 [Rozdarcie]  
@@ -432,7 +432,7 @@ Moneta 2: [Ponowne Użycie - Przy Trafieniu] zużywa całe własne HP, by zadawa
 [Początek Walki] zyskuje [Zakaz [不許]]  
 [Przed Atakiem] zyskuje tyle [Igła Pogrzebania Kwiatów [埋花針]], ile wynosi Rezonans Obżarstwa (maks. 5)  
 [Przed Atakiem] otrzymuje (posiadane [Igła Pogrzebania Kwiatów [埋花針]] x 2) obrażeń HP  
-- jeżeli przez ten efekt HP spadłoby poniżej progu Oszołomienia, ta jednostka nie zostaje Oszołamiona; zamiast tego usuwa próg Oszołomienia wyższy niż jej aktualne HP  
+- jeżeli przez ten efekt HP spadłoby poniżej progu Przełamania, ta jednostka nie zostaje Przełamana; zamiast tego usuwa próg Przełamania wyższy niż jej aktualne HP  
 [Koniec Ataku] przez 3 tury traci 10 SP na koniec tury  
 Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Rozdarcie]  
 Moneta 2: zadaje +1% obrażeń za każde 2% brakującego HP (maks. 40%)  
@@ -440,7 +440,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 3 [Rozdarcie]
 Moneta 2: [Przy Trafieniu] jeżeli aktualne HP tej jednostki jest poniżej 30% Maks. HP albo [Igła Pogrzebania Kwiatów [埋花針]] wynosi 20, ponownie używa tej Monety (1 raz na Umiejętność)  
 Moneta 2: [Ponowne Użycie - Przy Trafieniu] zużywa całe własne HP, by zadawać +20% obrażeń tą Monetą (1 raz na turę)
 
-#### Erozja: Łzy Splamionej Krwi
+#### Erozja: Łzy Skażonej Krwi
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -451,7 +451,7 @@ Atakuje losowy cel
 [Początek Walki] zyskuje [Zakaz [不許]]  
 [Przed Atakiem] zyskuje (Rezonans Obżarstwa + 4) [Igła Pogrzebania Kwiatów [埋花針]] (maks. 10)  
 [Przed Atakiem] otrzymuje (posiadane [Igła Pogrzebania Kwiatów [埋花針]] x 2) obrażeń HP  
-- jeżeli przez ten efekt HP spadłoby poniżej progu Oszołomienia, ta jednostka nie zostaje Oszołamiona; zamiast tego usuwa próg Oszołomienia wyższy niż jej aktualne HP  
+- jeżeli przez ten efekt HP spadłoby poniżej progu Przełamania, ta jednostka nie zostaje Przełamana; zamiast tego usuwa próg Przełamania wyższy niż jej aktualne HP  
 Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Rozdarcie]  
 Moneta 1: [Przy Trafieniu] Nakłada 2 [Rozdarcie]  
 Moneta 2: [Przy Trafieniu] jeżeli aktualne HP tej jednostki jest poniżej 30% Maks. HP albo [Igła Pogrzebania Kwiatów [埋花針]] wynosi 20, ponownie używa tej Monety (1 raz na Umiejętność)  
@@ -463,7 +463,7 @@ przy 10+ [Igła Pogrzebania Kwiatów [埋花針]] Moc Bazowa +1
 [Początek Walki] zyskuje [Zakaz [不許]]  
 [Przed Atakiem] zyskuje (Rezonans Obżarstwa + 4) [Igła Pogrzebania Kwiatów [埋花針]] (maks. 10)  
 [Przed Atakiem] otrzymuje (posiadane [Igła Pogrzebania Kwiatów [埋花針]] x 2) obrażeń HP  
-- jeżeli przez ten efekt HP spadłoby poniżej progu Oszołomienia, ta jednostka nie zostaje Oszołamiona; zamiast tego usuwa próg Oszołomienia wyższy niż jej aktualne HP  
+- jeżeli przez ten efekt HP spadłoby poniżej progu Przełamania, ta jednostka nie zostaje Przełamana; zamiast tego usuwa próg Przełamania wyższy niż jej aktualne HP  
 Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Rozdarcie]  
 Moneta 1: [Przy Trafieniu] Nakłada 3 [Rozdarcie]  
 Moneta 2: [Przy Trafieniu] jeżeli aktualne HP tej jednostki jest poniżej 30% Maks. HP albo [Igła Pogrzebania Kwiatów [埋花針]] wynosi 20, ponownie używa tej Monety (1 raz na Umiejętność)  
@@ -475,7 +475,7 @@ Moc Bazowa +1 za każde 10 [Igła Pogrzebania Kwiatów [埋花針]] na tej jedno
 [Początek Walki] zyskuje [Zakaz [不許]]  
 [Przed Atakiem] zyskuje (Rezonans Obżarstwa + 4) [Igła Pogrzebania Kwiatów [埋花針]] (maks. 10)  
 [Przed Atakiem] otrzymuje (posiadane [Igła Pogrzebania Kwiatów [埋花針]] x 2) obrażeń HP  
-- jeżeli przez ten efekt HP spadłoby poniżej progu Oszołomienia, ta jednostka nie zostaje Oszołamiona; zamiast tego usuwa próg Oszołomienia wyższy niż jej aktualne HP  
+- jeżeli przez ten efekt HP spadłoby poniżej progu Przełamania, ta jednostka nie zostaje Przełamana; zamiast tego usuwa próg Przełamania wyższy niż jej aktualne HP  
 Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Rozdarcie]  
 Moneta 1: [Przy Trafieniu] Nakłada 3 [Rozdarcie]  
 Moneta 2: zadaje +1% obrażeń za każde 2% brakującego HP (maks. 40%)  
@@ -502,7 +502,7 @@ Moneta 1: [Przy Trafieniu] Nakłada 2 [Krwawienie]
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Podpalenie]  
 Moneta 3: [Trafienie Awersem] przy HP 10% lub wyższym, otrzymuje 4 ~ 8 obrażeń HP (1 raz na Monetę)  
 - po czym ponownie używa tej Monety (maks. 4 razy na Umiejętność)  
-- te obrażenia nie Oszołamiają i nie obniżają HP tej jednostki poniżej 1  
+- te obrażenia nie Przełamują i nie obniżają HP tej jednostki poniżej 1  
 Moneta 3: [Przy Trafieniu] Nakłada 1 [Podpalenie]  
 Moneta 3: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
 Moneta 3: [Przy Trafieniu] 1 losowy sojusznik następnej tury zyskuje 1 [Rytm] (1 raz na Monetę)
@@ -517,7 +517,7 @@ Moneta 1: [Przy Trafieniu] Nakłada 2 [Krwawienie]
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Podpalenie]  
 Moneta 3: [Trafienie Awersem] przy HP 10% lub wyższym, otrzymuje 4 ~ 8 obrażeń HP (1 raz na Monetę)  
 - po czym ponownie używa tej Monety (maks. 4 razy na Umiejętność)  
-- te obrażenia nie Oszołamiają i nie obniżają HP tej jednostki poniżej 1  
+- te obrażenia nie Przełamują i nie obniżają HP tej jednostki poniżej 1  
 Moneta 3: [Przy Trafieniu] Nakłada 1 [Podpalenie]  
 Moneta 3: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
 Moneta 3: [Przy Trafieniu] 1 losowy sojusznik następnej tury zyskuje 1 ~ 2 [Rytm] (1 raz na Monetę)
@@ -532,7 +532,7 @@ Moneta 1: [Przy Trafieniu] Nakłada 2 [Krwawienie]
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Podpalenie]  
 Moneta 3: [Trafienie Awersem] przy HP 10% lub wyższym, otrzymuje 4 ~ 8 obrażeń HP (1 raz na Monetę)  
 - po czym ponownie używa tej Monety (maks. 4 razy na Umiejętność)  
-- te obrażenia nie Oszołamiają i nie obniżają HP tej jednostki poniżej 1  
+- te obrażenia nie Przełamują i nie obniżają HP tej jednostki poniżej 1  
 Moneta 3: [Przy Trafieniu] Nakłada 1 [Podpalenie]  
 Moneta 3: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
 Moneta 3: [Przy Trafieniu] 1 losowy sojusznik następnej tury zyskuje 1 ~ 3 [Rytm] (1 raz na Monetę)
@@ -560,7 +560,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 2 [Podpalenie]
 Moneta 3: [Moneta Niezniszczalna]  
 Moneta 3: [Przy Trafieniu] przy HP 10% lub wyższym, otrzymuje 10 ~ 20 obrażeń HP (1 raz na Monetę)  
 - po czym ponownie używa tej Monety, jeżeli suma HP zużytego przez ten efekt jest niższa niż 50 (maks. 4 razy na Umiejętność)  
-- te obrażenia nie Oszołamiają i nie obniżają HP tej jednostki poniżej 1  
+- te obrażenia nie Przełamują i nie obniżają HP tej jednostki poniżej 1  
 Moneta 3: [Przy Trafieniu] Nakłada 1 [Podpalenie]  
 Moneta 3: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
 Moneta 3: [Przy Trafieniu] 1 losowy sojusznik następnej tury zyskuje 1 [Rytm] (1 raz na Monetę)
@@ -582,7 +582,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 2 [Podpalenie]
 Moneta 3: [Moneta Niezniszczalna]  
 Moneta 3: [Przy Trafieniu] przy HP 10% lub wyższym, otrzymuje 10 ~ 20 obrażeń HP (1 raz na Monetę)  
 - po czym ponownie używa tej Monety, jeżeli suma HP zużytego przez ten efekt jest niższa niż 50 (maks. 4 razy na Umiejętność)  
-- te obrażenia nie Oszołamiają i nie obniżają HP tej jednostki poniżej 1  
+- te obrażenia nie Przełamują i nie obniżają HP tej jednostki poniżej 1  
 Moneta 3: [Przy Trafieniu] Nakłada 1 [Podpalenie]  
 Moneta 3: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
 Moneta 3: [Przy Trafieniu] 1 losowy sojusznik następnej tury zyskuje 1 ~ 2 [Rytm] (1 raz na Monetę)
@@ -604,7 +604,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 2 [Podpalenie]
 Moneta 3: [Moneta Niezniszczalna]  
 Moneta 3: [Przy Trafieniu] przy HP 10% lub wyższym, otrzymuje 10 ~ 20 obrażeń HP (1 raz na Monetę)  
 - po czym ponownie używa tej Monety, jeżeli suma HP zużytego przez ten efekt jest niższa niż 50 (maks. 4 razy na Umiejętność)  
-- te obrażenia nie Oszołamiają i nie obniżają HP tej jednostki poniżej 1  
+- te obrażenia nie Przełamują i nie obniżają HP tej jednostki poniżej 1  
 Moneta 3: [Przy Trafieniu] Nakłada 1 [Podpalenie]  
 Moneta 3: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
 Moneta 3: [Przy Trafieniu] 1 losowy sojusznik następnej tury zyskuje 1 ~ 3 [Rytm] (1 raz na Monetę)

@@ -2,7 +2,7 @@
 
 > **Uwaga dla czytelnika:** teksty w wersji polskiej; sceny Historii Tożsamości z `StoryData/` (Teatr Opowieści), kolejność wg numeru Identity. Historie bez przekładu pozostają w oryginale (angielskim).
 
-## Wakashu Klanu Kurokumo: historia Hong Lu — Klan Kurokumo Wakashu
+## Wakashu Klanu Kurokumo: historia Hong Lu
 
 **Kashira** (*Kurokumo Clan*): Ty mały…
 Dziecko, czerwone i sine ze złości, już miało wypluć przekleństwo, które podeszło mu do gardła, ale jakoś je przełknęło.
@@ -22,7 +22,7 @@ No tak, pewnie właśnie dzięki temu wciąż tu jest.
 **Kashira:** …Tak. I jak się da, to przy okazji załatw też sprawę grzecznych form.
 Bo jestem twoim szefem - powiedział kashira, prychając śmiechem.
 
-## Szef gangu Tingtang: historia Hong Lu — Gang Kongkongi Szef Szefów
+## Szef gangu Tingtang: historia Hong Lu
 
 **Hong Lu** (*Tingtang Boss*): No to po kolei, po kolei~
 Ruchy rąk i ciała dziecka były tak szybkie, że wzrok ledwie za nimi nadążał.
@@ -48,7 +48,7 @@ A potem…
 **Hong Lu:** Trochę mi przeszła ochota… Może po prostu wszyscy zginiecie?
 …rzuciło lodowatym głosem, poprawiając chwyt na sztylecie.
 
-## Południowa Sekcja 5 Stowarzyszenia Liu: historia Hong Lu — Południowe Stowarzyszenie Liu Sekcja 5
+## Południowa Sekcja 5 Stowarzyszenia Liu: historia Hong Lu
 
 **Hong Lu** (*Liu Section 5*): I jak, smakuje ci, Faust?
 **Faust** (*???*): …Hm. W porównaniu z aromatem smaku nie ma żadnego. …Czy to w ogóle fizycznie możliwe?
@@ -79,7 +79,7 @@ W głosie dziecka chyba pobrzmiewało lekkie drżenie, ale zebrani przy stole a�
 I całe szczęście.
 Bo dziecko… nigdy nie wiedziało, kiedy jego oko rozbłyśnie.
 
-## Pracownik wycinania 3. klasy K Corp.: historia Hong Lu — Pracownik Ekstrakcji 3. Klasy K Corp.
+## Pracownik wycinania 3. klasy K Corp.: historia Hong Lu — Pracownik ekscyzji 3. klasy K Corp.
 
 The child spent his days and nights in that glass tube.
 It was to keep him in the "most stable state" as K Corp. determined.
@@ -123,7 +123,7 @@ Spinning his weapon around, the child rushed at his enemy.
 For someone who was at work, he looked exceedingly delighted.
 It's like he was excited to have new experiences.
 
-## Agent porządkowy 2. poziomu W Corp.: historia Hong Lu — W Corp. L2 Agentka Oczyszczania
+## Agent porządkowy 2. poziomu W Corp.: historia Hong Lu
 
 **Hong Lu** (*W Corp. Cleanup Agent*): Ahh— That was delicious! Which place should we try next?
 **Ryōshū** (*W Corp. Cleanup Agent*): Y.D.Y. I merely followed you out on a whim. You're on your own next time.
@@ -153,7 +153,7 @@ A colleague of his who joined W Corp. at the same time as he did had already ris
 None of that mattered to the child, however.
 Because he didn't need to, nor did he want to... be acknowledged.
 
-## Fikser Biura Haka: historia Hong Lu — Biuro Haka Fikser
+## Fikser Biura Haka: historia Hong Lu
 
 **Hong Lu** (*Hook Office*): Mm, mm~ The air smells as pleasant as always tonight. It's musty and hazy. Now that's the Backstreets I know and love.
 The child pulled his mask down and breathed in a lungful of air.
@@ -207,7 +207,7 @@ The children leisurely strolled through the Backstreets.
 Where will these children go?
 ... Well, there is no way to know for now.
 
-## Południowa Sekcja 4 Stowarzyszenia Dieci: historia Hong Lu — Południowe Stowarzyszenie Dieci Sekcja 4
+## Południowa Sekcja 4 Stowarzyszenia Dieci: historia Hong Lu
 
 **Hong Lu** (*Dieci Section 4*): Aha~ I see! So that's how you read this word.
 The child was reading a book through a ring on his key, muttering to himself.
@@ -247,7 +247,7 @@ Of course, swinging about a huge key like that will inevitably burn a large quan
 **Hong Lu:** Haha, I guess I forgot!
 And that's how these missions usually end.
 
-## Jurodiwy z Dystryktu 20: historia Hong Lu — Dystrykt 20 Jurodiwyj
+## Jurodiwy z Dystryktu 20: historia Hong Lu
 
 **Hong Lu** (*District 20 Yurodivy*): Hm, I guess I'll start by taking a quick look around.
 The child leisurely strolls into a dark and stuffy basement.
@@ -302,7 +302,7 @@ It must have pained him to see the Yurodiviye's name, to which people flocked un
 It's tragic, but... maybe all this was inevitable.
 Expecting everything to go right in a world of ever-shifting chaos is to slumber in a dream of excessive idealism.
 
-## P10610 — Biuro Fanghunt Fikser
+## P10610 — Fikser Biura Łowców Kłów
 
 **Hong Lu** (*Fanghunt Office*): Hello! Anyone home?
 **Hong Lu:** Hmm~ I heard on good authority that this was your hideout... So I wonder why you're ignoring me?
@@ -408,7 +408,7 @@ He may rest for a short while, but... it will be long before he finds true respi
 Beneath the surface of the City, Bloodfiends and their victims still skulked within...
 And whether he wished to or not, the child had to behold so many more things about Bloodfiends in his shimmering eye before he would be able to return.
 
-## P10611 — Biuro Kropka Rep
+## P10611 — Szef Biura Kropka
 
 **Hong Lu** (*Full-Stop Office*): Hold your fire.
 **Sinclair** (*Full-Stop Office*): Uagh, aaaagh!
@@ -488,7 +488,7 @@ The Workshop-made dagger in the child's hand cut through the worshipper's armor 
 By the time the echoes of the three gunshots had dissipated into thin air, the worshipper's gears had already stopped turning.
 **Hong Lu:** ... I place the final Full-Stop.
 
-## P10612 — R Corp. 4 Pack Zespół Reniferów
+## P10612 — Zespół Reniferów 4. Stada R Corp.
 
 The faint glow of the afternoon light shines on into the living quarters.
 The child sits quietly, waiting for the commander to arrive, as his fellow Reindeer continues to chatter on.
@@ -735,7 +735,7 @@ Thus, this chronicler shall rectify the name of this title, hitherto called Zhen
 **???:** Your Majesty, you mean...
 **Hong Lu:** Prepare for a War of the Wings.
 
-## P10614 — Dom Pajęczyn: Ringu Abi
+## P10614 — Dom Pająków: Piastun z Serdecznego Palca
 
 **Hong Lu** (*The Ring Nursefather*): Such vibrant freshness, even after an entire day outside the storage.
 **Hong Lu:** In a mere month, you've absorbed the finer points of this technique like a sponge—down to the microscopic subtleties only relentless obsession can hope to capture.
@@ -856,7 +856,7 @@ He had faith that one day, someone will arrive with due recognition.
 **Hong Lu:** Title: Corpus Theater.
 **Hong Lu:** Do enjoy.
 
-## P10615 — Łowca S Corp. Ch'unokkun
+## P10615 — Ch'unokkun S Corp.
 
 **Levelheaded Resident** (*District 19*): *pant* *pant* It's just up ahead, young man. Soon, we shall find ourselves past the border of the T Corp. Backstreets...
 **Youthful Resident** (*District 19*): What... *pant* What happened to everyone else?
@@ -925,7 +925,7 @@ The child's query was met with another quiet smile.
 What that smile carried...
 ... *this* child would never understand.
 
-## P10616 — Stowarzyszenie Cinq Sekcja Wschodnia 3
+## P10616 — Wschodnia Sekcja 3 Stowarzyszenia Cinq
 
 **Hong Lu** (*Cinq East Section 3*): Ohh, I see, I see~
 **Interviewer** (*???*): Yeah, guess that's the way it is. Things haven't really changed much since then.
@@ -1036,7 +1036,7 @@ The interviewer, who had caught herself watching the spectacle unfold with her m
 The rustling of pages, the scribbling of the pen—a fresh note for as many details as possible.
 This time, she'll note every last detail of how a Fixer of the City goes about "Fixing" both his client's contract and the opponent he is to duel.
 
-## P10617 — Haute Couture:: Le Noir Studio Nadawczy na 3. Piętrze
+## P10617 — Haute Couture:: Radiowęzeł Le Noir, 3. piętro
 
 As I gingerly waded through the gloom of the Public Address room, a complicated jungle network of pipe horns gradually came into view.
 The room was nothing short of creepy—eerie sounds could be heard from the depths of the stalks of each pipe and clashed together into an unnerving ambiance, and in the corner of the room, there was a small mound of... *things* that were no longer individually identifiable, with their shadows melding into one another.

@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=8507].name": {
-      "pl": "Zagrażający Członek Gangu Tieqiu",
+      "pl": "Zagrażający Członek Ekipy Tieqiu",
       "kr_sha256": "16aa9d15797c78b4978b97954b10f4b40e6b322f152f8626576dd4c69b33e014",
       "en_sha256": "0461258e021195ca79e33c1c955e2f2cc6cbef25f78847947a98965dcae30296",
       "origin": "ai"
@@ -187,7 +187,7 @@
       "origin": "ai"
     },
     "dataList[id=8508].name": {
-      "pl": "Rozgrzewający Się Członek Gangu Tieqiu",
+      "pl": "Rozgrzewający Się Członek Ekipy Tieqiu",
       "kr_sha256": "c7d4a4a74b214e1e34e9b67090ab25ae045a38c6dc2032caa8696467beb1157c",
       "en_sha256": "46e990b64f582b4deaf1395901d1816b424c2c74f15f05dd56c4718c271d2bb2",
       "origin": "ai"
@@ -451,7 +451,7 @@
       "origin": "ai"
     },
     "dataList[id=851802].name": {
-      "pl": "Słup Energetyczny",
+      "pl": "Słup Telegraficzny",
       "kr_sha256": "e196e21cea900937abccc75582e9a804d3ed23f8934d4fb714a234550b4f8f2f",
       "en_sha256": "5f63bcb4a0a15558433f22b4159c953d171cb104262308b5f7084bafd426f643",
       "origin": "ai"
@@ -1099,7 +1099,7 @@
       "origin": "ai"
     },
     "dataList[id=853802].name": {
-      "pl": "Słup Energetyczny",
+      "pl": "Słup Telegraficzny",
       "kr_sha256": "e196e21cea900937abccc75582e9a804d3ed23f8934d4fb714a234550b4f8f2f",
       "en_sha256": "5f63bcb4a0a15558433f22b4159c953d171cb104262308b5f7084bafd426f643",
       "origin": "ai"

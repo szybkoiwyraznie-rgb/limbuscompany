@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=9747].desc": {
-      "pl": "Gdy wróg ma stracić lub zużyć Liczniki [Sinking]: z szansą (Siła [Sinking] celu)% nakłada +1 Licznika [Sinking] tuż przed utratą lub zużyciem (wywołuje 3 razy na turę, maks. 100%)\n- Podnosi bazową szansę o (najwyższy Rezonans x 2)% (maks. 12%)\n- Jeżeli ten najwyższy Rezonans to Rezonans Posępności lub Zawiści, nakłada +1 Licznika [Sinking]",
+      "pl": "Gdy wróg ma stracić lub zużyć Liczniki [Sinking]: z szansą (Siła [Sinking] celu)% nakłada +1 Licznika [Sinking] tuż przed utratą lub zużyciem (wywołuje 3 razy na turę, maks. 100%)\n- Podnosi bazową szansę o (najwyższy Rezonans x 2)% (maks. 12%)\n- Jeżeli ten najwyższy Rezonans to Rezonans Przygnębienia lub Zazdrości, nakłada +1 Licznika [Sinking]",
       "kr_sha256": "fa574be256acab5f2bed693a33150ae2d74e7607e7e717edb6ab5f9d93691afe",
       "en_sha256": "670126faeb5e341ecc8dc302e3f16ef92592f28cbcc2c6550eeecaeb4cc13116",
       "origin": "ai"

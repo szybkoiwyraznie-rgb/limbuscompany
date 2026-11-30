@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=810101].desc": {
-      "pl": "Początek tury: jeżeli jej Green Slime wynosi 0, przechodzi w Oszołamienie. Odporności Afinności Pearl maleją o 0.5 każda.\ngdy dochodzi do siebie z Oszołamienia, zyskuje 10 Green Slime.",
+      "pl": "Początek tury: jeżeli jej Green Slime wynosi 0, przechodzi w Przełamanie. Odporności Afinności Pearl maleją o 0.5 każda.\ngdy dochodzi do siebie z Przełamania, zyskuje 10 Green Slime.",
       "kr_sha256": "2f0e3d5c9326dc901e6ead9252550c009388543d0c0d30c71d7256019043c841",
       "en_sha256": "7f5736152ebf73ee1a3a85426e9962cf783350e21611c731007d8c616dd15ea1",
       "origin": "ai"
@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=810103].desc": {
-      "pl": "część Shell zachowuje swoje odporności nawet w Oszołamieniu.",
+      "pl": "część Shell zachowuje swoje odporności nawet w Przełamaniu.",
       "kr_sha256": "60328ed5f3e974698d40ecd2459d90b464c3ef1bf8bd69d39e807e78dd94284b",
       "en_sha256": "8a5c3c6e4b9539798bb7c788038deda0aac62217e675edc249642228c13427f4",
       "origin": "ai"
@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=810306].desc": {
-      "pl": "gdy przechodzi w Oszołamienie i przy SP poniżej 0 na koniec tury, jej SP wraca do 0.",
+      "pl": "gdy przechodzi w Przełamanie i przy SP poniżej 0 na koniec tury, jej SP wraca do 0.",
       "kr_sha256": "088cc59550cf4cd0d85f05c489ea4114c7bb885653768b07452e25a5d2e413ce",
       "en_sha256": "06c07eab409a12a876115e97041900ff0996ee66a6a5d792fbd0877b3f4282e5",
       "origin": "ai"
@@ -217,7 +217,7 @@
       "origin": "ai"
     },
     "dataList[id=810503].desc": {
-      "pl": "gdy ta jednostka przechodzi w Oszołamienie, na koniec tury, jeżeli SP wszystkich pozostałych sojuszników jest poniżej 0, ich SP wraca do 0.",
+      "pl": "gdy ta jednostka przechodzi w Przełamanie, na koniec tury, jeżeli SP wszystkich pozostałych sojuszników jest poniżej 0, ich SP wraca do 0.",
       "kr_sha256": "9165f02e75a884def5930f3b5f20d61b74e8dcfd80bb9c99df09fa850dbfce2f",
       "en_sha256": "bc810844d517d49fb72f5b76ca8bdb3fa569d6837ef3e8d28fa72c4a59fe0585",
       "origin": "ai"
@@ -229,7 +229,7 @@
       "origin": "ai"
     },
     "dataList[id=810504].desc": {
-      "pl": "Początek Fazy 2: przywraca HP do maksimum; Queequeg i Starbuck nie uruchamiają już pasywki Captain's Orders. Ponadto Queequeg nie przechodzi w Oszołamienie, nawet gdy wartość jej Bariery Wsparcia osiągnie 0.",
+      "pl": "Początek Fazy 2: przywraca HP do maksimum; Queequeg i Starbuck nie uruchamiają już pasywki Captain's Orders. Ponadto Queequeg nie przechodzi w Przełamanie, nawet gdy wartość jej Bariery Wsparcia osiągnie 0.",
       "kr_sha256": "22e3d79eabded5d0723a86037ac86f3db2da531494902f2ff9a94d4c88d0c39a",
       "en_sha256": "98de4bd0cfc6bcdbe0d67bef92d0eb4902e7a1eeb5b45af92f65c1217839ae12",
       "origin": "ai"
@@ -253,7 +253,7 @@
       "origin": "ai"
     },
     "dataList[id=810602].desc": {
-      "pl": "Początek fazy: zyskuje 20 Pipów.\nKoniec tury: przywraca 3 SP za każde 1 Pipy.\nKoniec tury: jeżeli [AaCePcBo] wynosi 0, przechodzi w Oszołamienie w następnej turze.",
+      "pl": "Początek fazy: zyskuje 20 Pipów.\nKoniec tury: przywraca 3 SP za każde 1 Pipy.\nKoniec tury: jeżeli [AaCePcBo] wynosi 0, przechodzi w Przełamanie w następnej turze.",
       "kr_sha256": "723a5ca4d4e7913b57a587a54d995cfc498615dc54c315e8e7ec1284cb4dab6f",
       "en_sha256": "2618df76afc0bb8336510699c343cb25572f9f3e7f16194547b769811015017a",
       "origin": "ai"
@@ -265,7 +265,7 @@
       "origin": "ai"
     },
     "dataList[id=810603].desc": {
-      "pl": "Początek fazy: zyskuje 20 Ego Starbuck.\npo przegranej w Starciu z celem mającym [AaCePcBj] traci 1 [AaCePcBp] za każdą Monetę zniszczoną w Starciu.\nPoczątek tury: zyskuje 1 Ochrony za każde 5 Ego Starbuck.\nKoniec tury: jeżeli [AaCePcBp] wynosi 0, przechodzi w Oszołamienie w następnej turze.",
+      "pl": "Początek fazy: zyskuje 20 Ego Starbuck.\npo przegranej w Starciu z celem mającym [AaCePcBj] traci 1 [AaCePcBp] za każdą Monetę zniszczoną w Starciu.\nPoczątek tury: zyskuje 1 Ochrony za każde 5 Ego Starbuck.\nKoniec tury: jeżeli [AaCePcBp] wynosi 0, przechodzi w Przełamanie w następnej turze.",
       "kr_sha256": "353fb46685726ce76bfeb054274ad72ad51a20eded6901e404411dbbca62d83c",
       "en_sha256": "781cb57af1c516d9c9560f056061a03a0472d79e22aef136234b857e23e09947",
       "origin": "ai"
@@ -289,7 +289,7 @@
       "origin": "ai"
     },
     "dataList[id=810605].desc": {
-      "pl": "Początek fazy: zyskuje 30 Ego Queequeg.\nKoniec tury: jeżeli ta jednostka ma pozostałą Tarczę, odzyskuje 5 Ego Queequeg; jeżeli Tarczy nie ma, traci 10 [AaCePcBq].\nKoniec tury: jeżeli [AaCePcBq] wynosi 0, przechodzi w Oszołamienie w następnej turze.",
+      "pl": "Początek fazy: zyskuje 30 Ego Queequeg.\nKoniec tury: jeżeli ta jednostka ma pozostałą Tarczę, odzyskuje 5 Ego Queequeg; jeżeli Tarczy nie ma, traci 10 [AaCePcBq].\nKoniec tury: jeżeli [AaCePcBq] wynosi 0, przechodzi w Przełamanie w następnej turze.",
       "kr_sha256": "c7e3791a37a1a775a0da44f6c54c7df994848127732c323620bed47573d0dc17",
       "en_sha256": "6180024c8e338af7351e2a70934e89e52b3bc6b003e31cc7331e12ada5b9b5ac",
       "origin": "ai"
@@ -433,7 +433,7 @@
       "origin": "ai"
     },
     "dataList[id=813701].desc": {
-      "pl": "Początek tury: jeżeli jej Green Slime wynosi 0, przechodzi w Oszołamienie. Odporności Afinności Pearl maleją o 0.5 każda.\ngdy dochodzi do siebie z Oszołamienia, zyskuje 10 Green Slime.",
+      "pl": "Początek tury: jeżeli jej Green Slime wynosi 0, przechodzi w Przełamanie. Odporności Afinności Pearl maleją o 0.5 każda.\ngdy dochodzi do siebie z Przełamania, zyskuje 10 Green Slime.",
       "kr_sha256": "2f0e3d5c9326dc901e6ead9252550c009388543d0c0d30c71d7256019043c841",
       "en_sha256": "7f5736152ebf73ee1a3a85426e9962cf783350e21611c731007d8c616dd15ea1",
       "origin": "ai"
@@ -457,7 +457,7 @@
       "origin": "ai"
     },
     "dataList[id=813703].desc": {
-      "pl": "część Shell zachowuje swoje odporności nawet w Oszołamieniu.",
+      "pl": "część Shell zachowuje swoje odporności nawet w Przełamaniu.",
       "kr_sha256": "60328ed5f3e974698d40ecd2459d90b464c3ef1bf8bd69d39e807e78dd94284b",
       "en_sha256": "8a5c3c6e4b9539798bb7c788038deda0aac62217e675edc249642228c13427f4",
       "origin": "ai"

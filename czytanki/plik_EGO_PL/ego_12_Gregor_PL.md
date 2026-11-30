@@ -12,26 +12,26 @@
 
 ## Katalog E.G.O
 
-| Karta                     | Podtytuł                       |
-| ------------------------- | ------------------------------ |
-| Nagle, Pewnego Dnia       | Podstawowy Sprzęt E.G.O Gregor |
-| Kuglarstwo                | Wyłączny Sprzęt E.G.O Gregor   |
-| Lampa                     | Wyłączny Sprzęt E.G.O Gregor   |
-| AEDD                      | Wyłączny Sprzęt E.G.O Gregor   |
-| Ogród Cierni              | Wyłączny Sprzęt E.G.O Gregor   |
-| Dni Przeszłe              | Wyłączny Sprzęt E.G.O Gregor   |
-| Uroczysty Lament          | Wyłączny Sprzęt E.G.O Gregor   |
-| Bożonarodzeniowy Koszmar  | Wyłączny Sprzęt E.G.O Gregor   |
-| Nieoślepiająca Chwała     | Wyłączny Sprzęt E.G.O Gregor   |
-| Zgłoszenie Zamieszkowania | Wyłączny Sprzęt E.G.O Gregor   |
+| Karta                  | Podtytuł                       |
+| ---------------------- | ------------------------------ |
+| Pewnego dnia, nagle    | Podstawowy Sprzęt E.G.O Gregor |
+| Mydlenie Oczu          | Wyłączny Sprzęt E.G.O Gregor   |
+| Latarnia               | Wyłączny Sprzęt E.G.O Gregor   |
+| AEDD                   | Wyłączny Sprzęt E.G.O Gregor   |
+| Ogród Cierni           | Wyłączny Sprzęt E.G.O Gregor   |
+| Minione Dni            | Wyłączny Sprzęt E.G.O Gregor   |
+| Uroczysta Żałoba       | Wyłączny Sprzęt E.G.O Gregor   |
+| Świąteczny Koszmar     | Wyłączny Sprzęt E.G.O Gregor   |
+| Nieolśniewająca Chwała | Wyłączny Sprzęt E.G.O Gregor   |
+| Zameldowanie           | Wyłączny Sprzęt E.G.O Gregor   |
 
 ## Karty
 
-### Nagle, Pewnego Dnia
+### Pewnego dnia, nagle
 
 *Podstawowy Sprzęt E.G.O Gregor*
 
-#### Przebudzenie: Nagle, Pewnego Dnia
+#### Przebudzenie: Pewnego dnia, nagle
 
 | Ulepszenie | Grzech   | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -44,11 +44,11 @@
 
 *Od ulepszenia 4:* Moneta 1: [Przy Trafieniu] nakłada 10 wartości 1 losowego z efektów: [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] lub [Zatonięcie]
 
-### Kuglarstwo
+### Mydlenie Oczu
 
 *Wyłączny Sprzęt E.G.O Gregor*
 
-#### Przebudzenie: Kuglarstwo
+#### Przebudzenie: Mydlenie Oczu
 
 | Ulepszenie | Grzech | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -66,7 +66,7 @@ Moneta 1: [Trafienie Awersem] nakłada 4 [Paraliż]
 Moneta 1: [Przy Trafieniu] Nakłada 6 [Wstrząs]  
 Moneta 1: [Przy Trafieniu] nakłada 4 [Paraliż]
 
-#### Erozja: Kuglarstwo
+#### Erozja: Mydlenie Oczu
 
 | Ulepszenie | Grzech | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -90,11 +90,11 @@ Moneta 1: [Przy Trafieniu] Nakłada 4 Krwawienia
 Moneta 1: [Przy Trafieniu] nakłada 4 [Paraliż]  
 Moneta 1: [Przy Trafieniu] nakłada 6 [Czerwie]
 
-### Lampa
+### Latarnia
 
 *Wyłączny Sprzęt E.G.O Gregor*
 
-#### Przebudzenie: Lampa
+#### Przebudzenie: Latarnia
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -106,7 +106,7 @@ Moneta 1: [Przy Trafieniu] nakłada 6 [Czerwie]
 
 *Od ulepszenia 3:* Moneta 1: [Przy Trafieniu] leczy własne HP o 60% zadanych obrażeń
 
-#### Erozja: Lampa
+#### Erozja: Latarnia
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -130,10 +130,10 @@ Moneta 1: [Trafienie Awersem] Nakłada 5 Rozdarcia
 
 #### Przebudzenie: AEDD
 
-| Ulepszenie | Grzech    | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Hit |         20 |         +5 |      1 |           +0 |    1 |
-|          3 | Posępność | Hit |         22 |         +5 |      1 |           +0 |    1 |
+| Ulepszenie | Grzech        | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Hit |         20 |         +5 |      1 |           +0 |    1 |
+|          3 | Przygnębienie | Hit |         22 |         +5 |      1 |           +0 |    1 |
 
 *Od ulepszenia 1:* [Przed Atakiem] zyskuje +5 Licznika [Ładowanie]  
 Moneta 1: [Przy Trafieniu] nakłada 5 [Wyładowanie Prądu]
@@ -146,11 +146,11 @@ Moneta 1: [Przy Trafieniu] nakłada 15 [Wyładowanie Prądu]
 
 #### Erozja: AEDD
 
-| Ulepszenie | Grzech    | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Hit |         22 |         +7 |      1 |           +0 |    1 |
-|          3 | Posępność | Hit |         24 |         +7 |      1 |           +0 |    1 |
-|          4 | Posępność | Hit |         24 |         +7 |      1 |           +0 |    3 |
+| Ulepszenie | Grzech        | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Hit |         22 |         +7 |      1 |           +0 |    1 |
+|          3 | Przygnębienie | Hit |         24 |         +7 |      1 |           +0 |    1 |
+|          4 | Przygnębienie | Hit |         24 |         +7 |      1 |           +0 |    3 |
 
 *Od ulepszenia 1:* [Bez Rozróżnienia]  
 priorytetowo atakuje jednostki posiadające [Ładowanie]  
@@ -228,15 +228,15 @@ Moneta 1: [Przy Trafieniu] nakłada 1 Kruchości i 1 Redukcji Mocy odpowiadając
 - przy odpowiednim Rezonansie 5+ dodatkowo nakłada 1 Redukcji Mocy odpowiadającej tej Afiniczności  
 - przy odpowiednim Rezonansie Absolutnym 6+ nakłada te same efekty następnej tury
 
-### Dni Przeszłe
+### Minione Dni
 
 *Wyłączny Sprzęt E.G.O Gregor*
 
-#### Przebudzenie: Dni Przeszłe
+#### Przebudzenie: Minione Dni
 
-| Ulepszenie | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Penetrate |         20 |         +4 |      1 |           −3 |    1 |
+| Ulepszenie | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Penetrate |         20 |         +4 |      1 |           −3 |    1 |
 
 *Od ulepszenia 1:* [Koniec Ataku] odzyskuje 10 SP dla siebie i 2 sojuszników z najniższym SP innych niż ta jednostka  
 - jeżeli cel przeżył ten atak, zużywa 5 Licznika [Zatonięcie] celu i dodatkowo leczy SP (siebie oraz wskazanych sojuszników) o wartość Siły [Zatonięcie] celu (maks. leczenia SP: 20)  
@@ -250,41 +250,41 @@ Moneta 1: [Przy Trafieniu] nakłada 1 Kruchości i 1 Redukcji Mocy odpowiadając
 - jeżeli cel przeżył ten atak, zużywa 3 Licznika [Zatonięcie] celu i dodatkowo leczy SP (siebie oraz wskazanych sojuszników) o wartość Siły [Zatonięcie] celu (maks. leczenia SP: 20)  
 - jeżeli cel został pokonany, nakłada 3 [Zatonięcie] i 1 [Klątwa] na 3 losowych wrogów (w walkach skupionych na losowe Części)
 
-#### Erozja: Dni Przeszłe
+#### Erozja: Minione Dni
 
-| Ulepszenie | Grzech    | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Hit |         27 |         −8 |      1 |           +3 |    1 |
+| Ulepszenie | Grzech        | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Hit |         27 |         −8 |      1 |           +3 |    1 |
 
 *Od ulepszenia 1:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
-Moneta 1: [Przy Trafieniu] nakłada 2 [Wrażliwość na Posępność]. przy Rezonansie Posępności 3+ dodatkowo nakłada 1 [Wrażliwość na Posępność]  
+Moneta 1: [Przy Trafieniu] nakłada 2 [Wrażliwość na Przygnębienie]. przy Rezonansie Przygnębienia 3+ dodatkowo nakłada 1 [Wrażliwość na Przygnębienie]  
 Moneta 1: [Przy Trafieniu] Nakłada +3 Licznika [Zatonięcie]  
 Moneta 1: [Przy Trafieniu] nakłada 1 [Klątwa]
 
 *Od ulepszenia 3:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
-Moneta 1: [Przy Trafieniu] nakłada 2 [Wrażliwość na Posępność]. dodatkowo nakłada 1 [Wrażliwość na Posępność] za każde 3 Rezonansu Posępności (maks. 2)  
+Moneta 1: [Przy Trafieniu] nakłada 2 [Wrażliwość na Przygnębienie]. dodatkowo nakłada 1 [Wrażliwość na Przygnębienie] za każde 3 Rezonansu Przygnębienia (maks. 2)  
 Moneta 1: [Przy Trafieniu] Nakłada +3 Licznika [Zatonięcie]  
 Moneta 1: [Przy Trafieniu] nakłada 2 [Klątwa]
 
 *Od ulepszenia 4:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
 jeżeli cel ma [Klątwa], zadaje +50% obrażeń  
-Moneta 1: [Przy Trafieniu] nakłada 2 [Wrażliwość na Posępność]. dodatkowo nakłada 1 [Wrażliwość na Posępność] za każde 2 Rezonansu Posępności (maks. 2)  
+Moneta 1: [Przy Trafieniu] nakłada 2 [Wrażliwość na Przygnębienie]. dodatkowo nakłada 1 [Wrażliwość na Przygnębienie] za każde 2 Rezonansu Przygnębienia (maks. 2)  
 Moneta 1: [Przy Trafieniu] Nakłada +3 Licznika [Zatonięcie]  
 Moneta 1: [Przy Trafieniu] nakłada 3 [Klątwa]
 
-### Uroczysty Lament
+### Uroczysta Żałoba
 
 *Wyłączny Sprzęt E.G.O Gregor*
 
-#### Przebudzenie: Uroczysty Lament
+#### Przebudzenie: Uroczysta Żałoba
 
-| Ulepszenie | Grzech    | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Hit |          8 |         +1 |      3 |           +2 |    3 |
-|          4 | Posępność | Hit |          8 |         +2 |      3 |           +2 |    3 |
+| Ulepszenie | Grzech        | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Hit |          8 |         +1 |      3 |           +2 |    3 |
+|          4 | Przygnębienie | Hit |          8 |         +2 |      3 |           +2 |    3 |
 
 *Od ulepszenia 1:* gdy ta Umiejętność rzuca Monety, każda Moneta trafia losowo wybranego wroga wśród celów ataku.  
 - pierwsza Moneta zawsze trafia cel główny.  
@@ -318,11 +318,11 @@ Moneta 3: [Przy Trafieniu] nakłada 1 ~ 2 losowych [Motyl]
 Moneta 3: [Przy Trafieniu] traci 2 ~ 6 SP  
 Moneta 3: [Przy Trafieniu] przy SP 0 lub wyższym, ponownie używa tej Monety (maks. 5 razy na Umiejętność)
 
-#### Erozja: Uroczysty Lament
+#### Erozja: Uroczysta Żałoba
 
-| Ulepszenie | Grzech    | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Hit |         32 |         −8 |      1 |           +0 |    5 |
+| Ulepszenie | Grzech        | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Hit |         32 |         −8 |      1 |           +0 |    5 |
 
 *Od ulepszenia 1:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
@@ -348,14 +348,14 @@ w przypadku celów będących jednostkami bez SP, zadaje +1% obrażeń za każde
 Moneta 1: [Przy Trafieniu] nakłada 5 [Motyl] (Żywi)  
 Moneta 1: [Przy Trafieniu] nakłada 5 [Motyl] (Odeszli)  
 Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Zatonięcie] o 3  
-Moneta 1: [Przy Trafieniu] jeżeli HP celu wynosi 50% lub mniej, zadaje obrażenia Posępności równe wszystkim wartościom [Motyl] na celu  
+Moneta 1: [Przy Trafieniu] jeżeli HP celu wynosi 50% lub mniej, zadaje obrażenia Przygnębienia równe wszystkim wartościom [Motyl] na celu  
 - obliczane jako suma Żywych i Odeszłych
 
-### Bożonarodzeniowy Koszmar
+### Świąteczny Koszmar
 
 *Wyłączny Sprzęt E.G.O Gregor*
 
-#### Przebudzenie: Bożonarodzeniowy Koszmar
+#### Przebudzenie: Świąteczny Koszmar
 
 | Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -365,7 +365,7 @@ Moneta 1: [Przy Trafieniu] jeżeli HP celu wynosi 50% lub mniej, zadaje obrażen
 Moneta 1: [Przy Trafieniu] Nakłada 5 [Wstrząs]  
 Moneta 1: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1  
 Moneta 2: [Przy Trafieniu] Nakłada 4 [Zatonięcie]  
-Moneta 2: [Przy Trafieniu] jeżeli cel jest Oszołomiony, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Spadek Mocy Ataku]
+Moneta 2: [Przy Trafieniu] jeżeli cel jest Przełamany, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Spadek Mocy Ataku]
 
 *Od ulepszenia 3:* jeżeli SP celu jest niższe niż 0, zadaje +1% obrażeń za każdy 1 SP poniżej 0 (maks. 45%)  
 [Koniec Ataku] przy pełnym HP, na koniec tury odzyskuje 10 SP i następnej tury zyskuje 1 [Wzrost Mocy Ataku]  
@@ -373,7 +373,7 @@ Moneta 1: [Przy Trafieniu] Nakłada 5 [Wstrząs]
 Moneta 1: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1  
 Moneta 2: [Przy Trafieniu] leczy własne brakujące HP o (2 + najwyższy Rezonans)% (maks. 30% na Umiejętność)  
 Moneta 2: [Przy Trafieniu] nakłada 4 [Zatonięcie]  
-Moneta 2: [Przy Trafieniu] jeżeli cel jest Oszołomiony, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Spadek Mocy Ataku]
+Moneta 2: [Przy Trafieniu] jeżeli cel jest Przełamany, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Spadek Mocy Ataku]
 
 *Od ulepszenia 4:* jeżeli SP celu jest niższe niż 0, zadaje +1% obrażeń za każdy 1 SP poniżej 0 (maks. 45%)  
 [Koniec Ataku] przy pełnym HP, na koniec tury odzyskuje 15 SP i następnej tury zyskuje 1 [Wzrost Mocy Ataku]  
@@ -381,9 +381,9 @@ Moneta 1: [Przy Trafieniu] Nakłada 5 [Wstrząs]
 Moneta 1: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1  
 Moneta 2: [Przy Trafieniu] leczy własne brakujące HP o (3 + najwyższy Rezonans)% (maks. 30% na Umiejętność)  
 Moneta 2: [Przy Trafieniu] nakłada 4 [Zatonięcie]  
-Moneta 2: [Przy Trafieniu] jeżeli cel jest Oszołomiony, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Spadek Mocy Ataku] i 1 Kruchości odpowiadającej Afiniczności z najwyższym Rezonansem
+Moneta 2: [Przy Trafieniu] jeżeli cel jest Przełamany, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Spadek Mocy Ataku] i 1 Kruchości odpowiadającej Afiniczności z najwyższym Rezonansem
 
-#### Erozja: Bożonarodzeniowy Koszmar
+#### Erozja: Świąteczny Koszmar
 
 | Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -396,7 +396,7 @@ Atakuje losowy cel
 Moneta 1: [Przy Trafieniu] Nakłada 5 [Wstrząs]  
 Moneta 1: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1  
 Moneta 2: [Przy Trafieniu] Nakłada 4 [Zatonięcie]  
-Moneta 2: [Przy Trafieniu] jeżeli cel jest Oszołomiony, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Spadek Mocy Ataku]
+Moneta 2: [Przy Trafieniu] jeżeli cel jest Przełamany, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Spadek Mocy Ataku]
 
 *Od ulepszenia 3:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
@@ -407,7 +407,7 @@ Moneta 1: [Przy Trafieniu] Nakłada 5 [Wstrząs]
 Moneta 1: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1  
 Moneta 2: [Przy Trafieniu] leczy własne brakujące HP o (2 + najwyższy Rezonans)% (maks. 30% na Umiejętność)  
 Moneta 2: [Przy Trafieniu] nakłada 4 [Zatonięcie]  
-Moneta 2: [Przy Trafieniu] jeżeli cel jest Oszołomiony, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Spadek Mocy Ataku]
+Moneta 2: [Przy Trafieniu] jeżeli cel jest Przełamany, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Spadek Mocy Ataku]
 
 *Od ulepszenia 4:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
@@ -418,13 +418,13 @@ Moneta 1: [Przy Trafieniu] Nakłada 5 [Wstrząs]
 Moneta 1: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1  
 Moneta 2: [Przy Trafieniu] leczy własne brakujące HP o (3 + najwyższy Rezonans)% (maks. 30% na Umiejętność)  
 Moneta 2: [Przy Trafieniu] nakłada 4 [Zatonięcie]  
-Moneta 2: [Przy Trafieniu] jeżeli cel jest Oszołomiony, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Spadek Mocy Ataku] i 2 Kruchości odpowiadającej Afiniczności z najwyższym Rezonansem
+Moneta 2: [Przy Trafieniu] jeżeli cel jest Przełamany, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Spadek Mocy Ataku] i 2 Kruchości odpowiadającej Afiniczności z najwyższym Rezonansem
 
-### Nieoślepiająca Chwała
+### Nieolśniewająca Chwała
 
 *Wyłączny Sprzęt E.G.O Gregor*
 
-#### Przebudzenie: Nieoślepiająca Chwała - Przepływ
+#### Przebudzenie: Nieolśniewająca Chwała - Nurt
 
 | Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -454,7 +454,7 @@ ta Umiejętność nie trafia wrogów, nie uruchamia Umiejętności Obrony, a zew
 [Koniec Ataku] odzyskuje 25 SP  
 [Koniec Ataku] następnej tury zyskuje 2 [Wzrost Poziomu Ataku] i 1 [Wzrost Obrażeń]
 
-#### Wariant: Nieoślepiająca Chwała - Żar
+#### Wariant: Nieolśniewająca Chwała - Blask
 
 | Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -463,7 +463,7 @@ ta Umiejętność nie trafia wrogów, nie uruchamia Umiejętności Obrony, a zew
 *Od ulepszenia 1:* [Niestarciowy]  
 zewnętrzne efekty nie mogą ponownie użyć tej Umiejętności  
 przy 40 [Człowiek w Pochwie] staje się zdolna do Starcia  
-[Przy Użyciu] przy 40 [Człowiek w Pochwie], do końca tej Umiejętności ta jednostka nie zostaje Oszołamiona przez obrażenia i zyskuje Moc Walki +20  
+[Przy Użyciu] przy 40 [Człowiek w Pochwie], do końca tej Umiejętności ta jednostka nie zostaje Przełamana przez obrażenia i zyskuje Moc Walki +20  
   
 [Przed Atakiem] zużywa całe [Człowiek w Pochwie] i zyskuje następujące efekty (wszystkie wartości zaokrąglone w dół)  
 - za każde (zużyta wartość / 20) odzyskuje po 1 zasobu E.G.O (w kolejności: Pycha, potem Gniew)  
@@ -472,7 +472,7 @@ przy 40 [Człowiek w Pochwie] staje się zdolna do Starcia
 - jeżeli zużyto 40, 4. użyta Moneta zadaje +50% obrażeń, a ta jednostka zyskuje 2 [Ochrona] (1 raz na turę)  
   
 [Przed Atakiem] zadaje +5% obrażeń za każde 8 (suma [Podpalenie] i [Wstrząs]) na celu głównym (maks. 25%)  
-[Koniec Ataku] odzyskuje 5 SP za każdego celu Oszołamionego lub pokonanego obrażeniami tej Umiejętności (maks. 25)  
+[Koniec Ataku] odzyskuje 5 SP za każdego celu Przełamanego lub pokonanego obrażeniami tej Umiejętności (maks. 25)  
 [Koniec Ataku] zyskuje 1 [Człowiek w Pochwie]  
 [Koniec Tury] jeżeli ta Umiejętność nie zużyła 40 [Człowiek w Pochwie], następnej tury skrajna lewa Umiejętność na Pulpicie zyskuje 4 [Wartość Prowokacji] (1 raz na turę)  
 Moneta 1: [Moneta Niezniszczalna]  
@@ -485,7 +485,7 @@ Moneta 1: [Trafienie bez Pęknięcia] jeżeli ta Moneta została użyta 4 razy, 
 *Od ulepszenia 3:* [Niestarciowy]  
 zewnętrzne efekty nie mogą ponownie użyć tej Umiejętności  
 przy 40 [Człowiek w Pochwie] staje się zdolna do Starcia  
-[Przy Użyciu] przy 40 [Człowiek w Pochwie], do końca tej Umiejętności ta jednostka nie zostaje Oszołamiona przez obrażenia i zyskuje Moc Walki +20  
+[Przy Użyciu] przy 40 [Człowiek w Pochwie], do końca tej Umiejętności ta jednostka nie zostaje Przełamana przez obrażenia i zyskuje Moc Walki +20  
   
 [Przed Atakiem] zużywa całe [Człowiek w Pochwie] i zyskuje następujące efekty (wszystkie wartości zaokrąglone w dół)  
 - za każde (zużyta wartość / 20) odzyskuje po 1 zasobu E.G.O (w kolejności: Pycha, potem Gniew)  
@@ -494,7 +494,7 @@ przy 40 [Człowiek w Pochwie] staje się zdolna do Starcia
 - jeżeli zużyto 40, 4. użyta Moneta zadaje +80% obrażeń, a ta jednostka zyskuje 2 [Ochrona] (1 raz na turę)  
   
 [Przed Atakiem] zadaje +5% obrażeń za każde 8 (suma [Podpalenie] i [Wstrząs]) na celu głównym (maks. 25%)  
-[Koniec Ataku] odzyskuje 5 SP za każdego celu Oszołamionego lub pokonanego obrażeniami tej Umiejętności (maks. 25)  
+[Koniec Ataku] odzyskuje 5 SP za każdego celu Przełamanego lub pokonanego obrażeniami tej Umiejętności (maks. 25)  
 [Koniec Ataku] zyskuje 1 [Człowiek w Pochwie]  
 [Koniec Tury] jeżeli ta Umiejętność nie zużyła 40 [Człowiek w Pochwie], następnej tury skrajna lewa Umiejętność na Pulpicie zyskuje 4 [Wartość Prowokacji] (1 raz na turę)  
 Moneta 1: [Moneta Niezniszczalna]  
@@ -508,7 +508,7 @@ Moneta 1: [Trafienie bez Pęknięcia] jeżeli ta Moneta została użyta 4 razy, 
 *Od ulepszenia 4:* [Niestarciowy]  
 zewnętrzne efekty nie mogą ponownie użyć tej Umiejętności  
 przy 40 [Człowiek w Pochwie] staje się zdolna do Starcia  
-[Przy Użyciu] przy 40 [Człowiek w Pochwie], do końca tej Umiejętności ta jednostka nie zostaje Oszołamiona przez obrażenia i zyskuje Moc Walki +20  
+[Przy Użyciu] przy 40 [Człowiek w Pochwie], do końca tej Umiejętności ta jednostka nie zostaje Przełamana przez obrażenia i zyskuje Moc Walki +20  
   
 [Przed Atakiem] zużywa całe [Człowiek w Pochwie] i zyskuje następujące efekty (wszystkie wartości zaokrąglone w dół)  
 - za każde (zużyta wartość / 20) odzyskuje po 1 zasobu E.G.O (w kolejności: Pycha, potem Gniew)  
@@ -517,7 +517,7 @@ przy 40 [Człowiek w Pochwie] staje się zdolna do Starcia
 - jeżeli zużyto 40, 4. użyta Moneta zadaje +100% obrażeń, a ta jednostka zyskuje 2 [Ochrona] (1 raz na turę)  
   
 [Przed Atakiem] zadaje +5% obrażeń za każde 8 (suma [Podpalenie] i [Wstrząs]) na celu głównym (maks. 25%)  
-[Koniec Ataku] odzyskuje 5 SP za każdego celu Oszołamionego lub pokonanego obrażeniami tej Umiejętności (maks. 25)  
+[Koniec Ataku] odzyskuje 5 SP za każdego celu Przełamanego lub pokonanego obrażeniami tej Umiejętności (maks. 25)  
 [Koniec Ataku] zyskuje 1 [Człowiek w Pochwie]  
 [Koniec Tury] jeżeli ta Umiejętność nie zużyła 40 [Człowiek w Pochwie], następnej tury skrajna lewa Umiejętność na Pulpicie zyskuje 4 [Wartość Prowokacji] (1 raz na turę)  
 Moneta 1: [Moneta Niezniszczalna]  
@@ -528,7 +528,7 @@ Moneta 1: [Przy Trafieniu] Nakłada 1 [Wstrząs]
 Moneta 1: [Trafienie bez Pęknięcia] jeżeli to ostatnia Moneta i Siła [Wstrząs] celu wynosi 15+, wywołuje [Wybuch Wstrząsu], po czym zmniejsza Licznik [Wstrząs] celu o 1  
 Moneta 1: [Trafienie bez Pęknięcia] jeżeli ta Moneta została użyta 4 razy, zadaje obrażenia Lenistwa równe wartości [Wstrząs] celu (maks. 10)
 
-#### Erozja: Nieoślepiająca Chwała - Przepływ
+#### Erozja: Nieolśniewająca Chwała - Nurt
 
 | Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -596,15 +596,15 @@ Moneta 4: [Przy Trafieniu] Nakłada 5 [Podpalenie]
 Moneta 4: [Przy Trafieniu] nakłada 5 [Wstrząs]  
 Moneta 4: [Trafienie bez Pęknięcia] jeżeli Siła [Wstrząs] celu wynosi 15+, wywołuje [Wybuch Wstrząsu], po czym zmniejsza Licznik [Wstrząs] celu o 1
 
-### Zgłoszenie Zamieszkowania
+### Zameldowanie
 
 *Wyłączny Sprzęt E.G.O Gregor*
 
-#### Przebudzenie: Zgłoszenie Zamieszkowania
+#### Przebudzenie: Zameldowanie
 
-| Ulepszenie | Grzech | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | --- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Hit |          9 |         +6 |      2 |           +3 |    3 |
+| Ulepszenie | Grzech   | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Hit |          9 |         +6 |      2 |           +3 |    3 |
 
 *Od ulepszenia 1:* Moc Monety +1 przy spełnieniu poniższych warunków (maks. 3)  
 - za każde 6 Siły [Podpalenie] na celu głównym  
@@ -646,11 +646,11 @@ Moneta 2: [Przy Trafieniu] Zwiększa własny Licznik [Ładowanie] o 2
 Moneta 2: [Przy Trafieniu] nakłada 2 [Mikrochip Rejestracji Mieszkańców]  
 Moneta 2: [Przy Trafieniu] Nakłada w następnej turze 1 [Spętanie]
 
-#### Erozja: Zgłoszenie Zamieszkowania
+#### Erozja: Zameldowanie
 
-| Ulepszenie | Grzech | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | --- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Hit |          7 |         +7 |      2 |           +3 |    3 |
+| Ulepszenie | Grzech   | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Hit |          7 |         +7 |      2 |           +3 |    3 |
 
 *Od ulepszenia 1:* [Bez Rozróżnienia]  
 Atakuje losowy cel  

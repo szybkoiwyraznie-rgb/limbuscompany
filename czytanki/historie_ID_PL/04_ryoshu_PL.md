@@ -2,7 +2,7 @@
 
 > **Uwaga dla czytelnika:** teksty w wersji polskiej; sceny Historii Tożsamości z `StoryData/` (Teatr Opowieści), kolejność wg numeru Identity. Historie bez przekładu pozostają w oryginale (angielskim).
 
-## Południowa Sekcja 6 Stowarzyszenia Seven: historia Ryōshū — Południowe Stowarzyszenie Seven Sekcja 6
+## Południowa Sekcja 6 Stowarzyszenia Seven: historia Ryōshū
 
 **Curious Coworker** (*Seven Section 6*): …Po co ty w ogóle siedzisz w Seven?
 **Ryōshū** (*Seven Section 6*): Nic. Spec.
@@ -20,7 +20,7 @@ Wszystko, czego dotknęło ostrze, zostawało obdarte, odcięte, poszatkowane, r
 Mieczem stworzony szczyt sztuki.
 I zgodnie z tymi słowami to, co miała przed sobą, zmieniło się w bryłę mięsa zupełnie niepodobną do człowieka.
 
-## Wakashu Klanu Kurokumo: historia Ryōshū — Klan Kurokumo Wakashu
+## Wakashu Klanu Kurokumo: historia Ryōshū
 
 Dziecko rzuciło spojrzenie mówiące “patrz uważnie” i wypuściło kłąb dymu, którym miało wypełnione usta.
 **Ryōshū** (*Kurokumo Wakashu*): I co, hosa? To już prawie sztuka, nie?
@@ -36,7 +36,7 @@ Może to dziecko nie tyle było wyrozumiałe, ile po prostu nie umiało sobie po
 **Ryōshū:** …Rzeczywiście dobra wiadomość.
 Oczy dziecka się zwęziły. Kąciki ust już się uniosły, a palce zaczęły niecierpliwie drgać.
 
-## Szef kuchni R.P.M.: historia Ryōshū — R. B. Szef Kuchni
+## Szef kuchni R.P.M.: historia Ryōshū
 
 **Ryōshū** (*District 23 Backstreets*): O, pobudka.
 Dziecko mówi to spokojnym głosem.
@@ -76,7 +76,7 @@ Patrząc na ofiarę, dziecko unosi ostrze.
 Czy to przypadek, że krew na ostrzu wyglądała jak namalowany uśmiech?
 …Sądząc po minie, jaką dziecko robi za ostrzem, chyba nie ma się nad czym zastanawiać.
 
-## Agent porządkowy 3. poziomu W Corp.: historia Ryōshū — W Corp. L3 Agentka Oczyszczania
+## Agent porządkowy 3. poziomu W Corp.: historia Ryōshū
 
 So, what do you think?
 I get to visit a museum, an exhibition featuring brand-new pieces of art every single day. All that for a bit of physical labor.
@@ -116,7 +116,7 @@ If he likes B.S. that much, he might as well do this whole drivel himself...
 Hah, as if they'd let that happen.
 Damn it, even at this very moment I'm missing out...
 
-## Zastępca kierownika LCCB: historia Ryōshū — LCCB Zastępca Kierownika
+## Zastępca kierownika LCCB: historia Ryōshū
 
 **Instructor** (*LCCB*): Dear new employees! Everyone, I know that everyone's gotta be tired of hearing this, but...
 **Instructor:** ... please stay focused during these loyalty training classes! The purpose of this class is to enhance your psychological readiness for battle.
@@ -166,7 +166,7 @@ The child gleefully took a hit from her cigarette. What an entertaining predicam
 **Ryōshū:** Now they'll give me more interesting jobs in the future for sure... heh.
 The child grinned. All's well that ends well. She spat out the butt of the cigarette and made her way deeper into the building.
 
-## Południowa Sekcja 4 Stowarzyszenia Liu: historia Ryōshū — Południowe Stowarzyszenie Liu Sekcja 4
+## Południowa Sekcja 4 Stowarzyszenia Liu: historia Ryōshū
 
 Liu Association's crest is a spark of flame.
 Most ignorant laymen believe that it symbolizes the shape of flames bursting forth from our fists and feet...
@@ -197,7 +197,7 @@ I've heard some refer to the Liu Association as nothing more than a 'big group o
 Haah... if I'm being honest, I abhor even being mentioned in the same breath as those fools.
 Don't talk about me like I'm one of them. While they were wasting their weekends away on their 'gastro-adventures', I studied and honed myself.
 
-## Główna Kamerdynerka Rodu Edgarów: historia Ryōshū — Rodzina Edgar Główna Kamerdynerka
+## Główna Kamerdynerka Rodu Edgarów: historia Ryōshū — Główny kamerdyner Rodu Edgarów
 
 Clack, clack.
 **Ryōshū** (*Chief Butler*): You there, third from the right. Yes, the one who just wiped the window sill.
@@ -266,7 +266,7 @@ At this point of no return, when nothing could possibly change... there was only
 **Ryōshū:** Hmph. I'm just taking care of an unfinished housekeeping chore.
 ... To hunt the wolf that bares its teeth at the one who raised him.
 
-## Jurodiwa z Dystryktu 20: historia Ryōshū — Dystrykt 20 Jurodiwyj
+## Jurodiwa z Dystryktu 20: historia Ryōshū — Jurodiwy z Dystryktu 20
 
 T Corp. Staff standard issue weaponry. A rice cooker that doubles as a slow cooker for hearty beef stew. Cute, chicken-shaped plush. Lollipop candies of various flavor, too.
 All kinds of items are on display in each stall...
@@ -336,7 +336,7 @@ The child furrowed her brows and swung her spanner again, this time at the camer
 The surveillance camera promptly drops to the ground.
 **Ryōshū:** Now, isn't this a much better angle?
 
-## P10410 — Lobotomy E.G.O:: Czerwone Oczy i Pokuta
+## P10410 — Lobotomy E.G.O:: Czerwone Oczy i Skrucha
 
 The interior of the containment unit is submerged in utter darkness, with not a hint of its walls or ceilings visible to the naked eye.
 Yet the child confidently strode through the tense, thick, swirling darkness that seemed to oppress the very air itself.
@@ -531,7 +531,7 @@ She could see it already, this clichéd scene rising to its climax with a one-li
 **Ryōshū:** ... Never should've trusted a beast that is black of fur, right?
 ... And that is why she laughs with such joy.
 
-## P10412 — E.G.O N Corp.:: Pogarda, Groza
+## P10412 — N Corp. E.G.O:: Pogarda, Bojaźń
 
 **Komunikat** (*N Corp.*): *Simulation #66 Complete. All participating subjects, please stand by.*
 **Ryōshū** (*N Corp. New League of Nine Littérateurs*): Puff...
@@ -624,7 +624,7 @@ Then, she continued...
 **Ryōshū:** ... than a tired, clichéd backstabbing. Should I not be presented with one such demonstration, the director'll have to pay for such pathetic lack of originality.
 ... her eyes glistening with both excitement and contempt.
 
-## P10413 — Wędrowne Ostrze Hongyuan
+## P10413 — Wędrowny szermierz z Hongyuan
 
 **Ryōshū** (*Hongyuan*): Start talking.
 **???** (*Shi Family*): Mmph! Mmmmf!
@@ -697,7 +697,7 @@ I have no wish to follow that fool's will, nor do I wish to become a blade of re
 Well...
 ... going no further than to add another layer of critique to the pile with this long brush should be more to my temperament, anyway.
 
-## P10414 — Lobotomy E.G.O:: Nikła Woń i Samotność
+## P10414 — Lobotomy E.G.O:: Ulotna Woń i Samotność
 
 It was an unremarkable sort of day—if one could call it that—when even the Agents of the Upper Layer had been mobilized to suppress and return Alriune to its containment unit.
 With the Control Team left hollowed out, the child had been saddled with managing the Abnormalities assigned to the department.
@@ -795,7 +795,7 @@ and another bolt loosened at point-blank range punched straight through the larg
 The child, perhaps, had managed to reshape the loneliness that latched onto her into an artistry of her own,
 because she no longer seemed lonely at all as she emptied her gun on the horrified employee.
 
-## P10415 — Ostrze Domu Pajęczyn
+## P10415 — Ostrze Domu Pająków
 
 **Yoshihide** (*Blade of the House of Spiders*): Cut and sever.
 **Yoshihide:** Let all be severed and burned away, until not a single strand of their frayed threads remains.
@@ -960,7 +960,7 @@ Here they come from the end of the road.
 **???:** As for the Messenger... Let's chuck 'em into the "landfill." It's where garbage's supposed to be "buried," right?
 **???:** ... Then the star will glimmer for yet another fleeting moment.
 
-## P10416 — Haute Couture:: Le Noir Galeria Obuwia
+## P10416 — Haute Couture:: Dział obuwia Le Noir
 
 Though thou canst sate thyself, thou shalt not. Though thou canst indulge, thou shalt refrain.
 **Ryōshū** (*Le Noir Footwear Hall*): .......

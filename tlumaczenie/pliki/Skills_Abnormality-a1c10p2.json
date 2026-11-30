@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=148802].levelList[level=1].desc": {
-      "pl": "zadaje <color=#ff6000><mark=#ff000040><b><u>+10% obrażeń za każdego żywego Tanned Prisoner</u></b></mark></color> na polu\n[DefeatDuel] ta Umiejętność zadaje -80% obrażeń, a jej obrażenia nie Oszołamiają celu",
+      "pl": "zadaje <color=#ff6000><mark=#ff000040><b><u>+10% obrażeń za każdego żywego Tanned Prisoner</u></b></mark></color> na polu\n[DefeatDuel] ta Umiejętność zadaje -80% obrażeń, a jej obrażenia nie Przełamują celu",
       "kr_sha256": "3767d452e9f48fb7df7155d72eadce9984b0e5bd8d28de50d5ec5ed24b460673",
       "en_sha256": "c4bb03cadcfd87ef241cfa27c9769a1bb3ff255ba0e1be930a1f135aedd7e932",
       "origin": "ai"
@@ -193,7 +193,7 @@
       "origin": "ai"
     },
     "dataList[id=148806].levelList[level=1].desc": {
-      "pl": "zadaje <color=#ff6000><mark color=#ff000040><b><u>+10% obrażeń za każdego żywego Tanned Prisoner</u></b></mark></color> na polu\n[StartBattle] nakłada 2 [Enhancement] na wszystkich innych sojuszników\n[WhenUse] jeżeli aktualne HP tej jednostki jest niższe niż 50% Maks. HP, Moc Końcowa +1 za każdego Tanned Prisoner na polu\n[DefeatDuel] ta Umiejętność zadaje -80% obrażeń, a jej obrażenia nie Oszołamiają celu",
+      "pl": "zadaje <color=#ff6000><mark color=#ff000040><b><u>+10% obrażeń za każdego żywego Tanned Prisoner</u></b></mark></color> na polu\n[StartBattle] nakłada 2 [Enhancement] na wszystkich innych sojuszników\n[WhenUse] jeżeli aktualne HP tej jednostki jest niższe niż 50% Maks. HP, Moc Końcowa +1 za każdego Tanned Prisoner na polu\n[DefeatDuel] ta Umiejętność zadaje -80% obrażeń, a jej obrażenia nie Przełamują celu",
       "kr_sha256": "09a1a4ec9e72b992464b9e598831692d53852a78ccf8bc185e03e41274db2db4",
       "en_sha256": "f699b0a09527cf69206e255e43c5400c2256e2c02193ad42f7af1f63fa4a5b03",
       "origin": "ai"
@@ -247,7 +247,7 @@
       "origin": "ai"
     },
     "dataList[id=148807].levelList[level=1].desc": {
-      "pl": "[CantDuel]\nta Umiejętność nie uruchamia Umiejętności obrony (łącznie z Obronami zdolnymi do Starcia)\n\n[EndSkill] rozkazuje 3 losowym Tanned Prisoner użycie losowych Umiejętności na celu (priorytet: sojusznicy spoza Oszołamienia)",
+      "pl": "[CantDuel]\nta Umiejętność nie uruchamia Umiejętności obrony (łącznie z Obronami zdolnymi do Starcia)\n\n[EndSkill] rozkazuje 3 losowym Tanned Prisoner użycie losowych Umiejętności na celu (priorytet: sojusznicy spoza Przełamania)",
       "kr_sha256": "588bcfb46875ace93d3f3b85b0b5ca79e35760ab3f3d56deb1ae604a61eb6d49",
       "en_sha256": "dd52a51a05f5487683691e26a745932be472e2f1ddd5ce339b539d99e6035374",
       "origin": "ai"
@@ -475,7 +475,7 @@
       "origin": "ai"
     },
     "dataList[id=149503].levelList[level=1].desc": {
-      "pl": "<color=#ff6000><mark=#ff000040><b><u>może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości</u></b></mark></color>\n[WhenUse]\n- przy 10+ Licznika [ChargeKhaki] zużywa 10 Licznika [ChargeKhaki], aby zyskać Moc Monety +2\n· zużywa do 20 pozostałych Liczników [ChargeKhaki], zadając +1% obrażeń za każde 1 zużytego Licznika (maks. 20%)\n<color=#ff6000><mark=#ff000040><b><u>[DefeatDuel]\n- traci 3 [FinishedFabric]\n- zadaje -75% obrażeń\n- zyskuje 4 [Paralysis]</u></b></mark></color>\n- obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "<color=#ff6000><mark=#ff000040><b><u>może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości</u></b></mark></color>\n[WhenUse]\n- przy 10+ Licznika [ChargeKhaki] zużywa 10 Licznika [ChargeKhaki], aby zyskać Moc Monety +2\n· zużywa do 20 pozostałych Liczników [ChargeKhaki], zadając +1% obrażeń za każde 1 zużytego Licznika (maks. 20%)\n<color=#ff6000><mark=#ff000040><b><u>[DefeatDuel]\n- traci 3 [FinishedFabric]\n- zadaje -75% obrażeń\n- zyskuje 4 [Paralysis]</u></b></mark></color>\n- obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "dd88901d95bfdbe63fafe1e57778130852134669832800a70b69140233599986",
       "en_sha256": "21b34d465b3fd8d9492e106d51348391ef159102e837d5a48881f2752df2c210",
       "origin": "ai"
@@ -553,7 +553,7 @@
       "origin": "ai"
     },
     "dataList[id=149504].levelList[level=1].desc": {
-      "pl": "<color=#ff6000><mark=#ff000040><b><u>może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości</u></b></mark></color>\n[WhenUse]\n- zyskuje +(Stosy [LargeTailoringShears]) Wagi Ataku (maks. 3)\n- przy 10+ Licznika [ChargeKhaki] zużywa 10 Licznika [ChargeKhaki], aby zyskać Moc Monety +2\n· zużywa do 20 pozostałych Liczników [ChargeKhaki], zadając +1% obrażeń za każde 1 zużytego Licznika (maks. 20%)\n<color=#ff6000><mark=#ff000040><b><u>[DefeatDuel]\n- traci 3 [FinishedFabric]\n- zadaje -90% obrażeń\n- zyskuje 4 [Paralysis]</u></b></mark></color>\n- obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "<color=#ff6000><mark=#ff000040><b><u>może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości</u></b></mark></color>\n[WhenUse]\n- zyskuje +(Stosy [LargeTailoringShears]) Wagi Ataku (maks. 3)\n- przy 10+ Licznika [ChargeKhaki] zużywa 10 Licznika [ChargeKhaki], aby zyskać Moc Monety +2\n· zużywa do 20 pozostałych Liczników [ChargeKhaki], zadając +1% obrażeń za każde 1 zużytego Licznika (maks. 20%)\n<color=#ff6000><mark=#ff000040><b><u>[DefeatDuel]\n- traci 3 [FinishedFabric]\n- zadaje -90% obrażeń\n- zyskuje 4 [Paralysis]</u></b></mark></color>\n- obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "c805176ecf31a72cd48b8828f08296371669d5750dba1247ce74617d519e4cb7",
       "en_sha256": "dce67ffcbe72d84521afa7abf4189d3bba9b4e2574a3bf6a3c62b5e9f446d2b8",
       "origin": "ai"
@@ -643,7 +643,7 @@
       "origin": "ai"
     },
     "dataList[id=149506].levelList[level=1].desc": {
-      "pl": "<color=#ff6000><mark=#ff000040><b><u>[CantChangeTarget]\nceluje w [TailoringTarget]</u></b></mark></color>\nMoc Końcowa +1 i zadaje +20% obrażeń za każde 1 [LargeTailoringShears] tej jednostki (maks. 3, maks. 60%)\nzadaje +4% obrażeń za każde 1 Siły [ChargeKhaki] tej jednostki (maks. 20%)\n<color=#ff6000><mark=#ff000040><b><u>[WhenUse] jeżeli wskazany Grzesznik...\n- ... ma założoną Umiejętność obrony, zyskuje 4 [Paralysis], a obrażenia z tej Umiejętności nie Oszołamiają celu\n- ... nie ma założonej Umiejętności obrony, zyskuje 10 [FinishedFabric] w następnej turze</u></b></mark></color>\n[EndSkill]\n- <color=#ff6000><mark=#ff000040><b><u>jeżeli stoczono Starcie,</u></b></mark></color> nakłada na cel (końcowa Moc Starcia Grzesznika staczającego Starcie / 2) [DamagedFabric] (maks. 20)\n<color=#ff6000><mark=#ff000040><b><u>- zużywa wszystkie [ScissorsMark] celu</u></b></mark></color>\n<color=#ff6000><mark=#ff000040><b><u>[EndBattle] zyskuje 1 [LargeTailoringShears] w następnej turze</u></b></mark></color>",
+      "pl": "<color=#ff6000><mark=#ff000040><b><u>[CantChangeTarget]\nceluje w [TailoringTarget]</u></b></mark></color>\nMoc Końcowa +1 i zadaje +20% obrażeń za każde 1 [LargeTailoringShears] tej jednostki (maks. 3, maks. 60%)\nzadaje +4% obrażeń za każde 1 Siły [ChargeKhaki] tej jednostki (maks. 20%)\n<color=#ff6000><mark=#ff000040><b><u>[WhenUse] jeżeli wskazany Grzesznik...\n- ... ma założoną Umiejętność obrony, zyskuje 4 [Paralysis], a obrażenia z tej Umiejętności nie Przełamują celu\n- ... nie ma założonej Umiejętności obrony, zyskuje 10 [FinishedFabric] w następnej turze</u></b></mark></color>\n[EndSkill]\n- <color=#ff6000><mark=#ff000040><b><u>jeżeli stoczono Starcie,</u></b></mark></color> nakłada na cel (końcowa Moc Starcia Grzesznika staczającego Starcie / 2) [DamagedFabric] (maks. 20)\n<color=#ff6000><mark=#ff000040><b><u>- zużywa wszystkie [ScissorsMark] celu</u></b></mark></color>\n<color=#ff6000><mark=#ff000040><b><u>[EndBattle] zyskuje 1 [LargeTailoringShears] w następnej turze</u></b></mark></color>",
       "kr_sha256": "3bb054ca4cc5cd831fc3003a47fe12b59640e5fa05c5ec48ed104b430a4a0501",
       "en_sha256": "507f5b11a8c5be3bff342631dad78ef5ac2cc1fc90b0dcae751bb2d28b1d632f",
       "origin": "ai"
@@ -847,7 +847,7 @@
       "origin": "ai"
     },
     "dataList[id=150106].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Końcowa +1 za każde 3 (Siła [Vibration] + Siła [Sinking]) głównego celu (maks. 8)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>jeżeli główny cel nie ma [FlowerLaurelWreath], Moc Końcowa +5</u></b></mark></color>\n[DefeatDuel]\n- zadaje -80% obrażeń\n- obrażenia z tej Umiejętności nie Oszołamiają celu\n- nie uruchamia [Sinking] celu\n\n[EndSkill] <color=#ff6000><mark color=#ff000040><b><u>wszystkie cele tracą 10 SP</u></b></mark></color>\n- nie uruchamia się na celach mających [FlowerLaurelWreath]\n[EndSkillAll] zeruje Stosy [AlriunePetal] tej jednostki do 0",
+      "pl": "[WhenUse] Moc Końcowa +1 za każde 3 (Siła [Vibration] + Siła [Sinking]) głównego celu (maks. 8)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>jeżeli główny cel nie ma [FlowerLaurelWreath], Moc Końcowa +5</u></b></mark></color>\n[DefeatDuel]\n- zadaje -80% obrażeń\n- obrażenia z tej Umiejętności nie Przełamują celu\n- nie uruchamia [Sinking] celu\n\n[EndSkill] <color=#ff6000><mark color=#ff000040><b><u>wszystkie cele tracą 10 SP</u></b></mark></color>\n- nie uruchamia się na celach mających [FlowerLaurelWreath]\n[EndSkillAll] zeruje Stosy [AlriunePetal] tej jednostki do 0",
       "kr_sha256": "9fe59feb48de6e219a8eb82fecd379666f868cb56415e190ab88b08df4eeac5b",
       "en_sha256": "682c3c1ec0499738f2553eb5138b791bad7e77b44e0ea2418bdd25612364ff55",
       "origin": "ai"
@@ -1045,7 +1045,7 @@
       "origin": "ai"
     },
     "dataList[id=150302].levelList[level=1].coinlist[#1].coindescs[#2].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] jeżeli cel ma <color=#ff6000><mark=#ff000040><b><u>15+ [TangleBlackYarn], Oszołamia cel</u></b></mark></color>",
+      "pl": "[UnBrokenCoinOnSucceedAttack] jeżeli cel ma <color=#ff6000><mark=#ff000040><b><u>15+ [TangleBlackYarn], Przełamuje cel</u></b></mark></color>",
       "kr_sha256": "9d35c6ff2626bed9575b7b7103f9fd5320feb665609ef63771b14bbdda19cc70",
       "en_sha256": "f72a786c9ad6838e91dabf5b5d20c8853f23b063f4c34fef9721f1547cfa611d",
       "origin": "ai"
@@ -1135,7 +1135,7 @@
       "origin": "ai"
     },
     "dataList[id=150304].levelList[level=1].coinlist[#2].coindescs[#2].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] jeżeli cel ma <color=#ff6000><mark=#ff000040><b><u>15+ [TangleBlackYarn], Oszołamia cel</u></b></mark></color>",
+      "pl": "[UnBrokenCoinOnSucceedAttack] jeżeli cel ma <color=#ff6000><mark=#ff000040><b><u>15+ [TangleBlackYarn], Przełamuje cel</u></b></mark></color>",
       "kr_sha256": "9d35c6ff2626bed9575b7b7103f9fd5320feb665609ef63771b14bbdda19cc70",
       "en_sha256": "f72a786c9ad6838e91dabf5b5d20c8853f23b063f4c34fef9721f1547cfa611d",
       "origin": "ai"
@@ -1177,7 +1177,7 @@
       "origin": "ai"
     },
     "dataList[id=150305].levelList[level=1].coinlist[#1].coindescs[#2].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] jeżeli cel ma <color=#ff6000><mark=#ff000040><b><u>15+ [TangleBlackYarn], Oszołamia cel</u></b></mark></color>",
+      "pl": "[UnBrokenCoinOnSucceedAttack] jeżeli cel ma <color=#ff6000><mark=#ff000040><b><u>15+ [TangleBlackYarn], Przełamuje cel</u></b></mark></color>",
       "kr_sha256": "9d35c6ff2626bed9575b7b7103f9fd5320feb665609ef63771b14bbdda19cc70",
       "en_sha256": "f72a786c9ad6838e91dabf5b5d20c8853f23b063f4c34fef9721f1547cfa611d",
       "origin": "ai"
@@ -1243,7 +1243,7 @@
       "origin": "ai"
     },
     "dataList[id=150307].levelList[level=1].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel jest <color=#ff6000><mark=#ff000040><b><u>Oszołamiony</u></b></mark></color> albo cel ma <color=#ff6000><mark=#ff000040><b><u>20+ [TangleBlackYarn]</u></b></mark></color>, używa tej Monety ponownie (1 raz na Umiejętność)",
+      "pl": "[OnSucceedAttack] jeżeli cel jest <color=#ff6000><mark=#ff000040><b><u>Przełamany</u></b></mark></color> albo cel ma <color=#ff6000><mark=#ff000040><b><u>20+ [TangleBlackYarn]</u></b></mark></color>, używa tej Monety ponownie (1 raz na Umiejętność)",
       "kr_sha256": "15f7a1a10923adcdd04895fc5f3e307e7cd1059e3efb2b3d1a1aaf86a1c2c241",
       "en_sha256": "566e0afec86af1392dc6f1b12ac553b627602492b54e73f2965391f00b584a0f",
       "origin": "ai"
@@ -1681,7 +1681,7 @@
       "origin": "ai"
     },
     "dataList[id=150602].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Monety +1 za każde 3 Siły [ChargeNoir] tej jednostki (maks. 3)\n[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "[WhenUse] Moc Monety +1 za każde 3 Siły [ChargeNoir] tej jednostki (maks. 3)\n[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "2b24671fdad5ee8482f543c9e140f5a6f28626080968ed26116169cf7a624f7d",
       "en_sha256": "99ce96faf109eb7970e8023e62ee913df1a7bb7ec15aa638fd81c3bed185e274",
       "origin": "ai"
@@ -1777,7 +1777,7 @@
       "origin": "ai"
     },
     "dataList[id=150605].levelList[level=1].coinlist[#0].coindescs[#3].desc": {
-      "pl": "- obrażenia tej Monety nie Oszołamiają celu",
+      "pl": "- obrażenia tej Monety nie Przełamują celu",
       "kr_sha256": "d3b07bf268cdac6e0a61d62dd3e335c71a0a24a87edf2a478766dbb8c9d9c8f8",
       "en_sha256": "39c56785fbb783996e97283ac80097565a29e405369eff7c3a8948e4b779d841",
       "origin": "ai"
@@ -1801,13 +1801,13 @@
       "origin": "ai"
     },
     "dataList[id=150605].levelList[level=1].coinlist[#0].coindescs[#7].desc": {
-      "pl": "[OnSucceedAttack] podnosi Próg Oszołomienia o wartość końcowych obrażeń tej Monety",
+      "pl": "[OnSucceedAttack] podnosi Próg Przełamania o wartość końcowych obrażeń tej Monety",
       "kr_sha256": "4e20fa7945d281ea9a2bd46d93782c26e9557b2eb4dd5543e2b807ddae869114",
       "en_sha256": "ef5a0ba1971ccc31782052962d87a752d658699f029a4a93114c820a056ab47c",
       "origin": "ai"
     },
     "dataList[id=150605].levelList[level=1].desc": {
-      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości; nie przechodzi w Oszołamienie przed użyciem tej Umiejętności\n\n[StartBattle] Moc Starcia -2 za każdą założoną wrogom Umiejętność obrony (maks. -10)\n\n[WhenUse] jeżeli główny cel <color=#ff6000><mark=#ff000040><b><u>nie ma [NoirShieldPiece], Moc Końcowa tej Umiejętności +5</u></b></mark></color>\n[WhenUse] zużywa wszystkie Liczniki [ChargeNoir] tej jednostki\n- Moc Końcowa +1 za każde 3 zużytego Licznika [ChargeNoir]\n- zadaje +(zużyte Liczniki [ChargeNoir] x 5)% obrażeń\n<color=#ff6000><mark=#ff000040><b><u>- zyskuje 1 [NoirField]</u></b></mark></color>\n[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości; nie przechodzi w Przełamanie przed użyciem tej Umiejętności\n\n[StartBattle] Moc Starcia -2 za każdą założoną wrogom Umiejętność obrony (maks. -10)\n\n[WhenUse] jeżeli główny cel <color=#ff6000><mark=#ff000040><b><u>nie ma [NoirShieldPiece], Moc Końcowa tej Umiejętności +5</u></b></mark></color>\n[WhenUse] zużywa wszystkie Liczniki [ChargeNoir] tej jednostki\n- Moc Końcowa +1 za każde 3 zużytego Licznika [ChargeNoir]\n- zadaje +(zużyte Liczniki [ChargeNoir] x 5)% obrażeń\n<color=#ff6000><mark=#ff000040><b><u>- zyskuje 1 [NoirField]</u></b></mark></color>\n[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "896fac240a64a6554ff3a1f0fea3da10eee9459a9dae66bfd64b253e03cebdd2",
       "en_sha256": "405005ed9cead03d1ecb92bcd967aa5d9fd9ff4557ff1f4801dfd42fd327d5b7",
       "origin": "ai"
@@ -1819,7 +1819,7 @@
       "origin": "ai"
     },
     "dataList[id=150606].levelList[level=1].desc": {
-      "pl": "nie przechodzi w Oszołamienie przed użyciem tej Umiejętności\n<color=#ff6000><mark=#ff000040><b><u>[StartBattle] zyskuje 999 [NoirShieldUp]</u></b></mark></color>",
+      "pl": "nie przechodzi w Przełamanie przed użyciem tej Umiejętności\n<color=#ff6000><mark=#ff000040><b><u>[StartBattle] zyskuje 999 [NoirShieldUp]</u></b></mark></color>",
       "kr_sha256": "107a2b8bcc8f8a5101b3b3c484bc97065f63d7b77355fe021bcc8e19c1034b49",
       "en_sha256": "f1bc027f908e13b6d87287579a1e5e52bebabff2ef30baa748ecc900bd4ae7ab",
       "origin": "ai"
@@ -1891,7 +1891,7 @@
       "origin": "ai"
     },
     "dataList[id=150608].levelList[level=1].desc": {
-      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości; nie przechodzi w Oszołamienie przed użyciem tej Umiejętności\n[WhenUse] Moc Końcowa +1 za każde 100 [NoirShieldUp] tej jednostki\n[WhenUse] jeżeli cel ma [NoirShieldPiece], Moc Starcia -5\n[DefeatDuel] ta Umiejętność zadaje -80% obrażeń, a jej obrażenia nie Oszołamiają celu\n[EndSkill] kończy tę turę",
+      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości; nie przechodzi w Przełamanie przed użyciem tej Umiejętności\n[WhenUse] Moc Końcowa +1 za każde 100 [NoirShieldUp] tej jednostki\n[WhenUse] jeżeli cel ma [NoirShieldPiece], Moc Starcia -5\n[DefeatDuel] ta Umiejętność zadaje -80% obrażeń, a jej obrażenia nie Przełamują celu\n[EndSkill] kończy tę turę",
       "kr_sha256": "dcf349afbca154d039a59552fb5e46e8be03e703cf98a9ba3d0f414e70cbb0f3",
       "en_sha256": "610b40fba086f379bb1f5897a98cf58bc83f909edcbe36f63e2762a8f3d44124",
       "origin": "ai"
@@ -1945,7 +1945,7 @@
       "origin": "ai"
     },
     "dataList[id=150609].levelList[level=1].coinlist[#1].coindescs[#3].desc": {
-      "pl": "- obrażenia tej Monety nie Oszołamiają celu",
+      "pl": "- obrażenia tej Monety nie Przełamują celu",
       "kr_sha256": "d3b07bf268cdac6e0a61d62dd3e335c71a0a24a87edf2a478766dbb8c9d9c8f8",
       "en_sha256": "39c56785fbb783996e97283ac80097565a29e405369eff7c3a8948e4b779d841",
       "origin": "ai"
@@ -1969,7 +1969,7 @@
       "origin": "ai"
     },
     "dataList[id=150609].levelList[level=1].desc": {
-      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości; nie przechodzi w Oszołamienie przed użyciem tej Umiejętności\n\n[WhenUse] zużywa wszystkie Liczniki [ChargeNoir] tej jednostki\n- Moc Końcowa -1 za każde 3 zużytego Licznika [ChargeNoir]\n- zadaje +(zużyte Liczniki [ChargeNoir] x 5)% obrażeń\n\n[WhenUse] jeżeli główny cel ma [NoirShieldPiece], Moc Starcia -5\n[WhenUse] jeżeli główny cel nie ma [NoirShieldPiece], Moc Końcowa tej Umiejętności +5\n[DefeatDuel] ta Umiejętność zadaje -80% obrażeń, a jej obrażenia nie Oszołamiają celu\n[EndSkill] kończy tę turę",
+      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości; nie przechodzi w Przełamanie przed użyciem tej Umiejętności\n\n[WhenUse] zużywa wszystkie Liczniki [ChargeNoir] tej jednostki\n- Moc Końcowa -1 za każde 3 zużytego Licznika [ChargeNoir]\n- zadaje +(zużyte Liczniki [ChargeNoir] x 5)% obrażeń\n\n[WhenUse] jeżeli główny cel ma [NoirShieldPiece], Moc Starcia -5\n[WhenUse] jeżeli główny cel nie ma [NoirShieldPiece], Moc Końcowa tej Umiejętności +5\n[DefeatDuel] ta Umiejętność zadaje -80% obrażeń, a jej obrażenia nie Przełamują celu\n[EndSkill] kończy tę turę",
       "kr_sha256": "15f77edb0e0a37fd4686b2b8bb31c6a16907083da70641ab467712426e3b0497",
       "en_sha256": "58ab21dce80f87132122de6580ce8cdeb512f172917516e90c50b65f1fc3a3e9",
       "origin": "ai"
@@ -1993,7 +1993,7 @@
       "origin": "ai"
     },
     "dataList[id=150610].levelList[level=1].desc": {
-      "pl": "[StartBattle] przywołuje w następnej turze 5 sojuszników Le Noir (łączna liczba pozostałych sojuszników na polu nie może przekroczyć 5)\n[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "[StartBattle] przywołuje w następnej turze 5 sojuszników Le Noir (łączna liczba pozostałych sojuszników na polu nie może przekroczyć 5)\n[DefeatDuel] zadaje -80% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "c36ad6d80edd5d01378d47b12a66cb1c8ff2960fa00442b56fb525143e25ca6c",
       "en_sha256": "e7a73139073427c4db00421d783e5d99e9dff6422be69328d48696042fb8bcf8",
       "origin": "ai"
@@ -2197,7 +2197,7 @@
       "origin": "ai"
     },
     "dataList[id=151905].levelList[level=1].coinlist[#3].coindescs[#5].desc": {
-      "pl": "- w następnej turze Oszołamia cel",
+      "pl": "- w następnej turze Przełamuje cel",
       "kr_sha256": "6461d750cf3d1bb896c2b999e8f46b64008446dc4083e532b958dfcf2f4b74e4",
       "en_sha256": "f71d1de405fd1a72235c6f62584348688eb66fcbacbeaecbec1514d3bfa5f36e",
       "origin": "ai"
@@ -2209,7 +2209,7 @@
       "origin": "ai"
     },
     "dataList[id=151905].levelList[level=1].desc": {
-      "pl": "[WideAreaRampage]\nmoże stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\nMoc Końcowa +1 za każde 2 Siły [ChargeKhaki] tej jednostki (maks. 3)\n[WhenUse] zużywa wszystkie Liczniki [ChargeKhaki] tej jednostki i zadaje +5% obrażeń za każde 1 zużytego Licznika [ChargeKhaki]\n[WhenUse] Moc Monety +1 za każde 3 (Siła [Laceration] + Licznik [Laceration]) głównego celu (maks. 3)\n[DefeatDuel]\n- zyskuje 10 [AttackDmgDown] i 4 [Paralysis]\n- obrażenia z tej Umiejętności nie Oszołamiają celu\n[EndSkillAll] <color=#ff6000><mark color=#ff000040><b><u>kończy tę turę</u></b></mark></color>",
+      "pl": "[WideAreaRampage]\nmoże stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\nMoc Końcowa +1 za każde 2 Siły [ChargeKhaki] tej jednostki (maks. 3)\n[WhenUse] zużywa wszystkie Liczniki [ChargeKhaki] tej jednostki i zadaje +5% obrażeń za każde 1 zużytego Licznika [ChargeKhaki]\n[WhenUse] Moc Monety +1 za każde 3 (Siła [Laceration] + Licznik [Laceration]) głównego celu (maks. 3)\n[DefeatDuel]\n- zyskuje 10 [AttackDmgDown] i 4 [Paralysis]\n- obrażenia z tej Umiejętności nie Przełamują celu\n[EndSkillAll] <color=#ff6000><mark color=#ff000040><b><u>kończy tę turę</u></b></mark></color>",
       "kr_sha256": "1989f0ecf5fcf170e0ba45d651ee30d069ba81a60de5e4aaccdd68d6172cb07d",
       "en_sha256": "1bd3f672ce88b4b6152982506e78c47332dbec4e9cd490aa06e3c12ffd7ad0f1",
       "origin": "ai"

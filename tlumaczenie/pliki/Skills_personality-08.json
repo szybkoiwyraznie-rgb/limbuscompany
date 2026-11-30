@@ -403,7 +403,7 @@
       "origin": "ai"
     },
     "dataList[id=1080803].levelList[level=3].desc": {
-      "pl": "Zadaje +0.2% obrażeń za każde 1% brakującego HP celu (maks. 20%)\n[EndSkill] Jeżeli wróg zostaje Ogłuszony albo ginie, 1 + (najwyższy Pełny Rezonans/2) Sojuszników z najniższą Poczytalnością odzyskuje 10 Poczytalności, zyskuje 2 Oddechu i +4 Licznika Oddechu (maks. 2 razy. Maks. liczba leczonych sojuszników: 4)",
+      "pl": "Zadaje +0.2% obrażeń za każde 1% brakującego HP celu (maks. 20%)\n[EndSkill] Jeżeli wróg zostaje Przełamany albo ginie, 1 + (najwyższy Pełny Rezonans/2) Sojuszników z najniższą Poczytalnością odzyskuje 10 Poczytalności, zyskuje 2 Oddechu i +4 Licznika Oddechu (maks. 2 razy. Maks. liczba leczonych sojuszników: 4)",
       "kr_sha256": "caba33d2b9cf54d7aa87791d128e1b4b9cb2ed4312213c95e7849e62a3614b89",
       "en_sha256": "85e03b0b8e4ef032348fcdc88af9e32b299488745ba4210db8d21b7ab80f4c67",
       "origin": "ai"
@@ -433,7 +433,7 @@
       "origin": "ai"
     },
     "dataList[id=1080803].levelList[level=4].desc": {
-      "pl": "Zadaje +0.3% obrażeń za każde 1% brakującego HP celu (maks. 30%)\nMoc Monet +1 za każde 5 [Laceration] celu (maks. 2)\n[EndSkill] Jeżeli wróg zostaje Ogłuszony albo ginie, 1 + (najwyższy Pełny Rezonans/2) Sojuszników z najniższą Poczytalnością odzyskuje 10 Poczytalności, zyskuje 2 Oddechu i +4 Licznika Oddechu (maks. 4 razy. Maks. liczba leczonych sojuszników: 4)",
+      "pl": "Zadaje +0.3% obrażeń za każde 1% brakującego HP celu (maks. 30%)\nMoc Monet +1 za każde 5 [Laceration] celu (maks. 2)\n[EndSkill] Jeżeli wróg zostaje Przełamany albo ginie, 1 + (najwyższy Pełny Rezonans/2) Sojuszników z najniższą Poczytalnością odzyskuje 10 Poczytalności, zyskuje 2 Oddechu i +4 Licznika Oddechu (maks. 4 razy. Maks. liczba leczonych sojuszników: 4)",
       "kr_sha256": "161fadcf04797d72c08770f41da924d136cde0d6c68198b611f58ebb54bd0bf4",
       "en_sha256": "3778a8a7c873705b19408ea86bf5562f5ad035bd1e910839fba6fc9e3ee8cd90",
       "origin": "ai"
@@ -1093,7 +1093,7 @@
       "origin": "ai"
     },
     "dataList[id=1081101].levelList[level=1].name": {
-      "pl": "Posprzątanie",
+      "pl": "Sprzątanie",
       "kr_sha256": "cf84ae452c774db6e5ed8b154738d6690a273c70848012ea8bbefe0f2366ee10",
       "en_sha256": "650917c85ce8407187e79bc723466d72be4ea35c0b7a3226c36a3d3c949c4c8e",
       "origin": "ai"
@@ -1123,7 +1123,7 @@
       "origin": "ai"
     },
     "dataList[id=1081101].levelList[level=2].name": {
-      "pl": "Posprzątanie",
+      "pl": "Sprzątanie",
       "kr_sha256": "cf84ae452c774db6e5ed8b154738d6690a273c70848012ea8bbefe0f2366ee10",
       "en_sha256": "650917c85ce8407187e79bc723466d72be4ea35c0b7a3226c36a3d3c949c4c8e",
       "origin": "ai"
@@ -1153,7 +1153,7 @@
       "origin": "ai"
     },
     "dataList[id=1081101].levelList[level=4].name": {
-      "pl": "Posprzątanie",
+      "pl": "Sprzątanie",
       "kr_sha256": "cf84ae452c774db6e5ed8b154738d6690a273c70848012ea8bbefe0f2366ee10",
       "en_sha256": "650917c85ce8407187e79bc723466d72be4ea35c0b7a3226c36a3d3c949c4c8e",
       "origin": "ai"
@@ -2455,7 +2455,7 @@
       "origin": "ai"
     },
     "dataList[id=1081404].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Obniża Próg Oszołomienia o 6",
+      "pl": "[OnSucceedAttack] Obniża Próg Przełamania o 6",
       "kr_sha256": "b6d1ca4a0ac855b9e1bb11a74e6ef93d57b0e0ec4305e11fa8b9010013213d4a",
       "en_sha256": "f8d9953ff817afa6f2565ca1091db37797e6d91a68623bc416df3ad25758ff44",
       "origin": "ai"
@@ -2479,7 +2479,7 @@
       "origin": "ai"
     },
     "dataList[id=1081404].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Obniża Próg Oszołomienia o 6<style=\"highlight\"></style>",
+      "pl": "[OnSucceedAttack] Obniża Próg Przełamania o 6<style=\"highlight\"></style>",
       "kr_sha256": "8287598d3664efda48d39a8c3153d7b19005f5dec463df07ec446b018d4c5fae",
       "en_sha256": "13466d86e9f9439ca2eeb9b8a4a66d9cd0bc2b6a15d54fbb0437849ad7fbe8c6",
       "origin": "ai"

@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=1050702].levelList[level=1].name": {
-      "pl": "Łańcuch Wierności",
+      "pl": "Łańcuch lojalności",
       "kr_sha256": "c324370f062507516b3e6c195921832ee18a90570c8d4d9031873a4984b1c785",
       "en_sha256": "4de0dbedb4f265e7900cc70da5d64bef67559ee56aa2d82edd7bb8f1a61d3ecd",
       "origin": "ai"
@@ -109,7 +109,7 @@
       "origin": "ai"
     },
     "dataList[id=1050702].levelList[level=2].name": {
-      "pl": "Łańcuch Wierności",
+      "pl": "Łańcuch lojalności",
       "kr_sha256": "c324370f062507516b3e6c195921832ee18a90570c8d4d9031873a4984b1c785",
       "en_sha256": "4de0dbedb4f265e7900cc70da5d64bef67559ee56aa2d82edd7bb8f1a61d3ecd",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=1050702].levelList[level=4].name": {
-      "pl": "Łańcuch Wierności",
+      "pl": "Łańcuch lojalności",
       "kr_sha256": "c324370f062507516b3e6c195921832ee18a90570c8d4d9031873a4984b1c785",
       "en_sha256": "4de0dbedb4f265e7900cc70da5d64bef67559ee56aa2d82edd7bb8f1a61d3ecd",
       "origin": "ai"
@@ -421,7 +421,7 @@
       "origin": "ai"
     },
     "dataList[id=1050803].levelList[level=3].desc": {
-      "pl": "[WhenUse] Prowokacja tego slotu +3 w następnej turze\n[WhenUse] Do końca działania tej Umiejętności nie może zostać Ogłuszona przez obrażenia\n[WinDuel] Zyskuje 5 [Breath]\n[DefeatDuel] Po otrzymaniu trafienia używa Umiejętności „Łamanie Kości”\n[CriticalActivated] Zadaje +2% obrażeń przy trafieniu krytycznym za każde 1 Mocy Oddechu (maks. 50%)\n+15% obrażeń przy trafieniu krytycznym\nZadaje +0.5% obrażeń za każde 1% brakującego HP (maks. 25%)",
+      "pl": "[WhenUse] Prowokacja tego slotu +3 w następnej turze\n[WhenUse] Do końca działania tej Umiejętności nie może zostać Przełamana przez obrażenia\n[WinDuel] Zyskuje 5 [Breath]\n[DefeatDuel] Po otrzymaniu trafienia używa Umiejętności „Łamanie Kości”\n[CriticalActivated] Zadaje +2% obrażeń przy trafieniu krytycznym za każde 1 Mocy Oddechu (maks. 50%)\n+15% obrażeń przy trafieniu krytycznym\nZadaje +0.5% obrażeń za każde 1% brakującego HP (maks. 25%)",
       "kr_sha256": "117dbf9af12ceaf40eb05ff414c5f2adcd731b2ecf14e0015140265cfb69c8aa",
       "en_sha256": "146fb6316cef070d1d8b6bbe30f63e2e76f97d4ceba9f2fb09cdf23a74bbc621",
       "origin": "ai"
@@ -433,7 +433,7 @@
       "origin": "ai"
     },
     "dataList[id=1050803].levelList[level=4].desc": {
-      "pl": "[WhenUse] Prowokacja tego slotu +3 w następnej turze\n[WhenUse] Do końca działania tej Umiejętności nie może zostać Ogłuszona przez obrażenia\n[WinDuel] Zyskuje 5 [Breath]\n[DefeatDuel] Po otrzymaniu trafienia używa Umiejętności „Łamanie Kości”\n[CriticalActivated] Zadaje +3% obrażeń przy trafieniu krytycznym za każde 1 Mocy Oddechu (maks. 75%)\n+30% obrażeń przy trafieniu krytycznym\nZadaje +0.5% obrażeń za każde 1% brakującego HP (maks. 25%)",
+      "pl": "[WhenUse] Prowokacja tego slotu +3 w następnej turze\n[WhenUse] Do końca działania tej Umiejętności nie może zostać Przełamana przez obrażenia\n[WinDuel] Zyskuje 5 [Breath]\n[DefeatDuel] Po otrzymaniu trafienia używa Umiejętności „Łamanie Kości”\n[CriticalActivated] Zadaje +3% obrażeń przy trafieniu krytycznym za każde 1 Mocy Oddechu (maks. 75%)\n+30% obrażeń przy trafieniu krytycznym\nZadaje +0.5% obrażeń za każde 1% brakującego HP (maks. 25%)",
       "kr_sha256": "ba20a4c67056f2748e831cdd0f46f9684e8701045765e0056c68c41b5671aade",
       "en_sha256": "46857d1069be0d46eb72d801a3e5560147807cacbd1a6d6da3743aa63003839b",
       "origin": "ai"
@@ -493,7 +493,7 @@
       "origin": "ai"
     },
     "dataList[id=1050805].levelList[level=1].desc": {
-      "pl": "[BeforeAttack] Przy 10+ [Breath] Waga ataku +1\n[WhenUse] Do końca działania tej Umiejętności nie może zostać Ogłuszona przez obrażenia\n[WhenUse] Zadaje +2% obrażeń przy trafieniu krytycznym za każde 1 Mocy Oddechu (maks. 50%)\n+20% obrażeń przy trafieniu krytycznym\nZadaje +0.5% obrażeń za każde 1% własnego brakującego HP (maks. 25%)",
+      "pl": "[BeforeAttack] Przy 10+ [Breath] Waga ataku +1\n[WhenUse] Do końca działania tej Umiejętności nie może zostać Przełamana przez obrażenia\n[WhenUse] Zadaje +2% obrażeń przy trafieniu krytycznym za każde 1 Mocy Oddechu (maks. 50%)\n+20% obrażeń przy trafieniu krytycznym\nZadaje +0.5% obrażeń za każde 1% własnego brakującego HP (maks. 25%)",
       "kr_sha256": "855e1e1f10fc2dbbc7954d58bb9cbb3cab7e24197319accf6117058179e183dc",
       "en_sha256": "325411e75e9f84190a72e07f6db64586d276ab3ca4e0fd43651365144a369c29",
       "origin": "ai"
@@ -517,7 +517,7 @@
       "origin": "ai"
     },
     "dataList[id=1050805].levelList[level=4].desc": {
-      "pl": "<style=\"highlight\">[BeforeAttack] Waga ataku +1 za każde 7 [Breath] (maks. 2)</style>\n[WhenUse] Do końca działania tej Umiejętności nie może zostać Ogłuszona przez obrażenia\n[WhenUse] Zadaje +2% obrażeń przy trafieniu krytycznym za każde 1 Mocy Oddechu (maks. 50%)\n+<style=\"highlight\">30</style>% obrażeń przy trafieniu krytycznym\nZadaje +0.5% obrażeń za każde 1% własnego brakującego HP (maks. 25%)\n<style=\"highlight\">Jeżeli ta Umiejętność namierza tylko 1 wroga, zadaje +100% obrażeń (w walce skupionej: pojedynczą część ciała)</style>",
+      "pl": "<style=\"highlight\">[BeforeAttack] Waga ataku +1 za każde 7 [Breath] (maks. 2)</style>\n[WhenUse] Do końca działania tej Umiejętności nie może zostać Przełamana przez obrażenia\n[WhenUse] Zadaje +2% obrażeń przy trafieniu krytycznym za każde 1 Mocy Oddechu (maks. 50%)\n+<style=\"highlight\">30</style>% obrażeń przy trafieniu krytycznym\nZadaje +0.5% obrażeń za każde 1% własnego brakującego HP (maks. 25%)\n<style=\"highlight\">Jeżeli ta Umiejętność namierza tylko 1 wroga, zadaje +100% obrażeń (w walce skupionej: pojedynczą część ciała)</style>",
       "kr_sha256": "d51eff116f69f0aaed93cb2e2a5cffd72da72f7953bfec8624df9490ba4635ca",
       "en_sha256": "959ab0448c91e8267732253660667c9817840c639f0794f81b2c0c8c2fd81594",
       "origin": "ai"
@@ -2143,7 +2143,7 @@
       "origin": "ai"
     },
     "dataList[id=1051305].levelList[level=3].coinlist[#3].coindescs[#2].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] Jeżeli obrażenia tej Umiejętności Ogłuszyły cel, zniszczyły część ciała albo go pokonały, zyskuje w nast. turze 1 [BloodArmorMeursault] za taki cel (maks. 3)",
+      "pl": "[UnBrokenCoinOnSucceedAttack] Jeżeli obrażenia tej Umiejętności Przełamały cel, zniszczyły część ciała albo go pokonały, zyskuje w nast. turze 1 [BloodArmorMeursault] za taki cel (maks. 3)",
       "kr_sha256": "1218ead4bb5fc08da9a223f4ec3fe628cbd3dc92b56277aff4ed1762d4a353e1",
       "en_sha256": "5ef118c806fbc0dd6f1a500e00a3d8fa645eef26ad4790cb875e65bdd7b870a1",
       "origin": "ai"
@@ -2215,7 +2215,7 @@
       "origin": "ai"
     },
     "dataList[id=1051305].levelList[level=4].coinlist[#3].coindescs[#3].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] Jeżeli obrażenia tej Umiejętności Ogłuszyły cel, zniszczyły część ciała albo go pokonały, zyskuje w nast. turze 1 [BloodArmorMeursault] za taki cel (maks. 3)<style=\"highlight\"></style>",
+      "pl": "[UnBrokenCoinOnSucceedAttack] Jeżeli obrażenia tej Umiejętności Przełamały cel, zniszczyły część ciała albo go pokonały, zyskuje w nast. turze 1 [BloodArmorMeursault] za taki cel (maks. 3)<style=\"highlight\"></style>",
       "kr_sha256": "f3d960c51fefacb621de69fe1165e7859f9c1d0eaffc08c0920352e4ded05943",
       "en_sha256": "b2a31d12a690b26ca890f080498f1b29c874aafc7223864ead5aa7fc1d74d6a6",
       "origin": "ai"

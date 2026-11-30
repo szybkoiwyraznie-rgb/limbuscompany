@@ -1,13 +1,13 @@
 {
   "entries": {
     "dataList[id=1123].lowMoraleDescription": {
-      "pl": "Zadawane obrażenia wrogom z [Combustion] -5%\nObrażenia Oszołomienia przeciw wrogom z [Vibration] +5%",
+      "pl": "Zadawane obrażenia wrogom z [Combustion] -5%\nObrażenia Przełamania przeciw wrogom z [Vibration] +5%",
       "kr_sha256": "92c2f8c59d6d74e9b68e1a4329136c98d52ef7fe7338063c8572bfef608aa01f",
       "en_sha256": "5e75a23d94e5cbbc2b8b4f3eb0851c93f471a27311ada943005f0fcbb4f8cb8a",
       "origin": "ai"
     },
     "dataList[id=1123].panicDescription": {
-      "pl": "Zadawane obrażenia wrogom z [Combustion] -10%\nObrażenia Oszołomienia przeciw wrogom z [Vibration] +10%",
+      "pl": "Zadawane obrażenia wrogom z [Combustion] -10%\nObrażenia Przełamania przeciw wrogom z [Vibration] +10%",
       "kr_sha256": "85b6c5b58bda7ff899c618a64a98a3649a38851cbd817c098d6b23a6131d0a0d",
       "en_sha256": "ccad3a85be7959e6ef12f4eeabaa85ba98837f76a0de3a8e5e959287eeba10f4",
       "origin": "ai"
@@ -19,13 +19,13 @@
       "origin": "ai"
     },
     "dataList[id=1124].lowMoraleDescription": {
-      "pl": "Obrażenia krytyczne -5%\nObrażenia Oszołomienia przeciw wrogom z [Vibration] +5%",
+      "pl": "Obrażenia krytyczne -5%\nObrażenia Przełamania przeciw wrogom z [Vibration] +5%",
       "kr_sha256": "c2a909f0e20a3ede33bb0a3335a0ce2c9aacd9f496709ab05293fd239269d998",
       "en_sha256": "9d1c44a1c17f1ecea29fbc2bcba5e930ec205a8cda4e5bee55d8268804d60f8d",
       "origin": "ai"
     },
     "dataList[id=1124].panicDescription": {
-      "pl": "Obrażenia krytyczne -10%\nObrażenia Oszołomienia przeciw wrogom z [Vibration] +10%",
+      "pl": "Obrażenia krytyczne -10%\nObrażenia Przełamania przeciw wrogom z [Vibration] +10%",
       "kr_sha256": "25be891007f6b3b75cbd78b28fca0c8e1fa1deb8e1123d767468e303550d0e8c",
       "en_sha256": "63d0e207fb4fae3a4b6d6364eacd2af49496c752f95a96d6b1f3e8c16035e16c",
       "origin": "ai"

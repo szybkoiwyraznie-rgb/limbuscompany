@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=boss_raid_10001_banner_title].content": {
-      "pl": "Splatanie Pasm",
+      "pl": "Splatanie nici",
       "kr_sha256": "3833f728fb44196fc3a13162c0d6fd08614bf7c7a193876fad0340a66795992b",
       "en_sha256": "9d6eafae1cb8ab765a1b0cbb20f32aa00b97532ee33a9cb4109767dc56e5df49",
       "origin": "ai"
@@ -367,13 +367,13 @@
       "origin": "ai"
     },
     "dataList[id=boss_raid_ui_recommend_state_desc].content": {
-      "pl": "- Tożsamości: Synchronizacja <color=#ff0000>poz. {1}</color> · Poziom <color=#ff0000>{0}</color>\n- E.G.O: Splot Nici <color=#ff0000>poz. {1}</color>",
+      "pl": "- Tożsamości: Synchronizacja <color=#ff0000>poz. {1}</color> · Poziom <color=#ff0000>{0}</color>\n- E.G.O: Interpretacja Anomalii <color=#ff0000>poz. {1}</color>",
       "kr_sha256": "b3ca544a5ada67d432f84cdd252e05824b5ac108de7a62f28bab965bb700a111",
       "en_sha256": "370e2eab88d2a7e7e28c6a1310f3dc61f9bdc16c18276c344c4154cf993dd559",
       "origin": "ai"
     },
     "dataList[id=boss_raid_ui_recommend_state_desc_with_max_level_adjust].content": {
-      "pl": "- Tożsamości: Synchronizacja <color=#ff0000>poz. {1}</color> · Poziom <color=#ff0000>{0}</color>\n(Maks. poziom <color=#ff0000>{2}</color>)\n- E.G.O: Splot Nici <color=#ff0000>poz. {1}</color>",
+      "pl": "- Tożsamości: Synchronizacja <color=#ff0000>poz. {1}</color> · Poziom <color=#ff0000>{0}</color>\n(Maks. poziom <color=#ff0000>{2}</color>)\n- E.G.O: Interpretacja Anomalii <color=#ff0000>poz. {1}</color>",
       "kr_sha256": "f77f9c01e5fdc8e88a5b8a983f536bf7dd446a9cd669ad2a93d8261c26bf2807",
       "en_sha256": "be2a9ca2b47de4d65674db9dd3c0d05c48173685261c2d50d790212c66513438",
       "origin": "ai"

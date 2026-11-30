@@ -3085,7 +3085,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_s3_400031_1].dlg": {
-      "pl": "(ulepszenie 3) — nazwa] Zdziesz!",
+      "pl": "Zdziesz!",
       "kr_sha256": "4bc0b784d508b4c32ca30d440de832cf40479a67757391329c6f1e8db3a79b80",
       "en_sha256": "beb056676209b4de6eee3f3a047584177a5af150e5b778b0f0113d64ab042a83",
       "origin": "ai"
@@ -3103,7 +3103,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_s3_400034_1].dlg": {
-      "pl": "(ulepszenie 1) — nazwa] Chodź Tu!",
+      "pl": "Chodź Tu!",
       "kr_sha256": "78cb3c8c99d8de8bdd2b476eebf511379e4bcdb281410c74ee8a2bfa2fc2c1a3",
       "en_sha256": "4f09b088777c78a92e3f64b0e5778575178fb7049033bc4b9cd00f53585e4f5b",
       "origin": "ai"
@@ -4915,7 +4915,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_special_11115_1].dlg": {
-      "pl": "(ulepszenie 1) — nazwa] Chodź Tu!",
+      "pl": "Chodź Tu!",
       "kr_sha256": "e0f6a6cd013b40a8b4e7ecf0d4b98ca579ff9ea0c7426aeeabbce8946d1bbb14",
       "en_sha256": "4f09b088777c78a92e3f64b0e5778575178fb7049033bc4b9cd00f53585e4f5b",
       "origin": "ai"

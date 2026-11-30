@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=CondensedBloodRefraction].desc": {
-      "pl": "- Maks. Mocy: 50\n- Na koniec tury otrzymuje obrażenia HP równe 1% Maks. HP za każdą wartość (min. 1; nie popada w Oszołomienie z tych obrażeń)\n- Przy użyciu Umiejętności obrony Licznik maleje o 1 (raz na turę)\n- Na koniec tury Moc rośnie dwukrotnie, a Licznik maleje o 1\n- Ten efekt znika dopiero przy Liczniku 0",
+      "pl": "- Maks. Mocy: 50\n- Na koniec tury otrzymuje obrażenia HP równe 1% Maks. HP za każdą wartość (min. 1; nie popada w Przełamanie z tych obrażeń)\n- Przy użyciu Umiejętności obrony Licznik maleje o 1 (raz na turę)\n- Na koniec tury Moc rośnie dwukrotnie, a Licznik maleje o 1\n- Ten efekt znika dopiero przy Liczniku 0",
       "kr_sha256": "dcd76068c63b938aa2ec7bc62f541a0a8104caebec35345a2fd81138854bcfc9",
       "en_sha256": "aba0e07a0d356e61ad9a569c6a2ee494f97f8f3aaa96cc2bea87adfdecd0e3d9",
       "origin": "ai"
@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=NoeulNageuneBuffA3].desc": {
-      "pl": "- Maks. HP +50% (maks. 200, z wyłączeniem Peccatulum Zazdrości)\n- Usuwa pierwszy Próg Oszołomienia",
+      "pl": "- Maks. HP +50% (maks. 200, z wyłączeniem Peccatulum Zazdrości)\n- Usuwa pierwszy Próg Przełamania",
       "kr_sha256": "f94de6068ed8562d2e5a6da5816f5b8ba16edbd57c5ce8cbe2715c2cd86f9037",
       "en_sha256": "53999762befcd21970b28242f310d6dabad0a78c29e9a464035f8a7106000bbe",
       "origin": "ai"
@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=NoeulNageuneBuffA5].desc": {
-      "pl": "- Maks. HP +50% (maks. 200, z wyłączeniem Peccatulum Zazdrości)\n- Usuwa pierwszy Próg Oszołomienia\n- Na koniec tury 4 sojuszników z najniższą Poczytalnością odzyskuje 4 Poczytalności (z wyłączeniem sojuszników w stanie Paniki lub Korozji)",
+      "pl": "- Maks. HP +50% (maks. 200, z wyłączeniem Peccatulum Zazdrości)\n- Usuwa pierwszy Próg Przełamania\n- Na koniec tury 4 sojuszników z najniższą Poczytalnością odzyskuje 4 Poczytalności (z wyłączeniem sojuszników w stanie Paniki lub Korozji)",
       "kr_sha256": "eebd17dc6bc8a177b017e7d90e36534fdcd4554413233fed7f948dde214d427c",
       "en_sha256": "ffeef35e39ac73d66c2cd56a357de29181236dc925bc75c4e72c33086b320aba",
       "origin": "ai"

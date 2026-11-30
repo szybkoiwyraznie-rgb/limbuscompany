@@ -571,7 +571,7 @@
       "origin": "ai"
     },
     "dataList[id=1060803].levelList[level=3].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[EndSkill] Jeżeli cel zostanie Ogłuszony albo pokonany, odzyskuje 10 Poczytalności",
+      "pl": "[EndSkill] Jeżeli cel zostanie Przełamany albo pokonany, odzyskuje 10 Poczytalności",
       "kr_sha256": "1ea44581a357960bd7a1224412720b863c38731e546170d6b4aabcfd206feae9",
       "en_sha256": "9a1f9c3e89c87f71cb51f6900c6338f4949bdd04cc14b756a0c619eb147b3576",
       "origin": "ai"
@@ -595,7 +595,7 @@
       "origin": "ai"
     },
     "dataList[id=1060803].levelList[level=4].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[EndSkill] Jeżeli cel zostanie Ogłuszony albo pokonany, odzyskuje 10 Poczytalności",
+      "pl": "[EndSkill] Jeżeli cel zostanie Przełamany albo pokonany, odzyskuje 10 Poczytalności",
       "kr_sha256": "1ea44581a357960bd7a1224412720b863c38731e546170d6b4aabcfd206feae9",
       "en_sha256": "9a1f9c3e89c87f71cb51f6900c6338f4949bdd04cc14b756a0c619eb147b3576",
       "origin": "ai"
@@ -1381,7 +1381,7 @@
       "origin": "ai"
     },
     "dataList[id=1061103].levelList[level=3].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] Podnosi Próg Oszołomienia celu o 10% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] Podnosi Próg Przełamania celu o 10% zadanych obrażeń",
       "kr_sha256": "4156baf5263775983bcc424c4b9a03cfc41909edd0a8b25366a0950ba6d62927",
       "en_sha256": "2bae9a421130cf1fc2c0492e49a33e8c452d64d0c50b66e900cfcb8ccf643b88",
       "origin": "ai"
@@ -1399,13 +1399,13 @@
       "origin": "ai"
     },
     "dataList[id=1061103].levelList[level=3].coinlist[#1].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] Podnosi Próg Oszołomienia celu o 10% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] Podnosi Próg Przełamania celu o 10% zadanych obrażeń",
       "kr_sha256": "4156baf5263775983bcc424c4b9a03cfc41909edd0a8b25366a0950ba6d62927",
       "en_sha256": "2bae9a421130cf1fc2c0492e49a33e8c452d64d0c50b66e900cfcb8ccf643b88",
       "origin": "ai"
     },
     "dataList[id=1061103].levelList[level=3].coinlist[#2].coindescs[#0].desc": {
-      "pl": "Jeżeli cel jest Ogłuszony, zadaje +30% obrażeń przy trafieniu krytycznym",
+      "pl": "Jeżeli cel jest Przełamany, zadaje +30% obrażeń przy trafieniu krytycznym",
       "kr_sha256": "de9e473039b8f1fbba0b15184678efd0cbc529a4c48a602a1b2bc1119b5575ac",
       "en_sha256": "3f74cd0d157754e19166c24d387b46739f9ee4a1b952d76209086b8016340752",
       "origin": "ai"
@@ -1447,7 +1447,7 @@
       "origin": "ai"
     },
     "dataList[id=1061103].levelList[level=4].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] Podnosi Próg Oszołomienia celu o <style=\"highlight\">15</style>% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] Podnosi Próg Przełamania celu o <style=\"highlight\">15</style>% zadanych obrażeń",
       "kr_sha256": "0b29ab3c05fca09de2162f70e49d6c9570a21f0f8e337a9931d73071a3a743d4",
       "en_sha256": "0fe105a8d5a66f46ce24b5b91131eb20f4195c0ed68cdd416ebdaa18203e3a69",
       "origin": "ai"
@@ -1465,13 +1465,13 @@
       "origin": "ai"
     },
     "dataList[id=1061103].levelList[level=4].coinlist[#1].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] Podnosi Próg Oszołomienia celu o <style=\"highlight\">15</style>% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] Podnosi Próg Przełamania celu o <style=\"highlight\">15</style>% zadanych obrażeń",
       "kr_sha256": "0b29ab3c05fca09de2162f70e49d6c9570a21f0f8e337a9931d73071a3a743d4",
       "en_sha256": "0fe105a8d5a66f46ce24b5b91131eb20f4195c0ed68cdd416ebdaa18203e3a69",
       "origin": "ai"
     },
     "dataList[id=1061103].levelList[level=4].coinlist[#2].coindescs[#0].desc": {
-      "pl": "Jeżeli cel jest Ogłuszony, zadaje +30% obrażeń przy trafieniu krytycznym<style=\"highlight\"></style>",
+      "pl": "Jeżeli cel jest Przełamany, zadaje +30% obrażeń przy trafieniu krytycznym<style=\"highlight\"></style>",
       "kr_sha256": "56d00d259e066e8454b9944dae1825e116836e1df921e615ea32dd8105f6cdff",
       "en_sha256": "fd44b4a632bde82bbabca4d8bba48cdc41c23a13393a691704d729e2ae4571ea",
       "origin": "ai"
@@ -1657,7 +1657,7 @@
       "origin": "ai"
     },
     "dataList[id=1061106].levelList[level=3].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] Podnosi Próg Oszołomienia celu o 10% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] Podnosi Próg Przełamania celu o 10% zadanych obrażeń",
       "kr_sha256": "4156baf5263775983bcc424c4b9a03cfc41909edd0a8b25366a0950ba6d62927",
       "en_sha256": "2bae9a421130cf1fc2c0492e49a33e8c452d64d0c50b66e900cfcb8ccf643b88",
       "origin": "ai"
@@ -1675,13 +1675,13 @@
       "origin": "ai"
     },
     "dataList[id=1061106].levelList[level=3].coinlist[#1].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] Podnosi Próg Oszołomienia celu o 10% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] Podnosi Próg Przełamania celu o 10% zadanych obrażeń",
       "kr_sha256": "4156baf5263775983bcc424c4b9a03cfc41909edd0a8b25366a0950ba6d62927",
       "en_sha256": "2bae9a421130cf1fc2c0492e49a33e8c452d64d0c50b66e900cfcb8ccf643b88",
       "origin": "ai"
     },
     "dataList[id=1061106].levelList[level=3].coinlist[#2].coindescs[#0].desc": {
-      "pl": "Jeżeli cel jest Ogłuszony, zadaje +30% obrażeń przy trafieniu krytycznym",
+      "pl": "Jeżeli cel jest Przełamany, zadaje +30% obrażeń przy trafieniu krytycznym",
       "kr_sha256": "de9e473039b8f1fbba0b15184678efd0cbc529a4c48a602a1b2bc1119b5575ac",
       "en_sha256": "3f74cd0d157754e19166c24d387b46739f9ee4a1b952d76209086b8016340752",
       "origin": "ai"
@@ -1741,7 +1741,7 @@
       "origin": "ai"
     },
     "dataList[id=1061106].levelList[level=4].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] Podnosi Próg Oszołomienia celu o <style=\"highlight\">15</style>% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] Podnosi Próg Przełamania celu o <style=\"highlight\">15</style>% zadanych obrażeń",
       "kr_sha256": "0b29ab3c05fca09de2162f70e49d6c9570a21f0f8e337a9931d73071a3a743d4",
       "en_sha256": "0fe105a8d5a66f46ce24b5b91131eb20f4195c0ed68cdd416ebdaa18203e3a69",
       "origin": "ai"
@@ -1759,13 +1759,13 @@
       "origin": "ai"
     },
     "dataList[id=1061106].levelList[level=4].coinlist[#1].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] Podnosi Próg Oszołomienia celu o <style=\"highlight\">15</style>% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] Podnosi Próg Przełamania celu o <style=\"highlight\">15</style>% zadanych obrażeń",
       "kr_sha256": "0b29ab3c05fca09de2162f70e49d6c9570a21f0f8e337a9931d73071a3a743d4",
       "en_sha256": "0fe105a8d5a66f46ce24b5b91131eb20f4195c0ed68cdd416ebdaa18203e3a69",
       "origin": "ai"
     },
     "dataList[id=1061106].levelList[level=4].coinlist[#2].coindescs[#0].desc": {
-      "pl": "Jeżeli cel jest Ogłuszony, zadaje +30% obrażeń przy trafieniu krytycznym<style=\"highlight\"></style>",
+      "pl": "Jeżeli cel jest Przełamany, zadaje +30% obrażeń przy trafieniu krytycznym<style=\"highlight\"></style>",
       "kr_sha256": "56d00d259e066e8454b9944dae1825e116836e1df921e615ea32dd8105f6cdff",
       "en_sha256": "fd44b4a632bde82bbabca4d8bba48cdc41c23a13393a691704d729e2ae4571ea",
       "origin": "ai"
@@ -2017,7 +2017,7 @@
       "origin": "ai"
     },
     "dataList[id=1061202].levelList[level=2].coinlist[#0].coindescs[#1].desc": {
-      "pl": "<style=\"highlight\">[OnSucceedAttack] Podnosi Próg Oszołomienia o 5% zadanych obrażeń</style>",
+      "pl": "<style=\"highlight\">[OnSucceedAttack] Podnosi Próg Przełamania o 5% zadanych obrażeń</style>",
       "kr_sha256": "1799642c97ad50049c2269efbb96a830ac61638e3eef5d04092ee49963482b38",
       "en_sha256": "4c4ec2bf59799dbcbae181d4e7cc6098fbe32c66b45ebe9bd7cb00a8cd6fdc97",
       "origin": "ai"
@@ -2029,7 +2029,7 @@
       "origin": "ai"
     },
     "dataList[id=1061202].levelList[level=2].coinlist[#1].coindescs[#1].desc": {
-      "pl": "<style=\"highlight\">[OnSucceedAttack] Podnosi Próg Oszołomienia o 5% zadanych obrażeń</style>",
+      "pl": "<style=\"highlight\">[OnSucceedAttack] Podnosi Próg Przełamania o 5% zadanych obrażeń</style>",
       "kr_sha256": "1799642c97ad50049c2269efbb96a830ac61638e3eef5d04092ee49963482b38",
       "en_sha256": "4c4ec2bf59799dbcbae181d4e7cc6098fbe32c66b45ebe9bd7cb00a8cd6fdc97",
       "origin": "ai"
@@ -2041,7 +2041,7 @@
       "origin": "ai"
     },
     "dataList[id=1061202].levelList[level=2].coinlist[#2].coindescs[#1].desc": {
-      "pl": "<style=\"highlight\">[OnSucceedAttack] Podnosi Próg Oszołomienia o 5% zadanych obrażeń</style>",
+      "pl": "<style=\"highlight\">[OnSucceedAttack] Podnosi Próg Przełamania o 5% zadanych obrażeń</style>",
       "kr_sha256": "1799642c97ad50049c2269efbb96a830ac61638e3eef5d04092ee49963482b38",
       "en_sha256": "4c4ec2bf59799dbcbae181d4e7cc6098fbe32c66b45ebe9bd7cb00a8cd6fdc97",
       "origin": "ai"
@@ -2053,7 +2053,7 @@
       "origin": "ai"
     },
     "dataList[id=1061202].levelList[level=2].coinlist[#3].coindescs[#1].desc": {
-      "pl": "<style=\"highlight\">[OnSucceedAttack] Podnosi Próg Oszołomienia o 10% zadanych obrażeń</style>",
+      "pl": "<style=\"highlight\">[OnSucceedAttack] Podnosi Próg Przełamania o 10% zadanych obrażeń</style>",
       "kr_sha256": "b1a665b3d311115e5c9418fd200fdcfe7cfaaa04b233f6512c2938156b162a50",
       "en_sha256": "a7ebc3984c1d03693d212909b394b27ac806e1a2ae789981c45b662bfe9ac760",
       "origin": "ai"
@@ -2077,7 +2077,7 @@
       "origin": "ai"
     },
     "dataList[id=1061202].levelList[level=4].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Podnosi Próg Oszołomienia o 5% zadanych obrażeń<style=\"highlight\"></style>",
+      "pl": "[OnSucceedAttack] Podnosi Próg Przełamania o 5% zadanych obrażeń<style=\"highlight\"></style>",
       "kr_sha256": "8b1252692605dfa7cf9d240a448de54f4022abb8a3bc21be59bcd7855d5f88cd",
       "en_sha256": "007be00f32a6baddddd3ca527f492d7aff068fda0f54cf1dcbb882a8af9ea922",
       "origin": "ai"
@@ -2089,7 +2089,7 @@
       "origin": "ai"
     },
     "dataList[id=1061202].levelList[level=4].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Podnosi Próg Oszołomienia o 5% zadanych obrażeń<style=\"highlight\"></style>",
+      "pl": "[OnSucceedAttack] Podnosi Próg Przełamania o 5% zadanych obrażeń<style=\"highlight\"></style>",
       "kr_sha256": "8b1252692605dfa7cf9d240a448de54f4022abb8a3bc21be59bcd7855d5f88cd",
       "en_sha256": "007be00f32a6baddddd3ca527f492d7aff068fda0f54cf1dcbb882a8af9ea922",
       "origin": "ai"
@@ -2101,7 +2101,7 @@
       "origin": "ai"
     },
     "dataList[id=1061202].levelList[level=4].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Podnosi Próg Oszołomienia o 5% zadanych obrażeń<style=\"highlight\"></style>",
+      "pl": "[OnSucceedAttack] Podnosi Próg Przełamania o 5% zadanych obrażeń<style=\"highlight\"></style>",
       "kr_sha256": "8b1252692605dfa7cf9d240a448de54f4022abb8a3bc21be59bcd7855d5f88cd",
       "en_sha256": "007be00f32a6baddddd3ca527f492d7aff068fda0f54cf1dcbb882a8af9ea922",
       "origin": "ai"
@@ -2113,7 +2113,7 @@
       "origin": "ai"
     },
     "dataList[id=1061202].levelList[level=4].coinlist[#3].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Podnosi Próg Oszołomienia o 10% zadanych obrażeń<style=\"highlight\"></style>",
+      "pl": "[OnSucceedAttack] Podnosi Próg Przełamania o 10% zadanych obrażeń<style=\"highlight\"></style>",
       "kr_sha256": "d87049766847aa0ec18af60c8e731af2128ff263bd5077c1b7f3f6134b718774",
       "en_sha256": "6dba7f9670b474ce09ea2282085900fbae467e64954677f5178267c3ac1f7043",
       "origin": "ai"
@@ -2467,7 +2467,7 @@
       "origin": "ai"
     },
     "dataList[id=1061303].levelList[level=3].desc": {
-      "pl": "Ta Umiejętność nie uruchamia Umiejętności obrony\n\n[WhenUse] Zyskuje 3 [Breath] i zwiększa Licznik [Breath] o 1\n\n[EndSkill] Wśród sojuszniczych Watah Heishou zdolnych do działania wybiera 1 jednostkę z najmniejszym stosem [HeishouComboCount], nakłada [HeishouComboCount], po czym rozkazuje [HeishouCombo]. (1 raz na turę)\n- Po zakończeniu [HeishouCombo] Władca Hongyuan Hong Lu uruchamia „Wytyczam Drogę Władcy”\n- Jeżeli [HeishouCombo] się nie uruchomiło albo Tożsamość wykonująca kombinację zostanie Ogłuszona albo pokonana przed jego zakończeniem, zamiast tego używa „Samotny Stand: Poświęcenie, by Zdobyć Ogród”",
+      "pl": "Ta Umiejętność nie uruchamia Umiejętności obrony\n\n[WhenUse] Zyskuje 3 [Breath] i zwiększa Licznik [Breath] o 1\n\n[EndSkill] Wśród sojuszniczych Watah Heishou zdolnych do działania wybiera 1 jednostkę z najmniejszym stosem [HeishouComboCount], nakłada [HeishouComboCount], po czym rozkazuje [HeishouCombo]. (1 raz na turę)\n- Po zakończeniu [HeishouCombo] Władca Hongyuan Hong Lu uruchamia „Wytyczam Drogę Władcy”\n- Jeżeli [HeishouCombo] się nie uruchomiło albo Tożsamość wykonująca kombinację zostanie Przełamana albo pokonana przed jego zakończeniem, zamiast tego używa „Samotny Stand: Poświęcenie, by Zdobyć Ogród”",
       "kr_sha256": "44019ae04ac92dd18148e103945c553a1172bc5fc2a15aea21964ccb35a13290",
       "en_sha256": "83e1cfc44a194f47ef516898aeb740c40b87d92183debdfa6fe0023b39a2a343",
       "origin": "ai"
@@ -2497,7 +2497,7 @@
       "origin": "ai"
     },
     "dataList[id=1061303].levelList[level=4].desc": {
-      "pl": "Ta Umiejętność nie uruchamia Umiejętności obrony\n\n<style=\"highlight\">[WhenUse] Moc Monet +1 za każde 4 (suma [Burst] celu i własnego [Breath]) (maks. 3)</style>\n[WhenUse] Zyskuje <style=\"highlight\">5</style> [Breath] i zwiększa Licznik [Breath] o <style=\"highlight\">3</style>\n\n[EndSkill] Wśród sojuszniczych Watah Heishou zdolnych do działania wybiera 1 jednostkę z najmniejszym stosem [HeishouComboCount], nakłada [HeishouComboCount], po czym rozkazuje [HeishouCombo]. (1 raz na turę)\n- Po zakończeniu [HeishouCombo] Władca Hongyuan Hong Lu uruchamia „Wytyczam Drogę Władcy”\n- Jeżeli [HeishouCombo] się nie uruchomiło albo Tożsamość wykonująca kombinację zostanie Ogłuszona albo pokonana przed jego zakończeniem, zamiast tego używa „Samotny Stand: Poświęcenie, by Zdobyć Ogród”",
+      "pl": "Ta Umiejętność nie uruchamia Umiejętności obrony\n\n<style=\"highlight\">[WhenUse] Moc Monet +1 za każde 4 (suma [Burst] celu i własnego [Breath]) (maks. 3)</style>\n[WhenUse] Zyskuje <style=\"highlight\">5</style> [Breath] i zwiększa Licznik [Breath] o <style=\"highlight\">3</style>\n\n[EndSkill] Wśród sojuszniczych Watah Heishou zdolnych do działania wybiera 1 jednostkę z najmniejszym stosem [HeishouComboCount], nakłada [HeishouComboCount], po czym rozkazuje [HeishouCombo]. (1 raz na turę)\n- Po zakończeniu [HeishouCombo] Władca Hongyuan Hong Lu uruchamia „Wytyczam Drogę Władcy”\n- Jeżeli [HeishouCombo] się nie uruchomiło albo Tożsamość wykonująca kombinację zostanie Przełamana albo pokonana przed jego zakończeniem, zamiast tego używa „Samotny Stand: Poświęcenie, by Zdobyć Ogród”",
       "kr_sha256": "ec495fc39caf524c33c69bbaf5adf2b8ade4bb38c23e869df08f0b02ede96f81",
       "en_sha256": "ce56417ad2351b52a72ea6d91c2d1570ef8a6c7b27d5981e87e6d3ec0eecdcf2",
       "origin": "ai"

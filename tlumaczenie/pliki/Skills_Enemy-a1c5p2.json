@@ -721,7 +721,7 @@
       "origin": "ai"
     },
     "dataList[id=9009605].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttackTail] podnosi Próg Oszołomienia o 8",
+      "pl": "[OnSucceedAttackTail] podnosi Próg Przełamania o 8",
       "kr_sha256": "168dfea1ec3aa950fc06947ed1f0ac853d7cc5a1a1ee1b04e869218651f517f0",
       "en_sha256": "dc276a8a5afe2f27e8996708b083bc750c983898564bf2eaec25bcae1152e33f",
       "origin": "ai"
@@ -739,7 +739,7 @@
       "origin": "ai"
     },
     "dataList[id=9009606].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] podnosi Próg Oszołomienia o 30",
+      "pl": "[OnSucceedAttack] podnosi Próg Przełamania o 30",
       "kr_sha256": "06585a6576c2e18d9043b2c7d3147f6b9ab49f41334991c3280c06cf2757d412",
       "en_sha256": "f5f51e61f73b8ab005884a4846c435c368cf5f39e7a773b77aeb2c6cbb7b3f4b",
       "origin": "ai"
@@ -835,7 +835,7 @@
       "origin": "ai"
     },
     "dataList[id=9009705].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttackTail] podnosi Próg Oszołomienia o 8",
+      "pl": "[OnSucceedAttackTail] podnosi Próg Przełamania o 8",
       "kr_sha256": "168dfea1ec3aa950fc06947ed1f0ac853d7cc5a1a1ee1b04e869218651f517f0",
       "en_sha256": "dc276a8a5afe2f27e8996708b083bc750c983898564bf2eaec25bcae1152e33f",
       "origin": "ai"
@@ -853,7 +853,7 @@
       "origin": "ai"
     },
     "dataList[id=9009706].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] podnosi Próg Oszołomienia o 30",
+      "pl": "[OnSucceedAttack] podnosi Próg Przełamania o 30",
       "kr_sha256": "06585a6576c2e18d9043b2c7d3147f6b9ab49f41334991c3280c06cf2757d412",
       "en_sha256": "f5f51e61f73b8ab005884a4846c435c368cf5f39e7a773b77aeb2c6cbb7b3f4b",
       "origin": "ai"

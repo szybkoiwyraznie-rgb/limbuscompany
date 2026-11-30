@@ -463,7 +463,7 @@
       "origin": "ai"
     },
     "dataList[id=837605].levelList[level=1].coinlist[#3].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel jest w Oszołamieniu lub ma [ThornNoose], zadaje +30% obrażeń",
+      "pl": "[OnSucceedAttack] jeżeli cel jest w Przełamaniu lub ma [ThornNoose], zadaje +30% obrażeń",
       "kr_sha256": "1ac3dbc7a8da8dc479986591954802a887a2c6177522df669091964116eba8c8",
       "en_sha256": "6ed25af389f2dfc4802d8fcecd4f0b8732e070ce517920abce2191045f430770",
       "origin": "ai"
@@ -715,7 +715,7 @@
       "origin": "ai"
     },
     "dataList[id=837807].levelList[level=1].desc": {
-      "pl": "[StartBattle] przy 50%+ HP uruchamia własne [Laceration] (do 3 razy; za każdym uruchomieniem traci Licznik Krwawienia; nie Oszołamia się od tych obrażeń)\n[StartBattle] wszyscy sojusznicy (łącznie z tą jednostką) przywracają 5 SP",
+      "pl": "[StartBattle] przy 50%+ HP uruchamia własne [Laceration] (do 3 razy; za każdym uruchomieniem traci Licznik Krwawienia; nie Przełamuje się od tych obrażeń)\n[StartBattle] wszyscy sojusznicy (łącznie z tą jednostką) przywracają 5 SP",
       "kr_sha256": "ffb4181d98931255d9b1015dbf89a2cf844321082b97cadcea94ce908bb6eed2",
       "en_sha256": "5b8526e5493132fb0f78c8738f4146e878ab4cf4e1ffafccff54857219b63882",
       "origin": "ai"
@@ -907,7 +907,7 @@
       "origin": "ai"
     },
     "dataList[id=837906].levelList[level=1].desc": {
-      "pl": "[CantChangeTarget]\nwskazuje cel ze Starcia „Expression of Love” z poprzedniej tury\nobrażenia zadawane temu celowi są zerowe\n[StartBattle] zyskuje 2 [Vulnerable] do następnej tury\n[EndBattle] przechodzi w Oszołamienie",
+      "pl": "[CantChangeTarget]\nwskazuje cel ze Starcia „Expression of Love” z poprzedniej tury\nobrażenia zadawane temu celowi są zerowe\n[StartBattle] zyskuje 2 [Vulnerable] do następnej tury\n[EndBattle] przechodzi w Przełamanie",
       "kr_sha256": "afb2c613e62f7aa39b111ed9b4fc6adc8812eca6d28d76a2dd94fb37a0ffa628",
       "en_sha256": "c47f064cfc09f2baf9a25b15e291808cfd953b5fa04a412d2901a797ea14b526",
       "origin": "ai"
@@ -937,7 +937,7 @@
       "origin": "ai"
     },
     "dataList[id=837907].levelList[level=1].coinlist[#1].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] zużywa całe [AffectionTeddy] celu\n- jeżeli jednostka wygrała Starcie, podnosi Próg Oszołomienia celu o (zużyte [AffectionTeddy] x 10)",
+      "pl": "[OnSucceedAttack] zużywa całe [AffectionTeddy] celu\n- jeżeli jednostka wygrała Starcie, podnosi Próg Przełamania celu o (zużyte [AffectionTeddy] x 10)",
       "kr_sha256": "1645e5b25646b3e353475f3eeb1d9ec0ff99fadc6cd49f4f041ce8347f25242d",
       "en_sha256": "f84d1afc7003c576f65a80fc55926a51a5ece4ab569e7cf8453851e2b94f0499",
       "origin": "ai"
@@ -1153,7 +1153,7 @@
       "origin": "ai"
     },
     "dataList[id=838007].levelList[level=1].desc": {
-      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n[StartBattle] zużywa 200 [BloodDinner], zyskuje 500 HP Tarczy, 5 [BloodArmor] i 1 [SwirlingBlood]\n- jeżeli brakuje [BloodDinner], zyskuje 50 [Laceration] i natychmiast uruchamia [Laceration]. traci 2 Licznika [Laceration]. zyskuje 500 HP Tarczy oraz 5 [BloodArmor] i 1 [SwirlingBlood] (te obrażenia nie obniżają HP jednostki poniżej 1)\n[WinDuel] zyskuje 200 HP Tarczy\n[DefeatDuel] zyskuje 3 [Vulnerable], dopóki aktywna jest Tarcza zdobyta dzięki tej Umiejętności\n[DefeatDuel] zadaje -50% obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu\n[EndSkill] kończy tę turę",
+      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n[StartBattle] zużywa 200 [BloodDinner], zyskuje 500 HP Tarczy, 5 [BloodArmor] i 1 [SwirlingBlood]\n- jeżeli brakuje [BloodDinner], zyskuje 50 [Laceration] i natychmiast uruchamia [Laceration]. traci 2 Licznika [Laceration]. zyskuje 500 HP Tarczy oraz 5 [BloodArmor] i 1 [SwirlingBlood] (te obrażenia nie obniżają HP jednostki poniżej 1)\n[WinDuel] zyskuje 200 HP Tarczy\n[DefeatDuel] zyskuje 3 [Vulnerable], dopóki aktywna jest Tarcza zdobyta dzięki tej Umiejętności\n[DefeatDuel] zadaje -50% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu\n[EndSkill] kończy tę turę",
       "kr_sha256": "edc8c07a58a3a209dd652c7fb3be6ce5a8b9562842ab246f0d9427f17dac77d3",
       "en_sha256": "707092b95ff2b46fbadebb67e79be294e64d2f5d5ad981f59e9936444ec689bb",
       "origin": "ai"
@@ -1717,7 +1717,7 @@
       "origin": "ai"
     },
     "dataList[id=841007].levelList[level=1].desc": {
-      "pl": "nie może przejść w Oszołamienie, dopóki nie użyje tej Umiejętności.\n[WhenUse] zużywa do 100 [BloodDinner]: zyskuje 1 [RegainedStrength] i przywraca 15 SP za każde 10 zużytych [BloodDinner]\n[WhenUse] Moc Starcia +1 za każde 30 [BloodDinner_Accumulation] tej jednostki (maks. 15)\n[DefeatDuel] zadaje -50% obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu.\n[EndSkill] w tej turze i następnej zyskuje [AttackDown] i [DefenseDown] równe zdobytej Mocy Starcia. (maks. 15)",
+      "pl": "nie może przejść w Przełamanie, dopóki nie użyje tej Umiejętności.\n[WhenUse] zużywa do 100 [BloodDinner]: zyskuje 1 [RegainedStrength] i przywraca 15 SP za każde 10 zużytych [BloodDinner]\n[WhenUse] Moc Starcia +1 za każde 30 [BloodDinner_Accumulation] tej jednostki (maks. 15)\n[DefeatDuel] zadaje -50% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu.\n[EndSkill] w tej turze i następnej zyskuje [AttackDown] i [DefenseDown] równe zdobytej Mocy Starcia. (maks. 15)",
       "kr_sha256": "232cea4d2289601cecc73fd666fd829b8a2e3b7d3b72ef07e970a3e3bbb2621e",
       "en_sha256": "05dcbdabe5b7fe713b936056f742c734fc8e1d2f8cd4124a428b3dca6ac6302e",
       "origin": "ai"
@@ -1813,7 +1813,7 @@
       "origin": "ai"
     },
     "dataList[id=841011].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] cel przechodzi w Oszołamienie, a w następnej turze w stan [Penetration]",
+      "pl": "[OnSucceedAttack] cel przechodzi w Przełamanie, a w następnej turze w stan [Penetration]",
       "kr_sha256": "31af3861c428406bb0a6a143a78438d44147db4857a51fdc7e638e10b213ccff",
       "en_sha256": "2a1c035b6fa06e87f0e9e6f2236d63dd27fb094582399b32d4714685b69c60f3",
       "origin": "ai"
@@ -1849,7 +1849,7 @@
       "origin": "ai"
     },
     "dataList[id=841012].levelList[level=1].desc": {
-      "pl": "nie może przejść w Oszołamienie, dopóki nie użyje tej Umiejętności.\nzadaje więcej obrażeń równe [BloodDinner_Common_Accumulation]. (maks. 300%)\n[WhenUse] przywraca 30 SP\n[WhenUse] Moc Starcia +1 za każde 10 [RegainedStrength]\n[EndSkill] zużywa całe [RegainedStrength]. zyskuje 5 [Vulnerable] w tej turze i następnej. zyskuje 2 [Binding] w następnej turze.",
+      "pl": "nie może przejść w Przełamanie, dopóki nie użyje tej Umiejętności.\nzadaje więcej obrażeń równe [BloodDinner_Common_Accumulation]. (maks. 300%)\n[WhenUse] przywraca 30 SP\n[WhenUse] Moc Starcia +1 za każde 10 [RegainedStrength]\n[EndSkill] zużywa całe [RegainedStrength]. zyskuje 5 [Vulnerable] w tej turze i następnej. zyskuje 2 [Binding] w następnej turze.",
       "kr_sha256": "2f2a9740adbea0800e666926862b53f722134cfb6966859ca6a0408b4abf468b",
       "en_sha256": "10fdc97c070cc688a971a03393164439a33cbe54f7f6b9c4e5dd9ede52fb4619",
       "origin": "ai"

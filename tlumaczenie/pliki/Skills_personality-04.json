@@ -889,13 +889,13 @@
       "origin": "ai"
     },
     "dataList[id=1040803].levelList[level=3].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] podniesienie Progu Oszołomienia o 20% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] podniesienie Progu Przełamania o 20% zadanych obrażeń",
       "kr_sha256": "3c39c306b5e3c6f888d11c65be088aca916e058cb7c3f7b7a90ee6454d1cc112",
       "en_sha256": "2a3dd653b5fcde0069959c1d41637f482e4f0a839a444ea4c3fd43b5ee21d4b0",
       "origin": "ai"
     },
     "dataList[id=1040803].levelList[level=3].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Jeżeli cel jest Ogłuszony, zadaje +20% obrażeń przy trafieniu krytycznym",
+      "pl": "[OnSucceedAttack] Jeżeli cel jest Przełamany, zadaje +20% obrażeń przy trafieniu krytycznym",
       "kr_sha256": "fa74306aaf3acb74739e426a02acd6c8ae977031b3d8d76a8e81005d2e137ed1",
       "en_sha256": "bfdb3783dcb5f2905e70eed58bd9188ef5d2becf37d792f1211f7ec8db98049c",
       "origin": "ai"
@@ -931,7 +931,7 @@
       "origin": "ai"
     },
     "dataList[id=1040803].levelList[level=4].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] podniesienie Progu Oszołomienia o 30% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] podniesienie Progu Przełamania o 30% zadanych obrażeń",
       "kr_sha256": "8397d1917f844c051db17cfb5fb2ec59356e34af425dc20219b46ca8ced600c0",
       "en_sha256": "662894f9f04d7c2561bbc02212a17237b8c99a35a4af6e9645a90d6799e6024f",
       "origin": "ai"
@@ -943,7 +943,7 @@
       "origin": "ai"
     },
     "dataList[id=1040803].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Jeżeli cel jest Ogłuszony, zadaje +40% obrażeń przy trafieniu krytycznym",
+      "pl": "[OnSucceedAttack] Jeżeli cel jest Przełamany, zadaje +40% obrażeń przy trafieniu krytycznym",
       "kr_sha256": "b6fdf20b82891ad9971990ffebd7018d1d02f7e60dab227b7df7a2fe4010dede",
       "en_sha256": "af5a2373132805951ccbec0b96290c7232a946fc49b183a85ab3af3234d883ca",
       "origin": "ai"
@@ -3211,7 +3211,7 @@
       "origin": "ai"
     },
     "dataList[id=1041403].levelList[level=4].coinlist[#2].coindescs[#3].desc": {
-      "pl": "[OnSucceedAttack] Zadaje obrażenia Posępności równe [Sinking] celu",
+      "pl": "[OnSucceedAttack] Zadaje obrażenia Przygnębienia równe [Sinking] celu",
       "kr_sha256": "09392c4179fb59156ec18881c831e230e2c81a21e82f9de223d723fbffaedd40",
       "en_sha256": "c92dce63e0053cb226d92c7f6581ccce58307f3001cafce886cbddaf39bf4206",
       "origin": "ai"
@@ -3325,7 +3325,7 @@
       "origin": "ai"
     },
     "dataList[id=1041406].levelList[level=3].coinlist[#0].coindescs[#4].desc": {
-      "pl": "[OnSucceedAttack] Zadaje obrażenia Posępności równe [Sinking] celu",
+      "pl": "[OnSucceedAttack] Zadaje obrażenia Przygnębienia równe [Sinking] celu",
       "kr_sha256": "09392c4179fb59156ec18881c831e230e2c81a21e82f9de223d723fbffaedd40",
       "en_sha256": "c92dce63e0053cb226d92c7f6581ccce58307f3001cafce886cbddaf39bf4206",
       "origin": "ai"
@@ -3811,7 +3811,7 @@
       "origin": "ai"
     },
     "dataList[id=1041504].levelList[level=1].desc": {
-      "pl": "[StartBattle] Namierza 1 sojuszniczą Tożsamość Domu Pajęczyn przydzieloną najpóźniej (2 razy na turę)\n- Przy 1+ [SojiRyoshuEntangle] namierza 1 dodatkowego sojusznika\n- Na koniec wszystkich Umiejętności wyposażonych przez cel w tej turze, albo gdy cel jest Ogłuszony albo nie ma więcej Umiejętności do użycia, używa „Zabicie Niebios - Tiansha” na celu jako ataku nieopartego (1 raz na Tożsamość)\n- Namierza Wyroczni Mały Palec Ucznia Sinclaira Domu Pajęczyn jako ostatniego\n[StartBattle] Zwiększa własny Licznik [Breath] o 3 (1 raz na turę)",
+      "pl": "[StartBattle] Namierza 1 sojuszniczą Tożsamość Domu Pajęczyn przydzieloną najpóźniej (2 razy na turę)\n- Przy 1+ [SojiRyoshuEntangle] namierza 1 dodatkowego sojusznika\n- Na koniec wszystkich Umiejętności wyposażonych przez cel w tej turze, albo gdy cel jest Przełamany albo nie ma więcej Umiejętności do użycia, używa „Zabicie Niebios - Tiansha” na celu jako ataku nieopartego (1 raz na Tożsamość)\n- Namierza Wyroczni Mały Palec Ucznia Sinclaira Domu Pajęczyn jako ostatniego\n[StartBattle] Zwiększa własny Licznik [Breath] o 3 (1 raz na turę)",
       "kr_sha256": "86de592459258e08ffcc0be7cb3bcfe49db08e0ccfebf500c1ab89fea362a3db",
       "en_sha256": "87d95f8a5941751b4c80bee3747640f1c6cdbc86317dfa7c28d03398c54c0127",
       "origin": "ai"
@@ -3829,7 +3829,7 @@
       "origin": "ai"
     },
     "dataList[id=1041504].levelList[level=4].desc": {
-      "pl": "[StartBattle] Namierza 1 sojuszniczą Tożsamość Domu Pajęczyn przydzieloną najpóźniej (2 razy na turę)\n- Przy 1+ [SojiRyoshuEntangle] namierza 1 dodatkowego sojusznika\n- Na koniec wszystkich Umiejętności wyposażonych przez cel w tej turze, albo gdy cel jest Ogłuszony albo nie ma więcej Umiejętności do użycia, używa „Zabicie Niebios - Tiansha” na celu jako ataku nieopartego (1 raz na Tożsamość)\n- Namierza Wyroczni Mały Palec Ucznia Sinclaira Domu Pajęczyn jako ostatniego\n[StartBattle] Zwiększa własny Licznik [Breath] o 3 (1 raz na turę)\n<style=\"highlight\">[OnSucceedEvade] Zyskuje 1 [Breath] (3 razy na turę)</style>",
+      "pl": "[StartBattle] Namierza 1 sojuszniczą Tożsamość Domu Pajęczyn przydzieloną najpóźniej (2 razy na turę)\n- Przy 1+ [SojiRyoshuEntangle] namierza 1 dodatkowego sojusznika\n- Na koniec wszystkich Umiejętności wyposażonych przez cel w tej turze, albo gdy cel jest Przełamany albo nie ma więcej Umiejętności do użycia, używa „Zabicie Niebios - Tiansha” na celu jako ataku nieopartego (1 raz na Tożsamość)\n- Namierza Wyroczni Mały Palec Ucznia Sinclaira Domu Pajęczyn jako ostatniego\n[StartBattle] Zwiększa własny Licznik [Breath] o 3 (1 raz na turę)\n<style=\"highlight\">[OnSucceedEvade] Zyskuje 1 [Breath] (3 razy na turę)</style>",
       "kr_sha256": "1d135f53a771d50694bdfa7f9515b0afe31daf92f03056f900c65f5c95599846",
       "en_sha256": "ab8ca358a0e62dffc36c98eec62e7c7660f3b39b02b5b35a914497b62d0f4d39",
       "origin": "ai"
@@ -4009,7 +4009,7 @@
       "origin": "ai"
     },
     "dataList[id=1041508].levelList[level=3].desc": {
-      "pl": "[CantDuel]\nTa Umiejętność nie uruchamia Umiejętności obrony celu\n[WhenUse] Zyskuje 5 [Breath]\n[WhenUse] Zyskuje [SojiRyoshuShin]\n[EndSkill] Usuwa pierwszy Próg Oszołomienia tej jednostki (1 raz na spotkanie)",
+      "pl": "[CantDuel]\nTa Umiejętność nie uruchamia Umiejętności obrony celu\n[WhenUse] Zyskuje 5 [Breath]\n[WhenUse] Zyskuje [SojiRyoshuShin]\n[EndSkill] Usuwa pierwszy Próg Przełamania tej jednostki (1 raz na spotkanie)",
       "kr_sha256": "e94ee53530a3c26034f946862dbd68b14d50ff2b71091ba5ca1787d3d31675e4",
       "en_sha256": "8df56606461d1a30ea39332a32e8c9534983229ced3e60ed66d34c3132e263b2",
       "origin": "ai"

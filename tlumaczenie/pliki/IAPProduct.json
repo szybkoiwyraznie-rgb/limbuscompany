@@ -457,7 +457,7 @@
       "origin": "ai"
     },
     "dataList[id=203].desc": {
-      "pl": "Pakiet limitowany z okazji kampanii Full Moon 2024 — zawiera następujące składniki:\n\n· Bilet Dekaekstrakcji x 3\n· Moduł Skoku — Splot Nici E.G.O [WAW] x 1\n\n※ Moduł Skoku — Splot Nici E.G.O [WAW] podnosi Stopień Splotu Nici wybranego E.G.O do 4. (Można stosować wyłącznie do E.G.O rangi WAW lub niższej)",
+      "pl": "Pakiet limitowany z okazji kampanii Full Moon 2024 — zawiera następujące składniki:\n\n· Bilet Dekaekstrakcji x 3\n· Moduł Skoku — Interpretacja Anomalii E.G.O [WAW] x 1\n\n※ Moduł Skoku — Interpretacja Anomalii E.G.O [WAW] podnosi Stopień Interpretacji Anomalii wybranego E.G.O do 4. (Można stosować wyłącznie do E.G.O rangi WAW lub niższej)",
       "kr_sha256": "27249dfabd293d24dbdefa11ccb892910207c686f1304a3ab967a928eae2d07b",
       "en_sha256": "8581f52e1782ec99bf914541e9d5098c2a30455dda1c52f0b5eff95dc65ffc81",
       "origin": "ai"
@@ -469,7 +469,7 @@
       "origin": "ai"
     },
     "dataList[id=204].desc": {
-      "pl": "Pakiet limitowany z okazji kampanii Full Moon 2024 — zawiera następujące składniki:\n\n· Bilet Dekaekstrakcji x 4\n· Moduł Skoku — Synchronizacja Tożsamości x 1\n· Moduł Skoku — Splot Nici E.G.O [WAW] x 1\n· Bilet Treningu Tożsamości IV x 80\n· Nić x 100\n\n※ Moduł Skoku — Synchronizacja Tożsamości podnosi Stopień Synchronizacji wybranej Tożsamości do 4.\n\n※ Moduł Skoku — Splot Nici E.G.O [WAW] podnosi Stopień Splotu Nici wybranego E.G.O do 4. (Można stosować wyłącznie do E.G.O rangi WAW lub niższej)",
+      "pl": "Pakiet limitowany z okazji kampanii Full Moon 2024 — zawiera następujące składniki:\n\n· Bilet Dekaekstrakcji x 4\n· Moduł Skoku — Synchronizacja Tożsamości x 1\n· Moduł Skoku — Interpretacja Anomalii E.G.O [WAW] x 1\n· Bilet Treningu Tożsamości IV x 80\n· Nić x 100\n\n※ Moduł Skoku — Synchronizacja Tożsamości podnosi Stopień Synchronizacji wybranej Tożsamości do 4.\n\n※ Moduł Skoku — Interpretacja Anomalii E.G.O [WAW] podnosi Stopień Interpretacji Anomalii wybranego E.G.O do 4. (Można stosować wyłącznie do E.G.O rangi WAW lub niższej)",
       "kr_sha256": "7f3f8ad5c2d65c7d0bf37fe1947604776630c438405af584b7e4588030aa654e",
       "en_sha256": "c4c78c1cfb69d06d608c607d355c374fff462a46569392142fca4713d11c41a5",
       "origin": "ai"
@@ -589,7 +589,7 @@
       "origin": "ai"
     },
     "dataList[id=405].desc": {
-      "pl": "Pakiet z okazji premiery „Intervallo III: Cud w Dystrykcie 20 BokGak” — zawiera następujące składniki:\n\n· Moduł Skoku — Splot Nici E.G.O [HE] x 1",
+      "pl": "Pakiet z okazji premiery „Intervallo III: Cud w Dystrykcie 20 BokGak” — zawiera następujące składniki:\n\n· Moduł Skoku — Interpretacja E.G.O [HE] x 1",
       "kr_sha256": "eefb34f269370f1125d2266cb0e5c387dce3e038c34e213c695141d03003ff2f",
       "en_sha256": "282b6d3e798eab79d5c316e9bd0825e5c4d5cca3ec876ba6f35b975f16a9536a",
       "origin": "ai"
@@ -625,7 +625,7 @@
       "origin": "ai"
     },
     "dataList[id=408].desc": {
-      "pl": "Pakiet z okazji 5. Nocy Walpurgii — zawiera następujące składniki:\n\n· Moduł Skoku — Splot Nici E.G.O [HE] x 1",
+      "pl": "Pakiet z okazji 5. Nocy Walpurgii — zawiera następujące składniki:\n\n· Moduł Skoku — Interpretacja E.G.O [HE] x 1",
       "kr_sha256": "c81ff928ad671f89a953923555f181a3855b2c4cd2dbc6acb5fe0148ea233b24",
       "en_sha256": "5e9e92bcccc6247460680141717fdb6034b1c869574066a1af0dc931c7a334d6",
       "origin": "ai"
@@ -661,7 +661,7 @@
       "origin": "ai"
     },
     "dataList[id=411].desc": {
-      "pl": "Pakiet z okazji Okresowych Badań LCB — zawiera następujące składniki:\n\n· Moduł Skoku — Splot Nici E.G.O [HE] x 1",
+      "pl": "Pakiet z okazji Okresowych Badań LCB — zawiera następujące składniki:\n\n· Moduł Skoku — Interpretacja E.G.O [HE] x 1",
       "kr_sha256": "c5c354f5aaf61c9a53891a7ff65a7049c108e38de860fa07cb1b3ec7eed01f78",
       "en_sha256": "ac67cb7fe51f17341c99ac129826b9c2d047578146e4253b1069a3ed24b0d390",
       "origin": "ai"
@@ -673,7 +673,7 @@
       "origin": "ai"
     },
     "dataList[id=412].desc": {
-      "pl": "Pakiet z okazji premiery „Oddam Ciało, by Złamać Ich Kości BokGak” — zawiera następujące składniki:\n\n· Bilet Dekaekstrakcji x 4",
+      "pl": "Pakiet z okazji premiery „Poświęcić ciało, by zmiażdżyć kości BokGak” — zawiera następujące składniki:\n\n· Bilet Dekaekstrakcji x 4",
       "kr_sha256": "58c247cd5001c6946216e3a4315c1327661b2497487310834e09b1b66449c252",
       "en_sha256": "c38bfe064e57b8380c818a1e9a5763134d4e440abb36740f87006f9bf963e8cf",
       "origin": "ai"
@@ -685,7 +685,7 @@
       "origin": "ai"
     },
     "dataList[id=413].desc": {
-      "pl": "Pakiet z okazji premiery „Oddam Ciało, by Złamać Ich Kości BokGak” — zawiera następujące składniki:\n\n\n· Moduł Skoku — Synchronizacja Tożsamości x 1\n· Bilet Treningu Tożsamości IV x 50\n· Bilet Treningu Tożsamości III x 20",
+      "pl": "Pakiet z okazji premiery „Poświęcić ciało, by zmiażdżyć kości BokGak” — zawiera następujące składniki:\n\n\n· Moduł Skoku — Synchronizacja Tożsamości x 1\n· Bilet Treningu Tożsamości IV x 50\n· Bilet Treningu Tożsamości III x 20",
       "kr_sha256": "3fd36a4e35abc573bc1d264567863afca74abb743b977df274e295774f38dc24",
       "en_sha256": "33d84cb39b577db50fcadaab0c537d0658345d9c116d8bda7ad895e159d90cfe",
       "origin": "ai"
@@ -709,7 +709,7 @@
       "origin": "ai"
     },
     "dataList[id=415].desc": {
-      "pl": "Pakiet z okazji premiery „Nowa Ekstrakcja Celowana: Tożsamość i E.G.O — Sekcja 3 Południowego Stowarzyszenia Liu Yi Sang i Torakalgia Faust” — zawiera następujące składniki:\n\n· Moduł Skoku — Splot Nici E.G.O [HE] x 1",
+      "pl": "Pakiet z okazji premiery „Nowa Ekstrakcja Celowana: Tożsamość i E.G.O — Sekcja 3 Południowego Stowarzyszenia Liu Yi Sang i Torakalgia Faust” — zawiera następujące składniki:\n\n· Moduł Skoku — Interpretacja E.G.O [HE] x 1",
       "kr_sha256": "3efdf146cfb7f89cb8e4e757800ca90b3c2b5b078a9f03db2f49fa76e8247c93",
       "en_sha256": "1bb4bc218c0db898ed9fe2e1b0a276df0c899a63cce2b4b11684ef771a851f2a",
       "origin": "ai"
@@ -757,7 +757,7 @@
       "origin": "ai"
     },
     "dataList[id=419].desc": {
-      "pl": "Pakiet z okazji Nocnego Sprzątania — zawiera następujące składniki:\n\n· Bilet Dekaekstrakcji x 4",
+      "pl": "Pakiet z okazji Nocnego zamiatania — zawiera następujące składniki:\n\n· Bilet Dekaekstrakcji x 4",
       "kr_sha256": "560713a784943c161cbc80cf0655338765d360a58d9495dda725bb8f36c16baa",
       "en_sha256": "73da0720866e03d324265aa9c744756b32cefcf29b56a0f813c28936c8564eaf",
       "origin": "ai"
@@ -769,7 +769,7 @@
       "origin": "ai"
     },
     "dataList[id=420].desc": {
-      "pl": "Pakiet z okazji Nocnego Sprzątania — zawiera następujące składniki:\n\n\n· Moduł Skoku — Synchronizacja Tożsamości x 1\n· Bilet Treningu Tożsamości IV x 50\n· Bilet Treningu Tożsamości III x 20",
+      "pl": "Pakiet z okazji Nocnego zamiatania — zawiera następujące składniki:\n\n\n· Moduł Skoku — Synchronizacja Tożsamości x 1\n· Bilet Treningu Tożsamości IV x 50\n· Bilet Treningu Tożsamości III x 20",
       "kr_sha256": "c4ce512cd4b4fa4e03c5ddf690daaa541532d27f971f4e2de45678bd3adc8932",
       "en_sha256": "637c94497ba26faaa43973f960b22bec9f4967a430af7e6c8da35b645131db6a",
       "origin": "ai"
@@ -805,7 +805,7 @@
       "origin": "ai"
     },
     "dataList[id=423].desc": {
-      "pl": "Pakiet z okazji premiery „Nowa Ekstrakcja Celowana E.G.O: Próba Wskazującego dla Rodion” — zawiera następujące składniki:\n\n· Moduł Skoku — Splot Nici E.G.O [WAW] x 1",
+      "pl": "Pakiet z okazji premiery „Nowa Ekstrakcja Celowana E.G.O: Próba Wskazującego dla Rodion” — zawiera następujące składniki:\n\n· Moduł Skoku — Interpretacja E.G.O [WAW] x 1",
       "kr_sha256": "d3395308af443d5255debd1c8cbb900f36cac0f2458823c734717ed1aeabab52",
       "en_sha256": "bbfa8dc958d2fd7d0d358ff93b8b85d0a28ab0a255b02e0a4ca411041df139b8",
       "origin": "ai"

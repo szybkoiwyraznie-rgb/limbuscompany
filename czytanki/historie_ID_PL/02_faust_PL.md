@@ -2,7 +2,7 @@
 
 > **Uwaga dla czytelnika:** teksty w wersji polskiej; sceny Historii Tożsamości z `StoryData/` (Teatr Opowieści), kolejność wg numeru Identity. Historie bez przekładu pozostają w oryginale (angielskim).
 
-## Agent porządkowy 2. poziomu W Corp.: historia Faust — W Corp. L2 Agentka Oczyszczania
+## Agent porządkowy 2. poziomu W Corp.: historia Faust
 
 **Faust** (*W Corp. Cleanup Agent*): [22:32:40] [Warp, czyli podróż międzywymiarowa…]
 **Faust:** [23:02:11] […Godzina 23:02, mówi Faust… Ciąg dalszy nagrania nr 16.]
@@ -42,7 +42,7 @@ Dziecko cicho westchnęło,
 **Faust:** Faust nie może wiedzieć niczego.
 Westchnienie nie wypełniło nawet kąta zaułka. Rozproszyło się i znikło.
 
-## Dzierżąca: historia Faust — Ta, Która Ściska
+## Dzierżąca: historia Faust
 
 Dziecko już trzeci dzień nie ruszało się z miejsca.
 Jakby monitor przed nią wchłonął wszystkie bodźce, a z nimi głód i senność.
@@ -81,7 +81,7 @@ Dziecko zanosiło się śmiechem…
 Miasteczko na mapie barwiło się czerwienią, coraz głębszą i głębszą.
 Jakby zapowiadało, czym wkrótce się stanie.
 
-## Południowa Sekcja 4 Stowarzyszenia Zwei: historia Faust — Południowe Stowarzyszenie Zwei Sekcja 4
+## Południowa Sekcja 4 Stowarzyszenia Zwei: historia Faust
 
 **Faust** (*Zwei Section 4*): ...Yes, I have visual confirmation.
 **Faust:** Reporting: Gregor on proximity protection has successfully neutralized the hostiles.
@@ -132,7 +132,7 @@ The child took up her Zweihänder handily, as though it was an extension of her 
 **Faust:** Faust, moving to protect.
 ...and muttered impassively before charging forward.
 
-## Południowa Sekcja 4 Stowarzyszenia Seven: historia Faust — Południowe Stowarzyszenie Seven Sekcja 4
+## Południowa Sekcja 4 Stowarzyszenia Seven: historia Faust
 
 **Faust** (*Seven Section 4*): I apologize for the long wait. Faust will take your orders now.
 The child calmly walks up to a table in a cramped, bustling cafeteria and begins to speak.
@@ -170,7 +170,7 @@ Yes, the child's name carries a lot of weight in the business indeed.
 Whether that be the business of brewing tea leaves...
 ... or hewing heads.
 
-## Lobotomy E.G.O::Żal: historia Faust — Lobotomy E.G.O:: Skrucha
+## Lobotomy E.G.O::Żal: historia Faust — Lobotomy E.G.O:: Żal
 
 **Faust** (*Control Team Captain*): Initiating Voice Log.
 **Faust:** This is Control Team Captain Agent Faust. Logging today's Work records.
@@ -230,7 +230,7 @@ Whether that be the business of brewing tea leaves...
 **Faust:** Well, then...
 **Faust:** Faust, ending the Voice Log.
 
-## Salsu Rodu Ostrza: historia Faust — Ród Ostrza Salsu
+## Salsu Rodu Ostrza: historia Faust
 
 The world is abound with things of beauty.
 The scattering moonlight. The blooming red plum blossoms.
@@ -275,7 +275,7 @@ Whoever it may be, the outcome is inevitable.
 The cloud shall scatter, and red plum blossoms shall bloom from our foes.
 As it all should be.
 
-## Kamerdynerka Wichrowych Wzgórz: historia Faust — Wichrowe Wzgórza Kamerdyner
+## Kamerdynerka Wichrowych Wzgórz: historia Faust — Kamerdyner Wichrowych Wzgórz
 
 **Faust** (*Wuthering Heights*): I shall now take my leave. Please, enjoy your meal.
 Elegant music plays over an expensively lit dining hall.
@@ -321,7 +321,7 @@ After the brief warning, she wrapped her fist with her serviette and joined the 
 The dark where sounds of leaping, throwing, tearing, and ripping continued to echo from.
 ... A new sound joined the fray, continuing to echo through the basement.
 
-## P10210 — Biuro MultiCrack Szefowa
+## P10210 — Szef Biura MultiCrack
 
 Several noises are present at this child's desk. Sounds of fingers tapping on a keyboard and a pen tip scratching against the paper among them.
 A Fixer, armed with prosthetics, nervously approached the child and presented a set of documents before her. The child took them with one hand, barely paying any attention to the Fixer.
@@ -394,7 +394,7 @@ And...
 **Faust:** Your contributions were also of some help, however minuscule they may have been.
 ... she did not forget to impart a few words of encouragement, fashioned in her very own unique way of delivering them.
 
-## P10211 — LCE E.G.O:: Gwiazda Żarzącego Kwiatu
+## P10211 — LCE E.G.O:: Gwiazda Płomiennego Kwiatu
 
 **Faust** (*LCE Research Team*): …….
 A hallway within the LCE.
@@ -482,7 +482,7 @@ So she failed to notice a look of ominous passion in the researcher's eyes.
 E.G.O. And attunement to the Abnormality.
 Failing to see the misfortune that the burning embers of his passion will one day spark.
 
-## P10212 — Wataha Heishou - Gałąź Mao, Adept
+## P10212 — Wataha Heishou - Przodownik Gałęzi Mao
 
 **Faust** (*Heishou Pack - Mao Branch Adept*): I understand your point.
 **Faust:** Is the management Faust's insinuation that my unrestrained stubbornness is due to the fact that I am a simple-minded, uneducated swordswoman? Is that what you are implying?
@@ -569,7 +569,7 @@ Failing to see the misfortune that the burning embers of his passion will one da
 **Faust:** I will... not relay his greeting to the Fausts. That must be what Faust wants as well.
 **Faust:** Ending the report.
 
-## P10213 — Wschodnie Stowarzyszenie Shi Sekcja 3
+## P10213 — Wschodnia Sekcja 3 Stowarzyszenia Shi
 
 **Interviewer** (*???*): Thank you so much for making time for this interview. I—
 **Faust** (*Shi East Section 3*): Do not worry. It is a shame that it had to happen under such inclement weather.
@@ -668,7 +668,7 @@ The child used her for a fluff piece, yes... but what she saw today was certainl
 She smiles wryly as she chugs the rest of her tea,
 already formulating what the first hook for the article would be.
 
-## P10214 — Akolitka Wskazującego: 【Karteczka】
+## P10214 — Prozelita Wskaziciela: [Karteczka]
 
 【To Faust】
 【Consume your vocal cords, boiled for 14 seconds in simmering salt water, as part of your dinnertime meal】
@@ -741,7 +741,7 @@ already formulating what the first hook for the article would be.
 **Faint-hearted Messenger:** B-but... That makes no sense! That's not—
 **Faust:** A warning, perhaps, that one must not be so easily swayed by what is visible.
 
-## P10215 — Dom Pajęczyn: Uczeń Serdecznego
+## P10215 — Dom Pająków: Uczeń z Serdecznego Palca
 
 A Faust posed a contemplative query.
 "What, among all conceivable artwork, would constitute the *true* apogee of art—the one absolute piece that an artist could possibly create?"
@@ -814,7 +814,7 @@ Even today, in this very moment, Faust stands in anticipation of the day that is
 **Faust:** "... Faust...?"
 With a question mark.
 
-## P10216 — Biuro Świtu Fikser
+## P10216 — Fikser Biura Jutrzenka
 
 **Faust** (*Dawn Office Fixer*): [.......]
 **Faust:** [It has been determined that this case merits preservation as a record. The following is the case record pertaining to today's request.]

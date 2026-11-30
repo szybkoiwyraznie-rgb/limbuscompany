@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=132003].levelList[level=1].desc": {
-      "pl": "[WhenUse] nakłada 2 Licznika [Combustion]\n[WinDuel] nakłada [Combustion] równy [Combustion] celu\n[DefeatDuel] zyskuje następujące efekty:\n- obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu\n- jeżeli to Umiejętność Gniewu, usuwa [Combustion] celu\n- ilość nakładanych [Combustion] i Liczników [Combustion] maleje o połowę",
+      "pl": "[WhenUse] nakłada 2 Licznika [Combustion]\n[WinDuel] nakłada [Combustion] równy [Combustion] celu\n[DefeatDuel] zyskuje następujące efekty:\n- obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu\n- jeżeli to Umiejętność Gniewu, usuwa [Combustion] celu\n- ilość nakładanych [Combustion] i Liczników [Combustion] maleje o połowę",
       "kr_sha256": "82921fdce12ca50357ed1c38eb2d149bdf6397ee383f39cca82459cebe56f249",
       "en_sha256": "6b8aa88e8dd54ba940a8af6d8f2235e8ca28706284d9fb7a03856e69d9469978",
       "origin": "ai"
@@ -157,13 +157,13 @@
       "origin": "ai"
     },
     "dataList[id=132005].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] podnosi Próg Oszołomienia celu o 70% zadanych obrażeń",
+      "pl": "[UnBrokenCoinOnSucceedAttack] podnosi Próg Przełamania celu o 70% zadanych obrażeń",
       "kr_sha256": "35be33c43f2f218941c7fdc8ae03aaf1ed2ab01049d3dda0ab3d787aca8b0cb0",
       "en_sha256": "001499f5e3a4fdef8e63acd2ce4ccdf2f1b5da9b300394fc3e32bdc0ae335bae",
       "origin": "ai"
     },
     "dataList[id=132005].levelList[level=1].coinlist[#2].coindescs[#2].desc": {
-      "pl": "- nakłada 10 [Combustion] wrogom, którzy przeszli w Oszołamienie od tych obrażeń",
+      "pl": "- nakłada 10 [Combustion] wrogom, którzy przeszli w Przełamanie od tych obrażeń",
       "kr_sha256": "fb22386d5e301780aae5ef9385b4dcbe33ee914091d72117c2e76595ce31c308",
       "en_sha256": "956c1a9444f9d2be64b79422592b7bd66f25f6125eb4a83bdae219ed685bc6ed",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=132005].levelList[level=1].name": {
-      "pl": "Gwiazda Żarzącego Kwiatu",
+      "pl": "Gwiazda Płomiennego Kwiatu",
       "kr_sha256": "2651d604286cf6150e7ccaf544b332b6d1997bf773cac85626ea644717203fa0",
       "en_sha256": "b93de2c76947fc39f60fe4d3ca5a683ed312a162e43d8bf38b504ef5d47dc69c",
       "origin": "ai"
@@ -601,7 +601,7 @@
       "origin": "ai"
     },
     "dataList[id=132204].levelList[level=1].desc": {
-      "pl": "[WideAreaRampage]\nmoże stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości; nie przechodzi w Oszołamienie do końca tej Umiejętności\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[WideAreaRampage]\nmoże stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości; nie przechodzi w Przełamanie do końca tej Umiejętności\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "f95ed6d47d3a943c17b7f290bb27417496dca9083e1670f5563649a3c14b5898",
       "en_sha256": "a8ae0fda1ff269b8307733728ccf83574267698392412bf6fb318456c519faff",
       "origin": "ai"
@@ -631,7 +631,7 @@
       "origin": "ai"
     },
     "dataList[id=132205].levelList[level=1].desc": {
-      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości; nie przechodzi w Oszołamienie do końca tej Umiejętności\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu\n[EndSkill] kończy tę turę",
+      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości; nie przechodzi w Przełamanie do końca tej Umiejętności\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu\n[EndSkill] kończy tę turę",
       "kr_sha256": "84bd109ab6152068fc70ff01cb19124b3bd940873a3269de36b371780260cc0a",
       "en_sha256": "26bc4f48b7243df510816ca98ebf783acd621666e973a3b749ef9b66ff0879b0",
       "origin": "ai"
@@ -721,7 +721,7 @@
       "origin": "ai"
     },
     "dataList[id=132209].levelList[level=1].desc": {
-      "pl": "[WhenUse] przy SP równym 10 lub więcej tworzy 1 Mang. Moc Końcowa +5\nmoże stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości; nie przechodzi w Oszołamienie przed użyciem tej Umiejętności\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu\n[EndSkill] jeżeli ta Umiejętność utworzyła 1 Mang, traci 10 SP\n[EndSkill] kończy tę turę",
+      "pl": "[WhenUse] przy SP równym 10 lub więcej tworzy 1 Mang. Moc Końcowa +5\nmoże stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości; nie przechodzi w Przełamanie przed użyciem tej Umiejętności\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu\n[EndSkill] jeżeli ta Umiejętność utworzyła 1 Mang, traci 10 SP\n[EndSkill] kończy tę turę",
       "kr_sha256": "1b5e47640de6cf58fcfc508db0b0969fc90efe65321b9f6b25c47d8e10b682a5",
       "en_sha256": "914806fffcea915767c6af1fd55d0dea4dc22631557a7476ae03f5893144cc96",
       "origin": "ai"
@@ -781,7 +781,7 @@
       "origin": "ai"
     },
     "dataList[id=132502].levelList[level=1].desc": {
-      "pl": "Moc Końcowa +1 za każde 6 łącznie ([Breath] jednostki + [Sinking] celu) (maks. 2)\n[StartBattle] <color=#ff6000><mark=#ff000040><b><u>jeżeli jednostka ma [PressureOfPrescript] albo cel ma [IndexPrescriptTargetToPersonality]</u></b></mark></color>, ostatnia Moneta zmienia się w [SuperCoin]\n[DefeatDuel] zadaje o 50% mniej obrażeń; przy trafieniu nie Oszołomi celu i nie uruchamia [Sinking] celu\n[WhenUse] zyskuje 2 [Breath]",
+      "pl": "Moc Końcowa +1 za każde 6 łącznie ([Breath] jednostki + [Sinking] celu) (maks. 2)\n[StartBattle] <color=#ff6000><mark=#ff000040><b><u>jeżeli jednostka ma [PressureOfPrescript] albo cel ma [IndexPrescriptTargetToPersonality]</u></b></mark></color>, ostatnia Moneta zmienia się w [SuperCoin]\n[DefeatDuel] zadaje o 50% mniej obrażeń; przy trafieniu nie Przełamie celu i nie uruchamia [Sinking] celu\n[WhenUse] zyskuje 2 [Breath]",
       "kr_sha256": "4ebc48fa91ff9468f72ca6a8ed1c5002a1893c1b279bbe6f24f94f1402afad77",
       "en_sha256": "c6328cce04e9753933351329cf1d8b57eeb1c864a72270398db680819f162875",
       "origin": "ai"
@@ -817,7 +817,7 @@
       "origin": "ai"
     },
     "dataList[id=132503].levelList[level=1].desc": {
-      "pl": "<color=#ff6000><mark=#ff000040><b><u>przy 2 [PressureOfPrescript] nie może zmienić celu</u></b></mark></color>\n<color=#ff6000><mark=#ff000040><b><u>nie uruchamia Umiejętności obrony</u></b></mark></color>\nMoc Końcowa +1 za każde 6 łącznie ([Breath] jednostki + [Sinking] celu) (maks. 3)\n[StartBattle] <color=#ff6000><mark=#ff000040><b><u>jeżeli jednostka ma [PressureOfPrescript] albo cel ma [IndexPrescriptTargetToPersonality]</u></b></mark></color>, wszystkie Monety zmieniają się w [SuperCoin]y\n[DefeatDuel] zadaje o 80% mniej obrażeń; przy trafieniu nie Oszołomi celu i nie uruchamia [Sinking] celu\n[WhenUse] zyskuje 2 [Breath] i 2 Licznika [Breath]",
+      "pl": "<color=#ff6000><mark=#ff000040><b><u>przy 2 [PressureOfPrescript] nie może zmienić celu</u></b></mark></color>\n<color=#ff6000><mark=#ff000040><b><u>nie uruchamia Umiejętności obrony</u></b></mark></color>\nMoc Końcowa +1 za każde 6 łącznie ([Breath] jednostki + [Sinking] celu) (maks. 3)\n[StartBattle] <color=#ff6000><mark=#ff000040><b><u>jeżeli jednostka ma [PressureOfPrescript] albo cel ma [IndexPrescriptTargetToPersonality]</u></b></mark></color>, wszystkie Monety zmieniają się w [SuperCoin]y\n[DefeatDuel] zadaje o 80% mniej obrażeń; przy trafieniu nie Przełamie celu i nie uruchamia [Sinking] celu\n[WhenUse] zyskuje 2 [Breath] i 2 Licznika [Breath]",
       "kr_sha256": "4cb5167564dd95c1db8501bc6bebfe34d877da7b81423064d4337dcee6c3b313",
       "en_sha256": "7733ace28a8f1d70afb5d45b7548368bea94e482b18bb545efd9edfc4fb8e3bb",
       "origin": "ai"
@@ -877,7 +877,7 @@
       "origin": "ai"
     },
     "dataList[id=132504].levelList[level=1].desc": {
-      "pl": "<color=#ff6000><mark=#ff000040><b><u>może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości</u></b></mark></color>\n[DefeatDuel] zyskuje 3 [ResultReduction] i 4 [Paralysis]\n[DefeatDuel] zadaje o 90% mniej obrażeń; przy trafieniu nie Oszołomi celu i nie uruchamia [Sinking] celu\n[EndSkill] zużywa wszystkie [PressureOfPrescript]",
+      "pl": "<color=#ff6000><mark=#ff000040><b><u>może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości</u></b></mark></color>\n[DefeatDuel] zyskuje 3 [ResultReduction] i 4 [Paralysis]\n[DefeatDuel] zadaje o 90% mniej obrażeń; przy trafieniu nie Przełamie celu i nie uruchamia [Sinking] celu\n[EndSkill] zużywa wszystkie [PressureOfPrescript]",
       "kr_sha256": "6d4675ef55721eb50519f2feca27318c122f12e3dcc956610dca68a781628235",
       "en_sha256": "bda0fa725fc4cc4b33db8ed4812a78c1bccaa6053d51b5e2d4c69bec7758d213",
       "origin": "ai"
@@ -931,7 +931,7 @@
       "origin": "ai"
     },
     "dataList[id=132506].levelList[level=1].desc": {
-      "pl": "Moc Końcowa +1 za każde 6 łącznie ([Breath] jednostki + [Sinking] celu) (maks. 2)\n[StartBattle] <color=#ff6000><mark=#ff000040><b><u>jeżeli jednostka ma [PressureOfPrescript] albo cel ma [IndexPrescriptTargetToPersonality]</u></b></mark></color>, ostatnia Moneta zmienia się w [SuperCoin]\n[DefeatDuel] zadaje o 50% mniej obrażeń; przy trafieniu nie Oszołomi celu i nie uruchamia [Sinking] celu\n[WhenUse] zyskuje 2 [Breath]\n[EndSkill] traci 3 SP",
+      "pl": "Moc Końcowa +1 za każde 6 łącznie ([Breath] jednostki + [Sinking] celu) (maks. 2)\n[StartBattle] <color=#ff6000><mark=#ff000040><b><u>jeżeli jednostka ma [PressureOfPrescript] albo cel ma [IndexPrescriptTargetToPersonality]</u></b></mark></color>, ostatnia Moneta zmienia się w [SuperCoin]\n[DefeatDuel] zadaje o 50% mniej obrażeń; przy trafieniu nie Przełamie celu i nie uruchamia [Sinking] celu\n[WhenUse] zyskuje 2 [Breath]\n[EndSkill] traci 3 SP",
       "kr_sha256": "64ebc44eb6c97bf92046bc78518bc68cf909e95c0c61106f545a4e7abcae84e9",
       "en_sha256": "58481ea3bf625ba44e60d38ca0c26645fccc7ace5a62a3d23c7acdda33836682",
       "origin": "ai"
@@ -955,7 +955,7 @@
       "origin": "ai"
     },
     "dataList[id=132507].levelList[level=1].desc": {
-      "pl": "Moc Monety +1 za każde 6 łącznie ([Breath] jednostki + [Sinking] celu) (maks. 2)\n[StartBattle] <color=#ff6000><mark=#ff000040><b><u>jeżeli jednostka ma [PressureOfPrescript] albo cel ma [IndexPrescriptTargetToPersonality]</u></b></mark></color>, wszystkie Monety tej Umiejętności zmieniają się w [SuperCoin]y\n[WhenUse]<color=#ff6000><mark=#ff000040><b><u>jeżeli cel ma [IndexPrescriptTargetToPersonality], zadaje +50% obrażeń</u></b></mark></color>\n[WhenUse] zyskuje 3 [Breath] i 3 Licznika [Breath]\n[DefeatDuel] zadaje o 80% mniej obrażeń; przy trafieniu nie Oszołomi celu i nie uruchamia [Sinking] celu\n[EndSkill] traci 6 SP",
+      "pl": "Moc Monety +1 za każde 6 łącznie ([Breath] jednostki + [Sinking] celu) (maks. 2)\n[StartBattle] <color=#ff6000><mark=#ff000040><b><u>jeżeli jednostka ma [PressureOfPrescript] albo cel ma [IndexPrescriptTargetToPersonality]</u></b></mark></color>, wszystkie Monety tej Umiejętności zmieniają się w [SuperCoin]y\n[WhenUse]<color=#ff6000><mark=#ff000040><b><u>jeżeli cel ma [IndexPrescriptTargetToPersonality], zadaje +50% obrażeń</u></b></mark></color>\n[WhenUse] zyskuje 3 [Breath] i 3 Licznika [Breath]\n[DefeatDuel] zadaje o 80% mniej obrażeń; przy trafieniu nie Przełamie celu i nie uruchamia [Sinking] celu\n[EndSkill] traci 6 SP",
       "kr_sha256": "eec31c2f5b0d48dcabf3819818522b03df4b3e2d84eebaa90aa07c453ee9fa7e",
       "en_sha256": "45c7ea7399a50c66dd9b1544d5bd0521d5d9d003213012a64b50c5caad5aeae2",
       "origin": "ai"
@@ -1015,7 +1015,7 @@
       "origin": "ai"
     },
     "dataList[id=132508].levelList[level=1].desc": {
-      "pl": "<color=#ff6000><mark=#ff000040><b><u>może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości</u></b></mark></color>\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>jeżeli cel ma [IndexPrescriptTargetToPersonality], zadaje +100% obrażeń</u></b></mark></color>\n[DefeatDuel] zyskuje 3 [ResultReduction] i 4 [Paralysis]\n[DefeatDuel] zadaje o 90% mniej obrażeń; przy trafieniu nie Oszołomi celu i nie uruchamia [Sinking] celu\n[EndSkill] traci 15 SP\n[EndSkill] zużywa wszystkie [PressureOfPrescript]",
+      "pl": "<color=#ff6000><mark=#ff000040><b><u>może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości</u></b></mark></color>\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>jeżeli cel ma [IndexPrescriptTargetToPersonality], zadaje +100% obrażeń</u></b></mark></color>\n[DefeatDuel] zyskuje 3 [ResultReduction] i 4 [Paralysis]\n[DefeatDuel] zadaje o 90% mniej obrażeń; przy trafieniu nie Przełamie celu i nie uruchamia [Sinking] celu\n[EndSkill] traci 15 SP\n[EndSkill] zużywa wszystkie [PressureOfPrescript]",
       "kr_sha256": "5c5b2fe02de96174b9c9cbe98b2afa343078300fc49b60254944fb4d2cf7591d",
       "en_sha256": "430a322f4fc203b0164d40069c02ff1308e7322f7f638199b9ac5876b01fc1a1",
       "origin": "ai"
@@ -1141,13 +1141,13 @@
       "origin": "ai"
     },
     "dataList[id=877205].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] podnosi Próg Oszołomienia celu o 70% zadanych obrażeń",
+      "pl": "[UnBrokenCoinOnSucceedAttack] podnosi Próg Przełamania celu o 70% zadanych obrażeń",
       "kr_sha256": "35be33c43f2f218941c7fdc8ae03aaf1ed2ab01049d3dda0ab3d787aca8b0cb0",
       "en_sha256": "001499f5e3a4fdef8e63acd2ce4ccdf2f1b5da9b300394fc3e32bdc0ae335bae",
       "origin": "ai"
     },
     "dataList[id=877205].levelList[level=1].coinlist[#2].coindescs[#2].desc": {
-      "pl": "- nakłada 10 [Combustion] wrogom, którzy przeszli w Oszołamienie od tych obrażeń",
+      "pl": "- nakłada 10 [Combustion] wrogom, którzy przeszli w Przełamanie od tych obrażeń",
       "kr_sha256": "fb22386d5e301780aae5ef9385b4dcbe33ee914091d72117c2e76595ce31c308",
       "en_sha256": "956c1a9444f9d2be64b79422592b7bd66f25f6125eb4a83bdae219ed685bc6ed",
       "origin": "ai"
@@ -1159,7 +1159,7 @@
       "origin": "ai"
     },
     "dataList[id=877205].levelList[level=1].name": {
-      "pl": "Gwiazda Żarzącego Kwiatu",
+      "pl": "Gwiazda Płomiennego Kwiatu",
       "kr_sha256": "2651d604286cf6150e7ccaf544b332b6d1997bf773cac85626ea644717203fa0",
       "en_sha256": "b93de2c76947fc39f60fe4d3ca5a683ed312a162e43d8bf38b504ef5d47dc69c",
       "origin": "ai"

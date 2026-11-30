@@ -152,3 +152,15 @@ Nowe lekcje z tego projektu dopisuj na końcu, z datą i odnośnikiem do wpisu w
     (`Knn`), nie edycja plików. Tak samo `index/`: tylko `import_data.py`.
     Gdy dwa źródła mówią o tym samym (etykiety kwestii AI vs Tłumacza), kanon
     Tłumacza wygrywa także w tekstach, których Tłumacz jeszcze nie dotknął.
+
+33. **Korekta terminów = reguła z zakresem, nie „znajdź i zamień”.** (LCB,
+    2026-11-30, E-090.) Glosariusz Tłumacza zmienił kilkanaście terminów
+    obecnych w ~5 000 tekstach AI (Oszołomienie → Przełamanie, Posępność →
+    Przygnębienie…). Każda reguła w `tools/korekta_ai.py` działa tylko, gdy KR
+    (lub EN) zawiera odpowiedni termin źródłowy, ma listę wyjątków (nazwy
+    własne: „Posępny Jęk”, 어지러운 „Oszołomiony Strażnik”) i dotyka wyłącznie
+    `origin: ai`; wynik to zwrotka `Knn`, przeglądana próbką różnic przed
+    rejestracją. Ślepa zamiana dała „Lustrzanej Lustrzanej Kolei” i „ze
+    Grzeszników” — oba wyłapane w próbce. Przy okazji: etykiety pakietu
+    („— opis] ”) przeciekły do gry w 1 670 tekstach — eksport/rekonstrukcja
+    musi zdejmować znaczniki struktury, a test powinien ich szukać w magazynie.

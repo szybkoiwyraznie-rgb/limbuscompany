@@ -13,7 +13,7 @@
 
 ### Etap 5-1 · Rejs
 
-*Miejsce: Autobus-Łódź Mefistofeles*
+*Miejsce: Autobus-Łódź Mephistopheles*
 
 > Gdy zamieszanie z zielonym światłem dobiegło końca, nasz autobus-łódź płynie dalej. Faust rusza w stronę steru, jakby coś dostrzegła.
 
@@ -107,7 +107,7 @@ After an indeterminate amount of time...
 
 ### Etap 5-2 · Prawa Jeziora
 
-*Miejsce: Autobus-Łódź Mefistofeles*
+*Miejsce: Autobus-Łódź Mephistopheles*
 
 > Gdy wykład Outis o żegludze sięgał zenitu, silnik zgasł z kaszlem. A przed nami wciąż szmat drogi…
 
@@ -262,7 +262,7 @@ Ishmael walked up to the helm.
 
 ### Etap 5-3 · Kamerton Rezonansowy
 
-*Miejsce: Autobus-Łódź Mefistofeles*
+*Miejsce: Autobus-Łódź Mephistopheles*
 
 > W rytm komend Outis nasz autobus-łódź z martwym silnikiem wciąż posuwał się naprzód dzięki jedności serc i rąk… no, może nie wszystkich, ale większości Grzeszników. Przy okazji poznaliśmy bezcenną lekcję przetrwania na Wielkim Jeziorze: złamanie jego praw grozi marnym końcem.
 > …I właśnie wtedy zauważyliśmy, że coś ściąga nas z kursu.
@@ -1121,7 +1121,7 @@ I saw Vergilius and Charon on a bench, watching us approach. The latter of the t
 
 ### Etap 5-16 · Piraci
 
-*Miejsce: Autobus-Łódź Mefistofeles*
+*Miejsce: Autobus-Łódź Mephistopheles*
 
 > Kierując się zmiennymi współrzędnymi od Pilota, płyniemy ku filii Lobotomy Corp. gdzieś na wodach Jeziora. Ishmael z napięciem na twarzy co chwilę spogląda przez lunetę.
 
@@ -1169,7 +1169,7 @@ I was wondering if all the times I've spent thinking, hoping, and contemplating 
 
 ### Etap 5-17 · Piraci 2
 
-*Miejsce: Autobus-Łódź Mefistofeles*
+*Miejsce: Autobus-Łódź Mephistopheles*
 
 > Na ogonie siedzieli nam Piraci Podwójnego Haka. Za radą Ishmael postanowiliśmy pierwsi wedrzeć się na ich pokład.
 
@@ -1206,7 +1206,7 @@ The ship was still as death. Its sails fluttered a forlorn dance in the winds.
 
 ### Etap 5-18 · Fale
 
-*Miejsce: Autobus-Łódź Mefistofeles*
+*Miejsce: Autobus-Łódź Mephistopheles*
 
 > Odparliśmy piratów, lecz niepokój nie ustępuje. Pozostaje nam płynąć dalej, bacznie przestrzegając praw Wielkiego Jeziora…
 
@@ -1330,7 +1330,7 @@ Two previous victims of Vergilius interjected, albeit in hollow voices, to rebut
 
 ### Etap 5-19 · Fale 2
 
-*Miejsce: Autobus-Łódź Mefistofeles*
+*Miejsce: Autobus-Łódź Mephistopheles*
 
 > Aby zyskać na czasie, Outis zaproponowała złamanie praw Jeziora i przebicie się prosto przez Fale. Niebo natychmiast pociemniało, a naprzeciw ruszył ku nam nieznany żywioł.
 
@@ -1364,7 +1364,7 @@ And Ishmael, who'd already weathered and braved these endless, crashing Waves…
 
 ### Etap 5-20 · Przyjęcie na Wycieczkowcu
 
-*Miejsce: Autobus-Łódź Mefistofeles*
+*Miejsce: Autobus-Łódź Mephistopheles*
 
 > Przedarliśmy się przez Fale na spokojniejsze wody.
 > Przez chwilę łudziłem się, że dalej pożeglujemy już bez przeszkód…
@@ -2406,7 +2406,7 @@ The harpoon was still in his hand, and if he wished to strike us with it... we c
 
 ### Etap 5-34 · Starzec Indygo
 
-*Miejsce: Autobus-Łódź Mefistofeles*
+*Miejsce: Autobus-Łódź Mephistopheles*
 
 > Starzec z cygarem tlącym się błękitnym płomieniem emanował potęgą niewymagającą żadnych słów. Faust, wyraźnie wiedząc, kim jest nieznajomy, po krótkim powitaniu zaprowadziła go do Wergiliusza.
 
@@ -2531,7 +2531,7 @@ A body that was torn asunder. Shattered bones, strips of muscle tissue, flesh...
 
 ### Etap 5-35 · Rafy
 
-*Miejsce: Szalupa Mefistofelesa*
+*Miejsce: Szalupa Mephistophelesa*
 
 > Zgodnie z ustaleniami ze Starcem Indygo wiosłowaliśmy w stronę szarego Jeziora. Ponad mętną taflą majaczyły białawe kształty przypominające rafy, między którymi musieliśmy ostrożnie lawirować.
 
@@ -2599,7 +2599,7 @@ A colossal creature shudders as it wakes from a long slumber.
 
 ### Etap 5-37 · Blady Wieloryb
 
-*Miejsce: Szalupa Mefistofelesa*
+*Miejsce: Szalupa Mephistophelesa*
 
 > Domniemana rafa okazała się Dziurawym Wielorybem, z którego otworów wypełzły Syreny. Rozprawiliśmy się z nimi, lecz… to przecież nie tego Wieloryba szukamy. Co chodzi po głowie Ishmael?
 > Sądząc po minie Heathcliffa, nie tylko ja zachodziłem w głowę.
@@ -2664,7 +2664,7 @@ Once we eliminated the Mermaids of the last Whale singled out by Ishmael, the fo
 
 ### Etap 5-38 · Blady Wieloryb 2
 
-*Miejsce: Szalupa Mefistofelesa*
+*Miejsce: Szalupa Mephistophelesa*
 
 > Przebiwszy się przez morską mgłę, wpłynęliśmy na kruczoczarne Jezioro.
 > Jezioro z legend opowiadanych przez Ishmael. A pośród jego wód…
@@ -4072,7 +4072,7 @@ Queequeg also slowly positions herself next to Ahab. I could not read her expres
 
 ### Etap 5-16 · Piraci
 
-*Miejsce: Autobus-Łódź Mefistofeles*
+*Miejsce: Autobus-Łódź Mephistopheles*
 
 > Kierując się zmiennymi współrzędnymi od Pilota, płyniemy ku filii Lobotomy Corp. gdzieś na wodach Jeziora. Ishmael z napięciem na twarzy co chwilę spogląda przez lunetę.
 

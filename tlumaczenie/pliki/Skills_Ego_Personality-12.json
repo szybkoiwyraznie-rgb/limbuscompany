@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=2120611].levelList[level=1].name": {
-      "pl": "Dni Przeszłe",
+      "pl": "Minione Dni",
       "kr_sha256": "c3b811d568cbbcb758f25121338688d6394daff99e04e1ea9df47a0909790998",
       "en_sha256": "0286b189a0626c9a14bb13d0fb849380fbe1d955050f4536d326aa5f614b4f17",
       "origin": "ai"
@@ -193,7 +193,7 @@
       "origin": "ai"
     },
     "dataList[id=2120611].levelList[level=3].name": {
-      "pl": "Dni Przeszłe",
+      "pl": "Minione Dni",
       "kr_sha256": "c3b811d568cbbcb758f25121338688d6394daff99e04e1ea9df47a0909790998",
       "en_sha256": "0286b189a0626c9a14bb13d0fb849380fbe1d955050f4536d326aa5f614b4f17",
       "origin": "ai"
@@ -211,7 +211,7 @@
       "origin": "ai"
     },
     "dataList[id=2120611].levelList[level=4].name": {
-      "pl": "Dni Przeszłe",
+      "pl": "Minione Dni",
       "kr_sha256": "c3b811d568cbbcb758f25121338688d6394daff99e04e1ea9df47a0909790998",
       "en_sha256": "0286b189a0626c9a14bb13d0fb849380fbe1d955050f4536d326aa5f614b4f17",
       "origin": "ai"
@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=2120621].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 [AzureTakeDamageUp]. przy Rezonansie Posępności 3+ dodatkowo nakłada 1 [AzureTakeDamageUp]",
+      "pl": "[OnSucceedAttack] nakłada 2 [AzureTakeDamageUp]. przy Rezonansie Przygnębienia 3+ dodatkowo nakłada 1 [AzureTakeDamageUp]",
       "kr_sha256": "062594ac59d5cfc826051677bbfc264fa19fa47543c3d263b478edbbec8bab71",
       "en_sha256": "ca8f60d3a5455beb82f7817616bc7722e86e9b31d1712214dd23be1605771367",
       "origin": "ai"
@@ -247,7 +247,7 @@
       "origin": "ai"
     },
     "dataList[id=2120621].levelList[level=1].name": {
-      "pl": "Dni Przeszłe",
+      "pl": "Minione Dni",
       "kr_sha256": "c3b811d568cbbcb758f25121338688d6394daff99e04e1ea9df47a0909790998",
       "en_sha256": "0286b189a0626c9a14bb13d0fb849380fbe1d955050f4536d326aa5f614b4f17",
       "origin": "ai"
@@ -259,7 +259,7 @@
       "origin": "ai"
     },
     "dataList[id=2120621].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 [AzureTakeDamageUp]. dodatkowo nakłada 1 [AzureTakeDamageUp] za każde 3 Rezonansu Posępności (maks. 2)",
+      "pl": "[OnSucceedAttack] nakłada 2 [AzureTakeDamageUp]. dodatkowo nakłada 1 [AzureTakeDamageUp] za każde 3 Rezonansu Przygnębienia (maks. 2)",
       "kr_sha256": "3557a6353ab6c807c59f65647aba4377bc1220f9ff76242df9e49451be767426",
       "en_sha256": "5e0dddd84fa624a18910f66f609a69d1bbd5bea74a8c422b1b5e6ec2c9cfc477",
       "origin": "ai"
@@ -283,7 +283,7 @@
       "origin": "ai"
     },
     "dataList[id=2120621].levelList[level=3].name": {
-      "pl": "Dni Przeszłe",
+      "pl": "Minione Dni",
       "kr_sha256": "c3b811d568cbbcb758f25121338688d6394daff99e04e1ea9df47a0909790998",
       "en_sha256": "0286b189a0626c9a14bb13d0fb849380fbe1d955050f4536d326aa5f614b4f17",
       "origin": "ai"
@@ -295,7 +295,7 @@
       "origin": "ai"
     },
     "dataList[id=2120621].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 [AzureTakeDamageUp]. dodatkowo nakłada 1 [AzureTakeDamageUp] za każde 2 Rezonansu Posępności (maks. 2)",
+      "pl": "[OnSucceedAttack] nakłada 2 [AzureTakeDamageUp]. dodatkowo nakłada 1 [AzureTakeDamageUp] za każde 2 Rezonansu Przygnębienia (maks. 2)",
       "kr_sha256": "87a3f5ea00558efa373b0bee7900dafb4351da4a62d343479ffc3d54fc12f3d5",
       "en_sha256": "e4ccf99bd1811baa6413f96d787062431bffaa17cd820675852f9a8462d7e350",
       "origin": "ai"
@@ -319,7 +319,7 @@
       "origin": "ai"
     },
     "dataList[id=2120621].levelList[level=4].name": {
-      "pl": "Dni Przeszłe",
+      "pl": "Minione Dni",
       "kr_sha256": "c3b811d568cbbcb758f25121338688d6394daff99e04e1ea9df47a0909790998",
       "en_sha256": "0286b189a0626c9a14bb13d0fb849380fbe1d955050f4536d326aa5f614b4f17",
       "origin": "ai"
@@ -367,7 +367,7 @@
       "origin": "ai"
     },
     "dataList[id=2120711].levelList[level=1].name": {
-      "pl": "Uroczysty Lament",
+      "pl": "Uroczysta Żałoba",
       "kr_sha256": "3610db6b86f58b004efa2668b16a008ec072e42ad51785908c8b761a27888cf8",
       "en_sha256": "6f22b8f6a5c6b5208fc9b0c575e30e966b61d7d79efe7bae917ae35bb112c0c3",
       "origin": "ai"
@@ -415,7 +415,7 @@
       "origin": "ai"
     },
     "dataList[id=2120711].levelList[level=3].name": {
-      "pl": "Uroczysty Lament",
+      "pl": "Uroczysta Żałoba",
       "kr_sha256": "3610db6b86f58b004efa2668b16a008ec072e42ad51785908c8b761a27888cf8",
       "en_sha256": "6f22b8f6a5c6b5208fc9b0c575e30e966b61d7d79efe7bae917ae35bb112c0c3",
       "origin": "ai"
@@ -463,7 +463,7 @@
       "origin": "ai"
     },
     "dataList[id=2120711].levelList[level=4].name": {
-      "pl": "Uroczysty Lament",
+      "pl": "Uroczysta Żałoba",
       "kr_sha256": "3610db6b86f58b004efa2668b16a008ec072e42ad51785908c8b761a27888cf8",
       "en_sha256": "6f22b8f6a5c6b5208fc9b0c575e30e966b61d7d79efe7bae917ae35bb112c0c3",
       "origin": "ai"
@@ -493,7 +493,7 @@
       "origin": "ai"
     },
     "dataList[id=2120721].levelList[level=1].name": {
-      "pl": "Uroczysty Lament",
+      "pl": "Uroczysta Żałoba",
       "kr_sha256": "3610db6b86f58b004efa2668b16a008ec072e42ad51785908c8b761a27888cf8",
       "en_sha256": "6f22b8f6a5c6b5208fc9b0c575e30e966b61d7d79efe7bae917ae35bb112c0c3",
       "origin": "ai"
@@ -529,7 +529,7 @@
       "origin": "ai"
     },
     "dataList[id=2120721].levelList[level=3].name": {
-      "pl": "Uroczysty Lament",
+      "pl": "Uroczysta Żałoba",
       "kr_sha256": "3610db6b86f58b004efa2668b16a008ec072e42ad51785908c8b761a27888cf8",
       "en_sha256": "6f22b8f6a5c6b5208fc9b0c575e30e966b61d7d79efe7bae917ae35bb112c0c3",
       "origin": "ai"
@@ -559,7 +559,7 @@
       "origin": "ai"
     },
     "dataList[id=2120721].levelList[level=4].coinlist[#0].coindescs[#3].desc": {
-      "pl": "<style=\"highlight\">[OnSucceedAttack] jeżeli HP celu wynosi 50% lub mniej, zadaje obrażenia Posępności równe wszystkim wartościom [SinkingWhite] na celu\n- obliczane jako suma Żywych i Odeszłych</style>",
+      "pl": "<style=\"highlight\">[OnSucceedAttack] jeżeli HP celu wynosi 50% lub mniej, zadaje obrażenia Przygnębienia równe wszystkim wartościom [SinkingWhite] na celu\n- obliczane jako suma Żywych i Odeszłych</style>",
       "kr_sha256": "cccc65e414e233854ca190d09999f78be06fafe5f61ad18c2cb15571518c6884",
       "en_sha256": "3314aadb99a80858f90b524f9e99ccaefebc82ada131b848115712fdcd8409e9",
       "origin": "ai"
@@ -571,7 +571,7 @@
       "origin": "ai"
     },
     "dataList[id=2120721].levelList[level=4].name": {
-      "pl": "Uroczysty Lament",
+      "pl": "Uroczysta Żałoba",
       "kr_sha256": "3610db6b86f58b004efa2668b16a008ec072e42ad51785908c8b761a27888cf8",
       "en_sha256": "6f22b8f6a5c6b5208fc9b0c575e30e966b61d7d79efe7bae917ae35bb112c0c3",
       "origin": "ai"
@@ -601,7 +601,7 @@
       "origin": "ai"
     },
     "dataList[id=2120811].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel jest Oszołomiony, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Reduction]",
+      "pl": "[OnSucceedAttack] jeżeli cel jest Przełamany, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Reduction]",
       "kr_sha256": "006f36d2b6038b15eb41a45f742aed35b91d6cb25b39c9d8bb51991228c39a19",
       "en_sha256": "5314eb949dbc46df53f5a7ac5be9088a4a103cede7c78ff1eaed628e39cb97f1",
       "origin": "ai"
@@ -613,7 +613,7 @@
       "origin": "ai"
     },
     "dataList[id=2120811].levelList[level=1].name": {
-      "pl": "Bożonarodzeniowy Koszmar",
+      "pl": "Świąteczny Koszmar",
       "kr_sha256": "a080d78f90d693f3caef1da88191e3eed795d0729a30abd0320cb765b40ca15b",
       "en_sha256": "c494e2f4d7199339e4f2c703634c190e6a7780e1862bb67ef018042f43ebe68b",
       "origin": "ai"
@@ -649,7 +649,7 @@
       "origin": "ai"
     },
     "dataList[id=2120811].levelList[level=3].coinlist[#1].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel jest Oszołomiony, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Reduction]<style=\"highlight\"></style>",
+      "pl": "[OnSucceedAttack] jeżeli cel jest Przełamany, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Reduction]<style=\"highlight\"></style>",
       "kr_sha256": "7cb2e12324160214d8178c20f011284862dd87fa2bdf6906780de30bf6753639",
       "en_sha256": "6892f021c6e2f1de92c3be53d79b793ee5d9491fff29592647ae4033a987c4e7",
       "origin": "ai"
@@ -661,7 +661,7 @@
       "origin": "ai"
     },
     "dataList[id=2120811].levelList[level=3].name": {
-      "pl": "Bożonarodzeniowy Koszmar",
+      "pl": "Świąteczny Koszmar",
       "kr_sha256": "a080d78f90d693f3caef1da88191e3eed795d0729a30abd0320cb765b40ca15b",
       "en_sha256": "c494e2f4d7199339e4f2c703634c190e6a7780e1862bb67ef018042f43ebe68b",
       "origin": "ai"
@@ -697,7 +697,7 @@
       "origin": "ai"
     },
     "dataList[id=2120811].levelList[level=4].coinlist[#1].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel jest Oszołomiony, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Reduction] <style=\"highlight\">i 1 Kruchości[TabExplain] odpowiadającej Afiniczności z najwyższym Rezonansem</style>",
+      "pl": "[OnSucceedAttack] jeżeli cel jest Przełamany, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Reduction] <style=\"highlight\">i 1 Kruchości[TabExplain] odpowiadającej Afiniczności z najwyższym Rezonansem</style>",
       "kr_sha256": "93689d0b9b1c3c8390f2b4a8c271af144de4f290c80f950c4ba31a574b3ce8b3",
       "en_sha256": "614541bca3af2c75cd62f88bbd89758eeaa82add4ef0fc7a11f1e44a3d42326a",
       "origin": "ai"
@@ -709,7 +709,7 @@
       "origin": "ai"
     },
     "dataList[id=2120811].levelList[level=4].name": {
-      "pl": "Bożonarodzeniowy Koszmar",
+      "pl": "Świąteczny Koszmar",
       "kr_sha256": "a080d78f90d693f3caef1da88191e3eed795d0729a30abd0320cb765b40ca15b",
       "en_sha256": "c494e2f4d7199339e4f2c703634c190e6a7780e1862bb67ef018042f43ebe68b",
       "origin": "ai"
@@ -739,7 +739,7 @@
       "origin": "ai"
     },
     "dataList[id=2120821].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel jest Oszołomiony, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Reduction]",
+      "pl": "[OnSucceedAttack] jeżeli cel jest Przełamany, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Reduction]",
       "kr_sha256": "006f36d2b6038b15eb41a45f742aed35b91d6cb25b39c9d8bb51991228c39a19",
       "en_sha256": "5314eb949dbc46df53f5a7ac5be9088a4a103cede7c78ff1eaed628e39cb97f1",
       "origin": "ai"
@@ -751,7 +751,7 @@
       "origin": "ai"
     },
     "dataList[id=2120821].levelList[level=1].name": {
-      "pl": "Bożonarodzeniowy Koszmar",
+      "pl": "Świąteczny Koszmar",
       "kr_sha256": "a080d78f90d693f3caef1da88191e3eed795d0729a30abd0320cb765b40ca15b",
       "en_sha256": "c494e2f4d7199339e4f2c703634c190e6a7780e1862bb67ef018042f43ebe68b",
       "origin": "ai"
@@ -787,7 +787,7 @@
       "origin": "ai"
     },
     "dataList[id=2120821].levelList[level=3].coinlist[#1].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel jest Oszołomiony, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Reduction]<style=\"highlight\"></style>",
+      "pl": "[OnSucceedAttack] jeżeli cel jest Przełamany, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Reduction]<style=\"highlight\"></style>",
       "kr_sha256": "7cb2e12324160214d8178c20f011284862dd87fa2bdf6906780de30bf6753639",
       "en_sha256": "6892f021c6e2f1de92c3be53d79b793ee5d9491fff29592647ae4033a987c4e7",
       "origin": "ai"
@@ -799,7 +799,7 @@
       "origin": "ai"
     },
     "dataList[id=2120821].levelList[level=3].name": {
-      "pl": "Bożonarodzeniowy Koszmar",
+      "pl": "Świąteczny Koszmar",
       "kr_sha256": "a080d78f90d693f3caef1da88191e3eed795d0729a30abd0320cb765b40ca15b",
       "en_sha256": "c494e2f4d7199339e4f2c703634c190e6a7780e1862bb67ef018042f43ebe68b",
       "origin": "ai"
@@ -835,7 +835,7 @@
       "origin": "ai"
     },
     "dataList[id=2120821].levelList[level=4].coinlist[#1].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel jest Oszołomiony, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Reduction] <style=\"highlight\">i 2 Kruchości[TabExplain] odpowiadającej Afiniczności z najwyższym Rezonansem</style>",
+      "pl": "[OnSucceedAttack] jeżeli cel jest Przełamany, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Reduction] <style=\"highlight\">i 2 Kruchości[TabExplain] odpowiadającej Afiniczności z najwyższym Rezonansem</style>",
       "kr_sha256": "21e765b9ad2c517493e04ae77eabe9f5ff6ac4514b6b4eeb74baa8902177153b",
       "en_sha256": "3473c84fb009174f524a3cd3a164952928ef753672c778f9934461dd0b0025f0",
       "origin": "ai"
@@ -847,7 +847,7 @@
       "origin": "ai"
     },
     "dataList[id=2120821].levelList[level=4].name": {
-      "pl": "Bożonarodzeniowy Koszmar",
+      "pl": "Świąteczny Koszmar",
       "kr_sha256": "a080d78f90d693f3caef1da88191e3eed795d0729a30abd0320cb765b40ca15b",
       "en_sha256": "c494e2f4d7199339e4f2c703634c190e6a7780e1862bb67ef018042f43ebe68b",
       "origin": "ai"
@@ -865,7 +865,7 @@
       "origin": "ai"
     },
     "dataList[id=2120911].levelList[level=1].name": {
-      "pl": "Nieoślepiająca Chwała - Przepływ",
+      "pl": "Nieolśniewająca Chwała - Nurt",
       "kr_sha256": "80973568f551f7fab5adc1b63e05c6b23214f635b34b2a8d399d9f8b8f9f871a",
       "en_sha256": "d8f77054ce35a38d6e3fd03f2b79b937954ccb8f1428954e2d4a60861f00dbe0",
       "origin": "ai"
@@ -883,7 +883,7 @@
       "origin": "ai"
     },
     "dataList[id=2120911].levelList[level=3].name": {
-      "pl": "Nieoślepiająca Chwała - Przepływ",
+      "pl": "Nieolśniewająca Chwała - Nurt",
       "kr_sha256": "80973568f551f7fab5adc1b63e05c6b23214f635b34b2a8d399d9f8b8f9f871a",
       "en_sha256": "d8f77054ce35a38d6e3fd03f2b79b937954ccb8f1428954e2d4a60861f00dbe0",
       "origin": "ai"
@@ -901,7 +901,7 @@
       "origin": "ai"
     },
     "dataList[id=2120911].levelList[level=4].name": {
-      "pl": "Nieoślepiająca Chwała - Przepływ",
+      "pl": "Nieolśniewająca Chwała - Nurt",
       "kr_sha256": "80973568f551f7fab5adc1b63e05c6b23214f635b34b2a8d399d9f8b8f9f871a",
       "en_sha256": "d8f77054ce35a38d6e3fd03f2b79b937954ccb8f1428954e2d4a60861f00dbe0",
       "origin": "ai"
@@ -949,13 +949,13 @@
       "origin": "ai"
     },
     "dataList[id=2120912].levelList[level=1].desc": {
-      "pl": "[CantDuel]\nzewnętrzne efekty nie mogą ponownie użyć tej Umiejętności\nprzy 40 [MlynarWaiting] staje się zdolna do Starcia\n[WhenUse] przy 40 [MlynarWaiting], do końca tej Umiejętności ta jednostka nie zostaje Oszołamiona przez obrażenia i zyskuje Moc Walki +20\n\n[BeforeAttack] zużywa całe [MlynarWaiting] i zyskuje następujące efekty (wszystkie wartości zaokrąglone w dół)\n- za każde (zużyta wartość / 20) odzyskuje po 1 zasobu E.G.O (w kolejności: Pycha, potem Gniew)\n- za każde (zużyta wartość / 10) zyskuje +1 Wagi Ataku (maks. 4)\n- za każde (zużyta wartość / 10) zyskuje [DefenseUp] (1 raz na turę)\n- jeżeli zużyto 40, 4. użyta Moneta zadaje +50% obrażeń, a ta jednostka zyskuje 2 [Protection] (1 raz na turę)\n\n[BeforeAttack] zadaje +5% obrażeń za każde 8 (suma [Combustion] i [Vibration]) na celu głównym (maks. 25%)\n[EndSkill] odzyskuje 5 SP za każdego celu Oszołamionego lub pokonanego obrażeniami tej Umiejętności (maks. 25)\n[EndSkill] zyskuje 1 [MlynarWaiting]\n[EndBattle] jeżeli ta Umiejętność nie zużyła 40 [MlynarWaiting], następnej tury skrajna lewa Umiejętność na Pulpicie zyskuje 4 [Aggro] (1 raz na turę)",
+      "pl": "[CantDuel]\nzewnętrzne efekty nie mogą ponownie użyć tej Umiejętności\nprzy 40 [MlynarWaiting] staje się zdolna do Starcia\n[WhenUse] przy 40 [MlynarWaiting], do końca tej Umiejętności ta jednostka nie zostaje Przełamana przez obrażenia i zyskuje Moc Walki +20\n\n[BeforeAttack] zużywa całe [MlynarWaiting] i zyskuje następujące efekty (wszystkie wartości zaokrąglone w dół)\n- za każde (zużyta wartość / 20) odzyskuje po 1 zasobu E.G.O (w kolejności: Pycha, potem Gniew)\n- za każde (zużyta wartość / 10) zyskuje +1 Wagi Ataku (maks. 4)\n- za każde (zużyta wartość / 10) zyskuje [DefenseUp] (1 raz na turę)\n- jeżeli zużyto 40, 4. użyta Moneta zadaje +50% obrażeń, a ta jednostka zyskuje 2 [Protection] (1 raz na turę)\n\n[BeforeAttack] zadaje +5% obrażeń za każde 8 (suma [Combustion] i [Vibration]) na celu głównym (maks. 25%)\n[EndSkill] odzyskuje 5 SP za każdego celu Przełamanego lub pokonanego obrażeniami tej Umiejętności (maks. 25)\n[EndSkill] zyskuje 1 [MlynarWaiting]\n[EndBattle] jeżeli ta Umiejętność nie zużyła 40 [MlynarWaiting], następnej tury skrajna lewa Umiejętność na Pulpicie zyskuje 4 [Aggro] (1 raz na turę)",
       "kr_sha256": "630dfe5105479542747431bb363735d4754ae851ac5e39ac7a433bcf67dbd1e9",
       "en_sha256": "02add5774061697662dfc5fb3a63fe87d4a74604229d0ec619d7825dca7b95c2",
       "origin": "ai"
     },
     "dataList[id=2120912].levelList[level=1].name": {
-      "pl": "Nieoślepiająca Chwała - Żar",
+      "pl": "Nieolśniewająca Chwała - Blask",
       "kr_sha256": "497da82c04a5979d8af66c6c71b515c00cbda7fadb13d16a815092bd35642bc5",
       "en_sha256": "e5e7216eeefc73620f3b26a0d8b60ac45d788ca5ceedf4a6d878e2bbfdae2d4f",
       "origin": "ai"
@@ -1009,13 +1009,13 @@
       "origin": "ai"
     },
     "dataList[id=2120912].levelList[level=3].desc": {
-      "pl": "[CantDuel]\nzewnętrzne efekty nie mogą ponownie użyć tej Umiejętności\nprzy 40 [MlynarWaiting] staje się zdolna do Starcia\n[WhenUse] przy 40 [MlynarWaiting], do końca tej Umiejętności ta jednostka nie zostaje Oszołamiona przez obrażenia i zyskuje Moc Walki +20\n\n[BeforeAttack] zużywa całe [MlynarWaiting] i zyskuje następujące efekty (wszystkie wartości zaokrąglone w dół)\n- za każde (zużyta wartość / 20) odzyskuje po 1 zasobu E.G.O (w kolejności: Pycha, potem Gniew)\n- za każde (zużyta wartość / 10) zyskuje +1 Wagi Ataku (maks. 4)\n- za każde (zużyta wartość / 10) zyskuje [DefenseUp] (1 raz na turę)\n- jeżeli zużyto 40, 4. użyta Moneta zadaje +<style=\"highlight\">80</style>% obrażeń, a ta jednostka zyskuje 2 [Protection] (1 raz na turę)\n\n[BeforeAttack] zadaje +5% obrażeń za każde 8 (suma [Combustion] i [Vibration]) na celu głównym (maks. 25%)\n[EndSkill] odzyskuje 5 SP za każdego celu Oszołamionego lub pokonanego obrażeniami tej Umiejętności (maks. 25)\n[EndSkill] zyskuje 1 [MlynarWaiting]\n[EndBattle] jeżeli ta Umiejętność nie zużyła 40 [MlynarWaiting], następnej tury skrajna lewa Umiejętność na Pulpicie zyskuje 4 [Aggro] (1 raz na turę)",
+      "pl": "[CantDuel]\nzewnętrzne efekty nie mogą ponownie użyć tej Umiejętności\nprzy 40 [MlynarWaiting] staje się zdolna do Starcia\n[WhenUse] przy 40 [MlynarWaiting], do końca tej Umiejętności ta jednostka nie zostaje Przełamana przez obrażenia i zyskuje Moc Walki +20\n\n[BeforeAttack] zużywa całe [MlynarWaiting] i zyskuje następujące efekty (wszystkie wartości zaokrąglone w dół)\n- za każde (zużyta wartość / 20) odzyskuje po 1 zasobu E.G.O (w kolejności: Pycha, potem Gniew)\n- za każde (zużyta wartość / 10) zyskuje +1 Wagi Ataku (maks. 4)\n- za każde (zużyta wartość / 10) zyskuje [DefenseUp] (1 raz na turę)\n- jeżeli zużyto 40, 4. użyta Moneta zadaje +<style=\"highlight\">80</style>% obrażeń, a ta jednostka zyskuje 2 [Protection] (1 raz na turę)\n\n[BeforeAttack] zadaje +5% obrażeń za każde 8 (suma [Combustion] i [Vibration]) na celu głównym (maks. 25%)\n[EndSkill] odzyskuje 5 SP za każdego celu Przełamanego lub pokonanego obrażeniami tej Umiejętności (maks. 25)\n[EndSkill] zyskuje 1 [MlynarWaiting]\n[EndBattle] jeżeli ta Umiejętność nie zużyła 40 [MlynarWaiting], następnej tury skrajna lewa Umiejętność na Pulpicie zyskuje 4 [Aggro] (1 raz na turę)",
       "kr_sha256": "def5390b2624ca22e33e2cb84a6ad9626a3e9ec40869c72841721a72b29f1804",
       "en_sha256": "b4603ef90e8e6c7e42261c3e838771cba6857eb269a41f2c98f2cf6dbcee9c8d",
       "origin": "ai"
     },
     "dataList[id=2120912].levelList[level=3].name": {
-      "pl": "Nieoślepiająca Chwała - Żar",
+      "pl": "Nieolśniewająca Chwała - Blask",
       "kr_sha256": "497da82c04a5979d8af66c6c71b515c00cbda7fadb13d16a815092bd35642bc5",
       "en_sha256": "e5e7216eeefc73620f3b26a0d8b60ac45d788ca5ceedf4a6d878e2bbfdae2d4f",
       "origin": "ai"
@@ -1069,13 +1069,13 @@
       "origin": "ai"
     },
     "dataList[id=2120912].levelList[level=4].desc": {
-      "pl": "[CantDuel]\nzewnętrzne efekty nie mogą ponownie użyć tej Umiejętności\nprzy 40 [MlynarWaiting] staje się zdolna do Starcia\n[WhenUse] przy 40 [MlynarWaiting], do końca tej Umiejętności ta jednostka nie zostaje Oszołamiona przez obrażenia i zyskuje Moc Walki +20\n\n[BeforeAttack] zużywa całe [MlynarWaiting] i zyskuje następujące efekty (wszystkie wartości zaokrąglone w dół)\n- za każde (zużyta wartość / 20) odzyskuje po 1 zasobu E.G.O (w kolejności: Pycha, potem Gniew)\n- za każde (zużyta wartość / 10) zyskuje +1 Wagi Ataku (maks. 4)\n- za każde (zużyta wartość / 10) zyskuje [DefenseUp] (1 raz na turę)\n- jeżeli zużyto 40, 4. użyta Moneta zadaje +<style=\"highlight\">100</style>% obrażeń, a ta jednostka zyskuje 2 [Protection] (1 raz na turę)\n\n[BeforeAttack] zadaje +5% obrażeń za każde 8 (suma [Combustion] i [Vibration]) na celu głównym (maks. 25%)\n[EndSkill] odzyskuje 5 SP za każdego celu Oszołamionego lub pokonanego obrażeniami tej Umiejętności (maks. 25)\n[EndSkill] zyskuje 1 [MlynarWaiting]\n[EndBattle] jeżeli ta Umiejętność nie zużyła 40 [MlynarWaiting], następnej tury skrajna lewa Umiejętność na Pulpicie zyskuje 4 [Aggro] (1 raz na turę)",
+      "pl": "[CantDuel]\nzewnętrzne efekty nie mogą ponownie użyć tej Umiejętności\nprzy 40 [MlynarWaiting] staje się zdolna do Starcia\n[WhenUse] przy 40 [MlynarWaiting], do końca tej Umiejętności ta jednostka nie zostaje Przełamana przez obrażenia i zyskuje Moc Walki +20\n\n[BeforeAttack] zużywa całe [MlynarWaiting] i zyskuje następujące efekty (wszystkie wartości zaokrąglone w dół)\n- za każde (zużyta wartość / 20) odzyskuje po 1 zasobu E.G.O (w kolejności: Pycha, potem Gniew)\n- za każde (zużyta wartość / 10) zyskuje +1 Wagi Ataku (maks. 4)\n- za każde (zużyta wartość / 10) zyskuje [DefenseUp] (1 raz na turę)\n- jeżeli zużyto 40, 4. użyta Moneta zadaje +<style=\"highlight\">100</style>% obrażeń, a ta jednostka zyskuje 2 [Protection] (1 raz na turę)\n\n[BeforeAttack] zadaje +5% obrażeń za każde 8 (suma [Combustion] i [Vibration]) na celu głównym (maks. 25%)\n[EndSkill] odzyskuje 5 SP za każdego celu Przełamanego lub pokonanego obrażeniami tej Umiejętności (maks. 25)\n[EndSkill] zyskuje 1 [MlynarWaiting]\n[EndBattle] jeżeli ta Umiejętność nie zużyła 40 [MlynarWaiting], następnej tury skrajna lewa Umiejętność na Pulpicie zyskuje 4 [Aggro] (1 raz na turę)",
       "kr_sha256": "bceae8a3a255a14ce5e80c59f88b2a5309a40d23c4143484ed61c6594875415a",
       "en_sha256": "2f6607427f1d7bdbb3b9118e23cab81425996afcd178ad240c460f01d6e98d9f",
       "origin": "ai"
     },
     "dataList[id=2120912].levelList[level=4].name": {
-      "pl": "Nieoślepiająca Chwała - Żar",
+      "pl": "Nieolśniewająca Chwała - Blask",
       "kr_sha256": "497da82c04a5979d8af66c6c71b515c00cbda7fadb13d16a815092bd35642bc5",
       "en_sha256": "e5e7216eeefc73620f3b26a0d8b60ac45d788ca5ceedf4a6d878e2bbfdae2d4f",
       "origin": "ai"
@@ -1135,7 +1135,7 @@
       "origin": "ai"
     },
     "dataList[id=2120921].levelList[level=1].name": {
-      "pl": "Nieoślepiająca Chwała - Przepływ",
+      "pl": "Nieolśniewająca Chwała - Nurt",
       "kr_sha256": "80973568f551f7fab5adc1b63e05c6b23214f635b34b2a8d399d9f8b8f9f871a",
       "en_sha256": "d8f77054ce35a38d6e3fd03f2b79b937954ccb8f1428954e2d4a60861f00dbe0",
       "origin": "ai"
@@ -1195,7 +1195,7 @@
       "origin": "ai"
     },
     "dataList[id=2120921].levelList[level=3].name": {
-      "pl": "Nieoślepiająca Chwała - Przepływ",
+      "pl": "Nieolśniewająca Chwała - Nurt",
       "kr_sha256": "80973568f551f7fab5adc1b63e05c6b23214f635b34b2a8d399d9f8b8f9f871a",
       "en_sha256": "d8f77054ce35a38d6e3fd03f2b79b937954ccb8f1428954e2d4a60861f00dbe0",
       "origin": "ai"
@@ -1255,7 +1255,7 @@
       "origin": "ai"
     },
     "dataList[id=2120921].levelList[level=4].name": {
-      "pl": "Nieoślepiająca Chwała - Przepływ",
+      "pl": "Nieolśniewająca Chwała - Nurt",
       "kr_sha256": "80973568f551f7fab5adc1b63e05c6b23214f635b34b2a8d399d9f8b8f9f871a",
       "en_sha256": "d8f77054ce35a38d6e3fd03f2b79b937954ccb8f1428954e2d4a60861f00dbe0",
       "origin": "ai"
@@ -1297,7 +1297,7 @@
       "origin": "ai"
     },
     "dataList[id=2121011].levelList[level=1].name": {
-      "pl": "Zgłoszenie Zamieszkowania",
+      "pl": "Zameldowanie",
       "kr_sha256": "c837c700daa3cd078f83078d99773a6d118b7a471e7c9f45f13134e9ba0be31c",
       "en_sha256": "3a25057985697a76f357ab7690a25cefc44eaf68bb4fd6cf992e776ea09c9b92",
       "origin": "ai"
@@ -1345,7 +1345,7 @@
       "origin": "ai"
     },
     "dataList[id=2121011].levelList[level=3].name": {
-      "pl": "Zgłoszenie Zamieszkowania",
+      "pl": "Zameldowanie",
       "kr_sha256": "c837c700daa3cd078f83078d99773a6d118b7a471e7c9f45f13134e9ba0be31c",
       "en_sha256": "3a25057985697a76f357ab7690a25cefc44eaf68bb4fd6cf992e776ea09c9b92",
       "origin": "ai"
@@ -1393,7 +1393,7 @@
       "origin": "ai"
     },
     "dataList[id=2121011].levelList[level=4].name": {
-      "pl": "Zgłoszenie Zamieszkowania",
+      "pl": "Zameldowanie",
       "kr_sha256": "c837c700daa3cd078f83078d99773a6d118b7a471e7c9f45f13134e9ba0be31c",
       "en_sha256": "3a25057985697a76f357ab7690a25cefc44eaf68bb4fd6cf992e776ea09c9b92",
       "origin": "ai"
@@ -1429,7 +1429,7 @@
       "origin": "ai"
     },
     "dataList[id=2121021].levelList[level=1].name": {
-      "pl": "Zgłoszenie Zamieszkowania",
+      "pl": "Zameldowanie",
       "kr_sha256": "c837c700daa3cd078f83078d99773a6d118b7a471e7c9f45f13134e9ba0be31c",
       "en_sha256": "3a25057985697a76f357ab7690a25cefc44eaf68bb4fd6cf992e776ea09c9b92",
       "origin": "ai"
@@ -1477,7 +1477,7 @@
       "origin": "ai"
     },
     "dataList[id=2121021].levelList[level=3].name": {
-      "pl": "Zgłoszenie Zamieszkowania",
+      "pl": "Zameldowanie",
       "kr_sha256": "c837c700daa3cd078f83078d99773a6d118b7a471e7c9f45f13134e9ba0be31c",
       "en_sha256": "3a25057985697a76f357ab7690a25cefc44eaf68bb4fd6cf992e776ea09c9b92",
       "origin": "ai"
@@ -1525,7 +1525,7 @@
       "origin": "ai"
     },
     "dataList[id=2121021].levelList[level=4].name": {
-      "pl": "Zgłoszenie Zamieszkowania",
+      "pl": "Zameldowanie",
       "kr_sha256": "c837c700daa3cd078f83078d99773a6d118b7a471e7c9f45f13134e9ba0be31c",
       "en_sha256": "3a25057985697a76f357ab7690a25cefc44eaf68bb4fd6cf992e776ea09c9b92",
       "origin": "ai"

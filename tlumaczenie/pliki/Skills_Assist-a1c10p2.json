@@ -355,7 +355,7 @@
       "origin": "ai"
     },
     "dataList[id=40004104].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[EndCoin] przywraca celowi HP równe (Moc Końcowa tej Umiejętności x 2)\n- jeżeli cel należy do frakcji Le Rouge, zamiast tego obniża jego HP i przywraca sobie tyle samo HP (obrażenia z tego efektu nie Oszołamiają i nie obniżają HP celu poniżej 1)",
+      "pl": "[EndCoin] przywraca celowi HP równe (Moc Końcowa tej Umiejętności x 2)\n- jeżeli cel należy do frakcji Le Rouge, zamiast tego obniża jego HP i przywraca sobie tyle samo HP (obrażenia z tego efektu nie Przełamują i nie obniżają HP celu poniżej 1)",
       "kr_sha256": "87df5f59a65c88775de71950a7ec6afc62dacb384131da1ff642d48ee4b0696e",
       "en_sha256": "3c35fc8a2aeedf17452a992f7031222f8bc244fc4eef3a87ed6bdb59e4e73073",
       "origin": "ai"
@@ -373,7 +373,7 @@
       "origin": "ai"
     },
     "dataList[id=40004104].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[EndCoin] przywraca celowi HP równe (Moc Końcowa tej Umiejętności x 2)\n- jeżeli cel należy do frakcji Le Rouge, zamiast tego obniża jego HP i przywraca sobie tyle samo HP (obrażenia z tego efektu nie Oszołamiają i nie obniżają HP celu poniżej 1)",
+      "pl": "[EndCoin] przywraca celowi HP równe (Moc Końcowa tej Umiejętności x 2)\n- jeżeli cel należy do frakcji Le Rouge, zamiast tego obniża jego HP i przywraca sobie tyle samo HP (obrażenia z tego efektu nie Przełamują i nie obniżają HP celu poniżej 1)",
       "kr_sha256": "87df5f59a65c88775de71950a7ec6afc62dacb384131da1ff642d48ee4b0696e",
       "en_sha256": "3c35fc8a2aeedf17452a992f7031222f8bc244fc4eef3a87ed6bdb59e4e73073",
       "origin": "ai"
@@ -397,7 +397,7 @@
       "origin": "ai"
     },
     "dataList[id=40004104].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[EndCoin] przywraca celowi HP równe (Moc Końcowa tej Umiejętności x 2)\n- dodatkowo przywraca HP równe (Siła [ChargeRouge] tej jednostki x 2)% Maks. HP celu\n- jeżeli cel należy do frakcji Le Rouge, zamiast tego obniża jego HP i przywraca sobie tyle samo HP (obrażenia z tego efektu nie Oszołamiają i nie obniżają HP celu poniżej 1)",
+      "pl": "[EndCoin] przywraca celowi HP równe (Moc Końcowa tej Umiejętności x 2)\n- dodatkowo przywraca HP równe (Siła [ChargeRouge] tej jednostki x 2)% Maks. HP celu\n- jeżeli cel należy do frakcji Le Rouge, zamiast tego obniża jego HP i przywraca sobie tyle samo HP (obrażenia z tego efektu nie Przełamują i nie obniżają HP celu poniżej 1)",
       "kr_sha256": "5530052c1cff308214f4d215f4d8dfea5009588523697a5264b999cd02408933",
       "en_sha256": "d0032171bde17b96ac6fc3140a13ac430e334f6561ce1b15e81235e744e86482",
       "origin": "ai"
@@ -421,7 +421,7 @@
       "origin": "ai"
     },
     "dataList[id=40004105].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[EndCoin] przywraca cel ze stanu Oszołomienia",
+      "pl": "[EndCoin] przywraca cel ze stanu Przełamania",
       "kr_sha256": "13652e281d17e92a0a5a325a3b1c45ca02206472eccc666490747b2e50184a00",
       "en_sha256": "aed4d288dc631634e56d811f44b7464d6dd227a901a7ab5d333cd322b61fa764",
       "origin": "ai"
@@ -445,7 +445,7 @@
       "origin": "ai"
     },
     "dataList[id=40004105].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[EndCoin] przywraca cel ze stanu Oszołomienia",
+      "pl": "[EndCoin] przywraca cel ze stanu Przełamania",
       "kr_sha256": "13652e281d17e92a0a5a325a3b1c45ca02206472eccc666490747b2e50184a00",
       "en_sha256": "aed4d288dc631634e56d811f44b7464d6dd227a901a7ab5d333cd322b61fa764",
       "origin": "ai"

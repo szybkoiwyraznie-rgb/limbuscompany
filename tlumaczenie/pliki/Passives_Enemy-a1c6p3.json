@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=817002].desc": {
-      "pl": "po pierwszym dojściu do siebie z Oszołamienia, po wygranej w Starciu zadaje przy trafieniu dodatkowe obrażenia Gniewu równe 10% zadanych obrażeń.",
+      "pl": "po pierwszym dojściu do siebie z Przełamania, po wygranej w Starciu zadaje przy trafieniu dodatkowe obrażenia Gniewu równe 10% zadanych obrażeń.",
       "kr_sha256": "7769368060613e16c703db039af047e5154006f3b2d72bcf960775d2299e8ff6",
       "en_sha256": "919056cada2952e7dac3246c5daae28007e65cabb28ec9d0187fa510e0e2a081",
       "origin": "ai"
@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=9013601].desc": {
-      "pl": "Koniec tury: jeżeli przechodzi w Oszołamienie, dochodzi do siebie i przywraca 20 SP. Zyskuje 1 Wzrost Poziomu Ataku w następnej turze. (maks. 1)",
+      "pl": "Koniec tury: jeżeli przechodzi w Przełamanie, dochodzi do siebie i przywraca 20 SP. Zyskuje 1 Wzrost Poziomu Ataku w następnej turze. (maks. 1)",
       "kr_sha256": "d603516f3a98deab5fd93e1957b775ca85a33f76a044e3455d97e2e77729107e",
       "en_sha256": "c94198717cb3c4d4db4e7d00684f22aba4c2eba291bca1dea79646c1548e2956",
       "origin": "ai"

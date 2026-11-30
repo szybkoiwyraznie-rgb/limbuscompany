@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=960201].desc": {
-      "pl": "przy 0 HP, nakłada 5 [TipsinessRail] na 3 losowe Osobowości w następnej turze, a pozostałym Osobowościom nakłada 5 [ParryingResultDown] w następnej turze\n\nna koniec tury Fairy Wine znika z pola; Fairy Gentleman przywraca 10% HP Core i zyskuje 2 [Enhancement], 2 [Agility] i 2 [Protection] w następnej turze",
+      "pl": "przy 0 HP, nakłada 5 [TipsinessRail] na 3 losowe Tożsamości w następnej turze, a pozostałym Tożsamościom nakłada 5 [ParryingResultDown] w następnej turze\n\nna koniec tury Fairy Wine znika z pola; Fairy Gentleman przywraca 10% HP Core i zyskuje 2 [Enhancement], 2 [Agility] i 2 [Protection] w następnej turze",
       "kr_sha256": "c2b7f1748405922fb1801fbe71548d80b5f4747a175ee43b6d2e19f19419f204",
       "en_sha256": "7369cb77627248f87df12d1d8c0b3b7d13209333b6be4abafd4215a248a7105c",
       "origin": "ai"
@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=960501].desc": {
-      "pl": "od 2. tury, co kilka tur przywołuje 4 losowe Wymiary i ukrywa się.\n- gdy wszystkie Części są Oszołamione, efekt uruchamia się w następnej turze\n- po ukryciu się w 'Dimensional Rift' nie może być Oszołamiona.",
+      "pl": "od 2. tury, co kilka tur przywołuje 4 losowe Wymiary i ukrywa się.\n- gdy wszystkie Części są Przełamane, efekt uruchamia się w następnej turze\n- po ukryciu się w 'Dimensional Rift' nie może być Przełamana.",
       "kr_sha256": "ef3c17f4a83e0f816b204d23eefc1df47e883766971c04fe979600b1f421fd00",
       "en_sha256": "93afd4af861cf36e2dca18ba202bb7469aed984fa90d4940f13e94802edfa98a",
       "origin": "ai"
@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=960502].desc": {
-      "pl": "gdy wszystkie 'Dimensional Rifts' zostaną zniszczone, dobrowolnie wychodzi z 'Dimensional Rift' w następnej turze i się ujawnia\npóźniej traci 5 Liczników [Charge], a Próg Oszołomienia wszystkich Części podnosi się o 30",
+      "pl": "gdy wszystkie 'Dimensional Rifts' zostaną zniszczone, dobrowolnie wychodzi z 'Dimensional Rift' w następnej turze i się ujawnia\npóźniej traci 5 Liczników [Charge], a Próg Przełamania wszystkich Części podnosi się o 30",
       "kr_sha256": "bac56e08874da76e87c856bf9891ff1b1c6616a75df0cd0966922cf7b833ed0a",
       "en_sha256": "cbe9c3057cadb7cd1d194af842dc87cbd695c7bffd2cc233c5acac1139fe38ae",
       "origin": "ai"
@@ -301,7 +301,7 @@
       "origin": "ai"
     },
     "dataList[id=961301].desc": {
-      "pl": "przy trafieniu zyskuje 5 [Protection] w następnej turze, jeżeli nie jest Oszołamiona",
+      "pl": "przy trafieniu zyskuje 5 [Protection] w następnej turze, jeżeli nie jest Przełamana",
       "kr_sha256": "0287afc7e4ecaad31a12fb1f4e371ae9f1cd958f925a95daeabf1d4473c2afb8",
       "en_sha256": "55c0a86f1c646dce878b924e1b8a5dad4fb9d74ab7cd8f417f919589319dccfa",
       "origin": "ai"
@@ -349,7 +349,7 @@
       "origin": "ai"
     },
     "dataList[id=961502].desc": {
-      "pl": "przy trafieniu odporność na Posępność zmienia się w słabość Posępności (1.5) i zyskuje 5 [Protection] w następnej turze",
+      "pl": "przy trafieniu odporność na Przygnębienie zmienia się w słabość Przygnębienia (1.5) i zyskuje 5 [Protection] w następnej turze",
       "kr_sha256": "08716bee893dca36667f59674ae58f2b6fb3bf8d2c58dec2c4b5fb295e94bed6",
       "en_sha256": "8e807591e2fd88ab793a0cc97e16e1cc0041d43db9224b53e38040254e6402a4",
       "origin": "ai"
@@ -367,7 +367,7 @@
       "origin": "ai"
     },
     "dataList[id=961504].name": {
-      "pl": "Drgająca Posępność",
+      "pl": "Drgająca Przygnębienie",
       "kr_sha256": "1e406fed13c0ba5325dd1e3fabe6918987238d6a7f35a9613e188ea1721597ac",
       "en_sha256": "dee1af916dc966b76e959435dcefaede906359f6c0e785ac48a41c2b2e0b0b52",
       "origin": "ai"
@@ -397,7 +397,7 @@
       "origin": "ai"
     },
     "dataList[id=961801].desc": {
-      "pl": "na koniec tury, jeżeli HP wynosi między 6% a 24%, Core i Części natychmiast przywracają do 80% Maks. HP, a jednostka dochodzi do siebie z Oszołamienia. (raz na walkę)",
+      "pl": "na koniec tury, jeżeli HP wynosi między 6% a 24%, Core i Części natychmiast przywracają do 80% Maks. HP, a jednostka dochodzi do siebie z Przełamania. (raz na walkę)",
       "kr_sha256": "d741332a55dfaaa053b1c244eada0ba29c920e926c410e0a2612aef83dcec009",
       "en_sha256": "442808892a98748f6901d26726258ae69541060f93b4ec6648a4149c7d79ad1c",
       "origin": "ai"
@@ -529,7 +529,7 @@
       "origin": "ai"
     },
     "dataList[id=962007].desc": {
-      "pl": "gdy Wróżka ginie, wszystkie Osobowości zyskują 5 [Breath] i 2 Licznika [Breath] w następnej turze",
+      "pl": "gdy Wróżka ginie, wszystkie Tożsamości zyskują 5 [Breath] i 2 Licznika [Breath] w następnej turze",
       "kr_sha256": "8eab80a9d79e2b04752cc5e3db11a630b71428ac975d7e31a44f716d62816eb8",
       "en_sha256": "f41989f74eebaf9c6560bdb232b330450f0fb680a10aff42fa4384921c5f1504",
       "origin": "ai"
@@ -805,7 +805,7 @@
       "origin": "ai"
     },
     "dataList[id=962501].desc": {
-      "pl": "gdy ta jednostka ginie na koniec Umiejętności Osobowości, ta Osobowość przywraca 10 Poczytalności i zyskuje 2 [Agility] w następnej turze\n\ngdy ta jednostka ginie, nakłada 1 [ShardOfUmbrella] i 2 [Binding] na wszystkie Części Drifting Fox",
+      "pl": "gdy ta jednostka ginie na koniec Umiejętności Tożsamości, ta Tożsamość przywraca 10 Poczytalności i zyskuje 2 [Agility] w następnej turze\n\ngdy ta jednostka ginie, nakłada 1 [ShardOfUmbrella] i 2 [Binding] na wszystkie Części Drifting Fox",
       "kr_sha256": "574b3265642fe4254c98223ed10567419d56d2699090668f50682a3fd05124aa",
       "en_sha256": "fe44e5bcb9b0125d6f28ee18e1fe6af8e067371374e49a9db28e1151d0aefe71",
       "origin": "ai"

@@ -109,7 +109,7 @@
       "origin": "ai"
     },
     "dataList[id=9012601].desc": {
-      "pl": "Koniec tury: jeżeli przechodzi w Oszołamienie, przywraca 12 SP. Zyskuje 2 Spadek Poziomu Obrony (maks. 1).",
+      "pl": "Koniec tury: jeżeli przechodzi w Przełamanie, przywraca 12 SP. Zyskuje 2 Spadek Poziomu Obrony (maks. 1).",
       "kr_sha256": "8fc116eaddb5df90e161047a682acffc6270edd6199a31dc6288cd64a3df15b6",
       "en_sha256": "e5d0fbcf49c0b194ef6713b182a6b7f51d8e64c2bc4853bcd34f600b2dfc5854",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=9101401].desc": {
-      "pl": "Koniec tury: jeżeli przechodzi w Oszołamienie, dochodzi do siebie i przywraca 20 SP. Zyskuje 1 Wzrost Poziomu Ataku w następnej turze (maks. 1).",
+      "pl": "Koniec tury: jeżeli przechodzi w Przełamanie, dochodzi do siebie i przywraca 20 SP. Zyskuje 1 Wzrost Poziomu Ataku w następnej turze (maks. 1).",
       "kr_sha256": "9d4117b184272083ca7701dda4825181371f9400b496c94ca8a64aac19496d9c",
       "en_sha256": "f3503ca86538f3d1b1a28cc59adc9a547cf7368b81f8ee21bb1fcf8d0585a4a8",
       "origin": "ai"

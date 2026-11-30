@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[id=1050101].eventDesc": {
-      "pl": "„Jasne, że trzeba.\"\nSkoro tylko postanowiliśmy sprawdzić dno łodzi, od rufy odbiło się potężne wstrząśnięcie.\n„Syreny! Coś wspina się od spodu…\"\n„Jeśli ktoś wyjdzie i zrzuci je, zanim wejdą na pokład, zminimalizujemy straty.\"\nLedwie to padło, dwóch Grzeszników zerwało się z miejsc i podeszło do mnie.\n„Ja pójdę, Menedżerze!\"\n„Nie. Ja lepiej nadam się do tego.\"\nDwóch Grzeszników zaczęło przekomarzać się, kto rozwiąże sprawę skuteczniej.",
+      "pl": "„Jasne, że trzeba.\"\nSkoro tylko postanowiliśmy sprawdzić dno łodzi, od rufy odbiło się potężne wstrząśnięcie.\n„Syreny! Coś wspina się od spodu…\"\n„Jeśli ktoś wyjdzie i zrzuci je, zanim wejdą na pokład, zminimalizujemy straty.\"\nLedwie to padło, dwóch Grzeszników zerwało się z miejsc i podeszło do mnie.\n„Ja pójdę, Kierowniku!\"\n„Nie. Ja lepiej nadam się do tego.\"\nDwóch Grzeszników zaczęło przekomarzać się, kto rozwiąże sprawę skuteczniej.",
       "kr_sha256": "9c4b4aff329b12c32b4165cf47f7d48fbef9c43991a1ceb44d3219471076bb85",
       "en_sha256": "8da40d1d6b4e62afe1c9ad3bef0c4e13b8ca9dfe37a5d481c8371aba1fab42f4",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=10502].eventDesc": {
-      "pl": "Weszliśmy chyba w ciasny kanał.\n„…Menedżerze.\"\nPod powierzchnią widać Syreny.\nSyreny przyklejone do ścian także wpatrują się w nas.\n„Trudno tu. Sterować. Pilnować. Kierunku. Naraz. Trudno.\"\nChyba ktoś będzie musiał wybrać drogę i pomóc w nawigacji.",
+      "pl": "Weszliśmy chyba w ciasny kanał.\n„…Kierowniku.\"\nPod powierzchnią widać Syreny.\nSyreny przyklejone do ścian także wpatrują się w nas.\n„Trudno tu. Sterować. Pilnować. Kierunku. Naraz. Trudno.\"\nChyba ktoś będzie musiał wybrać drogę i pomóc w nawigacji.",
       "kr_sha256": "c71f646d4a069da3b56b4442075625905ae42b1cb7f4134e38b8156b59500e56",
       "en_sha256": "ce7ea32fb0707fd03c7ab50c389332c60154f11248b45d551a5b20fbb41ab4b0",
       "origin": "ai"
@@ -397,7 +397,7 @@
       "origin": "ai"
     },
     "dataList[id=810602].failureDesc[#0]": {
-      "pl": "„…….\"\nNa pytanie Menedżera odpowiedzią jest tylko bezkresna cisza.\nCzy nie dokończyła rozmyślań? A może uznała, że te słowa są złe?\nRzeczywiście… na to chyba jeszcze za wcześnie.\nBy wyciągnąć wniosek.",
+      "pl": "„…….\"\nNa pytanie Kierownika odpowiedzią jest tylko bezkresna cisza.\nCzy nie dokończyła rozmyślań? A może uznała, że te słowa są złe?\nRzeczywiście… na to chyba jeszcze za wcześnie.\nBy wyciągnąć wniosek.",
       "kr_sha256": "87c81cfe2bb832cb571a5ab9933ed4184ea01cba296392217e4a53ea9326b102",
       "en_sha256": "290003c94e87ecacddea086af0387249320ec2ea317c936ccc7981ff8d5574ab",
       "origin": "ai"

@@ -193,7 +193,7 @@
       "origin": "ai"
     },
     "dataList[id=854301].desc": {
-      "pl": "gdy pokonane przez Osobowość, nakłada 5 Pijackiego Nastroju wszystkim Osobowościom w następnej turze.\njeżeli nie pokonane, Fairy Gentleman przywraca 10% HP i zyskuje 2 Wzrost Mocy Ataku, 2 Pośpiechu i 2 Ochrony w następnej turze.\nwygasa na koniec tury",
+      "pl": "gdy pokonane przez Tożsamość, nakłada 5 Pijackiego Nastroju wszystkim Tożsamościom w następnej turze.\njeżeli nie pokonane, Fairy Gentleman przywraca 10% HP i zyskuje 2 Wzrost Mocy Ataku, 2 Pośpiechu i 2 Ochrony w następnej turze.\nwygasa na koniec tury",
       "kr_sha256": "0256bc6d6173e32736e1ce84ad0e8efa60d25db7dcbd882eda0148226f64dd5c",
       "en_sha256": "7a2ab0344c8c76686cfb1f8c39a2937a72bcfee49baa973e7ba9e4ac9e24555e",
       "origin": "ai"
@@ -349,7 +349,7 @@
       "origin": "ai"
     },
     "dataList[id=854801].desc": {
-      "pl": "gdy pokonane przez Osobowość, nakłada 5 Pijackiego Nastroju wszystkim Osobowościom w następnej turze.\njeżeli nie pokonane, Fairy Gentleman przywraca 10% HP i zyskuje 2 Wzrost Mocy Ataku, 2 Pośpiechu i 2 Ochrony w następnej turze.\nwygasa na koniec tury",
+      "pl": "gdy pokonane przez Tożsamość, nakłada 5 Pijackiego Nastroju wszystkim Tożsamościom w następnej turze.\njeżeli nie pokonane, Fairy Gentleman przywraca 10% HP i zyskuje 2 Wzrost Mocy Ataku, 2 Pośpiechu i 2 Ochrony w następnej turze.\nwygasa na koniec tury",
       "kr_sha256": "0256bc6d6173e32736e1ce84ad0e8efa60d25db7dcbd882eda0148226f64dd5c",
       "en_sha256": "7a2ab0344c8c76686cfb1f8c39a2937a72bcfee49baa973e7ba9e4ac9e24555e",
       "origin": "ai"
@@ -433,7 +433,7 @@
       "origin": "ai"
     },
     "dataList[id=854907].desc": {
-      "pl": "gdy Wróżka ginie, wszystkie Osobowości zyskują 5 Poise i 2 Liczniki Poise w następnej turze",
+      "pl": "gdy Wróżka ginie, wszystkie Tożsamości zyskują 5 Poise i 2 Liczniki Poise w następnej turze",
       "kr_sha256": "7faf6abb707af7a90eb2ddffb715a731a65db23d8202fe68be05d7b502a1a7e5",
       "en_sha256": "512a2d921fdc8137cbde47d0ebd1e776d843d02b80062857f181007b899f3db5",
       "origin": "ai"
@@ -445,7 +445,7 @@
       "origin": "ai"
     },
     "dataList[id=855001].desc": {
-      "pl": "od 2. tury, co kilka tur ucieka do 'Dimensional Rift'.\ngdy wszystkie Części są Oszołamione, ucieka do 'Dimensional Rift' w następnej turze.\npo ukryciu się w 'Dimensional Rift' nie może być Oszołamiona.\ngdy HP Core wynosi 30% lub mniej, nie ucieka do 'Dimensional Rift'.",
+      "pl": "od 2. tury, co kilka tur ucieka do 'Dimensional Rift'.\ngdy wszystkie Części są Przełamane, ucieka do 'Dimensional Rift' w następnej turze.\npo ukryciu się w 'Dimensional Rift' nie może być Przełamana.\ngdy HP Core wynosi 30% lub mniej, nie ucieka do 'Dimensional Rift'.",
       "kr_sha256": "1da70a830c68d532740148cb06ad77c55b8e24f318c3a9e68ab483a9f260d2dc",
       "en_sha256": "1b3872782bef3bde51d96b09e3c6b985125cd550959edc3cbe94fe3984608f93",
       "origin": "ai"
@@ -457,7 +457,7 @@
       "origin": "ai"
     },
     "dataList[id=855002].desc": {
-      "pl": "gdy wszystkie 'Dimensional Rifts' zostaną zniszczone w tej samej turze, w której powstały, dobrowolnie wychodzi z 'Dimensional Rift' w następnej turze.\npóźniej traci 5 Liczników Ładowania i podnosi Próg Oszołomienia o 30 na wszystkich Częściach.",
+      "pl": "gdy wszystkie 'Dimensional Rifts' zostaną zniszczone w tej samej turze, w której powstały, dobrowolnie wychodzi z 'Dimensional Rift' w następnej turze.\npóźniej traci 5 Liczników Ładowania i podnosi Próg Przełamania o 30 na wszystkich Częściach.",
       "kr_sha256": "bfaaccc6471e7956238537a20144a948c605250aa344343be74fec7a2d8433e3",
       "en_sha256": "e63d0ea52416af891b6a6b0c7b987feb6a33bbd0a3a073b1c163005219286811",
       "origin": "ai"
@@ -505,7 +505,7 @@
       "origin": "ai"
     },
     "dataList[id=855101].desc": {
-      "pl": "na koniec tury, jeżeli HP wynosi między 6% a 24%, Core i Części natychmiast przywracają do 80% Maks. HP i dochodzą do siebie z Oszołamienia. (tylko 1 raz)",
+      "pl": "na koniec tury, jeżeli HP wynosi między 6% a 24%, Core i Części natychmiast przywracają do 80% Maks. HP i dochodzą do siebie z Przełamania. (tylko 1 raz)",
       "kr_sha256": "5d45eacd312b5a64573f8033f76e7cbc187728e2cbc83f104783ea6cd423c77e",
       "en_sha256": "5242817772b855b88c9c18fe7a6ab4206a587560145c9544a4fe9b1a46fd0e0b",
       "origin": "ai"
@@ -901,7 +901,7 @@
       "origin": "ai"
     },
     "dataList[id=856601].desc": {
-      "pl": "przy trafieniu zyskuje 5 Ochrony w następnej turze, jeżeli nie jest Oszołamiona",
+      "pl": "przy trafieniu zyskuje 5 Ochrony w następnej turze, jeżeli nie jest Przełamana",
       "kr_sha256": "5bd3d5d7612064dc41aa312d07bbeed63544f7e5e112e56436c2d759d4d44c68",
       "en_sha256": "d7c156449771ec36eca9cd0b4d0582bf47ff2ecd1a1a3764bcf7ead3dc176bb3",
       "origin": "ai"
@@ -1009,7 +1009,7 @@
       "origin": "ai"
     },
     "dataList[id=856802].desc": {
-      "pl": "przy trafieniu odporność na Posępność zmienia się w słabość Posępności (1.5) i zyskuje 5 Ochrony",
+      "pl": "przy trafieniu odporność na Przygnębienie zmienia się w słabość Przygnębienia (1.5) i zyskuje 5 Ochrony",
       "kr_sha256": "ffd4de8acc7d53aa173698dbd71ec56eaebf6f31195bae6a8bda70c03ee8c838",
       "en_sha256": "44da49d14aaf2e02e10c385763c69a54cd7eb41cfa565ce541fac6e521f027e3",
       "origin": "ai"
@@ -1039,7 +1039,7 @@
       "origin": "ai"
     },
     "dataList[id=856804].name": {
-      "pl": "Drgająca Posępność",
+      "pl": "Drgająca Przygnębienie",
       "kr_sha256": "1e406fed13c0ba5325dd1e3fabe6918987238d6a7f35a9613e188ea1721597ac",
       "en_sha256": "dee1af916dc966b76e959435dcefaede906359f6c0e785ac48a41c2b2e0b0b52",
       "origin": "ai"

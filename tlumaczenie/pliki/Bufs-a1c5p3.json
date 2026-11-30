@@ -25,13 +25,13 @@
       "origin": "ai"
     },
     "dataList[id=AaCePcBc].desc": {
-      "pl": "Przy wartości 3 lub większej jednostka zostaje oszołomiona.",
+      "pl": "Przy wartości 3 lub większej jednostka zostaje przełamana.",
       "kr_sha256": "18745ebbf10b05258b0a530144329e18ae7bbe528554632bdaa46d3f7e678be8",
       "en_sha256": "e083821a4c0ff4f8df09ff9f59d511234fafc5bab46cd6f6965f245a68f89943",
       "origin": "ai"
     },
     "dataList[id=AaCePcBc].name": {
-      "pl": "Zaślepiona Obsesja",
+      "pl": "Ślepa Obsesja",
       "kr_sha256": "e3cd010eb775ce408be8368a13811a011457000a52093bc0e39953da655eb611",
       "en_sha256": "f0df4fc91e8024737be82202e9e7b843b7809e061d810de63e129c2f10a34db8",
       "origin": "ai"
@@ -121,7 +121,7 @@
       "origin": "ai"
     },
     "dataList[id=AaCePcBk].desc": {
-      "pl": "Jeśli nadany na cel posiadający Pojmanie, cel popada w stan Oszołomienia",
+      "pl": "Jeśli nadany na cel posiadający Pojmanie, cel popada w stan Przełamania",
       "kr_sha256": "410a67d804493e04a92b9d1c836e2a97fcf91d6f68f0e24c2dc8644310e69c61",
       "en_sha256": "9b3b7cafd9118e811ff146ea375b8dc4705547ef09a0e724ac79e29d0e90ef02",
       "origin": "ai"
@@ -133,13 +133,13 @@
       "origin": "ai"
     },
     "dataList[id=AaCePcBk].summary": {
-      "pl": "Przy spełnieniu warunków cel popada w stan Oszołomienia",
+      "pl": "Przy spełnieniu warunków cel popada w stan Przełamania",
       "kr_sha256": "95f8772b31d8ac7b70e5d799caf87ce612c68ea27f2d7d79d871d78c920c6586",
       "en_sha256": "0284d8611f3dfeaff6142bd3180f3ec93c1da8b473bcdfa323003f5369adc87a",
       "origin": "ai"
     },
     "dataList[id=AaCePcBl].desc": {
-      "pl": "Jeśli nadany na cel posiadający Splecenie, cel popada w stan Oszołomienia",
+      "pl": "Jeśli nadany na cel posiadający Splecenie, cel popada w stan Przełamania",
       "kr_sha256": "3060c2c0c398664d61d78eff2151278631913c71327baae60c9d04a2467a645a",
       "en_sha256": "38561a8a24d5d21b2af425fb8168ddd8455999dc2ff882d21105eecafc1f6c11",
       "origin": "ai"
@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=AaCePcBl].summary": {
-      "pl": "Przy spełnieniu warunków cel popada w stan Oszołomienia",
+      "pl": "Przy spełnieniu warunków cel popada w stan Przełamania",
       "kr_sha256": "95f8772b31d8ac7b70e5d799caf87ce612c68ea27f2d7d79d871d78c920c6586",
       "en_sha256": "0284d8611f3dfeaff6142bd3180f3ec93c1da8b473bcdfa323003f5369adc87a",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=AaCePcBo].desc": {
-      "pl": "Na początku tury odzyskuje 3 Poczytalności za wartość.\nMaleje przy nieudanym Uniku i użyciu „Ciężaru Poczucia Winy”.\nNa koniec tury przy 0 — Oszołomienie.",
+      "pl": "Na początku tury odzyskuje 3 Poczytalności za wartość.\nMaleje przy nieudanym Uniku i użyciu „Ciężaru Poczucia Winy”.\nNa koniec tury przy 0 — Przełamanie.",
       "kr_sha256": "54a36bd6820cc6f9a4e02c6db9723a50f2beee19c834ac5c00e873d2fdad793e",
       "en_sha256": "78a5b43a6c7f4cc9f38c4ce90123980b713a9e5de80cd9d876204311d554844d",
       "origin": "ai"
@@ -193,7 +193,7 @@
       "origin": "ai"
     },
     "dataList[id=AaCePcBp].desc": {
-      "pl": "Na początku tury zyskuje 1 Ochrony za każde 5 wartości.\nMaleje o liczbę Monet zniszczonych w Starciu z celem posiadającym „Piętno Zdobyczy”.\nNa koniec tury przy wartości 0 jednostka zostaje oszołomiona.",
+      "pl": "Na początku tury zyskuje 1 Ochrony za każde 5 wartości.\nMaleje o liczbę Monet zniszczonych w Starciu z celem posiadającym „Piętno Zdobyczy”.\nNa koniec tury przy wartości 0 jednostka zostaje przełamana.",
       "kr_sha256": "dcba7f0d8ee2332946e71d60a20db0d1c0a7f9687007568815743f7b806819cf",
       "en_sha256": "a32d4c5f5079d6a028dc61bdaf68306ca8bcc255bd49b5b9ca0d930ffc1d0980",
       "origin": "ai"
@@ -211,7 +211,7 @@
       "origin": "ai"
     },
     "dataList[id=AaCePcBq].desc": {
-      "pl": "Na koniec tury, gdy jest Tarcza, wartość rośnie\nNa koniec tury maleje bez Tarczy lub przy użyciu „Wybielonej Pokuty”.\nNa koniec tury przy 0 — Oszołomienie.",
+      "pl": "Na koniec tury, gdy jest Tarcza, wartość rośnie\nNa koniec tury maleje bez Tarczy lub przy użyciu „Wybielonej Pokuty”.\nNa koniec tury przy 0 — Przełamanie.",
       "kr_sha256": "ef1548e56ea975f2b143792aa2d217b225ff872f68bae263731820907f625838",
       "en_sha256": "071a478ba1f9351838dd6f4d800ffea52d1336bcb9461a420f6593f0251a9416",
       "origin": "ai"
@@ -229,7 +229,7 @@
       "origin": "ai"
     },
     "dataList[id=AaCePcBr].desc": {
-      "pl": "Wartość maleje o wielkość otrzymanych obrażeń.\nNie znika na koniec tury.\nGdy Ahab znajduje się w 1. fazie, jeśli wartość osiągnie 0 na koniec tury, w następnej turze popada w stan Oszołomienia.",
+      "pl": "Wartość maleje o wielkość otrzymanych obrażeń.\nNie znika na koniec tury.\nGdy Ahab znajduje się w 1. fazie, jeśli wartość osiągnie 0 na koniec tury, w następnej turze popada w stan Przełamania.",
       "kr_sha256": "3346f2b5778d0b89844a4705be5f72045c1bb9555f59cef82be09a5ca1707d22",
       "en_sha256": "128d3a52b14dbdd75be85980d3b637264bf346e4ee35fde587f2c1294fcc3aa2",
       "origin": "ai"

@@ -109,7 +109,7 @@
       "origin": "ai"
     },
     "dataList[id=142203].levelList[level=1].desc": {
-      "pl": "Moc Końcowa +1 za każde 6 (suma [Laceration] + [Sinking]) na celu (maks. 3)\n[DefeatDuel]\n- obrażenia z tej Umiejętności nie Oszołamiają celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu",
+      "pl": "Moc Końcowa +1 za każde 6 (suma [Laceration] + [Sinking]) na celu (maks. 3)\n[DefeatDuel]\n- obrażenia z tej Umiejętności nie Przełamują celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu",
       "kr_sha256": "3c673f2921c8dad87b7d9c35f247139b2e40601e4966be6198ff58af4d566686",
       "en_sha256": "24881a6e7df23310852290237e1bb9d12a632e59403eb1aee01c07e4067dd9c1",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=142204].levelList[level=1].desc": {
-      "pl": "[CantChangeTarget]\n[WhenUse]\n- Moc Starcia +2 <color=#ff6000><mark=#ff000040><b><u>za każdy rodzaj negatywnego efektu</u></b></mark></color> na celu (maks. 12)\n- <color=#ff6000><mark=#ff000040><b><u>jeżeli cel ma [IntenseColors], </u></b></mark></color>Moc Starcia +6 i zadaje +100% obrażeń\n· <color=#ff6000><mark=#ff000040><b><u>jeżeli cel wyposażył Umiejętności obronne</u></b></mark></color> mając [IntenseColors], zamiast tego Moc Starcia +6 i zadaje -90% obrażeń\n[DefeatDuel]\n- obrażenia z tej Umiejętności nie Oszołamiają celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu",
+      "pl": "[CantChangeTarget]\n[WhenUse]\n- Moc Starcia +2 <color=#ff6000><mark=#ff000040><b><u>za każdy rodzaj negatywnego efektu</u></b></mark></color> na celu (maks. 12)\n- <color=#ff6000><mark=#ff000040><b><u>jeżeli cel ma [IntenseColors], </u></b></mark></color>Moc Starcia +6 i zadaje +100% obrażeń\n· <color=#ff6000><mark=#ff000040><b><u>jeżeli cel wyposażył Umiejętności obronne</u></b></mark></color> mając [IntenseColors], zamiast tego Moc Starcia +6 i zadaje -90% obrażeń\n[DefeatDuel]\n- obrażenia z tej Umiejętności nie Przełamują celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu",
       "kr_sha256": "44125a1186e538323e97bbbc710f94c706df582287ef2d8bb8e7adcb7d69bcbe",
       "en_sha256": "46f674c0c987f7017fddf7d88af9e687476590aaf3a359c3c4df34ef4f450c0c",
       "origin": "ai"
@@ -181,7 +181,7 @@
       "origin": "ai"
     },
     "dataList[id=142301].levelList[level=1].desc": {
-      "pl": "Moc Końcowa +1 za każde 6 (suma [Laceration] + [Sinking]) na celu (maks. 2)\n[DefeatDuel]\n- obrażenia z tej Umiejętności nie Oszołamiają celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu",
+      "pl": "Moc Końcowa +1 za każde 6 (suma [Laceration] + [Sinking]) na celu (maks. 2)\n[DefeatDuel]\n- obrażenia z tej Umiejętności nie Przełamują celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu",
       "kr_sha256": "539bf9957a40bb9d906155d49535e362457f5f63e1bb14e5c4b2685003f3299c",
       "en_sha256": "f83e514d9d947b0b87d996cf07df230f18988bb0654982e9f220d7ddc87d957f",
       "origin": "ai"
@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=142302].levelList[level=1].desc": {
-      "pl": "Moc Końcowa +1 za każde 6 (suma [Laceration] + [Sinking]) na celu (maks. 3)\n[DefeatDuel]\n- obrażenia z tej Umiejętności nie Oszołamiają celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu",
+      "pl": "Moc Końcowa +1 za każde 6 (suma [Laceration] + [Sinking]) na celu (maks. 3)\n[DefeatDuel]\n- obrażenia z tej Umiejętności nie Przełamują celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu",
       "kr_sha256": "3c673f2921c8dad87b7d9c35f247139b2e40601e4966be6198ff58af4d566686",
       "en_sha256": "24881a6e7df23310852290237e1bb9d12a632e59403eb1aee01c07e4067dd9c1",
       "origin": "ai"
@@ -271,7 +271,7 @@
       "origin": "ai"
     },
     "dataList[id=142303].levelList[level=1].desc": {
-      "pl": "Moc Końcowa +1 za każde 6 (suma [Laceration] + [Sinking]) na celu (maks. 4)\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>jeżeli cel ma 3+ rodzaje negatywnych efektów,</u></b></mark></color> wszystkie monety tej Umiejętności zmieniają się w [SuperCoin]y\n[DefeatDuel]\n- zadaje o 75% mniej obrażeń\n- obrażenia z tej Umiejętności nie Oszołamiają celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu",
+      "pl": "Moc Końcowa +1 za każde 6 (suma [Laceration] + [Sinking]) na celu (maks. 4)\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>jeżeli cel ma 3+ rodzaje negatywnych efektów,</u></b></mark></color> wszystkie monety tej Umiejętności zmieniają się w [SuperCoin]y\n[DefeatDuel]\n- zadaje o 75% mniej obrażeń\n- obrażenia z tej Umiejętności nie Przełamują celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu",
       "kr_sha256": "9fb238dd5ab25182fd0b7c11b19dce3e3a1769fc3f686c89e1ced8d69810a41d",
       "en_sha256": "1ba3540cbf0b0d79990ade8f6b1095ca663e1005a742e43dc47b3b9937e5fd18",
       "origin": "ai"
@@ -319,7 +319,7 @@
       "origin": "ai"
     },
     "dataList[id=142304].levelList[level=1].desc": {
-      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse] Moc Końcowa +1 i zadaje +10% obrażeń <color=#ff6000><mark=#ff000040><b><u>za każdy rodzaj negatywnego efektu</u></b></mark></color> na głównym celu (maks. odpowiednio 6 i 60%)\n[WinDuel]\n- zadaje +10% obrażeń <color=#ff6000><mark=#ff000040><b><u>za każdy rodzaj negatywnego efektu</u></b></mark></color> na każdym celu (maks. 60% na cel)\n[DefeatDuel]\n- zadaje o 75% mniej obrażeń\n- efekty tej Umiejętności nakładają o 1/3 mniej Stosów [BearClawWound] i [EagleClawWound] (zaokrąglone w górę)\n- obrażenia z tej Umiejętności nie Oszołamiają celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu",
+      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse] Moc Końcowa +1 i zadaje +10% obrażeń <color=#ff6000><mark=#ff000040><b><u>za każdy rodzaj negatywnego efektu</u></b></mark></color> na głównym celu (maks. odpowiednio 6 i 60%)\n[WinDuel]\n- zadaje +10% obrażeń <color=#ff6000><mark=#ff000040><b><u>za każdy rodzaj negatywnego efektu</u></b></mark></color> na każdym celu (maks. 60% na cel)\n[DefeatDuel]\n- zadaje o 75% mniej obrażeń\n- efekty tej Umiejętności nakładają o 1/3 mniej Stosów [BearClawWound] i [EagleClawWound] (zaokrąglone w górę)\n- obrażenia z tej Umiejętności nie Przełamują celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu",
       "kr_sha256": "ee09bc7d63556d154be417ec2a086fdd839fc929358c9718905420758f9b18ee",
       "en_sha256": "84013ace5a1ba184e950eab92048ddfc9e9402481bc99589d3babbdf15945f57",
       "origin": "ai"
@@ -391,7 +391,7 @@
       "origin": "ai"
     },
     "dataList[id=142305].levelList[level=1].desc": {
-      "pl": "[WideAreaRampage]\npriorytet: cele z [IntenseColors]\nta Umiejętność nie aktywuje Umiejętności obronnych (poza obroną z możliwością Starcia)\nmoże przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- Moc Końcowa +1 <color=#ff6000><mark=#ff000040><b><u>za każdy rodzaj negatywnego efektu</u></b></mark></color> na głównym celu (maks. 6)\n- <color=#ff6000><mark=#ff000040><b><u>jeżeli główny cel ma [IntenseColors],</u></b></mark></color> Moc Starcia +6\n- <color=#ff6000><mark=#ff000040><b><u>jeżeli cel ma [IntenseColors],</u></b></mark></color> zadaje +100% obrażeń (osobno dla każdego celu)\n· <color=#ff6000><mark=#ff000040><b><u>jeżeli cel wyposażył Umiejętności obronne</u></b></mark></color> mając [IntenseColors], zamiast tego zadaje -90% obrażeń\n[WinDuel]\n- zadaje +10% obrażeń <color=#ff6000><mark=#ff000040><b><u>za każdy rodzaj negatywnego efektu celu</u></b></mark></color> (maks. 60%, osobno dla każdego celu)\n[DefeatDuel]\n- zyskuje 5 [AttackDmgDown] i 5 [Paralysis]\n- obrażenia z tej Umiejętności nie Oszołamiają celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu\n[EndSkill] kończy tę turę",
+      "pl": "[WideAreaRampage]\npriorytet: cele z [IntenseColors]\nta Umiejętność nie aktywuje Umiejętności obronnych (poza obroną z możliwością Starcia)\nmoże przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- Moc Końcowa +1 <color=#ff6000><mark=#ff000040><b><u>za każdy rodzaj negatywnego efektu</u></b></mark></color> na głównym celu (maks. 6)\n- <color=#ff6000><mark=#ff000040><b><u>jeżeli główny cel ma [IntenseColors],</u></b></mark></color> Moc Starcia +6\n- <color=#ff6000><mark=#ff000040><b><u>jeżeli cel ma [IntenseColors],</u></b></mark></color> zadaje +100% obrażeń (osobno dla każdego celu)\n· <color=#ff6000><mark=#ff000040><b><u>jeżeli cel wyposażył Umiejętności obronne</u></b></mark></color> mając [IntenseColors], zamiast tego zadaje -90% obrażeń\n[WinDuel]\n- zadaje +10% obrażeń <color=#ff6000><mark=#ff000040><b><u>za każdy rodzaj negatywnego efektu celu</u></b></mark></color> (maks. 60%, osobno dla każdego celu)\n[DefeatDuel]\n- zyskuje 5 [AttackDmgDown] i 5 [Paralysis]\n- obrażenia z tej Umiejętności nie Przełamują celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu\n[EndSkill] kończy tę turę",
       "kr_sha256": "97b46438999fd1ac76f1f730dc6fe928f55ddffa84e2ff17958b318c288419b8",
       "en_sha256": "939f6bdf48053282df409769885311db54fe094da10095490f0a2558c65cca5f",
       "origin": "ai"
@@ -427,7 +427,7 @@
       "origin": "ai"
     },
     "dataList[id=500604].levelList[level=1].desc": {
-      "pl": "[CantChangeTarget]\n[WhenUse]\n- Moc Starcia +2 <color=#ff6000><mark=#ff000040><b><u>za każdy rodzaj negatywnego efektu</u></b></mark></color> na celu (maks. 12)\n- zadaje +12.5% obrażeń <color=#ff6000><mark=#ff000040><b><u>za każdego sojusznika Fauvist Student of the Ring</u></b></mark></color> na polu (maks. 50%)\n- <color=#ff6000><mark=#ff000040><b><u>jeżeli cel ma [IntenseColors], </u></b></mark></color>Moc Starcia +6 i zadaje +200% obrażeń\n· <color=#ff6000><mark=#ff000040><b><u>jeżeli cel wyposażył Umiejętności obronne</u></b></mark></color> mając [IntenseColors], zamiast tego Moc Starcia +6, zadaje -90% obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu i przy trafieniu nie aktywują efektów [Sinking] celu\n[DefeatDuel]\n- obrażenia z tej Umiejętności nie Oszołamiają celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu",
+      "pl": "[CantChangeTarget]\n[WhenUse]\n- Moc Starcia +2 <color=#ff6000><mark=#ff000040><b><u>za każdy rodzaj negatywnego efektu</u></b></mark></color> na celu (maks. 12)\n- zadaje +12.5% obrażeń <color=#ff6000><mark=#ff000040><b><u>za każdego sojusznika Fauvist Student of the Ring</u></b></mark></color> na polu (maks. 50%)\n- <color=#ff6000><mark=#ff000040><b><u>jeżeli cel ma [IntenseColors], </u></b></mark></color>Moc Starcia +6 i zadaje +200% obrażeń\n· <color=#ff6000><mark=#ff000040><b><u>jeżeli cel wyposażył Umiejętności obronne</u></b></mark></color> mając [IntenseColors], zamiast tego Moc Starcia +6, zadaje -90% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu i przy trafieniu nie aktywują efektów [Sinking] celu\n[DefeatDuel]\n- obrażenia z tej Umiejętności nie Przełamują celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu",
       "kr_sha256": "e9d0cafba701d6aaab9b5fa956f3fc3df079b64833d088b0edb39138ab18e1fb",
       "en_sha256": "3886e52aee9e5bb7cb0a260a3132431919f68b37fd75f50d40a524d08bfda7a3",
       "origin": "ai"
@@ -475,7 +475,7 @@
       "origin": "ai"
     },
     "dataList[id=500704].levelList[level=1].desc": {
-      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse] Moc Końcowa +1 i zadaje +10% obrażeń <color=#ff6000><mark=#ff000040><b><u>za każdy rodzaj negatywnego efektu</u></b></mark></color> na głównym celu (maks. odpowiednio 6 i 60%)\n[WinDuel]\n- zadaje +10% obrażeń <color=#ff6000><mark=#ff000040><b><u>za każdy rodzaj negatywnego efektu</u></b></mark></color> na każdym celu (maks. 60% na cel)\n[DefeatDuel]\n- zadaje o 75% mniej obrażeń\n- ilość nakładanych tą Umiejętnością [BearClawWound] i [EagleClawWound] zmniejsza się do 1/3 (zaokrąglone w górę)\n- obrażenia z tej Umiejętności nie Oszołamiają celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu",
+      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse] Moc Końcowa +1 i zadaje +10% obrażeń <color=#ff6000><mark=#ff000040><b><u>za każdy rodzaj negatywnego efektu</u></b></mark></color> na głównym celu (maks. odpowiednio 6 i 60%)\n[WinDuel]\n- zadaje +10% obrażeń <color=#ff6000><mark=#ff000040><b><u>za każdy rodzaj negatywnego efektu</u></b></mark></color> na każdym celu (maks. 60% na cel)\n[DefeatDuel]\n- zadaje o 75% mniej obrażeń\n- ilość nakładanych tą Umiejętnością [BearClawWound] i [EagleClawWound] zmniejsza się do 1/3 (zaokrąglone w górę)\n- obrażenia z tej Umiejętności nie Przełamują celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu",
       "kr_sha256": "ee09bc7d63556d154be417ec2a086fdd839fc929358c9718905420758f9b18ee",
       "en_sha256": "84013ace5a1ba184e950eab92048ddfc9e9402481bc99589d3babbdf15945f57",
       "origin": "ai"
@@ -547,7 +547,7 @@
       "origin": "ai"
     },
     "dataList[id=500705].levelList[level=1].desc": {
-      "pl": "[WideAreaRampage]\npriorytet: cele z [IntenseColors]\nta Umiejętność nie aktywuje Umiejętności obronnych (poza obroną z możliwością Starcia)\nmoże przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- Moc Końcowa +1 <color=#ff6000><mark=#ff000040><b><u>za każdy rodzaj negatywnego efektu</u></b></mark></color> na głównym celu (maks. 6)\n- <color=#ff6000><mark=#ff000040><b><u>jeżeli główny cel ma [IntenseColors],</u></b></mark></color> Moc Starcia +6\n- <color=#ff6000><mark=#ff000040><b><u>jeżeli cel ma [IntenseColors],</u></b></mark></color> zadaje +200% obrażeń (osobno dla każdego celu)\n· <color=#ff6000><mark=#ff000040><b><u>jeżeli cel wyposażył Umiejętności obronne</u></b></mark></color> mając [IntenseColors], zamiast tego zadaje -90% obrażeń\n[WinDuel]\n- zadaje +10% obrażeń <color=#ff6000><mark=#ff000040><b><u>za każdy rodzaj negatywnego efektu celu</u></b></mark></color> (maks. 60%, osobno dla każdego celu)\n[DefeatDuel]\n- zyskuje 5 [AttackDmgDown] i 5 [Paralysis]\n- obrażenia z tej Umiejętności nie Oszołamiają celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu\n[EndSkill] kończy tę turę",
+      "pl": "[WideAreaRampage]\npriorytet: cele z [IntenseColors]\nta Umiejętność nie aktywuje Umiejętności obronnych (poza obroną z możliwością Starcia)\nmoże przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- Moc Końcowa +1 <color=#ff6000><mark=#ff000040><b><u>za każdy rodzaj negatywnego efektu</u></b></mark></color> na głównym celu (maks. 6)\n- <color=#ff6000><mark=#ff000040><b><u>jeżeli główny cel ma [IntenseColors],</u></b></mark></color> Moc Starcia +6\n- <color=#ff6000><mark=#ff000040><b><u>jeżeli cel ma [IntenseColors],</u></b></mark></color> zadaje +200% obrażeń (osobno dla każdego celu)\n· <color=#ff6000><mark=#ff000040><b><u>jeżeli cel wyposażył Umiejętności obronne</u></b></mark></color> mając [IntenseColors], zamiast tego zadaje -90% obrażeń\n[WinDuel]\n- zadaje +10% obrażeń <color=#ff6000><mark=#ff000040><b><u>za każdy rodzaj negatywnego efektu celu</u></b></mark></color> (maks. 60%, osobno dla każdego celu)\n[DefeatDuel]\n- zyskuje 5 [AttackDmgDown] i 5 [Paralysis]\n- obrażenia z tej Umiejętności nie Przełamują celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu\n[EndSkill] kończy tę turę",
       "kr_sha256": "8e0be0abe9442b81b4f37fd8054968d0aacf83cff20fe1cfc3f3d08738207699",
       "en_sha256": "9bbdae61f9d0a1f9a7ec1deee4a46d5c0d159d68e67343564485dd764ac8d4eb",
       "origin": "ai"

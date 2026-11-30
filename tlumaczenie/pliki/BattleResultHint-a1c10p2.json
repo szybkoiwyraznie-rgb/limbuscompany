@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=battleTip_11027_1].content": {
-      "pl": "Tarcza Annette the Alterationist pęka, gdy wpada w Oszołomienie. Spróbuj Tożsamości ze Wstrząsem albo wieloma atakami.",
+      "pl": "Tarcza Annette the Alterationist pęka, gdy wpada w Przełamanie. Spróbuj Tożsamości ze Wstrząsem albo wieloma atakami.",
       "kr_sha256": "02b5b911238d113a3ce2c82841db3078724d228bd880c30229034f4c129fb26d",
       "en_sha256": "c4fe3c9b8ff865eaacf3323bafbb2846ee8333d4e071d64d7966e2fdb26b74f1",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=battleTip_11033_2].content": {
-      "pl": "Sous-chef traktuje jako składniki również Skórzane Portfele — sama defensywa Skazańców nie zatrzyma jej gotowania.",
+      "pl": "Sous-chef traktuje jako składniki również Skórzane Portfele — sama defensywa Grzeszników nie zatrzyma jej gotowania.",
       "kr_sha256": "165bc7675a99c189fa8375655539538f6ae93edc1373debbd014ae5dd7eba070",
       "en_sha256": "fcd7705b19d6be9c51b377bb712af0e498378d07758f34b34b0d65010953786c",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=battleTip_11038_1].content": {
-      "pl": "Im wyższe stosy „Splątania”, tym większe otrzymywane obrażenia i tym niższa Moc; przy 15 lub więcej określone Umiejętności wymuszają Oszołomienie.\nUżywaj Umiejętności obrony albo prowadź Starcia z „Zmywaniem”, by kontrolować „Splątanie”",
+      "pl": "Im wyższe stosy „Splątania”, tym większe otrzymywane obrażenia i tym niższa Moc; przy 15 lub więcej określone Umiejętności wymuszają Przełamanie.\nUżywaj Umiejętności obrony albo prowadź Starcia z „Zmywaniem”, by kontrolować „Splątanie”",
       "kr_sha256": "8ad04e78196b06552283edd3ddd2f9f78ba1a1d8024ddc5842967b775ba76cfc",
       "en_sha256": "32d7ff9f6b782c452bfa95bf1944d5a8ba06bab9fd69bb268c38afe74d7c6044",
       "origin": "ai"
@@ -109,7 +109,7 @@
       "origin": "ai"
     },
     "dataList[id=battleTip_11038_3].content": {
-      "pl": "„Paszcza Otchłani”, Umiejętność Czarnej Nici Dawnego Morza, zadaje niemal śmiertelne obrażenia, gdy cel jest oszołomiony albo ma 20 lub więcej „Splątania”.\nBez względu na Szybkość można ją przejąć Starciem — trzymaj „Splątanie” Skazańców poniżej 20 i zawsze blokuj ją Starciem, gdy Skazaniec jest zagrożony",
+      "pl": "„Paszcza Otchłani”, Umiejętność Czarnej Nici Dawnego Morza, zadaje niemal śmiertelne obrażenia, gdy cel jest przełamany albo ma 20 lub więcej „Splątania”.\nBez względu na Szybkość można ją przejąć Starciem — trzymaj „Splątanie” Grzeszników poniżej 20 i zawsze blokuj ją Starciem, gdy Grzesznik jest zagrożony",
       "kr_sha256": "755ebe8b1af7f10133623f4775aab9d7d3dcdf9590c080eb3b66478ba491c8e9",
       "en_sha256": "12ff5be54ae896903dd6baad32c176b704fe6bccd1aee3157b69e5493e9f5195",
       "origin": "ai"

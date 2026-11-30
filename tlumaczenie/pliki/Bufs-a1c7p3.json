@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=BloodArmor].name": {
-      "pl": "Skondensowana Krew",
+      "pl": "Twarda krew",
       "kr_sha256": "953e3acc380ba25b5276a99fe7aeb1311b2a3e40daca35173a78cf0dfa6513df",
       "en_sha256": "3d81490e6ceaf6bee11c9c2cbc6cb9c5857f64f1428cdcef580acd4771448d7d",
       "origin": "ai"
@@ -397,7 +397,7 @@
       "origin": "ai"
     },
     "dataList[id=ThornNoose].desc": {
-      "pl": "- Maks. 3 stosów\n- Na koniec tury zyskuje 2 Siły Rozdarcia i 2 Licznika Rozdarcia\n- Na koniec tury przy 1+ stosach Szybkość w następnej turze wynosi 1.\n- Na koniec tury przy 2 stosach otrzymuje 20 obrażeń Obżarstwa.\n- Na koniec tury przy 3 stosach przechodzi w wymuszone Oszołomienie w następnej turze; efekt i połączone Kolczaste Lasso znikają.\n- Na początku tury rośnie o 1",
+      "pl": "- Maks. 3 stosów\n- Na koniec tury zyskuje 2 Siły Rozdarcia i 2 Licznika Rozdarcia\n- Na koniec tury przy 1+ stosach Szybkość w następnej turze wynosi 1.\n- Na koniec tury przy 2 stosach otrzymuje 20 obrażeń Obżarstwa.\n- Na koniec tury przy 3 stosach przechodzi w wymuszone Przełamanie w następnej turze; efekt i połączone Kolczaste Lasso znikają.\n- Na początku tury rośnie o 1",
       "kr_sha256": "670a70ccb575e318e699ffd604c9d1fae3f62544bfe84c24483e732b62dea00b",
       "en_sha256": "e75cacb866a6c46e0860a3d3d70b2e0bb6b76d875ae68b51c533ef7c9b2fb0ce",
       "origin": "ai"

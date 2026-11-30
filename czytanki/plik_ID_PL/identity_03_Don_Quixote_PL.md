@@ -22,28 +22,28 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                                    |           Sezon | Grzech wyróżniony | Słowa kluczowe                   |
-| -------: | ----------------------------------------------------------- | --------------: | ----------------- | -------------------------------- |
-|        0 | LCB Grzesznik                                               |               0 | Żądza             | Krwawienie                       |
-|      000 | W Corp. L3 Agentka Oczyszczania                             |               0 | Lenistwo          | Ładowanie, Rozdarcie             |
-|       00 | Południowe Stowarzyszenie Shi Dyrektorka Sekcji 5           |               0 | Gniew             | Oddech                           |
-|       00 | Korporacja N Mittelhammer                                   |               1 | Gniew             | Wstrząs, Krwawienie              |
-|      000 | Południowe Stowarzyszenie Cinq Dyrektorka Sekcji 5          |               0 | Pycha             | —                                |
-|      000 | Środkowego Młodsza Siostra                                  |               3 | Zawiść            | Krwawienie                       |
-|       00 | Lobotomy E.G.O:: Latarnia                                   | wydarzenie 9102 | Zawiść            | Rozdarcie                        |
-|       00 | Ród Ostrza Salsu                                            |               3 | Lenistwo          | Oddech                           |
-|      000 | Korporacja T 3. klasy Personel Poboru                       |               0 | Obżar.            | Wstrząs                          |
-|      000 | Zarząd La Manchaland                                        |               5 | Gniew             | Krwawienie                       |
-|      000 | Wschodnie Stowarzyszenie Cinq Sekcja 3                      |               — | Obżar.            | Oddech, Podpalenie               |
-|      000 | Lobotomy E.G.O:: W Imię Miłości i Nienawiści                | wydarzenie 9106 | Zawiść            | Ładowanie, Rozdarcie, Zatonięcie |
-|      000 | Wataha Heishou - Gałąź Wei                                  |               6 | Żądza             | Rozdarcie, Zatonięcie            |
-|      000 | Pełnomocnik Wskazującego - Rozkwitła E.G.O:: Pełnomocnictwo |               7 | Żądza             | Oddech, Zatonięcie               |
-|      000 | Haute Couture:: Le Noir Menadżerka Marki                    |               8 | Pycha             | Ładowanie, Wstrząs               |
-|      000 | Biuro Klin Fikser                                           | wydarzenie 9110 | Lenistwo          | Oddech, Wstrząs                  |
+| Rzadkość | Identity                                                   |           Sezon | Grzech wyróżniony | Słowa kluczowe                   |
+| -------: | ---------------------------------------------------------- | --------------: | ----------------- | -------------------------------- |
+|        0 | Grzesznik LCB                                              |               0 | Żądza             | Krwawienie                       |
+|      000 | Agent porządkowy 3. poziomu W Corp.                        |               0 | Lenistwo          | Ładowanie, Rozdarcie             |
+|       00 | Dyrektor Południowej Sekcji 5 Stowarzyszenia Shi           |               0 | Gniew             | Oddech                           |
+|       00 | Średni Młot N Corp.                                        |               1 | Gniew             | Wstrząs, Krwawienie              |
+|      000 | Dyrektor Południowej Sekcji 5 Stowarzyszenia Cinq          |               0 | Pycha             | —                                |
+|      000 | Młodsza Siostra Środkowego Palca                           |               3 | Zazdrość          | Krwawienie                       |
+|       00 | Lobotomy E.G.O:: Latarnia                                  | wydarzenie 9102 | Zazdrość          | Rozdarcie                        |
+|       00 | Salsu Rodu Ostrza                                          |               3 | Lenistwo          | Oddech                           |
+|      000 | Poborca 3. klasy T Corp.                                   |               0 | Obżar.            | Wstrząs                          |
+|      000 | Zarządca La Manchalandu                                    |               5 | Gniew             | Krwawienie                       |
+|      000 | Wschodnia Sekcja 3 Stowarzyszenia Cinq                     |               — | Obżar.            | Oddech, Podpalenie               |
+|      000 | Lobotomy E.G.O:: W Imię Miłości i Nienawiści               | wydarzenie 9106 | Zazdrość          | Ładowanie, Rozdarcie, Zatonięcie |
+|      000 | Wataha Heishou - Gałąź Wei                                 |               6 | Żądza             | Rozdarcie, Zatonięcie            |
+|      000 | Pełnomocnik Wskaziciela - Rozkwitłe E.G.O:: Pełnomocnictwo |               7 | Żądza             | Oddech, Zatonięcie               |
+|      000 | Haute Couture:: Le Noir Menedżer marki                     |               8 | Pycha             | Ładowanie, Wstrząs               |
+|      000 | Fikser Biura Klin                                          | wydarzenie 9110 | Lenistwo          | Oddech, Wstrząs                  |
 
 ## Profile
 
-### 0 LCB Grzesznik — Don Quixote
+### 0 Grzesznik LCB — Don Quixote
 
 > Pierwsza Tożsamość Don Quixote
 
@@ -55,7 +55,7 @@
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                          |
 | Poziom obrony             | poziom −2                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Żądza                                                          |
 | Przynależność             | Limbus_Company, Limbus_Company_Lcb                             |
 | Słowa kluczowe            | Krwawienie                                                     |
@@ -75,11 +75,11 @@
 
 #### Umiejętność 2 (×2): Pchnięcie z Rozbiegu
 
-| Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Kłucie |          3 |        +10 |      1 |           +2 |    1 |
-|          3 | Zawiść | Kłucie |          4 |        +10 |      1 |           +2 |    1 |
-|          4 | Zawiść | Kłucie |          4 |        +12 |      1 |           +2 |    1 |
+| Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Kłucie |          3 |        +10 |      1 |           +2 |    1 |
+|          3 | Zazdrość | Kłucie |          4 |        +10 |      1 |           +2 |    1 |
+|          4 | Zazdrość | Kłucie |          4 |        +12 |      1 |           +2 |    1 |
 
 *Od ulepszenia 1:* [Wygrane Starcie] Zyskuje w następnej turze 1 Wzrost Mocy Ataku
 
@@ -114,7 +114,7 @@ Moneta 3: [Przy Trafieniu] Nakłada +2 Licznika Krwawienia
 
 Po wygranym Starciu zadaje +10% obrażeń tą Umiejętnością
 
-#### Pasywka wsparcia: Wsparcie
+#### Pasywka wsparcia: Kibicowanie
 
 *od ulepszenia 3; posiadane 5× Żądza*
 
@@ -144,7 +144,7 @@ Po wygranym Starciu zadaje +10% obrażeń tą Umiejętnością
 - **Zwycięstwo EX CLEAR:** Wiedziałam, że mam w sobie zadatki na wielką Fikserkę!!!! Mua, ha, ha, ha!!!!
 - **Porażka:** Kch… Zapłacą… za to… zapłacą…
 
-### 000 W Corp. L3 Agentka Oczyszczania — Don Quixote
+### 000 Agent porządkowy 3. poziomu W Corp. — Don Quixote
 
 > Druga Tożsamość Don Quixote
 
@@ -156,7 +156,7 @@ Po wygranym Starciu zadaje +10% obrażeń tą Umiejętnością
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                          |
 | Poziom obrony             | poziom −1                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Lenistwo                                                       |
 | Przynależność             | W_Corp                                                         |
 | Słowa kluczowe            | Ładowanie, Rozdarcie                                           |
@@ -180,10 +180,10 @@ Moneta 1: [Trafienie Awersem] Zyskuje +4 Licznika Ładowania
 
 #### Umiejętność 2 (×2): Skok
 
-| Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Kłucie |          4 |         +2 |      3 |           +3 |    1 |
-|          3 | Posępność | Kłucie |          4 |         +4 |      3 |           +3 |    1 |
+| Ulepszenie | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Kłucie |          4 |         +2 |      3 |           +3 |    1 |
+|          3 | Przygnębienie | Kłucie |          4 |         +4 |      3 |           +3 |    1 |
 
 *Od ulepszenia 1:* Moneta 3: [Trafienie Awersem] Nakłada 1 Wrażliwości
 
@@ -198,9 +198,9 @@ Moneta 3: [Trafienie Awersem] Nakłada 2 Wrażliwości
 
 #### Umiejętność 3 (×1): Rozcięcie Przestrzeni
 
-| Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          3 | Zawiść | Cięcie |          1 |         +2 |      5 |           +3 |    1 |
+| Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          3 | Zazdrość | Cięcie |          1 |         +2 |      5 |           +3 |    1 |
 
 [Przy Użyciu] Zużywa 10 Licznika Ładowania, aby zyskać Moc Monet +4  
 Jeżeli Licznik Ładowania jest poniżej 10, traci 20% HP  
@@ -208,20 +208,20 @@ Moneta 5: [Trafienie Awersem] Nakłada 5 Rozdarcia
 
 #### Obrona: Unik
 
-| Ulepszenie | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Neutral   | obrona: unik |          4 |        +10 |      1 |           +0 |    1 |
-|          4 | Posępność | obrona: unik |          4 |        +10 |      1 |           +0 |    1 |
+| Ulepszenie | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Neutral       | obrona: unik |          4 |        +10 |      1 |           +0 |    1 |
+|          4 | Przygnębienie | obrona: unik |          4 |        +10 |      1 |           +0 |    1 |
 
 #### Pasywka bojowa: Szybkie Ładowanie
 
-*od ulepszenia 2; rezonans 3× Posępność*
+*od ulepszenia 2; rezonans 3× Przygnębienie*
 
-Na początku walki zwiększa w tej turze Licznik Ładowania o (Rezonans Posępności / 3)
+Na początku walki zwiększa w tej turze Licznik Ładowania o (Rezonans Przygnębienia / 3)
 
 #### Pasywka wsparcia: Załamany Duch
 
-*od ulepszenia 3; rezonans 3× Posępność*
+*od ulepszenia 3; rezonans 3× Przygnębienie*
 
 1 Sojusznik z najwyższą Szybkością: Moc Końcowa pierwszej Umiejętności +1
 
@@ -252,7 +252,7 @@ Na początku walki zwiększa w tej turze Licznik Ładowania o (Rezonans Posępno
 - **Zwycięstwo EX CLEAR:** Azaliż jestem teraz tak zwaną elitą?! Awansuj mnie, Mości Kierowniku!
 - **Porażka:** Ja… nigdy się nie poddam…
 
-### 00 Południowe Stowarzyszenie Shi Dyrektorka Sekcji 5 — Don Quixote
+### 00 Dyrektor Południowej Sekcji 5 Stowarzyszenia Shi — Don Quixote
 
 > Trzecia Tożsamość Don Quixote
 
@@ -264,7 +264,7 @@ Na początku walki zwiększa w tej turze Licznik Ładowania o (Rezonans Posępno
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                          |
 | Poziom obrony             | poziom −4                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
-| Progi Oszołomienia (HP)   | 80% / 60%                                                      |
+| Progi Przełamania (HP)    | 80% / 60%                                                      |
 | Grzech wyróżniony         | Gniew                                                          |
 | Przynależność             | Shi                                                            |
 | Słowa kluczowe            | Oddech                                                         |
@@ -287,10 +287,10 @@ Moneta 1: [Przy Trafieniu] Zyskuje w następnej turze 3 Oddechu
 
 #### Umiejętność 2 (×2): Rozdzielenie
 
-| Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Cięcie |          3 |         +6 |      2 |           +3 |    1 |
-|          3 | Zawiść | Cięcie |          4 |         +6 |      2 |           +3 |    1 |
+| Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Cięcie |          3 |         +6 |      2 |           +3 |    1 |
+|          3 | Zazdrość | Cięcie |          4 |         +6 |      2 |           +3 |    1 |
 
 *Od ulepszenia 1:* Moneta 1: [Trafienie Awersem] Zyskuje w następnej turze 1 Oddechu  
 Moneta 2: [Przy Trafieniu] Zyskuje w następnej turze 2 Pośpiechu
@@ -359,7 +359,7 @@ Zyskuje w następnej turze [Pośpiech] w liczbie (Rezonans Gniewu / 3)
 - **Zwycięstwo EX CLEAR:** Im ciemniejsza noc, tym jaśniejsza gwiazda się rodzi! Ot, jak teraz!
 - **Porażka:** Już nie wiem. Księżyc zachodzi… Czy sprawiedliwość naprawdę kiedyś się dokona?
 
-### 00 Korporacja N Mittelhammer — Don Quixote
+### 00 Średni Młot N Corp. — Don Quixote
 
 > Czwarta Tożsamość Don Quixote
 
@@ -371,7 +371,7 @@ Zyskuje w następnej turze [Pośpiech] w liczbie (Rezonans Gniewu / 3)
 | Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                          |
 | Poziom obrony             | poziom +1                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 65% / 35%                                                      |
+| Progi Przełamania (HP)    | 65% / 35%                                                      |
 | Grzech wyróżniony         | Gniew                                                          |
 | Przynależność             | N_Corp, N_Corp_Fnatic                                          |
 | Słowa kluczowe            | Wstrząs, Krwawienie                                            |
@@ -479,7 +479,7 @@ Sojusznik z najniższą Poczytalnością wśród posiadających Fanatyzm zadaje 
 - **Zwycięstwo EX CLEAR:** Ten widok… Jakże piękna jest ziemia, po której przeszedł młot sprawiedliwości!
 - **Porażka:** I-hi-hi-hi… Byłam… bezsilna… by oczyścić zło.
 
-### 000 Południowe Stowarzyszenie Cinq Dyrektorka Sekcji 5 — Don Quixote
+### 000 Dyrektor Południowej Sekcji 5 Stowarzyszenia Cinq — Don Quixote
 
 > Piąta Tożsamość Don Quixote
 
@@ -491,7 +491,7 @@ Sojusznik z najniższą Poczytalnością wśród posiadających Fanatyzm zadaje 
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                          |
 | Poziom obrony             | poziom −2                                                      |
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Pycha                                                          |
 | Przynależność             | Cinq                                                           |
 | Słowa kluczowe            | —                                                              |
@@ -517,10 +517,10 @@ Moneta 2: [Trafienie po Wygranym Starciu] Nakłada w następnej turze 1 Spętani
 
 #### Umiejętność 2 (×2): Flèche
 
-| Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Kłucie |          4 |         +5 |      2 |           +4 |    1 |
-|          3 | Posępność | Kłucie |          5 |         +5 |      2 |           +4 |    1 |
+| Ulepszenie | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Kłucie |          4 |         +5 |      2 |           +4 |    1 |
+|          3 | Przygnębienie | Kłucie |          5 |         +5 |      2 |           +4 |    1 |
 
 *Od ulepszenia 1:* [Przy Użyciu] Zyskuje w następnej turze 1 Pośpiechu  
 Moneta 2: [Trafienie Awersem] Nakłada w następnej turze 1 Spętania
@@ -540,11 +540,11 @@ Moneta 2: [Przy Trafieniu] Nakłada w następnej turze 1 Spętania
 
 *Od ulepszenia 3:* Przy 10+ Szybkości Moc Monet +2  
 [Wygrane Starcie] Zadaje więcej obrażeń zależnie od liczby Starć (+5% za każde 1 Starcie; maks. 50%)  
-Moneta 1: [Przy Trafieniu] Nakłada [Wyzwanie na Pojedynek - Don Kichot]
+Moneta 1: [Przy Trafieniu] Nakłada [Wyzwanie na Pojedynek - Don Quixote]
 
 *Od ulepszenia 4:* Przy 10+ Szybkości Moc Monet +3  
 [Wygrane Starcie] Zadaje więcej obrażeń zależnie od liczby Starć (+10% za każde 1 Starcie; maks. 100%)  
-Moneta 1: [Przy Trafieniu] Nakłada [Wyzwanie na Pojedynek - Don Kichot]  
+Moneta 1: [Przy Trafieniu] Nakłada [Wyzwanie na Pojedynek - Don Quixote]  
 Moneta 2: [Przy Zabiciu] Odzyskuje 15 Poczytalności
 
 #### Obrona: Défensive
@@ -597,7 +597,7 @@ Jeżeli Szybkość wszystkich sojuszników przewyższa Szybkość wszystkich wro
 - **Zwycięstwo EX CLEAR:** Wspaniale! Zostaliście przewyższeni moim kunsztem, choć odrobinę.
 - **Porażka:** Ugh... Jakie to hańbiące...!
 
-### 000 Środkowego Młodsza Siostra — Don Quixote
+### 000 Młodsza Siostra Środkowego Palca — Don Quixote
 
 > Szósta Tożsamość Don Quixote
 
@@ -609,8 +609,8 @@ Jeżeli Szybkość wszystkich sojuszników przewyższa Szybkość wszystkich wro
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                          |
 | Poziom obrony             | poziom +5                                                      |
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
-| Progi Oszołomienia (HP)   | 50% / 20%                                                      |
-| Grzech wyróżniony         | Zawiść                                                         |
+| Progi Przełamania (HP)    | 50% / 20%                                                      |
+| Grzech wyróżniony         | Zazdrość                                                       |
 | Przynależność             | Middle_Finger                                                  |
 | Słowa kluczowe            | Krwawienie                                                     |
 | Data aktualizacji         | 20231123                                                       |
@@ -635,10 +635,10 @@ Moneta 2: [Przy Trafieniu] Nakłada 2 Krwawienia
 
 #### Umiejętność 2 (×2): Dowód Lojalności
 
-| Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Obuch |          4 |         +5 |      2 |           +3 |    1 |
-|          3 | Zawiść | Obuch |          4 |         +6 |      2 |           +3 |    1 |
+| Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Obuch |          4 |         +5 |      2 |           +3 |    1 |
+|          3 | Zazdrość | Obuch |          4 |         +6 |      2 |           +3 |    1 |
 
 *Od ulepszenia 1:* [Początek Walki] Ta Umiejętność zyskuje +1 Poziomu Ataku za każde (najwyższy Pełny Rezonans / 3) (maks. 4)  
 Moneta 2: [Przy Trafieniu] Nakłada 3 Krwawienia  
@@ -678,25 +678,25 @@ Moneta 4: [Koniec Ataku] Jeżeli cel ginie, 1 Sojusznik z najniższą Poczytalno
 
 #### Obrona: Wielokrotna Zemsta
 
-| Ulepszenie | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | obrona: kontra |          4 |         +4 |      2 |           +5 |    1 |
-|          4 | Zawiść | obrona: kontra |          5 |         +4 |      2 |           +5 |    1 |
+| Ulepszenie | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | obrona: kontra |          4 |         +4 |      2 |           +5 |    1 |
+|          4 | Zazdrość | obrona: kontra |          5 |         +4 |      2 |           +5 |    1 |
 
-*Od ulepszenia 1:* Moneta 1: [Przy Trafieniu] Odzyskuje 3 Ogłuszenia  
-Moneta 2: [Przy Trafieniu] Odzyskuje 3 Ogłuszenia
+*Od ulepszenia 1:* Moneta 1: [Przy Trafieniu] Odzyskuje 3 Przełamania  
+Moneta 2: [Przy Trafieniu] Odzyskuje 3 Przełamania
 
 *Od ulepszenia 4:* [Początek Walki] Jeżeli suma Pełnych Rezonansów Zazdrości wynosi 6 lub więcej, w Kontrze używa Umiejętności „Sprawiedliwa Zemsta”.  
 Przy uruchomieniu tego efektu atrybut tej Umiejętności zmienia się na Zazdrość.  
 (Uruchamia od skrajnie lewej Umiejętności w Panelu Sterowania. Maks. 2 razy na turę)  
-Moneta 1: [Przy Trafieniu] Odzyskuje 5 Ogłuszenia  
-Moneta 2: [Przy Trafieniu] Odzyskuje 5 Ogłuszenia
+Moneta 1: [Przy Trafieniu] Odzyskuje 5 Przełamania  
+Moneta 2: [Przy Trafieniu] Odzyskuje 5 Przełamania
 
 #### Obrona: Sprawiedliwa Zemsta
 
-| Ulepszenie | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
-|          3 | Zawiść | obrona: kontra |          4 |         +3 |      4 |           +3 |    1 |
+| Ulepszenie | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
+|          3 | Zazdrość | obrona: kontra |          4 |         +3 |      4 |           +3 |    1 |
 
 *Od ulepszenia 3:* [Początek Walki] Ta Umiejętność zyskuje +1 Poziomu Ataku za każde (najwyższy Pełny Rezonans / 3) (maks. 4)  
 Jeżeli tym Rezonansem jest Pełny Rezonans Zazdrości, zwiększa o 50% wartość Poziomu Ataku uzyskanego powyższym efektem (zaokrąglone w dół)  
@@ -713,17 +713,17 @@ Moneta 2: [Trafienie Awersem] Nakłada 1 Krwawienia
 Moneta 3: [Trafienie Awersem] Nakłada 1 Krwawienia  
 Moneta 4: [Koniec Ataku] Jeżeli cel ginie, 1 Sojusznik z najniższą Poczytalnością odzyskuje 6 Poczytalności
 
-#### Pasywka bojowa: Tatuaż Zemsty
+#### Pasywka bojowa: Tatuaż urazy
 
-*od ulepszenia 2; posiadane 4× Zawiść*
+*od ulepszenia 2; posiadane 4× Zazdrość*
 
 - Za każde 3 trafienia sojuszników (łącznie z tą jednostką), zyskuje w następnej turze 1 Wzrost Obrażeń Zazdrości. (maks. 5)  
 - Na koniec tury nakłada Cel Odwetu na wroga, który w tej turze zadał sojusznikom najwięcej obrażeń Umiejętnościami.  
 - Gdy głównym celem ataku jest Cel Odwetu, Moc Końcowa +1
 
-#### Pasywka bojowa: Tatuaż Zemsty
+#### Pasywka bojowa: Tatuaż urazy
 
-*od ulepszenia 4; posiadane 4× Zawiść*
+*od ulepszenia 4; posiadane 4× Zazdrość*
 
 - Za każde 3 trafienia sojuszników (łącznie z tą jednostką), zyskuje w następnej turze 1 Wzrost Obrażeń Zazdrości. (maks. 5)  
 - Na koniec tury nakłada Cel Odwetu na wroga, który w tej turze zadał sojusznikom najwięcej obrażeń Umiejętnościami.  
@@ -731,7 +731,7 @@ Moneta 4: [Koniec Ataku] Jeżeli cel ginie, 1 Sojusznik z najniższą Poczytalno
 
 #### Pasywka wsparcia: Faworyzowanie
 
-*od ulepszenia 3; posiadane 3× Zawiść*
+*od ulepszenia 3; posiadane 3× Zazdrość*
 
 1 Sojusznik z najniższym Maks. HP zyskuje w następnej turze 1 Wzrost Obrażeń Uderzenia za każde 6 trafień sojuszników (nie licząc tej jednostki). (maks. 2)
 
@@ -774,8 +774,8 @@ Moneta 4: [Koniec Ataku] Jeżeli cel ginie, 1 Sojusznik z najniższą Poczytalno
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                          |
 | Poziom obrony             | poziom +4                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 50% / 20%                                                      |
-| Grzech wyróżniony         | Zawiść                                                         |
+| Progi Przełamania (HP)    | 50% / 20%                                                      |
+| Grzech wyróżniony         | Zazdrość                                                       |
 | Przynależność             | L_Corp                                                         |
 | Słowa kluczowe            | Rozdarcie                                                      |
 | Data aktualizacji         | 20240111                                                       |
@@ -822,9 +822,9 @@ Moneta 3: [Przy Trafieniu] Jeżeli Licznik [Rozdarcie] celu wynosi 2 lub mniej, 
 
 #### Umiejętność 3 (×1): Om-Nom-Nom w Wirze!
 
-| Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          3 | Posępność | Kłucie |          4 |         +3 |      3 |           +1 |    1 |
+| Ulepszenie | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          3 | Przygnębienie | Kłucie |          4 |         +3 |      3 |           +1 |    1 |
 
 *Od ulepszenia 3:* [Przy Użyciu] W następnej turze ten slot zyskuje 3 [Wartość Prowokacji]  
 Moneta 1: [Przy Trafieniu] Nakłada +3 Licznika [Rozdarcie]  
@@ -856,14 +856,14 @@ Moneta 3: Przy HP poniżej 50% Maks. HP używa tej monety ponownie (1 raz)
 *od ulepszenia 2; posiadane 4× Obżar.*
 
 Gdy slot Umiejętności tej jednostki ma [Wartość Prowokacji], Moc Starcia +1  
-Odzyskuje 4 HP za każde trafienie wroga, który w fazie rozkazów namierzył tę jednostkę Umiejętnością ataku (w przypadku Abnormalności: liczy się części ciała)
+Odzyskuje 4 HP za każde trafienie wroga, który w fazie rozkazów namierzył tę jednostkę Umiejętnością ataku (w przypadku Anomalii: liczy się części ciała)
 
 #### Pasywka bojowa: Om Nom Nom
 
 *od ulepszenia 4; posiadane 4× Obżar.*
 
 Gdy slot Umiejętności tej jednostki ma [Wartość Prowokacji], Moc Starcia +1  
-Odzyskuje 6 HP za każde trafienie wroga, który w fazie rozkazów namierzył tę jednostkę Umiejętnością ataku (w przypadku Abnormalności: liczy się części ciała)
+Odzyskuje 6 HP za każde trafienie wroga, który w fazie rozkazów namierzył tę jednostkę Umiejętnością ataku (w przypadku Anomalii: liczy się części ciała)
 
 #### Pasywka wsparcia: Rozświetlona Latarnia
 
@@ -904,7 +904,7 @@ Odzyskuje 6 HP za każde trafienie wroga, który w fazie rozkazów namierzył t�
 - **Zwycięstwo EX CLEAR:** Thus I have gobbled them up without a trace! I hope Miss Hod finds it within herself to compliment mine achievements!
 - **Porażka:** Fie, I was the one to be gobbled up by these very fangs...
 
-### 00 Ród Ostrza Salsu — Don Quixote
+### 00 Salsu Rodu Ostrza — Don Quixote
 
 > Ósma Tożsamość Don Quixote
 
@@ -916,7 +916,7 @@ Odzyskuje 6 HP za każde trafienie wroga, który w fazie rozkazów namierzył t�
 | Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                          |
 | Poziom obrony             | poziom −2                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Lenistwo                                                       |
 | Przynależność             | Blade_Lineage                                                  |
 | Słowa kluczowe            | Oddech                                                         |
@@ -944,10 +944,10 @@ Moneta 2: [Przy Trafieniu] Zyskuje 1 [Oddech]
 
 #### Umiejętność 2 (×2): Krąg Ostrza
 
-| Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Cięcie |          3 |         +5 |      2 |           +1 |    1 |
-|          3 | Zawiść | Cięcie |          4 |         +5 |      2 |           +1 |    1 |
+| Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Cięcie |          3 |         +5 |      2 |           +1 |    1 |
+|          3 | Zazdrość | Cięcie |          4 |         +5 |      2 |           +1 |    1 |
 
 *Od ulepszenia 1:* [Przy Użyciu] Zwiększa własny Licznik [Oddech] o 2  
 Moneta 1: [Trafienie Awersem] Zyskuje 2 [Oddech]  
@@ -1042,7 +1042,7 @@ Sojusznik z najmniejszym [Oddech] zyskuje o 1 więcej Mocy [Oddech], gdy sam zys
 - **Zwycięstwo EX CLEAR:** I have swung my blade with abandon! Ah, how refreshing, how exhilarating! Now, I may have enough patience to sit through such interminable lectures!
 - **Porażka:** A flaw in my techniques... I must have grown complacent. I shall persevere...
 
-### 000 Korporacja T 3. klasy Personel Poboru — Don Quixote
+### 000 Poborca 3. klasy T Corp. — Don Quixote
 
 > Dziewiąta Tożsamość Don Quixote
 
@@ -1054,7 +1054,7 @@ Sojusznik z najmniejszym [Oddech] zyskuje o 1 więcej Mocy [Oddech], gdy sam zys
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 4–7 / 4–7                                          |
 | Poziom obrony             | poziom +4                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
-| Progi Oszołomienia (HP)   | 50%                                                            |
+| Progi Przełamania (HP)    | 50%                                                            |
 | Grzech wyróżniony         | Obżar.                                                         |
 | Przynależność             | T_Corp                                                         |
 | Słowa kluczowe            | Wstrząs                                                        |
@@ -1148,7 +1148,7 @@ Moneta 4: [Przy Trafieniu] Jeżeli Szybkość celu jest niższa od tej jednostki
 
 *od ulepszenia 2; posiadane 5× Lenistwo*
 
-Na koniec tury, jeżeli HP wynosi od 10% do 20%, natychmiast odzyskuje 80% Maks. HP i dochodzi do siebie z Ogłuszenia. (1 raz na spotkanie)  
+Na koniec tury, jeżeli HP wynosi od 10% do 20%, natychmiast odzyskuje 80% Maks. HP i dochodzi do siebie z Przełamania. (1 raz na spotkanie)  
   
 Gdy ta jednostka traci [Pożyczony Czas], w następnej turze [Wartość Prowokacji] jednego z jej slotów Umiejętności rośnie o 8
 
@@ -1185,7 +1185,7 @@ Gdy 1 Sojusznik z najniższą Szybkością otrzymuje obrażenia od wrogów z [Ws
 - **Zwycięstwo EX CLEAR:** Fie, I have collected more time than we were owed... Hm, yet... now that the defaulter has unfortunately perished, perchance it would be most just to return all of their remaining time to the T Corp. Time Vault, indeed!
 - **Porażka:** My time collections rate is beneath the baseline...? Ah, thus I am become failure, a fool who knows not how to make the best of her time...
 
-### 000 Zarząd La Manchaland — Don Quixote
+### 000 Zarządca La Manchalandu — Don Quixote
 
 > Dziesiąta Tożsamość Don Quixote
 
@@ -1197,7 +1197,7 @@ Gdy 1 Sojusznik z najniższą Szybkością otrzymuje obrażenia od wrogów z [Ws
 | Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–7 / 4–7                                          |
 | Poziom obrony             | poziom +0                                                      |
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
-| Progi Oszołomienia (HP)   | 65% / 40% / 20%                                                |
+| Progi Przełamania (HP)    | 65% / 40% / 20%                                                |
 | Grzech wyróżniony         | Gniew                                                          |
 | Przynależność             | La_Mancha_Land                                                 |
 | Słowa kluczowe            | Krwawienie                                                     |
@@ -1211,18 +1211,18 @@ Gdy 1 Sojusznik z najniższą Szybkością otrzymuje obrażenia od wrogów z [Ws
 |          3 | Lenistwo | Kłucie |          3 |         +4 |      2 |           +3 |    1 |
 
 *Od ulepszenia 1:* Przy trafieniu tą Umiejętnością odzyskuje HP równe 30% zadanych obrażeń HP (maks. 10)  
-[Przy Użyciu] Zużywa do 50 [Krwawa Uczta] i zyskuje 1 [Skondensowana Krew] za każde 5 zużytego [Krwawa Uczta]  
+[Przy Użyciu] Zużywa do 50 [Krwawa Uczta] i zyskuje 1 [Twarda krew] za każde 5 zużytego [Krwawa Uczta]  
 - Jeżeli nie udało się zużyć [Krwawa Uczta], zyskuje 5 [Krwawienie]  
 Moneta 2: [Przy Trafieniu] Nakłada 1 [Krwawienie]
 
 *Od ulepszenia 2:* Przy trafieniu tą Umiejętnością odzyskuje HP równe 30% zadanych obrażeń HP (maks. 10)  
-[Przy Użyciu] Zużywa do 50 [Krwawa Uczta] i zyskuje 1 [Skondensowana Krew] za każde 5 zużytego [Krwawa Uczta]  
+[Przy Użyciu] Zużywa do 50 [Krwawa Uczta] i zyskuje 1 [Twarda krew] za każde 5 zużytego [Krwawa Uczta]  
 - Jeżeli nie udało się zużyć [Krwawa Uczta], zyskuje 5 [Krwawienie]  
 [Przy Użyciu] Jeżeli cel ma 6+ [Krwawienie], Moc Monet +1  
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Krwawienie]
 
 *Od ulepszenia 4:* Przy trafieniu tą Umiejętnością odzyskuje HP równe 30% zadanych obrażeń HP (maks. 10)  
-[Przy Użyciu] Zużywa do 50 [Krwawa Uczta] i zyskuje 1 [Skondensowana Krew] za każde 5 zużytego [Krwawa Uczta]  
+[Przy Użyciu] Zużywa do 50 [Krwawa Uczta] i zyskuje 1 [Twarda krew] za każde 5 zużytego [Krwawa Uczta]  
 - Jeżeli nie udało się zużyć [Krwawa Uczta], zyskuje 5 [Krwawienie]  
 [Przy Użyciu] Moc Monet +1 za każde 6 [Krwawienie] celu (maks. 2)  
 Moneta 1: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
@@ -1237,27 +1237,27 @@ Moneta 2: [Przy Trafieniu] Nakłada 2 [Krwawienie]
 |          4 | Gniew  | Kłucie |          4 |         +6 |      2 |           +3 |    1 |
 
 *Od ulepszenia 1:* Przy trafieniu tą Umiejętnością odzyskuje HP równe 30% zadanych obrażeń HP (maks. 10)  
-[Przy Użyciu] Zużywa do 50 [Krwawa Uczta] i zyskuje 1 [Skondensowana Krew] za każde 10 zużytego [Krwawa Uczta]  
+[Przy Użyciu] Zużywa do 50 [Krwawa Uczta] i zyskuje 1 [Twarda krew] za każde 10 zużytego [Krwawa Uczta]  
 - Jeżeli nie udało się zużyć [Krwawa Uczta], zyskuje 5 [Krwawienie]  
-[Przed Atakiem] Przy 10+ [Skondensowana Krew] Waga ataku +1  
+[Przed Atakiem] Przy 10+ [Twarda krew] Waga ataku +1  
 Moneta 1: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
 Moneta 2: Zadaje +2.5% obrażeń za każde 1 [Krwawienie] na celu (maks. 25%)  
 Moneta 2: Zadaje +5% obrażeń za każde 100 własnego [Skonsumowana Krwawa Uczta] (maks. 25%)
 
 *Od ulepszenia 2:* Przy trafieniu tą Umiejętnością odzyskuje HP równe 30% zadanych obrażeń HP (maks. 10)  
-[Przy Użyciu] Zużywa do 50 [Krwawa Uczta] i zyskuje 1 [Skondensowana Krew] za każde 10 zużytego [Krwawa Uczta]  
+[Przy Użyciu] Zużywa do 50 [Krwawa Uczta] i zyskuje 1 [Twarda krew] za każde 10 zużytego [Krwawa Uczta]  
 - Jeżeli nie udało się zużyć [Krwawa Uczta], zyskuje 5 [Krwawienie]  
 [Przy Użyciu] Jeżeli cel ma 6+ [Krwawienie], Moc Monet +1  
-[Przed Atakiem] Waga ataku +1 za każde 10 [Skondensowana Krew] (maks. 2)  
+[Przed Atakiem] Waga ataku +1 za każde 10 [Twarda krew] (maks. 2)  
 Moneta 1: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
 Moneta 2: Zadaje +2.5% obrażeń za każde 1 [Krwawienie] na celu (maks. 25%)  
 Moneta 2: Zadaje +10% obrażeń za każde 100 własnego [Skonsumowana Krwawa Uczta] (maks. 50%)
 
 *Od ulepszenia 4:* Przy trafieniu tą Umiejętnością odzyskuje HP równe 30% zadanych obrażeń HP (maks. 10)  
-[Przy Użyciu] Zużywa do 50 [Krwawa Uczta] i zyskuje 1 [Skondensowana Krew] za każde 10 zużytego [Krwawa Uczta]  
+[Przy Użyciu] Zużywa do 50 [Krwawa Uczta] i zyskuje 1 [Twarda krew] za każde 10 zużytego [Krwawa Uczta]  
 - Jeżeli nie udało się zużyć [Krwawa Uczta], zyskuje 5 [Krwawienie]  
 [Przy Użyciu] Moc Monet +1 za każde 6 [Krwawienie] celu (maks. 2)  
-[Przed Atakiem] Waga ataku +1 za każde 10 [Skondensowana Krew] (maks. 2)  
+[Przed Atakiem] Waga ataku +1 za każde 10 [Twarda krew] (maks. 2)  
 Moneta 1: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
 Moneta 2: Zadaje +2.5% obrażeń za każde 1 [Krwawienie] na celu (maks. 25%)  
 Moneta 2: Zadaje +15% obrażeń za każde 100 własnego [Skonsumowana Krwawa Uczta] (maks. 75%)
@@ -1270,23 +1270,23 @@ Moneta 2: Zadaje +15% obrażeń za każde 100 własnego [Skonsumowana Krwawa Ucz
 |          4 | Żądza  | Kłucie |          5 |         +4 |      3 |           +5 |    1 |
 
 *Od ulepszenia 3:* Przy trafieniu tą Umiejętnością odzyskuje HP równe 50% zadanych obrażeń HP (maks. 10)  
-[Przy Użyciu] Moc Starcia +1 za każde 10 [Skondensowana Krew] (maks. 2)  
+[Przy Użyciu] Moc Starcia +1 za każde 10 [Twarda krew] (maks. 2)  
 [Przy Użyciu] Jeżeli cel ma 10+ [Krwawienie], Moc Monet +1  
-[Przy Użyciu] Zużywa do 50 [Krwawa Uczta] i zyskuje 1 [Skondensowana Krew] za każde 10 zużytego [Krwawa Uczta]  
+[Przy Użyciu] Zużywa do 50 [Krwawa Uczta] i zyskuje 1 [Twarda krew] za każde 10 zużytego [Krwawa Uczta]  
 - Jeżeli nie udało się zużyć [Krwawa Uczta], zyskuje 10 [Krwawienie]  
 Zadaje +5% obrażeń za każde 1 [Krwawienie] na celu (maks. 50%)  
 Zadaje +10% obrażeń za każde 100 własnego [Skonsumowana Krwawa Uczta] (maks. 50%)  
-[Koniec Ataku] Jeżeli cel ginie, zwiększa [Krwawa Uczta] o 30 i zyskuje 10 [Skondensowana Krew] (1 raz na turę)  
+[Koniec Ataku] Jeżeli cel ginie, zwiększa [Krwawa Uczta] o 30 i zyskuje 10 [Twarda krew] (1 raz na turę)  
 Moneta 3: [Przy Trafieniu] Nakłada 3 [Krwawienie]
 
 *Od ulepszenia 4:* Przy trafieniu tą Umiejętnością odzyskuje HP równe 50% zadanych obrażeń HP (maks. 10)  
-[Przy Użyciu] Moc Starcia +1 za każde 10 [Skondensowana Krew] (maks. 2)  
+[Przy Użyciu] Moc Starcia +1 za każde 10 [Twarda krew] (maks. 2)  
 [Przy Użyciu] Moc Monet +1 za każde 5 [Krwawienie] celu (maks. 2)  
-[Przy Użyciu] Zużywa do 50 [Krwawa Uczta] i zyskuje 1 [Skondensowana Krew] za każde 10 zużytego [Krwawa Uczta]  
+[Przy Użyciu] Zużywa do 50 [Krwawa Uczta] i zyskuje 1 [Twarda krew] za każde 10 zużytego [Krwawa Uczta]  
 - Jeżeli nie udało się zużyć [Krwawa Uczta], zyskuje 10 [Krwawienie]  
 Zadaje +5% obrażeń za każde 1 [Krwawienie] na celu (maks. 50%)  
 Zadaje +20% obrażeń za każde 100 własnego [Skonsumowana Krwawa Uczta] (maks. 100%)  
-[Koniec Ataku] Jeżeli cel ginie, zwiększa [Krwawa Uczta] o 60 i zyskuje 10 [Skondensowana Krew] (1 raz na turę)  
+[Koniec Ataku] Jeżeli cel ginie, zwiększa [Krwawa Uczta] o 60 i zyskuje 10 [Twarda krew] (1 raz na turę)  
 Moneta 3: [Przy Trafieniu] Nakłada 3 [Krwawienie]
 
 #### Umiejętność 4 (×0): Wariantowy Sancho Twardokrwisty Styl 6 - Bicz
@@ -1299,7 +1299,7 @@ Moneta 3: [Przy Trafieniu] Nakłada 3 [Krwawienie]
 
 *Od ulepszenia 1:* Przy trafieniu tą Umiejętnością odzyskuje HP równe 50% zadanych obrażeń HP (maks. 20)  
 [Przy Użyciu] Zyskuje 20 [Krwawienie]  
-[Przy Użyciu] Nakłada o 1 więcej [Krwawienie] przy trafieniu za każde 10 [Skondensowana Krew]. (maks. 2) Na koniec ataku zużywa 10 [Skondensowana Krew]  
+[Przy Użyciu] Nakłada o 1 więcej [Krwawienie] przy trafieniu za każde 10 [Twarda krew]. (maks. 2) Na koniec ataku zużywa 10 [Twarda krew]  
 Moneta 2: [Moneta Niezniszczalna]  
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
 Moneta 3: [Moneta Niezniszczalna]  
@@ -1308,7 +1308,7 @@ Moneta 3: [Przy Trafieniu] Nakłada 2 [Krwawienie]
 *Od ulepszenia 2:* Przy trafieniu tą Umiejętnością odzyskuje HP równe 50% zadanych obrażeń HP (maks. 20)  
 [Przy Użyciu] Jeżeli cel ma 6+ [Krwawienie], Moc Monet +1  
 [Przy Użyciu] Zyskuje 20 [Krwawienie]  
-[Przy Użyciu] Nakłada o 1 więcej [Krwawienie] przy trafieniu za każde 10 [Skondensowana Krew]. (maks. 2) Na koniec ataku zużywa 10 [Skondensowana Krew]  
+[Przy Użyciu] Nakłada o 1 więcej [Krwawienie] przy trafieniu za każde 10 [Twarda krew]. (maks. 2) Na koniec ataku zużywa 10 [Twarda krew]  
 Moneta 2: [Moneta Niezniszczalna]  
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
 Moneta 3: [Moneta Niezniszczalna]  
@@ -1317,7 +1317,7 @@ Moneta 3: [Przy Trafieniu] Nakłada 2 [Krwawienie]
 *Od ulepszenia 4:* Przy trafieniu tą Umiejętnością odzyskuje HP równe 50% zadanych obrażeń HP (maks. 20)  
 [Przy Użyciu] Moc Monet +1 za każde 6 [Krwawienie] celu (maks. 2)  
 [Przy Użyciu] Zyskuje 20 [Krwawienie]  
-[Przy Użyciu] Nakłada o 1 więcej [Krwawienie] przy trafieniu za każde 10 [Skondensowana Krew]. (maks. 2) Na koniec ataku zużywa 10 [Skondensowana Krew]  
+[Przy Użyciu] Nakłada o 1 więcej [Krwawienie] przy trafieniu za każde 10 [Twarda krew]. (maks. 2) Na koniec ataku zużywa 10 [Twarda krew]  
 Moneta 2: [Moneta Niezniszczalna]  
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
 Moneta 3: [Moneta Niezniszczalna]  
@@ -1333,8 +1333,8 @@ Moneta 3: [Przy Trafieniu] Uruchamia 1 [Krwawienie] celu (cel traci 1 Licznika [
 
 *Od ulepszenia 1:* Przy trafieniu tą Umiejętnością odzyskuje HP równe 30% zadanych obrażeń HP (maks. 10)  
 [Przy Użyciu] Jeżeli cel ma 6+ [Krwawienie], Moc Monet +1  
-[Przed Atakiem] Przy 10+ [Skondensowana Krew] Waga ataku +1  
-[Koniec Ataku] Jeżeli Waga ataku została zwiększona, zużywa 10 [Skondensowana Krew]  
+[Przed Atakiem] Przy 10+ [Twarda krew] Waga ataku +1  
+[Koniec Ataku] Jeżeli Waga ataku została zwiększona, zużywa 10 [Twarda krew]  
 Moneta 1: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
 Moneta 3: [Moneta Niezniszczalna]  
@@ -1343,8 +1343,8 @@ Moneta 3: Zadaje +5% obrażeń za każde 100 [Krwawa Uczta (wspólna)] (maks. 25
 
 *Od ulepszenia 2:* Przy trafieniu tą Umiejętnością odzyskuje HP równe 30% zadanych obrażeń HP (maks. 10)  
 [Przy Użyciu] Moc Monet +1 za każde 6 [Krwawienie] celu (maks. 2)  
-[Przed Atakiem] Zyskuje Wagę ataku +1 za każde 10 [Skondensowana Krew] (maks. 2)  
-[Koniec Ataku] Zużywa 10 [Skondensowana Krew] za każdą zwiększoną Wagę ataku  
+[Przed Atakiem] Zyskuje Wagę ataku +1 za każde 10 [Twarda krew] (maks. 2)  
+[Koniec Ataku] Zużywa 10 [Twarda krew] za każdą zwiększoną Wagę ataku  
 Moneta 1: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
 Moneta 3: [Moneta Niezniszczalna]  
@@ -1353,8 +1353,8 @@ Moneta 3: Zadaje +10% obrażeń za każde 100 [Krwawa Uczta (wspólna)] (maks. 5
 
 *Od ulepszenia 4:* Przy trafieniu tą Umiejętnością odzyskuje HP równe 30% zadanych obrażeń HP (maks. 10)  
 [Przy Użyciu] Moc Monet +1 za każde 6 [Krwawienie] na celu (maks. 2)  
-[Przed Atakiem] Zyskuje Wagę ataku +1 za każde 10 [Skondensowana Krew] (maks. 2)  
-[Koniec Ataku] Zużywa 10 [Skondensowana Krew] za każdą zwiększoną Wagę ataku  
+[Przed Atakiem] Zyskuje Wagę ataku +1 za każde 10 [Twarda krew] (maks. 2)  
+[Koniec Ataku] Zużywa 10 [Twarda krew] za każdą zwiększoną Wagę ataku  
 Moneta 1: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
 Moneta 3: [Moneta Niezniszczalna]  
@@ -1369,12 +1369,12 @@ Moneta 3: Zadaje +15% obrażeń za każde 100 [Krwawa Uczta (wspólna)] (maks. 7
 |          4 | Żądza  | Kłucie |          5 |         +5 |      4 |           +5 |    1 |
 
 *Od ulepszenia 3:* Przy trafieniu tą Umiejętnością odzyskuje HP równe 50% zadanych obrażeń HP (maks. 20)  
-[Przy Użyciu] Moc Bazowa +1 za każde 10 [Skondensowana Krew] (maks. 2)  
+[Przy Użyciu] Moc Bazowa +1 za każde 10 [Twarda krew] (maks. 2)  
 [Przy Użyciu] Jeżeli cel ma 10+ [Krwawienie], Moc Monet +1  
 Zadaje +5% obrażeń za każde 1 [Krwawienie] na celu (maks. 50%)  
 [Przy Użyciu] Zadaje +20% obrażeń za każde 100 [Krwawa Uczta (wspólna)] (maks. 100%)  
-[Koniec Ataku] Zużywa 10 [Skondensowana Krew] za każde 10 [Skondensowana Krew]  
-[Koniec Ataku] Jeżeli cel ginie, zwiększa [Krwawa Uczta] o 50 i odzyskuje połowę [Skondensowana Krew] zużytych przez tę Umiejętność (1 raz na turę)  
+[Koniec Ataku] Zużywa 10 [Twarda krew] za każde 10 [Twarda krew]  
+[Koniec Ataku] Jeżeli cel ginie, zwiększa [Krwawa Uczta] o 50 i odzyskuje połowę [Twarda krew] zużytych przez tę Umiejętność (1 raz na turę)  
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 2: [Moneta Niezniszczalna]  
 Moneta 3: [Moneta Niezniszczalna]  
@@ -1383,12 +1383,12 @@ Moneta 4: [Przy Trafieniu] Nakłada 4 [Krwawienie] i zwiększa Licznik [Krwawien
 Moneta 4: [Koniec Ataku] Jeżeli cel ginie, nakłada 5 [Krwawienie] i zwiększa Licznik [Krwawienie] o 1 na wszystkich wrogach
 
 *Od ulepszenia 4:* Przy trafieniu tą Umiejętnością odzyskuje HP równe 50% zadanych obrażeń HP (maks. 20)  
-[Przy Użyciu] Moc Bazowa +1 za każde 10 [Skondensowana Krew] (maks. 3)  
+[Przy Użyciu] Moc Bazowa +1 za każde 10 [Twarda krew] (maks. 3)  
 [Przy Użyciu] Moc Monet +1 za każde 5 [Krwawienie] celu (maks. 2)  
 Zadaje +5% obrażeń za każde 1 [Krwawienie] na celu (maks. 50%)  
 [Przy Użyciu] Zadaje +20% obrażeń za każde 100 [Krwawa Uczta (wspólna)] (maks. 100%)  
-[Koniec Ataku] Zużywa 10 [Skondensowana Krew] za każde 10 [Skondensowana Krew]  
-[Koniec Ataku] Jeżeli cel ginie, zwiększa [Krwawa Uczta] o 100 i odzyskuje połowę [Skondensowana Krew] zużytych przez tę Umiejętność (1 raz na turę)  
+[Koniec Ataku] Zużywa 10 [Twarda krew] za każde 10 [Twarda krew]  
+[Koniec Ataku] Jeżeli cel ginie, zwiększa [Krwawa Uczta] o 100 i odzyskuje połowę [Twarda krew] zużytych przez tę Umiejętność (1 raz na turę)  
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 2: [Moneta Niezniszczalna]  
 Moneta 3: [Moneta Niezniszczalna]  
@@ -1404,13 +1404,13 @@ Moneta 4: [Koniec Ataku] Jeżeli cel ginie, nakłada 5 [Krwawienie] i zwiększa 
 |          4 | Żądza  | obrona: kontra |          5 |         +4 |      2 |           +3 |    1 |
 
 *Od ulepszenia 1:* [Kontra Starciowa]  
-[Początek Walki] Zużywa do 50 [Krwawa Uczta] i zyskuje 1 [Skondensowana Krew] za każde 10 [Krwawa Uczta]  
+[Początek Walki] Zużywa do 50 [Krwawa Uczta] i zyskuje 1 [Twarda krew] za każde 10 [Krwawa Uczta]  
 - Jeżeli nie udało się zużyć [Krwawa Uczta], zyskuje 10 [Krwawienie]  
 [Początek Walki] Nakłada 1 [Drgający【Krwiopijca】] na 1 Sojusznika z najmniejszym HP za każde 50 [Krwawa Uczta (wspólna)] (maks. 10, 1 raz na turę)  
 Moneta 2: [Przy Trafieniu] Zwiększa Licznik [Krwawienie] celu o 2
 
 *Od ulepszenia 4:* [Kontra Starciowa]  
-[Początek Walki] Zużywa do 50 [Krwawa Uczta] i zyskuje 1 [Skondensowana Krew] za każde 10 [Krwawa Uczta]  
+[Początek Walki] Zużywa do 50 [Krwawa Uczta] i zyskuje 1 [Twarda krew] za każde 10 [Krwawa Uczta]  
 - Jeżeli nie udało się zużyć [Krwawa Uczta], zyskuje 10 [Krwawienie]  
 [Początek Walki] Nakłada 1 [Drgający【Krwiopijca】] na 1 Sojusznika z najmniejszym HP za każde 50 [Krwawa Uczta (wspólna)] (maks. 15, 1 raz na turę)  
 Moneta 2: [Przy Trafieniu] Zwiększa Licznik [Krwawienie] celu o 2
@@ -1423,12 +1423,12 @@ Moneta 2: [Przy Trafieniu] Zwiększa Licznik [Krwawienie] celu o 2
 |          4 | Żądza  | obrona: kontra |          6 |         +5 |      2 |           +3 |    1 |
 
 *Od ulepszenia 1:* [Kontra Starciowa]  
-[Początek Walki] Nakłada (1 + [Skondensowana Krew]/15) [Drgający【Krwiopijca】] na (3 + najwyższy Rezonans / 2) Sojuszników z najmniejszym HP za każde 40 [Krwawa Uczta (wspólna)], po czym zużywa połowę własnego [Skondensowana Krew]. (1 raz na sojusznika; zaokrąglone w dół)  
+[Początek Walki] Nakłada (1 + [Twarda krew]/15) [Drgający【Krwiopijca】] na (3 + najwyższy Rezonans / 2) Sojuszników z najmniejszym HP za każde 40 [Krwawa Uczta (wspólna)], po czym zużywa połowę własnego [Twarda krew]. (1 raz na sojusznika; zaokrąglone w dół)  
 Moneta 2: [Moneta Niezniszczalna]  
 Moneta 2: [Przy Trafieniu] Zwiększa Licznik [Krwawienie] celu o 3
 
 *Od ulepszenia 4:* [Kontra Starciowa]  
-[Początek Walki] Nakłada (1 + [Skondensowana Krew]/10) [Drgający【Krwiopijca】] na (3 + najwyższy Rezonans / 2) Sojuszników z najmniejszym HP za każde 40 [Krwawa Uczta (wspólna)], po czym zużywa połowę własnego [Skondensowana Krew]. (1 raz na sojusznika; zaokrąglone w dół)  
+[Początek Walki] Nakłada (1 + [Twarda krew]/10) [Drgający【Krwiopijca】] na (3 + najwyższy Rezonans / 2) Sojuszników z najmniejszym HP za każde 40 [Krwawa Uczta (wspólna)], po czym zużywa połowę własnego [Twarda krew]. (1 raz na sojusznika; zaokrąglone w dół)  
 Moneta 2: [Moneta Niezniszczalna]  
 Moneta 2: [Przy Trafieniu] Zwiększa Licznik [Krwawienie] celu o 3
 
@@ -1447,21 +1447,21 @@ Podczas używania „Wariantowego Sancho Twardokrwistego Stylu 6 - Bicz” HP ni
 
 *od ulepszenia 1*
 
-Na początku tury, przy 15+ [Skondensowana Krew], jeżeli każdy z poniższych jest pokonany albo uczestniczy w walce, umiejętność w skrajnie lewym slocie tej jednostki zostaje wzmocniona.  
+Na początku tury, przy 15+ [Twarda krew], jeżeli każdy z poniższych jest pokonany albo uczestniczy w walce, umiejętność w skrajnie lewym slocie tej jednostki zostaje wzmocniona.  
 - Ksiądz La Manchaland Gregor: wzmacnia Umiejętność 1  
 - Fryzjer La Manchaland Outis: wzmacnia Umiejętność 2  
 - Ta jednostka: wzmacnia Umiejętność 3  
 - Księżniczka La Manchaland Rodion: wzmacnia Umiejętność obrony  
   
-Gdy inni sojusznicy otrzymają obrażenia [Krwawienie] albo zużyją [Krwawa Uczta], zyskuje 2 [Skondensowana Krew] (3 razy na turę)
+Gdy inni sojusznicy otrzymają obrażenia [Krwawienie] albo zużyją [Krwawa Uczta], zyskuje 2 [Twarda krew] (3 razy na turę)
 
 #### Pasywka bojowa: Stróż Rodziny Krwi
 
 *od ulepszenia 1*
 
 Podczas walki, jeżeli pokonano innego sojusznika \<La Manchaland>:  
-- Zyskuje o 1 więcej [Skondensowana Krew], gdy zyskuje [Skondensowana Krew] od własnych podstawowych Umiejętności ataku  
-- Jeżeli pokonano 3 lub więcej innych sojuszników \<La Manchaland>, zamiast tego zyskuje dodatkowo 3 [Skondensowana Krew], a na początku tury zyskuje 1 [Poczucie Obowiązku]
+- Zyskuje o 1 więcej [Twarda krew], gdy zyskuje [Twarda krew] od własnych podstawowych Umiejętności ataku  
+- Jeżeli pokonano 3 lub więcej innych sojuszników \<La Manchaland>, zamiast tego zyskuje dodatkowo 3 [Twarda krew], a na początku tury zyskuje 1 [Poczucie Obowiązku]
 
 #### Pasywka bojowa: Krwawa Uczta
 
@@ -1478,21 +1478,21 @@ Podczas używania „Wariantowego Sancho Twardokrwistego Stylu 6 - Bicz” HP ni
 
 *od ulepszenia 2*
 
-Na początku tury, przy 15+ [Skondensowana Krew], jeżeli każdy z poniższych jest pokonany albo uczestniczy w walce, umiejętność w skrajnie lewym slocie tej jednostki zostaje wzmocniona.  
+Na początku tury, przy 15+ [Twarda krew], jeżeli każdy z poniższych jest pokonany albo uczestniczy w walce, umiejętność w skrajnie lewym slocie tej jednostki zostaje wzmocniona.  
 - Ksiądz La Manchaland Gregor: wzmacnia Umiejętność 1  
 - Fryzjer La Manchaland Outis: wzmacnia Umiejętność 2  
 - Ta jednostka: wzmacnia Umiejętność 3  
 - Księżniczka La Manchaland Rodion: wzmacnia Umiejętność obrony  
   
-Gdy inni sojusznicy otrzymają obrażenia [Krwawienie] albo zużyją [Krwawa Uczta], zyskuje 2 [Skondensowana Krew] (3 razy na turę)
+Gdy inni sojusznicy otrzymają obrażenia [Krwawienie] albo zużyją [Krwawa Uczta], zyskuje 2 [Twarda krew] (3 razy na turę)
 
 #### Pasywka bojowa: Stróż Rodziny Krwi
 
 *od ulepszenia 2*
 
 Podczas walki, jeżeli pokonano innego sojusznika \<La Manchaland>:  
-- Zyskuje o 1 więcej [Skondensowana Krew], gdy zyskuje [Skondensowana Krew] od własnych podstawowych Umiejętności ataku  
-- Jeżeli pokonano 3 lub więcej innych sojuszników \<La Manchaland>, zamiast tego zyskuje dodatkowo 3 [Skondensowana Krew], a na początku tury zyskuje 1 [Poczucie Obowiązku]
+- Zyskuje o 1 więcej [Twarda krew], gdy zyskuje [Twarda krew] od własnych podstawowych Umiejętności ataku  
+- Jeżeli pokonano 3 lub więcej innych sojuszników \<La Manchaland>, zamiast tego zyskuje dodatkowo 3 [Twarda krew], a na początku tury zyskuje 1 [Poczucie Obowiązku]
 
 #### Pasywka bojowa: Armadura de Sangre
 
@@ -1536,7 +1536,7 @@ Na początku walki 1 Sojusznik z najmniejszym HP zyskuje 1 [Wzrost Obrażeń] za
 - **Zwycięstwo EX CLEAR:** When the blood wets our throats, we shall be liberated from the deep thirst and the guilt toward our Father. So drink, drink with abandon, for that is the only dream this existence has permitted us.
 - **Porażka:** This was to be expected, for we do not possess the strength that our Father wields. Thus we retreat for now, but should more blood spill...
 
-### 000 Wschodnie Stowarzyszenie Cinq Sekcja 3 — Don Quixote
+### 000 Wschodnia Sekcja 3 Stowarzyszenia Cinq — Don Quixote
 
 > Jedenasta Tożsamość Don Quixote
 
@@ -1548,7 +1548,7 @@ Na początku walki 1 Sojusznik z najmniejszym HP zyskuje 1 [Wzrost Obrażeń] za
 | Szybkość (ulepszenia 1–4) | 2–5 / 3–7 / 4–7 / 4–7                                          |
 | Poziom obrony             | poziom +2                                                      |
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Obżar.                                                         |
 | Przynależność             | Cinq                                                           |
 | Słowa kluczowe            | Oddech, Podpalenie                                             |
@@ -1600,12 +1600,12 @@ Moneta 3: [Przy Trafieniu] Nakłada 1 [Spadek Poziomu Obrony] za każde 6 [Podpa
 
 *Od ulepszenia 4:* Zyskuje Moc Monet zależnie od przewagi Szybkości (Moc Monet +1 za każde 2 różnicy Szybkości; maks. 2)  
 [Wygrane Starcie] Zyskuje 3 [Oddech]  
-- Zwiększa Licznik [Oddech] dodatkowo o wartość [Punkt Witalny - Don Kichot] celu  
+- Zwiększa Licznik [Oddech] dodatkowo o wartość [Punkt Witalny - Don Quixote] celu  
 Moneta 1: [Przy Trafieniu] Zwiększa własny Licznik [Oddech] o 2  
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Podpalenie]  
 Moneta 3: [Przy Trafieniu] Nakłada 2 [Podpalenie]  
 Moneta 3: [Przy Trafieniu] Nakłada 1 [Spadek Poziomu Obrony] za każde 6 [Podpalenie] na celu (maks. 5, 1 raz na turę)  
-- Nakłada dodatkowo [Spadek Poziomu Obrony] równy [Punkt Witalny - Don Kichot] celu
+- Nakłada dodatkowo [Spadek Poziomu Obrony] równy [Punkt Witalny - Don Quixote] celu
 
 #### Umiejętność 3 (×1): Proszę o pouczające starcie
 
@@ -1614,24 +1614,24 @@ Moneta 3: [Przy Trafieniu] Nakłada 1 [Spadek Poziomu Obrony] za każde 6 [Podpa
 |          3 | Pycha  | Kłucie |          3 |         +3 |      4 |           +3 |    1 |
 |          4 | Pycha  | Kłucie |          4 |         +3 |      4 |           +3 |    1 |
 
-*Od ulepszenia 3:* Zadaje +10% obrażeń za każde 1 [Punkt Witalny - Don Kichot] na celu (maks. 30%)  
+*Od ulepszenia 3:* Zadaje +10% obrażeń za każde 1 [Punkt Witalny - Don Quixote] na celu (maks. 30%)  
 Jeżeli Szybkość tej jednostki jest większa od celu o 2 lub więcej, Moc Monet +1  
 [Wygrane Starcie] Zyskuje 5 [Oddech]  
-- Jeżeli cel ma [Punkt Witalny - Don Kichot], zyskuje dodatkowo 3 [Oddech]  
+- Jeżeli cel ma [Punkt Witalny - Don Quixote], zyskuje dodatkowo 3 [Oddech]  
 Moneta 1: [Przy Trafieniu] Nakłada 1 [Podpalenie]  
 Moneta 2: [Przy Trafieniu] Nakłada 1 [Podpalenie]  
 Moneta 3: [Przy Trafieniu] Nakłada 2 [Podpalenie]  
 Moneta 4: Zadaje +(własna [Oddech] + [Podpalenie] celu)% obrażeń przy trafieniu krytycznym (maks. 30%)
 
-*Od ulepszenia 4:* Zadaje +15% obrażeń za każde 1 [Punkt Witalny - Don Kichot] na celu (maks. 45%)  
+*Od ulepszenia 4:* Zadaje +15% obrażeń za każde 1 [Punkt Witalny - Don Quixote] na celu (maks. 45%)  
 Zyskuje Moc Monet zależnie od przewagi Szybkości (Moc Monet +1 za każde 2 różnicy Szybkości; maks. 2)  
 [Wygrane Starcie] Zyskuje 5 [Oddech]  
-- Jeżeli cel ma [Punkt Witalny - Don Kichot], zyskuje dodatkowo 3 [Oddech]  
+- Jeżeli cel ma [Punkt Witalny - Don Quixote], zyskuje dodatkowo 3 [Oddech]  
 Moneta 1: [Przy Trafieniu] Nakłada 1 [Podpalenie]  
 Moneta 2: [Przy Trafieniu] Nakłada 1 [Podpalenie]  
 Moneta 3: [Przy Trafieniu] Nakłada 2 [Podpalenie]  
 Moneta 4: Zadaje +(własna [Oddech] + [Podpalenie] celu)% obrażeń przy trafieniu krytycznym (maks. 50%)  
-Moneta 4: [Przy Trafieniu] Jeżeli cel ma [Punkt Witalny - Don Kichot], nakłada 3 [Spadek Poziomu Obrony]
+Moneta 4: [Przy Trafieniu] Jeżeli cel ma [Punkt Witalny - Don Quixote], nakłada 3 [Spadek Poziomu Obrony]
 
 #### Obrona: Potrzebujesz pilnej lekcji savoir-vivre'u!
 
@@ -1648,7 +1648,7 @@ Moneta 4: [Przy Trafieniu] Jeżeli cel ma [Punkt Witalny - Don Kichot], nakłada
 
 Na koniec tury zyskuje w następnej turze 1 [Pośpiech] za każde 5 Mocy [Oddech] (maks. 2)  
   
-Nakłada w następnej turze [Punkt Witalny - Don Kichot] na cel (lub część ciała), który został trafiony ostatni podstawową Umiejętnością ataku (1 raz na turę)  
+Nakłada w następnej turze [Punkt Witalny - Don Quixote] na cel (lub część ciała), który został trafiony ostatni podstawową Umiejętnością ataku (1 raz na turę)  
   
 Zadaje +(Moc [Podpalenie] celu)% obrażeń przy trafieniu krytycznym (maks. 15%)
 
@@ -1664,10 +1664,10 @@ Zadaje +(Moc [Podpalenie] celu)% obrażeń przy trafieniu krytycznym (maks. 15%)
 
 Na koniec tury zyskuje w następnej turze 1 [Pośpiech] za każde 3 Mocy [Oddech] (maks. 2)  
   
-Nakłada w następnej turze [Punkt Witalny - Don Kichot] na cel (lub część ciała), który został trafiony ostatni podstawową Umiejętnością ataku (1 raz na turę)  
+Nakłada w następnej turze [Punkt Witalny - Don Quixote] na cel (lub część ciała), który został trafiony ostatni podstawową Umiejętnością ataku (1 raz na turę)  
   
 Zadaje +(Moc [Podpalenie] celu)% obrażeń przy trafieniu krytycznym (maks. 15%)  
-- Zwiększa maksimum o 5% za każde 1 [Punkt Witalny - Don Kichot] celu
+- Zwiększa maksimum o 5% za każde 1 [Punkt Witalny - Don Quixote] celu
 
 #### Pasywka bojowa: 1031102
 
@@ -1727,8 +1727,8 @@ Zadaje +(Moc [Podpalenie] celu)% obrażeń przy trafieniu krytycznym (maks. 15%)
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                          |
 | Poziom obrony             | poziom +2                                                      |
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 15%                                                |
-| Grzech wyróżniony         | Zawiść                                                         |
+| Progi Przełamania (HP)    | 70% / 40% / 15%                                                |
+| Grzech wyróżniony         | Zazdrość                                                       |
 | Przynależność             | L_Corp                                                         |
 | Słowa kluczowe            | Ładowanie, Rozdarcie, Zatonięcie                               |
 | Data aktualizacji         | 20250717                                                       |
@@ -1758,11 +1758,11 @@ Moneta 2: [Przy Trafieniu] Nakłada 3 [Rozdarcie]
 
 #### Umiejętność 2 (×2): Z Miłością! Hyah!
 
-| Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Obuch |          4 |         +4 |      2 |           +2 |    1 |
-|          3 | Zawiść | Obuch |          5 |         +4 |      2 |           +2 |    1 |
-|          4 | Zawiść | Obuch |          6 |         +5 |      2 |           +2 |    1 |
+| Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Obuch |          4 |         +4 |      2 |           +2 |    1 |
+|          3 | Zazdrość | Obuch |          5 |         +4 |      2 |           +2 |    1 |
+|          4 | Zazdrość | Obuch |          6 |         +5 |      2 |           +2 |    1 |
 
 *Od ulepszenia 1:* [Przy Użyciu] Zwiększa własny Licznik [Miłość/Nienawiść] o 3  
 Moneta 1: [Przy Trafieniu] Zwiększa własny Licznik [Miłość/Nienawiść] o 3  
@@ -1784,29 +1784,29 @@ Moneta 2: [Przy Trafieniu] Nakłada w następnej turze [Znak Złoczyńcy] na gł
 
 #### Umiejętność 3 (×1): Uderzenia Arkan!! / Sługa Mniejszych Arkan!!!
 
-| Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          3 | Zawiść | Obuch |          4 |         +4 |      3 |           +3 |    1 |
-|          4 | Zawiść | Obuch |          5 |         +4 |      3 |           +3 |    1 |
+| Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          3 | Zazdrość | Obuch |          4 |         +4 |      3 |           +3 |    1 |
+|          4 | Zazdrość | Obuch |          5 |         +4 |      3 |           +3 |    1 |
 
-*Od ulepszenia 3:* Zadaje +15% obrażeń za każde 1 [Magiczna Arcana] (maks. 45%)  
+*Od ulepszenia 3:* Zadaje +15% obrażeń za każde 1 [Magical Arcana] (maks. 45%)  
 [Przy Użyciu] Przy 2+ [Miłość/Nienawiść] zadaje ([Miłość/Nienawiść] x 20)% więcej obrażeń (maks. 80%)  
 [Przy Użyciu] Przy 2+ [Miłość/Nienawiść] Moc Bazowa +1  
 [Przy Użyciu] Zużywa po 5 Licznika [Miłość/Nienawiść], aby zyskać Moc Monet +1 (maks. 2)  
 [Przy Użyciu] Zwiększa własny Licznik [Miłość/Nienawiść] o 6  
-[Koniec Ataku] Zyskuje 1 [Magiczna Arcana]  
+[Koniec Ataku] Zyskuje 1 [Magical Arcana]  
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 2: [Moneta Niezniszczalna]  
 Moneta 2: [Trafienie bez Pęknięcia] Nakłada 2 [Rozdarcie]  
 Moneta 3: [Moneta Niezniszczalna]  
 Moneta 3: [Trafienie bez Pęknięcia] Nakłada 2 [Rozdarcie]
 
-*Od ulepszenia 4:* Zadaje +30% obrażeń za każde 1 [Magiczna Arcana] (maks. 90%)  
+*Od ulepszenia 4:* Zadaje +30% obrażeń za każde 1 [Magical Arcana] (maks. 90%)  
 [Przy Użyciu] Przy 2+ [Miłość/Nienawiść] zadaje ([Miłość/Nienawiść] x 25)% więcej obrażeń (maks. 125%)  
 [Przy Użyciu] Przy 2+ [Miłość/Nienawiść] Moc Bazowa +2  
 [Przy Użyciu] Zużywa po 5 Licznika [Miłość/Nienawiść], aby zyskać Moc Monet +1 (maks. 4)  
 [Przy Użyciu] Zwiększa własny Licznik [Miłość/Nienawiść] o 6  
-[Koniec Ataku] Zyskuje 1 [Magiczna Arcana]  
+[Koniec Ataku] Zyskuje 1 [Magical Arcana]  
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 2: [Moneta Niezniszczalna]  
 Moneta 2: [Trafienie bez Pęknięcia] Nakłada 2 [Rozdarcie]  
@@ -1844,11 +1844,11 @@ Moneta 2: [Przy Trafieniu] Nakłada 3 [Zatonięcie]
 
 #### Umiejętność 5 (×0): Wyjdź mi z głowy...
 
-| Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Obuch |         12 |         −6 |      2 |           +4 |    1 |
-|          3 | Zawiść | Obuch |         13 |         −6 |      2 |           +4 |    1 |
-|          4 | Zawiść | Obuch |         15 |         −6 |      2 |           +4 |    1 |
+| Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Obuch |         12 |         −6 |      2 |           +4 |    1 |
+|          3 | Zazdrość | Obuch |         13 |         −6 |      2 |           +4 |    1 |
+|          4 | Zazdrość | Obuch |         15 |         −6 |      2 |           +4 |    1 |
 
 *Od ulepszenia 1:* Jeżeli ta jednostka ma [Histeria], Moc Starcia +1  
 [Przy Użyciu] Zwiększa własny Licznik [Miłość/Nienawiść] o 3  
@@ -1876,17 +1876,17 @@ Moneta 2: [Przy Trafieniu] Nakłada w następnej turze [Znak Złoczyńcy] na gł
 
 #### Umiejętność 6 (×0): Odwrócone Uderzenia / Odwrócona Sługa Arkan
 
-| Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          3 | Zawiść | Obuch |         20 |         −7 |      3 |           +5 |    1 |
-|          4 | Zawiść | Obuch |         20 |         −6 |      3 |           +5 |    1 |
+| Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          3 | Zazdrość | Obuch |         20 |         −7 |      3 |           +5 |    1 |
+|          4 | Zazdrość | Obuch |         20 |         −6 |      3 |           +5 |    1 |
 
 *Od ulepszenia 3:* Ta Umiejętność zadaje -50% obrażeń celom drugorzędnym  
   
 [Przy Użyciu] Zużywa całe [Histeria], aby zyskać Moc Starcia +1  
 [Przy Użyciu] Zużywa po 8 Licznika [Miłość/Nienawiść], aby zyskać Moc Starcia +1 (maks. 2)  
 Zadaje +15% obrażeń za każde 1 [Miłość/Nienawiść] (maks. 60%)  
-[Przed Atakiem] Zużywa całe [Magiczna Arcana], aby zyskać Wagę ataku +1  
+[Przed Atakiem] Zużywa całe [Magical Arcana], aby zyskać Wagę ataku +1  
 [Przed Atakiem] Jeżeli ta Umiejętność ma tylko 1 cel (w walce skupionej: część ciała), przy 2+ Wadze ataku zadaje +20% obrażeń  
 [Przed Atakiem] Moc Bazowa -6 za każdą Rozbitą monetę (maks. -18)  
 [Koniec Tury] Jeżeli Poczytalność nie wynosi -45 i jest poniżej 0, odzyskuje 10 Poczytalności. Im niższa jest Poczytalność, tym większy odzysk (2 Poczytalności za każde 1 różnicy; maks. 50)  
@@ -1902,7 +1902,7 @@ Moneta 3: [Trafienie bez Pęknięcia] Nakłada 2 [Zatonięcie]
 [Przy Użyciu] Zużywa całe [Histeria]; Moc Starcia +1 za każdy 1 zużyty stos (maks. 3)  
 [Przy Użyciu] Zużywa po 5 Licznika [Miłość/Nienawiść], aby zyskać Moc Starcia +1 (maks. 4)  
 Zadaje +30% obrażeń za każde 1 [Miłość/Nienawiść] (maks. 150%)  
-[Przed Atakiem] Zużywa całe [Magiczna Arcana]; Waga ataku +1 za każdy 1 zużyty stos (maks. 3)  
+[Przed Atakiem] Zużywa całe [Magical Arcana]; Waga ataku +1 za każdy 1 zużyty stos (maks. 3)  
 - Jeżeli ta Umiejętność zużyła 3 [Histeria], Waga ataku +1  
 [Przed Atakiem] Jeżeli ta Umiejętność ma tylko 1 cel (w walce skupionej: część ciała), zadaje +(20 x (Waga ataku - 1))% obrażeń (maks. 80%)  
 [Przed Atakiem] Moc Bazowa -6 za każdą Rozbitą monetę (maks. -18)  
@@ -1916,10 +1916,10 @@ Moneta 3: [Trafienie bez Pęknięcia] Nakłada 2 [Zatonięcie]
 
 #### Obrona: Rozkaz Szybki
 
-| Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Neutral | obrona: blok |          2 |        +10 |      1 |           +0 |    1 |
-|          4 | Zawiść  | obrona: blok |          2 |        +10 |      1 |           +0 |    1 |
+| Ulepszenie | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Neutral  | obrona: blok |          2 |        +10 |      1 |           +0 |    1 |
+|          4 | Zazdrość | obrona: blok |          2 |        +10 |      1 |           +0 |    1 |
 
 *Od ulepszenia 1:* [Blok Zdatny do Starcia]  
 [Przy Użyciu] Moc Bazowa +1 za każde 1 [Histeria] (maks. 2)  
@@ -1965,7 +1965,7 @@ Poczytalność tej jednostki nie może spaść poniżej -40 wskutek efektów zu�
 
 #### Pasywka bojowa: Czarodziejka Miłości / Królowa Nienawiści
 
-*od ulepszenia 2; rezonans 4× Zawiść*
+*od ulepszenia 2; rezonans 4× Zazdrość*
 
 Zadaje +2% obrażeń za każde 1 [Miłość/Nienawiść] (maks. 10%)
 
@@ -1987,14 +1987,14 @@ Poczytalność tej jednostki nie może spaść poniżej -40 wskutek efektów zu�
 
 #### Pasywka bojowa: Czarodziejka Miłości / Królowa Nienawiści
 
-*od ulepszenia 3; rezonans 4× Zawiść*
+*od ulepszenia 3; rezonans 4× Zazdrość*
 
 Zadaje +2% obrażeń za każde 1 [Miłość/Nienawiść] (maks. 10%)  
-Na początku walki zyskuje 1 [Magiczna Arcana]
+Na początku walki zyskuje 1 [Magical Arcana]
 
 #### Pasywka wsparcia: Wspierające Ładowanie Mocy Magicznej
 
-*od ulepszenia 3; rezonans 3× Zawiść*
+*od ulepszenia 3; rezonans 3× Zazdrość*
 
 Gdy 1 Sojusznik z najmniejszym Licznikiem [Ładowanie] wśród zyskujących Licznik [Ładowanie] podstawowymi Umiejętnościami ataku użyje podstawowej Umiejętności ataku zyskującej Licznik [Ładowanie], ten sojusznik zyskuje +2 Licznika [Ładowanie] (2 razy na turę)  
 - Przy Poczytalności 0 lub wyższej: odzyskuje HP równe (2 x [Ładowanie] celu) (maks. 10, maks. 20 na turę)  
@@ -2045,7 +2045,7 @@ Gdy 1 Sojusznik z najmniejszym Licznikiem [Ładowanie] wśród zyskujących Licz
 | Szybkość (ulepszenia 1–4) | 2–5 / 3–7 / 4–7 / 4–7                                          |
 | Poziom obrony             | poziom +3                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
-| Progi Oszołomienia (HP)   | 65% / 35%                                                      |
+| Progi Przełamania (HP)    | 65% / 35%                                                      |
 | Grzech wyróżniony         | Żądza                                                          |
 | Przynależność             | Black_Beast_Sheep, H_Corp                                      |
 | Słowa kluczowe            | Rozdarcie, Zatonięcie                                          |
@@ -2106,10 +2106,10 @@ Moneta 3: [Przy Trafieniu] Jeżeli ta jednostka ma [Wyrastanie Rogów [發角]],
 
 #### Umiejętność 3 (×1): Roztrzaskane Rogi [破碎角]
 
-| Ulepszenie | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          3 | Posępność | Obuch |          2 |         +3 |      4 |           +3 |    1 |
-|          4 | Posępność | Obuch |          4 |         +3 |      4 |           +3 |    1 |
+| Ulepszenie | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          3 | Przygnębienie | Obuch |          2 |         +3 |      4 |           +3 |    1 |
+|          4 | Przygnębienie | Obuch |          4 |         +3 |      4 |           +3 |    1 |
 
 *Od ulepszenia 3:* Jeżeli cel ma 6+ (suma [Rozdarcie] i [Zatonięcie]), Moc Monet +1  
 [Początek Walki] Jeżeli ta jednostka ma [Wyrastanie Rogów [發角]], wszystkie Monety tej Umiejętności zmieniają się w [Moneta Niezniszczalna]  
@@ -2173,7 +2173,7 @@ W turze, w której ta jednostka weszła na pole przez Wejście z rezerwy lub Pow
 
 #### Pasywka bojowa: Wybuchowy Taran
 
-*od ulepszenia 2; posiadane 3× Obżar., posiadane 3× Posępność*
+*od ulepszenia 2; posiadane 3× Obżar., posiadane 3× Przygnębienie*
 
 Zadaje +1% obrażeń za każde 2 (suma [Rozdarcie] i [Zatonięcie] celu) (maks. 15%)  
 - Przy celach bez Poczytalności efekt i maksimum podwajają się  
@@ -2193,7 +2193,7 @@ W turze, w której ta jednostka weszła na pole przez Wejście z rezerwy lub Pow
 
 #### Pasywka bojowa: Wybuchowy Taran
 
-*od ulepszenia 4; posiadane 3× Obżar., posiadane 3× Posępność*
+*od ulepszenia 4; posiadane 3× Obżar., posiadane 3× Przygnębienie*
 
 Zadaje (-Poczytalność celu / 3)% więcej obrażeń celom z Poczytalnością poniżej 0 (maks. 15%, zaokrąglone w dół)  
   
@@ -2206,7 +2206,7 @@ Jeżeli ta jednostka ma [Wyrastanie Rogów [發角]], ostatnia moneta jej podsta
 
 #### Pasywka wsparcia: Rośnące Rzujące Rogi
 
-*od ulepszenia 3; posiadane 3× Obżar., posiadane 3× Posępność*
+*od ulepszenia 3; posiadane 3× Obżar., posiadane 3× Przygnębienie*
 
 Sojusznik z najwyższą Szybkością: przy trafieniu podstawową Umiejętnością ataku wroga z 2+ Licznikiem [Rozdarcie] lub [Zatonięcie] nakłada 1 [Spadek Poziomu Obrony] (2 razy na turę)
 
@@ -2237,7 +2237,7 @@ Sojusznik z najwyższą Szybkością: przy trafieniu podstawową Umiejętności�
 - **Zwycięstwo EX CLEAR:** Hark, fellow herd of mine! Tarry not in your tracks, lest the jaws of our enemies close on us! Put your trust in your mighty horns, and charge forth!
 - **Porażka:** Say... My sight is yet to return. Are those bodies piled yonder the dead of our foes, or...? Ah, I see. 'Tis... a grievous and terrible thing, forsooth...
 
-### 000 Pełnomocnik Wskazującego - Rozkwitła E.G.O:: Pełnomocnictwo — Don Quixote
+### 000 Pełnomocnik Wskaziciela - Rozkwitłe E.G.O:: Pełnomocnictwo — Don Quixote
 
 > Czternasta Tożsamość Don Quixote
 
@@ -2249,7 +2249,7 @@ Sojusznik z najwyższą Szybkością: przy trafieniu podstawową Umiejętności�
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                          |
 | Poziom obrony             | poziom +2                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
-| Progi Oszołomienia (HP)   | 65% / 35%                                                      |
+| Progi Przełamania (HP)    | 65% / 35%                                                      |
 | Grzech wyróżniony         | Żądza                                                          |
 | Przynależność             | Index_Finger, Spider_House                                     |
 | Słowa kluczowe            | Oddech, Zatonięcie                                             |
@@ -2309,10 +2309,10 @@ Moneta 3: [Trafienie Krytyczne] Zwiększa Licznik [Zatonięcie] celu o 1
 
 #### Umiejętność 3 (×1): N-nakaz musi być wypełniony natychmiast...
 
-| Ulepszenie | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          3 | Posępność | Obuch |          5 |         +5 |      2 |           +4 |    1 |
-|          4 | Posępność | Obuch |          6 |         +6 |      2 |           +4 |    1 |
+| Ulepszenie | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          3 | Przygnębienie | Obuch |          5 |         +5 |      2 |           +4 |    1 |
+|          4 | Przygnębienie | Obuch |          6 |         +6 |      2 |           +4 |    1 |
 
 *Od ulepszenia 3:* Jeżeli ta Umiejętność ma wyryte [Znak Nakazu], zadaje +20% obrażeń przy trafieniu krytycznym  
 Moc Końcowa +1 za każde 4 (suma własnej [Oddech] i [Zatonięcie] celu) (maks. 2)  
@@ -2393,10 +2393,10 @@ Moneta 3: [Trafienie Krytyczne] Zwiększa Licznik [Zatonięcie] celu o 1
 
 #### Umiejętność 6 (×0): Pełnomocnictwo: Zaznaczenie
 
-| Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          3 | Posępność | Cięcie |          4 |         +3 |      4 |           +5 |    1 |
-|          4 | Posępność | Cięcie |          5 |         +3 |      4 |           +5 |    1 |
+| Ulepszenie | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          3 | Przygnębienie | Cięcie |          4 |         +3 |      4 |           +5 |    1 |
+|          4 | Przygnębienie | Cięcie |          5 |         +3 |      4 |           +5 |    1 |
 
 *Od ulepszenia 3:* Jeżeli ta Umiejętność ma wyryte [Znak Nakazu], zadaje +15% obrażeń  
 Przy 6+ (suma własnej [Oddech] i [Zatonięcie] celu) Moc Monet +1  
@@ -2431,10 +2431,10 @@ Moneta 4: [Trafienie Krytyczne] Zwiększa Licznik [Zatonięcie] celu o 2
 
 #### Obrona: Tkanina utkana z zesłanego Nakazu
 
-| Ulepszenie | Grzech    | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | obrona: kontra |          3 |         +2 |      3 |           +0 |    1 |
-|          4 | Posępność | obrona: kontra |          3 |         +3 |      3 |           +0 |    1 |
+| Ulepszenie | Grzech        | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | obrona: kontra |          3 |         +2 |      3 |           +0 |    1 |
+|          4 | Przygnębienie | obrona: kontra |          3 |         +3 |      3 |           +0 |    1 |
 
 *Od ulepszenia 1:* Moc Końcowa +1 za każdy 1 poziom [Odblokowanie] (maks. 3)  
 [Początek Walki] Zyskuje Tarczę równą 10% Maks. HP (1 raz na turę)  
@@ -2459,10 +2459,10 @@ Moneta 3: [Przy Trafieniu] Nakłada 1 [Zatonięcie]
 
 #### Obrona: Przymusowe Odblokowanie
 
-| Ulepszenie | Grzech    | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | obrona: kontra |          4 |         +2 |      3 |           +2 |    1 |
-|          4 | Posępność | obrona: kontra |          4 |         +3 |      3 |           +2 |    1 |
+| Ulepszenie | Grzech        | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | obrona: kontra |          4 |         +2 |      3 |           +2 |    1 |
+|          4 | Przygnębienie | obrona: kontra |          4 |         +3 |      3 |           +2 |    1 |
 
 *Od ulepszenia 1:* [Kontra Starciowa]  
 [Przy Użyciu] Zyskuje 3 [Oddech]  
@@ -2492,7 +2492,7 @@ Na początku tury
 - Nakłada [Cel Nakazu] na 1 losowego wroga (w walce skupionej: na część ciała)  
 - Nakłada [Znak Nakazu] na własne podstawowe Umiejętności ataku w Panelu Sterowania (1 na slot, maks. 2 Umiejętności)  
 · Przy [Odblokowanie - II]+ efekt nakłada najpierw na Umiejętność 3  
-- Jeżeli ta jednostka jest Ogłuszona, Niezdolna do działania, w Panice lub w Korozji E.G.O, żaden z powyższych efektów ani warunek wykonania [Nakaz] nie działa  
+- Jeżeli ta jednostka jest Przełamana, Niezdolna do działania, w Panice lub w Korozji E.G.O, żaden z powyższych efektów ani warunek wykonania [Nakaz] nie działa  
   
 Na początku tury przy [Odblokowanie - III] zyskuje [Shin (心) - Procuration]
 
@@ -2518,8 +2518,8 @@ Gdy ta jednostka zyska [Odblokowanie - I], zużywa 15 Poczytalności, by wejść
 - Na początku następnej tury, jeżeli ta jednostka ma [Odblokowanie] i ma 25+ Poczytalności, zużywa 15 Poczytalności, by wejść w ten stan  
   
 Wchodząc w stan Rozkwita E.G.O::Pełnomocnictwo:  
-- Dochodzi do siebie z Ogłuszenia w tej turze  
-(jeżeli Ogłuszenia nie da się naturalnie usunąć, ta jednostka nie wchodzi w stan Rozkwita E.G.O::Pełnomocnictwo)  
+- Dochodzi do siebie z Przełamania w tej turze  
+(jeżeli Przełamania nie da się naturalnie usunąć, ta jednostka nie wchodzi w stan Rozkwita E.G.O::Pełnomocnictwo)  
 - W tym stanie zyskuje [Wiara Ponad Wątpliwość]  
   
 Na początku tury przy Poczytalności 0 lub niższej ta jednostka wychodzi ze stanu Rozkwita E.G.O::Pełnomocnictwo
@@ -2533,7 +2533,7 @@ Na początku tury
 - Nakłada [Cel Nakazu] na 1 losowego wroga (w walce skupionej: na część ciała)  
 - Nakłada [Znak Nakazu] na własne podstawowe Umiejętności ataku w Panelu Sterowania (1 na slot, maks. 2 Umiejętności)  
 · Przy [Odblokowanie - II]+ efekt nakłada najpierw na Umiejętność 3  
-- Jeżeli ta jednostka jest Ogłuszona, Niezdolna do działania, w Panice lub w Korozji E.G.O, żaden z powyższych efektów ani warunek wykonania [Nakaz] nie działa  
+- Jeżeli ta jednostka jest Przełamana, Niezdolna do działania, w Panice lub w Korozji E.G.O, żaden z powyższych efektów ani warunek wykonania [Nakaz] nie działa  
   
 Na początku tury przy [Odblokowanie - III] zyskuje [Shin (心) - Procuration]
 
@@ -2559,15 +2559,15 @@ Gdy ta jednostka zyska [Odblokowanie - I], zużywa 15 Poczytalności, by wejść
 - Na początku następnej tury, jeżeli ta jednostka ma [Odblokowanie] i ma 25+ Poczytalności, zużywa 15 Poczytalności, by wejść w ten stan  
   
 Wchodząc w stan Rozkwita E.G.O::Pełnomocnictwo:  
-- Dochodzi do siebie z Ogłuszenia w tej turze  
-(jeżeli Ogłuszenia nie da się naturalnie usunąć, ta jednostka nie wchodzi w stan Rozkwita E.G.O::Pełnomocnictwo)  
+- Dochodzi do siebie z Przełamania w tej turze  
+(jeżeli Przełamania nie da się naturalnie usunąć, ta jednostka nie wchodzi w stan Rozkwita E.G.O::Pełnomocnictwo)  
 - W tym stanie zyskuje [Wiara Ponad Wątpliwość]  
   
 Na początku tury przy Poczytalności 0 lub niższej ta jednostka wychodzi ze stanu Rozkwita E.G.O::Pełnomocnictwo
 
 #### Pasywka bojowa: Wielka Magiczna Brzęczydzwonko zna moje pragnienia!
 
-*od ulepszenia 2; posiadane 1× Żądza, posiadane 1× Posępność, posiadane 1× Pycha*
+*od ulepszenia 2; posiadane 1× Żądza, posiadane 1× Przygnębienie, posiadane 1× Pycha*
 
 Zadaje +2% obrażeń Umiejętnościami z [Znak Nakazu] za każdy 1 [Łaska Nakazu] (maks. 16%)  
 - Przy 9 [Łaska Nakazu] zamiast tego zadaje +20% obrażeń podstawowymi Umiejętnościami  
@@ -2577,11 +2577,11 @@ Przy trafieniu podstawową Umiejętnością ataku w cel z [Cel Nakazu] odzyskuje
 
 #### Pasywka wsparcia: To również łaska Wielkiej Magicznej Brzęczydzwonko!
 
-*od ulepszenia 3; rezonans 3× Posępność*
+*od ulepszenia 3; rezonans 3× Przygnębienie*
 
 Na początku walki odzyskuje 15 Poczytalności sojusznika z najniższą Poczytalnością  
 - Efekt najpierw dotyczy Tożsamości używających monet Plus  
-- Jeżeli taką jednostką jest członek frakcji Wskazującego, efekt się wzmacnia: dodatkowo nakłada 1 [Wzrost Obrażeń]  
+- Jeżeli taką jednostką jest członek frakcji Wskaziciela, efekt się wzmacnia: dodatkowo nakłada 1 [Wzrost Obrażeń]  
 - Nie działa na jednostki, które nie mogą odzyskać Poczytalności (np. Korozja E.G.O, Panika)
 
 #### Kwestie
@@ -2611,7 +2611,7 @@ Na początku walki odzyskuje 15 Poczytalności sojusznika z najniższą Poczytal
 - **Zwycięstwo EX CLEAR:** If... if, peradventure, I but surmount this next trial... I may then avouch myself the f-family of my master. Sh-should this come to pass... I shall know neither cold nor loneliness more...
 - **Porażka:** ... I did desire... to hear more of my master's words... and the Prescript of the Great Beeper...
 
-### 000 Haute Couture:: Le Noir Menadżerka Marki — Don Quixote
+### 000 Haute Couture:: Le Noir Menedżer marki — Don Quixote
 
 > Piętnasta Tożsamość Don Quixote
 
@@ -2623,7 +2623,7 @@ Na początku walki odzyskuje 15 Poczytalności sojusznika z najniższą Poczytal
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                          |
 | Poziom obrony             | poziom +4                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
-| Progi Oszołomienia (HP)   | 40%                                                            |
+| Progi Przełamania (HP)    | 40%                                                            |
 | Grzech wyróżniony         | Pycha                                                          |
 | Przynależność             | Le_Noir, Sisyphe                                               |
 | Słowa kluczowe            | Ładowanie, Wstrząs                                             |
@@ -2655,10 +2655,10 @@ Moneta 2: [Przy Trafieniu] Zwiększa własny Licznik [Zachowanie] o 6
 
 #### Umiejętność 2 (×2): Niech Gwóźdź Się Przyzwie
 
-| Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Obuch |          6 |         +4 |      2 |           +2 |    1 |
-|          3 | Zawiść | Obuch |          6 |         +5 |      2 |           +2 |    1 |
+| Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Obuch |          6 |         +4 |      2 |           +2 |    1 |
+|          3 | Zazdrość | Obuch |          6 |         +5 |      2 |           +2 |    1 |
 
 *Od ulepszenia 1:* [Przy Użyciu] Przy 3+ Mocy [Zachowanie] Moc Monet +1  
 Moneta 1: [Przy Trafieniu] Nakłada 1 [Obiecany Gwóźdź]  
@@ -2854,7 +2854,7 @@ Przy pierwszym pojawieniu się na polu zyskuje 25 [Łaska Czarnego Boga]
 Gdy zużywa Licznik [Zachowanie] albo zyskuje go ponad maksimum, zyskuje (ta wartość x 5) [Łaska Czarnego Boga] (maks. 30 na turę)  
   
 Gdy zostanie trafiona Sojusznia Tożsamość z Tarczą, ta jednostka zyskuje 2 [Łaska Czarnego Boga] (maks. 10 na turę)  
-- Jeżeli tą Tożsamością jest [Osobowość Ładowania], zamiast tego zyskuje 5 [Łaska Czarnego Boga]
+- Jeżeli tą Tożsamością jest [Tożsamość Ładowania], zamiast tego zyskuje 5 [Łaska Czarnego Boga]
 
 #### Pasywka bojowa: Wola i wartości Pana niech będą z nami…
 
@@ -2866,7 +2866,7 @@ Na początku ostatniej monety podstawowej Umiejętności ta moneta zyskuje Moc K
   
 Jeżeli ta jednostka ma [Domena Zachowania], podstawowe Umiejętności 1/2/3 zyskują Moc Starcia +1/+2/+3  
   
-Gdy na celu z [Obiecany Gwóźdź] wywołany zostanie [Wybuch Wstrząsu], ta jednostka i 1 inny sojusznik [Osobowość Ładowania] z najmniejszym Licznikiem [Ładowanie] zyskują +2 Licznika [Ładowanie] (2 razy na turę)
+Gdy na celu z [Obiecany Gwóźdź] wywołany zostanie [Wybuch Wstrząsu], ta jednostka i 1 inny sojusznik [Tożsamość Ładowania] z najmniejszym Licznikiem [Ładowanie] zyskują +2 Licznika [Ładowanie] (2 razy na turę)
 
 #### Pasywka bojowa: Malleus Promissionis
 
@@ -2891,7 +2891,7 @@ Przy pierwszym pojawieniu się na polu zyskuje 25 [Łaska Czarnego Boga]
 Gdy zużywa Licznik [Zachowanie] albo zyskuje go ponad maksimum, zyskuje (ta wartość x 5) [Łaska Czarnego Boga] (maks. 30 na turę)  
   
 Gdy zostanie trafiona Sojusznia Tożsamość z Tarczą, ta jednostka zyskuje 2 [Łaska Czarnego Boga] (maks. 10 na turę)  
-- Jeżeli tą Tożsamością jest [Osobowość Ładowania], zamiast tego zyskuje 5 [Łaska Czarnego Boga]
+- Jeżeli tą Tożsamością jest [Tożsamość Ładowania], zamiast tego zyskuje 5 [Łaska Czarnego Boga]
 
 #### Pasywka bojowa: Wola i wartości Pana niech będą z nami…
 
@@ -2903,11 +2903,11 @@ Na początku ostatniej monety podstawowej Umiejętności ta moneta zyskuje Moc K
   
 Jeżeli ta jednostka ma [Domena Zachowania], podstawowe Umiejętności 1/2/3 zyskują Moc Starcia +1/+2/+3  
   
-Gdy na celu z [Obiecany Gwóźdź] wywołany zostanie [Wybuch Wstrząsu], ta jednostka i 1 inny sojusznik [Osobowość Ładowania] z najmniejszym Licznikiem [Ładowanie] zyskują +2 Licznika [Ładowanie] (2 razy na turę)
+Gdy na celu z [Obiecany Gwóźdź] wywołany zostanie [Wybuch Wstrząsu], ta jednostka i 1 inny sojusznik [Tożsamość Ładowania] z najmniejszym Licznikiem [Ładowanie] zyskują +2 Licznika [Ładowanie] (2 razy na turę)
 
 #### Pasywka bojowa: Obsydianowe Przymierze
 
-*od ulepszenia 2; posiadane 1× Pycha, posiadane 1× Zawiść, posiadane 1× Lenistwo*
+*od ulepszenia 2; posiadane 1× Pycha, posiadane 1× Zazdrość, posiadane 1× Lenistwo*
 
 Na koniec walki: jeżeli ta jednostka ma [Domena Zachowania], zyskuje w następnej turze 1 [Pośpiech]  
   
@@ -2936,7 +2936,7 @@ Przy pierwszym pojawieniu się na polu zyskuje 25 [Łaska Czarnego Boga]
 Gdy zużywa Licznik [Zachowanie] albo zyskuje go ponad maksimum, zyskuje (ta wartość x 5) [Łaska Czarnego Boga] (maks. 30 na turę)  
   
 Gdy zostanie trafiona Sojusznia Tożsamość z Tarczą, ta jednostka zyskuje 2 [Łaska Czarnego Boga] (maks. 10 na turę)  
-- Jeżeli tą Tożsamością jest [Osobowość Ładowania], zamiast tego zyskuje 5 [Łaska Czarnego Boga]
+- Jeżeli tą Tożsamością jest [Tożsamość Ładowania], zamiast tego zyskuje 5 [Łaska Czarnego Boga]
 
 #### Pasywka bojowa: Wola i wartości Pana niech będą z nami…
 
@@ -2948,11 +2948,11 @@ Na początku ostatniej monety podstawowej Umiejętności ta moneta zyskuje Moc K
   
 Jeżeli ta jednostka ma [Domena Zachowania], podstawowe Umiejętności 1/2/3 zyskują Moc Starcia +1/+2/+3  
   
-Gdy na celu z [Obiecany Gwóźdź] wywołany zostanie [Wybuch Wstrząsu], ta jednostka i 1 inny sojusznik [Osobowość Ładowania] z najmniejszym Licznikiem [Ładowanie] zyskują +2 Licznika [Ładowanie] (2 razy na turę)
+Gdy na celu z [Obiecany Gwóźdź] wywołany zostanie [Wybuch Wstrząsu], ta jednostka i 1 inny sojusznik [Tożsamość Ładowania] z najmniejszym Licznikiem [Ładowanie] zyskują +2 Licznika [Ładowanie] (2 razy na turę)
 
 #### Pasywka bojowa: Obsydianowe Przymierze
 
-*od ulepszenia 4; posiadane 1× Pycha, posiadane 1× Zawiść, posiadane 1× Lenistwo*
+*od ulepszenia 4; posiadane 1× Pycha, posiadane 1× Zazdrość, posiadane 1× Lenistwo*
 
 Na koniec walki: jeżeli ta jednostka ma [Domena Zachowania], zyskuje w następnej turze 2 [Pośpiech]  
   
@@ -2960,9 +2960,9 @@ Podstawowe Umiejętności ataku tej jednostki zadają +(własna Moc [Zachowanie]
 
 #### Pasywka wsparcia: Konserwacja Szyku
 
-*od ulepszenia 3; posiadane 2× Zawiść, posiadane 2× Lenistwo*
+*od ulepszenia 3; posiadane 2× Zazdrość, posiadane 2× Lenistwo*
 
-Na początku walki za każdego 1 Sojusznika [Osobowość Ładowania] na polu wszyscy sojuszniczy [Osobowość Ładowania] otrzymują w tej turze -2% obrażeń (maks. -10%)
+Na początku walki za każdego 1 Sojusznika [Tożsamość Ładowania] na polu wszyscy sojuszniczy [Tożsamość Ładowania] otrzymują w tej turze -2% obrażeń (maks. -10%)
 
 #### Kwestie
 
@@ -2991,7 +2991,7 @@ Na początku walki za każdego 1 Sojusznika [Osobowość Ładowania] na polu wsz
 - **Zwycięstwo EX CLEAR:** ... An orderly conclusion, drawn exactly as foretold by fate. Verily, the Obsidian God's wisdom is vast.
 - **Porażka:** I... have followed the path of unerring order... and never veered off course... Even when... the price of that devotion... was to be my life...
 
-### 000 Biuro Klin Fikser — Don Quixote
+### 000 Fikser Biura Klin — Don Quixote
 
 > Szesnasta Tożsamość Don Quixote
 
@@ -3003,7 +3003,7 @@ Na początku walki za każdego 1 Sojusznika [Osobowość Ładowania] na polu wsz
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                          |
 | Poziom obrony             | poziom +0                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 60% / 30%                                                      |
+| Progi Przełamania (HP)    | 60% / 30%                                                      |
 | Grzech wyróżniony         | Lenistwo                                                       |
 | Przynależność             | Wedge                                                          |
 | Słowa kluczowe            | Oddech, Wstrząs                                                |
@@ -3199,7 +3199,7 @@ Od początku tury do rozpoczęcia walki: jeżeli Szybkość tej jednostki jest n
 
 Na początku tury zyskuje 1 [Ocena Pola Walki]  
   
-Jeżeli spełniony jest dowolny z poniższych warunków, nakłada 1 [Klin - Don Kichot] na główny cel (1 raz na turę)  
+Jeżeli spełniony jest dowolny z poniższych warunków, nakłada 1 [Klin - Don Quixote] na główny cel (1 raz na turę)  
 - Gdy ostatnia moneta Umiejętności ataku trafi główny cel  
 - Gdy Umiejętność Uniku pomyślnie uniknie wszystkie monety Umiejętności atakującego
 
@@ -3211,7 +3211,7 @@ Gdy sojusznicza Tożsamość Fikserki Biura Świtu Faust użyje Umiejętności �
 - [Więź]: Fikser Biura Klin Don Quixote  
 · [Przy Trafieniu] Nakłada 2 [Podpalenie] i zwiększa Licznik [Podpalenie] o 2  
 · [Przy Trafieniu] Nakłada 2 [Wstrząs]  
-· [Przy Trafieniu] Nakłada 1 [Klin - Don Kichot]  
+· [Przy Trafieniu] Nakłada 1 [Klin - Don Quixote]  
 · [Przy Trafieniu] Tożsamość sojusznicza Biura Klin — Szefowa Otis zyskuje 1 [Braterstwo Świtu]
 
 #### Pasywka bojowa: Ho, Młody Sinclairze! Trzymaj Krok!!
@@ -3230,7 +3230,7 @@ Od początku tury do rozpoczęcia walki: jeżeli Szybkość tej jednostki jest n
 
 Na początku tury zyskuje 1 [Ocena Pola Walki]  
   
-Jeżeli spełniony jest dowolny z poniższych warunków, nakłada 1 [Klin - Don Kichot] na główny cel (1 raz na turę)  
+Jeżeli spełniony jest dowolny z poniższych warunków, nakłada 1 [Klin - Don Quixote] na główny cel (1 raz na turę)  
 - Gdy ostatnia moneta Umiejętności ataku trafi główny cel  
 - Gdy Umiejętność Uniku pomyślnie uniknie wszystkie monety Umiejętności atakującego
 
@@ -3242,7 +3242,7 @@ Gdy sojusznicza Tożsamość Fikserki Biura Świtu Faust użyje Umiejętności �
 - [Więź]: Fikser Biura Klin Don Quixote  
 · [Przy Trafieniu] Nakłada 2 [Podpalenie] i zwiększa Licznik [Podpalenie] o 2  
 · [Przy Trafieniu] Nakłada 2 [Wstrząs]  
-· [Przy Trafieniu] Nakłada 1 [Klin - Don Kichot]  
+· [Przy Trafieniu] Nakłada 1 [Klin - Don Quixote]  
 · [Przy Trafieniu] Tożsamość sojusznicza Biura Klin — Szefowa Otis zyskuje 1 [Braterstwo Świtu]
 
 #### Pasywka bojowa: Łowcy Miasta
@@ -3269,7 +3269,7 @@ Od początku tury do rozpoczęcia walki: jeżeli Szybkość tej jednostki jest n
 
 Na początku tury zyskuje 1 [Ocena Pola Walki]  
   
-Jeżeli spełniony jest dowolny z poniższych warunków, nakłada 1 [Klin - Don Kichot] na główny cel (1 raz na turę)  
+Jeżeli spełniony jest dowolny z poniższych warunków, nakłada 1 [Klin - Don Quixote] na główny cel (1 raz na turę)  
 - Gdy ostatnia moneta Umiejętności ataku trafi główny cel  
 - Gdy Umiejętność Uniku pomyślnie uniknie wszystkie monety Umiejętności atakującego
 
@@ -3281,7 +3281,7 @@ Gdy sojusznicza Tożsamość Fikserki Biura Świtu Faust użyje Umiejętności �
 - [Więź]: Fikser Biura Klin Don Quixote  
 · [Przy Trafieniu] Nakłada 2 [Podpalenie] i zwiększa Licznik [Podpalenie] o 2  
 · [Przy Trafieniu] Nakłada 2 [Wstrząs]  
-· [Przy Trafieniu] Nakłada 1 [Klin - Don Kichot]  
+· [Przy Trafieniu] Nakłada 1 [Klin - Don Quixote]  
 · [Przy Trafieniu] Tożsamość sojusznicza Biura Klin — Szefowa Otis zyskuje 1 [Braterstwo Świtu]
 
 #### Pasywka bojowa: Łowcy Miasta

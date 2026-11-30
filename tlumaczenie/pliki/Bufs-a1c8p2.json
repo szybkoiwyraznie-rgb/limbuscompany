@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=BurstStop].desc": {
-      "pl": "Wartość bazowa: 4\n- Obrzęd Śmierci\n- Gdy wywołane zostaje Rozdarcie, a jednostka ma 3 lub więcej Spętań, maleje o 1.\n- Przy utracie wartości podnosi Próg Oszołomienia o 10\n- Przy wartości 0 podnosi Próg Oszołomienia o Siłę Rozdarcia, po czym znika\n- ※ Ten efekt nie odnawia się.",
+      "pl": "Wartość bazowa: 4\n- Obrzęd Śmierci\n- Gdy wywołane zostaje Rozdarcie, a jednostka ma 3 lub więcej Spętań, maleje o 1.\n- Przy utracie wartości podnosi Próg Przełamania o 10\n- Przy wartości 0 podnosi Próg Przełamania o Siłę Rozdarcia, po czym znika\n- ※ Ten efekt nie odnawia się.",
       "kr_sha256": "7b9b3af698664847ab16d969fc684bf31a3b0395fc05ccd9ac2e688c13f91c4e",
       "en_sha256": "ed4bf96b3db6b22d564c08f30e3003a6c6563535ef91c565bcb9f7b2578f5968",
       "origin": "ai"

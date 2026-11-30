@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=124004].desc": {
-      "pl": "na koniec tury, nakłada 1 [RegainedStrength] na Don Kichota",
+      "pl": "na koniec tury, nakłada 1 [RegainedStrength] na Don Quixote",
       "kr_sha256": "dbe35257fbdb2a8046257dbf268af0f8d69045f0c1144d86f8b4d31e060170f4",
       "en_sha256": "d1795da1b77b8cae12ce9b4b27f250b7cda14b94c3168cb57e6f85d87c364076",
       "origin": "ai"
@@ -73,49 +73,49 @@
       "origin": "ai"
     },
     "dataList[id=124105].desc": {
-      "pl": "Na koniec tury: jeżeli HP 90% lub mniej, albo na koniec 2. tury, przeładowuje [BulletPropellant] i zmienia wzorzec w następnej turze\n- jeżeli jednostka jest Oszołomiona, dochodzi do siebie z Oszołamienia",
+      "pl": "Na koniec tury: jeżeli HP 90% lub mniej, albo na koniec 2. tury, przeładowuje [BulletPropellant] i zmienia wzorzec w następnej turze\n- jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania",
       "kr_sha256": "3c0f5fe0620a01a09babe5d2ebe40dec49e4e7a6c9c071f0a98f64bd2460e481",
       "en_sha256": "dd65ac61d8141af1b17e29d60b8c196df572a10ba136e725759261d1ecccc817",
       "origin": "ai"
     },
     "dataList[id=124105].name": {
-      "pl": "Przeładowanie Pocisku Tygrysiego Znaku",
+      "pl": "Ładowanie tygrysiego pocisku",
       "kr_sha256": "3605648a0ec2b6530724880ebb5d934d36a013611f8439b2f5da8f0e8283a2a8",
       "en_sha256": "47243f08d809250a6357089c60c4b9997bf8869f49a4debd2a9f3bcf634b4ad5",
       "origin": "ai"
     },
     "dataList[id=124106].desc": {
-      "pl": "Na koniec tury: jeżeli HP 80% lub mniej, albo na koniec 4. tury, zmienia wzorzec w następnej turze\n- używa potężnego ataku („Tanglecleaver”), powtarzając go co 3. turę. +10 do Minimalnej i Maksymalnej Szybkości w turach, w których jednostka używa tej Umiejętności\n- na początku tej tury, zyskuje 25 [BattleSense]\n- jeżeli jednostka jest Oszołomiona, dochodzi do siebie z Oszołamienia",
+      "pl": "Na koniec tury: jeżeli HP 80% lub mniej, albo na koniec 4. tury, zmienia wzorzec w następnej turze\n- używa potężnego ataku („Tanglecleaver”), powtarzając go co 3. turę. +10 do Minimalnej i Maksymalnej Szybkości w turach, w których jednostka używa tej Umiejętności\n- na początku tej tury, zyskuje 25 [BattleSense]\n- jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania",
       "kr_sha256": "ddd79355289d2056b53a858cb8a106e8acebca946b07c5caaaecd92ebb795f4a",
       "en_sha256": "acc5825ef60fe3cc02e44e4034360a0017b24a2244506c8185f250980efec2c8",
       "origin": "ai"
     },
     "dataList[id=124106].name": {
-      "pl": "Lei Heng [雷橫]",
+      "pl": "Lei Heng",
       "kr_sha256": "cc00a00a1706a0effa66080380bf6a2a19d236e4da14c9b48e1242ec8f2006a7",
       "en_sha256": "a93a06ac397da9cb538f85b3c70deb73bc56f15df290953ad9532d626724996c",
       "origin": "ai"
     },
     "dataList[id=124107].desc": {
-      "pl": "jeżeli HP jednostki spadło do 60% lub mniej na koniec tury, albo jeżeli w następnej turze jednostka ma użyć potężnego ataku („Tanglecleaver”) po raz drugi w tej walce, zmienia wzorzec w następnej turze\n- na początku tej tury, zyskuje 1 [Irritation]\n- na początku tej tury, zyskuje 18 [BulletPropellantSpecial] i natychmiast przeładowuje\n· jeżeli jednostka zużyje całe [BulletPropellantSpecial], efekt zmienia się w [BulletPropellant], a jednostka przywołuje 2 jednostki „Stern Soldato of the Thumb” w następnej turze, aby zaopatrzyły ją w [BulletPropellantSpecial]\n- jeżeli jednostka jest Oszołomiona, dochodzi do siebie z Oszołamienia",
+      "pl": "jeżeli HP jednostki spadło do 60% lub mniej na koniec tury, albo jeżeli w następnej turze jednostka ma użyć potężnego ataku („Tanglecleaver”) po raz drugi w tej walce, zmienia wzorzec w następnej turze\n- na początku tej tury, zyskuje 1 [Irritation]\n- na początku tej tury, zyskuje 18 [BulletPropellantSpecial] i natychmiast przeładowuje\n· jeżeli jednostka zużyje całe [BulletPropellantSpecial], efekt zmienia się w [BulletPropellant], a jednostka przywołuje 2 jednostki „Stern Soldato of the Thumb” w następnej turze, aby zaopatrzyły ją w [BulletPropellantSpecial]\n- jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania",
       "kr_sha256": "5b707dba3ef514016c3295c602d45836ef76ab42656cc8b2e36f72ac4b6711b0",
       "en_sha256": "eceb790a49acc6de52bed9d645ab097fdf00f2611444132cbb1b63f48ad39898",
       "origin": "ai"
     },
     "dataList[id=124107].name": {
-      "pl": "Gwiazda Tianhui [天退星]",
+      "pl": "Gwiazda Tiantui",
       "kr_sha256": "514e702ffe7f93a730e6f8b6eb080e1e8e7b2dbce7368cdf4a32ab7298d0d99a",
       "en_sha256": "d1c7efebf5a98e3d3aa34b0589eb7d5693958a551702a1ba48f1f9ca87083ee9",
       "origin": "ai"
     },
     "dataList[id=124108].desc": {
-      "pl": "Na koniec tury: jeżeli HP 40% lub mniej, albo jeżeli w następnej turze jednostka ma użyć potężnego ataku („Tanglecleaver”) po raz trzeci w tej walce, zmienia wzorzec w następnej turze\n- potężny atak „Tanglecleaver” zmienia się w „Savage Tigerslayer's Perfected Flurry of Blades”. +15 do Minimalnej i Maksymalnej Szybkości w turach, w których jednostka używa tej Umiejętności\n- zmienia [BattleSense] w [RestoredBattleSense]\n- zmienia [Irritation] w [DerivativeHugeIrritation]\n- jeżeli jednostka jest Oszołomiona, dochodzi do siebie z Oszołamienia",
+      "pl": "Na koniec tury: jeżeli HP 40% lub mniej, albo jeżeli w następnej turze jednostka ma użyć potężnego ataku („Tanglecleaver”) po raz trzeci w tej walce, zmienia wzorzec w następnej turze\n- potężny atak „Tanglecleaver” zmienia się w „Savage Tigerslayer's Perfected Flurry of Blades”. +15 do Minimalnej i Maksymalnej Szybkości w turach, w których jednostka używa tej Umiejętności\n- zmienia [BattleSense] w [RestoredBattleSense]\n- zmienia [Irritation] w [DerivativeHugeIrritation]\n- jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania",
       "kr_sha256": "2b153c7bfcacf3acb2680f1dbb6ee3289897d4936a7c8558739ab1deab98ec55",
       "en_sha256": "33724898662361bae9901e4b2aa3e8033461463a41d447506e2b33a1adee6256",
       "origin": "ai"
     },
     "dataList[id=124108].name": {
-      "pl": "Lei Heng, Gwiazda Tianhui Małego Palca",
+      "pl": "Lei Heng, Gwiazda Tiantui Małego Palca",
       "kr_sha256": "31ec32d274a1110d591b4bc010c83dfbea8cf7a31b95f1f9448199b16f42f12d",
       "en_sha256": "5635a4379350276fdd23c5a7736dbaed2a56d4d5c8eb101e4ba5dfcc21818d5a",
       "origin": "ai"
@@ -127,13 +127,13 @@
       "origin": "ai"
     },
     "dataList[id=124112].name": {
-      "pl": "Ostrze Gwiazdy Tianhui - Przegrzanie",
+      "pl": "Ostrze Gwiazdy Tiantui - przegrzanie",
       "kr_sha256": "b1777961f058279d78a8d72bba6e7f134dc46a8750366b89c090f4c40878b661",
       "en_sha256": "4f261ae5aa7be01cd43373a7723371efd04d57850fe15336eb9c1b739670919a",
       "origin": "ai"
     },
     "dataList[id=124301].desc": {
-      "pl": "przy 10+ [FullCharon]\n- na początku tury, przechodzi w wymuszone Oszołomienie (na 1 turę)\n- na koniec tury, całkowicie usuwa [HungryCharon] i [FullCharon]",
+      "pl": "przy 10+ [FullCharon]\n- na początku tury, przechodzi w wymuszone Przełamanie (na 1 turę)\n- na koniec tury, całkowicie usuwa [HungryCharon] i [FullCharon]",
       "kr_sha256": "c6f09a1ed56ead5c8ad7a68313f1ae09d2d23f459affa87c6f511b1381ee61b1",
       "en_sha256": "5ecc361b828f06016cd8d19be96935d909b644edbc8ba4b58acb231cf65391fb",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=124302].desc": {
-      "pl": "początek walki: Vergilius zyskuje 1 [HungryCharon]\nprzy 3 [HungryCharon], używa dewastującego ataku („Vroom-Vroom”)\n※ nie uruchamia się przy „początku walki”, jeżeli jednostka jest Oszołomiona wskutek [FullCharon]",
+      "pl": "początek walki: Vergilius zyskuje 1 [HungryCharon]\nprzy 3 [HungryCharon], używa dewastującego ataku („Vroom-Vroom”)\n※ nie uruchamia się przy „początku walki”, jeżeli jednostka jest Przełamana wskutek [FullCharon]",
       "kr_sha256": "e94024ea1d1d26c42a45a064d6c975d182012be906bcbc61ae25227418936c10",
       "en_sha256": "109a171b75b7bce02503e82bdd521991c8bea9718b5658eed184bb5d94d518d6",
       "origin": "ai"
@@ -181,7 +181,7 @@
       "origin": "ai"
     },
     "dataList[id=814201].desc": {
-      "pl": "gdy HP spadnie poniżej 50%, używa specjalnej Umiejętności celującej w 1 jednostkę, a przez następne 2 tury nie przechodzi w Oszołamienie ani w Panikę.\njeżeli Yi Sang ma „Dueling”, Dongbaek zyskuje 1 Wzrost Mocy Ataku.\njeżeli Yi Sang wygra Starcie, wszyscy sojusznicy zyskują 3 Wzrostu Obrażeń w następnej turze.\njeżeli Dongbaek wygra Starcie, przywraca SP do maksimum.",
+      "pl": "gdy HP spadnie poniżej 50%, używa specjalnej Umiejętności celującej w 1 jednostkę, a przez następne 2 tury nie przechodzi w Przełamanie ani w Panikę.\njeżeli Yi Sang ma „Dueling”, Dongbaek zyskuje 1 Wzrost Mocy Ataku.\njeżeli Yi Sang wygra Starcie, wszyscy sojusznicy zyskują 3 Wzrostu Obrażeń w następnej turze.\njeżeli Dongbaek wygra Starcie, przywraca SP do maksimum.",
       "kr_sha256": "99f306bd639917d9cd32ffb2e3116a762bcc12b53c5bf3777bc77c9a0404066b",
       "en_sha256": "70279a6b680c9eab84a03175f4a1c576ce8b0a7c09f3fd8a00744401edbaa6ae",
       "origin": "ai"

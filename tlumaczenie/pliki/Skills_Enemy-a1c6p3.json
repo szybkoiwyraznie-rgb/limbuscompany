@@ -115,19 +115,19 @@
       "origin": "ai"
     },
     "dataList[id=9013604].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] zadaje celowi dodatkowe obrażenia Posępności równe [Sinking] celu. Zmniejsza Licznik [Sinking] celu o 1",
+      "pl": "[OnSucceedAttack] zadaje celowi dodatkowe obrażenia Przygnębienia równe [Sinking] celu. Zmniejsza Licznik [Sinking] celu o 1",
       "kr_sha256": "53c6c82a8f18d80316be9233acfbf564a51edf625bb0c0317dcb80c404117e28",
       "en_sha256": "1377f5725ffeafd3fd2c6bd5ea218170b2cc0c367661dd98c4aedc6df648b3b8",
       "origin": "ai"
     },
     "dataList[id=9013604].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] zadaje celowi dodatkowe obrażenia Posępności równe [Sinking] celu. Zmniejsza Licznik [Sinking] celu o 1",
+      "pl": "[OnSucceedAttack] zadaje celowi dodatkowe obrażenia Przygnębienia równe [Sinking] celu. Zmniejsza Licznik [Sinking] celu o 1",
       "kr_sha256": "53c6c82a8f18d80316be9233acfbf564a51edf625bb0c0317dcb80c404117e28",
       "en_sha256": "1377f5725ffeafd3fd2c6bd5ea218170b2cc0c367661dd98c4aedc6df648b3b8",
       "origin": "ai"
     },
     "dataList[id=9013604].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] zadaje celowi dodatkowe obrażenia Posępności równe [Sinking] celu.",
+      "pl": "[OnSucceedAttack] zadaje celowi dodatkowe obrażenia Przygnębienia równe [Sinking] celu.",
       "kr_sha256": "4a5b6fd45a230ffa6635fd2ff06203569b96a49d92a2c80412ffadd5ab36adae",
       "en_sha256": "de73eafda50bf934049cb9ad1fe3566566c56c5facb13416b7c7bd3611987c7f",
       "origin": "ai"
@@ -157,7 +157,7 @@
       "origin": "ai"
     },
     "dataList[id=9013605].levelList[level=1].desc": {
-      "pl": "Koniec tury: jeżeli ta jednostka ma pozostałe HP Tarczy, obniża Próg Oszołomienia o 50",
+      "pl": "Koniec tury: jeżeli ta jednostka ma pozostałe HP Tarczy, obniża Próg Przełamania o 50",
       "kr_sha256": "2b9bc7dfcee6ad2ffb31d799b72900fb7d211bc4a83388f5af2aef0530a70ce5",
       "en_sha256": "85450f542ce0781ead437040842fbacd7901fab9569937b0e635a88d6f5a2eff",
       "origin": "ai"

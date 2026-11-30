@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=1080211].desc": {
-      "pl": "na początku fazy walki zyskuje Wzrost Mocy Ataku w liczbie równej (Rezonans Posępności / 3)\njeżeli jednostka nie zada obrażeń w tej turze, traci 15 Poczytalności na koniec tury.",
+      "pl": "na początku fazy walki zyskuje Wzrost Mocy Ataku w liczbie równej (Rezonans Przygnębienia / 3)\njeżeli jednostka nie zada obrażeń w tej turze, traci 15 Poczytalności na koniec tury.",
       "kr_sha256": "ccc7c36c188587052a1a8ced8776b28dbc0e862c8e58de0da643468ca260c106",
       "en_sha256": "94360c40d9a179a04443645a4112995916f6b56429d24208c27f34e02d44ccc1",
       "origin": "ai"

@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=2070611].levelList[level=1].name": {
-      "pl": "Niewola",
+      "pl": "Więzy",
       "kr_sha256": "ead4f51bf6fba539c703b3d6870f8ac2fd986aabf1c77e4e292a75aa3524f9d3",
       "en_sha256": "f61993f45462313356a2bc51f7c65cc036652c81698b897a6fba6b3ddf047464",
       "origin": "ai"
@@ -211,7 +211,7 @@
       "origin": "ai"
     },
     "dataList[id=2070611].levelList[level=3].name": {
-      "pl": "Niewola",
+      "pl": "Więzy",
       "kr_sha256": "ead4f51bf6fba539c703b3d6870f8ac2fd986aabf1c77e4e292a75aa3524f9d3",
       "en_sha256": "f61993f45462313356a2bc51f7c65cc036652c81698b897a6fba6b3ddf047464",
       "origin": "ai"
@@ -253,7 +253,7 @@
       "origin": "ai"
     },
     "dataList[id=2070611].levelList[level=4].name": {
-      "pl": "Niewola",
+      "pl": "Więzy",
       "kr_sha256": "ead4f51bf6fba539c703b3d6870f8ac2fd986aabf1c77e4e292a75aa3524f9d3",
       "en_sha256": "f61993f45462313356a2bc51f7c65cc036652c81698b897a6fba6b3ddf047464",
       "origin": "ai"
@@ -289,13 +289,13 @@
       "origin": "ai"
     },
     "dataList[id=2070621].levelList[level=1].desc": {
-      "pl": "[CantIdentify]\nAtakuje losowy cel\n[EndSkill] następnej tury zyskuje 20 [Binding], 1 [ForwardToTheKing] i 2 [Enhancement]\n[EndSkill] następnej tury nakłada 20 [Binding] i 3 [Enhancement] na 2 innych sojuszników według kolejności depozyzu\n- liczba objętych sojuszników rośnie o (wyższego z Rezonansów Posępności lub Pychy - 2) (maks. 2 sojuszników)",
+      "pl": "[CantIdentify]\nAtakuje losowy cel\n[EndSkill] następnej tury zyskuje 20 [Binding], 1 [ForwardToTheKing] i 2 [Enhancement]\n[EndSkill] następnej tury nakłada 20 [Binding] i 3 [Enhancement] na 2 innych sojuszników według kolejności depozyzu\n- liczba objętych sojuszników rośnie o (wyższego z Rezonansów Przygnębienia lub Pychy - 2) (maks. 2 sojuszników)",
       "kr_sha256": "02dea39211f2d36fb9ca37f52d6d9cc019d8d1a271b7601effe34ca61f2ef648",
       "en_sha256": "d00d3afbf5a28c58d3df70f9f9adf9a567c04c7b4de1e0a882a6c502c10a24a9",
       "origin": "ai"
     },
     "dataList[id=2070621].levelList[level=1].name": {
-      "pl": "Niewola",
+      "pl": "Więzy",
       "kr_sha256": "ead4f51bf6fba539c703b3d6870f8ac2fd986aabf1c77e4e292a75aa3524f9d3",
       "en_sha256": "f61993f45462313356a2bc51f7c65cc036652c81698b897a6fba6b3ddf047464",
       "origin": "ai"
@@ -331,13 +331,13 @@
       "origin": "ai"
     },
     "dataList[id=2070621].levelList[level=3].desc": {
-      "pl": "[CantIdentify]\nAtakuje losowy cel\n[EndSkill] następnej tury zyskuje 20 [Binding], 1 [ForwardToTheKing] i 2 [Enhancement]\n[EndSkill] następnej tury nakłada 20 [Binding], 3 [Enhancement] i 1 <style=\"highlight\">[AzureDamageUp]</style> na 2 innych sojuszników według kolejności depozyzu\n- liczba objętych sojuszników rośnie o (wyższego z Rezonansów Posępności lub Pychy - 2) (maks. <style=\"highlight\">3</style> sojuszników)",
+      "pl": "[CantIdentify]\nAtakuje losowy cel\n[EndSkill] następnej tury zyskuje 20 [Binding], 1 [ForwardToTheKing] i 2 [Enhancement]\n[EndSkill] następnej tury nakłada 20 [Binding], 3 [Enhancement] i 1 <style=\"highlight\">[AzureDamageUp]</style> na 2 innych sojuszników według kolejności depozyzu\n- liczba objętych sojuszników rośnie o (wyższego z Rezonansów Przygnębienia lub Pychy - 2) (maks. <style=\"highlight\">3</style> sojuszników)",
       "kr_sha256": "d7869bce079391eadfd77b8265c01c9bcbc0c658a7882f40097467384fdef132",
       "en_sha256": "4a0259fe698f1f95ec135d10013bac54e4beb8ceea724554693bf761d350e32e",
       "origin": "ai"
     },
     "dataList[id=2070621].levelList[level=3].name": {
-      "pl": "Niewola",
+      "pl": "Więzy",
       "kr_sha256": "ead4f51bf6fba539c703b3d6870f8ac2fd986aabf1c77e4e292a75aa3524f9d3",
       "en_sha256": "f61993f45462313356a2bc51f7c65cc036652c81698b897a6fba6b3ddf047464",
       "origin": "ai"
@@ -373,13 +373,13 @@
       "origin": "ai"
     },
     "dataList[id=2070621].levelList[level=4].desc": {
-      "pl": "[CantIdentify]\nAtakuje losowy cel\n[EndSkill] następnej tury zyskuje 20 [Binding], 1 [ForwardToTheKing] i 3 [Enhancement]\n[EndSkill] następnej tury nakłada 20 [Binding], 3 [Enhancement] i <style=\"highlight\">2</style> [AzureDamageUp] na 2 innych sojuszników według kolejności depozyzu\n- liczba objętych sojuszników rośnie o (wyższego z Rezonansów Posępności lub Pychy - 2) (maks. <style=\"highlight\">4</style> sojuszników)",
+      "pl": "[CantIdentify]\nAtakuje losowy cel\n[EndSkill] następnej tury zyskuje 20 [Binding], 1 [ForwardToTheKing] i 3 [Enhancement]\n[EndSkill] następnej tury nakłada 20 [Binding], 3 [Enhancement] i <style=\"highlight\">2</style> [AzureDamageUp] na 2 innych sojuszników według kolejności depozyzu\n- liczba objętych sojuszników rośnie o (wyższego z Rezonansów Przygnębienia lub Pychy - 2) (maks. <style=\"highlight\">4</style> sojuszników)",
       "kr_sha256": "df37fcaef906bf86b12093955b811bd1481c17a6b0c13cbc92fe500999e8bec2",
       "en_sha256": "cc50c581e9690bd585afcaa05e02879d212d96aa97b96969ad6ee5241ccd5ce1",
       "origin": "ai"
     },
     "dataList[id=2070621].levelList[level=4].name": {
-      "pl": "Niewola",
+      "pl": "Więzy",
       "kr_sha256": "ead4f51bf6fba539c703b3d6870f8ac2fd986aabf1c77e4e292a75aa3524f9d3",
       "en_sha256": "f61993f45462313356a2bc51f7c65cc036652c81698b897a6fba6b3ddf047464",
       "origin": "ai"
@@ -421,7 +421,7 @@
       "origin": "ai"
     },
     "dataList[id=2070711].levelList[level=1].name": {
-      "pl": "Mroczny Pocisk",
+      "pl": "Złowieszcza Kula",
       "kr_sha256": "e9d43a5a1796343dd6355379bd406d0a6bdbdec45dc2d5e6b5bd506760ca5d49",
       "en_sha256": "edf02308fdfe774b6b7ac84410f1aaba014cf7ec92cd8db49d685b13ee535bb8",
       "origin": "ai"
@@ -463,7 +463,7 @@
       "origin": "ai"
     },
     "dataList[id=2070711].levelList[level=3].name": {
-      "pl": "Mroczny Pocisk",
+      "pl": "Złowieszcza Kula",
       "kr_sha256": "e9d43a5a1796343dd6355379bd406d0a6bdbdec45dc2d5e6b5bd506760ca5d49",
       "en_sha256": "edf02308fdfe774b6b7ac84410f1aaba014cf7ec92cd8db49d685b13ee535bb8",
       "origin": "ai"
@@ -505,7 +505,7 @@
       "origin": "ai"
     },
     "dataList[id=2070711].levelList[level=4].name": {
-      "pl": "Mroczny Pocisk",
+      "pl": "Złowieszcza Kula",
       "kr_sha256": "e9d43a5a1796343dd6355379bd406d0a6bdbdec45dc2d5e6b5bd506760ca5d49",
       "en_sha256": "edf02308fdfe774b6b7ac84410f1aaba014cf7ec92cd8db49d685b13ee535bb8",
       "origin": "ai"
@@ -529,7 +529,7 @@
       "origin": "ai"
     },
     "dataList[id=2070721].levelList[level=1].name": {
-      "pl": "Mroczny Pocisk",
+      "pl": "Złowieszcza Kula",
       "kr_sha256": "e9d43a5a1796343dd6355379bd406d0a6bdbdec45dc2d5e6b5bd506760ca5d49",
       "en_sha256": "edf02308fdfe774b6b7ac84410f1aaba014cf7ec92cd8db49d685b13ee535bb8",
       "origin": "ai"
@@ -553,7 +553,7 @@
       "origin": "ai"
     },
     "dataList[id=2070721].levelList[level=3].name": {
-      "pl": "Mroczny Pocisk",
+      "pl": "Złowieszcza Kula",
       "kr_sha256": "e9d43a5a1796343dd6355379bd406d0a6bdbdec45dc2d5e6b5bd506760ca5d49",
       "en_sha256": "edf02308fdfe774b6b7ac84410f1aaba014cf7ec92cd8db49d685b13ee535bb8",
       "origin": "ai"
@@ -577,7 +577,7 @@
       "origin": "ai"
     },
     "dataList[id=2070721].levelList[level=4].name": {
-      "pl": "Mroczny Pocisk",
+      "pl": "Złowieszcza Kula",
       "kr_sha256": "e9d43a5a1796343dd6355379bd406d0a6bdbdec45dc2d5e6b5bd506760ca5d49",
       "en_sha256": "edf02308fdfe774b6b7ac84410f1aaba014cf7ec92cd8db49d685b13ee535bb8",
       "origin": "ai"
@@ -619,7 +619,7 @@
       "origin": "ai"
     },
     "dataList[id=2070811].levelList[level=1].name": {
-      "pl": "Niesymetryczna Bezwładność",
+      "pl": "Przechylona Bezwładność",
       "kr_sha256": "c34c34dadfc324965b3b4a909d3abd95e35dafab5c9d46581bf2cae30154bc03",
       "en_sha256": "412af133b0b04198e6e34d783932885cb8d02da7b3819cd021bed24dc363b213",
       "origin": "ai"
@@ -661,7 +661,7 @@
       "origin": "ai"
     },
     "dataList[id=2070811].levelList[level=3].name": {
-      "pl": "Niesymetryczna Bezwładność",
+      "pl": "Przechylona Bezwładność",
       "kr_sha256": "c34c34dadfc324965b3b4a909d3abd95e35dafab5c9d46581bf2cae30154bc03",
       "en_sha256": "412af133b0b04198e6e34d783932885cb8d02da7b3819cd021bed24dc363b213",
       "origin": "ai"
@@ -703,7 +703,7 @@
       "origin": "ai"
     },
     "dataList[id=2070811].levelList[level=4].name": {
-      "pl": "Niesymetryczna Bezwładność",
+      "pl": "Przechylona Bezwładność",
       "kr_sha256": "c34c34dadfc324965b3b4a909d3abd95e35dafab5c9d46581bf2cae30154bc03",
       "en_sha256": "412af133b0b04198e6e34d783932885cb8d02da7b3819cd021bed24dc363b213",
       "origin": "ai"
@@ -751,7 +751,7 @@
       "origin": "ai"
     },
     "dataList[id=2070821].levelList[level=1].name": {
-      "pl": "Niesymetryczna Bezwładność",
+      "pl": "Przechylona Bezwładność",
       "kr_sha256": "c34c34dadfc324965b3b4a909d3abd95e35dafab5c9d46581bf2cae30154bc03",
       "en_sha256": "412af133b0b04198e6e34d783932885cb8d02da7b3819cd021bed24dc363b213",
       "origin": "ai"
@@ -799,7 +799,7 @@
       "origin": "ai"
     },
     "dataList[id=2070821].levelList[level=3].name": {
-      "pl": "Niesymetryczna Bezwładność",
+      "pl": "Przechylona Bezwładność",
       "kr_sha256": "c34c34dadfc324965b3b4a909d3abd95e35dafab5c9d46581bf2cae30154bc03",
       "en_sha256": "412af133b0b04198e6e34d783932885cb8d02da7b3819cd021bed24dc363b213",
       "origin": "ai"
@@ -847,7 +847,7 @@
       "origin": "ai"
     },
     "dataList[id=2070821].levelList[level=4].name": {
-      "pl": "Niesymetryczna Bezwładność",
+      "pl": "Przechylona Bezwładność",
       "kr_sha256": "c34c34dadfc324965b3b4a909d3abd95e35dafab5c9d46581bf2cae30154bc03",
       "en_sha256": "412af133b0b04198e6e34d783932885cb8d02da7b3819cd021bed24dc363b213",
       "origin": "ai"
@@ -889,13 +889,13 @@
       "origin": "ai"
     },
     "dataList[id=2070911].levelList[level=1].desc": {
-      "pl": "[BeforeAttack] zyskuje (najwyższy Rezonans + 1) Licznika [Charge] (maks. 7)\n- przy Rezonansie Zawiści 4+ zamiast tego zyskuje +7 Licznika [Charge]\n[BeforeAttack] zużywa wszystkie Liczniki [Charge] tej jednostki. zadaje +2% obrażeń za każde 1 zużyty Licznik [Charge] (maks. 30%)",
+      "pl": "[BeforeAttack] zyskuje (najwyższy Rezonans + 1) Licznika [Charge] (maks. 7)\n- przy Rezonansie Zazdrości 4+ zamiast tego zyskuje +7 Licznika [Charge]\n[BeforeAttack] zużywa wszystkie Liczniki [Charge] tej jednostki. zadaje +2% obrażeń za każde 1 zużyty Licznik [Charge] (maks. 30%)",
       "kr_sha256": "79cbcc17c5eed6b8a327e0edf3c6fe7d32d94949425b27059dfbc502d583d2e0",
       "en_sha256": "727b8ebd2ee70dc939fe54497bb3a0576496e408b598453bf754e996ca492c1b",
       "origin": "ai"
     },
     "dataList[id=2070911].levelList[level=1].name": {
-      "pl": "Zgłoszenie Zamieszkowania",
+      "pl": "Zameldowanie",
       "kr_sha256": "c837c700daa3cd078f83078d99773a6d118b7a471e7c9f45f13134e9ba0be31c",
       "en_sha256": "3a25057985697a76f357ab7690a25cefc44eaf68bb4fd6cf992e776ea09c9b92",
       "origin": "ai"
@@ -937,13 +937,13 @@
       "origin": "ai"
     },
     "dataList[id=2070911].levelList[level=3].desc": {
-      "pl": "[BeforeAttack] zyskuje (najwyższy Rezonans + 1) Licznika [Charge] (maks. 7)\n- przy Rezonansie Zawiści 4+ zamiast tego zyskuje +7 Licznika [Charge]\n[BeforeAttack] zużywa wszystkie Liczniki [Charge] tej jednostki. zadaje +3% obrażeń za każde 1 zużyty Licznik [Charge] (maks. 45%)\n<style=\"highlight\">- przy zużyciu 5+ Licznika [Charge] Moc Bazowa +1</style>",
+      "pl": "[BeforeAttack] zyskuje (najwyższy Rezonans + 1) Licznika [Charge] (maks. 7)\n- przy Rezonansie Zazdrości 4+ zamiast tego zyskuje +7 Licznika [Charge]\n[BeforeAttack] zużywa wszystkie Liczniki [Charge] tej jednostki. zadaje +3% obrażeń za każde 1 zużyty Licznik [Charge] (maks. 45%)\n<style=\"highlight\">- przy zużyciu 5+ Licznika [Charge] Moc Bazowa +1</style>",
       "kr_sha256": "594ed371c52431ba4e66609c99b785a9f5c1746f1f9e1190995a6e95a476f338",
       "en_sha256": "218eca6ff4656cbf32cd826ac267e632a1e276ec5b445e13cc8221c13dd49eec",
       "origin": "ai"
     },
     "dataList[id=2070911].levelList[level=3].name": {
-      "pl": "Zgłoszenie Zamieszkowania",
+      "pl": "Zameldowanie",
       "kr_sha256": "c837c700daa3cd078f83078d99773a6d118b7a471e7c9f45f13134e9ba0be31c",
       "en_sha256": "3a25057985697a76f357ab7690a25cefc44eaf68bb4fd6cf992e776ea09c9b92",
       "origin": "ai"
@@ -985,13 +985,13 @@
       "origin": "ai"
     },
     "dataList[id=2070911].levelList[level=4].desc": {
-      "pl": "<style=\"highlight\">Moc Monety +1 za każde 6 [Combustion] głównego celu (maks. 3)</style>\n[BeforeAttack] zyskuje (najwyższy Rezonans + 1) Licznika [Charge] (maks. 7)\n- przy Rezonansie Zawiści 4+ zamiast tego zyskuje +7 Licznika [Charge]\n[BeforeAttack] zużywa wszystkie Liczniki [Charge] tej jednostki. zadaje +3% obrażeń za każde 1 zużyty Licznik [Charge] (maks. 45%)\n- przy zużyciu 5+ Licznika [Charge] Moc Bazowa +1",
+      "pl": "<style=\"highlight\">Moc Monety +1 za każde 6 [Combustion] głównego celu (maks. 3)</style>\n[BeforeAttack] zyskuje (najwyższy Rezonans + 1) Licznika [Charge] (maks. 7)\n- przy Rezonansie Zazdrości 4+ zamiast tego zyskuje +7 Licznika [Charge]\n[BeforeAttack] zużywa wszystkie Liczniki [Charge] tej jednostki. zadaje +3% obrażeń za każde 1 zużyty Licznik [Charge] (maks. 45%)\n- przy zużyciu 5+ Licznika [Charge] Moc Bazowa +1",
       "kr_sha256": "22f11448767753a49f2d583c59b128e126025cdd5cad8ab9148a82dbbab0fb71",
       "en_sha256": "82389e3694af8e5ac863cf8497143952b9dae05144380f21c8a016e4531576c8",
       "origin": "ai"
     },
     "dataList[id=2070911].levelList[level=4].name": {
-      "pl": "Zgłoszenie Zamieszkowania",
+      "pl": "Zameldowanie",
       "kr_sha256": "c837c700daa3cd078f83078d99773a6d118b7a471e7c9f45f13134e9ba0be31c",
       "en_sha256": "3a25057985697a76f357ab7690a25cefc44eaf68bb4fd6cf992e776ea09c9b92",
       "origin": "ai"
@@ -1045,13 +1045,13 @@
       "origin": "ai"
     },
     "dataList[id=2070921].levelList[level=1].desc": {
-      "pl": "[CantIdentify]\nPriorytet ataku: cele z najwyższym HP\n[BeforeAttack] przy Liczniku [Charge] niższym niż 10 otrzymuje obrażenia równe 10% Maks. HP i zyskuje +10 Licznika [Charge]\n(ten efekt nie powoduje śmierci ani Oszołomienia)\n[BeforeAttack] zyskuje (najwyższy Rezonans + 1) Licznika [Charge] (maks. 8)\n- przy Rezonansie Zawiści 5+ zamiast tego zyskuje +8 Licznika [Charge]\n[BeforeAttack] zużywa wszystkie Liczniki [Charge] tej jednostki. zadaje +3% obrażeń za każde 1 zużyty Licznik [Charge] (maks. 50%)",
+      "pl": "[CantIdentify]\nPriorytet ataku: cele z najwyższym HP\n[BeforeAttack] przy Liczniku [Charge] niższym niż 10 otrzymuje obrażenia równe 10% Maks. HP i zyskuje +10 Licznika [Charge]\n(ten efekt nie powoduje śmierci ani Przełamania)\n[BeforeAttack] zyskuje (najwyższy Rezonans + 1) Licznika [Charge] (maks. 8)\n- przy Rezonansie Zazdrości 5+ zamiast tego zyskuje +8 Licznika [Charge]\n[BeforeAttack] zużywa wszystkie Liczniki [Charge] tej jednostki. zadaje +3% obrażeń za każde 1 zużyty Licznik [Charge] (maks. 50%)",
       "kr_sha256": "0364f9e3256e9abd4cbf7e81c00fa23808fcba57c197d371b7573b1e6d293ddb",
       "en_sha256": "bb7a9f4570e66913b14952f63b6d37e41ba373aee659ad4ce01f0b5cab9ea626",
       "origin": "ai"
     },
     "dataList[id=2070921].levelList[level=1].name": {
-      "pl": "Zgłoszenie Zamieszkowania",
+      "pl": "Zameldowanie",
       "kr_sha256": "c837c700daa3cd078f83078d99773a6d118b7a471e7c9f45f13134e9ba0be31c",
       "en_sha256": "3a25057985697a76f357ab7690a25cefc44eaf68bb4fd6cf992e776ea09c9b92",
       "origin": "ai"
@@ -1105,13 +1105,13 @@
       "origin": "ai"
     },
     "dataList[id=2070921].levelList[level=3].desc": {
-      "pl": "[CantIdentify]\nPriorytet ataku: cele z najwyższym HP\n[BeforeAttack] przy Liczniku [Charge] niższym niż 10 otrzymuje obrażenia równe 10% Maks. HP i zyskuje +10 Licznika [Charge]\n(ten efekt nie powoduje śmierci ani Oszołomienia)\n[BeforeAttack] zyskuje (najwyższy Rezonans + <style=\"highlight\">2</style>) Licznika [Charge] (maks. 8)\n- przy Rezonansie Zawiści 5+ zamiast tego zyskuje +8 Licznika [Charge]\n[BeforeAttack] zużywa wszystkie Liczniki [Charge] tej jednostki. zadaje +3% obrażeń za każde 1 zużyty Licznik [Charge] (maks. <style=\"highlight\">55%</style>)",
+      "pl": "[CantIdentify]\nPriorytet ataku: cele z najwyższym HP\n[BeforeAttack] przy Liczniku [Charge] niższym niż 10 otrzymuje obrażenia równe 10% Maks. HP i zyskuje +10 Licznika [Charge]\n(ten efekt nie powoduje śmierci ani Przełamania)\n[BeforeAttack] zyskuje (najwyższy Rezonans + <style=\"highlight\">2</style>) Licznika [Charge] (maks. 8)\n- przy Rezonansie Zazdrości 5+ zamiast tego zyskuje +8 Licznika [Charge]\n[BeforeAttack] zużywa wszystkie Liczniki [Charge] tej jednostki. zadaje +3% obrażeń za każde 1 zużyty Licznik [Charge] (maks. <style=\"highlight\">55%</style>)",
       "kr_sha256": "90eb95f949797e8a81506baefed336c23be55f500ac86da55ce1fb97f8015c9d",
       "en_sha256": "77c25f85e05583d5a40f342e22f9abd7709ae218f11e111bafecaf94010365eb",
       "origin": "ai"
     },
     "dataList[id=2070921].levelList[level=3].name": {
-      "pl": "Zgłoszenie Zamieszkowania",
+      "pl": "Zameldowanie",
       "kr_sha256": "c837c700daa3cd078f83078d99773a6d118b7a471e7c9f45f13134e9ba0be31c",
       "en_sha256": "3a25057985697a76f357ab7690a25cefc44eaf68bb4fd6cf992e776ea09c9b92",
       "origin": "ai"
@@ -1165,13 +1165,13 @@
       "origin": "ai"
     },
     "dataList[id=2070921].levelList[level=4].desc": {
-      "pl": "[CantIdentify]\nPriorytet ataku: cele z najwyższym HP\n<style=\"highlight\">Moc Monety +1 za każde 6 [Combustion] głównego celu (maks. 3)</style>\n[BeforeAttack] przy Liczniku [Charge] niższym niż 10 otrzymuje obrażenia równe 10% Maks. HP i zyskuje +10 Licznika [Charge]\n(ten efekt nie powoduje śmierci ani Oszołomienia)\n[BeforeAttack] zyskuje (najwyższy Rezonans + <style=\"highlight\">3</style>) Licznika [Charge] (maks. <style=\"highlight\">10</style>)\n- przy Rezonansie Zawiści 5+ zamiast tego zyskuje <style=\"highlight\">+10</style> Licznika [Charge]\n[BeforeAttack] zużywa wszystkie Liczniki [Charge] tej jednostki. zadaje +3% obrażeń za każde 1 zużyty Licznik [Charge] (maks. <style=\"highlight\">60</style>%)",
+      "pl": "[CantIdentify]\nPriorytet ataku: cele z najwyższym HP\n<style=\"highlight\">Moc Monety +1 za każde 6 [Combustion] głównego celu (maks. 3)</style>\n[BeforeAttack] przy Liczniku [Charge] niższym niż 10 otrzymuje obrażenia równe 10% Maks. HP i zyskuje +10 Licznika [Charge]\n(ten efekt nie powoduje śmierci ani Przełamania)\n[BeforeAttack] zyskuje (najwyższy Rezonans + <style=\"highlight\">3</style>) Licznika [Charge] (maks. <style=\"highlight\">10</style>)\n- przy Rezonansie Zazdrości 5+ zamiast tego zyskuje <style=\"highlight\">+10</style> Licznika [Charge]\n[BeforeAttack] zużywa wszystkie Liczniki [Charge] tej jednostki. zadaje +3% obrażeń za każde 1 zużyty Licznik [Charge] (maks. <style=\"highlight\">60</style>%)",
       "kr_sha256": "9ab1f264dc1e8b3b8dc7fdba6c393b95f0992e03c2c10357ec70defdc9adc486",
       "en_sha256": "e7201da70a536a78b93fd8d9221d980e6024ee7a67962300348f08d13e808098",
       "origin": "ai"
     },
     "dataList[id=2070921].levelList[level=4].name": {
-      "pl": "Zgłoszenie Zamieszkowania",
+      "pl": "Zameldowanie",
       "kr_sha256": "c837c700daa3cd078f83078d99773a6d118b7a471e7c9f45f13134e9ba0be31c",
       "en_sha256": "3a25057985697a76f357ab7690a25cefc44eaf68bb4fd6cf992e776ea09c9b92",
       "origin": "ai"

@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=857101].levelList[level=1].desc": {
-      "pl": "[CantDuel][CantChangeTarget]\nprzyjmuje obrażenia w miejsce celu. w następnej turze przechodzi w Oszołamienie.\nnakłada Oznaczone na losowego wroga bez [AaCePcBa] w następnej turze.\n[EndBattle] leczy wszystkie Świece do Maks. HP",
+      "pl": "[CantDuel][CantChangeTarget]\nprzyjmuje obrażenia w miejsce celu. w następnej turze przechodzi w Przełamanie.\nnakłada Oznaczone na losowego wroga bez [AaCePcBa] w następnej turze.\n[EndBattle] leczy wszystkie Świece do Maks. HP",
       "kr_sha256": "5c618f1662eeb70eb939435f30b6c8fa5d98d5e7abd226d74348ed1e399dce8d",
       "en_sha256": "30002483080c2f1777a054f4aee8991d47b479dfac29856590b8dfd3fbe1fb1c",
       "origin": "ai"
@@ -181,13 +181,13 @@
       "origin": "ai"
     },
     "dataList[id=857705].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Podnosi Próg Oszołomienia o 10% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] Podnosi Próg Przełamania o 10% zadanych obrażeń",
       "kr_sha256": "eaaf8917ab7e5087aecab8862ca4a4f2d9fe2498a796488f5d090b9015c7688c",
       "en_sha256": "4b9083f2739d7f479c73de9e5138383d64170d7bd4246c804faa25eb0406bd59",
       "origin": "ai"
     },
     "dataList[id=857705].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[EndSkill] nakłada 10 [Combustion] celom Oszołamionym przez tę Umiejętność.",
+      "pl": "[EndSkill] nakłada 10 [Combustion] celom Przełamanym przez tę Umiejętność.",
       "kr_sha256": "19b564542d69e4c8d05ecc4a3a2b416c02907967fa2f1ec7b03a04de7a8cec4e",
       "en_sha256": "df6cb87c370cd7c77fb050912a8bbeb41db1a264eb16e50a0f77eeba64db68af",
       "origin": "ai"
@@ -199,7 +199,7 @@
       "origin": "ai"
     },
     "dataList[id=857705].levelList[level=1].name": {
-      "pl": "Gwiazda Żarzącego Kwiatu",
+      "pl": "Gwiazda Płomiennego Kwiatu",
       "kr_sha256": "2651d604286cf6150e7ccaf544b332b6d1997bf773cac85626ea644717203fa0",
       "en_sha256": "b93de2c76947fc39f60fe4d3ca5a683ed312a162e43d8bf38b504ef5d47dc69c",
       "origin": "ai"
@@ -565,7 +565,7 @@
       "origin": "ai"
     },
     "dataList[id=858505].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttackHead] podnosi Próg Oszołomienia o 20",
+      "pl": "[OnSucceedAttackHead] podnosi Próg Przełamania o 20",
       "kr_sha256": "aa7282cc95b713a6712c4b61a242f31e89f6de49fa99044b8e0eb27b2b256524",
       "en_sha256": "941b0339d2dd316bc24627e0fbcac004831ee00d902d92c6fc112dcca82ed806",
       "origin": "ai"
@@ -601,7 +601,7 @@
       "origin": "ai"
     },
     "dataList[id=858506].levelList[level=1].coinlist[#1].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttackHead] podnosi Próg Oszołomienia o 30",
+      "pl": "[OnSucceedAttackHead] podnosi Próg Przełamania o 30",
       "kr_sha256": "efd4d3dc4689afb73f9c493c33870d2681f37d9cec25364891c8e28615a133de",
       "en_sha256": "50a02fea1e83153ba9854aa90fc5c4f1d65701cabb6be2100bd44ab6e5dd7730",
       "origin": "ai"

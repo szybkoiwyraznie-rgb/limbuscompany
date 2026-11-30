@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=hells_chicken_reward_event_description].content": {
-      "pl": "Ukończywszy etapy i lochy Piekielnego Kurczaka lub Głównej Fabuły, zdobędziesz <color=#990000>[Pluszaki Bongy]</color>.\n\nProporcjonalnie do liczby zdobytych <color=#990000>[Pluszaków Bongy]</color> możesz odbierać różne nagrody w <color=#990000>[Wymianie Kuponów]</color>.",
+      "pl": "Ukończywszy etapy i lochy Hell’s Chicken lub Głównej Fabuły, zdobędziesz <color=#990000>[Pluszaki Bongy]</color>.\n\nProporcjonalnie do liczby zdobytych <color=#990000>[Pluszaków Bongy]</color> możesz odbierać różne nagrody w <color=#990000>[Wymianie Kuponów]</color>.",
       "kr_sha256": "70f502e57aec9d5ef827da85e72bc7e97caea869edd4d24e87ad1939973c2b85",
       "en_sha256": "4db4b59f87145e1cb53d6994c32098d8edc632a74caa7f4341351f0f42fb954d",
       "origin": "ai"

@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=400025].title": {
-      "pl": "Przewodniczący Grupy Kurczaczków",
+      "pl": "Starosta grupy Kurczaczków",
       "kr_sha256": "80cb82cf4bda207deb5d099ec6bfcecaedc9ec566212f5241fb03010b324acf6",
       "en_sha256": "f2514a7af6884d376c3ecd1fef498f9ebe0da3ceeccc7479115af3545135424d",
       "origin": "ai"
@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=400026].title": {
-      "pl": "Kapitan Grupy Słoników",
+      "pl": "Starosta grupy Słoników",
       "kr_sha256": "83eea7a79271ddb296a6f1b995b2cc31a194ecd2acfd2d0fd0f680804cb3ac6f",
       "en_sha256": "608b52bccf15d800bcecffbb3df313f3a03f044bb8ce733beb3de6398f370384",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=400027].title": {
-      "pl": "Grzesznik Grupy Słoników",
+      "pl": "Grzeszniczek z grupy Słoników",
       "kr_sha256": "e3ff65f113edf3741e9a0f7a6a72b8b12e7073b938edcb62978a3d6dae098246",
       "en_sha256": "0581df0aafa20368d7fdbec7fed1f8ab595a6ac72faaf38c0e98f0686659f8fb",
       "origin": "ai"
@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=400028].title": {
-      "pl": "Grzesznik Grupy Słoników",
+      "pl": "Grzeszniczek z grupy Słoników",
       "kr_sha256": "e3ff65f113edf3741e9a0f7a6a72b8b12e7073b938edcb62978a3d6dae098246",
       "en_sha256": "0581df0aafa20368d7fdbec7fed1f8ab595a6ac72faaf38c0e98f0686659f8fb",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=400029].title": {
-      "pl": "Grzesznik Grupy Penglów",
+      "pl": "Grzeszniczek z grupy Pingwinków",
       "kr_sha256": "93f4e6488570d9ac0100376ba007299eba329d6e809538322d99e40c66c79bf6",
       "en_sha256": "69c0d4d20a97eec459e33080764a7b7db6f1db74d559abadf13cd500f6d7b55c",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=400030].title": {
-      "pl": "Grzeszniczek Grupy Słoników",
+      "pl": "Grzeszniczek z grupy Słoników",
       "kr_sha256": "e3ff65f113edf3741e9a0f7a6a72b8b12e7073b938edcb62978a3d6dae098246",
       "en_sha256": "0581df0aafa20368d7fdbec7fed1f8ab595a6ac72faaf38c0e98f0686659f8fb",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=400031].title": {
-      "pl": "Grzeszniczek Grupy Pisklaków",
+      "pl": "Grzeszniczek z grupy Kurczaczków",
       "kr_sha256": "8aa3a9f088559490dcd685ffd1188898bb195abba947e8884c8433c30839e8ec",
       "en_sha256": "6a20637f9ec4476e811322908569e7b74dc31775298aeb44f6a34c7f664e09d5",
       "origin": "ai"
@@ -187,7 +187,7 @@
       "origin": "ai"
     },
     "dataList[id=400032].title": {
-      "pl": "Grzeszniczek Grupy Pisklaków",
+      "pl": "Grzeszniczek z grupy Kurczaczków",
       "kr_sha256": "8aa3a9f088559490dcd685ffd1188898bb195abba947e8884c8433c30839e8ec",
       "en_sha256": "6a20637f9ec4476e811322908569e7b74dc31775298aeb44f6a34c7f664e09d5",
       "origin": "ai"
@@ -211,7 +211,7 @@
       "origin": "ai"
     },
     "dataList[id=400033].title": {
-      "pl": "Grzesznik Grupy Penglów",
+      "pl": "Grzeszniczek z grupy Pingwinków",
       "kr_sha256": "93f4e6488570d9ac0100376ba007299eba329d6e809538322d99e40c66c79bf6",
       "en_sha256": "69c0d4d20a97eec459e33080764a7b7db6f1db74d559abadf13cd500f6d7b55c",
       "origin": "ai"
@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[id=400034].title": {
-      "pl": "Grzeszniczek Grupy Pisklaków",
+      "pl": "Grzeszniczek z grupy Kurczaczków",
       "kr_sha256": "8aa3a9f088559490dcd685ffd1188898bb195abba947e8884c8433c30839e8ec",
       "en_sha256": "6a20637f9ec4476e811322908569e7b74dc31775298aeb44f6a34c7f664e09d5",
       "origin": "ai"
@@ -259,7 +259,7 @@
       "origin": "ai"
     },
     "dataList[id=400035].title": {
-      "pl": "Wychowawczyni Klasy Żwawych Pingwinów",
+      "pl": "Starosta grupy Pingwinków",
       "kr_sha256": "b8fc3f195233163c1367b572e49924ceb6ca5e82bf33f0a5aae0fcbca2decdc7",
       "en_sha256": "8ec813acadeafc17df4245f73545dd37b5cf113e88d0e5d0b695ac8b2a93b129",
       "origin": "ai"
@@ -283,7 +283,7 @@
       "origin": "ai"
     },
     "dataList[id=400036].title": {
-      "pl": "Grzesznik Grupy Penglów",
+      "pl": "Grzeszniczek z grupy Pingwinków",
       "kr_sha256": "93f4e6488570d9ac0100376ba007299eba329d6e809538322d99e40c66c79bf6",
       "en_sha256": "69c0d4d20a97eec459e33080764a7b7db6f1db74d559abadf13cd500f6d7b55c",
       "origin": "ai"

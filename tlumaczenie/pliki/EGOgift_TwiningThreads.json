@@ -37,7 +37,7 @@
       "origin": "ai"
     },
     "dataList[id=9261].desc": {
-      "pl": "Umiejętności obuchowe zadają +20% obrażeń wrogom z SP ≤ 15 lub z co najmniej 35 Siły [Sinking] (Siła Zatonięcia liczona per Część)\n- Jeżeli dana Umiejętność obuchowa nakłada Moc, Licznik [Laceration] lub Szczególne Krwawienie albo jest Umiejętnością Posępności, i trafi, następnej tury zyskuje 1 [Enhancement] (1 raz na turę na Tożsamość)",
+      "pl": "Umiejętności obuchowe zadają +20% obrażeń wrogom z SP ≤ 15 lub z co najmniej 35 Siły [Sinking] (Siła Zatonięcia liczona per Część)\n- Jeżeli dana Umiejętność obuchowa nakłada Moc, Licznik [Laceration] lub Szczególne Krwawienie albo jest Umiejętnością Przygnębienia, i trafi, następnej tury zyskuje 1 [Enhancement] (1 raz na turę na Tożsamość)",
       "kr_sha256": "759c687338dc6de657d4b833971217130827bb2a49def23d79456a213df0dcb6",
       "en_sha256": "b1de5277afb9a5e172a54b667fdc46dc813bf9d6fe15948edfb23c59408bd16f",
       "origin": "ai"

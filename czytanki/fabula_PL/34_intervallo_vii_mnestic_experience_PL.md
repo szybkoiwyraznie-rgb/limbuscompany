@@ -1751,7 +1751,7 @@ Like the projections of Kim's darkening fathoms...
 **Im Gyeong-eop:** I only hoped that one of those bends in that river of yours would... float you back to knock on the gates of S Corp. once it was primed for change.
 **Kim w Bambusowym Kapeluszu:** ... Has that changed?
 **Im Gyeong-eop:** Hm. What do you think?
-**Wypaczony Im Gyeong-eop:** You, at least, seem to think that I have.
+**Zniekształcony Im Gyeong-eop:** You, at least, seem to think that I have.
 **Im Gyeong-eop:** Because you believe that I shall stand in your path.
 **Kim w Bambusowym Kapeluszu:** Stand in my path...
 **Im Gyeong-eop:** ... and stem the flow of this river evermore.
@@ -1906,12 +1906,12 @@ He must be the Distortion's...
 **Heathcliff:** B-blimey, that thing's still alive?!
 **Faust:** It is but an overlay of fathoms created within a Distorted space. The concept of life and death has little meaning for such a thing.
 **Yi Sang:** Yet faint does she grow... It must be that the Distortion's power is waning.
-**Wypaczony Im Gyeong-eop:** ... Hark, accused one, for these are your crimes:
-**Wypaczony Im Gyeong-eop:** The crime of fomenting chaos in a foreign Wing while impersonating Ch'unokkuns of Salpippyeo Agroindustries.
-**Wypaczony Im Gyeong-eop:** The crime of exploiting the suffering of Salpippyeo Agroindustries' downtrodden as a mere veil for one's own fathoms.
-**Wypaczony Im Gyeong-eop:** And...
-**Wypaczony Im Gyeong-eop:** ... though it be but a part of reenactment, impersonating a Military Commissioner of the kingdom without the Royal Decree.
-**Wypaczony Im Gyeong-eop:** Pursuant to the law of the homeland, the accused is to be sentenced to death by beheading.
+**Zniekształcony Im Gyeong-eop:** ... Hark, accused one, for these are your crimes:
+**Zniekształcony Im Gyeong-eop:** The crime of fomenting chaos in a foreign Wing while impersonating Ch'unokkuns of Salpippyeo Agroindustries.
+**Zniekształcony Im Gyeong-eop:** The crime of exploiting the suffering of Salpippyeo Agroindustries' downtrodden as a mere veil for one's own fathoms.
+**Zniekształcony Im Gyeong-eop:** And...
+**Zniekształcony Im Gyeong-eop:** ... though it be but a part of reenactment, impersonating a Military Commissioner of the kingdom without the Royal Decree.
+**Zniekształcony Im Gyeong-eop:** Pursuant to the law of the homeland, the accused is to be sentenced to death by beheading.
 And before we even had the chance to step in or anything, the faint mirage-like warrior brought down her sword on the Docugrapher's neck, decapitating him.
 **Yi Sang:** Can an entity of the fathoms... slay one outside it?
 **Faust:** Such an instance has heretofore never been observed, but... as it is happening *right now*, right before our eyes... I can only say "yes."

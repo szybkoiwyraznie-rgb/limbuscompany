@@ -253,7 +253,7 @@
       "origin": "ai"
     },
     "dataList[id=144903].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada [TiedRope] z szansą ([Binding] x 20)%\n- jeżeli cel jest w Oszołamieniu, nakłada bezwarunkowo",
+      "pl": "[OnSucceedAttack] nakłada [TiedRope] z szansą ([Binding] x 20)%\n- jeżeli cel jest w Przełamaniu, nakłada bezwarunkowo",
       "kr_sha256": "74355a3d787b2421de86f99ddcd5845373df51c2d7bf5cbdb9b9008df9c45b23",
       "en_sha256": "21ca106ac0b926c99de50787cc409f3d06850e6b991ddb848f4239bee8dac1ef",
       "origin": "ai"
@@ -361,7 +361,7 @@
       "origin": "ai"
     },
     "dataList[id=145002].levelList[level=1].desc": {
-      "pl": "[WhenUse] nakłada +3 Licznika [Breath]\n[WhenUse] Końcowa Moc +1 za każde 4 [Laceration] celu (maks. 2)\n[WhenUse] przy 6+ [Breath] wszystkie Monety zmieniają się w [SuperCoin]y\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- nie trafia krytycznie\n- obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[WhenUse] nakłada +3 Licznika [Breath]\n[WhenUse] Końcowa Moc +1 za każde 4 [Laceration] celu (maks. 2)\n[WhenUse] przy 6+ [Breath] wszystkie Monety zmieniają się w [SuperCoin]y\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- nie trafia krytycznie\n- obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "2964a4b25ed048cd899e0d7a8684ca4e6b1082b480f43f4cd4f694023542ddd9",
       "en_sha256": "46a93f3174e0cc6ea0f2f57205e1d1b77f15688d2b13d69a415014e29c82fcf9",
       "origin": "ai"
@@ -385,7 +385,7 @@
       "origin": "ai"
     },
     "dataList[id=145003].levelList[level=1].desc": {
-      "pl": "[WhenUse] przy 8+ [Breath] zadaje +40% obrażeń przy trafieniu krytycznym\n[WhenUse] Końcowa Moc +1 za każde 4 [Laceration] celu (maks. 2)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>przy 7+ [ChoiSwordsmanship] wszystkie Monety zmieniają się w [SuperCoin]y i zadaje +20% obrażeń przy trafieniu krytycznym</u></b></mark></color>\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- nie trafia krytycznie\n- obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[WhenUse] przy 8+ [Breath] zadaje +40% obrażeń przy trafieniu krytycznym\n[WhenUse] Końcowa Moc +1 za każde 4 [Laceration] celu (maks. 2)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>przy 7+ [ChoiSwordsmanship] wszystkie Monety zmieniają się w [SuperCoin]y i zadaje +20% obrażeń przy trafieniu krytycznym</u></b></mark></color>\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- nie trafia krytycznie\n- obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "0627b3af7d1d63653091d1b8d12354c7eb9b86fc76d392302ccac7ea24cbd659",
       "en_sha256": "aa0444569046dd4fe88a23f733418c142470f7466c577c75c26093297ca3f8fb",
       "origin": "ai"
@@ -445,7 +445,7 @@
       "origin": "ai"
     },
     "dataList[id=145006].levelList[level=1].desc": {
-      "pl": "[WhenUse] nakłada +3 Licznika [Breath]\n[WhenUse] Końcowa Moc +1 za każde 4 [Laceration] celu (maks. 2)\n[WhenUse] przy 6+ [Breath] wszystkie Monety zmieniają się w [SuperCoin]y\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- nie trafia krytycznie\n- obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[WhenUse] nakłada +3 Licznika [Breath]\n[WhenUse] Końcowa Moc +1 za każde 4 [Laceration] celu (maks. 2)\n[WhenUse] przy 6+ [Breath] wszystkie Monety zmieniają się w [SuperCoin]y\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- nie trafia krytycznie\n- obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "2964a4b25ed048cd899e0d7a8684ca4e6b1082b480f43f4cd4f694023542ddd9",
       "en_sha256": "46a93f3174e0cc6ea0f2f57205e1d1b77f15688d2b13d69a415014e29c82fcf9",
       "origin": "ai"
@@ -481,7 +481,7 @@
       "origin": "ai"
     },
     "dataList[id=145007].levelList[level=1].desc": {
-      "pl": "[WhenUse] przy 8+ [Breath] zadaje +40% obrażeń przy trafieniu krytycznym\n[WhenUse] Końcowa Moc +1 za każde 4 [Laceration] celu (maks. 2)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>przy 3 lub mniej [ChoiSwordsmanship] wszystkie Monety zmieniają się w [SuperCoin]y i zadaje +20% obrażeń przy trafieniu krytycznym</u></b></mark></color>\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- nie trafia krytycznie\n- obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[WhenUse] przy 8+ [Breath] zadaje +40% obrażeń przy trafieniu krytycznym\n[WhenUse] Końcowa Moc +1 za każde 4 [Laceration] celu (maks. 2)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>przy 3 lub mniej [ChoiSwordsmanship] wszystkie Monety zmieniają się w [SuperCoin]y i zadaje +20% obrażeń przy trafieniu krytycznym</u></b></mark></color>\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- nie trafia krytycznie\n- obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "127181ebcd2fea2226265385861618157f4824b353d471d4b1a2242d4780fd2a",
       "en_sha256": "9ac3367f86df698490aeaa7dee53c9798b225acfb9c684dec109c41e68dc6767",
       "origin": "ai"
@@ -529,7 +529,7 @@
       "origin": "ai"
     },
     "dataList[id=145011].levelList[level=1].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] podnosi Próg Oszołomienia o 10",
+      "pl": "[UnBrokenCoinOnSucceedAttack] podnosi Próg Przełamania o 10",
       "kr_sha256": "a188f9c30bcf919bac1ca3ac78e2768fb67b808cb6bd6710d520b86549de6da9",
       "en_sha256": "7663ba7ef3f8a6dbec890c2fcac2ea22e85c4d3929923676e1c3e41397ad4560",
       "origin": "ai"
@@ -631,7 +631,7 @@
       "origin": "ai"
     },
     "dataList[id=145102].levelList[level=1].desc": {
-      "pl": "[WhenUse] nakłada +3 Licznika [Breath]\n[WhenUse] Końcowa Moc +1 za każde 4 [Laceration] celu (maks. 2)\n[WhenUse] przy 6+ [Breath] wszystkie Monety zmieniają się w [SuperCoin]y\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- nie trafia krytycznie\n- obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[WhenUse] nakłada +3 Licznika [Breath]\n[WhenUse] Końcowa Moc +1 za każde 4 [Laceration] celu (maks. 2)\n[WhenUse] przy 6+ [Breath] wszystkie Monety zmieniają się w [SuperCoin]y\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- nie trafia krytycznie\n- obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "2964a4b25ed048cd899e0d7a8684ca4e6b1082b480f43f4cd4f694023542ddd9",
       "en_sha256": "46a93f3174e0cc6ea0f2f57205e1d1b77f15688d2b13d69a415014e29c82fcf9",
       "origin": "ai"
@@ -655,7 +655,7 @@
       "origin": "ai"
     },
     "dataList[id=145103].levelList[level=1].desc": {
-      "pl": "[WhenUse] przy 8+ [Breath] zadaje +40% obrażeń przy trafieniu krytycznym\n[WhenUse] Końcowa Moc +1 za każde 4 [Laceration] celu (maks. 2)\n[WhenUse] przy więcej niż 6 [ChoiSwordsmanship] zyskuje Końcową Moc za każdy nadmiarowy Licznik [ChoiSwordsmanship] (maks. 3)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>przy 7+ [ChoiSwordsmanship] wszystkie Monety zmieniają się w [SuperCoin]y i zadaje +20% obrażeń przy trafieniu krytycznym</u></b></mark></color>\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- nie trafia krytycznie\n- obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[WhenUse] przy 8+ [Breath] zadaje +40% obrażeń przy trafieniu krytycznym\n[WhenUse] Końcowa Moc +1 za każde 4 [Laceration] celu (maks. 2)\n[WhenUse] przy więcej niż 6 [ChoiSwordsmanship] zyskuje Końcową Moc za każdy nadmiarowy Licznik [ChoiSwordsmanship] (maks. 3)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>przy 7+ [ChoiSwordsmanship] wszystkie Monety zmieniają się w [SuperCoin]y i zadaje +20% obrażeń przy trafieniu krytycznym</u></b></mark></color>\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- nie trafia krytycznie\n- obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "97e70a7c7cd6c141576d8a1217de18f954c8e53970548e83a4c9a2682fb10d7e",
       "en_sha256": "2e3d949ab7017717501bdd375ced46e88edc9060fc2954578eba4996e7435033",
       "origin": "ai"
@@ -691,7 +691,7 @@
       "origin": "ai"
     },
     "dataList[id=145104].levelList[level=1].desc": {
-      "pl": "cel: wróg z największą liczbą [Laceration]\n[WhenUse] nie przechodzi w Oszołamienie od otrzymanych obrażeń do zakończenia tej Umiejętności\n[WhenUse] Końcowa Moc +1 za każde 4 [Laceration] celu (maks. 3)\n[WhenUse] przy więcej niż 6 [ChoiSwordsmanship] zyskuje Końcową Moc +2 za każdy nadmiarowy Licznik [ChoiSwordsmanship] (maks. 6)\n[WinDuel] <color=#ff6000><mark color=#ff000040><b><u>ta Umiejętność zawsze wyrzuca Awers, trafia krytycznie i nie zużywa Licznika [Breath]</u></b></mark></color>\n[BeforeAttack] zadaje +20% obrażeń przy trafieniu krytycznym za każde 2 [ChoiSwordsmanship] tej jednostki (maks. 80%)\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- nie trafia krytycznie\n- obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "cel: wróg z największą liczbą [Laceration]\n[WhenUse] nie przechodzi w Przełamanie od otrzymanych obrażeń do zakończenia tej Umiejętności\n[WhenUse] Końcowa Moc +1 za każde 4 [Laceration] celu (maks. 3)\n[WhenUse] przy więcej niż 6 [ChoiSwordsmanship] zyskuje Końcową Moc +2 za każdy nadmiarowy Licznik [ChoiSwordsmanship] (maks. 6)\n[WinDuel] <color=#ff6000><mark color=#ff000040><b><u>ta Umiejętność zawsze wyrzuca Awers, trafia krytycznie i nie zużywa Licznika [Breath]</u></b></mark></color>\n[BeforeAttack] zadaje +20% obrażeń przy trafieniu krytycznym za każde 2 [ChoiSwordsmanship] tej jednostki (maks. 80%)\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- nie trafia krytycznie\n- obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "c48ac710867b3b22e919a263ad663dc5510beb73c528a0c33df502af5c865e28",
       "en_sha256": "8109bfdc6785020763c1e889bab0c95858bb824cf16b3fc4ea668f5a31a46dae",
       "origin": "ai"
@@ -751,7 +751,7 @@
       "origin": "ai"
     },
     "dataList[id=145106].levelList[level=1].desc": {
-      "pl": "[WhenUse] nakłada +3 Licznika [Breath]\n[WhenUse] Końcowa Moc +1 za każde 4 [Laceration] celu (maks. 2)\n[WhenUse] przy 6+ [Breath] wszystkie Monety zmieniają się w [SuperCoin]y\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- nie trafia krytycznie\n- obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[WhenUse] nakłada +3 Licznika [Breath]\n[WhenUse] Końcowa Moc +1 za każde 4 [Laceration] celu (maks. 2)\n[WhenUse] przy 6+ [Breath] wszystkie Monety zmieniają się w [SuperCoin]y\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- nie trafia krytycznie\n- obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "2964a4b25ed048cd899e0d7a8684ca4e6b1082b480f43f4cd4f694023542ddd9",
       "en_sha256": "46a93f3174e0cc6ea0f2f57205e1d1b77f15688d2b13d69a415014e29c82fcf9",
       "origin": "ai"
@@ -787,7 +787,7 @@
       "origin": "ai"
     },
     "dataList[id=145107].levelList[level=1].desc": {
-      "pl": "[WhenUse] przy 8+ [Breath] zadaje +40% obrażeń przy trafieniu krytycznym\n[WhenUse] Końcowa Moc +1 za każde 4 [Laceration] celu (maks. 2)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>przy 3 lub mniej [ChoiSwordsmanship] wszystkie Monety zmieniają się w [SuperCoin]y i zadaje +20% obrażeń przy trafieniu krytycznym</u></b></mark></color>\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- nie trafia krytycznie\n- obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[WhenUse] przy 8+ [Breath] zadaje +40% obrażeń przy trafieniu krytycznym\n[WhenUse] Końcowa Moc +1 za każde 4 [Laceration] celu (maks. 2)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>przy 3 lub mniej [ChoiSwordsmanship] wszystkie Monety zmieniają się w [SuperCoin]y i zadaje +20% obrażeń przy trafieniu krytycznym</u></b></mark></color>\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- nie trafia krytycznie\n- obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "127181ebcd2fea2226265385861618157f4824b353d471d4b1a2242d4780fd2a",
       "en_sha256": "9ac3367f86df698490aeaa7dee53c9798b225acfb9c684dec109c41e68dc6767",
       "origin": "ai"
@@ -871,7 +871,7 @@
       "origin": "ai"
     },
     "dataList[id=145108].levelList[level=1].desc": {
-      "pl": "cel: wróg z największą liczbą [Laceration]\n<color=#ff6000><mark color=#ff000040><b><u>może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości</u></b></mark></color>\n[WhenUse] nie przechodzi w Oszołamienie od otrzymanych obrażeń do zakończenia tej Umiejętności\n[WhenUse] Końcowa Moc +1 za każde 4 [Laceration] celu (maks. 3)\n[WinDuel] <color=#ff6000><mark color=#ff000040><b><u>ta Umiejętność zawsze wyrzuca Awers, trafia krytycznie i nie zużywa Licznika [Breath]</u></b></mark></color>\n[BeforeAttack] zadaje +20% obrażeń przy trafieniu krytycznym za każde 2 [Breath] tej jednostki (maks. 80%)\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- nie trafia krytycznie\n- obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "cel: wróg z największą liczbą [Laceration]\n<color=#ff6000><mark color=#ff000040><b><u>może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości</u></b></mark></color>\n[WhenUse] nie przechodzi w Przełamanie od otrzymanych obrażeń do zakończenia tej Umiejętności\n[WhenUse] Końcowa Moc +1 za każde 4 [Laceration] celu (maks. 3)\n[WinDuel] <color=#ff6000><mark color=#ff000040><b><u>ta Umiejętność zawsze wyrzuca Awers, trafia krytycznie i nie zużywa Licznika [Breath]</u></b></mark></color>\n[BeforeAttack] zadaje +20% obrażeń przy trafieniu krytycznym za każde 2 [Breath] tej jednostki (maks. 80%)\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- nie trafia krytycznie\n- obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "25d34abf1a95e1e03fd9f34a57a58deb54a754472fca72be754f6779fbbcb16d",
       "en_sha256": "320c934c2ff631ccb06dcb71341bdb5f17b137a9d66f1af7ff70dec870c48529",
       "origin": "ai"
@@ -919,7 +919,7 @@
       "origin": "ai"
     },
     "dataList[id=145111].levelList[level=1].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] podnosi Próg Oszołomienia o 10",
+      "pl": "[UnBrokenCoinOnSucceedAttack] podnosi Próg Przełamania o 10",
       "kr_sha256": "a188f9c30bcf919bac1ca3ac78e2768fb67b808cb6bd6710d520b86549de6da9",
       "en_sha256": "7663ba7ef3f8a6dbec890c2fcac2ea22e85c4d3929923676e1c3e41397ad4560",
       "origin": "ai"

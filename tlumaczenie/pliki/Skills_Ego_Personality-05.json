@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=2050511].levelList[level=1].name": {
-      "pl": "Skrucha",
+      "pl": "Żal",
       "kr_sha256": "a146bc1db8a47a35e28a0f0137b5ffeb3312507bdc9afed70389ca91315a593a",
       "en_sha256": "5827845d38f2e596a93100c1ffadfdd946c5143a14e82449d5119a973ed9f963",
       "origin": "ai"
@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=2050511].levelList[level=3].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] uruchamia [VibrationExplosion]\njeżeli cel nie ma Progu Oszołomienia podczas [VibrationExplosion],\nzadaje obrażenia Gniewu równe (6 + 2x(Absolutnego Rezonansu Gniewu))% podniesionego Progu Oszołomienia",
+      "pl": "[OnSucceedAttack] uruchamia [VibrationExplosion]\njeżeli cel nie ma Progu Przełamania podczas [VibrationExplosion],\nzadaje obrażenia Gniewu równe (6 + 2x(Absolutnego Rezonansu Gniewu))% podniesionego Progu Przełamania",
       "kr_sha256": "3e99e76596729bc94d23a136c14afd448e5f46de908b83935fd6261ba04d3ce9",
       "en_sha256": "054a00c269ad6db2925ec7904e67cf28b3016cb378bfbb38c71fbd2a981235e4",
       "origin": "ai"
@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=2050511].levelList[level=3].name": {
-      "pl": "Skrucha",
+      "pl": "Żal",
       "kr_sha256": "a146bc1db8a47a35e28a0f0137b5ffeb3312507bdc9afed70389ca91315a593a",
       "en_sha256": "5827845d38f2e596a93100c1ffadfdd946c5143a14e82449d5119a973ed9f963",
       "origin": "ai"
@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=2050511].levelList[level=4].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] uruchamia [VibrationExplosion]\njeżeli cel nie ma Progu Oszołomienia podczas [VibrationExplosion],\nzadaje obrażenia Gniewu równe (12 + 3x(Absolutnego Rezonansu Gniewu))% podniesionego Progu Oszołomienia.",
+      "pl": "[OnSucceedAttack] uruchamia [VibrationExplosion]\njeżeli cel nie ma Progu Przełamania podczas [VibrationExplosion],\nzadaje obrażenia Gniewu równe (12 + 3x(Absolutnego Rezonansu Gniewu))% podniesionego Progu Przełamania.",
       "kr_sha256": "e47f8a99cc749b8f70790caa00df2d8eadfccbc368ff368e384024733f1876b5",
       "en_sha256": "b4a32cb30c8894bbc78574dcf11b88ab2fa89809428d4d908b57fdbac87a893d",
       "origin": "ai"
@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=2050511].levelList[level=4].name": {
-      "pl": "Skrucha",
+      "pl": "Żal",
       "kr_sha256": "a146bc1db8a47a35e28a0f0137b5ffeb3312507bdc9afed70389ca91315a593a",
       "en_sha256": "5827845d38f2e596a93100c1ffadfdd946c5143a14e82449d5119a973ed9f963",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=2050521].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] uruchamia [VibrationExplosion].\npodniesienie Progu Oszołomienia przez [VibrationExplosion] zwiększa się o 30% [Vibration] celu.\nzmniejsza Licznik [Vibration] o 1",
+      "pl": "[OnSucceedAttack] uruchamia [VibrationExplosion].\npodniesienie Progu Przełamania przez [VibrationExplosion] zwiększa się o 30% [Vibration] celu.\nzmniejsza Licznik [Vibration] o 1",
       "kr_sha256": "6a5f391e7ee98c434f0cdce110159f9b41eee8f16b9500f0a07639f6f578530b",
       "en_sha256": "3193f8cc8ad5a0dfaeb8ef20a690a798500607c03ad4b040c813f28284f22974",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=2050521].levelList[level=1].name": {
-      "pl": "Skrucha",
+      "pl": "Żal",
       "kr_sha256": "a146bc1db8a47a35e28a0f0137b5ffeb3312507bdc9afed70389ca91315a593a",
       "en_sha256": "5827845d38f2e596a93100c1ffadfdd946c5143a14e82449d5119a973ed9f963",
       "origin": "ai"
@@ -127,7 +127,7 @@
       "origin": "ai"
     },
     "dataList[id=2050521].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] uruchamia [VibrationExplosion]\npodniesienie Progu Oszołomienia przez [VibrationExplosion] zwiększa się o 40% [Vibration] celu.\njeżeli cel nie ma Progu Oszołomienia podczas [VibrationExplosion],\nzadaje obrażenia Gniewu równe (6 + 2x(Absolutnego Rezonansu Gniewu))% podniesionego Progu Oszołomienia\nzmniejsza Licznik [Vibration] o 1",
+      "pl": "[OnSucceedAttack] uruchamia [VibrationExplosion]\npodniesienie Progu Przełamania przez [VibrationExplosion] zwiększa się o 40% [Vibration] celu.\njeżeli cel nie ma Progu Przełamania podczas [VibrationExplosion],\nzadaje obrażenia Gniewu równe (6 + 2x(Absolutnego Rezonansu Gniewu))% podniesionego Progu Przełamania\nzmniejsza Licznik [Vibration] o 1",
       "kr_sha256": "ee20aa3099a7a6c6e1e1b56d362cae3ba252b41f44c9f498fa0bf8e9babcc5cf",
       "en_sha256": "8659ed87deee5f911a4c90064855203db3ea2864ef288190c68d3e08da3662f0",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=2050521].levelList[level=3].name": {
-      "pl": "Skrucha",
+      "pl": "Żal",
       "kr_sha256": "a146bc1db8a47a35e28a0f0137b5ffeb3312507bdc9afed70389ca91315a593a",
       "en_sha256": "5827845d38f2e596a93100c1ffadfdd946c5143a14e82449d5119a973ed9f963",
       "origin": "ai"
@@ -157,7 +157,7 @@
       "origin": "ai"
     },
     "dataList[id=2050521].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] uruchamia [VibrationExplosion]\npodniesienie Progu Oszołomienia przez [VibrationExplosion] zwiększa się o 50% [Vibration] celu.\njeżeli cel nie ma Progu Oszołomienia podczas [VibrationExplosion],\nzadaje obrażenia Gniewu równe (12 + 3x(Absolutnego Rezonansu Gniewu))% podniesionego Progu Oszołomienia\nzmniejsza Licznik [Vibration] o 1",
+      "pl": "[OnSucceedAttack] uruchamia [VibrationExplosion]\npodniesienie Progu Przełamania przez [VibrationExplosion] zwiększa się o 50% [Vibration] celu.\njeżeli cel nie ma Progu Przełamania podczas [VibrationExplosion],\nzadaje obrażenia Gniewu równe (12 + 3x(Absolutnego Rezonansu Gniewu))% podniesionego Progu Przełamania\nzmniejsza Licznik [Vibration] o 1",
       "kr_sha256": "e4d9e8e989acd5296888c69b2d3b7187d4ca0561f06fda5f48df6e25b09cab4a",
       "en_sha256": "08f8bc946493a09732502cf748c14534a6f7a99dafabd006255ab92fb40c09b8",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=2050521].levelList[level=4].name": {
-      "pl": "Skrucha",
+      "pl": "Żal",
       "kr_sha256": "a146bc1db8a47a35e28a0f0137b5ffeb3312507bdc9afed70389ca91315a593a",
       "en_sha256": "5827845d38f2e596a93100c1ffadfdd946c5143a14e82449d5119a973ed9f963",
       "origin": "ai"
@@ -193,13 +193,13 @@
       "origin": "ai"
     },
     "dataList[id=2050611].levelList[level=1].desc": {
-      "pl": "[BeforeAttack] zyskuje +8 Licznika [Charge]\n[EndSkill] nakłada +8 Licznika [Charge] na 1 innego sojusznika z najniższym Licznikiem [Charge]\n- liczba objętych sojuszników rośnie o (Absolutnego Rezonansu Zawiści - 2) (maks. 3)",
+      "pl": "[BeforeAttack] zyskuje +8 Licznika [Charge]\n[EndSkill] nakłada +8 Licznika [Charge] na 1 innego sojusznika z najniższym Licznikiem [Charge]\n- liczba objętych sojuszników rośnie o (Absolutnego Rezonansu Zazdrości - 2) (maks. 3)",
       "kr_sha256": "33ed05d7622ffbb858ee972d42026c2a978e18a7e2014a587c5b8b580bc1ad06",
       "en_sha256": "38234262f76a90f115990140a91f61fc54a40a77ca7f6533f1bfa7c88f91b083",
       "origin": "ai"
     },
     "dataList[id=2050611].levelList[level=1].name": {
-      "pl": "Elektryczny Krzyk",
+      "pl": "Elektryczny Wrzask",
       "kr_sha256": "0b72193a6a0b3fb15e3ad2a3ca7d4af1c15cb4c2ac80f1f981cd0a511e0f340c",
       "en_sha256": "0259bf7b15783053b76157dc71eeb38b46f5f5719683022424b397de0e04e4fa",
       "origin": "ai"
@@ -217,13 +217,13 @@
       "origin": "ai"
     },
     "dataList[id=2050611].levelList[level=3].desc": {
-      "pl": "[BeforeAttack] zyskuje +8 Licznika [Charge]\n[EndSkill] nakłada +8 Licznika [Charge] na 1 innego sojusznika z najniższym Licznikiem [Charge]\n- liczba objętych sojuszników rośnie o (Absolutnego Rezonansu Zawiści - 2) (maks. 4)\n- przy Absolutnym Rezonansie Zawiści 4+ nakłada 1 [VioletDamageUp] na tę jednostkę i objętych sojuszników",
+      "pl": "[BeforeAttack] zyskuje +8 Licznika [Charge]\n[EndSkill] nakłada +8 Licznika [Charge] na 1 innego sojusznika z najniższym Licznikiem [Charge]\n- liczba objętych sojuszników rośnie o (Absolutnego Rezonansu Zazdrości - 2) (maks. 4)\n- przy Absolutnym Rezonansie Zazdrości 4+ nakłada 1 [VioletDamageUp] na tę jednostkę i objętych sojuszników",
       "kr_sha256": "6737bc89e0f2a07acf04d142b2119fc0dd59554e26a6351dffb084f0c1acc539",
       "en_sha256": "c09ae2abfabb6f56996a84ffdc38e634f8cf982dcb67552a03d2ee06b8279d4e",
       "origin": "ai"
     },
     "dataList[id=2050611].levelList[level=3].name": {
-      "pl": "Elektryczny Krzyk",
+      "pl": "Elektryczny Wrzask",
       "kr_sha256": "0b72193a6a0b3fb15e3ad2a3ca7d4af1c15cb4c2ac80f1f981cd0a511e0f340c",
       "en_sha256": "0259bf7b15783053b76157dc71eeb38b46f5f5719683022424b397de0e04e4fa",
       "origin": "ai"
@@ -241,13 +241,13 @@
       "origin": "ai"
     },
     "dataList[id=2050611].levelList[level=4].desc": {
-      "pl": "[BeforeAttack] zyskuje +12 Licznika [Charge]\n[EndSkill] nakłada +8 Licznika [Charge] na 1 innego sojusznika z najniższym Licznikiem [Charge]\n- liczba objętych sojuszników rośnie o (Absolutnego Rezonansu Zawiści - 2) (maks. <style=\"highlight\">5</style>)\n- przy Absolutnym Rezonansie Zawiści 4+ nakłada 1 [VioletDamageUp] na tę jednostkę i objętych sojuszników\n<style=\"highlight\">- przy Absolutnym Rezonansie Zawiści 6+ nakłada 1 [VioletDamageUp] na tę jednostkę i objętych sojuszników</style>",
+      "pl": "[BeforeAttack] zyskuje +12 Licznika [Charge]\n[EndSkill] nakłada +8 Licznika [Charge] na 1 innego sojusznika z najniższym Licznikiem [Charge]\n- liczba objętych sojuszników rośnie o (Absolutnego Rezonansu Zazdrości - 2) (maks. <style=\"highlight\">5</style>)\n- przy Absolutnym Rezonansie Zazdrości 4+ nakłada 1 [VioletDamageUp] na tę jednostkę i objętych sojuszników\n<style=\"highlight\">- przy Absolutnym Rezonansie Zazdrości 6+ nakłada 1 [VioletDamageUp] na tę jednostkę i objętych sojuszników</style>",
       "kr_sha256": "2d05e2539b1450d78a244b80e33ab76dc68cfa9c0128dbbdcfc327041bb1eb54",
       "en_sha256": "6a30761aabdab03057b6f4b7e8e9043bb5dc1f8736263dfc79b2a6976341c7e9",
       "origin": "ai"
     },
     "dataList[id=2050611].levelList[level=4].name": {
-      "pl": "Elektryczny Krzyk",
+      "pl": "Elektryczny Wrzask",
       "kr_sha256": "0b72193a6a0b3fb15e3ad2a3ca7d4af1c15cb4c2ac80f1f981cd0a511e0f340c",
       "en_sha256": "0259bf7b15783053b76157dc71eeb38b46f5f5719683022424b397de0e04e4fa",
       "origin": "ai"
@@ -271,13 +271,13 @@
       "origin": "ai"
     },
     "dataList[id=2050621].levelList[level=1].desc": {
-      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] zyskuje Wagi Ataku równą (Absolutnego Rezonansu Zawiści - 2) (maks. 2)\n[BeforeAttack] przy 10+ Licznika [Charge] zużywa do 20 Licznika [Charge], zadając +2% obrażeń za każdy 1 zużyty Licznik [Charge] (maks. 40%)",
+      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] zyskuje Wagi Ataku równą (Absolutnego Rezonansu Zazdrości - 2) (maks. 2)\n[BeforeAttack] przy 10+ Licznika [Charge] zużywa do 20 Licznika [Charge], zadając +2% obrażeń za każdy 1 zużyty Licznik [Charge] (maks. 40%)",
       "kr_sha256": "dfd6a1fe5d540eec3d9968f42553f37cbf6eeca99d4e9413f0bcc25269da0cb4",
       "en_sha256": "ac2b3feed2d85678309d7ce6c658447b6828832570bf5e6f98b4e7665ef1d715",
       "origin": "ai"
     },
     "dataList[id=2050621].levelList[level=1].name": {
-      "pl": "Elektryczny Krzyk",
+      "pl": "Elektryczny Wrzask",
       "kr_sha256": "0b72193a6a0b3fb15e3ad2a3ca7d4af1c15cb4c2ac80f1f981cd0a511e0f340c",
       "en_sha256": "0259bf7b15783053b76157dc71eeb38b46f5f5719683022424b397de0e04e4fa",
       "origin": "ai"
@@ -301,13 +301,13 @@
       "origin": "ai"
     },
     "dataList[id=2050621].levelList[level=3].desc": {
-      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] zyskuje Wagi Ataku równą (Absolutnego Rezonansu Zawiści - 2) (maks. <style=\"highlight\">3</style>)\n[BeforeAttack] przy 10+ Licznika [Charge] zużywa do 20 Licznika [Charge], zadając +<style=\"highlight\">2,5</style>% obrażeń za każdy 1 zużyty Licznik [Charge] (maks. <style=\"highlight\">50</style>%)",
+      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] zyskuje Wagi Ataku równą (Absolutnego Rezonansu Zazdrości - 2) (maks. <style=\"highlight\">3</style>)\n[BeforeAttack] przy 10+ Licznika [Charge] zużywa do 20 Licznika [Charge], zadając +<style=\"highlight\">2,5</style>% obrażeń za każdy 1 zużyty Licznik [Charge] (maks. <style=\"highlight\">50</style>%)",
       "kr_sha256": "294f5372cbc367b853cc3be49ea6e7aa27337edcc3a742f504fb953232a0e657",
       "en_sha256": "94cb73d39c4e847c044d5769f8d1dd37fe25a8dcb40ea5de3b28d6b6a0024830",
       "origin": "ai"
     },
     "dataList[id=2050621].levelList[level=3].name": {
-      "pl": "Elektryczny Krzyk",
+      "pl": "Elektryczny Wrzask",
       "kr_sha256": "0b72193a6a0b3fb15e3ad2a3ca7d4af1c15cb4c2ac80f1f981cd0a511e0f340c",
       "en_sha256": "0259bf7b15783053b76157dc71eeb38b46f5f5719683022424b397de0e04e4fa",
       "origin": "ai"
@@ -331,13 +331,13 @@
       "origin": "ai"
     },
     "dataList[id=2050621].levelList[level=4].desc": {
-      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] zyskuje Wagi Ataku równą (Absolutnego Rezonansu Zawiści - 2) (maks. 3)\n<style=\"highlight\">[BeforeAttack] przy 10+ Licznika [Charge] efekty nakładane przy trafieniu są nakładane dwukrotnie</style>\n[BeforeAttack] przy 10+ Licznika [Charge] zużywa do 20 Licznika [Charge], zadając +<style=\"highlight\">3</style>% obrażeń za każdy 1 zużyty Licznik [Charge] (maks. <style=\"highlight\">60</style>%)",
+      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] zyskuje Wagi Ataku równą (Absolutnego Rezonansu Zazdrości - 2) (maks. 3)\n<style=\"highlight\">[BeforeAttack] przy 10+ Licznika [Charge] efekty nakładane przy trafieniu są nakładane dwukrotnie</style>\n[BeforeAttack] przy 10+ Licznika [Charge] zużywa do 20 Licznika [Charge], zadając +<style=\"highlight\">3</style>% obrażeń za każdy 1 zużyty Licznik [Charge] (maks. <style=\"highlight\">60</style>%)",
       "kr_sha256": "f462fc4eef9286ddf8878afa97bae4f8bb02f0164a19b4438b85968aa7a42952",
       "en_sha256": "19de11482212b669900b5fb71fa3dc357713d7afd49fac4fa689a066790e7c05",
       "origin": "ai"
     },
     "dataList[id=2050621].levelList[level=4].name": {
-      "pl": "Elektryczny Krzyk",
+      "pl": "Elektryczny Wrzask",
       "kr_sha256": "0b72193a6a0b3fb15e3ad2a3ca7d4af1c15cb4c2ac80f1f981cd0a511e0f340c",
       "en_sha256": "0259bf7b15783053b76157dc71eeb38b46f5f5719683022424b397de0e04e4fa",
       "origin": "ai"
@@ -397,7 +397,7 @@
       "origin": "ai"
     },
     "dataList[id=2050711].levelList[level=1].name": {
-      "pl": "Tęsknota - Mircalla",
+      "pl": "Pragnienie - Mircalla",
       "kr_sha256": "043b5316dfb7d545bd1b6a892d09565621a5fd0d61c4be24f9a536eeac57caa4",
       "en_sha256": "2ef9f6687727c07fcc968a94defac40863b0ccf31e8ca40dcf527a8d3aecc325",
       "origin": "ai"
@@ -469,7 +469,7 @@
       "origin": "ai"
     },
     "dataList[id=2050711].levelList[level=3].name": {
-      "pl": "Tęsknota - Mircalla",
+      "pl": "Pragnienie - Mircalla",
       "kr_sha256": "043b5316dfb7d545bd1b6a892d09565621a5fd0d61c4be24f9a536eeac57caa4",
       "en_sha256": "2ef9f6687727c07fcc968a94defac40863b0ccf31e8ca40dcf527a8d3aecc325",
       "origin": "ai"
@@ -547,7 +547,7 @@
       "origin": "ai"
     },
     "dataList[id=2050711].levelList[level=4].name": {
-      "pl": "Tęsknota - Mircalla",
+      "pl": "Pragnienie - Mircalla",
       "kr_sha256": "043b5316dfb7d545bd1b6a892d09565621a5fd0d61c4be24f9a536eeac57caa4",
       "en_sha256": "2ef9f6687727c07fcc968a94defac40863b0ccf31e8ca40dcf527a8d3aecc325",
       "origin": "ai"
@@ -613,7 +613,7 @@
       "origin": "ai"
     },
     "dataList[id=2050721].levelList[level=1].name": {
-      "pl": "Tęsknota - Mircalla",
+      "pl": "Pragnienie - Mircalla",
       "kr_sha256": "043b5316dfb7d545bd1b6a892d09565621a5fd0d61c4be24f9a536eeac57caa4",
       "en_sha256": "2ef9f6687727c07fcc968a94defac40863b0ccf31e8ca40dcf527a8d3aecc325",
       "origin": "ai"
@@ -679,7 +679,7 @@
       "origin": "ai"
     },
     "dataList[id=2050721].levelList[level=3].name": {
-      "pl": "Tęsknota - Mircalla",
+      "pl": "Pragnienie - Mircalla",
       "kr_sha256": "043b5316dfb7d545bd1b6a892d09565621a5fd0d61c4be24f9a536eeac57caa4",
       "en_sha256": "2ef9f6687727c07fcc968a94defac40863b0ccf31e8ca40dcf527a8d3aecc325",
       "origin": "ai"
@@ -763,7 +763,7 @@
       "origin": "ai"
     },
     "dataList[id=2050721].levelList[level=4].name": {
-      "pl": "Tęsknota - Mircalla",
+      "pl": "Pragnienie - Mircalla",
       "kr_sha256": "043b5316dfb7d545bd1b6a892d09565621a5fd0d61c4be24f9a536eeac57caa4",
       "en_sha256": "2ef9f6687727c07fcc968a94defac40863b0ccf31e8ca40dcf527a8d3aecc325",
       "origin": "ai"
@@ -829,7 +829,7 @@
       "origin": "ai"
     },
     "dataList[id=2050811].levelList[level=1].name": {
-      "pl": "Rozgnieciona Przeszłość",
+      "pl": "Przeszłość na Przemiał",
       "kr_sha256": "65e6942b2b247d0cdfccc924b2155b1acc06121d2d759fb6aa884228afc5f358",
       "en_sha256": "ebb4ba0eb0ac31a97c1fea450faa7f924400d1e5b8204a8be1d10fad7176039d",
       "origin": "ai"
@@ -895,7 +895,7 @@
       "origin": "ai"
     },
     "dataList[id=2050811].levelList[level=3].name": {
-      "pl": "Rozgnieciona Przeszłość",
+      "pl": "Przeszłość na Przemiał",
       "kr_sha256": "65e6942b2b247d0cdfccc924b2155b1acc06121d2d759fb6aa884228afc5f358",
       "en_sha256": "ebb4ba0eb0ac31a97c1fea450faa7f924400d1e5b8204a8be1d10fad7176039d",
       "origin": "ai"
@@ -967,7 +967,7 @@
       "origin": "ai"
     },
     "dataList[id=2050811].levelList[level=4].name": {
-      "pl": "Rozgnieciona Przeszłość",
+      "pl": "Przeszłość na Przemiał",
       "kr_sha256": "65e6942b2b247d0cdfccc924b2155b1acc06121d2d759fb6aa884228afc5f358",
       "en_sha256": "ebb4ba0eb0ac31a97c1fea450faa7f924400d1e5b8204a8be1d10fad7176039d",
       "origin": "ai"
@@ -1021,7 +1021,7 @@
       "origin": "ai"
     },
     "dataList[id=2050821].levelList[level=1].name": {
-      "pl": "Rozgnieciona Przeszłość",
+      "pl": "Przeszłość na Przemiał",
       "kr_sha256": "65e6942b2b247d0cdfccc924b2155b1acc06121d2d759fb6aa884228afc5f358",
       "en_sha256": "ebb4ba0eb0ac31a97c1fea450faa7f924400d1e5b8204a8be1d10fad7176039d",
       "origin": "ai"
@@ -1075,7 +1075,7 @@
       "origin": "ai"
     },
     "dataList[id=2050821].levelList[level=3].name": {
-      "pl": "Rozgnieciona Przeszłość",
+      "pl": "Przeszłość na Przemiał",
       "kr_sha256": "65e6942b2b247d0cdfccc924b2155b1acc06121d2d759fb6aa884228afc5f358",
       "en_sha256": "ebb4ba0eb0ac31a97c1fea450faa7f924400d1e5b8204a8be1d10fad7176039d",
       "origin": "ai"
@@ -1129,7 +1129,7 @@
       "origin": "ai"
     },
     "dataList[id=2050821].levelList[level=4].name": {
-      "pl": "Rozgnieciona Przeszłość",
+      "pl": "Przeszłość na Przemiał",
       "kr_sha256": "65e6942b2b247d0cdfccc924b2155b1acc06121d2d759fb6aa884228afc5f358",
       "en_sha256": "ebb4ba0eb0ac31a97c1fea450faa7f924400d1e5b8204a8be1d10fad7176039d",
       "origin": "ai"
@@ -1153,13 +1153,13 @@
       "origin": "ai"
     },
     "dataList[id=2050911].levelList[level=1].desc": {
-      "pl": "pierwsze użycie w walce zużywa 15 mniej SP\n- jeżeli to Mentor Rodu Ostrza Meursault, wymaga odpowiednio o 1 mniej zasobów E.G.O Gniewu, Pychy i Zawiści\nMoc Walce +1 i zadaje +6% obrażeń za każde 4 [Breath] na tej jednostce (odpowiednio maks. 4, maks. 12%)\njeżeli ta jednostka zyskała [AlcoholKimPersonal] w tej walce, zadaje +60% obrażeń głównemu celowi\n- Mentor Rodu Ostrza Meursault zadaje zamiast tego +120% obrażeń głównemu celowi\n[BeforeAttack] zyskuje (Absolutny Rezonans / 2) Wagi Ataku (maks. 2, zaokrąglone w dół)\n[BeforeAttack] (3 + Absolutny Rezonans) sojuszników z najwcześniejszą kolejnością depozyzu zyskuje +4 Licznika [Breath]\n[EndSkill] 4 innych sojuszników Tożsamości Rodu Ostrza z najniższym SP odzyskuje 10 SP\n[EndSkill] zyskuje 4 [AlcoholKimPersonal] następnej tury",
+      "pl": "pierwsze użycie w walce zużywa 15 mniej SP\n- jeżeli to Mentor Rodu Ostrza Meursault, wymaga odpowiednio o 1 mniej zasobów E.G.O Gniewu, Pychy i Zazdrości\nMoc Walce +1 i zadaje +6% obrażeń za każde 4 [Breath] na tej jednostce (odpowiednio maks. 4, maks. 12%)\njeżeli ta jednostka zyskała [AlcoholKimPersonal] w tej walce, zadaje +60% obrażeń głównemu celowi\n- Mentor Rodu Ostrza Meursault zadaje zamiast tego +120% obrażeń głównemu celowi\n[BeforeAttack] zyskuje (Absolutny Rezonans / 2) Wagi Ataku (maks. 2, zaokrąglone w dół)\n[BeforeAttack] (3 + Absolutny Rezonans) sojuszników z najwcześniejszą kolejnością depozyzu zyskuje +4 Licznika [Breath]\n[EndSkill] 4 innych sojuszników Tożsamości Rodu Ostrza z najniższym SP odzyskuje 10 SP\n[EndSkill] zyskuje 4 [AlcoholKimPersonal] następnej tury",
       "kr_sha256": "537f81ccfb055b27955183a014e3288fec0726be0287a149aae3aeb8d04176ee",
       "en_sha256": "27bb937c9fb72e77aee6f81be8489fe82dcb792c394a9f6ea54205a7df4176cc",
       "origin": "ai"
     },
     "dataList[id=2050911].levelList[level=1].name": {
-      "pl": "Okryty Cieniem Tancerz Ostrzy [着影揮刀]",
+      "pl": "Ostrze Spowite Cieniem",
       "kr_sha256": "ecb47cd60b701343308e5ed345728dde7fea403e89eb07923b3060706de7e3a6",
       "en_sha256": "c41fa10a3deb4484755f1cde7bab3fec0b7fd6fee75e53330cc004252957c260",
       "origin": "ai"
@@ -1183,13 +1183,13 @@
       "origin": "ai"
     },
     "dataList[id=2050911].levelList[level=3].desc": {
-      "pl": "pierwsze użycie w walce zużywa 15 mniej SP\n- jeżeli to Mentor Rodu Ostrza Meursault, wymaga odpowiednio o 1 mniej zasobów E.G.O Gniewu, Pychy i Zawiści\nMoc Walce +1 i zadaje +6% obrażeń za każde 4 [Breath] na tej jednostce (odpowiednio maks. <style=\"highlight\">6</style>, maks. <style=\"highlight\">24</style>%)\njeżeli ta jednostka zyskała [AlcoholKimPersonal] w tej walce, zadaje +<style=\"highlight\">80</style>% obrażeń głównemu celowi\n- Mentor Rodu Ostrza Meursault zadaje zamiast tego +<style=\"highlight\">160</style>% obrażeń głównemu celowi\n[BeforeAttack] zyskuje (Absolutny Rezonans / 2) Wagi Ataku (maks. 2, zaokrąglone w dół)\n[BeforeAttack] (3 + Absolutny Rezonans) sojuszników z najwcześniejszą kolejnością depozyzu zyskuje +4 Licznika [Breath]\n[EndSkill] 4 innych sojuszników Tożsamości Rodu Ostrza z najniższym SP odzyskuje 10 SP\n[EndSkill] zyskuje 4 [AlcoholKimPersonal] następnej tury",
+      "pl": "pierwsze użycie w walce zużywa 15 mniej SP\n- jeżeli to Mentor Rodu Ostrza Meursault, wymaga odpowiednio o 1 mniej zasobów E.G.O Gniewu, Pychy i Zazdrości\nMoc Walce +1 i zadaje +6% obrażeń za każde 4 [Breath] na tej jednostce (odpowiednio maks. <style=\"highlight\">6</style>, maks. <style=\"highlight\">24</style>%)\njeżeli ta jednostka zyskała [AlcoholKimPersonal] w tej walce, zadaje +<style=\"highlight\">80</style>% obrażeń głównemu celowi\n- Mentor Rodu Ostrza Meursault zadaje zamiast tego +<style=\"highlight\">160</style>% obrażeń głównemu celowi\n[BeforeAttack] zyskuje (Absolutny Rezonans / 2) Wagi Ataku (maks. 2, zaokrąglone w dół)\n[BeforeAttack] (3 + Absolutny Rezonans) sojuszników z najwcześniejszą kolejnością depozyzu zyskuje +4 Licznika [Breath]\n[EndSkill] 4 innych sojuszników Tożsamości Rodu Ostrza z najniższym SP odzyskuje 10 SP\n[EndSkill] zyskuje 4 [AlcoholKimPersonal] następnej tury",
       "kr_sha256": "36a75b7f172e3820eeb4ad951118566dc267b4feb097b63356c1f51934df4bbb",
       "en_sha256": "9da783e3745ea35301a3a48a324da2d1ad267bcbed07815e6c8ebebf3b95a00a",
       "origin": "ai"
     },
     "dataList[id=2050911].levelList[level=3].name": {
-      "pl": "Okryty Cieniem Tancerz Ostrzy [着影揮刀]",
+      "pl": "Ostrze Spowite Cieniem",
       "kr_sha256": "ecb47cd60b701343308e5ed345728dde7fea403e89eb07923b3060706de7e3a6",
       "en_sha256": "c41fa10a3deb4484755f1cde7bab3fec0b7fd6fee75e53330cc004252957c260",
       "origin": "ai"
@@ -1213,13 +1213,13 @@
       "origin": "ai"
     },
     "dataList[id=2050911].levelList[level=4].desc": {
-      "pl": "pierwsze użycie w walce zużywa 15 mniej SP\n- jeżeli to Mentor Rodu Ostrza Meursault, wymaga odpowiednio o 1 mniej zasobów E.G.O Gniewu, Pychy i Zawiści\nMoc Walce +1 i zadaje +6% obrażeń za każde 4 [Breath] na tej jednostce (odpowiednio maks. <style=\"highlight\">8</style>, maks. <style=\"highlight\">30</style>%)\njeżeli ta jednostka zyskała [AlcoholKimPersonal] w tej walce, zadaje +<style=\"highlight\">100</style>% obrażeń głównemu celowi\n- Mentor Rodu Ostrza Meursault zadaje zamiast tego +<style=\"highlight\">200</style>% obrażeń głównemu celowi\n[BeforeAttack] zyskuje (Absolutny Rezonans / 2) Wagi Ataku (maks. 2, zaokrąglone w dół)\n[BeforeAttack] (3 + Absolutny Rezonans) sojuszników z najwcześniejszą kolejnością depozyzu zyskuje +4 Licznika [Breath]\n[EndSkill] 4 innych sojuszników Tożsamości Rodu Ostrza z najniższym SP odzyskuje 10 SP\n[EndSkill] zyskuje 4 [AlcoholKimPersonal] następnej tury",
+      "pl": "pierwsze użycie w walce zużywa 15 mniej SP\n- jeżeli to Mentor Rodu Ostrza Meursault, wymaga odpowiednio o 1 mniej zasobów E.G.O Gniewu, Pychy i Zazdrości\nMoc Walce +1 i zadaje +6% obrażeń za każde 4 [Breath] na tej jednostce (odpowiednio maks. <style=\"highlight\">8</style>, maks. <style=\"highlight\">30</style>%)\njeżeli ta jednostka zyskała [AlcoholKimPersonal] w tej walce, zadaje +<style=\"highlight\">100</style>% obrażeń głównemu celowi\n- Mentor Rodu Ostrza Meursault zadaje zamiast tego +<style=\"highlight\">200</style>% obrażeń głównemu celowi\n[BeforeAttack] zyskuje (Absolutny Rezonans / 2) Wagi Ataku (maks. 2, zaokrąglone w dół)\n[BeforeAttack] (3 + Absolutny Rezonans) sojuszników z najwcześniejszą kolejnością depozyzu zyskuje +4 Licznika [Breath]\n[EndSkill] 4 innych sojuszników Tożsamości Rodu Ostrza z najniższym SP odzyskuje 10 SP\n[EndSkill] zyskuje 4 [AlcoholKimPersonal] następnej tury",
       "kr_sha256": "8e8712e9da1bf978cfcb4a23f496339df7fc8660b115c04e1febcfac40e9021f",
       "en_sha256": "a18f109936d44fecd6e8ac8f44ed4b052ef9472d8cf52934683eb886388e9f59",
       "origin": "ai"
     },
     "dataList[id=2050911].levelList[level=4].name": {
-      "pl": "Okryty Cieniem Tancerz Ostrzy [着影揮刀]",
+      "pl": "Ostrze Spowite Cieniem",
       "kr_sha256": "ecb47cd60b701343308e5ed345728dde7fea403e89eb07923b3060706de7e3a6",
       "en_sha256": "c41fa10a3deb4484755f1cde7bab3fec0b7fd6fee75e53330cc004252957c260",
       "origin": "ai"
@@ -1303,7 +1303,7 @@
       "origin": "ai"
     },
     "dataList[id=2050921].levelList[level=1].name": {
-      "pl": "Okryty Cieniem Tancerz Ostrzy [着影揮刀]",
+      "pl": "Ostrze Spowite Cieniem",
       "kr_sha256": "ecb47cd60b701343308e5ed345728dde7fea403e89eb07923b3060706de7e3a6",
       "en_sha256": "c41fa10a3deb4484755f1cde7bab3fec0b7fd6fee75e53330cc004252957c260",
       "origin": "ai"
@@ -1387,7 +1387,7 @@
       "origin": "ai"
     },
     "dataList[id=2050921].levelList[level=3].name": {
-      "pl": "Okryty Cieniem Tancerz Ostrzy [着影揮刀]",
+      "pl": "Ostrze Spowite Cieniem",
       "kr_sha256": "ecb47cd60b701343308e5ed345728dde7fea403e89eb07923b3060706de7e3a6",
       "en_sha256": "c41fa10a3deb4484755f1cde7bab3fec0b7fd6fee75e53330cc004252957c260",
       "origin": "ai"
@@ -1471,7 +1471,7 @@
       "origin": "ai"
     },
     "dataList[id=2050921].levelList[level=4].name": {
-      "pl": "Okryty Cieniem Tancerz Ostrzy [着影揮刀]",
+      "pl": "Ostrze Spowite Cieniem",
       "kr_sha256": "ecb47cd60b701343308e5ed345728dde7fea403e89eb07923b3060706de7e3a6",
       "en_sha256": "c41fa10a3deb4484755f1cde7bab3fec0b7fd6fee75e53330cc004252957c260",
       "origin": "ai"

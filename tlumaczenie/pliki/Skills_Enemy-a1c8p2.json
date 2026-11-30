@@ -469,7 +469,7 @@
       "origin": "ai"
     },
     "dataList[id=9020904].levelList[level=1].desc": {
-      "pl": "[StartBattle] Moc Końcowa +1 za każde 10 SP poniżej 0 (maks. 3)\n[DefeatDuel] zmniejsza Moc Bazową tej Umiejętności o 75% (zaokrąglając w dół); dodatkowo obrażenia lub efekt tej Umiejętności nie mogą Oszołomić celów\n[EndSkill] SP wraca do 0",
+      "pl": "[StartBattle] Moc Końcowa +1 za każde 10 SP poniżej 0 (maks. 3)\n[DefeatDuel] zmniejsza Moc Bazową tej Umiejętności o 75% (zaokrąglając w dół); dodatkowo obrażenia lub efekt tej Umiejętności nie mogą Przełamać celów\n[EndSkill] SP wraca do 0",
       "kr_sha256": "d77c9e4fe68c4b21bd2817584b83b14343da062a9f5f6297dace499b7096f1ac",
       "en_sha256": "b51f2b9b482e71d6c5ad97a8aee2127f52b059fc190b4221a8e2ca401e359180",
       "origin": "ai"

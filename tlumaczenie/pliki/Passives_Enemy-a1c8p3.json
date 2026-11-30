@@ -37,7 +37,7 @@
       "origin": "ai"
     },
     "dataList[id=9021702].desc": {
-      "pl": "zadaje +10% obrażeń Oszołomionym wrogom\njeżeli w poprzedniej turze któryś wróg przeszedł w Oszołamienie: w następnej turze nakłada 2 [Vibration] przy trafieniu Umiejętnością po wygranej w Starciu (2 razy na turę)",
+      "pl": "zadaje +10% obrażeń Przełamanym wrogom\njeżeli w poprzedniej turze któryś wróg przeszedł w Przełamanie: w następnej turze nakłada 2 [Vibration] przy trafieniu Umiejętnością po wygranej w Starciu (2 razy na turę)",
       "kr_sha256": "3d3a48e263d2b2253b49b52ac69d3606a7f771266fa8e4f2579eeefb7e0fec7a",
       "en_sha256": "320a224885fd242cb78895e283c1b90f692c5f46889ab1a5057db5bbdca5d871",
       "origin": "ai"

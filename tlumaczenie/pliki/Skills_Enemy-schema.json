@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=600204].levelList[level=1].desc": {
-      "pl": "priorytet: cel z największą Siłą [Laceration]\n[WhenUse]\n- zyskuje +1 Wagi Ataku i Moc Monet +1 za każde 50 [SharpSensibility]\n- zadaje +(Siła [SharpSensibility])% obrażeń\n[WhenUse] zadaje +(Siła [Laceration] głównego celu)% obrażeń (maks. 50%)\n[DefeatDuel] zyskuje 3 [Paralysis], zadaje o 75% mniej obrażeń, a te obrażenia nie Oszołamują celu\n[EndSkillAll] zużywa cały [SharpSensibility]",
+      "pl": "priorytet: cel z największą Siłą [Laceration]\n[WhenUse]\n- zyskuje +1 Wagi Ataku i Moc Monet +1 za każde 50 [SharpSensibility]\n- zadaje +(Siła [SharpSensibility])% obrażeń\n[WhenUse] zadaje +(Siła [Laceration] głównego celu)% obrażeń (maks. 50%)\n[DefeatDuel] zyskuje 3 [Paralysis], zadaje o 75% mniej obrażeń, a te obrażenia nie Przełamują celu\n[EndSkillAll] zużywa cały [SharpSensibility]",
       "kr_sha256": "64d944e27485ed42cfe205a37198e727a2f167fd4cb50d2ce86e12ebe4af2b42",
       "en_sha256": "63b39bf74dc31cb71c578b88d640ad75e744a41b01020ce0ff4d42bc9dc091c1",
       "origin": "ai"
@@ -331,7 +331,7 @@
       "origin": "ai"
     },
     "dataList[id=600207].levelList[level=1].desc": {
-      "pl": "priorytet: cel z największą Siłą [Laceration]\n[WhenUse]\n- zyskuje +1 Wagi Ataku za każde 25 [SharpSensibility]\n- Moc Monet +1 za każde 50 [SharpSensibility]\n- zadaje +(Siła [SharpSensibility])% obrażeń\n[WhenUse] zadaje +(Siła [Laceration] + Licznik [Laceration] głównego celu)% obrażeń (maks. 100%)\n[DefeatDuel] zyskuje 4 [Paralysis], zadaje o 75% mniej obrażeń, a te obrażenia nie Oszołamują celu\n[EndSkillAll] zużywa cały [SharpSensibility]",
+      "pl": "priorytet: cel z największą Siłą [Laceration]\n[WhenUse]\n- zyskuje +1 Wagi Ataku za każde 25 [SharpSensibility]\n- Moc Monet +1 za każde 50 [SharpSensibility]\n- zadaje +(Siła [SharpSensibility])% obrażeń\n[WhenUse] zadaje +(Siła [Laceration] + Licznik [Laceration] głównego celu)% obrażeń (maks. 100%)\n[DefeatDuel] zyskuje 4 [Paralysis], zadaje o 75% mniej obrażeń, a te obrażenia nie Przełamują celu\n[EndSkillAll] zużywa cały [SharpSensibility]",
       "kr_sha256": "eb4c80cb3002acf595ad306b1c18fe1a1c01544ff0c70db4a21faad79c66695c",
       "en_sha256": "dd1f0da408f64819ad24b9e6b8769c343e917a546b17ae782edd6e6126aae4bd",
       "origin": "ai"
@@ -379,7 +379,7 @@
       "origin": "ai"
     },
     "dataList[id=600703].levelList[level=1].desc": {
-      "pl": "jeżeli cel ma 4+ [Laceration], Moc Monet +1\n[DefeatDuel] obrażenia tej Umiejętności nie Oszołamują celu",
+      "pl": "jeżeli cel ma 4+ [Laceration], Moc Monet +1\n[DefeatDuel] obrażenia tej Umiejętności nie Przełamują celu",
       "kr_sha256": "76cc32ddee612a2b4c5f2d0661c8bca693b7c5ec8957d43869dcbe095715447f",
       "en_sha256": "232c76d6522e5cba873696c84a2990652c31f0377324fc41a619e683c41f7f98",
       "origin": "ai"
@@ -397,7 +397,7 @@
       "origin": "ai"
     },
     "dataList[id=600704].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] obniża Próg Oszołomienia użytkownika o 5",
+      "pl": "[OnSucceedAttack] obniża Próg Przełamania użytkownika o 5",
       "kr_sha256": "10f917209bcd43f574d28e8bda022c411cd38a41657ef84bf2f40aa4109eb8d3",
       "en_sha256": "4a215ed97cea44306a966a8df2ecacc7bf72a139e5c1bc45e7d19ef426c8f7a3",
       "origin": "ai"
@@ -415,7 +415,7 @@
       "origin": "ai"
     },
     "dataList[id=600704].levelList[level=1].desc": {
-      "pl": "[StartBattle] zyskuje 4 [Persistent]\n[DefeatDuel] obrażenia tej Umiejętności nie Oszołamują celu",
+      "pl": "[StartBattle] zyskuje 4 [Persistent]\n[DefeatDuel] obrażenia tej Umiejętności nie Przełamują celu",
       "kr_sha256": "cf04bbbf7311c621738b14ffd2eef975d85b0bf843bffc13f98134d68e7408a8",
       "en_sha256": "12c4abaa84d9107efb805bdeb9a974e166248e63ab55ac63bd3158e4d95c0715",
       "origin": "ai"
@@ -451,7 +451,7 @@
       "origin": "ai"
     },
     "dataList[id=600706].levelList[level=1].coinlist[#1].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] obniża Próg Oszołomienia użytkownika o 8",
+      "pl": "[OnSucceedAttack] obniża Próg Przełamania użytkownika o 8",
       "kr_sha256": "d5a19d147ef62cf249adba6947b7c3a7758054b988ff1e5d23fe06aa86daf7cd",
       "en_sha256": "d224ba5d6947ea3d0acb4c2828606a0d619aef668dc2c66ba32497e6076af6b9",
       "origin": "ai"
@@ -463,7 +463,7 @@
       "origin": "ai"
     },
     "dataList[id=600706].levelList[level=1].desc": {
-      "pl": "jeżeli cel ma 2+ [Laceration], Moc Monet +1\n[DefeatDuel] obrażenia tej Umiejętności nie Oszołamują celu",
+      "pl": "jeżeli cel ma 2+ [Laceration], Moc Monet +1\n[DefeatDuel] obrażenia tej Umiejętności nie Przełamują celu",
       "kr_sha256": "950c6e385d36930d4dd71e3f1ef7564652c2287b75fe680288093c7d17f257db",
       "en_sha256": "757f4cc6d68d5a75fe2454aacb46d33842b9be2de8fb54cc44d0ba9d8480dbf8",
       "origin": "ai"
@@ -487,7 +487,7 @@
       "origin": "ai"
     },
     "dataList[id=601101].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Monet +1 za każdy [DogThunder] (maks. 3)\n[WhenUse] zadaje +15% obrażeń za każde 5 (suma [Laceration] + [Burst]) celu (maks. 60%)\n[WhenUse] jeżeli cel ma 3+ [ElectricShock], zamienia wszystkie Monety tej Umiejętności w [SuperCoin]y\n[DefeatDuel] zadaje o 50% mniej obrażeń, a te obrażenia nie Oszołamują celu",
+      "pl": "[WhenUse] Moc Monet +1 za każdy [DogThunder] (maks. 3)\n[WhenUse] zadaje +15% obrażeń za każde 5 (suma [Laceration] + [Burst]) celu (maks. 60%)\n[WhenUse] jeżeli cel ma 3+ [ElectricShock], zamienia wszystkie Monety tej Umiejętności w [SuperCoin]y\n[DefeatDuel] zadaje o 50% mniej obrażeń, a te obrażenia nie Przełamują celu",
       "kr_sha256": "3ffd5b9aae1e716514094c507c28fc920dc31716ffafb14a2932a7d2cb58942d",
       "en_sha256": "6d1e5dec62b93b190ad891b52261837bc15e0d25055e42c1304a345e35cdfdbd",
       "origin": "ai"
@@ -505,7 +505,7 @@
       "origin": "ai"
     },
     "dataList[id=601102].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Monet +1 za każdy [DogThunder] (maks. 3)\n[WhenUse] zadaje +20% obrażeń za każde 5 (suma [Laceration] + [Burst]) celu (maks. 80%)\n[WhenUse] jeżeli cel ma 3+ [ElectricShock], zamienia wszystkie Monety tej Umiejętności w [SuperCoin]y\n[DefeatDuel] zadaje o 50% mniej obrażeń, a te obrażenia nie Oszołamują celu",
+      "pl": "[WhenUse] Moc Monet +1 za każdy [DogThunder] (maks. 3)\n[WhenUse] zadaje +20% obrażeń za każde 5 (suma [Laceration] + [Burst]) celu (maks. 80%)\n[WhenUse] jeżeli cel ma 3+ [ElectricShock], zamienia wszystkie Monety tej Umiejętności w [SuperCoin]y\n[DefeatDuel] zadaje o 50% mniej obrażeń, a te obrażenia nie Przełamują celu",
       "kr_sha256": "b691a0e9cc6c81f7c8a9918d3c1999913360d67a66f2f21972605d8d300ac0fa",
       "en_sha256": "951b7f7d32fdb48535781de787e50878c87243aa688a2eb25f4f010bf269e86a",
       "origin": "ai"
@@ -541,7 +541,7 @@
       "origin": "ai"
     },
     "dataList[id=601103].levelList[level=1].desc": {
-      "pl": "[WhenUse] zyskuje +1 Wagi Ataku za każde 2 [ElectricPolePower] (maks. 5)\n[WhenUse] Moc Końcowa +1 i zadaje +10% obrażeń za każdy [ElectricPolePower] (maks. 10, odpowiednio maks. 100%)\n[WhenUse] zadaje +15% obrażeń za każde 5 (suma [Laceration] + [Burst]) głównego celu (maks. 60%)\n[DefeatDuel] zadaje o 50% mniej obrażeń, a te obrażenia nie Oszołamują celu\n[EndSkill] [ElectricPolePower] wygasa",
+      "pl": "[WhenUse] zyskuje +1 Wagi Ataku za każde 2 [ElectricPolePower] (maks. 5)\n[WhenUse] Moc Końcowa +1 i zadaje +10% obrażeń za każdy [ElectricPolePower] (maks. 10, odpowiednio maks. 100%)\n[WhenUse] zadaje +15% obrażeń za każde 5 (suma [Laceration] + [Burst]) głównego celu (maks. 60%)\n[DefeatDuel] zadaje o 50% mniej obrażeń, a te obrażenia nie Przełamują celu\n[EndSkill] [ElectricPolePower] wygasa",
       "kr_sha256": "49880c68cc9ba5d382b9db52da566d92b2fd9aa38f7f41baa41bf6aa90ee97a1",
       "en_sha256": "5af31cce1c4b98781f51e56edfc942db49bb967bdc9bab511e4415813dccd221",
       "origin": "ai"

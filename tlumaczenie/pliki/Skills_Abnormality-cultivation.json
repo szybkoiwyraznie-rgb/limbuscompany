@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=115905].levelList[level=1].desc": {
-      "pl": "[WhenUse] Końcowa Moc +1 za każde 4 [Burst] celu (maks. 4)\n[DefeatDuel] zadaje o 50% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[WhenUse] Końcowa Moc +1 za każde 4 [Burst] celu (maks. 4)\n[DefeatDuel] zadaje o 50% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "54a23e26b74fd0489b3730578775c73425a0e2311b455b2b2c22ec815874ccf0",
       "en_sha256": "369921a00aaa59384dce1378b6df3e90f5a25017d2d68b9bd06ddcf5db2ef1c9",
       "origin": "ai"
@@ -337,7 +337,7 @@
       "origin": "ai"
     },
     "dataList[id=124705].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Bazowa +2 za każde 4 (suma [Burst] i [Vibration] głównego celu) (maks. 4)\n[DefeatDuel] Moc Bazowa -8\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[WhenUse] Moc Bazowa +2 za każde 4 (suma [Burst] i [Vibration] głównego celu) (maks. 4)\n[DefeatDuel] Moc Bazowa -8\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "6dc6fa207be072dfc40ac563f515ca42ae301df23601bee3f9028af05803c9af",
       "en_sha256": "2710a04fd8264ce52c33d2089b1407c08ecddcb96b68386d33d5dde3e4edbb5a",
       "origin": "ai"
@@ -385,7 +385,7 @@
       "origin": "ai"
     },
     "dataList[id=124706].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Bazowa +2 za każde 4 (suma [Burst] i [Vibration] głównego celu) (maks. 6)\n[DefeatDuel] Moc Bazowa -5\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[WhenUse] Moc Bazowa +2 za każde 4 (suma [Burst] i [Vibration] głównego celu) (maks. 6)\n[DefeatDuel] Moc Bazowa -5\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "df1a05fd4e1fcb1090bc0c7b060429443bc85e0048e3afdf47d43c49c754e253",
       "en_sha256": "3b36d4075cb21704aa9677514f41bf3f7a7932e775ee99b0b687b53756dc9047",
       "origin": "ai"
@@ -445,7 +445,7 @@
       "origin": "ai"
     },
     "dataList[id=124707].levelList[level=1].desc": {
-      "pl": "priorytet: cel z najniższą Siłą [Vibration]\n[WhenUse] jeżeli cel nie ma [Vibration], Moc Bazowa -5\n[BeforeAttack] jeżeli cel nie ma [Vibration], zadaje o 90% mniej obrażeń\n[DefeatDuel] Moc Bazowa -4\n[DefeatDuel] obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "priorytet: cel z najniższą Siłą [Vibration]\n[WhenUse] jeżeli cel nie ma [Vibration], Moc Bazowa -5\n[BeforeAttack] jeżeli cel nie ma [Vibration], zadaje o 90% mniej obrażeń\n[DefeatDuel] Moc Bazowa -4\n[DefeatDuel] obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "d4592edad5a93fdd844a4b955463448568620036c9482c10fd81e936153694dc",
       "en_sha256": "8ffe01cb49fde3b081e10313dbc5e9f295ec321aee2da427c110af7e75221ef1",
       "origin": "ai"
@@ -523,7 +523,7 @@
       "origin": "ai"
     },
     "dataList[id=124708].levelList[level=1].desc": {
-      "pl": "zadaje +1% obrażeń za każde 1% brakującego HP jednostki (maks. 80%)\n[BeforeAttack] przy HP równym 50% lub mniej dodatkowo Waga Ataku +2\n[BeforeAttack] jeżeli jednostka nie ma [LegStrengthHorse], ta Umiejętność zadaje +120% obrażeń, a następnie zyskuje 2 [Vulnerable] w następnej turze\n[DefeatDuel] Moc Bazowa -12\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "zadaje +1% obrażeń za każde 1% brakującego HP jednostki (maks. 80%)\n[BeforeAttack] przy HP równym 50% lub mniej dodatkowo Waga Ataku +2\n[BeforeAttack] jeżeli jednostka nie ma [LegStrengthHorse], ta Umiejętność zadaje +120% obrażeń, a następnie zyskuje 2 [Vulnerable] w następnej turze\n[DefeatDuel] Moc Bazowa -12\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "ba121916118eb3e6b6164f41b7b3365d994665d2a213b6387e9dd29b5e424997",
       "en_sha256": "9b94a2a987be757f712d7755a249848d696bc553c7c62738a32e70a91985e9da",
       "origin": "ai"
@@ -667,7 +667,7 @@
       "origin": "ai"
     },
     "dataList[id=127204].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Monety +1 za każde 5 [Laceration] celu (maks. 2)\n[WhenUse] Moc Bazowa +1 za każde [DrunkBlood] celu (maks. 2)\n[WhenUse] przy 3+ [SipOfAlcoholJin] wszystkie Monety zmieniają się w [SuperCoin]y\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[WhenUse] Moc Monety +1 za każde 5 [Laceration] celu (maks. 2)\n[WhenUse] Moc Bazowa +1 za każde [DrunkBlood] celu (maks. 2)\n[WhenUse] przy 3+ [SipOfAlcoholJin] wszystkie Monety zmieniają się w [SuperCoin]y\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "72a6ec2a67637b2923a160c24efb4a2756acd06236166218b455404b4c8039dd",
       "en_sha256": "4970d8681231fc3cf1482f1a7d649de11906f548a6e678f7fbbd7a3a6abfad96",
       "origin": "ai"
@@ -703,7 +703,7 @@
       "origin": "ai"
     },
     "dataList[id=127205].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Monety +5 za każde 6 [Laceration] celu (maks. 10)\n[WhenUse] jeżeli główny cel ma [DrunkBlood], wszystkie Monety zmieniają się w [SuperCoin]y\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[WhenUse] Moc Monety +5 za każde 6 [Laceration] celu (maks. 10)\n[WhenUse] jeżeli główny cel ma [DrunkBlood], wszystkie Monety zmieniają się w [SuperCoin]y\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "18f701f3262fc43e0ac9c178b794e86392b6303c92b0ad32f2eac245671176c9",
       "en_sha256": "c8f508ef3e632bfc9b8566fc70a2edaa581e5ce6fd5a26920ab64634a03840cd",
       "origin": "ai"
@@ -847,7 +847,7 @@
       "origin": "ai"
     },
     "dataList[id=9102506].levelList[level=1].desc": {
-      "pl": "[StartBattle] HP nie spada poniżej 1 do zakończenia tej Umiejętności.\n[WhenUse] zyskuje 10 [AttackUp]\n[WhenUse] zyskuje 5 [Enhancement]\n[WhenUse] zyskuje 10 [AttackDmgUp]\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[StartBattle] HP nie spada poniżej 1 do zakończenia tej Umiejętności.\n[WhenUse] zyskuje 10 [AttackUp]\n[WhenUse] zyskuje 5 [Enhancement]\n[WhenUse] zyskuje 10 [AttackDmgUp]\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "463961ce2f68343c11021a31aa711b2657805b66f79e2cbf41628611fa45645e",
       "en_sha256": "c97402533c1b134002be128bb7e1c2f118c728e644bad6f7b39faf1cf88fdd8e",
       "origin": "ai"
@@ -979,7 +979,7 @@
       "origin": "ai"
     },
     "dataList[id=9102605].levelList[level=1].desc": {
-      "pl": "[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "d03bdb97c965344f6cf7e8eac453f1f22d1687c279c4657e5d84569dd62fd066",
       "en_sha256": "a0eb4f4d8439c96f11855aa0d7b7c493331a38ecf7efad46941495230ca0365e",
       "origin": "ai"

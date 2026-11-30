@@ -1081,7 +1081,7 @@
       "origin": "ai"
     },
     "dataList[id=9SV-BAT3-06_2].dlg": {
-      "pl": "Ciekawe... To tak smakuje spotkanie z Fikserem Koloru w walce!",
+      "pl": "Ciekawe... To tak smakuje spotkanie z Barwnym Fikserem w walce!",
       "kr_sha256": "2a59887a4aefbd70d706b990216c1d933a80b27a3eab2fd7fd2988e1068dee5f",
       "en_sha256": "8b9416099709d83450703a1bbb2fe978e8238be232cb659e3c5f79c7deb43962",
       "origin": "ai"
@@ -1171,13 +1171,13 @@
       "origin": "ai"
     },
     "dataList[id=9SV-BAT3-BR5-1-01].dlg": {
-      "pl": "(ulepszenie 1) — nazwa] Chodź Tu!",
+      "pl": "Chodź Tu!",
       "kr_sha256": "e0f6a6cd013b40a8b4e7ecf0d4b98ca579ff9ea0c7426aeeabbce8946d1bbb14",
       "en_sha256": "4f09b088777c78a92e3f64b0e5778575178fb7049033bc4b9cd00f53585e4f5b",
       "origin": "ai"
     },
     "dataList[id=9SV-BAT3-BR5-1].dlg": {
-      "pl": "(ulepszenie 1) — nazwa] Chodź Tu!",
+      "pl": "Chodź Tu!",
       "kr_sha256": "e0f6a6cd013b40a8b4e7ecf0d4b98ca579ff9ea0c7426aeeabbce8946d1bbb14",
       "en_sha256": "4f09b088777c78a92e3f64b0e5778575178fb7049033bc4b9cd00f53585e4f5b",
       "origin": "ai"
@@ -1207,19 +1207,19 @@
       "origin": "ai"
     },
     "dataList[id=9SV-BAT3-BR9-1-01].dlg": {
-      "pl": "(ulepszenie 1) — nazwa] Chodź Tu!",
+      "pl": "Chodź Tu!",
       "kr_sha256": "e0f6a6cd013b40a8b4e7ecf0d4b98ca579ff9ea0c7426aeeabbce8946d1bbb14",
       "en_sha256": "4f09b088777c78a92e3f64b0e5778575178fb7049033bc4b9cd00f53585e4f5b",
       "origin": "ai"
     },
     "dataList[id=9SV-BAT3-BR9-1-02].dlg": {
-      "pl": "(ulepszenie 1) — nazwa] Chodź Tu!",
+      "pl": "Chodź Tu!",
       "kr_sha256": "e0f6a6cd013b40a8b4e7ecf0d4b98ca579ff9ea0c7426aeeabbce8946d1bbb14",
       "en_sha256": "4f09b088777c78a92e3f64b0e5778575178fb7049033bc4b9cd00f53585e4f5b",
       "origin": "ai"
     },
     "dataList[id=9SV-BAT3-BR9-1].dlg": {
-      "pl": "(ulepszenie 1) — nazwa] Chodź Tu!",
+      "pl": "Chodź Tu!",
       "kr_sha256": "e0f6a6cd013b40a8b4e7ecf0d4b98ca579ff9ea0c7426aeeabbce8946d1bbb14",
       "en_sha256": "4f09b088777c78a92e3f64b0e5778575178fb7049033bc4b9cd00f53585e4f5b",
       "origin": "ai"

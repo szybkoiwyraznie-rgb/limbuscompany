@@ -295,13 +295,13 @@
       "origin": "ai"
     },
     "dataList[id=IndexPrescriptTargetToPersonality].desc": {
-      "pl": "Siła Umiejętności -2 i otrzymuje +20% obrażeń od wrogów Wskazującego",
+      "pl": "Siła Umiejętności -2 i otrzymuje +20% obrażeń od wrogów Wskaziciela",
       "kr_sha256": "a978acd1044b4b5d09911de171d6f922594b7ddf67c5b66117e5be61f069d293",
       "en_sha256": "51c849dc26013ed3e55d5ffbf3d45e6915a2f02d2d47fd87be760987f6ff59f7",
       "origin": "ai"
     },
     "dataList[id=IndexPrescriptTargetToPersonality].name": {
-      "pl": "Cel Nakazu - Wskazujący",
+      "pl": "Cel Nakazu - Wskaziciel",
       "kr_sha256": "eeb11a91481dc17e3777afbf5c90a9d8263a6e612e44c8143292722f0949c0d3",
       "en_sha256": "b7d074c30740ccfa87290d272a3f6187b170d640ac1c0a6c123e6e417c761480",
       "origin": "ai"
@@ -433,7 +433,7 @@
       "origin": "ai"
     },
     "dataList[id=RyoshuParrySoji].desc": {
-      "pl": "- Liczba Slotów Umiejętności +1\n- Zadaje i otrzymuje +20% obrażeń od i wobec Ojca Małego Palca; po wygranym Starciu zadaje Ojcu Małego Palca 5 obrażeń Poczytalności\n- Przy otrzymaniu obrażeń, które oszołomiłyby ją, nie zostaje oszołomiona i usuwa dany Próg Oszołomienia; w następnej turze zyskuje 1 Wzrost Mocy Ataku (1 raz na turę)\n- W tej walce po użyciu Umiejętności zyskuje +1 Zasób E.G.O Grzechu tej Umiejętności i +1 losowy Zasób E.G.O najmniej posiadanego Grzechu (2 razy na turę)\n- Wycofanie niemożliwe",
+      "pl": "- Liczba Slotów Umiejętności +1\n- Zadaje i otrzymuje +20% obrażeń od i wobec Ojca Małego Palca; po wygranym Starciu zadaje Ojcu Małego Palca 5 obrażeń Poczytalności\n- Przy otrzymaniu obrażeń, które przełamałyby ją, nie zostaje przełamana i usuwa dany Próg Przełamania; w następnej turze zyskuje 1 Wzrost Mocy Ataku (1 raz na turę)\n- W tej walce po użyciu Umiejętności zyskuje +1 Zasób E.G.O Grzechu tej Umiejętności i +1 losowy Zasób E.G.O najmniej posiadanego Grzechu (2 razy na turę)\n- Wycofanie niemożliwe",
       "kr_sha256": "316ada4b621d68c541454c379956cd4864baa25af12021adbda3fbba794c8136",
       "en_sha256": "a2eec73502dcc200073f6bfa5241a81700ea99e2134ff276cba0fc2fda590741",
       "origin": "ai"
@@ -451,7 +451,7 @@
       "origin": "ai"
     },
     "dataList[id=RyoshuStartA1C9P2].desc": {
-      "pl": "- Liczba Slotów Umiejętności +1\n- Zadaje +10% obrażeń wrogom z Domu Pajęczyn\n- Po Oszołomieniu wychodzi z Oszołomienia na początku następnej tury i zyskuje 1 Wzrost Mocy Ataku (1 raz na walkę)",
+      "pl": "- Liczba Slotów Umiejętności +1\n- Zadaje +10% obrażeń wrogom z Domu Pajęczyn\n- Po Przełamaniu wychodzi z Przełamania na początku następnej tury i zyskuje 1 Wzrost Mocy Ataku (1 raz na walkę)",
       "kr_sha256": "2bbe2d816d2f1264f7ba44c39e9bd4f6500de55996aa5fb085bcadeaaf89fc4c",
       "en_sha256": "70ab1c676f2bda974cc0e1b48811b40c93b58b7cda437edf8b7b6c8f5f800346",
       "origin": "ai"
@@ -463,7 +463,7 @@
       "origin": "ai"
     },
     "dataList[id=Ryoshu_IndexFightBuff].desc": {
-      "pl": "- Liczba Slotów Umiejętności +1\n- Zadaje +10% obrażeń wrogom z Domu Pajęczyn\n- Przy otrzymaniu obrażeń, które oszołomiłyby ją, nie zostaje oszołomiona i usuwa dany Próg Oszołomienia; w następnej turze zyskuje 1 Wzrost Mocy Ataku (1 raz na turę)\n- W tej walce po użyciu Umiejętności zyskuje +1 Zasób E.G.O Grzechu tej Umiejętności i +1 losowy Zasób E.G.O najmniej posiadanego Grzechu (2 razy na turę)\n- Wycofanie niemożliwe",
+      "pl": "- Liczba Slotów Umiejętności +1\n- Zadaje +10% obrażeń wrogom z Domu Pajęczyn\n- Przy otrzymaniu obrażeń, które przełamałyby ją, nie zostaje przełamana i usuwa dany Próg Przełamania; w następnej turze zyskuje 1 Wzrost Mocy Ataku (1 raz na turę)\n- W tej walce po użyciu Umiejętności zyskuje +1 Zasób E.G.O Grzechu tej Umiejętności i +1 losowy Zasób E.G.O najmniej posiadanego Grzechu (2 razy na turę)\n- Wycofanie niemożliwe",
       "kr_sha256": "bd10711cc20b3d4784669f94640a8c44d38ea0fa804b8450daf89892f9f71dd4",
       "en_sha256": "1d6b03727cf1f32fd2cda45032074e7aa5375bcf287820a3169e582a81404e7c",
       "origin": "ai"

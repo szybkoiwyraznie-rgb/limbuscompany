@@ -13,13 +13,13 @@
       "origin": "ai"
     },
     "dataList[id=character_list_friend_support_impossible].content": {
-      "pl": "Nie można ustawić Tożsamości wsparcia dla tego Skazańca.",
+      "pl": "Nie można ustawić Tożsamości wsparcia dla tego Grzesznika.",
       "kr_sha256": "cdad0d539841dfbfaca77ba796a20507a33a80662147e82869a1d3c30df06d95",
       "en_sha256": "8440342bf02eeafbec16dd78136d4ca42cef3d0ed1d2d4e933b2b49f3ab00e28",
       "origin": "ai"
     },
     "dataList[id=character_list_friend_support_not_existed].content": {
-      "pl": "Brak Tożsamości wsparcia dla tego Skazańca.",
+      "pl": "Brak Tożsamości wsparcia dla tego Grzesznika.",
       "kr_sha256": "cb5f12f01b9ec5239339a210da55737d0ffd305762e3d000dcca6e661e3b1f6c",
       "en_sha256": "99d60e9a5df5f07a798ae912666fddcfee0367c063eb0ff52b062767d4b166b6",
       "origin": "ai"
@@ -109,7 +109,7 @@
       "origin": "ai"
     },
     "dataList[id=ego_sort_label_azure_resist].content": {
-      "pl": "Odporność na Posępność",
+      "pl": "Odporność na Przygnębienie",
       "kr_sha256": "750faca25e214131671a70142e9a5d06e9ac207b7aae17e3820172b8c66f43d4",
       "en_sha256": "d86c227ce948031df6f40fad9cd33ca5f33fe3f031aa8e38ce5812eed752ebc9",
       "origin": "ai"

@@ -30,13 +30,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                               |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                     |
-| HP                 | 56 (+2,88 za poziom)                                                                                                                  |
-| Szybkość           | 2–4                                                                                                                                   |
-| Progi oszołomienia | 60% / 0%                                                                                                                              |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                               |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                     |
+| HP                | 56 (+2,88 za poziom)                                                                                                                  |
+| Szybkość          | 2–4                                                                                                                                   |
+| Progi przełamania | 60% / 0%                                                                                                                              |
+| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -96,13 +96,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                               |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                     |
-| HP                 | 56 (+2,88 za poziom)                                                                                                                  |
-| Szybkość           | 2–4                                                                                                                                   |
-| Progi oszołomienia | 40% / 0%                                                                                                                              |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                               |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                     |
+| HP                | 56 (+2,88 za poziom)                                                                                                                  |
+| Szybkość          | 2–4                                                                                                                                   |
+| Progi przełamania | 40% / 0%                                                                                                                              |
+| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -166,13 +166,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                               |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                     |
-| HP                 | 56 (+2,88 za poziom)                                                                                                                  |
-| Szybkość           | 2–4                                                                                                                                   |
-| Progi oszołomienia | 60% / 0%                                                                                                                              |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                               |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                     |
+| HP                | 56 (+2,88 za poziom)                                                                                                                  |
+| Szybkość          | 2–4                                                                                                                                   |
+| Progi przełamania | 60% / 0%                                                                                                                              |
+| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -232,13 +232,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                               |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                     |
-| HP                 | 56 (+2,88 za poziom)                                                                                                                  |
-| Szybkość           | 2–4                                                                                                                                   |
-| Progi oszołomienia | 40% / 0%                                                                                                                              |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                               |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                     |
+| HP                | 56 (+2,88 za poziom)                                                                                                                  |
+| Szybkość          | 2–4                                                                                                                                   |
+| Progi przełamania | 40% / 0%                                                                                                                              |
+| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -302,13 +302,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                               |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                     |
-| HP                 | 56 (+2,88 za poziom)                                                                                                                  |
-| Szybkość           | 2–4                                                                                                                                   |
-| Progi oszołomienia | 60% / 0%                                                                                                                              |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                               |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                     |
+| HP                | 56 (+2,88 za poziom)                                                                                                                  |
+| Szybkość          | 2–4                                                                                                                                   |
+| Progi przełamania | 60% / 0%                                                                                                                              |
+| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -368,13 +368,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                               |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                     |
-| HP                 | 56 (+2,88 za poziom)                                                                                                                  |
-| Szybkość           | 2–4                                                                                                                                   |
-| Progi oszołomienia | 40% / 0%                                                                                                                              |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                               |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                     |
+| HP                | 56 (+2,88 za poziom)                                                                                                                  |
+| Szybkość          | 2–4                                                                                                                                   |
+| Progi przełamania | 40% / 0%                                                                                                                              |
+| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -438,13 +438,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                               |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                     |
-| HP                 | 56 (+2,88 za poziom)                                                                                                                  |
-| Szybkość           | 2–4                                                                                                                                   |
-| Progi oszołomienia | 60% / 0%                                                                                                                              |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                               |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                     |
+| HP                | 56 (+2,88 za poziom)                                                                                                                  |
+| Szybkość          | 2–4                                                                                                                                   |
+| Progi przełamania | 60% / 0%                                                                                                                              |
+| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -504,13 +504,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                               |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                     |
-| HP                 | 56 (+2,88 za poziom)                                                                                                                  |
-| Szybkość           | 2–4                                                                                                                                   |
-| Progi oszołomienia | 40% / 0%                                                                                                                              |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                               |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                     |
+| HP                | 56 (+2,88 za poziom)                                                                                                                  |
+| Szybkość          | 2–4                                                                                                                                   |
+| Progi przełamania | 40% / 0%                                                                                                                              |
+| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -576,13 +576,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                               |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                     |
-| HP                 | 56 (+2,88 za poziom)                                                                                                                  |
-| Szybkość           | 2–4                                                                                                                                   |
-| Progi oszołomienia | 60% / 0%                                                                                                                              |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                               |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                     |
+| HP                | 56 (+2,88 za poziom)                                                                                                                  |
+| Szybkość          | 2–4                                                                                                                                   |
+| Progi przełamania | 60% / 0%                                                                                                                              |
+| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -638,13 +638,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                               |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                     |
-| HP                 | 56 (+2,88 za poziom)                                                                                                                  |
-| Szybkość           | 2–4                                                                                                                                   |
-| Progi oszołomienia | 40% / 0%                                                                                                                              |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                               |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                     |
+| HP                | 56 (+2,88 za poziom)                                                                                                                  |
+| Szybkość          | 2–4                                                                                                                                   |
+| Progi przełamania | 40% / 0%                                                                                                                              |
+| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -704,13 +704,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                               |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                     |
-| HP                 | 56 (+2,88 za poziom)                                                                                                                  |
-| Szybkość           | 2–4                                                                                                                                   |
-| Progi oszołomienia | 60% / 0%                                                                                                                              |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                               |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                     |
+| HP                | 56 (+2,88 za poziom)                                                                                                                  |
+| Szybkość          | 2–4                                                                                                                                   |
+| Progi przełamania | 60% / 0%                                                                                                                              |
+| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -766,13 +766,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                               |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                     |
-| HP                 | 56 (+2,88 za poziom)                                                                                                                  |
-| Szybkość           | 2–4                                                                                                                                   |
-| Progi oszołomienia | 40% / 0%                                                                                                                              |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                               |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                     |
+| HP                | 56 (+2,88 za poziom)                                                                                                                  |
+| Szybkość          | 2–4                                                                                                                                   |
+| Progi przełamania | 40% / 0%                                                                                                                              |
+| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -818,7 +818,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | HP           | 720 (+82 za poziom)                            |
 | Sloty akcji  | start: 6 · maks. 6                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Wywołane Wspomnienia                           |
+| Typ paniki   | Wywołane wspomnienia                           |
 | Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zyskaj 1 [Wrażliwość], zadawane obrażenia +10%, obrażenia krytyczne +15%
@@ -830,13 +830,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                 |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                       |
-| HP                 | 720 (+82 za poziom)                                                                                                     |
-| Szybkość           | 2–3                                                                                                                     |
-| Progi oszołomienia | 20%                                                                                                                     |
-| Odporności         | Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                 |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                       |
+| HP                | 720 (+82 za poziom)                                                                                                     |
+| Szybkość          | 2–3                                                                                                                     |
+| Progi przełamania | 20%                                                                                                                     |
+| Odporności        | Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -854,9 +854,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Umiejętność: Łamanie Kręgosłupa Niedźwiedzia
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |         11 |         +4 |      1 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Cięcie |         11 |         +4 |      1 |    1 |
 
 ##### Umiejętność: Forma Miecza Ojczyzny - Rozłam Sal
 
@@ -872,9 +872,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Umiejętność: Przecięcie Tygrysa
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          4 |         +3 |      4 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Cięcie |          4 |         +3 |      4 |    1 |
 
 ##### Umiejętność: Miecz Ojczyzny [Sal] - Powrót do Postawy
 
@@ -908,21 +908,21 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Developed Memories** — przy pojawieniu się w walce zyskuje 3 [Przełączanie Wspomnień]
+- **Wywołane wspomnienia** — przy pojawieniu się w walce zyskuje 3 [Przełączanie Wspomnień]
 
 **na Początku tury, jeżeli Licznik [Przełączanie Wspomnień] wynosi 0, wycofuje się, a mapa ulega zmianie**
 
 przy powrocie na pole walki zyskuje albo traci [Rodzima Szermierka [Sal]] zależnie od bieżącej Formy Bojowej Ojczyzny
 - w [Rodzima Postawa Bojowa - Polowanie na Niedźwiedzia]: zyskuje Liczniki
 - w [Rodzima Postawa Bojowa - Polowanie na Tygrysa]: traci Liczniki
-- **Dujeong Brigandine [Sal] - Iron Bulwark** — otrzymuje o 30% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] (zaokrąglane w dół)
+- **Brygantyna dujeong [Sal] - Żelazny mur** — otrzymuje o 30% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] (zaokrąglane w dół)
 
 korzysta z efektu [Zablokowana Panika]; jeżeli na koniec tury jednostka jest w Panice, SP wraca do 45
 
 przy pierwszym pojawieniu się w walce zyskuje 5 [Kolczuga Dujeong [Sal]]
 
 **po wygaśnięciu [Kolczuga Dujeong [Sal]] kończy walkę**
-- **Swordplay of the Homeland [Sal] - Great Hwando** — Początek walki: zyskuje 5 [Rodzima Szermierka [Sal]]
+- **Ojczysta szermierka [Sal] - Wielki hwando** — Początek walki: zyskuje 5 [Rodzima Szermierka [Sal]]
 
 **co 3 tury zmienia Formę Bojową Ojczyzny**
 
@@ -930,15 +930,15 @@ na koniec tury, jeżeli jednostka ma Tarczę, zyskuje 5 [Oddech] i +2 Licznika [
 
 przy spełnieniu poniższych warunków używa wzorca zawierającego Umiejętność „Bow of the Homeland - Arrowloose”
 - po przegraniu wszystkich Starć przez 2 tury z rzędu (Ataki Jednostronne nie są sprawdzane)
-- w turze następującej po turze spędzonej w Oszołamieniu
+- w turze następującej po turze spędzonej w Przełamaniu
 - przy Niskim Morale albo w Panice
-- **Mismatched Memories** — na Początku tury stosowane są następujące efekty:
+- **Rozbieżne wspomnienia** — na Początku tury stosowane są następujące efekty:
 - w [Rodzima Postawa Bojowa - Polowanie na Niedźwiedzia], jeżeli Licznik [Rodzima Szermierka [Sal]] jest niższy niż 5, zyskuje (5 - Licznik [Rodzima Szermierka [Sal]]) **[Wrażliwość]**
 - w [Rodzima Postawa Bojowa - Polowanie na Tygrysa], jeżeli Licznik [Rodzima Szermierka [Sal]] przekracza 5, zyskuje **[Wrażliwość]** równe nadmiarowi Licznika [Rodzima Szermierka [Sal]] ponad 5
-- **Martial Arts of Perseverance** — po wygranej w Starciu nakłada +2 Licznika [Oddech] (2 razy na turę)
+- **Szlifowanie sztuk walki** — po wygranej w Starciu nakłada +2 Licznika [Oddech] (2 razy na turę)
 
 jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niższa niż 5, na koniec Ataku nakłada 1 [Krwawienie] i +2 Licznika [Krwawienie] (1 raz na Umiejętność, 2 razy na turę, priorytet: główny cel)
-- **Headsplitting Memory** — po przegranej w Starciu zyskuje 1 [Kolące w Skroniach Wspomnienie] (1 raz na turę)
+- **Rozsadzające głowę wspomnienie** — po przegranej w Starciu zyskuje 1 [Rozsadzające głowę wspomnienie] (1 raz na turę)
 
 #### Ch'unokkun - Incapacitate
 
@@ -962,13 +962,13 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                               |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                     |
-| HP                 | 56 (+2,88 za poziom)                                                                                                                  |
-| Szybkość           | 2–4                                                                                                                                   |
-| Progi oszołomienia | 60% / 0%                                                                                                                              |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                               |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                     |
+| HP                | 56 (+2,88 za poziom)                                                                                                                  |
+| Szybkość          | 2–4                                                                                                                                   |
+| Progi przełamania | 60% / 0%                                                                                                                              |
+| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1004,7 +1004,7 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 **Pasywki:**
 
-- **Scattering Memories** — przy śmierci daje +1 zasób E.G.O Afinności, której ma najmniej
+- **Rozwiewające się wspomnienia** — przy śmierci daje +1 zasób E.G.O Afinności, której ma najmniej
 - **Undertake Orders** — zyskuje [Rozkaz Konwoju] na czas tej walki
 
 #### Ch'unokkun - Bind
@@ -1029,13 +1029,13 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                               |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                     |
-| HP                 | 56 (+2,88 za poziom)                                                                                                                  |
-| Szybkość           | 2–4                                                                                                                                   |
-| Progi oszołomienia | 40% / 0%                                                                                                                              |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                               |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                     |
+| HP                | 56 (+2,88 za poziom)                                                                                                                  |
+| Szybkość          | 2–4                                                                                                                                   |
+| Progi przełamania | 40% / 0%                                                                                                                              |
+| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1071,7 +1071,7 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 **Pasywki:**
 
-- **Scattering Memories** — przy śmierci daje +1 zasób E.G.O Afinności, której ma najmniej
+- **Rozwiewające się wspomnienia** — przy śmierci daje +1 zasób E.G.O Afinności, której ma najmniej
 - **Undertake Orders** — zyskuje [Rozkaz Konwoju] na czas tej walki
 
 #### jednostka 1460
@@ -1129,13 +1129,13 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                               |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                     |
-| HP                 | 56 (+2,88 za poziom)                                                                                                                  |
-| Szybkość           | 2–4                                                                                                                                   |
-| Progi oszołomienia | 60% / 0%                                                                                                                              |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                               |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                     |
+| HP                | 56 (+2,88 za poziom)                                                                                                                  |
+| Szybkość          | 2–4                                                                                                                                   |
+| Progi przełamania | 60% / 0%                                                                                                                              |
+| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1165,7 +1165,7 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 **Pasywki:**
 
-- **Scattering Memories** — przy śmierci daje +1 zasób E.G.O Afinności, której ma najmniej
+- **Rozwiewające się wspomnienia** — przy śmierci daje +1 zasób E.G.O Afinności, której ma najmniej
 - **Undertake Orders** — zyskuje [Rozkaz Śledztwa] na czas tej walki
 
 #### Reticent N Corp. Class 2 Staff
@@ -1192,13 +1192,13 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                               |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                     |
-| HP                 | 56 (+2,88 za poziom)                                                                                                                  |
-| Szybkość           | 2–4                                                                                                                                   |
-| Progi oszołomienia | 40% / 0%                                                                                                                              |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                               |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                     |
+| HP                | 56 (+2,88 za poziom)                                                                                                                  |
+| Szybkość          | 2–4                                                                                                                                   |
+| Progi przełamania | 40% / 0%                                                                                                                              |
+| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1228,7 +1228,7 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 **Pasywki:**
 
-- **Scattering Memories** — przy śmierci daje +1 zasób E.G.O Afinności, której ma najmniej
+- **Rozwiewające się wspomnienia** — przy śmierci daje +1 zasób E.G.O Afinności, której ma najmniej
 - **Undertake Orders** — zyskuje [Rozkaz Śledztwa] na czas tej walki
 
 ### Etap 11 · Głębia ???
@@ -1257,13 +1257,13 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                               |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                     |
-| HP                 | 56 (+2,88 za poziom)                                                                                                                  |
-| Szybkość           | 2–4                                                                                                                                   |
-| Progi oszołomienia | 60% / 0%                                                                                                                              |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                               |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                     |
+| HP                | 56 (+2,88 za poziom)                                                                                                                  |
+| Szybkość          | 2–4                                                                                                                                   |
+| Progi przełamania | 60% / 0%                                                                                                                              |
+| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1323,13 +1323,13 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                               |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                     |
-| HP                 | 56 (+2,88 za poziom)                                                                                                                  |
-| Szybkość           | 2–4                                                                                                                                   |
-| Progi oszołomienia | 40% / 0%                                                                                                                              |
-| Odporności         | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                               |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                     |
+| HP                | 56 (+2,88 za poziom)                                                                                                                  |
+| Szybkość          | 2–4                                                                                                                                   |
+| Progi przełamania | 40% / 0%                                                                                                                              |
+| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 

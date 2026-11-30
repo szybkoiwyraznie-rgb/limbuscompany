@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=158002].desc": {
-      "pl": "przy pierwszym wejściu na scenę: zyskuje 0 [DawnOfficeStigmaSOne]\n\nzyskuje [DawnOfficeStigmaSOne], gdy spełnione są poniższe warunki\n- przy trafieniu podstawową Umiejętnością: zyskuje 3 Stosy (1 raz na Umiejętność)\n · jeżeli to „Flash of Sunup\" użyta przez pasyw <noparse>Biuro Świtu</noparse> - Strażnik, zyskuje dodatkowo 1 Stos\n · jeżeli cel ma [Combustion], zyskuje 1 więcej\n- zyskuje Stosy równe (obrażenia otrzymane z aktywacji [Combustion] na sobie / 2)\n\nprzy 30 [DawnOfficeStigmaSOne] używa potężnej Umiejętności\n\n<color=#ff6000><mark color=#ff000040><b><u>przy trafieniu Umiejętnością tej jednostki, jeżeli cel ma [Combustion], podnosi Próg Oszołomienia celu o 30% końcowych obrażeń ostatniej monety tej Umiejętności</color></mark></b></u>\n- ten efekt nie aktywuje się na zniszczonych monetach",
+      "pl": "przy pierwszym wejściu na scenę: zyskuje 0 [DawnOfficeStigmaSOne]\n\nzyskuje [DawnOfficeStigmaSOne], gdy spełnione są poniższe warunki\n- przy trafieniu podstawową Umiejętnością: zyskuje 3 Stosy (1 raz na Umiejętność)\n · jeżeli to „Flash of Sunup\" użyta przez pasyw <noparse>Biuro Świtu</noparse> - Strażnik, zyskuje dodatkowo 1 Stos\n · jeżeli cel ma [Combustion], zyskuje 1 więcej\n- zyskuje Stosy równe (obrażenia otrzymane z aktywacji [Combustion] na sobie / 2)\n\nprzy 30 [DawnOfficeStigmaSOne] używa potężnej Umiejętności\n\n<color=#ff6000><mark color=#ff000040><b><u>przy trafieniu Umiejętnością tej jednostki, jeżeli cel ma [Combustion], podnosi Próg Przełamania celu o 30% końcowych obrażeń ostatniej monety tej Umiejętności</color></mark></b></u>\n- ten efekt nie aktywuje się na zniszczonych monetach",
       "kr_sha256": "68a1d7cfaddcbd2185ba47f46ad7d4b8417d2cbee95cd1d02b6eb3eea1b57f75",
       "en_sha256": "47d9ff620321bca1f54b804a6d4d8450f22723b6542959091cb76c95433980b6",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=158302].desc": {
-      "pl": "przy pierwszym wejściu na scenę, aktywują się następujące efekty\n- przywraca 45 Poczytalności\n- nakłada 3 [WalpuTenWedgeOffice] wszystkim sojusznikom Biura Klina\n\nna początku tury, <color=#ff6000><mark color=#ff000040><b><u>jeżeli jakiś sojusznik jest Oszołamiony</color></mark></b></u>, Biuro Klina[TabExplain] Rep Oscar zyskuje 2 [SupportProtect] (z wyłączeniem siebie)\n<color=#ff6000><mark color=#ff000040><b><u>gdy w trakcie walki sojusznik zostanie Oszołamiony</color></mark></b></u>, Biuro Klina[TabExplain] Rep Oscar zyskuje 1 [SupportProtect] (1 raz na turę; sprawdzane stale)\n- jeżeli Biuro Klina[TabExplain] Rep Oscar jest Oszołamiony w chwili zdobycia [SupportProtect] z powyższych dwóch efektów, dochodzi do siebie z Oszołamienia (z wyłączeniem wymuszonego Oszołamienia)",
+      "pl": "przy pierwszym wejściu na scenę, aktywują się następujące efekty\n- przywraca 45 Poczytalności\n- nakłada 3 [WalpuTenWedgeOffice] wszystkim sojusznikom Biura Klina\n\nna początku tury, <color=#ff6000><mark color=#ff000040><b><u>jeżeli jakiś sojusznik jest Przełamany</color></mark></b></u>, Biuro Klina[TabExplain] Rep Oscar zyskuje 2 [SupportProtect] (z wyłączeniem siebie)\n<color=#ff6000><mark color=#ff000040><b><u>gdy w trakcie walki sojusznik zostanie Przełamany</color></mark></b></u>, Biuro Klina[TabExplain] Rep Oscar zyskuje 1 [SupportProtect] (1 raz na turę; sprawdzane stale)\n- jeżeli Biuro Klina[TabExplain] Rep Oscar jest Przełamany w chwili zdobycia [SupportProtect] z powyższych dwóch efektów, dochodzi do siebie z Przełamania (z wyłączeniem wymuszonego Przełamania)",
       "kr_sha256": "cd16a597078167acc70d605b036cef2622aede152beeaa447c922e92fad1e7fe",
       "en_sha256": "7d3350e95c33a99790f2ac9b2ef18430610bbb61aa872b84a82e8e48504997aa",
       "origin": "ai"
@@ -193,7 +193,7 @@
       "origin": "ai"
     },
     "dataList[id=158304].desc": {
-      "pl": "Podnosi Próg Oszołomienia wywoływany przez [VibrationExplosion] o 10%\nna początku tury zyskuje 1 [PenetrateResultUp] i 1 [PenetrateDamageUp]\n\n<color=#ff6000><mark color=#ff000040><b><u>zadaje +20% obrażeń celom z 50%+ aktualnego HP i celom posiadającym Tarczę</color></mark></b></u>\n\nzadając obrażenia podstawową Umiejętnością, jeżeli Poziom Obrony celu jest wyższy niż Poziom Ataku trafionej Umiejętności, zadaje +2% obrażeń za każdą 1 jednostkę różnicy (maks. 30%)",
+      "pl": "Podnosi Próg Przełamania wywoływany przez [VibrationExplosion] o 10%\nna początku tury zyskuje 1 [PenetrateResultUp] i 1 [PenetrateDamageUp]\n\n<color=#ff6000><mark color=#ff000040><b><u>zadaje +20% obrażeń celom z 50%+ aktualnego HP i celom posiadającym Tarczę</color></mark></b></u>\n\nzadając obrażenia podstawową Umiejętnością, jeżeli Poziom Obrony celu jest wyższy niż Poziom Ataku trafionej Umiejętności, zadaje +2% obrażeń za każdą 1 jednostkę różnicy (maks. 30%)",
       "kr_sha256": "c471202dd57d0d14b0b89389d4cf1ee4e8f6d3e9aa6ec5f19508736466f8072d",
       "en_sha256": "e241e0b70e727273031693658854d3ff6e5218eea98f6a1a10fa1a283ed10765",
       "origin": "ai"
@@ -211,7 +211,7 @@
       "origin": "ai"
     },
     "dataList[id=158401].desc": {
-      "pl": "gdy spełniony zostanie dowolny z poniższych warunków, zyskuje 1 [WalpuTenBattleFieldKnow] (1 raz na turę)\n- gdy w trakcie walki wróg zginie lub wpadnie w Oszołamienie\n- <color=#ff6000><mark color=#ff000040><b><u>gdy atak trafi cel mający 4 lub więcej rodzaje negatywnych efektów</color></mark></b></u>\n- gdy atak trafi cel mający [WalpuTenWedgeMarkSilver]\n\nprzy trafieniu ostatnią monetą Umiejętności Przebicia nakłada 1 [WalpuTenWedgeMarkGold] na główny cel (1 raz na Umiejętność)",
+      "pl": "gdy spełniony zostanie dowolny z poniższych warunków, zyskuje 1 [WalpuTenBattleFieldKnow] (1 raz na turę)\n- gdy w trakcie walki wróg zginie lub wpadnie w Przełamanie\n- <color=#ff6000><mark color=#ff000040><b><u>gdy atak trafi cel mający 4 lub więcej rodzaje negatywnych efektów</color></mark></b></u>\n- gdy atak trafi cel mający [WalpuTenWedgeMarkSilver]\n\nprzy trafieniu ostatnią monetą Umiejętności Przebicia nakłada 1 [WalpuTenWedgeMarkGold] na główny cel (1 raz na Umiejętność)",
       "kr_sha256": "69a479bafb0014ae1213ede6967cf02316804b095d2310c9a5932f670d339562",
       "en_sha256": "d836962a2b0de97f61e598e853d5dae43a4786b854470b89a778da56f7787f94",
       "origin": "ai"
@@ -307,7 +307,7 @@
       "origin": "ai"
     },
     "dataList[id=158701].desc": {
-      "pl": "na koniec tury, jeżeli jednostka nie jest Oszołamiona, nakłada 2 [Combustion] wszystkim wrogom\n\n<color=#ff6000><mark color=#ff000040><b><u>przy 20+/40+/45+ Poczytalności</color></mark></b></u>, Moc Końcowa +1/+2/+3\n\n<color=#ff6000><mark color=#ff000040><b><u>przy 50% HP lub mniej</color></mark></b></u>, Moc Końcowa +1",
+      "pl": "na koniec tury, jeżeli jednostka nie jest Przełamana, nakłada 2 [Combustion] wszystkim wrogom\n\n<color=#ff6000><mark color=#ff000040><b><u>przy 20+/40+/45+ Poczytalności</color></mark></b></u>, Moc Końcowa +1/+2/+3\n\n<color=#ff6000><mark color=#ff000040><b><u>przy 50% HP lub mniej</color></mark></b></u>, Moc Końcowa +1",
       "kr_sha256": "5985fc0d7fd892c87a2f1b42068b3a052416b39532a9e3ee301b63acb3dee1c8",
       "en_sha256": "bc0fdeb56e2ed8e9d632e47c63f28fb8722419e124bfc367a11b3d39d7379cd7",
       "origin": "ai"

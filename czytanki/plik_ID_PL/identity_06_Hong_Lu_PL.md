@@ -21,29 +21,29 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                              |           Sezon | Grzech wyróżniony | Słowa kluczowe        |
-| -------: | ----------------------------------------------------- | --------------: | ----------------- | --------------------- |
-|        0 | LCB Grzesznik                                         |               0 | Pycha             | Zatonięcie, Rozdarcie |
-|       00 | Klan Kurokumo Wakashu                                 |               0 | Żądza             | Krwawienie            |
-|      000 | Gang Kongkongi Szef Szefów                            |               1 | Zawiść            | Krwawienie            |
-|       00 | Południowe Stowarzyszenie Liu Sekcja 5                |               0 | Posępność         | Podpalenie            |
-|      000 | Pracownik Ekstrakcji 3. Klasy K Corp.                 |               2 | Obżar.            | Rozdarcie             |
-|       00 | W Corp. L2 Agentka Oczyszczania                       |               0 | Pycha             | Rozdarcie, Ładowanie  |
-|       00 | Biuro Haka Fikser                                     | wydarzenie 9101 | Żądza             | Krwawienie            |
-|      000 | Południowe Stowarzyszenie Dieci Sekcja 4              |               0 | Lenistwo          | Zatonięcie            |
-|      000 | Dystrykt 20 Jurodiwyj                                 |               4 | Posępność         | Wstrząs               |
-|       00 | Biuro Fanghunt Fikser                                 |               5 | Obżar.            | Rozdarcie             |
-|      000 | Biuro Kropka Rep                                      | wydarzenie 9105 | Lenistwo          | Oddech                |
-|      000 | R Corp. 4 Pack Zespół Reniferów                       |               0 | Obżar.            | Ładowanie, Zatonięcie |
-|      000 | Władca Hongyuan                                       |               6 | Posępność         | Rozdarcie, Oddech     |
-|      000 | Dom Pajęczyn: Ringu Abi                               |               7 | Pycha             | Krwawienie, Ładowanie |
-|      000 | Łowca S Corp. Ch'unokkun                              |               7 | Obżar.            | Krwawienie, Oddech    |
-|      000 | Stowarzyszenie Cinq Sekcja Wschodnia 3                |               0 | Posępność         | Oddech, Podpalenie    |
-|      000 | Haute Couture:: Le Noir Studio Nadawczy na 3. Piętrze |               8 | Posępność         | Ładowanie, Wstrząs    |
+| Rzadkość | Identity                                      |           Sezon | Grzech wyróżniony | Słowa kluczowe        |
+| -------: | --------------------------------------------- | --------------: | ----------------- | --------------------- |
+|        0 | Grzesznik LCB                                 |               0 | Pycha             | Zatonięcie, Rozdarcie |
+|       00 | Wakashu Klanu Kurokumo                        |               0 | Żądza             | Krwawienie            |
+|      000 | Szef gangu Tingtang                           |               1 | Zazdrość          | Krwawienie            |
+|       00 | Południowa Sekcja 5 Stowarzyszenia Liu        |               0 | Przygnębienie     | Podpalenie            |
+|      000 | Pracownik ekscyzji 3. klasy K Corp.           |               2 | Obżar.            | Rozdarcie             |
+|       00 | Agent porządkowy 2. poziomu W Corp.           |               0 | Pycha             | Rozdarcie, Ładowanie  |
+|       00 | Fikser Biura Hak                              | wydarzenie 9101 | Żądza             | Krwawienie            |
+|      000 | Południowa Sekcja 4 Stowarzyszenia Dieci      |               0 | Lenistwo          | Zatonięcie            |
+|      000 | Jurodiwy z Dystryktu 20                       |               4 | Przygnębienie     | Wstrząs               |
+|       00 | Fikser Biura Łowców Kłów                      |               5 | Obżar.            | Rozdarcie             |
+|      000 | Szef Biura Kropka                             | wydarzenie 9105 | Lenistwo          | Oddech                |
+|      000 | Zespół Reniferów 4. Stada R Corp.             |               0 | Obżar.            | Ładowanie, Zatonięcie |
+|      000 | Władca Hongyuan                               |               6 | Przygnębienie     | Rozdarcie, Oddech     |
+|      000 | Dom Pająków: Piastun z Serdecznego Palca      |               7 | Pycha             | Krwawienie, Ładowanie |
+|      000 | Ch'unokkun S Corp.                            |               7 | Obżar.            | Krwawienie, Oddech    |
+|      000 | Wschodnia Sekcja 3 Stowarzyszenia Cinq        |               0 | Przygnębienie     | Oddech, Podpalenie    |
+|      000 | Haute Couture:: Radiowęzeł Le Noir, 3. piętro |               8 | Przygnębienie     | Ładowanie, Wstrząs    |
 
 ## Profile
 
-### 0 LCB Grzesznik — Hong Lu
+### 0 Grzesznik LCB — Hong Lu
 
 > Pierwsza Tożsamość Hong Lu
 
@@ -55,7 +55,7 @@
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                          |
 | Poziom obrony             | poziom −2                                                      |
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Pycha                                                          |
 | Przynależność             | Limbus_Company, Limbus_Company_Lcb                             |
 | Słowa kluczowe            | Zatonięcie, Rozdarcie                                          |
@@ -113,7 +113,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 2 Rozdarcia
 |          1 | Neutral  | obrona: unik |          2 |        +10 |      1 |           −2 |    1 |
 |          4 | Lenistwo | obrona: unik |          2 |        +10 |      1 |           −2 |    1 |
 
-#### Pasywka bojowa: Rozrywka
+#### Pasywka bojowa: Lozlywka
 
 *od ulepszenia 1; rezonans 2× Lenistwo*
 
@@ -149,7 +149,7 @@ Na początku walki 1 Sojusznik z najniższą Poczytalnością odzyskuje 6 Poczyt
 - **Zwycięstwo EX CLEAR:** Nie trzeba mnie tak wychwalać~ To pewnie pańska zasługa, panie Dante.
 - **Porażka:** Tak bywa, prawda? Głowa do góry~
 
-### 00 Klan Kurokumo Wakashu — Hong Lu
+### 00 Wakashu Klanu Kurokumo — Hong Lu
 
 > Druga Tożsamość Hong Lu
 
@@ -161,7 +161,7 @@ Na początku walki 1 Sojusznik z najniższą Poczytalnością odzyskuje 6 Poczyt
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                          |
 | Poziom obrony             | poziom +1                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                                |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                                |
 | Grzech wyróżniony         | Żądza                                                          |
 | Przynależność             | Black_Cloud                                                    |
 | Słowa kluczowe            | Krwawienie                                                     |
@@ -218,7 +218,7 @@ Moneta 3: [Przy Trafieniu] Nakłada 5 Paraliżu
 |          1 | Neutral  | obrona: blok |          9 |         +3 |      1 |           +2 |    1 |
 |          4 | Lenistwo | obrona: blok |          9 |         +3 |      1 |           +2 |    1 |
 
-#### Pasywka bojowa: Klinga Czarnego Obłoku
+#### Pasywka bojowa: Kokuuntō
 
 *od ulepszenia 2; rezonans 3× Żądza*
 
@@ -257,7 +257,7 @@ Ostatnia moneta ostatniej Umiejętności w łańcuchu łączonej Winy nakłada 3
 - **Zwycięstwo EX CLEAR:** Wysłałem ich tylko tam, dokąd mieli trafić. Ciąłem po prostu to, co widziałem~
 - **Porażka:** Ostrze chyba trochę się stępiło~
 
-### 000 Gang Kongkongi Szef Szefów — Hong Lu
+### 000 Szef gangu Tingtang — Hong Lu
 
 > Trzecia Tożsamość Hong Lu
 
@@ -269,19 +269,19 @@ Ostatnia moneta ostatniej Umiejętności w łańcuchu łączonej Winy nakłada 3
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                          |
 | Poziom obrony             | poziom +2                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
-| Grzech wyróżniony         | Zawiść                                                         |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Zazdrość                                                       |
 | Przynależność             | Kong_Kong                                                      |
 | Słowa kluczowe            | Krwawienie                                                     |
 | Data aktualizacji         | 20230227                                                       |
 
 #### Umiejętność 1 (×3): Nacięcie Gardła
 
-| Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Cięcie |          4 |         +6 |      1 |           +3 |    1 |
-|          3 | Zawiść | Cięcie |          5 |         +6 |      1 |           +3 |    1 |
-|          4 | Zawiść | Cięcie |          5 |         +8 |      1 |           +3 |    1 |
+| Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Cięcie |          4 |         +6 |      1 |           +3 |    1 |
+|          3 | Zazdrość | Cięcie |          5 |         +6 |      1 |           +3 |    1 |
+|          4 | Zazdrość | Cięcie |          5 |         +8 |      1 |           +3 |    1 |
 
 *Od ulepszenia 1:* Moneta 1: [Trafienie Awersem] Nakłada 2 Krwawienia
 
@@ -374,7 +374,7 @@ Odzyskuje na początku następnej tury Poczytalność równą (Rezonans Obżarst
 - **Zwycięstwo EX CLEAR:** Ojej, kiedy to wszystkich załatwiliśmy~ Mogę już iść, prawda?
 - **Porażka:** To… niemożliwe~?
 
-### 00 Południowe Stowarzyszenie Liu Sekcja 5 — Hong Lu
+### 00 Południowa Sekcja 5 Stowarzyszenia Liu — Hong Lu
 
 > Czwarta Tożsamość Hong Lu
 
@@ -386,18 +386,18 @@ Odzyskuje na początku następnej tury Poczytalność równą (Rezonans Obżarst
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                          |
 | Poziom obrony             | poziom +1                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
-| Progi Oszołomienia (HP)   | 70% / 30%                                                      |
-| Grzech wyróżniony         | Posępność                                                      |
+| Progi Przełamania (HP)    | 70% / 30%                                                      |
+| Grzech wyróżniony         | Przygnębienie                                                  |
 | Przynależność             | Liu                                                            |
 | Słowa kluczowe            | Podpalenie                                                     |
 | Data aktualizacji         | 20230406                                                       |
 
 #### Umiejętność 1 (×3): Rozgrzewka
 
-| Ulepszenie | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Obuch |          2 |         +4 |      2 |           +0 |    1 |
-|          3 | Posępność | Obuch |          3 |         +4 |      2 |           +0 |    1 |
+| Ulepszenie | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Obuch |          2 |         +4 |      2 |           +0 |    1 |
+|          3 | Przygnębienie | Obuch |          3 |         +4 |      2 |           +0 |    1 |
 
 *Od ulepszenia 1:* Moneta 2: [Przy Trafieniu] Nakłada 1 Podpalenia
 
@@ -429,19 +429,19 @@ Moneta 2: [Przy Trafieniu] Zwiększa Licznik [Podpalenie] celu o 1; przy 30+ Poc
 
 *Od ulepszenia 3:* Moneta 1: [Przy Trafieniu] Nakłada 1 [Podpalenie]; jeżeli cel już ma [Podpalenie], zwiększa Licznik [Podpalenie] o 1  
 Moneta 2: [Trafienie Awersem] Odzyskuje 6 Poczytalności  
-Moneta 2: [Przy Trafieniu] Jeżeli cel ma 6+ Licznika [Podpalenie], podnosi Próg Oszołomienia o 30% zadanych obrażeń
+Moneta 2: [Przy Trafieniu] Jeżeli cel ma 6+ Licznika [Podpalenie], podnosi Próg Przełamania o 30% zadanych obrażeń
 
 *Od ulepszenia 4:* Jeżeli cel ma 6+ Licznika [Podpalenie], Moc Monet +1  
 Moneta 1: [Przy Trafieniu] Nakłada 1 [Podpalenie]; jeżeli cel już ma [Podpalenie], zwiększa Licznik [Podpalenie] o 1  
 Moneta 2: [Trafienie Awersem] Odzyskuje 6 Poczytalności  
-Moneta 2: [Przy Trafieniu] Jeżeli cel ma 6+ Licznika [Podpalenie], podnosi Próg Oszołomienia o 30% zadanych obrażeń
+Moneta 2: [Przy Trafieniu] Jeżeli cel ma 6+ Licznika [Podpalenie], podnosi Próg Przełamania o 30% zadanych obrażeń
 
 #### Obrona: Blok
 
-| Ulepszenie | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Neutral   | obrona: blok |          8 |         +5 |      1 |           +2 |    1 |
-|          4 | Posępność | obrona: blok |          8 |         +8 |      1 |           +2 |    1 |
+| Ulepszenie | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Neutral       | obrona: blok |          8 |         +5 |      1 |           +2 |    1 |
+|          4 | Przygnębienie | obrona: blok |          8 |         +8 |      1 |           +2 |    1 |
 
 #### Pasywka bojowa: Prawie wrze~
 
@@ -482,7 +482,7 @@ Przy 30+ Poczytalności podstawowe Umiejętności ataku nakładają o 1 więcej 
 - **Zwycięstwo EX CLEAR:** Ojej~ Chyba bardziej się rozgrzałem, niż przewidywałem. Ha, ha…
 - **Porażka:** No, chodźmy na herbatę. Czasem tak bywa, prawda?
 
-### 000 Pracownik Ekstrakcji 3. Klasy K Corp. — Hong Lu
+### 000 Pracownik ekscyzji 3. klasy K Corp. — Hong Lu
 
 > Piąta Tożsamość Hong Lu
 
@@ -494,7 +494,7 @@ Przy 30+ Poczytalności podstawowe Umiejętności ataku nakładają o 1 więcej 
 | Szybkość (ulepszenia 1–4) | 1–5 / 2–5 / 2–6 / 2–6                                          |
 | Poziom obrony             | poziom +5                                                      |
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
-| Progi Oszołomienia (HP)   | 50%                                                            |
+| Progi Przełamania (HP)    | 50%                                                            |
 | Grzech wyróżniony         | Obżar.                                                         |
 | Przynależność             | K_Corp                                                         |
 | Słowa kluczowe            | Rozdarcie                                                      |
@@ -604,7 +604,7 @@ Na początku walki daje 2 Ampułki Korp. K 1 Sojusznikowi z najniższym procente
 - **Zwycięstwo EX CLEAR:** Huhu, to było znakomite, jeśli mogę tak rzec. Czy mogę dostać odrobinę wolnego przed powrotem?
 - **Porażka:** Ojej... Przypuszczam, że powinni byli wezwać posiłki.
 
-### 00 W Corp. L2 Agentka Oczyszczania — Hong Lu
+### 00 Agent porządkowy 2. poziomu W Corp. — Hong Lu
 
 > Szósta Tożsamość Hong Lu
 
@@ -616,7 +616,7 @@ Na początku walki daje 2 Ampułki Korp. K 1 Sojusznikowi z najniższym procente
 | Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                          |
 | Poziom obrony             | poziom +2                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 55% / 20%                                                      |
+| Progi Przełamania (HP)    | 55% / 20%                                                      |
 | Grzech wyróżniony         | Pycha                                                          |
 | Przynależność             | W_Corp                                                         |
 | Słowa kluczowe            | Rozdarcie, Ładowanie                                           |
@@ -734,7 +734,7 @@ Sojusznik z najniższą Szybkością zyskuje 2 Pośpiechu w następnej turze, je
 - **Zwycięstwo EX CLEAR:** Ohh~ Dzisiejszą robotę skończyliśmy o wiele szybciej niż zwykle, nie? Może jesteś stworzony na agenta oczyszczania~
 - **Porażka:** Pasażerowie byli tym razem odrobinę za hałaśliwi...
 
-### 00 Biuro Haka Fikser — Hong Lu
+### 00 Fikser Biura Hak — Hong Lu
 
 > Siódma Tożsamość Hong Lu
 
@@ -746,7 +746,7 @@ Sojusznik z najniższą Szybkością zyskuje 2 Pośpiechu w następnej turze, je
 | Szybkość (ulepszenia 1–4) | 2–6 / 2–7 / 3–7 / 3–7                                          |
 | Poziom obrony             | poziom −3                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Żądza                                                          |
 | Przynależność             | Hook_Office                                                    |
 | Słowa kluczowe            | Krwawienie                                                     |
@@ -840,7 +840,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością pokonuje wroga z Krwawieniem, zyskuje
 - **Poranne powitanie:** Minęło sporo czasu, odkąd zjadłem śniadanie nie dygocząc z zimna~ Przywykłem jeść na ulicach.
 - **Popołudniowe powitanie:** My, my~ Chyba nabawiłem się skurczy mięśni, rozrywając wczoraj tak wiele ludzi~ Powinienem naprawdę przestać dawać się porywać cudzemu ekscytowaniu.
 - **Wieczorne powitanie:** Uwielbiam te ciemne pory dnia. Nie tylko sprzyja to mojemu fachu, ale też zabawnie jest niepokoić ludzi w cieniach~ To najbardziej rozrywkowa pora dnia, prócz Nocy na Zaułkach.
-- **Rozmowa 1:** Cóż za miły gość nasz reprezentant, zbierający ludzi z zabójczych Syndykatów jak nasz. Nigdy nie wyobrażałem sobie, że ludzie tacy jak my będą pracować jako Fixerzy!
+- **Rozmowa 1:** Cóż za miły gość nasz reprezentant, zbierający ludzi z zabójczych Syndykatów jak nasz. Nigdy nie wyobrażałem sobie, że ludzie tacy jak my będą pracować jako Fikserzy!
 - **Rozmowa 2:** Biuro Haka... Hm. Nie wiem, jak długo będę tu pracował. To jeszcze długa droga... Ale wiesz, jakie bywają Biura. Tak łatwo, jak się je zakłada, równie łatwo się zamykają bez ostrzeżenia.
 - **Rozmowa 3:** Nie sądzę, by nazwa naszego Biura była jakoś specjalnie pamiętliwa. Nawet kiedy się przedstawiam, rzadko zdaje się kojarzyć ludziom...?
 - **Rozmowa po synchronizacji 1:** Hm, hm. Nie mów tak cicho. To odrobinę... irytujące. Nie sprawiajmy, by twoja śmierć była jeszcze boleśniejsza, hm?
@@ -859,9 +859,9 @@ Gdy 1 Sojusznik z najwyższą Szybkością pokonuje wroga z Krwawieniem, zyskuje
 - **Nieudana próba:** Daj mi coś, w czym jestem dobry. Nie coś takiego.
 - **Zwycięstwo:** Nie bawiło mnie to. Nie wytrzymali dla mnie dostatecznie długo.
 - **Zwycięstwo EX CLEAR:** Haah~ Chyba w końcu zaczynam prostować swoje życie! Powinienem dalej odkładać pieniądze i kupić sobie lepszy sprzęt.
-- **Porażka:** Co...? Fixerom nie wolno po prostu zabijać ludzi...? Więc okłamali mnie...
+- **Porażka:** Co...? Fikserom nie wolno po prostu zabijać ludzi...? Więc okłamali mnie...
 
-### 000 Południowe Stowarzyszenie Dieci Sekcja 4 — Hong Lu
+### 000 Południowa Sekcja 4 Stowarzyszenia Dieci — Hong Lu
 
 > Ósma Tożsamość Hong Lu
 
@@ -873,7 +873,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością pokonuje wroga z Krwawieniem, zyskuje
 | Szybkość (ulepszenia 1–4) | 2–6 / 2–7 / 3–7 / 3–7                                          |
 | Poziom obrony             | poziom −1                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
-| Progi Oszołomienia (HP)   | 70% / 30%                                                      |
+| Progi Przełamania (HP)    | 70% / 30%                                                      |
 | Grzech wyróżniony         | Lenistwo                                                       |
 | Przynależność             | Dieci                                                          |
 | Słowa kluczowe            | Zatonięcie                                                     |
@@ -901,10 +901,10 @@ Moneta 1: [Przy Trafieniu] Ponownie używa monet ([Zgłębiona Wiedza] - 1) razy
 
 #### Umiejętność 2 (×2): Odsłonięcie
 
-| Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Cięcie |          3 |         +4 |      3 |           +2 |    1 |
-|          3 | Posępność | Cięcie |          4 |         +4 |      3 |           +2 |    1 |
+| Ulepszenie | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Cięcie |          3 |         +4 |      3 |           +2 |    1 |
+|          3 | Przygnębienie | Cięcie |          4 |         +4 |      3 |           +2 |    1 |
 
 *Od ulepszenia 1:* [Przy Użyciu] Losowo odrzuca 2 Umiejętności tej jednostki ze wszystkich slotów Umiejętności, w kolejności od najniższego poziomu  
 Moneta 3: [Trafienie Awersem] Nakłada 3 [Zatonięcie]
@@ -926,19 +926,19 @@ Moneta 3: [Przy Trafieniu] Nakłada 4 [Zatonięcie]
 *Od ulepszenia 3:* [Przy Użyciu] Przy 2+ [Zgłębiona Wiedza] zyskuje Moc Monet równą [Zgłębiona Wiedza]  
 Zadaje +1.5% obrażeń za każde 1 [Zatonięcie] celu (maks. 15%)  
 Moneta 3: [Przy Trafieniu] Nakłada +3 Licznika [Zatonięcie]  
-Moneta 3: [Koniec Ataku] Jeżeli cel zostanie Ogłuszony albo pokonany, odzyskuje 10 Poczytalności
+Moneta 3: [Koniec Ataku] Jeżeli cel zostanie Przełamany albo pokonany, odzyskuje 10 Poczytalności
 
 *Od ulepszenia 4:* [Przy Użyciu] Przy 2+ [Zgłębiona Wiedza] zyskuje Moc Monet równą [Zgłębiona Wiedza]  
 Zadaje +3% obrażeń za każde 1 [Zatonięcie] celu (maks. 30%)  
 Moneta 3: [Przy Trafieniu] Zwiększa Licznik [Zatonięcie] celu o 4  
-Moneta 3: [Koniec Ataku] Jeżeli cel zostanie Ogłuszony albo pokonany, odzyskuje 10 Poczytalności
+Moneta 3: [Koniec Ataku] Jeżeli cel zostanie Przełamany albo pokonany, odzyskuje 10 Poczytalności
 
 #### Obrona: Kroki Wędrownego Przewodnika
 
-| Ulepszenie | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Neutral   | obrona: unik |          3 |        +10 |      1 |           −3 |    1 |
-|          4 | Posępność | obrona: unik |          4 |        +10 |      1 |           −3 |    1 |
+| Ulepszenie | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Neutral       | obrona: unik |          3 |        +10 |      1 |           −3 |    1 |
+|          4 | Przygnębienie | obrona: unik |          4 |        +10 |      1 |           −3 |    1 |
 
 *Od ulepszenia 1:* [Przy Użyciu] Losowo odrzuca 2 Umiejętności tej jednostki ze wszystkich slotów Umiejętności, w kolejności od najniższego poziomu
 
@@ -946,22 +946,22 @@ Moneta 3: [Koniec Ataku] Jeżeli cel zostanie Ogłuszony albo pokonany, odzyskuj
 
 #### Pasywka bojowa: Wgląd przez Klucz
 
-*od ulepszenia 2; rezonans 3× Posępność*
+*od ulepszenia 2; rezonans 3× Przygnębienie*
 
 Odrzucając Umiejętność, zyskuje [Wzrost Obrażeń] równy poziomowi odrzuconej Umiejętności. (maks. 3 na turę)
 
 #### Pasywka bojowa: Wgląd przez Klucz
 
-*od ulepszenia 4; rezonans 3× Posępność*
+*od ulepszenia 4; rezonans 3× Przygnębienie*
 
 Odrzucając Umiejętność, zyskuje [Wzrost Obrażeń] równy poziomowi odrzuconej Umiejętności. (maks. 3 na turę)  
 Gdy inny sojusznik odrzuca Umiejętność, jeżeli jej poziom jest wyższy niż [Zgłębiona Wiedza] tej jednostki, zyskuje +1 [Zgłębiona Wiedza].
 
 #### Pasywka wsparcia: Oświecenie
 
-*od ulepszenia 3; posiadane 4× Posępność*
+*od ulepszenia 3; posiadane 4× Przygnębienie*
 
-Gdy 1 Sojusznik z najniższą Poczytalnością Ogłusza albo pokonuje cel na koniec ataku, ten sojusznik odzyskuje 7 Poczytalności.
+Gdy 1 Sojusznik z najniższą Poczytalnością Przełamuje albo pokonuje cel na koniec ataku, ten sojusznik odzyskuje 7 Poczytalności.
 
 #### Kwestie
 
@@ -990,7 +990,7 @@ Gdy 1 Sojusznik z najniższą Poczytalnością Ogłusza albo pokonuje cel na kon
 - **Zwycięstwo EX CLEAR:** Phew~ hah! It's all smoothly cleaned-up! Ah... I think my brain's been smoothly cleaned-up too... Well, no worries! I can always learn them again!
 - **Porażka:** Mm... Maybe I should've cast a wider net when collecting my knowledge... I probably shouldn't get too immersed in a single subject.
 
-### 000 Dystrykt 20 Jurodiwyj — Hong Lu
+### 000 Jurodiwy z Dystryktu 20 — Hong Lu
 
 > Dziewiąta Tożsamość Hong Lu
 
@@ -1002,18 +1002,18 @@ Gdy 1 Sojusznik z najniższą Poczytalnością Ogłusza albo pokonuje cel na kon
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 3–7 / 3–7                                          |
 | Poziom obrony             | poziom +0                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
-| Grzech wyróżniony         | Posępność                                                      |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Przygnębienie                                                  |
 | Przynależność             | Yurodivy                                                       |
 | Słowa kluczowe            | Wstrząs                                                        |
 | Data aktualizacji         | 20240613                                                       |
 
 #### Umiejętność 1 (×3): Początek Dedukcji
 
-| Ulepszenie | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Obuch |          2 |         +4 |      2 |           +2 |    1 |
-|          3 | Posępność | Obuch |          3 |         +4 |      2 |           +2 |    1 |
+| Ulepszenie | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Obuch |          2 |         +4 |      2 |           +2 |    1 |
+|          3 | Przygnębienie | Obuch |          3 |         +4 |      2 |           +2 |    1 |
 
 *Od ulepszenia 1:* [Przy Użyciu] Zwiększa własny Licznik [Wstrząs] o 2  
 Moneta 1: [Trafienie Awersem] Nakłada 2 [Wstrząs]  
@@ -1126,7 +1126,7 @@ Gdy Tożsamość przydzielona na 1. pozycji wywołuje [Wybuch Wstrząsu] efektam
 - **Zwycięstwo EX CLEAR:** We sure showed them what happens to those who resist the great cause! Hm... what should we target next?
 - **Porażka:** Well... It's okay. The Yurodiviye is no stranger to failures. But we're nothing if not persistent. We'll keep trying, trying, and trying again for the great triumph!
 
-### 00 Biuro Fanghunt Fikser — Hong Lu
+### 00 Fikser Biura Łowców Kłów — Hong Lu
 
 > Dziesiąta Tożsamość Hong Lu
 
@@ -1138,7 +1138,7 @@ Gdy Tożsamość przydzielona na 1. pozycji wywołuje [Wybuch Wstrząsu] efektam
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                          |
 | Poziom obrony             | poziom +0                                                      |
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Obżar.                                                         |
 | Przynależność             | Fang_Hunt                                                      |
 | Słowa kluczowe            | Rozdarcie                                                      |
@@ -1264,7 +1264,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością trafia wroga z [Rozdarcie], nakłada 
 - **Zwycięstwo EX CLEAR:** I think this area's been cleansed of Bloodfiends. Then... shall we head to our next hunting ground?
 - **Porażka:** Ha ha... we lost, huh? For all that big talk I did... it's a bit embarrassing. But next time, I'll...
 
-### 000 Biuro Kropka Rep — Hong Lu
+### 000 Szef Biura Kropka — Hong Lu
 
 > Jedenasta Tożsamość Hong Lu
 
@@ -1276,7 +1276,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością trafia wroga z [Rozdarcie], nakłada 
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                          |
 | Poziom obrony             | poziom +0                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 70% / 30%                                                      |
+| Progi Przełamania (HP)    | 70% / 30%                                                      |
 | Grzech wyróżniony         | Lenistwo                                                       |
 | Przynależność             | Full_Stop                                                      |
 | Słowa kluczowe            | Oddech                                                         |
@@ -1312,10 +1312,10 @@ Moneta 3: [Przy Trafieniu] Zyskuje 2 [Oddech]
 
 #### Umiejętność 2 (×2): Cel Oznaczony
 
-| Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Kłucie |          3 |         +4 |      3 |           +2 |    1 |
-|          3 | Posępność | Kłucie |          4 |         +4 |      3 |           +2 |    1 |
+| Ulepszenie | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Kłucie |          3 |         +4 |      3 |           +2 |    1 |
+|          3 | Przygnębienie | Kłucie |          4 |         +4 |      3 |           +2 |    1 |
 
 *Od ulepszenia 1:* Moc Bazowa +1 za każdy [Amunicja], który ta Umiejętność zużyje  
 [Przy Użyciu] Jeżeli Fikser Biura Kropka Heathcliff jest na polu, każdy Rezonans najwyższego Rezonansu daje 20% szans na uruchomienie [Namierzenie Celu]  
@@ -1357,11 +1357,11 @@ Moneta 3: [Przy Trafieniu] Nakłada w następnej turze 1 [Spadek Mocy Ataku]
 [Przy Użyciu] Zyskuje 5 [Oddech]  
 Moneta 1: Zużywa 1 [Amunicja]  
 Moneta 1: Zadaje +(zużyta amunicja x 10)% obrażeń  
-Moneta 1: [Przy Trafieniu] Podnosi Próg Oszołomienia celu o 10% zadanych obrażeń  
+Moneta 1: [Przy Trafieniu] Podnosi Próg Przełamania celu o 10% zadanych obrażeń  
 Moneta 2: Zużywa do 2 [Amunicja]  
 Moneta 2: Zadaje +(zużyta amunicja x 10)% obrażeń  
-Moneta 2: [Przy Trafieniu] Podnosi Próg Oszołomienia celu o 10% zadanych obrażeń  
-Moneta 3: Jeżeli cel jest Ogłuszony, zadaje +30% obrażeń przy trafieniu krytycznym  
+Moneta 2: [Przy Trafieniu] Podnosi Próg Przełamania celu o 10% zadanych obrażeń  
+Moneta 3: Jeżeli cel jest Przełamany, zadaje +30% obrażeń przy trafieniu krytycznym  
 Moneta 3: [Przy Trafieniu] Nakłada w następnej turze 1 [Spętanie]  
 Moneta 3: [Przy Trafieniu] Nakłada 1 [Wrażliwość na Przebicie]
 
@@ -1371,19 +1371,19 @@ Moneta 3: [Przy Trafieniu] Nakłada 1 [Wrażliwość na Przebicie]
 [Wygrane Starcie] Zwiększa własny Licznik [Oddech] o 2  
 Moneta 1: Zużywa 1 [Amunicja]  
 Moneta 1: Zadaje +(zużyta amunicja x 15)% obrażeń  
-Moneta 1: [Przy Trafieniu] Podnosi Próg Oszołomienia celu o 15% zadanych obrażeń  
+Moneta 1: [Przy Trafieniu] Podnosi Próg Przełamania celu o 15% zadanych obrażeń  
 Moneta 2: Zużywa do 2 [Amunicja]  
 Moneta 2: Zadaje +(zużyta amunicja x 15)% obrażeń  
-Moneta 2: [Przy Trafieniu] Podnosi Próg Oszołomienia celu o 15% zadanych obrażeń  
-Moneta 3: Jeżeli cel jest Ogłuszony, zadaje +30% obrażeń przy trafieniu krytycznym  
+Moneta 2: [Przy Trafieniu] Podnosi Próg Przełamania celu o 15% zadanych obrażeń  
+Moneta 3: Jeżeli cel jest Przełamany, zadaje +30% obrażeń przy trafieniu krytycznym  
 Moneta 3: [Przy Trafieniu] Nakłada w następnej turze 2 [Spętanie]  
 Moneta 3: [Przy Trafieniu] Nakłada 2 [Wrażliwość na Przebicie]
 
 #### Umiejętność 4 (×0): Kombinacja: Cel Oznaczony
 
-| Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          2 | Posępność | Kłucie |          4 |         +4 |      4 |           +3 |    1 |
+| Ulepszenie | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          2 | Przygnębienie | Kłucie |          4 |         +4 |      4 |           +3 |    1 |
 
 *Od ulepszenia 2:* Moc Bazowa +1 za każdy [Amunicja], który ta Umiejętność zużyje  
 [Przy Użyciu] Zwiększa własny Licznik [Oddech] o 2  
@@ -1421,11 +1421,11 @@ Moneta 4: Zadaje +30% obrażeń przy trafieniu krytycznym
 [Przegrane Starcie] Moc Końcowa +5  
 Moneta 1: Zużywa 1 [Amunicja]  
 Moneta 1: Zadaje +(zużyta amunicja x 10)% obrażeń  
-Moneta 1: [Przy Trafieniu] Podnosi Próg Oszołomienia celu o 10% zadanych obrażeń  
+Moneta 1: [Przy Trafieniu] Podnosi Próg Przełamania celu o 10% zadanych obrażeń  
 Moneta 2: Zużywa do 2 [Amunicja]  
 Moneta 2: Zadaje +(zużyta amunicja x 10)% obrażeń  
-Moneta 2: [Przy Trafieniu] Podnosi Próg Oszołomienia celu o 10% zadanych obrażeń  
-Moneta 3: Jeżeli cel jest Ogłuszony, zadaje +30% obrażeń przy trafieniu krytycznym  
+Moneta 2: [Przy Trafieniu] Podnosi Próg Przełamania celu o 10% zadanych obrażeń  
+Moneta 3: Jeżeli cel jest Przełamany, zadaje +30% obrażeń przy trafieniu krytycznym  
 Moneta 3: [Przy Trafieniu] Nakłada w następnej turze 1 [Spętanie]  
 Moneta 3: [Przy Trafieniu] Nakłada 1 [Wrażliwość na Przebicie]  
 Moneta 4: [Moneta Niezniszczalna]  
@@ -1438,11 +1438,11 @@ Moneta 4: Zadaje +(przebiciowa odporność celu x 50)% obrażeń
 [Przegrane Starcie] Moc Końcowa +5  
 Moneta 1: Zużywa 1 [Amunicja]  
 Moneta 1: Zadaje +(zużyta amunicja x 15)% obrażeń  
-Moneta 1: [Przy Trafieniu] Podnosi Próg Oszołomienia celu o 15% zadanych obrażeń  
+Moneta 1: [Przy Trafieniu] Podnosi Próg Przełamania celu o 15% zadanych obrażeń  
 Moneta 2: Zużywa do 2 [Amunicja]  
 Moneta 2: Zadaje +(zużyta amunicja x 15)% obrażeń  
-Moneta 2: [Przy Trafieniu] Podnosi Próg Oszołomienia celu o 15% zadanych obrażeń  
-Moneta 3: Jeżeli cel jest Ogłuszony, zadaje +30% obrażeń przy trafieniu krytycznym  
+Moneta 2: [Przy Trafieniu] Podnosi Próg Przełamania celu o 15% zadanych obrażeń  
+Moneta 3: Jeżeli cel jest Przełamany, zadaje +30% obrażeń przy trafieniu krytycznym  
 Moneta 3: [Przy Trafieniu] Nakłada w następnej turze 2 [Spętanie]  
 Moneta 3: [Przy Trafieniu] Nakłada 2 [Wrażliwość na Przebicie]  
 Moneta 4: [Moneta Niezniszczalna]  
@@ -1562,7 +1562,7 @@ Tożsamość sojusznika z największą liczbą [Amunicja] zadaje +10% obrażeń 
 - **Zwycięstwo EX CLEAR:** Contract fee plus safeguard fee minus bullet costs... Wow~ looks like I won't have to make up for the losses with my own funds this time!
 - **Porażka:** Abort contract. Everyone, fall back! What's that in your hand? Oh. Like I said, we can always buy new guns. Just discard it, it'll only slow you down.
 
-### 000 R Corp. 4 Pack Zespół Reniferów — Hong Lu
+### 000 Zespół Reniferów 4. Stada R Corp. — Hong Lu
 
 > Dwunasta Tożsamość Hong Lu
 
@@ -1574,7 +1574,7 @@ Tożsamość sojusznika z największą liczbą [Amunicja] zadaje +10% obrażeń 
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                          |
 | Poziom obrony             | poziom −1                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Obżar.                                                         |
 | Przynależność             | R_Corp                                                         |
 | Słowa kluczowe            | Ładowanie, Zatonięcie                                          |
@@ -1606,10 +1606,10 @@ Moneta 2: [Przy Trafieniu] Nakłada 1 [Zatonięcie]
 
 #### Umiejętność 2 (×2): Bicz na Umysł
 
-| Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Obuch |          2 |         +2 |      4 |           +4 |    1 |
-|          3 | Zawiść | Obuch |          2 |         +3 |      4 |           +4 |    1 |
+| Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Obuch |          2 |         +2 |      4 |           +4 |    1 |
+|          3 | Zazdrość | Obuch |          2 |         +3 |      4 |           +4 |    1 |
 
 *Od ulepszenia 1:* [Przy Użyciu] Przy 5-9 Licznika [Ładowanie]:  
 - Zyskuje 15 [Zatonięcie] i podnosi własny Licznik [Ładowanie] do 10  
@@ -1626,13 +1626,13 @@ Moneta 4: [Przy Trafieniu] Nakłada +2 Licznika [Zatonięcie]
 - Ta Umiejętność zyskuje następujące atrybuty: [Bez Rozróżnienia], [Ostrzał Bez Celowania] i Waga ataku +1  
 [Przy Użyciu] Zużywa 10 Licznika [Ładowanie], aby zyskać Moc Monet +1  
 Moneta 1: [Przy Trafieniu] Nakłada 1 [Zatonięcie]  
-Moneta 1: [Przy Trafieniu] Podnosi Próg Oszołomienia o 5% zadanych obrażeń  
+Moneta 1: [Przy Trafieniu] Podnosi Próg Przełamania o 5% zadanych obrażeń  
 Moneta 2: [Przy Trafieniu] Nakłada 1 [Zatonięcie]  
-Moneta 2: [Przy Trafieniu] Podnosi Próg Oszołomienia o 5% zadanych obrażeń  
+Moneta 2: [Przy Trafieniu] Podnosi Próg Przełamania o 5% zadanych obrażeń  
 Moneta 3: [Przy Trafieniu] Nakłada 1 [Zatonięcie]  
-Moneta 3: [Przy Trafieniu] Podnosi Próg Oszołomienia o 5% zadanych obrażeń  
+Moneta 3: [Przy Trafieniu] Podnosi Próg Przełamania o 5% zadanych obrażeń  
 Moneta 4: [Przy Trafieniu] Zwiększa Licznik [Zatonięcie] celu o 2  
-Moneta 4: [Przy Trafieniu] Podnosi Próg Oszołomienia o 10% zadanych obrażeń
+Moneta 4: [Przy Trafieniu] Podnosi Próg Przełamania o 10% zadanych obrażeń
 
 *Od ulepszenia 4:* Zadaje +4% obrażeń za każde 1 [Ładowanie] (maks. 20%)  
 [Przy Użyciu] Przy 5-9 Licznika [Ładowanie]:  
@@ -1642,13 +1642,13 @@ Moneta 4: [Przy Trafieniu] Podnosi Próg Oszołomienia o 10% zadanych obrażeń
 [Przy Użyciu] Zużywa 10 Licznika [Ładowanie], aby zyskać Moc Monet +2  
 [Przed Atakiem] Przy 8+ pozostałego Licznika [Ładowanie] zużywa 8 Licznika [Ładowanie], aby zadać +40% obrażeń  
 Moneta 1: [Przy Trafieniu] Nakłada 1 [Zatonięcie]  
-Moneta 1: [Przy Trafieniu] Podnosi Próg Oszołomienia o 5% zadanych obrażeń  
+Moneta 1: [Przy Trafieniu] Podnosi Próg Przełamania o 5% zadanych obrażeń  
 Moneta 2: [Przy Trafieniu] Nakłada 1 [Zatonięcie]  
-Moneta 2: [Przy Trafieniu] Podnosi Próg Oszołomienia o 5% zadanych obrażeń  
+Moneta 2: [Przy Trafieniu] Podnosi Próg Przełamania o 5% zadanych obrażeń  
 Moneta 3: [Przy Trafieniu] Nakłada 1 [Zatonięcie]  
-Moneta 3: [Przy Trafieniu] Podnosi Próg Oszołomienia o 5% zadanych obrażeń  
+Moneta 3: [Przy Trafieniu] Podnosi Próg Przełamania o 5% zadanych obrażeń  
 Moneta 4: [Przy Trafieniu] Zwiększa Licznik [Zatonięcie] celu o 2  
-Moneta 4: [Przy Trafieniu] Podnosi Próg Oszołomienia o 10% zadanych obrażeń
+Moneta 4: [Przy Trafieniu] Podnosi Próg Przełamania o 10% zadanych obrażeń
 
 #### Umiejętność 3 (×1): Koncentracja
 
@@ -1674,10 +1674,10 @@ Moneta 1: [Przy Trafieniu] Nakłada 4 [Zatonięcie] i zwiększa Licznik [Zatoni�
 
 #### Obrona: Zgęstnienie Energii
 
-| Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Neutral | obrona: blok |          8 |         +4 |      1 |           +2 |    1 |
-|          4 | Zawiść  | obrona: blok |         10 |         +6 |      1 |           +2 |    1 |
+| Ulepszenie | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Neutral  | obrona: blok |          8 |         +4 |      1 |           +2 |    1 |
+|          4 | Zazdrość | obrona: blok |         10 |         +6 |      1 |           +2 |    1 |
 
 *Od ulepszenia 1:* [Przy Użyciu] Przy 10+ Liczniku [Ładowanie] Moc Monet +2  
 [Przy Użyciu] Zwiększa własny Licznik [Ładowanie] o 3 (1 raz na turę)
@@ -1687,7 +1687,7 @@ Moneta 1: [Przy Trafieniu] Nakłada 4 [Zatonięcie] i zwiększa Licznik [Zatoni�
 
 #### Pasywka bojowa: Rogi Skupiające Ładowanie Fal Mózgowych
 
-*od ulepszenia 2; posiadane 3× Zawiść*
+*od ulepszenia 2; posiadane 3× Zazdrość*
 
 Za każde łączne zużycie 10 własnego Licznika [Ładowanie] podczas walki zyskuje 1 [Ładowanie]  
   
@@ -1697,7 +1697,7 @@ Przy 2+ [Ładowanie]:
 
 #### Pasywka bojowa: Rogi Skupiające Ładowanie Fal Mózgowych
 
-*od ulepszenia 4; posiadane 3× Zawiść*
+*od ulepszenia 4; posiadane 3× Zazdrość*
 
 Za każde łączne zużycie 10 własnego Licznika [Ładowanie] podczas walki zyskuje 1 [Ładowanie]  
   
@@ -1707,13 +1707,13 @@ Przy 2+ [Ładowanie]:
 
 #### Pasywka wsparcia: Wsparcie Rozdrabniania Ładowaniem
 
-*od ulepszenia 3; posiadane 3× Zawiść*
+*od ulepszenia 3; posiadane 3× Zazdrość*
 
 Gdy 1 Sojusznik z najwyższym [Ładowanie] użyje podstawowej Umiejętności ataku zyskującej Licznik [Ładowanie], jego ostatnia moneta zadaje +10% obrażeń
 
 #### Pasywka wsparcia: Wsparcie Rozdrabniania Ładowaniem
 
-*od ulepszenia 4; posiadane 3× Zawiść*
+*od ulepszenia 4; posiadane 3× Zazdrość*
 
 Gdy 1 Sojusznik z najwyższym [Ładowanie] użyje podstawowej Umiejętności ataku zyskującej Licznik [Ładowanie], jego ostatnia moneta zadaje +15% obrażeń
 
@@ -1756,19 +1756,19 @@ Gdy 1 Sojusznik z najwyższym [Ładowanie] użyje podstawowej Umiejętności ata
 | Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                          |
 | Poziom obrony             | poziom −2                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 65% / 35%                                                      |
-| Grzech wyróżniony         | Posępność                                                      |
+| Progi Przełamania (HP)    | 65% / 35%                                                      |
+| Grzech wyróżniony         | Przygnębienie                                                  |
 | Przynależność             | H_Corp, Family_Ga_Canceled                                     |
 | Słowa kluczowe            | Rozdarcie, Oddech                                              |
 | Data aktualizacji         | 20250814                                                       |
 
 #### Umiejętność 1 (×3): Pragnę Otworzyć Drogę
 
-| Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Cięcie |          3 |         +3 |      2 |           +1 |    1 |
-|          2 | Posępność | Cięcie |          3 |         +4 |      2 |           +1 |    1 |
-|          4 | Posępność | Cięcie |          4 |         +4 |      2 |           +1 |    1 |
+| Ulepszenie | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Cięcie |          3 |         +3 |      2 |           +1 |    1 |
+|          2 | Przygnębienie | Cięcie |          3 |         +4 |      2 |           +1 |    1 |
+|          4 | Przygnębienie | Cięcie |          4 |         +4 |      2 |           +1 |    1 |
 
 *Od ulepszenia 1:* [Początek Walki] Nakłada 1 [Wzrost Mocy Obrony] na 1 + (najwyższy Rezonans / 3) innych sojuszników. (1 raz na turę; maks. 3; najpierw cele z [Obrona Wsparcia]; łącznie ze Specjalnymi Obronami Wsparcia)  
 Moneta 1: [Przy Trafieniu] Zyskuje +2 Licznika [Oddech]  
@@ -1835,7 +1835,7 @@ Moneta 4: [Przy Trafieniu] Nakłada 2 [Rozdarcie]
   
 [Koniec Ataku] Wśród sojuszniczych Watah Heishou zdolnych do działania wybiera 1 jednostkę z najmniejszym stosem [Nawałnica], nakłada [Nawałnica], po czym rozkazuje [Czcigodny Rozkaz]. (1 raz na turę)  
 - Po zakończeniu [Czcigodny Rozkaz] Władca Hongyuan Hong Lu uruchamia „Wytyczam Drogę Władcy”  
-- Jeżeli [Czcigodny Rozkaz] się nie uruchomiło albo Tożsamość wykonująca kombinację zostanie Ogłuszona albo pokonana przed jego zakończeniem, zamiast tego używa „Samotny Stand: Poświęcenie, by Zdobyć Ogród”  
+- Jeżeli [Czcigodny Rozkaz] się nie uruchomiło albo Tożsamość wykonująca kombinację zostanie Przełamana albo pokonana przed jego zakończeniem, zamiast tego używa „Samotny Stand: Poświęcenie, by Zdobyć Ogród”  
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 1: [Przy Trafieniu] Nakłada 1 [Spadek Poziomu Ataku] za każde 2 rodzaje negatywnych efektów na celu (maks. 3)  
 Moneta 1: [Przy Trafieniu] Nakłada 1 [Spadek Poziomu Obrony] za każdy rodzaj Obrzędu Śmierci na celu (maks. 3)
@@ -1847,7 +1847,7 @@ Moneta 1: [Przy Trafieniu] Nakłada 1 [Spadek Poziomu Obrony] za każdy rodzaj O
   
 [Koniec Ataku] Wśród sojuszniczych Watah Heishou zdolnych do działania wybiera 1 jednostkę z najmniejszym stosem [Nawałnica], nakłada [Nawałnica], po czym rozkazuje [Czcigodny Rozkaz]. (1 raz na turę)  
 - Po zakończeniu [Czcigodny Rozkaz] Władca Hongyuan Hong Lu uruchamia „Wytyczam Drogę Władcy”  
-- Jeżeli [Czcigodny Rozkaz] się nie uruchomiło albo Tożsamość wykonująca kombinację zostanie Ogłuszona albo pokonana przed jego zakończeniem, zamiast tego używa „Samotny Stand: Poświęcenie, by Zdobyć Ogród”  
+- Jeżeli [Czcigodny Rozkaz] się nie uruchomiło albo Tożsamość wykonująca kombinację zostanie Przełamana albo pokonana przed jego zakończeniem, zamiast tego używa „Samotny Stand: Poświęcenie, by Zdobyć Ogród”  
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 1: [Przy Trafieniu] Nakłada 1 [Spadek Poziomu Ataku] za każde 2 rodzaje negatywnych efektów na celu (maks. 3)  
 Moneta 1: [Przy Trafieniu] Nakłada 1 [Spadek Poziomu Obrony] za każdy rodzaj Obrzędu Śmierci na celu (maks. 3)
@@ -2020,7 +2020,7 @@ Tożsamość z najniższym procentem obecnego HP zadaje +(rodzaje Obrzędów Śm
 - **Zwycięstwo EX CLEAR:** Yet another line is drawn: the stroke opens a path anew, blood as its ink... but with time, Hongyuan shall learn how I, Hong Lu, have reshaped this land's destiny.
 - **Porażka:** When has the first attempt ever perfected anything? Never, not once since I departed Daguanyuan. I need only bleed and struggle until it is over. ... I have more than enough venom to see it through, after all.
 
-### 000 Dom Pajęczyn: Ringu Abi — Hong Lu
+### 000 Dom Pająków: Piastun z Serdecznego Palca — Hong Lu
 
 > Czternasta Tożsamość Hong Lu
 
@@ -2032,7 +2032,7 @@ Tożsamość z najniższym procentem obecnego HP zadaje +(rodzaje Obrzędów Śm
 | Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                                          |
 | Poziom obrony             | poziom +2                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 50%                                                            |
+| Progi Przełamania (HP)    | 50%                                                            |
 | Grzech wyróżniony         | Pycha                                                          |
 | Przynależność             | Ring_Finger_Physical, Ring_Finger, Spider_House                |
 | Słowa kluczowe            | Krwawienie, Ładowanie                                          |
@@ -2063,10 +2063,10 @@ Moneta 2: [Przy Trafieniu] Zyskuje w następnej turze 2 [Wzrost Poziomu Obrony] 
 
 #### Umiejętność 2 (×2): Zdobądź Składnik - Przedmiot Kąpiący się we Krwi
 
-| Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Cięcie |          3 |         +4 |      3 |           +3 |    1 |
-|          3 | Zawiść | Cięcie |          4 |         +4 |      3 |           +3 |    1 |
+| Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Cięcie |          3 |         +4 |      3 |           +3 |    1 |
+|          3 | Zazdrość | Cięcie |          4 |         +4 |      3 |           +3 |    1 |
 
 *Od ulepszenia 1:* [Przy Użyciu] Przy 10+ Licznika [Materiał Biologiczny] zużywa 5 Licznika [Materiał Biologiczny], aby stosować poniższe efekty:  
 - Moc Starcia +1  
@@ -2160,10 +2160,10 @@ Ta Umiejętność ma następujące własności:
 
 #### Umiejętność 5 (×0): Sztuka Instalacji nr 3: Improwizowana Klatka Piersiowa
 
-| Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Kłucie |          4 |         +4 |      2 |           +3 |    1 |
-|          3 | Zawiść | Kłucie |          5 |         +4 |      2 |           +3 |    1 |
+| Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Kłucie |          4 |         +4 |      2 |           +3 |    1 |
+|          3 | Zazdrość | Kłucie |          5 |         +4 |      2 |           +3 |    1 |
 
 *Od ulepszenia 1:* [Niestarciowy]  
 Ta Umiejętność nie uruchamia Umiejętności obrony  
@@ -2306,7 +2306,7 @@ Gdy sojusznicze Tożsamości frakcji Ringu używają Umiejętności, traci 1 [Po
 Na koniec tury, jeżeli nie ma [Podziwianie Tableau], na początku następnej tury podstawowa Umiejętność zostaje zamieniona na „Końcowa Godzina - Sztuka Instalacji nr 1: Twoje Ciało i Kości jako Fotele Galerii” (1 raz na spotkanie; najpierw Umiejętność lewego dolnego pola slotu po lewej stronie panelu)  
 - Jeżeli zamieniona Umiejętność stanie się niedostępna, bo została zamieniona na inną, ponownie uruchamia powyższy efekt  
   
-Na koniec tury, jeżeli po raz pierwszy w tym spotkaniu została Ogłuszona, doszodzi z Ogłuszenia (z wyłączeniem wymuszonego Ogłuszenia)
+Na koniec tury, jeżeli po raz pierwszy w tym spotkaniu została Przełamana, doszodzi z Przełamania (z wyłączeniem wymuszonego Przełamania)
 
 #### Pasywka bojowa: Magnum Opus: Kość Piszczelowa
 
@@ -2333,7 +2333,7 @@ Gdy sojusznicze Tożsamości frakcji Ringu używają Umiejętności, traci 1 [Po
 Na koniec tury, jeżeli nie ma [Podziwianie Tableau], na początku następnej tury podstawowa Umiejętność zostaje zamieniona na „Końcowa Godzina - Sztuka Instalacji nr 1: Twoje Ciało i Kości jako Fotele Galerii” (1 raz na spotkanie; najpierw Umiejętność lewego dolnego pola slotu po lewej stronie panelu)  
 - Jeżeli zamieniona Umiejętność stanie się niedostępna, bo została zamieniona na inną, ponownie uruchamia powyższy efekt  
   
-Na koniec tury, jeżeli po raz pierwszy w tym spotkaniu została Ogłuszona, doszodzi z Ogłuszenia (z wyłączeniem wymuszonego Ogłuszenia)
+Na koniec tury, jeżeli po raz pierwszy w tym spotkaniu została Przełamana, doszodzi z Przełamania (z wyłączeniem wymuszonego Przełamania)
 
 #### Pasywka bojowa: Krytyka Maestra
 
@@ -2368,7 +2368,7 @@ Gdy sojusznicze Tożsamości frakcji Ringu używają Umiejętności, traci 1 [Po
 Na koniec tury, jeżeli nie ma [Podziwianie Tableau], na początku następnej tury podstawowa Umiejętność zostaje zamieniona na „Końcowa Godzina - Sztuka Instalacji nr 1: Twoje Ciało i Kości jako Fotele Galerii” (1 raz na spotkanie; najpierw Umiejętność lewego dolnego pola slotu po lewej stronie panelu)  
 - Jeżeli zamieniona Umiejętność stanie się niedostępna, bo została zamieniona na inną, ponownie uruchamia powyższy efekt  
   
-Na koniec tury, jeżeli po raz pierwszy w tym spotkaniu została Ogłuszona, doszodzi z Ogłuszenia (z wyłączeniem wymuszonego Ogłuszenia)
+Na koniec tury, jeżeli po raz pierwszy w tym spotkaniu została Przełamana, doszodzi z Przełamania (z wyłączeniem wymuszonego Przełamania)
 
 #### Pasywka bojowa: Krytyka Maestra
 
@@ -2403,7 +2403,7 @@ Gdy sojusznicze Tożsamości frakcji Ringu używają Umiejętności, traci 1 [Po
 Na koniec tury, jeżeli nie ma [Podziwianie Tableau], na początku następnej tury podstawowa Umiejętność zostaje zamieniona na „Końcowa Godzina - Sztuka Instalacji nr 1: Twoje Ciało i Kości jako Fotele Galerii” (1 raz na spotkanie; najpierw Umiejętność lewego dolnego pola slotu po lewej stronie panelu)  
 - Jeżeli zamieniona Umiejętność stanie się niedostępna, bo została zamieniona na inną, ponownie uruchamia powyższy efekt  
   
-Na koniec tury, jeżeli po raz pierwszy w tym spotkaniu została Ogłuszona, doszodzi z Ogłuszenia (z wyłączeniem wymuszonego Ogłuszenia)
+Na koniec tury, jeżeli po raz pierwszy w tym spotkaniu została Przełamana, doszodzi z Przełamania (z wyłączeniem wymuszonego Przełamania)
 
 #### Pasywka bojowa: Krytyka Maestra
 
@@ -2447,7 +2447,7 @@ Na koniec tury nakłada w następnej turze 2 [Spadek Poziomu Ataku] i zwiększa 
 - **Zwycięstwo EX CLEAR:** Each loop of the triple-coiled ring on a Maestro's fourth finger represents an art piece that established the Maestro's claim to the title. Though it may be true that my more recent output has not been as resonant with the wider audience as my past oeuvre used to be...  ... they hardly pale before my rings in my eyes. Fuhu.
 - **Porażka:** ... I have but one final request. How did my gallery appear... reflected in your eyes? Do you know... what was wanting...? Why could I not recreate... the magnum opus from so long ago...?
 
-### 000 Łowca S Corp. Ch'unokkun — Hong Lu
+### 000 Ch'unokkun S Corp. — Hong Lu
 
 > Piętnasta Tożsamość Hong Lu
 
@@ -2459,7 +2459,7 @@ Na koniec tury nakłada w następnej turze 2 [Spadek Poziomu Ataku] i zwiększa 
 | Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                          |
 | Poziom obrony             | poziom +2                                                      |
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
-| Progi Oszołomienia (HP)   | 55% / 20%                                                      |
+| Progi Przełamania (HP)    | 55% / 20%                                                      |
 | Grzech wyróżniony         | Obżar.                                                         |
 | Przynależność             | S_Corp                                                         |
 | Słowa kluczowe            | Krwawienie, Oddech                                             |
@@ -2646,7 +2646,7 @@ Gdy 1 Sojusznik przydzielony najwcześniej na pozycji atakuje wroga z [Spętanie
 - **Zwycięstwo EX CLEAR:** We've rounded up the last of the Nobi on the wanted writ... Picked up a few Branded ones, too, so that's a bonus... Haha, perhaps we should treat ourselves to a modest little feast of meat and wine?
 - **Porażka:** Oh, my... There they go, scattering like beans again. Hmm... We can't afford to waste too much time in a District controlled by another Wing. Shall we withdraw before the venture turns sour? As for the Nobis who have escaped here... Well, other Ch'unokkuns should come hunting for them if they're slaves worth their rope.
 
-### 000 Stowarzyszenie Cinq Sekcja Wschodnia 3 — Hong Lu
+### 000 Wschodnia Sekcja 3 Stowarzyszenia Cinq — Hong Lu
 
 > Szesnasta Tożsamość Hong Lu
 
@@ -2658,18 +2658,18 @@ Gdy 1 Sojusznik przydzielony najwcześniej na pozycji atakuje wroga z [Spętanie
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                          |
 | Poziom obrony             | poziom +2                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                                |
-| Grzech wyróżniony         | Posępność                                                      |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
+| Grzech wyróżniony         | Przygnębienie                                                  |
 | Przynależność             | Cinq                                                           |
 | Słowa kluczowe            | Oddech, Podpalenie                                             |
 | Data aktualizacji         | 20260820                                                       |
 
 #### Umiejętność 1 (×3): Fa Jin
 
-| Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Kłucie |          5 |         +7 |      1 |           +2 |    1 |
-|          3 | Posępność | Kłucie |          6 |         +7 |      1 |           +2 |    1 |
+| Ulepszenie | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Kłucie |          5 |         +7 |      1 |           +2 |    1 |
+|          3 | Przygnębienie | Kłucie |          6 |         +7 |      1 |           +2 |    1 |
 
 *Od ulepszenia 1:* [Przy Użyciu] Jeżeli cel nie ma [Punkt Witalny - Hong Lu], Moc Starcia +1  
 [Przy Użyciu] Zwiększa własny Licznik [Oddech] o 3  
@@ -2865,7 +2865,7 @@ Gdy Sojusznik z najwyższą Szybkością wygrywa starcie z wrogiem mającym [Pod
 - **Zwycięstwo EX CLEAR:** Done and done, resolved exactly as you requested! Here's your bill... Huh? You don't seem pleased... Is something the matter? Let's see... Rush fee, active duel intervention fee, off-duty commission fee... Yes, every surcharge has been billed appropriately, at a reasonable cap, too. There's nothing extra!
 - **Porażka:** I'm sorry. I hadn't imagined the request could fail... Yes, of course. I'll cover the failure compensation in full. It's just that... I simply can't understand what a person of such skill is doing in a place like this... Oh, I... never mind what I said!
 
-### 000 Haute Couture:: Le Noir Studio Nadawczy na 3. Piętrze — Hong Lu
+### 000 Haute Couture:: Radiowęzeł Le Noir, 3. piętro — Hong Lu
 
 > Siedemnasta Tożsamość Hong Lu
 
@@ -2877,19 +2877,19 @@ Gdy Sojusznik z najwyższą Szybkością wygrywa starcie z wrogiem mającym [Pod
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                          |
 | Poziom obrony             | poziom +4                                                      |
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
-| Progi Oszołomienia (HP)   | 45%                                                            |
-| Grzech wyróżniony         | Posępność                                                      |
+| Progi Przełamania (HP)    | 45%                                                            |
+| Grzech wyróżniony         | Przygnębienie                                                  |
 | Przynależność             | Le_Noir, Sisyphe                                               |
 | Słowa kluczowe            | Ładowanie, Wstrząs                                             |
 | Data aktualizacji         | 20261029                                                       |
 
 #### Umiejętność 1 (×3): Prosimy, Posłuchajcie Mnie
 
-| Ulepszenie | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Obuch |          3 |         +2 |      2 |           +2 |    1 |
-|          3 | Posępność | Obuch |          3 |         +3 |      2 |           +2 |    1 |
-|          4 | Posępność | Obuch |          3 |         +4 |      2 |           +2 |    1 |
+| Ulepszenie | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Obuch |          3 |         +2 |      2 |           +2 |    1 |
+|          3 | Przygnębienie | Obuch |          3 |         +3 |      2 |           +2 |    1 |
+|          4 | Przygnębienie | Obuch |          3 |         +4 |      2 |           +2 |    1 |
 
 *Od ulepszenia 1:* Moneta 1: [Przy Trafieniu] Zwiększa własny Licznik [Zachowanie] o 2  
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Wstrząs]
@@ -2906,11 +2906,11 @@ Moneta 2: [Przy Trafieniu] Nakłada 3 [Wstrząs]
 
 #### Umiejętność 2 (×2): Powtarzanie Powtórzeń
 
-| Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Obuch |          4 |         +4 |      2 |           +2 |    1 |
-|          3 | Zawiść | Obuch |          4 |         +5 |      2 |           +2 |    1 |
-|          4 | Zawiść | Obuch |          4 |         +6 |      2 |           +2 |    1 |
+| Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Obuch |          4 |         +4 |      2 |           +2 |    1 |
+|          3 | Zazdrość | Obuch |          4 |         +5 |      2 |           +2 |    1 |
+|          4 | Zazdrość | Obuch |          4 |         +6 |      2 |           +2 |    1 |
 
 *Od ulepszenia 1:* Moneta 1: [Przy Trafieniu] Nakłada +2 Licznika [Wstrząs]  
 Moneta 1: [Przy Trafieniu] Zwiększa własny Licznik [Zachowanie] o 3  
@@ -3051,7 +3051,7 @@ Na koniec tury przy 2 [Gotowość do Recytacji] zużywa wszystkie stosy, aby sto
 
 #### Pasywka bojowa: Le Noir: Tkanina Czesankowa
 
-*od ulepszenia 2; posiadane 3× Zawiść*
+*od ulepszenia 2; posiadane 3× Zazdrość*
 
 Moc Starcia Umiejętności obrony +1 za każdą Moc [Zachowanie] (maks. 5)  
   
@@ -3073,7 +3073,7 @@ Na koniec tury przy 2 [Gotowość do Recytacji] zużywa wszystkie stosy, aby sto
 
 #### Pasywka bojowa: Le Noir: Tkanina Czesankowa
 
-*od ulepszenia 4; posiadane 3× Zawiść*
+*od ulepszenia 4; posiadane 3× Zazdrość*
 
 Moc Starcia Umiejętności obrony +1 za każdą Moc [Zachowanie] (maks. 5)  
   

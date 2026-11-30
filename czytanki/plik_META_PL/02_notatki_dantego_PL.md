@@ -98,7 +98,7 @@ Hasła odsyłaczowe encyklopedii Dantego (`StoryTheaterDanteNote*`) oraz pełne 
 ### Hasła — zestaw 8
 
 - **Torba Wymiarowa**
-- **Światy Lustrzane**
+- **Lustrzane światy**
 - **P Corp.**
 - **Jurodiwi**
 - **Stowarzyszenie Zwei**
@@ -115,7 +115,7 @@ Hasła odsyłaczowe encyklopedii Dantego (`StoryTheaterDanteNote*`) oraz pełne 
 
 - **Palce**
 - **Watahy Heishou**
-- **Kolej Załamania — Linia 5**
+- **Lustrzana Kolej Refrakcyjna — Linia 5**
 - **H Corp.**
 - **Noc w Zaułkach**
 - **Zamiatacze**
@@ -125,12 +125,12 @@ Hasła odsyłaczowe encyklopedii Dantego (`StoryTheaterDanteNote*`) oraz pełne 
 ### Hasła — zestaw 11
 
 - **Anamnoczerw**
-- **Kolorowi Fikserzy**
+- **Barwni Fikserzy**
 - **Spopielacz Pojęć**
 - **Dom Pająków**
 - **A Corp.**
 - **Wojna Dymna**
-- **Wskazujący**
+- **Wskaziciel**
 - **Mały Palec**
 - **Kciuk**
 
@@ -383,7 +383,7 @@ Może pociąg dojechał do jednego z tych światów.
 
 - A właśnie, dokąd podziały się Peccatula Zazdrości, które jako pierwsze wsiadły do pociągu? Zginęły na uczcie Spętanego Króla czy nadal są gdzieś na stacjach? Na razie same niewiadome.
 
-## Kolej Załamania — Linia 5
+## Lustrzana Kolej Refrakcyjna — Linia 5
 
 ### Zapiski #1 - 984.12.28
 
@@ -533,17 +533,17 @@ Kiedy zapytałem, powiedział tylko: “Idzie do centrali”.
 
 - Poznałem Moses, Liderki Zespołu Śledczych Rozumowań Na Miejscu LCD.
 
-- W przeciwieństwie do mnie, który może powiedzieć tylko, czy istota jest Wypaczeniem czy nie, przez mglisty odczut fal częstotliwości, tak to ująć… Ona zdaje się mieć zdolność jakiegoś bezpośredniego dostrzegania i bycia świadkiem potencjalnych Wypaczeń w innych ludziach. Naprawdę tajemnicza moc, przyznaję jej to.
+- W przeciwieństwie do mnie, który może powiedzieć tylko, czy istota jest Zniekształceniem czy nie, przez mglisty odczut fal częstotliwości, tak to ująć… Ona zdaje się mieć zdolność jakiegoś bezpośredniego dostrzegania i bycia świadkiem potencjalnych Zniekształceń w innych ludziach. Naprawdę tajemnicza moc, przyznaję jej to.
 
 - Aeng-du i Kim w Bambusowym Kapeluszu też dołączyli do LCD. Znaczy to, że będziemy się krzyżować z nimi częściej, niż myślimy.
 
 ### Zapiski #3 - 985.3.5
 
-- Zespół Śledczych Rozumowań Na Miejscu LCD rozwiązuje zjawisko Wypaczenia przez wyszukiwanie tego, co nazywają „Punktami Przegięcia” — w trakcie czego rozumują i śledzą przyczynę Wypaczenia, sytuację wokół niego i naturę mocy, jaką mogło zyskać wskutek tych okoliczności.
+- Zespół Śledczych Rozumowań Na Miejscu LCD rozwiązuje zjawisko Zniekształcenia przez wyszukiwanie tego, co nazywają „Punktami Przegięcia” — w trakcie czego rozumują i śledzą przyczynę Zniekształcenia, sytuację wokół niego i naturę mocy, jaką mogło zyskać wskutek tych okoliczności.
 
-- Metoda Zespołu Autobusu to z kolei otwarcie Lochu Głębi Jaźni, by bezpośrednio zajrzeć w przeszłość Wypaczenia, albo po prostu stłumienie go siłą, aż odwróci się z powrotem. A skoro nie da się nawet spróbować bez mnie, zdaje się, że nie da się pomóc temu, że zespół Moses musi pracować na swój własny sposób.
+- Metoda Zespołu Autobusu to z kolei otwarcie Lochu Głębi Jaźni, by bezpośrednio zajrzeć w przeszłość Zniekształcenia, albo po prostu stłumienie go siłą, aż odwróci się z powrotem. A skoro nie da się nawet spróbować bez mnie, zdaje się, że nie da się pomóc temu, że zespół Moses musi pracować na swój własny sposób.
 
-- To powiedziawszy, znalezienie tych „Punktów Przegięcia” to, podobno, zadanie wymagające ogromnej ilości czasu bez Moses, która może obserwować postęp i znaki ostrzegawcze zjawisk Wypaczenia gołym okiem. Powiedziałbym, że to inny rodzaj mocy niepodrabialnej dla ich zespołu, choć w zupełnie innym kierunku niż moja.
+- To powiedziawszy, znalezienie tych „Punktów Przegięcia” to, podobno, zadanie wymagające ogromnej ilości czasu bez Moses, która może obserwować postęp i znaki ostrzegawcze zjawisk Zniekształcenia gołym okiem. Powiedziałbym, że to inny rodzaj mocy niepodrabialnej dla ich zespołu, choć w zupełnie innym kierunku niż moja.
 
 - Hmm… Teraz gdy o tym myślę, jak bym wyglądał przez oczy Moses? Powiedziała, że widziała „szklany miecz o wielu krawędziach” w przypadku Ryōshū. Biorąc pod uwagę wydarzenia, które nastąpiły po obserwacji Moses… może mogłaby dać mi jakąś wskazówkę, kim byłem, zanim straciłem wspomnienia.
 
@@ -557,11 +557,11 @@ Kiedy zapytałem, powiedział tylko: “Idzie do centrali”.
 
 - Pod kierownictwem Głównego Badacza Hohenheim departament ten prowadzi rozmaite studia i badania.
 
-- Badają Anomalie, Wypaczenia, a nawet Peccatula — izolując i studiując je. Ich wnętrza zaprojektowano trochę podobnie do wnętrz dawnej L Corp., Lobotomy Corporation.
+- Badają Anomalie, Zniekształcenia, a nawet Peccatula — izolując i studiując je. Ich wnętrza zaprojektowano trochę podobnie do wnętrz dawnej L Corp., Lobotomy Corporation.
 
 - Pracownicy wszyscy nosili osprzęt E.G.O wydobyty z Anomalii. Według nich ich osprzęt różni się od osprzętu E.G.O Lobotomy Corporation tym, że przejawia więcej idiosynkrazji każdej źródłowej Anomalii.
 
-- Z tego, co mogłem usłyszeć od Tożsamości ze Światów Lustrzanych o tym osprzęcie LCE, nie zdaje się to być do końca rzecz pozytywna. Podobno ich umysły mogą łatwo ulec skorodowaniu przez noszony osprzęt… Czuję, że ta technologia ma jeszcze sporo do wzrostu.
+- Z tego, co mogłem usłyszeć od Tożsamości z lustrzanych światów o tym osprzęcie LCE, nie zdaje się to być do końca rzecz pozytywna. Podobno ich umysły mogą łatwo ulec skorodowaniu przez noszony osprzęt… Czuję, że ta technologia ma jeszcze sporo do wzrostu.
 
 ## Terminal PDA
 
@@ -935,7 +935,7 @@ I za każdym razem trzeba to wszystko fizycznie uprzątnąć.
 
 ### Zapiski #2 - 984.12.25
 
-- Ich hasłem jest tworzenie bardzo bezpiecznego domu, a ich Osobliwość potrafi rozszerzać albo wypaczać samą przestrzeń.
+- Ich hasłem jest tworzenie bardzo bezpiecznego domu, a ich Osobliwość potrafi rozszerzać albo zniekształcać samą przestrzeń.
 
 - Powiedziano mi, że konstrukcje zbudowane z użyciem Osobliwości P Corp. są wszystkie bardzo… elastyczne. Okazało się to zaskakująco dosłowne, bo gdy La Manchaland zaczęło się manifestować, widziałem, jak budynki stykające się z La Manchaland wyginały się na zewnątrz jak guma. Mówili, że w środku jest całkowicie bezpiecznie, nawet jeśli zewnętrze budynku wygina i skręca się w ten sposób, ale… nie umiem sobie wyobrazić, jak to mogłoby być prawdą.
 
@@ -1019,7 +1019,7 @@ I za każdym razem trzeba to wszystko fizycznie uprzątnąć.
 
 - Normalnie takie wykroczenia przywabiają tylko Claws, coś jak egzekutorzy z C Corp., ale naruszenie Tabu wystarczającej skali może skończyć się przywołaniem tych istot zwanych „Arbiters”.
 
-- Widziałem ich we wspomnieniach Hong Lua o masakrze Rodu Kong. W momencie, gdy Rod Kong „naruszył” Tabu, The Head nadciągnął i zniszczył wszystkie dowody, że wykroczenie kiedykolwiek miało miejsce.
+- Widziałem ich we wspomnieniach Hong Lu o masakrze Rodu Kong. W momencie, gdy Rod Kong „naruszył” Tabu, The Head nadciągnął i zniszczył wszystkie dowody, że wykroczenie kiedykolwiek miało miejsce.
 
 ## Wędrowiec
 
@@ -1229,15 +1229,15 @@ Zleceń nie mają zbyt wielu, więc organizują podobno także takie wydarzenia 
 
 - Uważam, że to niesprawiedliwe, ale chyba nie ma na to rady. Mimo to to jedna z niewielu posad na całe życie, przy których w Mieście mniej trzeba martwić się o chleb, więc mało kto chce odejść.
 
-## Kolorowi Fikserzy
+## Barwni Fikserzy
 
 ### Zapiski #1 - 985.2.23
 
 - To „marzenie każdego Fiksera” i powód, dla którego żyją, mówi Don Quixote. „Jednostki, które osiągnęły kompletną doskonałość wolności i swobody jako Fikserzy”… tak z entuzjazmem ogłosiła o tych ludziach. Choć, zastanawiając się nad Fikserami, których poznaliśmy, i Tożsamościami Fikserów, których używaliśmy do tej pory… Nie mogę oprzeć się wrażeniu, że stwierdzenie Don Quixote zawiera odrobinę jej zwykłej hiperboli.
 
-- Nawet Don Quixote nie zdaje się być zbyt pewna, czemu w ogóle używa się kolorów do ich nazywania. Niektóre z przypisywanych spekulacji mówią, że kolory łatwo zapamiętać i że kolory reprezentują unikatowy sposób życia, którego każdy Kolorowy Fikser się trzyma.
+- Nawet Don Quixote nie zdaje się być zbyt pewna, czemu w ogóle używa się kolorów do ich nazywania. Niektóre z przypisywanych spekulacji mówią, że kolory łatwo zapamiętać i że kolory reprezentują unikatowy sposób życia, którego każdy Barwny Fikser się trzyma.
 
-- Czerwone Spojrzenie. Starzec Indygo. Żółty Harpun… To już trzech Kolorowych Fikserów, z którymi walczyliśmy ramię w ramię. Może w przyszłości zetkną nas z innymi, ale na pewno wolalbym nie spotkać ich jako przeciwników.
+- Czerwone Spojrzenie. Starzec Indygo. Żółty Harpun… To już trzech Barwnych Fikserów, z którymi walczyliśmy ramię w ramię. Może w przyszłości zetkną nas z innymi, ale na pewno wolalbym nie spotkać ich jako przeciwników.
 
 ## Syndykaty
 
@@ -1267,7 +1267,7 @@ Zleceń nie mają zbyt wielu, więc organizują podobno także takie wydarzenia 
 
 - Druga grupa była złożona z ludzi, którzy szukali wyłącznie wolności życia swoim mieczem. Kim powiedział, że powrót do S Corp. nie był wielkim priorytetem dla Salsusów, którzy zarabiali na życie wyznaczaniem miecza.
 
-- I Kim przeszedł Wypaczenie… w środku wszystkiego, tracąc obie strony. Ci, którzy wybrali pozostanie przy nim, zostali zabici przez własnego lidera, a gdy Ród Ostrza tak się przerzedził, Salsusi, którzy nie mieli jasnego celu, opuścili go i rozeszli się po świecie.
+- I Kim przeszedł Zniekształcenie… w środku wszystkiego, tracąc obie strony. Ci, którzy wybrali pozostanie przy nim, zostali zabici przez własnego lidera, a gdy Ród Ostrza tak się przerzedził, Salsusi, którzy nie mieli jasnego celu, opuścili go i rozeszli się po świecie.
 
 - Aeng-du jest jedyną, która pozostała przy nim do końca. A teraz stała się oficjalną członkinią LCD.
 
@@ -1353,7 +1353,7 @@ Z tego, co usłyszałem od Grzeszników w Tożsamościach, Klan jest w jakimś k
 
 - Pierwszy raz zetknęliśmy się z nimi podczas naszej podróży po Wielkim Jeziorze U Corp. Zwracają się do siebie terminami rodzeństwa, jak „Starszy Brat”, „Starsza Siostra”, „Młodszy Brat” i tak dalej, i naprawdę czuć, że łączy ich ta więź rodzinna.
 
-- Noszą te książki zwane „Księgą Zemsty”, do których spisują swoje urazy i idą za każdym, kto miał pecha trafić do zapisu… Mówiąc o tym, jak długo ten gość jeszcze będzie nas gonił? Zaczynam się martwić, że pewnego dnia wgrami się do Mefistofelesa.
+- Noszą te książki zwane „Księgą Zemsty”, do których spisują swoje urazy i idą za każdym, kto miał pecha trafić do zapisu… Mówiąc o tym, jak długo ten gość jeszcze będzie nas gonił? Zaczynam się martwić, że pewnego dnia wgrami się do Mephistophelesa.
 
 - Wspominając wydarzenia w J Corp., myślę, że Rodya też ucierpiała przez spotkanie ze Środkowym. Czy ich „uraza” wobec Rodyi została rozwiązana? To wciąż dość drażliwy temat, więc nie mogłem go jej jeszcze poruszyć. Gromadzę coraz więcej pytań do Rodyi z każdym dniem.
 
@@ -1369,7 +1369,7 @@ Widziałem ich wyłamujących ludziom ramiona i wysadzających im szczęki tylko
 
 - Według tamtych Soldato… Secando? Terzo? W każdym razie według tamtych Soldato Kciuka, których napotkaliśmy w Daguanyuan, podobno zasługujemy na utratę szczęk już za samo przywołanie imienia Capo Quarto — Lei Henga — bez okazywania czci.
 
-- Hmm, ja jestem Menedżerem LCB… Zastanawiam się, gdzie jestem na ich skali? Psia korwa, powinienem był zapytać ich, gdy miałem okazję…
+- Hmm, ja jestem Kierownikiem LCB… Zastanawiam się, gdzie jestem na ich skali? Psia korwa, powinienem był zapytać ich, gdy miałem okazję…
 
 ## Mały Palec
 
@@ -1381,7 +1381,7 @@ Widziałem ich wyłamujących ludziom ramiona i wysadzających im szczęki tylko
 
 - Zdaje się, że jest jakiś warunek i środek przywołania Małych Palców razem, ale gdy nie zostają przywołani, po prostu wiedzą własnym życiem, jakby nawet nie byli częścią tego Palca. Nie wiem, czy możemy w ogóle nazwać ich prawdziwym zorganizowanym Syndykatem przestępczym.
 
-## Wskazujący
+## Wskaziciel
 
 ### Zapiski #1 - 985.2.19
 
@@ -1389,9 +1389,9 @@ Widziałem ich wyłamujących ludziom ramiona i wysadzających im szczęki tylko
 
 - Ich członkowie wykonują te tak zwane „Z-zlecenia” bez pytania. Zastanawiam się, kto wysyła te wiadomości…
 
-- Nursefather Wskazującego i jego Apprentice, których spotkaliśmy, otrzymali swoje Z-zlecenia na urządzeniu, ale zdaje się, że inni członkowie Wskazującego otrzymują swoje na papierowych karteczkach dostarczanych przez Messengersów — co rodzi pytanie: czy Z-zlecenia da się doręczać także innymi metodami? Maile… albo telefon, może?
+- Nursefather Wskaziciela i jego Apprentice, których spotkaliśmy, otrzymali swoje Z-zlecenia na urządzeniu, ale zdaje się, że inni członkowie Wskaziciela otrzymują swoje na papierowych karteczkach dostarczanych przez Messengersów — co rodzi pytanie: czy Z-zlecenia da się doręczać także innymi metodami? Maile… albo telefon, może?
 
-- Z tego, co widziałem i słyszałem do tej pory, zdaje się, że w Wskazującym są stanowiska zwane „Proselytes”, „Proxies” i „Messengers”… ale informacje o ich hierarchii i dokładnych rolach wciąż są nieznane.
+- Z tego, co widziałem i słyszałem do tej pory, zdaje się, że w Wskazicielem są stanowiska zwane „Proselytes”, „Proxies” i „Messengers”… ale informacje o ich hierarchii i dokładnych rolach wciąż są nieznane.
 
 ## Dom Pająków
 
@@ -1411,7 +1411,7 @@ Widziałem ich wyłamujących ludziom ramiona i wysadzających im szczęki tylko
 
 - Yi Sang dodał, że to właśnie dlatego wszystko, co jest przywiązane do tego, co umieszczono w Muzdze, jest odcinane, a to, co odcięte od wszystkiego, staje się tym, co istnieje, a jednak zostało odłączone od świata, przez co jego stan przyjmuje niebyt dla wszechświata… Może nie zrozumiałem tego wyjaśnienia wcześniej, ale teraz, myślę… Przynajmniej mogę złożyć z tego trochę.
 
-- Rien, Nursefather Wskazującego, zostawiła ostrzeżenie, że Ryōshū będzie najważniejszym tematem dyskusji na następnym Finger Bow-Bell. Nie mam pojęcia, jak dokładnie przebiega Finger Bow-Bell ani jak niebezpieczny może być… ale jedno jest pewne: nadchodzi, i będę musiał przygotować się na kłopoty, jakie przyniesie.
+- Rien, Nursefather Wskaziciela, zostawiła ostrzeżenie, że Ryōshū będzie najważniejszym tematem dyskusji na następnym Finger Bow-Bell. Nie mam pojęcia, jak dokładnie przebiega Finger Bow-Bell ani jak niebezpieczny może być… ale jedno jest pewne: nadchodzi, i będę musiał przygotować się na kłopoty, jakie przyniesie.
 
 ## Zaułki
 
@@ -1715,25 +1715,25 @@ Czuję przy tym chyba coś podobnego do tego, co czuję, patrząc na gwiazdę i 
 
 ### Zapiski #3 - 984.12.15
 
-- Dyrektor Generalny T Corp. zaproponował odkupienie Monolitu od Limbus Company. Sprzedajemy teraz artefakty zdolne wywoływać Wypaczenia? To nie ma sensu — naszym głównym interesem, przynajmniej na pozór, jest Zarządzanie Wypaczeniami… a sprzedajemy przedmioty, które mogą wywoływać Wypaczenia? … Może po prostu budujemy reputację ekspertów od Wypaczeń, żeby zagwarantować bezpieczeństwo nawet przy takich artefaktach. No cóż… jeśli sprzedajemy artefakty, które tworzą Wypaczenia, i zajmujemy się Wypaczeniami, kiedy nieuchronnie kogoś wypaczą… Chyba tworzy to model biznesowy z cyklem zysku.
+- Dyrektor Generalny T Corp. zaproponował odkupienie Monolitu od Limbus Company. Sprzedajemy teraz artefakty zdolne wywoływać Zniekształcenia? To nie ma sensu — naszym głównym interesem, przynajmniej na pozór, jest Zarządzanie Zniekształceniami… a sprzedajemy przedmioty, które mogą wywoływać Zniekształcenia? … Może po prostu budujemy reputację ekspertów od Zniekształceń, żeby zagwarantować bezpieczeństwo nawet przy takich artefaktach. No cóż… jeśli sprzedajemy artefakty, które tworzą Zniekształcenia, i zajmujemy się Zniekształceniami, kiedy nieuchronnie kogoś zniekształcą… Chyba tworzy to model biznesowy z cyklem zysku.
 
 ## Torba Wymiarowa
 
 ### Zapiski #1 - 984.12.14
 
-- Torby, które noszą Kamerdynerzy, zwą się „torbami wymiarowymi”, czyli dimension case. Wygląda to całkiem wygodnie — można przechowywać rzeczy większe, niż sugeruje ich zewnętrzny wygląd. Może to trochę jak Tylne Drzwi Mefistofelesa.
+- Torby, które noszą Kamerdynerzy, zwą się „torbami wymiarowymi”, czyli dimension case. Wygląda to całkiem wygodnie — można przechowywać rzeczy większe, niż sugeruje ich zewnętrzny wygląd. Może to trochę jak Tylne Drzwi Mephistophelesa.
 
 - Rozmiar i pojemność każdej torby wymiarowej zależą od wykonania. Im droższa, tym większa pojemność i mniejszy zewnętrzny rozmiar.
 
 - W tych torbach wymiarowych podobno nie da się upchnąć człowieka. Może to jak pociągi WARP — muszą odróżniać ludzi od przedmiotów.
 
-## Światy Lustrzane
+## Lustrzane światy
 
 ### Zapiski #1 - 984.12.14
 
-- Lustro ukazuje możliwości, które mogły albo i nie mogły zaistnieć. Kiedy Catherine, Nelly i Heathcliff ze Świata Lustrzanego wpatrywali się w Lustro, widzieli w swoich przyszłościach tylko wszelakie tragedie. Jeśli naprawdę istnieją światy nieskończonych możliwości, to… musi istnieć nieskończoność czasu, którą muszą obserwować, prawda? Czy więc naprawdę możemy powiedzieć, że widzieli każdą możliwą przyszłość? Innymi słowy, czy w ogóle da się coś takiego zrobić? Zastanawiam się, czy możemy aktywnie wchodzić w interakcje ze Światami Lustrzanymi albo coś w tym rodzaju.
+- Lustro ukazuje możliwości, które mogły albo i nie mogły zaistnieć. Kiedy Catherine, Nelly i Heathcliff z lustrzanego świata wpatrywali się w Lustro, widzieli w swoich przyszłościach tylko wszelakie tragedie. Jeśli naprawdę istnieją światy nieskończonych możliwości, to… musi istnieć nieskończoność czasu, którą muszą obserwować, prawda? Czy więc naprawdę możemy powiedzieć, że widzieli każdą możliwą przyszłość? Innymi słowy, czy w ogóle da się coś takiego zrobić? Zastanawiam się, czy możemy aktywnie wchodzić w interakcje z lustrzanymi światami albo coś w tym rodzaju.
 
-- Korzystamy z tych technologii Lustra niemal codziennie, ale wiemy o nich tak mało. Yi Sang też mówi, że Światy Lustrzane są jak strasznie poplątany węzeł zagadek, który musimy ostrożnie rozplątywać.
+- Korzystamy z tych technologii Lustra niemal codziennie, ale wiemy o nich tak mało. Yi Sang też mówi, że lustrzane światy są jak strasznie poplątany węzeł zagadek, który musimy ostrożnie rozplątywać.
 
 ## Spopielacz Pojęć
 
@@ -1891,7 +1891,7 @@ Tak jak mówiła Ishmael… zastanawiam się, czy nie za wcześnie na Wielkie Je
 
 ### Zapiski #1 - 984.12.27
 
-- To nie Anomalie ani potwory. Gdybym miał ich opisać etykietą, powiedziałbym, że są najbliższe Wypaczeniom, ale to ledwie naciągane skojarzenie. Liderka Zespołu LCD Moses też powiedziała, że to fundamentalnie różne istoty, więc… no, chyba raczej nie.
+- To nie Anomalie ani potwory. Gdybym miał ich opisać etykietą, powiedziałbym, że są najbliższe Zniekształceniom, ale to ledwie naciągane skojarzenie. Liderka Zespołu LCD Moses też powiedziała, że to fundamentalnie różne istoty, więc… no, chyba raczej nie.
 
 - Wszyscy Krwiożercy mają czerwone oczy. Ale to nie najłatwiejsza metoda odróżnienia ich od ludzi, bo to też najczęstszy kolor bojowych wszczepień ocznych. I byłoby to całkowicie bezużyteczne, gdyby wymienili całą głowę na protezę, jak ja.
 
@@ -1917,7 +1917,7 @@ Tak jak mówiła Ishmael… zastanawiam się, czy nie za wcześnie na Wielkie Je
 
 - Szkarłatny znak albo znacznik, które widziałem u kilku ludzi, jednym z nich Sinclair.
 
-- Zdaje się, że Znak Sinclaira ma moc przyzywania wersji niego samego z okresu dalej w czasie. Faust powiedziała, że to możliwość pewnej przyszłości, albo coś jak odgałęzienie wydarzenia odgałęzionego świata. Na pewno czuło się to odmiennie niż zakładanie mu Tożsamości ze Świata Lustrzanego.
+- Zdaje się, że Znak Sinclaira ma moc przyzywania wersji niego samego z okresu dalej w czasie. Faust powiedziała, że to możliwość pewnej przyszłości, albo coś jak odgałęzienie wydarzenia odgałęzionego świata. Na pewno czuło się to odmiennie niż zakładanie mu Tożsamości z lustrzanego świata.
 
 - Tajemnicze słowa Demiana były pierwszą rzeczą, która przyszła mi do głowy, gdy Sinclair pierwszy raz obudził moc swojego Znaku — że powróci, gdy Sinclair stanie jednym z pięknych gwiazd.
 
@@ -2017,17 +2017,17 @@ Limbus Company chyba dzieli je według tych samych klas.
 
 ### Zapiski #3 - 984.12.16
 
-- Unikatowe moce każdego Wypaczenia są trochę jak Osobliwości… a czasem nawet je przerastają. Nawet Dyrektor Generalny T Corp. powiedział, że ujrzał nową możliwość przez Wypaczenie zwane Time Ripperem. Ciekawe, jaki jest ich prawdziwy potencjał.
+- Unikatowe moce każdego Zniekształcenia są trochę jak Osobliwości… a czasem nawet je przerastają. Nawet Dyrektor Generalny T Corp. powiedział, że ujrzał nową możliwość przez Zniekształcenie zwane Time Ripperem. Ciekawe, jaki jest ich prawdziwy potencjał.
 
 ### Zapiski #4 - 985.3.5
 
-- Moses, Liderka Zespołu Śledczych Rozumowań Na Miejscu (OSIR) LCD, przeprowadziła badania sugerujące, że zjawisko Wypaczenia przechodzi przez trzy stadia: Wczesne, Środkowe i Późne, jak choroba. Hohenheim też kiedyś powiedział, że na końcu zjawiska Wypaczenia czeka los Anomalii. Czy to znaczy, że gdy objawy pogorszą się poza późne stadium, Wypaczenie zamienia się w Anomalię?
+- Moses, Liderka Zespołu Śledczych Rozumowań Na Miejscu (OSIR) LCD, przeprowadziła badania sugerujące, że zjawisko Zniekształcenia przechodzi przez trzy stadia: Wczesne, Środkowe i Późne, jak choroba. Hohenheim też kiedyś powiedział, że na końcu zjawiska Zniekształcenia czeka los Anomalii. Czy to znaczy, że gdy objawy pogorszą się poza późne stadium, Zniekształcenie zamienia się w Anomalię?
 
-- Ezra wspomniała przy okazji, że jest też coś zwanego stadium „Inkubacji” — ale nie sądzę, żeby to rozróżnienie robiło wielką różnicę, jeśli nie można bezpośrednio zobaczyć albo poczuć znaków ostrzegawczych zjawiska Wypaczenia.
+- Ezra wspomniała przy okazji, że jest też coś zwanego stadium „Inkubacji” — ale nie sądzę, żeby to rozróżnienie robiło wielką różnicę, jeśli nie można bezpośrednio zobaczyć albo poczuć znaków ostrzegawczych zjawiska Zniekształcenia.
 
-- Wypaczenia, które spotkaliśmy do tej pory, były wszelako ludźmi obróconymi w potworne istoty… Ale zjawisko Wypaczenia, do którego obsługi nas zlecono tym razem, wyglądało bardziej jak jego nazwa — „zjawisko”, które pokryło całą ulicę. Ezra mówi, że zwie się ono „Wypaczeniem typu miejsca”.
+- Zniekształcenia, które spotkaliśmy do tej pory, były wszelako ludźmi obróconymi w potworne istoty… Ale zjawisko Zniekształcenia, do którego obsługi nas zlecono tym razem, wyglądało bardziej jak jego nazwa — „zjawisko”, które pokryło całą ulicę. Ezra mówi, że zwie się ono „Zniekształceniem typu miejsca”.
 
-- Po skończeniu kontraktu zdołałem usłyszeć więcej o tym, jak Wypaczenie może wdzierać się w jego otoczenie. Myślę, że Grzesznicy i ja widzieliśmy to już wcześniej. Bywały czasy, gdy sceneria wokół nas zmieniała się, choć nie weszliśmy do Głębi Jaźni czyjegoś E.G.O ani do Lochu Głębi Jaźni.
+- Po skończeniu kontraktu zdołałem usłyszeć więcej o tym, jak Zniekształcenie może wdzierać się w jego otoczenie. Myślę, że Grzesznicy i ja widzieliśmy to już wcześniej. Bywały czasy, gdy sceneria wokół nas zmieniała się, choć nie weszliśmy do Głębi Jaźni czyjegoś E.G.O ani do Lochu Głębi Jaźni.
 
 - Właściwie, czy to samo nie działo się z ludźmi, którzy Rozkwitli swoje E.G.O…? Zastanawiam się, jaka jest różnica.
 
@@ -2055,9 +2055,9 @@ Limbus Company chyba dzieli je według tych samych klas.
 
 ### Zapiski #3 - 984.12.17
 
-- Zetknęliśmy się z Peccatula, które potrafi naśladować nie tylko wygląd Grzeszników, ale też ich tożsamości i E.G.O. Zapytałem Faust, jak Peccatula — istoty, które nie zdołały nawet przejść Wypaczenia — zdołały używać E.G.O… ale Faust zdławiła całą dyskusję, mówiąc, że to nadal informacje niejawne.
+- Zetknęliśmy się z Peccatula, które potrafi naśladować nie tylko wygląd Grzeszników, ale też ich tożsamości i E.G.O. Zapytałem Faust, jak Peccatula — istoty, które nie zdołały nawet przejść Zniekształcenia — zdołały używać E.G.O… ale Faust zdławiła całą dyskusję, mówiąc, że to nadal informacje niejawne.
 
-- Jak w ogóle zdołały naśladować Grzeszników ze Światów Lustrzanych, jeśli nie mają Kart Tożsamości przeciągniętych przez technologię Lustra?
+- Jak w ogóle zdołały naśladować Grzeszników z lustrzanych światów, jeśli nie mają Kart Tożsamości przeciągniętych przez technologię Lustra?
 
 ## Peccatula 2. stadium
 
@@ -2097,10 +2097,10 @@ Limbus Company chyba dzieli je według tych samych klas.
 
 - Rura Moses może łagodzić obciążenie mentalne przez biały dym, a pochwa, w którą obróciło się Araya, może wybierać, które wspomnienia Ryōshū są odcinane przez Arayashiki, gdy używa ostrza. To każe mi wierzyć, że E.G.O nie są zawsze bojowo zorientowane.
 
-- Jeśli coś dzielą między sobą wydobyte E.G.O i Rozkwitłe E.G.O, to to, że zdają się przyjmować formę broni, pancerzy albo narzędzi, bez wyjątku. To zdaje się być miejsce, gdzie różnią się najbardziej od Wypaczeń, które transformuje i wypacza ludzkie ciało.
+- Jeśli coś dzielą między sobą wydobyte E.G.O i Rozkwitłe E.G.O, to to, że zdają się przyjmować formę broni, pancerzy albo narzędzi, bez wyjątku. To zdaje się być miejsce, gdzie różnią się najbardziej od Zniekształceń, które transformuje i zniekształca ludzkie ciało.
 
-- Sora, Apprentice Wskazującego z Domu Pająków, powiedziała, że potrzeba „niechwiejnego przekonania o tym, co dobre i co złe”, żeby Rozkwitnąć swoim E.G.O. Kiedy jednak myślę o Ahab i Dongrangu… to przekonanie nie musi koniecznie być „właściwe”, przypuszczam.
+- Sora, Apprentice Wskaziciela z Domu Pająków, powiedziała, że potrzeba „niechwiejnego przekonania o tym, co dobre i co złe”, żeby Rozkwitnąć swoim E.G.O. Kiedy jednak myślę o Ahab i Dongrangu… to przekonanie nie musi koniecznie być „właściwe”, przypuszczam.
 
 - E.G.O, które Kim w Bambusowym Kapeluszu Rozkwitł na końcu, zdawało się być trochę niestabilne. Czy to znaczy, że wciąż brakuje mu przekonania? To jak mógł w ogóle przejawić jedno?
 
-- Ishmael przypuszczała, że choć Kim może wciąż nie mieć przekonania swojego i tonąć w strachu i niepokoju… powoli robi kroki w kierunku, który wybrał, i to mogło pomóc przejawieniu jego E.G.O. Jeśli tak… może człowiek, którego Rozkwit jest niestabilny, pewnego dnia znów przejdzie Wypaczenie, gdy zostanie pożarty przez przekonanie i niepokój zamiast je opanować.
+- Ishmael przypuszczała, że choć Kim może wciąż nie mieć przekonania swojego i tonąć w strachu i niepokoju… powoli robi kroki w kierunku, który wybrał, i to mogło pomóc przejawieniu jego E.G.O. Jeśli tak… może człowiek, którego Rozkwit jest niestabilny, pewnego dnia znów przejdzie Zniekształcenie, gdy zostanie pożarty przez przekonanie i niepokój zamiast je opanować.

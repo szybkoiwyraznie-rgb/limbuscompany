@@ -116,11 +116,11 @@ Im wyższa „Poczytalność”, tym większa szansa na awers przy rzucie Moneta
 W poprzedniej turze wszyscy sojusznicy wygrali Starcia, więc mamy przewagę.  
 Wydaj kolejny rozkaz do walki.
 
-Na pasku PŻ każdej postaci linia oznacza próg „Oszołomienia”.
+Na pasku PŻ każdej postaci linia oznacza próg „Przełamania”.
 
-Gdy wskutek obrażeń PŻ spadną poniżej progu „Oszołomienia”, postać wpada w „stan Oszołomienia”.
+Gdy wskutek obrażeń PŻ spadną poniżej progu „Przełamania”, postać wpada w „stan Przełamania”.
 
-Cel w „stanie Oszołomienia” nie może wykonywać akcji i otrzymuje znacznie większe obrażenia, co stawia go w fatalnym położeniu.
+Cel w „stanie Przełamania” nie może wykonywać akcji i otrzymuje znacznie większe obrażenia, co stawia go w fatalnym położeniu.
 
 Pokonanie wroga w poprzedniej turze złamało morale pozostałych,  
 przez co wpadli w stan „Paniki”.
@@ -248,7 +248,7 @@ Jeśli Moc Końcowa „Uniku” jest równa lub wyższa od Mocy umiejętności w
 Test powtarzany jest dla każdej Monety ataku wroga; jeśli Moc Końcowa okaże się niższa od wroga, Unik nie zadziała.
 
 „Kontra” po otrzymaniu trafienia wyprowadza atak jednostronny w agresora.  
-Uwaga: jeśli postać ulegnie Oszołomieniu od ciosu wroga, nie wykona Kontry.
+Uwaga: jeśli postać ulegnie Przełamaniu od ciosu wroga, nie wykona Kontry.
 
 Ponowne dotknięcie portretu Grzesznika  
 anuluje wygenerowaną „umiejętność obrony”.
@@ -315,7 +315,7 @@ Każda umiejętność „E.G.O” wymaga zasobów E.G.O.
 
 Tutaj pokazane są rodzaje i liczba „zasobów E.G.O” wymaganych do użycia tej umiejętności „E.G.O”.  
   
-Potrzebujemy pomarańczowych zasobów „Żądzy” oraz fioletowych zasobów „Zawiści”.
+Potrzebujemy pomarańczowych zasobów „Żądzy” oraz fioletowych zasobów „Zazdrości”.
 
 Posiadane „zasoby E.G.O” sprawdzisz w tym miejscu.  
   
@@ -351,7 +351,7 @@ zużywane są wymagane PP.
   
 Uważaj: przy zbyt niskich PP Grzesznik może wpaść w Panikę lub ulec Korozji swojego „E.G.O”.
 
-Podniesienie stopnia Splotu Nici „E.G.O” sprawia, że od następnej tury po użyciu tej umiejętności aktywuje się pasywka „E.G.O”.  
+Podniesienie stopnia Interpretacji Anomalii „E.G.O” sprawia, że od następnej tury po użyciu tej umiejętności aktywuje się pasywka „E.G.O”.  
   
 Działanie pasywki „E.G.O” sprawdzisz w oknie informacji o Grzeszniku.
 
@@ -438,14 +438,14 @@ Różnica poziomów względem wrogów mocno wpływa na trudność starcia, więc
 
 ### Lochy Wydobywcze (PD)
 
-Dante, przygotowano nową funkcję Mefistofelesa.  
+Dante, przygotowano nową funkcję Mephistophelesa.  
 Możesz sprawdzić ją tutaj.
 Można wzmacniać drużynę, zdobywając doświadczenie w walkach, lecz zajmuje to sporo czasu.  
 Aby to przyspieszyć, przygotowaliśmy Lochy Wydobywcze.
 Bilety Treningowe zdobywane w Lochach Wydobywczych PD  
 pozwalają znacznie szybciej rozwijać poziomy Tożsamości.
-W odblokowywanych później Lochach Wydobywczych Nici zdobędziesz Nici  
-służące do Synchronizacji Tożsamości oraz Splotu Nici E.G.O.
+W odblokowywanych później Lochach Wydobywczych nici zdobędziesz Nici  
+służące do Synchronizacji Tożsamości oraz Interpretacji Anomalii E.G.O.
 Pamiętaj, że wejście do Lochów Wydobywczych wymaga Modułów Enkefaliny.
 Ukończone walki w Lochach Wydobywczych można pomijać.  
 Zużywa to wprawdzie 2 razy więcej Modułów, lecz oszczędza czas i daje 1,5 raza więcej nagród podstawowych.
@@ -458,11 +458,11 @@ więc warto regularnie tu zaglądać.
 Pokażę teraz, jak kontynuować dalszą część opowieści.
 Naciśnij przycisk wejścia, aby przejść do kolejnego etapu historii.
 
-### Lustrzane Lochy
+### Lochy Lustra
 
 Nabierasz wprawy w dowodzeniu, Dante.  
-Teraz możesz już skorzystać z kluczowej funkcji Mefistofelesa.
-Kliknij tutaj, aby wejść do Lustrzanych Lochów.  
+Teraz możesz już skorzystać z kluczowej funkcji Mephistophelesa.
+Kliknij tutaj, aby wejść do Lochów Lustra.  
 To miejsce badania rozmaitych możliwości, a jego ukończenie zapewnia PD Przepustki Bojowej oraz pewną ilość Szaleństwa.
 
 ### Tożsamości i E.G.O — przegląd informacji
@@ -488,10 +488,10 @@ informacje o E.G.O.
 To zasoby wymagane do użycia umiejętności E.G.O.
 To liczba PP zużywanych przy użyciu umiejętności E.G.O.
 To odporności na grzechy Grzesznika zmieniane po użyciu umiejętności E.G.O.
-Ten przycisk służy do przeprowadzania Splotu Nici E.G.O.
-Splot Nici wzmacnia E.G.O,  
+Ten przycisk służy do przeprowadzania Interpretacji Anomalii E.G.O.
+Interpretacja Anomalii wzmacnia E.G.O,  
 więc zalecamy podnoszenie jego stopnia.
-W przypadku podstawowych E.G.O stopień Splotu Nici  
+W przypadku podstawowych E.G.O stopień Interpretacji Anomalii  
 rośnie automatycznie wraz z postępami w fabule.
 Więcej szczegółów znajdziesz również w podręczniku dostępnym w tym miejscu.
 
@@ -499,7 +499,7 @@ Więcej szczegółów znajdziesz również w podręczniku dostępnym w tym miejs
 
 ### Ogólne
 
-Odebranie nagród po ukończeniu Lustrzanego Lochu wymaga zużycia Modułów Enkefaliny.
+Odebranie nagród po ukończeniu Lochu Lustra wymaga zużycia Modułów Enkefaliny.
 
 Wielokrotne pokonanie tej samej Anomalii podnosi jej Poziom Obserwacji, zwiększając zadawane jej obrażenia.
 
@@ -525,7 +525,7 @@ Każda umiejętność posiada co najmniej 1 monetę.
 
 Im więcej wymian w Starciu, tym większe obrażenia końcowe zada zwycięzca.
 
-Gdy PŻ spadną poniżej progu Oszołomienia, odporności fizyczne stają się Podatne, a postać traci możliwość działania do końca kolejnej tury.
+Gdy PŻ spadną poniżej progu Przełamania, odporności fizyczne stają się Podatne, a postać traci możliwość działania do końca kolejnej tury.
 
 W trakcie eksploracji lochu w punktach zapisu możesz uleczyć drużynę i zapisać postęp wyprawy.
 
@@ -547,7 +547,7 @@ W zależności od tego, czy wypadnie awers, czy rewers, Moc monety wzrasta lub m
 
 Gdy wróg wyczerpie Poczytalność i popadnie w Panikę, otrzymuje negatywne efekty.
 
-Jeśli PŻ Oszołomionej postaci spadną poniżej kolejnego progu Oszołomienia, otrzyma ona dodatkowe obrażenia.
+Jeśli PŻ Przełamanej postaci spadną poniżej kolejnego progu Przełamania, otrzyma ona dodatkowe obrażenia.
 
 Licznik efektu statusu wskazuje liczbę tur jego trwania lub liczbę pozostałych aktywacji.
 
@@ -577,7 +577,7 @@ Użycie E.G.O przy wysokiej Poczytalności ułatwia przejęcie inicjatywy w walc
 
 Doprowadzenie wroga do utraty Poczytalności i Paniki nakłada na niego kary, które otwierają drogę do zwycięstwa.
 
-Przebicie kolejnego progu Oszołomienia na już Oszołomionym celu zadaje jeszcze dotkliwsze obrażenia dodatkowe.
+Przebicie kolejnego progu Przełamania na już Przełamanym celu zadaje jeszcze dotkliwsze obrażenia dodatkowe.
 
 ### Walki z Anomaliami
 
@@ -591,7 +591,7 @@ Sprawdź wymagane zasoby wyposażonych E.G.O i dobierz Tożsamości, które spra
 
 Użycie E.G.O przy wysokiej Poczytalności pozwala łatwo przechylić szalę zwycięstwa na swoją stronę.
 
-Przebicie kolejnego progu Oszołomienia na już Oszołomionym celu zadaje jeszcze dotkliwsze obrażenia dodatkowe.
+Przebicie kolejnego progu Przełamania na już Przełamanym celu zadaje jeszcze dotkliwsze obrażenia dodatkowe.
 
 Jeśli Loch Fabularny sprawia trudności, rozwiń swoje Tożsamości — ich poziom ma w nim kluczowe znaczenie.
 
@@ -604,7 +604,7 @@ Każdy slot umiejętności odpowiada określonej części ciała.
 
 ### Dodatkowe sloty
 
-Liczba slotów akcji wynosi maksymalnie 12; w każdej turze uczestnicy otrzymują dodatkowy slot zgodnie z kolejnością rozstawienia — niezależnie od „Oszołomienia”, „Paniki” czy „Korozji E.G.O”.  
+Liczba slotów akcji wynosi maksymalnie 12; w każdej turze uczestnicy otrzymują dodatkowy slot zgodnie z kolejnością rozstawienia — niezależnie od „Przełamania”, „Paniki” czy „Korozji E.G.O”.  
 Pomijani są ci, którzy zyskali już slot w poprzednich turach, dopóki każdy uczestnik nie otrzyma po jednym.  
 Gdy wszyscy zyskają po slocie, cykl naliczania zaczyna się od nowa.  
 W miarę trwania walki rośnie również liczba slotów wrogów.
@@ -735,7 +735,7 @@ Skład z poprzedniego starcia zostaje zapamiętany, więc nie musisz za każdym 
 
 Kliknij górną część karty Grzesznika, aby zmienić jego Tożsamość.
 
-Mefistofeles dysponuje funkcją zwaną Ekstrakcją.  
+Mephistopheles dysponuje funkcją zwaną Ekstrakcją.  
 Dzięki Ekstrakcji możesz zdobywać rozmaite Tożsamości oraz E.G.O.
 
 Naciśnij przycisk Ekstrakcji.

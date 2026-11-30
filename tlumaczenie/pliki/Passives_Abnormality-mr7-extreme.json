@@ -193,7 +193,7 @@
       "origin": "ai"
     },
     "dataList[id=141001].desc": {
-      "pl": "jeżeli jednostka ma [BloodPocket]:\n- odporność Korpusa na Gniew -50%\n- odporność Korpusa na Posępność +50%",
+      "pl": "jeżeli jednostka ma [BloodPocket]:\n- odporność Korpusa na Gniew -50%\n- odporność Korpusa na Przygnębienie +50%",
       "kr_sha256": "fbd6a15090c84e0c1fcc92ae8953181bc90fcf91646429e9b0cc433995781363",
       "en_sha256": "325ba646eaaebc497659710937aa7fc7c2ce889749204083ededd328ffecbf6e",
       "origin": "ai"
@@ -211,7 +211,7 @@
       "origin": "ai"
     },
     "dataList[id=141002].name": {
-      "pl": "Fluid Sac",
+      "pl": "Wodny Pęcherz",
       "kr_sha256": "9483c804aa854dfda95aae7da80c2eaa8ebc564a30b9a991cafd25605cbb6d70",
       "en_sha256": "24e873fb91cd8b65080f1cf8a87cd74c3ef06ee68fe8107813d60d94d1e4213b",
       "origin": "ai"
@@ -247,7 +247,7 @@
       "origin": "ai"
     },
     "dataList[id=141101].name": {
-      "pl": "Fluid Sac",
+      "pl": "Wodny Pęcherz",
       "kr_sha256": "9483c804aa854dfda95aae7da80c2eaa8ebc564a30b9a991cafd25605cbb6d70",
       "en_sha256": "24e873fb91cd8b65080f1cf8a87cd74c3ef06ee68fe8107813d60d94d1e4213b",
       "origin": "ai"
@@ -265,7 +265,7 @@
       "origin": "ai"
     },
     "dataList[id=141201].desc": {
-      "pl": "jeżeli jednostka ma [BloodPocket]:\n- odporność Korpusa na Gniew -35%\n- odporność Korpusa na Posępność +35%",
+      "pl": "jeżeli jednostka ma [BloodPocket]:\n- odporność Korpusa na Gniew -35%\n- odporność Korpusa na Przygnębienie +35%",
       "kr_sha256": "27e6a9bb4086b2a4e2d70869a70ba13e7cbc513a1bbb96f42a6ba89dad86bea2",
       "en_sha256": "7c99e34d8f4b53a38617a219f965aa5a3cddd8c61490e5d90cb43c79e4a52f22",
       "origin": "ai"
@@ -283,7 +283,7 @@
       "origin": "ai"
     },
     "dataList[id=141202].name": {
-      "pl": "Fluid Sac",
+      "pl": "Wodny Pęcherz",
       "kr_sha256": "9483c804aa854dfda95aae7da80c2eaa8ebc564a30b9a991cafd25605cbb6d70",
       "en_sha256": "24e873fb91cd8b65080f1cf8a87cd74c3ef06ee68fe8107813d60d94d1e4213b",
       "origin": "ai"

@@ -625,7 +625,7 @@
       "origin": "ai"
     },
     "dataList[id=break_section_format].content": {
-      "pl": "Oszołomienie [{0}]",
+      "pl": "Przełamanie [{0}]",
       "kr_sha256": "6f0c5bad750963580d73ea22f659c882c91aab02de699aeec0b382c894581b10",
       "en_sha256": "bee2099f3b3a21cd9f3b04daa76d60a925e677b3597e5d7d8a4f603f627ee16f",
       "origin": "ai"
@@ -1009,7 +1009,7 @@
       "origin": "ai"
     },
     "dataList[id=no_break_section].content": {
-      "pl": "Brak Progu Oszołomienia",
+      "pl": "Brak Progu Przełamania",
       "kr_sha256": "23d7db70d4f62c0075d8e21f01734f00e87087577c03513751ead5ca3f4b0331",
       "en_sha256": "cbd519b6e19590d6747eb69f2d5489327765409e917a81413dc9a2f8d4f4ecff",
       "origin": "ai"

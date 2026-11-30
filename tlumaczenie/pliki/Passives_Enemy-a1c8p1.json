@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=9019501].desc": {
-      "pl": "gdy ta jednostka przechodzi w Oszołamienie, Siła [Burst] i Licznik [Burst] ostatnio przez nią trafionego celu maleją o połowę",
+      "pl": "gdy ta jednostka przechodzi w Przełamanie, Siła [Burst] i Licznik [Burst] ostatnio przez nią trafionego celu maleją o połowę",
       "kr_sha256": "4431db336b81408d5941f7e79c9bd67e970d8d7728154c8daafc36beb43214b0",
       "en_sha256": "ed693191cfc748fbe8bd9cc067345785c3951ccbcde7c4006cd9fc8b3a93633d",
       "origin": "ai"
@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=9019803].desc": {
-      "pl": "przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lua Umiejętnością, zyskuje 1 [Reduction] w następnej turze\nponiżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lua Umiejętnością, nakłada w następnej turze o 1 więcej Siły [Laceration] i Licznika [Laceration]",
+      "pl": "przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Reduction] w następnej turze\nponiżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, nakłada w następnej turze o 1 więcej Siły [Laceration] i Licznika [Laceration]",
       "kr_sha256": "5e7ec587ae48f4bd00a9e876f211faf2b738d7767c0d650af9cd37c2e46b70ea",
       "en_sha256": "681d79a327d29075181438d969cfc3ed6139c6ccc1fba5cdbdfcffdf14cfc51d",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=9020002].desc": {
-      "pl": "przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lua Umiejętnością, zyskuje 1 [Reduction] w następnej turze\nponiżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lua Umiejętnością, zyskuje 1 [Enhancement] w następnej turze\n- nakłada w następnej turze o 1 więcej Siły [Laceration] i Licznika [Laceration]",
+      "pl": "przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Reduction] w następnej turze\nponiżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Enhancement] w następnej turze\n- nakłada w następnej turze o 1 więcej Siły [Laceration] i Licznika [Laceration]",
       "kr_sha256": "212c1eea0ac138a777cd19a6d6ca05bc9984bd6db4563da4b1f18095aba056b8",
       "en_sha256": "7ea4c3139e2876b56a2d07afda9b2ea08462969011af289ad878ae75b4b1138f",
       "origin": "ai"
@@ -157,7 +157,7 @@
       "origin": "ai"
     },
     "dataList[id=9020302].desc": {
-      "pl": "po przegranej w Starciu traci 5 SP\nw Oszołamieniu zyskuje 2 [Vulnerable] w następnej turze (1 raz na turę)",
+      "pl": "po przegranej w Starciu traci 5 SP\nw Przełamaniu zyskuje 2 [Vulnerable] w następnej turze (1 raz na turę)",
       "kr_sha256": "13601ec43a2065e9022d583220a1e9c6dc24c5de9ed498889e94f9c94ec44ff9",
       "en_sha256": "3fa78e11e235d3b39b2262108aeb9b3dbbf32b23c4f93faa9080d2d10c6df1b9",
       "origin": "ai"
@@ -193,7 +193,7 @@
       "origin": "ai"
     },
     "dataList[id=9102103].desc": {
-      "pl": "przy 50% HP dochodzi do siebie z Oszołamienia i kończy tę turę.\nSzybkość w następnej turze jest ustalona na 10",
+      "pl": "przy 50% HP dochodzi do siebie z Przełamania i kończy tę turę.\nSzybkość w następnej turze jest ustalona na 10",
       "kr_sha256": "b88bdbb73d4ac8cb94a6ad23b1854f1b6f6f49d10cd235ee59324c8c1114e2fb",
       "en_sha256": "def6c4bc49881c0f6bb8c44e754a220f4d49d1083fe614422f31a8b28b40656e",
       "origin": "ai"
@@ -205,7 +205,7 @@
       "origin": "ai"
     },
     "dataList[id=9102104].desc": {
-      "pl": "przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lua Umiejętnością, zyskuje 3 [AttackDown] w następnej turze\nponiżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lua Umiejętnością, zyskuje 6 [AttackUp] w następnej turze",
+      "pl": "przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 3 [AttackDown] w następnej turze\nponiżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 6 [AttackUp] w następnej turze",
       "kr_sha256": "c8f02afbbc6476709af5daaaf198a07f800ac07592b2fa8906726b86078e5bd3",
       "en_sha256": "ce19ee3f753934bc821d92061130bd9d3ed4726b45c2429851861b5ab1f61899",
       "origin": "ai"
@@ -217,7 +217,7 @@
       "origin": "ai"
     },
     "dataList[id=9102201].desc": {
-      "pl": "gdy ta jednostka przechodzi w Oszołamienie, eliminuje Siłę [Burst] i Licznik [Burst] ostatnio przez nią trafionego celu",
+      "pl": "gdy ta jednostka przechodzi w Przełamanie, eliminuje Siłę [Burst] i Licznik [Burst] ostatnio przez nią trafionego celu",
       "kr_sha256": "77eca16ebf2b5d3e63a4c6401d968e7286fc4420b75b59fb674c73b017feb220",
       "en_sha256": "f2928aa3ec6e433a0edd6ac3556dd21eaceccabeb6facd54debab1b211227ca0",
       "origin": "ai"

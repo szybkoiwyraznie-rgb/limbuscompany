@@ -200,6 +200,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--tlumaczenie", type=Path, default=ROOT / "tlumaczenie")
     parser.add_argument("--bazowy", type=Path, help="(tryb ai) magazyn odniesienia — eksportuj tylko różnice")
     parser.add_argument("--max-bajty", type=int, default=1_500_000)
+    parser.add_argument("--opis", help="akapit nagłówka zwrotki (np. opis korekty); domyślnie opis trybu")
     args = parser.parse_args(argv)
     if not ID_RE.match(args.id):
         parser.error("--id musi mieć postać litera + 2–3 cyfry (np. A00, K01)")
@@ -221,6 +222,8 @@ def main(argv: list[str] | None = None) -> int:
         else "Zwrotka AI z wypełnionymi `PL:` (eksport `--tryb ai`). Import wyłącznie przez"
         " `tools/import_zwrotki.py --ai` (rejestr `zwrotki/REJESTR.json`)."
     )
+    if args.opis:
+        note = args.opis.strip()
     written = write_zwrotka(args.out, args.id, args.tytul, families, args.tryb == "puste", args.max_bajty, note)
     print(
         f"Zapisano {len(written)} plików do {args.out}: elementów {stats['elementy']}, adresów {stats['adresy']}"

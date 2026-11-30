@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=Persistent].desc": {
-      "pl": "Maks. stosów: 4\nGdy otrzymuje obrażenia redukujące HP do 0, z 80% szansą nie otrzymuje ich, leczy 60 HP, wychodzi z Oszołomienia i traci ten buff\n\nPoniższe efekty nie działają w następujących sytuacjach:\n- Gdy obrażenia Monety przy trafieniu przekraczają Maks. HP\n- Gdy posiada efekt obniżenia Leczenia HP\nNa koniec tury traci 1 stos",
+      "pl": "Maks. stosów: 4\nGdy otrzymuje obrażenia redukujące HP do 0, z 80% szansą nie otrzymuje ich, leczy 60 HP, wychodzi z Przełamania i traci ten buff\n\nPoniższe efekty nie działają w następujących sytuacjach:\n- Gdy obrażenia Monety przy trafieniu przekraczają Maks. HP\n- Gdy posiada efekt obniżenia Leczenia HP\nNa koniec tury traci 1 stos",
       "kr_sha256": "abdd0c1ed3498d065ce311c666bfbf5433fd19a1bd01519ec730869870a68b26",
       "en_sha256": "81dd4f724f7050a8ae3fba4ba6892104f127c8ba4009262bbb15e50e698401a8",
       "origin": "ai"

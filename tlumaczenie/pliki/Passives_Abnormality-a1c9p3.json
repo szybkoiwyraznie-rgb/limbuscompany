@@ -37,7 +37,7 @@
       "origin": "ai"
     },
     "dataList[id=131404].desc": {
-      "pl": "otrzymuje o 30% mniej obrażeń HP i SP od [Combustion], [Laceration], [Burst] i [Sinking]; otrzymuje o 30% mniej wzrostu Próg Oszołomienia od [Vibration]\nprzy 1+ [AccelBullet], Umiejętności zużywające [AccelBullet] zadają +30% obrażeń i zadają +150% obrażeń Tarczom\nzyskuje 4 [Breath] za każdy zużyty [AccelBullet]\nprzy rzucie Monety zużywającej [AccelBullet] nie przerywa ataku, nawet jeżeli jednostka nie ma Acceleration Round",
+      "pl": "otrzymuje o 30% mniej obrażeń HP i SP od [Combustion], [Laceration], [Burst] i [Sinking]; otrzymuje o 30% mniej wzrostu Próg Przełamania od [Vibration]\nprzy 1+ [AccelBullet], Umiejętności zużywające [AccelBullet] zadają +30% obrażeń i zadają +150% obrażeń Tarczom\nzyskuje 4 [Breath] za każdy zużyty [AccelBullet]\nprzy rzucie Monety zużywającej [AccelBullet] nie przerywa ataku, nawet jeżeli jednostka nie ma Acceleration Round",
       "kr_sha256": "e4426ef3ce73bedb5420c62bb5bfa4ebb725de76284df3b3fd07151bf2412bee",
       "en_sha256": "52575a8794530b9238429fb19ea9b6d7b0b8ec620269b5ea298443f0ae983b5b",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=131410].desc": {
-      "pl": "na Początku tury, jeżeli jest w Oszołamieniu, dochodzi do siebie z Oszołamienia\n\nwskazuje losowego Grzesznika i nakłada [TeachersPrey]\n- uruchamia się co 4 tury po pierwszym uruchomieniu\n- jeżeli zabije cel Umiejętnością „Disposal”, uruchamia się ponownie w następnej turze",
+      "pl": "na Początku tury, jeżeli jest w Przełamaniu, dochodzi do siebie z Przełamania\n\nwskazuje losowego Grzesznika i nakłada [TeachersPrey]\n- uruchamia się co 4 tury po pierwszym uruchomieniu\n- jeżeli zabije cel Umiejętnością „Disposal”, uruchamia się ponownie w następnej turze",
       "kr_sha256": "3ea62061b1655b30ba06b997ac2d3de4650a4f3ac316b6a854b7c2b76e4f4c49",
       "en_sha256": "6bbf98f5c0def15ddda8ec4f16ddf33cac9b56bdb60a50d374cb459d7d0db820",
       "origin": "ai"
@@ -229,7 +229,7 @@
       "origin": "ai"
     },
     "dataList[id=132601].flavor": {
-      "pl": "Spotkanie z Fixerem Koloru w walce to niewątpliwie doświadczenie, które podniesie jego umiejętności na wyższy poziom.\no ile przeżyje tę walkę.",
+      "pl": "Spotkanie z Barwnym Fikserem w walce to niewątpliwie doświadczenie, które podniesie jego umiejętności na wyższy poziom.\no ile przeżyje tę walkę.",
       "kr_sha256": "cffe482449b3f564507066802294e869bdd62f65a52d4758173522f9ba353820",
       "en_sha256": "977784b6b4148011b908cbd08fee066337590faf554c5b4cd0b8a0aeddf8f153",
       "origin": "ai"
@@ -295,7 +295,7 @@
       "origin": "ai"
     },
     "dataList[id=132701].desc": {
-      "pl": "otrzymuje o 30% mniej obrażeń od [Combustion], [Laceration], [Vibration] i [Burst] (zaokrąglając w dół)\notrzymuje o 50% mniej wzrostu Próg Oszołomienia (zaokrąglając w dół)",
+      "pl": "otrzymuje o 30% mniej obrażeń od [Combustion], [Laceration], [Vibration] i [Burst] (zaokrąglając w dół)\notrzymuje o 50% mniej wzrostu Próg Przełamania (zaokrąglając w dół)",
       "kr_sha256": "1b167c6dc0fda92b34e993cec653d2799815a965c208400bb8d8e8621718255e",
       "en_sha256": "71d396f01b2feb77afb46b1f17ef5bccdf6f4efdd4ed94883d56b704cd371336",
       "origin": "ai"
@@ -313,7 +313,7 @@
       "origin": "ai"
     },
     "dataList[id=132702].name": {
-      "pl": "The Book of Vengeance",
+      "pl": "Księga zemsty",
       "kr_sha256": "e7992abe5dcb6f1972ff5ef5c3a809bb80f5be5e9e445fd0130077ab10de9fd3",
       "en_sha256": "3bc6ced95ec279399009a374664f756f043eaade1d64d5215463c8121d7717f8",
       "origin": "ai"
@@ -415,7 +415,7 @@
       "origin": "ai"
     },
     "dataList[id=133101].desc": {
-      "pl": "otrzymuje o 30% mniej obrażeń HP i SP od [Combustion], [Burst] i [Sinking]; otrzymuje o 30% mniej wzrostu Próg Oszołomienia od [Vibration]\notrzymuje o 50% mniej obrażeń od [Laceration]\n\nna Początku tury, jeżeli jest w Oszołamieniu, dochodzi do siebie z Oszołamienia. następnie zyskuje 2 [CrimsonTakeDamageUp] i do następnej tury nie może użyć „Installation Art no. 3: Improvised Ribcage” (1 raz na walkę)\n\nna koniec tury zyskuje 1 [DefenseDown] w następnej turze za każde 4 [Combustion] jednostki (maks. 15)",
+      "pl": "otrzymuje o 30% mniej obrażeń HP i SP od [Combustion], [Burst] i [Sinking]; otrzymuje o 30% mniej wzrostu Próg Przełamania od [Vibration]\notrzymuje o 50% mniej obrażeń od [Laceration]\n\nna Początku tury, jeżeli jest w Przełamaniu, dochodzi do siebie z Przełamania. następnie zyskuje 2 [CrimsonTakeDamageUp] i do następnej tury nie może użyć „Installation Art no. 3: Improvised Ribcage” (1 raz na walkę)\n\nna koniec tury zyskuje 1 [DefenseDown] w następnej turze za każde 4 [Combustion] jednostki (maks. 15)",
       "kr_sha256": "ed739ce6741563df623f3d9408754e4e2bbc5f3dd87c769c5177ba70d5f3edba",
       "en_sha256": "ca02d193128186979473d9aab7e62019c42a2c73c3b8f34c627ecdf8c2b3158b",
       "origin": "ai"
@@ -499,7 +499,7 @@
       "origin": "ai"
     },
     "dataList[id=133107].desc": {
-      "pl": "przy HP niższym niż 50% dochodzi do siebie z Oszołamienia i kończy tę turę\n- po uruchomieniu tego efektu wyposaża „Closing Time - Installation Art no. 1: Your Flesh and Bones as the Gallery's Seats” na ostatnim slocie Umiejętności tej jednostki na początku następnej tury",
+      "pl": "przy HP niższym niż 50% dochodzi do siebie z Przełamania i kończy tę turę\n- po uruchomieniu tego efektu wyposaża „Closing Time - Installation Art no. 1: Your Flesh and Bones as the Gallery's Seats” na ostatnim slocie Umiejętności tej jednostki na początku następnej tury",
       "kr_sha256": "80e89202f601c6ea9d677cb2726ecfe3723c24afd927b1dbf03605eb5d34ef34",
       "en_sha256": "a63129b84cf1389bf7cf16bd7a2dc5ad5a4f511d756d8d20144a567198bae831",
       "origin": "ai"
@@ -529,7 +529,7 @@
       "origin": "ai"
     },
     "dataList[id=133201].name": {
-      "pl": "Bondage",
+      "pl": "Więzy",
       "kr_sha256": "ead4f51bf6fba539c703b3d6870f8ac2fd986aabf1c77e4e292a75aa3524f9d3",
       "en_sha256": "e4ef69957068f1d7e4592b1df07700fc7f2033d2e2f80bf1f1a1303040eb6f7f",
       "origin": "ai"
@@ -571,7 +571,7 @@
       "origin": "ai"
     },
     "dataList[id=133303].desc": {
-      "pl": "gdy przejdzie w Oszołamienie, dochodzi do siebie z Oszołamienia i kończy tę turę (1 raz na walkę)",
+      "pl": "gdy przejdzie w Przełamanie, dochodzi do siebie z Przełamania i kończy tę turę (1 raz na walkę)",
       "kr_sha256": "1e38244c289e72ddd355e9a4a6bd0fb48406fe6e2af2dba3368f2fb9bb37a324",
       "en_sha256": "f7c2d2f5b04c50bc7720247e14def2b062564d81d536b3fe24d1ead0e92c076d",
       "origin": "ai"
@@ -583,7 +583,7 @@
       "origin": "ai"
     },
     "dataList[id=133601].desc": {
-      "pl": "otrzymuje o 30% mniej obrażeń HP i SP od [Combustion], [Burst] i [Sinking]; otrzymuje o 30% mniej wzrostu Próg Oszołomienia od [Vibration]\notrzymuje o 50% mniej obrażeń od [Laceration]\n\nna koniec tury zyskuje 1 [DefenseDown] w następnej turze za każde 4 [Combustion] jednostki (maks. 15)",
+      "pl": "otrzymuje o 30% mniej obrażeń HP i SP od [Combustion], [Burst] i [Sinking]; otrzymuje o 30% mniej wzrostu Próg Przełamania od [Vibration]\notrzymuje o 50% mniej obrażeń od [Laceration]\n\nna koniec tury zyskuje 1 [DefenseDown] w następnej turze za każde 4 [Combustion] jednostki (maks. 15)",
       "kr_sha256": "3c728e4fb667c005447ba7ef92493de6bb2475d0047c2c0b8c6297ebc6109d03",
       "en_sha256": "0a14b4c2586607b4729b5f581302fb8dfccee1ff966035bf4dd97175236a6e8c",
       "origin": "ai"
@@ -673,7 +673,7 @@
       "origin": "ai"
     },
     "dataList[id=133703].desc": {
-      "pl": "na koniec tury, przy 6/9 [BlessingOfIndexPrescriptEnemy] albo przy HP równym 80%/60% lub mniej:\n- zyskuje [UnlockBuff_2]/[UnlockBuff_3]\n- przywraca SP do 45\n- zużywa wszystkie [PressureOfPrescript] i dochodzi do siebie z Oszołamienia\n\njeżeli [UnlockBuff_Base] zostało uzyskane dzięki warunkowi HP opisanemu powyżej:\n- zyskuje (przywrócone SP / 15) [KarmaOfIndexStudent]\n- jeżeli jednostka miała mniej niż 6/9 [BlessingOfIndexPrescriptEnemy], zwiększa [BlessingOfIndexPrescriptEnemy] do 6/9; za każdy zyskany [BlessingOfIndexPrescriptEnemy] zyskuje 1 [DefenseDown] i 2 [KarmaOfIndexStudent] w następnej turze\n\nMin. i Maks. Szybkość +10 w turze użycia potężnego ataku",
+      "pl": "na koniec tury, przy 6/9 [BlessingOfIndexPrescriptEnemy] albo przy HP równym 80%/60% lub mniej:\n- zyskuje [UnlockBuff_2]/[UnlockBuff_3]\n- przywraca SP do 45\n- zużywa wszystkie [PressureOfPrescript] i dochodzi do siebie z Przełamania\n\njeżeli [UnlockBuff_Base] zostało uzyskane dzięki warunkowi HP opisanemu powyżej:\n- zyskuje (przywrócone SP / 15) [KarmaOfIndexStudent]\n- jeżeli jednostka miała mniej niż 6/9 [BlessingOfIndexPrescriptEnemy], zwiększa [BlessingOfIndexPrescriptEnemy] do 6/9; za każdy zyskany [BlessingOfIndexPrescriptEnemy] zyskuje 1 [DefenseDown] i 2 [KarmaOfIndexStudent] w następnej turze\n\nMin. i Maks. Szybkość +10 w turze użycia potężnego ataku",
       "kr_sha256": "7a6cafc2dab418ee07680fa096c0f45d4555b628f538f56b9dfeacbda38afc5b",
       "en_sha256": "f7235ecd7b53d56735e63e739b492d25edcd66f762b46ce2c07f43439d78e1a0",
       "origin": "ai"
@@ -721,7 +721,7 @@
       "origin": "ai"
     },
     "dataList[id=133802].desc": {
-      "pl": "koniec Umiejętności ataku: zadaje każdemu celowi obrażenia Cięcia równe (liczba Monet Cięcia trafiających krytycznie x 10) (te obrażenia nie powodują Oszołamienia)",
+      "pl": "koniec Umiejętności ataku: zadaje każdemu celowi obrażenia Cięcia równe (liczba Monet Cięcia trafiających krytycznie x 10) (te obrażenia nie powodują Przełamania)",
       "kr_sha256": "3330fad8e2f9b16f23af6ceac6292ad565c96aa3e6ed886b7ebb5eb743f24143",
       "en_sha256": "9a203fee2f6d82b53bf42088919daa8294085925f6229c0c9fcc48a9920b19ea",
       "origin": "ai"
@@ -823,7 +823,7 @@
       "origin": "ai"
     },
     "dataList[id=133904].desc": {
-      "pl": "otrzymuje o 50% mniej obrażeń HP i SP od [Combustion], [Laceration], [Burst] i [Sinking]; otrzymuje o 50% mniej wzrostu Próg Oszołomienia od [Vibration]\nte obrażenia nie powodują Oszołamienia\nna Początku tury zyskuje 2 [ResultReduction] za każde 25% brakującego HP Korpusu",
+      "pl": "otrzymuje o 50% mniej obrażeń HP i SP od [Combustion], [Laceration], [Burst] i [Sinking]; otrzymuje o 50% mniej wzrostu Próg Przełamania od [Vibration]\nte obrażenia nie powodują Przełamania\nna Początku tury zyskuje 2 [ResultReduction] za każde 25% brakującego HP Korpusu",
       "kr_sha256": "0afaf3c768ed22e265c865abfb03bf89b79eafa1bcddd97d79f5b6b463bd50cf",
       "en_sha256": "9bd62e6e284281e0c9082158e03458ad08f2579f0ece1a31e40e4e664266f306",
       "origin": "ai"
@@ -859,7 +859,7 @@
       "origin": "ai"
     },
     "dataList[id=133906].desc": {
-      "pl": "przy 50% HP albo przy przejściu w Oszołamienie dochodzi do siebie z Oszołamienia, usuwa wszystkie negatywne efekty i przybiera nowy wzorzec\nnastępnie obowiązują następujące efekty:\n- SP wraca do 0\n- zyskuje 50 [DefenseBug]\n- ilość nakładanych przez Pasyw „The Emperor's Legion” [OffenseBug] rośnie dwukrotnie",
+      "pl": "przy 50% HP albo przy przejściu w Przełamanie dochodzi do siebie z Przełamania, usuwa wszystkie negatywne efekty i przybiera nowy wzorzec\nnastępnie obowiązują następujące efekty:\n- SP wraca do 0\n- zyskuje 50 [DefenseBug]\n- ilość nakładanych przez Pasyw „The Emperor's Legion” [OffenseBug] rośnie dwukrotnie",
       "kr_sha256": "10d7a8fd8dd8b872df5f2c1cbcbf2d42420464026d909eb54713fd4554d5a8ba",
       "en_sha256": "4832ffa64f2d3ccaac5faf6f38ffe329baced8abd256e4461e7fac49e8e1bae8",
       "origin": "ai"
@@ -913,7 +913,7 @@
       "origin": "ai"
     },
     "dataList[id=134501].desc": {
-      "pl": "otrzymuje o 30% mniej obrażeń HP i SP od [Combustion], [Burst] i [Sinking]; otrzymuje o 30% mniej wzrostu Próg Oszołomienia od [Vibration]\notrzymuje o 50% mniej obrażeń od [Laceration]\n\nna Początku tury, jeżeli jest w Oszołamieniu, dochodzi do siebie z Oszołamienia. następnie zyskuje 2 [CrimsonTakeDamageUp] (1 raz na walkę)\n\nna koniec tury zyskuje 1 [DefenseDown] w następnej turze za każde 4 [Combustion] jednostki (maks. 15)",
+      "pl": "otrzymuje o 30% mniej obrażeń HP i SP od [Combustion], [Burst] i [Sinking]; otrzymuje o 30% mniej wzrostu Próg Przełamania od [Vibration]\notrzymuje o 50% mniej obrażeń od [Laceration]\n\nna Początku tury, jeżeli jest w Przełamaniu, dochodzi do siebie z Przełamania. następnie zyskuje 2 [CrimsonTakeDamageUp] (1 raz na walkę)\n\nna koniec tury zyskuje 1 [DefenseDown] w następnej turze za każde 4 [Combustion] jednostki (maks. 15)",
       "kr_sha256": "a53777cb9063280a07307d242b35cca4d66959a2c04e6128d0b8fb1f77e12d21",
       "en_sha256": "6e3ac95eac5cd14b49b22904b8734ccf5eae198068d431cd831a6a3a8361c40b",
       "origin": "ai"
@@ -1201,7 +1201,7 @@
       "origin": "ai"
     },
     "dataList[id=137802].name": {
-      "pl": "Adaptation",
+      "pl": "Adaptacja",
       "kr_sha256": "a074c1b50bb86e93cceda5d38d2732d8fe53e3556a00ebb7b85ba05eb108767f",
       "en_sha256": "760fad859f80f60af0215ca2e277e2246783defb11824a8766a0918e9ddbf348",
       "origin": "ai"
@@ -1213,7 +1213,7 @@
       "origin": "ai"
     },
     "dataList[id=137803].name": {
-      "pl": "Defense Mechanism",
+      "pl": "Mechanizm obronny",
       "kr_sha256": "10e672df4df49f6b171673f2f4c8adbec5e53c637f77d91dff76772d4c4bb5bf",
       "en_sha256": "d79c1a27ae7ae561e0c20644233ba4839d7ee65e0bc8b5303dd82426119feb08",
       "origin": "ai"
@@ -1225,7 +1225,7 @@
       "origin": "ai"
     },
     "dataList[id=137804].name": {
-      "pl": "Confirmation Bias",
+      "pl": "Efekt potwierdzenia",
       "kr_sha256": "e09382acf1e03eaf873d17af08d44db0a9b33a5f4846697d5c7e7239e3a373a3",
       "en_sha256": "0dc6e46745b9e1522c4a5e53869fac14e7b890db2986ca309d8ed8533459e114",
       "origin": "ai"
@@ -1237,7 +1237,7 @@
       "origin": "ai"
     },
     "dataList[id=137805].name": {
-      "pl": "Establish Hypothesis",
+      "pl": "Postawienie hipotezy",
       "kr_sha256": "d6140443d295aa2a13c64b0c86832f1bfe63aa739763f0e01a62a27005cc5e79",
       "en_sha256": "d0beebb8c52578d632fa87ed4eb764ea5add9bb8c9460bd576177e138e5990e3",
       "origin": "ai"
@@ -1249,7 +1249,7 @@
       "origin": "ai"
     },
     "dataList[id=137806].name": {
-      "pl": "Maladaptation",
+      "pl": "Nieprzystosowanie",
       "kr_sha256": "0bd2b1cbd86cc9385bd3acb7c5c399aa41c9959fdf0c60c51671690696c77525",
       "en_sha256": "a6a01cef43c00296f9e54479a01ebed10790daa9b78854f627cb7e580b6cc9da",
       "origin": "ai"
@@ -1261,7 +1261,7 @@
       "origin": "ai"
     },
     "dataList[id=137807].name": {
-      "pl": "Inadequate Defense Mechanism",
+      "pl": "Nieudolny mechanizm obronny",
       "kr_sha256": "d20cde2ef034511108aeb17c5a41d9439a49c3513f64e358dc8b18988c3fa2cc",
       "en_sha256": "2b79e18b5cacd480a4d4d629b585587a03a279d023546dfafed90a25a338faa6",
       "origin": "ai"
@@ -1273,7 +1273,7 @@
       "origin": "ai"
     },
     "dataList[id=137808].name": {
-      "pl": "Self-doubt",
+      "pl": "Zwątpienie w siebie",
       "kr_sha256": "219e5318b2ca07443f21dd8a79d4fa5753b6da0fe4c909b7879cd84d08f14b3b",
       "en_sha256": "4e8454d28ad9000f135350641ce93bc5fc96c2b8bfd9cdddf1c08093373049d1",
       "origin": "ai"
@@ -1285,7 +1285,7 @@
       "origin": "ai"
     },
     "dataList[id=137809].name": {
-      "pl": "Adaptation",
+      "pl": "Adaptacja",
       "kr_sha256": "a074c1b50bb86e93cceda5d38d2732d8fe53e3556a00ebb7b85ba05eb108767f",
       "en_sha256": "760fad859f80f60af0215ca2e277e2246783defb11824a8766a0918e9ddbf348",
       "origin": "ai"
@@ -1297,7 +1297,7 @@
       "origin": "ai"
     },
     "dataList[id=137810].name": {
-      "pl": "Defense Mechanism",
+      "pl": "Mechanizm obronny",
       "kr_sha256": "10e672df4df49f6b171673f2f4c8adbec5e53c637f77d91dff76772d4c4bb5bf",
       "en_sha256": "d79c1a27ae7ae561e0c20644233ba4839d7ee65e0bc8b5303dd82426119feb08",
       "origin": "ai"
@@ -1309,7 +1309,7 @@
       "origin": "ai"
     },
     "dataList[id=137811].name": {
-      "pl": "Maladaptation",
+      "pl": "Nieprzystosowanie",
       "kr_sha256": "0bd2b1cbd86cc9385bd3acb7c5c399aa41c9959fdf0c60c51671690696c77525",
       "en_sha256": "a6a01cef43c00296f9e54479a01ebed10790daa9b78854f627cb7e580b6cc9da",
       "origin": "ai"

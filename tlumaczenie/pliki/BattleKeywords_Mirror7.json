@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=KAmpouleMirror].desc": {
-      "pl": "Po otrzymaniu obrażeń, które obniżyłyby HP do 0, uruchamia następujące efekty:\n- Jeśli znajduje się w stanie Oszołomienia, znosi Oszołomienie\n- W pełni odzyskuje HP\n- Ten efekt uruchamia się przed efektami pasywów Tożsamości/E.G.O, które zapobiegają spadnięciu HP poniżej 1\n- Znika po uruchomieniu efektu",
+      "pl": "Po otrzymaniu obrażeń, które obniżyłyby HP do 0, uruchamia następujące efekty:\n- Jeśli znajduje się w stanie Przełamania, znosi Przełamanie\n- W pełni odzyskuje HP\n- Ten efekt uruchamia się przed efektami pasywów Tożsamości/E.G.O, które zapobiegają spadnięciu HP poniżej 1\n- Znika po uruchomieniu efektu",
       "kr_sha256": "049458a637456fa9c576cc134a848ff8e20157020fdafe15d26b654663403f5a",
       "en_sha256": "40de1ce321cd019888772301bd039817598df65c13420896c9b25a5b24f1cfe4",
       "origin": "ai"
@@ -259,7 +259,7 @@
       "origin": "ai"
     },
     "dataList[id=RedButterfly].desc": {
-      "pl": "- Moc Końcowa wszystkich Umiejętności +2\n- Gdy wskutek obrażeń popada w stan Oszołomienia, natychmiast znosi Oszołomienie i zyskuje Tarczę równą 100% Maks. HP (raz na turę, z wyłączeniem wymuszonego Oszołomienia)",
+      "pl": "- Moc Końcowa wszystkich Umiejętności +2\n- Gdy wskutek obrażeń popada w stan Przełamania, natychmiast znosi Przełamanie i zyskuje Tarczę równą 100% Maks. HP (raz na turę, z wyłączeniem wymuszonego Przełamania)",
       "kr_sha256": "71b82fde48f21c65114a0b6372e982f5bdfa90e95005b587d99352ab8ff17ed1",
       "en_sha256": "cbe79d7a13d04bbdd5e3a1783f1f89ed01779e5288ec286c966a4097549c46b5",
       "origin": "ai"

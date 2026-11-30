@@ -2,7 +2,7 @@
 
 > **Uwaga dla czytelnika:** teksty w wersji polskiej; sceny Historii Tożsamości z `StoryData/` (Teatr Opowieści), kolejność wg numeru Identity. Historie bez przekładu pozostają w oryginale (angielskim).
 
-## Salsu Rodu Ostrza: historia Outis — Ród Ostrza Salsu
+## Salsu Rodu Ostrza: historia Outis
 
 **Outis** (*Blade Lineage Salsu*): Najważniejsze to ciąć w pas. Stopy muszą śmigać jak błyskawica…
 **Outis:** Tak brzmiały twoje słowa.
@@ -20,7 +20,7 @@ Dlatego i tym razem postanowiła nie żałować, że dała się ponieść nurtow
 **Outis:** …Jeśli coś stoi na drodze, po prostu to zetnę.
 Oczy dziecka rozbłysły determinacją.
 
-## Dyrektor G Corp.: historia Outis — Korp. G Główny Kierownik
+## Dyrektor G Corp.: historia Outis
 
 **Judge Presiding** (*Military Court*): Proszę wymienić firmy, które sprzymierzyły się z panią w czasie wojny.
 **Outis** (*G Corp. Head Manager*): …F Corp. i E Corp.
@@ -42,7 +42,7 @@ A zatem firma wybierze… strategię umacniania wizerunku nieskazitelnego zwyci�
 Ja bym tak zrobiła - myślało dziecko…
 **Outis:** …Rozumiem.
 
-## Dyrektor Południowej Sekcji 6 Stowarzyszenia Seven: historia Outis — Południowe Stowarzyszenie Seven Sekcja 6 Dyrektor
+## Dyrektor Południowej Sekcji 6 Stowarzyszenia Seven: historia Outis
 
 Dziecko popijało czarną herbatę z łagodnie przymkniętymi oczami.
 Krótki odpoczynek i wspomnienia z jakiejś dawnej chwili.
@@ -70,7 +70,7 @@ Dziecko… potrzebowało kogoś, z kim mogłoby przeanalizować ten obraz.
 Tej osoby, którą zawsze miało na oku.
 **Outis:** Tak, przyprowadź tę osobę.
 
-## Fikserka Biura Trzonowca: historia Outis — Biuro Trzonowca Fixer
+## Fikserka Biura Trzonowca: historia Outis — Fikser Biura Trzonowiec
 
 **Outis** (*Molar Office*): I'll rip you to pieces!
 The thing emitted a series of sounds one wouldn't expect to hear from a machine. Soon, sparks flew and something ripped apart from it with a loud tearing noise.
@@ -106,7 +106,7 @@ But luck favors those who are prepared to seize it, after all. It may simply be 
 With that, she jumped to her feet.
 She was going to get herself some good vibes (tipsiness, perhaps?) before embarking on such an important contract.
 
-## Południowa Sekcja 4 Stowarzyszenia Cinq: historia Outis — Południowe Stowarzyszenie Cinq Sekcja 4
+## Południowa Sekcja 4 Stowarzyszenia Cinq: historia Outis
 
 **Outis** (*Cinq Section 4*): ... I see. So you have already conducted an interview with the members of Section 5.
 **Interviewer** (*???*): Yeah... Their Director was... well, she certainly was a character.
@@ -156,7 +156,7 @@ And...
 She had to, of course.
 It was no mere boast. She was certainly skilled enough to back up her own claims.
 
-## Lobotomy E.G.O::Magiczny Pocisk: historia Outis — Lobotomy E.G.O:: Magic Bullet
+## Lobotomy E.G.O::Magiczny Pocisk: historia Outis — Lobotomy E.G.O:: Zaczarowana Kula
 
 'An ordeal is coming.'
 The child scoffed lightly despite the Marksman's serious declaration.
@@ -202,7 +202,7 @@ Has she deceived even herself for her singular goal? ... Or is that merely an ex
 Alas, the answers will never be known. But that is how this contract will end.
 Because the child will gladly meet the altered trajectory of her own making.
 
-## Główna Kamerdynerka Wichrowych Wzgórz: historia Outis — Wuthering Heights Kwatermistrz Kamerdynerów
+## Główna Kamerdynerka Wichrowych Wzgórz: historia Outis — Główny kamerdyner Wichrowych Wzgórz
 
 **Outis** (*Wuthering Heights*): I have prepared the tea as you have requested. There is a chill in the manor; please imbibe the tea before it cools.
 The child placed the cup on the table with such graceful dexterity that it barely made any noise. There wasn't even the infinitesimally small clatter of the teacup against the saucer.
@@ -264,7 +264,7 @@ The Butlers began preparing for combat the moment the child finished her sentenc
 The child wrapped the serviette she had been carrying over her fist... and muttered.
 **Outis:** Now, dear uninvited guests... vacate the premises, if you will.
 
-## Studentka Pointylizmu Serdecznego: historia Outis — Pointilliści Serdecznego Student
+## Studentka Pointylizmu Serdecznego: historia Outis — Student pointylizmu Serdecznego Palca
 
 **Outis** (*The Ring Pointillist Student*): Incorrect. The use of Pointillism techniques will greatly reinforce this area. Going by the Fauvists' methodology, as you have suggested, would give far too little detail on the left side of the frame. What, is your tasteless animal mask blurring your vision? Is it so hard to see that your technique will make the final piece imbalanced?
 **Fauvist Henchman** (*The Ring Fauvist Student*): Is that all you can glean from the striking use of primary colors? I should've known better than to expect even an ounce of nuance from a dotting machine of the Pointillists.
@@ -325,7 +325,7 @@ The civilian holds his amputated son in his arms and awaits the child's assessme
 And the child's judgment... was as merciless as the civilian had expected.
 **Outis:** Failing grade.
 
-## P11110 — Korp. W L3 Kapitan Oczyszczania
+## P11110 — Szef porządkowych 3. poziomu W Corp.
 
 A hollow train.
 A spatter of prismatic sparks flies, briefly illuminating the hushed train car of guts and gore. Three children emerge into the enclosure as though transported inside by the light.
@@ -419,7 +419,7 @@ The child pulled her cap low over her face and placed the pamphlet on a seat. Sh
 **Outis:** No matter how much labor upon labor I endure, I can't seem to go back. Not in ten years, let alone ten seconds...
 **Outis:** The return journey is always so far and so... unforgiving.
 
-## P11111 — Fryzjer z La Manchaland
+## P11111 — Balwierz La Manchalandu
 
 The child is already so busy, so early in the morning.
 Browsing through several layers of fabric, cutting them into shapes, and sewing them in various elaborate patterns with a needle as thick as her fingers.
@@ -548,7 +548,7 @@ The night is yet young for the child. There were more missions for her on the ho
 To live in Hongyuan is to be mired in a constant vortex of dark conspiracies and battles. And as a beast of a Heishou Pack, the child...
 ... would have no rest and continue to hop between mission after mission bestowed upon her by her lord.
 
-## P11113 — Korp. T Klasa 3 Personel VDCU
+## P11113 — Poborca siłowy 3. klasy T Corp.
 
 Perhaps it was a mistake to have reflexively volunteered the moment he heard that a superior officer was looking for someone to drive her car.
 The Class 1 Collection Staff employee, who was fresh in the field... greeted his boss with the rigidity of a stone, his expression frozen with anxiety.
@@ -672,7 +672,7 @@ Assigned task completed. The child crosses off an entry in her notepad, then—a
 What remains in the child's wake is the impending doom, slowly approaching from the delayed time.
 And there lies the hopeless future—or the lack thereof—of the criminal Syndicate.
 
-## P11114 — LCA Udjat Awangarda Dowódca 3. Zespołu
+## P11114 — Dowódca Zespołu 3 Awangardy Udjat LCA
 
 **Outis** (*LCA Vanguard Team 3*): ... I don't understand.
 Stored in this armory are the very same gear my team and I have been using until just a few days ago.
@@ -777,7 +777,7 @@ There were many questions to be explored upon my return, but...
 ... at this moment, I had only one answer to mutter back into the radio.
 **Outis:** ... Understood.
 
-## P11115 — Dom Pajęczyn: Środkowa Niania-Ojciec
+## P11115 — Dom Pająków: Piastun ze Środkowego Palca
 
 **Outis** (*The Middle Nursefather*): Buddy...?
 **Outis:** Buddy, is that you? It's you, right?
@@ -982,7 +982,7 @@ There was no room left in me for "pity."
 **Outis:** Hah! Bring it on!
 **Outis:** I'll be damned if I let you take even a single scrap from me!
 
-## P11116 — Biuro Klina Rep
+## P11116 — Szef Biura Klin
 
 [Report No. 5A71-1. Routine Activity Record and Supporting Documentation. Filed by Outis, Representative of Wedge Office.]
 Today, I took custody of the effects left behind by our partner Office.

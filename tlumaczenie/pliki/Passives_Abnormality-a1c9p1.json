@@ -37,7 +37,7 @@
       "origin": "ai"
     },
     "dataList[id=130604].desc": {
-      "pl": "co 3 tury wskazuje losowego wroga (poza Ryōshū) jako priorytet, ustala jego Szybkość na 1 i wskazuje go celom wszystkich Umiejętności\n(jeżeli efekt nie mógł się uruchomić z powodu Oszołamienia, uruchamia się w następnej turze)",
+      "pl": "co 3 tury wskazuje losowego wroga (poza Ryōshū) jako priorytet, ustala jego Szybkość na 1 i wskazuje go celom wszystkich Umiejętności\n(jeżeli efekt nie mógł się uruchomić z powodu Przełamania, uruchamia się w następnej turze)",
       "kr_sha256": "da2fd2787cf16cd3391bd41c9e1da74da12cc23c11c8d034c3154bc164a657ce",
       "en_sha256": "5965dd52bbcc84f87a2ba9adb1eb47f4b0df584205a63b93de3bd4af7d246608",
       "origin": "ai"
@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=130806].desc": {
-      "pl": "gdy Wróżka ginie, wszystkie Osobowości zyskują 5 [Breath] i 2 Licznika [Breath] w następnej turze",
+      "pl": "gdy Wróżka ginie, wszystkie Tożsamości zyskują 5 [Breath] i 2 Licznika [Breath] w następnej turze",
       "kr_sha256": "8eab80a9d79e2b04752cc5e3db11a630b71428ac975d7e31a44f716d62816eb8",
       "en_sha256": "f41989f74eebaf9c6560bdb232b330450f0fb680a10aff42fa4384921c5f1504",
       "origin": "ai"
@@ -193,7 +193,7 @@
       "origin": "ai"
     },
     "dataList[id=130901].desc": {
-      "pl": "od 2. tury, co kilka tur przywołuje 4 losowe Wymiary i się ukrywa.\n- jeżeli wszystkie Części są w Oszołamieniu, efekt uruchamia się w następnej turze\n- ukryta wewnątrz „Dimensional Rift” nie może przejść w Oszołamienie.",
+      "pl": "od 2. tury, co kilka tur przywołuje 4 losowe Wymiary i się ukrywa.\n- jeżeli wszystkie Części są w Przełamaniu, efekt uruchamia się w następnej turze\n- ukryta wewnątrz „Dimensional Rift” nie może przejść w Przełamanie.",
       "kr_sha256": "ef3c17f4a83e0f816b204d23eefc1df47e883766971c04fe979600b1f421fd00",
       "en_sha256": "5cbae53997cfd5fcf0790133e4af04f4fff795062821782e3b1e34a4af756dd0",
       "origin": "ai"
@@ -205,7 +205,7 @@
       "origin": "ai"
     },
     "dataList[id=130902].desc": {
-      "pl": "gdy wszystkie Wymiary zostaną zniszczone, ta jednostka dobrowolnie wydostaje się z „Dimensional Rift” w następnej turze i się ujawnia\nnastępnie traci 5 Licznika [Charge], a wszystkie jej Części otrzymują 30 obrażeń Próg Oszołomienia",
+      "pl": "gdy wszystkie Wymiary zostaną zniszczone, ta jednostka dobrowolnie wydostaje się z „Dimensional Rift” w następnej turze i się ujawnia\nnastępnie traci 5 Licznika [Charge], a wszystkie jej Części otrzymują 30 obrażeń Próg Przełamania",
       "kr_sha256": "bac56e08874da76e87c856bf9891ff1b1c6616a75df0cd0966922cf7b833ed0a",
       "en_sha256": "94147e2785cb803f6c7ecfefd0622668b9df6c4c5b72ed2da051d7b646128558",
       "origin": "ai"
@@ -289,7 +289,7 @@
       "origin": "ai"
     },
     "dataList[id=131801].desc": {
-      "pl": "koniec Umiejętności ataku: zadaje każdemu celowi obrażenia Cięcia równe (liczba Monet Cięcia trafiających krytycznie x 10) (te obrażenia nie powodują Oszołamienia)",
+      "pl": "koniec Umiejętności ataku: zadaje każdemu celowi obrażenia Cięcia równe (liczba Monet Cięcia trafiających krytycznie x 10) (te obrażenia nie powodują Przełamania)",
       "kr_sha256": "3330fad8e2f9b16f23af6ceac6292ad565c96aa3e6ed886b7ebb5eb743f24143",
       "en_sha256": "9a203fee2f6d82b53bf42088919daa8294085925f6229c0c9fcc48a9920b19ea",
       "origin": "ai"
@@ -349,7 +349,7 @@
       "origin": "ai"
     },
     "dataList[id=131901].desc": {
-      "pl": "na Początku tury, jeżeli ta jednostka nie jest w Oszołamieniu, zyskuje 2 [Protection], 10 [DefenseUp] i HP Tarczy równe 10% aktualnego HP jednostki\n\nza każde użycie Umiejętności „Repressed Flesh” w tej walce ten efekt daje o 1 mniej [Protection], o 5 mniej [DefenseUp] i zmniejsza wspomniany procent o 5%",
+      "pl": "na Początku tury, jeżeli ta jednostka nie jest w Przełamaniu, zyskuje 2 [Protection], 10 [DefenseUp] i HP Tarczy równe 10% aktualnego HP jednostki\n\nza każde użycie Umiejętności „Repressed Flesh” w tej walce ten efekt daje o 1 mniej [Protection], o 5 mniej [DefenseUp] i zmniejsza wspomniany procent o 5%",
       "kr_sha256": "92dba3fb42c67e0a5ba1f5f3b975c98a81f4423a36ed3b7bf85a7fd0f86b01e7",
       "en_sha256": "a5f746fcf6e4a1fd928747316eb1b0f056c8c219b2a29931f1363882e516412f",
       "origin": "ai"
@@ -361,7 +361,7 @@
       "origin": "ai"
     },
     "dataList[id=131902].desc": {
-      "pl": "jeżeli ta jednostka nie jest w Oszołamieniu, przy otrzymaniu trafienia ostatnią Monetą atakującego uruchamia następujący efekt:\n- zadaje atakującemu obrażenia Przebiciem równe 20% obrażeń otrzymanych tą Monetą i nakłada 2 [Laceration] (maks. obrażeń na Umiejętność: 100)\nobrażenia z tego efektu nie mogą Oszołomić celu",
+      "pl": "jeżeli ta jednostka nie jest w Przełamaniu, przy otrzymaniu trafienia ostatnią Monetą atakującego uruchamia następujący efekt:\n- zadaje atakującemu obrażenia Przebiciem równe 20% obrażeń otrzymanych tą Monetą i nakłada 2 [Laceration] (maks. obrażeń na Umiejętność: 100)\nobrażenia z tego efektu nie mogą Przełamać celu",
       "kr_sha256": "993c7d59bb179284e61f0223db8f063a70524f1407a452402007b9a7b10ea2e8",
       "en_sha256": "c7ec03caf14cffd38d121dee310c533ffb370ed130b3360c4863f51f4edac1cb",
       "origin": "ai"
@@ -373,7 +373,7 @@
       "origin": "ai"
     },
     "dataList[id=131903].desc": {
-      "pl": "przy pojawieniu się przywraca 30 SP\n\nprzy 60% HP dochodzi do siebie z Oszołamienia i kończy tę turę (1 raz na walkę)",
+      "pl": "przy pojawieniu się przywraca 30 SP\n\nprzy 60% HP dochodzi do siebie z Przełamania i kończy tę turę (1 raz na walkę)",
       "kr_sha256": "4146021ffd42a0352709343bead4a5aa3a887829d55cc694b50a2eeed45db0d2",
       "en_sha256": "abd512218f4ddf80cadf6e3779d0172e23f4f76e91aef92ddb67aab455230ac3",
       "origin": "ai"
@@ -385,7 +385,7 @@
       "origin": "ai"
     },
     "dataList[id=131904].desc": {
-      "pl": "otrzymuje o 30% mniej obrażeń HP i SP od [Combustion], [Burst] i [Sinking]; otrzymuje o 30% mniej wzrostu Próg Oszołomienia od [Vibration]\notrzymuje o 50% mniej obrażeń od [Laceration]",
+      "pl": "otrzymuje o 30% mniej obrażeń HP i SP od [Combustion], [Burst] i [Sinking]; otrzymuje o 30% mniej wzrostu Próg Przełamania od [Vibration]\notrzymuje o 50% mniej obrażeń od [Laceration]",
       "kr_sha256": "48fabe35aa8b3a73d8302ae4f59098d1cd24bcc65423c99af127356b2876c39a",
       "en_sha256": "89b1dbbbc0e1f3aa83edc0c014bfbc4cc183b74ffc8de31e71fb9f1a1aa07335",
       "origin": "ai"

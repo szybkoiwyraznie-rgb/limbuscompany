@@ -355,7 +355,7 @@
       "origin": "ai"
     },
     "dataList[id=854204].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel ma 5+ <sprite name=\"Tipsiness\"><color=#a16a3b><u><link=\"TipsinessRail\">Pijackiego Nastroju</link></u></color>, zadaje 0 obrażeń.\nFairy Gentleman przechodzi w stan Oszołamienia w następnej turze.",
+      "pl": "[OnSucceedAttack] jeżeli cel ma 5+ <sprite name=\"Tipsiness\"><color=#a16a3b><u><link=\"TipsinessRail\">Pijackiego Nastroju</link></u></color>, zadaje 0 obrażeń.\nFairy Gentleman przechodzi w stan Przełamania w następnej turze.",
       "kr_sha256": "26a376f52f640255d4a0a0a86cf05e7fecf6a3fc87bbbb1e8b88437a95d4678a",
       "en_sha256": "2828ef4d93a27abb026e1d15d013f6e75e95341464a894c579c4b02931bdb946",
       "origin": "ai"
@@ -415,7 +415,7 @@
       "origin": "ai"
     },
     "dataList[id=854301].levelList[level=1].desc": {
-      "pl": "gdy zabite przez Osobowość, nakłada 5 Pijackiego Nastroju wszystkim Osobowościom w następnej turze",
+      "pl": "gdy zabite przez Tożsamość, nakłada 5 Pijackiego Nastroju wszystkim Tożsamościom w następnej turze",
       "kr_sha256": "8688137b2e32604b75836cbad56c9b7936a71923302ca3b8f8151f5948cd20ba",
       "en_sha256": "614236f70486371d8a76624eb1beb5d3534dea51e5b9c793cc7e32597ad8a4d9",
       "origin": "ai"
@@ -763,7 +763,7 @@
       "origin": "ai"
     },
     "dataList[id=854704].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel ma 5+ <sprite name=\"Tipsiness\"><color=#a16a3b><u><link=\"TipsinessRail\">Pijackiego Nastroju</link></u></color>, zadaje 0 obrażeń.\nFairy Gentleman przechodzi w stan Oszołamienia w następnej turze.",
+      "pl": "[OnSucceedAttack] jeżeli cel ma 5+ <sprite name=\"Tipsiness\"><color=#a16a3b><u><link=\"TipsinessRail\">Pijackiego Nastroju</link></u></color>, zadaje 0 obrażeń.\nFairy Gentleman przechodzi w stan Przełamania w następnej turze.",
       "kr_sha256": "26a376f52f640255d4a0a0a86cf05e7fecf6a3fc87bbbb1e8b88437a95d4678a",
       "en_sha256": "2828ef4d93a27abb026e1d15d013f6e75e95341464a894c579c4b02931bdb946",
       "origin": "ai"
@@ -823,7 +823,7 @@
       "origin": "ai"
     },
     "dataList[id=854801].levelList[level=1].desc": {
-      "pl": "gdy zabite przez Osobowość, nakłada 5 Pijackiego Nastroju wszystkim Osobowościom w następnej turze",
+      "pl": "gdy zabite przez Tożsamość, nakłada 5 Pijackiego Nastroju wszystkim Tożsamościom w następnej turze",
       "kr_sha256": "8688137b2e32604b75836cbad56c9b7936a71923302ca3b8f8151f5948cd20ba",
       "en_sha256": "614236f70486371d8a76624eb1beb5d3534dea51e5b9c793cc7e32597ad8a4d9",
       "origin": "ai"
@@ -853,7 +853,7 @@
       "origin": "ai"
     },
     "dataList[id=854901].levelList[level=1].desc": {
-      "pl": "[CantDuel] +1 Wagi Ataku za każdą turę, w której Wróżka żyje.\npriorytet: Osobowości z <sprite name=\"FairyCharm\"><color=#a16a3b><u><link=\"FairyCharm\">Charmed</link></u></color>.",
+      "pl": "[CantDuel] +1 Wagi Ataku za każdą turę, w której Wróżka żyje.\npriorytet: Tożsamości z <sprite name=\"FairyCharm\"><color=#a16a3b><u><link=\"FairyCharm\">Charmed</link></u></color>.",
       "kr_sha256": "ab3dd26df68158777e974af2ae2d70ad144a42277a5edc3f525a456126453f99",
       "en_sha256": "5541145c42a99a2e555943c549010382586ccf73af904153b8f9cbeea90d930e",
       "origin": "ai"
@@ -1267,7 +1267,7 @@
       "origin": "ai"
     },
     "dataList[id=855503].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] podnosi Próg Oszołomienia o 50% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] podnosi Próg Przełamania o 50% zadanych obrażeń",
       "kr_sha256": "d1b3e1c3d3deafa90c06845404cebfe2c9d11620ba66ea193cd48eedd4d3bfa0",
       "en_sha256": "69aad7f65d32102e13d411b3fe37c3cf3b1df6d74c1f4b54e33db54fba4d2d30",
       "origin": "ai"
@@ -1291,7 +1291,7 @@
       "origin": "ai"
     },
     "dataList[id=855504].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] podnosi Próg Oszołomienia równy [Breath]",
+      "pl": "[OnSucceedAttack] podnosi Próg Przełamania równy [Breath]",
       "kr_sha256": "7c957ab798193b53f5ae48de427629e9dd29ccc09e181428a28a349e6bd4e5e1",
       "en_sha256": "e91a661980575e1ce0f6700c0888d6f12c365b29dbe18f9ac1770f155333b8a3",
       "origin": "ai"
@@ -1321,7 +1321,7 @@
       "origin": "ai"
     },
     "dataList[id=855505].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] przy 5+ [Breath], podnosi Próg Oszołomienia o 50% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] przy 5+ [Breath], podnosi Próg Przełamania o 50% zadanych obrażeń",
       "kr_sha256": "1eef8080b853e20a4aca41c9072189d56ff094cdc37b0f700ec9546982a61844",
       "en_sha256": "b33d1ecaf92051c71a321566890109bee6ae1e1cea43eedbf39dc0d92db4d54d",
       "origin": "ai"
@@ -1423,7 +1423,7 @@
       "origin": "ai"
     },
     "dataList[id=855603].levelList[level=1].name": {
-      "pl": "Uwięzienie",
+      "pl": "Więzy",
       "kr_sha256": "ead4f51bf6fba539c703b3d6870f8ac2fd986aabf1c77e4e292a75aa3524f9d3",
       "en_sha256": "3ac22f86cfe690109ff80df96e3c7841316701b57ef746bacb9db3c4cce22e63",
       "origin": "ai"
@@ -1597,7 +1597,7 @@
       "origin": "ai"
     },
     "dataList[id=856501].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] obniża swój Próg Oszołomienia o 50% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] obniża swój Próg Przełamania o 50% zadanych obrażeń",
       "kr_sha256": "3f08b7f893bb18bc6f52722df6f5799c993c820bd530cb5334e35e68cedcbe6c",
       "en_sha256": "551fdfbddc92da454e329d1fe013c0220c09ebdf075e7afd8537c6c541358265",
       "origin": "ai"
@@ -1609,7 +1609,7 @@
       "origin": "ai"
     },
     "dataList[id=856501].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] obniża swój Próg Oszołomienia o 50% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] obniża swój Próg Przełamania o 50% zadanych obrażeń",
       "kr_sha256": "3f08b7f893bb18bc6f52722df6f5799c993c820bd530cb5334e35e68cedcbe6c",
       "en_sha256": "551fdfbddc92da454e329d1fe013c0220c09ebdf075e7afd8537c6c541358265",
       "origin": "ai"
@@ -1621,7 +1621,7 @@
       "origin": "ai"
     },
     "dataList[id=856501].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] obniża swój Próg Oszołomienia o 50% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] obniża swój Próg Przełamania o 50% zadanych obrażeń",
       "kr_sha256": "3f08b7f893bb18bc6f52722df6f5799c993c820bd530cb5334e35e68cedcbe6c",
       "en_sha256": "551fdfbddc92da454e329d1fe013c0220c09ebdf075e7afd8537c6c541358265",
       "origin": "ai"
@@ -1759,7 +1759,7 @@
       "origin": "ai"
     },
     "dataList[id=856801].levelList[level=1].name": {
-      "pl": "Rozlewająca się Posępność",
+      "pl": "Rozlewająca się Przygnębienie",
       "kr_sha256": "d896fe136a7fc54939a9de2fa1458f1e3819697f007f9fca0a75ae01638e7f8a",
       "en_sha256": "e3bc0b681116ffe479ff5f9266665576f84698d7962a8f3e113c5610b45915bd",
       "origin": "ai"
@@ -1777,7 +1777,7 @@
       "origin": "ai"
     },
     "dataList[id=856802].levelList[level=1].name": {
-      "pl": "Nabierająca Posępność",
+      "pl": "Nabierająca Przygnębienie",
       "kr_sha256": "e037cc66166004de3b4e24719f14e307fbdd6f6702487d026524b9b16e72b37d",
       "en_sha256": "b413e56a4307c0158dac988c9d3944d4d3c15c38370e2b2050d0e0436a38d221",
       "origin": "ai"
@@ -1789,7 +1789,7 @@
       "origin": "ai"
     },
     "dataList[id=856803].levelList[level=1].name": {
-      "pl": "Osłaniająca Posępność",
+      "pl": "Osłaniająca Przygnębienie",
       "kr_sha256": "7b85556d6a69cb3361a539061c40f9412480114fce8bb61ae4d23894aac59dab",
       "en_sha256": "5e62ddbb79e8d1e3aa6929c8584f4a3244a36404efc77fa0ee47176e4d4be5cc",
       "origin": "ai"

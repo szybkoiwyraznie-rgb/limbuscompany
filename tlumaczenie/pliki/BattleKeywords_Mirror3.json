@@ -397,13 +397,13 @@
       "origin": "ai"
     },
     "dataList[id=MDcFbBe].desc": {
-      "pl": "Odporność na wszystkie atrybuty -0.1 (poza Posępnością)",
+      "pl": "Odporność na wszystkie atrybuty -0.1 (poza Przygnębieniem)",
       "kr_sha256": "0c57ea7775a386b9e271f27cad15dee6ba3f5e886308c29d3c9f87bbd17c5d8d",
       "en_sha256": "2b52429675422176aac83d0b6218b7cf6c732f370c1e5b026dbfca931418b793",
       "origin": "ai"
     },
     "dataList[id=MDcFbBe].name": {
-      "pl": "Odporność Atrybutów (poza Posępnością)",
+      "pl": "Odporność Atrybutów (poza Przygnębieniem)",
       "kr_sha256": "4f62365b4f321cebac94cc36a05b4dae116db07c5c90a2c98bcf92aaf9b2e13b",
       "en_sha256": "2338f760011ed6dea5ceeddbc41dcaae493a7a5ac113fb1fb9714255b907643f",
       "origin": "ai"

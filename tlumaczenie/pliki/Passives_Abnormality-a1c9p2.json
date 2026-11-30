@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=132103].desc": {
-      "pl": "po użyciu „Coil Up”, jeżeli Tarcza została zużyta, zużywa wszystkie [SelfCharge]\nwszystkie Części przechodzą w Oszołamienie w następnej turze",
+      "pl": "po użyciu „Coil Up”, jeżeli Tarcza została zużyta, zużywa wszystkie [SelfCharge]\nwszystkie Części przechodzą w Przełamanie w następnej turze",
       "kr_sha256": "9b8e6749a40cfdfec006f45d661dd060e5b1609ab26263dac78c72599f075524",
       "en_sha256": "02e950a2c2afc2183685ea3ac1b87c844ad7632c6a96050626744f4a69b0b0af",
       "origin": "ai"
@@ -109,7 +109,7 @@
       "origin": "ai"
     },
     "dataList[id=132203].desc": {
-      "pl": "Początek walki: zyskuje [TimeEntangleFour]\nna Początku pierwszej tury każdego wzorca zyskuje [TimeGapAb] równy (Etap [TimeEntangleDesc] x 400) (1 raz na Etap [TimeEntangleDesc])\n\nna Etapie 3 i 4 [TimeEntangleDesc], <color=#ff6000><mark=#ff000040><b><u>jeżeli jednostka straci wszystkie [TimeGapAb], wzorzec się zmienia, a ona przechodzi w Oszołamienie na następną turę</u></b></mark></color>\n\notrzymuje o 30% mniej obrażeń HP i SP od [Combustion], [Laceration], [Burst] i [Sinking]; otrzymuje o 30% mniej wzrostu Próg Oszołomienia od [Vibration]",
+      "pl": "Początek walki: zyskuje [TimeEntangleFour]\nna Początku pierwszej tury każdego wzorca zyskuje [TimeGapAb] równy (Etap [TimeEntangleDesc] x 400) (1 raz na Etap [TimeEntangleDesc])\n\nna Etapie 3 i 4 [TimeEntangleDesc], <color=#ff6000><mark=#ff000040><b><u>jeżeli jednostka straci wszystkie [TimeGapAb], wzorzec się zmienia, a ona przechodzi w Przełamanie na następną turę</u></b></mark></color>\n\notrzymuje o 30% mniej obrażeń HP i SP od [Combustion], [Laceration], [Burst] i [Sinking]; otrzymuje o 30% mniej wzrostu Próg Przełamania od [Vibration]",
       "kr_sha256": "5b8e5e84d5be17d3e0733bfa184b8d89719c3417d51b76c2694769894258d7e3",
       "en_sha256": "c859d84966c8e77ce0337591a26494f76623292771df8b51498cb8d95c677d92",
       "origin": "ai"
@@ -121,7 +121,7 @@
       "origin": "ai"
     },
     "dataList[id=132204].desc": {
-      "pl": "przy trafieniu Monetą tej jednostki zadaje obrażenia Cięcia równe (końcowe obrażenia tej Monety / 10)\n- ten efekt uruchamia się tyle razy, ile wynosi Etap [TimeEntangleDesc]; obrażenia z tego efektu nie mogą Oszołomić celu",
+      "pl": "przy trafieniu Monetą tej jednostki zadaje obrażenia Cięcia równe (końcowe obrażenia tej Monety / 10)\n- ten efekt uruchamia się tyle razy, ile wynosi Etap [TimeEntangleDesc]; obrażenia z tego efektu nie mogą Przełamać celu",
       "kr_sha256": "293247bde70644a31a3495ad8ab7dfa762210ff0e3cba75b6ae511544a5aee20",
       "en_sha256": "2e30e0c13779207d1fd127394cfd9cb7bb013078d588751f3122486cf11388af",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=132205].desc": {
-      "pl": "koniec Umiejętności ataku: zadaje każdemu celowi obrażenia Cięcia równe (liczba Monet Cięcia trafiających krytycznie x 10) (obrażenia z tego efektu nie mogą Oszołomić celu)\n\nkoniec Umiejętności ataku: zużywa całą nadwyżkę Siły [Breath] ponad 20 i nakłada tyle [PhantomIncision] celowi, ile zużyto Siły [Breath]",
+      "pl": "koniec Umiejętności ataku: zadaje każdemu celowi obrażenia Cięcia równe (liczba Monet Cięcia trafiających krytycznie x 10) (obrażenia z tego efektu nie mogą Przełamać celu)\n\nkoniec Umiejętności ataku: zużywa całą nadwyżkę Siły [Breath] ponad 20 i nakłada tyle [PhantomIncision] celowi, ile zużyto Siły [Breath]",
       "kr_sha256": "38fdbaa474342f12aee0f777eca1a97e188d0adc151025d7ace8c7633c10b388",
       "en_sha256": "d0719a8b89c7cc001e4ec1df1c33d8c435f9317b276caa5c78457bb3b5a1fe1c",
       "origin": "ai"
@@ -217,7 +217,7 @@
       "origin": "ai"
     },
     "dataList[id=132503].desc": {
-      "pl": "na koniec tury, przy 3/6/9 [BlessingOfIndexPrescriptEnemy] albo przy HP równym 90%/75%/60% lub mniej:\n- zyskuje [UnlockBuff_1]/[UnlockBuff_2]/[UnlockBuff_3]\n- przywraca SP do 45\n- <color=#ff6000><mark=#ff000040><b><u>zużywa wszystkie [PressureOfPrescript]</u></b></mark></color> i dochodzi do siebie z Oszołamienia\n- w turze po pierwszym uzyskaniu [UnlockBuff_Base] zyskuje 1 [BlessingOfIndexPrescriptEnemy]\n\njeżeli [UnlockBuff_Base] zostało uzyskane dzięki warunkowi HP opisanemu powyżej:\n- zyskuje (przywrócone SP / 15) [KarmaOfIndexStudent]\n- jeżeli jednostka miała mniej niż 3/6/9 [BlessingOfIndexPrescriptEnemy], zwiększa [BlessingOfIndexPrescriptEnemy] do 3/6/9; za każdy zyskany Licznik [BlessingOfIndexPrescriptEnemy] zyskuje 1 [DefenseDown] i 2 [KarmaOfIndexStudent] w następnej turze\n\nMin. i Maks. Szybkość +10 w turze użycia potężnego ataku",
+      "pl": "na koniec tury, przy 3/6/9 [BlessingOfIndexPrescriptEnemy] albo przy HP równym 90%/75%/60% lub mniej:\n- zyskuje [UnlockBuff_1]/[UnlockBuff_2]/[UnlockBuff_3]\n- przywraca SP do 45\n- <color=#ff6000><mark=#ff000040><b><u>zużywa wszystkie [PressureOfPrescript]</u></b></mark></color> i dochodzi do siebie z Przełamania\n- w turze po pierwszym uzyskaniu [UnlockBuff_Base] zyskuje 1 [BlessingOfIndexPrescriptEnemy]\n\njeżeli [UnlockBuff_Base] zostało uzyskane dzięki warunkowi HP opisanemu powyżej:\n- zyskuje (przywrócone SP / 15) [KarmaOfIndexStudent]\n- jeżeli jednostka miała mniej niż 3/6/9 [BlessingOfIndexPrescriptEnemy], zwiększa [BlessingOfIndexPrescriptEnemy] do 3/6/9; za każdy zyskany Licznik [BlessingOfIndexPrescriptEnemy] zyskuje 1 [DefenseDown] i 2 [KarmaOfIndexStudent] w następnej turze\n\nMin. i Maks. Szybkość +10 w turze użycia potężnego ataku",
       "kr_sha256": "4a4b170c56ef05649d6a08deb9dcf952094bcde8a27f08fbde679011a3ebae6e",
       "en_sha256": "0a4fdee365ed559b798ffc92eacbc378bbbedb85a91a904c57062a01ec159929",
       "origin": "ai"
@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[id=132504].desc": {
-      "pl": "na Początku tury, jeżeli ta jednostka ma [UnlockBuff_Base] i SP równe 25 lub więcej, zużywa 15 SP, by wejść w stan Effloresced[TabExplain] E.G.O::Procuration, i dochodzi do siebie z Oszołamienia\n- w tym stanie zyskuje [Blandishment_Enemy] i inny zestaw wartości Odporności\n- na Początku tury przy SP równym 0 lub mniej wychodzi ze stanu Effloresced[TabExplain] E.G.O::Procuration",
+      "pl": "na Początku tury, jeżeli ta jednostka ma [UnlockBuff_Base] i SP równe 25 lub więcej, zużywa 15 SP, by wejść w stan Effloresced[TabExplain] E.G.O::Procuration, i dochodzi do siebie z Przełamania\n- w tym stanie zyskuje [Blandishment_Enemy] i inny zestaw wartości Odporności\n- na Początku tury przy SP równym 0 lub mniej wychodzi ze stanu Effloresced[TabExplain] E.G.O::Procuration",
       "kr_sha256": "f8c5be6f34c5ba539c57e0cc032678d31abb270fce184192c6f635eced9250d8",
       "en_sha256": "74503550301a5225d46f3311f16ddda1b8971be627b36538294577e8307053d1",
       "origin": "ai"
@@ -247,7 +247,7 @@
       "origin": "ai"
     },
     "dataList[id=132505].desc": {
-      "pl": "gdy Vespa pojawia się na polu bitwy:\n- jeżeli pojawia się w określonej turze z [UnlockBuff_Base] poniżej Etapu II, zyskuje [UnlockBuff_3], przywraca SP do 45 i dochodzi do siebie z Oszołamienia\n- zyskuje 1 [Blandishment_Shin_Enemy] i Tarczę równą 50% Maks. HP (utrzymuje się przez tę walkę)\n- wyłącza koszt [PressureOfPrescript] aktywacji Pasywu „Unlock[TabExplain]”\n- [PressureOfPrescript] zmienia się w [PressureOfPrescript_2nd] i osiąga maksimum\n- na Początku tury zyskuje 1 [PressureOfPrescript_2nd]\n- od tej pory SP tej jednostki nie spada poniżej 0\n\nprzy HP równym 20% lub mniej, [PressureOfPrescript_2nd] osiąga maksimum",
+      "pl": "gdy Vespa pojawia się na polu bitwy:\n- jeżeli pojawia się w określonej turze z [UnlockBuff_Base] poniżej Etapu II, zyskuje [UnlockBuff_3], przywraca SP do 45 i dochodzi do siebie z Przełamania\n- zyskuje 1 [Blandishment_Shin_Enemy] i Tarczę równą 50% Maks. HP (utrzymuje się przez tę walkę)\n- wyłącza koszt [PressureOfPrescript] aktywacji Pasywu „Unlock[TabExplain]”\n- [PressureOfPrescript] zmienia się w [PressureOfPrescript_2nd] i osiąga maksimum\n- na Początku tury zyskuje 1 [PressureOfPrescript_2nd]\n- od tej pory SP tej jednostki nie spada poniżej 0\n\nprzy HP równym 20% lub mniej, [PressureOfPrescript_2nd] osiąga maksimum",
       "kr_sha256": "1e433911a2d2a9064c06a67cb520b378becea55f55ec541bfb099acb67dad1c1",
       "en_sha256": "a7e9dd4ea1fc13f9669540fbe46e320f0329447e35bf78e872c95f11ae0a3476",
       "origin": "ai"

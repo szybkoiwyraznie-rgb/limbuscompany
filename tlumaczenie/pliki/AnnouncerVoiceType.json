@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=AllyBreak].content": {
-      "pl": "Oszołomienie sojusznika",
+      "pl": "Przełamanie sojusznika",
       "kr_sha256": "ee6e0059b24815a6dd267668da7c9530fccb4424c5db47977dc9321602e920be",
       "en_sha256": "9348e4f9998891b1745a2d75f26a507027203c91e9512420b0dbeef81a97efde",
       "origin": "ai"
@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=Cheer].content": {
-      "pl": "Wsparcie",
+      "pl": "Kibicowanie",
       "kr_sha256": "4c612bbe2171dfdacdd3dfa65b642b2a21f39cde5c4e51651062c6c3f4bc107b",
       "en_sha256": "debfff9aeb72f58e8a5572c140459239d81fdf822a9a04d0a06feb10f41fe5b6",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=EnemyBreak].content": {
-      "pl": "Oszołomienie wroga",
+      "pl": "Przełamanie wroga",
       "kr_sha256": "e66c1d2a553a8cb05c9798b64d219e7dba7dd8e0f63d3988cc0e898978878428",
       "en_sha256": "45ed44e30ce2d25072b09db86cf3fd9b39631e593519bc8998e684d69fa522b8",
       "origin": "ai"

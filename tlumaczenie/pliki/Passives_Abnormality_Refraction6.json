@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=955002].desc": {
-      "pl": "po pojawieniu się w walce ta jednostka zyskuje [TimeEntangleFour]\njeżeli ta jednostka nie ma [TimeGapAb], zyskuje [TimeGapAb] równe (stopień [TimeEntangleDesc] x 400) (1 raz na stopień [TimeEntangleDesc])\n\nna stopniu 3 i 4 [TimeEntangleDesc], <color=#ff6000><mark=#ff000040><b><u>jeżeli ta jednostka straci całą wartość [TimeGapAb], wzorzec się zmienia, a w następnej turze przechodzi w Oszołamienie</u></b></mark></color>\n\nna stopniu 2 [TimeEntangleDesc], <color=#ff6000><mark=#ff000040><b><u>jeżeli ta jednostka straci całą wartość [TimeGapAb], wzorzec się zmienia</u></b></mark></color>\n\notrzymuje -30% obrażeń HP i Poczytalności od [Combustion], [Laceration], [Vibration], [Burst] i [Sinking]; [Vibration] podnosi Próg Oszołomienia o 30% mniej",
+      "pl": "po pojawieniu się w walce ta jednostka zyskuje [TimeEntangleFour]\njeżeli ta jednostka nie ma [TimeGapAb], zyskuje [TimeGapAb] równe (stopień [TimeEntangleDesc] x 400) (1 raz na stopień [TimeEntangleDesc])\n\nna stopniu 3 i 4 [TimeEntangleDesc], <color=#ff6000><mark=#ff000040><b><u>jeżeli ta jednostka straci całą wartość [TimeGapAb], wzorzec się zmienia, a w następnej turze przechodzi w Przełamanie</u></b></mark></color>\n\nna stopniu 2 [TimeEntangleDesc], <color=#ff6000><mark=#ff000040><b><u>jeżeli ta jednostka straci całą wartość [TimeGapAb], wzorzec się zmienia</u></b></mark></color>\n\notrzymuje -30% obrażeń HP i Poczytalności od [Combustion], [Laceration], [Vibration], [Burst] i [Sinking]; [Vibration] podnosi Próg Przełamania o 30% mniej",
       "kr_sha256": "c0dc03151ccb2e53e8996990fc5d3c43faef6c04c7f4d5c3b6e8778b10a1e566",
       "en_sha256": "b14b53a7d3c9ca7567e7ad58d730134ab13f6ed3daef42306d732b6111c5a1b0",
       "origin": "ai"
@@ -229,7 +229,7 @@
       "origin": "ai"
     },
     "dataList[id=955303].name": {
-      "pl": "Mechanizm Obrony",
+      "pl": "Mechanizm obronny",
       "kr_sha256": "10e672df4df49f6b171673f2f4c8adbec5e53c637f77d91dff76772d4c4bb5bf",
       "en_sha256": "d79c1a27ae7ae561e0c20644233ba4839d7ee65e0bc8b5303dd82426119feb08",
       "origin": "ai"
@@ -241,7 +241,7 @@
       "origin": "ai"
     },
     "dataList[id=955304].name": {
-      "pl": "Efekt Potwierdzenia",
+      "pl": "Efekt potwierdzenia",
       "kr_sha256": "e09382acf1e03eaf873d17af08d44db0a9b33a5f4846697d5c7e7239e3a373a3",
       "en_sha256": "0dc6e46745b9e1522c4a5e53869fac14e7b890db2986ca309d8ed8533459e114",
       "origin": "ai"
@@ -253,7 +253,7 @@
       "origin": "ai"
     },
     "dataList[id=955305].name": {
-      "pl": "Stawianie Hipotezy",
+      "pl": "Postawienie hipotezy",
       "kr_sha256": "d6140443d295aa2a13c64b0c86832f1bfe63aa739763f0e01a62a27005cc5e79",
       "en_sha256": "d0beebb8c52578d632fa87ed4eb764ea5add9bb8c9460bd576177e138e5990e3",
       "origin": "ai"
@@ -265,7 +265,7 @@
       "origin": "ai"
     },
     "dataList[id=955306].name": {
-      "pl": "Maladaptacja",
+      "pl": "Nieprzystosowanie",
       "kr_sha256": "0bd2b1cbd86cc9385bd3acb7c5c399aa41c9959fdf0c60c51671690696c77525",
       "en_sha256": "a6a01cef43c00296f9e54479a01ebed10790daa9b78854f627cb7e580b6cc9da",
       "origin": "ai"
@@ -277,7 +277,7 @@
       "origin": "ai"
     },
     "dataList[id=955307].name": {
-      "pl": "Nieadekwatny Mechanizm Obrony",
+      "pl": "Nieudolny mechanizm obronny",
       "kr_sha256": "d20cde2ef034511108aeb17c5a41d9439a49c3513f64e358dc8b18988c3fa2cc",
       "en_sha256": "2b79e18b5cacd480a4d4d629b585587a03a279d023546dfafed90a25a338faa6",
       "origin": "ai"
@@ -289,7 +289,7 @@
       "origin": "ai"
     },
     "dataList[id=955308].name": {
-      "pl": "Samowątpienie",
+      "pl": "Zwątpienie w siebie",
       "kr_sha256": "219e5318b2ca07443f21dd8a79d4fa5753b6da0fe4c909b7879cd84d08f14b3b",
       "en_sha256": "4e8454d28ad9000f135350641ce93bc5fc96c2b8bfd9cdddf1c08093373049d1",
       "origin": "ai"
@@ -313,7 +313,7 @@
       "origin": "ai"
     },
     "dataList[id=955310].name": {
-      "pl": "Mechanizm Obrony",
+      "pl": "Mechanizm obronny",
       "kr_sha256": "10e672df4df49f6b171673f2f4c8adbec5e53c637f77d91dff76772d4c4bb5bf",
       "en_sha256": "d79c1a27ae7ae561e0c20644233ba4839d7ee65e0bc8b5303dd82426119feb08",
       "origin": "ai"
@@ -325,7 +325,7 @@
       "origin": "ai"
     },
     "dataList[id=955311].name": {
-      "pl": "Maladaptacja",
+      "pl": "Nieprzystosowanie",
       "kr_sha256": "0bd2b1cbd86cc9385bd3acb7c5c399aa41c9959fdf0c60c51671690696c77525",
       "en_sha256": "a6a01cef43c00296f9e54479a01ebed10790daa9b78854f627cb7e580b6cc9da",
       "origin": "ai"
@@ -343,7 +343,7 @@
       "origin": "ai"
     },
     "dataList[id=955401].desc": {
-      "pl": "otrzymuje -30% obrażeń HP i Poczytalności od [Combustion], [Vibration], [Burst] i [Sinking]\notrzymuje -50% obrażeń od [Laceration]\n\nna początku tury, jeżeli jest Oszołamiona, dochodzi do siebie z Oszołamienia. następnie zyskuje 2 [CrimsonTakeDamageUp] i do następnej tury nie może użyć „Installation Art no. 3: Improvised Ribcage\" (1 raz na walkę)\n\nna koniec tury za każde 4 [Combustion] na sobie zyskuje 1 [DefenseDown] w następnej turze (maks. 15)",
+      "pl": "otrzymuje -30% obrażeń HP i Poczytalności od [Combustion], [Vibration], [Burst] i [Sinking]\notrzymuje -50% obrażeń od [Laceration]\n\nna początku tury, jeżeli jest Przełamana, dochodzi do siebie z Przełamania. następnie zyskuje 2 [CrimsonTakeDamageUp] i do następnej tury nie może użyć „Installation Art no. 3: Improvised Ribcage\" (1 raz na walkę)\n\nna koniec tury za każde 4 [Combustion] na sobie zyskuje 1 [DefenseDown] w następnej turze (maks. 15)",
       "kr_sha256": "ed739ce6741563df623f3d9408754e4e2bbc5f3dd87c769c5177ba70d5f3edba",
       "en_sha256": "c72bc4d0968ef0e85b8347df2f641810ce1ca1a3b177676c14f3554ee7041226",
       "origin": "ai"
@@ -547,7 +547,7 @@
       "origin": "ai"
     },
     "dataList[id=9567020].desc": {
-      "pl": "gdy aktywny jest [StackPresentActivate], zyskuje następujące efekty:\n- przy trafieniu krytycznym nie traci Liczników [Breath]; na początku tury zyskuje (2 + liczba Grzeszników) [Breath] i zwiększa Licznik [Breath]\n- Umiejętność „Smite the Wicked\" zyskuje Moc Końcową +2, a jej ostatnia moneta zyskuje efekt „przy trafieniu podnosi Próg Oszołomienia o (Stos [StackPresentActivate]/2) (zaokrąglone w dół)\"\n- przy trafieniu krytycznym zadaje +((Moc [Breath] na sobie + Licznik [Breath] na sobie) x 2)% obrażeń (maks. 120%; w razie przegranej Starcia stosowana jest tylko 1/3 pełnej wartości efektu)",
+      "pl": "gdy aktywny jest [StackPresentActivate], zyskuje następujące efekty:\n- przy trafieniu krytycznym nie traci Liczników [Breath]; na początku tury zyskuje (2 + liczba Grzeszników) [Breath] i zwiększa Licznik [Breath]\n- Umiejętność „Smite the Wicked\" zyskuje Moc Końcową +2, a jej ostatnia moneta zyskuje efekt „przy trafieniu podnosi Próg Przełamania o (Stos [StackPresentActivate]/2) (zaokrąglone w dół)\"\n- przy trafieniu krytycznym zadaje +((Moc [Breath] na sobie + Licznik [Breath] na sobie) x 2)% obrażeń (maks. 120%; w razie przegranej Starcia stosowana jest tylko 1/3 pełnej wartości efektu)",
       "kr_sha256": "ba419061db4a4b8e48ff2851831c54787f6e8121d2a8b252b2f7d3fade512670",
       "en_sha256": "f66828b9cd19b39ae55a44ddf881ed170390d33712d4b589b950ea4787d37c53",
       "origin": "ai"
@@ -559,7 +559,7 @@
       "origin": "ai"
     },
     "dataList[id=9567021].desc": {
-      "pl": "gdy aktywny jest [StackPresentActivate], zyskuje następujące efekty:\n<mark=#000000AA>- <color=#e5e5e5><s></color>przy trafieniu krytycznym nie traci Liczników [Breath]; na początku tury zyskuje (2 + liczba Grzeszników) [Breath] i zwiększa Licznik [Breath]<color=#ff0000></s></color></mark>\n- Umiejętność „Smite the Wicked\" zyskuje Moc Końcową +2, a jej ostatnia moneta zyskuje efekt „przy trafieniu podnosi Próg Oszołomienia o (Stos [StackPresentActivate]/2) (zaokrąglone w dół)\"\n- przy trafieniu krytycznym zadaje +((Moc [Breath] na sobie + Licznik [Breath] na sobie) x 2)% obrażeń (maks. 120%; w razie przegranej Starcia stosowana jest tylko 1/3 pełnej wartości efektu)",
+      "pl": "gdy aktywny jest [StackPresentActivate], zyskuje następujące efekty:\n<mark=#000000AA>- <color=#e5e5e5><s></color>przy trafieniu krytycznym nie traci Liczników [Breath]; na początku tury zyskuje (2 + liczba Grzeszników) [Breath] i zwiększa Licznik [Breath]<color=#ff0000></s></color></mark>\n- Umiejętność „Smite the Wicked\" zyskuje Moc Końcową +2, a jej ostatnia moneta zyskuje efekt „przy trafieniu podnosi Próg Przełamania o (Stos [StackPresentActivate]/2) (zaokrąglone w dół)\"\n- przy trafieniu krytycznym zadaje +((Moc [Breath] na sobie + Licznik [Breath] na sobie) x 2)% obrażeń (maks. 120%; w razie przegranej Starcia stosowana jest tylko 1/3 pełnej wartości efektu)",
       "kr_sha256": "ac4eda99064da5c654d5b4daedea3b3c39a1c42619950e085d27b17015e6b2b3",
       "en_sha256": "673d077a67fd313a67e8475cda9dcb6a0463f6c9ffefe69b75a8d03c4929ca24",
       "origin": "ai"
@@ -571,7 +571,7 @@
       "origin": "ai"
     },
     "dataList[id=9567022].desc": {
-      "pl": "gdy aktywny jest [StackPresentActivate], zyskuje następujące efekty:\n- przy trafieniu krytycznym nie traci Liczników [Breath]; na początku tury zyskuje (2 + liczba Grzeszników) [Breath] i zwiększa Licznik [Breath]\n<mark=#000000AA>- <color=#e5e5e5><s></color>Umiejętność „Smite the Wicked\" zyskuje Moc Końcową +2, a jej ostatnia moneta zyskuje efekt „przy trafieniu podnosi Próg Oszołomienia o (Stos [StackPresentActivate]/2) (zaokrąglone w dół)\"<color=#ff0000></s></color></mark>\n- przy trafieniu krytycznym zadaje +((Moc [Breath] na sobie + Licznik [Breath] na sobie) x 2)% obrażeń (maks. 120%; w razie przegranej Starcia stosowana jest tylko 1/3 pełnej wartości efektu)",
+      "pl": "gdy aktywny jest [StackPresentActivate], zyskuje następujące efekty:\n- przy trafieniu krytycznym nie traci Liczników [Breath]; na początku tury zyskuje (2 + liczba Grzeszników) [Breath] i zwiększa Licznik [Breath]\n<mark=#000000AA>- <color=#e5e5e5><s></color>Umiejętność „Smite the Wicked\" zyskuje Moc Końcową +2, a jej ostatnia moneta zyskuje efekt „przy trafieniu podnosi Próg Przełamania o (Stos [StackPresentActivate]/2) (zaokrąglone w dół)\"<color=#ff0000></s></color></mark>\n- przy trafieniu krytycznym zadaje +((Moc [Breath] na sobie + Licznik [Breath] na sobie) x 2)% obrażeń (maks. 120%; w razie przegranej Starcia stosowana jest tylko 1/3 pełnej wartości efektu)",
       "kr_sha256": "8eff6bb149029357c85839c62935ecdb80c88b471c34c69e1c7d7627daef1f03",
       "en_sha256": "e75ffb8bc7da82f0998f4ebf35a81716096a22386528f9f3c769afc2f8164a51",
       "origin": "ai"
@@ -583,7 +583,7 @@
       "origin": "ai"
     },
     "dataList[id=9567023].desc": {
-      "pl": "gdy aktywny jest [StackPresentActivate], zyskuje następujące efekty:\n- przy trafieniu krytycznym nie traci Liczników [Breath]; na początku tury zyskuje (2 + liczba Grzeszników) [Breath] i zwiększa Licznik [Breath]\n- Umiejętność „Smite the Wicked\" zyskuje Moc Końcową +2, a jej ostatnia moneta zyskuje efekt „przy trafieniu podnosi Próg Oszołomienia o (Stos [StackPresentActivate]/2) (zaokrąglone w dół)\"\n<mark=#000000AA>- <color=#e5e5e5><s></color>przy trafieniu krytycznym zadaje +((Moc [Breath] na sobie + Licznik [Breath] na sobie) x 2)% obrażeń (maks. 120%; w razie przegranej Starcia stosowana jest tylko 1/3 pełnej wartości efektu)<color=#ff0000></s></color></mark>",
+      "pl": "gdy aktywny jest [StackPresentActivate], zyskuje następujące efekty:\n- przy trafieniu krytycznym nie traci Liczników [Breath]; na początku tury zyskuje (2 + liczba Grzeszników) [Breath] i zwiększa Licznik [Breath]\n- Umiejętność „Smite the Wicked\" zyskuje Moc Końcową +2, a jej ostatnia moneta zyskuje efekt „przy trafieniu podnosi Próg Przełamania o (Stos [StackPresentActivate]/2) (zaokrąglone w dół)\"\n<mark=#000000AA>- <color=#e5e5e5><s></color>przy trafieniu krytycznym zadaje +((Moc [Breath] na sobie + Licznik [Breath] na sobie) x 2)% obrażeń (maks. 120%; w razie przegranej Starcia stosowana jest tylko 1/3 pełnej wartości efektu)<color=#ff0000></s></color></mark>",
       "kr_sha256": "71dd9bc3e07ed38919ee97ed1b345130864650c9523d0d76c27984eaa3947d3b",
       "en_sha256": "e2a8dd61b09357ee38e439cdf5f313f4c27ef92504c0306b2a07d2df7e16c397",
       "origin": "ai"
@@ -691,7 +691,7 @@
       "origin": "ai"
     },
     "dataList[id=956804].desc": {
-      "pl": "niezależna od [Agility] i [Binding]\notrzymuje -50% obrażeń HP od [Combustion], [Laceration], [Vibration], [Burst] i [Sinking]; [Vibration] podnosi Próg Oszołomienia o 50% mniej",
+      "pl": "niezależna od [Agility] i [Binding]\notrzymuje -50% obrażeń HP od [Combustion], [Laceration], [Vibration], [Burst] i [Sinking]; [Vibration] podnosi Próg Przełamania o 50% mniej",
       "kr_sha256": "8f65f09a6b595bba03b2bd89265700c5c7b5fd2668f2af62ff08a7c061cafe70",
       "en_sha256": "e917a4ad5bece66153ed5af0cb371d544c8adecc19376046088dd1ed27f78125",
       "origin": "ai"
@@ -787,7 +787,7 @@
       "origin": "ai"
     },
     "dataList[id=957001].desc": {
-      "pl": "na początku tury zyskuje Tarczę równą 300% Maks. HP Core\n- ten efekt nie aktywuje się gdy wyposażone są Umiejętności ataku\nna początku tury, jeżeli jest Oszołamiona, dochodzi do siebie z Oszołamienia",
+      "pl": "na początku tury zyskuje Tarczę równą 300% Maks. HP Core\n- ten efekt nie aktywuje się gdy wyposażone są Umiejętności ataku\nna początku tury, jeżeli jest Przełamana, dochodzi do siebie z Przełamania",
       "kr_sha256": "a96b4f4633d66f716bcce31d571302cd68e5272cfd7725195904088b04e8e2e3",
       "en_sha256": "0955704d74a012fd701a78a49195fec7c5de9d02825df985eed58264857a3035",
       "origin": "ai"
@@ -811,7 +811,7 @@
       "origin": "ai"
     },
     "dataList[id=957003].desc": {
-      "pl": "gdy ta jednostka otrzyma obrażenia sprowadzające jej HP do 0, w tej turze jej HP nie spada poniżej 1; dochodzi do siebie z Oszołamienia od obrażeń\nprzez resztę tury ta jednostka nie może zostać Oszołamiona ani zginąć od obrażeń, a na samym końcu tury używa Umiejętności „Impale the Self, Impurity[TabExplain] to Purge\"",
+      "pl": "gdy ta jednostka otrzyma obrażenia sprowadzające jej HP do 0, w tej turze jej HP nie spada poniżej 1; dochodzi do siebie z Przełamania od obrażeń\nprzez resztę tury ta jednostka nie może zostać Przełamana ani zginąć od obrażeń, a na samym końcu tury używa Umiejętności „Impale the Self, Impurity[TabExplain] to Purge\"",
       "kr_sha256": "4052592ad3843b340e9c9cb41a23d9cafd904f24344cbb8f75fea04242331761",
       "en_sha256": "5b3b5cb3d28e3b4cb0ff32a609c1084ebfa788aca13a4ddfdf45522cc3d71226",
       "origin": "ai"
@@ -859,7 +859,7 @@
       "origin": "ai"
     },
     "dataList[id=957201].desc": {
-      "pl": "wyświetla aktualny Stos [StackPastActivate] jednostki Butterfly[TabExplain] of Entangled Lives::Imago\n\nza każdym razem gdy ta jednostka zostanie <color=#ff6000><mark=#ff000040><b><u>trafiona jako główny cel</u></b></mark></color>:\n- Butterfly[TabExplain] of Entangled Lives::Imago traci 1 Stos [StackPastActivate] (1 raz na monetę)\n- Grzesznik, który zaatakował tę jednostkę, przywraca 10 Poczytalności (1 raz na turę na Grzesznika)\n\njeżeli w tej turze ta jednostka <color=#ff6000><mark=#ff000040><b><u>nie została trafiona jako główny cel</u></b></mark></color>, na koniec walki Butterfly[TabExplain] of Entangled Lives::Imago zyskuje 5 Stosów [StackPastActivate]\n- jeżeli Butterfly[TabExplain] of Entangled Lives::Imago jest Oszołamione, ten efekt nie aktywuje się",
+      "pl": "wyświetla aktualny Stos [StackPastActivate] jednostki Butterfly[TabExplain] of Entangled Lives::Imago\n\nza każdym razem gdy ta jednostka zostanie <color=#ff6000><mark=#ff000040><b><u>trafiona jako główny cel</u></b></mark></color>:\n- Butterfly[TabExplain] of Entangled Lives::Imago traci 1 Stos [StackPastActivate] (1 raz na monetę)\n- Grzesznik, który zaatakował tę jednostkę, przywraca 10 Poczytalności (1 raz na turę na Grzesznika)\n\njeżeli w tej turze ta jednostka <color=#ff6000><mark=#ff000040><b><u>nie została trafiona jako główny cel</u></b></mark></color>, na koniec walki Butterfly[TabExplain] of Entangled Lives::Imago zyskuje 5 Stosów [StackPastActivate]\n- jeżeli Butterfly[TabExplain] of Entangled Lives::Imago jest Przełamane, ten efekt nie aktywuje się",
       "kr_sha256": "e5956c42de33114b2e36909cfdde7da3b8f75ec2c98f686589605bc44e38b1ca",
       "en_sha256": "dfbfd0bbf887d2f67c4116a4e3e5ddbb1406624faab946cf2a30413ee3fe609c",
       "origin": "ai"
@@ -883,7 +883,7 @@
       "origin": "ai"
     },
     "dataList[id=957301].desc": {
-      "pl": "wyświetla aktualny Stos [StackPresentActivate] jednostki Butterfly[TabExplain] of Entangled Lives::Imago\n\nza każdym razem gdy ta jednostka zostanie <color=#ff6000><mark=#ff000040><b><u>trafiona jako główny cel</u></b></mark></color>:\n- Butterfly[TabExplain] of Entangled Lives::Imago traci 1 Stos [StackPresentActivate] (1 raz na monetę)\n- Grzesznik, który zaatakował tę jednostkę, przywraca 10 Poczytalności (1 raz na turę na Grzesznika)\n\njeżeli w tej turze ta jednostka <color=#ff6000><mark=#ff000040><b><u>nie została trafiona jako główny cel</u></b></mark></color>, na koniec walki Butterfly[TabExplain] of Entangled Lives::Imago zyskuje 5 Stosów [StackPresentActivate]\n- jeżeli Butterfly[TabExplain] of Entangled Lives::Imago jest Oszołamione, ten efekt nie aktywuje się",
+      "pl": "wyświetla aktualny Stos [StackPresentActivate] jednostki Butterfly[TabExplain] of Entangled Lives::Imago\n\nza każdym razem gdy ta jednostka zostanie <color=#ff6000><mark=#ff000040><b><u>trafiona jako główny cel</u></b></mark></color>:\n- Butterfly[TabExplain] of Entangled Lives::Imago traci 1 Stos [StackPresentActivate] (1 raz na monetę)\n- Grzesznik, który zaatakował tę jednostkę, przywraca 10 Poczytalności (1 raz na turę na Grzesznika)\n\njeżeli w tej turze ta jednostka <color=#ff6000><mark=#ff000040><b><u>nie została trafiona jako główny cel</u></b></mark></color>, na koniec walki Butterfly[TabExplain] of Entangled Lives::Imago zyskuje 5 Stosów [StackPresentActivate]\n- jeżeli Butterfly[TabExplain] of Entangled Lives::Imago jest Przełamane, ten efekt nie aktywuje się",
       "kr_sha256": "f7c22ce1eeec3df8c995fe908a0c076e3a0614e439df0bd7f619a92084300952",
       "en_sha256": "399202e925199664b2209b5129cc9f834158f412722c1f63edbe47ce6a8e5c6f",
       "origin": "ai"
@@ -907,7 +907,7 @@
       "origin": "ai"
     },
     "dataList[id=957401].desc": {
-      "pl": "wyświetla aktualny Stos [StackFutureActivate] jednostki Butterfly[TabExplain] of Entangled Lives::Imago\n\nza każdym razem gdy ta jednostka zostanie <color=#ff6000><mark=#ff000040><b><u>trafiona jako główny cel</u></b></mark></color>:\n- Butterfly[TabExplain] of Entangled Lives::Imago traci 1 Stos [StackFutureActivate] (1 raz na monetę)\n- Grzesznik, który zaatakował tę jednostkę, przywraca 10 Poczytalności (1 raz na turę na Grzesznika)\n\njeżeli w tej turze ta jednostka <color=#ff6000><mark=#ff000040><b><u>nie została trafiona jako główny cel</u></b></mark></color>, na koniec walki Butterfly[TabExplain] of Entangled Lives::Imago zyskuje 5 Stosów [StackFutureActivate]\n- jeżeli Butterfly[TabExplain] of Entangled Lives::Imago jest Oszołamione, ten efekt nie aktywuje się",
+      "pl": "wyświetla aktualny Stos [StackFutureActivate] jednostki Butterfly[TabExplain] of Entangled Lives::Imago\n\nza każdym razem gdy ta jednostka zostanie <color=#ff6000><mark=#ff000040><b><u>trafiona jako główny cel</u></b></mark></color>:\n- Butterfly[TabExplain] of Entangled Lives::Imago traci 1 Stos [StackFutureActivate] (1 raz na monetę)\n- Grzesznik, który zaatakował tę jednostkę, przywraca 10 Poczytalności (1 raz na turę na Grzesznika)\n\njeżeli w tej turze ta jednostka <color=#ff6000><mark=#ff000040><b><u>nie została trafiona jako główny cel</u></b></mark></color>, na koniec walki Butterfly[TabExplain] of Entangled Lives::Imago zyskuje 5 Stosów [StackFutureActivate]\n- jeżeli Butterfly[TabExplain] of Entangled Lives::Imago jest Przełamane, ten efekt nie aktywuje się",
       "kr_sha256": "f69be0d53a227910ebfe48b37f6aa08e927c49e8e6ac69c5701423c3ea327e2c",
       "en_sha256": "ddbe05db4badffa4022402524afaab2ce68a5fc600419ba84006d61ce937a16a",
       "origin": "ai"

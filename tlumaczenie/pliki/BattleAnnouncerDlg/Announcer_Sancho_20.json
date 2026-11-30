@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=announcer_advatk_attr_20_1].dlg": {
-      "pl": "Celnie wymierzone uderzenie w ich słabość. Widzę, że prędko oswoiliście się z technikami Fixerów.",
+      "pl": "Celnie wymierzone uderzenie w ich słabość. Widzę, że prędko oswoiliście się z technikami Fikserów.",
       "kr_sha256": "f33382f38aa2eff369c747886454645c090db39bbba0716dae6de0b77d6fab8a",
       "en_sha256": "c6451353e5c9edb6f0f5004728d95d5dc38f399201ba202c48e7d0c0209635c2",
       "origin": "ai"
@@ -157,7 +157,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_round_takebigdmg_20_2].dlg": {
-      "pl": "Ja... mogę zaakceptować wasze fantazje o staniu się Fixerem, który musi mierzyć się z takimi próbami i trudami oraz je przezwyciężać. Ale czy możecie, proszę, przestać celowo stawiać nas w takich próbach?",
+      "pl": "Ja... mogę zaakceptować wasze fantazje o staniu się Fikserem, który musi mierzyć się z takimi próbami i trudami oraz je przezwyciężać. Ale czy możecie, proszę, przestać celowo stawiać nas w takich próbach?",
       "kr_sha256": "92dd06e66d8151732d50ba42ce6e5aca94f7b5c7255e9d7e5b3d103e4fdf69f6",
       "en_sha256": "0d3d1e7933692aff96da94b9fc6ab9c0b0f6095be95f94e696c3f1d64a812fbe",
       "origin": "ai"

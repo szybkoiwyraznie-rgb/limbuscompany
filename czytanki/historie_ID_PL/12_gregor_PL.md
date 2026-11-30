@@ -2,7 +2,7 @@
 
 > **Uwaga dla czytelnika:** teksty w wersji polskiej; sceny Historii Tożsamości z `StoryData/` (Teatr Opowieści), kolejność wg numeru Identity. Historie bez przekładu pozostają w oryginale (angielskim).
 
-## Południowa Sekcja 6 Stowarzyszenia Liu: historia Gregora — Południowe Stowarzyszenie Liu Sekcja 6
+## Południowa Sekcja 6 Stowarzyszenia Liu: historia Gregora
 
 **Gregor** (*Liu Section 6*): Niesprawiedliwe? A co niby jest takie niesprawiedliwe, kolego? Aż mnie zaciekawiło.
 Dziecko lekko odrzuciło na bok tego, którym dotąd potrząsało za kołnierz, kucnęło przed tym, który to powiedział, i spojrzało mu w oczy.
@@ -28,7 +28,7 @@ Pięść, którą dziecko wymierzyło w leżącego, buchnęła płomieniem, a w�
 Dziecko wyjęło z kieszeni nieco pogniecionego papierosa, wsunęło go do ust i przytknęło końcówkę do pięści.
 **Gregor:** No… przynajmniej nie trzeba szukać zapalniczki.
 
-## Zastępca kierownika pierwszej klasy G Corp.: historia Gregora — Korp. G Pierwszy Porucznik
+## Zastępca kierownika pierwszej klasy G Corp.: historia Gregora
 
 Dziecko po prostu uderzało.
 Może rąbało.
@@ -46,7 +46,7 @@ Dobrze.
 Jeśli to dla twojego dobra,
 to i to jest na swój sposób słuszne.
 
-## Pomoc kuchenna R.P.M.: historia Gregora — R. B. O. P. Sous-chef
+## Pomoc kuchenna R.P.M.: historia Gregora
 
 **Daft Thug** (*???*): Haa, ha… Mam cię! Ty gnoju! Dawaj wszystko, co masz!
 Dziecko zostało zapędzone w ślepy zaułek. Naprzeciw stał ktoś, kto je ścigał.
@@ -100,7 +100,7 @@ Choć nikt go już nie słucha.
 Co zamierza zrobić, kiedy to “na razie” minie? Ciekawe, co dziecko ma w głowie, ale…
 Cóż, to chyba nie dość spokojna chwila, żeby się nad tym zastanawiać. Prawda?
 
-## Fikser Warsztatu Różanego Klucza: historia Gregora — Warsztat Różanego Klucza Fikser
+## Fikser Warsztatu Różanego Klucza: historia Gregora — Fikser Warsztatu Różany Klucz
 
 **???:** Khagh!
 Sounds of a chainsaw rumbling and roaring.
@@ -139,7 +139,7 @@ If even the gear he's been tinkering with all by himself required an approval, h
 The child would only snuff out his cigarette with a snicker.
 He had no need to answer. Whether it was true or not, it didn't change the fact that it was time for him to get busy.
 
-## Południowa Sekcja 4 Stowarzyszenia Zwei: historia Gregora — Południowe Stowarzyszenie Zwei Sekcja 4
+## Południowa Sekcja 4 Stowarzyszenia Zwei: historia Gregora
 
 **Gregor** (*Zwei Section 4*): Okay– client fella, why don't we take a quick smoke break right here?
 **Troubled VIP** (*???*): What? Another one?
@@ -186,7 +186,7 @@ And he remarks.
 **Gregor:** Hey... client fella? I can take care of this before my cig burns out. So just hang back and relax, okay?
 **Gregor:** Zwei is your shield, after all.
 
-## Pierwszy oficer Piratów Podwójnego Haka: historia Gregora — Piraci Podwójnego Haka Pierwsza Oficer
+## Pierwszy oficer Piratów Podwójnego Haka: historia Gregora — Zastępca kapitana Piratów Dwóch Haków
 
 **Gregor** (*Twinhook Pirates First Mate*): Oh, man...
 Air sighed out of the sofa as the child rested on its cushion. He lifted his legs and placed his leather boot-wearing-feet on the desk.
@@ -247,7 +247,7 @@ With him doing this to every new guest in front of the whole crew, how could the
 Maybe this 'Captain Hook' knew this child's talents. Maybe that's why the child was left to take charge in the Captain's absence.
 Captain Hook didn't seem to mind how annoyed the child was, though. Probably didn't even care to find out.
 
-## Kapitan Klanu Kurokumo: historia Gregora — Klan Kurokumo Kapitan
+## Kapitan Klanu Kurokumo: historia Gregora — Wicedowódca Klanu Kurokumo
 
 **Gregor** (*Kurokumo Clan Captain*): Y'know what's cool about alcohol? It makes people honest.
 **Gregor:** It kills your liver, makes you sloppy... lotsa downsides, sure. But I gotta say, it's got its uses.
@@ -323,7 +323,7 @@ But that's exactly what the child wanted. Now that his men will try to steer cle
 The child shouted from the top of his lungs and unsheathed his blade.
 And that's how the strife began.
 
-## Dziedzic Rodu Edgarów: historia Gregora — Rodzina Edgar Następca
+## Dziedzic Rodu Edgarów: historia Gregora
 
 There are things in this world one could never grow accustomed to.
 The bizarre tang of the dregs, a broken piece of tea leaves from the last fill of the teacup from the pot.
@@ -363,7 +363,7 @@ To sever this nightmare from me... this intangible terror...
 The wolven hunt must begin.
 ... Because slaying the source of horror with my own hands is the only way to free myself from it.
 
-## P11210 — Kapłan z La Manchaland
+## P11210 — Proboszcz La Manchalandu
 
 **Outis** (*The Barber of La Manchaland*): Resorting to whipping yourself again? You certainly are impatient.
 **Gregor** (*The Priest of La Manchaland*): Huh. Haven't I asked you to knock first?
@@ -446,7 +446,7 @@ It's not about his sin. It's not about the upcoming punishment.
 It's joy.
 It was the child's only thought, his only emotion as he took in the Hunters' blood drenching his body.
 
-## P11211 — Biuro Ognistej Pięści Ocalały
+## P11211 — Ocalały z Biura Ognista Pięść
 
 **Gregor** (*Firefist Office*): They're all from the Firefist Office! I recognize their outfits, they're from our Office!
 **Big Sis** (*???*): …….
@@ -618,7 +618,7 @@ But his expression is utterly neutral, his gait unaffected.
 Perhaps the reason this child was able to survive all those missions, to the point where he was receiving his seventh procedure...
 ... was because he stuck to being nothing more than a tool in the hands of others.
 
-## P11213 — Szydła Nocy Capitano
+## P11213 — Capitano Nocnych Szydeł
 
 **Gregor** (*Night Awls Capitano*): The Boss... at the Thumb summit? ... Huh.
 **Gregor:** Got it... Thanks for the warning.
@@ -750,7 +750,7 @@ Because the emotion fueled by his determination... must have become ample susten
 Now... let the child press on. May his resolve never waver, even as the end draws near.
 Let us watch him together through the window.
 
-## P11214 — Lobotomy E.G.O:: Lamp
+## P11214 — Lobotomy E.G.O:: Lampa
 
 'The deceased employee's corpse has been collected and transported to a designated site within the Research Facility.'
 The LCE's death certificates are honest and straightforward. These cold, emotionless documents do not mince words as they record the facts, and nothing but the facts.
@@ -935,7 +935,7 @@ And the second is that...
 **Gregor:** I only allow myself to say these things to you... because you're my team.
 ... beneath that frosty veneer, he is someone who cares more deeply for his team than anyone realizes.
 
-## P11216 — Biuro Świtu Rep
+## P11216 — Szef Biura Jutrzenka
 
 With every breath I took, the acrid air around me burned my throat.
 Cries of pain, sorrow, and fear rang out from every direction, and other indescribable horrors overwhelmed my senses as the thick blanket of smoke squeezed the oxygen out of the air.

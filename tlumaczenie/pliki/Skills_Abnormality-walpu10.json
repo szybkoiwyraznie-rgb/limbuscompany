@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=158001].levelList[level=1].desc": {
-      "pl": "[BeforeAttack] przywraca 10 Poczytalności\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "[BeforeAttack] przywraca 10 Poczytalności\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "f4ffacf2e334e112ca41a7c5b3940e9187005e311cdcd5f8c7b76c5da624aef7",
       "en_sha256": "7ee52a531e6e6ef4d21b7797d62e643b61ea2eb936028e50d7c3d83959ae7662",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=158004].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Końcowa +1 i zadaje +10% obrażeń za każde 10 [DawnOfficeStigmaSOne] na sobie\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "[WhenUse] Moc Końcowa +1 i zadaje +10% obrażeń za każde 10 [DawnOfficeStigmaSOne] na sobie\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "aa1a6648d839b4b20e62d28b7055d329bc066373c2d81e926bfbf46747e1d314",
       "en_sha256": "14ab55132ca229baa713e028873ed4e8dae945dd40583a269fa676dd1171290f",
       "origin": "ai"
@@ -199,7 +199,7 @@
       "origin": "ai"
     },
     "dataList[id=158005].levelList[level=1].desc": {
-      "pl": "[WhenUse] zadaje +20% obrażeń za każdego wskazanego celu (maks. 60%)\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- obrażenia z tej Umiejętności nie Oszołamiają celu\n[EndSkill] przywraca HP równe (suma Mocy [Combustion] wszystkich celów x 2)% Maks. HP (maks. 30%)\n[EndSkill] zużywa wszystkie [DawnOfficeStigmaSOne] i [Combustion] na sobie",
+      "pl": "[WhenUse] zadaje +20% obrażeń za każdego wskazanego celu (maks. 60%)\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- obrażenia z tej Umiejętności nie Przełamują celu\n[EndSkill] przywraca HP równe (suma Mocy [Combustion] wszystkich celów x 2)% Maks. HP (maks. 30%)\n[EndSkill] zużywa wszystkie [DawnOfficeStigmaSOne] i [Combustion] na sobie",
       "kr_sha256": "10964397d20d3d7c95ea5d273421b833f52b66a8aa32bd2b5f0f5106bf980c03",
       "en_sha256": "40acf9bf4455bae1518f34ac6cf5825e32e469fa330c0a22aaad580da46ca89e",
       "origin": "ai"
@@ -283,7 +283,7 @@
       "origin": "ai"
     },
     "dataList[id=158101].levelList[level=1].desc": {
-      "pl": "[BeforeAttack] przywraca 10 Poczytalności\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "[BeforeAttack] przywraca 10 Poczytalności\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "f4ffacf2e334e112ca41a7c5b3940e9187005e311cdcd5f8c7b76c5da624aef7",
       "en_sha256": "7ee52a531e6e6ef4d21b7797d62e643b61ea2eb936028e50d7c3d83959ae7662",
       "origin": "ai"
@@ -403,7 +403,7 @@
       "origin": "ai"
     },
     "dataList[id=158103].levelList[level=1].desc": {
-      "pl": "[WhenUse] zyskuje 8 [DawnOfficeStigmaYOne]\n[WhenUse] Moc Końcowa +1 za każde 10 [DawnOfficeStigmaYOne] na sobie\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "[WhenUse] zyskuje 8 [DawnOfficeStigmaYOne]\n[WhenUse] Moc Końcowa +1 za każde 10 [DawnOfficeStigmaYOne] na sobie\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "45c625ec7045e52fc04fd7856d1445f5c34326d9f3ed3447fb971c905e834046",
       "en_sha256": "4ff8766fb43d45e1246ebee59f60e411ae96b78fc6a98251fbfd0e052a81b2c3",
       "origin": "ai"
@@ -481,7 +481,7 @@
       "origin": "ai"
     },
     "dataList[id=158104].levelList[level=1].desc": {
-      "pl": "[WideAreaRampage]\n[WhenUse] zadaje +20% obrażeń za każdego wskazanego celu (maks. 60%)\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- obrażenia z tej Umiejętności nie Oszołamiają celu\n[BeforeAttack] uruchamia [Switch_Vibration] u wszystkich celów w [VibrationIgnition]\n[EndSkill] przywraca HP równe (suma Mocy [Combustion] wszystkich celów)% Maks. HP (maks. 15%)\n[EndSkill] przywraca HP równe (Moc [Combustion] na sobie)% Maks. HP (maks. 15%)\n[EndSkill] zużywa wszystkie [DawnOfficeStigmaYOne] i [Combustion] na sobie",
+      "pl": "[WideAreaRampage]\n[WhenUse] zadaje +20% obrażeń za każdego wskazanego celu (maks. 60%)\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- obrażenia z tej Umiejętności nie Przełamują celu\n[BeforeAttack] uruchamia [Switch_Vibration] u wszystkich celów w [VibrationIgnition]\n[EndSkill] przywraca HP równe (suma Mocy [Combustion] wszystkich celów)% Maks. HP (maks. 15%)\n[EndSkill] przywraca HP równe (Moc [Combustion] na sobie)% Maks. HP (maks. 15%)\n[EndSkill] zużywa wszystkie [DawnOfficeStigmaYOne] i [Combustion] na sobie",
       "kr_sha256": "c23dc22461f80f6332bd2517f5f14df3de4de2904e910007c02b36a080268588",
       "en_sha256": "407fc28150ea354a7d7d74b8722c1e718f95809d672fdaf60be265c0d183a49d",
       "origin": "ai"
@@ -577,7 +577,7 @@
       "origin": "ai"
     },
     "dataList[id=158201].levelList[level=1].desc": {
-      "pl": "[BeforeAttack] przywraca 20 Poczytalności\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "[BeforeAttack] przywraca 20 Poczytalności\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "33526c3f6b067b0293f1eb402484bf14cdbdfe8b97ed5dd21079ae149c055a9f",
       "en_sha256": "7234a3c54dd4be71cff89216f69c5405134646645efcf5c8b6e338992a361f5f",
       "origin": "ai"
@@ -643,7 +643,7 @@
       "origin": "ai"
     },
     "dataList[id=158203].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Końcowa +1 za każde 4 [Combustion] na celu (maks. 2)\n[BeforeAttack] przywraca 15 Poczytalności\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "[WhenUse] Moc Końcowa +1 za każde 4 [Combustion] na celu (maks. 2)\n[BeforeAttack] przywraca 15 Poczytalności\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "1586e41b541b45cebd1ffb037047df1e932408eb94e66ac282ee0c263d0b1e1c",
       "en_sha256": "4312f6a16dcaa39b0358940e260919efc2c1dcfc458de733c1a37594908814af",
       "origin": "ai"
@@ -1309,13 +1309,13 @@
       "origin": "ai"
     },
     "dataList[id=158601].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Końcowa +2 za każde 4 [Combustion] na celu (maks. 4)\n[BeforeAttack] <color=#ff6000><mark color=#ff000040><b><u>przy 20+/40+ Poczytalności</color></mark></b></u>, zadaje +50%/+100% obrażeń\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "[WhenUse] Moc Końcowa +2 za każde 4 [Combustion] na celu (maks. 4)\n[BeforeAttack] <color=#ff6000><mark color=#ff000040><b><u>przy 20+/40+ Poczytalności</color></mark></b></u>, zadaje +50%/+100% obrażeń\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "475d20f048a09068f1b93a34e83b887131242c146a887ea0b749a4db9aacadfc",
       "en_sha256": "3de705834c412251997a91bfcfe65ba30a5e409a2e05ab9017df2d42040a27e5",
       "origin": "ai"
     },
     "dataList[id=158601].levelList[level=1].name": {
-      "pl": "Skrucha",
+      "pl": "Żal",
       "kr_sha256": "a146bc1db8a47a35e28a0f0137b5ffeb3312507bdc9afed70389ca91315a593a",
       "en_sha256": "14b06bb8b01406831c0ef01d8b40ed40b6a3709af21ab18aa504e27c568b54e8",
       "origin": "ai"
@@ -1405,7 +1405,7 @@
       "origin": "ai"
     },
     "dataList[id=158703].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Końcowa +1 za każde 6 [Combustion] na celu (maks. 2)\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- obrażenia z tej Umiejętności nie Oszołamiają celu\n[BeforeAttack] przy 40+/45+ Poczytalności, Waga Ataku +1/+2",
+      "pl": "[WhenUse] Moc Końcowa +1 za każde 6 [Combustion] na celu (maks. 2)\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- obrażenia z tej Umiejętności nie Przełamują celu\n[BeforeAttack] przy 40+/45+ Poczytalności, Waga Ataku +1/+2",
       "kr_sha256": "da9d55a1c594648789130f86f5c94bb277c50c3368be0c4df2051743e9fae725",
       "en_sha256": "4414ea83fc490976bcbf31d12cc77005e248a3ff816c66bfa03c6e2a4666f1a5",
       "origin": "ai"
@@ -1471,7 +1471,7 @@
       "origin": "ai"
     },
     "dataList[id=158705].levelList[level=1].desc": {
-      "pl": "<color=#ff6000><mark color=#ff000040><b><u>niezależnie od Szybkości może przeprowadzić Starcie z tą Umiejętnością</color></mark></b></u>\nw turze, w której jednostka ma tę Umiejętność wyposażoną, <color=#ff6000><mark color=#ff000040><b><u>przy trafieniu Umiejętnością ataku zyskuje 2 [ResultReduction]</color></mark></b></u> (1 raz na Umiejętność; maks. 3 razy na turę)\n[WhenUse] Moc Końcowa +2 za każde 4 [Combustion] na głównym celu (maks. 4)\n[BeforeAttack] przy 20+/40+ Poczytalności, zadaje +50%/+100% obrażeń\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- obrażenia z tej Umiejętności nie Oszołamiają celu\n[EndSkill] kończy tę turę",
+      "pl": "<color=#ff6000><mark color=#ff000040><b><u>niezależnie od Szybkości może przeprowadzić Starcie z tą Umiejętnością</color></mark></b></u>\nw turze, w której jednostka ma tę Umiejętność wyposażoną, <color=#ff6000><mark color=#ff000040><b><u>przy trafieniu Umiejętnością ataku zyskuje 2 [ResultReduction]</color></mark></b></u> (1 raz na Umiejętność; maks. 3 razy na turę)\n[WhenUse] Moc Końcowa +2 za każde 4 [Combustion] na głównym celu (maks. 4)\n[BeforeAttack] przy 20+/40+ Poczytalności, zadaje +50%/+100% obrażeń\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- obrażenia z tej Umiejętności nie Przełamują celu\n[EndSkill] kończy tę turę",
       "kr_sha256": "601cafd719606c9d6b2c7e3beb6acee0a01794ddce4cb347728d4ec4fe9b5585",
       "en_sha256": "353bb87a0d738eb4a1d7d87a1dd786d49b38f44b64a93a2c56b0ace63a8163d8",
       "origin": "ai"

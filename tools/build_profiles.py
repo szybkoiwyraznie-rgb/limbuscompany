@@ -192,7 +192,7 @@ class Library:
             ("Szybkość (ulepszenia 1–4)", speeds or "—"),
             ("Poziom obrony", f"poziom {signed(row.get('defCorrection'))}"),
             ("Odporności", resist or "—"),
-            ("Progi Oszołomienia (HP)", stagger or "—"),
+            ("Progi Przełamania (HP)", stagger or "—"),
             ("Grzech wyróżniony", self.sin(row.get("uniqueAttribute"))),
             ("Przynależność", ", ".join(str(a).title() for a in row.get("associationList", [])) or "—"),
             ("Słowa kluczowe", ", ".join(self.texts.keywords.get(k, k) for k in row.get("skillKeywordList", []))

@@ -607,7 +607,7 @@
       "origin": "ai"
     },
     "dataList[id=1100904].levelList[level=3].name": {
-      "pl": "Skrucha",
+      "pl": "Żal",
       "kr_sha256": "a146bc1db8a47a35e28a0f0137b5ffeb3312507bdc9afed70389ca91315a593a",
       "en_sha256": "14b06bb8b01406831c0ef01d8b40ed40b6a3709af21ab18aa504e27c568b54e8",
       "origin": "ai"
@@ -619,7 +619,7 @@
       "origin": "ai"
     },
     "dataList[id=1100904].levelList[level=4].name": {
-      "pl": "Skrucha",
+      "pl": "Żal",
       "kr_sha256": "a146bc1db8a47a35e28a0f0137b5ffeb3312507bdc9afed70389ca91315a593a",
       "en_sha256": "14b06bb8b01406831c0ef01d8b40ed40b6a3709af21ab18aa504e27c568b54e8",
       "origin": "ai"
@@ -3085,7 +3085,7 @@
       "origin": "ai"
     },
     "dataList[id=1101609].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[EndCoin] Dochodzi z Ogłuszenia celu",
+      "pl": "[EndCoin] Dochodzi z Przełamania celu",
       "kr_sha256": "13652e281d17e92a0a5a325a3b1c45ca02206472eccc666490747b2e50184a00",
       "en_sha256": "aed4d288dc631634e56d811f44b7464d6dd227a901a7ab5d333cd322b61fa764",
       "origin": "ai"
@@ -3103,7 +3103,7 @@
       "origin": "ai"
     },
     "dataList[id=1101609].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[EndCoin] Dochodzi z Ogłuszenia celu",
+      "pl": "[EndCoin] Dochodzi z Przełamania celu",
       "kr_sha256": "13652e281d17e92a0a5a325a3b1c45ca02206472eccc666490747b2e50184a00",
       "en_sha256": "aed4d288dc631634e56d811f44b7464d6dd227a901a7ab5d333cd322b61fa764",
       "origin": "ai"

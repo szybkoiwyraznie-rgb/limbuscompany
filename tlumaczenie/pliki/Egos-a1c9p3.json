@@ -7,13 +7,13 @@
       "origin": "ai"
     },
     "dataList[id=201011].name": {
-      "pl": "Widok Oka Wrony",
+      "pl": "Z Lotu Wrony",
       "kr_sha256": "29626d3b2291abc80cfa5252d2c35ffdbc94b73e4b0d1be1a4b9d1727fb0a3c5",
       "en_sha256": "e234a09d8e86c080c4dc2e5f9afd914a21791bdb3157288c5b9a45a0292f6da0",
       "origin": "ai"
     },
     "dataList[id=203011].desc": {
-      "pl": "Sprzęt E.G.O wyłącznie na filmową sekwencję bojową Don Kichota",
+      "pl": "Sprzęt E.G.O wyłącznie na filmową sekwencję bojową Don Quixote",
       "kr_sha256": "43b22fc18920f54626e7dc8ff1f736eeb880a6ea9179e1aad78bd4875cf8a6fb",
       "en_sha256": "c8b61e5ca2d2c5cfbbb6087d692c403d20ca129ff8b558485f8eda82204e2940",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=205011].name": {
-      "pl": "Łańcuchy Innych",
+      "pl": "Cudze Łańcuchy",
       "kr_sha256": "aad0b119807cc0d93e8881eb60d65b5dd8da5fc357900ccb2e3f677afeadbac5",
       "en_sha256": "31b13ec4a416103a382326997f0decf05ae76a8a419fa1cda99a59a8111bd6f7",
       "origin": "ai"

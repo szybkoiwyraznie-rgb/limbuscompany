@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=ChoiSword_LowMorale].name": {
-      "pl": "Rozwinięte Wspomnienia",
+      "pl": "Wywołane wspomnienia",
       "kr_sha256": "8480cf96fd019c784520535cd67ac94e2c378eaef17568843a3e2a84ba8ffe8e",
       "en_sha256": "1565fb2a3e70ebf752e8ce1fd806b89b0c330fe82c541f29dba84192fb274594",
       "origin": "ai"
@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=ChoiSword_Panic].name": {
-      "pl": "Rozwinięte Wspomnienia",
+      "pl": "Wywołane wspomnienia",
       "kr_sha256": "8480cf96fd019c784520535cd67ac94e2c378eaef17568843a3e2a84ba8ffe8e",
       "en_sha256": "1565fb2a3e70ebf752e8ce1fd806b89b0c330fe82c541f29dba84192fb274594",
       "origin": "ai"
@@ -265,7 +265,7 @@
       "origin": "ai"
     },
     "dataList[id=PhotoTransition].desc": {
-      "pl": "- Wartość bazowa: 3\n- Na koniec tury maleje o 1. Jeżeli na początku tury wartość wynosi 0, określone jednostki i buffy się zmieniają\n(przy Oszołomieniu wychodzi z Oszołomienia)\n\n- Po wywołaniu powyższego efektu stosy Przełączania Wspomnień wracają do wartości bazowej",
+      "pl": "- Wartość bazowa: 3\n- Na koniec tury maleje o 1. Jeżeli na początku tury wartość wynosi 0, określone jednostki i buffy się zmieniają\n(przy Przełamaniu wychodzi z Przełamania)\n\n- Po wywołaniu powyższego efektu stosy Przełączania Wspomnień wracają do wartości bazowej",
       "kr_sha256": "b2e6e44fcd399bfc0de4377948a17bd3fff1ae9b16f5e1ea88e8f5f21075c625",
       "en_sha256": "cd28719bf3bbcb447ae38ecb1271c7ee314313a96c7b4731d8f16b1cdf9e7024",
       "origin": "ai"
@@ -283,7 +283,7 @@
       "origin": "ai"
     },
     "dataList[id=RegretSCorp].name": {
-      "pl": "Kolące w Skroniach Wspomnienie",
+      "pl": "Rozsadzające głowę wspomnienie",
       "kr_sha256": "a67f56db35c211bd29b4e1a6526398671738f7b9b6c1d83216377e5fc0f8c2cf",
       "en_sha256": "97903d57dc6ac6fd13a0c710ca5663cf3784556258c43d09d8f17d83f303cf03",
       "origin": "ai"
@@ -367,7 +367,7 @@
       "origin": "ai"
     },
     "dataList[id=TiedWithRope].desc": {
-      "pl": "- Wartość bazowa: 1\n- Szybkość zostaje zablokowana na 1\n- Gdy nałożone przez tę jednostkę Skucie wygaśnie lub gdy nałożyciel (łowca) ginie albo zostaje oszołomiony, buff znika\n- Jeżeli cel ze Skuciem ginie w tej turze, buff „Przygotowania Konwoju” znika",
+      "pl": "- Wartość bazowa: 1\n- Szybkość zostaje zablokowana na 1\n- Gdy nałożone przez tę jednostkę Skucie wygaśnie lub gdy nałożyciel (łowca) ginie albo zostaje przełamany, buff znika\n- Jeżeli cel ze Skuciem ginie w tej turze, buff „Przygotowania Konwoju” znika",
       "kr_sha256": "78dbbe4025b38669abc67b987074f5f9772cab4fb517066e1d48e5903649d8e0",
       "en_sha256": "b817c0b0ff84f7ae45c013e76349ed44d413a73816dde33d25d8f1f9279e8881",
       "origin": "ai"

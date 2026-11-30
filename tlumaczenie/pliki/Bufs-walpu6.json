@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[id=ArcanaQueenOfHate].name": {
-      "pl": "Magiczna Arcana",
+      "pl": "Magical Arcana",
       "kr_sha256": "31fb2225e9615d03ff2d95e5e1728620eaaa76dfb7998bdf483eaef16b773628",
       "en_sha256": "4c1350ee462d5692e3f8ef156a0a7b53e502736c4c4b17c09717be4bf08c6e19",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=KnightBless].desc": {
-      "pl": "- Na początku tury zyskuje 2 Ochrony\n- Wszystkie Odporności fizyczne powyżej 1 są korygowane do 1 (poza stanem Oszołomienia)",
+      "pl": "- Na początku tury zyskuje 2 Ochrony\n- Wszystkie Odporności fizyczne powyżej 1 są korygowane do 1 (poza stanem Przełamania)",
       "kr_sha256": "a7a28112d2b5602275d2267ca5bf8164a4e0adb8239c111f7b3ac5dc52b2d32f",
       "en_sha256": "6fe5f3645e7419fb98d060c037d2490c718078e6f263a55588906143f1dfe897",
       "origin": "ai"
@@ -313,7 +313,7 @@
       "origin": "ai"
     },
     "dataList[id=VillainMark].desc": {
-      "pl": "- Otrzymuje +10% obrażeń od ataków Don Kichota\n\n- W każdej turze nakładany tylko na pierwszego celu, który go otrzymał",
+      "pl": "- Otrzymuje +10% obrażeń od ataków Don Quixote\n\n- W każdej turze nakładany tylko na pierwszego celu, który go otrzymał",
       "kr_sha256": "5f5231b4bacda3d318b17a956f5e89ac650d518dd18693128f48fe50d2925298",
       "en_sha256": "5c5b833d71e41ee1e1f101ace17fe0bc56a686da57b94b69917b1290e551c8f7",
       "origin": "ai"

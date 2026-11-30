@@ -25,13 +25,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                  |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                        |
-| HP                 | 42 (+1,15 za poziom)                                                                                                                                     |
-| Szybkość           | 2–4                                                                                                                                                      |
-| Progi oszołomienia | 60% / 20%                                                                                                                                                |
-| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Posępność ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                      |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                            |
+| HP                | 42 (+1,15 za poziom)                                                                                                                                         |
+| Szybkość          | 2–4                                                                                                                                                          |
+| Progi przełamania | 60% / 20%                                                                                                                                                    |
+| Odporności        | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Korpus BongBong [Orange]
 
@@ -63,7 +63,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Wandering Ordeal** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
-(jeżeli jednostka jest Oszołamiona, dochodzi do siebie z Oszołamienia przy aktywacji tego efektu)
+(jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 - **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
@@ -86,13 +86,13 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                  |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                        |
-| HP                 | 42 (+1,15 za poziom)                                                                                                                                     |
-| Szybkość           | 2–4                                                                                                                                                      |
-| Progi oszołomienia | 60% / 20%                                                                                                                                                |
-| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Posępność ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                      |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                            |
+| HP                | 42 (+1,15 za poziom)                                                                                                                                         |
+| Szybkość          | 2–4                                                                                                                                                          |
+| Progi przełamania | 60% / 20%                                                                                                                                                    |
+| Odporności        | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Korpus BongBong [Orange]
 
@@ -124,7 +124,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 - **Wandering Ordeal** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
-(jeżeli jednostka jest Oszołamiona, dochodzi do siebie z Oszołamienia przy aktywacji tego efektu)
+(jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 - **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
@@ -147,13 +147,13 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                  |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                        |
-| HP                 | 42 (+1,15 za poziom)                                                                                                                                     |
-| Szybkość           | 2–4                                                                                                                                                      |
-| Progi oszołomienia | 60% / 20%                                                                                                                                                |
-| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Posępność ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                      |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                            |
+| HP                | 42 (+1,15 za poziom)                                                                                                                                         |
+| Szybkość          | 2–4                                                                                                                                                          |
+| Progi przełamania | 60% / 20%                                                                                                                                                    |
+| Odporności        | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Korpus BongBong [Orange]
 
@@ -185,7 +185,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 - **Wandering Ordeal** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
-(jeżeli jednostka jest Oszołamiona, dochodzi do siebie z Oszołamienia przy aktywacji tego efektu)
+(jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 - **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
@@ -208,13 +208,13 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                                          |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                                |
-| HP                 | 438 (+30,2 za poziom)                                                                                                                                                            |
-| Szybkość           | 1–3                                                                                                                                                                              |
-| Progi oszołomienia | 70% / 40% / 0%                                                                                                                                                                   |
-| Odporności         | Cięcie ×0,75; Kłucie ×1,25; Obuch ×0,5; Gniew ×2 (Zabójcza); Obżar. ×0,5 (Nieskut.); Posępność ×2 (Zabójcza); Pycha ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                              |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                                                    |
+| HP                | 438 (+30,2 za poziom)                                                                                                                                                                |
+| Szybkość          | 1–3                                                                                                                                                                                  |
+| Progi przełamania | 70% / 40% / 0%                                                                                                                                                                       |
+| Odporności        | Cięcie ×0,75; Kłucie ×1,25; Obuch ×0,5; Gniew ×2 (Zabójcza); Obżar. ×0,5 (Nieskut.); Przygnębienie ×2 (Zabójcza); Pycha ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Korpus BunBun [Juicy Squeezer - Orange]
 
@@ -248,7 +248,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 podczas Starcia z **Umiejętnościami zużywającymi amunicję** Moc Starcia -3, a wszystkie monety jej Umiejętności ataku zmieniają się w zwykłe monety.
 - **Wandering Ordeal** — na początku walki zyskuje 3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
-(jeżeli jednostka jest Oszołamiona, dochodzi do siebie z Oszołamienia przy aktywacji tego efektu)
+(jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy nie pozostał żaden „BongBong" poza „BongBongami przywołanymi przez tę jednostkę", efekty Umiejętności „Herd Migration" nie aktywują się, a jednostka zyskuje 3 [Przygotowanie do Wędrówki Stada] w następnej turze
 - **Lasting Ordeal** — gdy po wycofaniu tej jednostki upłyną 4 tury, „ta jednostka" i wszystkie „BongBongi przywołane przez tę jednostkę" wracają na pole bitwy w liczbie dostępnych slotów. Następnie zyskuje 3 [Przygotowanie do Wędrówki Stada]
@@ -278,13 +278,13 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                  |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                        |
-| HP                 | 42 (+1,86 za poziom)                                                                                                                                     |
-| Szybkość           | 2–4                                                                                                                                                      |
-| Progi oszołomienia | 60% / 20%                                                                                                                                                |
-| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Posępność ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                      |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                            |
+| HP                | 42 (+1,86 za poziom)                                                                                                                                         |
+| Szybkość          | 2–4                                                                                                                                                          |
+| Progi przełamania | 60% / 20%                                                                                                                                                    |
+| Odporności        | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Korpus BongBong [Orange]
 
@@ -316,7 +316,7 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 - **Wandering Ordeal** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
-(jeżeli jednostka jest Oszołamiona, dochodzi do siebie z Oszołamienia przy aktywacji tego efektu)
+(jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 - **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
@@ -339,13 +339,13 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                  |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                        |
-| HP                 | 42 (+1,86 za poziom)                                                                                                                                     |
-| Szybkość           | 2–4                                                                                                                                                      |
-| Progi oszołomienia | 60% / 20%                                                                                                                                                |
-| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Posępność ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                      |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                            |
+| HP                | 42 (+1,86 za poziom)                                                                                                                                         |
+| Szybkość          | 2–4                                                                                                                                                          |
+| Progi przełamania | 60% / 20%                                                                                                                                                    |
+| Odporności        | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Korpus BongBong [Orange]
 
@@ -377,7 +377,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 - **Wandering Ordeal** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
-(jeżeli jednostka jest Oszołamiona, dochodzi do siebie z Oszołamienia przy aktywacji tego efektu)
+(jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 - **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
@@ -400,13 +400,13 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                  |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                        |
-| HP                 | 42 (+1,86 za poziom)                                                                                                                                     |
-| Szybkość           | 2–4                                                                                                                                                      |
-| Progi oszołomienia | 60% / 20%                                                                                                                                                |
-| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Posępność ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                      |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                            |
+| HP                | 42 (+1,86 za poziom)                                                                                                                                         |
+| Szybkość          | 2–4                                                                                                                                                          |
+| Progi przełamania | 60% / 20%                                                                                                                                                    |
+| Odporności        | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Korpus BongBong [Orange]
 
@@ -438,7 +438,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 - **Wandering Ordeal** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
-(jeżeli jednostka jest Oszołamiona, dochodzi do siebie z Oszołamienia przy aktywacji tego efektu)
+(jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 - **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
@@ -461,13 +461,13 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                                         |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                               |
-| HP                 | 438 (+30,2 za poziom)                                                                                                                                                           |
-| Szybkość           | 1–3                                                                                                                                                                             |
-| Progi oszołomienia | 70% / 40% / 0%                                                                                                                                                                  |
-| Odporności         | Cięcie ×0,75; Kłucie ×1,5; Obuch ×0,5; Gniew ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Posępność ×2 (Zabójcza); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                             |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                   |
+| HP                | 438 (+30,2 za poziom)                                                                                                                                                               |
+| Szybkość          | 1–3                                                                                                                                                                                 |
+| Progi przełamania | 70% / 40% / 0%                                                                                                                                                                      |
+| Odporności        | Cięcie ×0,75; Kłucie ×1,5; Obuch ×0,5; Gniew ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Korpus BunBun [Juicy Squeezer - Orange]
 
@@ -499,7 +499,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 - **Wandering Ordeal** — na początku walki zyskuje 3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
-(jeżeli jednostka jest Oszołamiona, dochodzi do siebie z Oszołamienia przy aktywacji tego efektu)
+(jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy nie pozostał żaden „BongBong" poza „BongBongami przywołanymi przez tę jednostkę", efekty Umiejętności „Herd Migration" nie aktywują się, a jednostka zyskuje 3 [Przygotowanie do Wędrówki Stada] w następnej turze
 - **Lasting Ordeal** — gdy po wycofaniu tej jednostki upłyną 4 tury, „ta jednostka" i wszystkie „BongBongi przywołane przez tę jednostkę" wracają na pole bitwy w liczbie dostępnych slotów. Następnie zyskuje 3 [Przygotowanie do Wędrówki Stada]
@@ -531,13 +531,13 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                  |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                        |
-| HP                 | 42 (+1,15 za poziom)                                                                                                                                     |
-| Szybkość           | 2–4                                                                                                                                                      |
-| Progi oszołomienia | 60% / 20%                                                                                                                                                |
-| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Posępność ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                      |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                            |
+| HP                | 42 (+1,15 za poziom)                                                                                                                                         |
+| Szybkość          | 2–4                                                                                                                                                          |
+| Progi przełamania | 60% / 20%                                                                                                                                                    |
+| Odporności        | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Korpus BongBong [Orange]
 
@@ -569,7 +569,7 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 - **Wandering Ordeal** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
-(jeżeli jednostka jest Oszołamiona, dochodzi do siebie z Oszołamienia przy aktywacji tego efektu)
+(jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 - **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
@@ -592,13 +592,13 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                  |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                        |
-| HP                 | 42 (+1,15 za poziom)                                                                                                                                     |
-| Szybkość           | 2–4                                                                                                                                                      |
-| Progi oszołomienia | 60% / 20%                                                                                                                                                |
-| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Posępność ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                      |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                            |
+| HP                | 42 (+1,15 za poziom)                                                                                                                                         |
+| Szybkość          | 2–4                                                                                                                                                          |
+| Progi przełamania | 60% / 20%                                                                                                                                                    |
+| Odporności        | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Korpus BongBong [Orange]
 
@@ -630,7 +630,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 - **Wandering Ordeal** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
-(jeżeli jednostka jest Oszołamiona, dochodzi do siebie z Oszołamienia przy aktywacji tego efektu)
+(jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 - **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
@@ -653,13 +653,13 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                  |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                        |
-| HP                 | 42 (+1,15 za poziom)                                                                                                                                     |
-| Szybkość           | 2–4                                                                                                                                                      |
-| Progi oszołomienia | 60% / 20%                                                                                                                                                |
-| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Posępność ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                      |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                            |
+| HP                | 42 (+1,15 za poziom)                                                                                                                                         |
+| Szybkość          | 2–4                                                                                                                                                          |
+| Progi przełamania | 60% / 20%                                                                                                                                                    |
+| Odporności        | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Korpus BongBong [Orange]
 
@@ -691,7 +691,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 - **Wandering Ordeal** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
-(jeżeli jednostka jest Oszołamiona, dochodzi do siebie z Oszołamienia przy aktywacji tego efektu)
+(jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 - **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
@@ -714,13 +714,13 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                                          |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                                |
-| HP                 | 438 (+30,2 za poziom)                                                                                                                                                            |
-| Szybkość           | 1–3                                                                                                                                                                              |
-| Progi oszołomienia | 70% / 40% / 0%                                                                                                                                                                   |
-| Odporności         | Cięcie ×0,75; Kłucie ×1,25; Obuch ×0,5; Gniew ×2 (Zabójcza); Obżar. ×0,5 (Nieskut.); Posępność ×2 (Zabójcza); Pycha ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                              |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                                                    |
+| HP                | 438 (+30,2 za poziom)                                                                                                                                                                |
+| Szybkość          | 1–3                                                                                                                                                                                  |
+| Progi przełamania | 70% / 40% / 0%                                                                                                                                                                       |
+| Odporności        | Cięcie ×0,75; Kłucie ×1,25; Obuch ×0,5; Gniew ×2 (Zabójcza); Obżar. ×0,5 (Nieskut.); Przygnębienie ×2 (Zabójcza); Pycha ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Korpus BunBun [Juicy Squeezer - Orange]
 
@@ -754,7 +754,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 podczas Starcia z **Umiejętnościami zużywającymi amunicję** Moc Starcia -3, a wszystkie monety jej Umiejętności ataku zmieniają się w zwykłe monety.
 - **Wandering Ordeal** — na początku walki zyskuje 3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
-(jeżeli jednostka jest Oszołamiona, dochodzi do siebie z Oszołamienia przy aktywacji tego efektu)
+(jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy nie pozostał żaden „BongBong" poza „BongBongami przywołanymi przez tę jednostkę", efekty Umiejętności „Herd Migration" nie aktywują się, a jednostka zyskuje 3 [Przygotowanie do Wędrówki Stada] w następnej turze
 - **Lasting Ordeal** — gdy po wycofaniu tej jednostki upłyną 4 tury, „ta jednostka" i wszystkie „BongBongi przywołane przez tę jednostkę" wracają na pole bitwy w liczbie dostępnych slotów. Następnie zyskuje 3 [Przygotowanie do Wędrówki Stada]
@@ -784,13 +784,13 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                  |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                        |
-| HP                 | 42 (+1,86 za poziom)                                                                                                                                     |
-| Szybkość           | 2–4                                                                                                                                                      |
-| Progi oszołomienia | 60% / 20%                                                                                                                                                |
-| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Posępność ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                      |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                            |
+| HP                | 42 (+1,86 za poziom)                                                                                                                                         |
+| Szybkość          | 2–4                                                                                                                                                          |
+| Progi przełamania | 60% / 20%                                                                                                                                                    |
+| Odporności        | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Korpus BongBong [Orange]
 
@@ -822,7 +822,7 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 - **Wandering Ordeal** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
-(jeżeli jednostka jest Oszołamiona, dochodzi do siebie z Oszołamienia przy aktywacji tego efektu)
+(jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 - **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
@@ -845,13 +845,13 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                  |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                        |
-| HP                 | 42 (+1,86 za poziom)                                                                                                                                     |
-| Szybkość           | 2–4                                                                                                                                                      |
-| Progi oszołomienia | 60% / 20%                                                                                                                                                |
-| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Posępność ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                      |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                            |
+| HP                | 42 (+1,86 za poziom)                                                                                                                                         |
+| Szybkość          | 2–4                                                                                                                                                          |
+| Progi przełamania | 60% / 20%                                                                                                                                                    |
+| Odporności        | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Korpus BongBong [Orange]
 
@@ -883,7 +883,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 - **Wandering Ordeal** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
-(jeżeli jednostka jest Oszołamiona, dochodzi do siebie z Oszołamienia przy aktywacji tego efektu)
+(jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 - **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
@@ -906,13 +906,13 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                  |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                        |
-| HP                 | 42 (+1,86 za poziom)                                                                                                                                     |
-| Szybkość           | 2–4                                                                                                                                                      |
-| Progi oszołomienia | 60% / 20%                                                                                                                                                |
-| Odporności         | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Posępność ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                      |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                            |
+| HP                | 42 (+1,86 za poziom)                                                                                                                                         |
+| Szybkość          | 2–4                                                                                                                                                          |
+| Progi przełamania | 60% / 20%                                                                                                                                                    |
+| Odporności        | Kłucie ×1,5; Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Korpus BongBong [Orange]
 
@@ -944,7 +944,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 - **Wandering Ordeal** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
-(jeżeli jednostka jest Oszołamiona, dochodzi do siebie z Oszołamienia przy aktywacji tego efektu)
+(jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 - **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
@@ -967,13 +967,13 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                                                                         |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                               |
-| HP                 | 438 (+30,2 za poziom)                                                                                                                                                           |
-| Szybkość           | 1–3                                                                                                                                                                             |
-| Progi oszołomienia | 70% / 40% / 0%                                                                                                                                                                  |
-| Odporności         | Cięcie ×0,75; Kłucie ×1,5; Obuch ×0,5; Gniew ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Posępność ×2 (Zabójcza); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                             |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                   |
+| HP                | 438 (+30,2 za poziom)                                                                                                                                                               |
+| Szybkość          | 1–3                                                                                                                                                                                 |
+| Progi przełamania | 70% / 40% / 0%                                                                                                                                                                      |
+| Odporności        | Cięcie ×0,75; Kłucie ×1,5; Obuch ×0,5; Gniew ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Korpus BunBun [Juicy Squeezer - Orange]
 
@@ -1005,7 +1005,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 - **Wandering Ordeal** — na początku walki zyskuje 3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
-(jeżeli jednostka jest Oszołamiona, dochodzi do siebie z Oszołamienia przy aktywacji tego efektu)
+(jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy nie pozostał żaden „BongBong" poza „BongBongami przywołanymi przez tę jednostkę", efekty Umiejętności „Herd Migration" nie aktywują się, a jednostka zyskuje 3 [Przygotowanie do Wędrówki Stada] w następnej turze
 - **Lasting Ordeal** — gdy po wycofaniu tej jednostki upłyną 4 tury, „ta jednostka" i wszystkie „BongBongi przywołane przez tę jednostkę" wracają na pole bitwy w liczbie dostępnych slotów. Następnie zyskuje 3 [Przygotowanie do Wędrówki Stada]

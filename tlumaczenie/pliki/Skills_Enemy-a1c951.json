@@ -217,7 +217,7 @@
       "origin": "ai"
     },
     "dataList[id=9010303].levelList[level=1].desc": {
-      "pl": "[OnSucceedEvade] zyskuje 5 [Breath] i 2 Licznika [Breath] w następnej turze.\n[OnDefeatEvade] podnosi Próg Oszołomienia o 10",
+      "pl": "[OnSucceedEvade] zyskuje 5 [Breath] i 2 Licznika [Breath] w następnej turze.\n[OnDefeatEvade] podnosi Próg Przełamania o 10",
       "kr_sha256": "3e49f0ed228023d99bca2b7ca0f25332c46eedc668ef74021b496e8fcc6f0e33",
       "en_sha256": "6181595714689ec4c925baa6f6e7ab112bcdf7e061d91bf9e601e261a93e2b54",
       "origin": "ai"

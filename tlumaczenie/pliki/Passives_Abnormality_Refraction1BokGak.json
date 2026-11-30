@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=951803].desc": {
-      "pl": "gdy Słup Telekomunikacyjny zostaje Oszołamiony lub zniszczony, [DogThunder] spada do 0;\nwszystkie Umiejętności ataku Alleyway Watchdog zostają w tej turze anulowane",
+      "pl": "gdy Słup Telekomunikacyjny zostaje Przełamany lub zniszczony, [DogThunder] spada do 0;\nwszystkie Umiejętności ataku Alleyway Watchdog zostają w tej turze anulowane",
       "kr_sha256": "4414433ccf3e78a9a557b4f5dfc02f4ddd48c64dbf43a9eb7d8ce91470df6285",
       "en_sha256": "3ce2c0a513e6f4c48b5d8ba003ee4c378243681b745b3269c99e880c476256d2",
       "origin": "ai"
@@ -121,7 +121,7 @@
       "origin": "ai"
     },
     "dataList[id=952001].desc": {
-      "pl": "w chwili śmierci kqe-1j-23 otrzymuje 100 obrażeń, w następnej turze przechodzi w stan Oszołamienia, a przez resztę walki nie może używać Umiejętności nakładających [Duress]",
+      "pl": "w chwili śmierci kqe-1j-23 otrzymuje 100 obrażeń, w następnej turze przechodzi w stan Przełamania, a przez resztę walki nie może używać Umiejętności nakładających [Duress]",
       "kr_sha256": "a635895de9a34c00567a6ee4f7e1bd10230e29a506acd7d6caac858dcbffb4ce",
       "en_sha256": "c1064b0d470cc4ee7365ea4038367c5215b2cc751a696658d63c49e5e09b5d82",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=952101].desc": {
-      "pl": "jeżeli jednostka ma [BloodPocket]:\n- odporność Korpusa na Gniew -50%\n- odporność Korpusa na Posępność +50%",
+      "pl": "jeżeli jednostka ma [BloodPocket]:\n- odporność Korpusa na Gniew -50%\n- odporność Korpusa na Przygnębienie +50%",
       "kr_sha256": "fbd6a15090c84e0c1fcc92ae8953181bc90fcf91646429e9b0cc433995781363",
       "en_sha256": "325ba646eaaebc497659710937aa7fc7c2ce889749204083ededd328ffecbf6e",
       "origin": "ai"
@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=952102].name": {
-      "pl": "Fluid Sac",
+      "pl": "Wodny Pęcherz",
       "kr_sha256": "9483c804aa854dfda95aae7da80c2eaa8ebc564a30b9a991cafd25605cbb6d70",
       "en_sha256": "24e873fb91cd8b65080f1cf8a87cd74c3ef06ee68fe8107813d60d94d1e4213b",
       "origin": "ai"
@@ -229,7 +229,7 @@
       "origin": "ai"
     },
     "dataList[id=952702].desc": {
-      "pl": "na początku tury: jeżeli HP jednostki nie jest pełne, przywraca 25% HP (maks. 3 razy; dochodzi do siebie z Oszołamienia, jeżeli jest Oszołamiona)",
+      "pl": "na początku tury: jeżeli HP jednostki nie jest pełne, przywraca 25% HP (maks. 3 razy; dochodzi do siebie z Przełamania, jeżeli jest Przełamana)",
       "kr_sha256": "8e4d6463ecf3981d883037def372d0f1d26e6b5031113f57ce233a25080399eb",
       "en_sha256": "7c299832aeac81ce859519cf5ad00e29a04fbbdf32f1ed9b547e66a7c425ad7f",
       "origin": "ai"

@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=207].desc": {
-      "pl": "Pakiet limitowany z okazji kampanii Full Moon 2025 — zawiera następujące składniki:\n\n· Bilet Dekaekstrakcji x 3\n· Moduł Skoku — Splot Nici E.G.O [WAW] x 1\n\n※ Moduł Skoku — Splot Nici E.G.O [WAW] podnosi Stopień Splotu Nici wybranego E.G.O do 4. (Można stosować wyłącznie do E.G.O rangi WAW lub niższej)",
+      "pl": "Pakiet limitowany z okazji kampanii Full Moon 2025 — zawiera następujące składniki:\n\n· Bilet Dekaekstrakcji x 3\n· Moduł Skoku — Interpretacja Anomalii E.G.O [WAW] x 1\n\n※ Moduł Skoku — Interpretacja Anomalii E.G.O [WAW] podnosi Stopień Interpretacji Anomalii wybranego E.G.O do 4. (Można stosować wyłącznie do E.G.O rangi WAW lub niższej)",
       "kr_sha256": "5d3e29b1d611d7ac005d1ce2d91e47989abf12deaa0dcdb0c249a7022747ab6e",
       "en_sha256": "85b463f25a2f7f739c65fb7f2f07354aa38397bcf7a33dc8792636e9edde0d57",
       "origin": "ai"
@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=208].desc": {
-      "pl": "Pakiet limitowany z okazji kampanii Full Moon 2025 — zawiera następujące składniki:\n\n· Bilet Dekaekstrakcji x 4\n· Moduł Skoku — Synchronizacja Tożsamości x 1\n· Moduł Skoku — Splot Nici E.G.O [WAW] x 1\n· Bilet Treningu Tożsamości IV x 140\n· Nić x 100\n\n※ Moduł Skoku — Synchronizacja Tożsamości podnosi Stopień Synchronizacji wybranej Tożsamości do 4.\n\n※ Moduł Skoku — Splot Nici E.G.O [WAW] podnosi Stopień Splotu Nici wybranego E.G.O do 4. (Można stosować wyłącznie do E.G.O rangi WAW lub niższej)",
+      "pl": "Pakiet limitowany z okazji kampanii Full Moon 2025 — zawiera następujące składniki:\n\n· Bilet Dekaekstrakcji x 4\n· Moduł Skoku — Synchronizacja Tożsamości x 1\n· Moduł Skoku — Interpretacja Anomalii E.G.O [WAW] x 1\n· Bilet Treningu Tożsamości IV x 140\n· Nić x 100\n\n※ Moduł Skoku — Synchronizacja Tożsamości podnosi Stopień Synchronizacji wybranej Tożsamości do 4.\n\n※ Moduł Skoku — Interpretacja Anomalii E.G.O [WAW] podnosi Stopień Interpretacji Anomalii wybranego E.G.O do 4. (Można stosować wyłącznie do E.G.O rangi WAW lub niższej)",
       "kr_sha256": "e0fa0859af0320280d7bfe035c3c7c6a942cbe29b466da9fcee9e5bc6bd52c98",
       "en_sha256": "0d04f7715285a4275195c307f3385071c42ce4d656548e81ca1b1724887bd00e",
       "origin": "ai"
@@ -253,7 +253,7 @@
       "origin": "ai"
     },
     "dataList[id=437].desc": {
-      "pl": "Pakiet z okazji premiery „Ekstrakcja Celowana 6. Nocy Walpurgii” — zawiera następujące składniki:\n\n· Moduł Skoku — Splot Nici E.G.O [WAW] x 1",
+      "pl": "Pakiet z okazji premiery „Ekstrakcja Celowana 6. Nocy Walpurgii” — zawiera następujące składniki:\n\n· Moduł Skoku — Interpretacja E.G.O [WAW] x 1",
       "kr_sha256": "7d2a28087911be84fe0977b7e2d24f7942e26bd928de8b5a088efa139131f7f8",
       "en_sha256": "198d163cd621f36336e91e3457c7e216e504847623a41c8c3995c9ec1bfe3333",
       "origin": "ai"
@@ -265,7 +265,7 @@
       "origin": "ai"
     },
     "dataList[id=438].desc": {
-      "pl": "Pakiet z okazji premiery „Intervallo IV: Czas Zabijania Czasu BokGak” — zawiera następujące składniki:\n\n· Bilet Dekaekstrakcji x 4",
+      "pl": "Pakiet z okazji premiery „Intervallo IV: Czas zabijania czasu BokGak” — zawiera następujące składniki:\n\n· Bilet Dekaekstrakcji x 4",
       "kr_sha256": "4081ed0bd827cc2c14dbe1ac004a61de28d2aa116b3dc67a79498a24b697dd59",
       "en_sha256": "2d9da31f6834fe0310ce632b9227e52c85cbfb5d1a997964518cdacce7bcc531",
       "origin": "ai"
@@ -277,7 +277,7 @@
       "origin": "ai"
     },
     "dataList[id=439].desc": {
-      "pl": "Pakiet z okazji premiery „Intervallo IV: Czas Zabijania Czasu BokGak” — zawiera następujące składniki:\n\n· Moduł Skoku — Synchronizacja Tożsamości x 1\n· Bilet Treningu Tożsamości IV x 60\n· Bilet Treningu Tożsamości III x 30",
+      "pl": "Pakiet z okazji premiery „Intervallo IV: Czas zabijania czasu BokGak” — zawiera następujące składniki:\n\n· Moduł Skoku — Synchronizacja Tożsamości x 1\n· Bilet Treningu Tożsamości IV x 60\n· Bilet Treningu Tożsamości III x 30",
       "kr_sha256": "7e727b56b209acc8002666d6d44f99d21a03ed37d142ff03c72cb0fb1b70395e",
       "en_sha256": "5db39401f78040f72ba6b4726fe128cce3a8cca9e24a46105641897ae27bacb3",
       "origin": "ai"
@@ -289,7 +289,7 @@
       "origin": "ai"
     },
     "dataList[id=440].desc": {
-      "pl": "Pakiet z okazji premiery „Intervallo IV: Czas Zabijania Czasu BokGak” — zawiera następujące składniki:\n\n· Moduł Skoku — Splot Nici E.G.O [WAW] x 1",
+      "pl": "Pakiet z okazji premiery „Intervallo IV: Czas zabijania czasu BokGak” — zawiera następujące składniki:\n\n· Moduł Skoku — Interpretacja E.G.O [WAW] x 1",
       "kr_sha256": "a29e4a3dffb13e2061cfe166d66d1c3ff086a6b53322cded09a422a20aac5f1d",
       "en_sha256": "fdd6278a461db0a7321c13c0667a518285b803bba9be464a94024e9f7baaad41",
       "origin": "ai"
@@ -325,7 +325,7 @@
       "origin": "ai"
     },
     "dataList[id=443].desc": {
-      "pl": "Pakiet z okazji premiery „Intervallo VI: Wiosenny Szlif” — zawiera następujące składniki:\n\n· Bilet Dekaekstrakcji x 4",
+      "pl": "Pakiet z okazji premiery „Intervallo VI: Wiosenne szlify” — zawiera następujące składniki:\n\n· Bilet Dekaekstrakcji x 4",
       "kr_sha256": "5a88baecb0766219eb6203359911f5a8213245cf58260f2753a73a9b21c99988",
       "en_sha256": "89391600b6b0f5f3d39f51048f1e3a316bd0252891a5730771f50d8f2609e9ea",
       "origin": "ai"
@@ -337,7 +337,7 @@
       "origin": "ai"
     },
     "dataList[id=444].desc": {
-      "pl": "Pakiet z okazji premiery „Intervallo VI: Wiosenny Szlif” — zawiera następujące składniki:\n\n· Moduł Skoku — Synchronizacja Tożsamości x 1\n· Bilet Treningu Tożsamości IV x 60\n· Bilet Treningu Tożsamości III x 30",
+      "pl": "Pakiet z okazji premiery „Intervallo VI: Wiosenne szlify” — zawiera następujące składniki:\n\n· Moduł Skoku — Synchronizacja Tożsamości x 1\n· Bilet Treningu Tożsamości IV x 60\n· Bilet Treningu Tożsamości III x 30",
       "kr_sha256": "1ee2f786fa5535058ff75e045f17e57177c6119c7b8b7b14c5af405087adc010",
       "en_sha256": "6c7b2c8167502adeba14afe433765e85bd5eb1b9c2b97a473cf1d84aba4e8a9b",
       "origin": "ai"
@@ -373,7 +373,7 @@
       "origin": "ai"
     },
     "dataList[id=447].desc": {
-      "pl": "Pakiet z okazji premiery „Intervallo VI - EX: Pielgrzymka Współczucia” — zawiera następujące składniki:\n\n· Bilet Dekaekstrakcji x 4",
+      "pl": "Pakiet z okazji premiery „Intervallo VI - EX: Pielgrzymka dobrej woli” — zawiera następujące składniki:\n\n· Bilet Dekaekstrakcji x 4",
       "kr_sha256": "286060feafc590e727cd3496dbdaad815efa29997ce056414d8988a1db57709e",
       "en_sha256": "807067f693a160a3daa02837e7c3de7e0b6bd5eb8dbfcc301d3776187099d918",
       "origin": "ai"
@@ -385,7 +385,7 @@
       "origin": "ai"
     },
     "dataList[id=448].desc": {
-      "pl": "Pakiet z okazji premiery „Intervallo VI - EX: Pielgrzymka Współczucia” — zawiera następujące składniki:\n\n· Moduł Skoku — Splot Nici E.G.O [WAW] x 1",
+      "pl": "Pakiet z okazji premiery „Intervallo VI - EX: Pielgrzymka dobrej woli” — zawiera następujące składniki:\n\n· Moduł Skoku — Interpretacja E.G.O [WAW] x 1",
       "kr_sha256": "9f9c5e343c539f6a2273eae1a4ede534449b3c191b010500a0156a5ce5116e5e",
       "en_sha256": "3982a41d20829fa444a86115616536cad95e7fd848dbcace68fe62c097b008fd",
       "origin": "ai"
@@ -397,7 +397,7 @@
       "origin": "ai"
     },
     "dataList[id=449].desc": {
-      "pl": "Pakiet z okazji premiery „Intervallo VI - EX: Pielgrzymka Współczucia” — zawiera następujące składniki:\n\n· Moduł Skoku — Splot Nici E.G.O [HE] x 1",
+      "pl": "Pakiet z okazji premiery „Intervallo VI - EX: Pielgrzymka dobrej woli” — zawiera następujące składniki:\n\n· Moduł Skoku — Interpretacja E.G.O [HE] x 1",
       "kr_sha256": "3d21d5c41cee3e5080a254fbb3be64cd8d4e4fd2e688fc1fb2c6753da1756dd7",
       "en_sha256": "df3418e3930252bebdc626de2d2687f1729b4bd2226fa48c8eb6627b4808ed5a",
       "origin": "ai"

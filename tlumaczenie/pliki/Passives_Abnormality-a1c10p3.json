@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=148503].desc": {
-      "pl": "<color=#ff6000><mark=#ff000040><b><u>ta jednostka nie traci SP z powodu efektów [Sinking]</u></b></mark></color>; zamiast tego, gdy efekt [Sinking] się uruchamia, otrzymuje obrażenia Posępności równe Siły Zatonięcia\n\nprzy trafieniu przez Grzesznika, ten Grzesznik zyskuje 1 Licznika [Sinking] (maks. 2 na turę na Grzesznika)",
+      "pl": "<color=#ff6000><mark=#ff000040><b><u>ta jednostka nie traci SP z powodu efektów [Sinking]</u></b></mark></color>; zamiast tego, gdy efekt [Sinking] się uruchamia, otrzymuje obrażenia Przygnębienia równe Siły Zatonięcia\n\nprzy trafieniu przez Grzesznika, ten Grzesznik zyskuje 1 Licznika [Sinking] (maks. 2 na turę na Grzesznika)",
       "kr_sha256": "59611b2ed24e7edf6b2a45cb89951ef36b4b009054faa36fd723b0a676280113",
       "en_sha256": "90eaaea1694a0a8a248c6621b8d2b9e5d465d8b1ba0a78d0b28ea89360a63c3f",
       "origin": "ai"
@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=148503].summary": {
-      "pl": "otrzymuje obrażenia Posępności z [Sinking] zamiast tracić SP\nprzy trafieniu atakujący zyskuje Licznik [Sinking]",
+      "pl": "otrzymuje obrażenia Przygnębienia z [Sinking] zamiast tracić SP\nprzy trafieniu atakujący zyskuje Licznik [Sinking]",
       "kr_sha256": "09f05dfb2c5a51e092acf5567e97bdb740ead4df641a2c769bbb9181f175def6",
       "en_sha256": "c708c9b2b05f11e31ac488feaf47cccaef8d70224fa913c63f19a97247867494",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=148602].desc": {
-      "pl": "Początek tury: jeżeli ta jednostka ma [SpreadingVoiceSecondPhase], przybiera nowy wzorzec i <color=#ff6000><mark=#ff000040><b><u>używa potężnej Umiejętności „Judgment... Sentencing... Condemnation!”</u></b></mark></color>\n- Szybkość min. i maks. +20 w tej turze\n- gdy <color=#ff6000><mark=#ff000040><b><u>The Warden przegra Starcie w tym wzorcu</u></b></mark></color>, w następnej turze przybiera zmieniony wzorzec i <color=#ff6000><mark=#ff000040><b><u>używa potężnej Umiejętności „Death Unto the Condemned”</u></b></mark></color>\n\nza każdą konwersją [SpreadingVoiceSecondPhase] i [EncompassingVoiceSecondPhase] <color=#ff6000><mark=#ff000040><b><u>przywraca 45 SP</u></b></mark></color> i <color=#ff6000><mark=#ff000040><b><u>zyskuje 1 [LeaderVoiceSecondPhase]</u></b></mark></color>\n\nprzy HP 50% lub mniej, kończy turę (z wyjątkiem pewnych Umiejętności); jeżeli jest Oszołamiona, dochodzi do siebie\nprzy HP 1 lub mniej, zmienia Fazę",
+      "pl": "Początek tury: jeżeli ta jednostka ma [SpreadingVoiceSecondPhase], przybiera nowy wzorzec i <color=#ff6000><mark=#ff000040><b><u>używa potężnej Umiejętności „Judgment... Sentencing... Condemnation!”</u></b></mark></color>\n- Szybkość min. i maks. +20 w tej turze\n- gdy <color=#ff6000><mark=#ff000040><b><u>The Warden przegra Starcie w tym wzorcu</u></b></mark></color>, w następnej turze przybiera zmieniony wzorzec i <color=#ff6000><mark=#ff000040><b><u>używa potężnej Umiejętności „Death Unto the Condemned”</u></b></mark></color>\n\nza każdą konwersją [SpreadingVoiceSecondPhase] i [EncompassingVoiceSecondPhase] <color=#ff6000><mark=#ff000040><b><u>przywraca 45 SP</u></b></mark></color> i <color=#ff6000><mark=#ff000040><b><u>zyskuje 1 [LeaderVoiceSecondPhase]</u></b></mark></color>\n\nprzy HP 50% lub mniej, kończy turę (z wyjątkiem pewnych Umiejętności); jeżeli jest Przełamana, dochodzi do siebie\nprzy HP 1 lub mniej, zmienia Fazę",
       "kr_sha256": "b0b130ae6b9674ecc0945be1b01bc46a2b3ae5c1b5ed4c7feac9f4f72c5d8835",
       "en_sha256": "ca57828a0b03633b0f46e4773159207d1d6476bef5068845417c3e9b7542f4d0",
       "origin": "ai"
@@ -157,7 +157,7 @@
       "origin": "ai"
     },
     "dataList[id=148603].desc": {
-      "pl": "<color=#ff6000><mark=#ff000040><b><u>ta jednostka nie traci SP z powodu efektów [Sinking]</u></b></mark></color>; zamiast tego otrzymuje obrażenia Posępności równe Siły Zatonięcia\n\nprzy trafieniu przez Grzesznika, ten Grzesznik zyskuje 1 Licznika [Sinking] (2 razy na turę na Grzesznika)\n\nta jednostka nie może zyskać Siły [Breath] powyżej 20; <color=#ff6000><mark=#ff000040><b><u>zamiast tego przywraca SP równe nadmiarowi zyskanej Siły [Breath]</u></b></mark></color>",
+      "pl": "<color=#ff6000><mark=#ff000040><b><u>ta jednostka nie traci SP z powodu efektów [Sinking]</u></b></mark></color>; zamiast tego otrzymuje obrażenia Przygnębienia równe Siły Zatonięcia\n\nprzy trafieniu przez Grzesznika, ten Grzesznik zyskuje 1 Licznika [Sinking] (2 razy na turę na Grzesznika)\n\nta jednostka nie może zyskać Siły [Breath] powyżej 20; <color=#ff6000><mark=#ff000040><b><u>zamiast tego przywraca SP równe nadmiarowi zyskanej Siły [Breath]</u></b></mark></color>",
       "kr_sha256": "f832a0d1f254dea3530147e5f342338e2cab5e7854817f8b4169fdd5cfa58b3c",
       "en_sha256": "20b9dfa35d2364f95b40fb4458bcaaa6e9fc06a62a2b24110ce2c198ca9e7cc1",
       "origin": "ai"
@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=148603].summary": {
-      "pl": "otrzymuje obrażenia Posępności z [Sinking] zamiast tracić SP\nprzy trafieniu atakujący zyskuje Licznik [Sinking]",
+      "pl": "otrzymuje obrażenia Przygnębienia z [Sinking] zamiast tracić SP\nprzy trafieniu atakujący zyskuje Licznik [Sinking]",
       "kr_sha256": "09f05dfb2c5a51e092acf5567e97bdb740ead4df641a2c769bbb9181f175def6",
       "en_sha256": "c708c9b2b05f11e31ac488feaf47cccaef8d70224fa913c63f19a97247867494",
       "origin": "ai"
@@ -283,7 +283,7 @@
       "origin": "ai"
     },
     "dataList[id=148703].desc": {
-      "pl": "<color=#ff6000><mark=#ff000040><b><u>ta jednostka nie traci SP z powodu efektów [Sinking]</u></b></mark></color>; zamiast tego, gdy efekt [Sinking] się uruchamia, otrzymuje obrażenia Posępności równe Siły Zatonięcia\n\nprzy trafieniu przez Grzesznika, ten Grzesznik zyskuje 1 Licznika [Sinking] (maks. 2 na turę na Grzesznika)\n\nta jednostka nie może zyskać Siły [Breath] powyżej 20; <color=#ff6000><mark=#ff000040><b><u>zamiast tego przywraca SP równe nadmiarowi zyskanej Siły [Breath]</u></b></mark></color>\n\nprzy wywołaniu [VibrationExplosion] na Grzesznikach, jeżeli <color=#ff6000><mark=#ff000040><b><u>atakowany Grzesznik nie ma Progu Oszołomienia</u></b></mark></color>, zamiast obrażeń Oszołamienia zadaje <color=#ff6000><mark=#ff000040><b><u>obrażenia Lenistwa równe (Siła [Vibration] celu / 2)</u></b></mark></color> (z wyłączeniem oszołamionych celów; rozpatrywane osobno dla każdego celu)",
+      "pl": "<color=#ff6000><mark=#ff000040><b><u>ta jednostka nie traci SP z powodu efektów [Sinking]</u></b></mark></color>; zamiast tego, gdy efekt [Sinking] się uruchamia, otrzymuje obrażenia Przygnębienia równe Siły Zatonięcia\n\nprzy trafieniu przez Grzesznika, ten Grzesznik zyskuje 1 Licznika [Sinking] (maks. 2 na turę na Grzesznika)\n\nta jednostka nie może zyskać Siły [Breath] powyżej 20; <color=#ff6000><mark=#ff000040><b><u>zamiast tego przywraca SP równe nadmiarowi zyskanej Siły [Breath]</u></b></mark></color>\n\nprzy wywołaniu [VibrationExplosion] na Grzesznikach, jeżeli <color=#ff6000><mark=#ff000040><b><u>atakowany Grzesznik nie ma Progu Przełamania</u></b></mark></color>, zamiast obrażeń Przełamania zadaje <color=#ff6000><mark=#ff000040><b><u>obrażenia Lenistwa równe (Siła [Vibration] celu / 2)</u></b></mark></color> (z wyłączeniem przełamanych celów; rozpatrywane osobno dla każdego celu)",
       "kr_sha256": "c99cd0da4bb86990a0ce05a6eb2d7191b0272a05260d285a89cc4bcb372e74c4",
       "en_sha256": "350ba5138597332e85dc99e935393f56bf343490d457fdea908829c29b34cd92",
       "origin": "ai"
@@ -301,7 +301,7 @@
       "origin": "ai"
     },
     "dataList[id=148703].summary": {
-      "pl": "przy trafieniu atakujący zyskuje Licznik [Sinking]\nprzy [VibrationExplosion] zadaje obrażenia Lenistwa, jeżeli cel nie ma Progu Oszołomienia",
+      "pl": "przy trafieniu atakujący zyskuje Licznik [Sinking]\nprzy [VibrationExplosion] zadaje obrażenia Lenistwa, jeżeli cel nie ma Progu Przełamania",
       "kr_sha256": "1f4f97ea84d5f4c6c709f76546f7d8d81d46cb97642fc92a24600dac152b6b95",
       "en_sha256": "3c195afe05f29439310b9854058b63e3cb577a3134e56bed1d9e52a4fb4873db",
       "origin": "ai"
@@ -469,7 +469,7 @@
       "origin": "ai"
     },
     "dataList[id=151704].desc": {
-      "pl": "gdy sojusznik przechodzi w Oszołamienie z powodu obrażeń, <color=#ff6000><mark=#ff000040><b><u>przywraca sojusznika z Oszołamienia, po czym używa Umiejętności „Le Manque-à-être” wywołującej <noparse>Atak Wsparcia</noparse> tego sojusznika</u></b></mark></color> (1 raz na turę)\n\npo śmierci sojusznika, na początku następnej tury przywołuje Ripped Flesh of the Crimson God posiadającego 3 [BuffetRevival]",
+      "pl": "gdy sojusznik przechodzi w Przełamanie z powodu obrażeń, <color=#ff6000><mark=#ff000040><b><u>przywraca sojusznika z Przełamania, po czym używa Umiejętności „Le Manque-à-être” wywołującej <noparse>Atak Wsparcia</noparse> tego sojusznika</u></b></mark></color> (1 raz na turę)\n\npo śmierci sojusznika, na początku następnej tury przywołuje Ripped Flesh of the Crimson God posiadającego 3 [BuffetRevival]",
       "kr_sha256": "5bcfeb5be13f65cc7e12cac0f2071fb340285c71969449c5ea6d6b151f53bba8",
       "en_sha256": "3da10d15baa5b017e377bc4077cb5a366d948610da1188fc221336bd27183a7d",
       "origin": "ai"
@@ -697,7 +697,7 @@
       "origin": "ai"
     },
     "dataList[id=152103].desc": {
-      "pl": "gdy The Crimson God jest na polu, ta jednostka nie traci Liczników [ChargeRouge] na Koniec tury\n\ngdy przechodzi w Oszołamienie od trafienia: gdy ta jednostka dochodzi do siebie po Oszołamieniu dzięki Umiejętności The Crimson God, używa „With sickles mine I answer your calling!” jako atak jednostronny na atakującego",
+      "pl": "gdy The Crimson God jest na polu, ta jednostka nie traci Liczników [ChargeRouge] na Koniec tury\n\ngdy przechodzi w Przełamanie od trafienia: gdy ta jednostka dochodzi do siebie po Przełamaniu dzięki Umiejętności The Crimson God, używa „With sickles mine I answer your calling!” jako atak jednostronny na atakującego",
       "kr_sha256": "968a2a7676fd591594e23e5d257857e671d5f51809ace1c6febe8f0a71661a58",
       "en_sha256": "9c19683d3c90630483e96d9870f92a4bcdd5563745e036313dedf28ec34335d6",
       "origin": "ai"
@@ -751,7 +751,7 @@
       "origin": "ai"
     },
     "dataList[id=152201].desc": {
-      "pl": "zyskuje 1 Siły [ChargeKhaki] za każde 10 łącznie zużytych Liczników [ChargeKhaki] tej jednostki w tej walce\n- efekt [ChargeKhaki] „Koniec tury: traci 1 Licznika” się nie uruchamia\n\nKoniec tury: zyskuje Siłę [Breath] równą Licznikom [ChargeKhaki] tej jednostki (maks. 10)\nKoniec tury: zyskuje Licznik [Breath] równy Sile [ChargeKhaki] tej jednostki (maks. 5)\n\notrzymuje -60% obrażeń od [Combustion], [Laceration], [Vibration], [Burst] i [Sinking]\n- podniesienie Progu Oszołomienia przez [Vibration] zmniejsza się o 60%\n\nprzy 10+ Starciach z tym samym celem zyskuje Moc Starcia równą (liczba Starć / 10)",
+      "pl": "zyskuje 1 Siły [ChargeKhaki] za każde 10 łącznie zużytych Liczników [ChargeKhaki] tej jednostki w tej walce\n- efekt [ChargeKhaki] „Koniec tury: traci 1 Licznika” się nie uruchamia\n\nKoniec tury: zyskuje Siłę [Breath] równą Licznikom [ChargeKhaki] tej jednostki (maks. 10)\nKoniec tury: zyskuje Licznik [Breath] równy Sile [ChargeKhaki] tej jednostki (maks. 5)\n\notrzymuje -60% obrażeń od [Combustion], [Laceration], [Vibration], [Burst] i [Sinking]\n- podniesienie Progu Przełamania przez [Vibration] zmniejsza się o 60%\n\nprzy 10+ Starciach z tym samym celem zyskuje Moc Starcia równą (liczba Starć / 10)",
       "kr_sha256": "98b468e3c786a5a8cf118747f8d403286b53f311f4a4bafff9fd5f05a340c085",
       "en_sha256": "5540e56c8a56fe15f0cb0b65b8342c9160dc264c3204dfa67bbb0495e8dd26c6",
       "origin": "ai"
@@ -787,7 +787,7 @@
       "origin": "ai"
     },
     "dataList[id=152203].desc": {
-      "pl": "<color=#ff6000><mark color=#ff000040><b><u>co 3 tury przywołuje 3 „Grand Magasin Sisyphe Blueprint”</u></b></mark></color> i zyskuje Tarczę równą Maks. HP tej jednostki\n- w tej turze, gdy przechodzi w Oszołamienie, dochodzi do siebie i nie może ponownie przejść w Oszołamienie przez resztę tej tury\n\n<color=#ff6000><mark color=#ff000040><b><u>po zabiciu „Grand Magasin Sisyphe Blueprint” Umiejętnością „Focusing” zyskuje [JeanneDesign]</u></b></mark></color>\n\n<color=#ff6000><mark color=#ff000040><b><u>przy 3 [JeanneDesign] zamienia [JeanneDesign] w [JeanneManager]</u></b></mark></color>\n<color=#ff6000><mark color=#ff000040><b><u>jeżeli nie zabiła ani jednego „Grand Magasin Sisyphe Blueprint” swoją Umiejętnością „Focusing”</u></b></mark></color>, zyskuje 1 [Vulnerable] w następnej turze",
+      "pl": "<color=#ff6000><mark color=#ff000040><b><u>co 3 tury przywołuje 3 „Grand Magasin Sisyphe Blueprint”</u></b></mark></color> i zyskuje Tarczę równą Maks. HP tej jednostki\n- w tej turze, gdy przechodzi w Przełamanie, dochodzi do siebie i nie może ponownie przejść w Przełamanie przez resztę tej tury\n\n<color=#ff6000><mark color=#ff000040><b><u>po zabiciu „Grand Magasin Sisyphe Blueprint” Umiejętnością „Focusing” zyskuje [JeanneDesign]</u></b></mark></color>\n\n<color=#ff6000><mark color=#ff000040><b><u>przy 3 [JeanneDesign] zamienia [JeanneDesign] w [JeanneManager]</u></b></mark></color>\n<color=#ff6000><mark color=#ff000040><b><u>jeżeli nie zabiła ani jednego „Grand Magasin Sisyphe Blueprint” swoją Umiejętnością „Focusing”</u></b></mark></color>, zyskuje 1 [Vulnerable] w następnej turze",
       "kr_sha256": "c5c483a6765386ee35c4a280dd45f83ce84ec47338aff5f2d0adc8600a5eff77",
       "en_sha256": "cb1cf80febb7cfa49ac91e05c7403a53a06ee687f09811619821800f8899e422",
       "origin": "ai"
@@ -877,7 +877,7 @@
       "origin": "ai"
     },
     "dataList[id=152402].desc": {
-      "pl": "SP tej jednostki jest stałe i wynosi 45\n\nPoczątek tury: przywołuje „Sisyphe System Blueprint - Le Rouge” i „Sisyphe System Blueprint - Le Noir” tak, by na polu było po 2 z każdego\n\nod 2. tury po zmianie Fazy zamienia 1 jednostkę Blueprint w postać „Jeanne Sartre, the Sartorial Tailor”\n- priorytet: jednostki Blueprint bez [Vulnerable]\n- z wyłączeniem jednostki Blueprint, która przeszła w stan „Jeanne Sartre, the Sartorial Tailor” w poprzedniej turze\n- jeżeli jest Oszołamiona, dochodzi do siebie\n\npo wejściu w stan „Jeanne Sartre, the Sartorial Tailor” używa Umiejętności „At least on this stage, everything's set and fixed.”\n- jeżeli Umiejętność Meursaulta wygra Starcie z „At least on this stage, everything's set and fixed.”, ta jednostka Blueprint od następnej tury zyskuje 5 [Vulnerable] co turę\n\nza każdym razem, gdy stan „Jeanne Sartre, the Sartorial Tailor” zostanie zdeaktywowany, od następnej tury 1 jednostka Blueprint wyposaża Umiejętność Jeanne „Rights: Ban”\n- liczba jednostek Blueprint wyposażających Umiejętności Jeanne rośnie łącznie o 1\n\npokonanie jednostki Blueprint uruchamia następujące efekty:\n- Jeanne traci 5% HP\n- wszystkie pozostałe jednostki Blueprint zyskują 1 [JeanneBlueprint]\n- od następnej tury 1 jednostka Blueprint wyposaża Umiejętność Jeanne „Rights: Gaze” zamiast „Rights: Ban”",
+      "pl": "SP tej jednostki jest stałe i wynosi 45\n\nPoczątek tury: przywołuje „Sisyphe System Blueprint - Le Rouge” i „Sisyphe System Blueprint - Le Noir” tak, by na polu było po 2 z każdego\n\nod 2. tury po zmianie Fazy zamienia 1 jednostkę Blueprint w postać „Jeanne Sartre, the Sartorial Tailor”\n- priorytet: jednostki Blueprint bez [Vulnerable]\n- z wyłączeniem jednostki Blueprint, która przeszła w stan „Jeanne Sartre, the Sartorial Tailor” w poprzedniej turze\n- jeżeli jest Przełamana, dochodzi do siebie\n\npo wejściu w stan „Jeanne Sartre, the Sartorial Tailor” używa Umiejętności „At least on this stage, everything's set and fixed.”\n- jeżeli Umiejętność Meursaulta wygra Starcie z „At least on this stage, everything's set and fixed.”, ta jednostka Blueprint od następnej tury zyskuje 5 [Vulnerable] co turę\n\nza każdym razem, gdy stan „Jeanne Sartre, the Sartorial Tailor” zostanie zdeaktywowany, od następnej tury 1 jednostka Blueprint wyposaża Umiejętność Jeanne „Rights: Ban”\n- liczba jednostek Blueprint wyposażających Umiejętności Jeanne rośnie łącznie o 1\n\npokonanie jednostki Blueprint uruchamia następujące efekty:\n- Jeanne traci 5% HP\n- wszystkie pozostałe jednostki Blueprint zyskują 1 [JeanneBlueprint]\n- od następnej tury 1 jednostka Blueprint wyposaża Umiejętność Jeanne „Rights: Gaze” zamiast „Rights: Ban”",
       "kr_sha256": "de613098e7b76b9d6963cfe8220bec6846866008a2b02bbfa332ee3542813012",
       "en_sha256": "9a794e20eef5f3fe909550b45e2e2b5750cd496ed307c3963484d40ebce86307",
       "origin": "ai"
@@ -931,7 +931,7 @@
       "origin": "ai"
     },
     "dataList[id=152601].desc": {
-      "pl": "w Starciach z tym samym celem zyskuje Moc Starcia +1 za każde 10 Starć\n\nod tury po pojawieniu się na polu 1 jednostka Blueprint przechodzi w <color=#ff6000><mark color=#ff000040><b><u>stan „Jeanne Sartre, the Sartorial Tailor”</u></b></mark></color>\n- priorytet: jednostki Blueprint bez [Vulnerable]\n- z wyłączeniem jednostki Blueprint, która przeszła w stan „Jeanne Sartre, the Sartorial Tailor” w poprzedniej turze\n- jeżeli jest Oszołamiona, dochodzi do siebie\n\npo wejściu w stan „Jeanne Sartre, the Sartorial Tailor” używa <color=#ff6000><mark color=#ff000040><b><u>Umiejętności „At least on this stage, everything's set and fixed.”</u></b></mark></color>\n- jeżeli <color=#ff6000><mark color=#ff000040><b><u>Umiejętność Meursaulta wygra Starcie</u></b></mark></color> z „At least on this stage, everything's set and fixed.”, ta jednostka Blueprint <color=#ff6000><mark color=#ff000040><b><u>zyskuje 5 [Vulnerable] co turę</u></b></mark></color> od następnej tury\n\npokonanie jednostki Blueprint uruchamia następujące efekty:\n- <color=#ff6000><mark color=#ff000040><b><u>Jeanne traci 5% HP</u></b></mark></color>\n- wszystkie pozostałe jednostki Blueprint zyskują 1 [JeanneBlueprint]",
+      "pl": "w Starciach z tym samym celem zyskuje Moc Starcia +1 za każde 10 Starć\n\nod tury po pojawieniu się na polu 1 jednostka Blueprint przechodzi w <color=#ff6000><mark color=#ff000040><b><u>stan „Jeanne Sartre, the Sartorial Tailor”</u></b></mark></color>\n- priorytet: jednostki Blueprint bez [Vulnerable]\n- z wyłączeniem jednostki Blueprint, która przeszła w stan „Jeanne Sartre, the Sartorial Tailor” w poprzedniej turze\n- jeżeli jest Przełamana, dochodzi do siebie\n\npo wejściu w stan „Jeanne Sartre, the Sartorial Tailor” używa <color=#ff6000><mark color=#ff000040><b><u>Umiejętności „At least on this stage, everything's set and fixed.”</u></b></mark></color>\n- jeżeli <color=#ff6000><mark color=#ff000040><b><u>Umiejętność Meursaulta wygra Starcie</u></b></mark></color> z „At least on this stage, everything's set and fixed.”, ta jednostka Blueprint <color=#ff6000><mark color=#ff000040><b><u>zyskuje 5 [Vulnerable] co turę</u></b></mark></color> od następnej tury\n\npokonanie jednostki Blueprint uruchamia następujące efekty:\n- <color=#ff6000><mark color=#ff000040><b><u>Jeanne traci 5% HP</u></b></mark></color>\n- wszystkie pozostałe jednostki Blueprint zyskują 1 [JeanneBlueprint]",
       "kr_sha256": "c1a9b789cff6e13016967649fedca1d37656319f53d70e6018645341ddb9b9b4",
       "en_sha256": "6966c6815b8735a93cc3b9f8913afddb3268849374270ba09dd3d72af7c334c5",
       "origin": "ai"

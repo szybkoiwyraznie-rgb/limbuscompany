@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=816401_failure_3].content": {
-      "pl": "Podwaja wielkość podniesienia progu Oszołomienia, wliczając w to wspomniany efekt od wybuchu Wstrząsu, dla <color=#ebcaa2>[{0}]</color>",
+      "pl": "Podwaja wielkość podniesienia progu Przełamania, wliczając w to wspomniany efekt od wybuchu Wstrząsu, dla <color=#ebcaa2>[{0}]</color>",
       "kr_sha256": "c4aae53a4c852de9f43188b77d514261ed2e611b9d0f39651d4d50cc4cd82581",
       "en_sha256": "225220c4916285f6c5b52003f370eb6f2b83b8899b616c29a0f76d6921f7d960",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=816401_success_3].content": {
-      "pl": "Podwaja wielkość podniesienia progu Oszołomienia, wliczając w to wspomniany efekt od wybuchu Wstrząsu, dla <color=#ebcaa2>[{0}]</color>",
+      "pl": "Podwaja wielkość podniesienia progu Przełamania, wliczając w to wspomniany efekt od wybuchu Wstrząsu, dla <color=#ebcaa2>[{0}]</color>",
       "kr_sha256": "c4aae53a4c852de9f43188b77d514261ed2e611b9d0f39651d4d50cc4cd82581",
       "en_sha256": "225220c4916285f6c5b52003f370eb6f2b83b8899b616c29a0f76d6921f7d960",
       "origin": "ai"

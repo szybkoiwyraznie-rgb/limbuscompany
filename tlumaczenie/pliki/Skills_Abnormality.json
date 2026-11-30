@@ -607,7 +607,7 @@
       "origin": "ai"
     },
     "dataList[id=801602].levelList[level=1].name": {
-      "pl": "Wybuchająca Posępność",
+      "pl": "Wybuchająca Przygnębienie",
       "kr_sha256": "82de80c2bc14224e9d8e7be3c980e17a4eace363d1a861294664a75818590b5c",
       "en_sha256": "37e829c9b1e4a573c67b4f85eb8e208d8f6b4c830140b9b7b6267904ae190baf",
       "origin": "ai"
@@ -979,7 +979,7 @@
       "origin": "ai"
     },
     "dataList[id=802804].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] podnosi Próg Oszołomienia o 10; nakłada 5 Spętania w następnej turze.",
+      "pl": "[OnSucceedAttack] podnosi Próg Przełamania o 10; nakłada 5 Spętania w następnej turze.",
       "kr_sha256": "8ffb1854b1efcc66f02649ddaaa2a14e44336f1260fc06d0524f401fe01366a1",
       "en_sha256": "cd2d1926944a08da72fd356d7f3a00d301592935abac1ec2a655c44924f5bd8a",
       "origin": "ai"
@@ -1147,7 +1147,7 @@
       "origin": "ai"
     },
     "dataList[id=802906].levelList[level=1].coinlist[#3].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel ma 5+ N Corp's Nails, Oszołomi go i je usuwa",
+      "pl": "[OnSucceedAttack] jeżeli cel ma 5+ N Corp's Nails, Przełamie go i je usuwa",
       "kr_sha256": "d6b13ed64ddf507105322b1b4ce9155ced436ba5af6da77a5f4f70245b1af66d",
       "en_sha256": "98436cd2060840a9bd4e06721f74f629d4a126ab92bf64dd8cb2bd5bbd7086dc",
       "origin": "ai"
@@ -1165,7 +1165,7 @@
       "origin": "ai"
     },
     "dataList[id=802907].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel ma 5+ N Corp's Nails, Oszołomi go",
+      "pl": "[OnSucceedAttack] jeżeli cel ma 5+ N Corp's Nails, Przełamie go",
       "kr_sha256": "a6a83d9b0c1105df876d129ca3cbc637498e9ff1f517a352fc8ef8e5b3b47e0e",
       "en_sha256": "e94c5f05441d8e2381dce113ed960db148390424a85a76aec285e709db8251e6",
       "origin": "ai"
@@ -1189,13 +1189,13 @@
       "origin": "ai"
     },
     "dataList[id=802908].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Oszołomi cel i nakłada 10 Wrażliwości w następnej turze",
+      "pl": "[OnSucceedAttack] Przełamie cel i nakłada 10 Wrażliwości w następnej turze",
       "kr_sha256": "773424c176752a6a40675f302fc394dae37f194c6119da1b6c56b223a25187c0",
       "en_sha256": "65b5ff87198db03dd5d23712a594e650e76a0a2632597f986a8283a350b6d879",
       "origin": "ai"
     },
     "dataList[id=802908].levelList[level=1].desc": {
-      "pl": "[DefeatDuel] użytkownik wpada w Oszołamienie",
+      "pl": "[DefeatDuel] użytkownik wpada w Przełamanie",
       "kr_sha256": "94e549298a25f1312ba666d123f287b0b92f023ee228ae37073e959e7c0afdbd",
       "en_sha256": "6e6365cc947e13a8045278f89b0fac25f038bde2132f06236915b238e23a5ade",
       "origin": "ai"
@@ -2101,7 +2101,7 @@
       "origin": "ai"
     },
     "dataList[id=804103].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] podnosi Próg Oszołomienia o 20% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] podnosi Próg Przełamania o 20% zadanych obrażeń",
       "kr_sha256": "64cadef2e5bbbfacd6521d08e3b2daa69158d66f167877a03c34f15a562356ce",
       "en_sha256": "8e84d0498f58e220ce419ca9d3434c3690f4c08848fa0705e737a1618fbca665",
       "origin": "ai"
@@ -2113,7 +2113,7 @@
       "origin": "ai"
     },
     "dataList[id=804103].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] podnosi Próg Oszołomienia o 20% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] podnosi Próg Przełamania o 20% zadanych obrażeń",
       "kr_sha256": "64cadef2e5bbbfacd6521d08e3b2daa69158d66f167877a03c34f15a562356ce",
       "en_sha256": "8e84d0498f58e220ce419ca9d3434c3690f4c08848fa0705e737a1618fbca665",
       "origin": "ai"
@@ -2125,7 +2125,7 @@
       "origin": "ai"
     },
     "dataList[id=804103].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] podnosi Próg Oszołomienia o 20% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] podnosi Próg Przełamania o 20% zadanych obrażeń",
       "kr_sha256": "64cadef2e5bbbfacd6521d08e3b2daa69158d66f167877a03c34f15a562356ce",
       "en_sha256": "8e84d0498f58e220ce419ca9d3434c3690f4c08848fa0705e737a1618fbca665",
       "origin": "ai"
@@ -2143,7 +2143,7 @@
       "origin": "ai"
     },
     "dataList[id=804104].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] podnosi Próg Oszołomienia celu o 50% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] podnosi Próg Przełamania celu o 50% zadanych obrażeń",
       "kr_sha256": "18972f33bc0b243f176d6b6db6d1e5e879b0888585ec234d2de1c4e1ba983d2d",
       "en_sha256": "69aad7f65d32102e13d411b3fe37c3cf3b1df6d74c1f4b54e33db54fba4d2d30",
       "origin": "ai"
@@ -2323,7 +2323,7 @@
       "origin": "ai"
     },
     "dataList[id=804304].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] podnosi Próg Oszołomienia celu o 50% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] podnosi Próg Przełamania celu o 50% zadanych obrażeń",
       "kr_sha256": "18972f33bc0b243f176d6b6db6d1e5e879b0888585ec234d2de1c4e1ba983d2d",
       "en_sha256": "69aad7f65d32102e13d411b3fe37c3cf3b1df6d74c1f4b54e33db54fba4d2d30",
       "origin": "ai"
@@ -2539,7 +2539,7 @@
       "origin": "ai"
     },
     "dataList[id=804409].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel ma Pełen Rozkwit, Oszołomi go i usuwa ten efekt.",
+      "pl": "[OnSucceedAttack] jeżeli cel ma Pełen Rozkwit, Przełamie go i usuwa ten efekt.",
       "kr_sha256": "00a9216975573e0ac49b5df3cdcb4e9c65b0661ad09db2c093d468e63aa9d4df",
       "en_sha256": "1bd0e84c2477b5eebd90eaf54dfbe219e28d0aaca6ba48cfe4b957c60fc763d9",
       "origin": "ai"
@@ -3865,7 +3865,7 @@
       "origin": "ai"
     },
     "dataList[id=806702].levelList[level=1].name": {
-      "pl": "Wybuchająca Posępność",
+      "pl": "Wybuchająca Przygnębienie",
       "kr_sha256": "82de80c2bc14224e9d8e7be3c980e17a4eace363d1a861294664a75818590b5c",
       "en_sha256": "37e829c9b1e4a573c67b4f85eb8e208d8f6b4c830140b9b7b6267904ae190baf",
       "origin": "ai"
@@ -3937,7 +3937,7 @@
       "origin": "ai"
     },
     "dataList[id=826302].levelList[level=1].name": {
-      "pl": "Uderzenie Skrzydłami",
+      "pl": "Trzepot Skrzydeł",
       "kr_sha256": "381153c7570d1bc36802e58f571bc041dff1cfe9d169767a41384c5d982b4934",
       "en_sha256": "aea6b6cc7645644e1da7cd93b1794685f4411736c24302230dbbc9c51122446e",
       "origin": "ai"

@@ -121,7 +121,7 @@
       "origin": "ai"
     },
     "dataList[id=113708].desc": {
-      "pl": "gdy HP Osobowości spadnie do 1 lub mniej, wycofuje ją z walki",
+      "pl": "gdy HP Tożsamości spadnie do 1 lub mniej, wycofuje ją z walki",
       "kr_sha256": "29c6736b14ab036abf85eaa5985412395ff661de3e6c394e1f4cd2aad2212c66",
       "en_sha256": "65f998254e09b88b66fb41b6ff6c9b1d34590cd2f3121ac1233d5c37e0926679",
       "origin": "ai"
@@ -205,7 +205,7 @@
       "origin": "ai"
     },
     "dataList[id=114107].desc": {
-      "pl": "na każdym Początku tury Korpus i Części zyskują 900 Tarczy.\n- o 300 mniej za każdy [Teaching] Hong Lua\n- jeżeli Hong Lu ma 3+ [Teaching], ta jednostka nie zyskuje Tarczy do końca walki",
+      "pl": "na każdym Początku tury Korpus i Części zyskują 900 Tarczy.\n- o 300 mniej za każdy [Teaching] Hong Lu\n- jeżeli Hong Lu ma 3+ [Teaching], ta jednostka nie zyskuje Tarczy do końca walki",
       "kr_sha256": "1d585bbc863704957d8b2eb9a1f7089d6ee7c83baa07617b1874616b3dc0d66f",
       "en_sha256": "b3a57bb8b726eb3050d0d46b82f2ccc2b5ab534be179878c57c7e84a74960f5f",
       "origin": "ai"
@@ -385,7 +385,7 @@
       "origin": "ai"
     },
     "dataList[id=115904].desc": {
-      "pl": "w tej walce, jeżeli ta jednostka otrzymuje obrażenia sprowadzające jej HP do połowy lub mniej, niweluje te obrażenia, natychmiast kończy turę i przesuwa się na sam koniec kolejki pojawiania (jeżeli jest w Oszołamieniu, natychmiast z niego dochodzi do siebie)\n\njeżeli nie ma już wrogów do zastąpienia albo jest ich za mało (tzn. jeżeli liczba wrogów zabitych w tej turze przewyższa liczbę oczekujących na pojawienie się), ten efekt nie uruchamia się",
+      "pl": "w tej walce, jeżeli ta jednostka otrzymuje obrażenia sprowadzające jej HP do połowy lub mniej, niweluje te obrażenia, natychmiast kończy turę i przesuwa się na sam koniec kolejki pojawiania (jeżeli jest w Przełamaniu, natychmiast z niego dochodzi do siebie)\n\njeżeli nie ma już wrogów do zastąpienia albo jest ich za mało (tzn. jeżeli liczba wrogów zabitych w tej turze przewyższa liczbę oczekujących na pojawienie się), ten efekt nie uruchamia się",
       "kr_sha256": "f9d556d12a9a2608b56754ba85e2f4a76db39b22f08ba5a0f26cbe778b37b4ab",
       "en_sha256": "0289e6846d61f9be3951533fa75df727807ad9957f8c612f3d0a1ba4c3bf07ac",
       "origin": "ai"
@@ -409,7 +409,7 @@
       "origin": "ai"
     },
     "dataList[id=116001].desc": {
-      "pl": "na Początku tury, jeżeli HP jednostki wynosi 50% lub mniej, poświęca losowego Shi Family Mercenary, by przywrócić HP równe (10% Maks. HP tej jednostki + 50% Maks. HP poświęconej jednostki), przywraca 25 SP i dochodzi do siebie z Oszołamienia (1 raz na turę)",
+      "pl": "na Początku tury, jeżeli HP jednostki wynosi 50% lub mniej, poświęca losowego Shi Family Mercenary, by przywrócić HP równe (10% Maks. HP tej jednostki + 50% Maks. HP poświęconej jednostki), przywraca 25 SP i dochodzi do siebie z Przełamania (1 raz na turę)",
       "kr_sha256": "a270b9feb261c2f5f4bd2e6c3fb46e12f5b9cd6c5441f27480d3fd6db908f963",
       "en_sha256": "0dcfe7843b92744757ff7c28acd1f5bee127a70def26c4b1565c38f6a970778e",
       "origin": "ai"

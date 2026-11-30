@@ -487,7 +487,7 @@
       "origin": "ai"
     },
     "dataList[id=9018704].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] obniża Próg Oszołomienia użytkownika o 5",
+      "pl": "[OnSucceedAttack] obniża Próg Przełamania użytkownika o 5",
       "kr_sha256": "10f917209bcd43f574d28e8bda022c411cd38a41657ef84bf2f40aa4109eb8d3",
       "en_sha256": "4a215ed97cea44306a966a8df2ecacc7bf72a139e5c1bc45e7d19ef426c8f7a3",
       "origin": "ai"
@@ -523,7 +523,7 @@
       "origin": "ai"
     },
     "dataList[id=9018705].levelList[level=1].name": {
-      "pl": "Dla Rodziny",
+      "pl": "Dla rodziny",
       "kr_sha256": "2a9ebc70d5f8244537f92e6a2f2f7863413d241c12531a637a6fb972c3253255",
       "en_sha256": "427d60ffef1d0b24d32faf7942bc85d965c4ac388163a509cc6aea10b957cecf",
       "origin": "ai"
@@ -553,7 +553,7 @@
       "origin": "ai"
     },
     "dataList[id=9018706].levelList[level=1].coinlist[#1].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] obniża Próg Oszołomienia użytkownika o 8",
+      "pl": "[OnSucceedAttack] obniża Próg Przełamania użytkownika o 8",
       "kr_sha256": "d5a19d147ef62cf249adba6947b7c3a7758054b988ff1e5d23fe06aa86daf7cd",
       "en_sha256": "d224ba5d6947ea3d0acb4c2828606a0d619aef668dc2c66ba32497e6076af6b9",
       "origin": "ai"
@@ -847,7 +847,7 @@
       "origin": "ai"
     },
     "dataList[id=9102005].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] podnosi Próg Oszołomienia o 20",
+      "pl": "[OnSucceedAttack] podnosi Próg Przełamania o 20",
       "kr_sha256": "8997058e2270a8118c93579561e47162215aad36b03d92e1160afef7978ccb5d",
       "en_sha256": "796bd28126647375cc8c68304d5b18b406f775d2c60b55c13518c8ae2d6d47b0",
       "origin": "ai"
@@ -859,7 +859,7 @@
       "origin": "ai"
     },
     "dataList[id=9102005].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] podnosi Próg Oszołomienia o 20",
+      "pl": "[OnSucceedAttack] podnosi Próg Przełamania o 20",
       "kr_sha256": "8997058e2270a8118c93579561e47162215aad36b03d92e1160afef7978ccb5d",
       "en_sha256": "796bd28126647375cc8c68304d5b18b406f775d2c60b55c13518c8ae2d6d47b0",
       "origin": "ai"
@@ -877,7 +877,7 @@
       "origin": "ai"
     },
     "dataList[id=9102005].levelList[level=1].name": {
-      "pl": "Łap Szansę",
+      "pl": "Łap okazję",
       "kr_sha256": "2cad27303c63c7ee710a558518dbacb1a289b0dc8bee7feec7c6b92713e3f039",
       "en_sha256": "0d51cd56b105ff509f39c7a62a4678029cab9620ba121cc3ad93fcd9014d2b66",
       "origin": "ai"

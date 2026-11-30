@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=TcorpSpecialInvestigator].desc": {
-      "pl": "- Przy śmiertelnych obrażeniach HP nie spada poniżej 1, natychmiast leczy 80% Maks. HP i wychodzi z Oszołomienia (1 raz na walkę)\n- Po wywołaniu tego efektu, od następnej tury, zyskuje 2 Wzrostu Mocy Ataku na początku każdej tury przez 5 tur.",
+      "pl": "- Przy śmiertelnych obrażeniach HP nie spada poniżej 1, natychmiast leczy 80% Maks. HP i wychodzi z Przełamania (1 raz na walkę)\n- Po wywołaniu tego efektu, od następnej tury, zyskuje 2 Wzrostu Mocy Ataku na początku każdej tury przez 5 tur.",
       "kr_sha256": "cf3b97788e1d6c120b462ed5e3c96bb1f913bbe0c7015e9ba26137b2fc7a62e3",
       "en_sha256": "a1c9b7d370bd159ca3adcb9f709d27350d38314048a713e9fee3f0f3ba3f3c9a",
       "origin": "ai"
@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=TimeAcceleration].desc": {
-      "pl": "- Zyskuje 5 Szybkości\n- Wzmacnia Umiejętności tej jednostki.\n- Zyskuje 1 Wrażliwości; podniesienie Progu Oszołomienia przez Wyładowanie Wstrząsu, Umiejętności lub efekty Monet rośnie o 50%",
+      "pl": "- Zyskuje 5 Szybkości\n- Wzmacnia Umiejętności tej jednostki.\n- Zyskuje 1 Wrażliwości; podniesienie Progu Przełamania przez Wyładowanie Wstrząsu, Umiejętności lub efekty Monet rośnie o 50%",
       "kr_sha256": "ccee108aa9abbcb07294cd525c316e74be2909d748e1eddffaaa96e32b30815e",
       "en_sha256": "742bb2e53f5da7efb69f9f9d9b81a048b4554fb1668be550c81f496372eaa4f6",
       "origin": "ai"
@@ -127,7 +127,7 @@
       "origin": "ai"
     },
     "dataList[id=TimeRentalTwo].desc": {
-      "pl": "Na koniec tury\n- Zyskuje (Licznik Pożyczonego Czasu - 1) Pośpiechu, Wzrostu Mocy Starcia i Wrażliwości w następnej turze.\n- Przy 1 Liczniku zamiast powyższego efektu zyskuje (2 x (Siła Pożyczonego Czasu - 1)) Spętań w następnej turze\n- Zyskuje 1 Siły i traci 1 Licznika\n- Jeżeli ma więcej Spętań niż Pośpiechu, efekt Pożyczonego Czasu znika, a jednostka zostaje oszołomiona.",
+      "pl": "Na koniec tury\n- Zyskuje (Licznik Pożyczonego Czasu - 1) Pośpiechu, Wzrostu Mocy Starcia i Wrażliwości w następnej turze.\n- Przy 1 Liczniku zamiast powyższego efektu zyskuje (2 x (Siła Pożyczonego Czasu - 1)) Spętań w następnej turze\n- Zyskuje 1 Siły i traci 1 Licznika\n- Jeżeli ma więcej Spętań niż Pośpiechu, efekt Pożyczonego Czasu znika, a jednostka zostaje przełamana.",
       "kr_sha256": "dcca3fd59a6401b4a5ca49a39577b9ca837136ea18b4857e04b31d80be7395b3",
       "en_sha256": "3e564231a6550919aa8e25826c9731658e2590cf5a19d54ee53d36f7a335c566",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=UltraPrecisionTimeAcceleration].desc": {
-      "pl": "Zyskuje bazowe Min. i Maks. Szybkość równe stosom\nUmiejętności nakładające Siłę lub Licznik Wstrząsu albo wywołujące Wyładowanie Wstrząsu zyskują Moc Bazową +(stosy), zadają +(stosy x 10)% obrażeń wrogom, a podniesienie Progu Oszołomienia przez Wyładowanie Wstrząsu rośnie o (stosy x 10)% (w tym Umiejętności E.G.O)\nNa koniec tury maleje o 1\nPrzy 1 stosie wartość nie spada do 0 i utrzymuje się przez całą walkę",
+      "pl": "Zyskuje bazowe Min. i Maks. Szybkość równe stosom\nUmiejętności nakładające Siłę lub Licznik Wstrząsu albo wywołujące Wyładowanie Wstrząsu zyskują Moc Bazową +(stosy), zadają +(stosy x 10)% obrażeń wrogom, a podniesienie Progu Przełamania przez Wyładowanie Wstrząsu rośnie o (stosy x 10)% (w tym Umiejętności E.G.O)\nNa koniec tury maleje o 1\nPrzy 1 stosie wartość nie spada do 0 i utrzymuje się przez całą walkę",
       "kr_sha256": "ecb4ef00c5427f78e31a66ab2d69832c00769900abdd112d6af82bc1cdf898d9",
       "en_sha256": "03911e9bb7e77772fd1e1b54dec9dfab67352a02b56373a9e26c3790661345d7",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=VibrationChain].desc": {
-      "pl": "- Traci 1 Moc Starcia za każde 10 Siły Wstrząsu (maks. 3)\n- Przy trafieniu Umiejętnościami wywołującymi Wyładowanie Wstrząsu podnosi Próg Oszołomienia o Siłę tego efektu\n- Po zakończeniu tury traci 1 Licznika\n- (Działa tak samo jak zwykły Wstrząs wobec efektów zwiększających lub zmniejszających Siłę i Licznik Wstrząsu)",
+      "pl": "- Traci 1 Moc Starcia za każde 10 Siły Wstrząsu (maks. 3)\n- Przy trafieniu Umiejętnościami wywołującymi Wyładowanie Wstrząsu podnosi Próg Przełamania o Siłę tego efektu\n- Po zakończeniu tury traci 1 Licznika\n- (Działa tak samo jak zwykły Wstrząs wobec efektów zwiększających lub zmniejszających Siłę i Licznik Wstrząsu)",
       "kr_sha256": "a6b446c4588c947f2f36474800ee6f10ef7aac7780b630027551b1e1925f675b",
       "en_sha256": "a221df257d9b21a6cfcc5fe31c7e6f85b5f62dee529a247268d2457f5abaa26b",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=VibrationDistribution].desc": {
-      "pl": "- Na koniec tury zyskuje (suma Liczników Wstrząsu wszystkich sojuszników / liczba żyjących sojuszników) Wzrost Poziomu Ataku w następnej turze (maks. 5)\n- Przy trafieniu Umiejętnościami wywołującymi Wyładowanie Wstrząsu podnosi Próg Oszołomienia o Siłę tego efektu\n- Po zakończeniu tury traci 1 Licznika\n- (Działa tak samo jak zwykły Wstrząs wobec efektów zwiększających lub zmniejszających Siłę i Licznik Wstrząsu)",
+      "pl": "- Na koniec tury zyskuje (suma Liczników Wstrząsu wszystkich sojuszników / liczba żyjących sojuszników) Wzrost Poziomu Ataku w następnej turze (maks. 5)\n- Przy trafieniu Umiejętnościami wywołującymi Wyładowanie Wstrząsu podnosi Próg Przełamania o Siłę tego efektu\n- Po zakończeniu tury traci 1 Licznika\n- (Działa tak samo jak zwykły Wstrząs wobec efektów zwiększających lub zmniejszających Siłę i Licznik Wstrząsu)",
       "kr_sha256": "9ed3f8f8fe53545b95a36a47e38d5038713cc63641e5828deef10d8891d11384",
       "en_sha256": "3295ab6980ab9c39f15ced9da294458872ff01fddd6431561f9d59e749e6d023",
       "origin": "ai"

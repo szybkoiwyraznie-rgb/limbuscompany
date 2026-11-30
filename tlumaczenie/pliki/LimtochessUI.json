@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_battle_distortion_row].content": {
-      "pl": "Wypaczenie Schematu",
+      "pl": "Zniekształcenie Schematu",
       "kr_sha256": "1e0d747167af12e4f7dd2c3d353e33252874aabecb891b11119242643925005b",
       "en_sha256": "746528cab56aa8d12b19cf10fafe715ea825f52d0fbdc4faab6436b7f241bdb1",
       "origin": "ai"
@@ -2191,7 +2191,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_event_boss_weakness_ricardo].content": {
-      "pl": "[Zalecane Grzechy: Obuch · Lenistwo · Zawiść]",
+      "pl": "[Zalecane Grzechy: Obuch · Lenistwo · Zazdrość]",
       "kr_sha256": "62b595a0122cae52e6e37ec1bc12fb2ececee1ccad987df86b6c972901ab31ef",
       "en_sha256": "6f9ddd9d90bf03e0a72845399b835e2dfcab47904c1eda72f47aa11cacb13e5a",
       "origin": "ai"
@@ -3049,19 +3049,19 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_hud_penalty_target_all].content": {
-      "pl": "Wypaczenie Schematu dotyczy wszystkich walk tego Schematu.",
+      "pl": "Zniekształcenie Schematu dotyczy wszystkich walk tego Schematu.",
       "kr_sha256": "d510a55347bb733b4478185cbb9a571787da2bfe29a1f2c4b784eba6493c9811",
       "en_sha256": "9cfa4d7b21ab6c9a28ec5291f46777560138ac933854d7844ee1eb478b4f867d",
       "origin": "ai"
     },
     "dataList[id=limtochess_hud_penalty_target_boss].content": {
-      "pl": "Wypaczenie Schematu dotyczy walki z bossem tego Schematu.",
+      "pl": "Zniekształcenie Schematu dotyczy walki z bossem tego Schematu.",
       "kr_sha256": "42363e95d7ed6a6badf2ffdd8643e4a0c373585ac4f9435c9eff8e7089e61353",
       "en_sha256": "61bc1391ae176a6fde4344192f72eb36ccb4c29417d320449ff471c2ea4bd83c",
       "origin": "ai"
     },
     "dataList[id=limtochess_hud_segment_penalty].content": {
-      "pl": "Wypaczenie Schematu: {0}",
+      "pl": "Zniekształcenie Schematu: {0}",
       "kr_sha256": "c3d8016fca0887d7d155347fe20807ac3667537df241587c598932f9a9996486",
       "en_sha256": "a2d23c1969b0a1aedec585930903fca5eb1ef14f39581c092e7650ba52aaf27c",
       "origin": "ai"
@@ -3301,7 +3301,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_map_extra_roll_warning].content": {
-      "pl": "Nadmiarowe rzuty wywołują Wypaczenie Schematu",
+      "pl": "Nadmiarowe rzuty wywołują Zniekształcenie Schematu",
       "kr_sha256": "f90ae586cc3ab3e297b9f461dcbba0f8e2d3814429a2df05048c567ded23cd4e",
       "en_sha256": "ea5cb6ecf44d44eaba26a663c2b6273cabb0ff9ba4a6379477277819acc69c3c",
       "origin": "ai"
@@ -3709,7 +3709,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_packselect_ego_tier].content": {
-      "pl": "Stopień Splotu Nici {0}",
+      "pl": "Stopień Interpretacji Anomalii {0}",
       "kr_sha256": "1096588dcd404edeb81ccd7db8accf79e3c5b696cc162ed609bbe3b10ce0cba3",
       "en_sha256": "68ef20b7a3f64f216cf1406230aaace00acf5990a2793e66905b7f5856560a97",
       "origin": "ai"
@@ -4639,7 +4639,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_roll_penalty_count].content": {
-      "pl": "Wypaczenia Schematu: {0}",
+      "pl": "Zniekształcenia Schematu: {0}",
       "kr_sha256": "a2762293d169ed98f430f032fb5e2012a14365b42b9ba85ded0c9c6eddc05d77",
       "en_sha256": "028aea3d4ba0674bfc65dde875c5ce7b74c42f9fb71945e75991106465f2e373",
       "origin": "ai"
@@ -4693,7 +4693,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_roll_penalty_next].content": {
-      "pl": "1 losowe Wypaczenie (z {0})",
+      "pl": "1 losowe Zniekształcenie (z {0})",
       "kr_sha256": "4ecbafdc64c8e95c71c00ccb379bccf0025322e4fa74a5c55a8debff017a8a52",
       "en_sha256": "a7e73b8c494c7463924d3032b9499b5161865c398e5f2295d9570100af86244d",
       "origin": "ai"
@@ -4705,7 +4705,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_roll_penalty_title].content": {
-      "pl": "Wypaczenie Schematu",
+      "pl": "Zniekształcenie Schematu",
       "kr_sha256": "1e0d747167af12e4f7dd2c3d353e33252874aabecb891b11119242643925005b",
       "en_sha256": "746528cab56aa8d12b19cf10fafe715ea825f52d0fbdc4faab6436b7f241bdb1",
       "origin": "ai"
@@ -5635,7 +5635,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_synergy_set_index_finger].content": {
-      "pl": "Wskazujący",
+      "pl": "Wskaziciel",
       "kr_sha256": "97d0cc0e32bb24a74e0de1f3d4d14cbba104b42f6da65e85ef3293f4fbcb9780",
       "en_sha256": "612bcb87f4a613658040693316c5da3c4af764b3af384494dbc1f439ff5927c0",
       "origin": "ai"
@@ -5869,7 +5869,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_tempt_roll_penalty].content": {
-      "pl": "Za mało rzutów — Wypaczenie Schematu +{0}",
+      "pl": "Za mało rzutów — Zniekształcenie Schematu +{0}",
       "kr_sha256": "2dcf259b76f986c261433877a5deb8e63ca7a4e54fc510a9aba441706946ee89",
       "en_sha256": "ff8619f36e9beed09e6deb585c705fb202de66b38a8cc7b87c68b3ee070f9134",
       "origin": "ai"

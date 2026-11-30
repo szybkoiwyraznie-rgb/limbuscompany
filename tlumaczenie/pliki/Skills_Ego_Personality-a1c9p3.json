@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=2010112].levelList[level=4].name": {
-      "pl": "Widok Oka Wrony",
+      "pl": "Z Lotu Wrony",
       "kr_sha256": "29626d3b2291abc80cfa5252d2c35ffdbc94b73e4b0d1be1a4b9d1727fb0a3c5",
       "en_sha256": "e234a09d8e86c080c4dc2e5f9afd914a21791bdb3157288c5b9a45a0292f6da0",
       "origin": "ai"
@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=2050112].levelList[level=4].name": {
-      "pl": "Łańcuchy Innych",
+      "pl": "Cudze Łańcuchy",
       "kr_sha256": "aad0b119807cc0d93e8881eb60d65b5dd8da5fc357900ccb2e3f677afeadbac5",
       "en_sha256": "31b13ec4a416103a382326997f0decf05ae76a8a419fa1cda99a59a8111bd6f7",
       "origin": "ai"

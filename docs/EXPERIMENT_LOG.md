@@ -1756,3 +1756,56 @@ zmian. Plik ID PL ma teraz jednolite etykiety (0 × „Uptie”, „Wysłanie”
   zapisu z pominięciem importera, walidacja rejestru; dokumentacja: każde
   `tools/*.py` w tabeli WORKFLOW, brak identyfikatorów Dysku; `index/`
   zgodny z manifestem). Lekcja 32 w `LESSONS.md`.
+
+## E-090 · 2026-11-30 · Nomenklatura Tłumacza ze `stan_pracy.zip` w magazynie AI i słowniku
+
+Zadanie właściciela: archiwum robocze Tłumacza (`stan_pracy.zip` — glosariusz
+`work/glossary_pl.tsv`, `work/research/terminologia.md`, surowe przekłady
+`work/tr/`) ma poprawić wszystkie słowniki agentów AI i przekłady AI w
+magazynie („Tłumacz ma zawsze rację i pierwszeństwo”). Archiwum leży w
+ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
+
+- **`K03` — nazwy R1 Tłumacza (882 adresy):** `work/tr` to przekłady na
+  pakiecie v2 (E-008, odtworzonym bajt w bajt z `3d79dc27`); nowe narzędzie
+  `tools/zwrotka_ze_stanu_pracy.py` wpisuje `@N` do kopii pakietu, importuje
+  je `--ai` do kopii magazynu i eksportuje różnicę jako zwrotkę. Zakres:
+  nazwy Tożsamości, E.G.O, umiejętności i pasywek (`Skills_Ego_Personality`
+  343, `Personalities` 194, `Skills_Ego` 135, `Passives` 89, `Egos` 84,
+  `Passive` 32, inne 5). 2 ostrzeżenia importera (Gregor_a 153 > 40 znaków;
+  `StageChapterText` 1110 — zmienione źródło). Wpisy mają `origin: ai`, bo
+  to wersja robocza Tłumacza, nie dostawa `LC_PL*` — dostawa ją zastąpi.
+- **`K04` — przecieki etykiet (1 587 adresów):** rekonstrukcja `R01`
+  zostawiła na początku tekstów etykiety pakietu („— nazwa] ”, „— opis] ”,
+  „(ulepszenie N) — moneta N, efekt N — opis] ”), widoczne w grze.
+  `tools/korekta_ai.py artefakty` je usuwa (pozostałe 83 z 1 670 wykrytych
+  pokrywał już `K03`).
+- **`K05` — terminy Tłumacza (3 549 adresów):** `tools/korekta_ai.py
+  terminy` — reguły z zakresem KR/EN i wyjątkami: Stagger 흐트러짐 →
+  Przełamanie (1 965 podstawień; „Oszołomiony Strażnik” 어지러운 i 기절
+  bez zmian), Zniekształcenie, Przygnębienie (bez „Posępny Jęk”, „Posępna
+  Chmura”), Zazdrość, Wskaziciel, Mephistopheles/Mefi (r. męski),
+  Kierownik (bez „Menedżer Piętra”/„Menedżerka Marki”), Grzesznik, Fikser,
+  Barwny Fikser, Anomalia, Tożsamość, Lochy Lustra, lustrzane światy,
+  Lustrzana Kolej Refrakcyjna, Interpretacja Anomalii / Interpretacja E.G.O,
+  Loch Wydobywczy nici, Don Quixote i inne imiona nieodmienne, Hell’s
+  Chicken, Ekipa Tieqiu / Gang Tingtang, tytuły Canto IV–X i Intervallo
+  (np. Przebudzona, Uznana za zło, Poświęcić ciało, by zmiażdżyć kości), oraz
+  208 nazw o KR identycznym z adresami `K03` (Bufs/BattleKeywords/
+  Passives_Abnormality; pominięte etykiety „Start”, „Słaba”, „Obżar.”, pliki
+  `ResistText`, `FormationNameFilterUI`, `BattleUIText`, `LimtochessUI`).
+- **Kontrola:** 0 zmienionych wpisów Tłumacza (porównanie wpis po wpisie z
+  `HEAD`: 5 911 zmian, wszystkie `origin: ai`); `rebuild_store.py --check`
+  zgodny bajt w bajt. Po korekcie w AI zostało 15 → 0 form „Oszołom-” w
+  kontekście 흐트러짐, 0 × „Kolej Załamania”, „Splot Nici”, „Mefistofeles”,
+  „Don Kichot”, „Kierownik Wykonawczy”, „Piekielny Kurczak”.
+- **Słownik `paczki_ai/SLOWNIK_TERMINOW.md`:** §1–§3 przepisane wg glosariusza
+  Tłumacza; nowa tabela „Formy wycofane → forma Tłumacza”; §2 z Dantem
+  (r. męski), Charon/Yuri/Kromer/Hermann (kobiety, nieodmienne),
+  Sonya/Effie (mężczyźni), Mefi. Dziennik paczek (§4+) zostaje jako historia z
+  adnotacją, że obowiązuje tabela form wycofanych.
+- **Czytanki (treść etykiet, nie układ):** `build_profiles.py` „Progi
+  Przełamania (HP)”, `build_deployments.py` „Canto VII: Przebudzona”,
+  „Hell’s Chicken”, `build_meta.py` „Lochy Lustra”.
+- **Otwarte (do decyzji Tłumacza, nie zmieniane):** 도감 „Kompendium” vs
+  „dziennik obserwacji” w UI, „Erozja” (5) vs Korozja, Jurodiwi, ok. 1 370
+  angielskich nazw pasywek przeciwników (luka `B01`).

@@ -697,13 +697,13 @@
       "origin": "ai"
     },
     "dataList[id=1010801].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttackHead] Odzyskuje [KnowledgeExplored] Ogłuszenia",
+      "pl": "[OnSucceedAttackHead] Odzyskuje [KnowledgeExplored] Przełamania",
       "kr_sha256": "c718c4a1f29f4125c0676650a65d2490ef80d4c907106c2432ca6a140e10e7f4",
       "en_sha256": "50802ed949af802430c9491fff38426916db583d700b3433ef50ef932d3fc009",
       "origin": "ai"
     },
     "dataList[id=1010801].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttackHead] Odzyskuje [KnowledgeExplored] Ogłuszenia",
+      "pl": "[OnSucceedAttackHead] Odzyskuje [KnowledgeExplored] Przełamania",
       "kr_sha256": "c718c4a1f29f4125c0676650a65d2490ef80d4c907106c2432ca6a140e10e7f4",
       "en_sha256": "50802ed949af802430c9491fff38426916db583d700b3433ef50ef932d3fc009",
       "origin": "ai"
@@ -721,13 +721,13 @@
       "origin": "ai"
     },
     "dataList[id=1010801].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Odzyskuje [KnowledgeExplored] Ogłuszenia",
+      "pl": "[OnSucceedAttack] Odzyskuje [KnowledgeExplored] Przełamania",
       "kr_sha256": "3724af6ddfee66c6b83a36734243a08935b0bc92b3bef879c7ac4a3c280cec17",
       "en_sha256": "62bc540f0751058aa496c716f128bdf09a496954cc6ddfa8fb5288914ed5d539",
       "origin": "ai"
     },
     "dataList[id=1010801].levelList[level=2].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Odzyskuje [KnowledgeExplored] Ogłuszenia",
+      "pl": "[OnSucceedAttack] Odzyskuje [KnowledgeExplored] Przełamania",
       "kr_sha256": "3724af6ddfee66c6b83a36734243a08935b0bc92b3bef879c7ac4a3c280cec17",
       "en_sha256": "62bc540f0751058aa496c716f128bdf09a496954cc6ddfa8fb5288914ed5d539",
       "origin": "ai"
@@ -745,13 +745,13 @@
       "origin": "ai"
     },
     "dataList[id=1010801].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Odzyskuje [KnowledgeExplored] Ogłuszenia",
+      "pl": "[OnSucceedAttack] Odzyskuje [KnowledgeExplored] Przełamania",
       "kr_sha256": "3724af6ddfee66c6b83a36734243a08935b0bc92b3bef879c7ac4a3c280cec17",
       "en_sha256": "62bc540f0751058aa496c716f128bdf09a496954cc6ddfa8fb5288914ed5d539",
       "origin": "ai"
     },
     "dataList[id=1010801].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Odzyskuje [KnowledgeExplored] Ogłuszenia",
+      "pl": "[OnSucceedAttack] Odzyskuje [KnowledgeExplored] Przełamania",
       "kr_sha256": "3724af6ddfee66c6b83a36734243a08935b0bc92b3bef879c7ac4a3c280cec17",
       "en_sha256": "62bc540f0751058aa496c716f128bdf09a496954cc6ddfa8fb5288914ed5d539",
       "origin": "ai"
@@ -1075,7 +1075,7 @@
       "origin": "ai"
     },
     "dataList[id=1010903].levelList[level=3].coinlist[#3].coindescs[#1].desc": {
-      "pl": "[EndSkill] Jeżeli cel został Oszołomiony lub zginął, nakłada 2 Mocy losowego statusu spośród [Combustion], [Laceration], [Vibration], [Burst] i [Sinking] na 1 wroga z najmniejszą liczbą rodzajów negatywnych efektów",
+      "pl": "[EndSkill] Jeżeli cel został Przełamany lub zginął, nakłada 2 Mocy losowego statusu spośród [Combustion], [Laceration], [Vibration], [Burst] i [Sinking] na 1 wroga z najmniejszą liczbą rodzajów negatywnych efektów",
       "kr_sha256": "a0b824fef922feeb388064b26452024351ffec64760aafd4262e9c92c8c119ce",
       "en_sha256": "41eccec14e7fea926d2af0716a0950af4abaea8ad32488a564921e1b0220e503",
       "origin": "ai"
@@ -1123,7 +1123,7 @@
       "origin": "ai"
     },
     "dataList[id=1010903].levelList[level=4].coinlist[#3].coindescs[#1].desc": {
-      "pl": "[EndSkill] Jeżeli cel został Oszołomiony lub zginął, wybiera 1 losowy efekt spośród [Combustion], [Laceration], [Vibration], [Burst] i [Sinking] i nakłada 2 jego Mocy na 2 wrogów z najmniejszą liczbą rodzajów negatywnych efektów",
+      "pl": "[EndSkill] Jeżeli cel został Przełamany lub zginął, wybiera 1 losowy efekt spośród [Combustion], [Laceration], [Vibration], [Burst] i [Sinking] i nakłada 2 jego Mocy na 2 wrogów z najmniejszą liczbą rodzajów negatywnych efektów",
       "kr_sha256": "655c7d03969145dacb884d06edfee95a674476a7203b7e61e32d22f67a1b2611",
       "en_sha256": "03f4e73450ee4a746dd7247cedfcef238b0da95a20e1070f04ea17c5147aed64",
       "origin": "ai"
@@ -1411,7 +1411,7 @@
       "origin": "ai"
     },
     "dataList[id=1011003].levelList[level=3].coinlist[#3].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zadaje obrażenia Posępnością równe \"wszystkim\" [SinkingWhite] na celu\n- \"Wszystkie\" = suma Żywych i Zmarłych Motyli na celu",
+      "pl": "[OnSucceedAttack] Zadaje obrażenia Przygnębieniem równe \"wszystkim\" [SinkingWhite] na celu\n- \"Wszystkie\" = suma Żywych i Zmarłych Motyli na celu",
       "kr_sha256": "8bdd535c67482e01276c5608bc4f22f14a80202315a648cdb0279c4d6a8cf40f",
       "en_sha256": "87f1b977f0acb2e4bb178325f75c019dba64556f418737104ac4ce3dbfccae52",
       "origin": "ai"
@@ -1471,7 +1471,7 @@
       "origin": "ai"
     },
     "dataList[id=1011003].levelList[level=4].coinlist[#3].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zadaje obrażenia Posępnością równe \"wszystkim\" [SinkingWhite] na celu\n- \"Wszystkie\" = suma Żywych i Zmarłych Motyli na celu",
+      "pl": "[OnSucceedAttack] Zadaje obrażenia Przygnębieniem równe \"wszystkim\" [SinkingWhite] na celu\n- \"Wszystkie\" = suma Żywych i Zmarłych Motyli na celu",
       "kr_sha256": "8bdd535c67482e01276c5608bc4f22f14a80202315a648cdb0279c4d6a8cf40f",
       "en_sha256": "87f1b977f0acb2e4bb178325f75c019dba64556f418737104ac4ce3dbfccae52",
       "origin": "ai"
@@ -1639,7 +1639,7 @@
       "origin": "ai"
     },
     "dataList[id=1011102].levelList[level=1].name": {
-      "pl": "w porównaniu z ekwipunkiem E.G.O z czasów L Corp., zależnie od stopnia dostrojenia do Abnormalności,",
+      "pl": "w porównaniu z ekwipunkiem E.G.O z czasów L Corp., zależnie od stopnia dostrojenia do Anomalii,",
       "kr_sha256": "484dca16695a81313b7dbb0d50af590a6000fd35e35db1b0129bf3954835e87c",
       "en_sha256": "a630c7a956f7c71c737f93b72c65d7514058488b281234c8469d390092851176",
       "origin": "ai"
@@ -1663,7 +1663,7 @@
       "origin": "ai"
     },
     "dataList[id=1011102].levelList[level=2].name": {
-      "pl": "w porównaniu z ekwipunkiem E.G.O z czasów L Corp., zależnie od stopnia dostrojenia do Abnormalności,",
+      "pl": "w porównaniu z ekwipunkiem E.G.O z czasów L Corp., zależnie od stopnia dostrojenia do Anomalii,",
       "kr_sha256": "484dca16695a81313b7dbb0d50af590a6000fd35e35db1b0129bf3954835e87c",
       "en_sha256": "a630c7a956f7c71c737f93b72c65d7514058488b281234c8469d390092851176",
       "origin": "ai"
@@ -1687,7 +1687,7 @@
       "origin": "ai"
     },
     "dataList[id=1011102].levelList[level=4].name": {
-      "pl": "w porównaniu z ekwipunkiem E.G.O z czasów L Corp., zależnie od stopnia dostrojenia do Abnormalności,",
+      "pl": "w porównaniu z ekwipunkiem E.G.O z czasów L Corp., zależnie od stopnia dostrojenia do Anomalii,",
       "kr_sha256": "484dca16695a81313b7dbb0d50af590a6000fd35e35db1b0129bf3954835e87c",
       "en_sha256": "a630c7a956f7c71c737f93b72c65d7514058488b281234c8469d390092851176",
       "origin": "ai"

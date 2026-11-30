@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=9103401].levelList[level=1].desc": {
-      "pl": "jeżeli cel ma [IndexPrescriptTargetToPersonality], Moc Starcia +1 i zadaje +10% obrażeń\nMoc Końcowa +1 za każde 6 (suma [Breath] na sobie + [Sinking] na celu) (maks. 2)\n[WhenUse] przy 6+ [BlessingOfIndexPrescriptEnemy] lub gdy cel ma [IndexPrescriptTargetToPersonality], ostatnia moneta tej Umiejętności zmienia się w [SuperCoin]\n[WhenUse] zyskuje 2 [Breath] i zwiększa Licznik [Breath] o 2\n[DefeatDuel]\n- obrażenia z tej Umiejętności nie Oszołamiają celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu",
+      "pl": "jeżeli cel ma [IndexPrescriptTargetToPersonality], Moc Starcia +1 i zadaje +10% obrażeń\nMoc Końcowa +1 za każde 6 (suma [Breath] na sobie + [Sinking] na celu) (maks. 2)\n[WhenUse] przy 6+ [BlessingOfIndexPrescriptEnemy] lub gdy cel ma [IndexPrescriptTargetToPersonality], ostatnia moneta tej Umiejętności zmienia się w [SuperCoin]\n[WhenUse] zyskuje 2 [Breath] i zwiększa Licznik [Breath] o 2\n[DefeatDuel]\n- obrażenia z tej Umiejętności nie Przełamują celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu",
       "kr_sha256": "6d66ac06759c1612718f973feeb28f221cf3db03906050f51d9595c7cdc5cf62",
       "en_sha256": "b0a889bdffce1aed9a966b58172f4c3dd6b2b2334ed1de7ef4447f117497e048",
       "origin": "ai"
@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=9103402].levelList[level=1].desc": {
-      "pl": "jeżeli cel ma [IndexPrescriptTargetToPersonality], Moc Starcia +1 i zadaje +20% obrażeń\nMoc Końcowa +1 za każde 6 (suma [Breath] na sobie + [Sinking] na celu) (maks. 3)\n[WhenUse] przy 6+ [BlessingOfIndexPrescriptEnemy] lub gdy cel ma [IndexPrescriptTargetToPersonality], ostatnia moneta tej Umiejętności zmienia się w [SuperCoin]\n[WhenUse] zyskuje 3 [Breath] i zwiększa Licznik [Breath] o 3\n[DefeatDuel]\n- obrażenia z tej Umiejętności nie Oszołamiają celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu",
+      "pl": "jeżeli cel ma [IndexPrescriptTargetToPersonality], Moc Starcia +1 i zadaje +20% obrażeń\nMoc Końcowa +1 za każde 6 (suma [Breath] na sobie + [Sinking] na celu) (maks. 3)\n[WhenUse] przy 6+ [BlessingOfIndexPrescriptEnemy] lub gdy cel ma [IndexPrescriptTargetToPersonality], ostatnia moneta tej Umiejętności zmienia się w [SuperCoin]\n[WhenUse] zyskuje 3 [Breath] i zwiększa Licznik [Breath] o 3\n[DefeatDuel]\n- obrażenia z tej Umiejętności nie Przełamują celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu",
       "kr_sha256": "9203f490f64e128cda28a2a4f1778494536d1be998ecc816ec4e8019a750a548",
       "en_sha256": "21f8f6fb267166114f1c743d6c89221890d843c06507cc64967e7d6e3e9a6a0c",
       "origin": "ai"
@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=9103403].levelList[level=1].desc": {
-      "pl": "jeżeli cel ma [IndexPrescriptTargetToPersonality], Moc Starcia +2 i zadaje +25% obrażeń\nMoc Końcowa +1 za każde 6 (suma [Breath] na sobie + [Sinking] na celu) (maks. 3)\n[WhenUse] przy 3+ [BlessingOfIndexPrescriptEnemy], Moc Monet +1\n[WhenUse] przy 6+ [BlessingOfIndexPrescriptEnemy] lub gdy cel ma [IndexPrescriptTargetToPersonality], wszystkie monety tej Umiejętności zmieniają się w [SuperCoin]\n[WhenUse] zyskuje 4 [Breath] i zwiększa Licznik [Breath] o 3\n[DefeatDuel]\n- obrażenia z tej Umiejętności nie Oszołamiają celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu",
+      "pl": "jeżeli cel ma [IndexPrescriptTargetToPersonality], Moc Starcia +2 i zadaje +25% obrażeń\nMoc Końcowa +1 za każde 6 (suma [Breath] na sobie + [Sinking] na celu) (maks. 3)\n[WhenUse] przy 3+ [BlessingOfIndexPrescriptEnemy], Moc Monet +1\n[WhenUse] przy 6+ [BlessingOfIndexPrescriptEnemy] lub gdy cel ma [IndexPrescriptTargetToPersonality], wszystkie monety tej Umiejętności zmieniają się w [SuperCoin]\n[WhenUse] zyskuje 4 [Breath] i zwiększa Licznik [Breath] o 3\n[DefeatDuel]\n- obrażenia z tej Umiejętności nie Przełamują celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu",
       "kr_sha256": "c4858eac68c6ea466035f114dd9adba78cc42ebb03b26a722443d53fc6a45ecc",
       "en_sha256": "3c8c7e0662a602d5afed9722d08193b7b917d8a7079f6d8e60dfeeee42f93cfe",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=9103501].levelList[level=1].desc": {
-      "pl": "jeżeli cel ma [IndexPrescriptTargetToPersonality], Moc Starcia +1 i zadaje +10% obrażeń\nMoc Końcowa +1 za każde 6 (suma [Breath] na sobie + [Sinking] na celu) (maks. 2)\n[WhenUse] przy 6+ [BlessingOfIndexPrescriptEnemy] lub gdy cel ma [IndexPrescriptTargetToPersonality], ostatnia moneta tej Umiejętności zmienia się w [SuperCoin]\n[WhenUse] zyskuje 1 [Breath] i zwiększa Licznik [Breath] o 3\n[DefeatDuel]\n- obrażenia z tej Umiejętności nie Oszołamiają celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu",
+      "pl": "jeżeli cel ma [IndexPrescriptTargetToPersonality], Moc Starcia +1 i zadaje +10% obrażeń\nMoc Końcowa +1 za każde 6 (suma [Breath] na sobie + [Sinking] na celu) (maks. 2)\n[WhenUse] przy 6+ [BlessingOfIndexPrescriptEnemy] lub gdy cel ma [IndexPrescriptTargetToPersonality], ostatnia moneta tej Umiejętności zmienia się w [SuperCoin]\n[WhenUse] zyskuje 1 [Breath] i zwiększa Licznik [Breath] o 3\n[DefeatDuel]\n- obrażenia z tej Umiejętności nie Przełamują celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu",
       "kr_sha256": "c455f8005532f3abc388b8300f59597bb65b08e52bc4c789e5fcbb8d146593a6",
       "en_sha256": "075c846be891a84032f2692f810f86187628ccee23d4bd595537b81e5923100c",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=9103502].levelList[level=1].desc": {
-      "pl": "jeżeli cel ma [IndexPrescriptTargetToPersonality], Moc Starcia +1 i zadaje +20% obrażeń\nMoc Końcowa +1 za każde 6 (suma [Breath] na sobie + [Sinking] na celu) (maks. 3)\n[WhenUse] przy 6+ [BlessingOfIndexPrescriptEnemy] lub gdy cel ma [IndexPrescriptTargetToPersonality], ostatnia moneta tej Umiejętności zmienia się w [SuperCoin]\n[WhenUse] zyskuje 4 [Breath] i zwiększa Licznik [Breath] o 2\n[DefeatDuel]\n- obrażenia z tej Umiejętności nie Oszołamiają celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu",
+      "pl": "jeżeli cel ma [IndexPrescriptTargetToPersonality], Moc Starcia +1 i zadaje +20% obrażeń\nMoc Końcowa +1 za każde 6 (suma [Breath] na sobie + [Sinking] na celu) (maks. 3)\n[WhenUse] przy 6+ [BlessingOfIndexPrescriptEnemy] lub gdy cel ma [IndexPrescriptTargetToPersonality], ostatnia moneta tej Umiejętności zmienia się w [SuperCoin]\n[WhenUse] zyskuje 4 [Breath] i zwiększa Licznik [Breath] o 2\n[DefeatDuel]\n- obrażenia z tej Umiejętności nie Przełamują celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu",
       "kr_sha256": "48854d791f04b446fc32d4413261ceced5ee43641284f26b1a5ae66f852b097d",
       "en_sha256": "cc9e816f9f493a30c182387e90ee1c317fdf6b7c4c23ddf02d1ae86cd2f094f4",
       "origin": "ai"
@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=9103503].levelList[level=1].desc": {
-      "pl": "jeżeli cel ma [IndexPrescriptTargetToPersonality], Moc Starcia +2 i zadaje +25% obrażeń\nMoc Końcowa +1 za każde 6 (suma [Breath] na sobie + [Sinking] na celu) (maks. 3)\n[WhenUse] przy 3+ [BlessingOfIndexPrescriptEnemy], Moc Monet +1\n[WhenUse] przy 6+ [BlessingOfIndexPrescriptEnemy] lub gdy cel ma [IndexPrescriptTargetToPersonality], wszystkie monety tej Umiejętności zmieniają się w [SuperCoin]\n[WhenUse] zyskuje 3 [Breath] i zwiększa Licznik [Breath] o 4\n[DefeatDuel]\n- obrażenia z tej Umiejętności nie Oszołamiają celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu",
+      "pl": "jeżeli cel ma [IndexPrescriptTargetToPersonality], Moc Starcia +2 i zadaje +25% obrażeń\nMoc Końcowa +1 za każde 6 (suma [Breath] na sobie + [Sinking] na celu) (maks. 3)\n[WhenUse] przy 3+ [BlessingOfIndexPrescriptEnemy], Moc Monet +1\n[WhenUse] przy 6+ [BlessingOfIndexPrescriptEnemy] lub gdy cel ma [IndexPrescriptTargetToPersonality], wszystkie monety tej Umiejętności zmieniają się w [SuperCoin]\n[WhenUse] zyskuje 3 [Breath] i zwiększa Licznik [Breath] o 4\n[DefeatDuel]\n- obrażenia z tej Umiejętności nie Przełamują celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu",
       "kr_sha256": "48ad9211d4a861d23db9adb82dcd3c6efdb7a0a81f6dd696e8f976da0639e4c9",
       "en_sha256": "0aafbe549cf96ca702fc8f1dc3cf7142c8c29afafe8cd9bbce3ef7409c54ff0b",
       "origin": "ai"
@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=9104302].levelList[level=1].desc": {
-      "pl": "[WhenUse] jeżeli cel nie ma [BearClawWound], Moc Starcia +1\n[WhenUse] jeżeli cel ma 6+ (suma [Laceration] + [Sinking]), Moc Monet +1\n[WhenUse] jeżeli cel ma 5+ Poszarpanych Barw, wszystkie monety tej Umiejętności zmieniają się w [SuperCoin]y\n[DefeatDuel]\n- obrażenia z tej Umiejętności nie Oszołamiają celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu",
+      "pl": "[WhenUse] jeżeli cel nie ma [BearClawWound], Moc Starcia +1\n[WhenUse] jeżeli cel ma 6+ (suma [Laceration] + [Sinking]), Moc Monet +1\n[WhenUse] jeżeli cel ma 5+ Poszarpanych Barw, wszystkie monety tej Umiejętności zmieniają się w [SuperCoin]y\n[DefeatDuel]\n- obrażenia z tej Umiejętności nie Przełamują celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu",
       "kr_sha256": "19da0231c8c563253bab840ee649e1be28e22afa827dfebce5081ccb8cff1efb",
       "en_sha256": "25f9bd207fbf87bd6613a6cacae9e6e35fb4f45767ab36fa6beeedde02801c58",
       "origin": "ai"
@@ -277,7 +277,7 @@
       "origin": "ai"
     },
     "dataList[id=9104303].levelList[level=1].desc": {
-      "pl": "zadaje +10% obrażeń za każde 3 Poszarpane Barwy na celu (maks. 30%)\n[WhenUse] jeżeli cel ma 6+ (suma [Laceration] + [Sinking]), Moc Monet +1\n[WhenUse] przy poniżej 50% HP lub gdy cel ma 5+ Poszarpanych Barw, dodatkowo używa monety 3 ponownie, a wszystkie monety tej Umiejętności zmieniają się w [SuperCoin]y\n[DefeatDuel]\n- obrażenia z tej Umiejętności nie Oszołamiają celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu",
+      "pl": "zadaje +10% obrażeń za każde 3 Poszarpane Barwy na celu (maks. 30%)\n[WhenUse] jeżeli cel ma 6+ (suma [Laceration] + [Sinking]), Moc Monet +1\n[WhenUse] przy poniżej 50% HP lub gdy cel ma 5+ Poszarpanych Barw, dodatkowo używa monety 3 ponownie, a wszystkie monety tej Umiejętności zmieniają się w [SuperCoin]y\n[DefeatDuel]\n- obrażenia z tej Umiejętności nie Przełamują celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu",
       "kr_sha256": "309825810a124380114a24a7572b76bd523f59d8e16db5941a2d635319c600f7",
       "en_sha256": "1b8aa0f4baa41223c335b1472abd73ee9d6ae06c084f2578f08c27cb24d5cd91",
       "origin": "ai"
@@ -349,7 +349,7 @@
       "origin": "ai"
     },
     "dataList[id=9104402].levelList[level=1].desc": {
-      "pl": "[WhenUse] jeżeli cel nie ma [BearClawWound], Moc Starcia +1\n[WhenUse] jeżeli cel ma 6+ (suma [Laceration] + [Sinking]), Moc Monet +1\n[WhenUse] jeżeli cel ma 5+ Poszarpanych Barw, wszystkie monety tej Umiejętności zmieniają się w [SuperCoin]y\n[DefeatDuel]\n- obrażenia z tej Umiejętności nie Oszołamiają celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu",
+      "pl": "[WhenUse] jeżeli cel nie ma [BearClawWound], Moc Starcia +1\n[WhenUse] jeżeli cel ma 6+ (suma [Laceration] + [Sinking]), Moc Monet +1\n[WhenUse] jeżeli cel ma 5+ Poszarpanych Barw, wszystkie monety tej Umiejętności zmieniają się w [SuperCoin]y\n[DefeatDuel]\n- obrażenia z tej Umiejętności nie Przełamują celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu",
       "kr_sha256": "19da0231c8c563253bab840ee649e1be28e22afa827dfebce5081ccb8cff1efb",
       "en_sha256": "25f9bd207fbf87bd6613a6cacae9e6e35fb4f45767ab36fa6beeedde02801c58",
       "origin": "ai"
@@ -403,7 +403,7 @@
       "origin": "ai"
     },
     "dataList[id=9104403].levelList[level=1].desc": {
-      "pl": "zadaje +10% obrażeń za każde 3 Poszarpane Barwy na celu (maks. 30%)\n[WhenUse] jeżeli cel ma 6+ (suma [Laceration] + [Sinking]), Moc Monet +1\n[WhenUse] przy poniżej 50% HP lub gdy cel ma 5+ Poszarpanych Barw, dodatkowo używa monety 3 ponownie, a wszystkie monety tej Umiejętności zmieniają się w [SuperCoin]y\n[DefeatDuel]\n- obrażenia z tej Umiejętności nie Oszołamiają celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu",
+      "pl": "zadaje +10% obrażeń za każde 3 Poszarpane Barwy na celu (maks. 30%)\n[WhenUse] jeżeli cel ma 6+ (suma [Laceration] + [Sinking]), Moc Monet +1\n[WhenUse] przy poniżej 50% HP lub gdy cel ma 5+ Poszarpanych Barw, dodatkowo używa monety 3 ponownie, a wszystkie monety tej Umiejętności zmieniają się w [SuperCoin]y\n[DefeatDuel]\n- obrażenia z tej Umiejętności nie Przełamują celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu",
       "kr_sha256": "309825810a124380114a24a7572b76bd523f59d8e16db5941a2d635319c600f7",
       "en_sha256": "1b8aa0f4baa41223c335b1472abd73ee9d6ae06c084f2578f08c27cb24d5cd91",
       "origin": "ai"
@@ -475,7 +475,7 @@
       "origin": "ai"
     },
     "dataList[id=9104502].levelList[level=1].desc": {
-      "pl": "[WhenUse] jeżeli cel nie ma [EagleClawWound], Moc Starcia +1\n[WhenUse] jeżeli cel ma 6+ (suma [Laceration] + [Sinking]), Moc Monet +1\n[WhenUse] jeżeli cel ma 5+ Poszarpanych Barw, wszystkie monety tej Umiejętności zmieniają się w [SuperCoin]y\n[DefeatDuel]\n- obrażenia z tej Umiejętności nie Oszołamiają celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu",
+      "pl": "[WhenUse] jeżeli cel nie ma [EagleClawWound], Moc Starcia +1\n[WhenUse] jeżeli cel ma 6+ (suma [Laceration] + [Sinking]), Moc Monet +1\n[WhenUse] jeżeli cel ma 5+ Poszarpanych Barw, wszystkie monety tej Umiejętności zmieniają się w [SuperCoin]y\n[DefeatDuel]\n- obrażenia z tej Umiejętności nie Przełamują celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu",
       "kr_sha256": "c27afe9174aebd88c11b63529a0b5acbee8c6a40010cf7e8c674a1ef901218ef",
       "en_sha256": "7107753a1fd5b964bad732859ef257569019dba1bf4375258aa8743225a1015b",
       "origin": "ai"
@@ -529,7 +529,7 @@
       "origin": "ai"
     },
     "dataList[id=9104503].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Monet +1 za każde 6 (suma [Laceration] + [Sinking]) na celu (maks. 2)\n[WhenUse] jeżeli cel ma 5+ Poszarpanych Barw, wszystkie monety tej Umiejętności zmieniają się w [SuperCoin]y\n[DefeatDuel]\n- obrażenia z tej Umiejętności nie Oszołamiają celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu",
+      "pl": "[WhenUse] Moc Monet +1 za każde 6 (suma [Laceration] + [Sinking]) na celu (maks. 2)\n[WhenUse] jeżeli cel ma 5+ Poszarpanych Barw, wszystkie monety tej Umiejętności zmieniają się w [SuperCoin]y\n[DefeatDuel]\n- obrażenia z tej Umiejętności nie Przełamują celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu",
       "kr_sha256": "c5e586c73e47a3a8ba7bace001e4157dec397d4ca325d2fbbb178eeb231c8324",
       "en_sha256": "9c874b7cf526195ae4914b6930016a93448348d8f5f55c7411830a5e26f434c2",
       "origin": "ai"
@@ -607,7 +607,7 @@
       "origin": "ai"
     },
     "dataList[id=9104602].levelList[level=1].desc": {
-      "pl": "[WhenUse] jeżeli cel nie ma [EagleClawWound], Moc Starcia +1\n[WhenUse] jeżeli cel ma 6+ (suma [Laceration] + [Sinking]), Moc Monet +1\n[WhenUse] jeżeli cel ma 5+ Poszarpanych Barw, wszystkie monety tej Umiejętności zmieniają się w [SuperCoin]y\n[DefeatDuel]\n- obrażenia z tej Umiejętności nie Oszołamiają celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu",
+      "pl": "[WhenUse] jeżeli cel nie ma [EagleClawWound], Moc Starcia +1\n[WhenUse] jeżeli cel ma 6+ (suma [Laceration] + [Sinking]), Moc Monet +1\n[WhenUse] jeżeli cel ma 5+ Poszarpanych Barw, wszystkie monety tej Umiejętności zmieniają się w [SuperCoin]y\n[DefeatDuel]\n- obrażenia z tej Umiejętności nie Przełamują celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu",
       "kr_sha256": "c27afe9174aebd88c11b63529a0b5acbee8c6a40010cf7e8c674a1ef901218ef",
       "en_sha256": "7107753a1fd5b964bad732859ef257569019dba1bf4375258aa8743225a1015b",
       "origin": "ai"
@@ -661,7 +661,7 @@
       "origin": "ai"
     },
     "dataList[id=9104603].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Monet +1 za każde 6 (suma [Laceration] + [Sinking]) na celu (maks. 2)\n[WhenUse] jeżeli cel ma 5+ Poszarpanych Barw, wszystkie monety tej Umiejętności zmieniają się w [SuperCoin]y\n[DefeatDuel]\n- obrażenia z tej Umiejętności nie Oszołamiają celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu",
+      "pl": "[WhenUse] Moc Monet +1 za każde 6 (suma [Laceration] + [Sinking]) na celu (maks. 2)\n[WhenUse] jeżeli cel ma 5+ Poszarpanych Barw, wszystkie monety tej Umiejętności zmieniają się w [SuperCoin]y\n[DefeatDuel]\n- obrażenia z tej Umiejętności nie Przełamują celu\n- przy trafieniu nie aktywuje efektów [Sinking] celu",
       "kr_sha256": "c5e586c73e47a3a8ba7bace001e4157dec397d4ca325d2fbbb178eeb231c8324",
       "en_sha256": "9c874b7cf526195ae4914b6930016a93448348d8f5f55c7411830a5e26f434c2",
       "origin": "ai"

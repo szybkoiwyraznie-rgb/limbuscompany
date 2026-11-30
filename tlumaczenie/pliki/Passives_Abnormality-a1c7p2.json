@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=838106].desc": {
-      "pl": "Koniec tury: jeżeli nie ma żyjących sojuszników ani sojuszników rezerwowych, w następnej turze zużywa całe [FestivalFever] i [IncompleteParade] i przechodzi w Oszołamienie (uruchamia się natychmiast, jeżeli na Początku tury nie ma żyjących sojuszników)\n\nw turze po Oszołamieniu przywołuje 2 Kindred Bloodfiends",
+      "pl": "Koniec tury: jeżeli nie ma żyjących sojuszników ani sojuszników rezerwowych, w następnej turze zużywa całe [FestivalFever] i [IncompleteParade] i przechodzi w Przełamanie (uruchamia się natychmiast, jeżeli na Początku tury nie ma żyjących sojuszników)\n\nw turze po Przełamaniu przywołuje 2 Kindred Bloodfiends",
       "kr_sha256": "8c7b69d51d5bd0ad967d10e12f2c1970d102719ba576a49a9a1bbf97cc4039bf",
       "en_sha256": "1961969a2a4f518d168ad0e2b943acfb2d09ad50f01b994f5392e16473a2fd6b",
       "origin": "ai"

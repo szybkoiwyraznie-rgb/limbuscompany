@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=DawnOffice_LowMorale].desc": {
-      "pl": "- Spadek Moralu\n- Zadaje -5% obrażeń wrogom z Podpaleniem\n- +5% do Progu Oszołomienia podnoszonego wrogom z Wstrząsem",
+      "pl": "- Spadek Moralu\n- Zadaje -5% obrażeń wrogom z Podpaleniem\n- +5% do Progu Przełamania podnoszonego wrogom z Wstrząsem",
       "kr_sha256": "9029ec2136f61464d30d45ee5b985432990c5dbb26d92c20320e1f5db9186ac4",
       "en_sha256": "b29808e48c46d3153b8d132a157a76e8700869b741b348022660c21c6f49e23d",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=DawnOffice_Panic].desc": {
-      "pl": "- Panika\n- Zadaje -10% obrażeń wrogom z Podpaleniem\n- +10% do Progu Oszołomienia podnoszonego wrogom z Wstrząsem",
+      "pl": "- Panika\n- Zadaje -10% obrażeń wrogom z Podpaleniem\n- +10% do Progu Przełamania podnoszonego wrogom z Wstrząsem",
       "kr_sha256": "3c6310d06b2a048dbe578a5ec233a9a12f6dea325ecc92c32fa80b5caee4e002",
       "en_sha256": "e88af7f179f2e6a35116c34e2aeeaf4273fbbe612cc0677768885d93be505df1",
       "origin": "ai"
@@ -313,7 +313,7 @@
       "origin": "ai"
     },
     "dataList[id=PhilipPower].desc": {
-      "pl": "- Po zakończeniu Umiejętności odzyskuje 5 Poczytalności\n- Zadaje +20% obrażeń wrogom z Wstrząsem\n- Na początku tury, jeśli jest oszołomiony, wychodzi z Oszołomienia, a wszystkie jego Odporności są przez tę turę ustalone na 1,5",
+      "pl": "- Po zakończeniu Umiejętności odzyskuje 5 Poczytalności\n- Zadaje +20% obrażeń wrogom z Wstrząsem\n- Na początku tury, jeśli jest przełamany, wychodzi z Przełamania, a wszystkie jego Odporności są przez tę turę ustalone na 1,5",
       "kr_sha256": "f7ad0fad9f381b18a3a77689093c382de0b0ff0744dfd79d1ac743befd9086ac",
       "en_sha256": "11477e5e3cfa734bf71c0c046c748627f3974eb30a32027cd5366f934eb8e6de",
       "origin": "ai"
@@ -403,7 +403,7 @@
       "origin": "ai"
     },
     "dataList[id=WalpuTenHard].desc": {
-      "pl": "- Maks. HP +50%\n- Usuwa pierwszy Próg Oszołomienia\n- Poziom Ataku +3\n- Maks. Mocy Podpalenia, Krwawienia, Wstrząsu, Rozdarcia i Zatonięcia: 30\n- Maks. Liczników Podpalenia, Krwawienia, Wstrząsu, Rozdarcia i Zatonięcia: 10\n- Otrzymuje -30% obrażeń od Krwawienia, Wstrząsu, Rozdarcia i Zatonięcia",
+      "pl": "- Maks. HP +50%\n- Usuwa pierwszy Próg Przełamania\n- Poziom Ataku +3\n- Maks. Mocy Podpalenia, Krwawienia, Wstrząsu, Rozdarcia i Zatonięcia: 30\n- Maks. Liczników Podpalenia, Krwawienia, Wstrząsu, Rozdarcia i Zatonięcia: 10\n- Otrzymuje -30% obrażeń od Krwawienia, Wstrząsu, Rozdarcia i Zatonięcia",
       "kr_sha256": "7c52215913375eec825d6fa3712f03c928f7171e93fa74307293e7bd068b065e",
       "en_sha256": "6fb880d105047e7bb1319fd66c37d9bfcb1c453b9cdff897f5247ce0e2cf6eeb",
       "origin": "ai"
@@ -475,7 +475,7 @@
       "origin": "ai"
     },
     "dataList[id=WedgeOffice_LowMorale].desc": {
-      "pl": "- Spadek Moralu\n- Zadaje -5% obrażeń krytycznych\n- +5% do Progu Oszołomienia podnoszonego wrogom z Wstrząsem",
+      "pl": "- Spadek Moralu\n- Zadaje -5% obrażeń krytycznych\n- +5% do Progu Przełamania podnoszonego wrogom z Wstrząsem",
       "kr_sha256": "19e8899b3788bbf1eb764609ba9386456810a04511eac996ec7053211925f02f",
       "en_sha256": "8ffe034edb92bfcbc43e9944a734bb6a7a21faae90f3584b413244f72a962f9c",
       "origin": "ai"
@@ -487,7 +487,7 @@
       "origin": "ai"
     },
     "dataList[id=WedgeOffice_Panic].desc": {
-      "pl": "- Panika\n- Zadaje -10% obrażeń krytycznych\n- +10% do Progu Oszołomienia podnoszonego wrogom z Wstrząsem",
+      "pl": "- Panika\n- Zadaje -10% obrażeń krytycznych\n- +10% do Progu Przełamania podnoszonego wrogom z Wstrząsem",
       "kr_sha256": "9f109307f803eb81bcbee7b8d00b30cdede705d9d1b696344ccee7ee79e23c6a",
       "en_sha256": "92ae21d5fcc3ca2bbc866dd2661eabcebe12c247b9415d4259a2c141488b427e",
       "origin": "ai"

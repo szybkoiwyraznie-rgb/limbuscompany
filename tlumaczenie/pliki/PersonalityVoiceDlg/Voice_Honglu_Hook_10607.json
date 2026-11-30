@@ -50,7 +50,7 @@
       "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528"
     },
     "dataList[id=battle_defeat_10607_1].dlg": {
-      "pl": "Co...? Fixerom nie wolno po prostu zabijać ludzi...? Więc okłamali mnie...",
+      "pl": "Co...? Fikserom nie wolno po prostu zabijać ludzi...? Więc okłamali mnie...",
       "kr_sha256": "2d23d3b2a4fe7e4a990f21f160556444c3090a04ae6f242dd07739466aad3552",
       "en_sha256": "869ad0544a3a0f879d174f626af91bd9c0e46486c33930766b8bf048bfb2ec28",
       "origin": "ai"
@@ -215,7 +215,7 @@
       "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1"
     },
     "dataList[id=smalltalk_10607_1].dlg": {
-      "pl": "Cóż za miły gość nasz reprezentant, zbierający ludzi z zabójczych Syndykatów jak nasz. Nigdy nie wyobrażałem sobie, że ludzie tacy jak my będą pracować jako Fixerzy!",
+      "pl": "Cóż za miły gość nasz reprezentant, zbierający ludzi z zabójczych Syndykatów jak nasz. Nigdy nie wyobrażałem sobie, że ludzie tacy jak my będą pracować jako Fikserzy!",
       "kr_sha256": "7f47090404b713e53e8519b0dfa511fd8e4ef90e315730b86e03d431bce0cc39",
       "en_sha256": "b5f9b596699d0ee379f37fd97f18448773e978ebf2f470bf1869baab0f3b4abc",
       "origin": "ai"

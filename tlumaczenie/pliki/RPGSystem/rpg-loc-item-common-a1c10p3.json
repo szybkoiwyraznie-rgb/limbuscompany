@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[key=I990936].statText": {
-      "pl": "W walce w Zacienionym, na początku tury, 1 Tożsamość w Ogłuszeniu z najniższym HP <color=#F8C200>zdejmuje Ogłuszenie</color>. Następnie <color=#00ff9c>leczy</color> ją o 20% jej maksymalnego HP. Jeśli to Tożsamość „Le Rouge”, zamiast leczenia zyskuje 2 <color=#fe4b48>Zwiększenie Mocy Ataku</color> (maks. 2 razy na potyczkę)",
+      "pl": "W walce w Zacienionym, na początku tury, 1 Tożsamość w Przełamaniu z najniższym HP <color=#F8C200>zdejmuje Przełamanie</color>. Następnie <color=#00ff9c>leczy</color> ją o 20% jej maksymalnego HP. Jeśli to Tożsamość „Le Rouge”, zamiast leczenia zyskuje 2 <color=#fe4b48>Zwiększenie Mocy Ataku</color> (maks. 2 razy na potyczkę)",
       "kr_sha256": "3fc875d62f3666b1b676dc87d04c7696b656ccd222839b511cb12616d05b95f8",
       "en_sha256": "df72dff30e9afad2173277bf1f2a714a9d93cce3879b421143855b34ad5d9107",
       "origin": "ai"

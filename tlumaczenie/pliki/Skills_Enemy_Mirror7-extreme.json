@@ -715,7 +715,7 @@
       "origin": "ai"
     },
     "dataList[id=7105703].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] zadaje obrażenia Posępności równe Sile [Sinking] celu i zmniejsza Licznik [Sinking] celu o 1",
+      "pl": "[OnSucceedAttack] zadaje obrażenia Przygnębienia równe Sile [Sinking] celu i zmniejsza Licznik [Sinking] celu o 1",
       "kr_sha256": "310d28e6823949e8ebb65b2d3712e8a2c140a8afcfbf2d48194a5a54951f573a",
       "en_sha256": "4585e92c0f42a10b038cf02b50844398394167568c3438779866f4df8a32bea5",
       "origin": "ai"
@@ -811,7 +811,7 @@
       "origin": "ai"
     },
     "dataList[id=7105803].levelList[level=1].coinlist[#3].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] zadaje obrażenia Posępności równe (Siła [Sinking] x Licznik [Sinking]) celu i zmniejsza Licznik [Sinking] celu o 1",
+      "pl": "[OnSucceedAttack] zadaje obrażenia Przygnębienia równe (Siła [Sinking] x Licznik [Sinking]) celu i zmniejsza Licznik [Sinking] celu o 1",
       "kr_sha256": "254800530cdb881c0ab7013c4dad7777a240ef3ddee3c20b2f0f0bd01792b80a",
       "en_sha256": "e72a31e854f89396ffa5ff6c948492996d21dade96129b2f65288cd89fdd3542",
       "origin": "ai"

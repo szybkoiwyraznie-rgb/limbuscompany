@@ -43,13 +43,13 @@
       "origin": "ai"
     },
     "dataList[id=MIRROR_DUNGEON_CLEAR].content": {
-      "pl": "Ukończ Lustrzane Lochy {0} razy",
+      "pl": "Ukończ Lochy Lustra {0} razy",
       "kr_sha256": "983ad4fef8ef8569a470549384778190e0a526911936c2e4cd7b6807451ca275",
       "en_sha256": "5017e69742af2152a65282d4c9786001d67334f668410f37fd5af3b9bc54b08a",
       "origin": "ai"
     },
     "dataList[id=MIRROR_DUNGEON_TRY].content": {
-      "pl": "Wejdź do Lustrzanych Loch {0} razy",
+      "pl": "Wejdź do Lochów Lustra {0} razy",
       "kr_sha256": "bfbdb5729e58da9b2e901ab968a5e7a79f346aa703929beacd4e1ecfccd1ca6d",
       "en_sha256": "4a0a5e24ac73a7ab9f61fd6f841c4a7bee444c39b341f04dc1b9d2585f4048bb",
       "origin": "ai"

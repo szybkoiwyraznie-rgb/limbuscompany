@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=123807].levelList[level=1].desc": {
-      "pl": "[CantDuel]\n[WhenUse] zyskuje 4 [Paralysis]\n[WhenUse] podwaja efekt przywracania przez Hardblood[TabExplain] Glaive\n[WhenUse] SP wraca do 0\n[EndSkill] zyskuje 10 [KeptBlood]\nnie przechodzi w Oszołamienie w tej turze; kończy turę po użyciu tej Umiejętności",
+      "pl": "[CantDuel]\n[WhenUse] zyskuje 4 [Paralysis]\n[WhenUse] podwaja efekt przywracania przez Hardblood[TabExplain] Glaive\n[WhenUse] SP wraca do 0\n[EndSkill] zyskuje 10 [KeptBlood]\nnie przechodzi w Przełamanie w tej turze; kończy turę po użyciu tej Umiejętności",
       "kr_sha256": "ac0581e46bd5aee16ca4f5ba3bbbb0ef21768d58cba4eafb58993e29d98fea3c",
       "en_sha256": "533b416594d4c9f462ee7c3b13d03e46b39d08ec65487a193d10bf5bdb9ed31d",
       "origin": "ai"
@@ -109,7 +109,7 @@
       "origin": "ai"
     },
     "dataList[id=123808].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Starcia +1 za każde 5 [Laceration] głównego celu (maks. 3)\n[WhenUse] przy 4+ Licznikach [Laceration] głównego celu, Moc Monety +1\n[WhenUse] zadaje +5% obrażeń za każdy Licznik [Laceration] głównego celu (maks. 20%)\n[WinDuel] podwaja efekt przywracania przez Hardblood[TabExplain] Glaive\n[DefeatDuel] efekt przywracania Hardblood[TabExplain] Glaive nie uruchamia się\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu\n[EndSkill] zyskuje 10 [KeptBlood]",
+      "pl": "[WhenUse] Moc Starcia +1 za każde 5 [Laceration] głównego celu (maks. 3)\n[WhenUse] przy 4+ Licznikach [Laceration] głównego celu, Moc Monety +1\n[WhenUse] zadaje +5% obrażeń za każdy Licznik [Laceration] głównego celu (maks. 20%)\n[WinDuel] podwaja efekt przywracania przez Hardblood[TabExplain] Glaive\n[DefeatDuel] efekt przywracania Hardblood[TabExplain] Glaive nie uruchamia się\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu\n[EndSkill] zyskuje 10 [KeptBlood]",
       "kr_sha256": "4971cc93c8e23a3f44ff9d5f794b0fa3e7fca84065df24a249e5a93eae40b42c",
       "en_sha256": "9576160c878d71080629b4ab3235d0dd6015b5a60bb5994c5bf540c2140ce330",
       "origin": "ai"
@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[id=130503].levelList[level=1].desc": {
-      "pl": "[WhenUse] zużywa HP równe 10% Maks. HP, by zyskać +15 Liczników [Charge]\n[DefeatDuel] zadaje o 50% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[WhenUse] zużywa HP równe 10% Maks. HP, by zyskać +15 Liczników [Charge]\n[DefeatDuel] zadaje o 50% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "9ca9ad4698714cb627a576dfb1670600fb1eb607d4b1004d168ef6bdbf74ce7b",
       "en_sha256": "85bc3f6395c863958b2f71d397a2d09e3adb5d181910d92b7664bdd526eab038",
       "origin": "ai"
@@ -349,7 +349,7 @@
       "origin": "ai"
     },
     "dataList[id=130506].levelList[level=1].desc": {
-      "pl": "[WhenUse] zużywa HP równe 10% Maks. HP, by zyskać +15 Liczników [Charge]\n[DefeatDuel] zadaje o 50% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[WhenUse] zużywa HP równe 10% Maks. HP, by zyskać +15 Liczników [Charge]\n[DefeatDuel] zadaje o 50% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "9ca9ad4698714cb627a576dfb1670600fb1eb607d4b1004d168ef6bdbf74ce7b",
       "en_sha256": "85bc3f6395c863958b2f71d397a2d09e3adb5d181910d92b7664bdd526eab038",
       "origin": "ai"

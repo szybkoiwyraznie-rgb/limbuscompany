@@ -12,25 +12,25 @@
 
 ## Katalog E.G.O
 
-| Karta                             | Podtytuł                     |
-| --------------------------------- | ---------------------------- |
-| Las Płomieni                      | Podstawowe E.G.O Ryōshū      |
-| 4. Płomyk Zapałki                 | Wyłączny Sprzęt E.G.O Ryōshū |
-| Czerwone Oko                      | Wyłączny Sprzęt E.G.O Ryōshū |
-| Czerwone Oczy (Otwarte)           | Wyłączny Sprzęt E.G.O Ryōshū |
-| Gazowany Napój                    | Wyłączny Sprzęt E.G.O Ryōshū |
-| Zaślepiona Obsesja                | Wyłączny Sprzęt E.G.O Ryōshū |
-| Pogarda, Trwoga                   | Wyłączny Sprzęt E.G.O Ryōshū |
-| Torakalgia                        | Wyłączny Sprzęt E.G.O Ryōshū |
-| Wielki Trichiliokosm [三千大世界] | Wyłączny Sprzęt E.G.O Ryōshū |
+| Karta                      | Podtytuł                     |
+| -------------------------- | ---------------------------- |
+| Wszechświat w Płomieniach  | Podstawowe E.G.O Ryōshū      |
+| Płomień Czwartej Zapałki   | Wyłączny Sprzęt E.G.O Ryōshū |
+| Czerwone Oczy              | Wyłączny Sprzęt E.G.O Ryōshū |
+| Czerwone Oczy (Otwarte)    | Wyłączny Sprzęt E.G.O Ryōshū |
+| Oranżada                   | Wyłączny Sprzęt E.G.O Ryōshū |
+| Ślepa Obsesja              | Wyłączny Sprzęt E.G.O Ryōshū |
+| Pogarda, Bojaźń            | Wyłączny Sprzęt E.G.O Ryōshū |
+| Ból w Piersi               | Wyłączny Sprzęt E.G.O Ryōshū |
+| Wielki Trzytysięczny Świat | Wyłączny Sprzęt E.G.O Ryōshū |
 
 ## Karty
 
-### Las Płomieni
+### Wszechświat w Płomieniach
 
 *Podstawowe E.G.O Ryōshū*
 
-#### Przebudzenie: Las Płomieni
+#### Przebudzenie: Wszechświat w Płomieniach
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -47,11 +47,11 @@ Moneta 1: [Trafienie Awersem] nakłada 1 [Wrażliwość] następnej tury
 Moneta 1: [Przy Trafieniu] Nakłada w następnej turze 1 Wrażliwości  
 Moneta 1: [Trafienie Awersem] nakłada 1 [Wrażliwość] następnej tury
 
-### 4. Płomyk Zapałki
+### Płomień Czwartej Zapałki
 
 *Wyłączny Sprzęt E.G.O Ryōshū*
 
-#### Przebudzenie: 4. Płomyk Zapałki
+#### Przebudzenie: Płomień Czwartej Zapałki
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -78,7 +78,7 @@ Moneta 1: [Przy Trafieniu] nakłada 4 Podpalenia
 Moneta 1: [Przy Trafieniu] zadaje ((Siła [Podpalenie] celu x 2)% końcowych obrażeń tej Monety) obrażeń Gniewu (maks. 20%)  
 Moneta 1: [Przy Trafieniu] nakłada 4 [Podpalenie]
 
-#### Erozja: 4. Płomyk Zapałki
+#### Erozja: Płomień Czwartej Zapałki
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -120,11 +120,11 @@ Moneta 1: [Moneta Niezniszczalna]
 Moneta 1: [Przy Trafieniu] zadaje ((Siła [Podpalenie] celu x 3)% końcowych obrażeń tej Monety) obrażeń Gniewu (maks. 30%)  
 Moneta 1: [Przy Trafieniu] nakłada 4 [Podpalenie]
 
-### Czerwone Oko
+### Czerwone Oczy
 
 *Wyłączny Sprzęt E.G.O Ryōshū*
 
-#### Przebudzenie: Czerwone Oko
+#### Przebudzenie: Czerwone Oczy
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -143,7 +143,7 @@ Moneta 1: [Przy Trafieniu] jeżeli Prędkość celu jest niższa niż użytkowni
 Moneta 1: [Przy Trafieniu] jeżeli cel ma 3+ [Spętanie], nakłada 1 Osłabienia Monety Plus następnej tury  
 Moneta 1: [Przy Trafieniu] jeżeli Prędkość celu jest niższa niż użytkownika, nakłada 2 Kruchości Cięcia następnej tury
 
-#### Erozja: Czerwone Oko
+#### Erozja: Czerwone Oczy
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -168,28 +168,28 @@ Moneta 1: [Przy Trafieniu] jeżeli Prędkość celu jest niższa niż użytkowni
 
 #### Przebudzenie: Czerwone Oczy (Otwarte)
 
-| Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Slash |         18 |         +8 |      1 |           +2 |    2 |
-|          3 | Zawiść | Slash |         22 |         +8 |      1 |           +2 |    3 |
+| Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Slash |         18 |         +8 |      1 |           +2 |    2 |
+|          3 | Zazdrość | Slash |         22 |         +8 |      1 |           +2 |    3 |
 
 *Od ulepszenia 1:* jeżeli Prędkość głównego celu ataku jest niższa niż użytkownika o 3 lub więcej, +4 do Mocy Monety  
 Moneta 1: [Przy Trafieniu] jeżeli cel ma 3+ [Spętanie], zadaje +20% obrażeń
 
 *Od ulepszenia 3:* jeżeli Prędkość głównego celu ataku jest niższa niż użytkownika o 3 lub więcej, +4 do Mocy Monety  
 Moneta 1: [Przy Trafieniu] jeżeli cel ma 3+ [Spętanie], zadaje +20% obrażeń  
-Moneta 1: [Przy Trafieniu] jeżeli ta Umiejętność Oszołomi lub pokona cel, użytkownik i 1 sojusznik z najniższym HP odzyskują 10% Maks. HP
+Moneta 1: [Przy Trafieniu] jeżeli ta Umiejętność Przełamie lub pokona cel, użytkownik i 1 sojusznik z najniższym HP odzyskują 10% Maks. HP
 
 *Od ulepszenia 4:* jeżeli Prędkość głównego celu ataku jest niższa niż użytkownika o 3 lub więcej, +7 do Mocy Monety  
 Moneta 1: [Przy Trafieniu] jeżeli cel ma 3+ [Spętanie], zadaje +40% obrażeń  
-Moneta 1: [Przy Trafieniu] jeżeli ta Umiejętność Oszołomi lub pokona cel, użytkownik i 1 sojusznik z najniższym HP odzyskują 10% Maks. HP
+Moneta 1: [Przy Trafieniu] jeżeli ta Umiejętność Przełamie lub pokona cel, użytkownik i 1 sojusznik z najniższym HP odzyskują 10% Maks. HP
 
 #### Erozja: Czerwone Oczy (Otwarte)
 
-| Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Slash |         30 |        −14 |      1 |           +2 |    2 |
-|          3 | Zawiść | Slash |         33 |        −14 |      1 |           +2 |    3 |
+| Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Slash |         30 |        −14 |      1 |           +2 |    2 |
+|          3 | Zazdrość | Slash |         33 |        −14 |      1 |           +2 |    3 |
 
 *Od ulepszenia 1:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
@@ -200,24 +200,24 @@ Moneta 1: [Przy Trafieniu] jeżeli cel ma 3+ [Spętanie], zadaje +30% obrażeń
 Atakuje losowy cel  
 jeżeli Prędkość głównego celu ataku jest niższa niż użytkownika o 3 lub więcej, +7 do Mocy Końcowej  
 Moneta 1: [Przy Trafieniu] jeżeli cel ma 3+ [Spętanie], zadaje +30% obrażeń  
-Moneta 1: [Przy Trafieniu] jeżeli ta Umiejętność Oszołomi lub pokona cel, użytkownik i 1 sojusznik z najniższym HP odzyskują 10% Maks. HP
+Moneta 1: [Przy Trafieniu] jeżeli ta Umiejętność Przełamie lub pokona cel, użytkownik i 1 sojusznik z najniższym HP odzyskują 10% Maks. HP
 
 *Od ulepszenia 4:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
 jeżeli Prędkość głównego celu ataku jest niższa niż użytkownika o 3 lub więcej, +10 do Mocy Końcowej  
 Moneta 1: [Przy Trafieniu] jeżeli cel ma 3+ [Spętanie], zadaje +50% obrażeń  
-Moneta 1: [Przy Trafieniu] jeżeli ta Umiejętność Oszołomi lub pokona cel, użytkownik i 1 sojusznik z najniższym HP odzyskują 10% Maks. HP
+Moneta 1: [Przy Trafieniu] jeżeli ta Umiejętność Przełamie lub pokona cel, użytkownik i 1 sojusznik z najniższym HP odzyskują 10% Maks. HP
 
-### Gazowany Napój
+### Oranżada
 
 *Wyłączny Sprzęt E.G.O Ryōshū*
 
-#### Przebudzenie: Gazowany Napój
+#### Przebudzenie: Oranżada
 
-| Ulepszenie | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Penetrate |         15 |        +10 |      1 |           +0 |    1 |
-|          4 | Posępność | Penetrate |         15 |        +10 |      1 |           +0 |    2 |
+| Ulepszenie | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Penetrate |         15 |        +10 |      1 |           +0 |    1 |
+|          4 | Przygnębienie | Penetrate |         15 |        +10 |      1 |           +0 |    2 |
 
 *Od ulepszenia 1:* Moneta 1: [Przy Trafieniu] Nakłada 4 [Zatonięcie]  
 Moneta 1: [Przy Zabiciu] zyskuje 3 zasoby E.G.O 1 losowego Grzechu, którego zasoby aktualnie posiada
@@ -232,17 +232,17 @@ Moneta 1: [Przy Zabiciu] zyskuje 3 zasoby E.G.O 1 losowego Grzechu, którego zas
 [Przed Atakiem] przy 4+ najwyższego Rezonansu zyskuje +1 Wagi Ataku  
   
 [Koniec Ataku] nakłada 1 [Zysk Zasobów E.G.O +] następnej tury na (2 + najwyższy Rezonans) losowych sojuszników, wliczając tę jednostkę (maks. 7)  
-[Koniec Ataku] jeżeli wśród celów są jednostki Oszołomione lub w Panice, zyskuje 1 zasób E.G.O najmniej posiadanego Grzechu; odzyskuje 3 SP  
+[Koniec Ataku] jeżeli wśród celów są jednostki Przełamane lub w Panice, zyskuje 1 zasób E.G.O najmniej posiadanego Grzechu; odzyskuje 3 SP  
 Moneta 1: [Przy Trafieniu] nakłada 4 [Wstrząs]  
 Moneta 1: [Przy Trafieniu] nakłada 6 [Zatonięcie]  
 Moneta 1: [Przy Zabiciu] zyskuje 3 zasoby E.G.O 1 losowego Grzechu, którego zasoby aktualnie posiada; wszyscy sojusznicy odzyskują 3 SP
 
-#### Erozja: Gazowany Napój
+#### Erozja: Oranżada
 
-| Ulepszenie | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | --------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Posępność | Penetrate |         26 |        −12 |      1 |           +0 |    1 |
-|          4 | Posępność | Penetrate |         26 |        −12 |      1 |           +0 |    2 |
+| Ulepszenie | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | ------------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Przygnębienie | Penetrate |         26 |        −12 |      1 |           +0 |    1 |
+|          4 | Przygnębienie | Penetrate |         26 |        −12 |      1 |           +0 |    2 |
 
 *Od ulepszenia 1:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
@@ -265,18 +265,18 @@ Atakuje losowy cel
 jeżeli cel ma mniej niż 25% HP, zadaje +40% obrażeń  
 [Przegrane Starcie] Moc Bazowa -12  
 [Przed Atakiem] przy 4+ najwyższego Rezonansu zyskuje +1 Wagi Ataku  
-[Koniec Ataku] jeżeli wśród celów są jednostki Oszołomione lub w Panice, zyskuje 1 zasób E.G.O najmniej posiadanego Grzechu; odzyskuje 3 SP  
+[Koniec Ataku] jeżeli wśród celów są jednostki Przełamane lub w Panice, zyskuje 1 zasób E.G.O najmniej posiadanego Grzechu; odzyskuje 3 SP  
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 1: [Przy Trafieniu] nakłada 4 [Wstrząs]  
 Moneta 1: [Przy Trafieniu] nakłada 6 [Zatonięcie]  
 Moneta 1: [Koniec Ataku] wszyscy sojusznicy zyskują 1 [Zysk Zasobów E.G.O +] i 1 [Pośpiech] następnej tury  
 Moneta 1: [Koniec Ataku Rewersem] wszyscy sojusznicy zyskują 1 [Zysk Zasobów E.G.O +] następnej tury (1 raz na turę)
 
-### Zaślepiona Obsesja
+### Ślepa Obsesja
 
 *Wyłączny Sprzęt E.G.O Ryōshū*
 
-#### Przebudzenie: Zaślepiona Obsesja
+#### Przebudzenie: Ślepa Obsesja
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -298,7 +298,7 @@ Moneta 1: [Trafienie Krytyczne] zyskuje +2 Licznika Ładowania
 Moneta 1: [Przy Trafieniu] Zwiększa Licznik Ładowania o 2  
 Moneta 1: [Trafienie Krytyczne] zyskuje +2 Licznika Ładowania
 
-#### Erozja: Zaślepiona Obsesja
+#### Erozja: Ślepa Obsesja
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -325,11 +325,11 @@ Atakuje losowy cel
 Moneta 1: [Przy Trafieniu] Zwiększa własny Licznik [Oddech] o 1  
 Moneta 1: [Trafienie Krytyczne] przy 10+ [Oddech] zyskuje +30% obrażeń krytycznych
 
-### Pogarda, Trwoga
+### Pogarda, Bojaźń
 
 *Wyłączny Sprzęt E.G.O Ryōshū*
 
-#### Przebudzenie: Pogarda, Trwoga
+#### Przebudzenie: Pogarda, Bojaźń
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -352,7 +352,7 @@ Moneta 2: [Koniec Ataku] równomiernie rozdziela 15 [Krwawienie] między wszystk
 [Koniec Ataku] przez 2 tury traci 10 SP na koniec tury  
 Moneta 2: [Koniec Ataku] równomiernie rozdziela 15 [Krwawienie] między wszystkie cele ataku
 
-#### Erozja: Pogarda, Trwoga
+#### Erozja: Pogarda, Bojaźń
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -381,11 +381,11 @@ Moneta 1: [Przy Trafieniu] jeżeli cel ma [Krwawienie], zadaje +(Siła [Krwawien
 Moneta 1: [Przy Trafieniu] nakłada (10 + (najwyższy Rezonans x 2,5)) [Krwawienie] (maks. 25, zaokrąglone w dół)  
 Moneta 1: [Przy Trafieniu] nakłada +5 Licznika [Krwawienie]
 
-### Torakalgia
+### Ból w Piersi
 
 *Wyłączny Sprzęt E.G.O Ryōshū*
 
-#### Przebudzenie: Torakalgia
+#### Przebudzenie: Ból w Piersi
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -415,7 +415,7 @@ Moneta 2: [Przy Trafieniu] zyskuje 2 [Głęboki Wdech] (1 raz na turę)
 Moneta 2: +(Siła [Oddech] + Licznik)% obrażeń krytycznych (maks. 40%)  
 Moneta 2: [Przy Trafieniu] zyskuje 4 [Głęboki Wdech] (1 raz na turę)
 
-#### Erozja: Torakalgia
+#### Erozja: Ból w Piersi
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -427,7 +427,7 @@ Priorytet ataku: cele z najniższym HP (najpierw sojusznicy)
 jeżeli w celach tej Umiejętności jest sojusznik, zadaje +30% obrażeń  
   
 [Przed Atakiem] przy [Oddech] niższym niż 15 zużywa 10% HP, by zyskać 5 [Oddech] i +5 Licznika [Oddech]  
-- ten efekt nie powoduje Oszołomienia ani śmierci  
+- ten efekt nie powoduje Przełamania ani śmierci  
   
 [Koniec Ataku] jeżeli cel ginie, następnej tury zyskuje 2 [Głęboki Wdech]. (1 raz na turę) Jeżeli tym celem był sojusznik, dodatkowo uruchamia poniższe:  
 - sojusznicy, którzy z powodu pokonanych sojuszników wstępują do walki lub są odsuwani do Rezerwy, zyskują 2 [Oddech] i +2 Licznika [Oddech]  
@@ -438,7 +438,7 @@ Priorytet ataku: cele z najniższym HP (najpierw sojusznicy)
 jeżeli w celach tej Umiejętności jest sojusznik, zadaje +30% obrażeń  
   
 [Przed Atakiem] przy [Oddech] niższym niż 15 zużywa 10% HP, by zyskać 5 [Oddech] i +5 Licznika [Oddech]  
-- ten efekt nie powoduje Oszołomienia ani śmierci  
+- ten efekt nie powoduje Przełamania ani śmierci  
 - za każdego sojusznika w celach tej Umiejętności zyskuje 1 [Oddech] (maks. 2)  
   
 [Koniec Ataku] jeżeli cel ginie, następnej tury zyskuje 2 [Głęboki Wdech]. (1 raz na turę) Jeżeli tym celem był sojusznik, dodatkowo uruchamia poniższe:  
@@ -452,7 +452,7 @@ Priorytet ataku: cele z najniższym HP (najpierw sojusznicy)
 jeżeli w celach tej Umiejętności jest sojusznik, zadaje +30% obrażeń  
   
 [Przed Atakiem] przy [Oddech] niższym niż 15 zużywa 10% HP, by zyskać 5 [Oddech] i +5 Licznika [Oddech]  
-- ten efekt nie powoduje Oszołomienia ani śmierci  
+- ten efekt nie powoduje Przełamania ani śmierci  
 - za każdego sojusznika w celach tej Umiejętności zyskuje 2 [Oddech] (maks. 4)  
   
 [Koniec Ataku] jeżeli cel ginie, następnej tury zyskuje 3 [Głęboki Wdech]. (1 raz na turę) Jeżeli tym celem był sojusznik, dodatkowo uruchamia poniższe:  
@@ -461,11 +461,11 @@ jeżeli w celach tej Umiejętności jest sojusznik, zadaje +30% obrażeń
 Moneta 2: +(Siła [Oddech] + Licznik)% obrażeń krytycznych (maks. 40%)  
 Moneta 2: [Przy Trafieniu] zyskuje 7 [Głęboki Wdech] (1 raz na turę)
 
-### Wielki Trichiliokosm [三千大世界]
+### Wielki Trzytysięczny Świat
 
 *Wyłączny Sprzęt E.G.O Ryōshū*
 
-#### Przebudzenie: Wielki Trichiliokosm [三千大世界]
+#### Przebudzenie: Wielki Trzytysięczny Świat
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -521,7 +521,7 @@ Moneta 3: [Początek Monety] +1 do Mocy Monety za każde 10 (Licznik [Podpalenie
 Moneta 3: [Początek Monety] zużywa wszystkie [Splecione Życie [羅生]] i zadaje +1% obrażeń za każde 5 zużytych [Splecione Życie [羅生]] (maks. 198%)  
 - przy ataku na tylko 1 cel powyższy modyfikator obrażeń działa z wartością x 2 (w walkach skupionych Rdzeń z połączonymi Częściami liczą się jako 1 cel)
 
-#### Erozja: Wielki Trichiliokosm [三千大世界]
+#### Erozja: Wielki Trzytysięczny Świat
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |

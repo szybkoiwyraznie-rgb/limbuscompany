@@ -12,16 +12,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×5 (poz. 60) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                |
-| ------------------ | ---------------------------------------------------------------------- |
-| Poziom             | —                                                                      |
-| HP                 | 52 (+1,79 za poziom)                                                   |
-| Szybkość           | 2–5                                                                    |
-| Sloty akcji        | start: 1/2/2/2 · maks. 2                                               |
-| Progi oszołomienia | 50% / 0%                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki         | Ramię Cienia                                                           |
-| Odporności         | Cięcie ×1,25; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                |
+| ----------------- | ---------------------------------------------------------------------- |
+| Poziom            | —                                                                      |
+| HP                | 52 (+1,79 za poziom)                                                   |
+| Szybkość          | 2–5                                                                    |
+| Sloty akcji       | start: 1/2/2/2 · maks. 2                                               |
+| Progi przełamania | 50% / 0%                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki        | Ramię Cienia                                                           |
+| Odporności        | Cięcie ×1,25; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Moc Starcia -1; otrzymywane obrażenia -10%
 **Efekt Paniki:** Moc Starcia -2; otrzymywane obrażenia -20%
@@ -42,9 +42,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Umiejętność: Wężowe Skryte Przebicie (隱擊貫蛇)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Kłucie |          4 |        +13 |      1 |    1 |
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Kłucie |          4 |        +13 |      1 |    1 |
 
 ##### Umiejętność: Rozglądanie za Okazją
 
@@ -62,16 +62,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×4 (poz. 60) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                |
-| ------------------ | ---------------------------------------------------------------------- |
-| Poziom             | —                                                                      |
-| HP                 | 52 (+1,79 za poziom)                                                   |
-| Szybkość           | 2–5                                                                    |
-| Sloty akcji        | start: 1/2/2/2 · maks. 2                                               |
-| Progi oszołomienia | 50% / 0%                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki         | Ramię Cienia                                                           |
-| Odporności         | Cięcie ×1,25; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                |
+| ----------------- | ---------------------------------------------------------------------- |
+| Poziom            | —                                                                      |
+| HP                | 52 (+1,79 za poziom)                                                   |
+| Szybkość          | 2–5                                                                    |
+| Sloty akcji       | start: 1/2/2/2 · maks. 2                                               |
+| Progi przełamania | 50% / 0%                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki        | Ramię Cienia                                                           |
+| Odporności        | Cięcie ×1,25; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Moc Starcia -1; otrzymywane obrażenia -10%
 **Efekt Paniki:** Moc Starcia -2; otrzymywane obrażenia -20%
@@ -92,9 +92,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Umiejętność: Wężowe Cieniste Przebicie (陰擊貫蛇)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Kłucie |          4 |         +5 |      2 |    1 |
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Kłucie |          4 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Szukam Okazji
 
@@ -112,16 +112,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×2 (poz. 60) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                               |
-| ------------------ | --------------------------------------------------------------------- |
-| Poziom             | —                                                                     |
-| HP                 | 76 (+2,63 za poziom)                                                  |
-| Szybkość           | 3–5                                                                   |
-| Sloty akcji        | start: 1/2/3/3 · maks. 3                                              |
-| Progi oszołomienia | 50% / 0%                                                              |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                        |
-| Typ paniki         | Ramię Cienia                                                          |
-| Odporności         | Cięcie ×1,25; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                               |
+| ----------------- | --------------------------------------------------------------------- |
+| Poziom            | —                                                                     |
+| HP                | 76 (+2,63 za poziom)                                                  |
+| Szybkość          | 3–5                                                                   |
+| Sloty akcji       | start: 1/2/3/3 · maks. 3                                              |
+| Progi przełamania | 50% / 0%                                                              |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                        |
+| Typ paniki        | Ramię Cienia                                                          |
+| Odporności        | Cięcie ×1,25; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Moc Starcia -1; otrzymywane obrażenia -10%
 **Efekt Paniki:** Moc Starcia -2; otrzymywane obrażenia -20%
@@ -142,9 +142,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Umiejętność: Wężowy Ostry Kolec (蛇尖貫極)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Kłucie |          4 |        +16 |      1 |    1 |
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Kłucie |          4 |        +16 |      1 |    1 |
 
 ##### Umiejętność: Czekaj na Okazję
 
@@ -167,16 +167,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×4 (poz. 60) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                |
-| ------------------ | ---------------------------------------------------------------------- |
-| Poziom             | —                                                                      |
-| HP                 | 52 (+1,79 za poziom)                                                   |
-| Szybkość           | 2–5                                                                    |
-| Sloty akcji        | start: 1/2/2/2 · maks. 2                                               |
-| Progi oszołomienia | 50% / 0%                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki         | Ramię Cienia                                                           |
-| Odporności         | Cięcie ×1,25; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                |
+| ----------------- | ---------------------------------------------------------------------- |
+| Poziom            | —                                                                      |
+| HP                | 52 (+1,79 za poziom)                                                   |
+| Szybkość          | 2–5                                                                    |
+| Sloty akcji       | start: 1/2/2/2 · maks. 2                                               |
+| Progi przełamania | 50% / 0%                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki        | Ramię Cienia                                                           |
+| Odporności        | Cięcie ×1,25; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Moc Starcia -1; otrzymywane obrażenia -10%
 **Efekt Paniki:** Moc Starcia -2; otrzymywane obrażenia -20%
@@ -197,9 +197,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Umiejętność: Wężowe Skryte Przebicie (隱擊貫蛇)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Kłucie |          4 |        +13 |      1 |    1 |
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Kłucie |          4 |        +13 |      1 |    1 |
 
 ##### Umiejętność: Rozglądanie za Okazją
 
@@ -217,16 +217,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×5 (poz. 60) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                |
-| ------------------ | ---------------------------------------------------------------------- |
-| Poziom             | —                                                                      |
-| HP                 | 52 (+1,79 za poziom)                                                   |
-| Szybkość           | 2–5                                                                    |
-| Sloty akcji        | start: 1/2/2/2 · maks. 2                                               |
-| Progi oszołomienia | 50% / 0%                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki         | Ramię Cienia                                                           |
-| Odporności         | Cięcie ×1,25; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                |
+| ----------------- | ---------------------------------------------------------------------- |
+| Poziom            | —                                                                      |
+| HP                | 52 (+1,79 za poziom)                                                   |
+| Szybkość          | 2–5                                                                    |
+| Sloty akcji       | start: 1/2/2/2 · maks. 2                                               |
+| Progi przełamania | 50% / 0%                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki        | Ramię Cienia                                                           |
+| Odporności        | Cięcie ×1,25; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Moc Starcia -1; otrzymywane obrażenia -10%
 **Efekt Paniki:** Moc Starcia -2; otrzymywane obrażenia -20%
@@ -247,9 +247,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Umiejętność: Wężowe Cieniste Przebicie (陰擊貫蛇)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Kłucie |          4 |         +5 |      2 |    1 |
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Kłucie |          4 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Szukam Okazji
 
@@ -267,16 +267,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×3 (poz. 60) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                               |
-| ------------------ | --------------------------------------------------------------------- |
-| Poziom             | —                                                                     |
-| HP                 | 76 (+2,63 za poziom)                                                  |
-| Szybkość           | 3–5                                                                   |
-| Sloty akcji        | start: 1/2/3/3 · maks. 3                                              |
-| Progi oszołomienia | 50% / 0%                                                              |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                        |
-| Typ paniki         | Ramię Cienia                                                          |
-| Odporności         | Cięcie ×1,25; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                               |
+| ----------------- | --------------------------------------------------------------------- |
+| Poziom            | —                                                                     |
+| HP                | 76 (+2,63 za poziom)                                                  |
+| Szybkość          | 3–5                                                                   |
+| Sloty akcji       | start: 1/2/3/3 · maks. 3                                              |
+| Progi przełamania | 50% / 0%                                                              |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                        |
+| Typ paniki        | Ramię Cienia                                                          |
+| Odporności        | Cięcie ×1,25; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Moc Starcia -1; otrzymywane obrażenia -10%
 **Efekt Paniki:** Moc Starcia -2; otrzymywane obrażenia -20%
@@ -297,9 +297,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Umiejętność: Wężowy Ostry Kolec (蛇尖貫極)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Kłucie |          4 |        +16 |      1 |    1 |
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Kłucie |          4 |        +16 |      1 |    1 |
 
 ##### Umiejętność: Czekaj na Okazję
 
@@ -340,13 +340,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Korpus
 
-| Parametr           | Wartość                                                               |
-| ------------------ | --------------------------------------------------------------------- |
-| Poziom             | —                                                                     |
-| HP                 | 816 (+28,14 za poziom)                                                |
-| Szybkość           | 2–3                                                                   |
-| Progi oszołomienia | 40%                                                                   |
-| Odporności         | Cięcie ×1,25; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                               |
+| ----------------- | --------------------------------------------------------------------- |
+| Poziom            | —                                                                     |
+| HP                | 816 (+28,14 za poziom)                                                |
+| Szybkość          | 2–3                                                                   |
+| Progi przełamania | 40%                                                                   |
+| Odporności        | Cięcie ×1,25; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -388,9 +388,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Umiejętność: Nie Przejdziesz Dalej...!
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |         12 |         −2 |      4 |    1 |
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |         12 |         −2 |      4 |    1 |
 
 ##### Umiejętność: Rozdarcie Pustki Szalonym Wierzchowcem (狂馬裂空衝)
 
@@ -405,7 +405,7 @@ otrzymuje o 50% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozd
 
 przy trafieniu rozbitym [Moneta Niezniszczalna]em nie uruchamia efektu [Rozdarcie] celu (nie zużywa też jego Licznika)
 
-zadaje +50% obrażeń Oszołomionym wrogom
+zadaje +50% obrażeń Przełamanym wrogom
 - **I will trample... and crush you to mulch** — jeżeli jednostka ma [Kroczący【Wu】], nakłada 1 [Wstrząs Mózgu] na główny cel za każdym razem, gdy uruchamia na nim [Wybuch Wstrząsu]
 - **Soul Lost in Daylight (魂飛中天)** — jeżeli jednostka ma [Kroczący【Wu】], zyskuje 1 [Odrzut] przy trafieniu Umiejętnością uruchamiającą [Wybuch Wstrząsu] na celach bez [Wstrząs] (nie zyskuje [Odrzut], jeżeli Licznik osiągnął maksimum)
 
@@ -441,13 +441,13 @@ przy Szybkości 5+ dodatkowo zyskuje 1 [Wzrost Obrażeń Cięcia] i 1 [Wzrost Ob
 
 ##### Korpus
 
-| Parametr           | Wartość                                                               |
-| ------------------ | --------------------------------------------------------------------- |
-| Poziom             | —                                                                     |
-| HP                 | 200 (+14,5 za poziom)                                                 |
-| Szybkość           | 3–5                                                                   |
-| Progi oszołomienia | 60% / 0%                                                              |
-| Odporności         | Cięcie ×1,25; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                               |
+| ----------------- | --------------------------------------------------------------------- |
+| Poziom            | —                                                                     |
+| HP                | 200 (+14,5 za poziom)                                                 |
+| Szybkość          | 3–5                                                                   |
+| Progi przełamania | 60% / 0%                                                              |
+| Odporności        | Cięcie ×1,25; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -489,13 +489,13 @@ przy Szybkości 5+ dodatkowo zyskuje 1 [Wzrost Obrażeń Cięcia] i 1 [Wzrost Ob
 
 ##### Umiejętność: Pochył pijaka
 
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | obrona: blok |         10 |        +10 |      1 |    1 |
+| Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | obrona: blok |         10 |        +10 |      1 |    1 |
 
 **Pasywki:**
 
-- **Well, well... Hic. This won't do** — przy 50% HP dochodzi do siebie z Oszołamienia i kończy tę turę.
+- **Well, well... Hic. This won't do** — przy 50% HP dochodzi do siebie z Przełamania i kończy tę turę.
 Szybkość w następnej turze jest ustalona na 10
 - **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
@@ -508,16 +508,16 @@ Szybkość w następnej turze jest ustalona na 10
 
 *Wystąpienia: ×4 (poz. 60) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                |
-| ------------------ | ---------------------------------------------------------------------- |
-| Poziom             | —                                                                      |
-| HP                 | 52 (+1,79 za poziom)                                                   |
-| Szybkość           | 2–5                                                                    |
-| Sloty akcji        | start: 1/2/2/2 · maks. 2                                               |
-| Progi oszołomienia | 50% / 0%                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki         | Ramię Cienia                                                           |
-| Odporności         | Cięcie ×1,25; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                |
+| ----------------- | ---------------------------------------------------------------------- |
+| Poziom            | —                                                                      |
+| HP                | 52 (+1,79 za poziom)                                                   |
+| Szybkość          | 2–5                                                                    |
+| Sloty akcji       | start: 1/2/2/2 · maks. 2                                               |
+| Progi przełamania | 50% / 0%                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki        | Ramię Cienia                                                           |
+| Odporności        | Cięcie ×1,25; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Moc Starcia -1; otrzymywane obrażenia -10%
 **Efekt Paniki:** Moc Starcia -2; otrzymywane obrażenia -20%
@@ -538,9 +538,9 @@ Szybkość w następnej turze jest ustalona na 10
 
 ##### Umiejętność: Wężowe Skryte Przebicie (隱擊貫蛇)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Kłucie |          4 |        +13 |      1 |    1 |
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Kłucie |          4 |        +13 |      1 |    1 |
 
 ##### Umiejętność: Rozglądanie za Okazją
 
@@ -558,16 +558,16 @@ Szybkość w następnej turze jest ustalona na 10
 
 *Wystąpienia: ×4 (poz. 60) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                |
-| ------------------ | ---------------------------------------------------------------------- |
-| Poziom             | —                                                                      |
-| HP                 | 52 (+1,79 za poziom)                                                   |
-| Szybkość           | 2–5                                                                    |
-| Sloty akcji        | start: 1/2/2/2 · maks. 2                                               |
-| Progi oszołomienia | 50% / 0%                                                               |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki         | Ramię Cienia                                                           |
-| Odporności         | Cięcie ×1,25; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                |
+| ----------------- | ---------------------------------------------------------------------- |
+| Poziom            | —                                                                      |
+| HP                | 52 (+1,79 za poziom)                                                   |
+| Szybkość          | 2–5                                                                    |
+| Sloty akcji       | start: 1/2/2/2 · maks. 2                                               |
+| Progi przełamania | 50% / 0%                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
+| Typ paniki        | Ramię Cienia                                                           |
+| Odporności        | Cięcie ×1,25; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Moc Starcia -1; otrzymywane obrażenia -10%
 **Efekt Paniki:** Moc Starcia -2; otrzymywane obrażenia -20%
@@ -588,9 +588,9 @@ Szybkość w następnej turze jest ustalona na 10
 
 ##### Umiejętność: Wężowe Cieniste Przebicie (陰擊貫蛇)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Kłucie |          4 |         +5 |      2 |    1 |
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Kłucie |          4 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Szukam Okazji
 
@@ -608,16 +608,16 @@ Szybkość w następnej turze jest ustalona na 10
 
 *Wystąpienia: ×4 (poz. 60) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                               |
-| ------------------ | --------------------------------------------------------------------- |
-| Poziom             | —                                                                     |
-| HP                 | 76 (+2,63 za poziom)                                                  |
-| Szybkość           | 3–5                                                                   |
-| Sloty akcji        | start: 1/2/3/3 · maks. 3                                              |
-| Progi oszołomienia | 50% / 0%                                                              |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                        |
-| Typ paniki         | Ramię Cienia                                                          |
-| Odporności         | Cięcie ×1,25; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                               |
+| ----------------- | --------------------------------------------------------------------- |
+| Poziom            | —                                                                     |
+| HP                | 76 (+2,63 za poziom)                                                  |
+| Szybkość          | 3–5                                                                   |
+| Sloty akcji       | start: 1/2/3/3 · maks. 3                                              |
+| Progi przełamania | 50% / 0%                                                              |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                        |
+| Typ paniki        | Ramię Cienia                                                          |
+| Odporności        | Cięcie ×1,25; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Moc Starcia -1; otrzymywane obrażenia -10%
 **Efekt Paniki:** Moc Starcia -2; otrzymywane obrażenia -20%
@@ -638,9 +638,9 @@ Szybkość w następnej turze jest ustalona na 10
 
 ##### Umiejętność: Wężowy Ostry Kolec (蛇尖貫極)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Kłucie |          4 |        +16 |      1 |    1 |
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Kłucie |          4 |        +16 |      1 |    1 |
 
 ##### Umiejętność: Czekaj na Okazję
 
@@ -681,13 +681,13 @@ Szybkość w następnej turze jest ustalona na 10
 
 ##### Korpus
 
-| Parametr           | Wartość                                                               |
-| ------------------ | --------------------------------------------------------------------- |
-| Poziom             | —                                                                     |
-| HP                 | 810 (+31,44 za poziom)                                                |
-| Szybkość           | 1–4                                                                   |
-| Progi oszołomienia | 60% / 20% / 0%                                                        |
-| Odporności         | Cięcie ×1,25; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                               |
+| ----------------- | --------------------------------------------------------------------- |
+| Poziom            | —                                                                     |
+| HP                | 810 (+31,44 za poziom)                                                |
+| Szybkość          | 1–4                                                                   |
+| Progi przełamania | 60% / 20% / 0%                                                        |
+| Odporności        | Cięcie ×1,25; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -723,9 +723,9 @@ Szybkość w następnej turze jest ustalona na 10
 
 ##### Umiejętność: Pochył pijaka (醉靠)
 
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | obrona: blok |          7 |        +13 |      1 |    1 |
+| Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | obrona: blok |          7 |        +13 |      1 |    1 |
 
 ##### Umiejętność: Pijacki Cios Powrotny (醉回攻)
 
@@ -747,9 +747,9 @@ Szybkość w następnej turze jest ustalona na 10
 
 ##### Umiejętność: Pijackie Kroki Cienia (醉影步)
 
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | obrona: unik |          5 |         +7 |      1 |    1 |
+| Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | obrona: unik |          5 |         +7 |      1 |    1 |
 
 **Pasywki:**
 
@@ -778,13 +778,13 @@ Szybkość w następnej turze jest ustalona na 10
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                |
-| ------------------ | ---------------------------------------------------------------------- |
-| Poziom             | —                                                                      |
-| HP                 | 52 (+1,79 za poziom)                                                   |
-| Szybkość           | 2–5                                                                    |
-| Progi oszołomienia | 50% / 0%                                                               |
-| Odporności         | Cięcie ×1,25; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                |
+| ----------------- | ---------------------------------------------------------------------- |
+| Poziom            | —                                                                      |
+| HP                | 52 (+1,79 za poziom)                                                   |
+| Szybkość          | 2–5                                                                    |
+| Progi przełamania | 50% / 0%                                                               |
+| Odporności        | Cięcie ×1,25; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -802,9 +802,9 @@ Szybkość w następnej turze jest ustalona na 10
 
 ##### Umiejętność: Wężowe Skryte Przebicie (隱擊貫蛇)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Kłucie |          4 |        +13 |      1 |    1 |
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Kłucie |          4 |        +13 |      1 |    1 |
 
 ##### Umiejętność: Rozglądanie za Okazją
 
@@ -838,13 +838,13 @@ Szybkość w następnej turze jest ustalona na 10
 
 ##### Korpus
 
-| Parametr           | Wartość                                                               |
-| ------------------ | --------------------------------------------------------------------- |
-| Poziom             | —                                                                     |
-| HP                 | 52 (+1,79 za poziom)                                                  |
-| Szybkość           | 2–5                                                                   |
-| Progi oszołomienia | 50% / 0%                                                              |
-| Odporności         | Cięcie ×1,25; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                               |
+| ----------------- | --------------------------------------------------------------------- |
+| Poziom            | —                                                                     |
+| HP                | 52 (+1,79 za poziom)                                                  |
+| Szybkość          | 2–5                                                                   |
+| Progi przełamania | 50% / 0%                                                              |
+| Odporności        | Cięcie ×1,25; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -862,9 +862,9 @@ Szybkość w następnej turze jest ustalona na 10
 
 ##### Umiejętność: Wężowe Cieniste Przebicie (陰擊貫蛇)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Kłucie |          4 |         +5 |      2 |    1 |
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Kłucie |          4 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Szukam Okazji
 
@@ -898,13 +898,13 @@ Szybkość w następnej turze jest ustalona na 10
 
 ##### Korpus
 
-| Parametr           | Wartość                                                               |
-| ------------------ | --------------------------------------------------------------------- |
-| Poziom             | —                                                                     |
-| HP                 | 76 (+2,63 za poziom)                                                  |
-| Szybkość           | 3–5                                                                   |
-| Progi oszołomienia | 50% / 0%                                                              |
-| Odporności         | Cięcie ×1,25; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                               |
+| ----------------- | --------------------------------------------------------------------- |
+| Poziom            | —                                                                     |
+| HP                | 76 (+2,63 za poziom)                                                  |
+| Szybkość          | 3–5                                                                   |
+| Progi przełamania | 50% / 0%                                                              |
+| Odporności        | Cięcie ×1,25; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -922,9 +922,9 @@ Szybkość w następnej turze jest ustalona na 10
 
 ##### Umiejętność: Wężowy Ostry Kolec (蛇尖貫極)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Kłucie |          4 |        +16 |      1 |    1 |
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Kłucie |          4 |        +16 |      1 |    1 |
 
 ##### Umiejętność: Czekaj na Okazję
 

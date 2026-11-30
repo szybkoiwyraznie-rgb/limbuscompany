@@ -421,7 +421,7 @@
       "origin": "ai"
     },
     "dataList[id=LCA대원벼락].nickName": {
-      "pl": "Wypaczenie",
+      "pl": "Zniekształcenie",
       "kr_sha256": "f02f38bad317924ae763ae641a7c226fdd889f0a904a308ac5770dc303d6e85d",
       "en_sha256": "ab6e8c54f25d69abdaa3e2307694650c6b6352c19e7cfea03a37c028bba6c6c0",
       "origin": "ai"
@@ -907,7 +907,7 @@
       "origin": "ai"
     },
     "dataList[id=걷는진주].nickName": {
-      "pl": "Abnormalność",
+      "pl": "Anomalia",
       "kr_sha256": "da7ad24ff794f52735d0630e6a88596ec2fe7103006bbf96c6a21e78702f3a1f",
       "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "origin": "ai"
@@ -1933,7 +1933,7 @@
       "origin": "ai"
     },
     "dataList[id=다친시간살인마변신].nickName": {
-      "pl": "Wypaczenie",
+      "pl": "Zniekształcenie",
       "kr_sha256": "f02f38bad317924ae763ae641a7c226fdd889f0a904a308ac5770dc303d6e85d",
       "en_sha256": "ab6e8c54f25d69abdaa3e2307694650c6b6352c19e7cfea03a37c028bba6c6c0",
       "origin": "ai"
@@ -2419,37 +2419,37 @@
       "origin": "ai"
     },
     "dataList[id=뒤틀린다친동랑].name": {
-      "pl": "Wypaczający się Dongrang",
+      "pl": "Zniekształcający się Dongrang",
       "kr_sha256": "889f5ef15a1cf8e3920d8b2fedfe4cc1bd0d07485ae88aa941bcbf32d2fea267",
       "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "origin": "ai"
     },
     "dataList[id=뒤틀린닭1].name": {
-      "pl": "Wypaczony Kurczak 1",
+      "pl": "Zniekształcony Kurczak 1",
       "kr_sha256": "fc29e57321af86d84be5bc735f714d015b482643a6c9f01dfea7d506b0fbf6ab",
       "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "origin": "ai"
     },
     "dataList[id=뒤틀린닭1].nickName": {
-      "pl": "Wypaczona Istota",
+      "pl": "Zniekształcona Istota",
       "kr_sha256": "ca7db6d2ff4a34efa3bc7d8a282f8596e978ab790e0926a0281b523db9d771f6",
       "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "origin": "ai"
     },
     "dataList[id=뒤틀린닭2].name": {
-      "pl": "Wypaczony Kurczak 2",
+      "pl": "Zniekształcony Kurczak 2",
       "kr_sha256": "1c4e09924a3d15a785684096e35c75ef92f2b435399d722204e01a0d3b33a077",
       "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "origin": "ai"
     },
     "dataList[id=뒤틀린닭2].nickName": {
-      "pl": "Wypaczona Istota",
+      "pl": "Zniekształcona Istota",
       "kr_sha256": "ca7db6d2ff4a34efa3bc7d8a282f8596e978ab790e0926a0281b523db9d771f6",
       "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "origin": "ai"
     },
     "dataList[id=뒤틀린동랑].name": {
-      "pl": "Wypaczający się Dongrang",
+      "pl": "Zniekształcający się Dongrang",
       "kr_sha256": "889f5ef15a1cf8e3920d8b2fedfe4cc1bd0d07485ae88aa941bcbf32d2fea267",
       "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "origin": "ai"
@@ -2461,43 +2461,43 @@
       "origin": "ai"
     },
     "dataList[id=뒤틀린메이어스].nickName": {
-      "pl": "Wypaczenie",
+      "pl": "Zniekształcenie",
       "kr_sha256": "f02f38bad317924ae763ae641a7c226fdd889f0a904a308ac5770dc303d6e85d",
       "en_sha256": "ab6e8c54f25d69abdaa3e2307694650c6b6352c19e7cfea03a37c028bba6c6c0",
       "origin": "ai"
     },
     "dataList[id=뒤틀린손님1].name": {
-      "pl": "Wypaczony Gość 1",
+      "pl": "Zniekształcony Gość 1",
       "kr_sha256": "19fe7aaf0d49a79a311d8444054140f9408993f0571ceeb10742ab2bca9b74a3",
       "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "origin": "ai"
     },
     "dataList[id=뒤틀린손님1].nickName": {
-      "pl": "Wypaczona Istota",
+      "pl": "Zniekształcona Istota",
       "kr_sha256": "ca7db6d2ff4a34efa3bc7d8a282f8596e978ab790e0926a0281b523db9d771f6",
       "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "origin": "ai"
     },
     "dataList[id=뒤틀린손님2].name": {
-      "pl": "Wypaczony Gość 2",
+      "pl": "Zniekształcony Gość 2",
       "kr_sha256": "0cd240d71ba5ce5b940147c93f1320e9214aa3528820da0b76430fa9bed5067f",
       "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "origin": "ai"
     },
     "dataList[id=뒤틀린손님2].nickName": {
-      "pl": "Wypaczona Istota",
+      "pl": "Zniekształcona Istota",
       "kr_sha256": "ca7db6d2ff4a34efa3bc7d8a282f8596e978ab790e0926a0281b523db9d771f6",
       "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "origin": "ai"
     },
     "dataList[id=뒤틀린주인].name": {
-      "pl": "Wypaczony Gospodarz",
+      "pl": "Zniekształcony Gospodarz",
       "kr_sha256": "c38ca0e5ac34d6f3c995790f54706dbd11dff52d064fd1964cab4ddd863da12e",
       "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "origin": "ai"
     },
     "dataList[id=뒤틀린주인].nickName": {
-      "pl": "Wypaczona Istota",
+      "pl": "Zniekształcona Istota",
       "kr_sha256": "ca7db6d2ff4a34efa3bc7d8a282f8596e978ab790e0926a0281b523db9d771f6",
       "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "origin": "ai"
@@ -2509,7 +2509,7 @@
       "origin": "ai"
     },
     "dataList[id=뒤틀린주인카운트1].nickName": {
-      "pl": "Wypaczona Istota",
+      "pl": "Zniekształcona Istota",
       "kr_sha256": "ca7db6d2ff4a34efa3bc7d8a282f8596e978ab790e0926a0281b523db9d771f6",
       "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "origin": "ai"
@@ -2521,7 +2521,7 @@
       "origin": "ai"
     },
     "dataList[id=뒤틀린주인카운트2].nickName": {
-      "pl": "Wypaczona Istota",
+      "pl": "Zniekształcona Istota",
       "kr_sha256": "ca7db6d2ff4a34efa3bc7d8a282f8596e978ab790e0926a0281b523db9d771f6",
       "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "origin": "ai"
@@ -2533,13 +2533,13 @@
       "origin": "ai"
     },
     "dataList[id=뒤틀린주인카운트3].nickName": {
-      "pl": "Wypaczona Istota",
+      "pl": "Zniekształcona Istota",
       "kr_sha256": "ca7db6d2ff4a34efa3bc7d8a282f8596e978ab790e0926a0281b523db9d771f6",
       "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "origin": "ai"
     },
     "dataList[id=뒤틀린호엔하임].name": {
-      "pl": "Wypaczony Hohenheim",
+      "pl": "Zniekształcony Hohenheim",
       "kr_sha256": "b47253a9206783d77208dab3ea57d7b3c116132960a7aa3e8d92cc3f99d47f21",
       "en_sha256": "fbddcc6050872b9215265bee05e0cc504240875c6113a68ae488b1c60296fe25",
       "origin": "ai"
@@ -3127,7 +3127,7 @@
       "origin": "ai"
     },
     "dataList[id=머금은목화1].nickName": {
-      "pl": "Abnormalność",
+      "pl": "Anomalia",
       "kr_sha256": "da7ad24ff794f52735d0630e6a88596ec2fe7103006bbf96c6a21e78702f3a1f",
       "en_sha256": "0b7afbfaf66ca3364046e9f6f6b1279579d3a466024adabd4e02fa94b1e3c2f5",
       "origin": "ai"
@@ -3139,7 +3139,7 @@
       "origin": "ai"
     },
     "dataList[id=머금은목화2].nickName": {
-      "pl": "Abnormalność",
+      "pl": "Anomalia",
       "kr_sha256": "da7ad24ff794f52735d0630e6a88596ec2fe7103006bbf96c6a21e78702f3a1f",
       "en_sha256": "0b7afbfaf66ca3364046e9f6f6b1279579d3a466024adabd4e02fa94b1e3c2f5",
       "origin": "ai"
@@ -3229,13 +3229,13 @@
       "origin": "ai"
     },
     "dataList[id=몸푸는철공회조직원].name": {
-      "pl": "Rozgrzewający Członek Związku Ślusarski",
+      "pl": "Rozgrzewający Członek Ekipy Tieqiu",
       "kr_sha256": "a522a16ea68b1ce35ea4e76875c8f36391a775c40e4d165150ec00cd7a4e2c83",
       "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "origin": "ai"
     },
     "dataList[id=몸푸는철공회조직원].nickName": {
-      "pl": "Związek Ślusarski",
+      "pl": "Ekipa Tieqiu",
       "kr_sha256": "e54f11db3c5ce4c99ffb789879d6c8287d1e752b63bae3a9eba5a7c6a6fca59f",
       "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "origin": "ai"
@@ -4015,7 +4015,7 @@
       "origin": "ai"
     },
     "dataList[id=세보이고싶었던콩콩파조직원].nickName": {
-      "pl": "Gang Kongkongi",
+      "pl": "Gang Tingtang",
       "kr_sha256": "7c61a82cb08fc9e03da9a822914e868754e2736a5f9d4f0874c8b0f2556a6d4f",
       "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "origin": "ai"
@@ -4243,7 +4243,7 @@
       "origin": "ai"
     },
     "dataList[id=시간살인마].nickName": {
-      "pl": "Wypaczenie",
+      "pl": "Zniekształcenie",
       "kr_sha256": "f02f38bad317924ae763ae641a7c226fdd889f0a904a308ac5770dc303d6e85d",
       "en_sha256": "ab6e8c54f25d69abdaa3e2307694650c6b6352c19e7cfea03a37c028bba6c6c0",
       "origin": "ai"
@@ -4255,7 +4255,7 @@
       "origin": "ai"
     },
     "dataList[id=시간살인마변신].nickName": {
-      "pl": "Wypaczenie",
+      "pl": "Zniekształcenie",
       "kr_sha256": "f02f38bad317924ae763ae641a7c226fdd889f0a904a308ac5770dc303d6e85d",
       "en_sha256": "ab6e8c54f25d69abdaa3e2307694650c6b6352c19e7cfea03a37c028bba6c6c0",
       "origin": "ai"
@@ -5707,13 +5707,13 @@
       "origin": "ai"
     },
     "dataList[id=위협적인철공회조직원].name": {
-      "pl": "Groźny Członek Związku Ślusarski",
+      "pl": "Groźny Członek Ekipy Tieqiu",
       "kr_sha256": "3b4d9aebe592b0f896db2e23f6eaa0b0f03846e13c0aa883c1b8e4a0be66a475",
       "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "origin": "ai"
     },
     "dataList[id=위협적인철공회조직원].nickName": {
-      "pl": "Związek Ślusarski",
+      "pl": "Ekipa Tieqiu",
       "kr_sha256": "e54f11db3c5ce4c99ffb789879d6c8287d1e752b63bae3a9eba5a7c6a6fca59f",
       "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "origin": "ai"
@@ -6031,25 +6031,25 @@
       "origin": "ai"
     },
     "dataList[id=임경업뒤틀림].name": {
-      "pl": "Wypaczony Im Gyeong-eop",
+      "pl": "Zniekształcony Im Gyeong-eop",
       "kr_sha256": "41807fd28ed992438797e55afe6b9e819181ad2c87d06edabe1ca7a00b6c996b",
       "en_sha256": "41c05c0c8211eba578bae83b784444388fbe78b223979d9a414151d0364ffb1c",
       "origin": "ai"
     },
     "dataList[id=임경업뒤틀림].nickName": {
-      "pl": "Wypaczenie",
+      "pl": "Zniekształcenie",
       "kr_sha256": "f02f38bad317924ae763ae641a7c226fdd889f0a904a308ac5770dc303d6e85d",
       "en_sha256": "ab6e8c54f25d69abdaa3e2307694650c6b6352c19e7cfea03a37c028bba6c6c0",
       "origin": "ai"
     },
     "dataList[id=임경업뒤틀림사라짐].name": {
-      "pl": "Wypaczony Im Gyeong-eop",
+      "pl": "Zniekształcony Im Gyeong-eop",
       "kr_sha256": "41807fd28ed992438797e55afe6b9e819181ad2c87d06edabe1ca7a00b6c996b",
       "en_sha256": "41c05c0c8211eba578bae83b784444388fbe78b223979d9a414151d0364ffb1c",
       "origin": "ai"
     },
     "dataList[id=임경업뒤틀림사라짐].nickName": {
-      "pl": "Wypaczenie",
+      "pl": "Zniekształcenie",
       "kr_sha256": "f02f38bad317924ae763ae641a7c226fdd889f0a904a308ac5770dc303d6e85d",
       "en_sha256": "ab6e8c54f25d69abdaa3e2307694650c6b6352c19e7cfea03a37c028bba6c6c0",
       "origin": "ai"
@@ -6499,13 +6499,13 @@
       "origin": "ai"
     },
     "dataList[id=철공회보스].name": {
-      "pl": "Boss Związku Ślusarski",
+      "pl": "Boss Ekipy Tieqiu",
       "kr_sha256": "9f2df49fe5d064f61943c43b2b415dbd4b9ad45c3aaab78b550fe2315ee228f1",
       "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "origin": "ai"
     },
     "dataList[id=철공회보스].nickName": {
-      "pl": "Związek Ślusarski",
+      "pl": "Ekipa Tieqiu",
       "kr_sha256": "e54f11db3c5ce4c99ffb789879d6c8287d1e752b63bae3a9eba5a7c6a6fca59f",
       "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "origin": "ai"
@@ -6595,7 +6595,7 @@
       "origin": "ai"
     },
     "dataList[id=추노꾼1].nickName": {
-      "pl": "Wypaczenie",
+      "pl": "Zniekształcenie",
       "kr_sha256": "f02f38bad317924ae763ae641a7c226fdd889f0a904a308ac5770dc303d6e85d",
       "en_sha256": "ab6e8c54f25d69abdaa3e2307694650c6b6352c19e7cfea03a37c028bba6c6c0",
       "origin": "ai"
@@ -6607,7 +6607,7 @@
       "origin": "ai"
     },
     "dataList[id=추노꾼2].nickName": {
-      "pl": "Wypaczenie",
+      "pl": "Zniekształcenie",
       "kr_sha256": "f02f38bad317924ae763ae641a7c226fdd889f0a904a308ac5770dc303d6e85d",
       "en_sha256": "ab6e8c54f25d69abdaa3e2307694650c6b6352c19e7cfea03a37c028bba6c6c0",
       "origin": "ai"
@@ -6751,19 +6751,19 @@
       "origin": "ai"
     },
     "dataList[id=콩을싫어하는콩콩파조직원].nickName": {
-      "pl": "Gang Kongkongi",
+      "pl": "Gang Tingtang",
       "kr_sha256": "7c61a82cb08fc9e03da9a822914e868754e2736a5f9d4f0874c8b0f2556a6d4f",
       "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "origin": "ai"
     },
     "dataList[id=콩콩이파보스].name": {
-      "pl": "Boss Gang Kongkongi",
+      "pl": "Boss Gang Tingtang",
       "kr_sha256": "faf91f2092c01a0f525882588aa6790930c9ac64e3330c9bc0d126e5614b2f80",
       "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "origin": "ai"
     },
     "dataList[id=콩콩이파보스].nickName": {
-      "pl": "Gang Kongkongi",
+      "pl": "Gang Tingtang",
       "kr_sha256": "7c61a82cb08fc9e03da9a822914e868754e2736a5f9d4f0874c8b0f2556a6d4f",
       "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "origin": "ai"

@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=2090411].levelList[level=1].name": {
-      "pl": "Musująca Korozja",
+      "pl": "Wrząca Korozja",
       "kr_sha256": "cc1101045fc57c8809193ab076635f1f8bf2b1c170070b0385f451820d7022a6",
       "en_sha256": "b64572c090fcf071236a1fca7ce05640f0e805bdc3d8532d8df15a9af6d9c4ae",
       "origin": "ai"
@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=2090411].levelList[level=3].name": {
-      "pl": "Musująca Korozja",
+      "pl": "Wrząca Korozja",
       "kr_sha256": "cc1101045fc57c8809193ab076635f1f8bf2b1c170070b0385f451820d7022a6",
       "en_sha256": "b64572c090fcf071236a1fca7ce05640f0e805bdc3d8532d8df15a9af6d9c4ae",
       "origin": "ai"
@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=2090411].levelList[level=4].name": {
-      "pl": "Musująca Korozja",
+      "pl": "Wrząca Korozja",
       "kr_sha256": "cc1101045fc57c8809193ab076635f1f8bf2b1c170070b0385f451820d7022a6",
       "en_sha256": "b64572c090fcf071236a1fca7ce05640f0e805bdc3d8532d8df15a9af6d9c4ae",
       "origin": "ai"
@@ -121,7 +121,7 @@
       "origin": "ai"
     },
     "dataList[id=2090421].levelList[level=1].name": {
-      "pl": "Musująca Korozja",
+      "pl": "Wrząca Korozja",
       "kr_sha256": "cc1101045fc57c8809193ab076635f1f8bf2b1c170070b0385f451820d7022a6",
       "en_sha256": "b64572c090fcf071236a1fca7ce05640f0e805bdc3d8532d8df15a9af6d9c4ae",
       "origin": "ai"
@@ -157,7 +157,7 @@
       "origin": "ai"
     },
     "dataList[id=2090421].levelList[level=3].name": {
-      "pl": "Musująca Korozja",
+      "pl": "Wrząca Korozja",
       "kr_sha256": "cc1101045fc57c8809193ab076635f1f8bf2b1c170070b0385f451820d7022a6",
       "en_sha256": "b64572c090fcf071236a1fca7ce05640f0e805bdc3d8532d8df15a9af6d9c4ae",
       "origin": "ai"
@@ -193,7 +193,7 @@
       "origin": "ai"
     },
     "dataList[id=2090421].levelList[level=4].name": {
-      "pl": "Musująca Korozja",
+      "pl": "Wrząca Korozja",
       "kr_sha256": "cc1101045fc57c8809193ab076635f1f8bf2b1c170070b0385f451820d7022a6",
       "en_sha256": "b64572c090fcf071236a1fca7ce05640f0e805bdc3d8532d8df15a9af6d9c4ae",
       "origin": "ai"
@@ -241,7 +241,7 @@
       "origin": "ai"
     },
     "dataList[id=2090511].levelList[level=3].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[EndSkillHead] jeżeli cel jest Oszołomiony lub pokonany, nakłada Tarczę równą 10% Maks. HP tej jednostki na sojuszników, których ta jednostka leczyła",
+      "pl": "[EndSkillHead] jeżeli cel jest Przełamany lub pokonany, nakłada Tarczę równą 10% Maks. HP tej jednostki na sojuszników, których ta jednostka leczyła",
       "kr_sha256": "b19494a03e47d3fe939c1fc5e79b525f6257d88e52b8e34926a9521597b0c039",
       "en_sha256": "f700157ade153105aac27e7412665531cd1e1fea6868c13e02aa61fff55d8edd",
       "origin": "ai"
@@ -271,7 +271,7 @@
       "origin": "ai"
     },
     "dataList[id=2090511].levelList[level=4].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[EndSkillHead] jeżeli cel jest Oszołomiony lub pokonany, nakłada Tarczę równą 15% Maks. HP tej jednostki na sojuszników, których ta jednostka leczyła",
+      "pl": "[EndSkillHead] jeżeli cel jest Przełamany lub pokonany, nakłada Tarczę równą 15% Maks. HP tej jednostki na sojuszników, których ta jednostka leczyła",
       "kr_sha256": "185b5dcda85ca88d2c63e98913ed92cd4e44f43c19bd95aa53ac7fe2809ec7c7",
       "en_sha256": "f46b00772a8b0f4897cf93d7bead7f88284cf89e925dfb11508a116dc6a9188a",
       "origin": "ai"
@@ -331,7 +331,7 @@
       "origin": "ai"
     },
     "dataList[id=2090521].levelList[level=3].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttackTail] jeżeli cel jest Oszołomiony lub pokonany, odzyskuje 5 SP",
+      "pl": "[OnSucceedAttackTail] jeżeli cel jest Przełamany lub pokonany, odzyskuje 5 SP",
       "kr_sha256": "58a55823e8cc23500eec0abad9b269d62b8f50955145dc4dac977d962fe24f59",
       "en_sha256": "95ab9cb62eaf99346334693f4a33b3ff87457fa703f2901250a10d4554195f48",
       "origin": "ai"
@@ -367,7 +367,7 @@
       "origin": "ai"
     },
     "dataList[id=2090521].levelList[level=4].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel jest Oszołomiony lub pokonany, odzyskuje 7 SP",
+      "pl": "[OnSucceedAttack] jeżeli cel jest Przełamany lub pokonany, odzyskuje 7 SP",
       "kr_sha256": "c9ce72aced5f24940006c514224dff9e5b6e6bcd336c510e21bf34146f7d5698",
       "en_sha256": "0d9e7a7c3f47f78b6c27ccce7ce5fae1195965e879628f76f66e0d27aac95fea",
       "origin": "ai"
@@ -421,7 +421,7 @@
       "origin": "ai"
     },
     "dataList[id=2090611].levelList[level=1].name": {
-      "pl": "Krwiste Pożądanie",
+      "pl": "Krwawe Pożądanie",
       "kr_sha256": "12dd639eeca12bbb25406fc221313d42e9f227244e8601c3bed270c0cef2b467",
       "en_sha256": "7118274c9c815114d63f6e862c7c9fe67ce98a022a01471db96735dae6ec566d",
       "origin": "ai"
@@ -463,7 +463,7 @@
       "origin": "ai"
     },
     "dataList[id=2090611].levelList[level=3].name": {
-      "pl": "Krwiste Pożądanie",
+      "pl": "Krwawe Pożądanie",
       "kr_sha256": "12dd639eeca12bbb25406fc221313d42e9f227244e8601c3bed270c0cef2b467",
       "en_sha256": "7118274c9c815114d63f6e862c7c9fe67ce98a022a01471db96735dae6ec566d",
       "origin": "ai"
@@ -505,7 +505,7 @@
       "origin": "ai"
     },
     "dataList[id=2090611].levelList[level=4].name": {
-      "pl": "Krwiste Pożądanie",
+      "pl": "Krwawe Pożądanie",
       "kr_sha256": "12dd639eeca12bbb25406fc221313d42e9f227244e8601c3bed270c0cef2b467",
       "en_sha256": "7118274c9c815114d63f6e862c7c9fe67ce98a022a01471db96735dae6ec566d",
       "origin": "ai"
@@ -535,7 +535,7 @@
       "origin": "ai"
     },
     "dataList[id=2090621].levelList[level=1].name": {
-      "pl": "Krwiste Pożądanie",
+      "pl": "Krwawe Pożądanie",
       "kr_sha256": "12dd639eeca12bbb25406fc221313d42e9f227244e8601c3bed270c0cef2b467",
       "en_sha256": "7118274c9c815114d63f6e862c7c9fe67ce98a022a01471db96735dae6ec566d",
       "origin": "ai"
@@ -571,7 +571,7 @@
       "origin": "ai"
     },
     "dataList[id=2090621].levelList[level=3].name": {
-      "pl": "Krwiste Pożądanie",
+      "pl": "Krwawe Pożądanie",
       "kr_sha256": "12dd639eeca12bbb25406fc221313d42e9f227244e8601c3bed270c0cef2b467",
       "en_sha256": "7118274c9c815114d63f6e862c7c9fe67ce98a022a01471db96735dae6ec566d",
       "origin": "ai"
@@ -607,7 +607,7 @@
       "origin": "ai"
     },
     "dataList[id=2090621].levelList[level=4].name": {
-      "pl": "Krwiste Pożądanie",
+      "pl": "Krwawe Pożądanie",
       "kr_sha256": "12dd639eeca12bbb25406fc221313d42e9f227244e8601c3bed270c0cef2b467",
       "en_sha256": "7118274c9c815114d63f6e862c7c9fe67ce98a022a01471db96735dae6ec566d",
       "origin": "ai"
@@ -709,7 +709,7 @@
       "origin": "ai"
     },
     "dataList[id=2090711].levelList[level=4].desc": {
-      "pl": "[EndSkill] odzyskuje HP równe <style=\"highlight\">15%</style> Maks. HP tej jednostki dla siebie i 2 innych sojuszników z najniższym aktualnym procentem HP\n- leczenie każdego leczonego celu rośnie o 2.5% HP za <style=\"highlight\">każdy 1</style> negatywny efekt, jaki ten cel posiada (maks. <style=\"highlight\">10%</style>)\n<style=\"highlight\">- przy Rezonansie Zawiści 4+ wliczając tę Umiejętność, liczba leczonych sojuszników +1</style>",
+      "pl": "[EndSkill] odzyskuje HP równe <style=\"highlight\">15%</style> Maks. HP tej jednostki dla siebie i 2 innych sojuszników z najniższym aktualnym procentem HP\n- leczenie każdego leczonego celu rośnie o 2.5% HP za <style=\"highlight\">każdy 1</style> negatywny efekt, jaki ten cel posiada (maks. <style=\"highlight\">10%</style>)\n<style=\"highlight\">- przy Rezonansie Zazdrości 4+ wliczając tę Umiejętność, liczba leczonych sojuszników +1</style>",
       "kr_sha256": "0118c05419f756c5490e48e164cec08381b59711c375d7db83ccffbdf19d5d25",
       "en_sha256": "ff22e6f219fb39309e155fc1c188b627fc3e4b164f5190c75813dcd39ec1ef5e",
       "origin": "ai"
@@ -835,7 +835,7 @@
       "origin": "ai"
     },
     "dataList[id=2090721].levelList[level=4].desc": {
-      "pl": "[CantIdentify]\nAtakuje losowy cel\n[EndSkill] odzyskuje HP równe <style=\"highlight\">20%</style> Maks. HP tej jednostki dla 3 innych sojuszników z najniższym aktualnym procentem HP\n- każdy leczony cel zyskuje 1 [AttackUp] do następnej tury za <style=\"highlight\">każdy 1</style> negatywny efekt, jaki ten cel posiada (maks. <style=\"highlight\">3</style>)\n<style=\"highlight\">- przy Rezonansie Zawiści 4+ wliczając tę Umiejętność, liczba leczonych sojuszników +1</style>",
+      "pl": "[CantIdentify]\nAtakuje losowy cel\n[EndSkill] odzyskuje HP równe <style=\"highlight\">20%</style> Maks. HP tej jednostki dla 3 innych sojuszników z najniższym aktualnym procentem HP\n- każdy leczony cel zyskuje 1 [AttackUp] do następnej tury za <style=\"highlight\">każdy 1</style> negatywny efekt, jaki ten cel posiada (maks. <style=\"highlight\">3</style>)\n<style=\"highlight\">- przy Rezonansie Zazdrości 4+ wliczając tę Umiejętność, liczba leczonych sojuszników +1</style>",
       "kr_sha256": "3248ac6d28425be0091e9b9f857e68e24f0bb2e9aa85610cedfcd5b2dbd217db",
       "en_sha256": "a9409ecb8d749dc2caad86cf106deab6a2eadbd95293f20b7f4cb9fb752bd5ac",
       "origin": "ai"
@@ -871,7 +871,7 @@
       "origin": "ai"
     },
     "dataList[id=2090811].levelList[level=1].name": {
-      "pl": "Proces Wyznaczonego",
+      "pl": "Wyznaczony Sąd",
       "kr_sha256": "e1b5f942f5189db21b6f1a7a651d8dca08285d40196b5ef5dc9c0412050d1927",
       "en_sha256": "110d0e7264514ccfac684847c1a776999a5172464a576ce2a171f0720a7e0b81",
       "origin": "ai"
@@ -901,7 +901,7 @@
       "origin": "ai"
     },
     "dataList[id=2090811].levelList[level=3].name": {
-      "pl": "Proces Wyznaczonego",
+      "pl": "Wyznaczony Sąd",
       "kr_sha256": "e1b5f942f5189db21b6f1a7a651d8dca08285d40196b5ef5dc9c0412050d1927",
       "en_sha256": "110d0e7264514ccfac684847c1a776999a5172464a576ce2a171f0720a7e0b81",
       "origin": "ai"
@@ -931,7 +931,7 @@
       "origin": "ai"
     },
     "dataList[id=2090811].levelList[level=4].name": {
-      "pl": "Proces Wyznaczonego",
+      "pl": "Wyznaczony Sąd",
       "kr_sha256": "e1b5f942f5189db21b6f1a7a651d8dca08285d40196b5ef5dc9c0412050d1927",
       "en_sha256": "110d0e7264514ccfac684847c1a776999a5172464a576ce2a171f0720a7e0b81",
       "origin": "ai"
@@ -985,7 +985,7 @@
       "origin": "ai"
     },
     "dataList[id=2090821].levelList[level=1].name": {
-      "pl": "Proces Wyznaczonego",
+      "pl": "Wyznaczony Sąd",
       "kr_sha256": "e1b5f942f5189db21b6f1a7a651d8dca08285d40196b5ef5dc9c0412050d1927",
       "en_sha256": "110d0e7264514ccfac684847c1a776999a5172464a576ce2a171f0720a7e0b81",
       "origin": "ai"
@@ -1039,7 +1039,7 @@
       "origin": "ai"
     },
     "dataList[id=2090821].levelList[level=3].name": {
-      "pl": "Proces Wyznaczonego",
+      "pl": "Wyznaczony Sąd",
       "kr_sha256": "e1b5f942f5189db21b6f1a7a651d8dca08285d40196b5ef5dc9c0412050d1927",
       "en_sha256": "110d0e7264514ccfac684847c1a776999a5172464a576ce2a171f0720a7e0b81",
       "origin": "ai"
@@ -1099,7 +1099,7 @@
       "origin": "ai"
     },
     "dataList[id=2090821].levelList[level=4].name": {
-      "pl": "Proces Wyznaczonego",
+      "pl": "Wyznaczony Sąd",
       "kr_sha256": "e1b5f942f5189db21b6f1a7a651d8dca08285d40196b5ef5dc9c0412050d1927",
       "en_sha256": "110d0e7264514ccfac684847c1a776999a5172464a576ce2a171f0720a7e0b81",
       "origin": "ai"
@@ -1129,7 +1129,7 @@
       "origin": "ai"
     },
     "dataList[id=2090911].levelList[level=1].name": {
-      "pl": "W Zmierzch",
+      "pl": "W Łunę Zachodu",
       "kr_sha256": "341b5f58ed96c87fc6034e8da9582d5ec50617f152f96715a362628c1839d55f",
       "en_sha256": "fbd2d09b2adc1084a9bef32fda435f97d5158e16d0f124e8132eacbe6745eee4",
       "origin": "ai"
@@ -1159,7 +1159,7 @@
       "origin": "ai"
     },
     "dataList[id=2090911].levelList[level=3].name": {
-      "pl": "W Zmierzch",
+      "pl": "W Łunę Zachodu",
       "kr_sha256": "341b5f58ed96c87fc6034e8da9582d5ec50617f152f96715a362628c1839d55f",
       "en_sha256": "fbd2d09b2adc1084a9bef32fda435f97d5158e16d0f124e8132eacbe6745eee4",
       "origin": "ai"
@@ -1195,7 +1195,7 @@
       "origin": "ai"
     },
     "dataList[id=2090911].levelList[level=4].name": {
-      "pl": "W Zmierzch",
+      "pl": "W Łunę Zachodu",
       "kr_sha256": "341b5f58ed96c87fc6034e8da9582d5ec50617f152f96715a362628c1839d55f",
       "en_sha256": "fbd2d09b2adc1084a9bef32fda435f97d5158e16d0f124e8132eacbe6745eee4",
       "origin": "ai"
@@ -1261,7 +1261,7 @@
       "origin": "ai"
     },
     "dataList[id=2090921].levelList[level=1].name": {
-      "pl": "W Zmierzch",
+      "pl": "W Łunę Zachodu",
       "kr_sha256": "341b5f58ed96c87fc6034e8da9582d5ec50617f152f96715a362628c1839d55f",
       "en_sha256": "fbd2d09b2adc1084a9bef32fda435f97d5158e16d0f124e8132eacbe6745eee4",
       "origin": "ai"
@@ -1327,7 +1327,7 @@
       "origin": "ai"
     },
     "dataList[id=2090921].levelList[level=3].name": {
-      "pl": "W Zmierzch",
+      "pl": "W Łunę Zachodu",
       "kr_sha256": "341b5f58ed96c87fc6034e8da9582d5ec50617f152f96715a362628c1839d55f",
       "en_sha256": "fbd2d09b2adc1084a9bef32fda435f97d5158e16d0f124e8132eacbe6745eee4",
       "origin": "ai"
@@ -1393,7 +1393,7 @@
       "origin": "ai"
     },
     "dataList[id=2090921].levelList[level=4].name": {
-      "pl": "W Zmierzch",
+      "pl": "W Łunę Zachodu",
       "kr_sha256": "341b5f58ed96c87fc6034e8da9582d5ec50617f152f96715a362628c1839d55f",
       "en_sha256": "fbd2d09b2adc1084a9bef32fda435f97d5158e16d0f124e8132eacbe6745eee4",
       "origin": "ai"

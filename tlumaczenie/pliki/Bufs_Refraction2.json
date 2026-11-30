@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=AccumulatedPast].desc": {
-      "pl": "Wyświetla łączną liczbę tur na Lustrzanej Kolei Załamania.\nNa koniec tury rośnie o 1.\nPrzy zniszczeniu części Tułowia zużywana jest całkowicie.",
+      "pl": "Wyświetla łączną liczbę tur na Lustrzanej Kolei Refrakcyjnej.\nNa koniec tury rośnie o 1.\nPrzy zniszczeniu części Tułowia zużywana jest całkowicie.",
       "kr_sha256": "c22a9561f29f2fcaaef896606e8a2369b48c34cf2f258d9a63c778c86e692b9a",
       "en_sha256": "ea437e15a6b57a9671571121725eb9c7934a2207b802aef594486d1a127e9417",
       "origin": "ai"

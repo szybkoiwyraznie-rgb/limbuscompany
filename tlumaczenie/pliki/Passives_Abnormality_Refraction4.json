@@ -217,7 +217,7 @@
       "origin": "ai"
     },
     "dataList[id=860801].desc": {
-      "pl": "za każdy [ConnectedPlug], Minimalna Szybkość +1, zyskuje 1 [Vulnerable] i 1 [AttackDmgUp]\ngdy jednostka przechodzi w Oszołamienie w następnej turze z powodu posiadania 3 [ConnectedPlug], zyskuje 4 [Vulnerable]",
+      "pl": "za każdy [ConnectedPlug], Minimalna Szybkość +1, zyskuje 1 [Vulnerable] i 1 [AttackDmgUp]\ngdy jednostka przechodzi w Przełamanie w następnej turze z powodu posiadania 3 [ConnectedPlug], zyskuje 4 [Vulnerable]",
       "kr_sha256": "284d950e9863e8fdd6dcdbe5eb994193835ca20d2c531bcacfd46550436aa0ae",
       "en_sha256": "a3ebc21a4de119be0558bbc7e7b4e836b228162652b17fa3cf660c122e35ca0f",
       "origin": "ai"

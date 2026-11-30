@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=TcorpSpecialInvestigator].desc": {
-      "pl": "- Przy śmiertelnych obrażeniach HP nie spada poniżej 1, natychmiast leczy 80% Maks. HP i wychodzi z Oszołomienia (1 raz na walkę)\n- Po wywołaniu tego efektu, od następnej tury, zyskuje 2 Wzrostu Mocy Ataku na początku każdej tury przez 5 tur.",
+      "pl": "- Przy śmiertelnych obrażeniach HP nie spada poniżej 1, natychmiast leczy 80% Maks. HP i wychodzi z Przełamania (1 raz na walkę)\n- Po wywołaniu tego efektu, od następnej tury, zyskuje 2 Wzrostu Mocy Ataku na początku każdej tury przez 5 tur.",
       "kr_sha256": "cf3b97788e1d6c120b462ed5e3c96bb1f913bbe0c7015e9ba26137b2fc7a62e3",
       "en_sha256": "a1c9b7d370bd159ca3adcb9f709d27350d38314048a713e9fee3f0f3ba3f3c9a",
       "origin": "ai"
@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=TimeAcceleration].desc": {
-      "pl": "- Zyskuje 5 Szybkości\n- Wzmacnia Umiejętności tej jednostki.\n- Zyskuje 1 Wrażliwości; podniesienie Progu Oszołomienia przez Wyładowanie Wstrząsu, Umiejętności lub efekty Monet rośnie o 50%",
+      "pl": "- Zyskuje 5 Szybkości\n- Wzmacnia Umiejętności tej jednostki.\n- Zyskuje 1 Wrażliwości; podniesienie Progu Przełamania przez Wyładowanie Wstrząsu, Umiejętności lub efekty Monet rośnie o 50%",
       "kr_sha256": "ccee108aa9abbcb07294cd525c316e74be2909d748e1eddffaaa96e32b30815e",
       "en_sha256": "742bb2e53f5da7efb69f9f9d9b81a048b4554fb1668be550c81f496372eaa4f6",
       "origin": "ai"
@@ -127,7 +127,7 @@
       "origin": "ai"
     },
     "dataList[id=TimeRentalTwo].desc": {
-      "pl": "Na koniec tury\n- W następnej turze zyskuje {1} Pośpiechu, Wzrostu Mocy Starcia i Wrażliwości.\n- Przy 1 Liczniku zamiast powyższego efektu zyskuje w następnej turze {0} Spętań\n- Zyskuje 1 Siły i traci 1 Licznika\n- Jeżeli ma więcej Spętań niż Pośpiechu, efekt Pożyczonego Czasu znika, a jednostka zostaje oszołomiona.",
+      "pl": "Na koniec tury\n- W następnej turze zyskuje {1} Pośpiechu, Wzrostu Mocy Starcia i Wrażliwości.\n- Przy 1 Liczniku zamiast powyższego efektu zyskuje w następnej turze {0} Spętań\n- Zyskuje 1 Siły i traci 1 Licznika\n- Jeżeli ma więcej Spętań niż Pośpiechu, efekt Pożyczonego Czasu znika, a jednostka zostaje przełamana.",
       "kr_sha256": "6883f556e7c2d7103c9481d89c360af102c61d6ee316eed7ec861052c21af327",
       "en_sha256": "a7360282673551bba7512735fd7a3f76efa57671ad6deb9223c048a536a81878",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=UltraPrecisionTimeAcceleration].desc": {
-      "pl": "Zyskuje bazowe Min. i Maks. Szybkość równe stosom\nUmiejętności nakładające Siłę lub Licznik Wstrząsu albo wywołujące Wyładowanie Wstrząsu zyskują Moc Bazową +(stosy), zadają +(stosy x 10)% obrażeń wrogom, a podniesienie Progu Oszołomienia przez Wyładowanie Wstrząsu rośnie o (stosy x 10)% (w tym Umiejętności E.G.O)\nNa koniec tury maleje o 1\nPrzy 1 stosie wartość nie spada do 0 i utrzymuje się przez całą walkę",
+      "pl": "Zyskuje bazowe Min. i Maks. Szybkość równe stosom\nUmiejętności nakładające Siłę lub Licznik Wstrząsu albo wywołujące Wyładowanie Wstrząsu zyskują Moc Bazową +(stosy), zadają +(stosy x 10)% obrażeń wrogom, a podniesienie Progu Przełamania przez Wyładowanie Wstrząsu rośnie o (stosy x 10)% (w tym Umiejętności E.G.O)\nNa koniec tury maleje o 1\nPrzy 1 stosie wartość nie spada do 0 i utrzymuje się przez całą walkę",
       "kr_sha256": "ecb4ef00c5427f78e31a66ab2d69832c00769900abdd112d6af82bc1cdf898d9",
       "en_sha256": "03911e9bb7e77772fd1e1b54dec9dfab67352a02b56373a9e26c3790661345d7",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=VibrationChain].desc": {
-      "pl": "- Moc Starcia maleje o 1 za każde 10 Mocy Wstrząsu (maks. 3)\n- Przez {1} tur przy trafieniu Umiejętnościami wywołującymi Wyładowanie Wstrząsu Próg Oszołomienia rośnie o {0}\n- Na koniec tury Licznik maleje o 1\n- (Podlega w ten sam sposób efektom zwiększającym lub zmniejszającym Moc i Licznik Wstrząsu)",
+      "pl": "- Moc Starcia maleje o 1 za każde 10 Mocy Wstrząsu (maks. 3)\n- Przez {1} tur przy trafieniu Umiejętnościami wywołującymi Wyładowanie Wstrząsu Próg Przełamania rośnie o {0}\n- Na koniec tury Licznik maleje o 1\n- (Podlega w ten sam sposób efektom zwiększającym lub zmniejszającym Moc i Licznik Wstrząsu)",
       "kr_sha256": "3f2a037c847a41789cff301baee18ada467044b35f51da4809e4c61f3381e1fa",
       "en_sha256": "f023a709f93242ec0468576dca185e9c5c4930300859f53dc0ee4bcf9f64981b",
       "origin": "ai"
@@ -175,13 +175,13 @@
       "origin": "ai"
     },
     "dataList[id=VibrationChain].summary": {
-      "pl": "Moc Starcia maleje o 1 za każde 10 Mocy Wstrząsu\nPróg Oszołomienia rośnie o {0}",
+      "pl": "Moc Starcia maleje o 1 za każde 10 Mocy Wstrząsu\nPróg Przełamania rośnie o {0}",
       "kr_sha256": "3b103dd9104358b3b509034a480faa5a6edb8e628cdd849b21e7557db1faa180",
       "en_sha256": "5e2d71f2d9469cf902edeccc27a3b8bcb96b7299509e8fa44a6c9268b1f9a129",
       "origin": "ai"
     },
     "dataList[id=VibrationDistribution].desc": {
-      "pl": "- Na koniec tury zyskuje w następnej turze Wzrost Poziomu Ataku w ilości (suma Liczników Wstrząsu wszystkich sojuszników / liczba żyjących sojuszników) (maks. 5)\n- Przez {1} tur przy trafieniu Umiejętnościami wywołującymi Wyładowanie Wstrząsu Próg Oszołomienia rośnie o {0}\n- Na koniec tury Licznik maleje o 1\n- (Podlega w ten sam sposób efektom zwiększającym lub zmniejszającym Moc i Licznik Wstrząsu)",
+      "pl": "- Na koniec tury zyskuje w następnej turze Wzrost Poziomu Ataku w ilości (suma Liczników Wstrząsu wszystkich sojuszników / liczba żyjących sojuszników) (maks. 5)\n- Przez {1} tur przy trafieniu Umiejętnościami wywołującymi Wyładowanie Wstrząsu Próg Przełamania rośnie o {0}\n- Na koniec tury Licznik maleje o 1\n- (Podlega w ten sam sposób efektom zwiększającym lub zmniejszającym Moc i Licznik Wstrząsu)",
       "kr_sha256": "b926f62bc31dc8fd91bb821e8d19b6d0c23b6af54daec597e25ec23d167c7f51",
       "en_sha256": "177ce37e326aba3103972cbba64ff970e74fb82325c7156766fb779a9b5d02fb",
       "origin": "ai"

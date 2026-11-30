@@ -217,7 +217,7 @@
       "origin": "ai"
     },
     "dataList[id=112703].levelList[level=1].name": {
-      "pl": "Zabawa się Skończyła",
+      "pl": "Dość tych zabaw",
       "kr_sha256": "0516751cf716cf2ed8134682f8c114f09536db9eb44b1a2260905925aec7089b",
       "en_sha256": "a4692fae59dfda7124c3b53ad828de772524f23ef8a8c21e80e6c0e45acaf782",
       "origin": "ai"
@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[id=112704].levelList[level=1].desc": {
-      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\njeżeli główny cel ma 5+ [MiddleFingerBook], Moc Końcowa +5\n[DefeatDuel] zadaje o 80% mniej obrażeń końcowych, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu\n[EndSkill] usuwa [MiddleFingerBook] wszystkich trafionych celów",
+      "pl": "może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\njeżeli główny cel ma 5+ [MiddleFingerBook], Moc Końcowa +5\n[DefeatDuel] zadaje o 80% mniej obrażeń końcowych, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu\n[EndSkill] usuwa [MiddleFingerBook] wszystkich trafionych celów",
       "kr_sha256": "33baf77c15b4be25619410d3a15a29a9ccefc3a2e8e2e7cd1eb35ab25082ba5c",
       "en_sha256": "dc52110926c3c77652085d77c11dc79b87ce5e1583e7e6f2bc060bf841360f23",
       "origin": "ai"

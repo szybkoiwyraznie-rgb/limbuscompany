@@ -41,7 +41,7 @@ RESIST_NOTES = {2.0: ("resist_weak", "Fatal"), 1.5: ("resist_vulnerable", "Weak"
 ROOT = Path(__file__).resolve().parent.parent
 GAME = "Limbus Company"
 
-# Rodziny proceduralne (Lustrzane Lochy i pochodne) — poza zakresem misji.
+# Rodziny proceduralne (Lochy Lustra i pochodne) — poza zakresem misji.
 EXCLUDED = ("mirrordungeon", "schema-craft", "shadowenemy")
 
 STORY_PART = re.compile(r"^a1c(\d+)p(\d+)$")
@@ -57,7 +57,7 @@ GROUPS: list[tuple[str, str, tuple[str, ...]]] = [
     ("02_canto_i_PL.md", "Canto I: Nieprzynależny", ("1-1",)),
     ("03_canto_ii_PL.md", "Canto II: Niekochająca", ("1-2",)),
     ("04_canto_iii_PL.md", "Canto III: Unikający", ("1-3",)),
-    ("05_intervallo_i_hells_chicken_PL.md", "Intervallo I: Hell's Chicken", ("91-3",)),
+    ("05_intervallo_i_hells_chicken_PL.md", "Intervallo I: Hell’s Chicken", ("91-3",)),
     ("06_canto_iv_PL.md", "Canto IV: Niezmienny", ("1-4",)),
     ("07_intervallo_ii_morze_PL.md", "Intervallo II: M.O.R.Z.E.", ("91-4",)),
     ("08_canto_v_PL.md", "Canto V: Uznana za zło",
@@ -74,7 +74,7 @@ GROUPS: list[tuple[str, str, tuple[str, ...]]] = [
     ("15_intervallo_iv_murder_on_the_warp_express_PL.md",
      "Intervallo IV: Morderstwo w Warp Expressie", ("91-10", "mowe", "mowe-re")),
     ("16_walpurgis_4th_night_PL.md", "4. Noc Walpurgii", ("91-11", "wp4")),
-    ("17_canto_vii_PL.md", "Canto VII: Koniec Snu",
+    ("17_canto_vii_PL.md", "Canto VII: Przebudzona",
      ("a1c7p1", "a1c7p2", "a1c7p3")),
     ("18_walpurgis_5th_night_PL.md", "5. Noc Walpurgii", ("91-13", "wp5")),
     ("19_intervallo_v_lcb_regular_check_up_PL.md",
@@ -467,7 +467,7 @@ class Renderer:
                            f" · maks. {number(row.get('maxActionSlotNum', '—'))} |")
         stagger = " / ".join(f"{v}%" for v in (row.get("breakSection", {}) or {}).get("sectionList", []))
         if stagger:
-            out.append(f"| Progi oszołomienia | {stagger} |")
+            out.append(f"| Progi przełamania | {stagger} |")
         out += self._sp_rows(row, panic_name)
         out.append(f"| Odporności | {self.resists(row.get('resistInfo', {}) or {})} |")
         return out

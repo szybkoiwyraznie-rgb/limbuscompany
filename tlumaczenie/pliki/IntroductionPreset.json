@@ -1237,7 +1237,7 @@
       "origin": "ai"
     },
     "dataList[id=introduce_sentence_37].content": {
-      "pl": "Mephi kocha {0}.",
+      "pl": "Mefi kocha {0}.",
       "kr_sha256": "3c9e6b06ca18e70ebfa20baae01b60b5d3082feaa9ef2bf2ff253ffe962231ec",
       "en_sha256": "9ccfb9a5835dda8a21fcec54cbfca9f8caff8d70965e94287e95d15cd44f3d10",
       "origin": "ai"
@@ -2101,7 +2101,7 @@
       "origin": "ai"
     },
     "dataList[id=introduce_word_169].content": {
-      "pl": "Złowroga Kula",
+      "pl": "Złowieszcza Kula",
       "kr_sha256": "e9d43a5a1796343dd6355379bd406d0a6bdbdec45dc2d5e6b5bd506760ca5d49",
       "en_sha256": "edf02308fdfe774b6b7ac84410f1aaba014cf7ec92cd8db49d685b13ee535bb8",
       "origin": "ai"

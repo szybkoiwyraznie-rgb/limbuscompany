@@ -2,7 +2,7 @@
 
 > **Uwaga dla czytelnika:** teksty w wersji polskiej; sceny Historii Tożsamości z `StoryData/` (Teatr Opowieści), kolejność wg numeru Identity. Historie bez przekładu pozostają w oryginale (angielskim).
 
-## Południowa Sekcja 5 Stowarzyszenia Shi: historia Heathcliffa — Południowe Stowarzyszenie Shi Sekcja 5
+## Południowa Sekcja 5 Stowarzyszenia Shi: historia Heathcliffa
 
 **Ishmael** (*Shi Section 5*): Haa, mówiłam… już! Pchnięcia od przodu… nic nie dają!
 Rude dziecko - świst, świst - uchylało się przed ciosami dziecka z długim ostrzem.
@@ -23,7 +23,7 @@ Zamiast tego spojrzało w niebo, ciężko westchnęło i cicho wyrzuciło z sieb
 **Heathcliff:** Tsk, jak trzeba zarabiać na życie, to nie ma wyjścia… Sam wiem, że to nie dla mnie.
 Widać to dziecko też nosi w sercu niejedno.
 
-## Zespół Królików 4. Stada R Corp.: historia Heathcliffa — R Corp. 4 Pack Oddział Królików
+## Zespół Królików 4. Stada R Corp.: historia Heathcliffa
 
 **Heathcliff** (*R Corp. 4th Pack Rabbit*): Khaa-ha-ha!
 Dziecko zanosiło się śmiechem radosnym, a zarazem cuchnącym krwią.
@@ -39,7 +39,7 @@ Dziecko dobywa sztyletu i rzuca się naprzód. Skacze przed siebie jak prawdziwy
 Lśniące oczy dziecka wyglądały, jakby było czymś odurzone…
 Ale chyba dobrze się bawi, więc nie ma się czym przejmować. Prawda?
 
-## Mały Młot N Corp.: historia Heathcliffa — N Corp. Mały Młot
+## Mały Młot N Corp.: historia Heathcliffa
 
 Nie tego chciałem.
 Nie wiedziałem, że przyjdzie mi robić takie rzeczy.
@@ -66,7 +66,7 @@ I za każdym razem wspomnienia jakby powoli się topią…
 Co?
 Co ja… przed chwilą powiedziałem?
 
-## Lobotomy E.G.O::Lisi Deszcz: historia Heathcliffa — Lobotomy E.G.O:: Lisi Deszcz
+## Lobotomy E.G.O::Lisi Deszcz: historia Heathcliffa — Lobotomy E.G.O:: Ślepy Deszcz
 
 **Heathcliff** (*Technology Liberation Alliance*): My colleagues have died.
 **Heathcliff:** Three, five? Maybe six.
@@ -105,7 +105,7 @@ Co ja… przed chwilą powiedziałem?
 **Heathcliff:** You leave now. Don't try and give me attention.
 **Heathcliff:** I have no friends left now.
 
-## Południowa Sekcja 4 Stowarzyszenia Seven: historia Heathcliffa — Południowe Stowarzyszenie Seven Sekcja 4
+## Południowa Sekcja 4 Stowarzyszenia Seven: historia Heathcliffa
 
 Haah... I've got a splitting headache.
 No, no. Literally. I think my skull's actually about to split in half and blast off.
@@ -131,7 +131,7 @@ Though, I wish...
 There are only so many heads I can smash before even that satisfaction begins to dull.
 ... I wish I had time to blow off some steam.
 
-## Harpunnik Pequoda: historia Heathcliffa — Pequod Harpuonier
+## Harpunnik Pequoda: historia Heathcliffa
 
 The child held a dagger, sharp as a razor.
 His hands were trembling. Beads of sweat rolled down his forehead as he fixed his eyes upon the tip of the dagger.
@@ -163,7 +163,7 @@ The future the child wanted. The path that this child truly wished to go in. An 
 The child believed that once this voyage is over... they will all return.
 Thus, he continues to tear his own flesh. Thus, he continues to pierce the Whales with his harpoon.
 
-## Południowa Sekcja 3 Stowarzyszenia Öufi: historia Heathcliffa — Południowe Stowarzyszenie Öufi Sekcja 3
+## Południowa Sekcja 3 Stowarzyszenia Öufi: historia Heathcliffa
 
 The contract chamber is cold and silent as a freezer.
 There are two people sitting across one another in this cold room. One appears extremely anxious, while the other appears rather angry. But the room is silent.
@@ -229,7 +229,7 @@ The child crumbled up the now-useless contract and tossed it behind him. He prod
 The child lightly dusted his clothes, slowly came to his feet, then left the chamber.
 It was as though nothing had happened.
 
-## P10709 — Biuro MultiCrack Fikser
+## P10709 — Fikser Biura MultiCrack
 
 **Fixer Colleague** (*MultiCrack Office*): ... liff.
 **Fixer Colleague:** Heathcliff!
@@ -411,7 +411,7 @@ Perhaps it will return once I raze this manor to ashes.
 ... Perhaps the mirror is full of lies.
 All that remains in the fog of my memories... are these words someone had once conveyed to me.
 
-## P10711 — Biuro Kropka Fikser
+## P10711 — Fikser Biura Kropka
 
 That one's got a way with words, I'll give 'em that.
 Sweet talkin' miserable blokes while wearin' those bizarre gears in their head...
@@ -476,7 +476,7 @@ But I can see that carefree grin of his all the way from here. ... Looks like we
 **Hong Lu:** Oh, by the way! I'm deducting your pay for this month because you failed to kill them with a single shot, just like I promised!
 ... Saying stupid shite like that when they've got an advantage over us... he really is a piece of work.
 
-## P10712 — Klan Kurokumo Wakashu
+## P10712 — Wakashu Klanu Kurokumo
 
 **Heathcliff** (*Kurokumo Clan*): ... What a mess.
 When one thinks of an assembly, their brain might conjure the image of a forum for discussion, a place to hash out each other's differences with words...
@@ -583,7 +583,7 @@ His vision began to grow faint like gathering clouds under a clear sky, but her 
 She'd never lost a fight she began with that line.
 The child grinned with relief even as he felt his consciousness leave.
 
-## P10713 — W Corp. L4 Agentka Oczyszczania - CCA
+## P10713 — Agent porządkowy 4. poziomu W Corp. - CCA
 
 **Komunikat** (*W Corp.*): Confirming: Railway status Unobstructed.
 **Komunikat:** 5 minutes left until train arrival is announced at the platform.
@@ -678,7 +678,7 @@ That sweet, sweet dream of heading home on time fizzled out with the blaring sou
 **Heathcliff:** Quit takin' the piss out of me and just go.
 Unfortunately for the child, looks like it's overtime again for him today.
 
-## P10714 — Wataha Heishou - Gałąź You, Adept
+## P10714 — Wataha Heishou - Przodownik Gałęzi You
 
 ... I'm burning up with rage. And I'm not even on a battlefield.
 Why aren't they fighting back? A good fight would've given me a chance to let off some of this pent-up steam.
@@ -777,7 +777,7 @@ I look around and see a few roosters on the ground, half beaten to death.
 **Sinclair:** Yessir...
 **Heathcliff:** Gotta put those medical Boluses to good use, yeah? Hell, we rarely ever get to use 'em 'coz we're either dead or unscathed after a mission. No middle ground with you lot, I tell you.
 
-## P10715 — Środkowego Starszy Brat
+## P10715 — Starszy Brat Środkowego Palca
 
 **???:** .......
 **Heathcliff** (*The Middle's Big Brother*): Thought you could get away that easy, eh?
@@ -888,7 +888,7 @@ However... he seemed to have underestimated the child's tenacity—the unyieldin
 **Heathcliff:** That's about enough to get you and every last sod tied to you...
 **Heathcliff:** ... IMMEDIATE, COMPLETE, AND TOTAL EXTERMINATION!
 
-## P10716 — Dom Pajęczyn: Uczeń Kciuka
+## P10716 — Dom Pająków: Uczeń z Kciuka
 
 She leans forward, going for the kill. I see it then—imbalance. A split-second opening. Narrow, but an opportunity nonetheless.
 It's the only pathway to the impossible future I had imagined tens of thousands of times in my mind...
@@ -1071,7 +1071,7 @@ Free of desires, free of remorse.
 Feeling the tangled web of emotions that once bound me fall away, unraveling...
 ... I leave my home in silence.
 
-## P10717 — Haute Couture:: Le Rouge Król Obszywek
+## P10717 — Haute Couture:: Król Szycia Le Rouge
 
 **Dubois** (*Le Kaki*): N-no, you've got the wrong idea... I'm not here to file a complaint...!
 **Heathcliff** (*???*): Bollocks! You're here to pick holes in my stitching style, ain't ya? Gonna find somethin' wrong with the yarn too, eh? Gonna keep on till my bloody head boils over, I bet! Same as all the rest!

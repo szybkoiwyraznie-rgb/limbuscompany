@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=956501].options[#1].messageDesc": {
-      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje drugi efekt Pasywnego \"Present\":\n\"Umiejętność 'Smite the Wicked', ekskluzywna dla stanu 'In the Present' Butterfly of Entangled Lives, zyskuje Moc Końcową, a jej ostatnia Moneta podnosi próg Oszołomienia przy trafieniu\"",
+      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje drugi efekt Pasywnego \"Present\":\n\"Umiejętność 'Smite the Wicked', ekskluzywna dla stanu 'In the Present' Butterfly of Entangled Lives, zyskuje Moc Końcową, a jej ostatnia Moneta podnosi próg Przełamania przy trafieniu\"",
       "kr_sha256": "01b4c2bb52ff369368c840e48b58a297042673c94e658e85832ba86a5c147e58",
       "en_sha256": "4010d08fd2edaa4009f8371469379f309eb5a8cdddc66f851da54ccd74bdc37b",
       "origin": "ai"

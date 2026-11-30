@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=40003702].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] podnosi Próg Oszołomienia o 5",
+      "pl": "[OnSucceedAttack] podnosi Próg Przełamania o 5",
       "kr_sha256": "7a37a77381346c6683277ad2dbf1e82f1d70c20fcb4117a0e498fd62317539c6",
       "en_sha256": "d9ede7ddbd345e90701adc2daba0b1a2a6857ba4a8fceb8c15232540e2e86116",
       "origin": "ai"
@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=40003702].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] podnosi Próg Oszołomienia o 5",
+      "pl": "[OnSucceedAttack] podnosi Próg Przełamania o 5",
       "kr_sha256": "7a37a77381346c6683277ad2dbf1e82f1d70c20fcb4117a0e498fd62317539c6",
       "en_sha256": "d9ede7ddbd345e90701adc2daba0b1a2a6857ba4a8fceb8c15232540e2e86116",
       "origin": "ai"
@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=40003705].levelList[level=1].coinlist[#3].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] podnosi Próg Oszołomienia o 5",
+      "pl": "[OnSucceedAttack] podnosi Próg Przełamania o 5",
       "kr_sha256": "7a37a77381346c6683277ad2dbf1e82f1d70c20fcb4117a0e498fd62317539c6",
       "en_sha256": "d9ede7ddbd345e90701adc2daba0b1a2a6857ba4a8fceb8c15232540e2e86116",
       "origin": "ai"
@@ -265,7 +265,7 @@
       "origin": "ai"
     },
     "dataList[id=40003706].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] obniża Próg Oszołomienia użytkownika o 10",
+      "pl": "[OnSucceedAttack] obniża Próg Przełamania użytkownika o 10",
       "kr_sha256": "dc420f3abaabe8dd431c7c4e6865670c67a9a7436d7e1f2bcf3077a061843506",
       "en_sha256": "4d23d411e63fb71f4cfbc47fa8ce247adee04bb71cbb5e067218435bead8a544",
       "origin": "ai"

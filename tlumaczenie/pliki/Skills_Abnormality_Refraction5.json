@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=863003].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "ta Moneta zadaje obrażenia tylko celom drugorzędnym\n- jeżeli po pierwszej Monecie cel nie jest Oszołamiony albo nie został zabity, obrażenia przyjmuje 1 losowy cel drugorzędny",
+      "pl": "ta Moneta zadaje obrażenia tylko celom drugorzędnym\n- jeżeli po pierwszej Monecie cel nie jest Przełamany albo nie został zabity, obrażenia przyjmuje 1 losowy cel drugorzędny",
       "kr_sha256": "54a7cef531fc88b379f87fd2272448d138f704965bc62b9bb33d9848710c50bb",
       "en_sha256": "b8f5a20579a6369bad6632e2473ad47fa8f3a91142db2c5d25c52b0379509316",
       "origin": "ai"
@@ -415,7 +415,7 @@
       "origin": "ai"
     },
     "dataList[id=863213].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Końcowa +1 za każde 8 Siły [Breath] (maks. 5)\n[WhenUse] Moc Monet +1 za każde 8 Liczników [Breath] (maks. 5)\n[DefeatDuel] zadaje o 75% mniej obrażeń, a te obrażenia nie Oszołamują celu\n[EndSkill] zmniejsza Siłę i Licznik [Breath] o połowę",
+      "pl": "[WhenUse] Moc Końcowa +1 za każde 8 Siły [Breath] (maks. 5)\n[WhenUse] Moc Monet +1 za każde 8 Liczników [Breath] (maks. 5)\n[DefeatDuel] zadaje o 75% mniej obrażeń, a te obrażenia nie Przełamują celu\n[EndSkill] zmniejsza Siłę i Licznik [Breath] o połowę",
       "kr_sha256": "a6d8475740babea07e704846bc7b8023fc9d363c9f3cf0b324b7889ba68ca792",
       "en_sha256": "a11e942e7bce521803c4bdd9a43dc1da8f4b9e7444b88a4969c153cd3303d1f4",
       "origin": "ai"

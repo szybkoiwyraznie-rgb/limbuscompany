@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=40000603].levelList[level=1].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] podnosi Próg Oszołomienia o wartość 80% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] podnosi Próg Przełamania o wartość 80% zadanych obrażeń",
       "kr_sha256": "8abb12b5ea33cc2455b85dc92cd67d233fe5249ad55ac6ba9670f010cbbcf0f2",
       "en_sha256": "60a6c1d252d2029094a701f39c039d31b0a1b0c01aed3bd75ec3a5b704e19726",
       "origin": "ai"
@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=40000604].levelList[level=1].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] Oszołamia cel",
+      "pl": "[OnSucceedAttack] Przełamuje cel",
       "kr_sha256": "8ce72714970fbd5a297fdf3dfb9b4bbc711628e88efdd139d718dc5ab5362cbd",
       "en_sha256": "305b0afacef119a1bf5a920fc00f91235866fbd8990cf493bf14717e35f480bd",
       "origin": "ai"

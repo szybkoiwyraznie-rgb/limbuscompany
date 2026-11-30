@@ -25,13 +25,13 @@
       "origin": "ai"
     },
     "dataList[id=940000503].desc": {
-      "pl": "Usuwa pierwszy Próg Oszołomienia tej jednostki\nPo otrzymaniu obrażeń zyskuje 1 [Protection] i 1 [AttackUp] oraz odzyskuje 3 SP (1 raz na turę)",
+      "pl": "Usuwa pierwszy Próg Przełamania tej jednostki\nPo otrzymaniu obrażeń zyskuje 1 [Protection] i 1 [AttackUp] oraz odzyskuje 3 SP (1 raz na turę)",
       "kr_sha256": "cabcf1dc5bf244ba76959d3cca85cff3a49a5c384d3c64b0e0ebdeb20f42c55e",
       "en_sha256": "cf44cbc278c028f67aa7c6534d5974af3ab7b719554b0426b0b243594a603ea5",
       "origin": "ai"
     },
     "dataList[id=940000503].name": {
-      "pl": "Duch Fixerów",
+      "pl": "Duch Fikserów",
       "kr_sha256": "a8eb7373f553951dfa3b5ba4b9653402566e313c34873e505b78184cbe45d8d5",
       "en_sha256": "44bd26b97273a0d495fc94a36661a2a9da7cee4fbfad9891c80aa72c2fb7eadf",
       "origin": "ai"

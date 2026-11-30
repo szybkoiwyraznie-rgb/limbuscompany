@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=809909].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] podnosi Próg Oszołomienia o 30",
+      "pl": "[OnSucceedAttack] podnosi Próg Przełamania o 30",
       "kr_sha256": "c6725239b9f4eda38ba787ae1ae639b89222a3c88f76e6cb071ad4473846c223",
       "en_sha256": "f5f51e61f73b8ab005884a4846c435c368cf5f39e7a773b77aeb2c6cbb7b3f4b",
       "origin": "ai"

@@ -109,7 +109,7 @@
       "origin": "ai"
     },
     "dataList[id=AaCePbBi].desc": {
-      "pl": "Na koniec tury traci 1 ładunek\nDopóki aktywny jest ten efekt, obrażenia od Umiejętności oraz obniżenie Progu Oszołomienia z Wyładowania Wstrząsu są potrajane.\nJeżeli przy znikaniu tego efektu jednostka nie jest oszołomiona, na początku następnej tury zyskuje 5 Wzrostu Obrażeń",
+      "pl": "Na koniec tury traci 1 ładunek\nDopóki aktywny jest ten efekt, obrażenia od Umiejętności oraz obniżenie Progu Przełamania z Wyładowania Wstrząsu są potrajane.\nJeżeli przy znikaniu tego efektu jednostka nie jest przełamana, na początku następnej tury zyskuje 5 Wzrostu Obrażeń",
       "kr_sha256": "f84d71fbaa0503ed9cb1f33e0cbdae3ca4803e90f1c6dbbbbcfd3eaddc52f06f",
       "en_sha256": "5ba313a07884402d2568d8ab4c60af94e1390b32f21701d502e176089d94f4cd",
       "origin": "ai"

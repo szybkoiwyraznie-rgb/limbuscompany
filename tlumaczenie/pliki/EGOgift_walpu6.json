@@ -43,13 +43,13 @@
       "origin": "ai"
     },
     "dataList[id=9807].desc": {
-      "pl": "Gdy sojusznik trafi Umiejętnością, a cel ma SP ≤ -20, zadaje celowi obrażenia Posępności równe Sile [Sinking] celu (1 raz na Umiejętność)\n\n- Jeżeli to była Umiejętność Kłucia, zadaje dodatkowe stałe obrażenia równe (Licznik [Sinking] celu / 2)",
+      "pl": "Gdy sojusznik trafi Umiejętnością, a cel ma SP ≤ -20, zadaje celowi obrażenia Przygnębienia równe Sile [Sinking] celu (1 raz na Umiejętność)\n\n- Jeżeli to była Umiejętność Kłucia, zadaje dodatkowe stałe obrażenia równe (Licznik [Sinking] celu / 2)",
       "kr_sha256": "4216879724be22d6b7848f3aa4f827e4ad2db2ee9a3d3c0dcfeb56b87422e7f0",
       "en_sha256": "c3216d9ebfd21d720f302cc6a808a17255efd70ae3b9f8e4da26ae762ea036a2",
       "origin": "ai"
     },
     "dataList[id=9807].name": {
-      "pl": "Ostrze Wykute z Łez",
+      "pl": "Miecz Hartowany Łzami",
       "kr_sha256": "1e5e88fe295cdfe7ee170e3642de73a33d90fee1a433c3a139122960843dbde3",
       "en_sha256": "b03ae3ddf39dece1bc22b4f37032fa4785f05ed040705b3eb0023a901ae88539",
       "origin": "ai"

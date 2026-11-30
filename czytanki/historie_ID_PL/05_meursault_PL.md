@@ -2,7 +2,7 @@
 
 > **Uwaga dla czytelnika:** teksty w wersji polskiej; sceny Historii Tożsamości z `StoryData/` (Teatr Opowieści), kolejność wg numeru Identity. Historie bez przekładu pozostają w oryginale (angielskim).
 
-## Południowa Sekcja 6 Stowarzyszenia Liu: historia Meursaulta — Południowe Stowarzyszenie Liu Sekcja 6
+## Południowa Sekcja 6 Stowarzyszenia Liu: historia Meursaulta
 
 **Clumsy Newcomer** (*Liu Section 6*): Ło?!
 Buchnął szkarłatny płomień.
@@ -18,7 +18,7 @@ Dziecko, które zadało pytanie, wciąż przekrzywiało głowę, jakby nadal nic
 **Meursault:** Ćwicz pilniej.
 I dziecko odeszło.
 
-## Agent porządkowy 2. poziomu W Corp.: historia Meursaulta — W Corp. L2 Agentka Oczyszczania
+## Agent porządkowy 2. poziomu W Corp.: historia Meursaulta
 
 **Irked Teammate** (*W Corp.*): Popatrz na niego. Zawsze bez słowa robi swoje. Gdyby tak choć w połowie…
 Bierz z niego przykład - pewnie tak chciało dokończyć dziecko, ale zacisnęło usta.
@@ -36,7 +36,7 @@ Powiedziawszy to, dziecko w milczeniu wróciło do pracy.
 Marudzące dziecko wciąż wbijało w niego lodowate spojrzenie…
 …ale ono do niego nie dociera.
 
-## Wielki Młot N Corp.: historia Meursaulta — N Corp. Wielki Młot
+## Wielki Młot N Corp.: historia Meursaulta
 
 Dziecko otaczało wielu ludzi w grubych, ciężkich zbrojach.
 Każdy trzymał w jednej ręce gruby gwóźdź, a w drugiej młot tak ogromny, że aż człowiek się zastanawiał, czy da się go utrzymać jedną dłonią.
@@ -70,7 +70,7 @@ Brzęk, brzęk.
 Dziecko znów założyło maskę.
 I mamrocząc tak, odeszło gdzieś przed siebie.
 
-## Fikser Warsztatu Różanego Klucza: historia Meursaulta — Warsztat Różanego Klucza Fikser
+## Fikser Warsztatu Różanego Klucza: historia Meursaulta — Fikser Warsztatu Różany Klucz
 
 **Angry Employee** (*Rosespanner Workshop*): ...Hey! Is that still not done yet?!
 **Meursault** (*Rosespanner Workshop*): It's in progress. It will be completed in about three hours.
@@ -113,7 +113,7 @@ But to this child, the line of work seems no different from an ordinary desk job
 **Meursault:** ...Yes, this is Meursault from Rosespanner Workshop Office. Please state your business.
 Still, perhaps it's thanks to him shouldering most of the desk work that this workshop can operate smoothly.
 
-## Zespół Nosorożców 4. Stada R Corp.: historia Meursaulta — R Corp. 4 Pack Oddział Nosorożców
+## Zespół Nosorożców 4. Stada R Corp.: historia Meursaulta
 
 It was hell.
 Although the arena was large and the sky was above.
@@ -138,7 +138,7 @@ And I'd fight an endless battle against me and more of myself.
 It's the same reason I remain loyal to this hardened wristblade, unlike my comrades who forge on with bulkier weaponry.
 Because... this was what kept me alive in there.
 
-## Młodszy Brat Środkowego: historia Meursaulta — Środkowego Młodszy Brat
+## Młodszy Brat Środkowego: historia Meursaulta — Młodszy Brat Środkowego Palca
 
 **Meursault** (*The Middle*): It has been carried out.
 **???:** ...... Gah!
@@ -197,7 +197,7 @@ The child really didn't fit into this group...
 But that was none of his business.
 It didn't matter if he fit in or not. He will carry out the tasks as written in the Book.
 
-## Mentor Rodu Ostrza: historia Meursaulta — Ród Ostrza Mentor
+## Mentor Rodu Ostrza: historia Meursaulta — Przywódca Rodu Ostrza
 
 **Meursault** (*???*): I have made my move.
 **???:** ... Oh, so you have.
@@ -286,7 +286,7 @@ The child left the Right State Councilor's echoing bellows behind and resolutely
 His persecuted fellows who were barely maintaining their status as feathers at S Corp.
 Those who wielded their blades under the banner of the Blade Lineage. He would one day return to this place with them by his side.
 
-## Szef Martwych Królików: historia Meursaulta — Martwe Króliki Szef
+## Szef Martwych Królików: historia Meursaulta — Szef Dead Rabbits
 
 Starting the journal entry for today.
 It continues to rain in this alleyway. The rainfall has been continuing for precisely 135 hours.
@@ -321,7 +321,7 @@ I thought I had spent quite the significant time as a boss of this gang, but thi
 Perhaps this won't last. Perhaps I have accepted not a hound, but a wolf into our fold...
 Tonight, I sleep expecting great things from this 'Heathcliff'.
 
-## P10510 — Południowe Stowarzyszenie Dieci Dyrektor Sekcji 4
+## P10510 — Dyrektor Południowej Sekcji 4 Stowarzyszenia Dieci
 
 **Meursault** (*Dieci Section 4 Director*): ... That is a rather straightforward question.
 **Meursault:** Unlike 'information', the accumulation of 'knowledge' involves two extra steps: perception and understanding. One must apply various perspectives to what information was gained, make it their own, and only then does it become knowledge.
@@ -400,7 +400,7 @@ It was that the Dieci Association was not an Association of frail scholars...
 **Meursault:** I have beaten wisdom into this foe, for it has chosen to face me.
 ... but a powerful fist honed by endless erudition and experience.
 
-## P10511 — Zachodnie Stowarzyszenie Cinq Sekcja 3
+## P10511 — Zachodnia Sekcja 3 Stowarzyszenia Cinq
 
 **Meursault** (*Cinq West Section 3*): A detailed answer to that question can be found on page thirty-five of Cinq Association's official promotion booklet.
 **Interviewer** (*???*): Uh huh... okay...
@@ -458,7 +458,7 @@ The child muttered on as he wiped the blood off his sword, but the interviewer w
 Or, perhaps, she realized that there was no need for her to listen anymore.
 This interviewer had already gotten her time's worth by watching that impressive duel in person; it would make for a hell of an article.
 
-## P10512 — Kciuk ze Wschodu Capo IIII
+## P10512 — Capo IIII Wschodniego Kciuka
 
 **Meursault** (*The Thumb's Capo ⅠⅠⅠⅠ*): ... I understand that the room may be disorderly. But I insist that you sit anyway.
 Puffffff.
@@ -654,7 +654,7 @@ One, the march must never end.
 Two, I must raise my kingdom.
 ... And no more.
 
-## P10514 — Lobotomy E.G.O:: Hornet 【Zmodyfikowany】
+## P10514 — Lobotomy E.G.O:: Szerszeń [Modyfikacja]
 
 **Meursault** (*Welfare Team Captain*): Victim #4 already.
 **???** (*Welfare Team Clerk*): Hnnngh...
@@ -736,7 +736,7 @@ Two, I must raise my kingdom.
 **Meursault:** However, the first order of business is completing the suppression effort.
 **Meursault:** End of recording.
 
-## P10515 — Ringu Fauwista Student
+## P10515 — Student fowizmu Serdecznego Palca
 
 First, thread the suture through the eye of the needle.
 #27 suturing sinew is a synthetic z-twist fiber assembled by using the ingredient's coracobrachialis muscle and calcaneal tendon. It is to be threaded through the #2 bodkin needle.

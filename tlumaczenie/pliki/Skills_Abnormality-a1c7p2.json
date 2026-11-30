@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[id=838101].levelList[level=1].desc": {
-      "pl": "priorytet: sojusznik niebędący w Oszołamieniu; jeżeli celem jest sojusznik, Moc Starcia +10, a obrażenia są zawsze zerowe\nMoc Starcia +1 za każde 3 [Laceration] celu (maks. 3)",
+      "pl": "priorytet: sojusznik niebędący w Przełamaniu; jeżeli celem jest sojusznik, Moc Starcia +10, a obrażenia są zawsze zerowe\nMoc Starcia +1 za każde 3 [Laceration] celu (maks. 3)",
       "kr_sha256": "4d41d749366dfb9900690681e64057243a71b107e38f7cd56da48450e05a1cd0",
       "en_sha256": "b697185048215f1ff22ae250b1b29c5660454b01bc32d8458bd333e98ef9b13a",
       "origin": "ai"
@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=838102].levelList[level=1].desc": {
-      "pl": "priorytet: sojusznik niebędący w Oszołamieniu; jeżeli celem jest sojusznik, Moc Starcia +10, a obrażenia są zawsze zerowe\nMoc Starcia +1 za każde 3 [Laceration] celu (maks. 3)",
+      "pl": "priorytet: sojusznik niebędący w Przełamaniu; jeżeli celem jest sojusznik, Moc Starcia +10, a obrażenia są zawsze zerowe\nMoc Starcia +1 za każde 3 [Laceration] celu (maks. 3)",
       "kr_sha256": "4d41d749366dfb9900690681e64057243a71b107e38f7cd56da48450e05a1cd0",
       "en_sha256": "b697185048215f1ff22ae250b1b29c5660454b01bc32d8458bd333e98ef9b13a",
       "origin": "ai"
@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=838107].levelList[level=1].desc": {
-      "pl": "[WhenUse] zużywa połowę [BloodDinner]\n[WinDuel] zadaje +([BloodDinner] zużyte przez tę Umiejętność)% obrażeń (maks. 150%)\n[DefeatDuel] zadaje -50% obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu\n[EndSkill] SP tej jednostki spada do -45",
+      "pl": "[WhenUse] zużywa połowę [BloodDinner]\n[WinDuel] zadaje +([BloodDinner] zużyte przez tę Umiejętność)% obrażeń (maks. 150%)\n[DefeatDuel] zadaje -50% obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu\n[EndSkill] SP tej jednostki spada do -45",
       "kr_sha256": "8c2e3895d08cf7ba3ebebf5062c491c837b7bd7c4c5180ed243fb3a5e53bbce1",
       "en_sha256": "82023b80a28b668939c8934e6dbfe6511595e11d6093272642da2455d1113c07",
       "origin": "ai"

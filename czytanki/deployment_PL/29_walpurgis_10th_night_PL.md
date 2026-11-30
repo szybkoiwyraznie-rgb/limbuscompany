@@ -24,9 +24,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Podpalenie] -5%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +5%
 **Efekt Paniki:** Zadawane obrażenia wrogom z [Podpalenie] -10%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 *Opis:* Główne Ciało
 
@@ -34,13 +34,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                         |
-| HP                 | 80 (+4,2 za poziom)                                                                                       |
-| Szybkość           | 2–5                                                                                                       |
-| Progi oszołomienia | 70% / 45%                                                                                                 |
-| Odporności         | Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                   |
+| ----------------- | --------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                         |
+| HP                | 80 (+4,2 za poziom)                                                                                       |
+| Szybkość          | 2–5                                                                                                       |
+| Progi przełamania | 70% / 45%                                                                                                 |
+| Odporności        | Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -52,9 +52,9 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Umiejętność: Miecz Zachodzącego Słońca
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Cięcie |          3 |         +3 |      3 |    1 |
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Cięcie |          3 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Napiętnowanie
 
@@ -84,9 +84,9 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Podpalenie] -5%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +5%
 **Efekt Paniki:** Zadawane obrażenia wrogom z [Podpalenie] -10%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 *Opis:* Główne Ciało
 
@@ -94,13 +94,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                    |
-| ------------------ | ---------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                          |
-| HP                 | 80 (+6,2 za poziom)                                                                                        |
-| Szybkość           | 2–6                                                                                                        |
-| Progi oszołomienia | 60% / 40%                                                                                                  |
-| Odporności         | Cięcie ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                          |
+| HP                | 80 (+6,2 za poziom)                                                                                        |
+| Szybkość          | 2–6                                                                                                        |
+| Progi przełamania | 60% / 40%                                                                                                  |
+| Odporności        | Cięcie ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -162,9 +162,9 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Podpalenie] -5%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +5%
 **Efekt Paniki:** Zadawane obrażenia wrogom z [Podpalenie] -10%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 *Opis:* Główne Ciało
 
@@ -172,13 +172,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                 |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                       |
-| HP                 | 80 (+5,5 za poziom)                                                                                                     |
-| Szybkość           | 2–5                                                                                                                     |
-| Progi oszołomienia | 65% / 40%                                                                                                               |
-| Odporności         | Cięcie ×0,8; Kłucie ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                 |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                       |
+| HP                | 80 (+5,5 za poziom)                                                                                                     |
+| Szybkość          | 2–5                                                                                                                     |
+| Progi przełamania | 65% / 40%                                                                                                               |
+| Odporności        | Cięcie ×0,8; Kłucie ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -234,9 +234,9 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Obrażenia krytyczne -5%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +5%
 **Efekt Paniki:** Obrażenia krytyczne -10%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 *Opis:* Główne Ciało
 
@@ -244,13 +244,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                    |
-| ------------------ | ---------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                          |
-| HP                 | 80 (+6,2 za poziom)                                                                                        |
-| Szybkość           | 2–6                                                                                                        |
-| Progi oszołomienia | 60% / 40%                                                                                                  |
-| Odporności         | Kłucie ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                          |
+| HP                | 80 (+6,2 za poziom)                                                                                        |
+| Szybkość          | 2–6                                                                                                        |
+| Progi przełamania | 60% / 40%                                                                                                  |
+| Odporności        | Kłucie ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -280,15 +280,15 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Umiejętność: Wyrównanie Oddechu
 
-| Poz. | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | obrona: unik |          8 |         +8 |      1 |    1 |
+| Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | obrona: unik |          8 |         +8 |      1 |    1 |
 
 ##### Umiejętność: Zejdź z Drogi.
 
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | obrona: kontra |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | obrona: kontra |          3 |         +4 |      2 |    1 |
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
@@ -306,9 +306,9 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Obrażenia krytyczne -5%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +5%
 **Efekt Paniki:** Obrażenia krytyczne -10%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 *Opis:* Główne Ciało
 
@@ -316,13 +316,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                      |
-| HP                 | 80 (+5,5 za poziom)                                                                                                    |
-| Szybkość           | 2–5                                                                                                                    |
-| Progi oszołomienia | 65% / 40%                                                                                                              |
-| Odporności         | Cięcie ×1,2; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                      |
+| HP                | 80 (+5,5 za poziom)                                                                                                    |
+| Szybkość          | 2–5                                                                                                                    |
+| Progi przełamania | 65% / 40%                                                                                                              |
+| Odporności        | Cięcie ×1,2; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -352,9 +352,9 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Umiejętność: Wyrównanie Oddechu
 
-| Poz. | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | obrona: unik |          8 |         +6 |      1 |    1 |
+| Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | obrona: unik |          8 |         +6 |      1 |    1 |
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
@@ -372,9 +372,9 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Obrażenia krytyczne -5%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +5%
 **Efekt Paniki:** Obrażenia krytyczne -10%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 *Opis:* Główne Ciało
 
@@ -382,13 +382,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                      |
-| HP                 | 80 (+5,5 za poziom)                                                                                                    |
-| Szybkość           | 2–5                                                                                                                    |
-| Progi oszołomienia | 65% / 40%                                                                                                              |
-| Odporności         | Cięcie ×1,2; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                      |
+| HP                | 80 (+5,5 za poziom)                                                                                                    |
+| Szybkość          | 2–5                                                                                                                    |
+| Progi przełamania | 65% / 40%                                                                                                              |
+| Odporności        | Cięcie ×1,2; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -438,9 +438,9 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Podpalenie] -5%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +5%
 **Efekt Paniki:** Zadawane obrażenia wrogom z [Podpalenie] -10%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 *Opis:* Główne Ciało
 
@@ -448,13 +448,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                         |
-| HP                 | 80 (+4,2 za poziom)                                                                                       |
-| Szybkość           | 2–5                                                                                                       |
-| Progi oszołomienia | 70% / 45%                                                                                                 |
-| Odporności         | Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                   |
+| ----------------- | --------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                         |
+| HP                | 80 (+4,2 za poziom)                                                                                       |
+| Szybkość          | 2–5                                                                                                       |
+| Progi przełamania | 70% / 45%                                                                                                 |
+| Odporności        | Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -466,9 +466,9 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Umiejętność: Miecz Zachodzącego Słońca
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Cięcie |          3 |         +3 |      3 |    1 |
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Cięcie |          3 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Napiętnowanie
 
@@ -482,7 +482,7 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: unik |          7 |        +10 |      1 |    1 |
 
-##### Umiejętność: Skrucha
+##### Umiejętność: Żal
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -514,13 +514,13 @@ Zadawane obrażenia wrogom z [Podpalenie] +25%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                             |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                   |
-| HP                 | 1160 (+31 za poziom)                                                                                                                |
-| Szybkość           | 1–5                                                                                                                                 |
-| Progi oszołomienia | 45%                                                                                                                                 |
-| Odporności         | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                             |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                   |
+| HP                | 1160 (+31 za poziom)                                                                                                                |
+| Szybkość          | 1–5                                                                                                                                 |
+| Progi przełamania | 45%                                                                                                                                 |
+| Odporności        | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -538,9 +538,9 @@ Zadawane obrażenia wrogom z [Podpalenie] +25%
 
 ##### Umiejętność: Żarzący się Miecz
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Cięcie |          4 |         +4 |      3 |    1 |
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Cięcie |          4 |         +4 |      3 |    1 |
 
 ##### Umiejętność: Gwałtowny Napór
 
@@ -576,9 +576,9 @@ Zadawane obrażenia wrogom z [Podpalenie] +25%
 | Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Podpalenie] -5%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +5%
 **Efekt Paniki:** Zadawane obrażenia wrogom z [Podpalenie] -10%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 *Opis:* Główne Ciało
 
@@ -586,13 +586,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                         |
-| HP                 | 80 (+4,2 za poziom)                                                                                       |
-| Szybkość           | 2–5                                                                                                       |
-| Progi oszołomienia | 70% / 45%                                                                                                 |
-| Odporności         | Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                   |
+| ----------------- | --------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                         |
+| HP                | 80 (+4,2 za poziom)                                                                                       |
+| Szybkość          | 2–5                                                                                                       |
+| Progi przełamania | 70% / 45%                                                                                                 |
+| Odporności        | Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -604,9 +604,9 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Umiejętność: Miecz Zachodzącego Słońca
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Cięcie |          3 |         +3 |      3 |    1 |
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Cięcie |          3 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Napiętnowanie
 
@@ -636,9 +636,9 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Podpalenie] -5%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +5%
 **Efekt Paniki:** Zadawane obrażenia wrogom z [Podpalenie] -10%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 *Opis:* Główne Ciało
 
@@ -646,13 +646,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                    |
-| ------------------ | ---------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                          |
-| HP                 | 80 (+6,2 za poziom)                                                                                        |
-| Szybkość           | 2–6                                                                                                        |
-| Progi oszołomienia | 60% / 40%                                                                                                  |
-| Odporności         | Cięcie ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                          |
+| HP                | 80 (+6,2 za poziom)                                                                                        |
+| Szybkość          | 2–6                                                                                                        |
+| Progi przełamania | 60% / 40%                                                                                                  |
+| Odporności        | Cięcie ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -714,9 +714,9 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Podpalenie] -5%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +5%
 **Efekt Paniki:** Zadawane obrażenia wrogom z [Podpalenie] -10%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 *Opis:* Główne Ciało
 
@@ -724,13 +724,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                 |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                       |
-| HP                 | 80 (+5,5 za poziom)                                                                                                     |
-| Szybkość           | 2–5                                                                                                                     |
-| Progi oszołomienia | 65% / 40%                                                                                                               |
-| Odporności         | Cięcie ×0,8; Kłucie ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                 |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                       |
+| HP                | 80 (+5,5 za poziom)                                                                                                     |
+| Szybkość          | 2–5                                                                                                                     |
+| Progi przełamania | 65% / 40%                                                                                                               |
+| Odporności        | Cięcie ×0,8; Kłucie ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -786,9 +786,9 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Obrażenia krytyczne -5%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +5%
 **Efekt Paniki:** Obrażenia krytyczne -10%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 *Opis:* Główne Ciało
 
@@ -796,13 +796,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                    |
-| ------------------ | ---------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                          |
-| HP                 | 80 (+6,2 za poziom)                                                                                        |
-| Szybkość           | 2–6                                                                                                        |
-| Progi oszołomienia | 60% / 40%                                                                                                  |
-| Odporności         | Kłucie ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                          |
+| HP                | 80 (+6,2 za poziom)                                                                                        |
+| Szybkość          | 2–6                                                                                                        |
+| Progi przełamania | 60% / 40%                                                                                                  |
+| Odporności        | Kłucie ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -832,15 +832,15 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Umiejętność: Wyrównanie Oddechu
 
-| Poz. | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | obrona: unik |          8 |         +8 |      1 |    1 |
+| Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | obrona: unik |          8 |         +8 |      1 |    1 |
 
 ##### Umiejętność: Zejdź z Drogi.
 
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | obrona: kontra |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | obrona: kontra |          3 |         +4 |      2 |    1 |
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
@@ -858,9 +858,9 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Obrażenia krytyczne -5%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +5%
 **Efekt Paniki:** Obrażenia krytyczne -10%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 *Opis:* Główne Ciało
 
@@ -868,13 +868,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                      |
-| HP                 | 80 (+5,5 za poziom)                                                                                                    |
-| Szybkość           | 2–5                                                                                                                    |
-| Progi oszołomienia | 65% / 40%                                                                                                              |
-| Odporności         | Cięcie ×1,2; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                      |
+| HP                | 80 (+5,5 za poziom)                                                                                                    |
+| Szybkość          | 2–5                                                                                                                    |
+| Progi przełamania | 65% / 40%                                                                                                              |
+| Odporności        | Cięcie ×1,2; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -904,9 +904,9 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Umiejętność: Wyrównanie Oddechu
 
-| Poz. | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | obrona: unik |          8 |         +6 |      1 |    1 |
+| Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | obrona: unik |          8 |         +6 |      1 |    1 |
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
@@ -924,9 +924,9 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Obrażenia krytyczne -5%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +5%
 **Efekt Paniki:** Obrażenia krytyczne -10%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 *Opis:* Główne Ciało
 
@@ -934,13 +934,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                      |
-| HP                 | 80 (+5,5 za poziom)                                                                                                    |
-| Szybkość           | 2–5                                                                                                                    |
-| Progi oszołomienia | 65% / 40%                                                                                                              |
-| Odporności         | Cięcie ×1,2; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                      |
+| HP                | 80 (+5,5 za poziom)                                                                                                    |
+| Szybkość          | 2–5                                                                                                                    |
+| Progi przełamania | 65% / 40%                                                                                                              |
+| Odporności        | Cięcie ×1,2; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -990,9 +990,9 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Podpalenie] -5%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +5%
 **Efekt Paniki:** Zadawane obrażenia wrogom z [Podpalenie] -10%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 *Opis:* Główne Ciało
 
@@ -1000,13 +1000,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                         |
-| HP                 | 80 (+4,2 za poziom)                                                                                       |
-| Szybkość           | 2–5                                                                                                       |
-| Progi oszołomienia | 70% / 45%                                                                                                 |
-| Odporności         | Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                   |
+| ----------------- | --------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                         |
+| HP                | 80 (+4,2 za poziom)                                                                                       |
+| Szybkość          | 2–5                                                                                                       |
+| Progi przełamania | 70% / 45%                                                                                                 |
+| Odporności        | Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1018,9 +1018,9 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Umiejętność: Miecz Zachodzącego Słońca
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Cięcie |          3 |         +3 |      3 |    1 |
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Cięcie |          3 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Napiętnowanie
 
@@ -1034,7 +1034,7 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: unik |          7 |        +10 |      1 |    1 |
 
-##### Umiejętność: Skrucha
+##### Umiejętność: Żal
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1066,13 +1066,13 @@ Zadawane obrażenia wrogom z [Podpalenie] +25%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                             |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                   |
-| HP                 | 1160 (+31 za poziom)                                                                                                                |
-| Szybkość           | 1–5                                                                                                                                 |
-| Progi oszołomienia | 45%                                                                                                                                 |
-| Odporności         | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                             |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                   |
+| HP                | 1160 (+31 za poziom)                                                                                                                |
+| Szybkość          | 1–5                                                                                                                                 |
+| Progi przełamania | 45%                                                                                                                                 |
+| Odporności        | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1090,9 +1090,9 @@ Zadawane obrażenia wrogom z [Podpalenie] +25%
 
 ##### Umiejętność: Żarzący się Miecz
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Cięcie |          4 |         +4 |      3 |    1 |
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Cięcie |          4 |         +4 |      3 |    1 |
 
 ##### Umiejętność: Gwałtowny Napór
 
@@ -1128,9 +1128,9 @@ Zadawane obrażenia wrogom z [Podpalenie] +25%
 | Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Podpalenie] -5%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +5%
 **Efekt Paniki:** Zadawane obrażenia wrogom z [Podpalenie] -10%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 *Opis:* Główne Ciało
 
@@ -1138,13 +1138,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                         |
-| HP                 | 80 (+4,2 za poziom)                                                                                       |
-| Szybkość           | 2–5                                                                                                       |
-| Progi oszołomienia | 70% / 45%                                                                                                 |
-| Odporności         | Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                   |
+| ----------------- | --------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                         |
+| HP                | 80 (+4,2 za poziom)                                                                                       |
+| Szybkość          | 2–5                                                                                                       |
+| Progi przełamania | 70% / 45%                                                                                                 |
+| Odporności        | Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1156,9 +1156,9 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Umiejętność: Miecz Zachodzącego Słońca
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Cięcie |          3 |         +3 |      3 |    1 |
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Cięcie |          3 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Napiętnowanie
 
@@ -1188,9 +1188,9 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Podpalenie] -5%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +5%
 **Efekt Paniki:** Zadawane obrażenia wrogom z [Podpalenie] -10%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 *Opis:* Główne Ciało
 
@@ -1198,13 +1198,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                    |
-| ------------------ | ---------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                          |
-| HP                 | 80 (+6,2 za poziom)                                                                                        |
-| Szybkość           | 2–6                                                                                                        |
-| Progi oszołomienia | 60% / 40%                                                                                                  |
-| Odporności         | Cięcie ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                          |
+| HP                | 80 (+6,2 za poziom)                                                                                        |
+| Szybkość          | 2–6                                                                                                        |
+| Progi przełamania | 60% / 40%                                                                                                  |
+| Odporności        | Cięcie ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1266,9 +1266,9 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Podpalenie] -5%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +5%
 **Efekt Paniki:** Zadawane obrażenia wrogom z [Podpalenie] -10%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 *Opis:* Główne Ciało
 
@@ -1276,13 +1276,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                 |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                       |
-| HP                 | 80 (+5,5 za poziom)                                                                                                     |
-| Szybkość           | 2–5                                                                                                                     |
-| Progi oszołomienia | 65% / 40%                                                                                                               |
-| Odporności         | Cięcie ×0,8; Kłucie ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                 |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                       |
+| HP                | 80 (+5,5 za poziom)                                                                                                     |
+| Szybkość          | 2–5                                                                                                                     |
+| Progi przełamania | 65% / 40%                                                                                                               |
+| Odporności        | Cięcie ×0,8; Kłucie ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1338,9 +1338,9 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Obrażenia krytyczne -5%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +5%
 **Efekt Paniki:** Obrażenia krytyczne -10%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 *Opis:* Główne Ciało
 
@@ -1348,13 +1348,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                    |
-| ------------------ | ---------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                          |
-| HP                 | 80 (+6,2 za poziom)                                                                                        |
-| Szybkość           | 2–6                                                                                                        |
-| Progi oszołomienia | 60% / 40%                                                                                                  |
-| Odporności         | Kłucie ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                          |
+| HP                | 80 (+6,2 za poziom)                                                                                        |
+| Szybkość          | 2–6                                                                                                        |
+| Progi przełamania | 60% / 40%                                                                                                  |
+| Odporności        | Kłucie ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1384,15 +1384,15 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Umiejętność: Wyrównanie Oddechu
 
-| Poz. | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | obrona: unik |          8 |         +8 |      1 |    1 |
+| Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | obrona: unik |          8 |         +8 |      1 |    1 |
 
 ##### Umiejętność: Zejdź z Drogi.
 
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | obrona: kontra |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | obrona: kontra |          3 |         +4 |      2 |    1 |
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
@@ -1410,9 +1410,9 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Obrażenia krytyczne -5%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +5%
 **Efekt Paniki:** Obrażenia krytyczne -10%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 *Opis:* Główne Ciało
 
@@ -1420,13 +1420,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                      |
-| HP                 | 80 (+5,5 za poziom)                                                                                                    |
-| Szybkość           | 2–5                                                                                                                    |
-| Progi oszołomienia | 65% / 40%                                                                                                              |
-| Odporności         | Cięcie ×1,2; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                      |
+| HP                | 80 (+5,5 za poziom)                                                                                                    |
+| Szybkość          | 2–5                                                                                                                    |
+| Progi przełamania | 65% / 40%                                                                                                              |
+| Odporności        | Cięcie ×1,2; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1456,9 +1456,9 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Umiejętność: Wyrównanie Oddechu
 
-| Poz. | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | obrona: unik |          8 |         +6 |      1 |    1 |
+| Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | obrona: unik |          8 |         +6 |      1 |    1 |
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
@@ -1476,9 +1476,9 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Obrażenia krytyczne -5%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +5%
 **Efekt Paniki:** Obrażenia krytyczne -10%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 *Opis:* Główne Ciało
 
@@ -1486,13 +1486,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                      |
-| HP                 | 80 (+5,5 za poziom)                                                                                                    |
-| Szybkość           | 2–5                                                                                                                    |
-| Progi oszołomienia | 65% / 40%                                                                                                              |
-| Odporności         | Cięcie ×1,2; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                      |
+| HP                | 80 (+5,5 za poziom)                                                                                                    |
+| Szybkość          | 2–5                                                                                                                    |
+| Progi przełamania | 65% / 40%                                                                                                              |
+| Odporności        | Cięcie ×1,2; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1542,9 +1542,9 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Podpalenie] -5%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +5%
 **Efekt Paniki:** Zadawane obrażenia wrogom z [Podpalenie] -10%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 *Opis:* Główne Ciało
 
@@ -1552,13 +1552,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                         |
-| HP                 | 80 (+4,2 za poziom)                                                                                       |
-| Szybkość           | 2–5                                                                                                       |
-| Progi oszołomienia | 70% / 45%                                                                                                 |
-| Odporności         | Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                   |
+| ----------------- | --------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                         |
+| HP                | 80 (+4,2 za poziom)                                                                                       |
+| Szybkość          | 2–5                                                                                                       |
+| Progi przełamania | 70% / 45%                                                                                                 |
+| Odporności        | Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1570,9 +1570,9 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Umiejętność: Miecz Zachodzącego Słońca
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Cięcie |          3 |         +3 |      3 |    1 |
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Cięcie |          3 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Napiętnowanie
 
@@ -1586,7 +1586,7 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: unik |          7 |        +10 |      1 |    1 |
 
-##### Umiejętność: Skrucha
+##### Umiejętność: Żal
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1618,13 +1618,13 @@ Zadawane obrażenia wrogom z [Podpalenie] +25%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                             |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                   |
-| HP                 | 1160 (+31 za poziom)                                                                                                                |
-| Szybkość           | 1–5                                                                                                                                 |
-| Progi oszołomienia | 45%                                                                                                                                 |
-| Odporności         | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                             |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                   |
+| HP                | 1160 (+31 za poziom)                                                                                                                |
+| Szybkość          | 1–5                                                                                                                                 |
+| Progi przełamania | 45%                                                                                                                                 |
+| Odporności        | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1642,9 +1642,9 @@ Zadawane obrażenia wrogom z [Podpalenie] +25%
 
 ##### Umiejętność: Żarzący się Miecz
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Cięcie |          4 |         +4 |      3 |    1 |
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Cięcie |          4 |         +4 |      3 |    1 |
 
 ##### Umiejętność: Gwałtowny Napór
 
@@ -1680,9 +1680,9 @@ Zadawane obrażenia wrogom z [Podpalenie] +25%
 | Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Podpalenie] -5%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +5%
 **Efekt Paniki:** Zadawane obrażenia wrogom z [Podpalenie] -10%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 *Opis:* Główne Ciało
 
@@ -1690,13 +1690,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                         |
-| HP                 | 80 (+4,2 za poziom)                                                                                       |
-| Szybkość           | 2–5                                                                                                       |
-| Progi oszołomienia | 70% / 45%                                                                                                 |
-| Odporności         | Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                   |
+| ----------------- | --------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                         |
+| HP                | 80 (+4,2 za poziom)                                                                                       |
+| Szybkość          | 2–5                                                                                                       |
+| Progi przełamania | 70% / 45%                                                                                                 |
+| Odporności        | Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1708,9 +1708,9 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Umiejętność: Miecz Zachodzącego Słońca
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Cięcie |          3 |         +3 |      3 |    1 |
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Cięcie |          3 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Napiętnowanie
 
@@ -1740,9 +1740,9 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Podpalenie] -5%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +5%
 **Efekt Paniki:** Zadawane obrażenia wrogom z [Podpalenie] -10%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 *Opis:* Główne Ciało
 
@@ -1750,13 +1750,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                    |
-| ------------------ | ---------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                          |
-| HP                 | 80 (+6,2 za poziom)                                                                                        |
-| Szybkość           | 2–6                                                                                                        |
-| Progi oszołomienia | 60% / 40%                                                                                                  |
-| Odporności         | Cięcie ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                          |
+| HP                | 80 (+6,2 za poziom)                                                                                        |
+| Szybkość          | 2–6                                                                                                        |
+| Progi przełamania | 60% / 40%                                                                                                  |
+| Odporności        | Cięcie ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1818,9 +1818,9 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Podpalenie] -5%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +5%
 **Efekt Paniki:** Zadawane obrażenia wrogom z [Podpalenie] -10%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 *Opis:* Główne Ciało
 
@@ -1828,13 +1828,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                 |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                       |
-| HP                 | 80 (+5,5 za poziom)                                                                                                     |
-| Szybkość           | 2–5                                                                                                                     |
-| Progi oszołomienia | 65% / 40%                                                                                                               |
-| Odporności         | Cięcie ×0,8; Kłucie ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                 |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                       |
+| HP                | 80 (+5,5 za poziom)                                                                                                     |
+| Szybkość          | 2–5                                                                                                                     |
+| Progi przełamania | 65% / 40%                                                                                                               |
+| Odporności        | Cięcie ×0,8; Kłucie ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1890,9 +1890,9 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Obrażenia krytyczne -5%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +5%
 **Efekt Paniki:** Obrażenia krytyczne -10%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 *Opis:* Główne Ciało
 
@@ -1900,13 +1900,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                    |
-| ------------------ | ---------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                          |
-| HP                 | 80 (+6,2 za poziom)                                                                                        |
-| Szybkość           | 2–6                                                                                                        |
-| Progi oszołomienia | 60% / 40%                                                                                                  |
-| Odporności         | Kłucie ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                          |
+| HP                | 80 (+6,2 za poziom)                                                                                        |
+| Szybkość          | 2–6                                                                                                        |
+| Progi przełamania | 60% / 40%                                                                                                  |
+| Odporności        | Kłucie ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1936,15 +1936,15 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Umiejętność: Wyrównanie Oddechu
 
-| Poz. | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | obrona: unik |          8 |         +8 |      1 |    1 |
+| Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | obrona: unik |          8 |         +8 |      1 |    1 |
 
 ##### Umiejętność: Zejdź z Drogi.
 
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | obrona: kontra |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | obrona: kontra |          3 |         +4 |      2 |    1 |
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
@@ -1962,9 +1962,9 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Obrażenia krytyczne -5%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +5%
 **Efekt Paniki:** Obrażenia krytyczne -10%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 *Opis:* Główne Ciało
 
@@ -1972,13 +1972,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                      |
-| HP                 | 80 (+5,5 za poziom)                                                                                                    |
-| Szybkość           | 2–5                                                                                                                    |
-| Progi oszołomienia | 65% / 40%                                                                                                              |
-| Odporności         | Cięcie ×1,2; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                      |
+| HP                | 80 (+5,5 za poziom)                                                                                                    |
+| Szybkość          | 2–5                                                                                                                    |
+| Progi przełamania | 65% / 40%                                                                                                              |
+| Odporności        | Cięcie ×1,2; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2008,9 +2008,9 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Umiejętność: Wyrównanie Oddechu
 
-| Poz. | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | obrona: unik |          8 |         +6 |      1 |    1 |
+| Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | obrona: unik |          8 |         +6 |      1 |    1 |
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
@@ -2028,9 +2028,9 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Obrażenia krytyczne -5%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +5%
 **Efekt Paniki:** Obrażenia krytyczne -10%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 *Opis:* Główne Ciało
 
@@ -2038,13 +2038,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                      |
-| HP                 | 80 (+5,5 za poziom)                                                                                                    |
-| Szybkość           | 2–5                                                                                                                    |
-| Progi oszołomienia | 65% / 40%                                                                                                              |
-| Odporności         | Cięcie ×1,2; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                      |
+| HP                | 80 (+5,5 za poziom)                                                                                                    |
+| Szybkość          | 2–5                                                                                                                    |
+| Progi przełamania | 65% / 40%                                                                                                              |
+| Odporności        | Cięcie ×1,2; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2094,9 +2094,9 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Podpalenie] -5%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +5%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +5%
 **Efekt Paniki:** Zadawane obrażenia wrogom z [Podpalenie] -10%
-Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
+Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 *Opis:* Główne Ciało
 
@@ -2104,13 +2104,13 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                         |
-| HP                 | 80 (+4,2 za poziom)                                                                                       |
-| Szybkość           | 2–5                                                                                                       |
-| Progi oszołomienia | 70% / 45%                                                                                                 |
-| Odporności         | Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                   |
+| ----------------- | --------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                         |
+| HP                | 80 (+4,2 za poziom)                                                                                       |
+| Szybkość          | 2–5                                                                                                       |
+| Progi przełamania | 70% / 45%                                                                                                 |
+| Odporności        | Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2122,9 +2122,9 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 
 ##### Umiejętność: Miecz Zachodzącego Słońca
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Cięcie |          3 |         +3 |      3 |    1 |
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Cięcie |          3 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Napiętnowanie
 
@@ -2138,7 +2138,7 @@ Obrażenia Oszołomienia przeciw wrogom z [Wstrząs] +10%
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: unik |          7 |        +10 |      1 |    1 |
 
-##### Umiejętność: Skrucha
+##### Umiejętność: Żal
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2170,13 +2170,13 @@ Zadawane obrażenia wrogom z [Podpalenie] +25%
 
 ##### Korpus
 
-| Parametr           | Wartość                                                                                                                             |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                   |
-| HP                 | 1160 (+31 za poziom)                                                                                                                |
-| Szybkość           | 1–5                                                                                                                                 |
-| Progi oszołomienia | 45%                                                                                                                                 |
-| Odporności         | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                             |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                   |
+| HP                | 1160 (+31 za poziom)                                                                                                                |
+| Szybkość          | 1–5                                                                                                                                 |
+| Progi przełamania | 45%                                                                                                                                 |
+| Odporności        | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -2194,9 +2194,9 @@ Zadawane obrażenia wrogom z [Podpalenie] +25%
 
 ##### Umiejętność: Żarzący się Miecz
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Cięcie |          4 |         +4 |      3 |    1 |
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Cięcie |          4 |         +4 |      3 |    1 |
 
 ##### Umiejętność: Gwałtowny Napór
 

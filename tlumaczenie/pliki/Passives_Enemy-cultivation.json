@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=9102601].desc": {
-      "pl": "gdy dochodzi do siebie z Oszołamienia, zyskuje 1 [Enhancement]",
+      "pl": "gdy dochodzi do siebie z Przełamania, zyskuje 1 [Enhancement]",
       "kr_sha256": "17c7ce37cbcf16148e9b27b4fbdf5297ac3a3c84ad4bf2cf8b2cd256a5ca5219",
       "en_sha256": "1c9d266ff50a379c3f818a0a39d8f4bc1f40a4cd49f59b425a2c65d8c10be737",
       "origin": "ai"
@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=9102603].desc": {
-      "pl": "na Początku tury, jeżeli jednostka jest w Oszołamieniu, dochodzi do siebie z Oszołamienia, a następnie zyskuje [StudySignSinclair] (1 raz na walkę)\n- każda Umiejętność użyta po uruchomieniu tego efektu ma Niezniszczalne Monety",
+      "pl": "na Początku tury, jeżeli jednostka jest w Przełamaniu, dochodzi do siebie z Przełamania, a następnie zyskuje [StudySignSinclair] (1 raz na walkę)\n- każda Umiejętność użyta po uruchomieniu tego efektu ma Niezniszczalne Monety",
       "kr_sha256": "04ad2f1bcf4341d0e09f39834bf6b68a974553506ef8b9b6b6393b02d118d9b2",
       "en_sha256": "3ce7e4a8e88d936040a3c3e2ffa3f57b6882c34c1d4f8b34cca211d9ed2cae1c",
       "origin": "ai"

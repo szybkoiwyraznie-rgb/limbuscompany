@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=955601_1_3].content": {
-      "pl": "- Usuwa pierwszy próg Oszołomienia",
+      "pl": "- Usuwa pierwszy próg Przełamania",
       "kr_sha256": "4127bf85787c6102cd0a6ab501a13393ad28636a3049530928b76cae974cc627",
       "en_sha256": "57bcfa9b1ea5b9ac5a59822932e553caa3e4a9be1e4a53d421e779736d6c7c8b",
       "origin": "ai"
@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=956501_2].content": {
-      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje drugi efekt Pasywnego \"Present\":\n\"Umiejętność 'Smite the Wicked', ekskluzywna dla stanu 'In the Present' Butterfly of Entangled Lives, zyskuje Moc Końcową, a jej ostatnia Moneta podnosi próg Oszołomienia przy trafieniu\"",
+      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje drugi efekt Pasywnego \"Present\":\n\"Umiejętność 'Smite the Wicked', ekskluzywna dla stanu 'In the Present' Butterfly of Entangled Lives, zyskuje Moc Końcową, a jej ostatnia Moneta podnosi próg Przełamania przy trafieniu\"",
       "kr_sha256": "7b3d50aeda18f96d0b62382182d1bd1ec436ce0fb25096af75179e24e9601570",
       "en_sha256": "4010d08fd2edaa4009f8371469379f309eb5a8cdddc66f851da54ccd74bdc37b",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=956701_1_3].content": {
-      "pl": "- Usuwa pierwszy próg Oszołomienia",
+      "pl": "- Usuwa pierwszy próg Przełamania",
       "kr_sha256": "4127bf85787c6102cd0a6ab501a13393ad28636a3049530928b76cae974cc627",
       "en_sha256": "57bcfa9b1ea5b9ac5a59822932e553caa3e4a9be1e4a53d421e779736d6c7c8b",
       "origin": "ai"

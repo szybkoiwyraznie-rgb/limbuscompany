@@ -1,13 +1,13 @@
 {
   "entries": {
     "dataList[id=2027].desc": {
-      "pl": "— opis] Na pierwszym początku tury spotkania zyskuje losowe zasoby E.G.O w liczbie równej liczbie wrogów.\n\nJeżeli w potyczce bierze udział co najmniej 4 Tożsamości Rodu Ostrza lub Klanu Kurokumo (liczone wyłącznie na polu przy jej początku), zamiast tego zyskuje zasoby E.G.O atrybutu, którego najmniej posiada.",
+      "pl": "Na pierwszym początku tury spotkania zyskuje losowe zasoby E.G.O w liczbie równej liczbie wrogów.\n\nJeżeli w potyczce bierze udział co najmniej 4 Tożsamości Rodu Ostrza lub Klanu Kurokumo (liczone wyłącznie na polu przy jej początku), zamiast tego zyskuje zasoby E.G.O atrybutu, którego najmniej posiada.",
       "kr_sha256": "03f5d3cd5e8c3d3dff3ce48a096e91d8d0f5ff47562d2e4d3a999ebe239eb689",
       "en_sha256": "7340e1e1cc8257a7dbec2bb099790e18eea1f827870933824589e280328105ca",
       "origin": "ai"
     },
     "dataList[id=2027].name": {
-      "pl": "— nazwa] Czarna Księga",
+      "pl": "Czarna Księga",
       "kr_sha256": "cbfceb944695ad84489ef24abca3782063e19d12c505d67d4b109b9d3f4e4790",
       "en_sha256": "2396d9f19cf2312466b353edb644e59c3156b0157953a3d83e5d3c2d288beef8",
       "origin": "ai"
@@ -25,13 +25,13 @@
       "origin": "ai"
     },
     "dataList[id=2028].desc": {
-      "pl": "— opis] Na początku tury wszyscy sojusznicy zyskują 1 Wzrost Mocy Cięcia.\n\nTożsamości Rodu Ostrza lub Klanu Kurokumo zamiast tego zyskują 2 Wzrost Mocy Cięcia.",
+      "pl": "Na początku tury wszyscy sojusznicy zyskują 1 Wzrost Mocy Cięcia.\n\nTożsamości Rodu Ostrza lub Klanu Kurokumo zamiast tego zyskują 2 Wzrost Mocy Cięcia.",
       "kr_sha256": "2687bf94472d79d438f8f485c7df03ea91e42d06ecdfa67ffb3ea8ee00ea198a",
       "en_sha256": "9a9354f4676ec5bfaa3cdcd9f4bec59ec75bdab10c38844487c9fa3d6c0e9385",
       "origin": "ai"
     },
     "dataList[id=2028].name": {
-      "pl": "— nazwa] Zardzewiała Rękojeść",
+      "pl": "Zardzewiała Rękojeść",
       "kr_sha256": "e8789ec305199bbe730e64899998aed1e1535dd9986ea1f0004c64c0133a50f7",
       "en_sha256": "0dc34d133dfd65cf04ac3eb409390ad0545496b3e0c0483025ac30908262706b",
       "origin": "ai"
@@ -49,13 +49,13 @@
       "origin": "ai"
     },
     "dataList[id=2029].desc": {
-      "pl": "— opis] Podczas tej potyczki, gdy Umiejętność ataku po raz pierwszy nakłada na wroga Moc [Laceration] lub Szczególne Krwawienie, nakłada dodatkowo +2 Licznika [Laceration]. (1 raz na potyczkę)\n\nTożsamości Klanu Kurokumo: gdy po raz pierwszy zadają wrogowi obrażenia, nakładają zamiast tego dodatkowo 4 Moc [Laceration] i +4 Licznika [Laceration].",
+      "pl": "Podczas tej potyczki, gdy Umiejętność ataku po raz pierwszy nakłada na wroga Moc [Laceration] lub Szczególne Krwawienie, nakłada dodatkowo +2 Licznika [Laceration]. (1 raz na potyczkę)\n\nTożsamości Klanu Kurokumo: gdy po raz pierwszy zadają wrogowi obrażenia, nakładają zamiast tego dodatkowo 4 Moc [Laceration] i +4 Licznika [Laceration].",
       "kr_sha256": "b1d7260ebe4c3bbb1e62f1fe0a35356ca9580665c56335840c94deb860d6ae60",
       "en_sha256": "fa1a0105bdf85e4107d343b8e15c78302721530cbe8a9343d83ce089bad37788",
       "origin": "ai"
     },
     "dataList[id=2029].name": {
-      "pl": "— nazwa] Pęknięte Ostrze",
+      "pl": "Pęknięte Ostrze",
       "kr_sha256": "f95c8d046aaea50b85745b5979fa521753dce84d30e33d025afe2bbb36a8f421",
       "en_sha256": "6478e5ad6144d7a2deca2bfa66b4b7902bc93bb27660fd38cf500ca0dac7d3a3",
       "origin": "ai"
@@ -73,13 +73,13 @@
       "origin": "ai"
     },
     "dataList[id=2030].desc": {
-      "pl": "— opis] Gdy sojusznik zadaje wrogowi Krytykę, zadaje dodatkowe obrażenia Pychy równe (Moc [Breath]/3).\n\nTożsamości Rodu Ostrza: gdy zadają wrogowi Krytykę, zamiast tego zadają dodatkowe obrażenia Pychy równe (Moc [Breath]/2).",
+      "pl": "Gdy sojusznik zadaje wrogowi Krytykę, zadaje dodatkowe obrażenia Pychy równe (Moc [Breath]/3).\n\nTożsamości Rodu Ostrza: gdy zadają wrogowi Krytykę, zamiast tego zadają dodatkowe obrażenia Pychy równe (Moc [Breath]/2).",
       "kr_sha256": "b63b976bc8cb4c5b6a0118bde2e62df1f764f3a601b00a57d94b25d30c14ec12",
       "en_sha256": "04ae045b84678617dcd0453f97a9bb7bd389d07f1738c3789bf9e7190be36877",
       "origin": "ai"
     },
     "dataList[id=2030].name": {
-      "pl": "— nazwa] Połamane Ostrze",
+      "pl": "Połamane Ostrze",
       "kr_sha256": "5ee88be5eb5962b340d8f36fc3a4e6c9b90b6ce5de46fb2a37423ddc72bab5d1",
       "en_sha256": "2f5a0e57d1b61e9358361242c6c094b6a4800730932714725556b7056025317f",
       "origin": "ai"
@@ -97,13 +97,13 @@
       "origin": "ai"
     },
     "dataList[id=2031].desc": {
-      "pl": "— opis] Jeżeli odporność celu na Cięcie wynosi 1.5 lub mniej, Odporność na Cięcie +0.3.",
+      "pl": "Jeżeli odporność celu na Cięcie wynosi 1.5 lub mniej, Odporność na Cięcie +0.3.",
       "kr_sha256": "58ab456deb44d9cfc7d00794d22cc7ee099e9a6dca6be5e01635ada7713e70bf",
       "en_sha256": "69eae85e8adb9f60f2693e0739a6e2c21b423575e3107b519438e97609a4f5db",
       "origin": "ai"
     },
     "dataList[id=2031].name": {
-      "pl": "— nazwa] Czerwona Kita",
+      "pl": "Czerwona Kita",
       "kr_sha256": "7fd33b0b0859a4ff34d8332f85c4afbec0169313f32361a28c7219bc5c443275",
       "en_sha256": "cff8bba1fe36640ca7fff6668255fdb4b3fde12bb530beb29213c84f0ddbc6c3",
       "origin": "ai"
@@ -115,13 +115,13 @@
       "origin": "ai"
     },
     "dataList[id=2032].desc": {
-      "pl": "— opis] Na początku tury uruchamia się, gdy jest co najmniej 3 Tożsamości Klanu Kurokumo (liczone na polu).\n\nNa początku tury wszyscy sojusznicy zyskują 2 Wzrost Mocy Cięcia i zadają +35% obrażeń Cięcia.\n\nNa początku tury, gdy Tożsamość Klanu Kurokumo po raz pierwszy zada celowi obrażenia, nakłada dodatkowo 4 Moc [Laceration] i +4 Licznika [Laceration]. (1 raz na turę)",
+      "pl": "Na początku tury uruchamia się, gdy jest co najmniej 3 Tożsamości Klanu Kurokumo (liczone na polu).\n\nNa początku tury wszyscy sojusznicy zyskują 2 Wzrost Mocy Cięcia i zadają +35% obrażeń Cięcia.\n\nNa początku tury, gdy Tożsamość Klanu Kurokumo po raz pierwszy zada celowi obrażenia, nakłada dodatkowo 4 Moc [Laceration] i +4 Licznika [Laceration]. (1 raz na turę)",
       "kr_sha256": "2cf99f0a632043e258a03d5d65f57cff5e48ee456bd8e80c419f8b0f61603130",
       "en_sha256": "6b2c4933607fad9728657bac8d7aebfb3e610593ef89333f441dd1c5d8db0d3b",
       "origin": "ai"
     },
     "dataList[id=2032].name": {
-      "pl": "— nazwa] Wzniosłość",
+      "pl": "Wzniosłość",
       "kr_sha256": "04f7145094b522cb5dcf56c0cf4103c537ad3a1363a4a719195074519992623f",
       "en_sha256": "2881269e531ea65497c66422ab34588930db169a1d47e3b7fb6b5f3b763e7d0d",
       "origin": "ai"
@@ -139,13 +139,13 @@
       "origin": "ai"
     },
     "dataList[id=2033].desc": {
-      "pl": "— opis] Na początku tury uruchamia się, gdy jest co najmniej 3 Tożsamości Rodu Ostrza (liczone na polu).\n\nNa początku tury wszyscy sojusznicy zyskują 2 Wzrost Mocy Cięcia i zadają +35% obrażeń Cięcia.\n\nNa początku tury, gdy Tożsamość Rodu Ostrza zadaje wrogowi Krytykę, zadaje dodatkowe obrażenia Pychy w wysokości posiadanej Mocy [Breath].",
+      "pl": "Na początku tury uruchamia się, gdy jest co najmniej 3 Tożsamości Rodu Ostrza (liczone na polu).\n\nNa początku tury wszyscy sojusznicy zyskują 2 Wzrost Mocy Cięcia i zadają +35% obrażeń Cięcia.\n\nNa początku tury, gdy Tożsamość Rodu Ostrza zadaje wrogowi Krytykę, zadaje dodatkowe obrażenia Pychy w wysokości posiadanej Mocy [Breath].",
       "kr_sha256": "e6adfd7f799edf820e8cc1786f1fd2fe59f4cb296151b897d670f1d6999a5e66",
       "en_sha256": "a50efe4293de5b678fb05b20cc3f443eb7916159e23b54dc48e3682a7632f43e",
       "origin": "ai"
     },
     "dataList[id=2033].name": {
-      "pl": "— nazwa] Nieugięty",
+      "pl": "Nieugięty",
       "kr_sha256": "7d2f3f0d1a5b6457ef3e56cf8ddb100f1348c5be8775a1cce619af81bbfb90cd",
       "en_sha256": "401c55f6b4e5adc26a1f6f6d6a83e31b718cb9ea3298efbc8b6073defc34f65e",
       "origin": "ai"
@@ -163,13 +163,13 @@
       "origin": "ai"
     },
     "dataList[id=2034].desc": {
-      "pl": "— opis] Na początku tury uruchamia się, gdy jest co najmniej 3 Tożsamości Rodu Ostrza (liczone na polu).\n\nWszyscy sojusznicy zadają +50% obrażeń Cięcia.\n\nTożsamości Rodu Ostrza: gdy sojusznik ma stan [Breath], szansa na Krytykę wynosi 100%.\n\nTożsamości Rodu Ostrza: efekt jest wzmocniony i zadają 1.5 razy więcej obrażeń przy Krytyce.",
+      "pl": "Na początku tury uruchamia się, gdy jest co najmniej 3 Tożsamości Rodu Ostrza (liczone na polu).\n\nWszyscy sojusznicy zadają +50% obrażeń Cięcia.\n\nTożsamości Rodu Ostrza: gdy sojusznik ma stan [Breath], szansa na Krytykę wynosi 100%.\n\nTożsamości Rodu Ostrza: efekt jest wzmocniony i zadają 1.5 razy więcej obrażeń przy Krytyce.",
       "kr_sha256": "51d4c7dcd46d7bcfb84e38d9d7ed090d865dd2d0d93cb0750e243f279a63cd35",
       "en_sha256": "04d6c3008b8d826715c5425793164c36a73252f25d21b6aaaf33c454ea942caf",
       "origin": "ai"
     },
     "dataList[id=2034].name": {
-      "pl": "— nazwa] Postrzępiony Kapelusz Bambusowy",
+      "pl": "Postrzępiony Kapelusz Bambusowy",
       "kr_sha256": "7b867ab4a913d755e3d50fb513846fe2e65639e22d92a49644bdd2849d5956fb",
       "en_sha256": "7209254926335ebb5fff4a017367e6f2fb4f5acab92bdcecf4a5d623e84a8d8a",
       "origin": "ai"
@@ -193,13 +193,13 @@
       "origin": "ai"
     },
     "dataList[id=2035].desc": {
-      "pl": "— opis] Na początku tury uruchamia się, gdy jest co najmniej 3 Tożsamości Rodu Ostrza (liczone na polu).\n\nWszyscy sojusznicy zadają +50% obrażeń Cięcia.\n\nTożsamości Rodu Ostrza: Umiejętność 1 zyskuje Moc Monet +1; jeżeli ta Umiejętność ma jedną monetę, zyskuje Moc Monet +3.\n\n[Wyłącznie dla Mentor Rodu Ostrza Meursault] Umiejętność „Oddam Ciało” zyskuje Moc Końcową Starcia -12, Umiejętność „Łamanie Kości” zadaje +50% obrażeń.",
+      "pl": "Na początku tury uruchamia się, gdy jest co najmniej 3 Tożsamości Rodu Ostrza (liczone na polu).\n\nWszyscy sojusznicy zadają +50% obrażeń Cięcia.\n\nTożsamości Rodu Ostrza: Umiejętność 1 zyskuje Moc Monet +1; jeżeli ta Umiejętność ma jedną monetę, zyskuje Moc Monet +3.\n\n[Wyłącznie dla Mentor Rodu Ostrza Meursault] Umiejętność „Oddam Ciało” zyskuje Moc Końcową Starcia -12, Umiejętność „Łamanie Kości” zadaje +50% obrażeń.",
       "kr_sha256": "3fc755c3ebc3bf230e8ed1ab1fbf20fc6abeb64caeb9ef3533ca6f0006a6bbf5",
       "en_sha256": "fc055fe8aa13df1b66841753530252f812bdd983694e451d938d2c8e8c056405",
       "origin": "ai"
     },
     "dataList[id=2035].name": {
-      "pl": "— nazwa] Stara Szata Dopo",
+      "pl": "Stara Szata Dopo",
       "kr_sha256": "bf4b634eeee65ce0f561d39571328c0eec0114a8576f06120859219857f24fbd",
       "en_sha256": "903c003d462d53b00ed08f7899add976e7620c049ab0e12686836596dc89ab04",
       "origin": "ai"

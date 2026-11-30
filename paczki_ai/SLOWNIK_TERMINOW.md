@@ -1,57 +1,99 @@
 # Słownik terminów i konwencji dla tymczasowego przekładu UI/meta (`AI-tymczasowe`, `D-11`)
 
 Ten plik obowiązuje wszystkie agenty Arena wykonujące tymczasowy przekład interfejsu, opisów technicznych oraz kart meta/statystyk (`"origin": "ai"`).
-**Zasada nadrzędna (`D-11`):** przekład ludzkiego Tłumacza ma zawsze bezwzględny priorytet — każda forma ustalona przez Tłumacza w `tlumaczenie/` (obecnie `LC_PL1.zip`) jest wiążąca i nie wolno jej zmieniać.
+**Zasada nadrzędna (`D-11`):** przekład ludzkiego Tłumacza ma zawsze bezwzględny priorytet — każda forma ustalona przez Tłumacza w `tlumaczenie/` (`LC_PL1`–`LC_PL4`) oraz w jego archiwum roboczym (`stan_pracy.zip`: `work/glossary_pl.tsv`, `work/research/terminologia.md`, stan na 30.11.2026) jest wiążąca i nie wolno jej zmieniać.
+
+> **Aktualizacja 30.11.2026 (E-090):** §1–§3 przepisano według glosariusza Tłumacza. Wpisy dziennika paczek (od §4 w dół) są historyczne — jeżeli podają formę z tabeli „Formy wycofane” poniżej, obowiązuje forma Tłumacza. Magazyn AI poprawiono zwrotkami `K03` (nazwy R1), `K04` (przecieki etykiet) i `K05` (terminy) — `tools/korekta_ai.py`.
+
+### Formy wycofane → forma Tłumacza
+
+| Dawna forma AI | Forma Tłumacza | Źródło |
+|---|---|---|
+| Wypaczenie / Wypaczony | **Zniekształcenie** / **zniekształcony** | glossary 뒤틀림 |
+| Oszołomienie, Ogłuszenie, Próg Oszołomienia | **Przełamanie**, **Próg Przełamania** (`przełamany`, `przełamuje`) | glossary 흐트러지다 |
+| Posępność (grzech) | **Przygnębienie** (wyjątki: nazwy własne „Posępny Jęk”, „Posępna Chmura”) | glossary 우울 |
+| Zawiść (grzech) | **Zazdrość** | glossary 질투 |
+| Wskazujący (Palec) | **Wskaziciel** | glossary 검지 |
+| Mefistofeles / Mephi | **Mephistopheles** / **Mefi** (rodzaj męski: „Mefi był głodny”) | glossary 메피스토펠레스, 메피 |
+| Kierownik Wykonawczy, Menedżer (o Dantem) | **Kierownik** (wołacz „Kierowniku”; Dante — r. męski) | glossary 관리자 |
+| Skazaniec | **Grzesznik** | glossary 수감자 |
+| Fixer, Fikser Koloru / Kolorowy Fikser | **Fikser**, **Barwny Fikser** | glossary 해결사, 색 해결사 |
+| Abnormality / Abnormalność | **Anomalia** | glossary 환상체 |
+| Osobowość (인격) | **Tożsamość** | glossary 인격 |
+| Lustrzane Lochy / Lustrzany Loch | **Lochy Lustra** / **Loch Lustra** (propozycja Tłumacza) | glossary 거울 던전 |
+| Świat Lustrzany / Światy Lustrzane | **lustrzane światy** (małą literą) | glossary 거울 |
+| Kolej Załamania | **Lustrzana Kolej Refrakcyjna** (`…, linia N`) | glossary 거울굴절철도 |
+| Splot Nici (환상 해체) | **Interpretacja Anomalii** (`E.G.O 해석` → **Interpretacja E.G.O**) | glossary R1 |
+| Kopalnia Nici | **Loch Wydobywczy nici** | glossary 채광 던전 |
+| Don Kichot(a) | **Don Quixote** (nieodmienne, r. żeński) | terminologia.md |
+| Ishmaela, Charonowi, Hong Lua… | **Ishmael**, **Charon**, **Hong Lu** — nieodmienne | terminologia.md |
+| Piekielny Kurczak | **Hell’s Chicken** (bez tłumaczenia, WIĄŻĄCE) | glossary 헬스 치킨 |
+| Gang/Szajka Tieqiu, 콩콩이파 | **Ekipa Tieqiu**, **Gang Tingtang** | glossary R1 |
+| Naznaczające Zło, Rozdzierające Serca, Koniec Snu, Nierozerwalne, Pod Spojrzeniem | **Uznana za zło**, **Rozdarty**, **Przebudzona**, **Nierozerwana**, **Obserwowany**; także **Niezmienny**, **Skazany na patrzenie** | terminologia.md (tytuły Canto IV–X) |
+| Oddam Ciało, by Złamać Ich Kości; Czas Zabijania Czasu; Okresowe Badania LCB; Nocne Sprzątanie; Wiosenny Szlif; Pielgrzymka Współczucia; Splatanie Pasm; Pamięć Doświadczenia | **Poświęcić ciało, by zmiażdżyć kości**; **Czas zabijania czasu**; **Okresowe badania LCB**; **Nocne zamiatanie**; **Wiosenne szlify**; **Pielgrzymka dobrej woli**; **Splatanie nici**; **Pamięć doświadczeń** | glossary (tytuły Intervallo) |
+
 
 ---
 
-## 1. Terminy kanoniczne ustalone przez Tłumacza (`LC_PL1.zip`)
+## 1. Terminy kanoniczne ustalone przez Tłumacza (`LC_PL1`–`4`, `glossary_pl.tsv` 30.11)
 
 | KR | EN | Kanoniczny przekład PL (Tłumacz) | Uwagi |
 |---|---|---|---|
 | 수감자 | Sinner / Sinners | **Grzesznik** / **Grzesznicy** | `LCB Sinner` → **Grzesznik LCB** |
 | 인격 | Identity / Identities | **Tożsamość** / **Tożsamości** | `Identity Story` → **Historia Tożsamości** |
 | 환상체 | Abnormality / Abnormalities | **Anomalia** / **Anomalie** | |
-| 뒤틀림 | Distortion | **Wypaczenie** / **Wypaczenia** | |
+| 뒤틀림 | Distortion | **Zniekształcenie** / **Zniekształcenia** | o osobie: „zniekształcony”; `E.G.O Corrosion` (침식) → **Korozja E.G.O** |
 | E.G.O | E.G.O | **E.G.O** | bez kropki na końcu (`E.G.O`, nie `E.G.O.`) |
 | 엔케팔린 | Enkephalin | **Enkefalina** | `Enkephalin Module` → **Moduł Enkefaliny**, `Enkephalin Box` → **Skrzynka Enkefaliny** |
-| 끈 | Thread | **Nić** | |
-| 황금가지 | The Golden Boughs | **Złote Gałęzie** (l.poj. **Złota Gałąź**) | |
-| 메피스토펠레스 | Mephistopheles | **Mefistofeles** | autobus LCB |
-| 관리자 | Manager / Executive Manager | **Kierownik** / **Kierownik Wykonawczy** | zwracanie się do Dantego |
+| 끈 | Thread | **nić** (hasło: **Nić**) | |
+| 황금가지 | The Golden Boughs | **Złota Gałąź** (l.mn. **Złote Gałęzie**) | |
+| 메피스토펠레스 | Mephistopheles | **Mephistopheles** (D. Mephistophelesa); zdrobnienie 메피 → **Mefi** (r. męski: D. Mefiego, N. z Mefim) | autobus LCB |
+| 관리자 | Manager / Executive Manager | **Kierownik** (wołacz **Kierowniku**) | Dante — rodzaj męski; 과장 = kierownik działu, 부장 = dyrektor |
 | 도시 | The City | **Miasto** | wielką literą w znaczeniu świata gry |
 | 날개 | The Wings | **Skrzydła** (l.poj. **Skrzydło**) | Korporacje A–Z |
 | 둥지 | The Nests | **Gniazda** (l.poj. **Gniazdo**) | |
 | 뒷골목 | The Backstreets | **Zaułki** | |
 | 특이점 | Singularity / Singularities | **Osobliwość** / **Osobliwości** | |
 | 해결사 | Fixer / Fixers | **Fikser** / **Fikserzy** | pisownia przez `ks`! |
-| 사무소 | Office / Offices | **Biuro** / **Biura** | |
+| 사무소 | Office / Offices | **biuro** (małą literą w tekście ciągłym) | 사무소 대표 → **Szef biura**; 공방 → **Warsztat** |
 | 조직 | Syndicate / Syndicates | **Syndykat** / **Syndykaty** | |
 | 협회 | Association | **Stowarzyszenie** | np. `Seven Association South Section 6` → **Południowa Sekcja 6 Stowarzyszenia Seven** |
+| 색 해결사 | Color Fixer | **Barwny Fikser** | |
+| 구 / 외곽 | District / Outskirts | **Dystrykt** / **Peryferia** | `4구 뒷골목` → **Zaułki Dystryktu 4** |
+| 다섯 손가락 / 검지 | The Five Fingers / The Index | **Pięć Palców** / **Wskaziciel** | 약지 **Serdeczny Palec**, 소지 **Mały Palec**, 엄지 **Kciuk**, 중지 **Środkowy Palec** |
+| 이단심문관 | Inquisitor | **Inkwizytor** | |
 | 검계 | The Blade Lineage | **Ród Ostrza** | np. `Blade Lineage Salsu` → **Salsu z Rodu Ostrza** |
 | 흑운회 | The Kurokumo Clan | **Klan Kurokumo** | np. `Kurokumo Wakashu` → **Wakashu z Klanu Kurokumo** |
 | 료.고.파 | R.B. | **R.P.M.** | ustalone w `LC_PL1.zip` |
-| 거울 세계 | Mirror World | **Świat Lustrzany** / **Światy Lustrzane** | `Mirror Dungeon` → **Lustrzany Loch** / **Lustrzane Lochy** |
+| 거울 세계 | Mirror World | **lustrzane światy** (małą literą) | |
+| 거울 던전 | Mirror Dungeon | **Lochy Lustra** / **Loch Lustra** | propozycja Tłumacza |
+| 거울굴절철도 | Refraction Railway | **Lustrzana Kolej Refrakcyjna** | `N호선` → „…, linia N” |
+| 채광 던전 | Luxcavation | **Lochy Wydobywcze** / **Loch Wydobywczy** | |
+| 환상체 도감 | Observation Log | **dziennik obserwacji** | |
 | 단테의 노트 | Dante's Notes | **Notatki Dantego** | |
 
 ---
 
-## 2. Odmiana imion 12 Grzeszników (ustalona w `StoryTheaterMirrorWorldStoryTitle.json`)
+## 2. Odmiana imion Grzeszników i postaci LCB (`terminologia.md` Tłumacza)
 
 | Nr | Imię (M.) | Dopełniacz (D. — *czyja?*) | Celownik (C.) | Narzędnik (N.) | Uwagi |
 |---|---|---|---|---|---|
 | 01 | **Yi Sang** | **Yi Sanga** | Yi Sangowi | Yi Sangiem | odmienne |
 | 02 | **Faust** | **Faust** | Faust | Faust | nieodmienne (r. żeński) |
-| 03 | **Don Quixote** | **Don Quixote** | Don Quixote | Don Quixote | nieodmienne (r. żeński w LCB!) |
+| 03 | **Don Quixote** | **Don Quixote** | Don Quixote | Don Quixote | nieodmienne (r. żeński); nigdy „Don Kichot” |
 | 04 | **Ryōshū** | **Ryōshū** | Ryōshū | Ryōshū | nieodmienne, zachowaj makrony `ō`/`ū` |
 | 05 | **Meursault** | **Meursaulta** | Meursaultowi | Meursaultem | odmienne |
 | 06 | **Hong Lu** | **Hong Lu** | Hong Lu | Hong Lu | nieodmienne |
 | 07 | **Heathcliff** | **Heathcliffa** | Heathcliffowi | Heathcliffem | odmienne |
 | 08 | **Ishmael** | **Ishmael** | Ishmael | Ishmael | nieodmienne (r. żeński) |
-| 09 | **Rodion** | **Rodion** | Rodion | Rodion | nieodmienne (`Rodia` → D. `Rodii`) |
+| 09 | **Rodion** | **Rodion** | Rodion | Rodion | nieodmienne (r. żeński; `Rodia` → D. `Rodii`) |
 | 10 | **Sinclair** | **Sinclaira** | Sinclairowi | Sinclairem | odmienne |
 | 11 | **Outis** | **Outis** | Outis | Outis | nieodmienne (r. żeński) |
 | 12 | **Gregor** | **Gregora** | Gregorowi | Gregorem | odmienne |
+| — | **Dante** | **Dantego** | Dantemu | z Dantem | r. męski (decyzja właściciela 25.11) |
+| — | **Charon**, **Yuri**, **Kromer**, **Hermann** | bez zmian | bez zmian | bez zmian | kobiety — nieodmienne |
+| — | **Sonya**, **Effie** | wg wzorca męskiego | | | mężczyźni |
+| — | **Mephistopheles** / **Mefi** | **Mephistophelesa** / **Mefiego** | Mefiemu | z Mefim | autobus — r. męski |
 
 ---
 
@@ -64,9 +106,9 @@ Ten plik obowiązuje wszystkie agenty Arena wykonujące tymczasowy przekład int
 - `Lust` (색욕) → **Żądza**
 - `Sloth` (나태) → **Lenistwo**
 - `Gluttony` (탐식) → **Obżarstwo**
-- `Gloom` (우울) → **Posępność**
+- `Gloom` (우울) → **Przygnębienie**
 - `Pride` (오만) → **Pycha**
-- `Envy` (질투) → **Zawiść**
+- `Envy` (질투) → **Zazdrość**
 
 ### Typy ataku i odporności (`ResistText.json`)
 - `Slash` (참격) → **Cięcie** (obrażenia **cięte**)
@@ -80,10 +122,10 @@ Ten plik obowiązuje wszystkie agenty Arena wykonujące tymczasowy przekład int
 - `Base Power` / `Final Power` → **Moc Bazowa** / **Moc Końcowa**
 - `Offense Level` / `Defense Level` → **Poziom Ataku** / **Poziom Obrony**
 - `Sanity (SP)` (정신력) → **Poczytalność (SP)** (`Panic` → **Panika**, `Low Morale` → **Niskie Morale**)
-- `Stagger` (흐트러짐) → **Oszołomienie** (`Stagger Threshold` → **Próg Oszołomienia**)
+- `Stagger` (흐트러짐) → **Przełamanie** (`Stagger Threshold` → **Próg Przełamania**, `Staggered` → **przełamany**)
 - `Resonance` / `Absolute Resonance` → **Rezonans** / **Rezonans Absolutny**
 - `Uptie` (동기화) → **Synchronizacja** (`Uptie Tier` → **Poziom Synchronizacji**)
-- `Threadspin` (환상해체 / 끈 엮기) → **Splot Nici**
+- `Threadspin` (환상해체 / 끈 엮기) → **Interpretacja Anomalii** (`E.G.O 해석` → **Interpretacja E.G.O**)
 - `E.G.O Gift` → **Dar E.G.O**, `E.G.O Corrosion` → **Korozja E.G.O**, `Awakening` → **Przebudzenie**
 - `Lunacy` (광기) → **Szaleństwo** (`Paid Lunacy` → **Płatne Szaleństwo**, `Free Lunacy` → **Darmowe Szaleństwo**), `Egoshard` → **Odłamek E.G.O**
 
@@ -106,18 +148,18 @@ Ten plik obowiązuje wszystkie agenty Arena wykonujące tymczasowy przekład int
 - `Defense Level Up` / `Defense Level Down` → **Wzrost Poziomu Obrony** / **Spadek Poziomu Obrony**
 - `Unopposed Attack` → **Atak Jednostronny**, `Atk Weight` → **Waga Ataku**, `Guard` / `Evade` / `Counter` → **Garda** / **Unik** / **Kontra**
 - `Bloodfiend` / `Bloodbag` / `Kindred` → **Krwiożerca** / **Worek Krwi** / **Pokrewny** (`First/Second/Third Kindred` → **Pierwszy/Drugi/Trzeci Pokrewny**)
-- Palce: `The Thumb` → **Kciuk**, `The Index` → **Wskazujący**, `The Middle` → **Środkowy**, `The Ring` → **Serdeczny**, `The Pinky` → **Mały Palec** (`Prescript` → **Nakaz**)
+- Palce: `The Thumb` → **Kciuk**, `The Index` → **Wskaziciel**, `The Middle` → **Środkowy**, `The Ring` → **Serdeczny**, `The Pinky` → **Mały Palec** (`The Middle` → **Środkowy Palec**, `The Ring` → **Serdeczny Palec**) (`Prescript` → **Nakaz**)
 
-### Tryby gry, Lustrzane Lochy i wydarzenia (`Fala 1: P03–P14`)
+### Tryby gry, Lochy Lustra i wydarzenia (`Fala 1: P03–P14`)
 - Menu główne i rozwój: `Window` → **Okno**, `Drive` → **Jazda** (`Intervallo` → **Intervallo**, `Deviazione` → **Deviazione**), `Theater` → **Teatr** (`Main Story` → **Główna Opowieść**, `Detour Tales` → **Opowieści Poboczne**), `Extract` → **Ekstrakcja** (`Ideality` → **Wymiana Yisanga**), `Dispenser` → **Automat**, `Jukebox` → **Szafa grająca**, `Announcer` → **Komentator**, `Dashboard` → **Panel dowodzenia**, `Skin Projection` → **Projekcja Wyglądu** (`Create Projection` → **Tworzenie Projekcji**), `Sapling of Light` → **Sadzonka Światła**
 - Walka zaawansowana: `Focused Encounter` → **starcie skupione**, `Chain Battle` → **Walka Seryjna** (`Backup` / `Sub-in` → **Rezerwa** / **Wejście Rezerwy**), `E.G.O Overclock` → **Przeciążenie E.G.O** (`Stable` / `Unstable Overclock` → **Stabilne** / **Niestabilne Przeciążenie**), `Abnormality Guide` → **Kompendium Anomalii** (`Observation Level` → **Poziom Obserwacji**, `Part Break` → **Zniszczenie części**, `Sever` → **Odcięcie**), bazowe E.G.O Heathcliffa `Bodysack` (`시체자루`) → **Worek na Zwłoki**
 - `Luxcavation` (채광) → **Lochy Wydobywcze** (`EXP Luxcavation` → **Lochy Wydobywcze PD**, `Thread Luxcavation` → **Lochy Wydobywcze Nici**, `Training Ticket` → **Bilet Treningowy** / **Bilet szkoleniowy**)
-- `Refraction Railway` (거울굴절철도) → **Kolej Załamania** (`Line 1..6` → **Linia 1..6**, `BokGak` → **BokGak**, `First/Terminus/Way Station` → **Stacja początkowa/końcowa/postojowa**, `Section` → **Odcinek**, `Cycle` → **Cykl**, `Lost & Found` → **Biuro Rzeczy Znalezionych**)
-- `Mirror Dungeon` (거울 던전) → **Lustrzane Lochy**:
+- `Refraction Railway` (거울굴절철도) → **Lustrzana Kolej Refrakcyjna** (`Line 1..6` → **Linia 1..6**, `BokGak` → **BokGak**, `First/Terminus/Way Station` → **Stacja początkowa/końcowa/postojowa**, `Section` → **Odcinek**, `Cycle` → **Cykl**, `Lost & Found` → **Biuro Rzeczy Znalezionych**)
+- `Mirror Dungeon` (거울 던전) → **Lochy Lustra**:
   - Edycje: `Mirror of the Beginning` → **Lustro Początku**, `Mirror of Mirrors` → **Lustro Luster**, `Mirror of the Lake` → **Lustro Jeziora**, `Mirror of the Wuthering` → **Lustro Wichury** (`Simulation` / `Ritornello` → **Symulacja** / **Ritornello**), `Mirror of the Dreaming` → **Lustro Snu**, `Mirror of the Immortality` → **Lustro Nieśmiertelności**, `Mirror of Names and Spiders` → **Lustro Imion i Pająków**, `Mirror of Sisyphe` → **Lustro Sisyphe**
   - Mechaniki: `Starlight` → **Gwiezdny Blask** (`Starlight Bonus` → **Premia Gwiezdnego Blasku**), `Engrave Stars` → **Wyryj gwiazdy**, `Wish of Stars` → **Życzenie Gwiazd**, `Grace of Stars` → **Błogosławieństwo Gwiazd** (`Śniącej Gwiazdy` / `Nieśmiertelnej Gwiazdy` / `Gwiazdy Imion i Pająków` / `Gwiazdy Sisyphe`), `Star Cluster's Grace` → **Łaska Gromady Gwiazd**, `Theme Pack` → **Pakiet Tematyczny** (`Pack Observation` → **Obserwacja Pakietów Tematycznych**, `Gift Observation` → **Obserwacja Darów E.G.O**), `Squad Rental` → **Wypożyczenie składu**, `Cost` → **Koszt**, `Rest Stop` → **Przystanek Odpoczynku**, `Rest Bonus` → **Premia Odpoczynku**, `Weekly Bonus` → **Cotygodniowa Premia**, `Super Shop` → **Wzmocniony Sklep**, `Enhance` / `Fuse` (`Fusion`) / `Sell` → **Ulepsz** / **Syntezuj** (**Synteza**) / **Sprzedaj**, `Parallel Superposition Mode` → **Tryb Superpozycji Równoległej** (`EXTREME`), `Projection Rate` → **Stopień Projekcji**, `Adversities` → **Utrudnienia**, `Mounting Trials` → **Próby**
-- Inne tryby z `P12–P13`: `Projection Battle][elttaB noitcejorP` → **Walka Projekcyjna][anjyckejorP aklaW** (`Reflection Effects` → **Efekty Odbicia**, `Scorched Lens` → **Wypalona Soczewka**, `Developed Film` → **Rozwinięta Klisza**), `Diagram Construction` → **Konstrukcja Schematów** (`Diagram` → **Schemat**, `Representation` → **Reprezentacja**, `Diagram Distortion` → **Wypaczenie Schematu**, `Construction Power` → **Siła Konstrukcji**, `Shard` / `Universal Shard` → **Okruch** / **Okruch Uniwersalny**, `Defense Policy` → **Polityka obrony**)
-- Wydarzenia (`Intervallo` / sezonowe): `Hell's Chicken` → **Piekielny Kurczak** (`Bongy Plushie` → **Pluszak Bongy**), `S.E.A.` → **M.O.R.Z.E.**, `Miracle in District 20` → **Cud w Dystrykcie 20**, `Walpurgis Night` → **Noc Walpurgii**, `Yield My Flesh to Claim Their Bones` → **Oddam Ciało, by Złamać Ich Kości**, `Timekilling Time` → **Czas Zabijania Czasu**, `Murder on the WARP Express` → **Morderstwo w Ekspresie WARP**, `LCB Regular Check-up` → **Okresowe Badania LCB**, `Nocturnal Sweeping` → **Nocne Sprzątanie**, `Spring Cultivation` → **Wiosenny Szlif** (`Jia Xichun`), `Pilgrimage of Compassion` → **Pielgrzymka Współczucia**, `Strands Caught, Woven` → **Splatanie Pasm**, `Memory of Experience` → **Pamięć Doświadczenia**
+- Inne tryby z `P12–P13`: `Projection Battle][elttaB noitcejorP` → **Walka Projekcyjna][anjyckejorP aklaW** (`Reflection Effects` → **Efekty Odbicia**, `Scorched Lens` → **Wypalona Soczewka**, `Developed Film` → **Rozwinięta Klisza**), `Diagram Construction` → **Konstrukcja Schematów** (`Diagram` → **Schemat**, `Representation` → **Reprezentacja**, `Diagram Distortion` → **Zniekształcenie Schematu**, `Construction Power` → **Siła Konstrukcji**, `Shard` / `Universal Shard` → **Okruch** / **Okruch Uniwersalny**, `Defense Policy` → **Polityka obrony**)
+- Wydarzenia (`Intervallo` / sezonowe): `Hell's Chicken` → **Hell’s Chicken** (`Bongy Plushie` → **Pluszak Bongy**), `S.E.A.` → **M.O.R.Z.E.**, `Miracle in District 20` → **Cud w Dystrykcie 20**, `Walpurgis Night` → **Noc Walpurgii**, `Yield My Flesh to Claim Their Bones` → **Poświęcić ciało, by zmiażdżyć kości**, `Timekilling Time` → **Czas zabijania czasu**, `Murder on the WARP Express` → **Morderstwo w Warp Expressie**, `LCB Regular Check-up` → **Okresowe badania LCB**, `Nocturnal Sweeping` → **Nocne zamiatanie**, `Spring Cultivation` → **Wiosenne szlify** (`Jia Xichun`), `Pilgrimage of Compassion` → **Pielgrzymka dobrej woli**, `Strands Caught, Woven` → **Splatanie nici**, `Memory of Experience` → **Pamięć doświadczeń**
 
 ### Słowa kluczowe walki — BossRaid / Le Noir / Pequod (`Fala 2: P15`)
 - Nowe pojęcia statusów: `Tętnienie` (맥동) / `Bezruch` (박동), `Poczucie Winy` (죄악감), `Igłogwóźdź` (바늘못), `Dowód Spowiedzi` (고백의 증거), `Maks. HP` (최대 체력), `Wstrząs - Zachowanie` (방해 - 보존), `Błąd Synchronizacji` (동기화 오류), `Zataksydermizowany` (박제 상태), `Cień Projekcji […]` (사영 […])

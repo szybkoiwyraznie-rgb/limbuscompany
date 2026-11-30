@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=112602].name": {
-      "pl": "Vigor [Mao]",
+      "pl": "Impet [Mao]",
       "kr_sha256": "d0ffa0f4af211b598949c6b57e7ded36cd82829522ca9998d71b96cc0ef71d2d",
       "en_sha256": "496adc19e1d092b4fff49b283c4d5504c52ac6311a6266bea150add8e27c2ccc",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=112603].name": {
-      "pl": "Strider [Mao]",
+      "pl": "Siła nóg [Mao]",
       "kr_sha256": "c225a4eefa73e9a96bd2bd69a7b59947b87591d1cd0430a4b907fe91889ea59f",
       "en_sha256": "a71a3376f4f4bdbd7df54b7871ace2d2930301dba46ab8a86ae37f1c6c2c3a5b",
       "origin": "ai"
@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=112604].name": {
-      "pl": "Dominator [Mao]",
+      "pl": "Przytłoczenie [Mao]",
       "kr_sha256": "f90a9f0356d7f846632966c86f56f872bc9d0d59e0a1d84d627c49b18646c70c",
       "en_sha256": "0873df7a0eeb5bb0137b3450450fc8ade5f09bfd9746544bce532b4ca91d8da6",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=112702].name": {
-      "pl": "Vengeance Tattoo",
+      "pl": "Tatuaż urazy",
       "kr_sha256": "a86de75e65c09cf73584bfdaa0dfe4e3c41f30723938005bd9727618c768b733",
       "en_sha256": "bad13faac5d5aa3789b60b854659b1b6f7b4256bf2df7ceaa2b03dbe92f8863e",
       "origin": "ai"
@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=112704].name": {
-      "pl": "The Book of Vengeance",
+      "pl": "Księga zemsty",
       "kr_sha256": "e7992abe5dcb6f1972ff5ef5c3a809bb80f5be5e9e445fd0130077ab10de9fd3",
       "en_sha256": "3bc6ced95ec279399009a374664f756f043eaade1d64d5215463c8121d7717f8",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=112707].name": {
-      "pl": "Brush it Off",
+      "pl": "Otrząsnąć się",
       "kr_sha256": "13eaa7de590c0218865dccc682c730d66b874a80117b92ac27e9e3203160f445",
       "en_sha256": "a01864539f7d592f43e9b68cd658beeed8cf22aa790695a3b4398d1274476c44",
       "origin": "ai"

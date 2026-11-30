@@ -12,26 +12,26 @@
 
 ## Katalog E.G.O
 
-| Karta                                    | Podtytuł                         |
-| ---------------------------------------- | -------------------------------- |
-| Łańcuchy Innych                          | Podstawowe E.G.O Meursaulta      |
-| Cios Wywalonej Śruby                     | Wyłączny Sprzęt E.G.O Meursaulta |
-| Egzekucja                                | Wyłączny Sprzęt E.G.O Meursaulta |
-| Capote                                   | Wyłączny Sprzęt E.G.O Meursaulta |
-| Skrucha                                  | Wyłączny Sprzęt E.G.O Meursaulta |
-| Elektryczny Krzyk                        | Wyłączny Sprzęt E.G.O Meursaulta |
-| Tęsknota-Mircalla                        | Wyłączny Sprzęt E.G.O Meursaulta |
-| Rozgnieciona Przeszłość                  | Wyłączny Sprzęt E.G.O Meursaulta |
-| Okryty Cieniem Tancerz Ostrzy [着影揮刀] | Wyłączny Sprzęt E.G.O Meursaulta |
-| Dziura                                   | Wyłączny Sprzęt E.G.O Meursaulta |
+| Karta                  | Podtytuł                         |
+| ---------------------- | -------------------------------- |
+| Cudze Łańcuchy         | Podstawowe E.G.O Meursaulta      |
+| Cios bez Piątej Klepki | Wyłączny Sprzęt E.G.O Meursaulta |
+| Egzekucja              | Wyłączny Sprzęt E.G.O Meursaulta |
+| Capote                 | Wyłączny Sprzęt E.G.O Meursaulta |
+| Żal                    | Wyłączny Sprzęt E.G.O Meursaulta |
+| Elektryczny Wrzask     | Wyłączny Sprzęt E.G.O Meursaulta |
+| Pragnienie-Mircalla    | Wyłączny Sprzęt E.G.O Meursaulta |
+| Przeszłość na Przemiał | Wyłączny Sprzęt E.G.O Meursaulta |
+| Ostrze Spowite Cieniem | Wyłączny Sprzęt E.G.O Meursaulta |
+| Dziura                 | Wyłączny Sprzęt E.G.O Meursaulta |
 
 ## Karty
 
-### Łańcuchy Innych
+### Cudze Łańcuchy
 
 *Podstawowe E.G.O Meursaulta*
 
-#### Przebudzenie: Łańcuchy Innych
+#### Przebudzenie: Cudze Łańcuchy
 
 | Ulepszenie | Grzech | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -55,7 +55,7 @@ Moneta 1: [Przy Trafieniu] nakłada 4 Redukcji Mocy Ataku następnej tury
 Moneta 1: [Przy Trafieniu] zyskuje 3 Redukcji Mocy Ataku następnej tury  
 Moneta 1: [Przy Trafieniu] zyskuje 2 Ochrony następnej tury
 
-#### Wariant: Łańcuchy Innych
+#### Wariant: Cudze Łańcuchy
 
 | Ulepszenie | Grzech | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -68,17 +68,17 @@ Moneta 1: [Przy Trafieniu] nakłada 4 [Spadek Mocy Ataku] następnej tury
 Moneta 1: [Przy Trafieniu] nakłada 3 [Spadek Mocy Ataku] następnej tury  
 Moneta 1: [Przy Trafieniu] zyskuje 2 [Ochrona] następnej tury
 
-### Cios Wywalonej Śruby
+### Cios bez Piątej Klepki
 
 *Wyłączny Sprzęt E.G.O Meursaulta*
 
-#### Przebudzenie: Cios Wywalonej Śruby
+#### Przebudzenie: Cios bez Piątej Klepki
 
-| Ulepszenie | Grzech | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | --- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Hit |         18 |         +4 |      1 |           +5 |    1 |
-|          3 | Zawiść | Hit |         23 |         +4 |      1 |           +5 |    1 |
-|          4 | Zawiść | Hit |         23 |         +4 |      1 |           +5 |    2 |
+| Ulepszenie | Grzech   | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Hit |         18 |         +4 |      1 |           +5 |    1 |
+|          3 | Zazdrość | Hit |         23 |         +4 |      1 |           +5 |    1 |
+|          4 | Zazdrość | Hit |         23 |         +4 |      1 |           +5 |    2 |
 
 *Od ulepszenia 1:* [Koniec Ataku] zyskuje 3 Ochrony  
 Moneta 1: [Trafienie Awersem] Nakłada 3 Paraliżu
@@ -87,20 +87,20 @@ Moneta 1: [Trafienie Awersem] Nakłada 3 Paraliżu
 [Koniec Ataku] zyskuje 1 Zabiegu następnej tury  
 Moneta 1: [Trafienie Awersem] Nakłada 3 Paraliżu
 
-#### Erozja: Cios Wywalonej Śruby
+#### Erozja: Cios bez Piątej Klepki
 
-| Ulepszenie | Grzech | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | --- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Hit |         16 |         +8 |      1 |           +5 |    1 |
-|          3 | Zawiść | Hit |         21 |         +8 |      1 |           +5 |    1 |
-|          4 | Zawiść | Hit |         21 |         +8 |      1 |           +5 |    2 |
+| Ulepszenie | Grzech   | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Hit |         16 |         +8 |      1 |           +5 |    1 |
+|          3 | Zazdrość | Hit |         21 |         +8 |      1 |           +5 |    1 |
+|          4 | Zazdrość | Hit |         21 |         +8 |      1 |           +5 |    2 |
 
 *Od ulepszenia 1:* [Koniec Ataku] zyskuje 2 Zabiegu następnej tury  
 Moneta 1: [Trafienie Awersem] Nakłada 3 Paraliżu
 
 *Od ulepszenia 3:* [Koniec Ataku] zyskuje 2 Zabiegu następnej tury  
 Moneta 1: [Trafienie Awersem] Nakłada 3 Paraliżu  
-Moneta 1: podnosi Próg Oszołomienia o wartość 30% zadanych obrażeń
+Moneta 1: podnosi Próg Przełamania o wartość 30% zadanych obrażeń
 
 ### Egzekucja
 
@@ -152,19 +152,19 @@ Moneta 1: [Przy Trafieniu] Wybuch Wstrząsu
 *Od ulepszenia 1:* [Koniec Ataku] zyskuje 1 [Pośpiech], 1 zwiększenia Mocy Gniewu i 1 zwiększenia Mocy Uderzenia następnej tury  
 Moneta 1: [Przy Trafieniu] nakłada 4 Podpalenia  
 Moneta 1: [Przy Trafieniu] nakłada [Wstrząs] w ilości równej [Podpalenie] celu  
-Moneta 1: [Przy Trafieniu] uruchamia [Wybuch Wstrząsu], po czym zmniejsza Licznik [Wstrząs] o 3; jeżeli [Wybuch Wstrząsu] Oszołomił cel, nakłada +1 Licznika [Podpalenie] na 5 losowych wrogów
+Moneta 1: [Przy Trafieniu] uruchamia [Wybuch Wstrząsu], po czym zmniejsza Licznik [Wstrząs] o 3; jeżeli [Wybuch Wstrząsu] Przełamał cel, nakłada +1 Licznika [Podpalenie] na 5 losowych wrogów
 
 *Od ulepszenia 3:* [Koniec Ataku] zyskuje 2 [Pośpiech], 1 zwiększenia Mocy Gniewu i 1 zwiększenia Mocy Uderzenia następnej tury  
 Moneta 1: [Przy Trafieniu] nakłada 7 Podpalenia  
 Moneta 1: [Przy Trafieniu] nakłada [Wstrząs] w ilości równej [Podpalenie] celu  
 Moneta 1: [Przy Trafieniu] nakłada 2 Podpalenia na 5 losowych wrogów  
-Moneta 1: [Przy Trafieniu] uruchamia [Wybuch Wstrząsu], po czym zmniejsza Licznik [Wstrząs] o 2; jeżeli [Wybuch Wstrząsu] Oszołomił cel, nakłada +2 Licznika [Podpalenie] na 5 losowych wrogów
+Moneta 1: [Przy Trafieniu] uruchamia [Wybuch Wstrząsu], po czym zmniejsza Licznik [Wstrząs] o 2; jeżeli [Wybuch Wstrząsu] Przełamał cel, nakłada +2 Licznika [Podpalenie] na 5 losowych wrogów
 
 *Od ulepszenia 4:* [Koniec Ataku] zyskuje 2 [Pośpiech], 1 zwiększenia Mocy Gniewu i 1 zwiększenia Mocy Uderzenia następnej tury  
 Moneta 1: [Przy Trafieniu] nakłada 10 Podpalenia  
 Moneta 1: [Przy Trafieniu] nakłada [Wstrząs] w ilości równej [Podpalenie] celu  
 Moneta 1: [Przy Trafieniu] nakłada 3 Podpalenia na 5 losowych wrogów  
-Moneta 1: [Przy Trafieniu] uruchamia [Wybuch Wstrząsu], po czym zmniejsza Licznik [Wstrząs] o 2; jeżeli [Wybuch Wstrząsu] Oszołomił cel, nakłada +3 Licznika [Podpalenie] na 5 losowych wrogów
+Moneta 1: [Przy Trafieniu] uruchamia [Wybuch Wstrząsu], po czym zmniejsza Licznik [Wstrząs] o 2; jeżeli [Wybuch Wstrząsu] Przełamał cel, nakłada +3 Licznika [Podpalenie] na 5 losowych wrogów
 
 #### Erozja: Capote
 
@@ -179,7 +179,7 @@ Atakuje losowy cel
 [Koniec Ataku] zyskuje 1 [Pośpiech], 1 zwiększenia Mocy Gniewu i 1 zwiększenia Mocy Uderzenia następnej tury  
 Moneta 1: [Przy Trafieniu] nakłada 6 Podpalenia  
 Moneta 1: [Przy Trafieniu] nakłada [Wstrząs] w ilości równej [Podpalenie] celu  
-Moneta 1: [Przy Trafieniu] uruchamia [Wybuch Wstrząsu], po czym zmniejsza Licznik [Wstrząs] o 3; jeżeli [Wybuch Wstrząsu] Oszołomił cel, nakłada +2 Licznika [Podpalenie] na 5 losowych jednostek
+Moneta 1: [Przy Trafieniu] uruchamia [Wybuch Wstrząsu], po czym zmniejsza Licznik [Wstrząs] o 3; jeżeli [Wybuch Wstrząsu] Przełamał cel, nakłada +2 Licznika [Podpalenie] na 5 losowych jednostek
 
 *Od ulepszenia 3:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
@@ -187,7 +187,7 @@ Atakuje losowy cel
 Moneta 1: [Przy Trafieniu] nakłada 10 Podpalenia  
 Moneta 1: [Przy Trafieniu] nakłada [Wstrząs] w ilości równej [Podpalenie] celu  
 Moneta 1: [Przy Trafieniu] nakłada 2 Podpalenia na 5 losowych jednostek  
-Moneta 1: [Przy Trafieniu] uruchamia [Wybuch Wstrząsu], po czym zmniejsza Licznik [Wstrząs] o 2; jeżeli [Wybuch Wstrząsu] Oszołomił cel, nakłada +3 Licznika [Podpalenie] na 5 losowych jednostek
+Moneta 1: [Przy Trafieniu] uruchamia [Wybuch Wstrząsu], po czym zmniejsza Licznik [Wstrząs] o 2; jeżeli [Wybuch Wstrząsu] Przełamał cel, nakłada +3 Licznika [Podpalenie] na 5 losowych jednostek
 
 *Od ulepszenia 4:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
@@ -195,13 +195,13 @@ Atakuje losowy cel
 Moneta 1: [Przy Trafieniu] nakłada 12 Podpalenia  
 Moneta 1: [Przy Trafieniu] nakłada [Wstrząs] w ilości równej [Podpalenie] celu  
 Moneta 1: [Przy Trafieniu] nakłada 3 Podpalenia na 5 losowych jednostek  
-Moneta 1: [Przy Trafieniu] uruchamia [Wybuch Wstrząsu], po czym zmniejsza Licznik [Wstrząs] o 2; jeżeli [Wybuch Wstrząsu] Oszołomił cel, nakłada +4 Licznika [Podpalenie] na 5 losowych jednostek
+Moneta 1: [Przy Trafieniu] uruchamia [Wybuch Wstrząsu], po czym zmniejsza Licznik [Wstrząs] o 2; jeżeli [Wybuch Wstrząsu] Przełamał cel, nakłada +4 Licznika [Podpalenie] na 5 losowych jednostek
 
-### Skrucha
+### Żal
 
 *Wyłączny Sprzęt E.G.O Meursaulta*
 
-#### Przebudzenie: Skrucha
+#### Przebudzenie: Żal
 
 | Ulepszenie | Grzech | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -214,16 +214,16 @@ Moneta 1: [Przy Trafieniu] Wybuch Wstrząsu
 *Od ulepszenia 3:* [Przed Atakiem] usuwa 1 losowy usuwalny negatywny efekt nałożony na tę jednostkę  
 Moneta 1: [Przy Trafieniu] nakłada +2 Licznika [Wstrząs]; nakłada dodatkowo (Absolutnego Rezonansu Gniewu / 3) Licznika [Wstrząs]  
 Moneta 1: [Przy Trafieniu] uruchamia [Wybuch Wstrząsu]  
-jeżeli cel nie ma Progu Oszołomienia podczas [Wybuch Wstrząsu],  
-zadaje obrażenia Gniewu równe (6 + 2x(Absolutnego Rezonansu Gniewu))% podniesionego Progu Oszołomienia
+jeżeli cel nie ma Progu Przełamania podczas [Wybuch Wstrząsu],  
+zadaje obrażenia Gniewu równe (6 + 2x(Absolutnego Rezonansu Gniewu))% podniesionego Progu Przełamania
 
 *Od ulepszenia 4:* [Przed Atakiem] usuwa 2 losowe usuwalne negatywne efekty nałożone na tę jednostkę  
 Moneta 1: [Przy Trafieniu] nakłada +3 Licznika [Wstrząs]; nakłada dodatkowo (Absolutnego Rezonansu Gniewu / 3) Licznika [Wstrząs]  
 Moneta 1: [Przy Trafieniu] uruchamia [Wybuch Wstrząsu]  
-jeżeli cel nie ma Progu Oszołomienia podczas [Wybuch Wstrząsu],  
-zadaje obrażenia Gniewu równe (12 + 3x(Absolutnego Rezonansu Gniewu))% podniesionego Progu Oszołomienia.
+jeżeli cel nie ma Progu Przełamania podczas [Wybuch Wstrząsu],  
+zadaje obrażenia Gniewu równe (12 + 3x(Absolutnego Rezonansu Gniewu))% podniesionego Progu Przełamania.
 
-#### Erozja: Skrucha
+#### Erozja: Żal
 
 | Ulepszenie | Grzech | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -233,7 +233,7 @@ zadaje obrażenia Gniewu równe (12 + 3x(Absolutnego Rezonansu Gniewu))% podnies
 Atakuje losowy cel  
 [Przed Atakiem] jeżeli ta jednostka ma negatywny efekt, Waga Ataku +1  
 Moneta 1: [Przy Trafieniu] uruchamia [Wybuch Wstrząsu].  
-podniesienie Progu Oszołomienia przez [Wybuch Wstrząsu] zwiększa się o 30% [Wstrząs] celu.  
+podniesienie Progu Przełamania przez [Wybuch Wstrząsu] zwiększa się o 30% [Wstrząs] celu.  
 zmniejsza Licznik [Wstrząs] o 1  
 Moneta 1: [Koniec Ataku] zyskuje 3 [Spętanie] i 1 zwiększenia Mocy Uderzenia następnej tury.
 
@@ -241,9 +241,9 @@ Moneta 1: [Koniec Ataku] zyskuje 3 [Spętanie] i 1 zwiększenia Mocy Uderzenia n
 Atakuje losowy cel  
 [Przed Atakiem] jeżeli ta jednostka ma negatywny efekt, Waga Ataku +1  
 Moneta 1: [Przy Trafieniu] uruchamia [Wybuch Wstrząsu]  
-podniesienie Progu Oszołomienia przez [Wybuch Wstrząsu] zwiększa się o 40% [Wstrząs] celu.  
-jeżeli cel nie ma Progu Oszołomienia podczas [Wybuch Wstrząsu],  
-zadaje obrażenia Gniewu równe (6 + 2x(Absolutnego Rezonansu Gniewu))% podniesionego Progu Oszołomienia  
+podniesienie Progu Przełamania przez [Wybuch Wstrząsu] zwiększa się o 40% [Wstrząs] celu.  
+jeżeli cel nie ma Progu Przełamania podczas [Wybuch Wstrząsu],  
+zadaje obrażenia Gniewu równe (6 + 2x(Absolutnego Rezonansu Gniewu))% podniesionego Progu Przełamania  
 zmniejsza Licznik [Wstrząs] o 1  
 Moneta 1: [Koniec Ataku] zyskuje 3 [Spętanie] i 1 zwiększenia Mocy Uderzenia następnej tury.
 
@@ -251,73 +251,73 @@ Moneta 1: [Koniec Ataku] zyskuje 3 [Spętanie] i 1 zwiększenia Mocy Uderzenia n
 Atakuje losowy cel  
 [Przed Atakiem] jeżeli ta jednostka ma negatywny efekt, Waga Ataku +2  
 Moneta 1: [Przy Trafieniu] uruchamia [Wybuch Wstrząsu]  
-podniesienie Progu Oszołomienia przez [Wybuch Wstrząsu] zwiększa się o 50% [Wstrząs] celu.  
-jeżeli cel nie ma Progu Oszołomienia podczas [Wybuch Wstrząsu],  
-zadaje obrażenia Gniewu równe (12 + 3x(Absolutnego Rezonansu Gniewu))% podniesionego Progu Oszołomienia  
+podniesienie Progu Przełamania przez [Wybuch Wstrząsu] zwiększa się o 50% [Wstrząs] celu.  
+jeżeli cel nie ma Progu Przełamania podczas [Wybuch Wstrząsu],  
+zadaje obrażenia Gniewu równe (12 + 3x(Absolutnego Rezonansu Gniewu))% podniesionego Progu Przełamania  
 zmniejsza Licznik [Wstrząs] o 1  
 Moneta 1: [Koniec Ataku] zyskuje 3 [Spętanie] i 1 zwiększenia Mocy Uderzenia następnej tury.
 
-### Elektryczny Krzyk
+### Elektryczny Wrzask
 
 *Wyłączny Sprzęt E.G.O Meursaulta*
 
-#### Przebudzenie: Elektryczny Krzyk
+#### Przebudzenie: Elektryczny Wrzask
 
-| Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Penetrate |         22 |         +4 |      1 |           +0 |    2 |
+| Ulepszenie | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Penetrate |         22 |         +4 |      1 |           +0 |    2 |
 
 *Od ulepszenia 1:* [Przed Atakiem] zyskuje +8 Licznika [Ładowanie]  
 [Koniec Ataku] nakłada +8 Licznika [Ładowanie] na 1 innego sojusznika z najniższym Licznikiem [Ładowanie]  
-- liczba objętych sojuszników rośnie o (Absolutnego Rezonansu Zawiści - 2) (maks. 3)  
+- liczba objętych sojuszników rośnie o (Absolutnego Rezonansu Zazdrości - 2) (maks. 3)  
 Moneta 1: [Przy Trafieniu] Nakłada 3 [Rozdarcie]
 
 *Od ulepszenia 3:* [Przed Atakiem] zyskuje +8 Licznika [Ładowanie]  
 [Koniec Ataku] nakłada +8 Licznika [Ładowanie] na 1 innego sojusznika z najniższym Licznikiem [Ładowanie]  
-- liczba objętych sojuszników rośnie o (Absolutnego Rezonansu Zawiści - 2) (maks. 4)  
-- przy Absolutnym Rezonansie Zawiści 4+ nakłada 1 [Wzrost Obrażeń Zazdrości] na tę jednostkę i objętych sojuszników  
+- liczba objętych sojuszników rośnie o (Absolutnego Rezonansu Zazdrości - 2) (maks. 4)  
+- przy Absolutnym Rezonansie Zazdrości 4+ nakłada 1 [Wzrost Obrażeń Zazdrości] na tę jednostkę i objętych sojuszników  
 Moneta 1: [Przy Trafieniu] Nakłada 3 [Rozdarcie]
 
 *Od ulepszenia 4:* [Przed Atakiem] zyskuje +12 Licznika [Ładowanie]  
 [Koniec Ataku] nakłada +8 Licznika [Ładowanie] na 1 innego sojusznika z najniższym Licznikiem [Ładowanie]  
-- liczba objętych sojuszników rośnie o (Absolutnego Rezonansu Zawiści - 2) (maks. 5)  
-- przy Absolutnym Rezonansie Zawiści 4+ nakłada 1 [Wzrost Obrażeń Zazdrości] na tę jednostkę i objętych sojuszników  
-- przy Absolutnym Rezonansie Zawiści 6+ nakłada 1 [Wzrost Obrażeń Zazdrości] na tę jednostkę i objętych sojuszników  
+- liczba objętych sojuszników rośnie o (Absolutnego Rezonansu Zazdrości - 2) (maks. 5)  
+- przy Absolutnym Rezonansie Zazdrości 4+ nakłada 1 [Wzrost Obrażeń Zazdrości] na tę jednostkę i objętych sojuszników  
+- przy Absolutnym Rezonansie Zazdrości 6+ nakłada 1 [Wzrost Obrażeń Zazdrości] na tę jednostkę i objętych sojuszników  
 Moneta 1: [Przy Trafieniu] Nakłada 3 [Rozdarcie]
 
-#### Erozja: Elektryczny Krzyk
+#### Erozja: Elektryczny Wrzask
 
-| Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Zawiść | Penetrate |         28 |        −12 |      1 |           +3 |    2 |
+| Ulepszenie | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | -------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Zazdrość | Penetrate |         28 |        −12 |      1 |           +3 |    2 |
 
 *Od ulepszenia 1:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
-[Przed Atakiem] zyskuje Wagi Ataku równą (Absolutnego Rezonansu Zawiści - 2) (maks. 2)  
+[Przed Atakiem] zyskuje Wagi Ataku równą (Absolutnego Rezonansu Zazdrości - 2) (maks. 2)  
 [Przed Atakiem] przy 10+ Licznika [Ładowanie] zużywa do 20 Licznika [Ładowanie], zadając +2% obrażeń za każdy 1 zużyty Licznik [Ładowanie] (maks. 40%)  
 Moneta 1: [Przy Trafieniu] nakłada 1 [Paraliż]  
 Moneta 1: [Przy Trafieniu] Nakłada 3 [Rozdarcie]
 
 *Od ulepszenia 3:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
-[Przed Atakiem] zyskuje Wagi Ataku równą (Absolutnego Rezonansu Zawiści - 2) (maks. 3)  
+[Przed Atakiem] zyskuje Wagi Ataku równą (Absolutnego Rezonansu Zazdrości - 2) (maks. 3)  
 [Przed Atakiem] przy 10+ Licznika [Ładowanie] zużywa do 20 Licznika [Ładowanie], zadając +2,5% obrażeń za każdy 1 zużyty Licznik [Ładowanie] (maks. 50%)  
 Moneta 1: [Przy Trafieniu] nakłada 1 [Paraliż]  
 Moneta 1: [Przy Trafieniu] Nakłada 3 [Rozdarcie]
 
 *Od ulepszenia 4:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
-[Przed Atakiem] zyskuje Wagi Ataku równą (Absolutnego Rezonansu Zawiści - 2) (maks. 3)  
+[Przed Atakiem] zyskuje Wagi Ataku równą (Absolutnego Rezonansu Zazdrości - 2) (maks. 3)  
 [Przed Atakiem] przy 10+ Licznika [Ładowanie] efekty nakładane przy trafieniu są nakładane dwukrotnie  
 [Przed Atakiem] przy 10+ Licznika [Ładowanie] zużywa do 20 Licznika [Ładowanie], zadając +3% obrażeń za każdy 1 zużyty Licznik [Ładowanie] (maks. 60%)  
 Moneta 1: [Przy Trafieniu] nakłada 1 [Paraliż]  
 Moneta 1: [Przy Trafieniu] Nakłada 3 [Rozdarcie]
 
-### Tęsknota-Mircalla
+### Pragnienie-Mircalla
 
 *Wyłączny Sprzęt E.G.O Meursaulta*
 
-#### Przebudzenie: Tęsknota - Mircalla
+#### Przebudzenie: Pragnienie - Mircalla
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -358,7 +358,7 @@ Moneta 4: [Moneta Niezniszczalna]
 Moneta 4: [Trafienie po Wygranym Starciu] uruchamia [Krwawienie] celu 1 + (Absolutny Rezonans / 2) razy. (maks. 3 razy, cel traci Liczniki [Krwawienie] równe liczbie uruchomień)  
 Moneta 4: [Przy Zabiciu] jeżeli zadane obrażenia przekroczyły pozostałe HP wroga, zadaje nadwyżkę jako obrażenia stałe, rozdzielane między wszystkich wrogów. (min. 1)
 
-#### Erozja: Tęsknota - Mircalla
+#### Erozja: Pragnienie - Mircalla
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -409,11 +409,11 @@ Moneta 4: [Moneta Niezniszczalna]
 Moneta 4: [Trafienie po Wygranym Starciu] uruchamia [Krwawienie] celu 1 + (Absolutny Rezonans / 2) razy. (maks. 3 razy, cel traci Liczniki [Krwawienie] równe liczbie uruchomień)  
 Moneta 4: [Przy Zabiciu] jeżeli zadane obrażenia przekroczyły pozostałe HP wroga, zadaje nadwyżkę jako obrażenia stałe, rozdzielane między wszystkich wrogów. (min. 1)
 
-### Rozgnieciona Przeszłość
+### Przeszłość na Przemiał
 
 *Wyłączny Sprzęt E.G.O Meursaulta*
 
-#### Przebudzenie: Rozgnieciona Przeszłość
+#### Przebudzenie: Przeszłość na Przemiał
 
 | Ulepszenie | Grzech   | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -460,7 +460,7 @@ Moneta 4: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstr
 Moneta 4: [Przy Trafieniu] jeżeli efekty tej Monety zwiększyły zadawane obrażenia o 50%+, uruchamia [Wybuch Wstrząsu] 1 raz.  
 Moneta 4: [Przy Trafieniu] jeżeli efekty tej Monety zwiększyły zadawane obrażenia o 100%+, uruchamia [Wybuch Wstrząsu] 2 razy, po czym zmniejsza Licznik [Wstrząs] celu o 2
 
-#### Erozja: Rozgnieciona Przeszłość
+#### Erozja: Przeszłość na Przemiał
 
 | Ulepszenie | Grzech   | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -507,18 +507,18 @@ Moneta 1: [Przy Trafieniu] na głównym celu uruchamia [Splątanie Amplitudy] od
 Moneta 1: [Przy Trafieniu] uruchamia [Wybuch Wstrząsu] 2 razy, po czym zmniejsza Licznik [Wstrząs] celu o 2  
 Moneta 1: [Przy Trafieniu] jeżeli efekty tej Monety zwiększyły zadawane obrażenia o 100%+, uruchamia [Wybuch Wstrząsu] 2 razy, po czym zmniejsza Licznik [Wstrząs] celu o 2
 
-### Okryty Cieniem Tancerz Ostrzy [着影揮刀]
+### Ostrze Spowite Cieniem
 
 *Wyłączny Sprzęt E.G.O Meursaulta*
 
-#### Przebudzenie: Okryty Cieniem Tancerz Ostrzy [着影揮刀]
+#### Przebudzenie: Ostrze Spowite Cieniem
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Pycha  | Slash |         12 |         +4 |      2 |           +3 |    1 |
 
 *Od ulepszenia 1:* pierwsze użycie w walce zużywa 15 mniej SP  
-- jeżeli to Mentor Rodu Ostrza Meursault, wymaga odpowiednio o 1 mniej zasobów E.G.O Gniewu, Pychy i Zawiści  
+- jeżeli to Mentor Rodu Ostrza Meursault, wymaga odpowiednio o 1 mniej zasobów E.G.O Gniewu, Pychy i Zazdrości  
 Moc Walce +1 i zadaje +6% obrażeń za każde 4 [Oddech] na tej jednostce (odpowiednio maks. 4, maks. 12%)  
 jeżeli ta jednostka zyskała [Trunek Pamięci] w tej walce, zadaje +60% obrażeń głównemu celowi  
 - Mentor Rodu Ostrza Meursault zadaje zamiast tego +120% obrażeń głównemu celowi  
@@ -530,7 +530,7 @@ Moneta 1: [Przy Trafieniu] Nakłada 4 [Krwawienie]
 Moneta 2: [Przy Trafieniu] Zwiększa Licznik [Krwawienie] celu o 2
 
 *Od ulepszenia 3:* pierwsze użycie w walce zużywa 15 mniej SP  
-- jeżeli to Mentor Rodu Ostrza Meursault, wymaga odpowiednio o 1 mniej zasobów E.G.O Gniewu, Pychy i Zawiści  
+- jeżeli to Mentor Rodu Ostrza Meursault, wymaga odpowiednio o 1 mniej zasobów E.G.O Gniewu, Pychy i Zazdrości  
 Moc Walce +1 i zadaje +6% obrażeń za każde 4 [Oddech] na tej jednostce (odpowiednio maks. 6, maks. 24%)  
 jeżeli ta jednostka zyskała [Trunek Pamięci] w tej walce, zadaje +80% obrażeń głównemu celowi  
 - Mentor Rodu Ostrza Meursault zadaje zamiast tego +160% obrażeń głównemu celowi  
@@ -542,7 +542,7 @@ Moneta 1: [Przy Trafieniu] Nakłada 4 [Krwawienie]
 Moneta 2: [Przy Trafieniu] Zwiększa Licznik [Krwawienie] celu o 2
 
 *Od ulepszenia 4:* pierwsze użycie w walce zużywa 15 mniej SP  
-- jeżeli to Mentor Rodu Ostrza Meursault, wymaga odpowiednio o 1 mniej zasobów E.G.O Gniewu, Pychy i Zawiści  
+- jeżeli to Mentor Rodu Ostrza Meursault, wymaga odpowiednio o 1 mniej zasobów E.G.O Gniewu, Pychy i Zazdrości  
 Moc Walce +1 i zadaje +6% obrażeń za każde 4 [Oddech] na tej jednostce (odpowiednio maks. 8, maks. 30%)  
 jeżeli ta jednostka zyskała [Trunek Pamięci] w tej walce, zadaje +100% obrażeń głównemu celowi  
 - Mentor Rodu Ostrza Meursault zadaje zamiast tego +200% obrażeń głównemu celowi  
@@ -553,7 +553,7 @@ jeżeli ta jednostka zyskała [Trunek Pamięci] w tej walce, zadaje +100% obraż
 Moneta 1: [Przy Trafieniu] Nakłada 4 [Krwawienie]  
 Moneta 2: [Przy Trafieniu] Zwiększa Licznik [Krwawienie] celu o 2
 
-#### Erozja: Okryty Cieniem Tancerz Ostrzy [着影揮刀]
+#### Erozja: Ostrze Spowite Cieniem
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |

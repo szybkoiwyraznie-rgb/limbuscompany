@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=9105703].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Bazowa +1 za każde 4 [Breath] jednostki (maks. 5)\n[DefeatDuel] Moc Bazowa -13\n[DefeatDuel] ta Umiejętność nie Oszołomi celu\n[EndSkill] zużywa cały [Breath] jednostki",
+      "pl": "[WhenUse] Moc Bazowa +1 za każde 4 [Breath] jednostki (maks. 5)\n[DefeatDuel] Moc Bazowa -13\n[DefeatDuel] ta Umiejętność nie Przełamie celu\n[EndSkill] zużywa cały [Breath] jednostki",
       "kr_sha256": "284da605ec47ac8a961cb8460dfda450babff79d361b277bb30825a81d9a627f",
       "en_sha256": "fcd261f9e19a4cc3af791262c48729ed81189555cd847929d55ee585e1543b93",
       "origin": "ai"
@@ -199,13 +199,13 @@
       "origin": "ai"
     },
     "dataList[id=9105803].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[CriticalOnSucceedAttack] podnosi Próg Oszołomienia o 20% zadanych obrażeń",
+      "pl": "[CriticalOnSucceedAttack] podnosi Próg Przełamania o 20% zadanych obrażeń",
       "kr_sha256": "e998647d7bdd1eace4652973864b1c7312d8f31c12cc7f12079358f9251cc970",
       "en_sha256": "a0d78bc400a7935bcd7135053364be6ca959bb96f7b3a7ca2133c3087c8eac05",
       "origin": "ai"
     },
     "dataList[id=9105803].levelList[level=1].desc": {
-      "pl": "jeżeli HP celu jest niższe niż 50%, Końcowa Moc +2\n[WhenUse] Moc Bazowa +1 za każde 4 [Breath] jednostki (maks. 5)\n[DefeatDuel] Moc Bazowa -13\n[DefeatDuel] ta Umiejętność nie Oszołomi celu\n[EndSkill] zużywa cały [Breath] jednostki",
+      "pl": "jeżeli HP celu jest niższe niż 50%, Końcowa Moc +2\n[WhenUse] Moc Bazowa +1 za każde 4 [Breath] jednostki (maks. 5)\n[DefeatDuel] Moc Bazowa -13\n[DefeatDuel] ta Umiejętność nie Przełamie celu\n[EndSkill] zużywa cały [Breath] jednostki",
       "kr_sha256": "5cef95a53ab7fa482153288e0ab8812a67a2579e99db483d48e8d89b52b6943f",
       "en_sha256": "6a44d8fed70a9e50d6b25503d9b063d5f4be979bddd9a6e04faa91992d648c6a",
       "origin": "ai"

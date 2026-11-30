@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=FellBulletGroggy].desc": {
-      "pl": "- Nie można go usunąć\n- Jeśli na koniec tury osiąga 0, w następnej turze popada w stan Oszołomienia\n- Przy użyciu Umiejętności 'Wystrzał Wskazanego Celu', jeśli cel nie posiada Napiętnowania, maleje o 1\n- Jeśli Umiejętność 'Wystrzał Wskazanego Celu' przegra Starcie, maleje o 1\n- Jeśli sojusznik wskazany jako cel przed użyciem Umiejętności 'Wystrzał Wskazanego Celu' zginie, maleje o 1",
+      "pl": "- Nie można go usunąć\n- Jeśli na koniec tury osiąga 0, w następnej turze popada w stan Przełamania\n- Przy użyciu Umiejętności 'Wystrzał Wskazanego Celu', jeśli cel nie posiada Napiętnowania, maleje o 1\n- Jeśli Umiejętność 'Wystrzał Wskazanego Celu' przegra Starcie, maleje o 1\n- Jeśli sojusznik wskazany jako cel przed użyciem Umiejętności 'Wystrzał Wskazanego Celu' zginie, maleje o 1",
       "kr_sha256": "ad11d2049e505913e4a0d97011d225cdcf9f1e5937cb88d8b315bda2d6ccd88f",
       "en_sha256": "74ad5decea334c8be568988ec2ee497834d8d51da6d302dfcf0135e07ae77f1b",
       "origin": "ai"

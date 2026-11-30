@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=9105701].desc": {
-      "pl": "przy 1 Liczniku [Breath] zamiast tracić Licznik [Breath] traci 10 HP (ten efekt nie Oszołomi jednostki i nie obniży jej HP poniżej 1)\n\nUmiejętnościami bazowymi zadaje +((procent brakującego HP jednostki) / 2) obrażeń przy trafieniu krytycznym (maks. 50%)",
+      "pl": "przy 1 Liczniku [Breath] zamiast tracić Licznik [Breath] traci 10 HP (ten efekt nie Przełamie jednostki i nie obniży jej HP poniżej 1)\n\nUmiejętnościami bazowymi zadaje +((procent brakującego HP jednostki) / 2) obrażeń przy trafieniu krytycznym (maks. 50%)",
       "kr_sha256": "157f77a8081354138971a2daf0ec85c294e73c811167be439e5b5a15723d6bef",
       "en_sha256": "b7018f0c364849c837712bb4f5a1d487975e3b016a706874e4749308063417a6",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=9105703].name": {
-      "pl": "Headsplitting Memory",
+      "pl": "Rozsadzające głowę wspomnienie",
       "kr_sha256": "a67f56db35c211bd29b4e1a6526398671738f7b9b6c1d83216377e5fc0f8c2cf",
       "en_sha256": "97903d57dc6ac6fd13a0c710ca5663cf3784556258c43d09d8f17d83f303cf03",
       "origin": "ai"

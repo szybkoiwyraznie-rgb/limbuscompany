@@ -2,7 +2,7 @@
 
 > **Uwaga dla czytelnika:** teksty w wersji polskiej; sceny Historii Tożsamości z `StoryData/` (Teatr Opowieści), kolejność wg numeru Identity. Historie bez przekładu pozostają w oryginale (angielskim).
 
-## Salsu Rodu Ostrza: historia Sinclaira — Ród Ostrza Salsu
+## Salsu Rodu Ostrza: historia Sinclaira
 
 **Sinclair** (*Blade Lineage Salsu*): Która strona to w końcu prawdziwy ja…
 Dziecko bało się samego siebie.
@@ -16,7 +16,7 @@ Dlatego pewnie wciąż się zastanawia, gdzie stanąć: po stronie rozkoszy czy 
 Dziecko westchnęło głęboko i spojrzało w niebo.
 Bo tylko patrząc samotnie na księżyc, mogło choć trochę ukoić serce.
 
-## Południowa Sekcja 6 Stowarzyszenia Zwei: historia Sinclaira — Południowe Stowarzyszenie Zwei Sekcja 6
+## Południowa Sekcja 6 Stowarzyszenia Zwei: historia Sinclaira
 
 **Don Quixote** (*Zwei Section 6*): O! Tuś się podział, mości druhu! Masz, to dla ciebie!
 **Sinclair** (*Zwei Section 6*): Ciii… Ciszej, proszę! …Herbata z mlekiem? D-dziękuję…
@@ -34,7 +34,7 @@ Na te słowa dziecku przypomniało się nagle to, co samo powiedziało na egzami
 Skinęło więc cicho głową i powiedziało:
 **Sinclair:** Tak… Przecież jesteśmy tarczą klienta.
 
-## Szef Los Mariachis: historia Sinclaira — Los Mariachis Jefe
+## Szef Los Mariachis: historia Sinclaira
 
 **Mariachi Novato** (*Los Mariachis*): Mam to zrobić… ja?
 Źrenice dziecka zadrżały gwałtownie. Skóra pobladła, a elegancko wypielęgnowany wąsik zafalował.
@@ -61,7 +61,7 @@ Z głowy dziecka, które wypowiedziało słowo “piniata”, trysnęła fontann
 Szepczące między sobą dzieci z zadowoleniem patrzyły na leżącego i drapały się po głowach.
 Pewnie… każdemu przypomniały się dawne czasy.
 
-## Ten, który będzie dzierżył: historia Sinclaira — Ten, Który Zaciska Uścisk
+## Ten, który będzie dzierżył: historia Sinclaira
 
 **Faust** (*The One Who Grips*): Sinclairze.
 Łagodny, ciepły głos wypełnił przestrzeń.
@@ -141,7 +141,7 @@ Then it may only be natural that using someone else's mind like a tool gradually
 Forgetting your self...as if it has taken it.
 It would be wise to have someone else take the child's E.G.O off before it corrodes him further, but it doesn't look like the organization he belongs to will be eager to do so considering the excellent compatibility and results he's been showing.
 
-## Fikser Stoczni Trzonowca: historia Sinclaira — Centrum Łodzi Trzonowca Fikser
+## Fikser Stoczni Trzonowca: historia Sinclaira — Fikser Stoczni Trzonowiec
 
 Late at night, on a pitch-dark mudflat.
 Flashes of blue sparks flickered on and off somewhere there.
@@ -189,7 +189,7 @@ With an uncertain look, the child laboriously slew trash crabs.
 Still, the child doesn't give up.
 He'll keep at it until a better solution is found.
 
-## Dyrektor Południowej Sekcji 4 Stowarzyszenia Cinq: historia Sinclaira — Południowe Stowarzyszenie Cinq Sekcja 4 Dyrektor
+## Dyrektor Południowej Sekcji 4 Stowarzyszenia Cinq: historia Sinclaira
 
 The training hall was bustling with noise.
 Sounds of training swords clashing against one another, loud noises from Association members' busy footwork scraping against the wooden floor.
@@ -248,7 +248,7 @@ His grand plan of taking the massive sum of the contract fee, his plan of taking
 **Cold Association Member:** ...!
 ... scattered to nothingness as the child's blade swiftly yet brutally penetrated his skull.
 
-## Fikser Biura Świtu: historia Sinclaira — Biuro Świtu Fikser
+## Fikser Biura Świtu: historia Sinclaira — Fikser Biura Jutrzenka
 
 **Sinclair** (*Dawn Office*): You know, you could try different kinds of tea once in a while. Is my ssanghwa-cha really that delicious?
 Master answers teasingly as though I was asking him the most obvious question in the world. My seonbae will be back from a contract soon, so I open the window wide for her return.
@@ -330,7 +330,7 @@ How long will it be until that solitary wing of vanity melts into nothingness un
 There is no way to know for now. But on the day of your wing's melting, on the day of your fall...
 ... heed my words once again, dear child.
 
-## P11010 — Zachodnie Stowarzyszenie Zwei Sekcja 3
+## P11010 — Zachodnia Sekcja 3 Stowarzyszenia Zwei
 
 **Well-dressed Citizen** (*The Client*): I heard the Zwei's western branch is quite skilled at rescue operations, thanks to their experience rescuing people from X Corp. excavation sites.
 The voice is at once expectant and dependent.
@@ -393,7 +393,7 @@ Because that dishonorable title... at least implied that these shields would def
 The child hauled his protection target from the ground and hurriedly escaped the warehouse, leaving the desperate screams of terror behind.
 Because he had to protect those that he could. Those that he promised to protect.
 
-## P11011 — Północne Stowarzyszenie Devyat' Sekcja 3
+## P11011 — Północna Sekcja 3 Stowarzyszenia Devyat'
 
 Devyat' Association's warehouse is, as always, brimming with beeps of electronics and harsh noises of metal.
 The child's heart swells with excitement as he returns from the delivery mission.
@@ -497,7 +497,7 @@ Maybe the oddly kinder tone of her Poludnitsa made him feel a bit left out.
 The entire time they walked to the eatery, sat down, and ate their meal... he incessantly complained to his coworker about the Poludnitsa that returned itself without even asking him.
 Even worse, the place suggested by his coworker's Poludnitsa was absolutely delectable.
 
-## P11012 — Środkowego Młodsza Siostra
+## P11012 — Młodszy Brat Środkowego Palca
 
 **Meursault** (*The Middle*): Title 125, Section 79, Row P, east-exclusive clause: clean decapitation of the offending party using a weapon. Resolved.
 **Sinclair** (*The Middle*): You sure like to go into details, don't you... Great work. Let's move on to the next right away.
@@ -569,7 +569,7 @@ The child and the Little Brothers began to march behind the Big Brother.
 Perhaps these chains may one day become shackles to hold the child back...
 ... But for now, they are his unbreakable and trustworthy bonds.
 
-## P11013 — Kciuk Wschodni Soldato II
+## P11013 — Soldato II Wschodniego Kciuka
 
 ※ Tales from the Promoted ※
 New promotee assignment: express your honest and plain feelings regarding your promotion below.
@@ -714,7 +714,7 @@ But unfortunately for him, the child and his flock of roosters weren't thinking 
 **Honored Guest:** Knngh...
 ... They were just happy to kill.
 
-## P11015 — Dom Pajęczyn: Uczeń Małego Palca
+## P11015 — Dom Pająków: Uczeń z Małego Palca
 
 Tick tock, tick tock, tick tock.
 Master's Corridor, where only on the rarest of occasions is the silence broken by the aged wooden floor that creaks under the weight of our tabi-wrapped soles.
@@ -871,7 +871,7 @@ And once again, the season changes.
 No, this isn't the wheel of seasons. A greater cycle is beginning to turn, ever so slowly...
 **Sinclair:** ... The wheel of Ages.
 
-## P11017 — Biuro Klin Fikser
+## P11017 — Fikser Biura Klin
 
 **Sinclair** (*Wedge Office Fixer*): Look. You've got some *weird* frame of reference, okay? We took 'em out together with a joint move, and you're taking all the credit for it?
 **Don Quixote** (*Wedge Office Fixer*): 'Tis known in all the corners of the City in all of its vastness, elevation, and depth—the warrior who hath pierced the heart last taketh the final glory and credit! Fair is fair, wouldst thou not say?

@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_specialbuff_33_1].dlg": {
-      "pl": "„- Co...? Czy jakaś Abnormality się uwolniła? Cel tłumienia stał się silniejszy.\n„- Nie mamy dostępu do takich informacji. Zapytam pozostałych Sephirot.",
+      "pl": "„- Co...? Czy jakaś Anomalia się uwolniła? Cel tłumienia stał się silniejszy.\n„- Nie mamy dostępu do takich informacji. Zapytam pozostałych Sephirot.",
       "kr_sha256": "970b53fba7c4fa123000d377bc5a4ad7bf1bd2b7c68c873508e141ce04ee969b",
       "en_sha256": "3528b0acf16cbb6764ccd753ee0160a98ddf7f23f699d05fa6a036b10e52cd9c",
       "origin": "ai"

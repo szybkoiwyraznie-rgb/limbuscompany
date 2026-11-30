@@ -1,4 +1,4 @@
-# Limbus Company — Intervallo I: Hell's Chicken — deploymenty misji
+# Limbus Company — Intervallo I: Hell’s Chicken — deploymenty misji
 
 Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami). Dane celowo powtarzają się między etapami. „poz.” = poziom jednostki w etapie; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Walki z Anomaliami bez przypisanego etapu (lochy) → sekcja „Spotkania z Anomalią”.
 
@@ -12,16 +12,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Wystąpienia: ×4 (poz. 28).*
 
-| Parametr           | Wartość                                                              |
-| ------------------ | -------------------------------------------------------------------- |
-| Poziom             | 2                                                                    |
-| HP                 | 48 (+1,66 za poziom)                                                 |
-| Szybkość           | 2–4                                                                  |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                               |
-| Progi oszołomienia | 45%                                                                  |
-| Poczytalność       | Niskie Morale przy SP -10 · Panika przy SP -45                       |
-| Typ paniki         | Przytłoczenie                                                        |
-| Odporności         | Cięcie ×2; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                              |
+| ----------------- | -------------------------------------------------------------------- |
+| Poziom            | 2                                                                    |
+| HP                | 48 (+1,66 za poziom)                                                 |
+| Szybkość          | 2–4                                                                  |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                               |
+| Progi przełamania | 45%                                                                  |
+| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45                       |
+| Typ paniki        | Przytłoczenie                                                        |
+| Odporności        | Cięcie ×2; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
@@ -59,16 +59,16 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Wystąpienia: ×2 (poz. 28).*
 
-| Parametr           | Wartość                                                              |
-| ------------------ | -------------------------------------------------------------------- |
-| Poziom             | 2                                                                    |
-| HP                 | 48 (+1,66 za poziom)                                                 |
-| Szybkość           | 2–4                                                                  |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                               |
-| Progi oszołomienia | 45%                                                                  |
-| Poczytalność       | Niskie Morale przy SP -10 · Panika przy SP -45                       |
-| Typ paniki         | Przytłoczenie                                                        |
-| Odporności         | Cięcie ×2; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                              |
+| ----------------- | -------------------------------------------------------------------- |
+| Poziom            | 2                                                                    |
+| HP                | 48 (+1,66 za poziom)                                                 |
+| Szybkość          | 2–4                                                                  |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                               |
+| Progi przełamania | 45%                                                                  |
+| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45                       |
+| Typ paniki        | Przytłoczenie                                                        |
+| Odporności        | Cięcie ×2; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
@@ -102,16 +102,16 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Wystąpienia: ×4 (poz. 28) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                              |
-| ------------------ | -------------------------------------------------------------------- |
-| Poziom             | 2                                                                    |
-| HP                 | 45 (+1,55 za poziom)                                                 |
-| Szybkość           | 2–4                                                                  |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                               |
-| Progi oszołomienia | 45%                                                                  |
-| Poczytalność       | Niskie Morale przy SP -10 · Panika przy SP -45                       |
-| Typ paniki         | Przytłoczenie                                                        |
-| Odporności         | Cięcie ×2; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                              |
+| ----------------- | -------------------------------------------------------------------- |
+| Poziom            | 2                                                                    |
+| HP                | 45 (+1,55 za poziom)                                                 |
+| Szybkość          | 2–4                                                                  |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                               |
+| Progi przełamania | 45%                                                                  |
+| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45                       |
+| Typ paniki        | Przytłoczenie                                                        |
+| Odporności        | Cięcie ×2; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
@@ -145,16 +145,16 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Wystąpienia: ×3 (poz. 28) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                              |
-| ------------------ | -------------------------------------------------------------------- |
-| Poziom             | 2                                                                    |
-| HP                 | 42 (+1,45 za poziom)                                                 |
-| Szybkość           | 3–4                                                                  |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                               |
-| Progi oszołomienia | 50%                                                                  |
-| Poczytalność       | Niskie Morale przy SP -10 · Panika przy SP -45                       |
-| Typ paniki         | Przytłoczenie                                                        |
-| Odporności         | Cięcie ×2; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                              |
+| ----------------- | -------------------------------------------------------------------- |
+| Poziom            | 2                                                                    |
+| HP                | 42 (+1,45 za poziom)                                                 |
+| Szybkość          | 3–4                                                                  |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                               |
+| Progi przełamania | 50%                                                                  |
+| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45                       |
+| Typ paniki        | Przytłoczenie                                                        |
+| Odporności        | Cięcie ×2; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
@@ -188,16 +188,16 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Wystąpienia: ×1 (poz. 28) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                              |
-| ------------------ | -------------------------------------------------------------------- |
-| Poziom             | 2                                                                    |
-| HP                 | 70 (+2,41 za poziom)                                                 |
-| Szybkość           | 1–3                                                                  |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                               |
-| Progi oszołomienia | 60%                                                                  |
-| Poczytalność       | Niskie Morale przy SP -10 · Panika przy SP -45                       |
-| Typ paniki         | Przytłoczenie                                                        |
-| Odporności         | Cięcie ×2; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                              |
+| ----------------- | -------------------------------------------------------------------- |
+| Poziom            | 2                                                                    |
+| HP                | 70 (+2,41 za poziom)                                                 |
+| Szybkość          | 1–3                                                                  |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                               |
+| Progi przełamania | 60%                                                                  |
+| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45                       |
+| Typ paniki        | Przytłoczenie                                                        |
+| Odporności        | Cięcie ×2; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
@@ -254,13 +254,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                                              |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                    |
-| HP                 | 31 (+0,75 za poziom)                                                                                                                                                 |
-| Szybkość           | 1–4                                                                                                                                                                  |
-| Progi oszołomienia | 60%                                                                                                                                                                  |
-| Odporności         | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Posępność ×0,75 (Odporna); Zawiść ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                          |
+| HP                | 31 (+0,75 za poziom)                                                                                                                                                       |
+| Szybkość          | 1–4                                                                                                                                                                        |
+| Progi przełamania | 60%                                                                                                                                                                        |
+| Odporności        | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -303,13 +303,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                                              |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                    |
-| HP                 | 31 (+0,75 za poziom)                                                                                                                                                 |
-| Szybkość           | 1–2                                                                                                                                                                  |
-| Progi oszołomienia | 40%                                                                                                                                                                  |
-| Odporności         | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Posępność ×0,75 (Odporna); Zawiść ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                          |
+| HP                | 31 (+0,75 za poziom)                                                                                                                                                       |
+| Szybkość          | 1–2                                                                                                                                                                        |
+| Progi przełamania | 40%                                                                                                                                                                        |
+| Odporności        | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -356,13 +356,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                                              |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                    |
-| HP                 | 31 (+0,75 za poziom)                                                                                                                                                 |
-| Szybkość           | 1–4                                                                                                                                                                  |
-| Progi oszołomienia | 60%                                                                                                                                                                  |
-| Odporności         | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Posępność ×0,75 (Odporna); Zawiść ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                          |
+| HP                | 31 (+0,75 za poziom)                                                                                                                                                       |
+| Szybkość          | 1–4                                                                                                                                                                        |
+| Progi przełamania | 60%                                                                                                                                                                        |
+| Odporności        | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -405,13 +405,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                                              |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                    |
-| HP                 | 31 (+0,75 za poziom)                                                                                                                                                 |
-| Szybkość           | 1–2                                                                                                                                                                  |
-| Progi oszołomienia | 40%                                                                                                                                                                  |
-| Odporności         | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Posępność ×0,75 (Odporna); Zawiść ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                          |
+| HP                | 31 (+0,75 za poziom)                                                                                                                                                       |
+| Szybkość          | 1–2                                                                                                                                                                        |
+| Progi przełamania | 40%                                                                                                                                                                        |
+| Odporności        | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -454,13 +454,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                                              |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                    |
-| HP                 | 31 (+0,64 za poziom)                                                                                                                                                 |
-| Szybkość           | 3–5                                                                                                                                                                  |
-| Progi oszołomienia | 70%                                                                                                                                                                  |
-| Odporności         | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Posępność ×0,75 (Odporna); Zawiść ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                          |
+| HP                | 31 (+0,64 za poziom)                                                                                                                                                       |
+| Szybkość          | 3–5                                                                                                                                                                        |
+| Progi przełamania | 70%                                                                                                                                                                        |
+| Odporności        | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -508,13 +508,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                                              |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                    |
-| HP                 | 31 (+0,75 za poziom)                                                                                                                                                 |
-| Szybkość           | 1–4                                                                                                                                                                  |
-| Progi oszołomienia | 60%                                                                                                                                                                  |
-| Odporności         | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Posępność ×0,75 (Odporna); Zawiść ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                          |
+| HP                | 31 (+0,75 za poziom)                                                                                                                                                       |
+| Szybkość          | 1–4                                                                                                                                                                        |
+| Progi przełamania | 60%                                                                                                                                                                        |
+| Odporności        | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -557,13 +557,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                                              |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                    |
-| HP                 | 31 (+0,75 za poziom)                                                                                                                                                 |
-| Szybkość           | 1–2                                                                                                                                                                  |
-| Progi oszołomienia | 40%                                                                                                                                                                  |
-| Odporności         | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Posępność ×0,75 (Odporna); Zawiść ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                          |
+| HP                | 31 (+0,75 za poziom)                                                                                                                                                       |
+| Szybkość          | 1–2                                                                                                                                                                        |
+| Progi przełamania | 40%                                                                                                                                                                        |
+| Odporności        | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -606,13 +606,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                                              |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                    |
-| HP                 | 31 (+0,64 za poziom)                                                                                                                                                 |
-| Szybkość           | 3–5                                                                                                                                                                  |
-| Progi oszołomienia | 70%                                                                                                                                                                  |
-| Odporności         | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Posępność ×0,75 (Odporna); Zawiść ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                          |
+| HP                | 31 (+0,64 za poziom)                                                                                                                                                       |
+| Szybkość          | 3–5                                                                                                                                                                        |
+| Progi przełamania | 70%                                                                                                                                                                        |
+| Odporności        | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -655,25 +655,25 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                               |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                     |
-| HP                 | 146 (+5,05 za poziom)                                                                                                                                 |
-| Szybkość           | 2–5                                                                                                                                                   |
-| Progi oszołomienia | 40%                                                                                                                                                   |
-| Odporności         | Kłucie ×0,75; Obuch ×0,5; Żądza ×1,25; Lenistwo ×0,5 (Nieskut.); Posępność ×0,5 (Nieskut.); Zawiść ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                     |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                           |
+| HP                | 146 (+5,05 za poziom)                                                                                                                                       |
+| Szybkość          | 2–5                                                                                                                                                         |
+| Progi przełamania | 40%                                                                                                                                                         |
+| Odporności        | Kłucie ×0,75; Obuch ×0,5; Żądza ×1,25; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×0,5 (Nieskut.); Zazdrość ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Kubeł Kurczaka
 
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                              |
-| HP                 | 63 (+2,16 za poziom)                                                                                                                           |
-| Szybkość           | 2–5                                                                                                                                            |
-| Progi oszołomienia | 40%                                                                                                                                            |
-| Odporności         | Kłucie ×1,5; Obuch ×0,75; Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Posępność ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                            |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                  |
+| HP                | 63 (+2,16 za poziom)                                                                                                                               |
+| Szybkość          | 2–5                                                                                                                                                |
+| Progi przełamania | 40%                                                                                                                                                |
+| Odporności        | Kłucie ×1,5; Obuch ×0,75; Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Przygnębienie ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -728,13 +728,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                                              |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                    |
-| HP                 | 31 (+0,75 za poziom)                                                                                                                                                 |
-| Szybkość           | 1–2                                                                                                                                                                  |
-| Progi oszołomienia | 40%                                                                                                                                                                  |
-| Odporności         | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Posępność ×0,75 (Odporna); Zawiść ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                          |
+| HP                | 31 (+0,75 za poziom)                                                                                                                                                       |
+| Szybkość          | 1–2                                                                                                                                                                        |
+| Progi przełamania | 40%                                                                                                                                                                        |
+| Odporności        | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -777,13 +777,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                                              |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                    |
-| HP                 | 31 (+0,64 za poziom)                                                                                                                                                 |
-| Szybkość           | 3–5                                                                                                                                                                  |
-| Progi oszołomienia | 70%                                                                                                                                                                  |
-| Odporności         | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Posępność ×0,75 (Odporna); Zawiść ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                          |
+| HP                | 31 (+0,64 za poziom)                                                                                                                                                       |
+| Szybkość          | 3–5                                                                                                                                                                        |
+| Progi przełamania | 70%                                                                                                                                                                        |
+| Odporności        | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -826,13 +826,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                                              |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                    |
-| HP                 | 52 (+1,43 za poziom)                                                                                                                                                 |
-| Szybkość           | 2–5                                                                                                                                                                  |
-| Progi oszołomienia | 70%                                                                                                                                                                  |
-| Odporności         | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Posępność ×0,75 (Odporna); Zawiść ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                          |
+| HP                | 52 (+1,43 za poziom)                                                                                                                                                       |
+| Szybkość          | 2–5                                                                                                                                                                        |
+| Progi przełamania | 70%                                                                                                                                                                        |
+| Odporności        | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -876,13 +876,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                                              |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                    |
-| HP                 | 31 (+0,75 za poziom)                                                                                                                                                 |
-| Szybkość           | 1–4                                                                                                                                                                  |
-| Progi oszołomienia | 60%                                                                                                                                                                  |
-| Odporności         | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Posępność ×0,75 (Odporna); Zawiść ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                          |
+| HP                | 31 (+0,75 za poziom)                                                                                                                                                       |
+| Szybkość          | 1–4                                                                                                                                                                        |
+| Progi przełamania | 60%                                                                                                                                                                        |
+| Odporności        | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -929,13 +929,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                                              |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                    |
-| HP                 | 31 (+0,64 za poziom)                                                                                                                                                 |
-| Szybkość           | 3–5                                                                                                                                                                  |
-| Progi oszołomienia | 70%                                                                                                                                                                  |
-| Odporności         | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Posępność ×0,75 (Odporna); Zawiść ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                          |
+| HP                | 31 (+0,64 za poziom)                                                                                                                                                       |
+| Szybkość          | 3–5                                                                                                                                                                        |
+| Progi przełamania | 70%                                                                                                                                                                        |
+| Odporności        | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -978,13 +978,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                                              |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                    |
-| HP                 | 52 (+1,43 za poziom)                                                                                                                                                 |
-| Szybkość           | 2–5                                                                                                                                                                  |
-| Progi oszołomienia | 70%                                                                                                                                                                  |
-| Odporności         | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Posępność ×0,75 (Odporna); Zawiść ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                          |
+| HP                | 52 (+1,43 za poziom)                                                                                                                                                       |
+| Szybkość          | 2–5                                                                                                                                                                        |
+| Progi przełamania | 70%                                                                                                                                                                        |
+| Odporności        | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1028,13 +1028,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                                              |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                    |
-| HP                 | 31 (+0,75 za poziom)                                                                                                                                                 |
-| Szybkość           | 1–4                                                                                                                                                                  |
-| Progi oszołomienia | 60%                                                                                                                                                                  |
-| Odporności         | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Posępność ×0,75 (Odporna); Zawiść ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                          |
+| HP                | 31 (+0,75 za poziom)                                                                                                                                                       |
+| Szybkość          | 1–4                                                                                                                                                                        |
+| Progi przełamania | 60%                                                                                                                                                                        |
+| Odporności        | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1081,13 +1081,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                                              |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                    |
-| HP                 | 31 (+0,75 za poziom)                                                                                                                                                 |
-| Szybkość           | 1–4                                                                                                                                                                  |
-| Progi oszołomienia | 60%                                                                                                                                                                  |
-| Odporności         | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Posępność ×0,75 (Odporna); Zawiść ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                          |
+| HP                | 31 (+0,75 za poziom)                                                                                                                                                       |
+| Szybkość          | 1–4                                                                                                                                                                        |
+| Progi przełamania | 60%                                                                                                                                                                        |
+| Odporności        | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1130,13 +1130,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                                              |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                    |
-| HP                 | 31 (+0,75 za poziom)                                                                                                                                                 |
-| Szybkość           | 1–2                                                                                                                                                                  |
-| Progi oszołomienia | 40%                                                                                                                                                                  |
-| Odporności         | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Posępność ×0,75 (Odporna); Zawiść ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                          |
+| HP                | 31 (+0,75 za poziom)                                                                                                                                                       |
+| Szybkość          | 1–2                                                                                                                                                                        |
+| Progi przełamania | 40%                                                                                                                                                                        |
+| Odporności        | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1179,13 +1179,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                                              |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                    |
-| HP                 | 31 (+0,64 za poziom)                                                                                                                                                 |
-| Szybkość           | 3–5                                                                                                                                                                  |
-| Progi oszołomienia | 70%                                                                                                                                                                  |
-| Odporności         | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Posępność ×0,75 (Odporna); Zawiść ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                          |
+| HP                | 31 (+0,64 za poziom)                                                                                                                                                       |
+| Szybkość          | 3–5                                                                                                                                                                        |
+| Progi przełamania | 70%                                                                                                                                                                        |
+| Odporności        | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1228,13 +1228,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                                              |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                    |
-| HP                 | 52 (+1,43 za poziom)                                                                                                                                                 |
-| Szybkość           | 2–5                                                                                                                                                                  |
-| Progi oszołomienia | 70%                                                                                                                                                                  |
-| Odporności         | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Posępność ×0,75 (Odporna); Zawiść ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                          |
+| HP                | 52 (+1,43 za poziom)                                                                                                                                                       |
+| Szybkość          | 2–5                                                                                                                                                                        |
+| Progi przełamania | 70%                                                                                                                                                                        |
+| Odporności        | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1282,25 +1282,25 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                               |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                     |
-| HP                 | 146 (+5,05 za poziom)                                                                                                                                 |
-| Szybkość           | 2–5                                                                                                                                                   |
-| Progi oszołomienia | 40%                                                                                                                                                   |
-| Odporności         | Kłucie ×0,75; Obuch ×0,5; Żądza ×1,25; Lenistwo ×0,5 (Nieskut.); Posępność ×0,5 (Nieskut.); Zawiść ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                     |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                           |
+| HP                | 146 (+5,05 za poziom)                                                                                                                                       |
+| Szybkość          | 2–5                                                                                                                                                         |
+| Progi przełamania | 40%                                                                                                                                                         |
+| Odporności        | Kłucie ×0,75; Obuch ×0,5; Żądza ×1,25; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×0,5 (Nieskut.); Zazdrość ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Kubeł Kurczaka
 
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                              |
-| HP                 | 63 (+2,16 za poziom)                                                                                                                           |
-| Szybkość           | 2–5                                                                                                                                            |
-| Progi oszołomienia | 40%                                                                                                                                            |
-| Odporności         | Kłucie ×1,5; Obuch ×0,75; Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Posępność ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                            |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                  |
+| HP                | 63 (+2,16 za poziom)                                                                                                                               |
+| Szybkość          | 2–5                                                                                                                                                |
+| Progi przełamania | 40%                                                                                                                                                |
+| Odporności        | Kłucie ×1,5; Obuch ×0,75; Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Przygnębienie ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1351,13 +1351,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                                              |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                    |
-| HP                 | 31 (+0,75 za poziom)                                                                                                                                                 |
-| Szybkość           | 1–2                                                                                                                                                                  |
-| Progi oszołomienia | 40%                                                                                                                                                                  |
-| Odporności         | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Posępność ×0,75 (Odporna); Zawiść ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                          |
+| HP                | 31 (+0,75 za poziom)                                                                                                                                                       |
+| Szybkość          | 1–2                                                                                                                                                                        |
+| Progi przełamania | 40%                                                                                                                                                                        |
+| Odporności        | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1400,13 +1400,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                                              |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                    |
-| HP                 | 31 (+0,64 za poziom)                                                                                                                                                 |
-| Szybkość           | 3–5                                                                                                                                                                  |
-| Progi oszołomienia | 70%                                                                                                                                                                  |
-| Odporności         | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Posępność ×0,75 (Odporna); Zawiść ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                          |
+| HP                | 31 (+0,64 za poziom)                                                                                                                                                       |
+| Szybkość          | 3–5                                                                                                                                                                        |
+| Progi przełamania | 70%                                                                                                                                                                        |
+| Odporności        | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1449,13 +1449,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                                              |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                    |
-| HP                 | 52 (+1,43 za poziom)                                                                                                                                                 |
-| Szybkość           | 2–5                                                                                                                                                                  |
-| Progi oszołomienia | 70%                                                                                                                                                                  |
-| Odporności         | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Posępność ×0,75 (Odporna); Zawiść ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                          |
+| HP                | 52 (+1,43 za poziom)                                                                                                                                                       |
+| Szybkość          | 2–5                                                                                                                                                                        |
+| Progi przełamania | 70%                                                                                                                                                                        |
+| Odporności        | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1499,13 +1499,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                                              |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                    |
-| HP                 | 31 (+0,75 za poziom)                                                                                                                                                 |
-| Szybkość           | 1–4                                                                                                                                                                  |
-| Progi oszołomienia | 60%                                                                                                                                                                  |
-| Odporności         | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Posępność ×0,75 (Odporna); Zawiść ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                          |
+| HP                | 31 (+0,75 za poziom)                                                                                                                                                       |
+| Szybkość          | 1–4                                                                                                                                                                        |
+| Progi przełamania | 60%                                                                                                                                                                        |
+| Odporności        | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1552,25 +1552,25 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                               |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                     |
-| HP                 | 197 (+10,21 za poziom)                                                                                                                                |
-| Szybkość           | 3–5                                                                                                                                                   |
-| Progi oszołomienia | 40%                                                                                                                                                   |
-| Odporności         | Kłucie ×0,75; Obuch ×0,5; Żądza ×1,25; Lenistwo ×0,5 (Nieskut.); Posępność ×0,5 (Nieskut.); Zawiść ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                     |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                           |
+| HP                | 197 (+10,21 za poziom)                                                                                                                                      |
+| Szybkość          | 3–5                                                                                                                                                         |
+| Progi przełamania | 40%                                                                                                                                                         |
+| Odporności        | Kłucie ×0,75; Obuch ×0,5; Żądza ×1,25; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×0,5 (Nieskut.); Zazdrość ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Kubeł Kurczaka
 
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                              |
-| HP                 | 85 (+4,38 za poziom)                                                                                                                           |
-| Szybkość           | 3–5                                                                                                                                            |
-| Progi oszołomienia | 40%                                                                                                                                            |
-| Odporności         | Kłucie ×1,5; Obuch ×0,75; Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Posępność ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                            |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                  |
+| HP                | 85 (+4,38 za poziom)                                                                                                                               |
+| Szybkość          | 3–5                                                                                                                                                |
+| Progi przełamania | 40%                                                                                                                                                |
+| Odporności        | Kłucie ×1,5; Obuch ×0,75; Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Przygnębienie ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1622,13 +1622,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                                              |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                    |
-| HP                 | 31 (+0,75 za poziom)                                                                                                                                                 |
-| Szybkość           | 1–2                                                                                                                                                                  |
-| Progi oszołomienia | 40%                                                                                                                                                                  |
-| Odporności         | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Posępność ×0,75 (Odporna); Zawiść ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                          |
+| HP                | 31 (+0,75 za poziom)                                                                                                                                                       |
+| Szybkość          | 1–2                                                                                                                                                                        |
+| Progi przełamania | 40%                                                                                                                                                                        |
+| Odporności        | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1671,13 +1671,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                                              |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                    |
-| HP                 | 31 (+0,64 za poziom)                                                                                                                                                 |
-| Szybkość           | 3–5                                                                                                                                                                  |
-| Progi oszołomienia | 70%                                                                                                                                                                  |
-| Odporności         | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Posępność ×0,75 (Odporna); Zawiść ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                          |
+| HP                | 31 (+0,64 za poziom)                                                                                                                                                       |
+| Szybkość          | 3–5                                                                                                                                                                        |
+| Progi przełamania | 70%                                                                                                                                                                        |
+| Odporności        | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1720,13 +1720,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                                              |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                    |
-| HP                 | 52 (+1,43 za poziom)                                                                                                                                                 |
-| Szybkość           | 2–5                                                                                                                                                                  |
-| Progi oszołomienia | 70%                                                                                                                                                                  |
-| Odporności         | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Posępność ×0,75 (Odporna); Zawiść ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                          |
+| HP                | 52 (+1,43 za poziom)                                                                                                                                                       |
+| Szybkość          | 2–5                                                                                                                                                                        |
+| Progi przełamania | 70%                                                                                                                                                                        |
+| Odporności        | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
@@ -1770,13 +1770,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                                              |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                                    |
-| HP                 | 31 (+0,75 za poziom)                                                                                                                                                 |
-| Szybkość           | 1–4                                                                                                                                                                  |
-| Progi oszołomienia | 60%                                                                                                                                                                  |
-| Odporności         | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Posępność ×0,75 (Odporna); Zawiść ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                          |
+| HP                | 31 (+0,75 za poziom)                                                                                                                                                       |
+| Szybkość          | 1–4                                                                                                                                                                        |
+| Progi przełamania | 60%                                                                                                                                                                        |
+| Odporności        | Cięcie ×1,5; Obuch ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 

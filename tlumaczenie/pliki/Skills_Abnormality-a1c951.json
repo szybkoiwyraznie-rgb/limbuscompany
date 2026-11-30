@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=811305].levelList[level=1].desc": {
-      "pl": "jeżeli HP Tarczy zostało w całości zużyte, przechodzi w Oszołamienie w następnej turze.\njeżeli pozostało HP Tarczy, zyskuje 2 [Enhancement] w następnej turze",
+      "pl": "jeżeli HP Tarczy zostało w całości zużyte, przechodzi w Przełamanie w następnej turze.\njeżeli pozostało HP Tarczy, zyskuje 2 [Enhancement] w następnej turze",
       "kr_sha256": "d0723cda2acded7b88ca32c438d3c095abcbcd8dac950fc60ed90abd0566e05f",
       "en_sha256": "98407721c99a0d5a05f3dc3a9dc3c58325b7a74e409dcf3f37ddce6398fde63e",
       "origin": "ai"

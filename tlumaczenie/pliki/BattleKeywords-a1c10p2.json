@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=AlriunePetal].desc": {
-      "pl": "- Maks. ładunków: 3\n- <color=#ff6000><mark color=#ff000040><b><u>Przy 3 ładunkach w tej turze używa potężnej Umiejętności</u></b></mark></color>\n- Zadaje oszołomionym celom obrażenia +(Płatki na sobie x 10)%\n- Na koniec tury zyskuje 1 ładunek",
+      "pl": "- Maks. ładunków: 3\n- <color=#ff6000><mark color=#ff000040><b><u>Przy 3 ładunkach w tej turze używa potężnej Umiejętności</u></b></mark></color>\n- Zadaje przełamanym celom obrażenia +(Płatki na sobie x 10)%\n- Na koniec tury zyskuje 1 ładunek",
       "kr_sha256": "f6520eb1cb096faaa15e95d6eb9a213c56c4de6a3092c7bd2a664cbb83daf366",
       "en_sha256": "3d5bcdce103987d86c1869136ae434ae559de9ec984082db6126f660c45308cf",
       "origin": "ai"
@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=AlriuneSillage].desc": {
-      "pl": "- Maks. ładunków: 30\n- Na koniec tury otrzymuje obrażenia Poczytalności równe liczbie ładunków\n- Przy otrzymaniu obrażeń od Zatonięcia zyskuje 1 ładunek\n- Przy Wyładowaniu Wstrząsu nakłada 1–2 „Subtelnego Aromatu” na 3 innych losowych sojuszników\n- Przy Maks. ładunków zyskuje 2 Wstrząsu i wywołuje Wyładowanie Wstrząsu, otrzymuje obrażenia Posępności równe własnemu Zatonięciu, a Subtelny Aromat znika; do końca tury nie można go zyskać\n- Przy śmierci rozdziela losowo między sojuszników połowę własnych ładunków „Subtelnego Aromatu” (zaokrąglane w dół)",
+      "pl": "- Maks. ładunków: 30\n- Na koniec tury otrzymuje obrażenia Poczytalności równe liczbie ładunków\n- Przy otrzymaniu obrażeń od Zatonięcia zyskuje 1 ładunek\n- Przy Wyładowaniu Wstrząsu nakłada 1–2 „Subtelnego Aromatu” na 3 innych losowych sojuszników\n- Przy Maks. ładunków zyskuje 2 Wstrząsu i wywołuje Wyładowanie Wstrząsu, otrzymuje obrażenia Przygnębienia równe własnemu Zatonięciu, a Subtelny Aromat znika; do końca tury nie można go zyskać\n- Przy śmierci rozdziela losowo między sojuszników połowę własnych ładunków „Subtelnego Aromatu” (zaokrąglane w dół)",
       "kr_sha256": "966829e1a0b4d1e93904f3dd9953c10ebcd832541b9c4c51640ea17fa414b789",
       "en_sha256": "6a6e13d6f570437b5a6f3fcc9019a43d2384e00efe1379be3405bca8331a3b1a",
       "origin": "ai"
@@ -199,7 +199,7 @@
       "origin": "ai"
     },
     "dataList[id=BuffetGoldenClothes].desc": {
-      "pl": "- Poziom Obrony +10\n- Na koniec tury, jeżeli jednostka jest oszołomiona, wychodzi z Oszołomienia i odzyskuje 50% Maks. HP (1 raz na walkę)",
+      "pl": "- Poziom Obrony +10\n- Na koniec tury, jeżeli jednostka jest przełamana, wychodzi z Przełamania i odzyskuje 50% Maks. HP (1 raz na walkę)",
       "kr_sha256": "09bf6d21dda0015c6ace4904e260e916499e7f0d43e43684c057bfddc8b16f02",
       "en_sha256": "db8b7b11ab4f09afb5070f279565b9f257188a8d94243dcefa561bca3754f4bc",
       "origin": "ai"
@@ -313,7 +313,7 @@
       "origin": "ai"
     },
     "dataList[id=FlowerLaurelWreath].desc": {
-      "pl": "- Usuwa wszystkie Progi Oszołomienia\n- Moc Starcia +2\n- Otrzymuje -50% obrażeń Poczytalności od Zatonięcia (zaokr. w dół)\n- Na koniec tury odzyskuje 10 Poczytalności i 5 Pośpiechu w następnej turze\n- <color=#ff6000><mark color=#ff000040><b><u>Po wygranej w Starciu wszyscy sojusznicy (łącznie z Wsparciem) odzyskują 5 Poczytalności</u></b></mark></color>",
+      "pl": "- Usuwa wszystkie Progi Przełamania\n- Moc Starcia +2\n- Otrzymuje -50% obrażeń Poczytalności od Zatonięcia (zaokr. w dół)\n- Na koniec tury odzyskuje 10 Poczytalności i 5 Pośpiechu w następnej turze\n- <color=#ff6000><mark color=#ff000040><b><u>Po wygranej w Starciu wszyscy sojusznicy (łącznie z Wsparciem) odzyskują 5 Poczytalności</u></b></mark></color>",
       "kr_sha256": "0e7937d31d288b89757e150325668197600c9ce53ac281dc8b389c9815b6a081",
       "en_sha256": "1bb54574d8ea509e91df62f1c8e7d4a17e40b78c9c8c358131d0a5b11ec8c185",
       "origin": "ai"
@@ -367,7 +367,7 @@
       "origin": "ai"
     },
     "dataList[id=GourmandiseAlly].desc": {
-      "pl": "- Moc Bazowa +1, wszystkie Monety wszystkich Umiejętności stają się Niezniszczalnymi Monetami\n- Zadaje obrażenia +5% za każde 3 własne Krwawienia (maks. 30%); leczy cele o 10% więcej HP (maks. 100%, zaokrąglane w dół)\n- Nie może ulec Oszołomieniu; otrzymuje -90% obrażeń od Krwawienia (z wyłączeniem wymuszonych Oszołomień)\n- Na koniec tury traci 1 ładunek",
+      "pl": "- Moc Bazowa +1, wszystkie Monety wszystkich Umiejętności stają się Niezniszczalnymi Monetami\n- Zadaje obrażenia +5% za każde 3 własne Krwawienia (maks. 30%); leczy cele o 10% więcej HP (maks. 100%, zaokrąglane w dół)\n- Nie może ulec Przełamaniu; otrzymuje -90% obrażeń od Krwawienia (z wyłączeniem wymuszonych Przełamań)\n- Na koniec tury traci 1 ładunek",
       "kr_sha256": "8223af45c54f0d41333d9c38a348476b513ecf5ed43069998b6f77ea9d78d252",
       "en_sha256": "72f73e1f4471a255f9560d2c85780ae5af3fdd58947cb05a022f56babbcf07cc",
       "origin": "ai"
@@ -403,7 +403,7 @@
       "origin": "ai"
     },
     "dataList[id=HideBlackYarn].desc": {
-      "pl": "- Maks. Siły: 6\n- Maks. licznika: 2\n- <color=#ff6000><mark color=#ff000040><b><u>Przy trafieniu traci 1 Siły</u></b></mark></color> (1 raz na Umiejętność)\n- Na koniec tury traci 1 Licznika\n- <color=#ff6000><mark color=#ff000040><b><u>Znika, gdy Siła lub Licznik osiągną 0</u></b></mark></color>\n- Nie może ulec Oszołomieniu\n- Przy Ataku Jednostronnym zadaje obrażenia +100%\n- Otrzymuje obrażenia -100%",
+      "pl": "- Maks. Siły: 6\n- Maks. licznika: 2\n- <color=#ff6000><mark color=#ff000040><b><u>Przy trafieniu traci 1 Siły</u></b></mark></color> (1 raz na Umiejętność)\n- Na koniec tury traci 1 Licznika\n- <color=#ff6000><mark color=#ff000040><b><u>Znika, gdy Siła lub Licznik osiągną 0</u></b></mark></color>\n- Nie może ulec Przełamaniu\n- Przy Ataku Jednostronnym zadaje obrażenia +100%\n- Otrzymuje obrażenia -100%",
       "kr_sha256": "d69b2d0ff23562c8391d9e6cc5912c915670199c48f1bc2bbe3674542f926cf5",
       "en_sha256": "79fc2e3c7236bd4bffdd08f65b2365b7fa7e19bf81d7675c9ffddbc08e8682d5",
       "origin": "ai"
@@ -517,7 +517,7 @@
       "origin": "ai"
     },
     "dataList[id=NoirShieldUp].desc": {
-      "pl": "- Maks. Siły: 999\n- Początkowy Licznik: 2\n- Nie może ulec Oszołomieniu\n- Na początku tury Część zyskuje Tarczę równą liczbie ładunków\n- Ten efekt liczy się jako efekt zarządzania Tarczą\n- Gdy traci Tarczę, traci też ładunki\n- Na koniec tury traci 1 Licznika",
+      "pl": "- Maks. Siły: 999\n- Początkowy Licznik: 2\n- Nie może ulec Przełamaniu\n- Na początku tury Część zyskuje Tarczę równą liczbie ładunków\n- Ten efekt liczy się jako efekt zarządzania Tarczą\n- Gdy traci Tarczę, traci też ładunki\n- Na koniec tury traci 1 Licznika",
       "kr_sha256": "7f053c45df2f985931d1a96842fb76e7abbfd9eceb24613276888b8c44cf3159",
       "en_sha256": "c25d248746577a6e45ede9c011429e02bc4f01f57ebd25dd46437165cc9d8adc",
       "origin": "ai"
@@ -883,7 +883,7 @@
       "origin": "ai"
     },
     "dataList[id=VibrationResonance].desc": {
-      "pl": "- Maks. ładunków: 2\n- Otrzymuje -90% obrażeń od Wyładowania Wstrząsu i -90% obniżenia Progu Oszołomienia\n- Zadaje obrażenia +20%\n- Na koniec tury traci 1 ładunek",
+      "pl": "- Maks. ładunków: 2\n- Otrzymuje -90% obrażeń od Wyładowania Wstrząsu i -90% obniżenia Progu Przełamania\n- Zadaje obrażenia +20%\n- Na koniec tury traci 1 ładunek",
       "kr_sha256": "7ed71affe54b96b724f1acdc82edc570ffdc6412996f70f675faca7a5a79642e",
       "en_sha256": "1cd191a06f32c32d680e2206b3fc9705003a4424806d7a81eedf3fdbae3bc203",
       "origin": "ai"

@@ -241,19 +241,19 @@
       "origin": "ai"
     },
     "dataList[id=tuto_00_03_02_02].content": {
-      "pl": "Na pasku PŻ każdej postaci linia oznacza próg <color=#f8c200>„Oszołomienia”<color=#ebcaa2>.",
+      "pl": "Na pasku PŻ każdej postaci linia oznacza próg <color=#f8c200>„Przełamania”<color=#ebcaa2>.",
       "kr_sha256": "da2bb4f6f3baa05ed4a46f01e0c8e39664886fa9b8854bf57b6fe5f60e517801",
       "en_sha256": "237790119295f602583b604a8972b8306502342edbc4e6522d619c9def647f7f",
       "origin": "ai"
     },
     "dataList[id=tuto_00_03_02_03].content": {
-      "pl": "Gdy wskutek obrażeń PŻ spadną poniżej progu <color=#f8c200>„Oszołomienia”<color=#ebcaa2>, postać wpada w <color=#f8c200>„stan Oszołomienia”<color=#ebcaa2>.",
+      "pl": "Gdy wskutek obrażeń PŻ spadną poniżej progu <color=#f8c200>„Przełamania”<color=#ebcaa2>, postać wpada w <color=#f8c200>„stan Przełamania”<color=#ebcaa2>.",
       "kr_sha256": "3d84973d8e99ebb1002e7804606931a3ceee6005e2ec342e2877b1a81e937068",
       "en_sha256": "a98f5b0987155b03c2d5c1b2516eeaacdd81e6932bc529dcbcf7575936193b4e",
       "origin": "ai"
     },
     "dataList[id=tuto_00_03_03_01].content": {
-      "pl": "Cel w <color=#f8c200>„stanie Oszołomienia”<color=#ebcaa2> nie może wykonywać akcji i otrzymuje znacznie większe obrażenia, co stawia go w fatalnym położeniu.",
+      "pl": "Cel w <color=#f8c200>„stanie Przełamania”<color=#ebcaa2> nie może wykonywać akcji i otrzymuje znacznie większe obrażenia, co stawia go w fatalnym położeniu.",
       "kr_sha256": "bfd591ed6cfb5fb9fffbf1f18a5c5be11d718ec2f6c2e02ee9f05cf44b9e4eb9",
       "en_sha256": "a43828b931897735eda7cafed6c779d5a7bdc70d99fe3149a35b6b1f414b3421",
       "origin": "ai"
@@ -571,7 +571,7 @@
       "origin": "ai"
     },
     "dataList[id=tuto_01_03_01_11].content": {
-      "pl": "<color=#f8c200>„Kontra”<color=#ebcaa2> <color=#f8c200>po otrzymaniu trafienia wyprowadza atak jednostronny<color=#ebcaa2> w agresora.\nUwaga: jeśli postać ulegnie Oszołomieniu od ciosu wroga, nie wykona Kontry.",
+      "pl": "<color=#f8c200>„Kontra”<color=#ebcaa2> <color=#f8c200>po otrzymaniu trafienia wyprowadza atak jednostronny<color=#ebcaa2> w agresora.\nUwaga: jeśli postać ulegnie Przełamaniu od ciosu wroga, nie wykona Kontry.",
       "kr_sha256": "b6396f59dfe78225a95df039cc490fde7436615808248e10cbb5291df627eeab",
       "en_sha256": "25df47794f1c3950ed65bfdad6ac2afa0fbd01a8a71b289cf6996ddb9acdc503",
       "origin": "ai"
@@ -685,7 +685,7 @@
       "origin": "ai"
     },
     "dataList[id=tuto_01_08_01_07].content": {
-      "pl": "Tutaj pokazane są rodzaje i liczba <color=#f8c200>„zasobów E.G.O”<color=#ebcaa2> wymaganych do użycia tej umiejętności <color=#f8c200>„E.G.O”<color=#ebcaa2>.\n\nPotrzebujemy pomarańczowych zasobów <color=#ff6600>„Żądzy”<color=#ebcaa2> oraz fioletowych zasobów <color=#9500de>„Zawiści”<color=#ebcaa2>.",
+      "pl": "Tutaj pokazane są rodzaje i liczba <color=#f8c200>„zasobów E.G.O”<color=#ebcaa2> wymaganych do użycia tej umiejętności <color=#f8c200>„E.G.O”<color=#ebcaa2>.\n\nPotrzebujemy pomarańczowych zasobów <color=#ff6600>„Żądzy”<color=#ebcaa2> oraz fioletowych zasobów <color=#9500de>„Zazdrości”<color=#ebcaa2>.",
       "kr_sha256": "663441b2907e404bcc37d563fa30ad4b26550ec601438c0d5aca0c76cbc08fc5",
       "en_sha256": "a48655919a69a5066adb2f0162be750f50c3824766881d73ea45a73be4762ee2",
       "origin": "ai"
@@ -763,7 +763,7 @@
       "origin": "ai"
     },
     "dataList[id=tuto_01_08_03_01].content": {
-      "pl": "Podniesienie stopnia Splotu Nici „E.G.O” sprawia, że od <color=#f8c200>następnej tury<color=#ebcaa2> po użyciu tej umiejętności <color=#f8c200>aktywuje się<color=#ebcaa2> <color=#f8c200>pasywka „E.G.O”<color=#ebcaa2>.\n\nDziałanie pasywki „E.G.O” sprawdzisz w oknie informacji o Grzeszniku.",
+      "pl": "Podniesienie stopnia Interpretacji Anomalii „E.G.O” sprawia, że od <color=#f8c200>następnej tury<color=#ebcaa2> po użyciu tej umiejętności <color=#f8c200>aktywuje się<color=#ebcaa2> <color=#f8c200>pasywka „E.G.O”<color=#ebcaa2>.\n\nDziałanie pasywki „E.G.O” sprawdzisz w oknie informacji o Grzeszniku.",
       "kr_sha256": "7aca9da03c875d50472c7d878de159baec5f1eb328a1c1956d29b21104b3bc40",
       "en_sha256": "e50221defe6ba9dc7531009be3a18293a02e78601730f0fd6a435d4b2be32260",
       "origin": "ai"

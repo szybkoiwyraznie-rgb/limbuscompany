@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=142202].desc": {
-      "pl": "na początku tury nakłada sojusznikom Fauvist Student of the Ring losowo [AttackUp] i [DefenseUp] w liczbie równej liczbie tur (włącznie z bieżącą), które każdy z nich przeżył (maks. 5)\n\nna koniec tury, jeżeli sojusznik Student jest Oszołamiony, <color=#ff6000><mark=#ff000040><b><u>przywraca go z Oszołamienia</u></b></mark></color>\n- wszystkie odporności na Typy Ataku i Atrybuty Studentów, którzy doszli do siebie z Oszołamienia tym efektem, zmieniają się w następnej turze na „Zabójcza\"\n\nna koniec tury, jeżeli Student jest w Panice, przywraca jego Poczytalność do 45",
+      "pl": "na początku tury nakłada sojusznikom Fauvist Student of the Ring losowo [AttackUp] i [DefenseUp] w liczbie równej liczbie tur (włącznie z bieżącą), które każdy z nich przeżył (maks. 5)\n\nna koniec tury, jeżeli sojusznik Student jest Przełamany, <color=#ff6000><mark=#ff000040><b><u>przywraca go z Przełamania</u></b></mark></color>\n- wszystkie odporności na Typy Ataku i Atrybuty Studentów, którzy doszli do siebie z Przełamania tym efektem, zmieniają się w następnej turze na „Zabójcza\"\n\nna koniec tury, jeżeli Student jest w Panice, przywraca jego Poczytalność do 45",
       "kr_sha256": "270ffc60a353ec96cc5b596628f5ae93d845841c0495b408eb84848723cdd520",
       "en_sha256": "bfb83db3c6b621f67a61968a60250c109878904c2ca1739b6b661fd677839788",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=500601].name": {
-      "pl": "Reflectrial",
+      "pl": "Bój odbić",
       "kr_sha256": "b434bcdbec69b70038646e62c70bf4394fdf0399d97e87d9fa81c9c4c4584a2d",
       "en_sha256": "7e8e89da7dd575c88060fd38e5166c3dbc2d556e25f07c35e2fb9caba30f2447",
       "origin": "ai"
@@ -187,7 +187,7 @@
       "origin": "ai"
     },
     "dataList[id=500603].desc": {
-      "pl": "na początku tury nakłada sojusznikom Fauvist Student of the Ring losowo [AttackUp] i [DefenseUp] w liczbie równej liczbie tur (włącznie z bieżącą), które każdy z nich przeżył (maks. 5)\n\nna koniec tury, jeżeli sojusznik Student jest Oszołamiony, <color=#ff6000><mark=#ff000040><b><u>przywraca go z Oszołamienia</u></b></mark></color>\n- wszystkie odporności na Typy Ataku i Atrybuty Studentów, którzy doszli do siebie z Oszołamienia tym efektem, zmieniają się w następnej turze na „Zabójcza\"\n\nna koniec tury, jeżeli Student jest w Panice, przywraca jego Poczytalność do 45",
+      "pl": "na początku tury nakłada sojusznikom Fauvist Student of the Ring losowo [AttackUp] i [DefenseUp] w liczbie równej liczbie tur (włącznie z bieżącą), które każdy z nich przeżył (maks. 5)\n\nna koniec tury, jeżeli sojusznik Student jest Przełamany, <color=#ff6000><mark=#ff000040><b><u>przywraca go z Przełamania</u></b></mark></color>\n- wszystkie odporności na Typy Ataku i Atrybuty Studentów, którzy doszli do siebie z Przełamania tym efektem, zmieniają się w następnej turze na „Zabójcza\"\n\nna koniec tury, jeżeli Student jest w Panice, przywraca jego Poczytalność do 45",
       "kr_sha256": "270ffc60a353ec96cc5b596628f5ae93d845841c0495b408eb84848723cdd520",
       "en_sha256": "bfb83db3c6b621f67a61968a60250c109878904c2ca1739b6b661fd677839788",
       "origin": "ai"
@@ -241,7 +241,7 @@
       "origin": "ai"
     },
     "dataList[id=500701].name": {
-      "pl": "Reflectrial",
+      "pl": "Bój odbić",
       "kr_sha256": "b434bcdbec69b70038646e62c70bf4394fdf0399d97e87d9fa81c9c4c4584a2d",
       "en_sha256": "7e8e89da7dd575c88060fd38e5166c3dbc2d556e25f07c35e2fb9caba30f2447",
       "origin": "ai"

@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_ally_advex_46_1].dlg": {
-      "pl": "Wiesz, czasem, gdy dujesz się z falami Fixerów, masz wrażenie, że nie przegrasz, choć jesteś w mniejszości...? Teraz jest właśnie taki vibe. Powiem tylko: to wygląda na wykonalniejsze niż te cyferki z tej puszki.",
+      "pl": "Wiesz, czasem, gdy dujesz się z falami Fikserów, masz wrażenie, że nie przegrasz, choć jesteś w mniejszości...? Teraz jest właśnie taki vibe. Powiem tylko: to wygląda na wykonalniejsze niż te cyferki z tej puszki.",
       "kr_sha256": "378716bb1c39053c2c28a470548ce84fcfa58280b117dd77ec8b7569be6e5f60",
       "en_sha256": "7b6e09cc495a427ec70614c5dfa1ca5bd46905d3e361da31e06e07b1345fc5d4",
       "origin": "ai"
@@ -49,13 +49,13 @@
       "origin": "ai"
     },
     "dataList[id=announcer_battle_defeat_46_1].dlg": {
-      "pl": "... Powiem tylko: wszystko by się ułożyło, gdybyście słuchali mojego „backseatingu”. Po co w ogóle mnie wzywaliście, skoro i tak nie zamierzacie słuchać...? ... Hę? Nie oczekujcie, że badacze będą się ruszać jak Fixerzy? Uh... no... to... no, fakt, macie rację.",
+      "pl": "... Powiem tylko: wszystko by się ułożyło, gdybyście słuchali mojego „backseatingu”. Po co w ogóle mnie wzywaliście, skoro i tak nie zamierzacie słuchać...? ... Hę? Nie oczekujcie, że badacze będą się ruszać jak Fikserzy? Uh... no... to... no, fakt, macie rację.",
       "kr_sha256": "3000c63b34ff3e07fd4183a902e742c1a4b895d41b3207e3ad7dbb397317cc2b",
       "en_sha256": "c133ed9bb461c9353fdf544bd17ba8f63dd12bf19bd8fc513f563d3b408a72b0",
       "origin": "ai"
     },
     "dataList[id=announcer_battle_win_46_1].dlg": {
-      "pl": "To było tak szczytowe... Dobrze, zrobiłam wszystko, o co prosiliście, ok? Kto przeciw, żebym wzięła te komiksy i magazyny o Fixerach? Nie? Są moje!",
+      "pl": "To było tak szczytowe... Dobrze, zrobiłam wszystko, o co prosiliście, ok? Kto przeciw, żebym wzięła te komiksy i magazyny o Fikserach? Nie? Są moje!",
       "kr_sha256": "24e276aeceb94484920d650bc78d463f6fbb4da388d1308d033081101b51d422",
       "en_sha256": "9e0d521de3e6ff40d397cee1171dca5f7f14053823dc3374be31690bffb3d99f",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_cheer_46_2].dlg": {
-      "pl": "Te dni... to jedyna rzecz, jaka mi została w życiu, więc chyba zaczęłam się na to czekać. Prawie jak oglądanie filmów o Fixerach, wiesz? ...Szczerze mówiąc, to chyba nawet wciąga?",
+      "pl": "Te dni... to jedyna rzecz, jaka mi została w życiu, więc chyba zaczęłam się na to czekać. Prawie jak oglądanie filmów o Fikserach, wiesz? ...Szczerze mówiąc, to chyba nawet wciąga?",
       "kr_sha256": "eff89445a96b9afee540919bb0c950515bdb23c96606c23265122943e93f26fa",
       "en_sha256": "ad877818cb214696fc10fcf578e448e7f0e14920e3190d2218e1e8cbe970e27f",
       "origin": "ai"
@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_multikillenemy_46_1].dlg": {
-      "pl": "On ma być <i>badaczem</i>? Łajno z tego! Nie, zaczekaj — to nie jakiś były Fixer-rookie? Ech, szkoda, bruh... Mówię tylko, że... Mogliby robić tu dużo więcej...",
+      "pl": "On ma być <i>badaczem</i>? Łajno z tego! Nie, zaczekaj — to nie jakiś były Fikser-rookie? Ech, szkoda, bruh... Mówię tylko, że... Mogliby robić tu dużo więcej...",
       "kr_sha256": "f6148aef8d9b64d41f76fa7445782887b51a3630a753bf171b008988b49bc4aa",
       "en_sha256": "08a5b570eac43a863d9c33de20af88e5cc4b7f3aef19b8cde1b0587c54a5025f",
       "origin": "ai"

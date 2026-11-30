@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=railway_6_must_participate_all].content": {
-      "pl": "Nie wszyscy Grzesznicy zostali wystawieni.\n\n※ Aby wejść na Linię 6 Kolei Załamania, w składzie muszą znaleźć się wszyscy Grzesznicy.",
+      "pl": "Nie wszyscy Grzesznicy zostali wystawieni.\n\n※ Aby wejść na Linię 6 Lustrzanej Kolei Refrakcyjnej, w składzie muszą znaleźć się wszyscy Grzesznicy.",
       "kr_sha256": "2ab9f786dbf698a5106d79244a1bc1495e1d4b1d9e86a1d44291cf03b28fdb78",
       "en_sha256": "8e56fc680033a38d299d87de39be428200be4110cd920e21b50d2f7042874898",
       "origin": "ai"
@@ -85,13 +85,13 @@
       "origin": "ai"
     },
     "dataList[id=railway_dungeon_6_banner_reward_condition_1].content": {
-      "pl": "Zdobywane za ukończenie Kolei Załamania — Linii 6",
+      "pl": "Zdobywane za ukończenie Lustrzanej Kolei Refrakcyjnej — Linii 6",
       "kr_sha256": "764871a68edfc18d0354d59c2b66c76b948fa326c10a60efc1525cdbbe1e0178",
       "en_sha256": "3e887f60bcea473b2e0b9829cfa4152da41c1c44c97f131101caecb9352c9523",
       "origin": "ai"
     },
     "dataList[id=railway_dungeon_6_banner_reward_condition_2].content": {
-      "pl": "Zdobywane za ukończenie Kolei Załamania — Linii 6 w maks. {0} łącznych turach przed końcem <color=#990000>Sezonu 7: Kumo no Ito · otI on akA</color>",
+      "pl": "Zdobywane za ukończenie Lustrzanej Kolei Refrakcyjnej — Linii 6 w maks. {0} łącznych turach przed końcem <color=#990000>Sezonu 7: Kumo no Ito · otI on akA</color>",
       "kr_sha256": "34e33aac2f7eb990ff27978031682065926ebfd3b5adbe6f6372a24498b9ef95",
       "en_sha256": "ab50bca2407da36e5292523b70e56a9153b8f81290d85d9cff1a3c0eba85f812",
       "origin": "ai"
@@ -115,13 +115,13 @@
       "origin": "ai"
     },
     "dataList[id=railway_dungeon_enter_recommend_growth].content": {
-      "pl": "- Tożsamości: Synchronizacja poz. {1}, poziom {0}\n- E.G.O: Splot Nici poz. {2}",
+      "pl": "- Tożsamości: Synchronizacja poz. {1}, poziom {0}\n- E.G.O: Interpretacja Anomalii poz. {2}",
       "kr_sha256": "e2f1a127f9eb65680237a0d2f08435be0bd32bc23932805742cfaee823bc0d9a",
       "en_sha256": "fa76709b34db1e8b01244c0f3209106986b4e9e89d6864209ed86fa64f07771b",
       "origin": "ai"
     },
     "dataList[id=railway_dungeon_enter_recommend_growth_level_max].content": {
-      "pl": "- Tożsamości: Synchronizacja poz. {1}, poziom {0} (limit poziomu: {3})\n- E.G.O: Splot Nici poz. {2}",
+      "pl": "- Tożsamości: Synchronizacja poz. {1}, poziom {0} (limit poziomu: {3})\n- E.G.O: Interpretacja Anomalii poz. {2}",
       "kr_sha256": "cfa0d10e34cb445efad5bad50167a424fd45afe265403512794009471bacbe31",
       "en_sha256": "f2d65349892252a07feb012ef6283a88d49345b6dab072557b15aa208f955fa9",
       "origin": "ai"

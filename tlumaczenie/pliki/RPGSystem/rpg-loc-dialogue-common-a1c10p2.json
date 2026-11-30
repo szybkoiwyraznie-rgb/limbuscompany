@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[key=D1003_B].texts[#13].text": {
-      "pl": "Hmm. Zdaje się, że nie da się tego przebić środkami fizycznymi, Kierowniku Wykonawczy.",
+      "pl": "Hmm. Zdaje się, że nie da się tego przebić środkami fizycznymi, Kierowniku.",
       "kr_sha256": "2230d27f34f3b0887658de6b7afc929f103caa086b0dbb6add4c1dea10457f92",
       "en_sha256": "b01b852048c9901d65bb3ffe4986b55f11874918879e72acf31a87cc88bc7ed5",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[key=D1003_B].texts[#7].text": {
-      "pl": "Teren poza tymi drzwiami nie został jeszcze skontrolowany, Kierowniku Wykonawczy. Proszę wycofać się na dystans obronny. Heathcliff wybije drzwi i rozpozna przód.",
+      "pl": "Teren poza tymi drzwiami nie został jeszcze skontrolowany, Kierowniku. Proszę wycofać się na dystans obronny. Heathcliff wybije drzwi i rozpozna przód.",
       "kr_sha256": "2248a77c9006f16c78b5ebd3c9772aab5ce89dca6514804bbd35c024c237059b",
       "en_sha256": "ebf6ee3dc1eea1d689a0b6cbcc15f858035428cd7628ffa9fc3db5230e92625b",
       "origin": "ai"

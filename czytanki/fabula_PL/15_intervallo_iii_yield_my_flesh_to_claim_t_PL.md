@@ -8,7 +8,7 @@
 
 ### Etap 1 · Zaułki Dystryktu 20
 
-*Miejsce: Wnętrze Mefistofelesa*
+*Miejsce: Wnętrze Mephistophelesa*
 
 > Ile minęło, odkąd wjechaliśmy w Zaułki T Corp.?
 > Świat za oknami autobusu jeszcze bardziej wyblakł z barw, zamieniając się w mętną, szarą przestrzeń.
@@ -202,7 +202,7 @@ And before he even finished his sentence...
 
 ### Etap 3 · Ród Władający Ostrzem
 
-*Miejsce: Wnętrze Mefistofelesa*
+*Miejsce: Wnętrze Mephistophelesa*
 
 > Zabraliśmy ranną, nieprzytomną kobietę do autobusu.
 > Nasłuchałem się wprawdzie od Vergiliusa, ale… czułem, że tak należy postąpić, więc zamierzam doprowadzić sprawę do końca.
@@ -293,7 +293,7 @@ We'll have to think about this later. For now, let's take care of the reinforcem
 
 ### Etap 4 · Nieproszony Gość
 
-*Miejsce: Wnętrze Mefistofelesa*
+*Miejsce: Wnętrze Mephistophelesa*
 
 > Po powrocie zastaliśmy w autobusie osobę, której nigdy wcześniej nie widzieliśmy, a która mimo to wydała nam się dziwnie znajoma.
 > Gdyby miała na sobie błękitny mundur i nieco inną kamizelkę… przypominałaby kilkoro dawnych znajomych.
@@ -406,7 +406,7 @@ And the bus took off.
 
 *Miejsce: Zaułki T Corp.*
 
-> Góra Limbus Company zażądała odzyskania z „Budynku Yong-jin” obiektu powiązanego z Wypaczeniem.
+> Góra Limbus Company zażądała odzyskania z „Budynku Yong-jin” obiektu powiązanego z Zniekształceniem.
 > Nie widzę w tym żadnego związku ze Złotymi Gałęziami, lecz zaczynam rozumieć, że polecenia firmy nie podlegają dyskusji.
 > Tylko…
 > Vergilius zdawał się od początku wiedzieć, dokąd zmierzamy. Po co więc kazał nam nadkładać drogi?
@@ -554,7 +554,7 @@ Then... we have no choice but to make haste with her.
 
 *Miejsce: Budynek Yong-jin*
 
-> Gęsta, lepka posępność i palący gniew przyprawiają mnie o zawrót głowy.
+> Gęsta, lepka przygnębienie i palący gniew przyprawiają mnie o zawrót głowy.
 > Skąd tutaj odczucie obecności Peccatulów…?
 > Co więcej…
 > jest nieporównanie silniejsze niż wszystko, co czułem dotąd!
@@ -777,7 +777,7 @@ We tensed up, sensing the changing atmosphere. We slowly raised our weapons.
 
 ### Etap 12 · Głębia Demona Miecza
 
-*Miejsce: Lustrzany Loch Głębi*
+*Miejsce: Loch Lustra Głębi*
 
 *— Po walce —*
 
