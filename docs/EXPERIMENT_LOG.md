@@ -1577,3 +1577,32 @@ parts_129).
 `3607a0bef899c4d08ee07c8277de065ed7e3b0a4708bb72b0d71b3e7c1da77ff`;
 2424 JSON (1892 zm.), **114 977/193 311 liści = 59,48%**, 0 diagnostyki;
 Drive `1vf7BIr2ExkV57nQvyAR0OCyCG06momtO`; v27 w koszu.
+
+## E-085 · 2026-11-30 · Audyt PR #3 i dokumentacji (stan po scaleniu `3f937e4`)
+
+**Wejście:** `main` = `3f937e4` (scalenie PR #3 jako jeden commit, 359 commitów
+gałęzi, 3 387 plików, +2 881 862 / −126 872 linii). **Metoda:** kontrole z
+`ENVIRONMENT.md`, odtworzenie paczki i Czytanek PL z repozytorium, porównanie
+magazynu z rejestrem zwrotek, przegląd dokumentów wobec `D-01`…`D-12`.
+
+**Wyniki pozytywne:** CI zielone (Ubuntu/Windows × 3.11/3.12), lokalnie
+`check_repository` OK, testy `76/76`; `build_lang.py` odtwarza patch v28 bajt
+w bajt (`3607a0be…`, 7 695 807 B, 114 977/193 311 liści); 5 z 6 serii Czytanek
+PL odtwarza się bez różnic; Hangul w PL tylko w 3 uprawnionych wpisach.
+
+**Uchybienia (naprawiane w E-086…E-089):**
+1. ~28 465 wpisów AI w rodzinach, które `D-11` rezerwuje dla Tłumacza (fala 4 —
+   polecenia właściciela zapisane wyłącznie w `local/fala4/RESUME.md`), bez
+   decyzji w `DECYZJE.md` i bez korekty `AGENTS.md`/`PLAN_TLUMACZENIA_AI.md`.
+2. 44 identyfikatory prywatnych plików Dysku w publicznych dokumentach.
+3. Brak wpisów E-028…E-036 w dzienniku; brak zwrotek P51–P58 w repozytorium;
+   od P59 źródła AI w niejednolitym układzie, a fala 4 i poprawki zapisywały
+   magazyn bezpośrednio (`TranslationStore.set_leaf`) z pominięciem importera
+   — w tym 2 832 wpisy z dosłownym `\n` (dwa znaki) zamiast łamania wiersza
+   oraz `tlumaczenie/MANIFEST.json` bez buildu (`steam_buildid: null`).
+4. Daty `2026-12-01` w dzienniku/STATUS/RESUME (commity z 29–30.11).
+5. Nieaktualne `STATUS.md`, `README.md`, `ENVIRONMENT.md`, `WORKFLOW.md`,
+   `PLAN_TLUMACZENIA_AI.md` (bramka startowa, liczby, brak 6 narzędzi).
+6. `czytanki/plik_ID_PL/` nieaktualny wobec magazynu (12 plików).
+7. Opis PR #3 kończy się na E-014; `local/fala4/scope.json` = 97% limitu pliku;
+   Czytanki PL bez jednego polecenia budującego z repozytorium.
